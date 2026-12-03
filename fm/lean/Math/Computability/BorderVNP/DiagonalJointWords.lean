@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointSchedule
-import computability.border_vnp.ShortenPublicPaddedWords
+import Computability.BorderVNP.DiagonalJointSchedule
+import Computability.BorderVNP.ShortenPublicPaddedWords
 
 /-! # Word capacities on the stretched schedule
 

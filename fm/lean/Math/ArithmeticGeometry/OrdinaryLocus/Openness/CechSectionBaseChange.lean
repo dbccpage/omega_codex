@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.OpenPullbackSections
-import algebraic_geometry.quotients.finite_descent.GlobalModel
-import algebraic_geometry.quotients.finite_descent.CechBaseChangeFactors
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenPullbackSections
+import AlgebraicGeometry.Quotients.FiniteDescent.GlobalModel
+import AlgebraicGeometry.Quotients.FiniteDescent.CechBaseChangeFactors
 
 /-! # Cech Section Base Change -/
 

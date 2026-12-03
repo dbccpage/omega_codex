@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.FixedChartRoundOperator
-import geometry.nodal_sets.charts.SphereAmbientLaplacian
-import geometry.nodal_sets.charts.SphereChartTangentTrace
-import geometry.nodal_sets.charts.SphereRestrictionArbitraryHessian
+import Geometry.NodalSets.Charts.FixedChartRoundOperator
+import Geometry.NodalSets.Charts.SphereAmbientLaplacian
+import Geometry.NodalSets.Charts.SphereChartTangentTrace
+import Geometry.NodalSets.Charts.SphereRestrictionArbitraryHessian
 
 namespace OAI
 

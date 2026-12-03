@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.VectorConvolution
-import analysis.fourier.bochner_riesz.MaximalSummation
+import Analysis.Fourier.SquareFunction.VectorConvolution
+import Analysis.Fourier.BochnerRiesz.MaximalSummation
 
 open OAI.Analysis.Fourier.Wave
 

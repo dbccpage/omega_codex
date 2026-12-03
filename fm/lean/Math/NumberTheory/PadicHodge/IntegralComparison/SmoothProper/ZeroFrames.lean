@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ProperCrystallineFrames
-import number_theory.padic_hodge.integral_comparison.zero_level.OpenFrame
-import number_theory.padic_hodge.integral_comparison.bounded.PrincipalCovers
+import NumberTheory.PadicHodge.IntegralComparison.ProperCrystallineFrames
+import NumberTheory.PadicHodge.IntegralComparison.ZeroLevel.OpenFrame
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.PrincipalCovers
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Zero Frames -/

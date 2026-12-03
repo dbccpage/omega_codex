@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.BoundaryJetAvoidance
+import Geometry.SurfaceImmersion.Geometry.BoundaryJetAvoidance
 
 namespace OAI
 

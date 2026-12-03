@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.HessianBilinear
-import algebraic_geometry.divisor_class.chern.BilinearComplexTrace
+import AlgebraicGeometry.DivisorClass.Chern.Line.HessianBilinear
+import AlgebraicGeometry.DivisorClass.Chern.BilinearComplexTrace
 
 /-! # Hessian Mixed Trace -/
 

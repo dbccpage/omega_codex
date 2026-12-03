@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.OriginalRecovery
-import analysis.lipschitz_hilbert.trees.SourceFixedException
-import analysis.lipschitz_hilbert.trees.SourceMovingException
+import Analysis.LipschitzHilbert.Estimates.OriginalRecovery
+import Analysis.LipschitzHilbert.Trees.SourceFixedException
+import Analysis.LipschitzHilbert.Trees.SourceMovingException
 
 namespace OAI
 

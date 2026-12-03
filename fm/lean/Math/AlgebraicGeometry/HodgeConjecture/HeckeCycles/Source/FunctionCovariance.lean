@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.FunctionCovariance
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.UnitaryHeisenberg
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.TraceAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.FieldAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.FunctionCovariance
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.UnitaryHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.TraceAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.FieldAction
 
 /-! # Function Covariance -/
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.Rigidity
+import ArithmeticGeometry.OrdinaryLocus.Openness.Rigidity
 
 /-! # Pointed Family Rigidity -/
 

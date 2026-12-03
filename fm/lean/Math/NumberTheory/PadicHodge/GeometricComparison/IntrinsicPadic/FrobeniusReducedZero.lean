@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusTargetCoordinates
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusImage
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralGlobalLevel
-import number_theory.padic_hodge.geometric_comparison.ImageZero
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusTargetCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusImage
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralGlobalLevel
+import NumberTheory.PadicHodge.GeometricComparison.ImageZero
 
 /-! # Frobenius Reduced Zero -/
 

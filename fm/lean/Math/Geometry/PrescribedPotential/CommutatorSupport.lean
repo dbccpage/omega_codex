@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.FrozenEllipticJets
-import geometry.prescribed_potential.NonlinearHessianCommutator
-import geometry.prescribed_potential.NonlinearRemainderStrong
-import geometry.prescribed_potential.RealSobolev
-import geometry.prescribed_potential.RegularityCoordinates
+import Geometry.PrescribedPotential.FrozenEllipticJets
+import Geometry.PrescribedPotential.NonlinearHessianCommutator
+import Geometry.PrescribedPotential.NonlinearRemainderStrong
+import Geometry.PrescribedPotential.RealSobolev
+import Geometry.PrescribedPotential.RegularityCoordinates
 
 namespace OAI
 

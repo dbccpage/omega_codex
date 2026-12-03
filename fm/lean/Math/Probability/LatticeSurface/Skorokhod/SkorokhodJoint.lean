@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.skorokhod.SkorokhodJointSupport
+import Probability.LatticeSurface.Skorokhod.SkorokhodJointSupport
 
 namespace OAI
 

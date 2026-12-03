@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshWindowRun
-import computability.vpvnp.CompressorBlockLevelFit
+import Computability.VPVNP.CompressorRefreshWindowRun
+import Computability.VPVNP.CompressorBlockLevelFit
 
 /-!
 # Online realization of the selected refresh's descriptor arrays

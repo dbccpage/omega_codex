@@ -1,5 +1,5 @@
-import probability.spanning_forest.FinitePosterior
-import probability.spanning_forest.GaussianObservationKernel
+import Probability.SpanningForest.FinitePosterior
+import Probability.SpanningForest.GaussianObservationKernel
 
 namespace OAI
 

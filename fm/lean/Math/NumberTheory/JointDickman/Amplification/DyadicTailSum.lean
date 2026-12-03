@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ChernoffParameters
-import number_theory.joint_dickman.arithmetic.RegularityTailPrimeSums
+import NumberTheory.JointDickman.Amplification.ChernoffParameters
+import NumberTheory.JointDickman.Arithmetic.RegularityTailPrimeSums
 
 namespace OAI
 

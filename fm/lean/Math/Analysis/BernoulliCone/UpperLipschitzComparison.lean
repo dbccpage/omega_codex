@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.IntegralUpperLimit
+import Analysis.BernoulliCone.IntegralUpperLimit
 
 namespace OAI
 

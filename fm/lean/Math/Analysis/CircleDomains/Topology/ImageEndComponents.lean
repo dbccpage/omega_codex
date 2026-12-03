@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.SmoothJordanExhaustion
-import analysis.circle_domains.topology.ImageCoreJordan
-import analysis.circle_domains.topology.JordanEndComponents
+import Analysis.CircleDomains.Sobolev.SmoothJordanExhaustion
+import Analysis.CircleDomains.Topology.ImageCoreJordan
+import Analysis.CircleDomains.Topology.JordanEndComponents
 
 namespace OAI
 

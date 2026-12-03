@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceSelectedGoodPathArea
-import analysis.lipschitz_hilbert.trees.SourceSelectedGoodEvent
+import Analysis.LipschitzHilbert.Trees.SourceSelectedGoodPathArea
+import Analysis.LipschitzHilbert.Trees.SourceSelectedGoodEvent
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.LocalizedDifferential
-import algebraic_geometry.complex_multiplication.hodge_comparison.OneFormLocalizationFaithful
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LocalizedDifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.OneFormLocalizationFaithful
 
 /-! # Global Sobolev Faithful -/
 

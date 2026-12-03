@@ -1,4 +1,4 @@
-import geometry.ruled_covering.SingularBounds
+import Geometry.RuledCovering.SingularBounds
 
 namespace OAI
 

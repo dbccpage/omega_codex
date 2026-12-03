@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleProgramLoaderRun
-import computability.near_square_root.ScheduleProgramReindex
+import Computability.NearSquareRoot.ScheduleProgramLoaderRun
+import Computability.NearSquareRoot.ScheduleProgramReindex
 
 /-! # Installing a generated transition table with arbitrary finite control -/
 

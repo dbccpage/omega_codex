@@ -1,4 +1,4 @@
-import combinatorics.crossing.PlanarDeterminant
+import Combinatorics.Crossing.PlanarDeterminant
 
 namespace OAI
 

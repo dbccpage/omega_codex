@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.FilteredModuleFg
-import arithmetic_geometry.ordinary_locus.openness.FilteredModuleMaps
-import arithmetic_geometry.ordinary_locus.openness.FiniteModuleSandwich
+import ArithmeticGeometry.OrdinaryLocus.Openness.FilteredModuleFg
+import ArithmeticGeometry.OrdinaryLocus.Openness.FilteredModuleMaps
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiniteModuleSandwich
 
 /-! # Filtered Module Finite Frame -/
 

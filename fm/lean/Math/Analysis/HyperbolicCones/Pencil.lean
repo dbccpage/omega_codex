@@ -1,9 +1,9 @@
-import analysis.hyperbolic_cones.PencilRepresentation
-import analysis.hyperbolic_cones.PencilSplit
-import analysis.hyperbolic_cones.PencilRecovery
-import analysis.hyperbolic_cones.PencilRegularization
-import analysis.hyperbolic_cones.ConeInterior
-import analysis.hyperbolic_cones.ConeZero
+import Analysis.HyperbolicCones.PencilRepresentation
+import Analysis.HyperbolicCones.PencilSplit
+import Analysis.HyperbolicCones.PencilRecovery
+import Analysis.HyperbolicCones.PencilRegularization
+import Analysis.HyperbolicCones.ConeInterior
+import Analysis.HyperbolicCones.ConeZero
 
 namespace OAI
 

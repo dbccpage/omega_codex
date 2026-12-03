@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceBondLists
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceBondLists
 
 namespace OAI
 

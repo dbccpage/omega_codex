@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.ModelDegreeCodes
+import Computability.DegreeRigidity.SetModels.ModelDegreeCodes
 
 namespace OAI
 

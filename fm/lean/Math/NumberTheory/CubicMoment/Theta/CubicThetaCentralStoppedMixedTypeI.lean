@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedMixedTypeI
-import number_theory.cubic_moment.theta.CubicThetaCentralTypeIAdapters
+import NumberTheory.CubicMoment.Decomposition.StoppedMixedTypeI
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralTypeIAdapters
 
 namespace OAI
 

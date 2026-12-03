@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.SecondMoment
+import Analysis.FiniteFactor.Sampling.SecondMoment
 
 namespace OAI
 

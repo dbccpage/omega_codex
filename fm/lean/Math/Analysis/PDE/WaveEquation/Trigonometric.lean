@@ -1,5 +1,5 @@
-import analysis.pde.wave_equation.HighEstimate
-import analysis.fourier.wave_packets.WaveDataLowTime
+import Analysis.PDE.WaveEquation.HighEstimate
+import Analysis.Fourier.WavePackets.WaveDataLowTime
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Sinc
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 

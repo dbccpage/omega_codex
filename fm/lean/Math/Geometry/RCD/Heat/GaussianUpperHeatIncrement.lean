@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatUpperIncrement
-import geometry.rcd.heat.CutoffGaussianBlock
+import Geometry.RCD.Heat.HeatUpperIncrement
+import Geometry.RCD.Heat.CutoffGaussianBlock
 
 namespace OAI
 

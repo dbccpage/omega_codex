@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepBankNative
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepConcrete
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepBankNative
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepConcrete
 
 /-! # Compiled packed bank sweeps from the recursive interchange callback -/
 

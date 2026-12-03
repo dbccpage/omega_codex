@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ReturnTowerLevels
+import NumberTheory.DukePrimeDegree.Dynamics.ReturnTowerLevels
 import Mathlib.MeasureTheory.Measure.NullMeasurable
 import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
 import Mathlib.Topology.Algebra.InfiniteSum.ENNReal

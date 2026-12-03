@@ -1,4 +1,4 @@
-import computability.vpvnp.PairRefreshResidentImage
+import Computability.VPVNP.PairRefreshResidentImage
 
 /-!
 # Running both diagonal tests inside the installed refresh image

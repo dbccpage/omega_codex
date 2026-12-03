@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryStackCursor
-import computability.vpvnp.EvaluatorRadixSpace
+import Computability.VPVNP.RankQueryStackCursor
+import Computability.VPVNP.EvaluatorRadixSpace
 
 /-!
 # A reusable physical cursor for the rank scan

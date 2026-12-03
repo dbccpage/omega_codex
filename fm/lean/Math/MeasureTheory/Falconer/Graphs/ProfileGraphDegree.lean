@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphTestScales
+import MeasureTheory.Falconer.Graphs.GraphTestScales
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.AnchoredKernelInvariance
+import Combinatorics.Progressions.Linear.AnchoredKernelInvariance
 
 namespace OAI
 

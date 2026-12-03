@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.SimplexBoxes
+import CategoryTheory.Thomason.SimplexBoxes
 
 namespace OAI
 

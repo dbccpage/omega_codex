@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTraversalControllerFormula
+import Computability.VPVNP.PairTraversalControllerFormula
 
 /-!
 # Replaying the existing descriptor workers inside the traversal controller

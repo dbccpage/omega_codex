@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.SmallBoxAffinity
+import Combinatorics.ProgressionColoring.SmallBoxAffinity
 import Mathlib.Data.Int.ModEq
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity

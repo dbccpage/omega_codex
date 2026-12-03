@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.joint.MixedRegularity
-import analysis.pde.dirichlet.rough.joint.Interior
+import Analysis.PDE.Dirichlet.Rough.Joint.MixedRegularity
+import Analysis.PDE.Dirichlet.Rough.Joint.Interior
 
 noncomputable section
 open Set Filter Module Metric

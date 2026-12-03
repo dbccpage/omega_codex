@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.degree_two.Transport
-import algebraic_geometry.hodge_conjecture.degree_two.Chern
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveGraph
-import algebraic_geometry.albanese.construction.Mon
-import algebraic_geometry.albanese.HodgeComparisonIs
-import algebraic_geometry.divisor_class.chern.Lefschetz
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Transport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Chern
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveGraph
+import AlgebraicGeometry.Albanese.Construction.Mon
+import AlgebraicGeometry.Albanese.HodgeComparisonIs
+import AlgebraicGeometry.DivisorClass.Chern.Lefschetz
 
 /-! # Established -/
 

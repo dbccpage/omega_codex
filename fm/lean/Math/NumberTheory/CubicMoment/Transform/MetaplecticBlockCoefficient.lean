@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticCommonBound
-import number_theory.cubic_moment.transform.MetaplecticFreeBlock
-import number_theory.cubic_moment.transform.MetaplecticDualScaling
+import NumberTheory.CubicMoment.Transform.MetaplecticCommonBound
+import NumberTheory.CubicMoment.Transform.MetaplecticFreeBlock
+import NumberTheory.CubicMoment.Transform.MetaplecticDualScaling
 
 namespace OAI
 

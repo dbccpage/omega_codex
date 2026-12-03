@@ -1,5 +1,5 @@
-import three_flat.diagonal.TickTotalBudget
-import three_flat.ram.TickAdmittedTransfer
+import ThreeFlat.Diagonal.TickTotalBudget
+import ThreeFlat.RAM.TickAdmittedTransfer
 
 namespace OAI
 /-! # Fuel of the actual mounted native procedure at the dyadic age -/

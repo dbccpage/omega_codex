@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech.Image
-import algebraic_geometry.crystalline.cohomology.cech.AugmentationRestriction
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChangeNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Cech.Image
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.AugmentationRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChangeNaturality
 
 /-! # Image Augmentation -/
 

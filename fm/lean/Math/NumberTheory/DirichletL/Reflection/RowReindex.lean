@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.OriginalMask
+import NumberTheory.DirichletL.Reflection.OriginalMask
 
 namespace OAI
 

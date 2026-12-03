@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkOutputAccess
-import computability.vpvnp.CompressorShrinkLevelSpace
-import computability.vpvnp.CompressorSlotCopiedTables
+import Computability.VPVNP.CompressorShrinkOutputAccess
+import Computability.VPVNP.CompressorShrinkLevelSpace
+import Computability.VPVNP.CompressorSlotCopiedTables
 
 /-!
 # Retaining the inverse endpoint table across canonical copies

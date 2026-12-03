@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.ActiveWeight
+import Combinatorics.PolynomialVacuum.Cylinder.ActiveWeight
 
 namespace OAI
 

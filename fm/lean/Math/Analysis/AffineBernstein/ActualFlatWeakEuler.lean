@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.FlatParametricArea
-import analysis.affine_bernstein.ActualSupportVariation
-import analysis.affine_bernstein.TubeDensityIntegralCompact
+import Analysis.AffineBernstein.FlatParametricArea
+import Analysis.AffineBernstein.ActualSupportVariation
+import Analysis.AffineBernstein.TubeDensityIntegralCompact
 
 namespace OAI
 

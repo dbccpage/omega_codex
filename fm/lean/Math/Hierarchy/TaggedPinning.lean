@@ -1,5 +1,5 @@
-import hierarchy.TaggedPinMap
-import hierarchy.CatalystSubstitutionLocal
+import Hierarchy.TaggedPinMap
+import Hierarchy.CatalystSubstitutionLocal
 
 namespace OAI
 /-! # Preserving the exposed catalyst gap under matching zero padding -/

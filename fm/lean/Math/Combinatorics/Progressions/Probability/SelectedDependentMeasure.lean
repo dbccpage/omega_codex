@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Constructions.Pi
-import combinatorics.progressions.estimates.SelectedCoefficientEvaluation
+import Combinatorics.Progressions.Estimates.SelectedCoefficientEvaluation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.ChowAcyclicSheaves
-import algebraic_geometry.pel_moduli.integral_model.ChowGenericLine
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.ChowAcyclicSheaves
+import AlgebraicGeometry.PELModuli.IntegralModel.ChowGenericLine
 
 /-! # Integral Acyclic Line -/
 

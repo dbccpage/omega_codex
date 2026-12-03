@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryAdapters
-import computability.border_vnp.PackedHistoryBudget
+import Computability.BorderVNP.PackedHistoryAdapters
+import Computability.BorderVNP.PackedHistoryBudget
 
 /-! # Uniform cost of the actual nested epoch DAG, including both boundary frames -/
 

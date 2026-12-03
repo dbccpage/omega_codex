@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnWindowFits
-import hierarchy.ProtocolRAMChronologicalLive
+import Hierarchy.ProtocolRAMTurnWindowFits
+import Hierarchy.ProtocolRAMChronologicalLive
 
 namespace OAI
 /-! # Execution of the physically allocated terminal turn program -/

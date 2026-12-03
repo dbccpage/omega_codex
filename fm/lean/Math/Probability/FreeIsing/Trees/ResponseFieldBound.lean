@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.TreeResponsePosterior
-import probability.free_ising.trees.CoordinateResponse
+import Probability.FreeIsing.Gaussian.TreeResponsePosterior
+import Probability.FreeIsing.Trees.CoordinateResponse
 
 namespace OAI
 

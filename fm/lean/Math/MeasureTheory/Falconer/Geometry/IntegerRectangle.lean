@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.GridCount
+import MeasureTheory.Falconer.Incidence.GridCount
 import Mathlib.Algebra.Order.Round
 
 namespace OAI

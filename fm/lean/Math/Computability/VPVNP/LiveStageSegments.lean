@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveStageLinkPaths
-import computability.vpvnp.PrimedScheduleRAM
+import Computability.VPVNP.LiveStageLinkPaths
+import Computability.VPVNP.PrimedScheduleRAM
 
 /-!
 # A complete accepting stage inside the native linker

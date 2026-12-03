@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.CayleyCritical
-import probability.benjamini_schramm.PhaseInput
-import probability.benjamini_schramm.ExponentialDecay
+import Probability.BenjaminiSchramm.CayleyCritical
+import Probability.BenjaminiSchramm.PhaseInput
+import Probability.BenjaminiSchramm.ExponentialDecay
 
 namespace OAI
 

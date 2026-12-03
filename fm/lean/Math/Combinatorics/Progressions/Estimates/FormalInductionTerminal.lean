@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.CurrentPolynomialDerivativeRemoval
-import combinatorics.progressions.polynomial.QuantitativeOuterPolynomialProducts
+import Combinatorics.Progressions.Polynomial.CurrentPolynomialDerivativeRemoval
+import Combinatorics.Progressions.Polynomial.QuantitativeOuterPolynomialProducts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentAcquiredRolePage
+import Hierarchy.DescentAcquiredRolePage
 
 namespace OAI
 /-! Exact role words beyond the old archive host shelf, using the original site's placement. -/

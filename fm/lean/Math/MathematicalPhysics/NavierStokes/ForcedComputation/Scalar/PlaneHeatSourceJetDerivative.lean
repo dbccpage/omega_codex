@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneHeatSourceDerivative
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneHeatAppliedContinuity
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedSpatialJetLinear
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneHeatSourceDerivative
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneHeatAppliedContinuity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedSpatialJetLinear
 
 namespace OAI
 

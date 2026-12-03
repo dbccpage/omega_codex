@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.HeisenbergFamily
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.TraceHeisenberg
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.FiniteSymplectic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.HeisenbergFamily
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.TraceHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.FiniteSymplectic
 
 /-! # Heisenberg Product -/
 

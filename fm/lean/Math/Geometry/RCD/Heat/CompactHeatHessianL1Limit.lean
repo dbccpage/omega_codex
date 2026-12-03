@@ -1,6 +1,6 @@
-import geometry.rcd.heat.BoundedHeatHessianL1Limit
-import geometry.rcd.coordinates.FixedGaugeRegularGradient
-import geometry.rcd.heat.HeatActionStrongGradient
+import Geometry.RCD.Heat.BoundedHeatHessianL1Limit
+import Geometry.RCD.Coordinates.FixedGaugeRegularGradient
+import Geometry.RCD.Heat.HeatActionStrongGradient
 
 namespace OAI
 

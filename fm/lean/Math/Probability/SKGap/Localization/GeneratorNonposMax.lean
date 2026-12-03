@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.Centered
-import probability.sk_gap.localization.ExpDrift
-import probability.sk_gap.localization.BilinearCoefficient
+import Probability.SKGap.Localization.Centered
+import Probability.SKGap.Localization.ExpDrift
+import Probability.SKGap.Localization.BilinearCoefficient
 
 namespace OAI
 

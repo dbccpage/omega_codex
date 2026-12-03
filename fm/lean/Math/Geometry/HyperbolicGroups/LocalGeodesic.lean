@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.DevelopmentRadial
-import geometry.hyperbolic_groups.DevelopmentCATZero
+import Geometry.HyperbolicGroups.DevelopmentRadial
+import Geometry.HyperbolicGroups.DevelopmentCATZero
 
 namespace OAI
 

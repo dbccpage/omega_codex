@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorLabeledNoiseTransport
-import probability.invariant_ising.arrays.ReplicaPushforward
+import Probability.InvariantIsing.Arrays.TensorLabeledNoiseTransport
+import Probability.InvariantIsing.Arrays.ReplicaPushforward
 
 namespace OAI
 

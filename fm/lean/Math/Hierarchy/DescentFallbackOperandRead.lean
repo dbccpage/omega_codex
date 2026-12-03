@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackOperandQuery
-import hierarchy.DescentRotorOrientedQuery
+import Hierarchy.DescentFallbackOperandQuery
+import Hierarchy.DescentRotorOrientedQuery
 
 namespace OAI
 /-! # Operand words at the actual receiver of each reset fallback wire -/

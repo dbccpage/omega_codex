@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.diagonal.CoordinateNeighborhood
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.CoordinateNeighborhood
 
 /-! # Source Neighborhood -/
 

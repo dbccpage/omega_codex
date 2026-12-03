@@ -1,6 +1,6 @@
-import analysis.laughlin.four_body.Formula
-import analysis.laughlin.four_body.GlobalFock
-import analysis.laughlin.operators.NormalCertificate
+import Analysis.Laughlin.FourBody.Formula
+import Analysis.Laughlin.FourBody.GlobalFock
+import Analysis.Laughlin.Operators.NormalCertificate
 
 namespace OAI
 

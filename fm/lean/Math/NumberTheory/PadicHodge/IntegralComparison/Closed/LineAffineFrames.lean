@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.FramePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.FramePresentation
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Line Affine Frames -/

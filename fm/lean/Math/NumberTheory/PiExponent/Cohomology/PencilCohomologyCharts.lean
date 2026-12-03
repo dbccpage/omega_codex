@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.cohomology.PencilCohomologySections
+import NumberTheory.PiExponent.Cohomology.PencilCohomologySections
 
 namespace OAI
 

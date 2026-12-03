@@ -1,10 +1,10 @@
-import computability.vpvnp.RAMTapeInputParametersWidthCost
-import computability.vpvnp.RAMTapeInput
-import computability.vpvnp.RAMTapeInputParametersFromSize
-import computability.vpvnp.RAMTapeInputPorts
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.RAMTapeCeilLog
-import computability.vpvnp.TallyStacks
+import Computability.VPVNP.RAMTapeInputParametersWidthCost
+import Computability.VPVNP.RAMTapeInput
+import Computability.VPVNP.RAMTapeInputParametersFromSize
+import Computability.VPVNP.RAMTapeInputPorts
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapeCeilLog
+import Computability.VPVNP.TallyStacks
 
 /-!
 # Preparing the physical reader's field lengths

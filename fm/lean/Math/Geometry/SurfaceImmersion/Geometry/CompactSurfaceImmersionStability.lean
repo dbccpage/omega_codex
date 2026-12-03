@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CompactTranslationImmersion
-import geometry.surface_immersion.whitney.CompactSurfacePairStability
+import Geometry.SurfaceImmersion.Geometry.CompactTranslationImmersion
+import Geometry.SurfaceImmersion.Whitney.CompactSurfacePairStability
 
 namespace OAI
 

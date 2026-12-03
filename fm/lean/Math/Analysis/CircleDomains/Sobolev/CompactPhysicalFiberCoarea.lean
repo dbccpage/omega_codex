@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CurveCoareaInput
-import analysis.circle_domains.topology.SubarcIntersectionCount
+import Analysis.CircleDomains.Sobolev.CurveCoareaInput
+import Analysis.CircleDomains.Topology.SubarcIntersectionCount
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

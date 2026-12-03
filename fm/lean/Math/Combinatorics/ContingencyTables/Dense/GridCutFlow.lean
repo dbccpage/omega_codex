@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.GridAdjacency
-import combinatorics.contingency_tables.dense.GridMass
+import Combinatorics.ContingencyTables.Dense.GridAdjacency
+import Combinatorics.ContingencyTables.Dense.GridMass
 
 namespace OAI
 

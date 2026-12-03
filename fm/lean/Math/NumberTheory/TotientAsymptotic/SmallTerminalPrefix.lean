@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FailedRowPrefix
-import number_theory.totient_asymptotic.StrictCofactorSplit
+import NumberTheory.TotientAsymptotic.FailedRowPrefix
+import NumberTheory.TotientAsymptotic.StrictCofactorSplit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.GainIndent
+import Geometry.Convex.GeneralMahler.GainIndent
 
 namespace OAI
 /-! Lower bound for beta on the band l∈[-z,z] for z≥0, using

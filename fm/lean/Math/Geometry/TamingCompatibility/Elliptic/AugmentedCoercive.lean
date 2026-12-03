@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.heat_flow.VariationalResolvent
+import Geometry.TamingCompatibility.HeatFlow.VariationalResolvent
 
 namespace OAI
 

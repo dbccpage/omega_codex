@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.module.FiniteTypeQuotient
-import number_theory.padic_hodge.integral_comparison.module.FiniteTypeIso
-import number_theory.padic_hodge.integral_comparison.independent.NoetherianKernels
+import NumberTheory.PadicHodge.IntegralComparison.Module.FiniteTypeQuotient
+import NumberTheory.PadicHodge.IntegralComparison.Module.FiniteTypeIso
+import NumberTheory.PadicHodge.IntegralComparison.Independent.NoetherianKernels
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 
 /-! # Coherent Homology -/

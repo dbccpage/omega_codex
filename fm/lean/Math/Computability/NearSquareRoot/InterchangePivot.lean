@@ -1,4 +1,4 @@
-import computability.integer_multiplication.port.Lag
+import Computability.IntegerMultiplication.Port.Lag
 
 /-! # Arbitrary field transpositions using the P192 opposite-wing pivot
 

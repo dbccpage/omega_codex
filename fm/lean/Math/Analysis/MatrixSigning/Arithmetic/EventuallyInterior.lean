@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.calculus.JetBound
-import analysis.matrix_signing.arithmetic.Kappa₁
+import Analysis.MatrixSigning.Calculus.JetBound
+import Analysis.MatrixSigning.Arithmetic.Kappa₁
 
 namespace OAI
 

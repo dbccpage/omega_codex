@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.EmbeddedStrictTransform
+import AlgebraicGeometry.Resolution.Blowups.EmbeddedStrictTransform
 
 /-! # Protected Open Lift Uniqueness -/
 

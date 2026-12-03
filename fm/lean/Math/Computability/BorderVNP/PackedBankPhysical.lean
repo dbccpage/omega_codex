@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankCircuit
-import computability.border_vnp.PackedBankProfiles
+import Computability.BorderVNP.PackedBankCircuit
+import Computability.BorderVNP.PackedBankProfiles
 
 /-! # Physical correctness of the compiled seed bank
 

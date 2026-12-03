@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxyRangeFrame
-import optimization.linear_programming.compression.ProxyProgramFrame
+import Optimization.LinearProgramming.Compression.ProxyRangeFrame
+import Optimization.LinearProgramming.Compression.ProxyProgramFrame
 
 /-! The range kernel uses at most one stack slot per unit of initial fuel. -/
 

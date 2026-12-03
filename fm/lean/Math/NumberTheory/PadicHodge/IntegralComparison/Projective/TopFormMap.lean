@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.IntrinsicOverlap
-import number_theory.padic_hodge.integral_comparison.integral.FormSectionUnit
+import NumberTheory.PadicHodge.IntegralComparison.Projective.IntrinsicOverlap
+import NumberTheory.PadicHodge.IntegralComparison.Integral.FormSectionUnit
 
 /-! # Top Form Map -/
 

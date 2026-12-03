@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPacketHomeRAM
-import hierarchy.DescentNamedExteriorRows
-import hierarchy.DescentTerminalFrozenRows
+import Hierarchy.DescentTerminalPacketHomeRAM
+import Hierarchy.DescentNamedExteriorRows
+import Hierarchy.DescentTerminalFrozenRows
 
 namespace OAI
 open Hierarchy.DescentSixParty.SeedNamed

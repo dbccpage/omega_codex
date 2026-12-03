@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.SmallCoverBounds
+import Combinatorics.HadwigerCounterexample.SmallCoverBounds
 
 namespace OAI
 

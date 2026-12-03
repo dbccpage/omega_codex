@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.VectorField
-import analysis.pde.dirichlet.ComparisonLocal
-import analysis.pde.elliptic.boundary.chart.Fields
+import Analysis.PDE.Elliptic.Boundary.VectorField
+import Analysis.PDE.Dirichlet.ComparisonLocal
+import Analysis.PDE.Elliptic.Boundary.Chart.Fields
 
 noncomputable section
 open Filter Set

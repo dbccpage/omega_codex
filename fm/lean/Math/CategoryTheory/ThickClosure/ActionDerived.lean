@@ -1,4 +1,4 @@
-import category_theory.thick_closure.LaurentAction
+import CategoryTheory.ThickClosure.LaurentAction
 
 namespace OAI
 

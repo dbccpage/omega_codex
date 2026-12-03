@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.PolyBounds
+import Computability.QuantumFactoring.PolyBounds
 
 namespace OAI
 

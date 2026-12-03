@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RegularDualRepresentation
+import GroupTheory.PolycyclicRecognition.Algebra.RegularDualRepresentation
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 namespace OAI

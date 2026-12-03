@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SaturatedCoefficientChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.EmbeddedTorsionDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SaturatedCoefficientChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.EmbeddedTorsionDetection
 
 /-! # Polarized Coefficient Change -/
 

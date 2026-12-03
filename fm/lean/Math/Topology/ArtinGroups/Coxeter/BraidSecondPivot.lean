@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.cancellation.ReducedDifferential2
-import topology.artin_groups.coxeter.BraidFirstPivot
-import topology.artin_groups.quivers.EdgeContraction
-import topology.artin_groups.coxeter.BraidCoreFirstTarget
+import Topology.ArtinGroups.Cancellation.ReducedDifferential2
+import Topology.ArtinGroups.Coxeter.BraidFirstPivot
+import Topology.ArtinGroups.Quivers.EdgeContraction
+import Topology.ArtinGroups.Coxeter.BraidCoreFirstTarget
 
 namespace OAI
 

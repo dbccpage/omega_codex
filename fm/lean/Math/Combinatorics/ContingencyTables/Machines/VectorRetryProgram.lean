@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.RetryNumeratorProgram
+import Combinatorics.ContingencyTables.Machines.RetryNumeratorProgram
 
 namespace OAI
 

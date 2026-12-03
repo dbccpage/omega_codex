@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshHookSite
-import computability.vpvnp.PairRefreshTraversalWitness
+import Computability.VPVNP.PairRefreshHookSite
+import Computability.VPVNP.PairRefreshTraversalWitness
 
 /-!
 # Accepted physical refresh tapes and scheduled kernel witnesses

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaCorePartition
+import NumberTheory.CubicMoment.Theta.CubicThetaCorePartition
 
 namespace OAI
 

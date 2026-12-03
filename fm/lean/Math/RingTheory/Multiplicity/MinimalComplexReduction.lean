@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.ElementaryContractibleProjector
-import ring_theory.multiplicity.FiniteFreeRetract
-import ring_theory.multiplicity.NonminimalPivot
+import RingTheory.Multiplicity.ElementaryContractibleProjector
+import RingTheory.Multiplicity.FiniteFreeRetract
+import RingTheory.Multiplicity.NonminimalPivot
 
 namespace OAI
 

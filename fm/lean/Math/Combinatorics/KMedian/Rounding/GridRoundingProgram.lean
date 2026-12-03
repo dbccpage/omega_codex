@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseGridRounding
-import combinatorics.k_median.programs.CardinalRoundProgram
-import combinatorics.k_median.binary.BinaryFloor
+import Combinatorics.KMedian.Sparse.SparseGridRounding
+import Combinatorics.KMedian.Programs.CardinalRoundProgram
+import Combinatorics.KMedian.Binary.BinaryFloor
 
 namespace OAI
 

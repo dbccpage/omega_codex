@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.foundations.AdaptedIndepIncrement
-import probability.sk_support.moments.NormalThirdMoment
-import probability.sk_support.foundations.IntegrableCompBoundedDeriv
+import Probability.SKSupport.Foundations.AdaptedIndepIncrement
+import Probability.SKSupport.Moments.NormalThirdMoment
+import Probability.SKSupport.Foundations.IntegrableCompBoundedDeriv
 
 namespace OAI
 

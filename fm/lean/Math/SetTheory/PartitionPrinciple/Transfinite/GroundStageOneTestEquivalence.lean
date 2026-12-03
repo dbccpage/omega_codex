@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundPackedRefinementFormulaData
-import set_theory.partition_principle.forcing.GroundStageOneRawNames
+import SetTheory.PartitionPrinciple.Definability.GroundPackedRefinementFormulaData
+import SetTheory.PartitionPrinciple.Forcing.GroundStageOneRawNames
 
 namespace OAI
 

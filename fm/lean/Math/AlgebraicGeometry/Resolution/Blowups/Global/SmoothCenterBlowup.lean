@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.AffineCenterBlowup
-import algebraic_geometry.resolution.blowups.global_blowup.Smooth
-import algebraic_geometry.resolution.blowups.global.AffineCenter
+import AlgebraicGeometry.Resolution.Blowups.Smooth.AffineCenterBlowup
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Smooth
+import AlgebraicGeometry.Resolution.Blowups.Global.AffineCenter
 
 /-! # Smooth Center Blowup -/
 

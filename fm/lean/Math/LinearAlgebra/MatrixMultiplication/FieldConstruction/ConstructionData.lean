@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.field_construction.InitialChoice
-import linear_algebra.matrix_multiplication.field_history.Iteration
-import linear_algebra.matrix_multiplication.field_construction.FinishedWitness
-import linear_algebra.matrix_multiplication.field_construction.ConstructionRates
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.InitialChoice
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Iteration
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.FinishedWitness
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ConstructionRates
 
 namespace OAI
 

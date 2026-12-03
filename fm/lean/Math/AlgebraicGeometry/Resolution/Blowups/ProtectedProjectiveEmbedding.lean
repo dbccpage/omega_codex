@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.ProtectedPatternProgramExistence
-import algebraic_geometry.resolution.blowups.ProtectedPatternGeometricInduction
-import algebraic_geometry.resolution.blowups.ProtectedOpenLiftUniqueness
-import algebraic_geometry.resolution.blowups.ClosedCarrierCenters
+import AlgebraicGeometry.Resolution.Blowups.ProtectedPatternProgramExistence
+import AlgebraicGeometry.Resolution.Blowups.ProtectedPatternGeometricInduction
+import AlgebraicGeometry.Resolution.Blowups.ProtectedOpenLiftUniqueness
+import AlgebraicGeometry.Resolution.Blowups.ClosedCarrierCenters
 
 /-! # Protected Projective Embedding -/
 

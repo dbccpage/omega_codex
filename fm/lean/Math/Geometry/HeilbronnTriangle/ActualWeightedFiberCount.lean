@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.TypedFixedFiberCount
-import geometry.heilbronn_triangle.ActualPointLawTriples
-import geometry.heilbronn_triangle.PlaneRowTransport
+import Geometry.HeilbronnTriangle.TypedFixedFiberCount
+import Geometry.HeilbronnTriangle.ActualPointLawTriples
+import Geometry.HeilbronnTriangle.PlaneRowTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.ParameterGerms
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ParameterGerms
 import Mathlib.RingTheory.Polynomial.Ideal
 
 /-! # Parameter Fiber -/

@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedSiteBill
-import hierarchy.DescentPrimitivePaletteCounts
-import hierarchy.DescentCalendarNodeWidths
-import hierarchy.DescentPrivateShapeNumbers
+import Hierarchy.DescentNamedSiteBill
+import Hierarchy.DescentPrimitivePaletteCounts
+import Hierarchy.DescentCalendarNodeWidths
+import Hierarchy.DescentPrivateShapeNumbers
 
 namespace OAI
 /-! # Payload bit counts in genuine terminal nodes of the named history -/

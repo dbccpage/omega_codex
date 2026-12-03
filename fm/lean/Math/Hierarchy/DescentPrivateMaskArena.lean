@@ -1,4 +1,4 @@
-import hierarchy.DescentPrivateHomeArena
+import Hierarchy.DescentPrivateHomeArena
 
 namespace OAI
 /-! # Word room for the physically installed nine-field terminal mask ROM -/

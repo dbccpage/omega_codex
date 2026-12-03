@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.representation.ConcretePredualDuality
-import analysis.kadison_similarity.tracial.PredualGNSNormality
-import analysis.bounded_hochschild.NormalTraceFaithfulness
+import Analysis.KadisonSimilarity.Representation.ConcretePredualDuality
+import Analysis.KadisonSimilarity.Tracial.PredualGNSNormality
+import Analysis.BoundedHochschild.NormalTraceFaithfulness
 
 namespace OAI
 

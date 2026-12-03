@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszShiftedLongShort
-import number_theory.two_point.halasz.HalaszEnergyImage
+import NumberTheory.TwoPoint.Halasz.HalaszShiftedLongShort
+import NumberTheory.TwoPoint.Halasz.HalaszEnergyImage
 
 namespace OAI
 

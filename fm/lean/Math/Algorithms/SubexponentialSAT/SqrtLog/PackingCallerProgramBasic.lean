@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PackingLoaderProgramBounds
-import algorithms.subexponential_sat.sqrt_log.PackingIncidenceInputEndpoint
-import algorithms.subexponential_sat.SubexpSetupStorageCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PackingLoaderProgramBounds
+import Algorithms.SubexponentialSAT.SqrtLog.PackingIncidenceInputEndpoint
+import Algorithms.SubexponentialSAT.SubexpSetupStorageCost
 
 namespace OAI.Algorithms
 

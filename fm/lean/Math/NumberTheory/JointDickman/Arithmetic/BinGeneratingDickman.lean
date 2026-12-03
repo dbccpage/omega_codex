@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.HighBinPrimeWeight
-import number_theory.joint_dickman.arithmetic.PrimeAvoidanceDegreeLimit
+import NumberTheory.JointDickman.Arithmetic.HighBinPrimeWeight
+import NumberTheory.JointDickman.Arithmetic.PrimeAvoidanceDegreeLimit
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.SchemeStructureBound
-import algebraic_geometry.abelian_moduli.reference_family.RepresentedPoincareParameter
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ParameterTangentLinear
-import algebraic_geometry.abelian_moduli.reference_family.dual.AffineDiagonal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.SchemeStructureBound
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RepresentedPoincareParameter
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ParameterTangentLinear
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.AffineDiagonal
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 /-! # Represented Picard Tangent Bijection -/

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech_prism.Faces
-import number_theory.padic_hodge.integral_comparison.TotalHomotopyAssembly
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.Faces
+import NumberTheory.PadicHodge.IntegralComparison.TotalHomotopyAssembly
 
 /-! # Signed Faces -/
 

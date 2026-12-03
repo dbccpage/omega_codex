@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.WordBoxComparison
+import GroupTheory.PolycyclicRecognition.Analysis.WordBoxComparison
 
 namespace OAI
 

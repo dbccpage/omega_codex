@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPlacementAddress
-import computability.near_square_root.PhaseProgramRelease
-import computability.integer_multiplication.staff.Nat
+import Computability.NearSquareRoot.SynchronizedPlacementAddress
+import Computability.NearSquareRoot.PhaseProgramRelease
+import Computability.IntegerMultiplication.Staff.Nat
 
 /-! # Tape evaluation of borrowing-batch addresses -/
 

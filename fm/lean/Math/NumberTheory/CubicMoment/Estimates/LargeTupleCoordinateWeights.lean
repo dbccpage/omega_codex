@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargeTupleWeights
-import number_theory.cubic_moment.estimates.LargeTuplePartition
+import NumberTheory.CubicMoment.Estimates.LargeTupleWeights
+import NumberTheory.CubicMoment.Estimates.LargeTuplePartition
 
 namespace OAI
 

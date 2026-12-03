@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ShortPositiveEnergy
-import analysis.lipschitz_hilbert.packets.PositivePacketDerivative
+import Analysis.LipschitzHilbert.Estimates.ShortPositiveEnergy
+import Analysis.LipschitzHilbert.Packets.PositivePacketDerivative
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.PhaseUniformImageNeighborhood
-import analysis.circle_domains.reflection.FinitePhaseSides
+import Analysis.CircleDomains.Topology.PhaseUniformImageNeighborhood
+import Analysis.CircleDomains.Reflection.FinitePhaseSides
 
 namespace OAI
 

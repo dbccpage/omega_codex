@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.HighAngularFluxLimit
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularFluxLimit
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Topology.Order.MonotoneConvergence
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.RowClosure
-import number_theory.dirichlet_l.hecke.Dyadic
+import NumberTheory.DirichletL.Hecke.RowClosure
+import NumberTheory.DirichletL.Hecke.Dyadic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SharedFreeCorrelatedFactorization
+import Combinatorics.Progressions.Estimates.SharedFreeCorrelatedFactorization
 
 namespace OAI
 

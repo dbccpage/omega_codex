@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RealMatrixSquareLogarithm
-import group_theory.polycyclic_recognition.algebra.AbelianCyclicSquareLog
+import GroupTheory.PolycyclicRecognition.Algebra.RealMatrixSquareLogarithm
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianCyclicSquareLog
 
 namespace OAI
 

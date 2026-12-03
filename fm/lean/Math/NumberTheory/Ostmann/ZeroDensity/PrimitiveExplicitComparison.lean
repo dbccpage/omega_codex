@@ -1,5 +1,5 @@
 import Mathlib.Tactic.GCongr
-import number_theory.ostmann.zero_density.PrimitiveErrorBound
+import NumberTheory.Ostmann.ZeroDensity.PrimitiveErrorBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaMobiusMatrix
+import NumberTheory.CubicMoment.Theta.CubicThetaMobiusMatrix
 
 namespace OAI
 

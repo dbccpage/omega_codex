@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.EtaleGraphProjection
-import algebraic_geometry.divisors.line_bundles.finite_support.Cover
-import algebraic_geometry.divisors.line_bundles.scheme.SupportDenseOpenImage
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.EtaleGraphProjection
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.Cover
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportDenseOpenImage
 
 /-! # Graph Projection -/
 

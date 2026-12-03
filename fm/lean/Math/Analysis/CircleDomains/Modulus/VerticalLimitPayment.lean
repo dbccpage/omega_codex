@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.VerticalTerminalPayment
-import analysis.circle_domains.modulus.TerminalNormBudget
+import Analysis.CircleDomains.Modulus.VerticalTerminalPayment
+import Analysis.CircleDomains.Modulus.TerminalNormBudget
 
 namespace OAI
 

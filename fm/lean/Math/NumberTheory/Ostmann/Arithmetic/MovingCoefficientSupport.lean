@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPrimeCoefficientNode
-import number_theory.ostmann.arithmetic.MovingRegularSlots
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeCoefficientNode
+import NumberTheory.Ostmann.Arithmetic.MovingRegularSlots
 
 namespace OAI
 

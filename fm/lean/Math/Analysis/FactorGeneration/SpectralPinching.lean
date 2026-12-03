@@ -1,6 +1,6 @@
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
-import analysis.factor_generation.Pinching
-import analysis.factor_generation.Supports
+import Analysis.FactorGeneration.Pinching
+import Analysis.FactorGeneration.Supports
 
 namespace OAI
 

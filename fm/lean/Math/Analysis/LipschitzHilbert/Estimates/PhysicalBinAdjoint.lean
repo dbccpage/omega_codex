@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.VerticalBinAdjoint
+import Analysis.LipschitzHilbert.Fourier.VerticalBinAdjoint
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.PrincipalIntersectionOrder
-import algebraic_geometry.cycle_class.thom.SupportStalkModule
-import algebraic_geometry.cycle_class.thom.intersection.Symmetry
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.PrincipalIntersectionOrder
+import AlgebraicGeometry.CycleClass.Thom.SupportStalkModule
+import AlgebraicGeometry.CycleClass.Thom.Intersection.Symmetry
 
 /-! # Principal Intersection -/
 

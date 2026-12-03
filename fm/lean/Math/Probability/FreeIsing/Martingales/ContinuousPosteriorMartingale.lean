@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.ContinuousOptionalStopping
-import probability.free_ising.martingales.RightContinuation
-import probability.free_ising.posterior.ContinuousPosteriorStopping
+import Probability.FreeIsing.Estimates.ContinuousOptionalStopping
+import Probability.FreeIsing.Martingales.RightContinuation
+import Probability.FreeIsing.Posterior.ContinuousPosteriorStopping
 
 namespace OAI
 

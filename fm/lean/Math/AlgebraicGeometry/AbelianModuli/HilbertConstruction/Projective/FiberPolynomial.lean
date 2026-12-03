@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ProjectiveCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.FamilyBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ProjectiveCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.FamilyBaseChange
 
 /-! # Fiber Polynomial -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.generic.CoordinateData
-import algebraic_geometry.intersection_theory.projection_formula.generic.Residual
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.CoordinateData
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.Residual
 
 /-! # Residual Coordinates -/
 

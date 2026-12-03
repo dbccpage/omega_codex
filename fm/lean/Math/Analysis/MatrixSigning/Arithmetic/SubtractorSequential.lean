@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.machines.Sequential
-import analysis.matrix_signing.machines.EntryPoint
-import analysis.matrix_signing.encoding.FrameDecoder
-import analysis.matrix_signing.arithmetic.BinarySubtractor
+import Analysis.MatrixSigning.Machines.Sequential
+import Analysis.MatrixSigning.Machines.EntryPoint
+import Analysis.MatrixSigning.Encoding.FrameDecoder
+import Analysis.MatrixSigning.Arithmetic.BinarySubtractor
 
 namespace OAI
 

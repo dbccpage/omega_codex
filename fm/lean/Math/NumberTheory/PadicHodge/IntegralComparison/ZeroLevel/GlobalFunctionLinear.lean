@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.zero_level.GlobalSectionInjectivity
+import NumberTheory.PadicHodge.IntegralComparison.ZeroLevel.GlobalSectionInjectivity
 
 /-! # Global Function Linear -/
 

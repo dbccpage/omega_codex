@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechCup
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechCup
 
 /-! # Witt Cech Cup Naturality -/
 

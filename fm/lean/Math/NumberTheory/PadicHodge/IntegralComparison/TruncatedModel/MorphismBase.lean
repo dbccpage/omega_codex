@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismPrincipal
-import number_theory.padic_hodge.integral_comparison.truncated_model.OrdinaryBaseIso
-import number_theory.padic_hodge.integral_comparison.affine.AlgebraPullback
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismPrincipal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OrdinaryBaseIso
+import NumberTheory.PadicHodge.IntegralComparison.Affine.AlgebraPullback
 
 /-! # Morphism Base -/
 

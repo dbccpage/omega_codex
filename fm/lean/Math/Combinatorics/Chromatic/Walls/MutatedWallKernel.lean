@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.GeometricMutationLines
-import combinatorics.chromatic.graded_algebra.MutationOrientedCompatibility
+import Combinatorics.Chromatic.Walls.GeometricMutationLines
+import Combinatorics.Chromatic.GradedAlgebra.MutationOrientedCompatibility
 
 namespace OAI
 

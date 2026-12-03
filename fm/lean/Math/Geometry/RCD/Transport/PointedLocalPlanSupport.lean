@@ -1,5 +1,5 @@
-import geometry.rcd.transport.PointedLocalGeodesic
-import analysis.rcd_heat.DynamicalPlan
+import Geometry.RCD.Transport.PointedLocalGeodesic
+import Analysis.RCDHeat.DynamicalPlan
 
 namespace OAI
 

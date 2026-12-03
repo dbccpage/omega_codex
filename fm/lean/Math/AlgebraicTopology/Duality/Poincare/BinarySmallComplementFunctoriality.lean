@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.HomologyWithSupports
-import algebraic_geometry.cycle_class.geometric.LocalHomology
+import AlgebraicGeometry.CycleClass.Geometric.HomologyWithSupports
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomology
 
 /-! # Binary Small Complement Functoriality -/
 

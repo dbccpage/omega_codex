@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MinorArcFirstBand
-import number_theory.two_point.short_intervals.MRTResolution
+import NumberTheory.TwoPoint.Fourier.MinorArcFirstBand
+import NumberTheory.TwoPoint.ShortIntervals.MRTResolution
 
 namespace OAI
 

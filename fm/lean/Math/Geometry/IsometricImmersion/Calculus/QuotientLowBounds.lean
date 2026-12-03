@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.calculus.QuotientLowRecurrence
+import Geometry.IsometricImmersion.Calculus.QuotientLowRecurrence
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.NormNum
 

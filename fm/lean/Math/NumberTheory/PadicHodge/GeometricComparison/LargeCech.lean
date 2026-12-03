@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech.TopRestrictionBaseChange
-import number_theory.padic_hodge.geometric_comparison.cech.TopRestrictionReindex
-import number_theory.padic_hodge.geometric_comparison.LargeFlasque
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TopRestrictionBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TopRestrictionReindex
+import NumberTheory.PadicHodge.GeometricComparison.LargeFlasque
 
 /-! # Large Cech -/
 

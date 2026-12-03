@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.TraceTransfer
-import analysis.free_words.UltraExpectationDefs
-import analysis.free_words.UltraQuotientRange
+import Analysis.FreeWords.TraceTransfer
+import Analysis.FreeWords.UltraExpectationDefs
+import Analysis.FreeWords.UltraQuotientRange
 
 namespace OAI
 

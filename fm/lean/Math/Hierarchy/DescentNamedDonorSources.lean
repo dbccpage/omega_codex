@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedDonorWiring
-import hierarchy.DescentNamedResetDateInputs
-import hierarchy.DescentPhysicalOriginalDonorDirectory
-import hierarchy.DescentReachedOriginalDonorDeck
+import Hierarchy.DescentNamedDonorWiring
+import Hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentPhysicalOriginalDonorDirectory
+import Hierarchy.DescentReachedOriginalDonorDeck
 
 namespace OAI
 /-! Native donor columns in the actual public-number section of a calendar reset. -/

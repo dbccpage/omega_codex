@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.PlaneLattices
-import geometry.periodic_tiling.FiniteMasks
+import Geometry.PeriodicTiling.PlaneLattices
+import Geometry.PeriodicTiling.FiniteMasks
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Algebra.Ring.Periodic
 import Mathlib.Tactic.LinearCombination

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeGroupTailHeightSaving
-import number_theory.cubic_moment.estimates.SmallBAllFrequency
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailHeightSaving
+import NumberTheory.CubicMoment.Estimates.SmallBAllFrequency
 
 namespace OAI
 

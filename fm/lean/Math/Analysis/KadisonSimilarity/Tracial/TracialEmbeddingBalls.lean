@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.TracialEmbeddingTransport
-import analysis.kadison_similarity.representation.SubalgebraNormality
-import analysis.kadison_similarity.tracial.NormalTracialExpectations
+import Analysis.KadisonSimilarity.Tracial.TracialEmbeddingTransport
+import Analysis.KadisonSimilarity.Representation.SubalgebraNormality
+import Analysis.KadisonSimilarity.Tracial.NormalTracialExpectations
 
 namespace OAI
 

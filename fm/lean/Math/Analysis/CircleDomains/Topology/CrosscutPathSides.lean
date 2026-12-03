@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CutPathComponents
-import analysis.circle_domains.selection.TranslatedSideNesting
+import Analysis.CircleDomains.Topology.CutPathComponents
+import Analysis.CircleDomains.Selection.TranslatedSideNesting
 
 namespace OAI
 

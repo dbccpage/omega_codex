@@ -1,6 +1,6 @@
-import probability.matroid_prophet.algorithm.Cost
-import probability.matroid_prophet.algorithm.Mean
-import probability.matroid_prophet.GroupTransfer
+import Probability.MatroidProphet.Algorithm.Cost
+import Probability.MatroidProphet.Algorithm.Mean
+import Probability.MatroidProphet.GroupTransfer
 
 namespace OAI
 

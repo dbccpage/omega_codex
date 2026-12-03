@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousDyadicSeries
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDyadicSeries
 import Mathlib.Analysis.LocallyConvex.WithSeminorms
 
 namespace OAI

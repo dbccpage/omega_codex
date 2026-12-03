@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.split.ActionOnAmbientPositive
-import number_theory.arithmetic_groups.lattices.positive.DerivationInvariantComplement
+import NumberTheory.ArithmeticGroups.Lattices.Split.ActionOnAmbientPositive
+import NumberTheory.ArithmeticGroups.Lattices.Positive.DerivationInvariantComplement
 
 /-! # Invariant Complement -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.metric.HoleFamilyCharge
-import geometry.rcd.metric.ScaledHoleVolumeCover
+import Geometry.RCD.Metric.HoleFamilyCharge
+import Geometry.RCD.Metric.ScaledHoleVolumeCover
 
 namespace OAI
 

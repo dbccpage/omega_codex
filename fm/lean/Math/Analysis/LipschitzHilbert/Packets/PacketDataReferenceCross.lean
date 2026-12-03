@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataCrossValue
-import analysis.lipschitz_hilbert.trees.SourceLabeledCrossIdentity
+import Analysis.LipschitzHilbert.Packets.PacketDataCrossValue
+import Analysis.LipschitzHilbert.Trees.SourceLabeledCrossIdentity
 
 namespace OAI
 

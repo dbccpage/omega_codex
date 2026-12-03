@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.SemilocalNormalization
-import algebraic_geometry.intersection_theory.projection_formula.affine.DivisorNorm
-import algebraic_geometry.intersection_theory.projection_formula.support.Normalization
-import algebraic_geometry.intersection_theory.projection_formula.stalk.ResidueDegree
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SemilocalNormalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.DivisorNorm
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Normalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.ResidueDegree
 
 /-! # Normalized Stalk Divisor -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.RegisterTable
-import computability.vpvnp.GradedMonomialIndex
+import Computability.VPVNP.RegisterTable
+import Computability.VPVNP.GradedMonomialIndex
 
 /-!
 # Fixed register program for a dense monomial ordinal

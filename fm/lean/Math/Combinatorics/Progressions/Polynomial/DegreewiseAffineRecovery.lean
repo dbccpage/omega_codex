@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.NativeJointAffineRecovery
+import Combinatorics.Progressions.Lattices.NativeJointAffineRecovery
 
 namespace OAI
 

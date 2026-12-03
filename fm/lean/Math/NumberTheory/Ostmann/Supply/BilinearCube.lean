@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PolynomialCircleEstimate
+import NumberTheory.Ostmann.Characters.PolynomialCircleEstimate
 
 namespace OAI
 

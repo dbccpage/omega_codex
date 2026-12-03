@@ -1,4 +1,4 @@
-import number_theory.single_fold.RecursiveEnumeration
+import NumberTheory.SingleFold.RecursiveEnumeration
 
 namespace OAI
 

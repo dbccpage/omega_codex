@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.ProjectiveCoordinateConstants
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinateConstants
 
 namespace OAI
 

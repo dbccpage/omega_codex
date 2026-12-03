@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.ComplexIntegrationByParts
+import Geometry.PrescribedRicci.ComplexIntegrationByParts
 
 namespace OAI
 

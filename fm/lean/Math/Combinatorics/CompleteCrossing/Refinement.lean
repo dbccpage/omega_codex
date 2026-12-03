@@ -1,7 +1,7 @@
-import combinatorics.complete_crossing.Angles
-import combinatorics.complete_crossing.Tracks
-import combinatorics.crossing.AffinePathHalves
-import combinatorics.crossing.SubdivisionSegments
+import Combinatorics.CompleteCrossing.Angles
+import Combinatorics.CompleteCrossing.Tracks
+import Combinatorics.Crossing.AffinePathHalves
+import Combinatorics.Crossing.SubdivisionSegments
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

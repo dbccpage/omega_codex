@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.veronese.Subalgebra
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubalgebraInternalDecomposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Veronese.Subalgebra
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubalgebraInternalDecomposition
 
 /-! # Grading -/
 

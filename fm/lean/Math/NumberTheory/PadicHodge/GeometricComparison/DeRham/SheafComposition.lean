@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.ImageComposition
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.ImageComposition
 
 /-! # Sheaf Composition -/
 

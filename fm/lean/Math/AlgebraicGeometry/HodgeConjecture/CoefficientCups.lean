@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.Pairs
-import algebraic_geometry.hodge_conjecture.SurfaceConstructionQ
-import algebraic_geometry.hodge_conjecture.Products
-import algebraic_geometry.hodge_conjecture.CupRegrouping
+import AlgebraicGeometry.HodgeConjecture.Pairs
+import AlgebraicGeometry.HodgeConjecture.SurfaceConstructionQ
+import AlgebraicGeometry.HodgeConjecture.Products
+import AlgebraicGeometry.HodgeConjecture.CupRegrouping
 
 /-! # Coefficient Cups -/
 

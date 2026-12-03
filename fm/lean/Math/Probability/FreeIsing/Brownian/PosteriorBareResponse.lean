@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.ResponseTransport
-import probability.free_ising.gaussian.PosteriorBareResponse
+import Probability.FreeIsing.Brownian.ResponseTransport
+import Probability.FreeIsing.Gaussian.PosteriorBareResponse
 
 namespace OAI
 

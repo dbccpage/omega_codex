@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.WeightLeafLabel
-import measure_theory.falconer_completion.shells.LeafUnion
+import MeasureTheory.FalconerCompletion.Graphs.WeightLeafLabel
+import MeasureTheory.FalconerCompletion.Shells.LeafUnion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.cech.PushforwardFunctor
-import algebraic_geometry.comparison.betti.analytic.CechCover
-import algebraic_geometry.comparison.betti.smooth.SheafMap
+import AlgebraicGeometry.Comparison.Betti.Cech.PushforwardFunctor
+import AlgebraicGeometry.Comparison.Betti.Analytic.CechCover
+import AlgebraicGeometry.Comparison.Betti.Smooth.SheafMap
 
 /-! # Cech Identification -/
 

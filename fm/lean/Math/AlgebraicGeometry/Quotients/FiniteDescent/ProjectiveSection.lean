@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ProjectiveBaseRingModel
-import algebraic_geometry.quotients.finite_descent.FiberSection
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveBaseRingModel
+import AlgebraicGeometry.Quotients.FiniteDescent.FiberSection
 
 /-! # Projective Section -/
 

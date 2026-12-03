@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSiteCutSnapshot
-import computability.vpvnp.RAMTapeVirtualSiteGraph
+import Computability.VPVNP.RAMTapeSiteCutSnapshot
+import Computability.VPVNP.RAMTapeVirtualSiteGraph
 
 /-!
 # The call graph on the parsed site's own incoming and outgoing fields

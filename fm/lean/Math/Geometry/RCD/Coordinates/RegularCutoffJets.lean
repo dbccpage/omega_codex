@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularActualPatches
-import geometry.rcd.coordinates.RegularNearbyFrozen
-import geometry.rcd.coordinates.NormalizedUpdate
+import Geometry.RCD.Coordinates.RegularActualPatches
+import Geometry.RCD.Coordinates.RegularNearbyFrozen
+import Geometry.RCD.Coordinates.NormalizedUpdate
 
 namespace OAI
 

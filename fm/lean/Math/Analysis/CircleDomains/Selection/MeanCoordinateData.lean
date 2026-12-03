@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MaskedCoordinateData
-import analysis.circle_domains.selection.MeanMarkedBranchBands
+import Analysis.CircleDomains.Rigidity.MaskedCoordinateData
+import Analysis.CircleDomains.Selection.MeanMarkedBranchBands
 
 namespace OAI
 

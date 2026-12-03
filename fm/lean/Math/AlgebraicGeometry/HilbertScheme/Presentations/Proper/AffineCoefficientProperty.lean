@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.SourceCoefficients
-import algebraic_geometry.hilbert_scheme.presentations.principal.CompletionNoetherian
-import algebraic_geometry.hilbert_scheme.presentations.CompletionQuotientStrictness
+import AlgebraicGeometry.HilbertScheme.Presentations.SourceCoefficients
+import AlgebraicGeometry.HilbertScheme.Presentations.Principal.CompletionNoetherian
+import AlgebraicGeometry.HilbertScheme.Presentations.CompletionQuotientStrictness
 
 /-! # Affine Coefficient Property -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.OrbitalJetBounds
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedDensityMoment
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OrbitalJetBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedDensityMoment
 
 namespace OAI
 

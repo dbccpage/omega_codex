@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedChosenBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalPairingBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalPairingTestNaturality
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BaseChangeTestLifting
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedChosenBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalPairingBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalPairingTestNaturality
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BaseChangeTestLifting
 
 /-! # Prescribed Base Change -/
 

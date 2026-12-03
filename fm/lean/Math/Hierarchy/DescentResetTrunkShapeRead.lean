@@ -1,7 +1,7 @@
-import hierarchy.DescentResetSourceClassRAM
-import hierarchy.DescentResetTrunkHostPointer
-import hierarchy.DescentResetTrunkScalar
-import hierarchy.DescentResetStemHeaderAlias
+import Hierarchy.DescentResetSourceClassRAM
+import Hierarchy.DescentResetTrunkHostPointer
+import Hierarchy.DescentResetTrunkScalar
+import Hierarchy.DescentResetStemHeaderAlias
 
 namespace OAI
 /-! # The issued scalar class descriptor on the original geometric host family -/

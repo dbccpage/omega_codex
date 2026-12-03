@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.LabelCharacters
+import Analysis.KadisonKastler.LabelCharacters
 
 namespace OAI
 

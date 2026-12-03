@@ -1,7 +1,7 @@
 import Mathlib.GroupTheory.Index
 import Mathlib.LinearAlgebra.Pi
-import computability.perfect_completeness.foundations.FiniteProduct
-import computability.unique_games.foundations.SamplingLemmas
+import Computability.PerfectCompleteness.Foundations.FiniteProduct
+import Computability.UniqueGames.Foundations.SamplingLemmas
 
 namespace OAI
 

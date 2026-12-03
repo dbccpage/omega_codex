@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.ConstructibleStages
+import Computability.DegreeRigidity.Constructibility.ConstructibleStages
 
 namespace OAI
 

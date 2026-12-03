@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.UniformReverseGain
-import analysis.biholder_transport.contact.CenterSupport
+import Analysis.BiholderTransport.CostGeometry.UniformReverseGain
+import Analysis.BiholderTransport.Contact.CenterSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.single_fold.LocalDescent
+import NumberTheory.SingleFold.LocalDescent
 
 namespace OAI
 

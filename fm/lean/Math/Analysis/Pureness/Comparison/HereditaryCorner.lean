@@ -1,5 +1,5 @@
-import analysis.pureness.comparison.TraceCompressionExistence
-import analysis.pureness.comparison.ComparisonIsometry
+import Analysis.Pureness.Comparison.TraceCompressionExistence
+import Analysis.Pureness.Comparison.ComparisonIsometry
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 
 namespace OAI

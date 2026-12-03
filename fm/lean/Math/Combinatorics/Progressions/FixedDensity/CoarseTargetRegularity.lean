@@ -1,4 +1,4 @@
-import combinatorics.progressions.fixed_density.StrongOrderedComplexRegularity
+import Combinatorics.Progressions.FixedDensity.StrongOrderedComplexRegularity
 
 namespace OAI
 

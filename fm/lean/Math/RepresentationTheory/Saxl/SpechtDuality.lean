@@ -1,4 +1,4 @@
-import representation_theory.saxl.SpechtSubmodule
+import RepresentationTheory.Saxl.SpechtSubmodule
 
 namespace OAI
 

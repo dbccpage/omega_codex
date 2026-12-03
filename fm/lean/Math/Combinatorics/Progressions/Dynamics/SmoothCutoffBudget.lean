@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.BoxChartCutoff
-import combinatorics.progressions.geometry.QuantitativeMetricPartition
+import Combinatorics.Progressions.Geometry.BoxChartCutoff
+import Combinatorics.Progressions.Geometry.QuantitativeMetricPartition
 
 namespace OAI
 

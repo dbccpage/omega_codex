@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveEvaluatorRAMDispatch
-import computability.vpvnp.PrimedCounterAdminExec
-import computability.vpvnp.PrimedStackRAMLeafVisit
+import Computability.VPVNP.LiveEvaluatorRAMDispatch
+import Computability.VPVNP.PrimedCounterAdminExec
+import Computability.VPVNP.PrimedStackRAMLeafVisit
 
 /-!
 # Preparing a live evaluator transition

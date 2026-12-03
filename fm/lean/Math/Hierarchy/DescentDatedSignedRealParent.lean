@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSignedParentValues
-import hierarchy.DescentDatedRetainedFirst
+import Hierarchy.DescentDatedSignedParentValues
+import Hierarchy.DescentDatedRetainedFirst
 
 namespace OAI
 /-! # Physical retained parent words at the deduplicated native ticket index -/

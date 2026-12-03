@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceTestsActualFinite
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceTestsActualFinite
 
 namespace OAI
 

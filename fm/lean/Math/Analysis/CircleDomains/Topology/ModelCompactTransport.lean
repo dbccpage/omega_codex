@@ -1,6 +1,6 @@
-import analysis.circle_domains.transfer.ModelScalarPullback
-import analysis.circle_domains.sobolev.ModelLocalEnergy
-import analysis.circle_domains.sobolev.PhysicalRoundIntegrals
+import Analysis.CircleDomains.Transfer.ModelScalarPullback
+import Analysis.CircleDomains.Sobolev.ModelLocalEnergy
+import Analysis.CircleDomains.Sobolev.PhysicalRoundIntegrals
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.Moving
-import geometry.convex.general_mahler.ProjParts
+import Geometry.Convex.GeneralMahler.Moving
+import Geometry.Convex.GeneralMahler.ProjParts
 
 namespace OAI
 /-! §02 continuity of the Gaussian polynomial moments of P. -/

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryRationalHeight
-import combinatorics.k_median.binary.BooleanLoopFrom
+import Combinatorics.KMedian.Binary.BinaryRationalHeight
+import Combinatorics.KMedian.Binary.BooleanLoopFrom
 
 namespace OAI
 

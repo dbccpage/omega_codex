@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.graphs.TestCut
+import Computability.MaxCut.Graphs.TestCut
 
 namespace OAI
 

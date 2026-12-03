@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteDiagonalCubeDirectories
-import computability.border_vnp.CubePhysicalNativeAssignments
+import Computability.BorderVNP.FiniteDiagonalCubeDirectories
+import Computability.BorderVNP.CubePhysicalNativeAssignments
 
 /-! # Actual selector-dependent routed payloads and flat private cell work bits
 

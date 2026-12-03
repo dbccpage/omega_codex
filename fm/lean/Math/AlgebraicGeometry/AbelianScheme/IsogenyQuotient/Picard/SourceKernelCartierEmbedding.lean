@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.SourceKernelCharacter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RepresentedKernelCharacterGroup
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.ImageGroup
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.SourceKernelCharacter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RepresentedKernelCharacterGroup
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.ImageGroup
 
 /-! # Source Kernel Cartier Embedding -/
 

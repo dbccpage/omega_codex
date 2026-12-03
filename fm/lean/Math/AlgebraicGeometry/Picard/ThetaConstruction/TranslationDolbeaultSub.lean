@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.PeriodLiftDisplacements
-import algebraic_geometry.abelian_moduli.reference_family.DolbeaultTransition
+import AlgebraicGeometry.Picard.ThetaConstruction.PeriodLiftDisplacements
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DolbeaultTransition
 
 /-! # Translation Dolbeault Sub -/
 

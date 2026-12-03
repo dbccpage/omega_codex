@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceBitHeader
-import three_flat.ram.ProgramBits
-import computability.vpvnp.RAMMemory
+import ThreeFlat.Diagonal.TraceBitHeader
+import ThreeFlat.RAM.ProgramBits
+import Computability.VPVNP.RAMMemory
 
 namespace OAI
 /-! # Public bits used at initialized input addresses -/

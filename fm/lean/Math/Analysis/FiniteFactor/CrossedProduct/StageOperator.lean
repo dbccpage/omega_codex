@@ -1,6 +1,6 @@
-import analysis.finite_factor.crossed_product.Stages
-import analysis.finite_factor.crossed_product.Powers
-import analysis.finite_factor.coupling.BlockLimit
+import Analysis.FiniteFactor.CrossedProduct.Stages
+import Analysis.FiniteFactor.CrossedProduct.Powers
+import Analysis.FiniteFactor.Coupling.BlockLimit
 
 namespace OAI
 

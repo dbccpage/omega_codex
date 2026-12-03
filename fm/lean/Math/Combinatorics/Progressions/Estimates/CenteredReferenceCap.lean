@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.IntegerBoxObservedMean
+import Combinatorics.Progressions.Lattices.IntegerBoxObservedMean
 
 namespace OAI
 

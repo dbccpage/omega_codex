@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.GlobalInverse
+import Analysis.LipschitzEquivalence.GlobalInverse
 
 namespace OAI
 

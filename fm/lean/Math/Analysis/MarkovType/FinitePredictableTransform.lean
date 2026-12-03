@@ -1,4 +1,4 @@
-import analysis.markov_type.FiniteMartingaleBasic
+import Analysis.MarkovType.FiniteMartingaleBasic
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.SplitIfs

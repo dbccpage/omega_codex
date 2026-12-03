@@ -1,6 +1,6 @@
-import hierarchy.TaggedSortedBlock
-import hierarchy.TaggedPassRead
-import hierarchy.TaggedLocalDestinationData
+import Hierarchy.TaggedSortedBlock
+import Hierarchy.TaggedPassRead
+import Hierarchy.TaggedLocalDestinationData
 
 namespace OAI
 /-! # The deterministic row map and its canonical block inputs for each digit -/

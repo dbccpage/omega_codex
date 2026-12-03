@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.ActualUnshiftedBudget
-import analysis.coulomb_ionization.localization.BarrierOrdinaryGlobalBarrier
-import analysis.coulomb_ionization.radial_bounds.BarrierTruncationBarrier
-import analysis.coulomb_ionization.localization.BarrierEventSymmetryBarrier
+import Analysis.CoulombIonization.Ionization.ActualUnshiftedBudget
+import Analysis.CoulombIonization.Localization.BarrierOrdinaryGlobalBarrier
+import Analysis.CoulombIonization.RadialBounds.BarrierTruncationBarrier
+import Analysis.CoulombIonization.Localization.BarrierEventSymmetryBarrier
 
 namespace OAI
 

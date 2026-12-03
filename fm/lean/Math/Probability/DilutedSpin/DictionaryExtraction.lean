@@ -1,4 +1,4 @@
-import probability.diluted_spin.DictionaryAnalytic
+import Probability.DilutedSpin.DictionaryAnalytic
 
 namespace OAI
 

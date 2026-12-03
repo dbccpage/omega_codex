@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.ReferenceScalarReserve
+import NumberTheory.DirichletL.Energy.ReferenceScalarReserve
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.TensorBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorFiniteCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.Frames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.TensorBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorFiniteCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.Frames
 
 /-! # Bundle Section Base Change -/
 

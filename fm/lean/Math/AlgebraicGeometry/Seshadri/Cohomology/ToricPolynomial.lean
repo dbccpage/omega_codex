@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.ToricCoordinates
-import algebraic_geometry.seshadri.cohomology.ToricSpan
+import AlgebraicGeometry.Seshadri.Cohomology.ToricCoordinates
+import AlgebraicGeometry.Seshadri.Cohomology.ToricSpan
 
 namespace OAI
 

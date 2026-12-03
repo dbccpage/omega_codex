@@ -1,4 +1,4 @@
-import analysis.brenier.Basic
+import Analysis.Brenier.Basic
 
 namespace OAI
 

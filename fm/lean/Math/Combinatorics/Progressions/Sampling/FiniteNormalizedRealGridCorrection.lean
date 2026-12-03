@@ -1,5 +1,5 @@
 import Mathlib.Basic.Real.Basic
-import combinatorics.progressions.geometry.FiniteNormalizedChartCorrection
+import Combinatorics.Progressions.Geometry.FiniteNormalizedChartCorrection
 
 namespace OAI
 

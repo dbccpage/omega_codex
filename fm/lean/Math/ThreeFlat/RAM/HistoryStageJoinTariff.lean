@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryStageBoundedResources
+import ThreeFlat.RAM.HistoryStageBoundedResources
 
 namespace OAI
 /-! # Instruction cost of the ordered bounded join -/

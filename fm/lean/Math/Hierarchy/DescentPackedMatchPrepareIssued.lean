@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedVenueSources
-import hierarchy.DescentPackedMatchPrepare
-import hierarchy.DescentSortedRosterTariff
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentDatedVenueSources
+import Hierarchy.DescentPackedMatchPrepare
+import Hierarchy.DescentSortedRosterTariff
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Simultaneous native mounting of the true ranked stage's complete matching inputs -/

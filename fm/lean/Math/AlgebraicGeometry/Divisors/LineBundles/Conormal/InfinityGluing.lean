@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.conormal.InfinityDiagram
-import algebraic_geometry.divisors.line_bundles.conormal.InfinityPullback
-import algebraic_geometry.divisors.line_bundles.support.CoefficientDiagram
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.InfinityDiagram
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.InfinityPullback
+import AlgebraicGeometry.Divisors.LineBundles.Support.CoefficientDiagram
 
 /-! # Infinity Gluing -/
 

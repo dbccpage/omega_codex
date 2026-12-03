@@ -1,7 +1,7 @@
-import hierarchy.DescentSparseHubBits
-import hierarchy.DescentPublishedHubBits
-import hierarchy.DescentClosedReset
-import hierarchy.DescentDenseHostTape
+import Hierarchy.DescentSparseHubBits
+import Hierarchy.DescentPublishedHubBits
+import Hierarchy.DescentClosedReset
+import Hierarchy.DescentDenseHostTape
 
 namespace OAI
 /-! # The live reset-host tag issued from the common structural roster and its prefix -/

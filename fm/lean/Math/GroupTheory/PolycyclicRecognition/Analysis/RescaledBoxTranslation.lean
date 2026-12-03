@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.BasisDynkinHaar
-import group_theory.polycyclic_recognition.algebra.PolynomialTranslationLimits
+import GroupTheory.PolycyclicRecognition.Analysis.BasisDynkinHaar
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialTranslationLimits
 
 namespace OAI
 

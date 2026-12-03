@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.fourier.SphereNorthSchwartz
+import MeasureTheory.FalconerCompletion.Fourier.SphereNorthSchwartz
 
 namespace OAI
 

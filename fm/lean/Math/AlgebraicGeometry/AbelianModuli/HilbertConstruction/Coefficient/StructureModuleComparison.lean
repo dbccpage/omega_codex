@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ModulePresheafFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraSectionModules
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ModulePresheafFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraSectionModules
 
 /-! # Structure Module Comparison -/
 

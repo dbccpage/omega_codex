@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyTrialGuards
-import algorithms.subexponential_sat.sqrt_log.LeafScopeResourceBoundsDecode
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyTrialGuards
+import Algorithms.SubexponentialSAT.SqrtLog.LeafScopeResourceBoundsDecode
 
 namespace OAI.Algorithms
 

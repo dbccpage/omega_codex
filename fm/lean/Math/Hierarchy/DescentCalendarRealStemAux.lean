@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarRankValues
-import hierarchy.DescentResetPeerOldSelfWord
-import hierarchy.DescentNamedStemSector
+import Hierarchy.DescentCalendarRankValues
+import Hierarchy.DescentResetPeerOldSelfWord
+import Hierarchy.DescentNamedStemSector
 
 namespace OAI
 /-! # The old self-loop correction at the input to the stem ticket emitter -/

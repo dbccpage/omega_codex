@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.reference.HolomorphicPullback
+import AlgebraicGeometry.ComplexMultiplication.Reference.HolomorphicPullback
 
 /-! # Holomorphic Form Pullback -/
 

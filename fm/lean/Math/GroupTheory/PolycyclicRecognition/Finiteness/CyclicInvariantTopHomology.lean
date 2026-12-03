@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.InducedBarHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.InducedBarHomology
 
 namespace OAI
 

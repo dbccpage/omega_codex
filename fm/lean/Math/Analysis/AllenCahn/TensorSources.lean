@@ -1,4 +1,4 @@
-import analysis.allen_cahn.TensorBounds
+import Analysis.AllenCahn.TensorBounds
 
 namespace OAI
 

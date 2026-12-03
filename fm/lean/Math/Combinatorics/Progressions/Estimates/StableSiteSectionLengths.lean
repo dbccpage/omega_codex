@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.StableSiteLowDegree
+import Combinatorics.Progressions.Polynomial.StableSiteLowDegree
 
 namespace OAI
 

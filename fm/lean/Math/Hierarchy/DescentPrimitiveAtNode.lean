@@ -1,4 +1,4 @@
-import hierarchy.DescentOriginalPaletteEncoding
+import Hierarchy.DescentOriginalPaletteEncoding
 
 namespace OAI
 /-! # The coefficient token of an indexed node in the original bit recipe -/

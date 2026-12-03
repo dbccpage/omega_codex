@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorSupplyOrigins
-import three_flat.diagonal.CompressorOriginRead
-import three_flat.diagonal.CompressorResidentInput
+import ThreeFlat.Diagonal.CompressorSupplyOrigins
+import ThreeFlat.Diagonal.CompressorOriginRead
+import ThreeFlat.Diagonal.CompressorResidentInput
 
 namespace OAI
 /-! # Selected-stage and endpoint decoder of the installed shrink bit lookup -/

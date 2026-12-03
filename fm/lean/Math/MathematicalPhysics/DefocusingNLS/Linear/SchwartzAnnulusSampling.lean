@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzSamplingDilation
-import mathematical_physics.defocusing_nls.linear.HomogeneousAnnulusBounds
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSamplingDilation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousAnnulusBounds
 
 namespace OAI
 

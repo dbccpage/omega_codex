@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMProcessorScanBounds
-import computability.vpvnp.RAMProcessorCallInvariant
+import Computability.VPVNP.RAMProcessorScanBounds
+import Computability.VPVNP.RAMProcessorCallInvariant
 
 /-!
 # Returning a private event prefix from a physical call segment

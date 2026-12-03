@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.level.Stabilizers
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.Stabilizers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.BaseChange
 
 /-! # Level Base Change -/
 

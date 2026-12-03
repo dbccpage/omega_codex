@@ -1,9 +1,9 @@
-import geometry.surface_immersion.geometry.UniformCorrectedTermC1
-import geometry.surface_immersion.geometry.ReferenceBoundaryStartingFamily
-import geometry.surface_immersion.geometry.UniformScaledPathBounds
-import geometry.surface_immersion.geometry.CycleCorrectedGeometry
-import geometry.surface_immersion.primitive.IndependentCircularRealization
-import geometry.surface_immersion.whitney.WhitneyStartingGeometry
+import Geometry.SurfaceImmersion.Geometry.UniformCorrectedTermC1
+import Geometry.SurfaceImmersion.Geometry.ReferenceBoundaryStartingFamily
+import Geometry.SurfaceImmersion.Geometry.UniformScaledPathBounds
+import Geometry.SurfaceImmersion.Geometry.CycleCorrectedGeometry
+import Geometry.SurfaceImmersion.Primitive.IndependentCircularRealization
+import Geometry.SurfaceImmersion.Whitney.WhitneyStartingGeometry
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine_principal.LinearHom
-import number_theory.padic_hodge.integral_comparison.affine_principal.Homology
-import number_theory.padic_hodge.integral_comparison.functor.HomologySquare
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.LinearHom
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Homology
+import NumberTheory.PadicHodge.IntegralComparison.Functor.HomologySquare
 
 /-! # Cohomology -/
 

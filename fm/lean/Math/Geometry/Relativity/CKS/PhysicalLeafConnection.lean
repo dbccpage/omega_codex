@@ -1,4 +1,4 @@
-import geometry.relativity.cks.PhysicalLeafTrace
+import Geometry.Relativity.CKS.PhysicalLeafTrace
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.ActivePlanProgram
-import algorithms.subexponential_sat.subexp.SelectionTableProgram
-import algorithms.subexponential_sat.subexp.SelectorPairProgram
-import algorithms.subexponential_sat.subexp.PairPlanPreparation
-import algorithms.subexponential_sat.subexp.PairScoreProgram
-import algorithms.subexponential_sat.RecordMappedPrograms
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.ActivePlanProgram
+import Algorithms.SubexponentialSAT.Subexp.SelectionTableProgram
+import Algorithms.SubexponentialSAT.Subexp.SelectorPairProgram
+import Algorithms.SubexponentialSAT.Subexp.PairPlanPreparation
+import Algorithms.SubexponentialSAT.Subexp.PairScoreProgram
+import Algorithms.SubexponentialSAT.RecordMappedPrograms
 
 namespace OAI.Algorithms
 

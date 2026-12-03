@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.boundary.MonomialSchedule
-import algebraic_geometry.resolution.blowups.LabelledBoundaryMonomialTransform
-import algebraic_geometry.resolution.blowups.boundary.CountReduction
-import algebraic_geometry.resolution.blowups.etale.CoefficientStep
+import AlgebraicGeometry.Resolution.Blowups.Boundary.MonomialSchedule
+import AlgebraicGeometry.Resolution.Blowups.LabelledBoundaryMonomialTransform
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CountReduction
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoefficientStep
 
 /-! # Schedule -/
 

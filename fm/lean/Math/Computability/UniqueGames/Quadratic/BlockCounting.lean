@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Projectivization.Cardinality
-import computability.unique_games.quadratic.Block
+import Computability.UniqueGames.Quadratic.Block
 
 namespace OAI
 

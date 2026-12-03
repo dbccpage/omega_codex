@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.WindowEnclosureGeometry
+import GroupTheory.SimpleAmenable.PolygonGeometry.WindowEnclosureGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOrdinarySignedMeasured
-import hierarchy.DescentDatedSignedSourceRoom
+import Hierarchy.DescentDatedOrdinarySignedMeasured
+import Hierarchy.DescentDatedSignedSourceRoom
 
 namespace OAI
 /-! All numerical bounds needed to compare a parent at its true remote

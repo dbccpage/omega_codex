@@ -1,4 +1,4 @@
-import probability.critical_z3.EntryLayers
+import Probability.CriticalZ3.EntryLayers
 
 namespace OAI
 

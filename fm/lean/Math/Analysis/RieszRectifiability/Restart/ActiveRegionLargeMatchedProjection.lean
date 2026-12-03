@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.ContinuousChartInnerCoverage
-import analysis.riesz_rectifiability.restart.ActiveRegionAllScaleForwardFlatness
+import Analysis.RieszRectifiability.Surfaces.ContinuousChartInnerCoverage
+import Analysis.RieszRectifiability.Restart.ActiveRegionAllScaleForwardFlatness
 
 namespace OAI
 

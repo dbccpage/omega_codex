@@ -1,6 +1,6 @@
-import analysis.finite_factor.crossed_product.CurrentTaggedEvent
-import analysis.finite_factor.crossed_product.FutureBoundaryLoss
-import analysis.finite_factor.crossed_product.DiagonalLoss
+import Analysis.FiniteFactor.CrossedProduct.CurrentTaggedEvent
+import Analysis.FiniteFactor.CrossedProduct.FutureBoundaryLoss
+import Analysis.FiniteFactor.CrossedProduct.DiagonalLoss
 
 namespace OAI
 

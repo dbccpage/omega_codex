@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.FirstExitFragmentBudget
+import Analysis.CircleDomains.Modulus.FirstExitFragmentBudget
 
 namespace OAI
 

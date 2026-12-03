@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialTotalEnergy
+import NumberTheory.DirichletL.Inversion.InitialTotalEnergy
 
 namespace OAI
 

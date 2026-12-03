@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.TensorMeanCoordinates
-import geometry.surface_immersion.atlas.TensorFiberCoordinates
-import geometry.surface_immersion.correction.TensorSmoothingSymmetry
-import geometry.immersion.closed_surface.PhaseStock
+import Geometry.SurfaceImmersion.Correction.TensorMeanCoordinates
+import Geometry.SurfaceImmersion.Atlas.TensorFiberCoordinates
+import Geometry.SurfaceImmersion.Correction.TensorSmoothingSymmetry
+import Geometry.Immersion.ClosedSurface.PhaseStock
 
 namespace OAI
 

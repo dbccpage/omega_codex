@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenPostReportWords
-import computability.border_vnp.DiagonalFrozenPrefixFinishCalibration
-import computability.border_vnp.FragmentDirectoryInputArena
+import Computability.BorderVNP.DiagonalFrozenPostReportWords
+import Computability.BorderVNP.DiagonalFrozenPrefixFinishCalibration
+import Computability.BorderVNP.FragmentDirectoryInputArena
 
 /-! # The compact report frame recovered at the actual sparse emission -/
 

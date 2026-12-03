@@ -1,4 +1,4 @@
-import geometry.nodal_sets.waves.GaussianGradientSupremum
+import Geometry.NodalSets.Waves.GaussianGradientSupremum
 
 namespace OAI
 

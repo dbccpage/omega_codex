@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismIntrinsicTarget
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismSourceHomology
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismPresheafIntrinsicTarget
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismGlobalCohomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismIntrinsicTarget
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismSourceHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismPresheafIntrinsicTarget
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismGlobalCohomology
 
 /-! # Morphism Intrinsic Target Homology -/
 

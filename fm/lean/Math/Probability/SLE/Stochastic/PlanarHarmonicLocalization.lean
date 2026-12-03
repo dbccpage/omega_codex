@@ -1,5 +1,5 @@
-import probability.sle.stochastic.PlanarOptional
-import probability.sle.geometry.CompactSmoothExtension
+import Probability.SLE.Stochastic.PlanarOptional
+import Probability.SLE.Geometry.CompactSmoothExtension
 
 namespace OAI
 

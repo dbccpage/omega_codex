@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.stable.StableExtEquiv
+import Algebra.AuslanderReiten.Stable.StableExtEquiv
 
 namespace OAI
 

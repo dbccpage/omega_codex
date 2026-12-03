@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalArchiveJoin
-import three_flat.diagonal.PhysicalWordForest
-import three_flat.diagonal.PhysicalArchiveBounds
+import ThreeFlat.Diagonal.PhysicalArchiveJoin
+import ThreeFlat.Diagonal.PhysicalWordForest
+import ThreeFlat.Diagonal.PhysicalArchiveBounds
 
 namespace OAI
 /-! # The selected S44 node, its actual assembled history tree and its original external bits -/

@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.ParametricFlow
+import ArithmeticGeometry.Descent.CMVariety.ParametricFlow
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 
 /-! # Multiplication Field Flow -/

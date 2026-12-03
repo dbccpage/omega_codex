@@ -1,5 +1,5 @@
-import analysis.nuclearity.RepresentedIdealSeparation
-import analysis.nuclearity.IdealSeparatingRepresentation
+import Analysis.Nuclearity.RepresentedIdealSeparation
+import Analysis.Nuclearity.IdealSeparatingRepresentation
 
 namespace OAI
 

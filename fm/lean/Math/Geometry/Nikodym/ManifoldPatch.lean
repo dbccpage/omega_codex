@@ -1,6 +1,6 @@
-import geometry.nikodym.AmbientBeltramiControl
-import geometry.nikodym.abstract.ChartMaps
-import geometry.nikodym.AmbientTubeMargin
+import Geometry.Nikodym.AmbientBeltramiControl
+import Geometry.Nikodym.Abstract.ChartMaps
+import Geometry.Nikodym.AmbientTubeMargin
 
 noncomputable section
 open Set Bundle Manifold Metric

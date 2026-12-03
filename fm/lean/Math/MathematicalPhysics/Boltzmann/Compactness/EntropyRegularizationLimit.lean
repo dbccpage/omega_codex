@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.BoundedEntropyProduction
-import mathematical_physics.boltzmann.branching.BoundedCollisionBlocks
-import mathematical_physics.boltzmann.compactness.EntropyIntegralBalance
+import MathematicalPhysics.Boltzmann.Branching.BoundedEntropyProduction
+import MathematicalPhysics.Boltzmann.Branching.BoundedCollisionBlocks
+import MathematicalPhysics.Boltzmann.Compactness.EntropyIntegralBalance
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

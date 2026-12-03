@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialIntegralConvergence
-import mathematical_physics.defocusing_nls.profile.RadialPressurePrimitive
+import MathematicalPhysics.DefocusingNLS.Profile.RadialIntegralConvergence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressurePrimitive
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 
 namespace OAI

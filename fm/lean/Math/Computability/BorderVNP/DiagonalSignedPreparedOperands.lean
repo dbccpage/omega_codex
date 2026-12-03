@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSignedArgumentReadback
+import Computability.BorderVNP.DiagonalSignedArgumentReadback
 
 namespace OAI
 namespace Computability

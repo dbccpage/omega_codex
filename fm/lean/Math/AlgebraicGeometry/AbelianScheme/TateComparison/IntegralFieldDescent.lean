@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FieldGeometricDescent
-import algebraic_geometry.abelian_scheme.tate_comparison.FaithfulGroupMap
+import AlgebraicGeometry.AbelianScheme.TateComparison.FieldGeometricDescent
+import AlgebraicGeometry.AbelianScheme.TateComparison.FaithfulGroupMap
 import Mathlib.AlgebraicGeometry.Morphisms.FlatDescent
 
 /-! # Integral Field Descent -/

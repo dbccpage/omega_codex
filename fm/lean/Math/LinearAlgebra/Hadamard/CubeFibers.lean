@@ -1,4 +1,4 @@
-import linear_algebra.hadamard.Polynomials
+import LinearAlgebra.Hadamard.Polynomials
 
 namespace OAI
 

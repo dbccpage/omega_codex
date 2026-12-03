@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialComplexVirial
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexVirial
 
 namespace OAI
 

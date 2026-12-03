@@ -1,6 +1,6 @@
-import analysis.plane_spectrum.FourierTests
-import analysis.plane_spectrum.SmallArcs
-import measure_theory.compact_factors.ConditionalSelection
+import Analysis.PlaneSpectrum.FourierTests
+import Analysis.PlaneSpectrum.SmallArcs
+import MeasureTheory.CompactFactors.ConditionalSelection
 
 namespace OAI
 

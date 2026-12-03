@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.SquareCutoff
-import geometry.taming_compatibility.hodge.HodgeCommutatorPowers
+import Geometry.TamingCompatibility.Charts.SquareCutoff
+import Geometry.TamingCompatibility.Hodge.HodgeCommutatorPowers
 
 namespace OAI
 

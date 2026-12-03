@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.programs.MediatorThreeStageProgram
-import mathematical_physics.continuum_coulomb.programs.MediatorOffsetProgram
-import mathematical_physics.continuum_coulomb.many_body.MediatorListCorrectness
-import mathematical_physics.continuum_coulomb.reduction.SourceBondLists
+import MathematicalPhysics.ContinuumCoulomb.Programs.MediatorThreeStageProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.MediatorOffsetProgram
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorListCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceBondLists
 
 namespace OAI
 

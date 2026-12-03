@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.calculus.CoordinateDerivatives
+import Geometry.IsometricImmersion.Calculus.CoordinateDerivatives
 import Mathlib.LinearAlgebra.Matrix.PosDef
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 

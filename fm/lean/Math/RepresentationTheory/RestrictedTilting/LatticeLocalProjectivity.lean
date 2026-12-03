@@ -1,5 +1,5 @@
-import representation_theory.restricted_tilting.BaseChangeProjective
-import representation_theory.restricted_tilting.LatticeSwap
+import RepresentationTheory.RestrictedTilting.BaseChangeProjective
+import RepresentationTheory.RestrictedTilting.LatticeSwap
 
 namespace OAI
 

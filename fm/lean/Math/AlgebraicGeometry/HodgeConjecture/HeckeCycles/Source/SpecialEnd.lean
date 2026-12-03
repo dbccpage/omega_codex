@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.Specialization
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SpecialEndEvaluation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.Specialization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SpecialEndEvaluation
 
 /-! # Special End -/
 

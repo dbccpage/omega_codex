@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.BettiGroupAction
-import algebraic_geometry.abelian_variety.BettiNumbers
+import NumberTheory.PadicHodge.GeometricComparison.BettiGroupAction
+import AlgebraicGeometry.AbelianVariety.BettiNumbers
 
 /-! # Projective Betti Dimension -/
 

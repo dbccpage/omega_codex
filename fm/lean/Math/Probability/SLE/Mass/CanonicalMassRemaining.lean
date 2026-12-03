@@ -1,5 +1,5 @@
-import probability.sle.mass.CanonicalMassConstruction
-import probability.sle.geometry.RandomSpatialTestingAE
+import Probability.SLE.Mass.CanonicalMassConstruction
+import Probability.SLE.Geometry.RandomSpatialTestingAE
 
 namespace OAI
 

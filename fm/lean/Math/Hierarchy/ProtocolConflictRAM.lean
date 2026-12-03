@@ -1,5 +1,5 @@
-import hierarchy.ProtocolConflictPack
-import hierarchy.ProtocolRAMSumScores
+import Hierarchy.ProtocolConflictPack
+import Hierarchy.ProtocolRAMSumScores
 
 namespace OAI
 /-! # Native bounded-degree greedy conflict scan

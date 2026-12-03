@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.PathOccupation
-import analysis.circle_domains.selection.TagCodeSpace
+import Analysis.CircleDomains.Probability.PathOccupation
+import Analysis.CircleDomains.Selection.TagCodeSpace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.VaryingConductorSequences
-import number_theory.cubic_moment.estimates.ShortFactorUniform
+import NumberTheory.CubicMoment.Estimates.VaryingConductorSequences
+import NumberTheory.CubicMoment.Estimates.ShortFactorUniform
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.three_state_clauses.OffspringLaws
-import probability.three_state_clauses.PoissonCalculus
+import Probability.ThreeStateClauses.OffspringLaws
+import Probability.ThreeStateClauses.PoissonCalculus
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import topology.coarse_assembly.BoundaryEmbedding
-import topology.coarse_assembly.FilledWalks
-import topology.coarse_assembly.RipsProperEmbedding
-import topology.coarse_assembly.RoeInclusion
+import Topology.CoarseAssembly.BoundaryEmbedding
+import Topology.CoarseAssembly.FilledWalks
+import Topology.CoarseAssembly.RipsProperEmbedding
+import Topology.CoarseAssembly.RoeInclusion
 
 namespace OAI
 

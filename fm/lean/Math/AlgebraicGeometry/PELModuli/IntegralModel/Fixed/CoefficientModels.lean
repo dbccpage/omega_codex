@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Models
-import algebraic_geometry.pel_moduli.integral_model.group.BaseChangeComparisons
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Models
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.BaseChangeComparisons
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 

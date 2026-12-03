@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.partial_permutation.DeficitPlancherel
-import representation_theory.partial_permutation.NormBounds
+import RepresentationTheory.PartialPermutation.DeficitPlancherel
+import RepresentationTheory.PartialPermutation.NormBounds
 
 namespace OAI
 

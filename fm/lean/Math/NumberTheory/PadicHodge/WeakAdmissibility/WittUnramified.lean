@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.weak_admissibility.CoefficientFiniteness
+import NumberTheory.PadicHodge.WeakAdmissibility.CoefficientFiniteness
 
 /-! # Witt Unramified -/
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TypeIIIDixmier
-import analysis.kadison_kastler.ScalarNormMinimizer
-import analysis.kadison_kastler.DixmierImplementerBound
+import Analysis.KadisonKastler.TypeIIIDixmier
+import Analysis.KadisonKastler.ScalarNormMinimizer
+import Analysis.KadisonKastler.DixmierImplementerBound
 
 namespace OAI
 

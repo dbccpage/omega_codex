@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.NormalAffiliation
-import analysis.irrational_rotation.operators.AffiliatedTransport
+import Analysis.IrrationalRotation.Model.NormalAffiliation
+import Analysis.IrrationalRotation.Operators.AffiliatedTransport
 import Mathlib.Analysis.CStarAlgebra.Unitary.Span
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.OriginalKernelDecomposition
+import NumberTheory.Ostmann.Construction.OriginalKernelDecomposition
 
 namespace OAI
 

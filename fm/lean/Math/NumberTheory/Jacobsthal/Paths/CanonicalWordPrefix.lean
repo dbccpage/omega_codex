@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.RawFirstPrefixLaw
+import NumberTheory.Jacobsthal.Probability.RawFirstPrefixLaw
 
 namespace OAI
 

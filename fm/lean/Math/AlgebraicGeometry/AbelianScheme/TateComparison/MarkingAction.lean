@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Marking
-import algebraic_geometry.abelian_scheme.tate_comparison.PELBaseChange
-import algebraic_geometry.abelian_scheme.tate_comparison.PELCoherence
+import AlgebraicGeometry.AbelianScheme.TateComparison.Marking
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELBaseChange
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELCoherence
 
 /-! # Marking Action -/
 

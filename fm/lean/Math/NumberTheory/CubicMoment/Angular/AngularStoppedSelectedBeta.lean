@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.decomposition.StoppedSelectedBeta
-import number_theory.cubic_moment.decomposition.StoppedSelectedMoment
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Decomposition.StoppedSelectedBeta
+import NumberTheory.CubicMoment.Decomposition.StoppedSelectedMoment
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.FragmentRowsBucketProgram
-import computability.border_vnp.CellSparseExteriorNativeArena
-import computability.border_vnp.CellSparseExteriorBatchRun
+import Computability.BorderVNP.FragmentRowsBucketProgram
+import Computability.BorderVNP.CellSparseExteriorNativeArena
+import Computability.BorderVNP.CellSparseExteriorBatchRun
 
 /-! # Reading each cell's actual sparse exterior from the published directory -/
 

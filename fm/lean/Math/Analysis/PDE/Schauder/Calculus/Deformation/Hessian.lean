@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.deformation.Zero
-import analysis.pde.schauder.calculus.HolderPeriodicity
+import Analysis.PDE.Schauder.Calculus.Deformation.Zero
+import Analysis.PDE.Schauder.Calculus.HolderPeriodicity
 
 open Set Filter
 open scoped Topology ContDiff Matrix.Norms.Elementwise

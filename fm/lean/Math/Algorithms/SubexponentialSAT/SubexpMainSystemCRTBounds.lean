@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainCRTBounds
-import algorithms.subexponential_sat.SubexpMainSystemReadback
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainCRTBounds
+import Algorithms.SubexponentialSAT.SubexpMainSystemReadback
 
 namespace OAI.Algorithms
 

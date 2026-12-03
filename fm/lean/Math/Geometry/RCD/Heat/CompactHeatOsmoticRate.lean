@@ -1,8 +1,8 @@
-import geometry.rcd.heat.CompactScaledLogBound
-import geometry.rcd.metric.CompactFactorNonnegativeL2
-import geometry.rcd.heat.HeatOsmoticNoiseRate
-import geometry.rcd.heat.ScaledLogPairBounds
-import geometry.rcd.heat.CompactHeatScalingDensity
+import Geometry.RCD.Heat.CompactScaledLogBound
+import Geometry.RCD.Metric.CompactFactorNonnegativeL2
+import Geometry.RCD.Heat.HeatOsmoticNoiseRate
+import Geometry.RCD.Heat.ScaledLogPairBounds
+import Geometry.RCD.Heat.CompactHeatScalingDensity
 
 namespace OAI
 

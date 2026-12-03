@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.NeighborhoodEnergy
+import Analysis.LipschitzHilbert.Estimates.NeighborhoodEnergy
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 
 namespace OAI

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityProjectorCoordinates
-import probability.invariant_ising.cavity.CavityRotationMeasurability
+import Probability.InvariantIsing.Cavity.CavityProjectorCoordinates
+import Probability.InvariantIsing.Cavity.CavityRotationMeasurability
 
 namespace OAI
 

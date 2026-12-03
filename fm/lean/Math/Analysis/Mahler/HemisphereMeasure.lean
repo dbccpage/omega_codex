@@ -1,4 +1,4 @@
-import analysis.mahler.HemisphereJacobian
+import Analysis.Mahler.HemisphereJacobian
 import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 

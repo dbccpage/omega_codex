@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.thermal.Posterior
+import Analysis.FourierLLogL.Thermal.Posterior
 
 /-! # Probability cost of clone evidence under the comparison model -/
 open Set Function Filter

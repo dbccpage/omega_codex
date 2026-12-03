@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AuxiliaryCofactorScales
+import NumberTheory.JointDickman.Amplification.AuxiliaryCofactorScales
 
 namespace OAI
 

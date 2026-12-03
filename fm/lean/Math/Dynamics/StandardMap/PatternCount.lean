@@ -1,4 +1,4 @@
-import dynamics.standard_map.PatternDecay
+import Dynamics.StandardMap.PatternDecay
 
 namespace OAI
 

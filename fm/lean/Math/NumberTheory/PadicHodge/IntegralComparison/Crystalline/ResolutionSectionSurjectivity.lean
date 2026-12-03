@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.sheaf.InjectiveRestrictionSections
-import number_theory.padic_hodge.integral_comparison.crystalline.BoundedResolution
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.InjectiveRestrictionSections
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.BoundedResolution
 
 /-! # Resolution Section Surjectivity -/
 

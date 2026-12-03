@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.DiscriminantBounds
-import number_theory.prime_packets.ThetaReflection
+import NumberTheory.PrimePackets.DiscriminantBounds
+import NumberTheory.PrimePackets.ThetaReflection
 
 namespace OAI
 

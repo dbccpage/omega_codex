@@ -1,7 +1,7 @@
-import probability.strong_rayleigh.DyadicTimes
-import probability.strong_rayleigh.DyadicTail
-import probability.strong_rayleigh.LocalDyadicContinuity
-import probability.strong_rayleigh.DensePathExtension
+import Probability.StrongRayleigh.DyadicTimes
+import Probability.StrongRayleigh.DyadicTail
+import Probability.StrongRayleigh.LocalDyadicContinuity
+import Probability.StrongRayleigh.DensePathExtension
 
 namespace OAI
 

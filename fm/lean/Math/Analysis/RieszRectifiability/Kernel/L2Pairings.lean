@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.FiniteStepLp
+import Analysis.RieszRectifiability.Kernel.FiniteStepLp
 
 namespace OAI
 

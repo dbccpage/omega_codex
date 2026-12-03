@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.BoundedL1Tests
-import mathematical_physics.boltzmann.branching.BoundedPairRate
-import mathematical_physics.boltzmann.collision.VelocitySmoothingError
-import mathematical_physics.boltzmann.compactness.L1VelocityTranslationApproximation
-import mathematical_physics.boltzmann.compactness.PairBoundedTruncation
+import MathematicalPhysics.Boltzmann.Branching.BoundedL1Tests
+import MathematicalPhysics.Boltzmann.Branching.BoundedPairRate
+import MathematicalPhysics.Boltzmann.Collision.VelocitySmoothingError
+import MathematicalPhysics.Boltzmann.Compactness.L1VelocityTranslationApproximation
+import MathematicalPhysics.Boltzmann.Compactness.PairBoundedTruncation
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

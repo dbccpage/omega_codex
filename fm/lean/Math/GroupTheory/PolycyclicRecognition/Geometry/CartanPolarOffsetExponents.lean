@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanTransformedPolarTemplates
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTransformedPolarTemplates
 
 namespace OAI
 

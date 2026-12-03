@@ -1,5 +1,5 @@
-import representation_theory.row_column.Multiplicity
-import linear_algebra.matrix_state.HilbertSchmidt
+import RepresentationTheory.RowColumn.Multiplicity
+import LinearAlgebra.MatrixState.HilbertSchmidt
 
 namespace OAI
 

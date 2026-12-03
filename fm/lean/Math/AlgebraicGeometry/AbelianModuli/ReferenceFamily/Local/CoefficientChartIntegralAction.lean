@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.local.CoefficientChartAction
-import algebraic_geometry.abelian_moduli.reference_family.local.CoefficientLieAction
-import algebraic_geometry.pel_moduli.integral_model.AbelianConormalCharts
-import algebraic_geometry.abelian_moduli.reference_family.dual.ActionTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.CoefficientChartAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.CoefficientLieAction
+import AlgebraicGeometry.PELModuli.IntegralModel.AbelianConormalCharts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ActionTransport
 
 /-! # Coefficient Chart Integral Action -/
 

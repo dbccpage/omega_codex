@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarIMSBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarIMSBounds
 
 namespace OAI
 

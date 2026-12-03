@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPermutationSweepEmit
-import computability.near_square_root.SynchronizedPermutationSweepBranch
-import computability.near_square_root.SynchronizedPermutationSeed
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEmit
+import Computability.NearSquareRoot.SynchronizedPermutationSweepBranch
+import Computability.NearSquareRoot.SynchronizedPermutationSeed
 
 /-! # Building a permutation-pass directory directly from its indexed Fourier ticket -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.open.SquareSections
-import algebraic_geometry.picard.poincare_bundle.cech.RestrictionArrows
-import algebraic_geometry.picard.poincare_bundle.geometric.CechInvariant
+import AlgebraicGeometry.Picard.PoincareBundle.Open.SquareSections
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.RestrictionArrows
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CechInvariant
 
 /-! # Cech Coherence -/
 

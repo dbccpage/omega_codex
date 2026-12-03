@@ -1,9 +1,9 @@
-import probability.diluted_spin.CavitySeparable
-import probability.diluted_spin.CompoundSample
-import probability.diluted_spin.EnergyInsertionMean
-import probability.diluted_spin.InsertionPoissonAlgebra
-import probability.diluted_spin.OneNewLaw
-import probability.diluted_spin.PhysicalNewSpin
+import Probability.DilutedSpin.CavitySeparable
+import Probability.DilutedSpin.CompoundSample
+import Probability.DilutedSpin.EnergyInsertionMean
+import Probability.DilutedSpin.InsertionPoissonAlgebra
+import Probability.DilutedSpin.OneNewLaw
+import Probability.DilutedSpin.PhysicalNewSpin
 
 namespace OAI
 

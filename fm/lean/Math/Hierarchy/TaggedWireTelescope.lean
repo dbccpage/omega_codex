@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireExpansion
+import Hierarchy.TaggedWireExpansion
 
 namespace OAI
 /-! # Chronological histories of ordinary-sum wire substitutions -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.MatrixCutToolkit
+import Analysis.WeakInfiniteness.MatrixCutToolkit
 
 namespace OAI
 

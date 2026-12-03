@@ -3,7 +3,7 @@ import Mathlib.Tactic.DeriveFintype
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.bin_packing.reductions.BinaryTokenMachine
+import Computability.BinPacking.Reductions.BinaryTokenMachine
 
 namespace OAI
 

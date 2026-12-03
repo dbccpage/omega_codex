@@ -1,9 +1,9 @@
-import three_flat.diagonal.CompressorIncidentProbe
-import three_flat.diagonal.ShrinkPublishedHalves
-import three_flat.diagonal.PhysicalShrinkCommit
-import three_flat.diagonal.ShrinkDescriptorPublication
-import three_flat.diagonal.PhysicalShrinkActualOutput
-import three_flat.diagonal.PhysicalShrinkOutputBounds
+import ThreeFlat.Diagonal.CompressorIncidentProbe
+import ThreeFlat.Diagonal.ShrinkPublishedHalves
+import ThreeFlat.Diagonal.PhysicalShrinkCommit
+import ThreeFlat.Diagonal.ShrinkDescriptorPublication
+import ThreeFlat.Diagonal.PhysicalShrinkActualOutput
+import ThreeFlat.Diagonal.PhysicalShrinkOutputBounds
 
 namespace OAI
 /-! # The stored output of the native shrink writer -/

@@ -1,7 +1,7 @@
-import computability.degree_rigidity.representation.RealGeneratedPart
-import computability.degree_rigidity.cohen_forcing.QuotientNames
-import computability.degree_rigidity.cohen_forcing.CohenInternalDecision
-import computability.degree_rigidity.set_models.InternalNiceName
+import Computability.DegreeRigidity.Representation.RealGeneratedPart
+import Computability.DegreeRigidity.CohenForcing.QuotientNames
+import Computability.DegreeRigidity.CohenForcing.CohenInternalDecision
+import Computability.DegreeRigidity.SetModels.InternalNiceName
 
 namespace OAI
 

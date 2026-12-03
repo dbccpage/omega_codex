@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ActualEnergySplit
-import number_theory.ostmann.construction.OffDiagonalNode
+import NumberTheory.Ostmann.Construction.ActualEnergySplit
+import NumberTheory.Ostmann.Construction.OffDiagonalNode
 
 namespace OAI
 

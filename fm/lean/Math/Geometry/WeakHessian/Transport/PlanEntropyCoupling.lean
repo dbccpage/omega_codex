@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.transport.EntropyCoupling
+import Geometry.WeakHessian.Transport.EntropyCoupling
 
 namespace OAI
 

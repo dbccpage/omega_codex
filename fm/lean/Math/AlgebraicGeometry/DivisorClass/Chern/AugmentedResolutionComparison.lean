@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.ResolutionQuotient
+import AlgebraicGeometry.DivisorClass.Chern.ResolutionQuotient
 
 /-! # Augmented Resolution Comparison -/
 

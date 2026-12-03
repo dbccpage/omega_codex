@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.IncreasingChainRelations
-import analysis.circle_domains.selection.JumpChainEdges
+import Analysis.CircleDomains.Selection.IncreasingChainRelations
+import Analysis.CircleDomains.Selection.JumpChainEdges
 
 namespace OAI
 

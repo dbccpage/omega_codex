@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshHookExact
-import computability.vpvnp.PairTerminalNativeTable
+import Computability.VPVNP.PairRefreshHookExact
+import Computability.VPVNP.PairTerminalNativeTable
 
 /-! # The selected refresh parser in the compressed pair's physical table
 

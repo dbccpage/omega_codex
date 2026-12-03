@@ -1,5 +1,5 @@
-import probability.diluted_spin.PhysicalOverlapConcentration
-import probability.diluted_spin.RootOverlapBounds
+import Probability.DilutedSpin.PhysicalOverlapConcentration
+import Probability.DilutedSpin.RootOverlapBounds
 
 namespace OAI
 

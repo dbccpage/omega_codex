@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.GroupedProduct
-import linear_algebra.spectral_books.BookFiber
+import LinearAlgebra.SpectralBooks.GroupedProduct
+import LinearAlgebra.SpectralBooks.BookFiber
 
 /-! # The placement grouping the right-hand family at the common site -/
 

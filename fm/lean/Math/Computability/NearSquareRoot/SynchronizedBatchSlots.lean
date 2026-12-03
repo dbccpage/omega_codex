@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedBatchWord
-import computability.near_square_root.SynchronizedScheduleProgram
+import Computability.NearSquareRoot.SynchronizedBatchWord
+import Computability.NearSquareRoot.SynchronizedScheduleProgram
 
 /-! # Physical opcode expansion of a borrowed-batch Walsh instruction
 

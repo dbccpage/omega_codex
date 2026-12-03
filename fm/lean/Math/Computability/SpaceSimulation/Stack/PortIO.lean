@@ -1,4 +1,4 @@
-import computability.space_simulation.stack.Edit
+import Computability.SpaceSimulation.Stack.Edit
 
 namespace OAI
 

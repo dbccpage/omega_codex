@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedPathIntegral
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedSupportedGeometry
-import analysis.lipschitz_hilbert.trees.SourceAssignedSupportedGeometry
-import analysis.lipschitz_hilbert.packets.SourceSupportedInhabitedGeometry
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedPathIntegral
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedSupportedGeometry
+import Analysis.LipschitzHilbert.Trees.SourceAssignedSupportedGeometry
+import Analysis.LipschitzHilbert.Packets.SourceSupportedInhabitedGeometry
 
 namespace OAI
 

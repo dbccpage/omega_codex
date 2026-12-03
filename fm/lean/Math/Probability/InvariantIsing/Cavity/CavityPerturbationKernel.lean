@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.PerturbationWeights
-import probability.invariant_ising.arrays.PerturbationFeatures
+import Probability.InvariantIsing.Arrays.PerturbationWeights
+import Probability.InvariantIsing.Arrays.PerturbationFeatures
 
 namespace OAI
 

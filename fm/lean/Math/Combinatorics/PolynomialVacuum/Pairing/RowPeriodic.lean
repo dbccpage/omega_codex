@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.pairing.RowConfigurations
-import combinatorics.polynomial_vacuum.cylinder.LayerCurrent
+import Combinatorics.PolynomialVacuum.Pairing.RowConfigurations
+import Combinatorics.PolynomialVacuum.Cylinder.LayerCurrent
 
 namespace OAI
 

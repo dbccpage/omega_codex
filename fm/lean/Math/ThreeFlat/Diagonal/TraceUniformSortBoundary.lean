@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceSortTerminal
-import computability.vpvnp.LiveHeaderBits
+import ThreeFlat.Diagonal.TraceSortTerminal
+import Computability.VPVNP.LiveHeaderBits
 
 namespace OAI
 /-! # Row-independent final memory packet with a public successor bit -/

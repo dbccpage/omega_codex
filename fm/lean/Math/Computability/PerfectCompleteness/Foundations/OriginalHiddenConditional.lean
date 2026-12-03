@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.OriginalHiddenChild
-import computability.perfect_completeness.foundations.DependentPredictionDifferenceLemmas
-import computability.perfect_completeness.sampling.CommonProductVariationLemmas
+import Computability.PerfectCompleteness.Construction.OriginalHiddenChild
+import Computability.PerfectCompleteness.Foundations.DependentPredictionDifferenceLemmas
+import Computability.PerfectCompleteness.Sampling.CommonProductVariationLemmas
 
 namespace OAI
 

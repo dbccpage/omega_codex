@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityFieldResidual
-import probability.invariant_ising.spectral.SpectralDensityContinuity
-import probability.invariant_ising.spectral.SpectralPrimitive
+import Probability.InvariantIsing.Cavity.CavityFieldResidual
+import Probability.InvariantIsing.Spectral.SpectralDensityContinuity
+import Probability.InvariantIsing.Spectral.SpectralPrimitive
 
 namespace OAI
 

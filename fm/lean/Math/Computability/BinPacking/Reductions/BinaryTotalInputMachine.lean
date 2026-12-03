@@ -1,5 +1,5 @@
-import computability.bin_packing.pcp.BinaryOccurrenceRename
-import computability.bin_packing.reductions.BinaryValidatorMachine
+import Computability.BinPacking.PCP.BinaryOccurrenceRename
+import Computability.BinPacking.Reductions.BinaryValidatorMachine
 
 namespace OAI
 

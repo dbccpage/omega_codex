@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.Inner
-import analysis.biholder_transport.coordinates.Add
-import analysis.biholder_transport.coordinates.Stationary
-import analysis.biholder_transport.linear_algebra.ContactDifferential
+import Analysis.BiholderTransport.Coordinates.Inner
+import Analysis.BiholderTransport.Coordinates.Add
+import Analysis.BiholderTransport.Coordinates.Stationary
+import Analysis.BiholderTransport.LinearAlgebra.ContactDifferential
 
 namespace OAI
 

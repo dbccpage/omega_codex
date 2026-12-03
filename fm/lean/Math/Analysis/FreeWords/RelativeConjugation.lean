@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.RelativeConjugationDefinitions
-import analysis.free_words.RelativeMatrix
+import Analysis.FreeWords.RelativeConjugationDefinitions
+import Analysis.FreeWords.RelativeMatrix
 
 namespace OAI
 

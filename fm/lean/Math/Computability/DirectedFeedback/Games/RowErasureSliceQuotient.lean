@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.analysis.PrivateFourier
-import computability.directed_feedback.analysis.NoiseEnumeration
+import Computability.DirectedFeedback.Analysis.PrivateFourier
+import Computability.DirectedFeedback.Analysis.NoiseEnumeration
 
 namespace OAI
 

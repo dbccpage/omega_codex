@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.TapeController
-import combinatorics.uniform_k_server.EpochCut
+import Combinatorics.UniformKServer.TapeController
+import Combinatorics.UniformKServer.EpochCut
 
 namespace OAI
 

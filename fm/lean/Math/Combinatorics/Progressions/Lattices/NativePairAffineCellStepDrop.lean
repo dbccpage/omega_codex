@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.JoinedPairQuotientRefiltration
+import Combinatorics.Progressions.Estimates.JoinedPairQuotientRefiltration
 
 namespace OAI
 

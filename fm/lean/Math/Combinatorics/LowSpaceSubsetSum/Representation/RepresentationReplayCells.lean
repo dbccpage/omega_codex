@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationReportCells
-import combinatorics.low_space_subset_sum.representation.RepresentationReaderCells
-import combinatorics.low_space_subset_sum.storage.BudgetedReplayCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationReportCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationReaderCells
+import Combinatorics.LowSpaceSubsetSum.Storage.BudgetedReplayCells
 
 namespace OAI
 

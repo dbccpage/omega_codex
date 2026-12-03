@@ -1,5 +1,5 @@
-import analysis.sphere_isometry.UnitRepresentatives
-import analysis.sphere_isometry.UltraNormed
+import Analysis.SphereIsometry.UnitRepresentatives
+import Analysis.SphereIsometry.UltraNormed
 
 namespace OAI
 

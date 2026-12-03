@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.GenericCircularRadii
-import geometry.surface_immersion.primitive.CircularRadiusCovectors
+import Geometry.SurfaceImmersion.Primitive.GenericCircularRadii
+import Geometry.SurfaceImmersion.Primitive.CircularRadiusCovectors
 
 namespace OAI
 

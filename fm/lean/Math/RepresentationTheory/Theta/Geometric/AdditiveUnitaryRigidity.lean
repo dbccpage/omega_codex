@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.UnitaryAutomorphyRigidity
+import RepresentationTheory.Theta.Geometric.UnitaryAutomorphyRigidity
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 

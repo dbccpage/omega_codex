@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedMatchActorGate
-import hierarchy.DescentPackedMatchSenderPins
-import hierarchy.DescentIssuedHostRoster
+import Hierarchy.DescentPackedMatchActorGate
+import Hierarchy.DescentPackedMatchSenderPins
+import Hierarchy.DescentIssuedHostRoster
 
 namespace OAI
 /-! # One native predecessor image for the complete matching gather -/

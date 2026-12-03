@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.CurveSectionDegree
+import NumberTheory.PiExponent.Geometry.CurveSectionDegree
 
 namespace OAI
 

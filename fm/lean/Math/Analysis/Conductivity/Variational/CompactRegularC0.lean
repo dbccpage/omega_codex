@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.variational.CompactRegularCorrection
-import analysis.conductivity.flux.CompactInteriorDivergence
-import analysis.conductivity.flux.CompactBoxDivergenceC1
+import Analysis.Conductivity.Variational.CompactRegularCorrection
+import Analysis.Conductivity.Flux.CompactInteriorDivergence
+import Analysis.Conductivity.Flux.CompactBoxDivergenceC1
 
 namespace OAI
 

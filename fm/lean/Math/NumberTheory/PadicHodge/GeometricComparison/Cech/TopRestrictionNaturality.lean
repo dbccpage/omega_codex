@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.cech.TopRestriction
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TopRestriction
 
 /-! # Top Restriction Naturality -/
 

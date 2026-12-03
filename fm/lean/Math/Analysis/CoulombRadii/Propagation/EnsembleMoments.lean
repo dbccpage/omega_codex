@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.RecordedEnsemble
+import Analysis.CoulombRadii.RandomFields.RecordedEnsemble
 
 namespace OAI
 

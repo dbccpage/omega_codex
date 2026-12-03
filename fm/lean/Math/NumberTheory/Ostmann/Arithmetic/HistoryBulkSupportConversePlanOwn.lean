@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConversePlanClearing
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyGuards
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConversePlanClearing
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyGuards
 
 namespace OAI
 

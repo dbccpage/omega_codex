@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.HeckeAutomorphismAction
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.Algebra
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HeckeAutomorphismAction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.Algebra
 
 /-! # Contragredient Radial -/
 

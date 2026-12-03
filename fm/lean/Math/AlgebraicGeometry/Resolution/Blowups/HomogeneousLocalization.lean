@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ReesLocalization
+import AlgebraicGeometry.Resolution.Blowups.ReesLocalization
 
 /-! # Homogeneous Localization -/
 

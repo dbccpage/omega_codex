@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ComplexRawSelection
-import number_theory.two_point.bounds.PairModulusDefect
+import NumberTheory.TwoPoint.Bounds.ComplexRawSelection
+import NumberTheory.TwoPoint.Bounds.PairModulusDefect
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.power_free.LaurentCoordinates
+import NumberTheory.PowerFree.LaurentCoordinates
 
 namespace OAI
 

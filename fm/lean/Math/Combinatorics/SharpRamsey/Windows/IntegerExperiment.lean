@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.windows.UniformInteger
-import combinatorics.sharp_ramsey.exposure.PreparedMixture
+import Combinatorics.SharpRamsey.Windows.UniformInteger
+import Combinatorics.SharpRamsey.Exposure.PreparedMixture
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.selection.SelectionAuxiliaryBounds
-import combinatorics.balanced_ryser.selection.SelectionProcessThinning
+import Combinatorics.BalancedRyser.Selection.SelectionAuxiliaryBounds
+import Combinatorics.BalancedRyser.Selection.SelectionProcessThinning
 
 namespace OAI
 

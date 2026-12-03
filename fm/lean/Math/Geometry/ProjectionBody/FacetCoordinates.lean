@@ -1,4 +1,4 @@
-import geometry.projection_body.ConvexGeometry
+import Geometry.ProjectionBody.ConvexGeometry
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

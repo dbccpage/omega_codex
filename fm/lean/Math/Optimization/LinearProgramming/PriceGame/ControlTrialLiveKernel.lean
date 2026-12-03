@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlTrialSourceGuarded
+import Optimization.LinearProgramming.PriceGame.ControlTrialSourceGuarded
 
 /-! A local-to-global equivalence criterion for total, polynomially bounded phase
 implementations on the reachable numeric packets of the actual trial. -/

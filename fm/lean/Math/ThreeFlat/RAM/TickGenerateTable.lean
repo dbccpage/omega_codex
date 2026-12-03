@@ -1,4 +1,4 @@
-import three_flat.ram.ExpressionScan
+import ThreeFlat.RAM.ExpressionScan
 
 namespace OAI
 /-! # Relocatable native table for bounded comparison-record generation -/

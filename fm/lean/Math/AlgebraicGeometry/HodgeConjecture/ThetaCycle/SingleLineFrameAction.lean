@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineGroupAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationFrameAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineGroupAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationFrameAction
 
 /-! # Single Line Frame Action -/
 

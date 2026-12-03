@@ -1,4 +1,4 @@
-import model_theory.categoricity.Subarrays
+import ModelTheory.Categoricity.Subarrays
 
 namespace OAI
 

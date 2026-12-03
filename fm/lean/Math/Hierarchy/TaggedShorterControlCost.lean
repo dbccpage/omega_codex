@@ -1,7 +1,7 @@
-import hierarchy.TaggedShorterHistoryCost
-import hierarchy.TaggedShorterClockCost
-import hierarchy.TaggedShorterChronoCost
-import hierarchy.TaggedShorterControlHistory
+import Hierarchy.TaggedShorterHistoryCost
+import Hierarchy.TaggedShorterClockCost
+import Hierarchy.TaggedShorterChronoCost
+import Hierarchy.TaggedShorterControlHistory
 
 namespace OAI
 /-! # Size of the physical controller cut and all its exposed ports -/

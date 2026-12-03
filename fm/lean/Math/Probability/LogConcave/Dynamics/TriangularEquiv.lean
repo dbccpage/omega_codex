@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.Model
-import probability.log_concave.dynamics.SpaceTimeForward
-import probability.log_concave.sampling.FDerivTimePartial
+import Probability.LogConcave.Model
+import Probability.LogConcave.Dynamics.SpaceTimeForward
+import Probability.LogConcave.Sampling.FDerivTimePartial
 
 namespace OAI
 

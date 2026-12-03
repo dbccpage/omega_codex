@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.WeakRowAction
+import Analysis.KadisonKastler.WeakRowAction
 
 namespace OAI
 

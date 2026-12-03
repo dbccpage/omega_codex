@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.ClampedSeam
+import Analysis.BernoulliCone.ClampedSeam
 
 namespace OAI
 

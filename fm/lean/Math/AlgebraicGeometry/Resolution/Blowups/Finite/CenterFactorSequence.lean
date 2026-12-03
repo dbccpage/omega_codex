@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.disjoint.FactorSequenceTransport
-import algebraic_geometry.resolution.blowups.global.PrincipalBlowup
-import algebraic_geometry.resolution.blowups.smooth.ComaximalFactor
-import algebraic_geometry.resolution.blowups.smooth.ComponentBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Disjoint.FactorSequenceTransport
+import AlgebraicGeometry.Resolution.Blowups.Global.PrincipalBlowup
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ComaximalFactor
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ComponentBoundaryAtlas
 
 /-! # Center Factor Sequence -/
 

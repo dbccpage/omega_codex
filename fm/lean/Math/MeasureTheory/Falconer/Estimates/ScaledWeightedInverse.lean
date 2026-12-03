@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.WeightedInverse
+import MeasureTheory.Falconer.Estimates.WeightedInverse
 
 namespace OAI
 

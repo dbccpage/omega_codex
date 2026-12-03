@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.coercivity.GridClosedLabels
+import Probability.LatticeSurface.Coercivity.GridClosedLabels
 
 namespace OAI
 

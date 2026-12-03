@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingNormalizedSymmetrizedEnergy
-import number_theory.ostmann.arithmetic.MovingAmplitudeSymmetrizedMasked
+import NumberTheory.Ostmann.Arithmetic.MovingNormalizedSymmetrizedEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeSymmetrizedMasked
 
 namespace OAI
 

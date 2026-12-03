@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.ArithmeticOracles
+import Computability.DegreeRigidity.Computability.ArithmeticOracles
 
 namespace OAI
 

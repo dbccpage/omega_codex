@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ServiceInspect
-import optimization.linear_programming.compression.ServiceInspectBounds
-import optimization.linear_programming.compression.ServiceSlotCompare
+import Optimization.LinearProgramming.Compression.ServiceInspect
+import Optimization.LinearProgramming.Compression.ServiceInspectBounds
+import Optimization.LinearProgramming.Compression.ServiceSlotCompare
 
 namespace OAI
 namespace Optimization

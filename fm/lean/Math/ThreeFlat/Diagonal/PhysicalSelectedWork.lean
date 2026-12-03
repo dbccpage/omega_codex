@@ -1,18 +1,18 @@
-import three_flat.diagonal.PhysicalSelectedClock
-import three_flat.diagonal.PhysicalSelectedStorage
-import three_flat.diagonal.PhysicalVisitRates
-import three_flat.diagonal.PhysicalRefreshLocalPrices
-import three_flat.diagonal.PhysicalTreeResources
-import three_flat.ram.HistoryStageResources
-import three_flat.diagonal.PhysicalRefreshAssembly
-import three_flat.diagonal.PhysicalRefreshOutput
-import three_flat.diagonal.TraceSeedResources
-import three_flat.ram.HistoryMotifRates
-import three_flat.diagonal.HistoryPhysicalStages
-import three_flat.diagonal.PhysicalRegisterSpace
-import three_flat.diagonal.TickTotalBudget
-import three_flat.diagonal.PhysicalIndividualCharge
-import three_flat.ram.TickTerminalRoot
+import ThreeFlat.Diagonal.PhysicalSelectedClock
+import ThreeFlat.Diagonal.PhysicalSelectedStorage
+import ThreeFlat.Diagonal.PhysicalVisitRates
+import ThreeFlat.Diagonal.PhysicalRefreshLocalPrices
+import ThreeFlat.Diagonal.PhysicalTreeResources
+import ThreeFlat.RAM.HistoryStageResources
+import ThreeFlat.Diagonal.PhysicalRefreshAssembly
+import ThreeFlat.Diagonal.PhysicalRefreshOutput
+import ThreeFlat.Diagonal.TraceSeedResources
+import ThreeFlat.RAM.HistoryMotifRates
+import ThreeFlat.Diagonal.HistoryPhysicalStages
+import ThreeFlat.Diagonal.PhysicalRegisterSpace
+import ThreeFlat.Diagonal.TickTotalBudget
+import ThreeFlat.Diagonal.PhysicalIndividualCharge
+import ThreeFlat.RAM.TickTerminalRoot
 
 namespace OAI
 /-! # Fixed-degree work bound for the selected physical H forest -/

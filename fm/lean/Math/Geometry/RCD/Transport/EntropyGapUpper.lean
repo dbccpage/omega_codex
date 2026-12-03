@@ -1,4 +1,4 @@
-import geometry.rcd.transport.ShiftedEntropyBounds
+import Geometry.RCD.Transport.ShiftedEntropyBounds
 
 namespace OAI
 

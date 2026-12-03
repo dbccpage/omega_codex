@@ -3,9 +3,9 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebraic_topology.local_homology.FlattenedSupport
-import algebraic_topology.local_homology.CenteredComplexOrientation
-import algebraic_geometry.cycle.LocalPurityOf
+import AlgebraicTopology.LocalHomology.FlattenedSupport
+import AlgebraicTopology.LocalHomology.CenteredComplexOrientation
+import AlgebraicGeometry.Cycle.LocalPurityOf
 
 /-! # Normal Projection Coclass -/
 

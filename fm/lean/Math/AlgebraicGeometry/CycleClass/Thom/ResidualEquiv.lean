@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.ReferenceSectionEulerStep
-import algebraic_geometry.cycle_class.thom.ResidualSourceEquiv
-import algebraic_geometry.cycle_class.thom.SupportQuotientPoints
-import algebraic_geometry.cycle_class.thom.affine.OrderMinimalPrime
-import algebraic_geometry.cycle_class.thom.relative.SupportCodimension
+import AlgebraicGeometry.CycleClass.Thom.ReferenceSectionEulerStep
+import AlgebraicGeometry.CycleClass.Thom.ResidualSourceEquiv
+import AlgebraicGeometry.CycleClass.Thom.SupportQuotientPoints
+import AlgebraicGeometry.CycleClass.Thom.Affine.OrderMinimalPrime
+import AlgebraicGeometry.CycleClass.Thom.Relative.SupportCodimension
 
 /-! # Residual Equiv -/
 

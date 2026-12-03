@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.currents.PushMajorant
-import geometry.cat0_fillings.reconstruction.JointCharts
+import Geometry.CAT0Fillings.Currents.PushMajorant
+import Geometry.CAT0Fillings.Reconstruction.JointCharts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.product.ProductFieldRepresentation
+import Analysis.IrrationalRotation.Product.ProductFieldRepresentation
 
 namespace OAI
 

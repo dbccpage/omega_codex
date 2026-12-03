@@ -1,5 +1,5 @@
-import hierarchy.GridPassageRAMStep
-import hierarchy.GridRailNumeric
+import Hierarchy.GridPassageRAMStep
+import Hierarchy.GridRailNumeric
 
 namespace OAI
 /-! # Native decoding of a rail and a cell-direction counter -/

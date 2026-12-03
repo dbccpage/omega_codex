@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.rooted.RootedOracleFiniteStep
-import combinatorics.contingency_tables.counting.CompanionRatioSamples
-import combinatorics.contingency_tables.transport.FiniteLawMoments
-import combinatorics.contingency_tables.transport.FiniteBiasedAverages
+import Combinatorics.ContingencyTables.Rooted.RootedOracleFiniteStep
+import Combinatorics.ContingencyTables.Counting.CompanionRatioSamples
+import Combinatorics.ContingencyTables.Transport.FiniteLawMoments
+import Combinatorics.ContingencyTables.Transport.FiniteBiasedAverages
 
 namespace OAI
 

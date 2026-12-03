@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.FiniteNormalConjugationCover
-import group_theory.polycyclic_recognition.algebra.RationalFiniteQuotient
-import group_theory.polycyclic_recognition.algebra.RationalLocallyNilpotentDimension
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteNormalConjugationCover
+import GroupTheory.PolycyclicRecognition.Algebra.RationalFiniteQuotient
+import GroupTheory.PolycyclicRecognition.Algebra.RationalLocallyNilpotentDimension
 
 namespace OAI
 

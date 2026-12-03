@@ -1,4 +1,4 @@
-import analysis.triangular.auxiliary.ExponentialTail
+import Analysis.Triangular.Auxiliary.ExponentialTail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialEtaStateIndex
+import NumberTheory.Ostmann.Construction.InitialEtaStateIndex
 
 namespace OAI
 

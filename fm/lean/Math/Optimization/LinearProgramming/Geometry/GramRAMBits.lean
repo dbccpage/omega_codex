@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.GramRAM
-import optimization.linear_programming.compression.DetRamBits
+import Optimization.LinearProgramming.Geometry.GramRAM
+import Optimization.LinearProgramming.Compression.DetRamBits
 
 /-! Register encoding bounds throughout the complete rational Gram projector RAM block. -/
 

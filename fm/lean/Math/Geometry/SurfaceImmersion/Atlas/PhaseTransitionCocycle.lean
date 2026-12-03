@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.PhaseTransitionVectors
+import Geometry.SurfaceImmersion.Atlas.PhaseTransitionVectors
 
 namespace OAI
 

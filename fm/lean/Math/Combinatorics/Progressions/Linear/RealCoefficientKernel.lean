@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FreeCorrelationRelationRefinement
+import Combinatorics.Progressions.Estimates.FreeCorrelationRelationRefinement
 
 namespace OAI
 

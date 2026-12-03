@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.TupleExclusions
+import Analysis.CircleDomains.Selection.TupleExclusions
 
 namespace OAI
 

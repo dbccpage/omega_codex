@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.presentation.FinitePresentation
+import GroupTheory.PeriodicGroups.Presentation.FinitePresentation
 
 namespace OAI
 

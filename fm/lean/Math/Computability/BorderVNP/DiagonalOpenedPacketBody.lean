@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSignedRetainedPacket
+import Computability.BorderVNP.DiagonalSignedRetainedPacket
 
 /-! # The published packet body at the attained signed control cut -/
 

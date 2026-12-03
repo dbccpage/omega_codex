@@ -1,4 +1,4 @@
-import analysis.free_entropy.UniformMicrostateTests
+import Analysis.FreeEntropy.UniformMicrostateTests
 
 namespace OAI
 

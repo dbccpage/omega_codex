@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.global.ProjectiveAmbient
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.AmbientProjections
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.PolynomialNaturality
+import AlgebraicGeometry.HilbertScheme.Presentations.Global.ProjectiveAmbient
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.AmbientProjections
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.PolynomialNaturality
 
 /-! # Projective Ambient Naturality -/
 

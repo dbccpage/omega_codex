@@ -1,4 +1,4 @@
-import hierarchy.DescentRangeRegisterCore
+import Hierarchy.DescentRangeRegisterCore
 
 namespace OAI
 /-! Equality of retained argument words on their physical banks suffices for equality of the decoded register. -/

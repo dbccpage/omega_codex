@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedWindowMajorant
-import combinatorics.progressions.sampling.AllocatedGridlessProfileBound
+import Combinatorics.Progressions.Estimates.AllocatedWindowMajorant
+import Combinatorics.Progressions.Sampling.AllocatedGridlessProfileBound
 
 namespace OAI
 

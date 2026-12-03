@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.Endpoints
-import algebraic_geometry.hodge_conjecture.NegRealization
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Endpoints
+import AlgebraicGeometry.HodgeConjecture.NegRealization
 
 /-! # Canonical Tuple -/
 

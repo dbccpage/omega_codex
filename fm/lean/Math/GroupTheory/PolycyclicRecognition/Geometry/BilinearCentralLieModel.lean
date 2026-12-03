@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.BilinearCentralGroup
-import group_theory.polycyclic_recognition.lattices.VectorLatticeModel
+import GroupTheory.PolycyclicRecognition.Algebra.BilinearCentralGroup
+import GroupTheory.PolycyclicRecognition.Lattices.VectorLatticeModel
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.ActualChildStateDepth
-import number_theory.dirichlet_l.descent.ActualChildStateTriples
+import NumberTheory.DirichletL.Descent.ActualChildStateDepth
+import NumberTheory.DirichletL.Descent.ActualChildStateTriples
 
 namespace OAI
 

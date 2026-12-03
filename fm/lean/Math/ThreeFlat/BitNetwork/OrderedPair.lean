@@ -1,4 +1,4 @@
-import three_flat.bit_network.OrderedGlue
+import ThreeFlat.BitNetwork.OrderedGlue
 
 namespace OAI
 /-! # Joining two separately addressed input intervals -/

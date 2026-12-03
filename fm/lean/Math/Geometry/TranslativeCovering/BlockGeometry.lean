@@ -1,4 +1,4 @@
-import geometry.translative_covering.BlockTerminal
+import Geometry.TranslativeCovering.BlockTerminal
 
 namespace OAI
 

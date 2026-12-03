@@ -1,5 +1,5 @@
-import analysis.unitarizability.Model
-import analysis.unitarizability.Cocycle
+import Analysis.Unitarizability.Model
+import Analysis.Unitarizability.Cocycle
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 import Mathlib.Analysis.Normed.Lp.lpHolder
 

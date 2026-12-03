@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatMeasure
-import geometry.rcd.sobolev.BoundedLpSquare
+import Geometry.RCD.Heat.CompactHeatMeasure
+import Geometry.RCD.Sobolev.BoundedLpSquare
 
 namespace OAI
 

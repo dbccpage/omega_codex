@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.PairingEstimates
+import Analysis.LipschitzEquivalence.PairingEstimates
 
 namespace OAI
 

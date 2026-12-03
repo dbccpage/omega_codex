@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismRefinement
-import number_theory.padic_hodge.integral_comparison.affine.MorphismIntrinsicCechTotal
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.TopEdgeMap
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Affine.MorphismIntrinsicCechTotal
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.TopEdgeMap
 
 /-! # Morphism Top Edge Base -/
 

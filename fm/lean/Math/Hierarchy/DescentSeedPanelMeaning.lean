@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedSignedStencil
-import hierarchy.DescentDatedVenueSources
-import hierarchy.DescentNativeInput
+import Hierarchy.DescentSeedSignedStencil
+import Hierarchy.DescentDatedVenueSources
+import Hierarchy.DescentNativeInput
 
 namespace OAI
 /-! A first-stage site ticket links the actually chosen original graph to

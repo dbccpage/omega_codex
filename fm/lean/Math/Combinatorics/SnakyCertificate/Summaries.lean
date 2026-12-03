@@ -1,4 +1,4 @@
-import combinatorics.snaky_certificate.Cache
+import Combinatorics.SnakyCertificate.Cache
 
 namespace OAI
 

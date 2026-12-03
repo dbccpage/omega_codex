@@ -1,6 +1,6 @@
-import analysis.hyperbolic_cones.ComplexPositive
-import analysis.hyperbolic_cones.MatrixResolvent
-import analysis.hyperbolic_cones.LineEvaluation
+import Analysis.HyperbolicCones.ComplexPositive
+import Analysis.HyperbolicCones.MatrixResolvent
+import Analysis.HyperbolicCones.LineEvaluation
 
 namespace OAI
 

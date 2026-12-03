@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMStockCommitPortSources
-import hierarchy.ProtocolRAMStockCommitDebit
-import hierarchy.ProtocolRAMRowChoice
+import Hierarchy.ProtocolRAMStockCommitPortSources
+import Hierarchy.ProtocolRAMStockCommitDebit
+import Hierarchy.ProtocolRAMRowChoice
 
 namespace OAI
 /-! # Label addressing and the write interval of the actual priced stock commit -/

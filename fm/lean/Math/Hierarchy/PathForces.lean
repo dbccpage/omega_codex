@@ -1,6 +1,6 @@
-import hierarchy.BallWidth
-import hierarchy.ForcePartition
-import hierarchy.OneSummandForces
+import Hierarchy.BallWidth
+import Hierarchy.ForcePartition
+import Hierarchy.OneSummandForces
 
 namespace OAI
 /-! # The force bound for a family of partitioned rank decompositions -/

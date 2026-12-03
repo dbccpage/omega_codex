@@ -1,9 +1,9 @@
-import hierarchy.DescentContactSenderSearch
-import hierarchy.DescentContactTicketRun
-import hierarchy.DescentReservedProbeInputs
-import hierarchy.DescentFallbackMeasuredWindow
-import hierarchy.DescentResetCandidateDate
-import hierarchy.DescentResetOppositeRectangle
+import Hierarchy.DescentContactSenderSearch
+import Hierarchy.DescentContactTicketRun
+import Hierarchy.DescentReservedProbeInputs
+import Hierarchy.DescentFallbackMeasuredWindow
+import Hierarchy.DescentResetCandidateDate
+import Hierarchy.DescentResetOppositeRectangle
 
 namespace OAI
 /-! # Issuing all local contact labels from the old signed window and the shared measured book -/

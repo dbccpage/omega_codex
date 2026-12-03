@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTTableBoxRun
-import computability.near_square_root.CRTTablePrefix
-import computability.near_square_root.SynchronizedPhysicalBits
-import computability.near_square_root.SynchronizedBitAddress
+import Computability.NearSquareRoot.CRTTableBoxRun
+import Computability.NearSquareRoot.CRTTablePrefix
+import Computability.NearSquareRoot.SynchronizedPhysicalBits
+import Computability.NearSquareRoot.SynchronizedBitAddress
 
 /-! # Reading a CRT axis word from its global record number
 

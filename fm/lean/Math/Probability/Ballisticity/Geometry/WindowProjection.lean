@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.estimates.AnchorFrameReference
-import probability.ballisticity.geometry.RawWindow
-import probability.ballisticity.estimates.InputMarginal
+import Probability.Ballisticity.Estimates.AnchorFrameReference
+import Probability.Ballisticity.Geometry.RawWindow
+import Probability.Ballisticity.Estimates.InputMarginal
 
 namespace OAI
 

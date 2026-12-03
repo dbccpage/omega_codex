@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.diagonal.Support
-import algebraic_geometry.cycle_class.thom.proper.EquationIsolation
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.Support
+import AlgebraicGeometry.CycleClass.Thom.Proper.EquationIsolation
 
 /-! # Local Isolation -/
 

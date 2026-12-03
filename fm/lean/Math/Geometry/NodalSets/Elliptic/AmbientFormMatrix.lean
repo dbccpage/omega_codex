@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.OriginalCoefficientComparison
-import geometry.nodal_sets.elliptic.AmbientMatrixForm
+import Geometry.NodalSets.Coefficients.OriginalCoefficientComparison
+import Geometry.NodalSets.Elliptic.AmbientMatrixForm
 
 namespace OAI
 

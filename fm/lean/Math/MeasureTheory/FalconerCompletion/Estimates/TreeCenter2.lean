@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.measures.RegularizationLabelCount
+import MeasureTheory.FalconerCompletion.Measures.RegularizationLabelCount
 
 namespace OAI
 

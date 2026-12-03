@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaBaseScalarValue
-import number_theory.cubic_moment.theta.CubicThetaRadialLow
-import number_theory.cubic_moment.theta.CubicThetaRadialMainConstant
+import NumberTheory.CubicMoment.Theta.CubicThetaBaseScalarValue
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialLow
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialMainConstant
 
 namespace OAI
 

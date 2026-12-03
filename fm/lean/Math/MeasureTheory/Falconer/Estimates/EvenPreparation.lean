@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.EvenStartingCaps
+import MeasureTheory.Falconer.Angular.EvenStartingCaps
 
 namespace OAI
 

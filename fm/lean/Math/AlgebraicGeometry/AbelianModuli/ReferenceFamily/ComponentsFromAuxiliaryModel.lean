@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.RefinementFromAuxiliaryModel
-import algebraic_geometry.abelian_moduli.reference_family.real.BallProjectiveComponents
-import algebraic_geometry.abelian_moduli.reference_family.DegreeTwoExclusion
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RefinementFromAuxiliaryModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.BallProjectiveComponents
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DegreeTwoExclusion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveBaseChange
 
 /-! # Components From Auxiliary Model -/
 

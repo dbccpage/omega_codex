@@ -1,5 +1,5 @@
-import analysis.pde.variational.FluxProduct
-import analysis.pde.variational.LocalizedEquation
+import Analysis.PDE.Variational.FluxProduct
+import Analysis.PDE.Variational.LocalizedEquation
 
 open Set _root_.MeasureTheory InnerProductSpace Filter
 open scoped ContDiff

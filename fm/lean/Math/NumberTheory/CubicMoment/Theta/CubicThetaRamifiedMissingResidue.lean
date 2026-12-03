@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedMissingClass
-import number_theory.cubic_moment.theta.CubicThetaFourierParity
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedMissingClass
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierParity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.chart.LocalizationJets
-import analysis.normed.function.holder.boundary.HolderPullback
+import Analysis.PDE.Dirichlet.Periodic.Chart.LocalizationJets
+import Analysis.Normed.Function.Holder.Boundary.HolderPullback
 
 /-! Actual local derivative bounds as Hölder fields. -/
 

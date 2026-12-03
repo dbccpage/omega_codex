@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.GoodProjectionDirections
-import measure_theory.falconer.incidence.PencilFiberEnergy
+import MeasureTheory.Falconer.Angular.GoodProjectionDirections
+import MeasureTheory.Falconer.Incidence.PencilFiberEnergy
 
 namespace OAI
 

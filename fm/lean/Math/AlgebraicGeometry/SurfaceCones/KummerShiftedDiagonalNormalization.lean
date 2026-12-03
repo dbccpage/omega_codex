@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.KummerShiftedOpen
+import AlgebraicGeometry.SurfaceCones.KummerShiftedOpen
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.AffineClosedSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.RationalPointIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.AffineClosedSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.RationalPointIdeal
 
 /-! # Affine Zero Point -/
 

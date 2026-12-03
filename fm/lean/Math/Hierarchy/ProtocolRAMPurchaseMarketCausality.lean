@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseMarketResult
-import hierarchy.TaggedWireReadBanks
+import Hierarchy.ProtocolRAMPurchaseMarketResult
+import Hierarchy.TaggedWireReadBanks
 
 namespace OAI
 /-! # Causality of the frozen purchase table and its residual tile words

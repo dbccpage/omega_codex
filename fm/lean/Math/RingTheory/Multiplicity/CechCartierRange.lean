@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.IdealQuotientFunctor
-import ring_theory.multiplicity.ReesRootIteration
+import RingTheory.Multiplicity.IdealQuotientFunctor
+import RingTheory.Multiplicity.ReesRootIteration
 
 namespace OAI
 

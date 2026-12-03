@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.polynomial.Interpolation
-import linear_algebra.matrix_multiplication.auxiliary_separation.tensor.CharacterBounds
-import linear_algebra.matrix_multiplication.auxiliary_separation.growth.PolynomialOverhead
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Polynomial.Interpolation
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Tensor.CharacterBounds
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Growth.PolynomialOverhead
 
 namespace OAI
 

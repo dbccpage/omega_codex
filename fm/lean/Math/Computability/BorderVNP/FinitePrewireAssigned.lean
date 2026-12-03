@@ -1,4 +1,4 @@
-import computability.border_vnp.FinitePrewireGrid
+import Computability.BorderVNP.FinitePrewireGrid
 
 /-! # Assigned terms after the interior-wired finite-field substitution
 

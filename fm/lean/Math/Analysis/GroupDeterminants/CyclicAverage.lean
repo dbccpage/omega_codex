@@ -1,4 +1,4 @@
-import analysis.group_determinants.GroupAlgebraStar
+import Analysis.GroupDeterminants.GroupAlgebraStar
 
 namespace OAI
 

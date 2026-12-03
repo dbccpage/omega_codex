@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LineDifference
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.TraceTriviality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LineDifference
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.TraceTriviality
 
 /-! # Line Equality Open -/
 

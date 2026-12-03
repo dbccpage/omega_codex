@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.MatrixColumnCorner
-import analysis.commutator.MatrixTower
+import Analysis.Commutator.MatrixColumnCorner
+import Analysis.Commutator.MatrixTower
 
 namespace OAI
 

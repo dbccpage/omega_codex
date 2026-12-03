@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.WeakFieldNorm
+import Analysis.KadisonKastler.WeakFieldNorm
 import Mathlib.Analysis.InnerProductSpace.MeanErgodic
 import Mathlib.Analysis.CStarAlgebra.SpecialFunctions.PosPart
 

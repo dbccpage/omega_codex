@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.LocalCompletion
+import NumberTheory.Quaternion.Arithmetic.LocalCompletion
 
 /-! # Exponential Transport -/
 

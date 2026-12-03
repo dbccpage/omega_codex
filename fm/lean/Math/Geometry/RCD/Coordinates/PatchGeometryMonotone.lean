@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.PatchAssembly
+import Geometry.RCD.Coordinates.PatchAssembly
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorTemplateMachine
-import computability.near_square_root.CommonAlphabetIOPipelineSource
+import Computability.NearSquareRoot.ScheduleGeneratorTemplateMachine
+import Computability.NearSquareRoot.CommonAlphabetIOPipelineSource
 
 /-! # A fixed executor for a computably presented family of source machines
 

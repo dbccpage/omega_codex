@@ -1,7 +1,7 @@
-import computability.near_square_root.PrecisionMaskedCarry
-import computability.near_square_root.PrecisionGridQuantization
-import computability.near_square_root.PrecisionDigitInput
-import computability.near_square_root.BoundedProgram
+import Computability.NearSquareRoot.PrecisionMaskedCarry
+import Computability.NearSquareRoot.PrecisionGridQuantization
+import Computability.NearSquareRoot.PrecisionDigitInput
+import Computability.NearSquareRoot.BoundedProgram
 
 /-! # Computing the square-root normalization from the input length
 

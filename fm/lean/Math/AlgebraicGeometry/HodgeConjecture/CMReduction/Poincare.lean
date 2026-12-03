@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.SurfaceConstructionQ
-import algebraic_geometry.intersection_theory.projection_formula.Chow
+import AlgebraicGeometry.HodgeConjecture.SurfaceConstructionQ
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Chow
 
 /-! # Poincare -/
 

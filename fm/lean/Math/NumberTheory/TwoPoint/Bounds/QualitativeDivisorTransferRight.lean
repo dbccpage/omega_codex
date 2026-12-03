@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.QualitativeDivisorTransfer
-import number_theory.two_point.bounds.QualitativeRightBins
+import NumberTheory.TwoPoint.Bounds.QualitativeDivisorTransfer
+import NumberTheory.TwoPoint.Bounds.QualitativeRightBins
 
 namespace OAI
 

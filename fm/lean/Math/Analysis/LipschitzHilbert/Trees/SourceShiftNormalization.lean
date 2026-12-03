@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.SourceAmplitudeInterpolation
-import analysis.lipschitz_hilbert.trees.SourceShiftSimplex
-import analysis.lipschitz_hilbert.trees.SourceMaskedAmplitude
+import Analysis.LipschitzHilbert.Phase.SourceAmplitudeInterpolation
+import Analysis.LipschitzHilbert.Trees.SourceShiftSimplex
+import Analysis.LipschitzHilbert.Trees.SourceMaskedAmplitude
 
 namespace OAI
 

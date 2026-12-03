@@ -1,3 +1,3 @@
-import probability.gaussian_information.inverse.Main
-import probability.gaussian_information.kernel.Main
-import probability.gaussian_information.dyadic.Main
+import Probability.GaussianInformation.Inverse.Main
+import Probability.GaussianInformation.Kernel.Main
+import Probability.GaussianInformation.Dyadic.Main

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.AtlasTensorLocalBounds
-import geometry.surface_immersion.correction.PolynomialInteractionBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasTensorLocalBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialInteractionBounds
 
 namespace OAI
 

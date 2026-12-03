@@ -1,6 +1,6 @@
-import probability.sle.loewner.InitialForwardRecovery
-import probability.sle.loewner.InitialInverseLimit
-import probability.sle.geometry.LocallyUniformEvaluation
+import Probability.SLE.Loewner.InitialForwardRecovery
+import Probability.SLE.Loewner.InitialInverseLimit
+import Probability.SLE.Geometry.LocallyUniformEvaluation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Order.UpperLower.Basic
-import combinatorics.progressions.estimates.NativeTwoVariableSplitFreezing
+import Combinatorics.Progressions.Estimates.NativeTwoVariableSplitFreezing
 
 namespace OAI
 

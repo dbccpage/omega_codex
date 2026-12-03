@@ -1,4 +1,4 @@
-import analysis.pde.variational.CutoffLoad
+import Analysis.PDE.Variational.CutoffLoad
 
 open Set _root_.MeasureTheory Filter
 open scoped ContDiff Topology

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.IntrinsicParameters
-import number_theory.padic_hodge.FrobeniusSlopeThetaRoot
+import NumberTheory.PadicHodge.IntrinsicParameters
+import NumberTheory.PadicHodge.FrobeniusSlopeThetaRoot
 
 /-! # Ordinary Polynomial -/
 

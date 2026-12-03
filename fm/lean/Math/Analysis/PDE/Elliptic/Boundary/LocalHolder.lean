@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.Density
-import analysis.pde.elliptic.boundary.chart.Constants
+import Analysis.PDE.Elliptic.Boundary.Density
+import Analysis.PDE.Elliptic.Boundary.Chart.Constants
 
 /-! The actual nonlinear equation implies full boundary C²,α control in a
 fixed C³ chart.  No mixed, normal, or log-density estimate is assumed. -/

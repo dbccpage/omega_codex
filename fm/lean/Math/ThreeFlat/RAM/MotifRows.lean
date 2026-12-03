@@ -1,5 +1,5 @@
-import three_flat.diagonal.MotifIntegerChoice
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.Diagonal.MotifIntegerChoice
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # Native fixed-width expressions for compressor motif records

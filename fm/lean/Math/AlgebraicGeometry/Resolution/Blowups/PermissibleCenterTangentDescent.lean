@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ReducedCenterPointedDescent
-import algebraic_geometry.resolution.blowups.smooth.CenterComponents
+import AlgebraicGeometry.Resolution.Blowups.ReducedCenterPointedDescent
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterComponents
 
 /-! # Permissible Center Tangent Descent -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumWalkSeek
-import computability.quantum_factoring.BitStackListFold
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumWalkSeek
+import Computability.QuantumFactoring.BitStackListFold
 
 namespace OAI
 

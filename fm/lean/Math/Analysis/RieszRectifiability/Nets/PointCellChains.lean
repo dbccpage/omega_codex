@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.CellChainComposition
-import analysis.riesz_rectifiability.nets.AnnularLatticeScales
+import Analysis.RieszRectifiability.Nets.CellChainComposition
+import Analysis.RieszRectifiability.Nets.AnnularLatticeScales
 
 namespace OAI
 

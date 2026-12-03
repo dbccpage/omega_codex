@@ -1,4 +1,4 @@
-import three_flat.ram.TickIntervalMachine
+import ThreeFlat.RAM.TickIntervalMachine
 
 namespace OAI
 /-! # Exact execution and memory effect of the interval cursor's fill loop -/

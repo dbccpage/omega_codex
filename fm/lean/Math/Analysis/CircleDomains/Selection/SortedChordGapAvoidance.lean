@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.SortedCrossingChords
-import analysis.circle_domains.topology.ClosedGapAvoidance
-import analysis.circle_domains.rigidity.AxialChordInterior
+import Analysis.CircleDomains.Selection.SortedCrossingChords
+import Analysis.CircleDomains.Topology.ClosedGapAvoidance
+import Analysis.CircleDomains.Rigidity.AxialChordInterior
 
 namespace OAI
 

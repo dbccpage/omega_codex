@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkCell
-import geometry.hyperbolic_groups.WalkCancel
+import Geometry.HyperbolicGroups.WalkCell
+import Geometry.HyperbolicGroups.WalkCancel
 
 namespace OAI
 

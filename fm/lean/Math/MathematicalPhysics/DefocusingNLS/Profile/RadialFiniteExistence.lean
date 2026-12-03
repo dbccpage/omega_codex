@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialFinitePicard
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFinitePicard
 
 namespace OAI
 

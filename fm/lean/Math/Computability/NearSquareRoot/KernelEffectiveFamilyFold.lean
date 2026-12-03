@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelEffectiveFamilyProduct
+import Computability.NearSquareRoot.KernelEffectiveFamilyProduct
 
 /-! # Compile-time folds of an effectively indexed sequence of commands -/
 

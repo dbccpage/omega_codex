@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.compression.GramDependence
-import combinatorics.k_median.compression.GramBounds
-import combinatorics.k_median.compression.IntegerCoefficientBounds
+import Combinatorics.KMedian.Compression.GramDependence
+import Combinatorics.KMedian.Compression.GramBounds
+import Combinatorics.KMedian.Compression.IntegerCoefficientBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.MaterializeMemory
-import three_flat.BlankNetwork
-import three_flat.ram.ExpressionContraction
+import ThreeFlat.MaterializeMemory
+import ThreeFlat.BlankNetwork
+import ThreeFlat.RAM.ExpressionContraction
 
 namespace OAI
 /-! # Verifying a descriptor one native cell record at a time -/

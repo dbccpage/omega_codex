@@ -1,9 +1,9 @@
-import algebraic_topology.de_rham.comparison.StokesF
-import algebraic_topology.cohomology.singular.CubicalCancellation
-import algebraic_topology.cohomology.singular.CubicalPermutationSigns
-import algebraic_topology.cohomology.singular.CubicalPermutationReindex
-import algebraic_topology.cohomology.singular.NormalizedCubicalTriangulation
-import algebraic_topology.de_rham.comparison.CubicalDegenerateQ
+import AlgebraicTopology.DeRham.Comparison.StokesF
+import AlgebraicTopology.Cohomology.Singular.CubicalCancellation
+import AlgebraicTopology.Cohomology.Singular.CubicalPermutationSigns
+import AlgebraicTopology.Cohomology.Singular.CubicalPermutationReindex
+import AlgebraicTopology.Cohomology.Singular.NormalizedCubicalTriangulation
+import AlgebraicTopology.DeRham.Comparison.CubicalDegenerateQ
 
 /-! # Cubical Triangulation Boundary -/
 

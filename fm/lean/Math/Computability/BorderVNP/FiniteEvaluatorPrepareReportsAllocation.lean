@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorPrepareReportsParameters
-import computability.border_vnp.DiagonalTallyReportAllocation
-import computability.border_vnp.RoutingISACellBanks
+import Computability.BorderVNP.FiniteEvaluatorPrepareReportsParameters
+import Computability.BorderVNP.DiagonalTallyReportAllocation
+import Computability.BorderVNP.RoutingISACellBanks
 
 /-! # Disjoint physical regions of the finite report preparer
 

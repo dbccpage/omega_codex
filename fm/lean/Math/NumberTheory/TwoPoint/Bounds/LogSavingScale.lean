@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.QuantitativeParameterChoice
+import NumberTheory.TwoPoint.Bounds.QuantitativeParameterChoice
 
 namespace OAI
 

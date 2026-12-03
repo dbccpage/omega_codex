@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPrimitiveArena
-import hierarchy.DescentTerminalPointerColumns
-import hierarchy.DescentTerminalRoleTables
+import Hierarchy.DescentTerminalPrimitiveArena
+import Hierarchy.DescentTerminalPointerColumns
+import Hierarchy.DescentTerminalRoleTables
 
 namespace OAI
 /-! # Exact layout arguments of the native role, public, pointer, count and private-width passes -/

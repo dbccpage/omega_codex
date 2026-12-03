@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.boundary.MollifierSmooth
-import analysis.pde.schauder.calculus.boundary.KernelJets
+import Analysis.PDE.Schauder.Calculus.Boundary.MollifierSmooth
+import Analysis.PDE.Schauder.Calculus.Boundary.KernelJets
 
 /-! Uniform unit-scale bounds for the first three smoothing derivatives. -/
 

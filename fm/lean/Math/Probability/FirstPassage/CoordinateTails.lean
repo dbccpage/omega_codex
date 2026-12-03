@@ -1,5 +1,5 @@
-import probability.first_passage.PositiveMoment
-import probability.first_passage.Reversal
+import Probability.FirstPassage.PositiveMoment
+import Probability.FirstPassage.Reversal
 
 namespace OAI
 

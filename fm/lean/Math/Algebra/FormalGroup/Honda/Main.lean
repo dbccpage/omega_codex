@@ -1,4 +1,4 @@
-import algebra.formal_group.honda.HeightTransport
+import Algebra.FormalGroup.Honda.HeightTransport
 
 namespace OAI
 

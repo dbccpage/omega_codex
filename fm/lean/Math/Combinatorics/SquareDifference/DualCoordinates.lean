@@ -1,4 +1,4 @@
-import combinatorics.square_difference.UniformRates
+import Combinatorics.SquareDifference.UniformRates
 
 namespace OAI
 

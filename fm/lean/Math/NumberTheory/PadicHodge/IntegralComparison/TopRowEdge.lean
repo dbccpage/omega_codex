@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.module.TotalInjectionElements
-import number_theory.padic_hodge.integral_comparison.module.CochainClassNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Module.TotalInjectionElements
+import NumberTheory.PadicHodge.IntegralComparison.Module.CochainClassNaturality
 
 /-! # Top Row Edge -/
 

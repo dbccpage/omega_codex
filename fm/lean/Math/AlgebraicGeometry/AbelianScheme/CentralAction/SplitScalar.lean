@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.Generators
-import algebraic_geometry.abelian_scheme.central_action.Kernels
+import AlgebraicGeometry.AbelianScheme.CentralAction.Generators
+import AlgebraicGeometry.AbelianScheme.CentralAction.Kernels
 
 /-! # Split Scalar -/
 

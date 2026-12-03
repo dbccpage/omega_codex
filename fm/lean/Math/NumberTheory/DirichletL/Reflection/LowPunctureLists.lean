@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.PunctureLists
-import number_theory.dirichlet_l.reflection.CanonicalPool
+import NumberTheory.DirichletL.Reflection.PunctureLists
+import NumberTheory.DirichletL.Reflection.CanonicalPool
 
 namespace OAI
 

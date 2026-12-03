@@ -1,4 +1,4 @@
-import computability.fourier_transform.PrimeSelection
+import Computability.FourierTransform.PrimeSelection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.OrthonormalTensorForm
+import RepresentationTheory.Theta.Adelic.OrthonormalTensorForm
 
 /-! # Geometric Trace Pairing -/
 

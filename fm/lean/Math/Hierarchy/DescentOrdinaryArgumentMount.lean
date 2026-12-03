@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryReferenceFrame
-import hierarchy.DescentDatedPhysicalOperandBanks
+import Hierarchy.DescentOrdinaryReferenceFrame
+import Hierarchy.DescentDatedPhysicalOperandBanks
 
 namespace OAI
 /-! # The original reference and six-party operand books at a dated ordinary vertex -/

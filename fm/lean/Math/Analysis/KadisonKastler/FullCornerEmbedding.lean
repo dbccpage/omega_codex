@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteCornerGeneration
-import analysis.kadison_kastler.LocalizedMatrixChainEmbedding
+import Analysis.KadisonKastler.FiniteCornerGeneration
+import Analysis.KadisonKastler.LocalizedMatrixChainEmbedding
 
 namespace OAI
 

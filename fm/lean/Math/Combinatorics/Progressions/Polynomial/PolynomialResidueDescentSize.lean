@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.HalfResidueDescent
+import Combinatorics.Progressions.Lattices.HalfResidueDescent
 
 namespace OAI
 

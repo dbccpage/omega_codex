@@ -1,4 +1,4 @@
-import probability.diluted_spin.PoissonCountThinning
+import Probability.DilutedSpin.PoissonCountThinning
 
 namespace OAI
 

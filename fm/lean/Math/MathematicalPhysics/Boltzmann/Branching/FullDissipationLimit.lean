@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.ClippedProductionLimit
-import mathematical_physics.boltzmann.branching.DissipationMassExhaustion
+import MathematicalPhysics.Boltzmann.Branching.ClippedProductionLimit
+import MathematicalPhysics.Boltzmann.Branching.DissipationMassExhaustion
 
 namespace OAI
 

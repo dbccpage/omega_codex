@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RationalCentralCircle
+import Combinatorics.Progressions.Estimates.RationalCentralCircle
 
 namespace OAI
 

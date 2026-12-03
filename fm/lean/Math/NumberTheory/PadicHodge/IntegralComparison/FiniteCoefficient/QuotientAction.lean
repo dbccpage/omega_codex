@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite.FlatCoefficientSections
-import number_theory.padic_hodge.integral_comparison.koszul_partial.Resolution
-import number_theory.padic_hodge.integral_comparison.quotient.CoefficientAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FlatCoefficientSections
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.CoefficientAlgebra
 
 /-! # Quotient Action -/
 

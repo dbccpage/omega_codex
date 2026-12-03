@@ -1,5 +1,5 @@
-import computability.perfect_completeness.sampling.SamplerCompositionLaws
-import computability.perfect_completeness.sampling.WholeArraySampler
+import Computability.PerfectCompleteness.Sampling.SamplerCompositionLaws
+import Computability.PerfectCompleteness.Sampling.WholeArraySampler
 
 namespace OAI
 

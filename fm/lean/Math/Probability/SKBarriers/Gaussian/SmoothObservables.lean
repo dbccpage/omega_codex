@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.gaussian.GaussianResponse
-import probability.sk_barriers.calculus.CoordinateStein
-import probability.sk_barriers.hierarchy.HierarchyDensity
+import Probability.SKBarriers.Gaussian.GaussianResponse
+import Probability.SKBarriers.Calculus.CoordinateStein
+import Probability.SKBarriers.Hierarchy.HierarchyDensity
 
 namespace OAI
 

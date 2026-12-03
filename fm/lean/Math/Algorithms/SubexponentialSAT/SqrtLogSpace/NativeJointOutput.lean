@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeSpace
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.DFSCountProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.DFSCountProgram
 
 /-! Append the actual positivity scan to a proved exact-count execution.
 Both outputs, the time charge and every source-prefix bound belong to this

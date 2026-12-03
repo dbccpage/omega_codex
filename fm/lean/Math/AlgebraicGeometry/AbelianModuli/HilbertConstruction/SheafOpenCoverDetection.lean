@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyOpenCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubterminalRelativeChart
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubterminalRelativeChart
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import Mathlib.CategoryTheory.Sites.LocallySurjective
 import Mathlib.CategoryTheory.Sites.Over

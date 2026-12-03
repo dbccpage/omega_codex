@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.BlowupNormalMoments
-import analysis.riesz_rectifiability.foundations.ShrinkingBallIntegrals
+import Analysis.RieszRectifiability.Kernel.BlowupNormalMoments
+import Analysis.RieszRectifiability.Foundations.ShrinkingBallIntegrals
 
 namespace OAI
 

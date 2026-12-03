@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.AllBalancedWidths
-import combinatorics.contingency_tables.rooted.ForestBoxCardinality
-import combinatorics.contingency_tables.transport.PositiveSequenceInterpolation
+import Combinatorics.ContingencyTables.Sampling.AllBalancedWidths
+import Combinatorics.ContingencyTables.Rooted.ForestBoxCardinality
+import Combinatorics.ContingencyTables.Transport.PositiveSequenceInterpolation
 
 namespace OAI
 

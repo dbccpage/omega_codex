@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.AffineTagRestriction
+import Analysis.CircleDomains.Selection.AffineTagRestriction
 
 namespace OAI
 

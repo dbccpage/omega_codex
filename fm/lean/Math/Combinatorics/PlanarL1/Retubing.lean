@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.Surgery
+import Combinatorics.PlanarL1.Surgery
 
 namespace OAI
 

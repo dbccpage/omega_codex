@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normal.BranchPushforward
-import algebraic_geometry.cycle_class.thom.GenericFieldComposition
+import AlgebraicGeometry.CycleClass.Thom.Normal.BranchPushforward
+import AlgebraicGeometry.CycleClass.Thom.GenericFieldComposition
 
 /-! # Normalized Local Field -/
 

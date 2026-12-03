@@ -1,8 +1,8 @@
-import computability.multitape_weak_eth.HistoryVisitChildren
-import computability.multitape_weak_eth.ResidentHistory
-import computability.multitape_weak_eth.WitnessReplyBound
-import computability.vpvnp.PairSimulationNodeFieldSpace
-import computability.vpvnp.PairTraversalBuildExecution
+import Computability.MultitapeWeakETH.HistoryVisitChildren
+import Computability.MultitapeWeakETH.ResidentHistory
+import Computability.MultitapeWeakETH.WitnessReplyBound
+import Computability.VPVNP.PairSimulationNodeFieldSpace
+import Computability.VPVNP.PairTraversalBuildExecution
 
 /-! # Uniform branching and packet bounds on the chronological visitor -/
 

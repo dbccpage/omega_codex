@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.GaussianStateBounds
+import Analysis.KadisonKastler.GaussianStateBounds
 import Mathlib.Analysis.Calculus.ParametricIntegral
 
 namespace OAI

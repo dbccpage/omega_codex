@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTTableAxes
-import computability.near_square_root.CRTTableWordEquiv
-import computability.near_square_root.CRTControlledBenesParallel
-import computability.near_square_root.CRTTableMerge
+import Computability.NearSquareRoot.CRTTableAxes
+import Computability.NearSquareRoot.CRTTableWordEquiv
+import Computability.NearSquareRoot.CRTControlledBenesParallel
+import Computability.NearSquareRoot.CRTTableMerge
 
 /-! # The complete CRT address as external coordinates and target word fields -/
 

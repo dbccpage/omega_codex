@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.nilpotent.DomainExampleDefinitions
-import geometry.cylinder_covering.nilpotent.C1
-import geometry.cylinder_covering.ruled.NullDomain
+import Geometry.CylinderCovering.Nilpotent.DomainExampleDefinitions
+import Geometry.CylinderCovering.Nilpotent.C1
+import Geometry.CylinderCovering.Ruled.NullDomain
 
 namespace OAI
 

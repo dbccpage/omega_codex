@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.ChartEquations
-import algebraic_geometry.intersection_theory.projection_formula.principal.AffineExpansion
-import algebraic_geometry.intersection_theory.projection_formula.support.HigherAvoidance
-import algebraic_geometry.intersection_theory.projection_formula.principal.ChartSupportCover
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ChartEquations
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.AffineExpansion
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.HigherAvoidance
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ChartSupportCover
 
 /-! # Descent Position -/
 

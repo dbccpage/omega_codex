@@ -1,8 +1,8 @@
 import Mathlib.Algebra.MvPolynomial.CommRing
 import Mathlib.Algebra.MvPolynomial.Degrees
-import combinatorics.progressions.polynomial.BoundedRealPolynomialBasis
-import combinatorics.progressions.polynomial.IntegerPolynomialResidues
-import combinatorics.progressions.polynomial.RealPolynomialEvaluationMass
+import Combinatorics.Progressions.Polynomial.BoundedRealPolynomialBasis
+import Combinatorics.Progressions.Polynomial.IntegerPolynomialResidues
+import Combinatorics.Progressions.Polynomial.RealPolynomialEvaluationMass
 
 namespace OAI
 

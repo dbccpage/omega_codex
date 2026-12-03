@@ -1,6 +1,6 @@
-import hierarchy.DescentFallbackWindowSources
-import hierarchy.DescentFallbackMeasuredPresence
-import hierarchy.DescentRankOperandGeometry
+import Hierarchy.DescentFallbackWindowSources
+import Hierarchy.DescentFallbackMeasuredPresence
+import Hierarchy.DescentRankOperandGeometry
 
 namespace OAI
 namespace Hierarchy.DescentFallbackPeriod

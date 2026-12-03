@@ -1,8 +1,8 @@
-import number_theory.ostmann.arithmetic.MovingFullCoefficientTransfer
-import number_theory.ostmann.construction.ScheduledCoefficientGap
-import number_theory.ostmann.construction.ScheduledLiveBounds
-import number_theory.ostmann.construction.ScheduledAmplitude
-import number_theory.ostmann.construction.TailSieveMasks
+import NumberTheory.Ostmann.Arithmetic.MovingFullCoefficientTransfer
+import NumberTheory.Ostmann.Construction.ScheduledCoefficientGap
+import NumberTheory.Ostmann.Construction.ScheduledLiveBounds
+import NumberTheory.Ostmann.Construction.ScheduledAmplitude
+import NumberTheory.Ostmann.Construction.TailSieveMasks
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedTerminalStagedHistorySource
-import computability.border_vnp.PackedTerminalSewnSelectedAux
+import Computability.BorderVNP.PackedTerminalStagedHistorySource
+import Computability.BorderVNP.PackedTerminalSewnSelectedAux
 
 /-! # The three physical input costs of the staged signed terminal packet -/
 

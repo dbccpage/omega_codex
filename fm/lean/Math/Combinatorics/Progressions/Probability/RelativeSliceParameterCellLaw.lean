@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NormalizedTwistCellSelection
+import Combinatorics.Progressions.Estimates.NormalizedTwistCellSelection
 
 namespace OAI
 

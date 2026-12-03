@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.MixedJetPolynomial
+import Geometry.SurfaceImmersion.Correction.MixedJetPolynomial
 
 namespace OAI
 

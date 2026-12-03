@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealCutoffAbsorption
+import Geometry.NodalSets.Elliptic.RealCutoffAbsorption
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinSliceComparison
-import probability.invariant_ising.magnetic.RestrictedPressure
+import Probability.InvariantIsing.Fields.SpinSliceComparison
+import Probability.InvariantIsing.Magnetic.RestrictedPressure
 
 namespace OAI
 

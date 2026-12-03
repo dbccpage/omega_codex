@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.PuncturedGreenBarrier
-import analysis.coulomb_ionization.field_analysis.BarrierObservationTowerBarrier
+import Analysis.CoulombIonization.FieldAnalysis.PuncturedGreenBarrier
+import Analysis.CoulombIonization.FieldAnalysis.BarrierObservationTowerBarrier
 
 namespace OAI
 

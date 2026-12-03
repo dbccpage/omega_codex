@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.projective.DomainNaturality
-import representation_theory.theta.geometric.projective.DomainPrecomposition
-import representation_theory.theta.geometric.AlbaneseOnDomain
+import RepresentationTheory.Theta.Geometric.Projective.DomainNaturality
+import RepresentationTheory.Theta.Geometric.Projective.DomainPrecomposition
+import RepresentationTheory.Theta.Geometric.AlbaneseOnDomain
 
 /-! # Albanese Branch Pullback -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.SiteFourierHaarMean
-import combinatorics.progressions.sampling.JointGridAccuracy
+import Combinatorics.Progressions.Fourier.SiteFourierHaarMean
+import Combinatorics.Progressions.Sampling.JointGridAccuracy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.projection.Generic
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.Generic
 
 /-! # Projection Coincidence -/
 

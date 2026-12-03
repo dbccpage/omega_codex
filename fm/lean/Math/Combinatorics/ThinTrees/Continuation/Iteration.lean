@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.Search
+import Combinatorics.ThinTrees.Continuation.Search
 
 namespace OAI
 

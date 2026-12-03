@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.ConditionalHardness
-import mathematical_physics.continuum_coulomb.one_particle.SobolevDensity
+import MathematicalPhysics.ContinuumCoulomb.Reduction.ConditionalHardness
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.SobolevDensity
 
 namespace OAI
 

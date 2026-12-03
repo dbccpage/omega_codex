@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.ClosedFamilyTwisting
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyKernelRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationSectionData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.ClosedFamilyTwisting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyKernelRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationSectionData
 
 /-! # Homogeneous Coverage -/
 

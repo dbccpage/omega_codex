@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.BlockMassValue
-import probability.sk_barriers.interpolation.SKHamiltonianDerivative
-import probability.sk_barriers.gaussian.GaussianStepAlgebra
+import Probability.SKBarriers.Hierarchy.BlockMassValue
+import Probability.SKBarriers.Interpolation.SKHamiltonianDerivative
+import Probability.SKBarriers.Gaussian.GaussianStepAlgebra
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.FiberHomotopy
-import geometry.nearby_lagrangian.PositiveSquares
+import Geometry.NearbyLagrangian.FiberHomotopy
+import Geometry.NearbyLagrangian.PositiveSquares
 
 namespace OAI
 

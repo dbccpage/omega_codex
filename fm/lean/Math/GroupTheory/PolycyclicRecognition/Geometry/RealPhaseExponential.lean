@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.RealPhaseDerivative
-import group_theory.polycyclic_recognition.algebra.FiniteFrameDifferentiation
-import group_theory.polycyclic_recognition.algebra.AlgebraOneParameter
+import GroupTheory.PolycyclicRecognition.Geometry.RealPhaseDerivative
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteFrameDifferentiation
+import GroupTheory.PolycyclicRecognition.Algebra.AlgebraOneParameter
 
 namespace OAI
 

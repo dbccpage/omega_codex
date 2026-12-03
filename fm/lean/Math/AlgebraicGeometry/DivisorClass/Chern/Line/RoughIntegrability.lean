@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.CovectorConnectionSupport
-import algebraic_geometry.divisor_class.chern.line.TensorMetricTest
-import algebraic_geometry.divisor_class.chern.CovectorTensorProjection
+import AlgebraicGeometry.DivisorClass.Chern.CovectorConnectionSupport
+import AlgebraicGeometry.DivisorClass.Chern.Line.TensorMetricTest
+import AlgebraicGeometry.DivisorClass.Chern.CovectorTensorProjection
 
 /-! # Rough Integrability -/
 

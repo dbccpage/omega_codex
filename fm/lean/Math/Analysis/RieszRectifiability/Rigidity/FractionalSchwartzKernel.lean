@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.ClosedTailBounds
-import analysis.riesz_rectifiability.kernel.KernelNear
-import analysis.riesz_rectifiability.kernel.SchwartzSecondDifference
+import Analysis.RieszRectifiability.Kernel.ClosedTailBounds
+import Analysis.RieszRectifiability.Kernel.KernelNear
+import Analysis.RieszRectifiability.Kernel.SchwartzSecondDifference
 
 namespace OAI
 

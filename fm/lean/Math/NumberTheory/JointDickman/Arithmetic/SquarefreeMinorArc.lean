@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SquarefreeNearbySum
-import number_theory.joint_dickman.amplification.MinorArcStrongApproximation
+import NumberTheory.JointDickman.Arithmetic.SquarefreeNearbySum
+import NumberTheory.JointDickman.Amplification.MinorArcStrongApproximation
 
 namespace OAI
 

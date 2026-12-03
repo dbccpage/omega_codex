@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.FiniteIntersection
+import AlgebraicGeometry.Seshadri.Intersection.FiniteIntersection
 
 namespace OAI
 

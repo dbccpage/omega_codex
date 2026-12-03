@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedBankPublicReplay
-import computability.border_vnp.PackedBankFreshScalarBound
-import computability.border_vnp.PackedBankInheritedScalarBounds
-import computability.border_vnp.PackedHistoryCompilerRows
+import Computability.BorderVNP.PackedBankPublicReplay
+import Computability.BorderVNP.PackedBankFreshScalarBound
+import Computability.BorderVNP.PackedBankInheritedScalarBounds
+import Computability.BorderVNP.PackedHistoryCompilerRows
 
 /-! # Local scalar words through the actual normalized private history
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.MarkedTails
+import NumberTheory.DirichletL.Descent.MarkedTails
 
 namespace OAI
 

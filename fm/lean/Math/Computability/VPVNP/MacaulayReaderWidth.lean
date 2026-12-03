@@ -1,6 +1,6 @@
-import computability.vpvnp.MacaulayPairBounds
-import computability.vpvnp.MacaulayPairEntries
-import computability.vpvnp.MacaulayRowDispatch
+import Computability.VPVNP.MacaulayPairBounds
+import Computability.VPVNP.MacaulayPairEntries
+import Computability.VPVNP.MacaulayRowDispatch
 
 /-! # A common word width for the physical matrix readers
 

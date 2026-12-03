@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeRequestHeader
-import computability.near_square_root.InterchangeBQuestLocal
+import Computability.NearSquareRoot.InterchangeRequestHeader
+import Computability.NearSquareRoot.InterchangeBQuestLocal
 
 /-! # Compiling the unary loop bounds of a leaf interchange from its shape -/
 

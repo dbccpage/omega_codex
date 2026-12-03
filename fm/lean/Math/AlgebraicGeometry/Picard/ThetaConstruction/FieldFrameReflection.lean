@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.RelativeFrameClassification
-import representation_theory.theta.geometric.SpecLocalRings
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeFrameClassification
+import RepresentationTheory.Theta.Geometric.SpecLocalRings
 import Mathlib.AlgebraicGeometry.Morphisms.FlatMono
 
 /-! # Field Frame Reflection -/

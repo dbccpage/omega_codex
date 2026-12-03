@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.potentials.OrdinarySubgradientIdentity
-import geometry.weak_mtw.potentials.PotentialFiniteReduction
+import Geometry.WeakMTW.Potentials.OrdinarySubgradientIdentity
+import Geometry.WeakMTW.Potentials.PotentialFiniteReduction
 
 namespace OAI
 

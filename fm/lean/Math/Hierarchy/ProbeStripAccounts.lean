@@ -1,6 +1,6 @@
-import hierarchy.ProbeChainPlacement
-import hierarchy.ProbeDisjointStrips
-import hierarchy.ProbeColumnAccounts
+import Hierarchy.ProbeChainPlacement
+import Hierarchy.ProbeDisjointStrips
+import Hierarchy.ProbeColumnAccounts
 
 namespace OAI
 /-! # Exact native commodity and cash accounts of each purchased-strip price menu -/

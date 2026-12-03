@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.modules.Coinduced
+import Algebra.AuslanderReiten.Modules.Coinduced
 
 namespace OAI
 

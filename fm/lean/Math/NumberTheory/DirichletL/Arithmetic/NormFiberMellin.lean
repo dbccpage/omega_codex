@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.mellin.LocalNonvanishing
+import NumberTheory.DirichletL.Mellin.LocalNonvanishing
 
 namespace OAI
 

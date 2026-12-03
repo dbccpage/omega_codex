@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointPhaseProcess
+import Probability.SLE.Multipoint.MultipointPhaseProcess
 
 namespace OAI
 

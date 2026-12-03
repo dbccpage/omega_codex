@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.UnderlyingDescent
-import algebraic_geometry.picard.poincare_bundle.ordinary.AffineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.UnderlyingDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.AffineDescent
 
 /-! # Affine Charts -/
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CorrelationDerivative
-import combinatorics.progressions.estimates.FixedPartnerPower
-import combinatorics.progressions.linear.BalancedDualBounds
+import Combinatorics.Progressions.Estimates.CorrelationDerivative
+import Combinatorics.Progressions.Estimates.FixedPartnerPower
+import Combinatorics.Progressions.Linear.BalancedDualBounds
 
 namespace OAI
 

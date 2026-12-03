@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.TensorSectionMap
+import AlgebraicGeometry.FormalGeometry.Completion.TensorSectionMap
 
 /-! # Tensor Section Restriction -/
 

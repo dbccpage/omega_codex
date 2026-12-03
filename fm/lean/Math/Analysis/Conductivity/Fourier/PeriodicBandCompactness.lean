@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.FourierMatchingElliptic
-import analysis.conductivity.variational.SimpleLevelNull
+import Analysis.Conductivity.Fourier.FourierMatchingElliptic
+import Analysis.Conductivity.Variational.SimpleLevelNull
 
 namespace OAI
 

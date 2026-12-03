@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.SectionReductionEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.SectionReductionEvaluation
 
 /-! # Section Pointed Coordinates -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.KernelCompletionHeight
-import group_theory.polycyclic_recognition.lattices.IntegralLatticePowerIndex
+import GroupTheory.PolycyclicRecognition.Lattices.KernelCompletionHeight
+import GroupTheory.PolycyclicRecognition.Lattices.IntegralLatticePowerIndex
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PreparedEarlyStructuralPowerBudget
-import combinatorics.progressions.estimates.PreparationSliceComposition
+import Combinatorics.Progressions.Dynamics.PreparedEarlyStructuralPowerBudget
+import Combinatorics.Progressions.Estimates.PreparationSliceComposition
 
 namespace OAI
 

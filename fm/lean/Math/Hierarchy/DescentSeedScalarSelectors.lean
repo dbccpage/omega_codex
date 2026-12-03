@@ -1,8 +1,8 @@
-import hierarchy.DescentSeedMarkedGraph
-import hierarchy.DescentSeedSiteGeometry
-import hierarchy.DescentSeedTrivalentMenu
-import hierarchy.DescentSeedTokenNumbers
-import hierarchy.DescentInitialPackage
+import Hierarchy.DescentSeedMarkedGraph
+import Hierarchy.DescentSeedSiteGeometry
+import Hierarchy.DescentSeedTrivalentMenu
+import Hierarchy.DescentSeedTokenNumbers
+import Hierarchy.DescentInitialPackage
 
 namespace OAI
 /-! # Original seed coefficient and the authentic finite census-bit inputs -/

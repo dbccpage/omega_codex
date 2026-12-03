@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.deformation.DyadicDeformationStages
-import linear_algebra.finite_fourier.deformation.AtTwoBlockProduct
+import LinearAlgebra.FiniteFourier.Deformation.DyadicDeformationStages
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoBlockProduct
 
 /-! # Base-ring input and output circuits for one integral deformation block
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.LocalizedFiltrationLength
-import algebraic_geometry.divisors.line_bundles.PrimeFiltrationEuler
+import AlgebraicGeometry.Divisors.LineBundles.LocalizedFiltrationLength
+import AlgebraicGeometry.Divisors.LineBundles.PrimeFiltrationEuler
 import Mathlib.Algebra.Module.LocalizedModule.Submodule
 import Mathlib.RingTheory.Localization.AtPrime.Basic
 

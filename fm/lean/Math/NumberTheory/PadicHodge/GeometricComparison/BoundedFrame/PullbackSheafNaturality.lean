@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.PullbackPresheafNaturality
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.PullbackSheaf
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.PullbackPresheafNaturality
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.PullbackSheaf
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Pullback Sheaf Naturality -/
 

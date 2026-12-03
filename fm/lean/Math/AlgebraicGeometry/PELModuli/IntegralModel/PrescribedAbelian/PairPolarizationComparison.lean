@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairPolarizationCartesian
-import algebraic_geometry.pel_moduli.integral_model.cartesian.FamilyMorphismComparison
-import algebraic_geometry.pel_moduli.integral_model.ActionDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairPolarizationCartesian
+import AlgebraicGeometry.PELModuli.IntegralModel.Cartesian.FamilyMorphismComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.ActionDescent
 
 /-! # Pair Polarization Comparison -/
 

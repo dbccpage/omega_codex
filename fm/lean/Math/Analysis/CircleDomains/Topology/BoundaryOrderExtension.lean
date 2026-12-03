@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.BoundaryLiftOrder
+import Analysis.CircleDomains.Topology.BoundaryLiftOrder
 import Mathlib.Order.Hom.Set
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.ostmann.hybrid_sieve.OrdinateDefs
+import NumberTheory.Ostmann.HybridSieve.OrdinateDefs
 
 namespace OAI
 

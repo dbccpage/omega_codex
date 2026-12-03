@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.PhaseGaussBound
-import geometry.surface_immersion.correction.SmoothMetricGauss
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Atlas.PhaseGaussBound
+import Geometry.SurfaceImmersion.Correction.SmoothMetricGauss
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
 
 namespace OAI
 

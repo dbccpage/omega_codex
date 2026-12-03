@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.ReducedBaseTotalProduct
-import number_theory.padic_hodge.integral_comparison.cech.AssemblyCoefficientCup
-import number_theory.padic_hodge.integral_comparison.RestrictScalarsCochainCup
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.Coefficient
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.ReducedBaseTotalProduct
+import NumberTheory.PadicHodge.IntegralComparison.Cech.AssemblyCoefficientCup
+import NumberTheory.PadicHodge.IntegralComparison.RestrictScalarsCochainCup
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.Coefficient
 
 /-! # Witt Total Product -/
 

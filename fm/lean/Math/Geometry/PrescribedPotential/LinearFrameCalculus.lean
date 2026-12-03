@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.MatrixWirtinger
+import Geometry.PrescribedPotential.MatrixWirtinger
 
 namespace OAI
 

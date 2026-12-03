@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.periodic.chart.LocalizationCurvature
+import Analysis.PDE.Dirichlet.Periodic.Chart.LocalizationCurvature
 
 open Set InnerProductSpace
 noncomputable section

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.CappedMeanZeroTail
-import analysis.riesz_rectifiability.kernel.ScalarRieszLocalBound
+import Analysis.RieszRectifiability.Kernel.CappedMeanZeroTail
+import Analysis.RieszRectifiability.Kernel.ScalarRieszLocalBound
 
 namespace OAI
 

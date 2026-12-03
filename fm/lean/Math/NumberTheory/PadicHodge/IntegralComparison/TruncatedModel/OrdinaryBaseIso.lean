@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalComplex
-import number_theory.padic_hodge.integral_comparison.truncated.SmoothFrame
-import number_theory.padic_hodge.geometric_comparison.affine.OpenProducts
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalComplex
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.SmoothFrame
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OpenProducts
 
 /-! # Ordinary Base Iso -/
 

@@ -1,5 +1,5 @@
-import probability.sle.mass.PositiveRestartMass
-import probability.sle.mass.CanonicalMassScaling
+import Probability.SLE.Mass.PositiveRestartMass
+import Probability.SLE.Mass.CanonicalMassScaling
 
 namespace OAI
 

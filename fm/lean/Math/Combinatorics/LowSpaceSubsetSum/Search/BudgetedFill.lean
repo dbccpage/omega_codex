@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.counting.CountedFill
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedFill
 
 namespace OAI
 

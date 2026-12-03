@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.AllDimensions
+import MeasureTheory.Falconer.Estimates.AllDimensions
 
 namespace OAI
 

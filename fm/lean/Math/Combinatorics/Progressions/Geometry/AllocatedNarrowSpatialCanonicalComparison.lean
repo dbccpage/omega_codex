@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SelectedSingletonSmoothTestQuadrature
-import combinatorics.progressions.probability.CanonicalZeroSpatialInputLaw
+import Combinatorics.Progressions.Estimates.SelectedSingletonSmoothTestQuadrature
+import Combinatorics.Progressions.Probability.CanonicalZeroSpatialInputLaw
 
 namespace OAI
 

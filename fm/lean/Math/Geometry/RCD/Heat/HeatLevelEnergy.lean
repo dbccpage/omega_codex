@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CutoffLevelVariation
-import geometry.rcd.harmonic.UpperLevelCaccioppoli
+import Geometry.RCD.Sobolev.CutoffLevelVariation
+import Geometry.RCD.Harmonic.UpperLevelCaccioppoli
 
 namespace OAI
 

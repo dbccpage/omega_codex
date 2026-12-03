@@ -1,10 +1,10 @@
-import hierarchy.DescentCutRegisteredHeaderPrefix
-import hierarchy.DescentCutStoredRole
-import hierarchy.DescentCutNumericHeaderBounds
-import hierarchy.DescentCutSharedStampBound
-import hierarchy.DescentCutBirthDigits
-import hierarchy.DescentRegisteredChosenPointerSites
-import hierarchy.DescentRegisteredBookAxisJobs
+import Hierarchy.DescentCutRegisteredHeaderPrefix
+import Hierarchy.DescentCutStoredRole
+import Hierarchy.DescentCutNumericHeaderBounds
+import Hierarchy.DescentCutSharedStampBound
+import Hierarchy.DescentCutBirthDigits
+import Hierarchy.DescentRegisteredChosenPointerSites
+import Hierarchy.DescentRegisteredBookAxisJobs
 
 namespace OAI
 /-! The selected cable, pin and hidden-word keys on the original chronological cut. -/

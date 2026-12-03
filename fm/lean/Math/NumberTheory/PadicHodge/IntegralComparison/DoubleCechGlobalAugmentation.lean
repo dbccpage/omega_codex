@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.DoubleCechRegrouping
-import number_theory.padic_hodge.integral_comparison.triple_total.HorizontalEdge
+import NumberTheory.PadicHodge.IntegralComparison.DoubleCechRegrouping
+import NumberTheory.PadicHodge.IntegralComparison.TripleTotal.HorizontalEdge
 
 /-! # Double Cech Global Augmentation -/
 

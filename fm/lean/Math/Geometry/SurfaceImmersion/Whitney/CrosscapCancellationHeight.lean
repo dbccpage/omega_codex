@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.TriangularSurfaceImmersion
-import geometry.surface_immersion.whitney.CrosscapCutoffBounds
+import Geometry.SurfaceImmersion.Geometry.TriangularSurfaceImmersion
+import Geometry.SurfaceImmersion.Whitney.CrosscapCutoffBounds
 
 namespace OAI
 

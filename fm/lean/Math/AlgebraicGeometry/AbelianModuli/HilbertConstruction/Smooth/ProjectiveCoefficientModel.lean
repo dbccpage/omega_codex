@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.AmbientSchemeModels
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ModelCoefficients
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AmbientFlattenedIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.AmbientSchemeModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ModelCoefficients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AmbientFlattenedIso
 
 /-! # Projective Coefficient Model -/
 

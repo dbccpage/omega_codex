@@ -1,4 +1,4 @@
-import geometry.nodal_sets.spectral.SphereRayleighQuotient
+import Geometry.NodalSets.Spectral.SphereRayleighQuotient
 
 namespace OAI
 

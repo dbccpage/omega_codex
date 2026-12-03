@@ -1,4 +1,4 @@
-import analysis.cotype.WalshDuality
+import Analysis.Cotype.WalshDuality
 import Mathlib.Tactic.Module
 
 namespace OAI

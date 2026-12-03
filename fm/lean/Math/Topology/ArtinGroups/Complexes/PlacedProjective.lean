@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.UpperBound
+import Topology.ArtinGroups.Complexes.UpperBound
 
 namespace OAI
 

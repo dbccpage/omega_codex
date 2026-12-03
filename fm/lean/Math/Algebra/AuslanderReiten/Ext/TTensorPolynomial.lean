@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.ext.TExplicitPolynomial
-import algebra.auslander_reiten.tensor.ExternalTensorComplex
-import algebra.auslander_reiten.modules.SupportedPi
-import algebra.auslander_reiten.ext.TensorExtCoefficients
+import Algebra.AuslanderReiten.Ext.TExplicitPolynomial
+import Algebra.AuslanderReiten.Tensor.ExternalTensorComplex
+import Algebra.AuslanderReiten.Modules.SupportedPi
+import Algebra.AuslanderReiten.Ext.TensorExtCoefficients
 
 namespace OAI
 

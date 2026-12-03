@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.FunSmul
-import geometry.taming_compatibility.differential_forms.SingleFamily
+import Geometry.TamingCompatibility.DifferentialForms.FunSmul
+import Geometry.TamingCompatibility.DifferentialForms.SingleFamily
 
 namespace OAI
 

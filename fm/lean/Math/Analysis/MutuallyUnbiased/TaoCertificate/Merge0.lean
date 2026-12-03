@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.tao_certificate.Rows
+import Analysis.MutuallyUnbiased.TaoCertificate.Rows
 
 namespace OAI
 

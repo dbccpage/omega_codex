@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.SmoothScalarForm
-import analysis.differential_forms.manifold.IntrinsicOpenEquivalence
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothPeriodMap
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarForm
+import Analysis.DifferentialForms.Manifold.IntrinsicOpenEquivalence
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothPeriodMap
 
 /-! # Zero Form Functions -/
 

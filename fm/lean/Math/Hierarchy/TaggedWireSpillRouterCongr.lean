@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireDormantRowBits
-import hierarchy.TaggedWireWidthRebase
+import Hierarchy.TaggedWireDormantRowBits
+import Hierarchy.TaggedWireWidthRebase
 
 namespace OAI
 /-! # Physical routing only observes the two supported bit graphs -/

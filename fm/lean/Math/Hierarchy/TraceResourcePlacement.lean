@@ -1,5 +1,5 @@
-import hierarchy.TraceResourceHeaders
-import hierarchy.TraceParentScanner
+import Hierarchy.TraceResourceHeaders
+import Hierarchy.TraceParentScanner
 
 namespace OAI
 /-! # The registration scans in the fixed sectors of the grid interpreter -/

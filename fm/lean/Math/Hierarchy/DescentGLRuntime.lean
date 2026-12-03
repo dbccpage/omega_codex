@@ -1,4 +1,4 @@
-import hierarchy.DescentGLRowStageRAM
+import Hierarchy.DescentGLRowStageRAM
 
 namespace OAI
 /-! # A uniform clock for each of the selected-row passes -/

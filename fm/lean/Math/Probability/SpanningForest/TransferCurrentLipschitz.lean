@@ -1,5 +1,5 @@
-import probability.spanning_forest.TransferCurrent
-import probability.spanning_forest.FiniteGradientResponse
+import Probability.SpanningForest.TransferCurrent
+import Probability.SpanningForest.FiniteGradientResponse
 
 namespace OAI
 

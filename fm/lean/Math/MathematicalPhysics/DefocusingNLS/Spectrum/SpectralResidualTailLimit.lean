@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralNormalizedResidualLimit
-import mathematical_physics.defocusing_nls.profile.RadialExteriorBoundedFamily
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialTailData
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNormalizedResidualLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorBoundedFamily
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialTailData
 
 namespace OAI
 

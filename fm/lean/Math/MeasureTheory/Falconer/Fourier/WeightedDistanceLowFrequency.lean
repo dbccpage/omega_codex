@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ActualDistanceEquation20
-import measure_theory.falconer.estimates.ProfileMassError
+import MeasureTheory.Falconer.Estimates.ActualDistanceEquation20
+import MeasureTheory.Falconer.Estimates.ProfileMassError
 
 namespace OAI
 

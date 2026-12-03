@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.JetNormEquivalence
-import geometry.prescribed_potential.RealJetEnergy
+import Geometry.PrescribedPotential.JetNormEquivalence
+import Geometry.PrescribedPotential.RealJetEnergy
 
 namespace OAI
 

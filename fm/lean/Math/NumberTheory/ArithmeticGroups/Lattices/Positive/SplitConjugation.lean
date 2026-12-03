@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.positive.DerivationTrace
-import number_theory.arithmetic_groups.lattices.AdjointExponentialConjugation
-import number_theory.arithmetic_groups.lattices.UnipotentExponentialHomeomorph
+import NumberTheory.ArithmeticGroups.Lattices.Positive.DerivationTrace
+import NumberTheory.ArithmeticGroups.Lattices.AdjointExponentialConjugation
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentExponentialHomeomorph
 
 /-! # Split Conjugation -/
 

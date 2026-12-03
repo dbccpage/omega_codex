@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryShrinkBatchRecords
+import ThreeFlat.RAM.HistoryShrinkBatchRecords
 
 namespace OAI
 set_option quotPrecheck false

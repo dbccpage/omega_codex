@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterNonanchorDecay
-import number_theory.ostmann.construction.SelectedNaturalFinalContradiction
+import NumberTheory.Ostmann.Characters.CharacterNonanchorDecay
+import NumberTheory.Ostmann.Construction.SelectedNaturalFinalContradiction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.construction.ValidChoice
-import combinatorics.balanced_ryser.incidence.AffineIncidence
-import combinatorics.balanced_ryser.probability.ConfigurationStructure
+import Combinatorics.BalancedRyser.Construction.ValidChoice
+import Combinatorics.BalancedRyser.Incidence.AffineIncidence
+import Combinatorics.BalancedRyser.Probability.ConfigurationStructure
 
 namespace OAI
 

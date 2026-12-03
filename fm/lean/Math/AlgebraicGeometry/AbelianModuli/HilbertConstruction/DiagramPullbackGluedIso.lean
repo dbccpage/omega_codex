@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DiagramPullbackGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DiagramPullbackGluing
 
 /-! # Diagram Pullback Glued Iso -/
 

@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.gram_assembly.Block3Data
-import analysis.mutually_unbiased.gram_entries.Block3Data
-import analysis.mutually_unbiased.certificate.Interpretation
+import Analysis.MutuallyUnbiased.GramAssembly.Block3Data
+import Analysis.MutuallyUnbiased.GramEntries.Block3Data
+import Analysis.MutuallyUnbiased.Certificate.Interpretation
 
 namespace OAI
 

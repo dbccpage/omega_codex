@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.OracleRows
+import Optimization.LinearProgramming.Lattice.OracleRows
 
 /-! A costed sign-query program for normalizing a rational matrix image. -/
 

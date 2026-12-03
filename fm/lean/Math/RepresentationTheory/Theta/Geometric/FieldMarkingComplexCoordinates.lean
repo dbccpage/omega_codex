@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.family.ComplexCoordinates
-import representation_theory.theta.geometric.StandardComplexCoordinates
+import RepresentationTheory.Theta.Geometric.Family.ComplexCoordinates
+import RepresentationTheory.Theta.Geometric.StandardComplexCoordinates
 
 /-! # Field Marking Complex Coordinates -/
 

@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.RationalTests
+import Analysis.FiniteFactor.OrbitSampling.RationalTests
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

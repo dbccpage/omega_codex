@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_zariski.CechBicomplex
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineZariski.CechBicomplex
 import Mathlib.CategoryTheory.Adjunction.Restrict
 import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 

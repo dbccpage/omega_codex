@@ -1,7 +1,7 @@
-import analysis.circle_domains.probability.RecursiveCodeLaw
-import analysis.circle_domains.topology.SmallCompactArcReduction
-import analysis.circle_domains.probability.SupportedProbability
-import analysis.circle_domains.topology.SubarcGates
+import Analysis.CircleDomains.Probability.RecursiveCodeLaw
+import Analysis.CircleDomains.Topology.SmallCompactArcReduction
+import Analysis.CircleDomains.Probability.SupportedProbability
+import Analysis.CircleDomains.Topology.SubarcGates
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import analysis.circle_domains.modulus.PriorBarrierConstruction
-import analysis.circle_domains.modulus.BarrierTrialMetric
-import analysis.circle_domains.modulus.BarrierConstruction
-import analysis.circle_domains.modulus.PerturbedBarrierData
-import analysis.circle_domains.modulus.ModulusNormBound
+import Analysis.CircleDomains.Modulus.PriorBarrierConstruction
+import Analysis.CircleDomains.Modulus.BarrierTrialMetric
+import Analysis.CircleDomains.Modulus.BarrierConstruction
+import Analysis.CircleDomains.Modulus.PerturbedBarrierData
+import Analysis.CircleDomains.Modulus.ModulusNormBound
 
 namespace OAI
 

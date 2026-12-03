@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.blowup.BlowupRestriction
+import AlgebraicGeometry.Resolution.Blowups.Blowup.BlowupRestriction
 
 /-! # Data -/
 

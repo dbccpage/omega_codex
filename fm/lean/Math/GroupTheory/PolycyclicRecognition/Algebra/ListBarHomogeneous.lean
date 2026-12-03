@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ListBarBoundaryOperators
+import GroupTheory.PolycyclicRecognition.Geometry.ListBarBoundaryOperators
 import Mathlib.LinearAlgebra.Finsupp.Supported
 
 namespace OAI

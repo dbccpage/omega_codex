@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.PhaseMomentLimit
-import geometry.perimeter.regularity.ActualFluxWindowLimit
+import Geometry.Perimeter.Regularity.PhaseMomentLimit
+import Geometry.Perimeter.Regularity.ActualFluxWindowLimit
 
 namespace OAI
 

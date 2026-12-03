@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.GeneralRegularFineGain
-import measure_theory.falconer.incidence.QuarterPencils
-import measure_theory.falconer.geometry.ChartGainBudget
+import MeasureTheory.Falconer.Estimates.GeneralRegularFineGain
+import MeasureTheory.Falconer.Incidence.QuarterPencils
+import MeasureTheory.Falconer.Geometry.ChartGainBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompatibleSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompatibleSheaf
 
 /-! # Compatible Frame Local -/
 

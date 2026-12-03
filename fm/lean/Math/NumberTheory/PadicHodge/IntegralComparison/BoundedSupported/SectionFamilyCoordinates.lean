@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_supported.CechOpenEquality
-import number_theory.padic_hodge.integral_comparison.bounded_open.IncomingMap
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.CechOpenEquality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.IncomingMap
 
 /-! # Section Family Coordinates -/
 

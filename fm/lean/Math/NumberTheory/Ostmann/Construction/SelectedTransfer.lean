@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.ActualTransfer
-import number_theory.ostmann.construction.DecompositionAmplitude
-import number_theory.ostmann.construction.SourceAssignmentSupportFrequency
-import number_theory.ostmann.construction.SourceFrequencyBoundsFamily
+import NumberTheory.Ostmann.Construction.ActualTransfer
+import NumberTheory.Ostmann.Construction.DecompositionAmplitude
+import NumberTheory.Ostmann.Construction.SourceAssignmentSupportFrequency
+import NumberTheory.Ostmann.Construction.SourceFrequencyBoundsFamily
 
 namespace OAI
 

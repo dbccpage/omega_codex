@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISATableState
-import computability.border_vnp.RoutingISARegisterFrame
+import Computability.BorderVNP.RoutingISATableState
+import Computability.BorderVNP.RoutingISARegisterFrame
 
 /-! # The label chooser's sparse incident-cable lists
 

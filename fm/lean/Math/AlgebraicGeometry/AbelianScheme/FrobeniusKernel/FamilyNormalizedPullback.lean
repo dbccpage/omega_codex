@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FamilyZeroFrames
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FamilyZeroFrames
 
 /-! # Family Normalized Pullback -/
 

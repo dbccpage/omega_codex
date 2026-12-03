@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.approximation.FramedPullback
+import NumberTheory.PiExponent.Approximation.FramedPullback
 
 namespace OAI
 

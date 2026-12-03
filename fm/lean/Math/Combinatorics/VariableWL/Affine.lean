@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.Model
+import Combinatorics.VariableWL.Model
 
 namespace OAI
 

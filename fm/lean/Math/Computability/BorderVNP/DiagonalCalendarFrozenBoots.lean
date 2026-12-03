@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarSourceRoom
-import computability.border_vnp.DiagonalCalendarPacketStartup
-import computability.border_vnp.DiagonalDeployedFrozenBoots
+import Computability.BorderVNP.DiagonalCalendarSourceRoom
+import Computability.BorderVNP.DiagonalCalendarPacketStartup
+import Computability.BorderVNP.DiagonalDeployedFrozenBoots
 
 /-! # Boot all teams on the single deployed signed calendar -/
 

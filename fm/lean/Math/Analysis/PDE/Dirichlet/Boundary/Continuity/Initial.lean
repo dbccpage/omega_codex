@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.InitialSolution
-import analysis.pde.green.DensitySmooth
+import Analysis.PDE.Dirichlet.InitialSolution
+import Analysis.PDE.Green.DensitySmooth
 
 noncomputable section
 open Set Module

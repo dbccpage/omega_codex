@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRowEntire
-import number_theory.cubic_moment.theta.CubicThetaFourierCoefficients
+import NumberTheory.CubicMoment.Theta.CubicThetaRowEntire
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierCoefficients
 import Mathlib.Analysis.SpecialFunctions.Gamma.Beta
 
 namespace OAI

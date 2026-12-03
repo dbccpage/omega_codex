@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.DependentWeight
-import probability.free_ising.trees.CutLevelConcentration
+import Probability.FreeIsing.Estimates.DependentWeight
+import Probability.FreeIsing.Trees.CutLevelConcentration
 
 namespace OAI
 

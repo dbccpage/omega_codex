@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.LieConjugationDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.LieConjugationDifferential
 
 namespace OAI
 

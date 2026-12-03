@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.ReflectedNormalization
+import NumberTheory.DirichletL.Inversion.ReflectedNormalization
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.TracialFreeCornerTheorem
-import analysis.kadison_similarity.free_product.GeneratedWordDensity
-import analysis.kadison_similarity.free_product.DihedralWordAlgebra
+import Analysis.KadisonSimilarity.FreeProduct.TracialFreeCornerTheorem
+import Analysis.KadisonSimilarity.FreeProduct.GeneratedWordDensity
+import Analysis.KadisonSimilarity.FreeProduct.DihedralWordAlgebra
 
 namespace OAI
 

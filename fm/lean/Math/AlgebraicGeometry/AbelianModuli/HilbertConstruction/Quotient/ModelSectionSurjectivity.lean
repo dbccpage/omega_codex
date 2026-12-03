@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quotient.CechModelComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PushforwardSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quotient.CechModelComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PushforwardSections
 
 /-! # Model Section Surjectivity -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandStateCodec
-import hierarchy.DescentSignedCableFields
+import Hierarchy.DescentOperandStateCodec
+import Hierarchy.DescentSignedCableFields
 
 namespace OAI
 /-! # Physical input cells of the terminal pointer interpreter -/

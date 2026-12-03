@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.RamifiedSixBranches
+import NumberTheory.DirichletL.Eisenstein.RamifiedSixBranches
 
 namespace OAI
 

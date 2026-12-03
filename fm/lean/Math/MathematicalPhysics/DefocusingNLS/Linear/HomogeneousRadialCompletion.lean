@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialMeasure
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialMeasure
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.JoinedRemaining
-import number_theory.ostmann.construction.OffDiagonalExpectations
+import NumberTheory.Ostmann.Construction.JoinedRemaining
+import NumberTheory.Ostmann.Construction.OffDiagonalExpectations
 
 namespace OAI
 

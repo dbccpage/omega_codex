@@ -1,4 +1,4 @@
-import probability.free_ising.trees.PathSideBranches
+import Probability.FreeIsing.Trees.PathSideBranches
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetNodePanels
-import hierarchy.DescentResetDonorSlotSources
-import hierarchy.DescentInstalledLaneIssue
+import Hierarchy.DescentResetNodePanels
+import Hierarchy.DescentResetDonorSlotSources
+import Hierarchy.DescentInstalledLaneIssue
 
 namespace OAI
 /-! # Terminal block tags, arities and operand fields of installed reset nodes -/

@@ -1,6 +1,6 @@
-import geometry.periodic_tiling.FinitePairCounting
-import geometry.periodic_tiling.PrimeDifferencePairs
-import geometry.periodic_tiling.FullDifferenceBound
+import Geometry.PeriodicTiling.FinitePairCounting
+import Geometry.PeriodicTiling.PrimeDifferencePairs
+import Geometry.PeriodicTiling.FullDifferenceBound
 import Mathlib.Data.Nat.Prime.Infinite
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 

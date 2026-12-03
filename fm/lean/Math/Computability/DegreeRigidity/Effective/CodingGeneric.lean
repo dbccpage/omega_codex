@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.CodingDiagonal
+import Computability.DegreeRigidity.Effective.CodingDiagonal
 
 namespace OAI
 

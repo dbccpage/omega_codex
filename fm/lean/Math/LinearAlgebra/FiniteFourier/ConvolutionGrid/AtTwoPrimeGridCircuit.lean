@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.IntegralGridInputs
-import linear_algebra.finite_fourier.deformation.AtTwoJetCoordinates
-import linear_algebra.finite_fourier.convolution_grid.JetOccupiedGridCircuit
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeConversionWord
+import LinearAlgebra.FiniteFourier.IntegralGridInputs
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoJetCoordinates
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.JetOccupiedGridCircuit
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeConversionWord
 
 /-! # Circuits for conversion on the grid of prime cyclic axes
 

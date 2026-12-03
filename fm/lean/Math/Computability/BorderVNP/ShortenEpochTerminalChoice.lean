@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEpochTerminalMinimum
+import Computability.BorderVNP.ShortenEpochTerminalMinimum
 
 /-!
 # Public motion and route choices on the terminal catalog

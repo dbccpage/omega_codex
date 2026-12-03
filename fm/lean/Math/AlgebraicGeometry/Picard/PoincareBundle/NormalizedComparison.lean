@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.RelativeComparison
-import algebraic_geometry.pel_moduli.integral_model.NormalizedPicardInjection
+import AlgebraicGeometry.Picard.PoincareBundle.RelativeComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.NormalizedPicardInjection
 
 /-! # Normalized Comparison -/
 

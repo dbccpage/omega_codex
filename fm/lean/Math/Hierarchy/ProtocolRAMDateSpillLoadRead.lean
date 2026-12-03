@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMDateSpillRank
-import hierarchy.ProtocolRAMDateSpillPage
-import hierarchy.ProbeRouteOccurrences
+import Hierarchy.ProtocolRAMDateSpillRank
+import Hierarchy.ProtocolRAMDateSpillPage
+import Hierarchy.ProbeRouteOccurrences
 
 namespace OAI
 /-! # Decoding the ranked occurrence counter as the full original commodity route load -/

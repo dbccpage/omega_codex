@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.Doubling
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.Quadratic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.BareNe
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.Doubling
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.Quadratic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.BareNe
 
 /-! # Quadratic Bare -/
 

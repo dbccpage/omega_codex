@@ -1,4 +1,4 @@
-import analysis.steinitz.GaussianKernel
+import Analysis.Steinitz.GaussianKernel
 
 namespace OAI
 

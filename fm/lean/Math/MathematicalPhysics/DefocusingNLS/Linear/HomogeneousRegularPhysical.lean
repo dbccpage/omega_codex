@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRegularCoupling
-import mathematical_physics.defocusing_nls.linear.HomogeneousOutgoingPropagation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRegularCoupling
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOutgoingPropagation
 
 namespace OAI
 

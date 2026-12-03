@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.LiftedTranslationOrbits
-import group_theory.simple_amenable.arithmetic.LatticeRange
-import group_theory.simple_amenable.configurations.ConditionalTranslationStabilizers
+import GroupTheory.SimpleAmenable.PolygonGeometry.LiftedTranslationOrbits
+import GroupTheory.SimpleAmenable.Arithmetic.LatticeRange
+import GroupTheory.SimpleAmenable.Configurations.ConditionalTranslationStabilizers
 
 namespace OAI
 

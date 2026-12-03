@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.LocalEnergy
-import analysis.hodge_theory.decomposition.VectorEmbeddingRange
+import Analysis.HodgeTheory.Decomposition.LocalEnergy
+import Analysis.HodgeTheory.Decomposition.VectorEmbeddingRange
 
 /-! # Local Flux -/
 

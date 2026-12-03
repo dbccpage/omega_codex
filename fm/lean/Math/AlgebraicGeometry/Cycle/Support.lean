@@ -14,11 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.complex_point.BasicNe
+import AlgebraicGeometry.ComplexPoint.BasicNe
 import Mathlib.AlgebraicGeometry.AlgebraicCycle.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-import algebraic_geometry.smooth.Locus
-import category_theory.concrete_category.Notation
+import AlgebraicGeometry.Smooth.Locus
+import CategoryTheory.ConcreteCategory.Notation
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
 

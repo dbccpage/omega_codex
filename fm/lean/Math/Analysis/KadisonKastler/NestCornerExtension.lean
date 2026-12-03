@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HilbertBlockCompletion
-import analysis.kadison_kastler.ProjectionNormDecomposition
+import Analysis.KadisonKastler.HilbertBlockCompletion
+import Analysis.KadisonKastler.ProjectionNormDecomposition
 
 namespace OAI
 

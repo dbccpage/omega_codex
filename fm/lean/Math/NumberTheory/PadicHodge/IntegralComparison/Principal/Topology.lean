@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.PrincipalOpens
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalOpens
 import Mathlib.Topology.Sheaves.SheafCondition.Sites
 
 /-! # Topology -/

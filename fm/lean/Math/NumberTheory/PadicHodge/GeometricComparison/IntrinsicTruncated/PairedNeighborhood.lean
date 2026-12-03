@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PairedParameters
-import number_theory.padic_hodge.integral_comparison.affine_section.EquivNeighborhood
-import number_theory.padic_hodge.integral_comparison.truncated_model.PointedRestriction
-import number_theory.padic_hodge.integral_comparison.finite_etale.TraceBasisRestriction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PairedParameters
+import NumberTheory.PadicHodge.IntegralComparison.AffineSection.EquivNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PointedRestriction
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.TraceBasisRestriction
 
 /-! # Paired Neighborhood -/
 

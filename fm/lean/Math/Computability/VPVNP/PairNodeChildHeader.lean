@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNodeChildAddress
-import computability.vpvnp.PairSimulationDFS
+import Computability.VPVNP.PairNodeChildAddress
+import Computability.VPVNP.PairSimulationDFS
 
 /-!
 # Loading a placement row and the old layer's parameter directory

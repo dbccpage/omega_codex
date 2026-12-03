@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialOperations
-import group_theory.polycyclic_recognition.analysis.MeasurePacking
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Analysis.MeasurePacking
 import Mathlib.Topology.MetricSpace.Defs
 
 namespace OAI

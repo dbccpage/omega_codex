@@ -1,5 +1,5 @@
-import geometry.rcd.metric.InwardLocality
-import geometry.rcd.sobolev.WeakRadialCancellation
+import Geometry.RCD.Metric.InwardLocality
+import Geometry.RCD.Sobolev.WeakRadialCancellation
 
 namespace OAI
 

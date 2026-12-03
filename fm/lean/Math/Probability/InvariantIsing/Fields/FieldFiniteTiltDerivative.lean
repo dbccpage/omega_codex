@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldFiniteCoordinates
-import probability.invariant_ising.fields.FieldGaussianPairDerivative
+import Probability.InvariantIsing.Fields.FieldFiniteCoordinates
+import Probability.InvariantIsing.Fields.FieldGaussianPairDerivative
 
 namespace OAI
 

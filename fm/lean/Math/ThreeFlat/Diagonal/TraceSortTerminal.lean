@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceSortStages
-import three_flat.diagonal.TraceSlotAdjacent
+import ThreeFlat.Diagonal.TraceSortStages
+import ThreeFlat.Diagonal.TraceSlotAdjacent
 
 namespace OAI
 /-! # Sorted-memory checks at the end of one two-track site -/

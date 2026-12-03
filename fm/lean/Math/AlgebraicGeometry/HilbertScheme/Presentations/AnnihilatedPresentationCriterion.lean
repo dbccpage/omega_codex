@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.quotient.TensorRelations
+import AlgebraicGeometry.HilbertScheme.Presentations.Quotient.TensorRelations
 import Mathlib.Algebra.Module.Torsion.Basic
 
 /-! # Annihilated Presentation Criterion -/

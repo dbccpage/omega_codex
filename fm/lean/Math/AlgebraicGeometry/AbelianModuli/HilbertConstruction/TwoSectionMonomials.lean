@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SectionTransitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.PowerCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SectionTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.PowerCoordinates
 
 /-! # Two Section Monomials -/
 

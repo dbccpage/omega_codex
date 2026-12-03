@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.OrdinalVectorRecovery
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalVectorRecovery
 
 namespace OAI
 

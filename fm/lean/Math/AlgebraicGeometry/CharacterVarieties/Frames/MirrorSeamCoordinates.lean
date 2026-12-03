@@ -1,8 +1,8 @@
-import algebraic_geometry.character_varieties.frames.PortValues
-import algebraic_geometry.character_varieties.frames.MarkedFrames
-import algebraic_geometry.character_varieties.frames.FramedFlags
-import algebraic_geometry.character_varieties.frames.SeamCoordinates
-import algebraic_geometry.character_varieties.frames.MirrorCoordinates
+import AlgebraicGeometry.CharacterVarieties.Frames.PortValues
+import AlgebraicGeometry.CharacterVarieties.Frames.MarkedFrames
+import AlgebraicGeometry.CharacterVarieties.Frames.FramedFlags
+import AlgebraicGeometry.CharacterVarieties.Frames.SeamCoordinates
+import AlgebraicGeometry.CharacterVarieties.Frames.MirrorCoordinates
 
 namespace OAI
 

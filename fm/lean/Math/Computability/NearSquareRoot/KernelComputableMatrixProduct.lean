@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelComputableMatrix
+import Computability.NearSquareRoot.KernelComputableMatrix
 import Mathlib.Data.Matrix.Mul
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Logic.Equiv.Fin.Basic

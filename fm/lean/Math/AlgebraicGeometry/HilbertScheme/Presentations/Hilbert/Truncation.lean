@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.uniform.Function
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.Function
 import Mathlib.RingTheory.Grassmannian
 
 /-! # Truncation -/

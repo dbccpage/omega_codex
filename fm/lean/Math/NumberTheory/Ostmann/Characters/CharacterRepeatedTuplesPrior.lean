@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.ShellPrior
-import number_theory.ostmann.characters.WordSelection
-import number_theory.ostmann.construction.DistinctValueWeights
-import number_theory.ostmann.construction.RepeatedPhysical
+import NumberTheory.Ostmann.Characters.ShellPrior
+import NumberTheory.Ostmann.Characters.WordSelection
+import NumberTheory.Ostmann.Construction.DistinctValueWeights
+import NumberTheory.Ostmann.Construction.RepeatedPhysical
 
 namespace OAI
 

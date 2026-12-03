@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.StandardSmoothDualCoordinates
-import algebraic_geometry.complex_points.analytic.SmoothAffineCharts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StandardSmoothDualCoordinates
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothAffineCharts
 
 /-! # Standard Smooth Chart Differential -/
 

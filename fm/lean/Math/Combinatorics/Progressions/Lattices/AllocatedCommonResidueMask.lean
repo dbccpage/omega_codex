@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedNormalizedSiteTwist
+import Combinatorics.Progressions.Estimates.AllocatedNormalizedSiteTwist
 
 namespace OAI
 

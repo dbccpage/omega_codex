@@ -1,9 +1,9 @@
-import hierarchy.DescentPrimitivePalettePrintedBits
-import hierarchy.DescentFundedClipChoice
-import hierarchy.DescentDatedWOrigin
-import hierarchy.DescentOrdinaryArgumentsAfter
-import hierarchy.DescentOrdinaryFinalWidth
-import hierarchy.DescentOrdinaryOriginInvoice
+import Hierarchy.DescentPrimitivePalettePrintedBits
+import Hierarchy.DescentFundedClipChoice
+import Hierarchy.DescentDatedWOrigin
+import Hierarchy.DescentOrdinaryArgumentsAfter
+import Hierarchy.DescentOrdinaryFinalWidth
+import Hierarchy.DescentOrdinaryOriginInvoice
 
 namespace OAI
 /-! # The dictionary widths of the physical ordinary argument program -/

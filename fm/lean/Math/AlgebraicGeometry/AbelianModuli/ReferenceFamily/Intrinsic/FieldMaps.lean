@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralMaps
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.LevelStabilizers
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.NumberFieldAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.LevelStabilizers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.NumberFieldAction
 
 /-! # Field Maps -/
 

@@ -1,4 +1,4 @@
-import probability.sle.loewner.SlitChartBoundaryBasics
+import Probability.SLE.Loewner.SlitChartBoundaryBasics
 
 namespace OAI
 

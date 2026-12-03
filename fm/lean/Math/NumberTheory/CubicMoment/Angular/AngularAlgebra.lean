@@ -1,4 +1,4 @@
-import number_theory.cubic_gram.Coordinates
+import NumberTheory.CubicGram.Coordinates
 
 namespace OAI
 

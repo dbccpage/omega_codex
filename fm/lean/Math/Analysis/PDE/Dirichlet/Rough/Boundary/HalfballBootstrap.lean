@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.boundary.FourthBootstrap
-import analysis.calculus.finite_extension.halfspace.extension.Ball
+import Analysis.PDE.Dirichlet.Rough.Boundary.FourthBootstrap
+import Analysis.Calculus.FiniteExtension.Halfspace.Extension.Ball
 
 noncomputable section
 open Set Filter Metric

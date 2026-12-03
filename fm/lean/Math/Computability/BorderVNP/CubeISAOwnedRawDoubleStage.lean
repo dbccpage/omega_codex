@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedRawSingleFrame
+import Computability.BorderVNP.CubeISAOwnedRawSingleFrame
 
 /-! # Two addressed singleton orientations on unvalidated crossing words -/
 

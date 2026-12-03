@@ -1,4 +1,4 @@
-import computability.integer_multiplication.loom.Arrivals
+import Computability.IntegerMultiplication.Loom.Arrivals
 
 namespace OAI
 namespace Computability

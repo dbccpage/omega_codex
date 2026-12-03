@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.OpenImmersionModels
-import algebraic_geometry.pel_moduli.integral_model.coefficient.BaseChange
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Finiteness
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.OpenImmersionModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.BaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Finiteness
 
 /-! # Open Immersion Stages -/
 

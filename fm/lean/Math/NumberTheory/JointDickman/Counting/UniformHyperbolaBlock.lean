@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.HyperbolaBudget
+import NumberTheory.JointDickman.Amplification.HyperbolaBudget
 
 namespace OAI
 

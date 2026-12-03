@@ -1,8 +1,8 @@
-import number_theory.ostmann.characters.CharacterTailShellContradiction
-import number_theory.ostmann.characters.CharacterSelectedShellGeometry
-import number_theory.ostmann.characters.CharacterAmbientPrimeBounds
-import number_theory.ostmann.characters.CharacterIndexCutoff
-import number_theory.ostmann.construction.PositiveFourierCutoff
+import NumberTheory.Ostmann.Characters.CharacterTailShellContradiction
+import NumberTheory.Ostmann.Characters.CharacterSelectedShellGeometry
+import NumberTheory.Ostmann.Characters.CharacterAmbientPrimeBounds
+import NumberTheory.Ostmann.Characters.CharacterIndexCutoff
+import NumberTheory.Ostmann.Construction.PositiveFourierCutoff
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraTensorFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraSpecPullbackIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraTensorFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraSpecPullbackIso
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Algebra Scheme Diagrams -/

@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.AdaptiveShellLogBudget
+import Combinatorics.Progressions.Dynamics.AdaptiveShellLogBudget
 
 namespace OAI
 

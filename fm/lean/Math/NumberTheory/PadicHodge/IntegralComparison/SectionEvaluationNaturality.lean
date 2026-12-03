@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.SectionEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.SectionEvaluation
 
 /-! # Section Evaluation Naturality -/
 

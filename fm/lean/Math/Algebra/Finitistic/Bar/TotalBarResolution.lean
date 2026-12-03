@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.TotalBarContraction
+import Algebra.Finitistic.Bar.TotalBarContraction
 import Mathlib.Algebra.Homology.HomotopyCategory.KProjective
 
 namespace OAI

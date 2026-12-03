@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FactorizationProjection
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.CompositionMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FactorizationProjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.CompositionMorphism
 
 /-! # Factorization Point Lift -/
 

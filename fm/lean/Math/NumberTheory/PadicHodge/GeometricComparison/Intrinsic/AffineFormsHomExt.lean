@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.AffineFormMaps
-import number_theory.padic_hodge.geometric_comparison.forms.HomExt
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.AffineFormMaps
+import NumberTheory.PadicHodge.GeometricComparison.Forms.HomExt
 
 /-! # Affine Forms Hom Ext -/
 

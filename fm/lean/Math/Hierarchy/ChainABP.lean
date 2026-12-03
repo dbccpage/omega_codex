@@ -1,5 +1,5 @@
-import hierarchy.ABPLayer
-import hierarchy.ChainProduct
+import Hierarchy.ABPLayer
+import Hierarchy.ChainProduct
 
 namespace OAI
 /-! # Affine branching programs for weighted path sums -/

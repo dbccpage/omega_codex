@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.NetworkAt
-import computability.quantum_factoring.WordBlocksEmission
+import Computability.QuantumFactoring.NetworkAt
+import Computability.QuantumFactoring.WordBlocksEmission
 
 namespace OAI
 

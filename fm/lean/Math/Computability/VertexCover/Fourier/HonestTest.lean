@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.fourier.Folding
-import computability.vertex_cover.reduction.FiniteNoise
+import Computability.VertexCover.Fourier.Folding
+import Computability.VertexCover.Reduction.FiniteNoise
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Data.Int.Interval
 import Mathlib.SetTheory.Cardinal.Finite
-import geometry.nodal_sets.elliptic.CoordinateNorm
+import Geometry.NodalSets.Elliptic.CoordinateNorm
 
 namespace OAI
 

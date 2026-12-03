@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.approximation.NumericalMarginRestriction
-import number_theory.pi_exponent.cohomology.CartierEulerDifference
-import number_theory.pi_exponent.geometry.CartierPowerFrames
-import number_theory.pi_exponent.local_algebra.SectionZeroIdeal
+import NumberTheory.PiExponent.Approximation.NumericalMarginRestriction
+import NumberTheory.PiExponent.Cohomology.CartierEulerDifference
+import NumberTheory.PiExponent.Geometry.CartierPowerFrames
+import NumberTheory.PiExponent.LocalAlgebra.SectionZeroIdeal
 
 namespace OAI
 

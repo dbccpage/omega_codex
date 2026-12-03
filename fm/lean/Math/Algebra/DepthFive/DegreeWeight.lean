@@ -1,5 +1,5 @@
-import algebra.depth_five.DegreeDiscrepancy
-import algebra.depth_five.DegreeDistances
+import Algebra.DepthFive.DegreeDiscrepancy
+import Algebra.DepthFive.DegreeDistances
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveProgramPairAuxiliary
-import computability.vpvnp.LiveLayoutWordFit
-import computability.vpvnp.LiveProgramNominationPaths
+import Computability.VPVNP.LiveProgramPairAuxiliary
+import Computability.VPVNP.LiveLayoutWordFit
+import Computability.VPVNP.LiveProgramNominationPaths
 
 /-! # Disjoint physical arrays for preparing the auxiliary pair counter -/
 

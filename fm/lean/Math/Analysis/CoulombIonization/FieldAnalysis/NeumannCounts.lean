@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.NeumannFermions
+import Analysis.CoulombIonization.FieldAnalysis.NeumannFermions
 
 namespace OAI
 

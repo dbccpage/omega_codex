@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProductPoints
-import algebraic_geometry.abelian_moduli.reference_family.CrossClassEvaluation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProductPoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CrossClassEvaluation
 
 /-! # Product Cohomology -/
 

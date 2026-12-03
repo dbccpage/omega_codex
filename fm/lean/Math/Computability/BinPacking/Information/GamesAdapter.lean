@@ -4,7 +4,7 @@ import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.bin_packing.games.Reindexing
+import Computability.BinPacking.Games.Reindexing
 
 namespace OAI
 

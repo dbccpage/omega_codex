@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.rotation.Rotation
-import analysis.irrational_rotation.analysis.FieldKoopmanGenerated
-import analysis.irrational_rotation.analysis.FieldHalflineNonmembership
+import Analysis.IrrationalRotation.Rotation.Rotation
+import Analysis.IrrationalRotation.Analysis.FieldKoopmanGenerated
+import Analysis.IrrationalRotation.Analysis.FieldHalflineNonmembership
 
 namespace OAI
 

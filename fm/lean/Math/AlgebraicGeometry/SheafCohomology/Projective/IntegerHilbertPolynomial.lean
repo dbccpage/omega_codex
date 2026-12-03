@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedPieceFiniteness
-import algebraic_geometry.sheaf_cohomology.projective.GradedCyclicDegreeSequence
-import algebraic_geometry.sheaf_cohomology.projective.EventualPolynomial
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.Existence
+import AlgebraicGeometry.SheafCohomology.Projective.GradedPieceFiniteness
+import AlgebraicGeometry.SheafCohomology.Projective.GradedCyclicDegreeSequence
+import AlgebraicGeometry.SheafCohomology.Projective.EventualPolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.Existence
 
 /-! # Integer Hilbert Polynomial -/
 

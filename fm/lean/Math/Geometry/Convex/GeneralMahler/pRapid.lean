@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.CDF
-import geometry.convex.general_mahler.Rapid
+import Geometry.Convex.GeneralMahler.CDF
+import Geometry.Convex.GeneralMahler.Rapid
 
 namespace OAI
 /-! Scalar tail estimates near §02. -/

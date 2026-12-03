@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.CoefficientDirect
-import number_theory.dirichlet_l.detector.SpectralSeparation
+import NumberTheory.DirichletL.Detector.CoefficientDirect
+import NumberTheory.DirichletL.Detector.SpectralSeparation
 
 namespace OAI
 

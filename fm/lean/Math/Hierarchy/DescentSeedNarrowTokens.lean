@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemProjectExpr
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentResetStemProjectExpr
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! # Transposing the original narrow seed census before expanding its printed tokens -/

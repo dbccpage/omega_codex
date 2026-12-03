@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedModularRankAffineFullWitness
+import Combinatorics.Progressions.Lattices.AllocatedModularRankAffineFullWitness
 
 namespace OAI
 

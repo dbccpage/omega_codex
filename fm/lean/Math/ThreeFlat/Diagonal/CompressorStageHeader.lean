@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorDemandInput
-import three_flat.diagonal.CompressorNativeTags
-import three_flat.diagonal.CompressorStageMachine
+import ThreeFlat.Diagonal.CompressorDemandInput
+import ThreeFlat.Diagonal.CompressorNativeTags
+import ThreeFlat.Diagonal.CompressorStageMachine
 
 namespace OAI
 /-! # Shrinking-stage row subroutines at the chronological header ABI

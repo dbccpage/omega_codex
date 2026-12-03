@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed.LevelUniversalRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed.DataRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.TransportComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Fixed.LevelUniversalRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Fixed.DataRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.TransportComposition
 
 /-! # Level Data Recovery -/
 

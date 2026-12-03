@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.AffineSheaf
-import number_theory.padic_hodge.integral_comparison.truncated_model.OrdinaryGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.AffineSheaf
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OrdinaryGlobal
 
 /-! # Sheaf Global Data -/
 

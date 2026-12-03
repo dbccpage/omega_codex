@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.CorrectionBounds
-import number_theory.dirichlet_l.detector.Row
+import NumberTheory.DirichletL.Detector.CorrectionBounds
+import NumberTheory.DirichletL.Detector.Row
 
 namespace OAI
 

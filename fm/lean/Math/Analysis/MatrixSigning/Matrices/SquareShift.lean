@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.Sandwich
-import analysis.matrix_signing.matrices.RealTraceSum
+import Analysis.MatrixSigning.Matrices.Sandwich
+import Analysis.MatrixSigning.Matrices.RealTraceSum
 
 namespace OAI
 

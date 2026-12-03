@@ -1,6 +1,6 @@
-import hierarchy.ProbeSiteAddress
-import hierarchy.ProbeCoreReserve
-import hierarchy.TaggedPruning
+import Hierarchy.ProbeSiteAddress
+import Hierarchy.ProbeCoreReserve
+import Hierarchy.TaggedPruning
 
 namespace OAI
 /-! # Open port locations on the numbered physical board -/

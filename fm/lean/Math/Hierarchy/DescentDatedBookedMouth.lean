@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedRegisteredHeaders
-import hierarchy.DescentOrdinaryMouthStamp
+import Hierarchy.DescentDatedRegisteredHeaders
+import Hierarchy.DescentOrdinaryMouthStamp
 
 namespace OAI
 /-! # The three measured header digits at a genuine newborn receiver -/

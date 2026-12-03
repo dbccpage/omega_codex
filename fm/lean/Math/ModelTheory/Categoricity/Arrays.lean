@@ -1,4 +1,4 @@
-import model_theory.categoricity.TailBound
+import ModelTheory.Categoricity.TailBound
 
 namespace OAI
 

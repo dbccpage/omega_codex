@@ -1,6 +1,6 @@
-import hierarchy.ProbeMarketShelfRoom
-import hierarchy.ProbeFixedMarketStockOrder
-import hierarchy.ProbeFixedMarketShelfFields
+import Hierarchy.ProbeMarketShelfRoom
+import Hierarchy.ProbeFixedMarketStockOrder
+import Hierarchy.ProbeFixedMarketShelfFields
 
 namespace OAI
 /-! # Geometry of the actual input-dependent sampler used at every attempt -/

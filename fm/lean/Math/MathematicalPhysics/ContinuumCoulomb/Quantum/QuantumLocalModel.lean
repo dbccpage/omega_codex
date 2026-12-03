@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalSubdivision
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalThird
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalSubdivision
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalThird
 
 namespace OAI
 

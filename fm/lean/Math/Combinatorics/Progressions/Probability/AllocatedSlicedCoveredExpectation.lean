@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedSlicedOriginalLongComparison
-import combinatorics.progressions.estimates.CoveredJetSampleMeasurable
+import Combinatorics.Progressions.Estimates.AllocatedSlicedOriginalLongComparison
+import Combinatorics.Progressions.Estimates.CoveredJetSampleMeasurable
 
 namespace OAI
 

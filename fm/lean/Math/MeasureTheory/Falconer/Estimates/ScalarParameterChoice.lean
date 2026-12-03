@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarRegularizationBudget
+import MeasureTheory.Falconer.Estimates.ScalarRegularizationBudget
 
 namespace OAI
 

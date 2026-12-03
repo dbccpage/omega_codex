@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaResiduePrimarySupport
-import number_theory.cubic_moment.theta.CubicThetaPrimaryObservedCoefficient
-import number_theory.cubic_moment.theta.CubicThetaScaledCoefficientReduction
+import NumberTheory.CubicMoment.Theta.CubicThetaResiduePrimarySupport
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryObservedCoefficient
+import NumberTheory.CubicMoment.Theta.CubicThetaScaledCoefficientReduction
 
 namespace OAI
 

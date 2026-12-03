@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PublishedBorelSelection
+import Analysis.KadisonKastler.PublishedBorelSelection
 
 namespace OAI
 

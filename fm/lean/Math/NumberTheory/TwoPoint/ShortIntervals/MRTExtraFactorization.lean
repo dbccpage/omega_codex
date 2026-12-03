@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTExtraMissing
-import number_theory.two_point.short_intervals.MRTExtractionErrors
+import NumberTheory.TwoPoint.ShortIntervals.MRTExtraMissing
+import NumberTheory.TwoPoint.ShortIntervals.MRTExtractionErrors
 
 namespace OAI
 

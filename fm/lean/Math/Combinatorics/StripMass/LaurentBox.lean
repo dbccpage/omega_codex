@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.DiagonalFactors
+import Combinatorics.StripMass.DiagonalFactors
 
 namespace OAI
 

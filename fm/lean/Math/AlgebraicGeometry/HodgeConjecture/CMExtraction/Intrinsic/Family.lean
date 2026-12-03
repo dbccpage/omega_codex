@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FamilyDilation
-import algebraic_geometry.hodge_conjecture.cm_extraction.Parameters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FamilyDilation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Parameters
 
 /-! # Family -/
 

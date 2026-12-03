@@ -1,4 +1,4 @@
-import analysis.lp_dimension.CoordinateLaws
+import Analysis.LpDimension.CoordinateLaws
 
 namespace OAI
 

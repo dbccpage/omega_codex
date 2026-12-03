@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.VectorReadPrefixBounds
-import geometry.surface_immersion.correction.PolynomialMeanIteration
+import Geometry.SurfaceImmersion.Geometry.VectorReadPrefixBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialMeanIteration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeProductCoefficient
-import combinatorics.progressions.polynomial.NativeRankPolynomialFactorization
+import Combinatorics.Progressions.Estimates.NativeProductCoefficient
+import Combinatorics.Progressions.Polynomial.NativeRankPolynomialFactorization
 
 namespace OAI
 

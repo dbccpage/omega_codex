@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_coordinate.BasicOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.FunctionNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveCoordinate.BasicOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.FunctionNonvanishing
 
 /-! # Nonvanishing -/
 

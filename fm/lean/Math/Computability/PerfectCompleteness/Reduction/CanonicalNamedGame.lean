@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.CanonicalLocalCompletion
-import computability.perfect_completeness.foundations.CanonicalVertexNames
-import computability.perfect_completeness.foundations.OccurrenceStochasticLemmas
+import Computability.PerfectCompleteness.Construction.CanonicalLocalCompletion
+import Computability.PerfectCompleteness.Foundations.CanonicalVertexNames
+import Computability.PerfectCompleteness.Foundations.OccurrenceStochasticLemmas
 
 namespace OAI
 

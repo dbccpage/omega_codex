@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.EvenCupSheaf
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSupportRelativeUnit
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSupportExactnessShift
-import algebraic_geometry.hodge_conjecture.degree_two.BinarySmallSheafComparison
-import algebraic_geometry.hodge_conjecture.degree_two.SupportCupForget
+import AlgebraicGeometry.CycleClass.Thom.EvenCupSheaf
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSupportRelativeUnit
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSupportExactnessShift
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.BinarySmallSheafComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportCupForget
 
 /-! # Support Sheaf Cup Cochain -/
 

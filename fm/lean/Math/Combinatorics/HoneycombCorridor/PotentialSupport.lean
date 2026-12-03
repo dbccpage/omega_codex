@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.Currents
+import Combinatorics.HoneycombCorridor.Currents
 
 namespace OAI
 

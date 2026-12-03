@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireMixedOriginal
-import hierarchy.TaggedWirePaidSelection
-import hierarchy.TaggedWireRoleBoot
-import hierarchy.TaggedWireSettledInventory
+import Hierarchy.TaggedWireMixedOriginal
+import Hierarchy.TaggedWirePaidSelection
+import Hierarchy.TaggedWireRoleBoot
+import Hierarchy.TaggedWireSettledInventory
 
 namespace OAI
 

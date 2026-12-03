@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BettiEndAdditivity
-import algebraic_geometry.albanese.construction.SegreClosed
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BettiEndAdditivity
+import AlgebraicGeometry.Albanese.Construction.SegreClosed
 
 /-! # Betti Product Dimension -/
 

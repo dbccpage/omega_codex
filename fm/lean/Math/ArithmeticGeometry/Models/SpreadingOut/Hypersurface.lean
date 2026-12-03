@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.HypersurfaceFiberDomain
+import ArithmeticGeometry.Models.SpreadingOut.HypersurfaceFiberDomain
 
 /-! # Hypersurface -/
 

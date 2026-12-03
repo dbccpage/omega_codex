@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.finite.EtaleSubgroupContainment
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicativeAnnihilator
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.EtaleSubgroupContainment
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicativeAnnihilator
 
 /-! # Self Annihilating Subgroup Parameter -/
 

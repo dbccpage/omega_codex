@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.RoundedProfileError
+import MeasureTheory.Falconer.Recursion.RoundedProfileError
 
 namespace OAI
 

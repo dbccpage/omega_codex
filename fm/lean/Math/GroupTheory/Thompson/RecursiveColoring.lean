@@ -1,5 +1,5 @@
-import group_theory.thompson.BasicPartition
-import group_theory.thompson.HilbertAverage
+import GroupTheory.Thompson.BasicPartition
+import GroupTheory.Thompson.HilbertAverage
 
 namespace OAI
 

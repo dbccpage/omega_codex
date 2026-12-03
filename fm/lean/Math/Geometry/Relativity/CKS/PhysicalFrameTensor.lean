@@ -1,5 +1,5 @@
-import geometry.relativity.cks.NonroundConstraints
-import geometry.relativity.cks.PhysicalFrameCurvature
+import Geometry.Relativity.CKS.NonroundConstraints
+import Geometry.Relativity.CKS.PhysicalFrameCurvature
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPhysicalBits
+import Computability.NearSquareRoot.SynchronizedPhysicalBits
 
 /-! # Spectator coordinates in the flat selected Walsh transform -/
 

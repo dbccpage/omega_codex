@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SurfaceBlendGerms
+import Geometry.SurfaceImmersion.Geometry.SurfaceBlendGerms
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechCoefficientTop
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechScalarTop
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechCoefficientTop
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechScalarTop
 
 /-! # Weighted Iso -/
 

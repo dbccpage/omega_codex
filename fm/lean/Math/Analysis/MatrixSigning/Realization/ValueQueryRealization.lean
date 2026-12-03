@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.optimization.RationalAtoms
-import analysis.matrix_signing.realization.ValueObjectiveRealization
-import analysis.matrix_signing.realization.OptimizeRealization
+import Analysis.MatrixSigning.Optimization.RationalAtoms
+import Analysis.MatrixSigning.Realization.ValueObjectiveRealization
+import Analysis.MatrixSigning.Realization.OptimizeRealization
 
 namespace OAI
 

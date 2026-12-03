@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaKernelAnalytic
+import NumberTheory.CubicMoment.Theta.CubicThetaKernelAnalytic
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.Analysis.Calculus.Deriv.Support
 

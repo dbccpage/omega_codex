@@ -1,5 +1,5 @@
-import probability.free_ising.ising.ConditionalCopyBounds
-import probability.free_ising.ising.ObservationFactor
+import Probability.FreeIsing.Ising.ConditionalCopyBounds
+import Probability.FreeIsing.Ising.ObservationFactor
 
 namespace OAI
 

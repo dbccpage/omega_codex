@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.cech.Augmentation
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.Augmentation
 
 /-! # Augmentation Restriction -/
 

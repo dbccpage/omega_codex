@@ -1,5 +1,5 @@
-import combinatorics.two_way_automata.Recognition
-import combinatorics.two_way_automata.Representation
+import Combinatorics.TwoWayAutomata.Recognition
+import Combinatorics.TwoWayAutomata.Representation
 
 namespace OAI
 

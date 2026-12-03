@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallPrescribedAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.MovingTotalPeriod
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallPrescribedAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.MovingTotalPeriod
 
 /-! # Source Period Action -/
 

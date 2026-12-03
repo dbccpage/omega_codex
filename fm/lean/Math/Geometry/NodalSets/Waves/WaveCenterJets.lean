@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.PhaseActualJet
-import geometry.nodal_sets.waves.TripleSourceWaves
+import Geometry.NodalSets.Elliptic.PhaseActualJet
+import Geometry.NodalSets.Waves.TripleSourceWaves
 
 namespace OAI
 

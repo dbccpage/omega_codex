@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.SchwartzDilation
-import analysis.lipschitz_hilbert.fourier.DyadicAnnularVariation
+import Analysis.LipschitzHilbert.Fourier.SchwartzDilation
+import Analysis.LipschitzHilbert.Fourier.DyadicAnnularVariation
 
 namespace OAI
 

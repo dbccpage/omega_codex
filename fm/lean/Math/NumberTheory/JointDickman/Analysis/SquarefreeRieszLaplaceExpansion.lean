@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.SquarefreeRieszSingularFactor
-import number_theory.joint_dickman.analysis.LaplaceTaylor
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszSingularFactor
+import NumberTheory.JointDickman.Analysis.LaplaceTaylor
 
 namespace OAI
 

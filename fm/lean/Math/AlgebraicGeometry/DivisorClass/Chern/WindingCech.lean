@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.PeriodCochain
-import algebraic_geometry.divisor_class.chern.singular.Refinement
-import algebraic_geometry.divisor_class.chern.LogRefinementOpen
+import AlgebraicGeometry.DivisorClass.Chern.PeriodCochain
+import AlgebraicGeometry.DivisorClass.Chern.Singular.Refinement
+import AlgebraicGeometry.DivisorClass.Chern.LogRefinementOpen
 
 /-! # Winding Cech -/
 

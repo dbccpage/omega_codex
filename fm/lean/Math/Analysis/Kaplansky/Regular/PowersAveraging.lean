@@ -1,7 +1,7 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.regular.PowersAverageBound
-import analysis.kaplansky.regular.PowersPartition
-import analysis.kaplansky.regular.ReducedPolynomials
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Regular.PowersAverageBound
+import Analysis.Kaplansky.Regular.PowersPartition
+import Analysis.Kaplansky.Regular.ReducedPolynomials
 
 namespace OAI
 

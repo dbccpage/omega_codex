@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticContinuationTwoJet
-import probability.invariant_ising.magnetic.MagneticContinuationPDE
+import Probability.InvariantIsing.Magnetic.MagneticContinuationTwoJet
+import Probability.InvariantIsing.Magnetic.MagneticContinuationPDE
 
 namespace OAI
 

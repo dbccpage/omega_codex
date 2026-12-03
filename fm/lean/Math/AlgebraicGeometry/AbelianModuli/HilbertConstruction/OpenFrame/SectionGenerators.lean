@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.SectionModules
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.CoordinateCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.SectionModules
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.CoordinateCompatibility
 
 /-! # Section Generators -/
 

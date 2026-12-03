@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.entropy.FiniteEntropyBoundedSupported
-import geometry.weak_hessian.entropy.EntropyContact
-import geometry.weak_hessian.entropy.ZeroDensity
+import Geometry.WeakHessian.Entropy.FiniteEntropyBoundedSupported
+import Geometry.WeakHessian.Entropy.EntropyContact
+import Geometry.WeakHessian.Entropy.ZeroDensity
 
 namespace OAI
 

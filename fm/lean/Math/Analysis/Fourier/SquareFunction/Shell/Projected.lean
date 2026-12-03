@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.shell.MixedBound
-import analysis.fourier.bochner_riesz.Projection
+import Analysis.Fourier.SquareFunction.Shell.MixedBound
+import Analysis.Fourier.BochnerRiesz.Projection
 
 open OAI.Analysis.Fourier.Wave
 

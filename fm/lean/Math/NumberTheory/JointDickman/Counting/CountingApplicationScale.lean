@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CountingModelEnvelope
+import NumberTheory.JointDickman.Counting.CountingModelEnvelope
 import Mathlib.Topology.Instances.Nat
 
 namespace OAI

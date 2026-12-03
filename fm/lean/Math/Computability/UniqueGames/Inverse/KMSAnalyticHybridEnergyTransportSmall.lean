@@ -1,5 +1,5 @@
-import computability.unique_games.analysis.HybridCompositionLemmas
-import computability.unique_games.inverse.KMSAnalyticHybridEnergyImageTransportCoreLemmas
+import Computability.UniqueGames.Analysis.HybridCompositionLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticHybridEnergyImageTransportCoreLemmas
 
 namespace OAI
 

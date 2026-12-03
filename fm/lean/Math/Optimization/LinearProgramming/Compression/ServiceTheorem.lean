@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ServiceImplementation
-import optimization.linear_programming.compression.NumericMinorROM
+import Optimization.LinearProgramming.Compression.ServiceImplementation
+import Optimization.LinearProgramming.Compression.NumericMinorROM
 
 /-! The fixed on-demand service for the logarithms of actual nonzero rational minors.
 Both programs are assembled before the dimensions and matrices are supplied. -/

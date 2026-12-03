@@ -1,4 +1,4 @@
-import algebra.determinantal.ConductorBounds
+import Algebra.Determinantal.ConductorBounds
 
 namespace OAI
 

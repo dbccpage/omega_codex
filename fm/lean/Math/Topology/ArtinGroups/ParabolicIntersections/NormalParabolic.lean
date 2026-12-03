@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.DynamicsDefinitions
-import topology.artin_groups.coxeter.ArtinCoxeter
-import topology.artin_groups.geometry.CoordinateExtension
+import Topology.ArtinGroups.ParabolicIntersections.DynamicsDefinitions
+import Topology.ArtinGroups.Coxeter.ArtinCoxeter
+import Topology.ArtinGroups.Geometry.CoordinateExtension
 
 namespace OAI
 

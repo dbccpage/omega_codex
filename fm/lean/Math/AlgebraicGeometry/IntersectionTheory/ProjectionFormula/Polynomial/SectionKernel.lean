@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.polynomial.ProductGerms
-import algebraic_geometry.intersection_theory.projection_formula.affine.ClosedStalkKernel
-import algebraic_geometry.intersection_theory.projection_formula.stalk.KernelSquare
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Polynomial.ProductGerms
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ClosedStalkKernel
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.KernelSquare
 
 /-! # Section Kernel -/
 

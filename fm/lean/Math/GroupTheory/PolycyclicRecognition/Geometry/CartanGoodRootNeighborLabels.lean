@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanGoodTemplateComparison
-import group_theory.polycyclic_recognition.geometry.CartanGoodFacetAgreement
-import group_theory.polycyclic_recognition.algebra.FacetReflectionTemplates
-import group_theory.polycyclic_recognition.analysis.CellProfileRestriction
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGoodTemplateComparison
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGoodFacetAgreement
+import GroupTheory.PolycyclicRecognition.Algebra.FacetReflectionTemplates
+import GroupTheory.PolycyclicRecognition.Analysis.CellProfileRestriction
 
 namespace OAI
 

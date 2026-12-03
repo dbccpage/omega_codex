@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.TranslationSquares
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.ComparisonTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.TranslationSquares
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.ComparisonTransport
 
 /-! # Translation Structure Comparison -/
 

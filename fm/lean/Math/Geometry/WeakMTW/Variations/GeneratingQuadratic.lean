@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.variations.GeneratingTrial
+import Geometry.WeakMTW.Variations.GeneratingTrial
 
 namespace OAI
 

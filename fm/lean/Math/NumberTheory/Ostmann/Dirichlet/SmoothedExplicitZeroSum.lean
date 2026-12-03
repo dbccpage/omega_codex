@@ -1,5 +1,5 @@
 import Mathlib.Tactic.GCongr
-import number_theory.ostmann.dirichlet.SmoothedExplicitIntegrand
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitIntegrand
 
 namespace OAI
 

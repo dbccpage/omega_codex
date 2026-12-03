@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.ambient.UpperSplitConjugation
+import NumberTheory.ArithmeticGroups.Lattices.Ambient.UpperSplitConjugation
 
 /-! # Intrinsic Unipotent Extraction -/
 

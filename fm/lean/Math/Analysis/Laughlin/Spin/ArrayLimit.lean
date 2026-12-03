@@ -1,6 +1,6 @@
-import analysis.laughlin.asymptotics.HighestCouplingLimit
-import analysis.laughlin.spin.Array
-import analysis.laughlin.spin.LoweringLimit
+import Analysis.Laughlin.Asymptotics.HighestCouplingLimit
+import Analysis.Laughlin.Spin.Array
+import Analysis.Laughlin.Spin.LoweringLimit
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.Models
-import algebraic_geometry.pel_moduli.cm_points.Submoduli
-import algebraic_geometry.pel_moduli.cm_points.Standard
-import algebraic_geometry.pel_moduli.integral_model.Specialization
+import AlgebraicGeometry.PELModuli.CMPoints.Models
+import AlgebraicGeometry.PELModuli.CMPoints.Submoduli
+import AlgebraicGeometry.PELModuli.CMPoints.Standard
+import AlgebraicGeometry.PELModuli.IntegralModel.Specialization
 
 /-! # Generic -/
 

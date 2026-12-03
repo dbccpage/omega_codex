@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CochainModel
-import algebraic_geometry.quotients.finite_descent.CochainPrepend
+import AlgebraicGeometry.Quotients.FiniteDescent.CochainModel
+import AlgebraicGeometry.Quotients.FiniteDescent.CochainPrepend
 
 /-! # Bounded Flat Model -/
 

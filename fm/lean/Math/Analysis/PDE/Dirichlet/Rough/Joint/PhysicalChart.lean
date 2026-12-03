@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.joint.GeometricHalfpatch
-import analysis.pde.dirichlet.CalculusJointChartMatrix
+import Analysis.PDE.Dirichlet.Rough.Joint.GeometricHalfpatch
+import Analysis.PDE.Dirichlet.CalculusJointChartMatrix
 
 noncomputable section
 open Set Filter Metric Module

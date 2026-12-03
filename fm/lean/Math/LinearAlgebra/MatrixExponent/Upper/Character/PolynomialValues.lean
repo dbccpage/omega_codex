@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.Coefficients
-import linear_algebra.matrix_exponent.upper.character.TagFinite
-import linear_algebra.matrix_exponent.upper.PolynomialTensor
+import LinearAlgebra.MatrixExponent.Coefficients
+import LinearAlgebra.MatrixExponent.Upper.Character.TagFinite
+import LinearAlgebra.MatrixExponent.Upper.PolynomialTensor
 
 open OAI.LinearAlgebra.MatrixExponent OAI.LinearAlgebra.TensorSpectrum
 

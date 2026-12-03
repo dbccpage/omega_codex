@@ -1,6 +1,6 @@
-import analysis.ancient_flat.kernel.AdjointPairDerivative
-import analysis.ancient_flat.regularity.ProductJets
-import analysis.ancient_flat.kernel.KernelJetMajorant
+import Analysis.AncientFlat.Kernel.AdjointPairDerivative
+import Analysis.AncientFlat.Regularity.ProductJets
+import Analysis.AncientFlat.Kernel.KernelJetMajorant
 
 namespace OAI
 noncomputable section

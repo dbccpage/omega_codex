@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.FiniteHeisenberg
+import RepresentationTheory.Hecke.RadialDilation.FiniteHeisenberg
 
 /-! # Bounded Scalar -/
 

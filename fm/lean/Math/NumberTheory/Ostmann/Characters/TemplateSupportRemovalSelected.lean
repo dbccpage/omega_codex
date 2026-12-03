@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateLeafSymbolic
-import number_theory.ostmann.characters.TemplateSupportRemovalHeightDenominator
+import NumberTheory.Ostmann.Characters.TemplateLeafSymbolic
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalHeightDenominator
 
 namespace OAI
 

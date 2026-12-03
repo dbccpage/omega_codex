@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.AffinePlaneNormalFrame
-import analysis.riesz_rectifiability.flatness.AffineAnchorBounds
+import Analysis.RieszRectifiability.Packing.AffinePlaneNormalFrame
+import Analysis.RieszRectifiability.Flatness.AffineAnchorBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.BootstrapResidualSize
-import number_theory.totient_asymptotic.FordCofactorStep
+import NumberTheory.TotientAsymptotic.BootstrapResidualSize
+import NumberTheory.TotientAsymptotic.FordCofactorStep
 
 namespace OAI
 

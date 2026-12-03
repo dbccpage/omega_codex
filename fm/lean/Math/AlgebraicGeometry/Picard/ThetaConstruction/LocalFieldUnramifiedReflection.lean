@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.theta_construction.LocalUnramifiedFiberReflection
+import AlgebraicGeometry.Picard.ThetaConstruction.LocalUnramifiedFiberReflection
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 
 /-! # Local Field Unramified Reflection -/

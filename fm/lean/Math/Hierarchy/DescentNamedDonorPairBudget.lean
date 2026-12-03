@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedMatchedDonor
-import hierarchy.DescentDonorVisitWordBill
-import hierarchy.DescentOrdinaryDateBillExact
+import Hierarchy.DescentNamedMatchedDonor
+import Hierarchy.DescentDonorVisitWordBill
+import Hierarchy.DescentOrdinaryDateBillExact
 
 namespace OAI
 /-! # Both real private subprograms of the registered public ordinary date -/

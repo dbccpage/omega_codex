@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.BoundaryOperators
+import Analysis.Crouzeix.BoundaryOperators
 
 namespace OAI
 

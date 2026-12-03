@@ -1,13 +1,13 @@
-import category_theory.thomason.gray.GrayFinitePosetUnits
-import category_theory.thomason.gray.SimplexCylinderGeneration
-import category_theory.thomason.simplicial.PosetSieveNaturality
-import category_theory.thomason.simplicial.SimplicialSpanFactorization
-import category_theory.thomason.strict.StreetSingularWeakReflection
-import category_theory.thomason.strict.UnderlyingCategory
-import category_theory.thomason.transfer.HornAttachmentWeakEquivalences
-import category_theory.thomason.transfer.KanQuillenLiftingReduction
-import category_theory.thomason.transfer.SimplicialRangeGluing
-import category_theory.thomason.transfer.ThomasonQuillenBridge
+import CategoryTheory.Thomason.Gray.GrayFinitePosetUnits
+import CategoryTheory.Thomason.Gray.SimplexCylinderGeneration
+import CategoryTheory.Thomason.Simplicial.PosetSieveNaturality
+import CategoryTheory.Thomason.Simplicial.SimplicialSpanFactorization
+import CategoryTheory.Thomason.Strict.StreetSingularWeakReflection
+import CategoryTheory.Thomason.Strict.UnderlyingCategory
+import CategoryTheory.Thomason.Transfer.HornAttachmentWeakEquivalences
+import CategoryTheory.Thomason.Transfer.KanQuillenLiftingReduction
+import CategoryTheory.Thomason.Transfer.SimplicialRangeGluing
+import CategoryTheory.Thomason.Transfer.ThomasonQuillenBridge
 
 namespace OAI
 

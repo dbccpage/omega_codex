@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorNativePlacement
-import three_flat.diagonal.CompressorRefreshGraph
+import ThreeFlat.Diagonal.CompressorNativePlacement
+import ThreeFlat.Diagonal.CompressorRefreshGraph
 
 namespace OAI
 /-! # Native column updates of the port refresh

@@ -1,4 +1,4 @@
-import probability.sle.DyadicStrips
+import Probability.SLE.DyadicStrips
 
 namespace OAI
 

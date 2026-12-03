@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyCanonical
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyForward
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyGuardContextBridge
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyGuardContextConverse
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyCanonical
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyForward
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyGuardContextBridge
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyGuardContextConverse
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.ram.TickIntervalRows
+import ThreeFlat.RAM.TickIntervalRows
 
 namespace OAI
 /-! # One descriptor in the native grouped interval scan -/

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.LiteralWeakTail
-import probability.sk_gap.localization.StartedFixed
+import Probability.SKGap.Gaussian.LiteralWeakTail
+import Probability.SKGap.Localization.StartedFixed
 
 namespace OAI
 

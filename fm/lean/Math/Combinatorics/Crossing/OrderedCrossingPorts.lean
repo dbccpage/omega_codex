@@ -1,7 +1,7 @@
-import combinatorics.crossing.OrderedPathParts
-import combinatorics.crossing.AssembledPortIncidence
-import combinatorics.crossing.ExtraDrawingSubdivision
-import combinatorics.crossing.DrawingEdgeWalk
+import Combinatorics.Crossing.OrderedPathParts
+import Combinatorics.Crossing.AssembledPortIncidence
+import Combinatorics.Crossing.ExtraDrawingSubdivision
+import Combinatorics.Crossing.DrawingEdgeWalk
 
 namespace OAI
 

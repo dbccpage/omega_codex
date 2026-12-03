@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.MediatorGraph
-import mathematical_physics.continuum_coulomb.many_body.MediatorScaleBounds
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorGraph
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorScaleBounds
 
 namespace OAI
 

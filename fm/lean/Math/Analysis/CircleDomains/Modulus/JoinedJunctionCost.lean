@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.JoinedPhysicalCost
+import Analysis.CircleDomains.Modulus.JoinedPhysicalCost
 
 namespace OAI
 

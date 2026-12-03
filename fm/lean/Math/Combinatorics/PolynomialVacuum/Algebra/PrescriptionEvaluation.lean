@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.FiniteLift
-import combinatorics.polynomial_vacuum.algebra.SpectatorList
+import Combinatorics.PolynomialVacuum.Algebra.FiniteLift
+import Combinatorics.PolynomialVacuum.Algebra.SpectatorList
 
 namespace OAI
 

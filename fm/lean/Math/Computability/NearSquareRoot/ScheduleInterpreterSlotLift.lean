@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleInterpreterSlotPreparation
-import computability.near_square_root.ScheduleInterpreterSlotCost
-import computability.near_square_root.ScheduleInterpreterSpace
+import Computability.NearSquareRoot.ScheduleInterpreterSlotPreparation
+import Computability.NearSquareRoot.ScheduleInterpreterSlotCost
+import Computability.NearSquareRoot.ScheduleInterpreterSpace
 
 /-!
 # Running a published attempt on the scheduler's physical tapes

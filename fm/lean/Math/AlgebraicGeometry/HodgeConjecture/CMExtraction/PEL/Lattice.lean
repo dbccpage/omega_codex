@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.LatticePadic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LatticePadic
 
 /-! # Lattice -/
 

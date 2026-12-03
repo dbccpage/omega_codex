@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcCircleKernel
+import NumberTheory.TwoPoint.Fourier.MinorArcCircleKernel
 import Mathlib.RingTheory.Coprime.Basic
 
 namespace OAI

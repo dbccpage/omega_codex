@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamLocalClock
+import Computability.BorderVNP.TeamLocalClock
 
 /-! # Clocked physical opcode dispatch at a processor boundary
 

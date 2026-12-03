@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.ParametersHighData
+import NumberTheory.DirichletL.ParametersHighData
 
 namespace OAI
 

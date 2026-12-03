@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CoefficientTensorApproximation
-import combinatorics.progressions.estimates.QuarticDiagonalWrap
-import combinatorics.progressions.lattices.NativeIntegerDivision
+import Combinatorics.Progressions.Estimates.CoefficientTensorApproximation
+import Combinatorics.Progressions.Estimates.QuarticDiagonalWrap
+import Combinatorics.Progressions.Lattices.NativeIntegerDivision
 
 namespace OAI
 

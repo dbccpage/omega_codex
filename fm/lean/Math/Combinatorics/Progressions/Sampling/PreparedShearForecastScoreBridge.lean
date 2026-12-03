@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedActualShearPatchEndpoint
+import Combinatorics.Progressions.Estimates.PreparedActualShearPatchEndpoint
 
 namespace OAI
 

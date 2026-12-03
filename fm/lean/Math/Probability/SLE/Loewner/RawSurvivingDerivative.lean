@@ -1,5 +1,5 @@
-import probability.sle.angle.TargetFlowEvolution
-import probability.sle.loewner.TargetSurvivalExtension
+import Probability.SLE.Angle.TargetFlowEvolution
+import Probability.SLE.Loewner.TargetSurvivalExtension
 
 namespace OAI
 

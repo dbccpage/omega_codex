@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.IntegralLatticeGenerators
-import group_theory.polycyclic_recognition.algebra.CyclicPowerIndex
+import GroupTheory.PolycyclicRecognition.Lattices.IntegralLatticeGenerators
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicPowerIndex
 
 namespace OAI
 

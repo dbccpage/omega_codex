@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.DoubleGaussianConstant
-import analysis.kadison_kastler.VectorStateSeparation
+import Analysis.KadisonKastler.DoubleGaussianConstant
+import Analysis.KadisonKastler.VectorStateSeparation
 
 namespace OAI
 

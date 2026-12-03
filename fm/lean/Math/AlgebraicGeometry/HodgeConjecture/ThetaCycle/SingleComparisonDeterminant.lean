@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleComparisonPeriod
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineFrameDeterminant
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicFrameDeterminant
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceHalfDetAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleComparisonPeriod
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineFrameDeterminant
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicFrameDeterminant
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceHalfDetAction
 
 /-! # Single Comparison Determinant -/
 

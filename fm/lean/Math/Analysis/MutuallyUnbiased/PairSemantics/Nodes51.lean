@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.certificate.Canonical
+import Analysis.MutuallyUnbiased.Certificate.Canonical
 
 namespace OAI
 

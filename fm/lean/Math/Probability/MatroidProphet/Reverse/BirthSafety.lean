@@ -1,5 +1,5 @@
-import probability.matroid_prophet.reverse.PrefixTree
-import probability.matroid_prophet.reverse.Squared
+import Probability.MatroidProphet.Reverse.PrefixTree
+import Probability.MatroidProphet.Reverse.Squared
 
 namespace OAI
 

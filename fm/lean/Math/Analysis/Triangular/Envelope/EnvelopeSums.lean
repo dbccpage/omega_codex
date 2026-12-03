@@ -1,8 +1,8 @@
-import analysis.triangular.envelope.EnvelopeSumsBase
-import analysis.triangular.envelope.EnvelopeNorms
-import analysis.triangular.envelope.EnvelopePsiB
-import analysis.triangular.envelope.EnvelopePsiC
-import analysis.triangular.envelope.EnvelopePsiD
+import Analysis.Triangular.Envelope.EnvelopeSumsBase
+import Analysis.Triangular.Envelope.EnvelopeNorms
+import Analysis.Triangular.Envelope.EnvelopePsiB
+import Analysis.Triangular.Envelope.EnvelopePsiC
+import Analysis.Triangular.Envelope.EnvelopePsiD
 
 namespace OAI
 

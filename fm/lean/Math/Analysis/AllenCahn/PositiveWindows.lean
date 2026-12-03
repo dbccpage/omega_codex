@@ -1,4 +1,4 @@
-import analysis.allen_cahn.ExtremeWindows
+import Analysis.AllenCahn.ExtremeWindows
 
 namespace OAI
 

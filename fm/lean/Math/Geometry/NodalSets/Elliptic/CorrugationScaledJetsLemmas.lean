@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.LocalizedCorrugation
+import Geometry.NodalSets.Elliptic.LocalizedCorrugation
 
 namespace OAI
 

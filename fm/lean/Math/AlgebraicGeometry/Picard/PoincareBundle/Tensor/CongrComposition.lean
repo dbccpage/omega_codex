@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.CongrMapComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.CongrMapComparison
 
 /-! # Congr Composition -/
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.UnaryRuns
+import Analysis.LipschitzHilbert.Trees.UnaryRuns
 
 namespace OAI
 

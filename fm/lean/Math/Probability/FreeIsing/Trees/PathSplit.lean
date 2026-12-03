@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.KernelCompatibility
+import Probability.FreeIsing.Estimates.KernelCompatibility
 
 namespace OAI
 

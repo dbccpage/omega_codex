@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.ReplicaProductPrimitives
+import Probability.InvariantIsing.Arrays.ReplicaProductPrimitives
 
 namespace OAI
 

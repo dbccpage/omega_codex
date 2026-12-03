@@ -1,5 +1,5 @@
-import analysis.pde.green.QuantitativeCutoff
-import analysis.pde.green.SmallFlux
+import Analysis.PDE.Green.QuantitativeCutoff
+import Analysis.PDE.Green.SmallFlux
 
 /-! Quantitative cutoff control using geometry only inside the sublevel. -/
 

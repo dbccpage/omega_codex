@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.Kernel
+import Analysis.Fourier.BochnerRiesz.Kernel
 
 namespace OAI.Analysis.PDE.Concentration
 

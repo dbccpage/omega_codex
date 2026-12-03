@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePacketOpcode
-import hierarchy.TaggedWideSiteReplay
+import Hierarchy.TaggedWirePacketOpcode
+import Hierarchy.TaggedWideSiteReplay
 
 namespace OAI
 /-! # The packet's published, site-local fields on the common candidate scatter -/

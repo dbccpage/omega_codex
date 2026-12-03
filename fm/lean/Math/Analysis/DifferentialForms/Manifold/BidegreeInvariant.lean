@@ -1,7 +1,7 @@
-import analysis.differential_forms.manifold.ManifoldBidegree
-import analysis.differential_forms.manifold.ComplexCharts
-import analysis.differential_forms.manifold.Transition
-import algebraic_topology.de_rham.comparison.BidegreeRestriction
+import Analysis.DifferentialForms.Manifold.ManifoldBidegree
+import Analysis.DifferentialForms.Manifold.ComplexCharts
+import Analysis.DifferentialForms.Manifold.Transition
+import AlgebraicTopology.DeRham.Comparison.BidegreeRestriction
 import Mathlib.Analysis.Calculus.FDeriv.RestrictScalars
 
 /-! # Bidegree Invariant -/

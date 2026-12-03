@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.FamilyLocalPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.IntersectionFamilyIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.FamilyLocalPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.IntersectionFamilyIso
 
 /-! # Intersection Affine Comparison -/
 

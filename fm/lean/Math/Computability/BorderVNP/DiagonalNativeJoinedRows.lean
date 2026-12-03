@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeCellRoster
-import computability.border_vnp.DiagonalNativeTypedContinuation
+import Computability.BorderVNP.DiagonalNativeCellRoster
+import Computability.BorderVNP.DiagonalNativeTypedContinuation
 
 /-! # Joining the real owned call rows of every completed positive team -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ConsistentIteratesTendsto
+import Analysis.SymmetricDomains.ConsistentIteratesTendsto
 
 namespace OAI
 

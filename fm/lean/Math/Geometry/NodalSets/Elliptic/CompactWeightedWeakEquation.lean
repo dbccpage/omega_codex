@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CompactWeightedDivergenceIntegral
-import geometry.nodal_sets.elliptic.RealCoordinateEllipticLemmas
+import Geometry.NodalSets.Elliptic.CompactWeightedDivergenceIntegral
+import Geometry.NodalSets.Elliptic.RealCoordinateEllipticLemmas
 
 namespace OAI
 

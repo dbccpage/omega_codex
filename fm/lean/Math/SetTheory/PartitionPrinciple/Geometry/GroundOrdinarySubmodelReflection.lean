@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundAllSupportCodes
-import set_theory.partition_principle.forcing.GroundNameSequenceValues
-import set_theory.partition_principle.forcing.GroundPreparationForcing
+import SetTheory.PartitionPrinciple.Definability.GroundAllSupportCodes
+import SetTheory.PartitionPrinciple.Forcing.GroundNameSequenceValues
+import SetTheory.PartitionPrinciple.Forcing.GroundPreparationForcing
 
 namespace OAI
 

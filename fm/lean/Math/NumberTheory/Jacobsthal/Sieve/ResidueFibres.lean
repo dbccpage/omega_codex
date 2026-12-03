@@ -1,5 +1,5 @@
 import Mathlib.GroupTheory.Index
-import number_theory.jacobsthal.primes.PrimePowerStationarity
+import NumberTheory.Jacobsthal.Primes.PrimePowerStationarity
 
 namespace OAI
 

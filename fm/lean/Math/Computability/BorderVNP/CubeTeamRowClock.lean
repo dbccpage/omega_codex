@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeGroupNativeRoom
-import computability.border_vnp.CubeISAOwnedScanBudget
-import computability.border_vnp.CubeTeamBudgetFrame
+import Computability.BorderVNP.CubeGroupNativeRoom
+import Computability.BorderVNP.CubeISAOwnedScanBudget
+import Computability.BorderVNP.CubeTeamBudgetFrame
 
 /-! # Clock of the owned group-row traversal
 

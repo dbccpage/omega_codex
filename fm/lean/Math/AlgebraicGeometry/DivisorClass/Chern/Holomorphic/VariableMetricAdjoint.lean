@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Multiplication
-import algebraic_geometry.divisor_class.chern.holomorphic.DegreeAdjointIntegral
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Multiplication
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.DegreeAdjointIntegral
 
 /-! # Variable Metric Adjoint -/
 

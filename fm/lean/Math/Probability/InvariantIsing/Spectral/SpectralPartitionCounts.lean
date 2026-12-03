@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.EmpiricalSpectralLaw
-import probability.invariant_ising.cavity.CavityProjectionGeometry
+import Probability.InvariantIsing.Spectral.EmpiricalSpectralLaw
+import Probability.InvariantIsing.Cavity.CavityProjectionGeometry
 
 namespace OAI
 

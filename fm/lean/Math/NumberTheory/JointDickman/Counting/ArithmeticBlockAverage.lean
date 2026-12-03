@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.BlockEndpointLoss
-import number_theory.joint_dickman.counting.BlockReindex
+import NumberTheory.JointDickman.Counting.BlockEndpointLoss
+import NumberTheory.JointDickman.Counting.BlockReindex
 
 namespace OAI
 

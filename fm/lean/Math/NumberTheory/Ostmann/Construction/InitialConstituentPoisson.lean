@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialTupleFrequencies
-import number_theory.ostmann.construction.InitialGaussMultipliers
+import NumberTheory.Ostmann.Construction.InitialTupleFrequencies
+import NumberTheory.Ostmann.Construction.InitialGaussMultipliers
 
 namespace OAI
 

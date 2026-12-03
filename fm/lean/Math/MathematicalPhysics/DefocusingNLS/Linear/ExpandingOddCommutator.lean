@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingMomentCommutator
-import mathematical_physics.defocusing_nls.linear.ExpandingCircularMoment
-import mathematical_physics.defocusing_nls.linear.ExpandingOrderedConjugate
-import mathematical_physics.defocusing_nls.linear.ExpandingOrderedCommutator
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingMomentCommutator
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCircularMoment
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingOrderedConjugate
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingOrderedCommutator
 
 namespace OAI
 

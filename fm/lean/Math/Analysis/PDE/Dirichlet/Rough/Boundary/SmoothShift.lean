@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.boundary.Shift
-import analysis.pde.dirichlet.rough.boundary.ParametricInverse
+import Analysis.PDE.Dirichlet.Rough.Boundary.Shift
+import Analysis.PDE.Dirichlet.Rough.Boundary.ParametricInverse
 
 noncomputable section
 open Set Filter Metric

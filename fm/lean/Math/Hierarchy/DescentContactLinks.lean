@@ -1,4 +1,4 @@
-import hierarchy.DescentContactTree
+import Hierarchy.DescentContactTree
 
 namespace OAI
 /-! # Exceptional-side direct links and the two terminal trees -/

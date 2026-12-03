@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.AlgebraQuotient
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ProjectionNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.AlgebraQuotient
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ProjectionNaturality
 
 /-! # Local Quotient Map -/
 

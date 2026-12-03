@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.CompactParameterJetBounds
-import geometry.nodal_sets.elliptic.RealEllipticityNeighborhood
-import geometry.nodal_sets.elliptic.RealLocalBallJetEstimate
+import Geometry.NodalSets.Elliptic.CompactParameterJetBounds
+import Geometry.NodalSets.Elliptic.RealEllipticityNeighborhood
+import Geometry.NodalSets.Elliptic.RealLocalBallJetEstimate
 
 namespace OAI
 

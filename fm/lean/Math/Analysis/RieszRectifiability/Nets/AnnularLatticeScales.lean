@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.RegularLatticeScales
+import Analysis.RieszRectifiability.Nets.RegularLatticeScales
 
 namespace OAI
 

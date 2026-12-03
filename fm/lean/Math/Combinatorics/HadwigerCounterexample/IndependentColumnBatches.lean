@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.AmbientBatchSlots
+import Combinatorics.HadwigerCounterexample.AmbientBatchSlots
 
 namespace OAI
 

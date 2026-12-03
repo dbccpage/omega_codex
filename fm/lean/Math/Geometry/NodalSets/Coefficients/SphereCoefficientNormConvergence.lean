@@ -1,5 +1,5 @@
 import Mathlib.Topology.UniformSpace.UniformConvergence
-import geometry.nodal_sets.charts.SphereIndexedContinuity
+import Geometry.NodalSets.Charts.SphereIndexedContinuity
 
 namespace OAI
 

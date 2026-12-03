@@ -1,5 +1,5 @@
-import algebraic_geometry.plane_curves.NormalPolynomials
-import algebraic_geometry.plane_curves.ThetaLimits
+import AlgebraicGeometry.PlaneCurves.NormalPolynomials
+import AlgebraicGeometry.PlaneCurves.ThetaLimits
 
 namespace OAI
 

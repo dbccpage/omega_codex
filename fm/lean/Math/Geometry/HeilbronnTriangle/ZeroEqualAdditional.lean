@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.LatticePacking
-import geometry.heilbronn_triangle.LatticeBox
-import geometry.heilbronn_triangle.IntegralPlaneLattice
+import Geometry.HeilbronnTriangle.LatticePacking
+import Geometry.HeilbronnTriangle.LatticeBox
+import Geometry.HeilbronnTriangle.IntegralPlaneLattice
 
 namespace OAI
 

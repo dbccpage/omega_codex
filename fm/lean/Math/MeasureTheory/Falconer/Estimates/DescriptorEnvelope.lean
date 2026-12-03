@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.AngularEnvelopeGraph
-import measure_theory.falconer.graphs.DescriptorGraph
-import measure_theory.falconer.recursion.InheritedPolicyState
+import MeasureTheory.Falconer.Angular.AngularEnvelopeGraph
+import MeasureTheory.Falconer.Graphs.DescriptorGraph
+import MeasureTheory.Falconer.Recursion.InheritedPolicyState
 
 namespace OAI
 

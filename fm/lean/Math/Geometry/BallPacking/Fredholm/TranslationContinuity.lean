@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.fredholm.FreeLinearization
+import Geometry.BallPacking.Fredholm.FreeLinearization
 
 namespace OAI
 

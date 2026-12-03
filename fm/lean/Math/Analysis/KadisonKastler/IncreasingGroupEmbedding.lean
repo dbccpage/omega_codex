@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.InvariantGroupEmbedding
-import analysis.kadison_kastler.PublishedKaplansky
+import Analysis.KadisonKastler.InvariantGroupEmbedding
+import Analysis.KadisonKastler.PublishedKaplansky
 
 namespace OAI
 

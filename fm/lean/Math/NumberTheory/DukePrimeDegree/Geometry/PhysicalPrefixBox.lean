@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.PhysicalPrefixCoordinates
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalPrefixCoordinates
 
 namespace OAI
 

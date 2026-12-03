@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.BiasedPrimeBlock
+import NumberTheory.Ostmann.Construction.BiasedPrimeBlock
 
 namespace OAI
 

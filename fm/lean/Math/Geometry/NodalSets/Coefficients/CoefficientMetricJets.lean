@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.MetricJetAdmissibility
+import Geometry.NodalSets.Charts.MetricJetAdmissibility
 
 namespace OAI
 

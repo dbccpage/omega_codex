@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.PreparedModularProductivityBudget
-import combinatorics.progressions.estimates.PreparedModularGeneralDetectorLateFloor
-import combinatorics.progressions.sampling.AllocatedFixedScaleProductiveNarrowSampler
+import Combinatorics.Progressions.Dynamics.PreparedModularProductivityBudget
+import Combinatorics.Progressions.Estimates.PreparedModularGeneralDetectorLateFloor
+import Combinatorics.Progressions.Sampling.AllocatedFixedScaleProductiveNarrowSampler
 
 namespace OAI
 

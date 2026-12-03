@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.ReducedWalks
+import RingTheory.DirectFiniteness.ReducedWalks
 
 namespace OAI
 

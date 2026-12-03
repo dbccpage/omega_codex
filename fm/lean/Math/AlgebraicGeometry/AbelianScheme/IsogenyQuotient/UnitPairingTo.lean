@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicativeUnitEquiv
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingFromPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicativeUnitEquiv
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingFromPoints
 
 /-! # Unit Pairing To -/
 

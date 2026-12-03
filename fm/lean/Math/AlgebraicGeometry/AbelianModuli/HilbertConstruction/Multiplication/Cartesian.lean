@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Multiplication.BaseChange
 
 /-! # Cartesian -/
 

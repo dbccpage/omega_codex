@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.SourceTemplateIndices
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceUnitAmplitude
-import number_theory.ostmann.characters.TemplateInitialPhaseReindex
+import NumberTheory.Ostmann.Characters.SourceTemplateIndices
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceUnitAmplitude
+import NumberTheory.Ostmann.Characters.TemplateInitialPhaseReindex
 
 namespace OAI
 

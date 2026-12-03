@@ -1,9 +1,9 @@
-import analysis.circle_domains.probability.PublishedMeasureDuality
-import analysis.circle_domains.probability.ConstrainedCodeLaws
-import analysis.circle_domains.modulus.RetaggedCost
-import analysis.circle_domains.probability.CountableVisitNorm
-import analysis.circle_domains.selection.CodeBarycenterDensities
-import analysis.circle_domains.selection.FreeLevelSections
+import Analysis.CircleDomains.Probability.PublishedMeasureDuality
+import Analysis.CircleDomains.Probability.ConstrainedCodeLaws
+import Analysis.CircleDomains.Modulus.RetaggedCost
+import Analysis.CircleDomains.Probability.CountableVisitNorm
+import Analysis.CircleDomains.Selection.CodeBarycenterDensities
+import Analysis.CircleDomains.Selection.FreeLevelSections
 
 namespace OAI
 

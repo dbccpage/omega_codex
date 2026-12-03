@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.CostContraction
+import Combinatorics.SharpRamsey.Marking.CostContraction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFirstTest
-import mathematical_physics.defocusing_nls.spectrum.SpectralPencilVariational
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFirstTest
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPencilVariational
 
 namespace OAI
 

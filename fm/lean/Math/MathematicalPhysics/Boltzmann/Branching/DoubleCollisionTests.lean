@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.branching.SubmersionNullPreimage
-import mathematical_physics.boltzmann.collision.AngularPairTests
-import mathematical_physics.boltzmann.collision.SphereDirectionAbsolute
-import mathematical_physics.boltzmann.collision.VelocityFourierMultiplier
-import mathematical_physics.boltzmann.compactness.PairPatchIdentity
-import mathematical_physics.boltzmann.Model
+import MathematicalPhysics.Boltzmann.Branching.SubmersionNullPreimage
+import MathematicalPhysics.Boltzmann.Collision.AngularPairTests
+import MathematicalPhysics.Boltzmann.Collision.SphereDirectionAbsolute
+import MathematicalPhysics.Boltzmann.Collision.VelocityFourierMultiplier
+import MathematicalPhysics.Boltzmann.Compactness.PairPatchIdentity
+import MathematicalPhysics.Boltzmann.Model
 import Mathlib.Analysis.InnerProductSpace.Dual
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner
 

@@ -1,4 +1,4 @@
-import analysis.product_spaces.GaussianExcess
+import Analysis.ProductSpaces.GaussianExcess
 
 namespace OAI
 

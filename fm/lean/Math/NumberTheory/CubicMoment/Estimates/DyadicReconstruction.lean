@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeMellinTransfer
+import NumberTheory.CubicMoment.Estimates.PrimeMellinTransfer
 
 namespace OAI
 

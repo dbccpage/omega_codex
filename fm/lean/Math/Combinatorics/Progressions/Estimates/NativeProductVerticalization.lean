@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.NativeCommonModelQuadruples
-import combinatorics.progressions.estimates.QuadraticBoundedFamily
-import combinatorics.progressions.geometry.NativeCoordinateFiber
-import combinatorics.progressions.linear.InducedUnitRankFamily
+import Combinatorics.Progressions.Estimates.NativeCommonModelQuadruples
+import Combinatorics.Progressions.Estimates.QuadraticBoundedFamily
+import Combinatorics.Progressions.Geometry.NativeCoordinateFiber
+import Combinatorics.Progressions.Linear.InducedUnitRankFamily
 
 namespace OAI
 

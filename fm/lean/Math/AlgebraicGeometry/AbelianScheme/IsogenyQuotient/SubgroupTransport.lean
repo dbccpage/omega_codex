@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Groups
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Groups
 
 /-! # Subgroup Transport -/
 

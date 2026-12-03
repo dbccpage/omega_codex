@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.FieldRepresentation
+import Analysis.FiniteFactor.CrossedProduct.FieldRepresentation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.capture.Book
+import Analysis.FourierLLogL.Capture.Book
 
 open Function Set Filter
 open scoped Topology BigOperators ComplexConjugate

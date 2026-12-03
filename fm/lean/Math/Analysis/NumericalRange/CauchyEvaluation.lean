@@ -1,4 +1,4 @@
-import analysis.numerical_range.PolynomialCalculus
+import Analysis.NumericalRange.PolynomialCalculus
 
 namespace OAI
 

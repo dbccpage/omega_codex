@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.jet_estimates.TensorTerm
+import Probability.LogConcave.JetEstimates.TensorTerm
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.HalfBall
-import analysis.pde.elliptic.boundary.HarnackPair
-import analysis.pde.elliptic.evans.CenteredCube
+import Analysis.PDE.Elliptic.Boundary.HalfBall
+import Analysis.PDE.Elliptic.Boundary.HarnackPair
+import Analysis.PDE.Elliptic.Evans.CenteredCube
 
 /-! A quantitative boundary alternative obtained from actual weak Harnack
 and actual annular barriers.  The constants precede the operators/functions. -/

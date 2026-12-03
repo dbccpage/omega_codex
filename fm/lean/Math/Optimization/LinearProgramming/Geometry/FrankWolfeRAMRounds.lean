@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.FrankWolfeRAMGradient
-import optimization.linear_programming.geometry.FrankWolfeRAMIO
+import Optimization.LinearProgramming.Geometry.FrankWolfeRAMGradient
+import Optimization.LinearProgramming.Geometry.FrankWolfeRAMIO
 
 namespace OAI
 namespace Optimization

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarCharacteristics
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarMassEvolution
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarCharacteristics
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarMassEvolution
 
 namespace OAI
 

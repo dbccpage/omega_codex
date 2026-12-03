@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.FullPrimeSliceMoments
+import NumberTheory.CubicMoment.Estimates.FullPrimeSliceMoments
 
 namespace OAI
 

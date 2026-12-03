@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ClosedRationalPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedRationalPoints
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import Mathlib.CategoryTheory.Sites.Over
 

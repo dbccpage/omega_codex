@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.Generators
+import CategoryTheory.Thomason.Generators
 
 namespace OAI
 

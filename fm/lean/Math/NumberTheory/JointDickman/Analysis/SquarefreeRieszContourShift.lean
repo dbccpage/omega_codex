@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.SquarefreeRieszContourGeometry
-import number_theory.joint_dickman.analysis.SquarefreePerronNormalization
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszContourGeometry
+import NumberTheory.JointDickman.Analysis.SquarefreePerronNormalization
 
 namespace OAI
 

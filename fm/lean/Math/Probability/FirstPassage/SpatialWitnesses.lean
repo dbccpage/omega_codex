@@ -1,5 +1,5 @@
-import probability.first_passage.SpatialRareEvents
-import probability.first_passage.BKContinuous
+import Probability.FirstPassage.SpatialRareEvents
+import Probability.FirstPassage.BKContinuous
 
 namespace OAI
 

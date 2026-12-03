@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.localization.CutCombinatorics
-import analysis.coulomb_radii.random_fields.CutJensen
-import analysis.coulomb_radii.field_analysis.FarSubmean
+import Analysis.CoulombRadii.Localization.CutCombinatorics
+import Analysis.CoulombRadii.RandomFields.CutJensen
+import Analysis.CoulombRadii.FieldAnalysis.FarSubmean
 
 namespace OAI
 

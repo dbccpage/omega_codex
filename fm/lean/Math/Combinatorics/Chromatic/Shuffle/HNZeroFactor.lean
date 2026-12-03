@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.HNTorusFactor
-import combinatorics.chromatic.shuffle.HNZeroRows
-import combinatorics.chromatic.quantum_torus.TorusProjection
+import Combinatorics.Chromatic.Walls.HNTorusFactor
+import Combinatorics.Chromatic.Shuffle.HNZeroRows
+import Combinatorics.Chromatic.QuantumTorus.TorusProjection
 
 namespace OAI
 

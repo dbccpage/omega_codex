@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.construction.Construction
-import combinatorics.balanced_ryser.local.ReuseExtensionTable
+import Combinatorics.BalancedRyser.Construction.Construction
+import Combinatorics.BalancedRyser.Local.ReuseExtensionTable
 
 namespace OAI
 

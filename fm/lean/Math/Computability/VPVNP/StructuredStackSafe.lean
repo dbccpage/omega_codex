@@ -1,5 +1,5 @@
-import computability.vpvnp.StructuredStackTotal
-import computability.vpvnp.RAMTapeSpace
+import Computability.VPVNP.StructuredStackTotal
+import Computability.VPVNP.RAMTapeSpace
 
 /-! # A space invariant on every branch of a returning stack routine
 

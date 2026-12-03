@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSeedTapeRate
-import computability.border_vnp.PackedBottomBoxBits
-import computability.border_vnp.CellVisitWidth
+import Computability.BorderVNP.PackedSeedTapeRate
+import Computability.BorderVNP.PackedBottomBoxBits
+import Computability.BorderVNP.CellVisitWidth
 
 /-! # Fixed common header and immutable body lengths for the original private tapes
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedMiddle
-import hierarchy.ProbeFixedDatedWireLedger
+import Hierarchy.TaggedWireFundedMiddle
+import Hierarchy.ProbeFixedDatedWireLedger
 
 namespace OAI
 /-! # Named intermediate widths on a fully dated branch -/

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSiteEndpoints
-import computability.vpvnp.RAMSiteInput
+import Computability.VPVNP.RAMTapeSiteEndpoints
+import Computability.VPVNP.RAMSiteInput
 
 /-!
 # Preparing the address and header words for the initial memory record

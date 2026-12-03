@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CommonOpenProducts
-import algebraic_geometry.abelian_moduli.reference_family.family.ProductRestrictionMaps
-import algebraic_geometry.abelian_moduli.reference_family.tensor.AlgebraMapDetermination
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorCoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CommonOpenProducts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.ProductRestrictionMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.AlgebraMapDetermination
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorCoefficientNaturality
 
 /-! # Common Open Product Naturality -/
 

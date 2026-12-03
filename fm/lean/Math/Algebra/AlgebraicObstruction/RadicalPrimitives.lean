@@ -1,7 +1,7 @@
 import Mathlib
-import algebra.frobenius_obstruction.Obstruction
-import algebra.algebraic_obstruction.SymbolicPowers
-import algebra.algebraic_obstruction.ArcDetection
+import Algebra.FrobeniusObstruction.Obstruction
+import Algebra.AlgebraicObstruction.SymbolicPowers
+import Algebra.AlgebraicObstruction.ArcDetection
 
 namespace OAI
 

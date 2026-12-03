@@ -1,5 +1,5 @@
-import topology.artin_groups.coxeter.Parabolic
-import topology.artin_groups.coxeter.RightParabolicDecomposition
+import Topology.ArtinGroups.Coxeter.Parabolic
+import Topology.ArtinGroups.Coxeter.RightParabolicDecomposition
 
 namespace OAI
 

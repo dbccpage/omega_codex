@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarPeerIntake
-import hierarchy.DescentResetPreparedPeerPages
+import Hierarchy.DescentCalendarPeerIntake
+import Hierarchy.DescentResetPreparedPeerPages
 
 namespace OAI
 /-! # Calendar addresses and widths of the original private root pages -/

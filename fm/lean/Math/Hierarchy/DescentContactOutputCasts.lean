@@ -1,4 +1,4 @@
-import hierarchy.DescentContactCatalog
+import Hierarchy.DescentContactCatalog
 
 namespace OAI
 /-! # Original and width-converted operands after the contact output mounts -/

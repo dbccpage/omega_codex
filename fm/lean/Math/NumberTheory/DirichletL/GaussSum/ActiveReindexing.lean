@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.row_completion.RowAmplitudes
+import NumberTheory.DirichletL.RowCompletion.RowAmplitudes
 
 namespace OAI
 

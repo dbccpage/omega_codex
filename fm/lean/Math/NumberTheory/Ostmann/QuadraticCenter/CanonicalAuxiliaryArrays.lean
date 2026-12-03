@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.CanonicalAuxiliarySum
+import NumberTheory.Ostmann.QuadraticCenter.CanonicalAuxiliarySum
 
 namespace OAI
 

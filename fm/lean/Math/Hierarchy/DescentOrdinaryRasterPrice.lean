@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryRasterRun
-import hierarchy.DescentVenueQuantityPrice
+import Hierarchy.DescentOrdinaryRasterRun
+import Hierarchy.DescentVenueQuantityPrice
 
 namespace OAI
 /-! # Instruction and clock counts of the two real ordinary census planes -/

@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.reference_family.integral.GeneratorEquationSources
-import algebraic_geometry.hilbert_scheme.presentations.relative.Hom
-import algebraic_geometry.hilbert_scheme.presentations.projective.EndomorphismEquationPackage
-import algebraic_geometry.pel_moduli.integral_model.presentations.BoundedActionFunctor
-import algebraic_geometry.pel_moduli.integral_model.presentations.Parameter
-import algebraic_geometry.pel_moduli.integral_model.RepresentedSubfunctor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.GeneratorEquationSources
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.Hom
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.EndomorphismEquationPackage
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.BoundedActionFunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.Parameter
+import AlgebraicGeometry.PELModuli.IntegralModel.RepresentedSubfunctor
 
 /-! # Bounded Integral Action Scheme -/
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaArchimedeanAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaDistinguishedBasis
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaRationalFrame
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.UnitaryEq
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PeriodDifferential
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaArchimedeanAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaDistinguishedBasis
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaRationalFrame
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.UnitaryEq
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PeriodDifferential
 
 /-! # Theta Ball Action -/
 

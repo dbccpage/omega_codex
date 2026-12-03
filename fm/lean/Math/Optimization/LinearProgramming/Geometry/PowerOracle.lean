@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.PowerRAM
-import optimization.linear_programming.geometry.PowerGridRAM
+import Optimization.LinearProgramming.Geometry.PowerRAM
+import Optimization.LinearProgramming.Geometry.PowerGridRAM
 
 /-! The complete scalar magnitude approximation in the geometric label test. -/
 namespace OAI

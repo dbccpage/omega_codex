@@ -1,7 +1,7 @@
-import hierarchy.FixedCutFamilyForcing
-import hierarchy.GraphWireFirstCut
-import hierarchy.FixedWitnessTransfer
-import hierarchy.BinaryTreeCutwidth
+import Hierarchy.FixedCutFamilyForcing
+import Hierarchy.GraphWireFirstCut
+import Hierarchy.FixedWitnessTransfer
+import Hierarchy.BinaryTreeCutwidth
 
 namespace OAI
 /-! # Fixed-graph branching-program lower bounds from orthogonal edge directions

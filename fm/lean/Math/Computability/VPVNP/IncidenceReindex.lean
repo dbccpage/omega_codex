@@ -1,4 +1,4 @@
-import computability.vpvnp.HardnessQuery
+import Computability.VPVNP.HardnessQuery
 
 /-! # Reindexing weighted exact-one incidence tables
 

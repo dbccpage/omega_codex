@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.ProductMeanPullback
-import combinatorics.progressions.estimates.ProgressionCubeEmbedding
-import combinatorics.progressions.polynomial.UniformSlicePhaseLaw
+import Combinatorics.Progressions.Estimates.ProductMeanPullback
+import Combinatorics.Progressions.Estimates.ProgressionCubeEmbedding
+import Combinatorics.Progressions.Polynomial.UniformSlicePhaseLaw
 
 namespace OAI
 

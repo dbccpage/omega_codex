@@ -1,6 +1,6 @@
-import analysis.markov_type.CoefficientThresholdCount
-import analysis.markov_type.CoefficientQuotientGain
-import analysis.markov_type.GeometricThresholdPowerSum
+import Analysis.MarkovType.CoefficientThresholdCount
+import Analysis.MarkovType.CoefficientQuotientGain
+import Analysis.MarkovType.GeometricThresholdPowerSum
 
 namespace OAI
 

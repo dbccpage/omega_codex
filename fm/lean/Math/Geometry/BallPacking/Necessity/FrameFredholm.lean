@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.ball_packing.fredholm.FiniteExtensions
-import geometry.ball_packing.necessity.HolderCompactness
-import geometry.ball_packing.necessity.MarkedInverse
+import Geometry.BallPacking.Fredholm.FiniteExtensions
+import Geometry.BallPacking.Necessity.HolderCompactness
+import Geometry.BallPacking.Necessity.MarkedInverse
 
 namespace OAI
 

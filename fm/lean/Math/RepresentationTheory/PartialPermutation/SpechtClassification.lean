@@ -1,10 +1,10 @@
 import Mathlib
-import representation_theory.partial_permutation.Plancherel
-import representation_theory.partial_permutation.Equivalences
-import representation_theory.partial_permutation.SpechtDimension
-import representation_theory.partial_permutation.SpechtShapes
-import representation_theory.partial_permutation.ConjugacyCounts
-import representation_theory.partial_permutation.ClassCharacters
+import RepresentationTheory.PartialPermutation.Plancherel
+import RepresentationTheory.PartialPermutation.Equivalences
+import RepresentationTheory.PartialPermutation.SpechtDimension
+import RepresentationTheory.PartialPermutation.SpechtShapes
+import RepresentationTheory.PartialPermutation.ConjugacyCounts
+import RepresentationTheory.PartialPermutation.ClassCharacters
 
 namespace OAI
 

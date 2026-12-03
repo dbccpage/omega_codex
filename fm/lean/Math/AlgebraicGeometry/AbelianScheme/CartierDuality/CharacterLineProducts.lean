@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.TensorCanonicalDescent
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterDualPoints
+import AlgebraicGeometry.AbelianScheme.CartierDuality.TensorCanonicalDescent
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterDualPoints
 
 /-! # Character Line Products -/
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitState
-import optimization.linear_programming.lattice.ProjectionTable
+import Optimization.LinearProgramming.Lattice.BitState
+import Optimization.LinearProgramming.Lattice.ProjectionTable
 
 /-! Dense finite rational packets for the residual projector, including zero dimension. -/
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.MomentIndicators
+import NumberTheory.Jacobsthal.Probability.MomentIndicators
 
 namespace OAI
 

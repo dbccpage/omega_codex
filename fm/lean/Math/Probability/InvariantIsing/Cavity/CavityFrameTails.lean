@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityFrameMoments
+import Probability.InvariantIsing.Cavity.CavityFrameMoments
 
 namespace OAI
 

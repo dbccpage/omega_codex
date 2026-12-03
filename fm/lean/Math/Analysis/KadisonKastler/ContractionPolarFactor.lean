@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.HilbertDefect
+import Analysis.KadisonKastler.HilbertDefect
 
 namespace OAI
 

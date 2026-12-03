@@ -1,5 +1,5 @@
-import computability.integer_multiplication.strip.Index
-import computability.integer_multiplication.bits.Small
+import Computability.IntegerMultiplication.Strip.Index
+import Computability.IntegerMultiplication.Bits.Small
 
 namespace OAI
 namespace Computability

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaForcingSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaForcingSmooth
 
 namespace OAI
 

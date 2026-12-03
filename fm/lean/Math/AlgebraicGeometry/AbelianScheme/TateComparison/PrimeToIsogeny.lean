@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricIsogeny
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricIsogeny
 
 /-! # Prime To Isogeny -/
 

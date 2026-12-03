@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.RegularPairAvoidance
-import geometry.surface_immersion.geometry.EuclideanSurfaceImageNull
+import Geometry.SurfaceImmersion.Geometry.RegularPairAvoidance
+import Geometry.SurfaceImmersion.Geometry.EuclideanSurfaceImageNull
 
 namespace OAI
 

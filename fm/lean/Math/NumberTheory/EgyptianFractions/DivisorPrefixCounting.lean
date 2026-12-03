@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.TruncatedDivisors
+import NumberTheory.EgyptianFractions.TruncatedDivisors
 
 namespace OAI
 open scoped BigOperators

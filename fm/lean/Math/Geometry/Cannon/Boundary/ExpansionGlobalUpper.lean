@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.boundary.ImageAwayPuncture
+import Geometry.Cannon.Boundary.ImageAwayPuncture
 
 namespace OAI
 

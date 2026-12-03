@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.InverseAmplificationConjugation
+import NumberTheory.DirichletL.Hecke.InverseAmplificationConjugation
 
 namespace OAI
 

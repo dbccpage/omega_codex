@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.PlanarRefinement
-import combinatorics.chromatic.walls.NonpJoint
-import combinatorics.chromatic.graded_algebra.MutationCoordinates
+import Combinatorics.Chromatic.Walls.PlanarRefinement
+import Combinatorics.Chromatic.Walls.NonpJoint
+import Combinatorics.Chromatic.GradedAlgebra.MutationCoordinates
 
 namespace OAI
 

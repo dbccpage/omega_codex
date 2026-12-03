@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.HighShellCoefficientBounds
-import measure_theory.falconer.angular.InverseCircleArcLength
-import measure_theory.falconer.fourier.GraphKernelBounds
+import MeasureTheory.Falconer.Shells.HighShellCoefficientBounds
+import MeasureTheory.Falconer.Angular.InverseCircleArcLength
+import MeasureTheory.Falconer.Fourier.GraphKernelBounds
 
 namespace OAI
 

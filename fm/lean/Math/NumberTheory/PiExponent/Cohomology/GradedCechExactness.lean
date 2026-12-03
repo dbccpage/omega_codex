@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.cohomology.GradedCech
-import number_theory.pi_exponent.cohomology.GradedCechRecovery
-import number_theory.pi_exponent.polynomials.HomogeneousSubmoduleGrading
+import NumberTheory.PiExponent.Cohomology.GradedCech
+import NumberTheory.PiExponent.Cohomology.GradedCechRecovery
+import NumberTheory.PiExponent.Polynomials.HomogeneousSubmoduleGrading
 
 namespace OAI
 

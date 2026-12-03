@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedProfileState
+import Computability.BorderVNP.PackedInheritedProfileState
 
 /-! # Virtual singleton banks at newly inserted profile sites
 

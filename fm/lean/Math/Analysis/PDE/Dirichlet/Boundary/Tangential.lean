@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.boundary.Coercivity
+import Analysis.PDE.Dirichlet.Boundary.Coercivity
 
 open Filter
 open scoped Topology

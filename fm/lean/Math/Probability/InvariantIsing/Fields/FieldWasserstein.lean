@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticFieldExtension
+import Probability.InvariantIsing.Magnetic.MagneticFieldExtension
 import Mathlib.MeasureTheory.Measure.Prod
 
 namespace OAI

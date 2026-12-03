@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeSubspaceFreeModel
+import Combinatorics.Progressions.Estimates.NativeSubspaceFreeModel
 
 namespace OAI
 

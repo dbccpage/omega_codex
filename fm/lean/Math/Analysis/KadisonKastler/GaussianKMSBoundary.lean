@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.GaussianStateAnalytic
-import analysis.kadison_kastler.GaussianStateCovariance
-import analysis.kadison_kastler.StripBoundaryUniqueness
-import analysis.kadison_kastler.ModularStateAction
+import Analysis.KadisonKastler.GaussianStateAnalytic
+import Analysis.KadisonKastler.GaussianStateCovariance
+import Analysis.KadisonKastler.StripBoundaryUniqueness
+import Analysis.KadisonKastler.ModularStateAction
 
 namespace OAI
 

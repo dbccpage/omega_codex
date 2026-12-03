@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalReachedSparseInputs
+import Computability.BorderVNP.DiagonalReachedSparseInputs
 
 /-! # The actual signed sparse task launcher at a returning native prefix -/
 

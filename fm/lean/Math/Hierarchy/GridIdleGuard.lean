@@ -1,5 +1,5 @@
-import hierarchy.GridSelectorPadding
-import hierarchy.ProtocolRAMScan
+import Hierarchy.GridSelectorPadding
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # Checking every bit after the identity flag on the installed selector -/

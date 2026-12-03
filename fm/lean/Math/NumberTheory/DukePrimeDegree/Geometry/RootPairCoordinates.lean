@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.CentralizerWeights
+import NumberTheory.DukePrimeDegree.Dynamics.CentralizerWeights
 
 namespace OAI
 

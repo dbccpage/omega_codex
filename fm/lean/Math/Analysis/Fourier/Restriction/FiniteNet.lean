@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.Coloring
+import Analysis.Fourier.Restriction.Coloring
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Finset.Powerset
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousCompactLocalEstimate
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearizedCommutator
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCompactLocalEstimate
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearizedCommutator
 
 namespace OAI
 

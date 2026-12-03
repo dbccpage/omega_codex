@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixBilinear
+import Analysis.FreeEntropy.MatrixBilinear
 
 namespace OAI
 

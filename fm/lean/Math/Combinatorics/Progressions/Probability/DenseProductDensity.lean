@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.DenseProductApproximation
+import Combinatorics.Progressions.Estimates.DenseProductApproximation
 
 namespace OAI
 

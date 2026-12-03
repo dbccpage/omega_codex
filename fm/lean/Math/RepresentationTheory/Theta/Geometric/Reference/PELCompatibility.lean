@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.reference.PoincareDetection
-import representation_theory.theta.geometric.intrinsic.PoincareDual
-import representation_theory.theta.geometric.reference.PELFamily
-import algebraic_geometry.abelian_scheme.tate_comparison.PELModuli
+import RepresentationTheory.Theta.Geometric.Reference.PoincareDetection
+import RepresentationTheory.Theta.Geometric.Intrinsic.PoincareDual
+import RepresentationTheory.Theta.Geometric.Reference.PELFamily
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELModuli
 
 /-! # PEL Compatibility -/
 

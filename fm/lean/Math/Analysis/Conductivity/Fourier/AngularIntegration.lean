@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.fourier.AngularNormalTrace
+import Analysis.Conductivity.Fourier.AngularNormalTrace
 
 namespace OAI
 

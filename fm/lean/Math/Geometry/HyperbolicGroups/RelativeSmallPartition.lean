@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkClasses
-import geometry.hyperbolic_groups.RelativeDegree
-import geometry.hyperbolic_groups.RelativePartitionEstimate
-import geometry.hyperbolic_groups.PlanarFacePartition
+import Geometry.HyperbolicGroups.WalkClasses
+import Geometry.HyperbolicGroups.RelativeDegree
+import Geometry.HyperbolicGroups.RelativePartitionEstimate
+import Geometry.HyperbolicGroups.PlanarFacePartition
 
 namespace OAI
 

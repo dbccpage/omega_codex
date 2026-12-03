@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.FragmentSlots
-import geometry.hyperbolic_groups.RelativeFanLink
+import Geometry.HyperbolicGroups.FragmentSlots
+import Geometry.HyperbolicGroups.RelativeFanLink
 
 namespace OAI
 

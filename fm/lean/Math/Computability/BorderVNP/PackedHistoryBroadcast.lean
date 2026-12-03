@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryOuter
+import Computability.BorderVNP.PackedHistoryOuter
 
 /-! # Actual reserved broadcast positions for the adaptive profile history
 

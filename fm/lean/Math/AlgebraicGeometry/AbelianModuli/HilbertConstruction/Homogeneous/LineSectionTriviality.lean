@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.LineMultiplication
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.SectionFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.InverseSectionFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.LineMultiplication
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.SectionFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.InverseSectionFrames
 
 /-! # Line Section Triviality -/
 

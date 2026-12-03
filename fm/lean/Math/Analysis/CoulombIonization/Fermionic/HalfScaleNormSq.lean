@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.FourierMomentGradient
-import analysis.coulomb_ionization.localization.TensorRightSpinVectorAe
+import Analysis.CoulombIonization.FormDomain.FourierMomentGradient
+import Analysis.CoulombIonization.Localization.TensorRightSpinVectorAe
 
 namespace OAI
 

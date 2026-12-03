@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.interior.JetHolder
-import analysis.pde.schauder.calculus.schauder.UniformCutoff
+import Analysis.PDE.Schauder.Calculus.Interior.JetHolder
+import Analysis.PDE.Schauder.Calculus.Schauder.UniformCutoff
 
 open Set
 open scoped Matrix.Norms.Elementwise

@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.MatrixCompression
-import geometry.borsuk.matrix_geometry.SymmetricEntries
-import geometry.borsuk.matrix_geometry.FibreContinuity
-import geometry.borsuk.projectors.CoordinateSum
-import geometry.borsuk.projectors.FiniteSmoothSliceMissesBounded
+import Geometry.Borsuk.MatrixGeometry.MatrixCompression
+import Geometry.Borsuk.MatrixGeometry.SymmetricEntries
+import Geometry.Borsuk.MatrixGeometry.FibreContinuity
+import Geometry.Borsuk.Projectors.CoordinateSum
+import Geometry.Borsuk.Projectors.FiniteSmoothSliceMissesBounded
 
 namespace OAI
 

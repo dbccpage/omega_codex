@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorSnapshotFields
-import hierarchy.DescentExteriorSnapshotSeed
-import hierarchy.DescentNamedFrozenRoster
+import Hierarchy.DescentExteriorSnapshotFields
+import Hierarchy.DescentExteriorSnapshotSeed
+import Hierarchy.DescentNamedFrozenRoster
 
 namespace OAI
 /-! A real immutable seed page and dated native snapshots feed the terminal frozen roster. -/

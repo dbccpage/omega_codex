@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideLeafBanks
-import hierarchy.TaggedWidePurchaseTransport
-import hierarchy.TaggedWidePhysical
+import Hierarchy.TaggedWideLeafBanks
+import Hierarchy.TaggedWidePurchaseTransport
+import Hierarchy.TaggedWidePhysical
 
 namespace OAI
 /-! # Install the two purchased networks at their original numbered ports -/

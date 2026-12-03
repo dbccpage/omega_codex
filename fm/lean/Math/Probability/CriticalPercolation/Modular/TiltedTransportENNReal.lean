@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.modular.ModularClusterMass
-import probability.critical_percolation.graph_geometry.OrbitRepresentatives
-import probability.critical_percolation.modular.TiltedMassTransport
+import Probability.CriticalPercolation.Modular.ModularClusterMass
+import Probability.CriticalPercolation.GraphGeometry.OrbitRepresentatives
+import Probability.CriticalPercolation.Modular.TiltedMassTransport
 
 namespace OAI
 

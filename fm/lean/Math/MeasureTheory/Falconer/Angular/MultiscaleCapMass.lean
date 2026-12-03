@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.CapDensityCharge
-import measure_theory.falconer.measures.FiniteMassMultiplication
+import MeasureTheory.Falconer.Angular.CapDensityCharge
+import MeasureTheory.Falconer.Measures.FiniteMassMultiplication
 
 namespace OAI
 

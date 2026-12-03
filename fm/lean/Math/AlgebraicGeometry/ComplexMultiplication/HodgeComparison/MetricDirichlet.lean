@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.Metric
-import algebraic_geometry.complex_multiplication.hodge_comparison.EllipticExtension
-import algebraic_geometry.complex_multiplication.hodge_comparison.GradientSupport
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Metric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.EllipticExtension
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GradientSupport
 
 /-! # Metric Dirichlet -/
 

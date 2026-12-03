@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.StarMean
-import geometry.hyperbolic_groups.WordPictureFold
-import geometry.hyperbolic_groups.IndexedWordPicture
+import Geometry.HyperbolicGroups.StarMean
+import Geometry.HyperbolicGroups.WordPictureFold
+import Geometry.HyperbolicGroups.IndexedWordPicture
 
 namespace OAI
 

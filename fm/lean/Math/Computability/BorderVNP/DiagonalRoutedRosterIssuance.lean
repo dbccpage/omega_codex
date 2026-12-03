@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTypedRosterIssuance
-import computability.border_vnp.DiagonalIssuerRouteDomain
-import computability.border_vnp.DiagonalSparsePlacementEvidence
+import Computability.BorderVNP.DiagonalTypedRosterIssuance
+import Computability.BorderVNP.DiagonalIssuerRouteDomain
+import Computability.BorderVNP.DiagonalSparsePlacementEvidence
 
 /-! # Issuing at the actual decoder of the selected original roster -/
 

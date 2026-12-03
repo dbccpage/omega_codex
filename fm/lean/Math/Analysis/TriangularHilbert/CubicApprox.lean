@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.CyclicCompact
+import Analysis.TriangularHilbert.CyclicCompact
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.Multilinear
-import algebraic_geometry.complex_multiplication.SignSwitch
+import Analysis.HodgeTheory.Decomposition.Multilinear
+import AlgebraicGeometry.ComplexMultiplication.SignSwitch
 import Mathlib.LinearAlgebra.Alternating.Basic
 
 /-! # Pointwise -/

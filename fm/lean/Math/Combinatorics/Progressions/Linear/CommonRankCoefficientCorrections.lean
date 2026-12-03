@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.RankOrbitCoefficientCorrections
+import Combinatorics.Progressions.Linear.RankOrbitCoefficientCorrections
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceCursorSeedTag
-import three_flat.diagonal.TraceSelectedArenas
-import three_flat.ram.HistorySelectedFamily
-import three_flat.ram.TickLedgerTerminal
+import ThreeFlat.Diagonal.TraceCursorSeedTag
+import ThreeFlat.Diagonal.TraceSelectedArenas
+import ThreeFlat.RAM.HistorySelectedFamily
+import ThreeFlat.RAM.TickLedgerTerminal
 
 namespace OAI
 /-! # The physical seed cursor and its grouped endpoint headers after the native bump -/

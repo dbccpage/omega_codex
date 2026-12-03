@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference_smooth.CanonicalConstants
-import algebraic_geometry.complex_multiplication.SheafAnyHomology
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.CanonicalConstants
+import AlgebraicGeometry.ComplexMultiplication.SheafAnyHomology
 
 /-! # Augmentation -/
 

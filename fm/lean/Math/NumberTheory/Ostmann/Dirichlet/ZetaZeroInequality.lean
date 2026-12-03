@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.harmonic.CharacterPositivity
-import number_theory.ostmann.dirichlet.LogDerivativeRight
-import number_theory.ostmann.dirichlet.ZetaZeroPenalty
+import NumberTheory.Jacobsthal.Harmonic.CharacterPositivity
+import NumberTheory.Ostmann.Dirichlet.LogDerivativeRight
+import NumberTheory.Ostmann.Dirichlet.ZetaZeroPenalty
 
 namespace OAI
 

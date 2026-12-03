@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.ActionBaseChangeComparison
-import algebraic_geometry.pel_moduli.integral_model.integral.ActionFunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.ActionBaseChangeComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ActionFunctor
 
 /-! # Integral Action Base Change -/
 

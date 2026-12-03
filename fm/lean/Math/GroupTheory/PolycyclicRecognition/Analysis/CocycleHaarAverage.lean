@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.UnitaryCocycle
+import GroupTheory.PolycyclicRecognition.Algebra.UnitaryCocycle
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.Function.LocallyIntegrable

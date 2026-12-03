@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.SmallPrimeDivisors
+import NumberTheory.EgyptianFractions.SmallPrimeDivisors
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.CommutingSymmetricWeights
+import NumberTheory.ArithmeticGroups.Lattices.CommutingSymmetricWeights
 
 /-! # Invariant Form Weight Pairing -/
 

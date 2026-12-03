@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.separator.CenteredPartition
-import combinatorics.polynomial_vacuum.separator.Degree
+import Combinatorics.PolynomialVacuum.Separator.CenteredPartition
+import Combinatorics.PolynomialVacuum.Separator.Degree
 
 namespace OAI
 

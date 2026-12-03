@@ -1,4 +1,4 @@
-import geometry.doubling_hilbert.Derivatives
+import Geometry.DoublingHilbert.Derivatives
 
 namespace OAI
 

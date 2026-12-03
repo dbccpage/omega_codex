@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureEuler
-import geometry.hyperbolic_groups.PictureMirror
-import geometry.hyperbolic_groups.WordDisk
-import geometry.hyperbolic_groups.BoundaryList
+import Geometry.HyperbolicGroups.PictureEuler
+import Geometry.HyperbolicGroups.PictureMirror
+import Geometry.HyperbolicGroups.WordDisk
+import Geometry.HyperbolicGroups.BoundaryList
 
 namespace OAI
 

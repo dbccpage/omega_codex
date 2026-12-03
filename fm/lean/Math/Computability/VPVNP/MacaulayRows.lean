@@ -1,4 +1,4 @@
-import computability.vpvnp.RadicalCertificate
+import Computability.VPVNP.RadicalCertificate
 import Mathlib.LinearAlgebra.Matrix.Defs
 import Mathlib.RingTheory.MvPolynomial.Basic
 

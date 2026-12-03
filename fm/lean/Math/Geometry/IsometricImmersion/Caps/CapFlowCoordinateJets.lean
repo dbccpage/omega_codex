@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.flows.FlowLowBounds
-import geometry.isometric_immersion.flows.FlowTransport
-import geometry.isometric_immersion.calculus.CoordinateJetBounds
+import Geometry.IsometricImmersion.Flows.FlowLowBounds
+import Geometry.IsometricImmersion.Flows.FlowTransport
+import Geometry.IsometricImmersion.Calculus.CoordinateJetBounds
 
 namespace OAI
 

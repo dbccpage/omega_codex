@@ -1,5 +1,5 @@
-import probability.posterior_replicas.gaussian.GaussianSmallBall
-import probability.posterior_replicas.geometry.AffineMoments
+import Probability.PosteriorReplicas.Gaussian.GaussianSmallBall
+import Probability.PosteriorReplicas.Geometry.AffineMoments
 
 namespace OAI
 

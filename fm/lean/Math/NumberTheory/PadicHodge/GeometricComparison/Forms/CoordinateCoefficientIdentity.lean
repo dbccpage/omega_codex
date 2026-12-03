@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.DeRhamGlobalId
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamGlobalId
 
 /-! # Coordinate Coefficient Identity -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.FaceUpdateSelf
+import Computability.MinUncut.Estimates.FaceUpdateSelf
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.transport.QuadraticCostIncrement
-import geometry.weak_hessian.transport.VariationQuotient
+import Geometry.WeakHessian.Transport.QuadraticCostIncrement
+import Geometry.WeakHessian.Transport.VariationQuotient
 
 namespace OAI
 

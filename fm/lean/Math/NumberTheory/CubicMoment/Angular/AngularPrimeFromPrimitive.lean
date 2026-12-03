@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimitiveAngularPrimeEstimate
-import number_theory.cubic_moment.estimates.PrimeConductorComparison
+import NumberTheory.CubicMoment.Estimates.PrimitiveAngularPrimeEstimate
+import NumberTheory.CubicMoment.Estimates.PrimeConductorComparison
 
 namespace OAI
 

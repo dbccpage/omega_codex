@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.RotationMeasurable
-import analysis.irrational_rotation.spectral.FieldResolventTransport
+import Analysis.IrrationalRotation.Rotation.RotationMeasurable
+import Analysis.IrrationalRotation.Spectral.FieldResolventTransport
 
 namespace OAI
 

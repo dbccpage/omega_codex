@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.rooted.TreeMarginalBounds
-import combinatorics.contingency_tables.rooted.TreeFeasibleMass
-import combinatorics.contingency_tables.counting.CompanionPhysicalNormalizer
-import combinatorics.contingency_tables.rooted.TreeExteriorPositions
+import Combinatorics.ContingencyTables.Rooted.TreeMarginalBounds
+import Combinatorics.ContingencyTables.Rooted.TreeFeasibleMass
+import Combinatorics.ContingencyTables.Counting.CompanionPhysicalNormalizer
+import Combinatorics.ContingencyTables.Rooted.TreeExteriorPositions
 
 namespace OAI
 

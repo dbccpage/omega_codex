@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.ExactNormalizationComparison
-import geometry.rcd.sobolev.HarmonicGradientInput
-import geometry.rcd.metric.InwardLocality
+import Geometry.RCD.Coordinates.ExactNormalizationComparison
+import Geometry.RCD.Sobolev.HarmonicGradientInput
+import Geometry.RCD.Metric.InwardLocality
 
 namespace OAI
 

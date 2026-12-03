@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.GaussCoordinates
-import analysis.affine_bernstein.TubeDensityVariation
+import Analysis.AffineBernstein.GaussCoordinates
+import Analysis.AffineBernstein.TubeDensityVariation
 
 namespace OAI
 

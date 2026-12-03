@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatKernelRows
-import geometry.rcd.coordinates.WeightedBilinearMeasure
+import Geometry.RCD.Heat.HeatKernelRows
+import Geometry.RCD.Coordinates.WeightedBilinearMeasure
 
 namespace OAI
 

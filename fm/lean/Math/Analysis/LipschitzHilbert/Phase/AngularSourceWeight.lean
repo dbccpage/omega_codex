@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.AngularAnalyticWeight
-import analysis.lipschitz_hilbert.phase.AngularStopping
-import analysis.lipschitz_hilbert.trees.HierarchyWeights
+import Analysis.LipschitzHilbert.Phase.AngularAnalyticWeight
+import Analysis.LipschitzHilbert.Phase.AngularStopping
+import Analysis.LipschitzHilbert.Trees.HierarchyWeights
 
 namespace OAI
 

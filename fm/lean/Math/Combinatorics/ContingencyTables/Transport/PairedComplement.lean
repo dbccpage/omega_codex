@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.DegreeCompletion
+import Combinatorics.ContingencyTables.Transport.DegreeCompletion
 
 namespace OAI
 

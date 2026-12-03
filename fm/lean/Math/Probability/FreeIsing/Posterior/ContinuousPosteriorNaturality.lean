@@ -1,5 +1,5 @@
-import probability.free_ising.factors.ContinuousRecovery
-import probability.free_ising.posterior.ArrayPosteriorStationarity
+import Probability.FreeIsing.Factors.ContinuousRecovery
+import Probability.FreeIsing.Posterior.ArrayPosteriorStationarity
 
 namespace OAI
 

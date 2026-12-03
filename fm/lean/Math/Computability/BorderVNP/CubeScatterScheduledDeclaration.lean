@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterTransmissionPayload
+import Computability.BorderVNP.CubeScatterTransmissionPayload
 
 /-! # Reading the physical shared writer's declaration after the native owner schedule -/
 

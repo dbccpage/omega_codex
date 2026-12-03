@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.RowErasure
-import computability.max_cut.games.KMSBasisComparisonNeighborsFiberFunctional
+import Computability.MaxCut.Games.RowErasure
+import Computability.MaxCut.Games.KMSBasisComparisonNeighborsFiberFunctional
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.LocalKernelPolynomial
-import number_theory.ostmann.supply.TensorModePairing
+import NumberTheory.Ostmann.Supply.LocalKernelPolynomial
+import NumberTheory.Ostmann.Supply.TensorModePairing
 
 namespace OAI
 

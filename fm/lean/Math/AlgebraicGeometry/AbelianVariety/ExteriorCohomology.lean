@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.GeometricCup
-import algebraic_geometry.abelian_variety.HodgeAssembly
+import AlgebraicGeometry.AbelianVariety.GeometricCup
+import AlgebraicGeometry.AbelianVariety.HodgeAssembly
 
 /-! # Exterior Cohomology -/
 

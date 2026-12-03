@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.traces.FaithfulTrace
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Traces.FaithfulTrace
 
 namespace OAI
 

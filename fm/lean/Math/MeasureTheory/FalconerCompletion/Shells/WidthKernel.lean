@@ -1,9 +1,9 @@
 import Mathlib
-import measure_theory.falconer.fourier.BinKernel
-import measure_theory.falconer.fourier.DistanceBandKernelBound
-import measure_theory.falconer.geometry.BinEstimates
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.estimates.MinimalMaskNestedSupport
+import MeasureTheory.Falconer.Fourier.BinKernel
+import MeasureTheory.Falconer.Fourier.DistanceBandKernelBound
+import MeasureTheory.Falconer.Geometry.BinEstimates
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Estimates.MinimalMaskNestedSupport
 
 namespace OAI
 

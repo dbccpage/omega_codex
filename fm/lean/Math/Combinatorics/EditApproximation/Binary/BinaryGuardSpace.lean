@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryPrefixSpace
-import combinatorics.edit_approximation.binary.BinaryWideSpace
-import combinatorics.edit_approximation.binary.BinaryCutReads
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryPrefixSpace
+import Combinatorics.EditApproximation.Binary.BinaryWideSpace
+import Combinatorics.EditApproximation.Binary.BinaryCutReads
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

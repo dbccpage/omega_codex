@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMScan
-import three_flat.diagonal.MotifHistogram
+import Hierarchy.ProtocolRAMScan
+import ThreeFlat.Diagonal.MotifHistogram
 
 namespace OAI
 /-! # Native histogram admission and installed-width calculation -/

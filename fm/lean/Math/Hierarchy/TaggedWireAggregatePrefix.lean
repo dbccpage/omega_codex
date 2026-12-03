@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireNamedPlaces
+import Hierarchy.TaggedWireNamedPlaces
 
 namespace OAI
 /-! # Offset of an original physical row on a shared chord -/

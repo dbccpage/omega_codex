@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.GeneratedVonNeumann
+import Analysis.IrrationalRotation.Model.GeneratedVonNeumann
 
 namespace OAI
 

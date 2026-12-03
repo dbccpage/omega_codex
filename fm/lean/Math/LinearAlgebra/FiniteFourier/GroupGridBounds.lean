@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.Bounds
-import linear_algebra.finite_fourier.GridUpperStatement
-import linear_algebra.finite_fourier.GroupGrid
+import LinearAlgebra.FiniteFourier.Bounds
+import LinearAlgebra.FiniteFourier.GridUpperStatement
+import LinearAlgebra.FiniteFourier.GroupGrid
 
 /-! # Specialization of the geometric grid upper estimate to character transforms -/
 

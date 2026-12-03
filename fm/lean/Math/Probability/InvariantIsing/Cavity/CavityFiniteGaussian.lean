@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityFrameLimit
+import Probability.InvariantIsing.Cavity.CavityFrameLimit
 
 namespace OAI
 

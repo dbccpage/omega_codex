@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.ChartPullback
-import algebraic_geometry.hilbert_scheme.presentations.FieldPointOpenLift
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.ChartPullback
+import AlgebraicGeometry.HilbertScheme.Presentations.FieldPointOpenLift
 
 /-! # Field Chart Lift -/
 

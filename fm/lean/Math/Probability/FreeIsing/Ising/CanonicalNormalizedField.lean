@@ -1,10 +1,10 @@
-import probability.free_ising.brownian.ArbitraryHorizon
-import probability.free_ising.ising.CanonicalClippedWeight
-import probability.free_ising.ising.CanonicalDriftRegularity
-import probability.free_ising.ising.CanonicalIntegralRepresentation
-import probability.free_ising.ising.CanonicalResponseIntegrals
-import probability.free_ising.martingales.StoppedIdentityExhaustion
-import probability.free_ising.martingales.StoppedRowNormalization
+import Probability.FreeIsing.Brownian.ArbitraryHorizon
+import Probability.FreeIsing.Ising.CanonicalClippedWeight
+import Probability.FreeIsing.Ising.CanonicalDriftRegularity
+import Probability.FreeIsing.Ising.CanonicalIntegralRepresentation
+import Probability.FreeIsing.Ising.CanonicalResponseIntegrals
+import Probability.FreeIsing.Martingales.StoppedIdentityExhaustion
+import Probability.FreeIsing.Martingales.StoppedRowNormalization
 
 namespace OAI
 

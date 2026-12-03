@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchAny
-import hierarchy.DescentPackedMatchFuture
+import Hierarchy.DescentPackedMatchAny
+import Hierarchy.DescentPackedMatchFuture
 
 namespace OAI
 /-! # A two-sided frame for the original prepared matcher on arbitrary words -/

@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMTurnChart
-import hierarchy.ProtocolRAMTurnOrder
-import hierarchy.ProtocolRAMCoreRouteOrder
-import hierarchy.TaggedWireRoleIndices
+import Hierarchy.ProtocolRAMTurnChart
+import Hierarchy.ProtocolRAMTurnOrder
+import Hierarchy.ProtocolRAMCoreRouteOrder
+import Hierarchy.TaggedWireRoleIndices
 
 namespace OAI
 /-! # The concrete chronological turn ROM is independent of all route choices -/

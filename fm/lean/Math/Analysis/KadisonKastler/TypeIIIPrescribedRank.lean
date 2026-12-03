@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TypeIIISpectralMatrix
+import Analysis.KadisonKastler.TypeIIISpectralMatrix
 
 namespace OAI
 

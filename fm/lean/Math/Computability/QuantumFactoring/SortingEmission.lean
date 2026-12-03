@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.FactorVerifierEmission
+import Computability.QuantumFactoring.FactorVerifierEmission
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowSlotScales
-import number_theory.dirichlet_l.detector.RayPoolGood
+import NumberTheory.DirichletL.Detector.LowSlotScales
+import NumberTheory.DirichletL.Detector.RayPoolGood
 
 namespace OAI
 

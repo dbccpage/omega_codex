@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstRapidPhysicalTail
+import NumberTheory.DirichletL.Descent.FirstRapidPhysicalTail
 
 namespace OAI
 

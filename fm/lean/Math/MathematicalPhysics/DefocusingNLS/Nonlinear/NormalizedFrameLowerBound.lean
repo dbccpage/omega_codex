@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphReconstruction
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphReconstruction
 
 namespace OAI
 

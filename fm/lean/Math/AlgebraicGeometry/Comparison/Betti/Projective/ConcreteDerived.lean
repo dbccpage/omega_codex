@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.ConcreteImage
-import algebraic_geometry.comparison.betti.ReferenceDerivedNormalization
+import AlgebraicGeometry.Comparison.Betti.Projective.ConcreteImage
+import AlgebraicGeometry.Comparison.Betti.ReferenceDerivedNormalization
 
 /-! # Concrete Derived -/
 

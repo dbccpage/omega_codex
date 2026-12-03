@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.BoxCompletion
-import combinatorics.contingency_tables.transport.IntegerLaw
+import Combinatorics.ContingencyTables.Transport.BoxCompletion
+import Combinatorics.ContingencyTables.Transport.IntegerLaw
 
 namespace OAI
 

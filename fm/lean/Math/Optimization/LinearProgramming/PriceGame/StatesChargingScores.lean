@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.TrialExecutionAssemble
-import optimization.linear_programming.price_game.ChargingTrial
+import Optimization.LinearProgramming.PriceGame.TrialExecutionAssemble
+import Optimization.LinearProgramming.PriceGame.ChargingTrial
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! The means read from the two groups of an executed schedule are the means

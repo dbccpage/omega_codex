@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.RegionLower
-import number_theory.totient_asymptotic.SimplexShell
+import NumberTheory.TotientAsymptotic.RegionLower
+import NumberTheory.TotientAsymptotic.SimplexShell
 
 namespace OAI
 

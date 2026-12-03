@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.HorizontalCoordinateBounds
+import Combinatorics.Progressions.Geometry.HorizontalCoordinateBounds
 
 namespace OAI
 

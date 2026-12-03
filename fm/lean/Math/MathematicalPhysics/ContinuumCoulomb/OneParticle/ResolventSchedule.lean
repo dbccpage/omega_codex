@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalHeatBox
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalHeatBox
 
 namespace OAI
 

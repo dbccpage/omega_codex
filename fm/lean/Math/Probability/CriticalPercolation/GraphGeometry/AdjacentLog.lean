@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.criticality.MinimalPair
-import probability.critical_percolation.criticality.WitnessEvents
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Criticality.MinimalPair
+import Probability.CriticalPercolation.Criticality.WitnessEvents
 
 namespace OAI
 

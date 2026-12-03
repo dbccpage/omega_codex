@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumListScheduleWeights
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathIteratedBound
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListScheduleWeights
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathIteratedBound
 
 namespace OAI
 

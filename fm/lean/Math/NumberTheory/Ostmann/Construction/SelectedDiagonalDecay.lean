@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.ScaleReserves
-import number_theory.ostmann.construction.SelectedDiagonalReduction
+import NumberTheory.Ostmann.Conclusion.ScaleReserves
+import NumberTheory.Ostmann.Construction.SelectedDiagonalReduction
 
 namespace OAI
 

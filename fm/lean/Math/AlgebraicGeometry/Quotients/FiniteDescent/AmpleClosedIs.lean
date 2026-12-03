@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.AmpleFiberEq
-import algebraic_geometry.quotients.finite_descent.ReducedClosedIs
+import AlgebraicGeometry.Quotients.FiniteDescent.AmpleFiberEq
+import AlgebraicGeometry.Quotients.FiniteDescent.ReducedClosedIs
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 

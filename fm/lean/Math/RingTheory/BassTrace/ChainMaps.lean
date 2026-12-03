@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.FundamentalChains
+import RingTheory.BassTrace.FundamentalChains
 
 namespace OAI
 

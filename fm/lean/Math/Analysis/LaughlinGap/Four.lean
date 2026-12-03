@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.FourAveraging
-import analysis.laughlin_gap.RealSpinSquare
+import Analysis.LaughlinGap.FourAveraging
+import Analysis.LaughlinGap.RealSpinSquare
 
 namespace OAI
 

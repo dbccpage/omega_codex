@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.NetworkDecomposition
-import combinatorics.polynomial_vacuum.cylinder.NetworkFromFlow
+import Combinatorics.PolynomialVacuum.Cylinder.NetworkDecomposition
+import Combinatorics.PolynomialVacuum.Cylinder.NetworkFromFlow
 
 namespace OAI
 

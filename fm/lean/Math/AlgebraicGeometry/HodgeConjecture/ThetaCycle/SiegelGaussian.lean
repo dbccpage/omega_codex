@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.GaussianSchwartz
-import representation_theory.theta.PoissonAutomorphyGaussianPoisson
+import RepresentationTheory.Theta.Adelic.GaussianSchwartz
+import RepresentationTheory.Theta.PoissonAutomorphyGaussianPoisson
 
 /-! # Siegel Gaussian -/
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.closed.PrincipalRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Closed.PrincipalRefinement
 
 /-! # Common Reduction Principal Neighborhood -/
 

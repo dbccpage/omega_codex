@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.ArcCoefficientIdentity
+import NumberTheory.JointDickman.Counting.ArcCoefficientIdentity
 
 namespace OAI
 

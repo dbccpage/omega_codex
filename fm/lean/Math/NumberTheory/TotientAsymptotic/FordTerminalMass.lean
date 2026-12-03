@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.FordTerminalConditions
-import number_theory.totient_asymptotic.TerminalLogBudget
-import number_theory.totient_asymptotic.SmoothTerminalBound
+import NumberTheory.TotientAsymptotic.FordTerminalConditions
+import NumberTheory.TotientAsymptotic.TerminalLogBudget
+import NumberTheory.TotientAsymptotic.SmoothTerminalBound
 
 namespace OAI
 

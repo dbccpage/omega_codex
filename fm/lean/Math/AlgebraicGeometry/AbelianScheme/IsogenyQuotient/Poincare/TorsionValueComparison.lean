@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.TorsionSymmetryRatio
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.BundleValueFormula
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.TorsionSymmetryRatio
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.BundleValueFormula
 
 /-! # Torsion Value Comparison -/
 

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.character.Existence
-import linear_algebra.matrix_multiplication.auxiliary_separation.arithmetic.CharacterRounding
-import linear_algebra.matrix_multiplication.auxiliary_separation.polynomial.Inequalities
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Character.Existence
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Arithmetic.CharacterRounding
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Polynomial.Inequalities
 
 namespace OAI
 

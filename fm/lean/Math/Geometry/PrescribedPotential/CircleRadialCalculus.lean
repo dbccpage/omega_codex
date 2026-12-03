@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.CircleSubmeanCalculus
+import Geometry.PrescribedPotential.CircleSubmeanCalculus
 
 namespace OAI
 

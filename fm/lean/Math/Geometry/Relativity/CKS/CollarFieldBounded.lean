@@ -1,6 +1,6 @@
-import geometry.relativity.cks.CollarRawDEC
-import geometry.relativity.cks.CollarFieldJets
-import geometry.relativity.cks.CKSCollarExpansion
+import Geometry.Relativity.CKS.CollarRawDEC
+import Geometry.Relativity.CKS.CollarFieldJets
+import Geometry.Relativity.CKS.CKSCollarExpansion
 
 namespace OAI
 

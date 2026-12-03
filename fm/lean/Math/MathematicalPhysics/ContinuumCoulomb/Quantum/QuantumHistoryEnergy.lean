@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistory
-import mathematical_physics.continuum_coulomb.quantum.QuantumInputProjection
-import mathematical_physics.continuum_coulomb.quantum.ClockWeightedBound
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistory
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumInputProjection
+import MathematicalPhysics.ContinuumCoulomb.Quantum.ClockWeightedBound
 
 namespace OAI
 

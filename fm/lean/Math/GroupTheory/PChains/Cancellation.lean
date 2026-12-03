@@ -1,6 +1,6 @@
-import group_theory.p_chains.Basic
-import group_theory.p_chains.FinsetCancellation
-import combinatorics.order.StrictChains
+import GroupTheory.PChains.Basic
+import GroupTheory.PChains.FinsetCancellation
+import Combinatorics.Order.StrictChains
 
 namespace OAI
 

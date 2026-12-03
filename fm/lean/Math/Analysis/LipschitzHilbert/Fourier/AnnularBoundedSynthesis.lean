@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.BoundedProjectedOutput
-import analysis.lipschitz_hilbert.packets.AnnularEnlargedFrame
+import Analysis.LipschitzHilbert.Estimates.BoundedProjectedOutput
+import Analysis.LipschitzHilbert.Packets.AnnularEnlargedFrame
 
 namespace OAI
 

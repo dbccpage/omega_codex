@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageCompactWindow
+import Hierarchy.ProbeStageCompactWindow
 
 namespace OAI
 /-! # The six native directory reads with a fixed staging row -/

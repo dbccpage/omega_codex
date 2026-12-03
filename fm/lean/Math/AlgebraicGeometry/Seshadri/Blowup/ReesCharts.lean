@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.CartierModule
-import algebraic_geometry.seshadri.blowup.ReesAlgebra
+import AlgebraicGeometry.Seshadri.Sheaves.CartierModule
+import AlgebraicGeometry.Seshadri.Blowup.ReesAlgebra
 
 namespace OAI
 

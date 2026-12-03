@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.TargetEmbedding
+import Combinatorics.Chromatic.Shuffle.TargetEmbedding
 
 namespace OAI
 

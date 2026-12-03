@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.SpectralGrid
+import Analysis.PureInfiniteness.SpectralGrid
 
 namespace OAI
 

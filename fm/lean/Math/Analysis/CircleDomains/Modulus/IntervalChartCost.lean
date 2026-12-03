@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.FiniteCostChartPaths
-import analysis.circle_domains.sobolev.LipschitzMappedCost
+import Analysis.CircleDomains.Modulus.FiniteCostChartPaths
+import Analysis.CircleDomains.Sobolev.LipschitzMappedCost
 
 namespace OAI
 

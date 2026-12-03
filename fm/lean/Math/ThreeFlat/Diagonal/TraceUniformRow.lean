@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceUniformAddress
-import three_flat.diagonal.TraceUniformEntry
-import three_flat.diagonal.TraceUniformCircuit
-import three_flat.diagonal.TraceRowPackets
+import ThreeFlat.Diagonal.TraceUniformAddress
+import ThreeFlat.Diagonal.TraceUniformEntry
+import ThreeFlat.Diagonal.TraceUniformCircuit
+import ThreeFlat.Diagonal.TraceRowPackets
 
 namespace OAI
 /-! # A single row verifier with no instruction contents built into its gates -/

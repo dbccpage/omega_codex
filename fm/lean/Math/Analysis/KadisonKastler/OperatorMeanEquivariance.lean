@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedFieldTomiyama
-import analysis.kadison_kastler.WeakFieldPullback
+import Analysis.KadisonKastler.PublishedFieldTomiyama
+import Analysis.KadisonKastler.WeakFieldPullback
 
 namespace OAI
 

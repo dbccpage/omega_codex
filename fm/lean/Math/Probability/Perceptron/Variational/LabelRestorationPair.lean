@@ -1,8 +1,8 @@
 import Mathlib
-import probability.perceptron.variational.LabelValue
-import probability.perceptron.variational.LabelRestorationMoments
-import probability.perceptron.variational.BoundedLeafRestoration
-import probability.perceptron.interpolation.TripleGaussianReplica
+import Probability.Perceptron.Variational.LabelValue
+import Probability.Perceptron.Variational.LabelRestorationMoments
+import Probability.Perceptron.Variational.BoundedLeafRestoration
+import Probability.Perceptron.Interpolation.TripleGaussianReplica
 
 namespace OAI
 

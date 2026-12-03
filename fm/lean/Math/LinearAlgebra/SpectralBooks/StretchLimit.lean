@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.PermutationCover
+import LinearAlgebra.SpectralBooks.PermutationCover
 import Mathlib.Tactic
 
 /-! # Passing to the limit in the permutation stretch

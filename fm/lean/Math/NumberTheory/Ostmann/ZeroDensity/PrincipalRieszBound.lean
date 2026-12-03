@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.PrincipalRieszRectangle
-import number_theory.ostmann.zero_density.ZetaAbsoluteRightBound
-import number_theory.ostmann.zero_density.RieszResidueTruncation
+import NumberTheory.Ostmann.ZeroDensity.PrincipalRieszRectangle
+import NumberTheory.Ostmann.ZeroDensity.ZetaAbsoluteRightBound
+import NumberTheory.Ostmann.ZeroDensity.RieszResidueTruncation
 
 namespace OAI
 

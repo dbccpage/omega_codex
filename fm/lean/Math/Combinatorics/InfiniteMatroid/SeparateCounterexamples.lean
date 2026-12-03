@@ -1,6 +1,6 @@
-import combinatorics.infinite_matroid.CoveringReduction
-import combinatorics.infinite_matroid.PairDuality
-import combinatorics.infinite_matroid.Main
+import Combinatorics.InfiniteMatroid.CoveringReduction
+import Combinatorics.InfiniteMatroid.PairDuality
+import Combinatorics.InfiniteMatroid.Main
 
 namespace OAI
 

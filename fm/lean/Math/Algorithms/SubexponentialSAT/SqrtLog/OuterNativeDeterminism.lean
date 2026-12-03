@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SparsifyIntegrity
-import algorithms.subexponential_sat.SubexpSetupBoundSpec
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SparsifyIntegrity
+import Algorithms.SubexponentialSAT.SubexpSetupBoundSpec
 
 namespace OAI.Algorithms
 

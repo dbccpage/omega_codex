@@ -1,5 +1,5 @@
-import combinatorics.sunflower.Rules
-import combinatorics.sunflower.placement.Sites
+import Combinatorics.Sunflower.Rules
+import Combinatorics.Sunflower.Placement.Sites
 import Mathlib.Basic.Real.Basic
 
 /-! # Source and target sites of an anchor rule -/

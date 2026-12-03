@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.TotalVariation
+import MeasureTheory.Falconer.Measures.TotalVariation
 import Mathlib.MeasureTheory.Measure.FiniteMeasure
 import Mathlib.MeasureTheory.Measure.CharacteristicFunction.TaylorExpansion
 import Mathlib.MeasureTheory.Function.LocallyIntegrable

@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.ActualFullCircleStationary
-import measure_theory.falconer.geometry.SelectedBinAmplitude
+import MeasureTheory.Falconer.Angular.ActualFullCircleStationary
+import MeasureTheory.Falconer.Geometry.SelectedBinAmplitude
 
 namespace OAI
 

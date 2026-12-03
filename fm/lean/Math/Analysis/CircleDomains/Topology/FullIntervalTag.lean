@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.DomainPathAdmissibility
-import analysis.circle_domains.selection.NarrowedTagRules
+import Analysis.CircleDomains.Topology.DomainPathAdmissibility
+import Analysis.CircleDomains.Selection.NarrowedTagRules
 
 namespace OAI
 

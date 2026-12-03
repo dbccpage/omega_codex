@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PerturbationProgram
-import algorithms.subexponential_sat.sqrt_log.SquarefreeProgramPrepend
-import algorithms.subexponential_sat.sqrt_log.SquarefreeIndexEncoding
-import algorithms.subexponential_sat.sqrt_log.RingProgramSerialization
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationProgram
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeProgramPrepend
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeIndexEncoding
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramSerialization
 
 namespace OAI.Algorithms
 

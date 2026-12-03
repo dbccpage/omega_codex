@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.LocalBasisAnd
-import algebraic_geometry.quotients.finite_descent.DeterminantCoverEq
+import AlgebraicGeometry.Quotients.FiniteDescent.LocalBasisAnd
+import AlgebraicGeometry.Quotients.FiniteDescent.DeterminantCoverEq
 import Mathlib.RingTheory.LocalProperties.FinitePresentation
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation

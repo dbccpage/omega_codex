@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SpectralRank
-import algorithms.subexponential_sat.BinomialInterpolation
-import algorithms.subexponential_sat.subexp.MatrixSupport
-import algorithms.subexponential_sat.subexp.TensorSpectrum
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SpectralRank
+import Algorithms.SubexponentialSAT.BinomialInterpolation
+import Algorithms.SubexponentialSAT.Subexp.MatrixSupport
+import Algorithms.SubexponentialSAT.Subexp.TensorSpectrum
 
 namespace OAI.Algorithms
 

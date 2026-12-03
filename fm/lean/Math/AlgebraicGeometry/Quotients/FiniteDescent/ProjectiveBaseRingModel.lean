@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ProjectivePerfectCech
-import algebraic_geometry.quotients.finite_descent.CechScalarCoface
-import algebraic_geometry.quotients.finite_descent.RestrictedHomology
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectivePerfectCech
+import AlgebraicGeometry.Quotients.FiniteDescent.CechScalarCoface
+import AlgebraicGeometry.Quotients.FiniteDescent.RestrictedHomology
 
 /-! # Projective Base Ring Model -/
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.UpperRootDisintegration
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootDisintegration
 
 namespace OAI
 

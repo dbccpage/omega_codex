@@ -1,8 +1,8 @@
-import computability.vpvnp.ParseOracleFlags
-import computability.vpvnp.OracleTallyCircuit
-import computability.vpvnp.OracleBinaryTarget
-import computability.vpvnp.OracleCNFExpr
-import computability.vpvnp.VerifierMachineSplice
+import Computability.VPVNP.ParseOracleFlags
+import Computability.VPVNP.OracleTallyCircuit
+import Computability.VPVNP.OracleBinaryTarget
+import Computability.VPVNP.OracleCNFExpr
+import Computability.VPVNP.VerifierMachineSplice
 
 /-!
 # A polynomial-size Boolean checker for coefficient queries

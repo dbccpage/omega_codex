@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.ExpandingHarmonicCompactness
-import geometry.rcd.harmonic.CenteredHarmonicDirection
+import Geometry.RCD.Harmonic.ExpandingHarmonicCompactness
+import Geometry.RCD.Harmonic.CenteredHarmonicDirection
 
 namespace OAI
 

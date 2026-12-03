@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.SupportIffExtraOrLabel
-import number_theory.ordinary_correlations.high_trace.ExistsNewPrime
+import NumberTheory.OrdinaryCorrelations.HighTrace.SupportIffExtraOrLabel
+import NumberTheory.OrdinaryCorrelations.HighTrace.ExistsNewPrime
 
 namespace OAI
 

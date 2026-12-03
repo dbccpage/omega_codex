@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarBootChecks
-import computability.border_vnp.DiagonalFrozenColumnsRealization
+import Computability.BorderVNP.DiagonalCalendarBootChecks
+import Computability.BorderVNP.DiagonalFrozenColumnsRealization
 
 /-! # Native realizations on the common length and the frozen reader table -/
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeSplitCompose
+import Computability.NearSquareRoot.InterchangeSplitCompose
 import Mathlib.SetTheory.Cardinal.Finite
 
 /-! # Numbering arbitrary finite controls for the candidate interpreter -/

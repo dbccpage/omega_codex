@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularRadialKernel
+import MeasureTheory.Falconer.Angular.AngularRadialKernel
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 
 namespace OAI

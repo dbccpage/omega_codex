@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalTopGlobal
-import number_theory.padic_hodge.integral_comparison.principal.MappedSingleDegreeCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalTopGlobal
+import NumberTheory.PadicHodge.IntegralComparison.Principal.MappedSingleDegreeCoordinates
 
 /-! # Principal Top Degree -/
 

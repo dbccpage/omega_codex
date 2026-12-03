@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.RelativeZeroCharts
-import algebraic_geometry.formal_geometry.completion.FamilyLiftFactorization
-import algebraic_geometry.formal_geometry.completion.MonomorphismSheafLifts
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeZeroCharts
+import AlgebraicGeometry.FormalGeometry.Completion.FamilyLiftFactorization
+import AlgebraicGeometry.FormalGeometry.Completion.MonomorphismSheafLifts
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-! # Relative Zero Sheaf -/

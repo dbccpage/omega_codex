@@ -1,4 +1,4 @@
-import algebraic_topology.duality.poincare.RationalHomologyMayerVietoris
+import AlgebraicTopology.Duality.Poincare.RationalHomologyMayerVietoris
 import Mathlib.Topology.Homeomorph.Lemmas
 import Mathlib.Topology.Category.TopCat.Opens
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.sparsification.GraphCertificates
-import combinatorics.thin_trees.sparsification.HalfNumeric
+import Combinatorics.ThinTrees.Sparsification.GraphCertificates
+import Combinatorics.ThinTrees.Sparsification.HalfNumeric
 
 namespace OAI
 

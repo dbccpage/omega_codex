@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.VectorSubmersionCoordinates
-import algebraic_geometry.cycle_class.thom.product.NormalPair
-import algebraic_geometry.complex_points.analytic.NormalCoordinatesDifferentiable
+import AlgebraicGeometry.CycleClass.Thom.VectorSubmersionCoordinates
+import AlgebraicGeometry.CycleClass.Thom.Product.NormalPair
+import AlgebraicGeometry.ComplexPoints.Analytic.NormalCoordinatesDifferentiable
 
 /-! # Equation Normal Pair -/
 

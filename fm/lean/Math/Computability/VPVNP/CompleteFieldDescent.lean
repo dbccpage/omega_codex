@@ -1,6 +1,6 @@
-import computability.vpvnp.CircuitSize
-import computability.vpvnp.Hamiltonian
-import computability.vpvnp.PermanentPadding
+import Computability.VPVNP.CircuitSize
+import Computability.VPVNP.Hamiltonian
+import Computability.VPVNP.PermanentPadding
 import Mathlib.Algebra.Algebra.ZMod
 import Mathlib.Algebra.Field.ZMod
 

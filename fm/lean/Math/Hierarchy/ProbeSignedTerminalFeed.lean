@@ -1,4 +1,4 @@
-import hierarchy.ProbeSignedTerminal
+import Hierarchy.ProbeSignedTerminal
 
 namespace OAI
 /-! # Actual source, tree selector, ordinary role and binary counter pin addresses -/

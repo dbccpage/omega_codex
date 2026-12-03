@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.AlignedCofactorSplit
+import NumberTheory.Jacobsthal.Sieve.AlignedCofactorSplit
 
 namespace OAI
 

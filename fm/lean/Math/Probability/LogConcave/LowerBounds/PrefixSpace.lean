@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.lower_bounds.RevealRotation
-import probability.log_concave.sampling.NormalizedDirection
+import Probability.LogConcave.LowerBounds.RevealRotation
+import Probability.LogConcave.Sampling.NormalizedDirection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.LaneRelayNetwork
+import ThreeFlat.Diagonal.LaneRelayNetwork
 
 namespace OAI
 /-! # Four-word metadata of relay rows, with the prefix of owned pins -/

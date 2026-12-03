@@ -1,7 +1,7 @@
-import category_theory.thomason.gray.DirectedGlobeFaces
-import category_theory.thomason.gray.GrayMappingEndpointEvaluation
-import category_theory.thomason.gray.PastingGlobeChains
-import category_theory.thomason.gray.PastingGlobeCylinderRetractions
+import CategoryTheory.Thomason.Gray.DirectedGlobeFaces
+import CategoryTheory.Thomason.Gray.GrayMappingEndpointEvaluation
+import CategoryTheory.Thomason.Gray.PastingGlobeChains
+import CategoryTheory.Thomason.Gray.PastingGlobeCylinderRetractions
 
 namespace OAI
 

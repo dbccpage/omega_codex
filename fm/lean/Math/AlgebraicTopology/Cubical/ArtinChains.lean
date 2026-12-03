@@ -1,5 +1,5 @@
-import algebraic_topology.cubical.Chains
-import group_theory.right_angled_artin.CubeDescents
+import AlgebraicTopology.Cubical.Chains
+import GroupTheory.RightAngledArtin.CubeDescents
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CentralDefectSelfAdjoint
-import analysis.kadison_kastler.GoodProjectionCut
+import Analysis.KadisonKastler.CentralDefectSelfAdjoint
+import Analysis.KadisonKastler.GoodProjectionCut
 
 namespace OAI
 

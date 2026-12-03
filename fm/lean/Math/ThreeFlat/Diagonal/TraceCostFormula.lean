@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceUniformCost
-import computability.vpvnp.RAMLayout
+import ThreeFlat.Diagonal.TraceUniformCost
+import Computability.VPVNP.RAMLayout
 
 namespace OAI
 /-! # Arithmetic gate and port budgets of the physical verifier -/

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.HighSampleGrowth
+import Combinatorics.RamseyFive.Geometry.HighSampleGrowth
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.transport.PositiveExponentialTilt
-import geometry.rcd.coordinates.NormalizedPositiveWeights
+import Geometry.RCD.Transport.PositiveExponentialTilt
+import Geometry.RCD.Coordinates.NormalizedPositiveWeights
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.UniformNormalization
+import Combinatorics.ParityLifts.UniformNormalization
 
 namespace OAI
 

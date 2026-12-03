@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.ChernConnection
+import Geometry.PrescribedRicci.ChernConnection
 
 namespace OAI
 

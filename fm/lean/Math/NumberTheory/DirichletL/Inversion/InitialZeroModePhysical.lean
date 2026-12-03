@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialZeroMode
+import NumberTheory.DirichletL.Inversion.InitialZeroMode
 
 namespace OAI
 

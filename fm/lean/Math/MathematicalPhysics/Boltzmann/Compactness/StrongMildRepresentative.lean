@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.approximation.PositiveMildRepresentative
-import mathematical_physics.boltzmann.compactness.KineticDensityMeasurable
-import mathematical_physics.boltzmann.collision.CollisionDissipation
+import MathematicalPhysics.Boltzmann.Approximation.PositiveMildRepresentative
+import MathematicalPhysics.Boltzmann.Compactness.KineticDensityMeasurable
+import MathematicalPhysics.Boltzmann.Collision.CollisionDissipation
 
 namespace OAI
 

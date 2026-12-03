@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.geometric.Frobenius
-import algebraic_geometry.formal_geometry.completion.FrobeniusFinite
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.Frobenius
+import AlgebraicGeometry.FormalGeometry.Completion.FrobeniusFinite
 
 /-! # Map Base Change -/
 

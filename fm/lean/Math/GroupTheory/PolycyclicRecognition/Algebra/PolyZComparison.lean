@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolyZFiniteIndex
+import GroupTheory.PolycyclicRecognition.Algebra.PolyZFiniteIndex
 
 namespace OAI
 

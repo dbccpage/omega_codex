@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.OrderedIntervalLabels
-import dynamics.entropy_counterexample.CompactLabels
+import Dynamics.EntropyCounterexample.OrderedIntervalLabels
+import Dynamics.EntropyCounterexample.CompactLabels
 
 namespace OAI
 

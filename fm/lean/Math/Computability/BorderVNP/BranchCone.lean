@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchGraph
+import Computability.BorderVNP.BranchGraph
 import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.Algebra.MvPolynomial.CommRing
 

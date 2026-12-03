@@ -4,10 +4,10 @@ import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.LinearAlgebra.Prod
 import Mathlib.LinearAlgebra.Projection
 import Mathlib.Tactic.Ring
-import computability.unique_games.analysis.MatrixCharactersLemmas
-import computability.unique_games.analysis.MatrixRestrictions
-import computability.unique_games.analysis.RestrictionLemmas
-import computability.unique_games.inverse.KMSAnalyticHybridCoordinatesRankLemmas
+import Computability.UniqueGames.Analysis.MatrixCharactersLemmas
+import Computability.UniqueGames.Analysis.MatrixRestrictions
+import Computability.UniqueGames.Analysis.RestrictionLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticHybridCoordinatesRankLemmas
 
 namespace OAI
 

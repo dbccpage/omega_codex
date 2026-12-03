@@ -1,4 +1,4 @@
-import computability.border_vnp.LabelIndex
+import Computability.BorderVNP.LabelIndex
 
 /-! # Physical word calculations for each row of the sparse chooser directory -/
 

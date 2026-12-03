@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.FlatSupportImmersion
+import Analysis.AffineBernstein.FlatSupportImmersion
 
 namespace OAI
 

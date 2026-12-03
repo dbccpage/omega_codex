@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.PrefixCodegreeDriftTerm
-import combinatorics.triangle_removal.tracking.PrefixBalancedNoise
-import combinatorics.triangle_removal.spectral.WheelSpoke
-import combinatorics.triangle_removal.embeddings.DegreeTemplate
+import Combinatorics.TriangleRemoval.Tracking.PrefixCodegreeDriftTerm
+import Combinatorics.TriangleRemoval.Tracking.PrefixBalancedNoise
+import Combinatorics.TriangleRemoval.Spectral.WheelSpoke
+import Combinatorics.TriangleRemoval.Embeddings.DegreeTemplate
 
 namespace OAI
 

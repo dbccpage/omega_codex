@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeTimedArena
-import computability.border_vnp.DiagonalJointReader
+import Computability.BorderVNP.DiagonalNativeTimedArena
+import Computability.BorderVNP.DiagonalJointReader
 
 /-! # The selected residue reader's two native modes on the calibrated schedule -/
 

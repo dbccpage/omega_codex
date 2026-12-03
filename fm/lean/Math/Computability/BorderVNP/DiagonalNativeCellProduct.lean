@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeCellValue
-import computability.border_vnp.CubePhysicalMergedCellRead
+import Computability.BorderVNP.DiagonalNativeCellValue
+import Computability.BorderVNP.CubePhysicalMergedCellRead
 
 /-! # Reindexing the native owned-cell products over all private assignments
 

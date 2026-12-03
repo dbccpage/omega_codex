@@ -1,4 +1,4 @@
-import geometry.rcd.transport.CanonicalRenyiTree
+import Geometry.RCD.Transport.CanonicalRenyiTree
 
 namespace OAI
 

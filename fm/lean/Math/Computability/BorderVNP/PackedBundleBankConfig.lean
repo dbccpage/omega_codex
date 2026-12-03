@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBundleGeometryHeaders
-import computability.border_vnp.RoutingISACellBanks
+import Computability.BorderVNP.PackedBundleGeometryHeaders
+import Computability.BorderVNP.RoutingISACellBanks
 
 /-! # Header configuration from the actual fixed-stride cell-bank allocator
 

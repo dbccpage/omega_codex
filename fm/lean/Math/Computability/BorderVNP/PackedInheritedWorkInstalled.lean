@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedWorkStep
-import computability.border_vnp.PackedInheritedWorkPublicCap
-import computability.border_vnp.PackedHistoryPrivateSites
+import Computability.BorderVNP.PackedInheritedWorkStep
+import Computability.BorderVNP.PackedInheritedWorkPublicCap
+import Computability.BorderVNP.PackedHistoryPrivateSites
 
 /-! # Exact width outputs for the installed lineage and its physical record budget -/
 

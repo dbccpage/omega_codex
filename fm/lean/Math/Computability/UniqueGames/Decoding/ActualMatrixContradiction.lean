@@ -1,6 +1,6 @@
-import computability.unique_games.decoding.ActualProjectedTransfer
-import computability.unique_games.decoding.ActualSeedSamplingLemmas
-import computability.unique_games.pcp.SourceIncidence
+import Computability.UniqueGames.Decoding.ActualProjectedTransfer
+import Computability.UniqueGames.Decoding.ActualSeedSamplingLemmas
+import Computability.UniqueGames.PCP.SourceIncidence
 
 namespace OAI
 

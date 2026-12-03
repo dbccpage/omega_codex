@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.AllocatedJointMaskedDensityComparison
-import combinatorics.progressions.probability.AllocatedProgressionDensityIdentity
+import Combinatorics.Progressions.Probability.AllocatedJointMaskedDensityComparison
+import Combinatorics.Progressions.Probability.AllocatedProgressionDensityIdentity
 
 namespace OAI
 

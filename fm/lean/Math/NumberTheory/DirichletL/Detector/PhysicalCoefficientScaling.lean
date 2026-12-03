@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.SpectralCoefficient
-import number_theory.dirichlet_l.detector.PhysicalNorms
-import number_theory.dirichlet_l.detector.RadialIdentity
+import NumberTheory.DirichletL.Detector.SpectralCoefficient
+import NumberTheory.DirichletL.Detector.PhysicalNorms
+import NumberTheory.DirichletL.Detector.RadialIdentity
 
 namespace OAI
 

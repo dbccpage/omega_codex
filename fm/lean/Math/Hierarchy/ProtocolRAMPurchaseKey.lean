@@ -1,5 +1,5 @@
-import hierarchy.ProbeActualGroups
-import hierarchy.ProtocolRAMPurchaseFrozenCount
+import Hierarchy.ProbeActualGroups
+import Hierarchy.ProtocolRAMPurchaseFrozenCount
 
 namespace OAI
 /-! # Ordinals of the physical stage and signed direction -/

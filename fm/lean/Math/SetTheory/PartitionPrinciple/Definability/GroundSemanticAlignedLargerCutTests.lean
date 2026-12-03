@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundSemanticStructuralCutActions
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticStructuralCutActions
 
 namespace OAI
 

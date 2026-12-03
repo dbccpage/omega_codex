@@ -1,7 +1,7 @@
-import analysis.circle_domains.rigidity.MatchedSliceCover
-import analysis.circle_domains.rigidity.AxialTargetDiskMeasure
-import analysis.circle_domains.sobolev.SmoothClosedSliceImage
-import analysis.circle_domains.probability.IntervalCoverMeasure
+import Analysis.CircleDomains.Rigidity.MatchedSliceCover
+import Analysis.CircleDomains.Rigidity.AxialTargetDiskMeasure
+import Analysis.CircleDomains.Sobolev.SmoothClosedSliceImage
+import Analysis.CircleDomains.Probability.IntervalCoverMeasure
 
 namespace OAI
 

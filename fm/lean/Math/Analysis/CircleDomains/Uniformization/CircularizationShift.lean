@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.CyclicCircularization
+import Analysis.CircleDomains.Uniformization.CyclicCircularization
 
 namespace OAI
 

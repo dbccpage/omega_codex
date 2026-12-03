@@ -1,4 +1,4 @@
-import probability.signed_sweeps.EndpointKernels
+import Probability.SignedSweeps.EndpointKernels
 
 namespace OAI
 

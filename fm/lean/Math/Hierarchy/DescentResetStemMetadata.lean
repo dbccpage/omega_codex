@@ -1,7 +1,7 @@
-import hierarchy.DescentResetStemObservedWord
-import hierarchy.DescentResetStemPosition
-import hierarchy.DescentResetCandidateMeta
-import hierarchy.DescentResetStemDecoder
+import Hierarchy.DescentResetStemObservedWord
+import Hierarchy.DescentResetStemPosition
+import Hierarchy.DescentResetCandidateMeta
+import Hierarchy.DescentResetStemDecoder
 
 namespace OAI
 /-! # Native reset stem flags and endpoint classes on the actual receiver -/

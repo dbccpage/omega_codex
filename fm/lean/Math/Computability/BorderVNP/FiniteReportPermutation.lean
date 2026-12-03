@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteScalarRoundCell
-import computability.border_vnp.DiagonalTallyReportModel
+import Computability.BorderVNP.FiniteScalarRoundCell
+import Computability.BorderVNP.DiagonalTallyReportModel
 
 /-! # Guessing bit-major field claims with the native count-bit loop
 

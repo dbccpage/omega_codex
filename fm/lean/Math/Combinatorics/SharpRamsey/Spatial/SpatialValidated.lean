@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.spatial.SpatialTransport
-import combinatorics.sharp_ramsey.validation.ValidationGapCosts
+import Combinatorics.SharpRamsey.Spatial.SpatialTransport
+import Combinatorics.SharpRamsey.Validation.ValidationGapCosts
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.split_tangent.Basic
-import geometry.split_tangent.RationalTrivialization
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.RationalTrivialization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentPackedColonyData
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentPackedColonyData
 
 namespace OAI
 /-! # Native updates of the packed split cache at all common sites and group lanes -/

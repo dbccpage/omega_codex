@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.k_median.analysis.FiniteAverages
-import combinatorics.k_median.analysis.TaylorExpansion
-import combinatorics.k_median.analysis.PolynomialBounds
-import combinatorics.k_median.analysis.TaylorBounds
-import combinatorics.k_median.analysis.ScalarCertificates
+import Combinatorics.KMedian.Analysis.FiniteAverages
+import Combinatorics.KMedian.Analysis.TaylorExpansion
+import Combinatorics.KMedian.Analysis.PolynomialBounds
+import Combinatorics.KMedian.Analysis.TaylorBounds
+import Combinatorics.KMedian.Analysis.ScalarCertificates
 
 namespace OAI
 

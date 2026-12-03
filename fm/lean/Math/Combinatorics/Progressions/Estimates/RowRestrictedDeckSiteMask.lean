@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.ActiveAveragedProfileComparison
-import combinatorics.progressions.estimates.LayeredCoverSiteExtension
-import combinatorics.progressions.lattices.IntegerBooleanSiteReconstruction
-import combinatorics.progressions.lattices.MixedCoveredIntegerReconstruction
+import Combinatorics.Progressions.Estimates.ActiveAveragedProfileComparison
+import Combinatorics.Progressions.Estimates.LayeredCoverSiteExtension
+import Combinatorics.Progressions.Lattices.IntegerBooleanSiteReconstruction
+import Combinatorics.Progressions.Lattices.MixedCoveredIntegerReconstruction
 
 namespace OAI
 

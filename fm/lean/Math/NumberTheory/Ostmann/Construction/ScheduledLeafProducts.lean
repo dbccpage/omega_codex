@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.NodeBulkProducts
-import number_theory.ostmann.construction.ScheduledNodeFrequencies
+import NumberTheory.Ostmann.Arithmetic.NodeBulkProducts
+import NumberTheory.Ostmann.Construction.ScheduledNodeFrequencies
 
 namespace OAI
 

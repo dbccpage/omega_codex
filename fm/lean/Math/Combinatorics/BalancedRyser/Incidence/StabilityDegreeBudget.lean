@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.SmallProjectiveStability
-import combinatorics.balanced_ryser.incidence.StabilityFinalRefinement
+import Combinatorics.BalancedRyser.Incidence.SmallProjectiveStability
+import Combinatorics.BalancedRyser.Incidence.StabilityFinalRefinement
 
 namespace OAI
 

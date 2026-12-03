@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AffineAmbientPrimitiveBudget
-import combinatorics.progressions.sampling.AllocatedSlicedGridGeometryBudget
+import Combinatorics.Progressions.Lattices.AffineAmbientPrimitiveBudget
+import Combinatorics.Progressions.Sampling.AllocatedSlicedGridGeometryBudget
 
 namespace OAI
 

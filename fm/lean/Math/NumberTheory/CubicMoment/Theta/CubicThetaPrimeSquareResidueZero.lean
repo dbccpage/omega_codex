@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootObservationProjection
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootCuspLift
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootCriticalSquare
-import number_theory.cubic_moment.theta.CubicThetaPrimeResidueTestWeight
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootObservationProjection
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootCuspLift
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootCriticalSquare
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeResidueTestWeight
 
 namespace OAI
 

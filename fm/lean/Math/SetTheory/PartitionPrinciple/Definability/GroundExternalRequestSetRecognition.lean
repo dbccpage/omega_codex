@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.RectangleFulfillmentAtBound
+import SetTheory.PartitionPrinciple.Geometry.RectangleFulfillmentAtBound
 
 namespace OAI
 

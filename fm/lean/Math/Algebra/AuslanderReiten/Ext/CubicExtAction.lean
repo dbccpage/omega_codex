@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.resolutions.ResolutionExtAction
-import algebra.auslander_reiten.ext.NatCubicExt
+import Algebra.AuslanderReiten.Resolutions.ResolutionExtAction
+import Algebra.AuslanderReiten.Ext.NatCubicExt
 
 namespace OAI
 

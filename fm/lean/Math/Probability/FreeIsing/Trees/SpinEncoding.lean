@@ -1,4 +1,4 @@
-import probability.free_ising.trees.Parents
+import Probability.FreeIsing.Trees.Parents
 
 namespace OAI
 

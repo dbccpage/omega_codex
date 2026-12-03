@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainLayoutExecution
-import algorithms.subexponential_sat.SubexpMainLayoutChoicesTrace
-import algorithms.subexponential_sat.SubexpMainLayoutRowsTrace
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainLayoutExecution
+import Algorithms.SubexponentialSAT.SubexpMainLayoutChoicesTrace
+import Algorithms.SubexponentialSAT.SubexpMainLayoutRowsTrace
 
 namespace OAI.Algorithms
 

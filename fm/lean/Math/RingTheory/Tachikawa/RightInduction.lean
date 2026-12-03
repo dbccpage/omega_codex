@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.Bimodule
+import RingTheory.Tachikawa.Bimodule
 
 namespace OAI
 

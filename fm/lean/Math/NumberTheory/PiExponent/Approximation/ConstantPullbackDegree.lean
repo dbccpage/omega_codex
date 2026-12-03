@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.LinePullback
-import number_theory.pi_exponent.approximation.NumericalMarginRestriction
-import number_theory.pi_exponent.approximation.SectionPullback
+import NumberTheory.PiExponent.Approximation.LinePullback
+import NumberTheory.PiExponent.Approximation.NumericalMarginRestriction
+import NumberTheory.PiExponent.Approximation.SectionPullback
 
 namespace OAI
 

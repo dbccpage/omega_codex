@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.TotalInjectivity
+import Analysis.BiholderTransport.Coordinates.TotalInjectivity
 
 namespace OAI
 

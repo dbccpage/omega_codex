@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.PolynomialEmptyInterior
-import analysis.symmetric_domains.RealPolynomialAnalyticRoot
+import Analysis.SymmetricDomains.PolynomialEmptyInterior
+import Analysis.SymmetricDomains.RealPolynomialAnalyticRoot
 
 namespace OAI
 

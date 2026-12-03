@@ -1,7 +1,7 @@
-import number_theory.egyptian_fractions.CeilResidue
-import number_theory.egyptian_fractions.CyclicCeilingCount
-import number_theory.egyptian_fractions.SimultaneousSelection
-import number_theory.egyptian_fractions.ResidueLevels
+import NumberTheory.EgyptianFractions.CeilResidue
+import NumberTheory.EgyptianFractions.CyclicCeilingCount
+import NumberTheory.EgyptianFractions.SimultaneousSelection
+import NumberTheory.EgyptianFractions.ResidueLevels
 
 namespace OAI
 noncomputable section

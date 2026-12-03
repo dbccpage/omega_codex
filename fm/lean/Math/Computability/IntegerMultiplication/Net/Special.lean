@@ -1,4 +1,4 @@
-import computability.integer_multiplication.net.Spectrum
+import Computability.IntegerMultiplication.Net.Spectrum
 
 namespace OAI
 namespace Computability

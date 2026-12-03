@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothDiskGreen
-import analysis.circle_domains.sobolev.ComplexSobolevTransport
+import Analysis.CircleDomains.Sobolev.SmoothDiskGreen
+import Analysis.CircleDomains.Sobolev.ComplexSobolevTransport
 
 namespace OAI
 

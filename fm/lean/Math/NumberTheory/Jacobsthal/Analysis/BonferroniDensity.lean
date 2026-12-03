@@ -2,7 +2,7 @@ import Mathlib.Algebra.Order.Ring.Pow
 import Mathlib.Analysis.Complex.Exponential
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Tactic
-import number_theory.jacobsthal.estimates.BonferroniBlocks
+import NumberTheory.Jacobsthal.Estimates.BonferroniBlocks
 
 namespace OAI
 

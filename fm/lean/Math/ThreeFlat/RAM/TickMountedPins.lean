@@ -1,6 +1,6 @@
-import three_flat.ram.TickReadFields
-import three_flat.ram.ProgramBits
-import three_flat.ram.ContractionMemory
+import ThreeFlat.RAM.TickReadFields
+import ThreeFlat.RAM.ProgramBits
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # A shared physical pin segment for the native tick and its contraction -/

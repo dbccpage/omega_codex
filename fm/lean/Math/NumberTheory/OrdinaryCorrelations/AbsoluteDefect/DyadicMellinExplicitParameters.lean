@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.InverseBinGeometric
-import number_theory.ordinary_correlations.absolute_defect.HalfGeometricIdentity
-import number_theory.ordinary_correlations.absolute_defect.ActualTerminalEnergyExplicit
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.InverseBinGeometric
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.HalfGeometricIdentity
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ActualTerminalEnergyExplicit
 
 namespace OAI
 

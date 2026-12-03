@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.RequestIndex
-import optimization.linear_programming.compression.RequestSize
-import optimization.linear_programming.compression.Representatives
+import Optimization.LinearProgramming.Compression.RequestIndex
+import Optimization.LinearProgramming.Compression.RequestSize
+import Optimization.LinearProgramming.Compression.Representatives
 
 /-! Height-bounded affine rows for all the accepted requests of an epoch. -/
 

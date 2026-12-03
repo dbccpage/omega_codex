@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TailPrimeRegroup
-import number_theory.cubic_moment.estimates.UpperTailGrouping
+import NumberTheory.CubicMoment.Estimates.TailPrimeRegroup
+import NumberTheory.CubicMoment.Estimates.UpperTailGrouping
 
 namespace OAI
 

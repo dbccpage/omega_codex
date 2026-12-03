@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.HorizontalCharts
-import algebraic_geometry.divisors.line_bundles.affine_line.LineVerticalDivisors
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.HorizontalCharts
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.LineVerticalDivisors
 
 /-! # Horizontal Cycle -/
 

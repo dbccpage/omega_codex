@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.ExtremeSlopesGeometricRootAt
+import NumberTheory.PadicHodge.ExtremeSlopesGeometricRootAt
 
 /-! # Geometric Root Valuation -/
 

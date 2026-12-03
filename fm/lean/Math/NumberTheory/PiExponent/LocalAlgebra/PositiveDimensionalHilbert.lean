@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Polynomial.Eval.Coeff
 import Mathlib.RingTheory.Polynomial.HilbertPoly
-import number_theory.pi_exponent.local_algebra.CompleteIntersectionHilbert
+import NumberTheory.PiExponent.LocalAlgebra.CompleteIntersectionHilbert
 
 namespace OAI
 

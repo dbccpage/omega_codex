@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.SelectionLogBound
+import Combinatorics.SharpRamsey.Marking.SelectionLogBound
 
 namespace OAI
 

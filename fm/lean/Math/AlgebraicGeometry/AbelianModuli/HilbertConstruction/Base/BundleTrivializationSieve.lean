@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.ZariskiOpenCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.EndGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.ZariskiOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.EndGluing
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-! # Bundle Trivialization Sieve -/

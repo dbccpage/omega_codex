@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.ActualCircularProfile
+import Geometry.SurfaceImmersion.Primitive.ActualCircularProfile
 
 namespace OAI
 

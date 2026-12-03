@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarPhysicalLookup
-import computability.border_vnp.DiagonalSelectedHostFrameTerm
-import computability.border_vnp.DiagonalHostPublicationAtSiteTerm
+import Computability.BorderVNP.DiagonalCalendarPhysicalLookup
+import Computability.BorderVNP.DiagonalSelectedHostFrameTerm
+import Computability.BorderVNP.DiagonalHostPublicationAtSiteTerm
 
 /-! # Physical publication at every candidate admitted by an original calendar -/
 

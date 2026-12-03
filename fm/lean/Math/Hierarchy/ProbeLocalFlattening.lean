@@ -1,5 +1,5 @@
-import hierarchy.ProbeRealization
-import hierarchy.ProbeFlatteningThreshold
+import Hierarchy.ProbeRealization
+import Hierarchy.ProbeFlatteningThreshold
 
 namespace OAI
 /-! # Local flattening for the quoted commodity and test prices on a wired ball -/

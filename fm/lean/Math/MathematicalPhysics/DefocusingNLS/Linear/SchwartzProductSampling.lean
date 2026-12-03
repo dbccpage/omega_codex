@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzSampledNonlinearity
-import mathematical_physics.defocusing_nls.linear.SchwartzSeparatedPeriodization
-import mathematical_physics.defocusing_nls.linear.ExpandingPolynomial
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSampledNonlinearity
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSeparatedPeriodization
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPolynomial
 
 namespace OAI
 

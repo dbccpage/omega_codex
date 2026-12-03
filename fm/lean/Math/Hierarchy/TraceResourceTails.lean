@@ -1,5 +1,5 @@
-import hierarchy.TraceIntervalScanner
-import hierarchy.TraceIntervalCounts
+import Hierarchy.TraceIntervalScanner
+import Hierarchy.TraceIntervalCounts
 
 namespace OAI
 /-! # Reading cumulative registration weights from actual ascending interval chains -/

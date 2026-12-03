@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.pencil.PointPrograms
+import Combinatorics.ThinTrees.Pencil.PointPrograms
 
 namespace OAI
 

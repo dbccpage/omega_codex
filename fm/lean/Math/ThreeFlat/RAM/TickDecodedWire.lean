@@ -1,5 +1,5 @@
-import three_flat.ram.TickSelectedPins
-import three_flat.diagonal.TickSharedStates
+import ThreeFlat.RAM.TickSelectedPins
+import ThreeFlat.Diagonal.TickSharedStates
 
 namespace OAI
 /-! # The selected root reads the live wire assignment of the decoded shared history -/

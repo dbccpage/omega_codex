@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedTopAlternate
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedPhysical
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedTopAlternate
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedPhysical
 
 namespace OAI
 

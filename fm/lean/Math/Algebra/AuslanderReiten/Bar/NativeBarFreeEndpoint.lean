@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.bar.NativeBarEvaluation
-import algebra.auslander_reiten.bar.CanonicalBarPure
-import algebra.auslander_reiten.bar.ModuleBarFreeCoordinate
+import Algebra.AuslanderReiten.Bar.NativeBarEvaluation
+import Algebra.AuslanderReiten.Bar.CanonicalBarPure
+import Algebra.AuslanderReiten.Bar.ModuleBarFreeCoordinate
 
 namespace OAI
 

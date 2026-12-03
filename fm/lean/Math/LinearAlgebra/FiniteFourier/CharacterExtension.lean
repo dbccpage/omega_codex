@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.Transform
+import LinearAlgebra.FiniteFourier.Transform
 
 /-! # Character tables after extending a splitting field -/
 

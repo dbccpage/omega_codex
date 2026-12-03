@@ -1,6 +1,6 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteChains
-import algebraic_geometry.cycle_class.geometric.SpatialPushforward
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteChains
+import AlgebraicGeometry.CycleClass.Geometric.SpatialPushforward
 import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
 import Mathlib.Algebra.Category.ModuleCat.Basic
 

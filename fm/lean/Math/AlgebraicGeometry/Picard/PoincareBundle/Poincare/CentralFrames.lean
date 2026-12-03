@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.kernel_frame.Centrality
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.LineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrame.Centrality
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.LineDescent
 
 /-! # Central Frames -/
 

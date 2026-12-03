@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.SandShift
+import Probability.SKGap.Localization.SandShift
 
 namespace OAI
 

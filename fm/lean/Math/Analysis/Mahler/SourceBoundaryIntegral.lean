@@ -1,4 +1,4 @@
-import analysis.mahler.SourceStokes
+import Analysis.Mahler.SourceStokes
 
 namespace OAI
 

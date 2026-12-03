@@ -1,6 +1,6 @@
-import computability.vpvnp.PairRefreshGeometryReload
-import computability.vpvnp.CompressorRefreshTraversalHeaders
-import computability.vpvnp.PairRefreshResidentImage
+import Computability.VPVNP.PairRefreshGeometryReload
+import Computability.VPVNP.CompressorRefreshTraversalHeaders
+import Computability.VPVNP.PairRefreshResidentImage
 
 /-!
 # The refresh body in the terminal DFS register bank

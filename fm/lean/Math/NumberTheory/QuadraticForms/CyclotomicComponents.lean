@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.quadratic_forms.LocalTrace
+import NumberTheory.QuadraticForms.LocalTrace
 
 namespace OAI
 

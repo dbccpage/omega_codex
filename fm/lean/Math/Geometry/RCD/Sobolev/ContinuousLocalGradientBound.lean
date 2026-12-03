@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalGradientRepresentative
-import geometry.rcd.sobolev.DirectionalGradientBound
+import Geometry.RCD.Sobolev.LocalGradientRepresentative
+import Geometry.RCD.Sobolev.DirectionalGradientBound
 
 namespace OAI
 

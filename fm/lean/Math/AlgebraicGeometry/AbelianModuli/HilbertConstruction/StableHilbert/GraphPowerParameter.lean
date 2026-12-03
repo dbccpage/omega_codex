@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.LocusPresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.LocusPresentation
 
 /-! # Graph Power Parameter -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ActiveSubspaces
-import algebraic_geometry.isogenies.neighbor_counting.FiniteFlatKernelTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.Iff
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ActiveSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.FiniteFlatKernelTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.Iff
 
 /-! # Prime Block Splitting -/
 

@@ -1,5 +1,5 @@
-import combinatorics.matching_count.complexity.TreeFractionCosts
-import combinatorics.matching_count.tapes.Codec
+import Combinatorics.MatchingCount.Complexity.TreeFractionCosts
+import Combinatorics.MatchingCount.Tapes.Codec
 
 namespace OAI
 

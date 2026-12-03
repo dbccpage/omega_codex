@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.Normalizer
-import analysis.kadison_kastler.Algebra
-import analysis.kadison_kastler.CocycleMetric
+import Analysis.KadisonKastler.Normalizer
+import Analysis.KadisonKastler.Algebra
+import Analysis.KadisonKastler.CocycleMetric
 
 namespace OAI
 

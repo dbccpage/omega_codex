@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CoefficientRefinement
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ReducedBaseIso
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.Coefficient
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.RefinedIso
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.IsoSquare
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CoefficientRefinement
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ReducedBaseIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.Coefficient
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.RefinedIso
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.IsoSquare
 
 /-! # Quotient Coordinates -/
 

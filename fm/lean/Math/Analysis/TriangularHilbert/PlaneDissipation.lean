@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.DissipationAlgebra
+import Analysis.TriangularHilbert.DissipationAlgebra
 
 namespace OAI
 

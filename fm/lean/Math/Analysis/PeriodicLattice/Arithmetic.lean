@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.ProfileJets
+import Analysis.PeriodicLattice.ProfileJets
 
 namespace OAI
 

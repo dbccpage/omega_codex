@@ -11,11 +11,11 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import computability.unique_games.foundations.SamplingLemmas
-import computability.unique_games.reduction.FinalParametersLemmas
-import computability.unique_games.soundness.ExpectationComparisonLemmas
-import computability.unique_games.soundness.LinearMapDensityLemmas
-import computability.unique_games.soundness.PartnerLinearLemmas
+import Computability.UniqueGames.Foundations.SamplingLemmas
+import Computability.UniqueGames.Reduction.FinalParametersLemmas
+import Computability.UniqueGames.Soundness.ExpectationComparisonLemmas
+import Computability.UniqueGames.Soundness.LinearMapDensityLemmas
+import Computability.UniqueGames.Soundness.PartnerLinearLemmas
 
 namespace OAI
 

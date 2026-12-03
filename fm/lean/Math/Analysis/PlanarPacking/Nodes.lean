@@ -1,4 +1,4 @@
-import analysis.planar_packing.Cardinal
+import Analysis.PlanarPacking.Cardinal
 
 namespace OAI
 

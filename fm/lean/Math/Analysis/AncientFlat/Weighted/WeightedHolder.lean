@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.EarlyRows
-import analysis.ancient_flat.regularity.MeasurableHolder
+import Analysis.AncientFlat.Evolution.EarlyRows
+import Analysis.AncientFlat.Regularity.MeasurableHolder
 
 namespace OAI
 noncomputable section

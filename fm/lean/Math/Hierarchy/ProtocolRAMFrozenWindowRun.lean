@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMFrozenFormat
+import Hierarchy.ProtocolRAMFrozenFormat
 
 namespace OAI
 /-! # Running a complete format in its own forward-allocated physical RAM window -/

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PrimeCellSmoothFreezing
-import number_theory.ostmann.construction.SourcePriorGridDeletion
+import NumberTheory.Ostmann.Arithmetic.PrimeCellSmoothFreezing
+import NumberTheory.Ostmann.Construction.SourcePriorGridDeletion
 
 namespace OAI
 

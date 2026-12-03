@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.GlobalTensorSectionCoherence
-import algebraic_geometry.sheaf_cohomology.projective.TensorSectionBilinear
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.Sections
+import AlgebraicGeometry.SheafCohomology.Projective.GlobalTensorSectionCoherence
+import AlgebraicGeometry.SheafCohomology.Projective.TensorSectionBilinear
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.Sections
 
 /-! # Tensor Section Map -/
 

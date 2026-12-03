@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.RationalSpectralScaling
-import number_theory.arithmetic_groups.lattices.RationalEigenbasisDescent
-import number_theory.arithmetic_groups.lattices.AnisotropicRationalSpectrum
+import NumberTheory.ArithmeticGroups.Lattices.RationalSpectralScaling
+import NumberTheory.ArithmeticGroups.Lattices.RationalEigenbasisDescent
+import NumberTheory.ArithmeticGroups.Lattices.AnisotropicRationalSpectrum
 
 /-! # Anisotropic Adjoint Nilpotents -/
 

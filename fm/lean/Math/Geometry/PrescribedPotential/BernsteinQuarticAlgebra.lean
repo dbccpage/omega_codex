@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiCutoffAlgebra
+import Geometry.PrescribedPotential.CalabiCutoffAlgebra
 
 namespace OAI
 

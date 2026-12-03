@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.ConormalCocycle
-import algebraic_geometry.abelian_moduli.reference_family.fixed.CechCover
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.RegularSections
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.Closed
-import algebraic_geometry.abelian_moduli.reference_family.open.ComplexConstants
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.ConormalCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Fixed.CechCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.RegularSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.Closed
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.ComplexConstants
 
 /-! # Regular Cocycle -/
 

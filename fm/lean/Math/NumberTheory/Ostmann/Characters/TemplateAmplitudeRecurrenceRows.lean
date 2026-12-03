@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.HistoryFrequencyLabelsBasic
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceStates
-import number_theory.ostmann.construction.CountedRows
-import number_theory.ostmann.construction.RowCongruence
+import NumberTheory.Ostmann.Characters.HistoryFrequencyLabelsBasic
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceStates
+import NumberTheory.Ostmann.Construction.CountedRows
+import NumberTheory.Ostmann.Construction.RowCongruence
 
 namespace OAI
 

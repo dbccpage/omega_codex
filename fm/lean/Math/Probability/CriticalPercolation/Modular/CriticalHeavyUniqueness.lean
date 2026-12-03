@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.exploration.Score
-import probability.critical_percolation.modular.CriticalHeavyDrop
-import probability.critical_percolation.modular.HeavyFiniteGeometry
+import Probability.CriticalPercolation.Exploration.Score
+import Probability.CriticalPercolation.Modular.CriticalHeavyDrop
+import Probability.CriticalPercolation.Modular.HeavyFiniteGeometry
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.CubePolynomials01
-import combinatorics.sum_product.alignment.RationalLattice01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.CubePolynomials01
+import Combinatorics.SumProduct.Alignment.RationalLattice01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

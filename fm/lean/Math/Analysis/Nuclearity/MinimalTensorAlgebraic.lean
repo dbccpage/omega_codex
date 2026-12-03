@@ -1,6 +1,6 @@
-import analysis.nuclearity.UnitalMinimalTensor
-import analysis.nuclearity.SpatialTensorFaithful
-import analysis.tracial_splitting.GNSRepresentations
+import Analysis.Nuclearity.UnitalMinimalTensor
+import Analysis.Nuclearity.SpatialTensorFaithful
+import Analysis.TracialSplitting.GNSRepresentations
 
 namespace OAI
 

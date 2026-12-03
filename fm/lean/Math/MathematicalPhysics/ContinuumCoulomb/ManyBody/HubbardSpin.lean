@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.HubbardOccupation
-import mathematical_physics.continuum_coulomb.reduction.SourceHamiltonian
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HubbardOccupation
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceHamiltonian
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Order.Fin.Basic
 

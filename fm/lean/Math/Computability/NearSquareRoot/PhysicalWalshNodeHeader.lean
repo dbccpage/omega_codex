@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshMint
-import computability.near_square_root.PhysicalWalshNode
+import Computability.NearSquareRoot.PhysicalWalshMint
+import Computability.NearSquareRoot.PhysicalWalshNode
 
 /-! # Effective geometry of a recursive Walsh piece
 

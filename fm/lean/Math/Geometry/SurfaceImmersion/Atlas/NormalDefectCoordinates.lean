@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.CurveFrameInverse
+import Geometry.SurfaceImmersion.Geometry.CurveFrameInverse
 
 namespace OAI
 

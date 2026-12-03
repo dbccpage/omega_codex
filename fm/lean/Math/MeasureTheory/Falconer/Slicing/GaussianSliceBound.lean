@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianSliceMoment
+import MeasureTheory.Falconer.Slicing.GaussianSliceMoment
 
 namespace OAI
 

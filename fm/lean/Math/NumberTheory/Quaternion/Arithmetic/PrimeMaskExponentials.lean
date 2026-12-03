@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.PrimeLocalIntegral
+import NumberTheory.Quaternion.Arithmetic.PrimeLocalIntegral
 import Mathlib.Data.Nat.ChineseRemainder
 
 /-! # Prime Mask Exponentials -/

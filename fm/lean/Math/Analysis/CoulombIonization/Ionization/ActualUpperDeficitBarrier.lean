@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.PricedSelectedMaster
-import analysis.coulomb_ionization.radial_bounds.SharpErrorLimitBarrier
-import analysis.coulomb_ionization.radial_bounds.SharpBudgetMonotoneBarrier
-import analysis.coulomb_ionization.radial_bounds.SharpOrdinaryCapBarrier
+import Analysis.CoulombIonization.Ionization.PricedSelectedMaster
+import Analysis.CoulombIonization.RadialBounds.SharpErrorLimitBarrier
+import Analysis.CoulombIonization.RadialBounds.SharpBudgetMonotoneBarrier
+import Analysis.CoulombIonization.RadialBounds.SharpOrdinaryCapBarrier
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.complex_bundle.LineStage
+import Geometry.ComplexBundle.LineStage
 
 namespace OAI
 

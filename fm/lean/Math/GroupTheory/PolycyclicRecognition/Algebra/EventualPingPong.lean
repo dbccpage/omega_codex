@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CyclicPingPong
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicPingPong
 
 namespace OAI
 

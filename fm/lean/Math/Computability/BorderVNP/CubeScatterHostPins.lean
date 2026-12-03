@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterCableAddress
-import computability.border_vnp.CubeDirectedIntervalTables
+import Computability.BorderVNP.CubeScatterCableAddress
+import Computability.BorderVNP.CubeDirectedIntervalTables
 
 /-! # Owned packet banks and the original padded host ends
 

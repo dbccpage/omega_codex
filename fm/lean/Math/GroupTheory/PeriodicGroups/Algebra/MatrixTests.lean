@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.periodic_groups.algebra.DirectCancellation
-import group_theory.periodic_groups.algebra.HierarchyGrowth
+import GroupTheory.PeriodicGroups.Algebra.DirectCancellation
+import GroupTheory.PeriodicGroups.Algebra.HierarchyGrowth
 
 namespace OAI
 

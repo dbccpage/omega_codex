@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.FormCompactness
+import MathematicalPhysics.BFSS.FormCompactness
 
 namespace OAI
 

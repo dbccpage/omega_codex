@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.ActualFinalUpper
-import number_theory.ostmann.conclusion.RegularNormActual
+import NumberTheory.Ostmann.Conclusion.ActualFinalUpper
+import NumberTheory.Ostmann.Conclusion.RegularNormActual
 
 namespace OAI
 

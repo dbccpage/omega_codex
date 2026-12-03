@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.OnlineFold
-import combinatorics.matching_count.machines.OnlineFrame
+import Combinatorics.MatchingCount.Machines.OnlineFold
+import Combinatorics.MatchingCount.Machines.OnlineFrame
 
 namespace OAI
 

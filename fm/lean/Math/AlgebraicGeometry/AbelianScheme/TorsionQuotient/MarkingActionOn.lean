@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.EmbeddingParametersIs
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.EmbeddingParametersIs
 
 /-! # Marking Action On -/
 

@@ -1,5 +1,5 @@
-import computability.depth_three.RestrictionPathData
-import computability.depth_three.ReversePathEncoding
+import Computability.DepthThree.RestrictionPathData
+import Computability.DepthThree.ReversePathEncoding
 import Mathlib.Algebra.Order.Field.GeomSum
 
 namespace OAI

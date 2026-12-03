@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.chart.Hessian
-import analysis.pde.elliptic.boundary.FlatApproach
+import Analysis.PDE.Elliptic.Boundary.Chart.Hessian
+import Analysis.PDE.Elliptic.Boundary.FlatApproach
 
 /-! Normal-component recovery for interior-to-boundary approach estimates.
 The points need not both lie on the boundary. -/

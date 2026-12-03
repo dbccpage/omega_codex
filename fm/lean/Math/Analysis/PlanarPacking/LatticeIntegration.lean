@@ -1,4 +1,4 @@
-import analysis.planar_packing.LatticeGaussian
+import Analysis.PlanarPacking.LatticeGaussian
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

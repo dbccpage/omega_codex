@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseCellBounds
-import combinatorics.edit_approximation.coarse.CoarseThresholdStepWork
+import Combinatorics.EditApproximation.Coarse.CoarseCellBounds
+import Combinatorics.EditApproximation.Coarse.CoarseThresholdStepWork
 
 namespace OAI
 

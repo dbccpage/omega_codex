@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.RescaledDifferentialPerturbation
-import geometry.smooth_yau.smoothness.ExistsFinitePatchPartition
-import geometry.smooth_yau.smoothness.LocalIntegrationParts
+import Geometry.SmoothYau.Estimates.RescaledDifferentialPerturbation
+import Geometry.SmoothYau.Smoothness.ExistsFinitePatchPartition
+import Geometry.SmoothYau.Smoothness.LocalIntegrationParts
 
 namespace OAI
 

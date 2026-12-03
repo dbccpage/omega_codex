@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFinalReportTemplate
-import computability.border_vnp.PackedInheritedPlacementTies
+import Computability.BorderVNP.PackedFinalReportTemplate
+import Computability.BorderVNP.PackedInheritedPlacementTies
 
 /-! # Finite cell keys and the physical addresses of final binding records
 

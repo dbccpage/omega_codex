@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.GenericPolynomialGCD
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.GenericPolynomialGCD
 import Mathlib.RingTheory.Radical.Basic
 import Mathlib.FieldTheory.Perfect
 

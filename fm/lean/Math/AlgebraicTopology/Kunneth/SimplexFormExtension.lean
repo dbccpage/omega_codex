@@ -1,6 +1,6 @@
-import algebraic_topology.kunneth.SimplexFormDomain
-import algebraic_topology.de_rham.comparison.CubeNeighborhoodExtension
-import algebraic_topology.cohomology.singular.ManifoldSmooth
+import AlgebraicTopology.Kunneth.SimplexFormDomain
+import AlgebraicTopology.DeRham.Comparison.CubeNeighborhoodExtension
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmooth
 
 /-! # Simplex Form Extension -/
 

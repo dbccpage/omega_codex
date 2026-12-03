@@ -1,6 +1,6 @@
-import analysis.pureness.states.FiniteFamilyCarrier
-import analysis.pureness.quasitrace.QuasitraceBaseExtremal
-import analysis.pureness.quasitrace.ComplexQuasitracePullback
+import Analysis.Pureness.States.FiniteFamilyCarrier
+import Analysis.Pureness.Quasitrace.QuasitraceBaseExtremal
+import Analysis.Pureness.Quasitrace.ComplexQuasitracePullback
 
 namespace OAI
 noncomputable section

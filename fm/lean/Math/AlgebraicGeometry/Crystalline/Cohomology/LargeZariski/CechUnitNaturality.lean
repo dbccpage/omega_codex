@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.large_zariski.CechPresheafSheaf
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.CechPresheafSheaf
 
 /-! # Cech Unit Naturality -/
 

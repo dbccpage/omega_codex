@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingGiantTree
+import NumberTheory.Ostmann.Arithmetic.MovingGiantTree
 
 namespace OAI
 

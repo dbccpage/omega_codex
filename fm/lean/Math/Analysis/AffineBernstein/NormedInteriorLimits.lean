@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.ConvexLocalLimits
+import Analysis.AffineBernstein.ConvexLocalLimits
 
 namespace OAI
 

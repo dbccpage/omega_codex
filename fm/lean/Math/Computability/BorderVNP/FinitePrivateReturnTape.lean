@@ -1,4 +1,4 @@
-import computability.border_vnp.FinitePrivateReplay
+import Computability.BorderVNP.FinitePrivateReplay
 
 /-! # Canonical choice strings for finite-field private returns
 

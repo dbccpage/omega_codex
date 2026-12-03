@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.AngularSourceAmplitude
-import analysis.lipschitz_hilbert.phase.SourcePredictionValues
+import Analysis.LipschitzHilbert.Phase.AngularSourceAmplitude
+import Analysis.LipschitzHilbert.Phase.SourcePredictionValues
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
 
 namespace OAI

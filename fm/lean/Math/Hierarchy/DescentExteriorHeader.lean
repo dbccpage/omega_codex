@@ -1,8 +1,8 @@
-import hierarchy.DescentExteriorPinTypes
-import hierarchy.DescentExteriorLookup
-import computability.vpvnp.LiveHeaderBits
-import three_flat.diagonal.TraceBanks
-import three_flat.diagonal.TraceWordTests
+import Hierarchy.DescentExteriorPinTypes
+import Hierarchy.DescentExteriorLookup
+import Computability.VPVNP.LiveHeaderBits
+import ThreeFlat.Diagonal.TraceBanks
+import ThreeFlat.Diagonal.TraceWordTests
 
 namespace OAI
 /-! # Fixed wiring of the proposed exterior words in both chunk orders -/

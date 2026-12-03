@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedResidualGap
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedResidualGap
 
 namespace OAI
 

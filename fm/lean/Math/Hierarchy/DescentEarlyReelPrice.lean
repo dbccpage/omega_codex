@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedCountedReel
-import hierarchy.DescentEarlyMatrixBudget
+import Hierarchy.DescentNamedCountedReel
+import Hierarchy.DescentEarlyMatrixBudget
 
 namespace OAI
 /-! # The measured count tape, original seventeen-column move and early matrix reel -/

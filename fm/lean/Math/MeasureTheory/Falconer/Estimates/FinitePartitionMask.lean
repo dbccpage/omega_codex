@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PrunedVariation
+import MeasureTheory.Falconer.Estimates.PrunedVariation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.rational.ConstantSheaf
-import algebraic_topology.cohomology.singular.SheafQuasiIso
+import AlgebraicGeometry.DivisorClass.Chern.Rational.ConstantSheaf
+import AlgebraicTopology.Cohomology.Singular.SheafQuasiIso
 
 /-! # Sheaf Zero Iso -/
 

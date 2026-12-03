@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceInitialArity
+import ThreeFlat.Diagonal.TraceInitialArity
 
 namespace OAI
 /-! # Actual physical trivalent trace cursor as an initial compression state -/

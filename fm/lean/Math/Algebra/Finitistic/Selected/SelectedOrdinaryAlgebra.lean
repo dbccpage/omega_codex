@@ -1,6 +1,6 @@
-import algebra.finitistic.selected.SelectedWindow
-import algebra.finitistic.ordinary.OrdinaryBlockBimodule
-import algebra.finitistic.ordinary.OrdinaryRightProjective
+import Algebra.Finitistic.Selected.SelectedWindow
+import Algebra.Finitistic.Ordinary.OrdinaryBlockBimodule
+import Algebra.Finitistic.Ordinary.OrdinaryRightProjective
 import Mathlib.Algebra.TrivSqZeroExt.Basic
 
 namespace OAI

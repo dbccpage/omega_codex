@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySchurSpectrum
-import probability.invariant_ising.spectral.SpectralCalculus
+import Probability.InvariantIsing.Cavity.CavitySchurSpectrum
+import Probability.InvariantIsing.Spectral.SpectralCalculus
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedActorSetup
-import hierarchy.DescentResetActorDirectoryCode
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentDatedActorSetup
+import Hierarchy.DescentResetActorDirectoryCode
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # The newly measured actor census and its compact inverse precede all receiver reads -/

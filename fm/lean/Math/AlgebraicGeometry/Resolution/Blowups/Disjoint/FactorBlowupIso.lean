@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_blowup.Local
-import algebraic_geometry.resolution.blowups.locally.PrincipalComaximalFactors
-import algebraic_geometry.resolution.blowups.global.ExceptionalPrincipality
-import algebraic_geometry.resolution.blowups.integral.IdealSheafProducts
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Local
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalComaximalFactors
+import AlgebraicGeometry.Resolution.Blowups.Global.ExceptionalPrincipality
+import AlgebraicGeometry.Resolution.Blowups.Integral.IdealSheafProducts
 
 /-! # Factor Blowup Iso -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.TensorLinearity
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.TensorCoefficientChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.TensorLinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.TensorCoefficientChange
 
 /-! # Tensor Scalar Linearity -/
 

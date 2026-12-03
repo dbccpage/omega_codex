@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionInitializedRestartLaw
-import combinatorics.contingency_tables.machines.FiniteWordJointPadding
+import Combinatorics.ContingencyTables.Counting.CompanionInitializedRestartLaw
+import Combinatorics.ContingencyTables.Machines.FiniteWordJointPadding
 
 namespace OAI
 

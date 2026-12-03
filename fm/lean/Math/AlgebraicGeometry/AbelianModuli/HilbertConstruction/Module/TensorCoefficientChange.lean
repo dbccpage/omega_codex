@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorRefinementValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorRefinementValues
 
 /-! # Tensor Coefficient Change -/
 

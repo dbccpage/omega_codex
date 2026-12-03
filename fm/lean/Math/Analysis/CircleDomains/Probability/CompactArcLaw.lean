@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.TerminalArcSet
+import Analysis.CircleDomains.Topology.TerminalArcSet
 import Mathlib.Probability.ConditionalProbability
 
 namespace OAI

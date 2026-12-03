@@ -1,4 +1,4 @@
-import algebra.determinantal.BilinearCounts
+import Algebra.Determinantal.BilinearCounts
 
 namespace OAI
 

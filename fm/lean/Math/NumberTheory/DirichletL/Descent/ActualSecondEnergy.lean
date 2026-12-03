@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondSourceEncoding
-import number_theory.dirichlet_l.descent.SecondCauchy
+import NumberTheory.DirichletL.Descent.SecondSourceEncoding
+import NumberTheory.DirichletL.Descent.SecondCauchy
 
 namespace OAI
 

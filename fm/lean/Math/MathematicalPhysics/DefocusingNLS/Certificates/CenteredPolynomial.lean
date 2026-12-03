@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.RootDiskArithmetic
-import mathematical_physics.defocusing_nls.certificates.MatchingPolynomialDegree
+import MathematicalPhysics.DefocusingNLS.Certificates.RootDiskArithmetic
+import MathematicalPhysics.DefocusingNLS.Certificates.MatchingPolynomialDegree
 import Mathlib.Algebra.Polynomial.Taylor
 
 namespace OAI

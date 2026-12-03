@@ -1,7 +1,7 @@
 import Mathlib.Tactic.DeriveFintype
-import computability.perfect_completeness.machines.SourceClauseReaderMachineLemmas
-import computability.perfect_completeness.machines.UnaryBlockCopyMachine
-import computability.perfect_completeness.machines.UnaryBlockSkipMachine
+import Computability.PerfectCompleteness.Machines.SourceClauseReaderMachineLemmas
+import Computability.PerfectCompleteness.Machines.UnaryBlockCopyMachine
+import Computability.PerfectCompleteness.Machines.UnaryBlockSkipMachine
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.SchwarzschildCharts
-import geometry.relativity.cks.LocalConstraints
-import geometry.relativity.cks.VolumeDefinitions
-import geometry.relativity.cks.BoundaryPartial
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.SchwarzschildCharts
+import Geometry.Relativity.CKS.LocalConstraints
+import Geometry.Relativity.CKS.VolumeDefinitions
+import Geometry.Relativity.CKS.BoundaryPartial
 
 namespace OAI
 

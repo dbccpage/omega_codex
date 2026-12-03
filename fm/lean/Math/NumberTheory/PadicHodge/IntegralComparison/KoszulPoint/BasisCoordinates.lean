@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.koszul.DuplicateFraction
-import number_theory.padic_hodge.integral_comparison.koszul.DeterminantTransition
-import number_theory.padic_hodge.integral_comparison.module.TopCycleClass
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.DuplicateFraction
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.DeterminantTransition
+import NumberTheory.PadicHodge.IntegralComparison.Module.TopCycleClass
 
 /-! # Basis Coordinates -/
 

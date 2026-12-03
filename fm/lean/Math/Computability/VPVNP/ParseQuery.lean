@@ -1,6 +1,6 @@
-import computability.vpvnp.LeafBijection
-import computability.vpvnp.ParseGrammar
-import computability.vpvnp.PairedFamily
+import Computability.VPVNP.LeafBijection
+import Computability.VPVNP.ParseGrammar
+import Computability.VPVNP.PairedFamily
 import Mathlib.Data.Finsupp.Multiset
 import Mathlib.Data.Fintype.Perm
 

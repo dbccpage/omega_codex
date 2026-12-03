@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.CanonicalIntegerLaw
+import Combinatorics.ContingencyTables.Transport.CanonicalIntegerLaw
 
 namespace OAI
 

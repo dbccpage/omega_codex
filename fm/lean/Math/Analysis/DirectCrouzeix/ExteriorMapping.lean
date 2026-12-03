@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.InverseExterior
+import Analysis.DirectCrouzeix.InverseExterior
 
 namespace OAI
 

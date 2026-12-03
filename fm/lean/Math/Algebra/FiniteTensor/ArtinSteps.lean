@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finite_tensor.LinearCharts
-import algebra.finite_tensor.PreparedApproximation
+import Algebra.FiniteTensor.LinearCharts
+import Algebra.FiniteTensor.PreparedApproximation
 
 namespace OAI
 

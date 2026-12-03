@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PhysicalAmbientVolumeRatio
-import combinatorics.progressions.lattices.SelectedResidueRefinementMean
+import Combinatorics.Progressions.Estimates.PhysicalAmbientVolumeRatio
+import Combinatorics.Progressions.Lattices.SelectedResidueRefinementMean
 
 namespace OAI
 

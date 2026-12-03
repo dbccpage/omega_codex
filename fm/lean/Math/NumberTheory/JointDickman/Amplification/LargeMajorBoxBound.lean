@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.counting.CoefficientRationalArc
-import number_theory.joint_dickman.amplification.TruncatedMajorRegion
-import number_theory.joint_dickman.amplification.DiscardedRegionBound
-import number_theory.joint_dickman.amplification.EndpointFourierReflection
+import NumberTheory.JointDickman.Counting.CoefficientRationalArc
+import NumberTheory.JointDickman.Amplification.TruncatedMajorRegion
+import NumberTheory.JointDickman.Amplification.DiscardedRegionBound
+import NumberTheory.JointDickman.Amplification.EndpointFourierReflection
 
 namespace OAI
 

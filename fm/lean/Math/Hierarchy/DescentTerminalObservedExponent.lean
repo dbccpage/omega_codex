@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateExponentRAM
-import hierarchy.DescentPrivateSpectrum
-import hierarchy.DescentTerminalPrivateCount
+import Hierarchy.DescentPrivateExponentRAM
+import Hierarchy.DescentPrivateSpectrum
+import Hierarchy.DescentTerminalPrivateCount
 
 namespace OAI
 /-! # One native terminal exponent for all true hidden operands -/

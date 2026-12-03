@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySelectedRootErrorBudgetBasic
-import number_theory.ostmann.arithmetic.HistorySelectedRootErrorBudgetNumerics
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedRootErrorBudgetBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedRootErrorBudgetNumerics
 
 namespace OAI
 

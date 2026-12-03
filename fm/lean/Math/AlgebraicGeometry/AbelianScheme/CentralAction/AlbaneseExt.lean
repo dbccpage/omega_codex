@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.central_action.AlbaneseGeneration
-import algebraic_geometry.pel_moduli.integral_model.ProductGeometry
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricExt
-import algebraic_geometry.foundations.scheme.SmoothProjectiveDecomposition
+import AlgebraicGeometry.AbelianScheme.CentralAction.AlbaneseGeneration
+import AlgebraicGeometry.PELModuli.IntegralModel.ProductGeometry
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricExt
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjectiveDecomposition
 
 /-! # Albanese Ext -/
 

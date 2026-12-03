@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.TensorPositivity
+import Analysis.Quantum.PPTSquare.TensorPositivity
 
 namespace OAI
 

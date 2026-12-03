@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.relative_frame.ChangeNaturality
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Change
-import number_theory.padic_hodge.integral_comparison.bounded_frame.DeRhamSections
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexNaturality
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.ChangeNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Change
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.DeRhamSections
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexNaturality
 
 /-! # Section Change -/
 

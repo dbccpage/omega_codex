@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.RadialBallComparison
-import geometry.rcd.coordinates.VolumeProfileRegularity
-import geometry.rcd.metric.NonnegativeVolumeComparison
+import Geometry.RCD.Harmonic.RadialBallComparison
+import Geometry.RCD.Coordinates.VolumeProfileRegularity
+import Geometry.RCD.Metric.NonnegativeVolumeComparison
 
 namespace OAI
 

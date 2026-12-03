@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.CoefficientPolynomialLift
-import combinatorics.progressions.sampling.AllocatedCoefficientSampler
+import Combinatorics.Progressions.Polynomial.CoefficientPolynomialLift
+import Combinatorics.Progressions.Sampling.AllocatedCoefficientSampler
 
 namespace OAI
 

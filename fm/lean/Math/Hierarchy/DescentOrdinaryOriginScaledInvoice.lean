@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryOriginInvoice
-import hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentOrdinaryOriginInvoice
+import Hierarchy.DescentPackedChunkWork
 
 namespace OAI
 /-! # Bit cost of issuing all selected donor numbers at the bought physical pitch -/

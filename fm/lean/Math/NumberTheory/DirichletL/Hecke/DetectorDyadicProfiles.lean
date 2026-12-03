@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorDyadicSupport
+import NumberTheory.DirichletL.Hecke.DetectorDyadicSupport
 
 namespace OAI
 

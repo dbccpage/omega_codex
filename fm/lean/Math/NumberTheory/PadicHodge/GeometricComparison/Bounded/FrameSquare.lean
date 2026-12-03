@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.RingSquare
-import number_theory.padic_hodge.integral_comparison.bounded_open.Equivalence
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.RingSquare
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Equivalence
 
 /-! # Frame Square -/
 

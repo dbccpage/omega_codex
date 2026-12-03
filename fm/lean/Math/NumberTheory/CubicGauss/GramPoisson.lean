@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gauss.CubeOperators
-import number_theory.cubic_gauss.DivisorWeights
+import NumberTheory.CubicGauss.CubeOperators
+import NumberTheory.CubicGauss.DivisorWeights
 
 namespace OAI
 

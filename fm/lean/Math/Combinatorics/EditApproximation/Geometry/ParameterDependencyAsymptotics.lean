@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.ParameterLocalAsymptotics
-import combinatorics.edit_approximation.refinement.ComputedStageTime
-import combinatorics.edit_approximation.geometry.SeedFactorSchedule
+import Combinatorics.EditApproximation.Geometry.ParameterLocalAsymptotics
+import Combinatorics.EditApproximation.Refinement.ComputedStageTime
+import Combinatorics.EditApproximation.Geometry.SeedFactorSchedule
 
 namespace OAI
 

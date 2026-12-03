@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedSourceWindows
-import computability.border_vnp.DiagonalSelectedScheduleCounts
-import computability.border_vnp.DiagonalSignedScheduleWords
+import Computability.BorderVNP.DiagonalSignedSourceWindows
+import Computability.BorderVNP.DiagonalSelectedScheduleCounts
+import Computability.BorderVNP.DiagonalSignedScheduleWords
 
 /-! # The uniform phase windows on the actual signed publication and arena -/
 

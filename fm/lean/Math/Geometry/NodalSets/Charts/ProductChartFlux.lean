@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.ProductChartVolume
+import Geometry.NodalSets.Charts.ProductChartVolume
 
 namespace OAI
 

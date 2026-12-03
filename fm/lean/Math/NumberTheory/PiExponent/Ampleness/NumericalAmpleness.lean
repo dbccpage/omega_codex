@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.AmpleIso
-import number_theory.pi_exponent.approximation.FrameSections
+import NumberTheory.PiExponent.Ampleness.AmpleIso
+import NumberTheory.PiExponent.Approximation.FrameSections
 
 namespace OAI
 

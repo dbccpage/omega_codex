@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.PrefactorSourceContactProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.PrefactorSourceContactProgram
 
 namespace OAI
 

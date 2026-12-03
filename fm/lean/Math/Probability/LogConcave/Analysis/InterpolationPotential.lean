@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.TranslationIntegrationByParts
+import Probability.LogConcave.Sampling.TranslationIntegrationByParts
 
 namespace OAI
 

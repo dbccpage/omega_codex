@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.NaturalMaskedFloor
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalPair
+import NumberTheory.DirichletL.Moments.NaturalMaskedFloor
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalPair
 
 namespace OAI
 

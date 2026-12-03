@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.FirstFailingSequence
+import Geometry.RCD.Coordinates.FirstFailingSequence
 
 namespace OAI
 

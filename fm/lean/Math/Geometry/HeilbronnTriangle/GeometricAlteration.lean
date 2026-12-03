@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.Definitions
-import geometry.heilbronn_triangle.RandomAlteration
+import Geometry.HeilbronnTriangle.Definitions
+import Geometry.HeilbronnTriangle.RandomAlteration
 
 namespace OAI
 

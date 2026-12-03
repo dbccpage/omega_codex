@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedTargetPlacementChart
-import hierarchy.DescentResetRetainedPlacement
+import Hierarchy.DescentRetainedTargetPlacementChart
+import Hierarchy.DescentResetRetainedPlacement
 
 namespace OAI
 /-! # One indirect lookup selects the genuine shape-specific primary at each compact actor -/

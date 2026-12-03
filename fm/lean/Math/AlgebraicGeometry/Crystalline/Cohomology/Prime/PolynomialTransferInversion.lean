@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.prime.PolynomialTransfer
-import algebraic_geometry.crystalline.cohomology.AdditiveNatural
+import AlgebraicGeometry.Crystalline.Cohomology.Prime.PolynomialTransfer
+import AlgebraicGeometry.Crystalline.Cohomology.AdditiveNatural
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Polynomial Transfer Inversion -/

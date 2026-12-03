@@ -1,6 +1,6 @@
-import probability.switch_chain.SliceGramOrbit
-import probability.switch_chain.SliceGramAction
-import probability.switch_chain.SliceNormalizedFamily
+import Probability.SwitchChain.SliceGramOrbit
+import Probability.SwitchChain.SliceGramAction
+import Probability.SwitchChain.SliceNormalizedFamily
 
 namespace OAI
 

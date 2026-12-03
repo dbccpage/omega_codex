@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSourceRelativeMap
-import algebraic_geometry.hodge_conjecture.degree_two.IntersectSupportNaturality
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedSourceThomIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSourceRelativeMap
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntersectSupportNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedSourceThomIso
 
 /-! # Supported Source Thom Naturality -/
 

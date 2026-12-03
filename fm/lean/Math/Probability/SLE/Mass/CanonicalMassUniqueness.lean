@@ -1,5 +1,5 @@
-import probability.sle.mass.CanonicalMassConstruction
-import probability.sle.mass.RadonTerminalUniqueness
+import Probability.SLE.Mass.CanonicalMassConstruction
+import Probability.SLE.Mass.RadonTerminalUniqueness
 
 namespace OAI
 

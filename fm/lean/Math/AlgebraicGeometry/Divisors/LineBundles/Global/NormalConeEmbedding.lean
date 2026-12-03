@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.conormal.DiagramGluing
-import algebraic_geometry.divisors.line_bundles.relative.AffineMap
-import algebraic_geometry.divisors.line_bundles.normal.ConeSymmetric
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.DiagramGluing
+import AlgebraicGeometry.Divisors.LineBundles.Relative.AffineMap
+import AlgebraicGeometry.Divisors.LineBundles.Normal.ConeSymmetric
 
 /-! # Normal Cone Embedding -/
 

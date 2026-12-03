@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.split_tangent.TensorVanishing
-import geometry.split_tangent.BracketIntegrability
-import geometry.split_tangent.Basic
-import geometry.split_tangent.PositiveTangentCurves
-import geometry.split_tangent.FormalBoxes
+import Geometry.SplitTangent.TensorVanishing
+import Geometry.SplitTangent.BracketIntegrability
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.PositiveTangentCurves
+import Geometry.SplitTangent.FormalBoxes
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.RepeatedPhysicalTests
-import number_theory.ostmann.construction.PrimeTupleFiber
-import number_theory.ostmann.construction.HarmonicRepeatedMass
+import NumberTheory.Ostmann.Construction.RepeatedPhysicalTests
+import NumberTheory.Ostmann.Construction.PrimeTupleFiber
+import NumberTheory.Ostmann.Construction.HarmonicRepeatedMass
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.FunctionCoordinates
-import algebraic_geometry.divisors.line_bundles.affine_space.CycleCoordinates
-import algebraic_geometry.divisors.line_bundles.scheme.IsoPrincipalDivisor
-import algebraic_geometry.divisors.line_bundles.affine_line.DivisorPullback
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.FunctionCoordinates
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.CycleCoordinates
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.IsoPrincipalDivisor
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.DivisorPullback
 import Mathlib.SetTheory.Cardinal.NatCard
 
 /-! # Divisor Pullback -/

@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverLeafOperands
-import hierarchy.GridReceiverDirectory
-import three_flat.ram.HistoryPhysicalFamilies
+import Hierarchy.TraceReceiverLeafOperands
+import Hierarchy.GridReceiverDirectory
+import ThreeFlat.RAM.HistoryPhysicalFamilies
 
 namespace OAI
 /-! # Stage archive of the selected receiver family -/

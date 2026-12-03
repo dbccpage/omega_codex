@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CutoffCore
-import analysis.circle_domains.transfer.GeometricCompletion
+import Analysis.CircleDomains.Topology.CutoffCore
+import Analysis.CircleDomains.Transfer.GeometricCompletion
 
 namespace OAI
 

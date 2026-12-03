@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.FramedIdealBoundaryPreservation
-import algebraic_geometry.resolution.blowups.MappedDualFrame
-import algebraic_geometry.resolution.blowups.boundary.OpenChartComposition
+import AlgebraicGeometry.Resolution.Blowups.FramedIdealBoundaryPreservation
+import AlgebraicGeometry.Resolution.Blowups.MappedDualFrame
+import AlgebraicGeometry.Resolution.Blowups.Boundary.OpenChartComposition
 
 /-! # Local Boundary Blowup Preservation -/
 

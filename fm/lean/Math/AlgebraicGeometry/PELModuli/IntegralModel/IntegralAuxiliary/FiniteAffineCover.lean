@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.PointOrbits
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.Relation
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.PointOrbits
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.Relation
 
 /-! # Finite Affine Cover -/
 

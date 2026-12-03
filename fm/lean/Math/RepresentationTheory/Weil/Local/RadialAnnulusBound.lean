@@ -1,5 +1,5 @@
-import representation_theory.weil.local.RadialAnnulusWeight
-import representation_theory.weil.local.RadialTailCutoffBound
+import RepresentationTheory.Weil.Local.RadialAnnulusWeight
+import RepresentationTheory.Weil.Local.RadialTailCutoffBound
 
 /-! # Radial Annulus Bound -/
 

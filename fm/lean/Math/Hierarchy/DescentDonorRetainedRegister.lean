@@ -1,6 +1,6 @@
-import hierarchy.DescentDonorGatherRAM
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentDonorGatherRAM
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! # The registers retained after the actual private donor gather -/

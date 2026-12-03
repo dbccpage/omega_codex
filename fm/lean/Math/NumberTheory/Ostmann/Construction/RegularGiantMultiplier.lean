@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.DiagonalRegularMultiplier
-import number_theory.ostmann.arithmetic.MovingSupportedWeight
+import NumberTheory.Ostmann.Construction.DiagonalRegularMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingSupportedWeight
 
 namespace OAI
 

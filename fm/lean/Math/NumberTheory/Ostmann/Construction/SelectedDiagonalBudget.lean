@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.SelectedBadDiagonalRate
-import number_theory.ostmann.arithmetic.MovingHarmonicScale
-import number_theory.ostmann.arithmetic.MovingDiagonalErrorBudget
+import NumberTheory.Ostmann.Construction.SelectedBadDiagonalRate
+import NumberTheory.Ostmann.Arithmetic.MovingHarmonicScale
+import NumberTheory.Ostmann.Arithmetic.MovingDiagonalErrorBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.Admissibility
-import mathematical_physics.boltzmann.approximation.RegularizedLogBounds
+import MathematicalPhysics.Boltzmann.Admissibility
+import MathematicalPhysics.Boltzmann.Approximation.RegularizedLogBounds
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun

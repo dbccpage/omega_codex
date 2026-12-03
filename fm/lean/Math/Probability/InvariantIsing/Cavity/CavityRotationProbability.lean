@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityRotationMeasurability
-import probability.invariant_ising.cavity.CavityRotationCutoffWeight
+import Probability.InvariantIsing.Cavity.CavityRotationMeasurability
+import Probability.InvariantIsing.Cavity.CavityRotationCutoffWeight
 
 namespace OAI
 

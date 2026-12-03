@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryRate
-import computability.border_vnp.CellPacketGeometryBoundaries
+import Computability.BorderVNP.CellPacketGeometryRate
+import Computability.BorderVNP.CellPacketGeometryBoundaries
 
 /-! # Charging the true padded public geometry by its declared sparse row formats -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.StalkPrimeQuotient
+import AlgebraicGeometry.CycleClass.Thom.StalkPrimeQuotient
 import Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion
 
 /-! # Stalk Support -/

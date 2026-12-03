@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FiniteGoodPartTransfer
-import combinatorics.progressions.estimates.ProductMeanPullback
+import Combinatorics.Progressions.Estimates.FiniteGoodPartTransfer
+import Combinatorics.Progressions.Estimates.ProductMeanPullback
 
 namespace OAI
 

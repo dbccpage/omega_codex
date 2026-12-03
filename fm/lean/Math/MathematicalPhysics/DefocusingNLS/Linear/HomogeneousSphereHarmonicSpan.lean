@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSpherePolynomial
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicDecomposition
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSpherePolynomial
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicDecomposition
 
 namespace OAI
 

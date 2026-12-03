@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorTemplateEmit
-import three_flat.diagonal.CompressorTagSimulation
+import ThreeFlat.Diagonal.CompressorTemplateEmit
+import ThreeFlat.Diagonal.CompressorTagSimulation
 
 namespace OAI
 /-! # The native ordered tag compiler is the verified candidate-offset scan -/

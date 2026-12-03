@@ -1,7 +1,7 @@
-import geometry.periodic_tiling.ChannelDigitBlocks
-import geometry.periodic_tiling.LastDigit
-import geometry.periodic_tiling.ActivationOffsets
-import geometry.periodic_tiling.SharedSeedRegions
+import Geometry.PeriodicTiling.ChannelDigitBlocks
+import Geometry.PeriodicTiling.LastDigit
+import Geometry.PeriodicTiling.ActivationOffsets
+import Geometry.PeriodicTiling.SharedSeedRegions
 import Mathlib.Tactic.Ring
 
 namespace OAI

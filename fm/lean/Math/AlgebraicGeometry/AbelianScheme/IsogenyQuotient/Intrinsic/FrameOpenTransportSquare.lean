@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.FrameOpenTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.FrameOpenTransport
 
 /-! # Frame Open Transport Square -/
 

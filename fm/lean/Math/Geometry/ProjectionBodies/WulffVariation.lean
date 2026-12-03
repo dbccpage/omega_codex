@@ -1,4 +1,4 @@
-import geometry.projection_bodies.CosineCalculus
+import Geometry.ProjectionBodies.CosineCalculus
 
 namespace OAI
 

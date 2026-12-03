@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FixedSquare
+import NumberTheory.DirichletL.Descent.FixedSquare
 
 namespace OAI
 

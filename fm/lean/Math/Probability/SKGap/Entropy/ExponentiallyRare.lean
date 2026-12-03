@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.entropy.ExponentialEmpiricalConcentration
+import Probability.SKGap.Entropy.ExponentialEmpiricalConcentration
 
 namespace OAI
 

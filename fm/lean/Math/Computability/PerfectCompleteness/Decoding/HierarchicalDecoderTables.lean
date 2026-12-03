@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.HierarchicalLeftDecoder
-import computability.perfect_completeness.foundations.MultiplicationFormInjectiveLemmas
-import computability.perfect_completeness.repetition.CleanConditioning
+import Computability.PerfectCompleteness.Decoding.HierarchicalLeftDecoder
+import Computability.PerfectCompleteness.Foundations.MultiplicationFormInjectiveLemmas
+import Computability.PerfectCompleteness.Repetition.CleanConditioning
 
 namespace OAI
 

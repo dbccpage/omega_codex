@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FiveGeometricInputs
-import geometry.rcd.coordinates.Transformation
+import Geometry.RCD.Coordinates.FiveGeometricInputs
+import Geometry.RCD.Coordinates.Transformation
 
 namespace OAI
 

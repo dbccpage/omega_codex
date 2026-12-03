@@ -1,8 +1,8 @@
-import hierarchy.ProbeFinalCongestion
-import hierarchy.ProbeFixedWideDatedCost
-import hierarchy.TaggedWideDatedSpillMiddle
-import hierarchy.ProtocolRAMDateSpillLoadRead
-import hierarchy.ProbeFixedWideSpillCases
+import Hierarchy.ProbeFinalCongestion
+import Hierarchy.ProbeFixedWideDatedCost
+import Hierarchy.TaggedWideDatedSpillMiddle
+import Hierarchy.ProtocolRAMDateSpillLoadRead
+import Hierarchy.ProbeFixedWideSpillCases
 
 namespace OAI
 /-! # The preclip amounts at each dated original role -/

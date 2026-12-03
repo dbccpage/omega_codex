@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.NonparallelPhaseCovectors
+import Geometry.SurfaceImmersion.Atlas.NonparallelPhaseCovectors
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.FixedShiftResidues
-import number_theory.ostmann.supply.PrimeSetSupportSieve
+import NumberTheory.Ostmann.Preliminaries.FixedShiftResidues
+import NumberTheory.Ostmann.Supply.PrimeSetSupportSieve
 
 namespace OAI
 

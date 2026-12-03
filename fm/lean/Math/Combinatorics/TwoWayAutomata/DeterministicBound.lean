@@ -1,7 +1,7 @@
-import combinatorics.two_way_automata.DeterministicTransport
-import combinatorics.two_way_automata.RelationBridge
-import combinatorics.two_way_automata.TransitionBridge
-import combinatorics.automata.Main
+import Combinatorics.TwoWayAutomata.DeterministicTransport
+import Combinatorics.TwoWayAutomata.RelationBridge
+import Combinatorics.TwoWayAutomata.TransitionBridge
+import Combinatorics.Automata.Main
 
 namespace OAI
 

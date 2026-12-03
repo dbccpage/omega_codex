@@ -1,6 +1,6 @@
-import combinatorics.k_median_recovery.refined.Clusters
-import combinatorics.k_median_recovery.refined.State
-import combinatorics.k_median_recovery.refined.Progress
+import Combinatorics.KMedianRecovery.Refined.Clusters
+import Combinatorics.KMedianRecovery.Refined.State
+import Combinatorics.KMedianRecovery.Refined.Progress
 
 namespace OAI
 

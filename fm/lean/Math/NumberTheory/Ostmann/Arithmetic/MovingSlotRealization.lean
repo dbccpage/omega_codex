@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingSlotPolynomials
+import NumberTheory.Ostmann.Arithmetic.MovingSlotPolynomials
 
 namespace OAI
 

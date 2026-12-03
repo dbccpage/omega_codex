@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.DyadicTailBound
-import geometry.rcd.sobolev.UniformAnnularCoercivity
-import geometry.rcd.sobolev.GeometricTailMoment
+import Geometry.RCD.Sobolev.DyadicTailBound
+import Geometry.RCD.Sobolev.UniformAnnularCoercivity
+import Geometry.RCD.Sobolev.GeometricTailMoment
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 namespace OAI

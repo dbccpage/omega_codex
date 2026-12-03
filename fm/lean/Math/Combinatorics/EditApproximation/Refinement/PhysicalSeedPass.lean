@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalSeedMedian
-import combinatorics.edit_approximation.refinement.PhysicalProgramStateAccuracy
-import combinatorics.edit_approximation.geometry.SeedPassNumerics
+import Combinatorics.EditApproximation.Refinement.PhysicalSeedMedian
+import Combinatorics.EditApproximation.Refinement.PhysicalProgramStateAccuracy
+import Combinatorics.EditApproximation.Geometry.SeedPassNumerics
 
 namespace OAI
 

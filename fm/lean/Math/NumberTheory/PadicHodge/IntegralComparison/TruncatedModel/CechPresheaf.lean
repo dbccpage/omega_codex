@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameFunctor
-import number_theory.padic_hodge.geometric_comparison.frame.PresheafResolutionAugmentation
-import number_theory.padic_hodge.geometric_comparison.affine.OpenProducts
-import number_theory.padic_hodge.geometric_comparison.cech_cone.Total
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameFunctor
+import NumberTheory.PadicHodge.GeometricComparison.Frame.PresheafResolutionAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OpenProducts
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.Total
 
 /-! # Cech Presheaf -/
 

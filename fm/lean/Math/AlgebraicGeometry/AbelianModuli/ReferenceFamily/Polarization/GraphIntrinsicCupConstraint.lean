@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.LineTangentCupBoundary
-import algebraic_geometry.abelian_moduli.reference_family.constructed.LineFrameCover
-import algebraic_geometry.abelian_moduli.reference_family.abelian.TangentIntegralAction
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.GraphBundles
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.LineTangentCupBoundary
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.LineFrameCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.TangentIntegralAction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.GraphBundles
 
 /-! # Graph Intrinsic Cup Constraint -/
 

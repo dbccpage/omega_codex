@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.TaskRepresentativeCodes
-import set_theory.partition_principle.forcing.GroundRowAssignmentActions
-import set_theory.partition_principle.transfinite.GroundFlatSuccessorAssignmentGraphs
+import SetTheory.PartitionPrinciple.Definability.TaskRepresentativeCodes
+import SetTheory.PartitionPrinciple.Forcing.GroundRowAssignmentActions
+import SetTheory.PartitionPrinciple.Transfinite.GroundFlatSuccessorAssignmentGraphs
 
 namespace OAI
 

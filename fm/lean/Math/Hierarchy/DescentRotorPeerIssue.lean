@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorInstalledRun
-import hierarchy.DescentResetPortLevels
+import Hierarchy.DescentRotorInstalledRun
+import Hierarchy.DescentResetPortLevels
 
 namespace OAI
 /-! # Native rotor peer operands from the prior depth, Walsh sum and physical host names -/

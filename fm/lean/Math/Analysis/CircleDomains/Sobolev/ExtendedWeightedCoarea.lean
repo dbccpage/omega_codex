@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.CoareaInput
+import Analysis.CircleDomains.Sobolev.CoareaInput
 
 namespace OAI
 

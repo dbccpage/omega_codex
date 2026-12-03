@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.EliminationOrder
-import algebraic_geometry.hilbert_scheme.presentations.WeightedGroebnerCompletion
+import AlgebraicGeometry.HilbertScheme.Presentations.EliminationOrder
+import AlgebraicGeometry.HilbertScheme.Presentations.WeightedGroebnerCompletion
 
 /-! # Groebner Elimination -/
 

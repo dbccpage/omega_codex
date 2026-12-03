@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.DecomposableColumns
+import Analysis.KadisonSimilarity.Representation.DecomposableColumns
 
 namespace OAI
 

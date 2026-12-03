@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ActualForecastModelPrecision
+import Combinatorics.Progressions.Sampling.ActualForecastModelPrecision
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentOrdinaryShapeSlots
-import hierarchy.DescentOrdinaryVenueExtent
-import hierarchy.DescentOrdinaryHubColumn
-import hierarchy.DescentOrdinaryPeerCoordinates
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentOrdinaryShapeSlots
+import Hierarchy.DescentOrdinaryVenueExtent
+import Hierarchy.DescentOrdinaryHubColumn
+import Hierarchy.DescentOrdinaryPeerCoordinates
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # The new geometric header used by the ordinary date's signed cable writer -/

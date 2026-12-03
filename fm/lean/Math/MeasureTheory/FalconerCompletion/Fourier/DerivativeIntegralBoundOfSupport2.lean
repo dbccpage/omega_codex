@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.fourier.SchwartzNormMonomialIntegrable2
+import MeasureTheory.FalconerCompletion.Fourier.SchwartzNormMonomialIntegrable2
 
 namespace OAI
 

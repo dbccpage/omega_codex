@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateGapBudgetBasic
-import number_theory.ostmann.characters.HigherBiasSourceGaps
+import NumberTheory.Ostmann.Characters.DiagonalEstimateGapBudgetBasic
+import NumberTheory.Ostmann.Characters.HigherBiasSourceGaps
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CKSFoliationLeadingFields
-import geometry.relativity.cks.CKSLogData
+import Geometry.Relativity.CKS.CKSFoliationLeadingFields
+import Geometry.Relativity.CKS.CKSLogData
 
 namespace OAI
 

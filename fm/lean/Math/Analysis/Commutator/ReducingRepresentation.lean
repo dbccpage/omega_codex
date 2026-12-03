@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CornerAlgebra
-import analysis.commutator.MatrixCornerHilbert
+import Analysis.Commutator.CornerAlgebra
+import Analysis.Commutator.MatrixCornerHilbert
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import dynamics.entropy_counterexample.RealizedConstruction
-import dynamics.entropy_counterexample.StandardSaturation
-import dynamics.entropy_counterexample.ReadoutLocalExtension
-import dynamics.entropy_counterexample.SphereMainUpdateTransport
+import Dynamics.EntropyCounterexample.RealizedConstruction
+import Dynamics.EntropyCounterexample.StandardSaturation
+import Dynamics.EntropyCounterexample.ReadoutLocalExtension
+import Dynamics.EntropyCounterexample.SphereMainUpdateTransport
 
 namespace OAI
 

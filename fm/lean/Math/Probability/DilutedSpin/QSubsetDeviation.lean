@@ -1,6 +1,6 @@
-import probability.diluted_spin.DeviationLimitTools
-import probability.diluted_spin.PhysicalSubtreeConcentration
-import probability.diluted_spin.RootOverlapDeviation
+import Probability.DilutedSpin.DeviationLimitTools
+import Probability.DilutedSpin.PhysicalSubtreeConcentration
+import Probability.DilutedSpin.RootOverlapDeviation
 
 namespace OAI
 

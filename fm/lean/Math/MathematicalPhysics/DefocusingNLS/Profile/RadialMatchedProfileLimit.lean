@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorProfileLimit
-import mathematical_physics.defocusing_nls.profile.RadialShootingComplexLimit
-import mathematical_physics.defocusing_nls.profile.RadialMatchedInnerAmplitude
-import mathematical_physics.defocusing_nls.spectrum.SpectralMassConvergence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorProfileLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialShootingComplexLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedInnerAmplitude
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMassConvergence
 
 namespace OAI
 

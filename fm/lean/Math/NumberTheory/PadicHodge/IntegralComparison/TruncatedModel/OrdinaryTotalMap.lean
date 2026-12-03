@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.OrdinaryAssemblyCoordinates
-import number_theory.padic_hodge.integral_comparison.cech.TotalFunctorMap
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OrdinaryAssemblyCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Cech.TotalFunctorMap
 
 /-! # Ordinary Total Map -/
 

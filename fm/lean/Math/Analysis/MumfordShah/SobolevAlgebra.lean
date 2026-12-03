@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.mumford_shah.Variations
+import Analysis.MumfordShah.Variations
 
 namespace OAI
 

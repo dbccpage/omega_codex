@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.free_words.AmplifiedBlockBounds
-import analysis.free_words.AsymptoticBlockTransport
-import analysis.free_words.FiniteFreeDefinitions
-import analysis.free_words.MatrixExpectationContinuous
-import analysis.free_words.TransportTestsDefinitions
+import Analysis.FreeWords.AmplifiedBlockBounds
+import Analysis.FreeWords.AsymptoticBlockTransport
+import Analysis.FreeWords.FiniteFreeDefinitions
+import Analysis.FreeWords.MatrixExpectationContinuous
+import Analysis.FreeWords.TransportTestsDefinitions
 
 namespace OAI
 

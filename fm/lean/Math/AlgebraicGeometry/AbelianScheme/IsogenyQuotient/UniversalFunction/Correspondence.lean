@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.ParameterMultiset
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.CanonicalCorrespondence
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.HeckeTargets
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.ParameterMultiset
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.CanonicalCorrespondence
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.HeckeTargets
 
 /-! # Correspondence -/
 

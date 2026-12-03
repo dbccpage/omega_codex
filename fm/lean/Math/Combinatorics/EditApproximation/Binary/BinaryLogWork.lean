@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryRawCost
+import Combinatorics.EditApproximation.Binary.BinaryRawCost
 
 namespace OAI
 

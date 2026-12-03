@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.TwoPowerDivisibility
+import NumberTheory.Jacobsthal.Estimates.TwoPowerDivisibility
 
 namespace OAI
 

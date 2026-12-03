@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.SphericalJets
-import geometry.immersion.closed_surface.MetricModel
+import Geometry.SurfaceImmersion.Geometry.SphericalJets
+import Geometry.Immersion.ClosedSurface.MetricModel
 
 namespace OAI
 

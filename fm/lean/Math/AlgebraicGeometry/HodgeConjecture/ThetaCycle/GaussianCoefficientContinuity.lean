@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.GaussianWeakContinuity
+import RepresentationTheory.Theta.Adelic.GaussianWeakContinuity
 
 /-! # Gaussian Coefficient Continuity -/
 

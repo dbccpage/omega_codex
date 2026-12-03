@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.Model
-import analysis.vlasov_maxwell.geometry.DensitySecondMoment
+import Analysis.VlasovMaxwell.Model
+import Analysis.VlasovMaxwell.Geometry.DensitySecondMoment
 
 namespace OAI
 

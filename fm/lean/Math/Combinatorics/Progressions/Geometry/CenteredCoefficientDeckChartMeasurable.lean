@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
-import combinatorics.progressions.estimates.ConstantCenterUniformLifts
-import combinatorics.progressions.lattices.CoefficientDeckResidueMask
-import combinatorics.progressions.linear.JointFrameCoefficientCoverSample
+import Combinatorics.Progressions.Estimates.ConstantCenterUniformLifts
+import Combinatorics.Progressions.Lattices.CoefficientDeckResidueMask
+import Combinatorics.Progressions.Linear.JointFrameCoefficientCoverSample
 
 namespace OAI
 

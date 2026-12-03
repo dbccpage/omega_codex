@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.budget.Parity
+import Geometry.Convex.GeneralMahler.Budget.Parity
 
 namespace OAI
 /-! Per Gaussian degree proof of the form estimate Eq19. -/

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataDensityRemovalIntegral
-import analysis.lipschitz_hilbert.packets.PacketDataSizeRemovalIntegral
+import Analysis.LipschitzHilbert.Packets.PacketDataDensityRemovalIntegral
+import Analysis.LipschitzHilbert.Packets.PacketDataSizeRemovalIntegral
 
 namespace OAI
 

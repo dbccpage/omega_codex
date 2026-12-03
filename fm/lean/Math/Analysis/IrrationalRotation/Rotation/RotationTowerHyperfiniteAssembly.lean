@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.rotation.RotationTowerCyclicApproximation
-import analysis.irrational_rotation.rotation.TowerDiagonalApproximation
-import analysis.irrational_rotation.rotation.RotationHyperfiniteCriterion
+import Analysis.IrrationalRotation.Rotation.RotationTowerCyclicApproximation
+import Analysis.IrrationalRotation.Rotation.TowerDiagonalApproximation
+import Analysis.IrrationalRotation.Rotation.RotationHyperfiniteCriterion
 
 namespace OAI
 

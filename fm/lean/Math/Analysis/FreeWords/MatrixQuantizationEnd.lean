@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.MatrixEnergyExtend
-import analysis.free_words.MatrixSubfactor
+import Analysis.FreeWords.MatrixEnergyExtend
+import Analysis.FreeWords.MatrixSubfactor
 
 namespace OAI
 

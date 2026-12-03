@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.CoefficientTotal
-import number_theory.padic_hodge.geometric_comparison.QuotientTotalImage
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.CoefficientTotal
+import NumberTheory.PadicHodge.GeometricComparison.QuotientTotalImage
 
 /-! # Quotient Projection -/
 

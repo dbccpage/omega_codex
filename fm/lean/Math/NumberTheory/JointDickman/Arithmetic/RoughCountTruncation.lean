@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.RoughCountPrefix
+import NumberTheory.JointDickman.Arithmetic.RoughCountPrefix
 
 namespace OAI
 

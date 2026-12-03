@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.Basic
-import computability.vertex_cover.pcp.PoweringMoment
-import computability.vertex_cover.machines.Option
-import computability.vertex_cover.machines.ParseFrame
+import Computability.VertexCover.Basic
+import Computability.VertexCover.PCP.PoweringMoment
+import Computability.VertexCover.Machines.Option
+import Computability.VertexCover.Machines.ParseFrame
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularLogSmallPartTransfer
-import number_theory.cubic_moment.estimates.FullSmoothFactor
+import NumberTheory.CubicMoment.Angular.AngularLogSmallPartTransfer
+import NumberTheory.CubicMoment.Estimates.FullSmoothFactor
 
 namespace OAI
 

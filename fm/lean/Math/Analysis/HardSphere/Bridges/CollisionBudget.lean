@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.MeshCollision
-import analysis.hard_sphere.bridges.TrialCutoff
+import Analysis.HardSphere.Bridges.MeshCollision
+import Analysis.HardSphere.Bridges.TrialCutoff
 
 namespace OAI
 

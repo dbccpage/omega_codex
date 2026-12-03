@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ProjectiveFamilies
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.Transport
-import algebraic_geometry.hilbert_scheme.presentations.projective.IdealEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ProjectiveFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.Transport
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.IdealEquivalence
 
 /-! # Homogeneous Coordinates -/
 

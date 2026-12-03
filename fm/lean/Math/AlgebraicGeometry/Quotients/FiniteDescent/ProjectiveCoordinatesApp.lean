@@ -1,9 +1,9 @@
-import algebraic_geometry.sheaf_cohomology.projective.HyperplaneTransitions
-import algebraic_geometry.quotients.finite_descent.OverFrame
-import algebraic_geometry.quotients.finite_descent.SectionOverlap
-import algebraic_geometry.quotients.finite_descent.LineBundleFree
-import algebraic_geometry.quotients.finite_descent.OverSection
-import algebraic_geometry.quotients.finite_descent.AffineSectionOf
+import AlgebraicGeometry.SheafCohomology.Projective.HyperplaneTransitions
+import AlgebraicGeometry.Quotients.FiniteDescent.OverFrame
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionOverlap
+import AlgebraicGeometry.Quotients.FiniteDescent.LineBundleFree
+import AlgebraicGeometry.Quotients.FiniteDescent.OverSection
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineSectionOf
 
 /-! # Projective Coordinates App -/
 

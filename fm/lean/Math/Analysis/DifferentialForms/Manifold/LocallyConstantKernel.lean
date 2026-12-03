@@ -1,6 +1,6 @@
-import analysis.differential_forms.manifold.LocallyConstant
-import analysis.differential_forms.manifold.ManifoldSheaf
-import algebraic_topology.de_rham.comparison.LocallyConstantSheaf
+import Analysis.DifferentialForms.Manifold.LocallyConstant
+import Analysis.DifferentialForms.Manifold.ManifoldSheaf
+import AlgebraicTopology.DeRham.Comparison.LocallyConstantSheaf
 import Mathlib.Algebra.Category.ModuleCat.Kernels
 import Mathlib.CategoryTheory.Limits.FunctorCategory.Basic
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Kernels

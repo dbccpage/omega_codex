@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteProcessorSort
+import Computability.BorderVNP.TeamSiteProcessorSort
 
 /-! # Deterministic terminal witnesses of the physical signed team sorter
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CMOrthonormalFrames
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CMOrthonormalFrames
 
 /-! # Quadratic Coefficient Maps -/
 

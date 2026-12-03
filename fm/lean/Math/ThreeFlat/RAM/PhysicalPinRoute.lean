@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalPinDecode
+import ThreeFlat.RAM.PhysicalPinDecode
 
 namespace OAI
 /-! # Row-major indices select the stipulated physical input pins -/

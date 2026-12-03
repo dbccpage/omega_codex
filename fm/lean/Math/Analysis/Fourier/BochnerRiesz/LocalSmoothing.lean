@@ -1,6 +1,6 @@
-import analysis.fourier.bochner_riesz.Annular
-import analysis.fourier.bochner_riesz.TimeDilation
-import analysis.fourier.local_smoothing.L2
+import Analysis.Fourier.BochnerRiesz.Annular
+import Analysis.Fourier.BochnerRiesz.TimeDilation
+import Analysis.Fourier.LocalSmoothing.L2
 
 open OAI.Analysis.Fourier.Wave
 

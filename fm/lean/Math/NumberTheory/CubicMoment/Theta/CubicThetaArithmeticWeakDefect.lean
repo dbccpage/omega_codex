@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticChartWeak
-import number_theory.cubic_moment.theta.CubicThetaArithmeticEnergyGraph
-import number_theory.cubic_moment.theta.CubicThetaC1PairingIntegral
-import number_theory.cubic_moment.theta.CubicThetaC1EnergyNorm
-import number_theory.cubic_moment.theta.CubicThetaForcingL2
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticChartWeak
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticEnergyGraph
+import NumberTheory.CubicMoment.Theta.CubicThetaC1PairingIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaC1EnergyNorm
+import NumberTheory.CubicMoment.Theta.CubicThetaForcingL2
 
 namespace OAI
 

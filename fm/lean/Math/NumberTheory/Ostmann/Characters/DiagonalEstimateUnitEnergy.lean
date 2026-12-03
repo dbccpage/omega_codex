@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateUnitMatching
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceSurvivorNorm
+import NumberTheory.Ostmann.Characters.DiagonalEstimateUnitMatching
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceSurvivorNorm
 
 namespace OAI
 

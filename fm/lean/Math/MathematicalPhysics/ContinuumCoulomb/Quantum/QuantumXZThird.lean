@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumXZSubdivision
-import mathematical_physics.continuum_coulomb.quantum.QuantumXZTriple
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumXZSubdivision
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumXZTriple
 
 namespace OAI
 

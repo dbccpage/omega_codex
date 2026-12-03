@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.GaussianMoments
+import Analysis.TriangularHilbert.GaussianMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.CrossingTiling
-import linear_algebra.spectral_books.site_tensor.TensorGrouping
+import ThreeFlat.CrossingTiling
+import LinearAlgebra.SpectralBooks.SiteTensor.TensorGrouping
 
 namespace OAI
 /-! # Placing six-terminal crossing tiles in an arbitrary polygon -/

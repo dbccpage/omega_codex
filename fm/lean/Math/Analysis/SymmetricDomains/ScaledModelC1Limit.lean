@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.ScaledRadialOperatorApply
-import analysis.symmetric_domains.C1PerturbedFamilyLocal
+import Analysis.SymmetricDomains.ScaledRadialOperatorApply
+import Analysis.SymmetricDomains.C1PerturbedFamilyLocal
 
 namespace OAI
 

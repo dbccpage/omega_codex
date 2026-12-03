@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.rational.BettiComplexSheaf
-import algebraic_geometry.divisor_class.chern.intrinsic.SmoothIntegration
-import algebraic_geometry.divisor_class.chern.holomorphic.Lifting
-import algebraic_geometry.betti.ProjectivePresentationCohomology
+import AlgebraicGeometry.DivisorClass.Chern.Rational.BettiComplexSheaf
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.SmoothIntegration
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Lifting
+import AlgebraicGeometry.Betti.ProjectivePresentationCohomology
 
 /-! # Reference Hodge Holomorphic Bundles -/
 

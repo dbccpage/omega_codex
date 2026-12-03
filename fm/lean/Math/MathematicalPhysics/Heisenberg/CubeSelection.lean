@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.PhysicalTilt
+import MathematicalPhysics.Heisenberg.PhysicalTilt
 
 namespace OAI
 

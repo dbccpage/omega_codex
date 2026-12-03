@@ -1,4 +1,4 @@
-import group_theory.kervaire.PhaseGrids
+import GroupTheory.Kervaire.PhaseGrids
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.NetworkKernel
-import computability.vpvnp.Diagonal
+import Computability.VPVNP.NetworkKernel
+import Computability.VPVNP.Diagonal
 
 /-!
 # The monomials of an expanded contraction

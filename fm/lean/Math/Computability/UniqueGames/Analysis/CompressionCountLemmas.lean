@@ -4,9 +4,9 @@ import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.LinearAlgebra.Projection
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Ring
-import computability.unique_games.analysis.FiberEnergyLemmas
-import computability.unique_games.analysis.Identities
-import computability.unique_games.reduction.BinaryLinear
+import Computability.UniqueGames.Analysis.FiberEnergyLemmas
+import Computability.UniqueGames.Analysis.Identities
+import Computability.UniqueGames.Reduction.BinaryLinear
 
 namespace OAI
 

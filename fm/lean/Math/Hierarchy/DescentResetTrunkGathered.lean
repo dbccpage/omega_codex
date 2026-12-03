@@ -1,6 +1,6 @@
-import hierarchy.DescentResetTrunkGather
-import hierarchy.DescentResetTrunkResident
-import hierarchy.DescentResetStemIssuedWindows
+import Hierarchy.DescentResetTrunkGather
+import Hierarchy.DescentResetTrunkResident
+import Hierarchy.DescentResetStemIssuedWindows
 
 namespace OAI
 /-! # The trunk reads the incoming stem panel at the paired physical host -/

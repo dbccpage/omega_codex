@@ -1,6 +1,6 @@
-import set_theory.partition_principle.forcing.RootedSupportOwners
-import set_theory.partition_principle.geometry.GroundExternalLocalHeightFamilies
-import set_theory.partition_principle.geometry.GroundExternalStarOverlaps
+import SetTheory.PartitionPrinciple.Forcing.RootedSupportOwners
+import SetTheory.PartitionPrinciple.Geometry.GroundExternalLocalHeightFamilies
+import SetTheory.PartitionPrinciple.Geometry.GroundExternalStarOverlaps
 
 namespace OAI
 

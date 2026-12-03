@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireFeedAction
-import hierarchy.TaggedWireReportMatrix
-import hierarchy.ProtocolRAMCalendarFeedRead
-import hierarchy.ProtocolRAMCalendarHeldStock
+import Hierarchy.TaggedWireFeedAction
+import Hierarchy.TaggedWireReportMatrix
+import Hierarchy.ProtocolRAMCalendarFeedRead
+import Hierarchy.ProtocolRAMCalendarHeldStock
 
 namespace OAI
 /-! # Ordinary tensor transfer at the native outer/inner cap boundary -/

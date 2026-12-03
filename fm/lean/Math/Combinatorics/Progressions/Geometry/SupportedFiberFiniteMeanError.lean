@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.WeightedSupportedComplexMixture
+import Combinatorics.Progressions.Probability.WeightedSupportedComplexMixture
 
 namespace OAI
 

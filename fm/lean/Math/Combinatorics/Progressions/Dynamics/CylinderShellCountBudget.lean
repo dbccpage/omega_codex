@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.PhysicalPairAccuracyLogBounds
-import combinatorics.progressions.estimates.WeightedListError
-import combinatorics.progressions.probability.DensityNormalizationScales
+import Combinatorics.Progressions.Estimates.PhysicalPairAccuracyLogBounds
+import Combinatorics.Progressions.Estimates.WeightedListError
+import Combinatorics.Progressions.Probability.DensityNormalizationScales
 
 namespace OAI
 

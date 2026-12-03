@@ -1,4 +1,4 @@
-import representation_theory.weil.local.TransposeSubstitution
+import RepresentationTheory.Weil.Local.TransposeSubstitution
 
 /-! # Test Fourier Normal Form -/
 

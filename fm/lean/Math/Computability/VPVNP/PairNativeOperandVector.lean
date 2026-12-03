@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNativeOperandCompiler
-import computability.vpvnp.PairNativeGeometry
+import Computability.VPVNP.PairNativeOperandCompiler
+import Computability.VPVNP.PairNativeGeometry
 
 /-! # Native evaluation of a fixed vector from the eleven pair-stage operands
 

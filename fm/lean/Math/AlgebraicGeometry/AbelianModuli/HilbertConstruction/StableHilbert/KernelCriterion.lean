@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.ClassifierKernelReflection
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.ConfigurationLocus
-import algebraic_geometry.abelian_moduli.hilbert_construction.SaturatedIdealCoordinateLift
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.AffineParameterCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.LocalClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.ClassifierKernelReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.ConfigurationLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SaturatedIdealCoordinateLift
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.AffineParameterCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.LocalClassification
 
 /-! # Kernel Criterion -/
 

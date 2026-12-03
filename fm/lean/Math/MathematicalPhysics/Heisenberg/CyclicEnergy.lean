@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.RoundEnergy
+import MathematicalPhysics.Heisenberg.RoundEnergy
 
 namespace OAI
 

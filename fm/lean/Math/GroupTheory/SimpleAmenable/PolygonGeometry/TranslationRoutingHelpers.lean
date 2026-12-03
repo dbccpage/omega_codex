@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.RepeatedTrackRouting
-import group_theory.simple_amenable.polygon_geometry.FrameCompatibility
+import GroupTheory.SimpleAmenable.Configurations.RepeatedTrackRouting
+import GroupTheory.SimpleAmenable.PolygonGeometry.FrameCompatibility
 
 namespace OAI
 

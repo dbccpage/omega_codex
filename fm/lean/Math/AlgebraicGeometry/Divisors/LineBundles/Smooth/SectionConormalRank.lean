@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.section.ConormalFinite
-import algebraic_geometry.divisors.line_bundles.smooth.RelativeDifferentialRank
+import AlgebraicGeometry.Divisors.LineBundles.Section.ConormalFinite
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.RelativeDifferentialRank
 
 /-! # Section Conormal Rank -/
 

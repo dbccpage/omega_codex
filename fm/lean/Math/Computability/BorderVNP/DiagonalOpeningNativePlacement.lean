@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPinnedPlacementKeys
+import Computability.BorderVNP.DiagonalPinnedPlacementKeys
 
 /-! # Native table addresses for the writer entering the report opener -/
 

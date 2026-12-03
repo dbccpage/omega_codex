@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparseExteriorNativeTail
+import Computability.BorderVNP.CellSparseExteriorNativeTail
 
 /-! # Physical descriptor and source invariants for the exterior pass -/
 

@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.UltraCayleyLift
-import representation_theory.weil.unitary_splitting.UltraCayleyComposition
-import representation_theory.weil.unitary_splitting.PositiveCommutation
+import RepresentationTheory.Weil.UnitarySplitting.UltraCayleyLift
+import RepresentationTheory.Weil.UnitarySplitting.UltraCayleyComposition
+import RepresentationTheory.Weil.UnitarySplitting.PositiveCommutation
 
 /-! # Canonical Cayley Lift -/
 

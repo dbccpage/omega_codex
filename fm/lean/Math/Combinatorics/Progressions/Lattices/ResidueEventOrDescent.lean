@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AuxiliaryCellMeans
-import combinatorics.progressions.estimates.TranslatedStabilityStep
-import combinatorics.progressions.lattices.HalfResidueDescent
+import Combinatorics.Progressions.Estimates.AuxiliaryCellMeans
+import Combinatorics.Progressions.Estimates.TranslatedStabilityStep
+import Combinatorics.Progressions.Lattices.HalfResidueDescent
 
 namespace OAI
 

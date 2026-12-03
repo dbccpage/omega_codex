@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.flows.FlowParameterContinuity
+import Geometry.IsometricImmersion.Flows.FlowParameterContinuity
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 namespace OAI

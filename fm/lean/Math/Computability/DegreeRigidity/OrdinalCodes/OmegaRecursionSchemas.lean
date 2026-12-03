@@ -1,6 +1,6 @@
-import computability.degree_rigidity.ordinal_codes.OmegaPowerGraph
-import computability.degree_rigidity.constructibility.ContextHierarchyGraph
-import computability.degree_rigidity.syntax.SigmaCollectionClosure
+import Computability.DegreeRigidity.OrdinalCodes.OmegaPowerGraph
+import Computability.DegreeRigidity.Constructibility.ContextHierarchyGraph
+import Computability.DegreeRigidity.Syntax.SigmaCollectionClosure
 
 namespace OAI
 

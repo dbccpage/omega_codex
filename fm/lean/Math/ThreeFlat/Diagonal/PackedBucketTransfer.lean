@@ -1,5 +1,5 @@
-import three_flat.diagonal.PackedChunkTransfer
-import three_flat.diagonal.RotatedBucketScan
+import ThreeFlat.Diagonal.PackedChunkTransfer
+import ThreeFlat.Diagonal.RotatedBucketScan
 
 namespace OAI
 /-! # Evaluating a complete physical sweep at the packed group endpoints -/

@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.KoszulConnection
+import Analysis.HodgeTheory.Decomposition.KoszulConnection
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 
 /-! # Koszul Smooth -/

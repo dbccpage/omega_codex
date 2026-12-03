@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.FiniteCoreCalculus
+import Analysis.AncientFlat.Evolution.FiniteCoreCalculus
 
 namespace OAI
 noncomputable section

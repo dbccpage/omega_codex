@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.MassEstimates
+import Combinatorics.HalvingLines.MassEstimates
 
 namespace OAI
 

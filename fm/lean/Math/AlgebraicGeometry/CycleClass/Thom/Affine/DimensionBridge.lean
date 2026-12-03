@@ -1,6 +1,6 @@
-import algebraic_geometry.foundations.scheme.TranscendenceDimension
-import algebraic_geometry.foundations.scheme.OpenFunctionField
-import algebraic_geometry.foundations.scheme.AffineSectionFiniteType
+import AlgebraicGeometry.Foundations.Scheme.TranscendenceDimension
+import AlgebraicGeometry.Foundations.Scheme.OpenFunctionField
+import AlgebraicGeometry.Foundations.Scheme.AffineSectionFiniteType
 
 /-! # Dimension Bridge -/
 

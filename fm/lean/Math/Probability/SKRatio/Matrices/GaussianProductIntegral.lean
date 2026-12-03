@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.matrices.PowExponentialPair
+import Probability.SKRatio.Matrices.PowExponentialPair
 
 namespace OAI
 

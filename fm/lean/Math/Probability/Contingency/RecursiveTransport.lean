@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.Transport
+import Probability.Contingency.Transport
 
 namespace OAI
 

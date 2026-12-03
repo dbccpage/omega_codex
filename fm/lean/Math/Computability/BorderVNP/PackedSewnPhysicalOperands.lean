@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedSewnGridSourceImage
-import computability.border_vnp.PackedSewnTileImage
-import computability.border_vnp.PackedSewnTileOwners
-import computability.border_vnp.PackedSewnWireOwners
+import Computability.BorderVNP.PackedSewnGridSourceImage
+import Computability.BorderVNP.PackedSewnTileImage
+import Computability.BorderVNP.PackedSewnTileOwners
+import Computability.BorderVNP.PackedSewnWireOwners
 
 /-! # The full physical source frame of the exterior-sewn verifier -/
 

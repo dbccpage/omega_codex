@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticSchwartzTail
+import NumberTheory.Ostmann.Quadratic.QuadraticSchwartzTail
 
 namespace OAI
 

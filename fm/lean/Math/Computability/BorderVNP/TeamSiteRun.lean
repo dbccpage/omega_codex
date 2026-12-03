@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteCallback
+import Computability.BorderVNP.TeamSiteCallback
 
 /-! # Replaying a complete charged RAM event in the physical instruction loop
 

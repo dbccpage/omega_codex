@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.branching.DampedBranchingBlocks
-import mathematical_physics.boltzmann.collision.GaussianColdPhysical
-import mathematical_physics.boltzmann.collision.GaussianLocalExistence
-import mathematical_physics.boltzmann.jets.ColdGaussianFamily
-import mathematical_physics.boltzmann.jets.JetEnvelopeTimeIntegral
-import mathematical_physics.boltzmann.jets.JetPeriodicDatum
+import MathematicalPhysics.Boltzmann.Branching.DampedBranchingBlocks
+import MathematicalPhysics.Boltzmann.Collision.GaussianColdPhysical
+import MathematicalPhysics.Boltzmann.Collision.GaussianLocalExistence
+import MathematicalPhysics.Boltzmann.Jets.ColdGaussianFamily
+import MathematicalPhysics.Boltzmann.Jets.JetEnvelopeTimeIntegral
+import MathematicalPhysics.Boltzmann.Jets.JetPeriodicDatum
 
 namespace OAI
 

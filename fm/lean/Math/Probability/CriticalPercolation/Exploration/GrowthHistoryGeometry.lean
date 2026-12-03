@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.LatticeGrowth
-import probability.critical_percolation.gluing.CorridorGraph
+import Probability.CriticalPercolation.GraphGeometry.LatticeGrowth
+import Probability.CriticalPercolation.Gluing.CorridorGraph
 
 namespace OAI
 

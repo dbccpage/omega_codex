@@ -1,4 +1,4 @@
-import probability.diluted_spin.TerminalMeanField
+import Probability.DilutedSpin.TerminalMeanField
 
 namespace OAI
 

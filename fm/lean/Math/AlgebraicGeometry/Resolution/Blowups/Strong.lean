@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.ProtectedProjectiveEmbedding
-import algebraic_geometry.resolution.blowups.ProjectiveStrictTransform
-import algebraic_geometry.resolution.blowups.BaseCases
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveSmoothTo
+import AlgebraicGeometry.Resolution.Blowups.ProtectedProjectiveEmbedding
+import AlgebraicGeometry.Resolution.Blowups.ProjectiveStrictTransform
+import AlgebraicGeometry.Resolution.Blowups.BaseCases
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveSmoothTo
 
 /-! # Strong -/
 

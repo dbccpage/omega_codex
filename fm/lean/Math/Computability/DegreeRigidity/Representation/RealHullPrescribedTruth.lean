@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.RealHullGenericTriple
-import computability.degree_rigidity.representation.RealHullColumnRealization
-import computability.degree_rigidity.computability.ArithmeticFiniteTruthTransfer
+import Computability.DegreeRigidity.Representation.RealHullGenericTriple
+import Computability.DegreeRigidity.Representation.RealHullColumnRealization
+import Computability.DegreeRigidity.Computability.ArithmeticFiniteTruthTransfer
 
 namespace OAI
 

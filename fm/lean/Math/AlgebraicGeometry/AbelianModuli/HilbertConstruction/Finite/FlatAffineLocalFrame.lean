@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FlatAffineSectionRank
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FlatAlgebraLocalBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.LocalizationPushoutBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.RestrictionRingPushout
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FlatAffineSectionRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FlatAlgebraLocalBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocalizationPushoutBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.RestrictionRingPushout
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Flat Affine Local Frame -/

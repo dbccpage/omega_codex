@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkRegularSupport
-import number_theory.ostmann.arithmetic.MovingFullSupport
+import NumberTheory.Ostmann.Arithmetic.BulkRegularSupport
+import NumberTheory.Ostmann.Arithmetic.MovingFullSupport
 
 namespace OAI
 

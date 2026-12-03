@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.NonvanishingScalarPullback
-import algebraic_geometry.sheaf_cohomology.projective.HyperplaneLocalSection
+import RepresentationTheory.Theta.Geometric.NonvanishingScalarPullback
+import AlgebraicGeometry.SheafCohomology.Projective.HyperplaneLocalSection
 
 /-! # Section Frame Nonvanishing -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.CircuitSize
+import Computability.VPVNP.CircuitSize
 
 namespace OAI
 /-! # Extending a straight-line program by a weighted sum of stored values -/

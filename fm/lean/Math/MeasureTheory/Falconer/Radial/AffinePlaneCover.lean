@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.EuclideanBallNet
+import MeasureTheory.Falconer.Geometry.EuclideanBallNet
 
 namespace OAI
 

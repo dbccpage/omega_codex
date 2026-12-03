@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.JointMarkedWord
+import NumberTheory.Jacobsthal.Probability.JointMarkedWord
 
 namespace OAI
 

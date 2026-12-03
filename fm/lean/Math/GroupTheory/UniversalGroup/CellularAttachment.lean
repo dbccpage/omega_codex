@@ -1,4 +1,4 @@
-import group_theory.universal_group.Attachments
+import GroupTheory.UniversalGroup.Attachments
 
 namespace OAI
 

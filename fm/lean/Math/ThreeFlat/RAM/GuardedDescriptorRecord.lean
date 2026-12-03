@@ -1,5 +1,5 @@
-import three_flat.ram.GuardedDescriptorAddress
-import three_flat.ram.GuardedRecord
+import ThreeFlat.RAM.GuardedDescriptorAddress
+import ThreeFlat.RAM.GuardedRecord
 
 namespace OAI
 /-! # Identifying a guarded descriptor with the encoded tensor network row -/

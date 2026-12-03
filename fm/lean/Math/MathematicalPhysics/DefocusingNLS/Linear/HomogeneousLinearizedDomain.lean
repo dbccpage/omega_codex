@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFreeDomain
-import mathematical_physics.defocusing_nls.linear.HomogeneousGeneratorPerturbation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFreeDomain
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGeneratorPerturbation
 
 namespace OAI
 

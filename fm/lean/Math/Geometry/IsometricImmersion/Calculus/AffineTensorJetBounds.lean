@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.coordinates.AffinePushforward
-import geometry.isometric_immersion.assembly.SupportedPerturbations
+import Geometry.IsometricImmersion.Coordinates.AffinePushforward
+import Geometry.IsometricImmersion.Assembly.SupportedPerturbations
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 
 namespace OAI

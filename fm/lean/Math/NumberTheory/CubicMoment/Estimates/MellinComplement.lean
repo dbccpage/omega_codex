@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CenteredMellinWindow
-import number_theory.cubic_moment.estimates.MellinMassIntegration
+import NumberTheory.CubicMoment.Estimates.CenteredMellinWindow
+import NumberTheory.CubicMoment.Estimates.MellinMassIntegration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveComplementRecursionScale
-import number_theory.ostmann.QuadraticSieveComplementWeightedRanges
+import NumberTheory.Ostmann.QuadraticSieveComplementRecursionScale
+import NumberTheory.Ostmann.QuadraticSieveComplementWeightedRanges
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ControlledTransform
+import AlgebraicGeometry.Resolution.Blowups.ControlledTransform
 import Mathlib.RingTheory.Ideal.Operations
 
 /-! # Regular Radical Power Root -/

@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinatePathVelocity
-import geometry.rcd.harmonic.AffinePathDerivative
-import geometry.rcd.transport.TestPlanLocalProperty
+import Geometry.RCD.Coordinates.CoordinatePathVelocity
+import Geometry.RCD.Harmonic.AffinePathDerivative
+import Geometry.RCD.Transport.TestPlanLocalProperty
 
 namespace OAI
 

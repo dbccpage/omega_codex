@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarRegistrationAtNativeNext
-import computability.border_vnp.DiagonalCalendarNativeNextSelection
+import Computability.BorderVNP.DiagonalCalendarRegistrationAtNativeNext
+import Computability.BorderVNP.DiagonalCalendarNativeNextSelection
 
 /-! # Original registered returns on the measured calendar and its selected sparse calls -/
 

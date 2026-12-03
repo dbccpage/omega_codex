@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.ScalarSampling
-import analysis.irrational_rotation.analysis.ScalarEndpointDensity
+import Analysis.IrrationalRotation.Sampling.ScalarSampling
+import Analysis.IrrationalRotation.Analysis.ScalarEndpointDensity
 
 namespace OAI
 

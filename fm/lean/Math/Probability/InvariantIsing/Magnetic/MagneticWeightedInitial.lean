@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticWeightedSpatial
+import Probability.InvariantIsing.Magnetic.MagneticWeightedSpatial
 
 namespace OAI
 

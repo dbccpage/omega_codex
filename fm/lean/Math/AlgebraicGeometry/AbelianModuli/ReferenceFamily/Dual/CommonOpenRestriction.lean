@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.CommonTransitions
-import algebraic_geometry.abelian_moduli.reference_family.product.ChartRestrictionSquares
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.CommonTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.ChartRestrictionSquares
 
 /-! # Common Open Restriction -/
 

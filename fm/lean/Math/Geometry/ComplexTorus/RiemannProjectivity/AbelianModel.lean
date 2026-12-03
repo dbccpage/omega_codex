@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.AlgebraicOperations
-import geometry.complex_torus.riemann_projectivity.GroupFrom
-import geometry.complex_torus.riemann_projectivity.HolomorphicManifold
+import Geometry.ComplexTorus.RiemannProjectivity.AlgebraicOperations
+import Geometry.ComplexTorus.RiemannProjectivity.GroupFrom
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicManifold
 
 /-! # Abelian Model -/
 

@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.BoundedPairDiagonalization
-import analysis.pure_infiniteness.OneStepContraction
+import Analysis.PureInfiniteness.BoundedPairDiagonalization
+import Analysis.PureInfiniteness.OneStepContraction
 
 namespace OAI
 

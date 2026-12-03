@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyEquivalence
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationSquares
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyEquivalence
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationSquares
 
 namespace OAI
 

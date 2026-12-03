@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.FrameCenterPowerRoot
-import algebraic_geometry.resolution.blowups.DualFrameCenterSmooth
+import AlgebraicGeometry.Resolution.Blowups.Smooth.FrameCenterPowerRoot
+import AlgebraicGeometry.Resolution.Blowups.DualFrameCenterSmooth
 
 /-! # Dual Center Power Root -/
 

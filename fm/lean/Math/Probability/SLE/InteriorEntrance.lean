@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.StripProbabilities
+import Probability.SLE.StripProbabilities
 
 namespace OAI
 

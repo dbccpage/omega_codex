@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.cm.TraceForm
+import AlgebraicGeometry.ComplexMultiplication.CM.TraceForm
 import Mathlib.Basic.Complex.BigOperators
 
 /-! # Polarization -/

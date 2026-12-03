@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorPublicRanges
-import hierarchy.DescentRotorActualAperture
+import Hierarchy.DescentRotorPublicRanges
+import Hierarchy.DescentRotorActualAperture
 
 namespace OAI
 /-! # An occupied rotor mouth reads the scheduled (DescentOrderedReset.itemKey key contact owner s w) wire and a vacant one reads its fixed bit -/

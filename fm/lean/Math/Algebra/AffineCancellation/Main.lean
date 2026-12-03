@@ -1,5 +1,5 @@
-import algebra.affine_cancellation.Dimension
-import algebra.affine_cancellation.EquivariantLift
+import Algebra.AffineCancellation.Dimension
+import Algebra.AffineCancellation.EquivariantLift
 
 namespace OAI
 

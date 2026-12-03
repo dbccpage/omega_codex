@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.ConormalLiftDifference
-import algebraic_geometry.abelian_moduli.reference_family.affine.PresentationConormalLinearity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ConormalLiftDifference
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.PresentationConormalLinearity
 
 /-! # Presentation Lift Difference -/
 

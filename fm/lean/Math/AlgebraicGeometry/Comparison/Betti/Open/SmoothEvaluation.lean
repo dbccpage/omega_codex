@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.open.AffineIsoEvaluation
-import algebraic_geometry.comparison.betti.RegularSmoothness
-import algebraic_geometry.comparison.betti.ManifoldInverse
-import analysis.differential_forms.manifold.IntrinsicOpenEquivalence
+import AlgebraicGeometry.Comparison.Betti.Open.AffineIsoEvaluation
+import AlgebraicGeometry.Comparison.Betti.RegularSmoothness
+import AlgebraicGeometry.Comparison.Betti.ManifoldInverse
+import Analysis.DifferentialForms.Manifold.IntrinsicOpenEquivalence
 
 /-! # Smooth Evaluation -/
 

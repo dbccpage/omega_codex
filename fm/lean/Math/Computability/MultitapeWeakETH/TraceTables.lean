@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.TraceSchedule
+import Computability.MultitapeWeakETH.TraceSchedule
 
 /-! # Tables testing the input, frozen epoch and output stages of a common trace -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.LocallySobolevPartials
+import Analysis.CircleDomains.Sobolev.LocallySobolevPartials
 
 namespace OAI
 

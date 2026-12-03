@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeLabelProducerClock
-import computability.border_vnp.CubeLabelResources
+import Computability.BorderVNP.CubeLabelProducerClock
+import Computability.BorderVNP.CubeLabelResources
 
 /-! # Allocation and word room for the complete contiguous chooser scratch region -/
 

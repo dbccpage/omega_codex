@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.GlobalErrorSplittingBudget
-import combinatorics.progressions.nilpotent.TotalDegreeNiltestSplitting
+import Combinatorics.Progressions.Dynamics.GlobalErrorSplittingBudget
+import Combinatorics.Progressions.Nilpotent.TotalDegreeNiltestSplitting
 
 namespace OAI
 

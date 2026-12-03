@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CornerAlgebra
-import analysis.commutator.MatrixDiffuse
+import Analysis.Commutator.CornerAlgebra
+import Analysis.Commutator.MatrixDiffuse
 
 namespace OAI
 

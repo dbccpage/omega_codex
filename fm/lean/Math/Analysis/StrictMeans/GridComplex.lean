@@ -1,4 +1,4 @@
-import analysis.strict_means.GridLinear
+import Analysis.StrictMeans.GridLinear
 
 namespace OAI
 

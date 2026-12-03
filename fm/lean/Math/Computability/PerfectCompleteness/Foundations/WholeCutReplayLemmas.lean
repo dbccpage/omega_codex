@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.WholeCutLocalityLemmas
-import computability.perfect_completeness.sampling.CutSamplerKeyLocalityLemmas
-import computability.perfect_completeness.sampling.CutSamplerReplayTransportLemmas
+import Computability.PerfectCompleteness.Construction.WholeCutLocalityLemmas
+import Computability.PerfectCompleteness.Sampling.CutSamplerKeyLocalityLemmas
+import Computability.PerfectCompleteness.Sampling.CutSamplerReplayTransportLemmas
 
 namespace OAI
 

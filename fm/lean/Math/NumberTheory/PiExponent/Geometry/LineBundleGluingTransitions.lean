@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.LineBundleGluing
-import number_theory.pi_exponent.polynomials.FrameCoefficients
+import NumberTheory.PiExponent.Geometry.LineBundleGluing
+import NumberTheory.PiExponent.Polynomials.FrameCoefficients
 
 namespace OAI
 

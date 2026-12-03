@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.UniversalFamily
-import algebraic_geometry.hilbert_scheme.presentations.global.BoundedFiberPolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.UniversalFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.Global.BoundedFiberPolynomial
 
 /-! # Universal Ideal -/
 

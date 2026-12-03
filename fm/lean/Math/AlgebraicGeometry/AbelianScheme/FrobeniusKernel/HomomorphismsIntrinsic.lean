@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.HomomorphismsPolarizationAdapter
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Quotient
-import algebraic_geometry.picard.homomorphisms.Theorem
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.HomomorphismsPolarizationAdapter
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Quotient
+import AlgebraicGeometry.Picard.Homomorphisms.Theorem
 
 /-! # Homomorphisms Intrinsic -/
 

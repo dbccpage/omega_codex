@@ -1,10 +1,10 @@
-import computability.unique_games.machines.MachineFixedCopiesLemmas
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.machines.MachineUnaryAffineAt
-import computability.unique_games.pcp.SourceLoopInitLemmas
-import computability.unique_games.pcp.SourceMachine
-import computability.unique_games.pcp.SourceRuntimeSpace
-import computability.unique_games.reduction.EncodingLemmas
+import Computability.UniqueGames.Machines.MachineFixedCopiesLemmas
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.Machines.MachineUnaryAffineAt
+import Computability.UniqueGames.PCP.SourceLoopInitLemmas
+import Computability.UniqueGames.PCP.SourceMachine
+import Computability.UniqueGames.PCP.SourceRuntimeSpace
+import Computability.UniqueGames.Reduction.EncodingLemmas
 
 namespace OAI
 

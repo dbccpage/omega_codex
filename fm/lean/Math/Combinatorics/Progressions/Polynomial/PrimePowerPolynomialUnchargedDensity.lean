@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.FiniteUnchargedPrimeDensity
-import combinatorics.progressions.polynomial.CRTPolynomialChargeBound
+import Combinatorics.Progressions.Lattices.FiniteUnchargedPrimeDensity
+import Combinatorics.Progressions.Polynomial.CRTPolynomialChargeBound
 
 namespace OAI
 

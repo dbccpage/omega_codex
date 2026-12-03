@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.SpaceDiv
+import Analysis.VlasovMaxwell.Geometry.SpaceDiv
 
 namespace OAI
 

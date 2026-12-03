@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.FiltrationDescent
-import algebraic_geometry.divisor_class.chern.open.ManifoldBidegree
+import AlgebraicGeometry.Comparison.Betti.Open.FiltrationDescent
+import AlgebraicGeometry.DivisorClass.Chern.Open.ManifoldBidegree
 
 /-! # Chart Evaluation -/
 

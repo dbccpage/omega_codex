@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.CylinderProfiles
+import CategoryTheory.Thomason.CylinderProfiles
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.matrices.PivotRowFinish
+import Analysis.MatrixSigning.Matrices.PivotRowFinish
 
 namespace OAI
 

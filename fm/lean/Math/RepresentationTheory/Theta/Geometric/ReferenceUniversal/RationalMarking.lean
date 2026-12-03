@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference_universal.FiberAction
-import representation_theory.theta.geometric.family.FieldActions
-import representation_theory.theta.geometric.rational.LiftIntertwining
+import RepresentationTheory.Theta.Geometric.ReferenceUniversal.FiberAction
+import RepresentationTheory.Theta.Geometric.Family.FieldActions
+import RepresentationTheory.Theta.Geometric.Rational.LiftIntertwining
 
 /-! # Rational Marking -/
 

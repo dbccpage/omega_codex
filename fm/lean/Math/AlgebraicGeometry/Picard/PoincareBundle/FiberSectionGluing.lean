@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.FiberBilinearGluing
+import AlgebraicGeometry.Picard.PoincareBundle.FiberBilinearGluing
 
 /-! # Fiber Section Gluing -/
 

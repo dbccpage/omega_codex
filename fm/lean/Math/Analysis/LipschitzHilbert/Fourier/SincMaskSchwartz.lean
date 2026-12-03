@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.SincMaskMotion
+import Analysis.LipschitzHilbert.Fourier.SincMaskMotion
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 import Mathlib.Analysis.Distribution.SchwartzSpace.Basic

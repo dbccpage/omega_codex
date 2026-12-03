@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalSignedSeedSchedule
-import computability.border_vnp.DiagonalChargedFrozenOutput
-import computability.border_vnp.DiagonalFrozenSignedTask
-import computability.border_vnp.DiagonalSignedBlankLayout
-import computability.border_vnp.PackedTableBoundSites
-import computability.border_vnp.RoutingISAScheduleClockCube
-import computability.border_vnp.CubeTeamCheckedRowClock
+import Computability.BorderVNP.DiagonalSignedSeedSchedule
+import Computability.BorderVNP.DiagonalChargedFrozenOutput
+import Computability.BorderVNP.DiagonalFrozenSignedTask
+import Computability.BorderVNP.DiagonalSignedBlankLayout
+import Computability.BorderVNP.PackedTableBoundSites
+import Computability.BorderVNP.RoutingISAScheduleClockCube
+import Computability.BorderVNP.CubeTeamCheckedRowClock
 
 /-! # Common choice of the physical signed verifier, packet, and native time budget -/
 

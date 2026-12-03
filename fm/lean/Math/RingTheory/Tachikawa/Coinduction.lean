@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.RightInduction
+import RingTheory.Tachikawa.RightInduction
 
 namespace OAI
 

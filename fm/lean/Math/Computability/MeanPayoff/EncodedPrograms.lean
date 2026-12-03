@@ -1,4 +1,4 @@
-import computability.mean_payoff.Normalization
+import Computability.MeanPayoff.Normalization
 
 namespace OAI
 

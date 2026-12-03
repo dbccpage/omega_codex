@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ConditionedProbeSelection
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponential
+import GroupTheory.PolycyclicRecognition.Analysis.ConditionedProbeSelection
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponential
 
 namespace OAI
 

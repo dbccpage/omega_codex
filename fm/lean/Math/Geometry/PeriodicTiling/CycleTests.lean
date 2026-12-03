@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.Dependence
+import Geometry.PeriodicTiling.Dependence
 import Mathlib.Algebra.BigOperators.Pi
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Tactic.Abel

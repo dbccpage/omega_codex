@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWidePartyCircuit
-import hierarchy.TaggedWireEarnedTender
-import hierarchy.ProbeSelectedPacketWidths
+import Hierarchy.ProbeFixedWidePartyCircuit
+import Hierarchy.TaggedWireEarnedTender
+import Hierarchy.ProbeSelectedPacketWidths
 
 namespace OAI
 /-! # Local signed packet chords in the original tree-first physical installation -/

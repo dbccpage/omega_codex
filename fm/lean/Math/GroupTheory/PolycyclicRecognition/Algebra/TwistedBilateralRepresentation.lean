@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.TwistedBilateralSequence
+import GroupTheory.PolycyclicRecognition.Algebra.TwistedBilateralSequence
 import Mathlib.RepresentationTheory.Rep.Basic
 
 namespace OAI

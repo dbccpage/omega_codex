@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.sparse.Scales
+import Analysis.Fourier.Restriction.Sparse.Scales
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Algebra.Order.Floor.Semiring
 

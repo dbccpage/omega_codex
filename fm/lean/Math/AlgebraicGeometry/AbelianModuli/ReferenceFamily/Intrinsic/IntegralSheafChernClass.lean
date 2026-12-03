@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernClasses
-import algebraic_geometry.divisor_class.chern.LogIntegralSheaf
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernClasses
+import AlgebraicGeometry.DivisorClass.Chern.LogIntegralSheaf
 
 /-! # Integral Sheaf Chern Class -/
 

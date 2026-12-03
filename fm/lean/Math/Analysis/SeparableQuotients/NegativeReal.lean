@@ -1,4 +1,4 @@
-import analysis.separable_quotients.ChangedPredual
+import Analysis.SeparableQuotients.ChangedPredual
 
 namespace OAI
 

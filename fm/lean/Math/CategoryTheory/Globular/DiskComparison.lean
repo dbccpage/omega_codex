@@ -1,4 +1,4 @@
-import category_theory.globular.Colimits
+import CategoryTheory.Globular.Colimits
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.ExecCNFTupleEnumeration
-import algorithms.subexponential_sat.SubexpEnumerationPayload
-import algorithms.subexponential_sat.SubexpTupleRefinement
+import Algorithms.SubexponentialSAT.ExecCNFTupleEnumeration
+import Algorithms.SubexponentialSAT.SubexpEnumerationPayload
+import Algorithms.SubexponentialSAT.SubexpTupleRefinement
 import Mathlib.Tactic.NormNum.NatLog
 
 /-! The retained domain of the code search is one word of two-bit scalars.

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.CanonicalLocalDual
+import AlgebraicGeometry.CycleClass.Thom.CanonicalLocalDual
 
 /-! # Support Homology Spanning -/
 

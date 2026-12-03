@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedResetCablePointer
-import hierarchy.DescentRegisteredOriginalOperandField
-import hierarchy.DescentIssuedCarriedIndex
+import Hierarchy.DescentRetainedResetCablePointer
+import Hierarchy.DescentRegisteredOriginalOperandField
+import Hierarchy.DescentIssuedCarriedIndex
 
 namespace OAI
 /-! # Four native retained header digits on the actual normalized cable -/

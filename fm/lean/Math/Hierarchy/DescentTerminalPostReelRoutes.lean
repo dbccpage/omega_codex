@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPostReelBooks
-import hierarchy.DescentTerminalPlacedRouteColumns
+import Hierarchy.DescentTerminalPostReelBooks
+import Hierarchy.DescentTerminalPlacedRouteColumns
 
 namespace OAI
 /-! # The charged terminal route columns in the state after the original 17-column reel -/

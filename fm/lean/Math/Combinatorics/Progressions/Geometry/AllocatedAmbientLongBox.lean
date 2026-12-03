@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.JetAxisReference
-import combinatorics.progressions.lattices.AllocatedIntegerSupport
-import combinatorics.progressions.linear.AllocatedKernelSupport
-import combinatorics.progressions.probability.AllocatedPhysicalCoveredDensity
+import Combinatorics.Progressions.Estimates.JetAxisReference
+import Combinatorics.Progressions.Lattices.AllocatedIntegerSupport
+import Combinatorics.Progressions.Linear.AllocatedKernelSupport
+import Combinatorics.Progressions.Probability.AllocatedPhysicalCoveredDensity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.quadratic_center.PageKernelPopulation
+import NumberTheory.Ostmann.QuadraticCenter.PageKernelPopulation
 
 namespace OAI
 

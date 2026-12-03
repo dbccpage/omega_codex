@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubalgebraInclusionComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubalgebraInclusionComposition
 import Mathlib.CategoryTheory.Comma.Over.Pullback
 
 /-! # Subalgebra Pullback Composition -/

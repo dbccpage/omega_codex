@@ -1,7 +1,7 @@
-import hierarchy.DescentPhysicalResetActorOutput
-import hierarchy.DescentRecordedActorDirectoryAfterRoots
-import hierarchy.DescentRecordedVenueComplete
-import hierarchy.DescentPhysicalFundedRoom
+import Hierarchy.DescentPhysicalResetActorOutput
+import Hierarchy.DescentRecordedActorDirectoryAfterRoots
+import Hierarchy.DescentRecordedVenueComplete
+import Hierarchy.DescentPhysicalFundedRoom
 
 namespace OAI
 /-! # The actor classifier's signed masks and dense directory at the operand snapshot -/

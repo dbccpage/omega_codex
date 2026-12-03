@@ -1,8 +1,8 @@
 import Mathlib.Analysis.Convex.Topology
 import Mathlib.Analysis.LocallyConvex.Separation
-import combinatorics.progressions.estimates.ConvexEmpiricalApproximation
-import combinatorics.progressions.linear.WeightedDualVector
-import combinatorics.progressions.probability.FiniteRelativeDensity
+import Combinatorics.Progressions.Estimates.ConvexEmpiricalApproximation
+import Combinatorics.Progressions.Linear.WeightedDualVector
+import Combinatorics.Progressions.Probability.FiniteRelativeDensity
 
 namespace OAI
 

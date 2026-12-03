@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.frames.BandBases
-import algebraic_geometry.character_varieties.foundation.GeneratorGauge
+import AlgebraicGeometry.CharacterVarieties.Frames.BandBases
+import AlgebraicGeometry.CharacterVarieties.Foundation.GeneratorGauge
 
 namespace OAI
 

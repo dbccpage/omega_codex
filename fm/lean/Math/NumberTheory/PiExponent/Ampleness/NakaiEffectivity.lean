@@ -1,11 +1,11 @@
-import number_theory.pi_exponent.ampleness.LineAmpleOperations
-import number_theory.pi_exponent.ampleness.NakaiDivisorAmple
-import number_theory.pi_exponent.ampleness.NakaiStationarity
-import number_theory.pi_exponent.approximation.GeneratorsSectionCover
-import number_theory.pi_exponent.approximation.RegularSectionChoice
-import number_theory.pi_exponent.cohomology.EulerRegularTwists
-import number_theory.pi_exponent.cohomology.EulerSupportDimension
-import number_theory.pi_exponent.geometry.ProjectiveSpaceFinite
+import NumberTheory.PiExponent.Ampleness.LineAmpleOperations
+import NumberTheory.PiExponent.Ampleness.NakaiDivisorAmple
+import NumberTheory.PiExponent.Ampleness.NakaiStationarity
+import NumberTheory.PiExponent.Approximation.GeneratorsSectionCover
+import NumberTheory.PiExponent.Approximation.RegularSectionChoice
+import NumberTheory.PiExponent.Cohomology.EulerRegularTwists
+import NumberTheory.PiExponent.Cohomology.EulerSupportDimension
+import NumberTheory.PiExponent.Geometry.ProjectiveSpaceFinite
 
 namespace OAI
 

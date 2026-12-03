@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.ConnectionSymbols
-import analysis.differential_forms.manifold.DolbeaultLocal
+import AlgebraicGeometry.DivisorClass.Chern.Line.ConnectionSymbols
+import Analysis.DifferentialForms.Manifold.DolbeaultLocal
 
 /-! # Covariant Dolbeault Alternation -/
 

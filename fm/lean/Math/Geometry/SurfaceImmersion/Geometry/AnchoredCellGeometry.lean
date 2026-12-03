@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.PolynomialPhases
+import Geometry.Immersion.ClosedSurface.PolynomialPhases
 
 namespace OAI
 

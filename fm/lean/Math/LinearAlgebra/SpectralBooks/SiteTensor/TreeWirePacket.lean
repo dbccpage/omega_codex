@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.CrossingPacket
-import linear_algebra.spectral_books.site_tensor.ExtensionPower
-import linear_algebra.spectral_books.RawPriceTransport
+import LinearAlgebra.SpectralBooks.CrossingPacket
+import LinearAlgebra.SpectralBooks.SiteTensor.ExtensionPower
+import LinearAlgebra.SpectralBooks.RawPriceTransport
 
 /-! # Tree straightening for a packet of two crossing wires
 

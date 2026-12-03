@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.boundary.AdaptedCenterExistence
-import algebraic_geometry.resolution.blowups.AdaptedEtaleFrame
-import algebraic_geometry.resolution.blowups.etale.MonomialFrame
+import AlgebraicGeometry.Resolution.Blowups.Boundary.AdaptedCenterExistence
+import AlgebraicGeometry.Resolution.Blowups.AdaptedEtaleFrame
+import AlgebraicGeometry.Resolution.Blowups.Etale.MonomialFrame
 
 /-! # Coordinate Center Chart -/
 

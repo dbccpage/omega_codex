@@ -1,4 +1,4 @@
-import probability.diluted_spin.CommonTreeSample
+import Probability.DilutedSpin.CommonTreeSample
 
 namespace OAI
 

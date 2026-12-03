@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.VerifiedTableOrder
-import computability.quantum_factoring.VerifiedTreeBounds
-import computability.quantum_factoring.TableFavorableCount
-import computability.quantum_factoring.PolyAt
+import Computability.QuantumFactoring.VerifiedTableOrder
+import Computability.QuantumFactoring.VerifiedTreeBounds
+import Computability.QuantumFactoring.TableFavorableCount
+import Computability.QuantumFactoring.PolyAt
 
 namespace OAI
 

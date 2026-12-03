@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorRankHeaders
-import hierarchy.DescentDonorChartTables
+import Hierarchy.DescentDonorRankHeaders
+import Hierarchy.DescentDonorChartTables
 
 namespace OAI
 /-! # Simultaneously issued rank and hub headers at the chosen ordinary date -/

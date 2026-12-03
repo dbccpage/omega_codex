@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.ConstantWeightMean
-import probability.sk_barriers.locking.NarrowScheduleEndpoint
-import probability.sk_barriers.locking.NarrowTimeBlocks
-import probability.sk_barriers.scalar.NegativePenalty
+import Probability.SKBarriers.Hierarchy.ConstantWeightMean
+import Probability.SKBarriers.Locking.NarrowScheduleEndpoint
+import Probability.SKBarriers.Locking.NarrowTimeBlocks
+import Probability.SKBarriers.Scalar.NegativePenalty
 
 namespace OAI
 

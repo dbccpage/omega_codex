@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.Basic
+import Analysis.SphereIsometry.Basic
 import Mathlib.Topology.Order.IntermediateValue
 import Mathlib.Topology.MetricSpace.Lipschitz
 

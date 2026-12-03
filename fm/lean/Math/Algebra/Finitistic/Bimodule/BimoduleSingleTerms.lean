@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BimoduleInputFunctor
-import algebra.finitistic.bimodule.BimoduleTotalFunctor
+import Algebra.Finitistic.Bimodule.BimoduleInputFunctor
+import Algebra.Finitistic.Bimodule.BimoduleTotalFunctor
 import Mathlib.Algebra.Homology.Single
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.RootRestriction
+import RingTheory.Multiplicity.RootRestriction
 
 namespace OAI
 

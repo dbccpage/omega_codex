@@ -1,6 +1,6 @@
-import computability.integer_multiplication.axon.Factor
-import computability.near_square_root.SynchronizedCirculant
-import computability.near_square_root.SynchronizedMatching
+import Computability.IntegerMultiplication.Axon.Factor
+import Computability.NearSquareRoot.SynchronizedCirculant
+import Computability.NearSquareRoot.SynchronizedMatching
 
 /-! # Normalized radix-two stage word
 

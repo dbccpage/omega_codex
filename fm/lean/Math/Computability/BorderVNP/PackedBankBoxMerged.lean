@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankBoxBinding
+import Computability.BorderVNP.PackedBankBoxBinding
 
 /-! # Paid-site observations from a merged private box directory
 

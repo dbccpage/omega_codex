@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWidePartyCircuit
-import hierarchy.ProbeFixedPacketAtom
+import Hierarchy.ProbeFixedWidePartyCircuit
+import Hierarchy.ProbeFixedPacketAtom
 
 namespace OAI
 /-! # Selecting the original native packet and local party in the fixed signed circuit table -/

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSiteCore
-import computability.vpvnp.RAMTapeNamed
+import Computability.VPVNP.RAMTapeSiteCore
+import Computability.VPVNP.RAMTapeNamed
 
 /-!
 # Compiling the site's counted stack program into a literal two-tape table

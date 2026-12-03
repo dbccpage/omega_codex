@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.JetExtension
-import analysis.pde.schauder.calculus.schauder.Interior
+import Analysis.PDE.Nonlinear.JetExtension
+import Analysis.PDE.Schauder.Calculus.Schauder.Interior
 
 /-! Local C¹ coefficient fields yield honest Hölder extensions and local Schauder bounds. -/
 

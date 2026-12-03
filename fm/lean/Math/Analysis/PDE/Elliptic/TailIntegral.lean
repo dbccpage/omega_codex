@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.TailPointwise
+import Analysis.PDE.Elliptic.TailPointwise
 import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
 
 open Set _root_.MeasureTheory

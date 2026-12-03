@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.ReciprocalPair
-import number_theory.ostmann.characters.MellinDiagonal
-import number_theory.ostmann.characters.BottomPairMellin
+import NumberTheory.Ostmann.Tree.ReciprocalPair
+import NumberTheory.Ostmann.Characters.MellinDiagonal
+import NumberTheory.Ostmann.Characters.BottomPairMellin
 
 namespace OAI
 

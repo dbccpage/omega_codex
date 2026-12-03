@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.immersions.InducedMetric
+import Geometry.IsometricImmersion.Immersions.InducedMetric
 
 namespace OAI
 

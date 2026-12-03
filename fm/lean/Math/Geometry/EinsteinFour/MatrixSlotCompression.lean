@@ -1,5 +1,5 @@
-import geometry.einstein_four.MatrixSlotOperator
-import geometry.einstein_four.BianchiCurvatureProjection
+import Geometry.EinsteinFour.MatrixSlotOperator
+import Geometry.EinsteinFour.BianchiCurvatureProjection
 
 namespace OAI
 

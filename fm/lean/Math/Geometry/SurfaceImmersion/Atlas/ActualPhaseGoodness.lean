@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.GlobalPhaseGerms
-import geometry.surface_immersion.correction.GoodSmoothingAtlas
-import geometry.surface_immersion.atlas.QualitativePhaseTransfer
-import geometry.immersion.closed_surface.ImmersionJets
+import Geometry.SurfaceImmersion.Atlas.GlobalPhaseGerms
+import Geometry.SurfaceImmersion.Correction.GoodSmoothingAtlas
+import Geometry.SurfaceImmersion.Atlas.QualitativePhaseTransfer
+import Geometry.Immersion.ClosedSurface.ImmersionJets
 
 namespace OAI
 

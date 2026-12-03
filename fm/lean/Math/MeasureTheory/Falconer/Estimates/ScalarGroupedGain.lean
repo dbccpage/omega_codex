@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarGroupedWeights
-import measure_theory.falconer.estimates.ScalarPorousLevel
+import MeasureTheory.Falconer.Estimates.ScalarGroupedWeights
+import MeasureTheory.Falconer.Estimates.ScalarPorousLevel
 
 namespace OAI
 

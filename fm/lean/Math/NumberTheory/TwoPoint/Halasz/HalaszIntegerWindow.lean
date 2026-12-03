@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszWindowSampling
+import NumberTheory.TwoPoint.Halasz.HalaszWindowSampling
 import Mathlib.Data.Int.Interval
 
 namespace OAI

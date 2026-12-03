@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.OperatorProperties
-import analysis.irrational_rotation.rotation.ProjectionDiagonalPropagation
+import Analysis.IrrationalRotation.Model.OperatorProperties
+import Analysis.IrrationalRotation.Rotation.ProjectionDiagonalPropagation
 
 namespace OAI
 

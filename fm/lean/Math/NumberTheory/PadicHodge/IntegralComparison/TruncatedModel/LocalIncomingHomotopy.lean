@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.IncomingFrame
-import number_theory.padic_hodge.integral_comparison.truncated_model.BoundedFrameIso
-import number_theory.padic_hodge.integral_comparison.truncated_model.SmallFrameOpens
-import number_theory.padic_hodge.integral_comparison.crystalline_principal.IsoOpens
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IncomingFrame
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.BoundedFrameIso
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SmallFrameOpens
+import NumberTheory.PadicHodge.IntegralComparison.CrystallinePrincipal.IsoOpens
 
 /-! # Local Incoming Homotopy -/
 

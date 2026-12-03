@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.MinimalProjection
+import Analysis.Commutator.MinimalProjection
 
 namespace OAI
 

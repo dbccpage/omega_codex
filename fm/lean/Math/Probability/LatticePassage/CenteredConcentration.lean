@@ -1,4 +1,4 @@
-import probability.lattice_passage.DyadicMGF
+import Probability.LatticePassage.DyadicMGF
 
 namespace OAI
 

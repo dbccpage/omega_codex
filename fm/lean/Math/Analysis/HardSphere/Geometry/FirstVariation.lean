@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.form_domain.Basic
-import analysis.hard_sphere.form_domain.Energy
+import Analysis.HardSphere.FormDomain.Basic
+import Analysis.HardSphere.FormDomain.Energy
 
 namespace OAI
 

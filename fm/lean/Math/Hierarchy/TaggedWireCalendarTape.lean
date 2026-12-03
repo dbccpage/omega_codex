@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTapeAdmission
-import hierarchy.TaggedWireCalendarHistory
+import Hierarchy.TaggedWireTapeAdmission
+import Hierarchy.TaggedWireCalendarHistory
 
 namespace OAI
 /-! # The exact private tape of a calendar with different histogram extents at each event -/

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.AnalyticParameters
+import Combinatorics.HadwigerCounterexample.AnalyticParameters
 
 namespace OAI
 

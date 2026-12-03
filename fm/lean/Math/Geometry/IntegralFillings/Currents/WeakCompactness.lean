@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.integral_fillings.currents.WeakClosure
+import Geometry.IntegralFillings.Currents.WeakClosure
 
 namespace OAI
 

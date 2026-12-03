@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.recovered.KernelIsotropy
-import algebraic_geometry.picard.poincare_bundle.symmetric.KernelIsotropy
-import algebraic_geometry.picard.poincare_bundle.MixedCanonicalKernelPairing
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.KernelIsotropy
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.KernelIsotropy
+import AlgebraicGeometry.Picard.PoincareBundle.MixedCanonicalKernelPairing
 
 /-! # Kernel Orthogonal -/
 

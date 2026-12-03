@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.localization.AnnularHistory
-import analysis.coulomb_radii.random_fields.InnerFieldRMS
+import Analysis.CoulombRadii.Localization.AnnularHistory
+import Analysis.CoulombRadii.RandomFields.InnerFieldRMS
 
 namespace OAI
 

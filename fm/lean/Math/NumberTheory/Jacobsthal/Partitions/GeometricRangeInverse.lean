@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.ActualSourceInverse
-import number_theory.jacobsthal.estimates.IsolatedPowerOrdering
-import number_theory.jacobsthal.sieve.BoxWitnessFactorization
+import NumberTheory.Jacobsthal.Estimates.ActualSourceInverse
+import NumberTheory.Jacobsthal.Estimates.IsolatedPowerOrdering
+import NumberTheory.Jacobsthal.Sieve.BoxWitnessFactorization
 
 namespace OAI
 

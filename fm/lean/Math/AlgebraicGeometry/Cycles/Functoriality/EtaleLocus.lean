@@ -1,4 +1,4 @@
-import algebraic_geometry.cycles.functoriality.FunctionFields
+import AlgebraicGeometry.Cycles.Functoriality.FunctionFields
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 import Mathlib.RingTheory.Etale.Locus
 import Mathlib.RingTheory.Etale.Field

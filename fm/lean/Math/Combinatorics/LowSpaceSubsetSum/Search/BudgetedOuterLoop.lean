@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.search.BudgetedOuterReplay
-import combinatorics.low_space_subset_sum.search.BudgetedReplayLoops
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedOuterReplay
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedReplayLoops
 
 namespace OAI
 

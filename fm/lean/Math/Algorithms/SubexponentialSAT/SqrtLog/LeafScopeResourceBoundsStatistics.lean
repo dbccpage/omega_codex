@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HighIncidenceProgramOrder
-import algorithms.subexponential_sat.sqrt_log.HighIncidenceProgramPrepare
-import algorithms.subexponential_sat.sqrt_log.LeafStatisticsProgramPositivity
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HighIncidenceProgramOrder
+import Algorithms.SubexponentialSAT.SqrtLog.HighIncidenceProgramPrepare
+import Algorithms.SubexponentialSAT.SqrtLog.LeafStatisticsProgramPositivity
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.CascadeSeedPairCoordinates
-import probability.invariant_ising.fields.SeedSharedPairEvaluation
+import Probability.InvariantIsing.Fields.CascadeSeedPairCoordinates
+import Probability.InvariantIsing.Fields.SeedSharedPairEvaluation
 
 namespace OAI
 

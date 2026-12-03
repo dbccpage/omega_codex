@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedProperInfiniteProjection
-import analysis.factor_generation.DyadicComparison
+import Analysis.KadisonKastler.PublishedProperInfiniteProjection
+import Analysis.FactorGeneration.DyadicComparison
 
 namespace OAI
 

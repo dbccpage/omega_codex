@@ -1,14 +1,14 @@
-import number_theory.totient_asymptotic.FordStructureCount
-import number_theory.totient_asymptotic.FiberPropagationInput
-import number_theory.totient_asymptotic.CollisionInput
-import number_theory.totient_asymptotic.NormalityInput
-import number_theory.totient_asymptotic.RenewalInput
-import number_theory.totient_asymptotic.ConcentrationInput
-import number_theory.totient_asymptotic.ConditionalMain
-import number_theory.totient_asymptotic.SeedConsequences
-import number_theory.totient_asymptotic.PrimeNumberTheorem
-import number_theory.totient_asymptotic.MertensProduct
-import number_theory.totient_asymptotic.PrimeBoxInput
+import NumberTheory.TotientAsymptotic.FordStructureCount
+import NumberTheory.TotientAsymptotic.FiberPropagationInput
+import NumberTheory.TotientAsymptotic.CollisionInput
+import NumberTheory.TotientAsymptotic.NormalityInput
+import NumberTheory.TotientAsymptotic.RenewalInput
+import NumberTheory.TotientAsymptotic.ConcentrationInput
+import NumberTheory.TotientAsymptotic.ConditionalMain
+import NumberTheory.TotientAsymptotic.SeedConsequences
+import NumberTheory.TotientAsymptotic.PrimeNumberTheorem
+import NumberTheory.TotientAsymptotic.MertensProduct
+import NumberTheory.TotientAsymptotic.PrimeBoxInput
 
 namespace OAI
 

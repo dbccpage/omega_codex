@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.CollisionGrouping
+import Combinatorics.HoneycombCorridor.CollisionGrouping
 
 namespace OAI
 

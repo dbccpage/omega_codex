@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedMovedRange
-import hierarchy.DescentResetRetainedNames
+import Hierarchy.DescentRetainedMovedRange
+import Hierarchy.DescentResetRetainedNames
 
 namespace OAI
 /-! # Private and original-pin headers on the native moved operand bank -/

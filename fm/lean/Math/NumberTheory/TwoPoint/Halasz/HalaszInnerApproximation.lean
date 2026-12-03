@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszPrimeConvolution
+import NumberTheory.TwoPoint.Halasz.HalaszPrimeConvolution
 
 namespace OAI
 

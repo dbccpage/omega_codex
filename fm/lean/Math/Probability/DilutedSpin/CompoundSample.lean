@@ -1,5 +1,5 @@
-import probability.diluted_spin.InsertionPoint
-import probability.diluted_spin.RootProductLaw
+import Probability.DilutedSpin.InsertionPoint
+import Probability.DilutedSpin.RootProductLaw
 
 namespace OAI
 

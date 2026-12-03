@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidePassiveRows
-import hierarchy.TaggedWideOverlapNative
+import Hierarchy.TaggedWidePassiveRows
+import Hierarchy.TaggedWideOverlapNative
 
 namespace OAI
 /-! # Fixed site circuit for the passive part of the actual signed product table -/

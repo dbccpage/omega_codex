@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
-import number_theory.ostmann.zero_density.PrimePartialSummation
+import NumberTheory.Ostmann.ZeroDensity.PrimePartialSummation
 
 namespace OAI
 

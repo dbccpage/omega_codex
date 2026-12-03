@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ShiftMatrixWords
+import NumberTheory.TwoPoint.Bounds.ShiftMatrixWords
 
 namespace OAI
 

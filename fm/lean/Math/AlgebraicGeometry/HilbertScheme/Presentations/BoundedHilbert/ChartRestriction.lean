@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.Representation
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.ChartRecovery
-import algebraic_geometry.hilbert_scheme.presentations.OverFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.Representation
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.ChartRecovery
+import AlgebraicGeometry.HilbertScheme.Presentations.OverFactorization
 
 /-! # Chart Restriction -/
 

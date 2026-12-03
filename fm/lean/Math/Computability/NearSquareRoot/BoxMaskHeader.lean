@@ -1,5 +1,5 @@
-import computability.near_square_root.BoxProgram
-import computability.near_square_root.BoxOrder
+import Computability.NearSquareRoot.BoxProgram
+import Computability.NearSquareRoot.BoxOrder
 
 /-! # Physically constructing the local validity counts in tape order
 

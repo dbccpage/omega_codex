@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondFreshAssembly
-import number_theory.dirichlet_l.descent.DensityAssembly
+import NumberTheory.DirichletL.Descent.SecondFreshAssembly
+import NumberTheory.DirichletL.Descent.DensityAssembly
 
 namespace OAI
 

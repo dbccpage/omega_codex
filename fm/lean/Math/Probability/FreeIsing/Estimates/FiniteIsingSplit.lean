@@ -1,8 +1,8 @@
-import probability.free_ising.cavity.ArtanhFusion
-import probability.free_ising.cavity.Homeomorph
-import probability.free_ising.estimates.FiniteSpinCoupling
-import probability.free_ising.estimates.ThresholdArithmetic
-import probability.free_ising.ising.GaussianPosterior
+import Probability.FreeIsing.Cavity.ArtanhFusion
+import Probability.FreeIsing.Cavity.Homeomorph
+import Probability.FreeIsing.Estimates.FiniteSpinCoupling
+import Probability.FreeIsing.Estimates.ThresholdArithmetic
+import Probability.FreeIsing.Ising.GaussianPosterior
 
 namespace OAI
 

@@ -1,17 +1,17 @@
 import Mathlib.Data.Fintype.CardEmbedding
-import analysis.mutually_unbiased.pair_targets.Data
-import analysis.mutually_unbiased.pair_targets.PartitionRules
-import analysis.mutually_unbiased.moments.SmallPartitions
-import analysis.mutually_unbiased.pair_semantics.Sound0
-import analysis.mutually_unbiased.pair_semantics.Sound5
-import analysis.mutually_unbiased.pair_semantics.Sound20
-import analysis.mutually_unbiased.pair_semantics.Sound29
-import analysis.mutually_unbiased.pair_semantics.Sound51
-import analysis.mutually_unbiased.pair_semantics.Canonical249
-import analysis.mutually_unbiased.pair_semantics.Canonical283
-import analysis.mutually_unbiased.pair_semantics.Canonical316
-import analysis.mutually_unbiased.pair_targets.ExtraCanonical7
-import analysis.mutually_unbiased.pair_targets.ExtraCanonical8
+import Analysis.MutuallyUnbiased.PairTargets.Data
+import Analysis.MutuallyUnbiased.PairTargets.PartitionRules
+import Analysis.MutuallyUnbiased.Moments.SmallPartitions
+import Analysis.MutuallyUnbiased.PairSemantics.Sound0
+import Analysis.MutuallyUnbiased.PairSemantics.Sound5
+import Analysis.MutuallyUnbiased.PairSemantics.Sound20
+import Analysis.MutuallyUnbiased.PairSemantics.Sound29
+import Analysis.MutuallyUnbiased.PairSemantics.Sound51
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical249
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical283
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical316
+import Analysis.MutuallyUnbiased.PairTargets.ExtraCanonical7
+import Analysis.MutuallyUnbiased.PairTargets.ExtraCanonical8
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.DihedralHaar
-import analysis.commutator.FejerTest
-import analysis.commutator.TracialDevelopment
+import Analysis.Commutator.DihedralHaar
+import Analysis.Commutator.FejerTest
+import Analysis.Commutator.TracialDevelopment
 
 namespace OAI
 

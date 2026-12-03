@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.real.SchwartzComparison
-import representation_theory.hecke.radial_dilation.SymplecticSwap
-import representation_theory.weil.local.RealCover
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Real.SchwartzComparison
+import RepresentationTheory.Hecke.RadialDilation.SymplecticSwap
+import RepresentationTheory.Weil.Local.RealCover
 
 /-! # Schrodinger Action -/
 

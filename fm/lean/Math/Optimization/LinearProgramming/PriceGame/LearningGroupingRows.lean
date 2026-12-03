@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.LearningGroupingSupport
-import optimization.linear_programming.price_game.LearningGenerationCostHistorical
+import Optimization.LinearProgramming.PriceGame.LearningGroupingSupport
+import Optimization.LinearProgramming.PriceGame.LearningGenerationCostHistorical
 
 /-! Compile compact feature-key remapping, exact sort/deduplication, and threshold rows
 in the product enumeration consumed by the historical-cell generator. -/

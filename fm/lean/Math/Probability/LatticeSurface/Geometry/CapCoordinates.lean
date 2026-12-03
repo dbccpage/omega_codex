@@ -1,11 +1,11 @@
 import Mathlib
-import probability.lattice_surface.convexity.BoundedBase
-import probability.lattice_surface.geometry.CapCompact
-import probability.lattice_surface.geometry.CapContract
-import probability.lattice_surface.geometry.CapReflection
-import probability.lattice_surface.geometry.CapSplit
-import probability.lattice_surface.geometry.CapUnpin
-import probability.lattice_surface.geometry.CapWeld
+import Probability.LatticeSurface.Convexity.BoundedBase
+import Probability.LatticeSurface.Geometry.CapCompact
+import Probability.LatticeSurface.Geometry.CapContract
+import Probability.LatticeSurface.Geometry.CapReflection
+import Probability.LatticeSurface.Geometry.CapSplit
+import Probability.LatticeSurface.Geometry.CapUnpin
+import Probability.LatticeSurface.Geometry.CapWeld
 
 namespace OAI
 

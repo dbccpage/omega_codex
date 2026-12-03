@@ -1,7 +1,7 @@
-import computability.vpvnp.CursorBranchBudget
-import computability.vpvnp.PairNativeCacheClock
-import computability.vpvnp.PairSimulationNodeFieldSpace
-import computability.vpvnp.CompressorLevelCounts
+import Computability.VPVNP.CursorBranchBudget
+import Computability.VPVNP.PairNativeCacheClock
+import Computability.VPVNP.PairSimulationNodeFieldSpace
+import Computability.VPVNP.CompressorLevelCounts
 
 /-! # Private clock of a terminal vertex on a selected compressor branch -/
 

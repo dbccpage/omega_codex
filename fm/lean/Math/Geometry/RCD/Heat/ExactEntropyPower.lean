@@ -1,6 +1,6 @@
-import geometry.rcd.heat.GaussianSubinterval
-import geometry.rcd.heat.EntropyPowerSemicontinuous
-import geometry.rcd.heat.UnitIntervalGaussianComparison
+import Geometry.RCD.Heat.GaussianSubinterval
+import Geometry.RCD.Heat.EntropyPowerSemicontinuous
+import Geometry.RCD.Heat.UnitIntervalGaussianComparison
 
 namespace OAI
 

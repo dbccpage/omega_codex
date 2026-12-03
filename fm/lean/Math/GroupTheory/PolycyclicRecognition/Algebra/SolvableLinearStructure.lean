@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ConnectedSolvableNilpotentDerived
-import group_theory.polycyclic_recognition.algebra.PolynomialMatrixScalarExtension
-import group_theory.polycyclic_recognition.algebra.FiniteRationalLinearModel
+import GroupTheory.PolycyclicRecognition.Algebra.ConnectedSolvableNilpotentDerived
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialMatrixScalarExtension
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteRationalLinearModel
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 namespace OAI

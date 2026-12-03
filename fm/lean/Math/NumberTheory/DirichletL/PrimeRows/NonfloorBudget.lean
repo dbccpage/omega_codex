@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.NonfloorCount
-import number_theory.dirichlet_l.hecke.PrimeAmplitudeScale
+import NumberTheory.DirichletL.PrimeRows.NonfloorCount
+import NumberTheory.DirichletL.Hecke.PrimeAmplitudeScale
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.group_determinants.RationalRepresentation
+import Analysis.GroupDeterminants.RationalRepresentation
 
 namespace OAI
 

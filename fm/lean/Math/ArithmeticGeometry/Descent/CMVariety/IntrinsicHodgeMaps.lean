@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicWeight
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveGraph
-import algebraic_topology.de_rham.comparison.ProjectiveMaps
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicWeight
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveGraph
+import AlgebraicTopology.DeRham.Comparison.ProjectiveMaps
 
 /-! # Intrinsic Hodge Maps -/
 

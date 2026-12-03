@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PacketCentering
+import MeasureTheory.Falconer.Estimates.PacketCentering
 
 namespace OAI
 

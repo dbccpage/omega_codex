@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.CanonicalKL
+import RepresentationTheory.KazhdanLusztig.CanonicalKL
 
 namespace OAI
 

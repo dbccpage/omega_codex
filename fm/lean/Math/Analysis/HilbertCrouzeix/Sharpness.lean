@@ -1,4 +1,4 @@
-import analysis.hilbert_crouzeix.Compression
+import Analysis.HilbertCrouzeix.Compression
 
 namespace OAI
 

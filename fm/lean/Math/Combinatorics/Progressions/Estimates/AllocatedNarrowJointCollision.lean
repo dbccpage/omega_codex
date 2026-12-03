@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedFixedScaleCollisionBudget
-import combinatorics.progressions.sampling.JointMeasureProductiveNarrowSampler
+import Combinatorics.Progressions.Dynamics.AllocatedFixedScaleCollisionBudget
+import Combinatorics.Progressions.Sampling.JointMeasureProductiveNarrowSampler
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.stochastic.DriverPastFactorization
-import probability.sle.mass.RationalTraceMassProgressiveVersion
+import Probability.SLE.Stochastic.DriverPastFactorization
+import Probability.SLE.Mass.RationalTraceMassProgressiveVersion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMProcessorSiteTestsTree
-import computability.vpvnp.RAMValidatorControl
+import Computability.VPVNP.RAMProcessorSiteTestsTree
+import Computability.VPVNP.RAMValidatorControl
 
 /-!
 # Entry, call dispatch, and final checks for a RAM processor

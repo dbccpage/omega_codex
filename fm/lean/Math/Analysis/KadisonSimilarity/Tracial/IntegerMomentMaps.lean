@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.TracialMomentContinuity
+import Analysis.KadisonSimilarity.Tracial.TracialMomentContinuity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPriorHostPad
-import hierarchy.DescentPriorResetArchive
-import hierarchy.DescentResetPriorRegisterRoom
+import Hierarchy.DescentResetPriorHostPad
+import Hierarchy.DescentPriorResetArchive
+import Hierarchy.DescentResetPriorRegisterRoom
 
 namespace OAI
 /-! # Source and destination addresses of the reset's initial host-alignment passes -/

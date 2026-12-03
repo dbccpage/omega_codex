@@ -1,6 +1,6 @@
 import Mathlib.Geometry.Manifold.PartitionOfUnity
-import geometry.nodal_sets.charts.SeedChartScalarExtension
-import geometry.nodal_sets.spectral.SphereSmoothResolventBridge
+import Geometry.NodalSets.Charts.SeedChartScalarExtension
+import Geometry.NodalSets.Spectral.SphereSmoothResolventBridge
 
 namespace OAI
 

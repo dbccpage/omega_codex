@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.LLLScale
-import optimization.linear_programming.lattice.LLLRational
+import Optimization.LinearProgramming.Lattice.LLLScale
+import Optimization.LinearProgramming.Lattice.LLLRational
 
 /-! The executable reduction from rational generators to integer LLL. -/
 

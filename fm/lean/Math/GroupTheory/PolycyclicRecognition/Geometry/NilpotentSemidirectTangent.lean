@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.NilpotentSemidirectGroup
-import group_theory.polycyclic_recognition.geometry.NilpotentDerivationFlowDerivative
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentSemidirectGroup
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentDerivationFlowDerivative
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.AbsoluteOpenPullback
-import algebraic_geometry.divisors.line_bundles.open.SupportGenericPoint
-import algebraic_geometry.divisors.line_bundles.scheme.GradedAbsoluteClass
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.AbsoluteOpenPullback
+import AlgebraicGeometry.Divisors.LineBundles.Open.SupportGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.GradedAbsoluteClass
 
 /-! # Empty Pullback -/
 

@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.VectorCutoffInsertion
-import analysis.hodge_theory.decomposition.VectorStrongCutoff
+import Analysis.HodgeTheory.Decomposition.VectorCutoffInsertion
+import Analysis.HodgeTheory.Decomposition.VectorStrongCutoff
 
 /-! # Vector Strong Cutoff Gradient -/
 

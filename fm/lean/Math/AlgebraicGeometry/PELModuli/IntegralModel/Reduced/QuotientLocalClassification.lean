@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.reduced.QuotientFiberCondition
-import algebraic_geometry.pel_moduli.integral_model.pel.RelativePullback
-import algebraic_geometry.pel_moduli.integral_model.OverKernelPairFactor
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.QuotientFiberCondition
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.RelativePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.OverKernelPairFactor
 
 /-! # Quotient Local Classification -/
 

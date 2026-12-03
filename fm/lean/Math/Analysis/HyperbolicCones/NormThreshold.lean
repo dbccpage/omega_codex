@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.InverseOrder
+import Analysis.HyperbolicCones.InverseOrder
 
 namespace OAI
 

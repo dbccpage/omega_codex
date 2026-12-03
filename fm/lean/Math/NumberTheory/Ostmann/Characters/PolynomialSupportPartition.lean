@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PolynomialSupportPartitionCells
-import number_theory.ostmann.characters.PolynomialSupportPartitionSigns
+import NumberTheory.Ostmann.Characters.PolynomialSupportPartitionCells
+import NumberTheory.Ostmann.Characters.PolynomialSupportPartitionSigns
 
 namespace OAI
 

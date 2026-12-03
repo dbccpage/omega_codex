@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.criticality.SubcriticalLocalRateBound
-import probability.critical_percolation.clusters.ClusterNumber
+import Probability.CriticalPercolation.Criticality.SubcriticalLocalRateBound
+import Probability.CriticalPercolation.Clusters.ClusterNumber
 
 namespace OAI
 

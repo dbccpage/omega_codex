@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.SmoothInverseSine
+import MeasureTheory.Falconer.Angular.SmoothInverseSine
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 
 namespace OAI

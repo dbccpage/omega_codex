@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.LatticeDuality
-import number_theory.prime_packets.MellinGrowth
+import NumberTheory.PrimePackets.LatticeDuality
+import NumberTheory.PrimePackets.MellinGrowth
 
 namespace OAI
 

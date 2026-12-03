@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.HomStep
+import Topology.ArtinGroups.Complexes.HomStep
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.sheaf_cohomology.projective.ModuleSectionFiltration
-import algebraic_geometry.sheaf_cohomology.projective.FactoredPushforwardOpenModule
-import algebraic_geometry.sheaf_cohomology.projective.FilteredModuleScalarChange
-import algebraic_geometry.sheaf_cohomology.projective.FilteredSections
-import arithmetic_geometry.ordinary_locus.openness.FinitePushforward
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleSectionFiltration
+import AlgebraicGeometry.SheafCohomology.Projective.FactoredPushforwardOpenModule
+import AlgebraicGeometry.SheafCohomology.Projective.FilteredModuleScalarChange
+import AlgebraicGeometry.SheafCohomology.Projective.FilteredSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.FinitePushforward
 
 /-! # Factored Module Filtration -/
 

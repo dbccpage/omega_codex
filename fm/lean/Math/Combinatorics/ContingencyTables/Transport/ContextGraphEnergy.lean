@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.PhysicalGraphVertices
+import Combinatorics.ContingencyTables.Sampling.PhysicalGraphVertices
 
 namespace OAI
 

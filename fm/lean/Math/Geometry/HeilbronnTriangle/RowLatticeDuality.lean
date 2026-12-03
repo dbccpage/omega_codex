@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.RowLattice
+import Geometry.HeilbronnTriangle.RowLattice
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.DominantEigenlineContraction
-import group_theory.polycyclic_recognition.algebra.EventualPingPong
+import GroupTheory.PolycyclicRecognition.Geometry.DominantEigenlineContraction
+import GroupTheory.PolycyclicRecognition.Algebra.EventualPingPong
 
 namespace OAI
 

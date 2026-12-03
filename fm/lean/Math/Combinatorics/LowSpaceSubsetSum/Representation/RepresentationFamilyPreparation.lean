@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationPreparedFields
-import combinatorics.low_space_subset_sum.separators.ComputedSeparatorFamilies
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationPreparedFields
+import Combinatorics.LowSpaceSubsetSum.Separators.ComputedSeparatorFamilies
 
 namespace OAI
 

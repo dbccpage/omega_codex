@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentMatchingPairSum
-import number_theory.ostmann.construction.DiagonalEndpointCancellation
+import NumberTheory.Ostmann.Construction.ConstituentMatchingPairSum
+import NumberTheory.Ostmann.Construction.DiagonalEndpointCancellation
 
 namespace OAI
 

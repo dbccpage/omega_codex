@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.UniformBirdCellData
-import optimization.linear_programming.compression.UniformBirdTerm
+import Optimization.LinearProgramming.Compression.UniformBirdCellData
+import Optimization.LinearProgramming.Compression.UniformBirdTerm
 
 /-! A dimension-independent RAM program for one cell of the Bird determinant iteration. -/
 

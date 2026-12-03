@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.metrics.ModelProfile
-import geometry.isometric_immersion.curvature.PrescribedCurvature
-import geometry.isometric_immersion.curvature.AffineCurvature
+import Geometry.IsometricImmersion.Metrics.ModelProfile
+import Geometry.IsometricImmersion.Curvature.PrescribedCurvature
+import Geometry.IsometricImmersion.Curvature.AffineCurvature
 
 namespace OAI
 

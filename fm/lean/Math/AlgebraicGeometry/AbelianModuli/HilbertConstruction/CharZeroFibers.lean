@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CharZeroCech
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.SchemeTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.Products
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CharZeroCech
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.SchemeTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.Products
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Char Zero Fibers -/

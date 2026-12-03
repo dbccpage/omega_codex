@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineHighLowSpectrum
+import Analysis.LipschitzHilbert.Fourier.LineHighLowSpectrum
 
 namespace OAI
 

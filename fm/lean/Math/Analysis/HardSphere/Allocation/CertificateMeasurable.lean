@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.ConfinedLift
-import analysis.hard_sphere.path_bounds.GridTailTransfer
+import Analysis.HardSphere.Bridges.ConfinedLift
+import Analysis.HardSphere.PathBounds.GridTailTransfer
 
 namespace OAI
 

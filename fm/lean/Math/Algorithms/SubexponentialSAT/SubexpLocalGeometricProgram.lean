@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpPolynomialHornerProgram
-import algorithms.subexponential_sat.SubexpLocalConstantProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpPolynomialHornerProgram
+import Algorithms.SubexponentialSAT.SubexpLocalConstantProgram
 
 namespace OAI.Algorithms
 

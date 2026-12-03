@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HigherBiasSourceRoleBounds
-import number_theory.ostmann.characters.InitialCharacterStatisticFamily
+import NumberTheory.Ostmann.Characters.HigherBiasSourceRoleBounds
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticFamily
 
 namespace OAI
 

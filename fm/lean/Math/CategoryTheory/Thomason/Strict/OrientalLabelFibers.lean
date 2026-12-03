@@ -1,7 +1,7 @@
-import category_theory.thomason.chains.FinalPositiveSimplexSupport
-import category_theory.thomason.gray.CylinderAssembly
-import category_theory.thomason.simplicial.NonsingularFaceCarriers
-import category_theory.thomason.strict.UnderlyingCategory
+import CategoryTheory.Thomason.Chains.FinalPositiveSimplexSupport
+import CategoryTheory.Thomason.Gray.CylinderAssembly
+import CategoryTheory.Thomason.Simplicial.NonsingularFaceCarriers
+import CategoryTheory.Thomason.Strict.UnderlyingCategory
 
 namespace OAI
 

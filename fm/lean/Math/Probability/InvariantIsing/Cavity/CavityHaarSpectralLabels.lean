@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityHaarJointUniform
-import probability.invariant_ising.spectral.SpectralArrayGG
+import Probability.InvariantIsing.Cavity.CavityHaarJointUniform
+import Probability.InvariantIsing.Spectral.SpectralArrayGG
 import Mathlib.Topology.Order.ProjIcc
 
 namespace OAI

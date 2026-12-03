@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationVertexJobs
-import computability.vpvnp.PairPendingArguments
-import computability.vpvnp.PairTraversalDisjoint
+import Computability.VPVNP.PairSimulationVertexJobs
+import Computability.VPVNP.PairPendingArguments
+import Computability.VPVNP.PairTraversalDisjoint
 
 /-!
 # Half-wire packets in the selected vertex traversal

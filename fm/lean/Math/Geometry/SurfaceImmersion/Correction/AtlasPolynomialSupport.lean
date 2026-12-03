@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AtlasPolynomialCalculus
-import geometry.surface_immersion.correction.JetPolynomialLocality
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialCalculus
+import Geometry.SurfaceImmersion.Correction.JetPolynomialLocality
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.PresentationGeometryCells
-import group_theory.finite_type.SphereCover
+import GroupTheory.FiniteType.PresentationGeometryCells
+import GroupTheory.FiniteType.SphereCover
 
 namespace OAI
 

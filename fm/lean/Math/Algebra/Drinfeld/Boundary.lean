@@ -1,4 +1,4 @@
-import algebra.drinfeld.BraidExp
+import Algebra.Drinfeld.BraidExp
 
 namespace OAI
 

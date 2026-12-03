@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.spectral.Rank
+import LinearAlgebra.MatrixExponent.Spectral.Rank
 import Mathlib.LinearAlgebra.Vandermonde
-import linear_algebra.matrix_exponent.rectangle.Rows
-import linear_algebra.matrix_exponent.spectral.Wire
+import LinearAlgebra.MatrixExponent.Rectangle.Rows
+import LinearAlgebra.MatrixExponent.Spectral.Wire
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import linear_algebra.matrix_exponent.rectangle.speedup.Dense
-import linear_algebra.matrix_exponent.rectangle.border.Price
-import linear_algebra.matrix_exponent.rectangle.profile.Scale
-import linear_algebra.matrix_exponent.prices.Chord
-import linear_algebra.matrix_exponent.spectral.Place
+import LinearAlgebra.MatrixExponent.Rectangle.Speedup.Dense
+import LinearAlgebra.MatrixExponent.Rectangle.Border.Price
+import LinearAlgebra.MatrixExponent.Rectangle.Profile.Scale
+import LinearAlgebra.MatrixExponent.Prices.Chord
+import LinearAlgebra.MatrixExponent.Spectral.Place
 
 /-!
 # Polynomial multiplication with many input lengths

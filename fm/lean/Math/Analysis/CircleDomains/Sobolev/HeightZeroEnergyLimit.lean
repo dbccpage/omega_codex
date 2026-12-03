@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.VerticalWeakConstant
-import analysis.circle_domains.sobolev.VanishingL2Pairings
+import Analysis.CircleDomains.Sobolev.VerticalWeakConstant
+import Analysis.CircleDomains.Sobolev.VanishingL2Pairings
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import optimization.linear_programming.ram.Array
-import optimization.linear_programming.ram.ArrayFill
-import optimization.linear_programming.geometry.FrankWolfeRAMUpdate
-import optimization.linear_programming.geometry.FrankWolfe
+import Optimization.LinearProgramming.RAM.Array
+import Optimization.LinearProgramming.RAM.ArrayFill
+import Optimization.LinearProgramming.Geometry.FrankWolfeRAMUpdate
+import Optimization.LinearProgramming.Geometry.FrankWolfe
 
 /-! RAM initialization of the rational label box and the terminal residual test. -/
 namespace OAI

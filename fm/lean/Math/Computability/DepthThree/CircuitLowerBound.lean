@@ -1,5 +1,5 @@
-import computability.depth_three.CircuitNormalization
-import computability.depth_three.CircuitDeletion
+import Computability.DepthThree.CircuitNormalization
+import Computability.DepthThree.CircuitDeletion
 import Mathlib.Tactic.Linarith
 
 namespace OAI

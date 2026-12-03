@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepBankNative
-import computability.near_square_root.InterchangePackedRequest
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepBankNative
+import Computability.NearSquareRoot.InterchangePackedRequest
 
 /-! # Identifying padded physical rows with the outer cubic bank -/
 

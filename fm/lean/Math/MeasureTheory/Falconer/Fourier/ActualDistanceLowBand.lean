@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.WeightedDistancePositiveKernel
-import measure_theory.falconer.fourier.DistanceBandKernelBound
+import MeasureTheory.Falconer.Fourier.WeightedDistancePositiveKernel
+import MeasureTheory.Falconer.Fourier.DistanceBandKernelBound
 
 namespace OAI
 

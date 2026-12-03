@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineUnaryAffine
-import combinatorics.independent_sets.machines.MachineCloudPrefix
-import combinatorics.independent_sets.machines.MachinePreservingLookupClean
+import Combinatorics.IndependentSets.Machines.MachineUnaryAffine
+import Combinatorics.IndependentSets.Machines.MachineCloudPrefix
+import Combinatorics.IndependentSets.Machines.MachinePreservingLookupClean
 
 namespace OAI
 

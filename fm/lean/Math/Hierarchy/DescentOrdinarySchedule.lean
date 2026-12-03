@@ -1,10 +1,10 @@
-import hierarchy.DescentOrdinaryRateData
-import hierarchy.DescentCollectedPhase
-import hierarchy.DescentFullHostOrdinal
-import hierarchy.DescentIssuedChronology
-import hierarchy.DescentFixedMenu
-import hierarchy.DescentSiteNameRead
-import hierarchy.DescentScheduleGrains
+import Hierarchy.DescentOrdinaryRateData
+import Hierarchy.DescentCollectedPhase
+import Hierarchy.DescentFullHostOrdinal
+import Hierarchy.DescentIssuedChronology
+import Hierarchy.DescentFixedMenu
+import Hierarchy.DescentSiteNameRead
+import Hierarchy.DescentScheduleGrains
 
 namespace OAI
 /-! # Iterating the actual paid ordinary branches within one epoch -/

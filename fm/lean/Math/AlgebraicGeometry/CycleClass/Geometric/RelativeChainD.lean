@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.geometric.RelativeScalarChains
-import algebraic_topology.cohomology.singular.RelativeSequence
-import algebraic_topology.cohomology.singular.EvaluationNaturality
-import algebraic_geometry.cycle_class.geometric.LinearQuotientDual
-import algebraic_geometry.cycle_class.geometric.DualComplexUniversalCoefficient
+import AlgebraicGeometry.CycleClass.Geometric.RelativeScalarChains
+import AlgebraicTopology.Cohomology.Singular.RelativeSequence
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
+import AlgebraicGeometry.CycleClass.Geometric.LinearQuotientDual
+import AlgebraicGeometry.CycleClass.Geometric.DualComplexUniversalCoefficient
 
 /-! # Relative Chain D -/
 

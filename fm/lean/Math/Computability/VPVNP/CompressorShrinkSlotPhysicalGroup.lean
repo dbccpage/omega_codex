@@ -1,9 +1,9 @@
-import computability.vpvnp.CompressorShrinkSlotOnlineGroup
-import computability.vpvnp.CompressorShrinkSlotGroupIndices
-import computability.vpvnp.CompressorShrinkSlotGroupFrame
-import computability.vpvnp.CompressorShrinkSlotPacketSpace
-import computability.vpvnp.CompressorShrinkSlotPhysicalSpace
-import computability.vpvnp.CompressorShrinkSlotReference
+import Computability.VPVNP.CompressorShrinkSlotOnlineGroup
+import Computability.VPVNP.CompressorShrinkSlotGroupIndices
+import Computability.VPVNP.CompressorShrinkSlotGroupFrame
+import Computability.VPVNP.CompressorShrinkSlotPacketSpace
+import Computability.VPVNP.CompressorShrinkSlotPhysicalSpace
+import Computability.VPVNP.CompressorShrinkSlotReference
 
 /-!
 # Executing the slot group of an allocated shrinking block

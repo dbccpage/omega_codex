@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.EdgeCoordinates
-import geometry.hyperbolic_groups.TriangleCoordinates
-import geometry.hyperbolic_groups.TriangleSquareFurther
+import Geometry.HyperbolicGroups.EdgeCoordinates
+import Geometry.HyperbolicGroups.TriangleCoordinates
+import Geometry.HyperbolicGroups.TriangleSquareFurther
 
 namespace OAI
 

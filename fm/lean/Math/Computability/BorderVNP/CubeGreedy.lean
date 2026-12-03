@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeConditioning
+import Computability.BorderVNP.CubeConditioning
 import Mathlib.Data.List.MinMax
 import Mathlib.Data.List.FinRange
 

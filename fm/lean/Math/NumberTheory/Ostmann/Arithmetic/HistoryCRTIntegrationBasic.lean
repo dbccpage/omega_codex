@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.DiagonalSmallResidueNormCRT
-import number_theory.ostmann.arithmetic.ResidueHaar
+import NumberTheory.Ostmann.Arithmetic.DiagonalSmallResidueNormCRT
+import NumberTheory.Ostmann.Arithmetic.ResidueHaar
 
 namespace OAI
 

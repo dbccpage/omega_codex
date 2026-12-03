@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourDoubleGap
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourDoubleGap
 
 namespace OAI
 

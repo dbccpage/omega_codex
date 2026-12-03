@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.Coloring
+import Computability.MultitapeWeakETH.Coloring
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.FieldSimp

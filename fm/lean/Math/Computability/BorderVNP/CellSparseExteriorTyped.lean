@@ -1,5 +1,5 @@
-import computability.border_vnp.CellSparseExteriorBatchRun
-import computability.border_vnp.CellPacketSupplementalBatchTyped
+import Computability.BorderVNP.CellSparseExteriorBatchRun
+import Computability.BorderVNP.CellPacketSupplementalBatchTyped
 
 /-! # Binding the actual sparse preparation postimage to the typed task initializer -/
 

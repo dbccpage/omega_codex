@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarSumCells
+import MeasureTheory.Falconer.Estimates.ScalarSumCells
 
 namespace OAI
 

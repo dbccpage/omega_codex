@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSpectralLocalizationWKB
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarGreen
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSpectralLocalizationWKB
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarGreen
 
 namespace OAI
 

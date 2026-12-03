@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMCatalystDatedReads
-import hierarchy.ProtocolRAMCatalystLayoutTypes
-import hierarchy.ProtocolRAMCatalystOwnerLedger
-import hierarchy.ProtocolRAMReserveReconciliation
-import hierarchy.ProtocolRAMPaidWidthCore
+import Hierarchy.ProtocolRAMCatalystDatedReads
+import Hierarchy.ProtocolRAMCatalystLayoutTypes
+import Hierarchy.ProtocolRAMCatalystOwnerLedger
+import Hierarchy.ProtocolRAMReserveReconciliation
+import Hierarchy.ProtocolRAMPaidWidthCore
 
 namespace OAI
 /-! # Native reserve reconciliation on the memory produced by the paid calendar -/

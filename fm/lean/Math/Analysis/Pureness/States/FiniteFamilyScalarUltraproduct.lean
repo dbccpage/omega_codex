@@ -1,5 +1,5 @@
-import analysis.pureness.states.FiniteFamilyUltraproduct
-import analysis.pureness.states.ScalarTracialUltraproductTrace
+import Analysis.Pureness.States.FiniteFamilyUltraproduct
+import Analysis.Pureness.States.ScalarTracialUltraproductTrace
 
 namespace OAI
 noncomputable section

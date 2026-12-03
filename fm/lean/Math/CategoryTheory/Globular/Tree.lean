@@ -1,4 +1,4 @@
-import category_theory.globular.LinearCells
+import CategoryTheory.Globular.LinearCells
 
 namespace OAI
 

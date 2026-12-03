@@ -1,4 +1,4 @@
-import analysis.recursive_potentials.ZeroRootGeometry
+import Analysis.RecursivePotentials.ZeroRootGeometry
 
 namespace OAI
 

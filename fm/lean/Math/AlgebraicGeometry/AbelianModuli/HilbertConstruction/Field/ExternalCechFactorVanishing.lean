@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.ExternalFactorAllCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.ExternalFactorAllCohomology
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 
 /-! # External Cech Factor Vanishing -/

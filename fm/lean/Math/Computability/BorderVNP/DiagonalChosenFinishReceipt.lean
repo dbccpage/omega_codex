@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedReaderChosen
-import computability.border_vnp.DiagonalCanonicalFinishImage
+import Computability.BorderVNP.RoutingISASignedReaderChosen
+import Computability.BorderVNP.DiagonalCanonicalFinishImage
 
 /-! # Reading the actual signed finish on supported paths -/
 

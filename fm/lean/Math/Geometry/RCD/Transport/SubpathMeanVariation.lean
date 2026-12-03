@@ -1,5 +1,5 @@
-import analysis.rcd_heat.WeightedGradientConvex
-import analysis.rcd_heat.CompressionIntegral
+import Analysis.RCDHeat.WeightedGradientConvex
+import Analysis.RCDHeat.CompressionIntegral
 
 namespace OAI
 

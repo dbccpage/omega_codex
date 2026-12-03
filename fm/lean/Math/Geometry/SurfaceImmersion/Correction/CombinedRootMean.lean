@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.CombinedSeedMean
-import geometry.surface_immersion.geometry.SupportedRootAmplitude
-import geometry.surface_immersion.correction.UniformNormalizedMean
-import geometry.surface_immersion.correction.NormalizedPolynomialSupport
+import Geometry.SurfaceImmersion.Correction.CombinedSeedMean
+import Geometry.SurfaceImmersion.Geometry.SupportedRootAmplitude
+import Geometry.SurfaceImmersion.Correction.UniformNormalizedMean
+import Geometry.SurfaceImmersion.Correction.NormalizedPolynomialSupport
 
 namespace OAI
 

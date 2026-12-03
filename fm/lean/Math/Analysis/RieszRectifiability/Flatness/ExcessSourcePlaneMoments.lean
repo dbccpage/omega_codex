@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.AdmissibleDyadicHorizon
-import analysis.riesz_rectifiability.flatness.FixedPlaneDyadicMoments
+import Analysis.RieszRectifiability.Foundations.AdmissibleDyadicHorizon
+import Analysis.RieszRectifiability.Flatness.FixedPlaneDyadicMoments
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.torus.TorusCone
-import representation_theory.theta.geometric.torus.TorusConeDensePreimage
-import geometry.complex_torus.riemann_projectivity.ParameterEquationsOn
-import geometry.complex_torus.riemann_projectivity.LocalFiber
+import RepresentationTheory.Theta.Geometric.Torus.TorusCone
+import RepresentationTheory.Theta.Geometric.Torus.TorusConeDensePreimage
+import Geometry.ComplexTorus.RiemannProjectivity.ParameterEquationsOn
+import Geometry.ComplexTorus.RiemannProjectivity.LocalFiber
 
 /-! # Torus Cone Polynomial Equations -/
 

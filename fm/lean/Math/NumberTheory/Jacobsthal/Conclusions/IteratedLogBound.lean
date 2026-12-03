@@ -1,7 +1,7 @@
-import number_theory.jacobsthal.conclusions.IteratedLogBudget
-import number_theory.jacobsthal.conclusions.IteratedLogFinite
-import number_theory.jacobsthal.conclusions.JacobsthalFromRootLower
-import number_theory.jacobsthal.conclusions.SourceRootCompletion
+import NumberTheory.Jacobsthal.Conclusions.IteratedLogBudget
+import NumberTheory.Jacobsthal.Conclusions.IteratedLogFinite
+import NumberTheory.Jacobsthal.Conclusions.JacobsthalFromRootLower
+import NumberTheory.Jacobsthal.Conclusions.SourceRootCompletion
 
 namespace OAI
 

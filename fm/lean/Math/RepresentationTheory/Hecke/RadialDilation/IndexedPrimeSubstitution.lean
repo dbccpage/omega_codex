@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.IndexedPrimeChart
+import RepresentationTheory.Hecke.RadialDilation.IndexedPrimeChart
 
 /-! # Indexed Prime Substitution -/
 

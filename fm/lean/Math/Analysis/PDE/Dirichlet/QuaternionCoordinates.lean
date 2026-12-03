@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.Covariance
-import analysis.pde.dirichlet.RigidMotion
-import analysis.pde.dirichlet.Symbol
+import Analysis.PDE.Dirichlet.Covariance
+import Analysis.PDE.Dirichlet.RigidMotion
+import Analysis.PDE.Dirichlet.Symbol
 import Mathlib.Analysis.InnerProductSpace.Dual
 
 open scoped Matrix RealInnerProductSpace

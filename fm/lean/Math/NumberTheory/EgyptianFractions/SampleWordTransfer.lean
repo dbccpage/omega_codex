@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.HitCount
+import NumberTheory.EgyptianFractions.HitCount
 
 namespace OAI
 open scoped BigOperators

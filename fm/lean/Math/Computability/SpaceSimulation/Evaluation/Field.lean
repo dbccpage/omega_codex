@@ -1,4 +1,4 @@
-import computability.space_simulation.register.Search
+import Computability.SpaceSimulation.Register.Search
 
 namespace OAI
 

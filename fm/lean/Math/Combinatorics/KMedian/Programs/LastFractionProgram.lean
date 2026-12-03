@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseWeightedRounding
-import combinatorics.k_median.process.RoundingRunProgram
+import Combinatorics.KMedian.Sparse.SparseWeightedRounding
+import Combinatorics.KMedian.Process.RoundingRunProgram
 
 namespace OAI
 

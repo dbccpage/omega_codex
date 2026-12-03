@@ -1,5 +1,5 @@
-import three_flat.ram.TraceBucketSkeleton
-import three_flat.ram.TraceBucketAtomSize
+import ThreeFlat.RAM.TraceBucketSkeleton
+import ThreeFlat.RAM.TraceBucketAtomSize
 
 namespace OAI
 /-! # One fixed initial-atom ROM for every physically addressed trace -/

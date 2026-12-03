@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.CanonicalCorrelationDeletion
-import number_theory.two_point.bounds.CenteredTupleProfiles
+import NumberTheory.TwoPoint.Walks.CanonicalCorrelationDeletion
+import NumberTheory.TwoPoint.Bounds.CenteredTupleProfiles
 
 namespace OAI
 

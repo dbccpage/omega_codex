@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.LocalExponentialOpen
+import GroupTheory.PolycyclicRecognition.Geometry.LocalExponentialOpen
 import Mathlib.Topology.Algebra.OpenSubgroup
 import Mathlib.Topology.Connected.Clopen
 

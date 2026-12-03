@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.modules.TwistedModuleEvaluation
-import algebra.auslander_reiten.cones.ConcreteTwoConeEvaluation
-import algebra.auslander_reiten.fibers.ExplicitBimoduleFiber
-import algebra.auslander_reiten.algebras.TSimpleTwist
+import Algebra.AuslanderReiten.Modules.TwistedModuleEvaluation
+import Algebra.AuslanderReiten.Cones.ConcreteTwoConeEvaluation
+import Algebra.AuslanderReiten.Fibers.ExplicitBimoduleFiber
+import Algebra.AuslanderReiten.Algebras.TSimpleTwist
 
 namespace OAI
 

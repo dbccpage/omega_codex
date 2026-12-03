@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
-import number_theory.ostmann.arithmetic.HistorySmoothWeightCutoff
-import number_theory.ostmann.arithmetic.HistorySmoothWeightExprBound
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightCutoff
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightExprBound
 
 namespace OAI
 

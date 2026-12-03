@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.DyadicReconstruction
-import analysis.fourier.local_smoothing.DyadicWeights
-import analysis.fourier.bessel_potential.Schwartz
+import Analysis.Fourier.LocalSmoothing.DyadicReconstruction
+import Analysis.Fourier.LocalSmoothing.DyadicWeights
+import Analysis.Fourier.BesselPotential.Schwartz
 
 open OAI.Analysis.Fourier.Wave
 

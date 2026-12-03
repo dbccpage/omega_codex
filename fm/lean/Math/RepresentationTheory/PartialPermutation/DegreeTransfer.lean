@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.partial_permutation.ProjectionCovers
-import representation_theory.partial_permutation.JointKernels
+import RepresentationTheory.PartialPermutation.ProjectionCovers
+import RepresentationTheory.PartialPermutation.JointKernels
 
 namespace OAI
 

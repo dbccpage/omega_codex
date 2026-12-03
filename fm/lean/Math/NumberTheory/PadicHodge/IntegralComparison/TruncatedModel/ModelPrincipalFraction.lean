@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalTopDegree
-import number_theory.padic_hodge.integral_comparison.truncated_model.AdditiveTopFractionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalTopDegree
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.AdditiveTopFractionCoordinates
 
 /-! # Model Principal Fraction -/
 

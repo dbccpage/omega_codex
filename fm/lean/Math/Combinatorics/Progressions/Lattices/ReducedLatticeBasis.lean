@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.ProjectedBasisSpan
+import Combinatorics.Progressions.Linear.ProjectedBasisSpan
 
 namespace OAI
 

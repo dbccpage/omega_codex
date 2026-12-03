@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.CompositionForward
-import algebraic_geometry.picard.poincare_bundle.FiberPullbackComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.CompositionForward
+import AlgebraicGeometry.Picard.PoincareBundle.FiberPullbackComposition
 
 /-! # Fiber Composition -/
 

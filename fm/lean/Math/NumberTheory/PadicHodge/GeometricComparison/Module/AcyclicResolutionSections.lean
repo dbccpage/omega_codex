@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.ConstantSheaf
-import algebraic_geometry.comparison.betti.acyclic.ResolutionHom
+import NumberTheory.PadicHodge.GeometricComparison.ConstantSheaf
+import AlgebraicGeometry.Comparison.Betti.Acyclic.ResolutionHom
 
 /-! # Acyclic Resolution Sections -/
 

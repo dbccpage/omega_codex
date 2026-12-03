@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSource
-import number_theory.dirichlet_l.moments.SecondDyadicPartition
-import number_theory.dirichlet_l.moments.SecondRetainedRows
-import number_theory.dirichlet_l.moments.OriginalCommonHarmonic
+import NumberTheory.DirichletL.Moments.FirstPhysicalSource
+import NumberTheory.DirichletL.Moments.SecondDyadicPartition
+import NumberTheory.DirichletL.Moments.SecondRetainedRows
+import NumberTheory.DirichletL.Moments.OriginalCommonHarmonic
 
 namespace OAI
 

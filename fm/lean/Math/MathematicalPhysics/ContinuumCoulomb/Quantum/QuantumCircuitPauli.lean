@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalCore
-import mathematical_physics.continuum_coulomb.quantum.QuantumPauliParity
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalCore
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPauliParity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.potentials.SmoothEnvelope
-import geometry.weak_mtw.potentials.DiagonalEnvelope
+import Geometry.WeakMTW.Potentials.SmoothEnvelope
+import Geometry.WeakMTW.Potentials.DiagonalEnvelope
 
 namespace OAI
 

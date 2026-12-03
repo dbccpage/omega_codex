@@ -1,4 +1,4 @@
-import analysis.planar_packing.MatrixL1
+import Analysis.PlanarPacking.MatrixL1
 
 namespace OAI
 

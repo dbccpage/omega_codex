@@ -1,5 +1,5 @@
-import topology.eilenberg_ganea.SmallHolonomy
-import group_theory.right_angled_artin.TraceWords
+import Topology.EilenbergGanea.SmallHolonomy
+import GroupTheory.RightAngledArtin.TraceWords
 
 namespace OAI
 

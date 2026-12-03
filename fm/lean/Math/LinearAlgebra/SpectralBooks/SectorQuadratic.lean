@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.FiniteMetricModel
+import LinearAlgebra.SpectralBooks.FiniteMetricModel
 import Mathlib.Analysis.InnerProductSpace.OfNorm
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.Normed.Module.Seminorm.Basic

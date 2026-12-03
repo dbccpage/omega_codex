@@ -1,6 +1,6 @@
-import computability.vpvnp.LinearNormalizationDimension
-import computability.vpvnp.LinearNormalizationStep
-import computability.vpvnp.LinearNormalizationTower
+import Computability.VPVNP.LinearNormalizationDimension
+import Computability.VPVNP.LinearNormalizationStep
+import Computability.VPVNP.LinearNormalizationTower
 
 /-!
 # Noether normalization by linear combinations of specified generators

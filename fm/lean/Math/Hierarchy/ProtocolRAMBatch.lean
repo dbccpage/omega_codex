@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMHistogram
-import hierarchy.ProtocolRAMSchedule
-import hierarchy.ProtocolRAMRowChoice
+import Hierarchy.ProtocolRAMHistogram
+import Hierarchy.ProtocolRAMSchedule
+import Hierarchy.ProtocolRAMRowChoice
 
 namespace OAI
 /-! # A physical batch of selected local replacements -/

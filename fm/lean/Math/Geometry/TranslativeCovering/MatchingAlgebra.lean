@@ -1,4 +1,4 @@
-import geometry.translative_covering.CellMatching
+import Geometry.TranslativeCovering.CellMatching
 
 namespace OAI
 

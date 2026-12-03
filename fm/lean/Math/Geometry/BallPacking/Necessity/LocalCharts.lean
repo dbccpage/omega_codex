@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.necessity.MarkedProfiles
+import Geometry.BallPacking.Necessity.MarkedProfiles
 
 namespace OAI
 

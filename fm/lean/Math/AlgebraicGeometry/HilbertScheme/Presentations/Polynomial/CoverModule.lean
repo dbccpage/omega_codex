@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.linear.PolynomialSubstitution
-import algebraic_geometry.hilbert_scheme.presentations.cech.DimensionShift
+import AlgebraicGeometry.HilbertScheme.Presentations.Linear.PolynomialSubstitution
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.DimensionShift
 
 /-! # Cover Module -/
 

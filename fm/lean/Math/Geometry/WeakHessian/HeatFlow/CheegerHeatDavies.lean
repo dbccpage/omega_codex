@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.MinNatTendsto
+import Geometry.WeakHessian.LocalBounds.MinNatTendsto
 
 namespace OAI
 

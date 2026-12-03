@@ -1,7 +1,7 @@
 import Mathlib
-import mathematical_physics.peps_filters.LocalOperators
-import mathematical_physics.peps_subvolume.Filters
-import mathematical_physics.peps_subvolume.SpectralPowers
+import MathematicalPhysics.PEPSFilters.LocalOperators
+import MathematicalPhysics.PEPSSubvolume.Filters
+import MathematicalPhysics.PEPSSubvolume.SpectralPowers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.GainFinal
-import geometry.convex.general_mahler.EntScalar
+import Geometry.Convex.GeneralMahler.GainFinal
+import Geometry.Convex.GeneralMahler.EntScalar
 
 namespace OAI
 /-! Entropy bound (10), in normalized trace notation. -/

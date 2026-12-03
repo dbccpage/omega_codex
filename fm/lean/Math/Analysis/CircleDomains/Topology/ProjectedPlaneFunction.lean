@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.CompactScalarContinuation
-import analysis.circle_domains.topology.SpherePlaneContinuity
-import analysis.circle_domains.sobolev.SmoothPlaneEnergyTransport
+import Analysis.CircleDomains.Topology.CompactScalarContinuation
+import Analysis.CircleDomains.Topology.SpherePlaneContinuity
+import Analysis.CircleDomains.Sobolev.SmoothPlaneEnergyTransport
 
 namespace OAI
 

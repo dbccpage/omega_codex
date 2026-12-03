@@ -1,5 +1,5 @@
-import information_theory.boolean_noise.Rearrangement
-import information_theory.soft_channel.Wall
+import InformationTheory.BooleanNoise.Rearrangement
+import InformationTheory.SoftChannel.Wall
 
 namespace OAI
 

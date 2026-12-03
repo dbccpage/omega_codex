@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.CrossAtlasBounds
-import geometry.surface_immersion.atlas.PhaseExteriorControl
-import geometry.surface_immersion.geometry.ExteriorClosureNormal
-import geometry.surface_immersion.atlas.ImmersedAtlasNormal
+import Geometry.SurfaceImmersion.Atlas.CrossAtlasBounds
+import Geometry.SurfaceImmersion.Atlas.PhaseExteriorControl
+import Geometry.SurfaceImmersion.Geometry.ExteriorClosureNormal
+import Geometry.SurfaceImmersion.Atlas.ImmersedAtlasNormal
 
 namespace OAI
 

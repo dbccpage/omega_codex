@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.analysis.ExtensionInvariantMean
-import group_theory.polycyclic_recognition.analysis.CyclicInvariantMean
-import group_theory.polycyclic_recognition.algebra.Polycyclic
-import group_theory.polycyclic_recognition.analysis.FiniteFolnerMean
-import group_theory.thompson.MeanToFolner
+import GroupTheory.PolycyclicRecognition.Analysis.ExtensionInvariantMean
+import GroupTheory.PolycyclicRecognition.Analysis.CyclicInvariantMean
+import GroupTheory.PolycyclicRecognition.Algebra.Polycyclic
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteFolnerMean
+import GroupTheory.Thompson.MeanToFolner
 
 namespace OAI
 

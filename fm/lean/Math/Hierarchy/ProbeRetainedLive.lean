@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMStoredMarkFlags
-import hierarchy.ProbeRetainedRows
-import hierarchy.ProbeStripArchive
-import hierarchy.ProtocolRAMPurchaseMarketResult
+import Hierarchy.ProtocolRAMStoredMarkFlags
+import Hierarchy.ProbeRetainedRows
+import Hierarchy.ProbeStripArchive
+import Hierarchy.ProtocolRAMPurchaseMarketResult
 
 namespace OAI
 /-! # One injective family of resident affirmative purchase and stock rows -/

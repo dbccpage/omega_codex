@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.CMAbelianVariety
+import AlgebraicGeometry.ComplexMultiplication.CMAbelianVariety
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! # Closed Points -/

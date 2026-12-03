@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPrimeHaarError
-import number_theory.ostmann.arithmetic.MovingPrimeBaseAverage
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeHaarError
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeBaseAverage
 
 namespace OAI
 

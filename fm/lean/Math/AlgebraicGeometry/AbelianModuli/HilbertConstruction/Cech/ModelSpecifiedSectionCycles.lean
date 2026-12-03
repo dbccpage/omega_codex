@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.ModelGlobalSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionFrameCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.linear.KernelExactCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.ModelGlobalSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionFrameCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Linear.KernelExactCriterion
 
 /-! # Model Specified Section Cycles -/
 

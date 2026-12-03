@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMExecution
+import Computability.VPVNP.RAMExecution
 import Mathlib.Data.Nat.Log
 
 namespace OAI

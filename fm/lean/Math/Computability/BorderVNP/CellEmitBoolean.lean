@@ -1,5 +1,5 @@
-import computability.border_vnp.CellEmitStatement
-import computability.quantum_factoring.BitStackNaturals
+import Computability.BorderVNP.CellEmitStatement
+import Computability.QuantumFactoring.BitStackNaturals
 
 /-! # Private construction of Boolean test fragments
 

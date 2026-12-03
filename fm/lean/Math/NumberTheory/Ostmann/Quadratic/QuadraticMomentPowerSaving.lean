@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticFirstKernelError
+import NumberTheory.Ostmann.Quadratic.QuadraticFirstKernelError
 
 namespace OAI
 

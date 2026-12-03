@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.KernelScale
+import Analysis.PDE.Schauder.Calculus.Schauder.KernelScale
 
 /-! Decay of the derivative of the actual Newtonian Hessian kernel. -/
 

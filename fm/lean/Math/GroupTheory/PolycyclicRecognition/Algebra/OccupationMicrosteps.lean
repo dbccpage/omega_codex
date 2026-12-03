@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PairMicrosteps
-import group_theory.polycyclic_recognition.algebra.PairLabelFunctions
+import GroupTheory.PolycyclicRecognition.Algebra.PairMicrosteps
+import GroupTheory.PolycyclicRecognition.Algebra.PairLabelFunctions
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 
 namespace OAI

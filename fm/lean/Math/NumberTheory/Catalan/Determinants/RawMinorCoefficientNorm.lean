@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import number_theory.catalan.estimates.TwoAdicSelectorExponent
-import number_theory.catalan.polynomial.RawCoefficientEntryBound
+import NumberTheory.Catalan.Estimates.TwoAdicSelectorExponent
+import NumberTheory.Catalan.Polynomial.RawCoefficientEntryBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticL1
-import probability.invariant_ising.magnetic.MagneticFieldParameter
+import Probability.InvariantIsing.Magnetic.MagneticL1
+import Probability.InvariantIsing.Magnetic.MagneticFieldParameter
 
 namespace OAI
 

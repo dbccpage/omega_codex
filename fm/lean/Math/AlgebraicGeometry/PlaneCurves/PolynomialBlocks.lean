@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Polynomial.Coeff
-import algebraic_geometry.plane_curves.SectionBases
+import AlgebraicGeometry.PlaneCurves.SectionBases
 
 namespace OAI
 

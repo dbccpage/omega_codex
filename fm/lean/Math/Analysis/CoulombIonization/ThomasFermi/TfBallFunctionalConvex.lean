@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.TFPriceData
+import Analysis.CoulombIonization.Ionization.TFPriceData
 
 namespace OAI
 

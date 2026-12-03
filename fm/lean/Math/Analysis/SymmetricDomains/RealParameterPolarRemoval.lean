@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.AnalyticNhdDifferentiableAffine
-import analysis.symmetric_domains.AnalyticZeroRealPolydisc
-import analysis.symmetric_domains.MeromorphicRemovablePositiveRay
+import Analysis.SymmetricDomains.AnalyticNhdDifferentiableAffine
+import Analysis.SymmetricDomains.AnalyticZeroRealPolydisc
+import Analysis.SymmetricDomains.MeromorphicRemovablePositiveRay
 
 namespace OAI
 

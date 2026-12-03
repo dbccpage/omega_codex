@@ -1,4 +1,4 @@
-import hierarchy.DescentRegisterTimelineRoom
+import Hierarchy.DescentRegisterTimelineRoom
 
 namespace OAI
 /-! # Price of an offered event from the already admitted part of the timeline -/

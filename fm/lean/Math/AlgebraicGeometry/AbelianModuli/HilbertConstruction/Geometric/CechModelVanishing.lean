@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.GeometricCechModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PushforwardZariskiComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.GeometricCechModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PushforwardZariskiComparison
 
 /-! # Cech Model Vanishing -/
 

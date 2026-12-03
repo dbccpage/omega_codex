@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.streams.MeasuredPivot
-import combinatorics.low_space_subset_sum.representation.RepresentationKeys
+import Combinatorics.LowSpaceSubsetSum.Streams.MeasuredPivot
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationKeys
 
 namespace OAI
 

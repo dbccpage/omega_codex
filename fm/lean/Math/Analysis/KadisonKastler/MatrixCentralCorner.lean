@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PairedMatrixColumn
-import analysis.kadison_kastler.MatrixCentralProjection
-import analysis.kadison_kastler.PartialIsometryCorner
+import Analysis.KadisonKastler.PairedMatrixColumn
+import Analysis.KadisonKastler.MatrixCentralProjection
+import Analysis.KadisonKastler.PartialIsometryCorner
 
 namespace OAI
 

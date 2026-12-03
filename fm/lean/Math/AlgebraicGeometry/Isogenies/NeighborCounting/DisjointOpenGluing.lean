@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.OpenHomComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.OpenHomComparison
 
 /-! # Disjoint Open Gluing -/
 

@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.ProductBase
-import analysis.irrational_rotation.model.FieldDiagonal
-import analysis.irrational_rotation.model.GeneratedVonNeumann
+import Analysis.IrrationalRotation.Model.ProductBase
+import Analysis.IrrationalRotation.Model.FieldDiagonal
+import Analysis.IrrationalRotation.Model.GeneratedVonNeumann
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 import Mathlib.MeasureTheory.Function.Floor
 

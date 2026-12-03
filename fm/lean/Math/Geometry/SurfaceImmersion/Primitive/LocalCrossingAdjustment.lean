@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CrossingNeighborhood
+import Geometry.SurfaceImmersion.Primitive.CrossingNeighborhood
 
 namespace OAI
 

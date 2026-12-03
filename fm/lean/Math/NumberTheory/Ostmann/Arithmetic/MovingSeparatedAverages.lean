@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingSeparatedPageCRT
-import number_theory.ostmann.arithmetic.MovingInternalProductError
-import number_theory.ostmann.construction.FiniteEnumeration
+import NumberTheory.Ostmann.Arithmetic.MovingSeparatedPageCRT
+import NumberTheory.Ostmann.Arithmetic.MovingInternalProductError
+import NumberTheory.Ostmann.Construction.FiniteEnumeration
 
 namespace OAI
 

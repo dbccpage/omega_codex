@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.ContractNonzero
-import linear_algebra.spectral_books.ContractSum
+import LinearAlgebra.SpectralBooks.ContractNonzero
+import LinearAlgebra.SpectralBooks.ContractSum
 
 /-! # Contraction prices of repeated tensors
 

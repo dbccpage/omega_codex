@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.candidates.CandidateExternalTransport
+import Combinatorics.BalancedRyser.Candidates.CandidateExternalTransport
 
 namespace OAI
 

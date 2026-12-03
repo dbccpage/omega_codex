@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.LocalizedFamily
+import ArithmeticGeometry.Descent.CMVariety.LocalizedFamily
 
 /-! # Localized Section Charts -/
 

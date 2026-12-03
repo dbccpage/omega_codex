@@ -1,7 +1,7 @@
-import geometry.rcd.heat.KernelHeatSourceUpper
-import geometry.rcd.heat.CanonicalKernelConstruction
-import geometry.rcd.heat.BoundedLpParts
-import geometry.rcd.heat.HeatGeneratorSecondDerivative
+import Geometry.RCD.Heat.KernelHeatSourceUpper
+import Geometry.RCD.Heat.CanonicalKernelConstruction
+import Geometry.RCD.Heat.BoundedLpParts
+import Geometry.RCD.Heat.HeatGeneratorSecondDerivative
 
 namespace OAI
 

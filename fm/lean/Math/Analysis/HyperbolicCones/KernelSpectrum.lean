@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.MatrixPositive
+import Analysis.HyperbolicCones.MatrixPositive
 
 namespace OAI
 

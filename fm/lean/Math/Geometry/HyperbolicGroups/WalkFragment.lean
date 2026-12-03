@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkFanIncoming
-import geometry.hyperbolic_groups.WalkConeLink
-import geometry.hyperbolic_groups.FanApex
-import geometry.hyperbolic_groups.WalkClasses
+import Geometry.HyperbolicGroups.WalkFanIncoming
+import Geometry.HyperbolicGroups.WalkConeLink
+import Geometry.HyperbolicGroups.FanApex
+import Geometry.HyperbolicGroups.WalkClasses
 
 namespace OAI
 

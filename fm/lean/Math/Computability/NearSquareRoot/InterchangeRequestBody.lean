@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeFrameBody
-import computability.near_square_root.InterchangeRequestHeader
+import Computability.NearSquareRoot.InterchangeFrameBody
+import Computability.NearSquareRoot.InterchangeRequestHeader
 
 /-! # A recursion step on the literal interchange request -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteUniformIncoming
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteUniformExponent
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemotePhysicalIndividual
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteUniformIncoming
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteUniformExponent
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemotePhysicalIndividual
 
 namespace OAI
 

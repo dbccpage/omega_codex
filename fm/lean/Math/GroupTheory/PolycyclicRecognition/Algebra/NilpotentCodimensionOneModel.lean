@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.NilpotentSemidirectTangent
-import group_theory.polycyclic_recognition.algebra.NilpotentIdealNorm
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentSemidirectTangent
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentIdealNorm
 import Mathlib.Analysis.Convex.Contractible
 
 namespace OAI

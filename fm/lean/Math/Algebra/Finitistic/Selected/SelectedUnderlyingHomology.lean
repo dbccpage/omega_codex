@@ -1,4 +1,4 @@
-import algebra.finitistic.selected.SelectedChainHomology
+import Algebra.Finitistic.Selected.SelectedChainHomology
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Base
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Properties
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Base
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Properties
 
 /-! # Finite Flat Kernel Transport -/
 

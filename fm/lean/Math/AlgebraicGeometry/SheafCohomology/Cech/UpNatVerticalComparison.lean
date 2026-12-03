@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.cech.ComplexUpNatComparison
-import algebraic_geometry.sheaf_cohomology.cech.UpNatVerticalEdge
+import AlgebraicGeometry.SheafCohomology.Cech.ComplexUpNatComparison
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatVerticalEdge
 
 /-! # Up Nat Vertical Comparison -/
 

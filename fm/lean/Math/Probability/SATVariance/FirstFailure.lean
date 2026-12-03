@@ -1,4 +1,4 @@
-import probability.sat_variance.ClauseCombinatorics
+import Probability.SATVariance.ClauseCombinatorics
 
 namespace OAI
 

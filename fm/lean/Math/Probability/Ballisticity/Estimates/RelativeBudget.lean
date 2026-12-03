@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.WordConcatenation
+import Probability.Ballisticity.Estimates.WordConcatenation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.analysis.GaussianDensityError
+import Computability.MinUncut.Analysis.GaussianDensityError
 
 namespace OAI
 

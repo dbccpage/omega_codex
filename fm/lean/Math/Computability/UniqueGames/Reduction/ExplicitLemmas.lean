@@ -3,9 +3,9 @@ import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.List.FinRange
 import Mathlib.Data.List.Nodup
 import Std
-import computability.unique_games.pcp.SourceNoiseParameterLemmas
-import computability.unique_games.reduction.EncodingLemmas
-import computability.unique_games.reduction.RealTargetLemmas
+import Computability.UniqueGames.PCP.SourceNoiseParameterLemmas
+import Computability.UniqueGames.Reduction.EncodingLemmas
+import Computability.UniqueGames.Reduction.RealTargetLemmas
 
 namespace OAI
 

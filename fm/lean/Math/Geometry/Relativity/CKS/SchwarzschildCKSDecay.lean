@@ -1,5 +1,5 @@
-import geometry.relativity.cks.SchwarzschildRadialDecay
-import geometry.relativity.cks.SchwarzschildCKSAlgebra
+import Geometry.Relativity.CKS.SchwarzschildRadialDecay
+import Geometry.Relativity.CKS.SchwarzschildCKSAlgebra
 
 namespace OAI
 

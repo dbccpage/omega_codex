@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.C2HolderExtensionNonlinearJet
+import Analysis.PDE.Dirichlet.C2HolderExtensionNonlinearJet
 
 noncomputable section
 open Set Filter

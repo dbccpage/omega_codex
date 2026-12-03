@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicEndpointSuccessor
-import computability.border_vnp.ShortenCombiningConcentration
+import Computability.BorderVNP.ShortenPublicEndpointSuccessor
+import Computability.BorderVNP.ShortenCombiningConcentration
 
 /-!
 # Successor charge flags on the physical sewn network

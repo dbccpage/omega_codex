@@ -1,6 +1,6 @@
-import computability.vpvnp.FixedProgramParameters
-import computability.vpvnp.FixedProgramReaderData
-import computability.vpvnp.FiniteAlgebraEvaluator
+import Computability.VPVNP.FixedProgramParameters
+import Computability.VPVNP.FixedProgramReaderData
+import Computability.VPVNP.FiniteAlgebraEvaluator
 
 /-!
 # The actual scalar evaluator and the fixed live-program parameters

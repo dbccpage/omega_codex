@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideSpillLedger
-import hierarchy.TaggedWidePaidDated
-import hierarchy.ProbeFixedWideSpillDates
+import Hierarchy.TaggedWideSpillLedger
+import Hierarchy.TaggedWidePaidDated
+import Hierarchy.ProbeFixedWideSpillDates
 
 namespace OAI
 /-! # Concrete resources of every corrected chronological spill/control sheet -/

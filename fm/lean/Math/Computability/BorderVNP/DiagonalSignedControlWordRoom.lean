@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeOpenRoom
-import computability.border_vnp.RoutingISAFragmentControlRoom
-import computability.border_vnp.DiagonalTallyControlWordRoom
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenRoom
+import Computability.BorderVNP.RoutingISAFragmentControlRoom
+import Computability.BorderVNP.DiagonalTallyControlWordRoom
 
 /-! # Word bounds for all controls of the installed signed task -/
 

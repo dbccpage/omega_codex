@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.DuttaFrobeniusShift
-import ring_theory.multiplicity.FlatLocalSupport
+import RingTheory.Multiplicity.DuttaFrobeniusShift
+import RingTheory.Multiplicity.FlatLocalSupport
 
 namespace OAI
 

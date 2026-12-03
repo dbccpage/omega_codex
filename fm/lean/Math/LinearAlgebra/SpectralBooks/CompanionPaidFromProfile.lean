@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.ProfileShortening
-import computability.border_vnp.CrossingNormalization
+import LinearAlgebra.SpectralBooks.ProfileShortening
+import Computability.BorderVNP.CrossingNormalization
 
 /-! Convert the original crossing's explicit selectors and shared wire strings to
 the companion's paid identity at the original block width. -/

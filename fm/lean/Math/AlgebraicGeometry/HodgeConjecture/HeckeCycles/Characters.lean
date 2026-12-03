@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.HeckeCharacters
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Coefficients
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.HeckeCharacters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Coefficients
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Characters -/

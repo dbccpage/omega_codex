@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.rough.packet.Family
-import analysis.fourier.wave_packets.SectorFromPDE
+import Analysis.Fourier.WavePackets.Rough.Packet.Family
+import Analysis.Fourier.WavePackets.SectorFromPDE
 
 open OAI.Analysis.Fourier.Wave
 

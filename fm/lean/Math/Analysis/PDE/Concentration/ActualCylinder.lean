@@ -1,5 +1,5 @@
-import analysis.pde.concentration.EnergyCoordinates
-import analysis.pde.concentration.cylinder.Monotone
+import Analysis.PDE.Concentration.EnergyCoordinates
+import Analysis.PDE.Concentration.Cylinder.Monotone
 
 namespace OAI.Analysis.PDE.Concentration
 

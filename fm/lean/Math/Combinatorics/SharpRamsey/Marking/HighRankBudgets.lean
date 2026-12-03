@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.execution.HighRankExtraction
+import Combinatorics.SharpRamsey.Execution.HighRankExtraction
 
 namespace OAI
 

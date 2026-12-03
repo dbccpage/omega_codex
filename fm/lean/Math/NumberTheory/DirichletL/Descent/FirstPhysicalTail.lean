@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstPhysicalCutoff
-import number_theory.dirichlet_l.descent.FirstWholeTail
+import NumberTheory.DirichletL.Descent.FirstPhysicalCutoff
+import NumberTheory.DirichletL.Descent.FirstWholeTail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.SignedWindowScalar
+import Analysis.TriangularHilbert.SignedWindowScalar
 
 namespace OAI
 

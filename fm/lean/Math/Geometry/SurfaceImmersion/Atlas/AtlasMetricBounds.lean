@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.GlobalCubicRemainder
+import Geometry.SurfaceImmersion.Geometry.GlobalCubicRemainder
 
 namespace OAI
 

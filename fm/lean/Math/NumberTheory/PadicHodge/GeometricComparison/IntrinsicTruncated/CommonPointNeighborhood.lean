@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.ClosedPoint
-import number_theory.padic_hodge.integral_comparison.CommonSectionPrincipalNeighborhood
-import number_theory.padic_hodge.integral_comparison.truncated.SectionPuncture
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.ClosedPoint
+import NumberTheory.PadicHodge.IntegralComparison.CommonSectionPrincipalNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.SectionPuncture
 
 /-! # Common Point Neighborhood -/
 

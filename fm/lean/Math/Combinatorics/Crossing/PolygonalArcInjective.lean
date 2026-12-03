@@ -1,5 +1,5 @@
-import combinatorics.crossing.MinimumChainGeometry
-import combinatorics.crossing.PathConcatenationInjective
+import Combinatorics.Crossing.MinimumChainGeometry
+import Combinatorics.Crossing.PathConcatenationInjective
 
 namespace OAI
 

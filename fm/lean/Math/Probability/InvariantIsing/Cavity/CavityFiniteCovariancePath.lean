@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityFiniteCovariance
-import probability.invariant_ising.cavity.CavityFiniteDeficitPath
-import probability.invariant_ising.cavity.CavityGaussianMarkDepth
+import Probability.InvariantIsing.Cavity.CavityFiniteCovariance
+import Probability.InvariantIsing.Cavity.CavityFiniteDeficitPath
+import Probability.InvariantIsing.Cavity.CavityGaussianMarkDepth
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalJointLength
-import computability.border_vnp.DiagonalExternalSewScale
-import computability.border_vnp.CubeGroupChargeRoom
+import Computability.BorderVNP.DiagonalJointLength
+import Computability.BorderVNP.DiagonalExternalSewScale
+import Computability.BorderVNP.CubeGroupChargeRoom
 
 /-! # Simultaneous cell, cube-group and exterior budgets -/
 

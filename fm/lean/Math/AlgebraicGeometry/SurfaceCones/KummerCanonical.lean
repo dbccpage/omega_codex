@@ -1,5 +1,5 @@
-import algebraic_geometry.surface_cones.KummerGalois
-import algebraic_geometry.surface_cones.CotangentCoordinates
+import AlgebraicGeometry.SurfaceCones.KummerGalois
+import AlgebraicGeometry.SurfaceCones.CotangentCoordinates
 
 namespace OAI
 

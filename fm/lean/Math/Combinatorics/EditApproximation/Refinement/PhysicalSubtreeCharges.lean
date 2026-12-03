@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.PhysicalSubtreeMass
-import combinatorics.edit_approximation.refinement.StageComparisonCharges
-import combinatorics.edit_approximation.refinement.StageComparisonEnergy
-import combinatorics.edit_approximation.refinement.StageParameterBounds
+import Combinatorics.EditApproximation.Refinement.PhysicalSubtreeMass
+import Combinatorics.EditApproximation.Refinement.StageComparisonCharges
+import Combinatorics.EditApproximation.Refinement.StageComparisonEnergy
+import Combinatorics.EditApproximation.Refinement.StageParameterBounds
 
 namespace OAI
 

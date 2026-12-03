@@ -3,9 +3,9 @@ import Mathlib.LinearAlgebra.Dimension.Finrank
 import Mathlib.RingTheory.MvPowerSeries.Derivative
 import Mathlib.RingTheory.MvPowerSeries.Inverse
 import Mathlib.Tactic
-import number_theory.pi_exponent.jets.CotangentGeneration
-import number_theory.pi_exponent.jets.IntrinsicLength
-import number_theory.pi_exponent.jets.JetGeometry
+import NumberTheory.PiExponent.Jets.CotangentGeneration
+import NumberTheory.PiExponent.Jets.IntrinsicLength
+import NumberTheory.PiExponent.Jets.JetGeometry
 
 namespace OAI
 

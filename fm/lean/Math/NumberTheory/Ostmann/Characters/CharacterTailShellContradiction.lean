@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterTestedShellContradiction
-import number_theory.ostmann.construction.TypicalCharacterShells
+import NumberTheory.Ostmann.Characters.CharacterTestedShellContradiction
+import NumberTheory.Ostmann.Construction.TypicalCharacterShells
 
 namespace OAI
 

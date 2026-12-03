@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceWeightedBadPath
-import analysis.lipschitz_hilbert.trees.SourceStopCostBudget
+import Analysis.LipschitzHilbert.Trees.SourceWeightedBadPath
+import Analysis.LipschitzHilbert.Trees.SourceStopCostBudget
 
 namespace OAI
 

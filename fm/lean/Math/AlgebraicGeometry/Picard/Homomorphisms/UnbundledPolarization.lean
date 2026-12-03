@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledDualFrobenius
-import algebraic_geometry.picard.homomorphisms.UnbundledDualGroup
-import algebraic_geometry.picard.homomorphisms.UnbundledPowers
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualFrobenius
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualGroup
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledPowers
 
 /-! # Unbundled Polarization -/
 

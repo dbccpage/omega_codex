@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.games.Stochastic
+import Computability.VertexCover.Games.Stochastic
 
 namespace OAI
 

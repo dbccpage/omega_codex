@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.BufferedSiteExpansion
-import combinatorics.progressions.fourier.RectangularGridCharacter
-import combinatorics.progressions.geometry.NormalizedSupportPlateau
+import Combinatorics.Progressions.Estimates.BufferedSiteExpansion
+import Combinatorics.Progressions.Fourier.RectangularGridCharacter
+import Combinatorics.Progressions.Geometry.NormalizedSupportPlateau
 
 namespace OAI
 

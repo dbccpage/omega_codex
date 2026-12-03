@@ -1,9 +1,9 @@
-import analysis.circle_domains.probability.CompactProbabilityBorel
-import analysis.circle_domains.selection.CompleteEmbeddingGDelta
-import analysis.circle_domains.probability.GDeltaPolish
-import analysis.circle_domains.probability.ProbabilityTopologicalEmbedding
-import analysis.circle_domains.probability.SupportedProbabilityGDelta
-import analysis.circle_domains.probability.PublishedProbabilityTopology
+import Analysis.CircleDomains.Probability.CompactProbabilityBorel
+import Analysis.CircleDomains.Selection.CompleteEmbeddingGDelta
+import Analysis.CircleDomains.Probability.GDeltaPolish
+import Analysis.CircleDomains.Probability.ProbabilityTopologicalEmbedding
+import Analysis.CircleDomains.Probability.SupportedProbabilityGDelta
+import Analysis.CircleDomains.Probability.PublishedProbabilityTopology
 
 namespace OAI
 

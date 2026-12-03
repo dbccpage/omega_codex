@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarHeatLimit
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarHeatLimit
 import Mathlib.Analysis.Calculus.ParametricIntegral
 
 namespace OAI

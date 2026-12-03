@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeMixedReflectionBridge
+import Combinatorics.Progressions.Estimates.NativeMixedReflectionBridge
 
 namespace OAI
 

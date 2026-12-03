@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.HilbertModuleExtension
-import analysis.commutator.ReducingRepresentation
+import Analysis.Commutator.HilbertModuleExtension
+import Analysis.Commutator.ReducingRepresentation
 
 namespace OAI
 

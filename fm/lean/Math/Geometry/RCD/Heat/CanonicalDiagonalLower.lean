@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatOverlapDiagonalLower
-import geometry.rcd.heat.HeatOverlapFinite
-import geometry.rcd.coordinates.HeatNormalizationVolume
+import Geometry.RCD.Heat.HeatOverlapDiagonalLower
+import Geometry.RCD.Heat.HeatOverlapFinite
+import Geometry.RCD.Coordinates.HeatNormalizationVolume
 
 namespace OAI
 

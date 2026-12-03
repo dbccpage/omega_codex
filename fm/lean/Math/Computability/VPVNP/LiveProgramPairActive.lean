@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveProgramPairPreparation
-import computability.vpvnp.LiveProgramPairCount
-import computability.vpvnp.LivePhysicalRoutes
-import computability.vpvnp.LiveHeaderFieldFormats
+import Computability.VPVNP.LiveProgramPairPreparation
+import Computability.VPVNP.LiveProgramPairCount
+import Computability.VPVNP.LivePhysicalRoutes
+import Computability.VPVNP.LiveHeaderFieldFormats
 
 /-! # The native first-half count following the physical mode router
 

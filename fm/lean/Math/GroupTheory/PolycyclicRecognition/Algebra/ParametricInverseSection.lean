@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ParametricSubmersion
+import GroupTheory.PolycyclicRecognition.Algebra.ParametricSubmersion
 import Mathlib.Analysis.Normed.Operator.Banach
 
 namespace OAI

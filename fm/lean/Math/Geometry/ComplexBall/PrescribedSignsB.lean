@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.complex_multiplication.cm.TypeHodgeStructure
-import algebraic_geometry.complex_multiplication.cm.ImaginaryElement
+import AlgebraicGeometry.ComplexMultiplication.CM.TypeHodgeStructure
+import AlgebraicGeometry.ComplexMultiplication.CM.ImaginaryElement
 
 /-! # Prescribed Signs B -/
 

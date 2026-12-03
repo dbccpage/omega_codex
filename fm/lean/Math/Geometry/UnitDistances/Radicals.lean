@@ -1,4 +1,4 @@
-import geometry.unit_distances.Extraction
+import Geometry.UnitDistances.Extraction
 
 namespace OAI
 

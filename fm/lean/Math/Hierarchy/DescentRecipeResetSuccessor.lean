@@ -1,7 +1,7 @@
-import hierarchy.DescentRecipeGroupStage
-import hierarchy.DescentResetSuccessor
-import hierarchy.DescentFixedMenu
-import hierarchy.DescentOccurrenceAllowance
+import Hierarchy.DescentRecipeGroupStage
+import Hierarchy.DescentResetSuccessor
+import Hierarchy.DescentFixedMenu
+import Hierarchy.DescentOccurrenceAllowance
 
 namespace OAI
 /-! # The scheduled reset carries its issued recipe occurrences into the next subround -/

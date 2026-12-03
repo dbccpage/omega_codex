@@ -1,4 +1,4 @@
-import analysis.daugavet.Multipliers
+import Analysis.Daugavet.Multipliers
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.IntegralCayleyPhase
-import representation_theory.theta.adelic.UnramifiedVacuumFourier
-import representation_theory.theta.adelic.VacuumPairing
-import representation_theory.theta.adelic.IntegralTopology
+import RepresentationTheory.Theta.Adelic.IntegralCayleyPhase
+import RepresentationTheory.Theta.Adelic.UnramifiedVacuumFourier
+import RepresentationTheory.Theta.Adelic.VacuumPairing
+import RepresentationTheory.Theta.Adelic.IntegralTopology
 
 /-! # Integral Weak Vacuum -/
 

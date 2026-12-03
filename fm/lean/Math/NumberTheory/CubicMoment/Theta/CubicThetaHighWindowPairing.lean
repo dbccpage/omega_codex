@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaHighWindowSeries
-import number_theory.cubic_moment.theta.CubicThetaZeroWindow
+import NumberTheory.CubicMoment.Theta.CubicThetaHighWindowSeries
+import NumberTheory.CubicMoment.Theta.CubicThetaZeroWindow
 
 namespace OAI
 

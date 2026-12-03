@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteSplitDescentConvergence
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteSurfacePersistence
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallFormDescent
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteSplitDescentConvergence
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteSurfacePersistence
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallFormDescent
 
 /-! # Concrete Split Persistence -/
 

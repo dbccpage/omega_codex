@@ -1,4 +1,4 @@
-import computability.fourier_circuit.WordScheduling
+import Computability.FourierCircuit.WordScheduling
 
 namespace OAI
 

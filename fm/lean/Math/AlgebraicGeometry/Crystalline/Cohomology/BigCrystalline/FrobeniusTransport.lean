@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.AffineFrobeniusSectionCoordinates
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistGeneratorCoordinates
-import algebraic_geometry.crystalline.cohomology.ScalarRestricted
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.AffineFrobeniusSectionCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistGeneratorCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.ScalarRestricted
 
 /-! # Frobenius Transport -/
 

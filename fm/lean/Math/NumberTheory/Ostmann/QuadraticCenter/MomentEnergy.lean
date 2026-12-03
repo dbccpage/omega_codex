@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.MomentTransfer
-import number_theory.ostmann.quadratic_center.WalshTensor
+import NumberTheory.Ostmann.QuadraticCenter.MomentTransfer
+import NumberTheory.Ostmann.QuadraticCenter.WalshTensor
 
 namespace OAI
 

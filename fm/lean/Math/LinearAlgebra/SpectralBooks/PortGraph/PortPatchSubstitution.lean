@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.PortPatchContraction
+import LinearAlgebra.SpectralBooks.PortGraph.PortPatchContraction
 
 /-!
 # Simultaneous substitution of open tensor networks

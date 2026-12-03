@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.triangular.TriangularComparison
+import Algebra.AuslanderReiten.Triangular.TriangularComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.transport.MeetingSplice
+import Geometry.RCD.Transport.MeetingSplice
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.ScalarSupportTranslationL1
+import Combinatorics.Progressions.Geometry.ScalarSupportTranslationL1
 
 namespace OAI
 

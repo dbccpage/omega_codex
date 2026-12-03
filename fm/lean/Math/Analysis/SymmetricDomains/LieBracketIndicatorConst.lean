@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.AdNilpotentPositiveDilations
-import analysis.symmetric_domains.CoordinateFieldApply
+import Analysis.SymmetricDomains.AdNilpotentPositiveDilations
+import Analysis.SymmetricDomains.CoordinateFieldApply
 
 namespace OAI
 

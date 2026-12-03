@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.CosetExpansion
-import representation_theory.weil.adelic_splitting.FiniteFourierRelations
+import RepresentationTheory.Weil.AdelicSplitting.CosetExpansion
+import RepresentationTheory.Weil.AdelicSplitting.FiniteFourierRelations
 
 /-! # Coset Fourier Expansion -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedPriorRows
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPriorRows
 
 namespace OAI
 

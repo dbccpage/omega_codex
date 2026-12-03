@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.NonlinearScale
-import geometry.prescribed_potential.RealNonlinearCommutator
+import Geometry.PrescribedPotential.NonlinearScale
+import Geometry.PrescribedPotential.RealNonlinearCommutator
 
 namespace OAI
 

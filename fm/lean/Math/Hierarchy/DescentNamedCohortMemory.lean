@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedHomeReplay
-import hierarchy.DescentNamedCohortRanks
+import Hierarchy.DescentNamedHomeReplay
+import Hierarchy.DescentNamedCohortRanks
 
 namespace OAI
 /-! # The actual replayed frozen-home word supplies every attached port rank -/

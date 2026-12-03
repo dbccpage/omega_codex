@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.ConstantProductOpenTriviality
-import arithmetic_geometry.ordinary_locus.openness.AffineTrivialityPropagation
-import algebraic_geometry.quotients.finite_descent.CartesianProductIs
+import ArithmeticGeometry.OrdinaryLocus.Openness.ConstantProductOpenTriviality
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineTrivialityPropagation
+import AlgebraicGeometry.Quotients.FiniteDescent.CartesianProductIs
 
 /-! # Constant Product Cube -/
 

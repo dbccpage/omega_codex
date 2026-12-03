@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.TrackedStep
+import Combinatorics.SharpRamsey.Marking.TrackedStep
 
 namespace OAI
 

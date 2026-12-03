@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.IntegerPairRecursion
+import Combinatorics.ContingencyTables.Transport.IntegerPairRecursion
 
 namespace OAI
 

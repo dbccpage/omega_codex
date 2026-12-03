@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.CircleChartFactor
-import geometry.nodal_sets.charts.SmoothInverseChart
+import Geometry.NodalSets.Charts.CircleChartFactor
+import Geometry.NodalSets.Charts.SmoothInverseChart
 
 namespace OAI
 

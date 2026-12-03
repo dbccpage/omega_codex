@@ -1,5 +1,5 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.ultrapower.QuasiValue
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Ultrapower.QuasiValue
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideCorrectedSpill
-import hierarchy.ProbeFixedWideSpillRankRate
-import hierarchy.ProbeFixedWideSpillTurnRate
-import hierarchy.TaggedWidePaidSpillDates
+import Hierarchy.ProbeFixedWideCorrectedSpill
+import Hierarchy.ProbeFixedWideSpillRankRate
+import Hierarchy.ProbeFixedWideSpillTurnRate
+import Hierarchy.TaggedWidePaidSpillDates
 
 namespace OAI
 /-! # Native program text, time, and high address of the full corrected spill suffix -/

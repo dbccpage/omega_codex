@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.AffineGrassmannian
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.AffineGrassmannian
 
 /-! # Affine Grassmannian Naturality -/
 

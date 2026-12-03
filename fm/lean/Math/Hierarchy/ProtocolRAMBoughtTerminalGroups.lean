@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMBoughtEndpointWords
-import hierarchy.ProtocolRAMCalendarBoot
-import hierarchy.ProtocolRAMCalendarFeedLifetime
+import Hierarchy.ProtocolRAMBoughtEndpointWords
+import Hierarchy.ProtocolRAMCalendarBoot
+import Hierarchy.ProtocolRAMCalendarFeedLifetime
 
 namespace OAI
 /-! # Canonical mixed-radix group words in the final observed geometry -/

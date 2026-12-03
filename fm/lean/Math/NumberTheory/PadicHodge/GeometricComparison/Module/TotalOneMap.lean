@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.module.TotalOneCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Module.TotalOneCoordinates
 
 /-! # Total One Map -/
 

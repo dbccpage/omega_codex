@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityExtraReplicaPrefix
-import probability.invariant_ising.cavity.CavityCappedSpinTest
+import Probability.InvariantIsing.Cavity.CavityExtraReplicaPrefix
+import Probability.InvariantIsing.Cavity.CavityCappedSpinTest
 
 namespace OAI
 

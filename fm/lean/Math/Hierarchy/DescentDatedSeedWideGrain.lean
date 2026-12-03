@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalInitialGrains
-import hierarchy.DescentWideFullPins
+import Hierarchy.DescentTerminalInitialGrains
+import Hierarchy.DescentWideFullPins
 
 namespace OAI
 /-! # Physical profile shelf entries in the short-dictionary full header -/

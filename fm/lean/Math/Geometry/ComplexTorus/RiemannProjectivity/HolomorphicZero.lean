@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.DirectionalJetsOn
-import geometry.complex_torus.riemann_projectivity.RegularZero
-import geometry.complex_torus.riemann_projectivity.IdentityEq
+import Geometry.ComplexTorus.RiemannProjectivity.DirectionalJetsOn
+import Geometry.ComplexTorus.RiemannProjectivity.RegularZero
+import Geometry.ComplexTorus.RiemannProjectivity.IdentityEq
 
 /-! # Holomorphic Zero -/
 

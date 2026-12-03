@@ -1,4 +1,4 @@
-import combinatorics.crossing.DrawnEdgeChains
+import Combinatorics.Crossing.DrawnEdgeChains
 
 namespace OAI
 

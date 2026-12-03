@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.PhaseCovectorRead
-import geometry.surface_immersion.primitive.CircularPhaseDependence
-import geometry.surface_immersion.geometry.CompactParameterC1
+import Geometry.SurfaceImmersion.Atlas.PhaseCovectorRead
+import Geometry.SurfaceImmersion.Primitive.CircularPhaseDependence
+import Geometry.SurfaceImmersion.Geometry.CompactParameterC1
 
 namespace OAI
 

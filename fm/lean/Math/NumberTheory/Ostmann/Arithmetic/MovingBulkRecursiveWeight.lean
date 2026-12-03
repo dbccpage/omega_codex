@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingBulkLogWeight
-import number_theory.ostmann.arithmetic.MovingSlotSystem
-import number_theory.ostmann.arithmetic.MovingSamplePrior
+import NumberTheory.Ostmann.Arithmetic.MovingBulkLogWeight
+import NumberTheory.Ostmann.Arithmetic.MovingSlotSystem
+import NumberTheory.Ostmann.Arithmetic.MovingSamplePrior
 
 namespace OAI
 

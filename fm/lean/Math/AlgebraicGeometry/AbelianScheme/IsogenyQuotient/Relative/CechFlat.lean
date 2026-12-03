@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.CechConstants
-import algebraic_geometry.quotients.finite_descent.OrderedCechObject
-import algebraic_geometry.quotients.finite_descent.LineBundleFree
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.CechConstants
+import AlgebraicGeometry.Quotients.FiniteDescent.OrderedCechObject
+import AlgebraicGeometry.Quotients.FiniteDescent.LineBundleFree
 import Mathlib.RingTheory.RingHom.Flat
 
 /-! # Cech Flat -/

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ComplementAbsoluteMass
+import NumberTheory.CubicMoment.Estimates.ComplementAbsoluteMass
 
 namespace OAI
 

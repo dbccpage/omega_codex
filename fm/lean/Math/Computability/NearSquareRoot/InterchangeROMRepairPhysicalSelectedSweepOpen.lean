@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSelectedSweepPrice
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepBankOpen
-import computability.near_square_root.InterchangeROMRepairPhysicalSelectedLeafStep
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelectedSweepPrice
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepBankOpen
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelectedLeafStep
 
 /-! # Open execution on precisely the requests emitted by each native sweep -/
 

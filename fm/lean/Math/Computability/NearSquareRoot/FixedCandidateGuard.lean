@@ -1,6 +1,6 @@
-import computability.near_square_root.UniformMultiplicationRelease
-import computability.near_square_root.BoundedBranch
-import computability.integer_multiplication.Foundation
+import Computability.NearSquareRoot.UniformMultiplicationRelease
+import Computability.NearSquareRoot.BoundedBranch
+import Computability.IntegerMultiplication.Foundation
 
 /-! # Extending a large-input multiplication program to every positive width
 

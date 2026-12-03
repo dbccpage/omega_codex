@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.ForcingHistoryConditionFormulas
-import set_theory.partition_principle.transfinite.FiniteFlatHistoryCoherence
+import SetTheory.PartitionPrinciple.Definability.ForcingHistoryConditionFormulas
+import SetTheory.PartitionPrinciple.Transfinite.FiniteFlatHistoryCoherence
 
 namespace OAI
 

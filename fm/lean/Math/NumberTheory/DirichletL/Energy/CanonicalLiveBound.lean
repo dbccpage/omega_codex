@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.CanonicalChildBound
+import NumberTheory.DirichletL.Energy.CanonicalChildBound
 
 namespace OAI
 

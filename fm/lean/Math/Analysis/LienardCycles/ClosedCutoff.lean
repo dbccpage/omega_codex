@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PhysicalFlow
+import Analysis.LienardCycles.PhysicalFlow
 
 namespace OAI
 

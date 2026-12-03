@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.UltraDiagonal
-import analysis.free_words.VariableUltraAlgebra
+import Analysis.FreeWords.UltraDiagonal
+import Analysis.FreeWords.VariableUltraAlgebra
 
 namespace OAI
 

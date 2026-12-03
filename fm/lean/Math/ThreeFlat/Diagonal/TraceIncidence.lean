@@ -1,4 +1,4 @@
-import three_flat.diagonal.LaneCursorLayout
+import ThreeFlat.Diagonal.LaneCursorLayout
 
 namespace OAI
 /-! # Incidence counts in an XOR row layout -/

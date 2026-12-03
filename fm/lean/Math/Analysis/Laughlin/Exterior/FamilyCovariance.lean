@@ -1,4 +1,4 @@
-import analysis.laughlin.fock.SpinRepresentation
+import Analysis.Laughlin.Fock.SpinRepresentation
 
 namespace OAI
 

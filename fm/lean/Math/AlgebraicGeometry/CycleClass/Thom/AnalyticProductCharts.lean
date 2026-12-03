@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme.PointProduct
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeMaps
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PointProduct
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeMaps
 
 /-! # Analytic Product Charts -/
 

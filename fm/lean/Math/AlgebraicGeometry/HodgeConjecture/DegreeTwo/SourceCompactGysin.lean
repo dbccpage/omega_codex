@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SourceSupportedThomIso
-import algebraic_geometry.hodge_conjecture.degree_two.CompactHomeomorphInverseStage
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairCompactGysin
-import algebraic_geometry.hodge_conjecture.degree_two.RegularLocalGysinTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SourceSupportedThomIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactHomeomorphInverseStage
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairCompactGysin
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularLocalGysinTrace
 
 /-! # Source Compact Gysin -/
 

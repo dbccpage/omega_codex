@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.HodgeKernel
-import algebraic_geometry.abelian_moduli.reference_family.reference.Quotient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.HodgeKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.Quotient
 
 /-! # First Embedding -/
 

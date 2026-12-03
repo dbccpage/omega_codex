@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.MeasuredPivot
+import Combinatorics.LowSpaceSubsetSum.Streams.MeasuredPivot
 
 namespace OAI
 

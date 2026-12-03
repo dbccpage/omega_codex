@@ -1,5 +1,5 @@
-import geometry.relativity.cks.SchwarzschildRoundMetric
-import geometry.relativity.cks.SphereConeAlgebra
+import Geometry.Relativity.CKS.SchwarzschildRoundMetric
+import Geometry.Relativity.CKS.SphereConeAlgebra
 
 namespace OAI
 

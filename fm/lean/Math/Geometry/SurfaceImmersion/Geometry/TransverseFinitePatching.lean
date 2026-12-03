@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.TransverseSmallFunction
+import Geometry.SurfaceImmersion.Geometry.TransverseSmallFunction
 
 namespace OAI
 

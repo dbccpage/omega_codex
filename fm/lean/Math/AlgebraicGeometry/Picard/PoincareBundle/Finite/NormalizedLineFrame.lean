@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.finite.AffineLineFrame
-import algebraic_geometry.picard.poincare_bundle.GlobalNormalizedLineFrame
+import AlgebraicGeometry.Picard.PoincareBundle.Finite.AffineLineFrame
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalNormalizedLineFrame
 import Mathlib.AlgebraicGeometry.Group.Affine
 
 /-! # Normalized Line Frame -/

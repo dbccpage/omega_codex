@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorTypedFiles
-import three_flat.diagonal.CompressorDemandROM
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.Diagonal.CompressorTypedFiles
+import ThreeFlat.Diagonal.CompressorDemandROM
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # The native key and residual-lane lookups in the selected output-width scan -/

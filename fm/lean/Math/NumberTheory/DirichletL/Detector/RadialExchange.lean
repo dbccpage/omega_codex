@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.RadialMellin
-import number_theory.dirichlet_l.detector.HighAbsolute
-import number_theory.dirichlet_l.detector.FrequencySupport
+import NumberTheory.DirichletL.Detector.RadialMellin
+import NumberTheory.DirichletL.Detector.HighAbsolute
+import NumberTheory.DirichletL.Detector.FrequencySupport
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

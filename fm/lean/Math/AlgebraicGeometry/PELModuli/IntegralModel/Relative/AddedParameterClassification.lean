@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.AddedFamily
-import algebraic_geometry.pel_moduli.integral_model.relative.FamilyUniqueness
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.AddedFamily
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.FamilyUniqueness
 
 /-! # Added Parameter Classification -/
 

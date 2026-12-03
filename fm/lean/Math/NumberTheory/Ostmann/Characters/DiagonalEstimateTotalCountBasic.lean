@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateCopiedCodesCounts
-import number_theory.ostmann.characters.InitialCharacterStatisticScaleBasic
-import number_theory.ostmann.characters.TemplateOneSidedBudgetHistoryCount
+import NumberTheory.Ostmann.Characters.DiagonalEstimateCopiedCodesCounts
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticScaleBasic
+import NumberTheory.Ostmann.Characters.TemplateOneSidedBudgetHistoryCount
 
 namespace OAI
 

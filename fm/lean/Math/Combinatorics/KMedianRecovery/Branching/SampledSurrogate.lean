@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.DyadicExponent
-import combinatorics.k_median_recovery.recovery.Score
+import Combinatorics.KMedianRecovery.Recovery.DyadicExponent
+import Combinatorics.KMedianRecovery.Recovery.Score
 
 namespace OAI
 

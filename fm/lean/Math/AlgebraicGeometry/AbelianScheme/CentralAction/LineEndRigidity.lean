@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.LineEndScalars
-import algebraic_geometry.quotients.finite_descent.ModuleScalarsApp
-import algebraic_geometry.quotients.finite_descent.ProperFunctionsEq
+import AlgebraicGeometry.AbelianScheme.CentralAction.LineEndScalars
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleScalarsApp
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperFunctionsEq
 
 /-! # Line End Rigidity -/
 

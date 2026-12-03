@@ -1,4 +1,4 @@
-import combinatorics.clique_free.EdgeState
+import Combinatorics.CliqueFree.EdgeState
 
 namespace OAI
 

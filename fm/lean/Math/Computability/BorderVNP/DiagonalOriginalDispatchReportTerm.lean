@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalAttainedReportOperands
-import computability.border_vnp.DiagonalReturnedDispatchOriginalRows
-import computability.border_vnp.DiagonalDispatchReportPacketCells
-import computability.border_vnp.DiagonalDispatchReportPhysicalFrame
+import Computability.BorderVNP.DiagonalAttainedReportOperands
+import Computability.BorderVNP.DiagonalReturnedDispatchOriginalRows
+import Computability.BorderVNP.DiagonalDispatchReportPacketCells
+import Computability.BorderVNP.DiagonalDispatchReportPhysicalFrame
 
 /-! # Dispatch rows of the original reported owner -/
 

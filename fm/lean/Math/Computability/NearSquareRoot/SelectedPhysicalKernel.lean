@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionEffectiveTemplate
-import computability.near_square_root.PhysicalWalshPackedRelease
-import computability.near_square_root.ScheduleGeneratorStage
+import Computability.NearSquareRoot.PrecisionEffectiveTemplate
+import Computability.NearSquareRoot.PhysicalWalshPackedRelease
+import Computability.NearSquareRoot.ScheduleGeneratorStage
 
 /-! # Physical recursive Walsh execution for the selected literal templates
 

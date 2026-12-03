@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.PrimeRecords
-import computability.quantum_factoring.LoggedExecution
-import computability.quantum_factoring.ControllerQueries
+import Computability.QuantumFactoring.PrimeRecords
+import Computability.QuantumFactoring.LoggedExecution
+import Computability.QuantumFactoring.ControllerQueries
 
 namespace OAI
 

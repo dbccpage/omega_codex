@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ExecutionBoot
-import algorithms.subexponential_sat.sqrt_log.LeafOuterProgramObserved
-import algorithms.subexponential_sat.sqrt_log.SparsifyBounds
-import algorithms.subexponential_sat.sqrt_log.AsymptoticResidual
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionBoot
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterProgramObserved
+import Algorithms.SubexponentialSAT.SqrtLog.SparsifyBounds
+import Algorithms.SubexponentialSAT.SqrtLog.AsymptoticResidual
 
 namespace OAI.Algorithms
 

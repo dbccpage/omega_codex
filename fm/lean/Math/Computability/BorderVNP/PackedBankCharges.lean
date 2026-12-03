@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedBankBoxWords
-import computability.border_vnp.PackedBankRecords
-import computability.border_vnp.ShortenStaticRowsAccess
-import computability.border_vnp.ShortenEpochSewnRecords
+import Computability.BorderVNP.PackedBankBoxWords
+import Computability.BorderVNP.PackedBankRecords
+import Computability.BorderVNP.ShortenStaticRowsAccess
+import Computability.BorderVNP.ShortenEpochSewnRecords
 
 /-! # Charging the concrete seed-site directories to physical tile records
 

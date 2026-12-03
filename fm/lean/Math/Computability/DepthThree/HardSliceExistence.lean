@@ -1,5 +1,5 @@
-import computability.depth_three.HardSliceProbability
-import computability.depth_three.HardSliceSelection
+import Computability.DepthThree.HardSliceProbability
+import Computability.DepthThree.HardSliceSelection
 
 namespace OAI
 

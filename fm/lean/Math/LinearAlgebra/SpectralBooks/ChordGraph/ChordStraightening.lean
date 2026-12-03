@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.chord_graph.ChordPeeling
-import linear_algebra.spectral_books.chord_graph.NoPlaneChordPacket
-import linear_algebra.spectral_books.StraighteningCount
-import linear_algebra.spectral_books.ClassComparison
+import LinearAlgebra.SpectralBooks.ChordGraph.ChordPeeling
+import LinearAlgebra.SpectralBooks.ChordGraph.NoPlaneChordPacket
+import LinearAlgebra.SpectralBooks.StraighteningCount
+import LinearAlgebra.SpectralBooks.ClassComparison
 
 /-!
 # Straightening a graph of wires in cyclic order

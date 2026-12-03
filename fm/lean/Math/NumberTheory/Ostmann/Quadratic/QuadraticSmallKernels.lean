@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticSquarefreePart
-import number_theory.ostmann.quadratic_sieve.PublishedQuadraticSieve
+import NumberTheory.Ostmann.Quadratic.QuadraticSquarefreePart
+import NumberTheory.Ostmann.QuadraticSieve.PublishedQuadraticSieve
 
 namespace OAI
 

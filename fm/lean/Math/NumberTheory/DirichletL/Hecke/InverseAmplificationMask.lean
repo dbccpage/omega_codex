@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.InverseAmplificationColumn
+import NumberTheory.DirichletL.Hecke.InverseAmplificationColumn
 
 namespace OAI
 

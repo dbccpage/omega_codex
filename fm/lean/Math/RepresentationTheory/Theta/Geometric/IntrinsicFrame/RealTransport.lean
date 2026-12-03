@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic_frame.FiberHomeomorph
-import representation_theory.theta.geometric.intrinsic_frame.PresentedTangents
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.FiberHomeomorph
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.PresentedTangents
 
 /-! # Real Transport -/
 

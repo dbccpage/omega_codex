@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedInputRAMSchedule
+import Computability.VPVNP.PrimedInputRAMSchedule
 
 /-!
 # Complete native execution of the cursor-controlled input program

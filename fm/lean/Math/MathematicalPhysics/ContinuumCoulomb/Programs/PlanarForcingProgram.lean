@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarForcing
-import computability.quantum_factoring.BitStackRationals
-import computability.quantum_factoring.BitStackProcedures
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarForcing
+import Computability.QuantumFactoring.BitStackRationals
+import Computability.QuantumFactoring.BitStackProcedures
 
 namespace OAI
 

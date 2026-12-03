@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.WeakCayleyCoefficients
+import RepresentationTheory.Weil.UnitarySplitting.WeakCayleyCoefficients
 
 /-! # Weyl Conjugation -/
 

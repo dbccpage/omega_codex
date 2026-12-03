@@ -1,4 +1,4 @@
-import probability.sle.geometry.LocalLogObstruction
+import Probability.SLE.Geometry.LocalLogObstruction
 
 namespace OAI
 

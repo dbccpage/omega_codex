@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.streams.BinaryPivot
-import combinatorics.low_space_subset_sum.streams.FilteredStream
+import Combinatorics.LowSpaceSubsetSum.Streams.BinaryPivot
+import Combinatorics.LowSpaceSubsetSum.Streams.FilteredStream
 import Mathlib.Data.List.FinRange
 
 namespace OAI

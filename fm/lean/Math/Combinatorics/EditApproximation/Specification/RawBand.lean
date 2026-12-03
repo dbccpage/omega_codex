@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.AlmostLinear
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.AlmostLinear
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI.EditApproximation

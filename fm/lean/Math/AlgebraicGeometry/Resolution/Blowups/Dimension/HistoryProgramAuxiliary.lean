@@ -1,15 +1,15 @@
-import algebraic_geometry.resolution.blowups.dimension.LogarithmicProgram
-import algebraic_geometry.resolution.blowups.dimension.CoefficientNamedPullback
-import algebraic_geometry.resolution.blowups.uniform.IncidenceSurfaceNaturality
-import algebraic_geometry.resolution.blowups.uniform.AuxiliaryPrefixBoundary
+import AlgebraicGeometry.Resolution.Blowups.Dimension.LogarithmicProgram
+import AlgebraicGeometry.Resolution.Blowups.Dimension.CoefficientNamedPullback
+import AlgebraicGeometry.Resolution.Blowups.Uniform.IncidenceSurfaceNaturality
+import AlgebraicGeometry.Resolution.Blowups.Uniform.AuxiliaryPrefixBoundary
 import Mathlib.Logic.Equiv.Option
-import algebraic_geometry.resolution.blowups.IncidenceTraceCarrier
-import algebraic_geometry.resolution.blowups.FixedLengthBoundaryHistory
-import algebraic_geometry.resolution.blowups.control_prefix.AuxiliaryHistoryOpen
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonOpen
-import algebraic_geometry.resolution.blowups.control_prefix.FixedLabelComposition
-import algebraic_geometry.resolution.blowups.IncidenceTraceOpenDescent
-import algebraic_geometry.resolution.blowups.SameTraceComposition
+import AlgebraicGeometry.Resolution.Blowups.IncidenceTraceCarrier
+import AlgebraicGeometry.Resolution.Blowups.FixedLengthBoundaryHistory
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.AuxiliaryHistoryOpen
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonOpen
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.FixedLabelComposition
+import AlgebraicGeometry.Resolution.Blowups.IncidenceTraceOpenDescent
+import AlgebraicGeometry.Resolution.Blowups.SameTraceComposition
 
 /-! # History Program Auxiliary -/
 

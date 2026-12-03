@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.SmoothGeometricIntegrality
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
+import ArithmeticGeometry.Models.SpreadingOut.SmoothGeometricIntegrality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
 import Mathlib.AlgebraicGeometry.Geometrically.Integral
 
 /-! # Abelian Geometric Integrality -/

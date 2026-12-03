@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.veronese.DegreeOneGenerators
-import algebraic_geometry.abelian_moduli.hilbert_construction.DegreeOneProjectivePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Veronese.DegreeOneGenerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DegreeOneProjectivePresentation
 
 /-! # Veronese Projective Presentation -/
 

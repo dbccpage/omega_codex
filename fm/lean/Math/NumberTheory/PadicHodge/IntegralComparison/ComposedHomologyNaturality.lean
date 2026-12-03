@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.MapHomologyIsoCompose
+import NumberTheory.PadicHodge.IntegralComparison.MapHomologyIsoCompose
 
 /-! # Composed Homology Naturality -/
 

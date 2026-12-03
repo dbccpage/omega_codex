@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ActiveBlockMatrices
-import representation_theory.hecke.radial_dilation.ActivePrimeSubstitution
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ActiveBlockMatrices
+import RepresentationTheory.Hecke.RadialDilation.ActivePrimeSubstitution
 
 /-! # Active Local Lift -/
 

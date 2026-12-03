@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMExecution
-import computability.vpvnp.RAMSuccessor
+import Computability.VPVNP.PrimedInputRAMExecution
+import Computability.VPVNP.RAMSuccessor
 
 /-!
 # Choice histories of the scheduled primed-input RAM

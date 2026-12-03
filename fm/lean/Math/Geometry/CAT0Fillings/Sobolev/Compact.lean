@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.sobolev.Completion
-import geometry.cat0_fillings.compactness.Ascoli
-import geometry.cat0_fillings.sobolev.AlmostSharp
-import geometry.cat0_fillings.compactness.Interpolation
+import Geometry.CAT0Fillings.Sobolev.Completion
+import Geometry.CAT0Fillings.Compactness.Ascoli
+import Geometry.CAT0Fillings.Sobolev.AlmostSharp
+import Geometry.CAT0Fillings.Compactness.Interpolation
 
 namespace OAI
 

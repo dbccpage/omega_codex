@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedMinimalResolutionStep
-import algebraic_geometry.hilbert_scheme.presentations.graded.Exactness
+import AlgebraicGeometry.SheafCohomology.Projective.GradedMinimalResolutionStep
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.Exactness
 
 /-! # Graded Minimal Cover Degree -/
 

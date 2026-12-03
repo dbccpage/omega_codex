@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralAlgebraFunctor
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameRestriction
-import number_theory.padic_hodge.geometric_comparison.affine.MapPairs
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralAlgebraFunctor
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameRestriction
+import NumberTheory.PadicHodge.GeometricComparison.Affine.MapPairs
 
 /-! # Integral Algebra -/
 

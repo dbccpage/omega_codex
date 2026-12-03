@@ -1,6 +1,6 @@
-import probability.lattice_passage.FiniteProduct
-import probability.lattice_passage.ResamplingMoment
-import probability.lattice_passage.ResamplingSymmetry
+import Probability.LatticePassage.FiniteProduct
+import Probability.LatticePassage.ResamplingMoment
+import Probability.LatticePassage.ResamplingSymmetry
 
 namespace OAI
 

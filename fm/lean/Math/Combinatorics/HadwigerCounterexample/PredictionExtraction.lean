@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PredictedDualEvaluation
+import Combinatorics.HadwigerCounterexample.PredictedDualEvaluation
 
 namespace OAI
 

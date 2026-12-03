@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.CompactMeasureSeparation
-import analysis.circle_domains.sobolev.BoundedContinuousL2Dual
+import Analysis.CircleDomains.Probability.CompactMeasureSeparation
+import Analysis.CircleDomains.Sobolev.BoundedContinuousL2Dual
 
 namespace OAI
 

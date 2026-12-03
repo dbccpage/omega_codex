@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.SplitScalarSymplectic
-import representation_theory.hecke.radial_dilation.ScalarPhase
+import RepresentationTheory.Hecke.RadialDilation.SplitScalarSymplectic
+import RepresentationTheory.Hecke.RadialDilation.ScalarPhase
 
 /-! # Geometric Split Scalar -/
 

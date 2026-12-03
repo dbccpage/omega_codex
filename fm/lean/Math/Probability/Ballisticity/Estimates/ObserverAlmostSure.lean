@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.crossings.CommonCutCounting
+import Probability.Ballisticity.Crossings.CommonCutCounting
 
 namespace OAI
 

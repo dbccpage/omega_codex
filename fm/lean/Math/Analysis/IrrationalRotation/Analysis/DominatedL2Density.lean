@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.ProductSampling
+import Analysis.IrrationalRotation.Model.ProductSampling
 import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
 import Mathlib.MeasureTheory.Function.LpSpace.Basic
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp

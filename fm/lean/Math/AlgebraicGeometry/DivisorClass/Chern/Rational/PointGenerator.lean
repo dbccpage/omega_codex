@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.relative.PointGenerator
-import algebraic_geometry.divisor_class.chern.rational.DiskGenerator
-import algebraic_geometry.divisor_class.chern.axis.HalfChains
+import AlgebraicGeometry.DivisorClass.Chern.Relative.PointGenerator
+import AlgebraicGeometry.DivisorClass.Chern.Rational.DiskGenerator
+import AlgebraicGeometry.DivisorClass.Chern.Axis.HalfChains
 
 /-! # Point Generator -/
 

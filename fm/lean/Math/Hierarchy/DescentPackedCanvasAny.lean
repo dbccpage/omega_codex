@@ -1,9 +1,9 @@
-import hierarchy.DescentCanvasFrameBasics
-import hierarchy.DescentPackedCanvasStaging
-import hierarchy.DescentPackedCanvasProgram
-import hierarchy.DescentPackedCanvasRoom
-import hierarchy.DescentCanvasUnsignedPasses
-import hierarchy.DescentPackedWalshPassAny
+import Hierarchy.DescentCanvasFrameBasics
+import Hierarchy.DescentPackedCanvasStaging
+import Hierarchy.DescentPackedCanvasProgram
+import Hierarchy.DescentPackedCanvasRoom
+import Hierarchy.DescentCanvasUnsignedPasses
+import Hierarchy.DescentPackedWalshPassAny
 
 namespace OAI
 /-! # Unconditional physical time for the complete packed census and rectangle publication -/

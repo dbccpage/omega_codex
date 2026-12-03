@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryBandEnvelope
-import combinatorics.edit_approximation.binary.BinaryBandInputWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryBandEnvelope
+import Combinatorics.EditApproximation.Binary.BinaryBandInputWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

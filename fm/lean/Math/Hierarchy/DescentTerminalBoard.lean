@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPorts
-import hierarchy.ProtocolRAMPortRanks
-import hierarchy.ProtocolStackContraction
+import Hierarchy.DescentTerminalPorts
+import Hierarchy.ProtocolRAMPortRanks
+import Hierarchy.ProtocolStackContraction
 
 namespace OAI
 /-! # The actual terminal graph evaluated on paired physical slots -/

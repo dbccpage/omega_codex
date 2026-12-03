@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideCalendarSocket
-import hierarchy.TaggedWirePacketGatheredPass
-import hierarchy.TaggedWideMiddleGuard
+import Hierarchy.TaggedWideCalendarSocket
+import Hierarchy.TaggedWirePacketGatheredPass
+import Hierarchy.TaggedWideMiddleGuard
 
 namespace OAI
 /-! # One retained signed party and its actual installed turn network -/

@@ -1,5 +1,5 @@
 import Mathlib.Data.List.FinRange
-import computability.perfect_completeness.foundations.TupleIndexEmitterLemmas
+import Computability.PerfectCompleteness.Foundations.TupleIndexEmitterLemmas
 
 namespace OAI
 

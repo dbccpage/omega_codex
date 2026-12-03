@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.LargeKernelPopulationDecay
-import number_theory.ostmann.quadratic_center.PopulatedKernelSelection
-import number_theory.ostmann.quadratic.KernelPrimeCutoffs
+import NumberTheory.Ostmann.QuadraticCenter.LargeKernelPopulationDecay
+import NumberTheory.Ostmann.QuadraticCenter.PopulatedKernelSelection
+import NumberTheory.Ostmann.Quadratic.KernelPrimeCutoffs
 
 namespace OAI
 

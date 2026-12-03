@@ -1,6 +1,6 @@
-import hierarchy.ProbeStageRecordSpace
-import hierarchy.ProbeMaskedRoute
-import hierarchy.ProbeStagePackedMasks
+import Hierarchy.ProbeStageRecordSpace
+import Hierarchy.ProbeMaskedRoute
+import Hierarchy.ProbeStagePackedMasks
 
 namespace OAI
 /-! # Fixed record-advice arrays and initial masks -/

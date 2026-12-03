@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedHookBlock
+import Computability.BorderVNP.PackedInheritedHookBlock
 import Mathlib.Data.Prod.Lex
 
 /-! # Stable order and complete filtering of the frozen hook rectangles -/

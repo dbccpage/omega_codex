@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.FrobeniusIntermediatePowerMap
-import ring_theory.multiplicity.PerfectTensorLimit
+import RingTheory.Multiplicity.FrobeniusIntermediatePowerMap
+import RingTheory.Multiplicity.PerfectTensorLimit
 
 namespace OAI
 

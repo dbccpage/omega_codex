@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DyadicCells
-import measure_theory.falconer.estimates.DyadicLinearApproximation
+import MeasureTheory.Falconer.Estimates.DyadicCells
+import MeasureTheory.Falconer.Estimates.DyadicLinearApproximation
 
 namespace OAI
 

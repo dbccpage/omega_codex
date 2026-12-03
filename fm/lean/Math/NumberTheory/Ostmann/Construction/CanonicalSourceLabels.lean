@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightLabels
-import number_theory.ostmann.construction.CanonicalLabels
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightLabels
+import NumberTheory.Ostmann.Construction.CanonicalLabels
 
 namespace OAI
 

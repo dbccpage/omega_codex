@@ -1,7 +1,7 @@
-import three_flat.diagonal.HistorySelectedChronology
-import three_flat.diagonal.PhysicalShrinkAssembly
-import three_flat.diagonal.ShrinkLayerCopies
-import three_flat.ram.HistoryNodeDirectoryRow
+import ThreeFlat.Diagonal.HistorySelectedChronology
+import ThreeFlat.Diagonal.PhysicalShrinkAssembly
+import ThreeFlat.Diagonal.ShrinkLayerCopies
+import ThreeFlat.RAM.HistoryNodeDirectoryRow
 
 namespace OAI
 /-! # Child array order in the physical shrink assembler and the native S44 archive -/

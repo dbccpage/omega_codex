@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.RegularWeightCap
-import number_theory.joint_dickman.amplification.ArithmeticGraphBounds
+import NumberTheory.JointDickman.Amplification.RegularWeightCap
+import NumberTheory.JointDickman.Amplification.ArithmeticGraphBounds
 
 namespace OAI
 

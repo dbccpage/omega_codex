@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.PolynomialLocalAmplitude
-import geometry.surface_immersion.correction.PolynomialModeBudgets
-import geometry.surface_immersion.correction.PolynomialFrameEnvelope
+import Geometry.SurfaceImmersion.Correction.PolynomialLocalAmplitude
+import Geometry.SurfaceImmersion.Correction.PolynomialModeBudgets
+import Geometry.SurfaceImmersion.Correction.PolynomialFrameEnvelope
 
 namespace OAI
 

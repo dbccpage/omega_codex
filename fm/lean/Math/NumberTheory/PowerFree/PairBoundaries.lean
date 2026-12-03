@@ -1,4 +1,4 @@
-import number_theory.power_free.QuarticPairs
+import NumberTheory.PowerFree.QuarticPairs
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.mass_action.AffineFamilyGluing
-import analysis.mass_action.IntervalGluing
-import analysis.mass_action.UniformOffsetDecay
+import Analysis.MassAction.AffineFamilyGluing
+import Analysis.MassAction.IntervalGluing
+import Analysis.MassAction.UniformOffsetDecay
 
 namespace OAI
 

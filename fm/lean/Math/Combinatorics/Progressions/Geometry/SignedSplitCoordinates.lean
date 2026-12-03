@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.SplitSurjectionBasis
+import Combinatorics.Progressions.Linear.SplitSurjectionBasis
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.geometry.CartanRayCompactLimits
-import group_theory.polycyclic_recognition.geometry.CartanRayActionTopology
-import group_theory.polycyclic_recognition.geometry.CenteredHeightError
-import group_theory.polycyclic_recognition.geometry.BoundaryShadowDescent
-import group_theory.polycyclic_recognition.geometry.CartanBoundaryOrbitFibers
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayCompactLimits
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayActionTopology
+import GroupTheory.PolycyclicRecognition.Geometry.CenteredHeightError
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryShadowDescent
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoundaryOrbitFibers
 
 namespace OAI
 /-! # Constructed boundary maps with a common compact shadow -/

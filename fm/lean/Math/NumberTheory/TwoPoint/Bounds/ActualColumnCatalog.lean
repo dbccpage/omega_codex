@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ActualColumnWeights
+import NumberTheory.TwoPoint.Bounds.ActualColumnWeights
 
 namespace OAI
 

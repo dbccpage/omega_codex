@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ScheduledCellIteration
+import NumberTheory.Ostmann.Construction.ScheduledCellIteration
 
 namespace OAI
 

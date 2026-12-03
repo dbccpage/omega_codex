@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.UniformNaturalRetained
-import number_theory.dirichlet_l.moments.UniformOriginalEnergy
+import NumberTheory.DirichletL.Moments.UniformNaturalRetained
+import NumberTheory.DirichletL.Moments.UniformOriginalEnergy
 
 namespace OAI
 

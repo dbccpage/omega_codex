@@ -1,6 +1,6 @@
-import probability.sle.gauge.SerpentineParameters
-import probability.sle.gauge.SerpentineStepCount
-import probability.sle.gauge.SerpentineCompleteEmbedding
+import Probability.SLE.Gauge.SerpentineParameters
+import Probability.SLE.Gauge.SerpentineStepCount
+import Probability.SLE.Gauge.SerpentineCompleteEmbedding
 
 namespace OAI
 

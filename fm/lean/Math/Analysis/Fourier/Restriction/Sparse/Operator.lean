@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.sparse.Gram
-import analysis.fourier.restriction.KernelLp
+import Analysis.Fourier.Restriction.Sparse.Gram
+import Analysis.Fourier.Restriction.KernelLp
 
 open OAI.Analysis.Fourier.Wave
 

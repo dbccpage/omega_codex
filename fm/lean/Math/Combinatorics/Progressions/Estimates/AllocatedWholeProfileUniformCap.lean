@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedConditionalSampledError
+import Combinatorics.Progressions.Probability.AllocatedConditionalSampledError
 
 namespace OAI
 

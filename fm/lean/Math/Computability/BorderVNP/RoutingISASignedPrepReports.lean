@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyReportChoiceCover
-import computability.border_vnp.DiagonalTallyReportBatchCost
-import computability.border_vnp.DiagonalNativeSequence
+import Computability.BorderVNP.DiagonalTallyReportChoiceCover
+import Computability.BorderVNP.DiagonalTallyReportBatchCost
+import Computability.BorderVNP.DiagonalNativeSequence
 
 /-! # The finite report tape of a native owned-cell traversal -/
 

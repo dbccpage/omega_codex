@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.branching.JoinHull
-import analysis.conductivity.variational.ConjugateDiagonal
-import analysis.conductivity.variational.CompactCompatibleReplacement
+import Analysis.Conductivity.Branching.JoinHull
+import Analysis.Conductivity.Variational.ConjugateDiagonal
+import Analysis.Conductivity.Variational.CompactCompatibleReplacement
 
 namespace OAI
 

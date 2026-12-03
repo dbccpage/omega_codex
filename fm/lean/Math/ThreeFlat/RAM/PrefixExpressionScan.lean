@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalScanFrame
+import ThreeFlat.RAM.PhysicalScanFrame
 
 namespace OAI
 /-! # Native scans that read words already emitted at smaller addresses

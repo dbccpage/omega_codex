@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.ComplexCW75Primitive
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialKernelExecution
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.ComplexCW75Primitive
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialKernelExecution
 
 namespace OAI
 

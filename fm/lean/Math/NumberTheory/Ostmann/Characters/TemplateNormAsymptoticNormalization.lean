@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HistoryFrequencyBudgetCancellation
-import number_theory.ostmann.characters.TemplateRetainedSquareSum
+import NumberTheory.Ostmann.Characters.HistoryFrequencyBudgetCancellation
+import NumberTheory.Ostmann.Characters.TemplateRetainedSquareSum
 
 namespace OAI
 

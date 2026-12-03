@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PolarCommutantDuality
+import Analysis.KadisonKastler.PolarCommutantDuality
 
 namespace OAI
 

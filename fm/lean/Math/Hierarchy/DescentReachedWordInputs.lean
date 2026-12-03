@@ -1,14 +1,14 @@
-import hierarchy.DescentReachedPublicNumbers
-import hierarchy.DescentReachedPrivateNumbers
-import hierarchy.DescentReachedOriginalScalarSources
-import hierarchy.DescentNamedTrunkSector
-import hierarchy.DescentReachedMixedHeaders
-import hierarchy.DescentOriginalBoardGeometry
-import hierarchy.DescentReachedMixedHeaders
-import hierarchy.DescentOriginalSectorRetention
-import hierarchy.DescentResetStemOriginalSlots
-import hierarchy.DescentResetPublicParentPosted
-import hierarchy.DescentPhysicalRankSheetIntake
+import Hierarchy.DescentReachedPublicNumbers
+import Hierarchy.DescentReachedPrivateNumbers
+import Hierarchy.DescentReachedOriginalScalarSources
+import Hierarchy.DescentNamedTrunkSector
+import Hierarchy.DescentReachedMixedHeaders
+import Hierarchy.DescentOriginalBoardGeometry
+import Hierarchy.DescentReachedMixedHeaders
+import Hierarchy.DescentOriginalSectorRetention
+import Hierarchy.DescentResetStemOriginalSlots
+import Hierarchy.DescentResetPublicParentPosted
+import Hierarchy.DescentPhysicalRankSheetIntake
 
 namespace OAI
 /-! # Original table inputs from the same reached metadata and retained donor prefix -/

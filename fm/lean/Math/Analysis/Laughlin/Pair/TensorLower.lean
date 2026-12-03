@@ -1,5 +1,5 @@
-import analysis.laughlin.pair.NormalizedLadder
-import analysis.laughlin.spin.Highest2
+import Analysis.Laughlin.Pair.NormalizedLadder
+import Analysis.Laughlin.Spin.Highest2
 
 namespace OAI
 

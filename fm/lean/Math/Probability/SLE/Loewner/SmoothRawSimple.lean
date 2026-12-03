@@ -1,6 +1,6 @@
-import probability.sle.loewner.SmoothRawFreshness
-import probability.sle.loewner.RawSurvivingAnalytic
-import probability.sle.loewner.SmoothRawTraceContinuous
+import Probability.SLE.Loewner.SmoothRawFreshness
+import Probability.SLE.Loewner.RawSurvivingAnalytic
+import Probability.SLE.Loewner.SmoothRawTraceContinuous
 
 namespace OAI
 

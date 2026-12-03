@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.CubeMeasure
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedRawDensity
-import mathematical_physics.continuum_coulomb.nuclei.SlabSections
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CubeMeasure
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedRawDensity
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabSections
 
 namespace OAI
 

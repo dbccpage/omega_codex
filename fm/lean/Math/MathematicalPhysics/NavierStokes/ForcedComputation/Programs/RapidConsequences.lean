@@ -1,5 +1,5 @@
-import mathematical_physics.rapid_forcing.JetControl
-import mathematical_physics.rapid_forcing.Energy
+import MathematicalPhysics.RapidForcing.JetControl
+import MathematicalPhysics.RapidForcing.Energy
 
 namespace OAI
 

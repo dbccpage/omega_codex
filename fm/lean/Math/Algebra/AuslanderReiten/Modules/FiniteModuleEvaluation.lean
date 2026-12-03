@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.tensor.EnvelopingBalancedExact
-import algebra.auslander_reiten.tensor.EnvelopingStableEvaluation
-import algebra.auslander_reiten.resolutions.FiniteResolutionLinear
-import algebra.auslander_reiten.complete.ProjectiveCompleteResolution
+import Algebra.AuslanderReiten.Tensor.EnvelopingBalancedExact
+import Algebra.AuslanderReiten.Tensor.EnvelopingStableEvaluation
+import Algebra.AuslanderReiten.Resolutions.FiniteResolutionLinear
+import Algebra.AuslanderReiten.Complete.ProjectiveCompleteResolution
 
 namespace OAI
 

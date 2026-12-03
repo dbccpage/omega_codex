@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cubic_torus.estimates.TubeCalibration
-import geometry.cubic_torus.estimates.CirclePeriodize
+import Geometry.CubicTorus.Estimates.TubeCalibration
+import Geometry.CubicTorus.Estimates.CirclePeriodize
 
 namespace OAI
 

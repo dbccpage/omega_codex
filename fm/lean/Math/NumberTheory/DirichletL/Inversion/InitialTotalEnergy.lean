@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialFiniteEnergy
-import number_theory.dirichlet_l.inversion.InitialPhysicalLimit
-import number_theory.dirichlet_l.inversion.InitialZeroModeBudget
+import NumberTheory.DirichletL.Inversion.InitialFiniteEnergy
+import NumberTheory.DirichletL.Inversion.InitialPhysicalLimit
+import NumberTheory.DirichletL.Inversion.InitialZeroModeBudget
 
 namespace OAI
 

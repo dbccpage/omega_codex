@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.ExposedReference
-import analysis.hard_sphere.bridges.PeriodShift
+import Analysis.HardSphere.Bridges.ExposedReference
+import Analysis.HardSphere.Bridges.PeriodShift
 
 namespace OAI
 

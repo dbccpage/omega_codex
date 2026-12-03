@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.TupleDyads
-import number_theory.dirichlet_l.reflection.TupleMembers
+import NumberTheory.DirichletL.Reflection.TupleDyads
+import NumberTheory.DirichletL.Reflection.TupleMembers
 
 namespace OAI
 

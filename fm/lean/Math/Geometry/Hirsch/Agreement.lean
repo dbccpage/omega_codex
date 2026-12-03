@@ -1,4 +1,4 @@
-import geometry.hirsch.Network
+import Geometry.Hirsch.Network
 
 noncomputable section
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.ConjugatedLatticeGrids
-import combinatorics.progressions.sampling.RealGridRationalLift
+import Combinatorics.Progressions.Lattices.ConjugatedLatticeGrids
+import Combinatorics.Progressions.Sampling.RealGridRationalLift
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryGuardSpace
-import combinatorics.edit_approximation.binary.BinaryRefinementLists
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryGuardSpace
+import Combinatorics.EditApproximation.Binary.BinaryRefinementLists
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

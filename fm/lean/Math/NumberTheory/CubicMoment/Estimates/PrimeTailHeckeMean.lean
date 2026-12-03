@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeTailMellinScale
-import number_theory.cubic_moment.estimates.GroupedPrimeHeight
+import NumberTheory.CubicMoment.Estimates.PrimeTailMellinScale
+import NumberTheory.CubicMoment.Estimates.GroupedPrimeHeight
 
 namespace OAI
 

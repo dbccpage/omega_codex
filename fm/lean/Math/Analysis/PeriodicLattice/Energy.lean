@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.TorusIntegration
+import Analysis.PeriodicLattice.TorusIntegration
 
 namespace OAI
 

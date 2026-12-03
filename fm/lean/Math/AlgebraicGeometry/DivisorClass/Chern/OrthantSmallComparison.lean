@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.OrthantSmallCycle
-import algebraic_geometry.divisor_class.chern.OrthantBoundaryRepresentatives
-import algebraic_geometry.cycle_class.geometric.BinarySmallInclusion
+import AlgebraicGeometry.DivisorClass.Chern.OrthantSmallCycle
+import AlgebraicGeometry.DivisorClass.Chern.OrthantBoundaryRepresentatives
+import AlgebraicGeometry.CycleClass.Geometric.BinarySmallInclusion
 
 /-! # Orthant Small Comparison -/
 

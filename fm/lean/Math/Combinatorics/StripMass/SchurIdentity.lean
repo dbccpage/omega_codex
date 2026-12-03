@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.InverseIntegrability
+import Combinatorics.StripMass.InverseIntegrability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.gamma_passage.UniformShape
+import Probability.GammaPassage.UniformShape
 
 namespace OAI
 

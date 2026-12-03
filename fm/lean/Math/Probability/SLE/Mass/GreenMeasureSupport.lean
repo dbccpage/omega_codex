@@ -1,6 +1,6 @@
-import probability.sle.mass.LevelCurrentLimit
-import probability.sle.mass.RadonTestFamily
-import probability.sle.geometry.SpatialPastKernels
+import Probability.SLE.Mass.LevelCurrentLimit
+import Probability.SLE.Mass.RadonTestFamily
+import Probability.SLE.Geometry.SpatialPastKernels
 
 namespace OAI
 

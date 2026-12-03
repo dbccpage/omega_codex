@@ -1,12 +1,12 @@
-import three_flat.diagonal.PhysicalEndLevel
-import three_flat.diagonal.PhysicalTerminalDegree
-import three_flat.diagonal.PhysicalTerminalPorts
-import hierarchy.TraceReceiverTerminalMap
-import hierarchy.HistorySelectedPairWidths
-import hierarchy.GridRegisteredWork
-import hierarchy.TraceFactorCofinalResources
-import hierarchy.TraceFactorRegisteredPins
-import three_flat.diagonal.PhysicalTreeFee
+import ThreeFlat.Diagonal.PhysicalEndLevel
+import ThreeFlat.Diagonal.PhysicalTerminalDegree
+import ThreeFlat.Diagonal.PhysicalTerminalPorts
+import Hierarchy.TraceReceiverTerminalMap
+import Hierarchy.HistorySelectedPairWidths
+import Hierarchy.GridRegisteredWork
+import Hierarchy.TraceFactorCofinalResources
+import Hierarchy.TraceFactorRegisteredPins
+import ThreeFlat.Diagonal.PhysicalTreeFee
 
 namespace OAI
 /-! # The terminal compiler and visit bill at the rank of the actual S43 record -/

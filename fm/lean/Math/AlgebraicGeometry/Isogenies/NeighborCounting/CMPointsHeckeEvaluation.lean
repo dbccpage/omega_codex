@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.HeckeEvaluation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsIntrinsicFamily
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.HeckeEvaluation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsIntrinsicFamily
 
 /-! # CM Points Hecke Evaluation -/
 

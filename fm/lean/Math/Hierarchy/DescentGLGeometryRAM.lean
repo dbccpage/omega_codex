@@ -1,5 +1,5 @@
-import hierarchy.DescentGLPhysicalTrajectory
-import hierarchy.DescentMixingIntegerWeights
+import Hierarchy.DescentGLPhysicalTrajectory
+import Hierarchy.DescentMixingIntegerWeights
 
 namespace OAI
 /-! # The physically published mixing map satisfies the joint geometric estimate -/

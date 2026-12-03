@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.ProductKernelPairing
+import Combinatorics.Progressions.Linear.ProductKernelPairing
 
 namespace OAI
 

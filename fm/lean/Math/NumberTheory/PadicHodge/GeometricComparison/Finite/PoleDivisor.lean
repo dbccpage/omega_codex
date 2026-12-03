@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.PoleSectionEq
-import algebraic_geometry.quotients.finite_descent.PoleSectionEq
-import algebraic_geometry.quotients.finite_descent.TensorSection
+import NumberTheory.PadicHodge.GeometricComparison.PoleSectionEq
+import AlgebraicGeometry.Quotients.FiniteDescent.PoleSectionEq
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorSection
 
 /-! # Pole Divisor -/
 

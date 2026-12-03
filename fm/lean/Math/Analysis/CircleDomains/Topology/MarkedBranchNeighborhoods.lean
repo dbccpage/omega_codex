@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.MeanMarkedBranchBands
+import Analysis.CircleDomains.Selection.MeanMarkedBranchBands
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.TargetWarpedMetric
+import Geometry.NodalSets.Charts.TargetWarpedMetric
 
 namespace OAI
 

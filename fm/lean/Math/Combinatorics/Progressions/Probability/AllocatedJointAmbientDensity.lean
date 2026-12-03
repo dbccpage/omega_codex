@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SigmaProductPeriodization
-import combinatorics.progressions.linear.AllocatedJointAmbientKernel
+import Combinatorics.Progressions.Estimates.SigmaProductPeriodization
+import Combinatorics.Progressions.Linear.AllocatedJointAmbientKernel
 
 namespace OAI
 

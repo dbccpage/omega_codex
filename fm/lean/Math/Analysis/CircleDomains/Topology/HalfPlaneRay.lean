@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.DiskRayCrosscut
-import analysis.circle_domains.topology.BoundaryClosingArc
+import Analysis.CircleDomains.Topology.DiskRayCrosscut
+import Analysis.CircleDomains.Topology.BoundaryClosingArc
 
 namespace OAI
 

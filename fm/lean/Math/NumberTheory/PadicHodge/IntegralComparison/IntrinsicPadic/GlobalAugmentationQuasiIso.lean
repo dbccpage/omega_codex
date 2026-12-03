@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.PrismLocal
-import number_theory.padic_hodge.integral_comparison.cech.PresheafGlobalAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.PrismLocal
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresheafGlobalAugmentation
 
 /-! # Global Augmentation Quasi Iso -/
 

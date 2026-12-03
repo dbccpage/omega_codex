@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded.RelativeSheafComplex
-import number_theory.padic_hodge.integral_comparison.CoveringPresheafQuasiIso
-import number_theory.padic_hodge.integral_comparison.relative.ComplexRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.RelativeSheafComplex
+import NumberTheory.PadicHodge.IntegralComparison.CoveringPresheafQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Relative.ComplexRestriction
 
 /-! # Covering Sheaf Quasi Iso -/
 

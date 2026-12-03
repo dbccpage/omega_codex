@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.ExternalGroupOperationGraphs
+import SetTheory.PartitionPrinciple.Definability.ExternalGroupOperationGraphs
 
 namespace OAI
 

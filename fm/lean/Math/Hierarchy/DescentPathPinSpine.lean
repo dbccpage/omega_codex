@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryPinStep
-import hierarchy.DescentResetPinStep
-import hierarchy.DescentPathParticles
+import Hierarchy.DescentOrdinaryPinStep
+import Hierarchy.DescentResetPinStep
+import Hierarchy.DescentPathParticles
 
 namespace OAI
 /-! # The exterior binary chart of the chosen ordinary and reset history -/

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.EndpointKernelGeometry
+import Analysis.IrrationalRotation.Analysis.EndpointKernelGeometry
 import Mathlib.MeasureTheory.Function.Floor
 
 namespace OAI

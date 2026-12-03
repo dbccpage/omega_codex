@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.CountingSamplingMean
-import number_theory.joint_dickman.counting.CountingApplicationScale
-import number_theory.joint_dickman.counting.CountingOriginParameter
+import NumberTheory.JointDickman.Counting.CountingSamplingMean
+import NumberTheory.JointDickman.Counting.CountingApplicationScale
+import NumberTheory.JointDickman.Counting.CountingOriginParameter
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pureness.stabilization.Truncation
-import analysis.pureness.stabilization.RankBounds
+import Analysis.Pureness.Stabilization.Truncation
+import Analysis.Pureness.Stabilization.RankBounds
 
 namespace OAI
 noncomputable section

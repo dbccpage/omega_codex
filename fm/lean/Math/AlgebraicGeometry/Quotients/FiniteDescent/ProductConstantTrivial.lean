@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.ProductConstantIs
-import algebraic_geometry.quotients.finite_descent.Seesaw
-import algebraic_geometry.quotients.finite_descent.CartesianProductIs
-import algebraic_geometry.quotients.finite_descent.ProductIntegral
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductConstantIs
+import AlgebraicGeometry.Quotients.FiniteDescent.Seesaw
+import AlgebraicGeometry.Quotients.FiniteDescent.CartesianProductIs
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductIntegral
 
 /-! # Product Constant Trivial -/
 

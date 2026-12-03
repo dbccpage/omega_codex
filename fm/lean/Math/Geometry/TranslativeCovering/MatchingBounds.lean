@@ -1,4 +1,4 @@
-import geometry.translative_covering.PoissonDiagrams
+import Geometry.TranslativeCovering.PoissonDiagrams
 
 namespace OAI
 

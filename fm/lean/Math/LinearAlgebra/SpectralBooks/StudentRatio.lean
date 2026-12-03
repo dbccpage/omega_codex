@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.GaussianRadiusLaw
-import linear_algebra.spectral_books.StudentTail
+import LinearAlgebra.SpectralBooks.GaussianRadiusLaw
+import LinearAlgebra.SpectralBooks.StudentTail
 
 /-! # Student tails as probabilities of Gaussian ratios -/
 

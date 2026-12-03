@@ -1,5 +1,5 @@
-import computability.space_simulation.epoch.Core
-import computability.space_simulation.evaluation.Circuit
+import Computability.SpaceSimulation.Epoch.Core
+import Computability.SpaceSimulation.Evaluation.Circuit
 
 namespace OAI
 

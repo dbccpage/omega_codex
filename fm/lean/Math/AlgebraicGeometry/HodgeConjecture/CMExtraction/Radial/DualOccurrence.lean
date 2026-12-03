@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.DualRadial
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.SatakeOccurrence
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.DualRadial
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.SatakeOccurrence
 
 /-! # Dual Occurrence -/
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.PowerSectionExtension
-import number_theory.pi_exponent.approximation.TensorSectionOpen
+import NumberTheory.PiExponent.Approximation.PowerSectionExtension
+import NumberTheory.PiExponent.Approximation.TensorSectionOpen
 
 namespace OAI
 

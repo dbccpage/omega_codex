@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorOpenBoxDelivery
-import computability.border_vnp.CubeHostScatterPhysicalReadback
+import Computability.BorderVNP.FiniteEvaluatorOpenBoxDelivery
+import Computability.BorderVNP.CubeHostScatterPhysicalReadback
 
 /-! # Real post-host supplied words across the remaining finite opening passes -/
 

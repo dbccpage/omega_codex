@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.SphericalSliceDensity
-import analysis.circle_domains.sobolev.DensityL2
-import analysis.circle_domains.topology.EuclideanPlaneCoordinates
+import Analysis.CircleDomains.Probability.SphericalSliceDensity
+import Analysis.CircleDomains.Sobolev.DensityL2
+import Analysis.CircleDomains.Topology.EuclideanPlaneCoordinates
 
 namespace OAI
 

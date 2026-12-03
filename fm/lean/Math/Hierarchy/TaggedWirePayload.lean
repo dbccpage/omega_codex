@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireCommodityGraphs
-import hierarchy.TaggedWireSettlement
-import hierarchy.TaggedWideSettledRows
+import Hierarchy.TaggedWireCommodityGraphs
+import Hierarchy.TaggedWireSettlement
+import Hierarchy.TaggedWideSettledRows
 
 namespace OAI
 /-! # Terminal tensors on the original charged core-board walks -/

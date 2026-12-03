@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.decoding.ReverseCap
-import combinatorics.ramsey_five.entropy.BlockSelected
-import combinatorics.ramsey_five.streams.SelectedTuple
+import Combinatorics.RamseyFive.Decoding.ReverseCap
+import Combinatorics.RamseyFive.Entropy.BlockSelected
+import Combinatorics.RamseyFive.Streams.SelectedTuple
 
 namespace OAI
 

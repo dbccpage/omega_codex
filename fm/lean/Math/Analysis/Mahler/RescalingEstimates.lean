@@ -1,4 +1,4 @@
-import analysis.mahler.HolomorphicRegularity
+import Analysis.Mahler.HolomorphicRegularity
 import Mathlib.Analysis.Normed.Operator.Asymptotics
 import Mathlib.Topology.MetricSpace.Pseudo.Basic
 

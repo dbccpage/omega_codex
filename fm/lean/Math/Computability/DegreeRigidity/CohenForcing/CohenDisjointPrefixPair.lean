@@ -1,7 +1,7 @@
-import computability.degree_rigidity.cohen_forcing.CohenUntouchedGeneric
-import computability.degree_rigidity.cohen_forcing.CohenColumnPrefixGeneric
-import computability.degree_rigidity.cohen_forcing.CohenPrefixHull
-import computability.degree_rigidity.cohen_forcing.CohenFreshColumn
+import Computability.DegreeRigidity.CohenForcing.CohenUntouchedGeneric
+import Computability.DegreeRigidity.CohenForcing.CohenColumnPrefixGeneric
+import Computability.DegreeRigidity.CohenForcing.CohenPrefixHull
+import Computability.DegreeRigidity.CohenForcing.CohenFreshColumn
 
 namespace OAI
 

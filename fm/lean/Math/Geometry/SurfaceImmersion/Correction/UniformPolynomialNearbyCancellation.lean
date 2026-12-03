@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.UniformPolynomialCompactFamily
-import geometry.surface_immersion.correction.PolynomialProfiledSplitCancellation
+import Geometry.SurfaceImmersion.Correction.UniformPolynomialCompactFamily
+import Geometry.SurfaceImmersion.Correction.PolynomialProfiledSplitCancellation
 
 namespace OAI
 

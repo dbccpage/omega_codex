@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.Dehomogenization
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.LocalizationFlat
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.Dehomogenization
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.LocalizationFlat
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-! # Chart Presentation -/

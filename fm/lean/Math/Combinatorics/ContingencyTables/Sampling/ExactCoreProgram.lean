@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.OnlinePartialCall
-import combinatorics.contingency_tables.sampling.ExactOrdinaryProgram
-import combinatorics.contingency_tables.sampling.ExactCorrectionPrefix
+import Combinatorics.ContingencyTables.Machines.OnlinePartialCall
+import Combinatorics.ContingencyTables.Sampling.ExactOrdinaryProgram
+import Combinatorics.ContingencyTables.Sampling.ExactCorrectionPrefix
 
 namespace OAI
 

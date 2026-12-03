@@ -1,4 +1,4 @@
-import geometry.translative_covering.MatchingAlgebra
+import Geometry.TranslativeCovering.MatchingAlgebra
 
 namespace OAI
 

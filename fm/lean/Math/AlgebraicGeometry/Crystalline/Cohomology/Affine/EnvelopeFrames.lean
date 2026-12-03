@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.PadicPDP
+import AlgebraicGeometry.Crystalline.Cohomology.PadicPDP
 
 /-! # Envelope Frames -/
 

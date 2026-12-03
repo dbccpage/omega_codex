@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.segment.Element
-import geometry.convex.general_mahler.segment.Chord
+import Geometry.Convex.GeneralMahler.Segment.Element
+import Geometry.Convex.GeneralMahler.Segment.Chord
 
 namespace OAI
 /-! Chord kernel bounds sharp enough for all midpoints. -/

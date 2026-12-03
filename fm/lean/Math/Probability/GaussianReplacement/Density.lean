@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.MixedReplica
+import Probability.GaussianReplacement.MixedReplica
 
 namespace OAI
 

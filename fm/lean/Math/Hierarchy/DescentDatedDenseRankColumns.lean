@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedDenseRankWord
-import hierarchy.DescentDatedSourcePathStride
-import hierarchy.DescentOrdinaryRankBanks
-import hierarchy.DescentSharedLeafImage
-import hierarchy.DescentSignedPrefixInvoice
+import Hierarchy.DescentDatedDenseRankWord
+import Hierarchy.DescentDatedSourcePathStride
+import Hierarchy.DescentOrdinaryRankBanks
+import Hierarchy.DescentSharedLeafImage
+import Hierarchy.DescentSignedPrefixInvoice
 
 namespace OAI
 /-! # Broadcast the dense, distinct-host halo rank of a genuine selected four-walk -/

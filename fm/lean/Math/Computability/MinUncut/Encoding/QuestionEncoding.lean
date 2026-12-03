@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.Occurrences
-import computability.min_uncut.search.FiniteQueryFamily
+import Computability.MinUncut.PCP.Occurrences
+import Computability.MinUncut.Search.FiniteQueryFamily
 
 namespace OAI
 

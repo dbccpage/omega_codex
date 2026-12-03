@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyPacketEmitRef
+import Computability.BorderVNP.DiagonalTallyPacketEmitRef
 
 /-! # Returning native execution for all owned packet argument references -/
 

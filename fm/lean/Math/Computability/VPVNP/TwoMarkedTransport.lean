@@ -1,5 +1,5 @@
-import computability.vpvnp.MarkedRelocation
-import computability.vpvnp.SpectralGeometry
+import Computability.VPVNP.MarkedRelocation
+import Computability.VPVNP.SpectralGeometry
 
 /-!
 # Transporting two marked tensor indices

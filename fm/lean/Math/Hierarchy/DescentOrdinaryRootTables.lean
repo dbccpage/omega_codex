@@ -1,6 +1,6 @@
-import hierarchy.DescentHaloRankRAM
-import hierarchy.DescentPackedZip
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentHaloRankRAM
+import Hierarchy.DescentPackedZip
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Roots, four bounded path digits, rank row starts, and the final live-lane mask -/

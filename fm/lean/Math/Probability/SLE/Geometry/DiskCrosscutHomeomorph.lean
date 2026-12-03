@@ -1,5 +1,5 @@
-import probability.sle.geometry.DiskSideRegionImages
-import probability.sle.geometry.DiskTwoSideGlue
+import Probability.SLE.Geometry.DiskSideRegionImages
+import Probability.SLE.Geometry.DiskTwoSideGlue
 
 namespace OAI
 

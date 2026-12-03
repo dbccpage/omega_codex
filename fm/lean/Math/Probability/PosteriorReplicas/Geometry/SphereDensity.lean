@@ -1,4 +1,4 @@
-import probability.posterior_replicas.geometry.SphereSubspace
+import Probability.PosteriorReplicas.Geometry.SphereSubspace
 
 namespace OAI
 

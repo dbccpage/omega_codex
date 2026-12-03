@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.PhysicalSliceOccupation
-import analysis.circle_domains.topology.SphereSliceChart
+import Analysis.CircleDomains.Probability.PhysicalSliceOccupation
+import Analysis.CircleDomains.Topology.SphereSliceChart
 
 namespace OAI
 

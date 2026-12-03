@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryLattice
-import mathematical_physics.continuum_coulomb.quantum.QuantumPreparedCircuit
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryLattice
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPreparedCircuit
 
 namespace OAI
 

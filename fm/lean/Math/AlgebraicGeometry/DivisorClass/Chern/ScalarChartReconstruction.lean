@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.ChartReconstructionSmooth
+import Analysis.HodgeTheory.Decomposition.ChartReconstructionSmooth
 
 /-! # Scalar Chart Reconstruction -/
 

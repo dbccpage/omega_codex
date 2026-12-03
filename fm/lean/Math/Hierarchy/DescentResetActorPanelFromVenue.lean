@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarResetIngress
-import hierarchy.DescentResetCanvasIngressRun
-import hierarchy.DescentPhysicalResetStencilFromTokens
+import Hierarchy.DescentCalendarResetIngress
+import Hierarchy.DescentResetCanvasIngressRun
+import Hierarchy.DescentPhysicalResetStencilFromTokens
 
 namespace OAI
 /-! The original packed venue runs through reset intake, the estimator and the issued actor panel. -/

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumTaggedStage
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumTaggedStage
 
 namespace OAI
 

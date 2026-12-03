@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.PlaneWindowLift
+import Geometry.Perimeter.Regularity.PlaneWindowLift
 
 namespace OAI
 

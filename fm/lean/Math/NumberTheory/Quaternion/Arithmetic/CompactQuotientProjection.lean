@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.QuotientMeasure
-import number_theory.quaternion.arithmetic.FiniteCovolume
+import NumberTheory.ArithmeticGroups.Lattices.QuotientMeasure
+import NumberTheory.Quaternion.Arithmetic.FiniteCovolume
 
 /-! # Compact Quotient Projection -/
 

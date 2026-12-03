@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedChunkWork
-import hierarchy.DescentOrdinaryOverlapReserve
+import Hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentOrdinaryOverlapReserve
 
 namespace OAI
 /-! # Word-scaled charge for the two native publication scans and one old-pitch transfer -/

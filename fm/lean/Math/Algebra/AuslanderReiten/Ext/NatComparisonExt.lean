@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.resolutions.NatResolutionCochain
-import algebra.auslander_reiten.resolutions.ResolutionProductCompatibility
+import Algebra.AuslanderReiten.Resolutions.NatResolutionCochain
+import Algebra.AuslanderReiten.Resolutions.ResolutionProductCompatibility
 import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 
 namespace OAI

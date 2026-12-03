@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularHeightCoprimeDispersion
-import number_theory.cubic_moment.angular.AngularPrimeTransitionBilinear
-import number_theory.cubic_moment.estimates.SemiprimePrimeEstimate
+import NumberTheory.CubicMoment.Angular.AngularHeightCoprimeDispersion
+import NumberTheory.CubicMoment.Angular.AngularPrimeTransitionBilinear
+import NumberTheory.CubicMoment.Estimates.SemiprimePrimeEstimate
 
 namespace OAI
 

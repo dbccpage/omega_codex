@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.ZetaPoleBounds
+import NumberTheory.Jacobsthal.Primes.ZetaPoleBounds
 
 namespace OAI
 

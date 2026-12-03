@@ -1,6 +1,6 @@
-import probability.sle.loewner.SmoothRawSimple
-import probability.sle.loewner.SmoothRawTraceInterior
-import probability.sle.geometry.FiniteSimpleSlit
+import Probability.SLE.Loewner.SmoothRawSimple
+import Probability.SLE.Loewner.SmoothRawTraceInterior
+import Probability.SLE.Geometry.FiniteSimpleSlit
 
 namespace OAI
 

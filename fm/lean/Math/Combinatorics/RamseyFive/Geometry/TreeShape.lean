@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.trees.TreeOrder
+import Combinatorics.RamseyFive.Trees.TreeOrder
 
 namespace OAI
 

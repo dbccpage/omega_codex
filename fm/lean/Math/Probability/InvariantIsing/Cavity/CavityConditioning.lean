@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGramProbability
+import Probability.InvariantIsing.Cavity.CavityGramProbability
 import Mathlib.Probability.ConditionalProbability
 
 namespace OAI

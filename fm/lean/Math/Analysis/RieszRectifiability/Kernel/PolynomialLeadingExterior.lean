@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.PolynomialTailDecay
-import analysis.riesz_rectifiability.kernel.ExteriorDilationIntegrability
-import analysis.riesz_rectifiability.limits.IntegralZeroLimit
-import analysis.riesz_rectifiability.kernel.SchwartzPairingSeparation
+import Analysis.RieszRectifiability.Kernel.PolynomialTailDecay
+import Analysis.RieszRectifiability.Kernel.ExteriorDilationIntegrability
+import Analysis.RieszRectifiability.Limits.IntegralZeroLimit
+import Analysis.RieszRectifiability.Kernel.SchwartzPairingSeparation
 
 namespace OAI
 

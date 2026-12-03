@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedPaidEconomicRows
+import Hierarchy.ProbeFixedPaidEconomicRows
 
 namespace OAI
 /-! # The chronological strip forest at the actual paid-width checkout -/

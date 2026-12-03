@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteOutputSelect
+import Computability.BorderVNP.FiniteOutputSelect
 
 /-! # The finite-field private tape call in the team RAM
 

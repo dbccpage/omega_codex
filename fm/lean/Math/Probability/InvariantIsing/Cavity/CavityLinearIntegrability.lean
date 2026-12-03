@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityLinearSpinEvaluation
+import Probability.InvariantIsing.Cavity.CavityLinearSpinEvaluation
 
 namespace OAI
 

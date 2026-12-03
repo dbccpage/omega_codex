@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.weak_infiniteness.ColumnCoreNorm
-import analysis.weak_infiniteness.OrthogonalCores
-import analysis.weak_infiniteness.Plateau
-import analysis.weak_infiniteness.SeparationCores
-import analysis.weak_infiniteness.SeparationScalar
+import Analysis.WeakInfiniteness.ColumnCoreNorm
+import Analysis.WeakInfiniteness.OrthogonalCores
+import Analysis.WeakInfiniteness.Plateau
+import Analysis.WeakInfiniteness.SeparationCores
+import Analysis.WeakInfiniteness.SeparationScalar
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.AverageReplica
-import probability.sk_barriers.scalar.OverlapBoundArithmetic
+import Probability.SKBarriers.Hierarchy.AverageReplica
+import Probability.SKBarriers.Scalar.OverlapBoundArithmetic
 
 namespace OAI
 

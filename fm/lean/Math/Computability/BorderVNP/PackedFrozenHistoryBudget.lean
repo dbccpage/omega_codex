@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenSelectedReturn
-import computability.border_vnp.PackedHistoryRealizedSchedule
+import Computability.BorderVNP.PackedFrozenSelectedReturn
+import Computability.BorderVNP.PackedHistoryRealizedSchedule
 
 /-! # The complete public tree including frozen records, widths and histogram words -/
 

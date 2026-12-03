@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarCandidateOnOriginalReports
-import computability.border_vnp.DiagonalRegisteredNativeGeometryTerms
+import Computability.BorderVNP.DiagonalCalendarCandidateOnOriginalReports
+import Computability.BorderVNP.DiagonalRegisteredNativeGeometryTerms
 
 /-! # The native geometry on the original reported prefixes -/
 

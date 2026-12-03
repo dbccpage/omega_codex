@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.GnomonicPrunedLaw
-import measure_theory.falconer.estimates.PlanarSelectedGain
-import measure_theory.falconer.slicing.GaussianBandRestriction
+import MeasureTheory.Falconer.Angular.GnomonicPrunedLaw
+import MeasureTheory.Falconer.Estimates.PlanarSelectedGain
+import MeasureTheory.Falconer.Slicing.GaussianBandRestriction
 
 namespace OAI
 

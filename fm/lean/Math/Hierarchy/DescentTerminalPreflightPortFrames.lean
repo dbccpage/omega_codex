@@ -1,10 +1,10 @@
-import hierarchy.DescentTerminalPreflightChronology
-import hierarchy.DescentTerminalPreflightPorts
-import hierarchy.DescentTerminalCableWidthReport
-import hierarchy.DescentTerminalPublicWidthTape
-import hierarchy.DescentTerminalSocketWidths
+import Hierarchy.DescentTerminalPreflightChronology
+import Hierarchy.DescentTerminalPreflightPorts
+import Hierarchy.DescentTerminalCableWidthReport
+import Hierarchy.DescentTerminalPublicWidthTape
+import Hierarchy.DescentTerminalSocketWidths
 
-import hierarchy.DescentTerminalPreflightBook
+import Hierarchy.DescentTerminalPreflightBook
 
 namespace OAI
 /-! # Earlier book, roster and width words at the actual draft date -/

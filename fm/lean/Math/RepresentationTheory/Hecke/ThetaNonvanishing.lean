@@ -1,6 +1,6 @@
-import representation_theory.hecke.ThetaCentral
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.NonzeroClass
-import algebraic_geometry.hodge_conjecture.cm_extraction.ThetaLiftKernel
+import RepresentationTheory.Hecke.ThetaCentral
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.NonzeroClass
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ThetaLiftKernel
 
 /-! # Theta Nonvanishing -/
 

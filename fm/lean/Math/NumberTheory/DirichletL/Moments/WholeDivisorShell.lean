@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.MobiusRegroup
-import number_theory.dirichlet_l.moments.DyadicCount
+import NumberTheory.DirichletL.Moments.MobiusRegroup
+import NumberTheory.DirichletL.Moments.DyadicCount
 
 namespace OAI
 

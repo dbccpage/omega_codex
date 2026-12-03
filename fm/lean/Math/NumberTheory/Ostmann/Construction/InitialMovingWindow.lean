@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialMovingPrior
-import number_theory.ostmann.construction.SelectedInitialProductWindow
+import NumberTheory.Ostmann.Construction.InitialMovingPrior
+import NumberTheory.Ostmann.Construction.SelectedInitialProductWindow
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.TensorPhaseDifferential
-import geometry.immersion.closed_surface.TangentDecomposition
+import Geometry.SurfaceImmersion.Atlas.TensorPhaseDifferential
+import Geometry.Immersion.ClosedSurface.TangentDecomposition
 
 namespace OAI
 

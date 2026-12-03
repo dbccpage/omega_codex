@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleAdjointDescent
+import RepresentationTheory.VertexAlgebra.ModuleAdjointDescent
 
 namespace OAI
 

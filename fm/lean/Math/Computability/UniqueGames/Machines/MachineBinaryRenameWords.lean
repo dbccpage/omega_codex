@@ -1,7 +1,7 @@
-import computability.unique_games.machines.MachineBinaryFormulaLemmas
-import computability.unique_games.machines.MachineBinaryNameSearch
-import computability.unique_games.machines.MachineBinaryParsingLemmas
-import computability.unique_games.machines.MachineBinaryTokenMachine
+import Computability.UniqueGames.Machines.MachineBinaryFormulaLemmas
+import Computability.UniqueGames.Machines.MachineBinaryNameSearch
+import Computability.UniqueGames.Machines.MachineBinaryParsingLemmas
+import Computability.UniqueGames.Machines.MachineBinaryTokenMachine
 
 namespace OAI
 

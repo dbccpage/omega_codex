@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionLargePerm
-import computability.near_square_root.PermutationLayoutConjugate
+import Computability.NearSquareRoot.CRTPositionLargePerm
+import Computability.NearSquareRoot.PermutationLayoutConjugate
 
 /-! # Execute a bit-position placement or its inverse from the shared physical header -/
 

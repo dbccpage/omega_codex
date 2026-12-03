@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticSquareInverseConvex
+import Probability.InvariantIsing.Magnetic.MagneticSquareInverseConvex
 
 namespace OAI
 

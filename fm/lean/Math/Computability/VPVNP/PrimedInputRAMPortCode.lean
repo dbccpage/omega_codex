@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMFlowRun
-import computability.vpvnp.PrimedInputRAMAddresses
+import Computability.VPVNP.PrimedInputRAMFlowRun
+import Computability.VPVNP.PrimedInputRAMAddresses
 
 /-!
 # Finite word code for identifying a directed-message sender

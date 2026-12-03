@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.ReverseTwistProjectionCommute
-import topology.artin_groups.complexes.PositiveHomTransform
+import Topology.ArtinGroups.Complexes.ReverseTwistProjectionCommute
+import Topology.ArtinGroups.Complexes.PositiveHomTransform
 
 namespace OAI
 

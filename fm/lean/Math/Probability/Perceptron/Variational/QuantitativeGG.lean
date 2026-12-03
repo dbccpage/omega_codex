@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.EnergyMean
+import Probability.Perceptron.Variational.EnergyMean
 
 namespace OAI
 

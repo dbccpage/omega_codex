@@ -1,5 +1,5 @@
-import computability.border_vnp.GeometryAdviceFrame
-import computability.border_vnp.CrossingParallelFrame
+import Computability.BorderVNP.GeometryAdviceFrame
+import Computability.BorderVNP.CrossingParallelFrame
 
 /-! # Contiguous subarrays of the native geometry result
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.bertini.Descent
+import AlgebraicGeometry.Seshadri.Bertini.Descent
 
 namespace OAI
 

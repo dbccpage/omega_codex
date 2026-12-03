@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.InitialBound
+import NumberTheory.DirichletL.QuadraticSieve.InitialBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.mass.RawMassPathLaw
-import probability.sle.stochastic.ShiftedStoppingFiltration
+import Probability.SLE.Mass.RawMassPathLaw
+import Probability.SLE.Stochastic.ShiftedStoppingFiltration
 
 namespace OAI
 

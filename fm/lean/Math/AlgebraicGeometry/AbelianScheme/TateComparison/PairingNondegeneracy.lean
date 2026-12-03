@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SheafPairing
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Multiplicative
-import algebraic_geometry.albanese.construction.ClosedPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SheafPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Multiplicative
+import AlgebraicGeometry.Albanese.Construction.ClosedPoints
 
 /-! # Pairing Nondegeneracy -/
 

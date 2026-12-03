@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixFlow
+import Analysis.FreeEntropy.MatrixFlow
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.mahler.LogDilation
+import Analysis.Mahler.LogDilation
 
 namespace OAI
 

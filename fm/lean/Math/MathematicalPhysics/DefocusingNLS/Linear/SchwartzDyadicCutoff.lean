@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzCoreSampling
-import mathematical_physics.defocusing_nls.linear.SchwartzSamplingSum
-import mathematical_physics.defocusing_nls.linear.HomogeneousDyadicPartition
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzCoreSampling
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSamplingSum
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDyadicPartition
 
 namespace OAI
 

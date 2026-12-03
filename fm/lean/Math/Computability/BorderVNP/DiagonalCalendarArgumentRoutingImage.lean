@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarPublishedImage
-import computability.border_vnp.DiagonalCalendarIssuedPlacement
-import computability.border_vnp.DiagonalIssuedOriginImage
+import Computability.BorderVNP.DiagonalCalendarPublishedImage
+import Computability.BorderVNP.DiagonalCalendarIssuedPlacement
+import Computability.BorderVNP.DiagonalIssuedOriginImage
 
 /-! # Numbering the original report rows at the installed directory -/
 

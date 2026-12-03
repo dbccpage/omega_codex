@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.BoundedEdgeBins
+import NumberTheory.Jacobsthal.Partitions.BoundedEdgeBins
 
 namespace OAI
 

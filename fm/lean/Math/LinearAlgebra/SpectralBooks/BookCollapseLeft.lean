@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.BookFiber
-import linear_algebra.spectral_books.GroupedProduct
+import LinearAlgebra.SpectralBooks.BookFiber
+import LinearAlgebra.SpectralBooks.GroupedProduct
 
 /-! # Grouping the left private sites at the common site -/
 

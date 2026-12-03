@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalFrozenSignedOperandRoom
+import Computability.BorderVNP.DiagonalFrozenSignedOperandRoom
 
 /-! # The address of the last signed count in a compact cell -/
 

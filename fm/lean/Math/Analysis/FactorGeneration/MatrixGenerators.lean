@@ -1,5 +1,5 @@
-import analysis.factor_generation.ProjectionEncoding
-import analysis.factor_generation.TensorRefinement
+import Analysis.FactorGeneration.ProjectionEncoding
+import Analysis.FactorGeneration.TensorRefinement
 
 namespace OAI
 

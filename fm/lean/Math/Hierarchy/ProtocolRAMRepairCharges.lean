@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMRepairCommit
+import Hierarchy.ProtocolRAMRepairCommit
 
 namespace OAI
 /-! # Signed event words for physical repair, restore, broadcast, and acquisition bills -/

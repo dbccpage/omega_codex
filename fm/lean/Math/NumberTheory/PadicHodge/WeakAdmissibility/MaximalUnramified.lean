@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.UnramifiedSubfields
-import number_theory.padic_hodge.weak_admissibility.CoefficientFunctoriality
+import NumberTheory.PadicHodge.WeakAdmissibility.UnramifiedSubfields
+import NumberTheory.PadicHodge.WeakAdmissibility.CoefficientFunctoriality
 
 /-! # Maximal Unramified -/
 

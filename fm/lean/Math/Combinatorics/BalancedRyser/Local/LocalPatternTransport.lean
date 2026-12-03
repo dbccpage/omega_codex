@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.Local
-import combinatorics.balanced_ryser.local.LocalPatternCodes
-import combinatorics.balanced_ryser.probability.SparsePatterns
+import Combinatorics.BalancedRyser.Local.Local
+import Combinatorics.BalancedRyser.Local.LocalPatternCodes
+import Combinatorics.BalancedRyser.Probability.SparsePatterns
 
 namespace OAI
 

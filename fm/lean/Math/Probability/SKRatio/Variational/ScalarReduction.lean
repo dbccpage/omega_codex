@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.variational.ScalarMoments
+import Probability.SKRatio.Variational.ScalarMoments
 
 namespace OAI
 

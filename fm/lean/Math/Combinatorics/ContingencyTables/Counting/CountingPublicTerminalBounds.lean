@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.counting.CountingPublicInputBounds
-import combinatorics.contingency_tables.counting.CountingLabelCountProgram
-import combinatorics.contingency_tables.counting.CountingPhaseScalarProgram
-import combinatorics.contingency_tables.machines.ScalarScheduleBounds
+import Combinatorics.ContingencyTables.Counting.CountingPublicInputBounds
+import Combinatorics.ContingencyTables.Counting.CountingLabelCountProgram
+import Combinatorics.ContingencyTables.Counting.CountingPhaseScalarProgram
+import Combinatorics.ContingencyTables.Machines.ScalarScheduleBounds
 
 namespace OAI
 

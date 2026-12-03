@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.InjectiveCechGlobal
-import number_theory.padic_hodge.geometric_comparison.bounded.CechConeGlobal
-import number_theory.padic_hodge.geometric_comparison.cech.TransportedCone
-import number_theory.padic_hodge.geometric_comparison.CechTopConeCoordinates
-import number_theory.padic_hodge.geometric_comparison.FlasqueCechTransportedGlobal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.InjectiveCechGlobal
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.CechConeGlobal
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TransportedCone
+import NumberTheory.PadicHodge.GeometricComparison.CechTopConeCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.FlasqueCechTransportedGlobal
 
 /-! # Global Cone Coordinates -/
 

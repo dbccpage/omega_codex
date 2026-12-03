@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ReciprocalProgressions
-import number_theory.two_point.bounds.PrimeRelations
+import NumberTheory.TwoPoint.Bounds.ReciprocalProgressions
+import NumberTheory.TwoPoint.Bounds.PrimeRelations
 
 namespace OAI
 

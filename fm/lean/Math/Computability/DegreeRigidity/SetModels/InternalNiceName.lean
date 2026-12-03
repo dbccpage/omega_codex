@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalNaturalCheckSequence
+import Computability.DegreeRigidity.SetModels.InternalNaturalCheckSequence
 
 namespace OAI
 

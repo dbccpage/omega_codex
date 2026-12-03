@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.DiskArcIndex
+import Analysis.CircleDomains.Topology.DiskArcIndex
 
 namespace OAI
 

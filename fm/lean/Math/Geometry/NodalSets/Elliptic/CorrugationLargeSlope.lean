@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CorrugationFiniteGainLemmas
+import Geometry.NodalSets.Elliptic.CorrugationFiniteGainLemmas
 
 namespace OAI
 

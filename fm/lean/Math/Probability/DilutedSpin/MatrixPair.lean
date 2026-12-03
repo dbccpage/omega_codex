@@ -1,8 +1,8 @@
-import probability.diluted_spin.GlobalSelectedAverage
-import probability.diluted_spin.HistoryRetained
-import probability.diluted_spin.MatrixNormalization
-import probability.diluted_spin.PairSquare
-import probability.diluted_spin.TreeMeasurable
+import Probability.DilutedSpin.GlobalSelectedAverage
+import Probability.DilutedSpin.HistoryRetained
+import Probability.DilutedSpin.MatrixNormalization
+import Probability.DilutedSpin.PairSquare
+import Probability.DilutedSpin.TreeMeasurable
 
 namespace OAI
 

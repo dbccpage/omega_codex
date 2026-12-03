@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.closed.ImmersionQuotientSections
+import NumberTheory.PadicHodge.IntegralComparison.Closed.ImmersionQuotientSections
 
 /-! # Quotient Section Normalization -/
 

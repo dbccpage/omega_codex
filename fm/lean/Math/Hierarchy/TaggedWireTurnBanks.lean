@@ -1,8 +1,8 @@
-import hierarchy.TaggedWireTurnBoardNative
-import hierarchy.TaggedWireRoleSemantics
-import hierarchy.TaggedWireRoleROM
-import hierarchy.ProtocolRAMTurnItinerary
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.TaggedWireTurnBoardNative
+import Hierarchy.TaggedWireRoleSemantics
+import Hierarchy.TaggedWireRoleROM
+import Hierarchy.ProtocolRAMTurnItinerary
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # The complete role and site tables consumed by the signed-turn itinerary -/

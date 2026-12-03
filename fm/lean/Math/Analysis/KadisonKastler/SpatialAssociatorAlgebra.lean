@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.SpatialAssociator
-import analysis.kadison_kastler.SpatialMatrixDensity
-import analysis.kadison_kastler.CanonicalAmplification
+import Analysis.KadisonKastler.SpatialAssociator
+import Analysis.KadisonKastler.SpatialMatrixDensity
+import Analysis.KadisonKastler.CanonicalAmplification
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedFormatCore
-import hierarchy.ProtocolRAMCalendarTime
+import Hierarchy.ProbeFixedFormatCore
+import Hierarchy.ProtocolRAMCalendarTime
 
 namespace OAI
 /-! # Public calendar parameters and the temperatures of its two meshes -/

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.energy.MultiplierIntegral
-import geometry.isometric_immersion.caps.EllipticAbsorption
+import Geometry.IsometricImmersion.Energy.MultiplierIntegral
+import Geometry.IsometricImmersion.Caps.EllipticAbsorption
 
 namespace OAI
 

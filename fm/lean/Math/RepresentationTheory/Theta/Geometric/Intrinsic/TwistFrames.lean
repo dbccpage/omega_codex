@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.pullback.OpenFrameRestriction
-import representation_theory.theta.geometric.pullback.TwistTransitions
+import RepresentationTheory.Theta.Geometric.Pullback.OpenFrameRestriction
+import RepresentationTheory.Theta.Geometric.Pullback.TwistTransitions
 
 /-! # Twist Frames -/
 

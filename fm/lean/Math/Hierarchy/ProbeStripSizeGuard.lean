@@ -1,5 +1,5 @@
-import hierarchy.ProbeStripSizeAge
-import hierarchy.ProbeCatalystCashEntry
+import Hierarchy.ProbeStripSizeAge
+import Hierarchy.ProbeCatalystCashEntry
 
 namespace OAI
 /-! # Deriving the stock address bound from the installed seed pass -/

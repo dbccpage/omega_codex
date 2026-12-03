@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FordInitialFactor
+import NumberTheory.TotientAsymptotic.FordInitialFactor
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.EtaleFiberDegree
-import algebraic_geometry.intersection_theory.projection_formula.open.FiberDegree
-import algebraic_geometry.intersection_theory.projection_formula.proper.EtaleRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.EtaleFiberDegree
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.FiberDegree
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.EtaleRestriction
 
 /-! # Fiber Degree -/
 

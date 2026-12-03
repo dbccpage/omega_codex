@@ -1,6 +1,6 @@
-import probability.sle.multipoint.MultipointLocalizedState
-import probability.sle.multipoint.MultipointRadiusStatus
-import probability.sle.multipoint.MultipointPhaseRegulator
+import Probability.SLE.Multipoint.MultipointLocalizedState
+import Probability.SLE.Multipoint.MultipointRadiusStatus
+import Probability.SLE.Multipoint.MultipointPhaseRegulator
 
 namespace OAI
 

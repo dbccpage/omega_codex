@@ -1,4 +1,4 @@
-import analysis.strict_means.GridComplex
+import Analysis.StrictMeans.GridComplex
 
 namespace OAI
 

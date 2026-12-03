@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.DyadicLineFiniteTail
-import analysis.lipschitz_hilbert.estimates.CountableCarleson
+import Analysis.LipschitzHilbert.Fourier.DyadicLineFiniteTail
+import Analysis.LipschitzHilbert.Estimates.CountableCarleson
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import measure_theory.falconer.incidence.CoarseCellPencils
-import measure_theory.falconer.incidence.OriginalCoarsePackets
-import measure_theory.falconer.incidence.ComparableFrozenPencils
-import measure_theory.falconer.incidence.RetainedCoarseIncidences
+import MeasureTheory.Falconer.Incidence.CoarseCellPencils
+import MeasureTheory.Falconer.Incidence.OriginalCoarsePackets
+import MeasureTheory.Falconer.Incidence.ComparableFrozenPencils
+import MeasureTheory.Falconer.Incidence.RetainedCoarseIncidences
 
 namespace OAI
 

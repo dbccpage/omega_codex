@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationBucketCapacity
-import combinatorics.low_space_subset_sum.streams.ParentPrefixSearch
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationBucketCapacity
+import Combinatorics.LowSpaceSubsetSum.Streams.ParentPrefixSearch
 
 namespace OAI
 

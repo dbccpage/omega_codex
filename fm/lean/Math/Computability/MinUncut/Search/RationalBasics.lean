@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.search.FiniteAverageBounds
-import computability.min_uncut.estimates.ComparisonSoundness
+import Computability.MinUncut.Search.FiniteAverageBounds
+import Computability.MinUncut.Estimates.ComparisonSoundness
 
 namespace OAI
 

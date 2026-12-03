@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.MorphismPreservationParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.UniversalIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.MorphismPreservationParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.UniversalIso
 
 /-! # Level Isomorphism Parameters -/
 

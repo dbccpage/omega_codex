@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EmptyModuleSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.SectionsOnOpenImages
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EmptyModuleSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SectionsOnOpenImages
 
 /-! # Disjoint Open Section Gluing -/
 

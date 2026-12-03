@@ -1,4 +1,4 @@
-import analysis.separable_quotients.PathCoding
+import Analysis.SeparableQuotients.PathCoding
 
 namespace OAI
 

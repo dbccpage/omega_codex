@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.closed.SupportAnalyticDetection
+import AlgebraicGeometry.Divisors.LineBundles.Closed.SupportAnalyticDetection
 
 /-! # Support Open Analytic Detection -/
 

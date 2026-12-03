@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedFiniteCoefficientL1
+import Combinatorics.Progressions.Estimates.AllocatedFiniteCoefficientL1
 
 namespace OAI
 

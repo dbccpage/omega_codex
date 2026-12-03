@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.WeylFourier
-import representation_theory.weil.adelic_splitting.RealNormalization
-import representation_theory.weil.adelic_splitting.ComplexNormalization
+import RepresentationTheory.Weil.AdelicSplitting.WeylFourier
+import RepresentationTheory.Weil.AdelicSplitting.RealNormalization
+import RepresentationTheory.Weil.AdelicSplitting.ComplexNormalization
 
 /-! # Archimedean Weyl Energy -/
 

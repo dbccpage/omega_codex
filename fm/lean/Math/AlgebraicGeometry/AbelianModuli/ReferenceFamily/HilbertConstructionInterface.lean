@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.Fine
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.Fine
 
 /-! # Hilbert Construction Interface -/
 

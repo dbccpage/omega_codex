@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
 import Mathlib.SetTheory.Cardinal.ToNat
 import Mathlib.Tactic
-import number_theory.pi_exponent.local_algebra.PrimeHilbertDimension
+import NumberTheory.PiExponent.LocalAlgebra.PrimeHilbertDimension
 
 namespace OAI
 

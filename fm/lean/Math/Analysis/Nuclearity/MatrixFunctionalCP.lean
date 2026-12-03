@@ -1,6 +1,6 @@
-import analysis.nuclearity.CPMatrixFunctional
-import analysis.o_infinity.FockCompression
-import analysis.pure_infiniteness.TwoMatrixNuclear
+import Analysis.Nuclearity.CPMatrixFunctional
+import Analysis.OInfinity.FockCompression
+import Analysis.PureInfiniteness.TwoMatrixNuclear
 
 namespace OAI
 

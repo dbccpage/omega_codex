@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.ChartSymbolControl
+import MeasureTheory.Falconer.Fourier.ChartSymbolControl
 
 namespace OAI
 

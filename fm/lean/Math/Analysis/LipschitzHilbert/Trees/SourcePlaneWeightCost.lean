@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.TopWeightIntegral
+import Analysis.LipschitzHilbert.Estimates.TopWeightIntegral
 
 namespace OAI
 

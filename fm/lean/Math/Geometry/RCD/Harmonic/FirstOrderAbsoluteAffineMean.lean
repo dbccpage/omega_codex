@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.FirstOrderAffineMean
-import geometry.rcd.transport.HalfRestrictedOptimalPlan
+import Geometry.RCD.Harmonic.FirstOrderAffineMean
+import Geometry.RCD.Transport.HalfRestrictedOptimalPlan
 
 namespace OAI
 

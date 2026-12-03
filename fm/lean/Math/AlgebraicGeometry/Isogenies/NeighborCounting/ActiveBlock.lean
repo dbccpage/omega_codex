@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.HeckeEvaluation
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.HeckeEvaluation
 
 /-! # Active Block -/
 

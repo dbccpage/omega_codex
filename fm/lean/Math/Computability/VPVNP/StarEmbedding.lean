@@ -1,5 +1,5 @@
-import computability.vpvnp.StarContraction
-import computability.vpvnp.TensorRestrictionSemiring
+import Computability.VPVNP.StarContraction
+import Computability.VPVNP.TensorRestrictionSemiring
 
 /-!
 # Embedded old tensor classes

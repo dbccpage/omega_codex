@@ -1,7 +1,7 @@
-import probability.sat_computability.SupercriticalEnergy
-import probability.sat_computability.PressureUpper
-import probability.sat_computability.TrialCompleteness
-import probability.sat_computability.LowerProgram
+import Probability.SATComputability.SupercriticalEnergy
+import Probability.SATComputability.PressureUpper
+import Probability.SATComputability.TrialCompleteness
+import Probability.SATComputability.LowerProgram
 
 namespace OAI
 

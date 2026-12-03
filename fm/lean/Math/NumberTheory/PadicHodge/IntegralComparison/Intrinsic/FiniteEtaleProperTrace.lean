@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.EtaleProperTraceBase
-import number_theory.padic_hodge.integral_comparison.finite_etale.ProperTrace
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.EtaleProperTraceBase
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.ProperTrace
 
 /-! # Finite Etale Proper Trace -/
 

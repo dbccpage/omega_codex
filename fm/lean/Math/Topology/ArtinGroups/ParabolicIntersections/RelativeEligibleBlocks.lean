@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.RelativeEligibleFactor
+import Topology.ArtinGroups.ParabolicIntersections.RelativeEligibleFactor
 
 namespace OAI
 

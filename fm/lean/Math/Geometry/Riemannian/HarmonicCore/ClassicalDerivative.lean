@@ -1,5 +1,5 @@
-import geometry.riemannian.harmonic_core.GradientContinuity
-import geometry.riemannian.harmonic_core.Regularization
+import Geometry.Riemannian.HarmonicCore.GradientContinuity
+import Geometry.Riemannian.HarmonicCore.Regularization
 
 namespace OAI
 

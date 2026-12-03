@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.StateDisk
+import Combinatorics.Hamiltonian.StateDisk
 
 namespace OAI
 

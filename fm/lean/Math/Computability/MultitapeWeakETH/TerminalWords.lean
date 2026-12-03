@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.FrameDecoding
-import computability.multitape_weak_eth.ReaderEnumeration
-import computability.vpvnp.PairTerminalGatherGeometry
+import Computability.MultitapeWeakETH.FrameDecoding
+import Computability.MultitapeWeakETH.ReaderEnumeration
+import Computability.VPVNP.PairTerminalGatherGeometry
 
 /-! # Enumerating all shared payloads of a terminal graph on the decision tapes -/
 

@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FinCases
-import three_flat.ram.PhysicalExactRun
-import hierarchy.TaggedShorterCheapCPU
+import ThreeFlat.RAM.PhysicalExactRun
+import Hierarchy.TaggedShorterCheapCPU
 
 namespace OAI
 /-! # Closing the advised controller at its accepted-selector word -/

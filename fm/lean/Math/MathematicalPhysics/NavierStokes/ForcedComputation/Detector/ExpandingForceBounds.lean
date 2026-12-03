@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingForceEvaluation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingForceEvaluation
 
 namespace OAI
 

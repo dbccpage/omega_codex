@@ -1,5 +1,5 @@
-import topology.coarse_assembly.HilbertSum
-import topology.coarse_assembly.FredholmModule
+import Topology.CoarseAssembly.HilbertSum
+import Topology.CoarseAssembly.FredholmModule
 
 namespace OAI
 

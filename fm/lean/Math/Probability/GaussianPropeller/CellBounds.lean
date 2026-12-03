@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.Attainment
+import Probability.GaussianPropeller.Attainment
 
 namespace OAI
 

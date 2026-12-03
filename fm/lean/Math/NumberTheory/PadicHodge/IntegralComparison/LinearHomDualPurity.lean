@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective_resolution.DualPurity
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveResolution.DualPurity
 import Mathlib.CategoryTheory.Linear.Yoneda
 
 /-! # Linear Hom Dual Purity -/

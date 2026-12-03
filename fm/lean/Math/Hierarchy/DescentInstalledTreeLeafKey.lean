@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackLeafBlock
-import hierarchy.DescentNumberedFallbackKeys
+import Hierarchy.DescentFallbackLeafBlock
+import Hierarchy.DescentNumberedFallbackKeys
 
 namespace OAI
 /-! The original contact slot in both signs of the installed exceptional tree. -/

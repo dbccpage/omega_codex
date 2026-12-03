@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AmplificationFinalCostGrowth
-import combinatorics.progressions.estimates.LocalMomentScale
+import Combinatorics.Progressions.Estimates.AmplificationFinalCostGrowth
+import Combinatorics.Progressions.Estimates.LocalMomentScale
 
 namespace OAI
 

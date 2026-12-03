@@ -1,4 +1,4 @@
-import probability.first_passage.UnitSphereC1
+import Probability.FirstPassage.UnitSphereC1
 
 namespace OAI
 

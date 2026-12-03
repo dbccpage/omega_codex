@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalNativeBirthInputs
+import Computability.BorderVNP.DiagonalNativeBirthInputs
 
 /-! # The original input word after the real second cable sort -/
 

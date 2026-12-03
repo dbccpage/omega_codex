@@ -1,4 +1,4 @@
-import geometry.complex_ball.IntegralLattice
+import Geometry.ComplexBall.IntegralLattice
 
 /-! # Stable CM Real Lattice -/
 

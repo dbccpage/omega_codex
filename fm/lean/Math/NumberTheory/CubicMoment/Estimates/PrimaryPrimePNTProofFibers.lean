@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimaryPrimePNTProofSplitting
+import NumberTheory.CubicMoment.Estimates.PrimaryPrimePNTProofSplitting
 
 namespace OAI
 

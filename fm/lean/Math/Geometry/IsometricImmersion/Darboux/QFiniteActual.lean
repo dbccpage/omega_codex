@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.QLowActualBounds
-import geometry.isometric_immersion.darboux.QSpatialPointwise
+import Geometry.IsometricImmersion.Darboux.QLowActualBounds
+import Geometry.IsometricImmersion.Darboux.QSpatialPointwise
 
 namespace OAI
 

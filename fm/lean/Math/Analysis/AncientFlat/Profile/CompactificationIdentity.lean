@@ -1,4 +1,4 @@
-import analysis.ancient_flat.profile.CompactificationCoeff
+import Analysis.AncientFlat.Profile.CompactificationCoeff
 
 namespace OAI
 noncomputable section

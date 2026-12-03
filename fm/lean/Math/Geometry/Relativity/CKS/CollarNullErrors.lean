@@ -1,4 +1,4 @@
-import geometry.relativity.cks.MixedJetCalculus
+import Geometry.Relativity.CKS.MixedJetCalculus
 
 namespace OAI
 

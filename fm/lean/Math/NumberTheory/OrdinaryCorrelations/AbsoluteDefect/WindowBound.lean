@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.DyadicPhysicalPowerLogarithmic
-import number_theory.ordinary_correlations.absolute_defect.WindowMulBounded
-import number_theory.ordinary_correlations.absolute_defect.PrimeFactorsCardLeDyadic
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DyadicPhysicalPowerLogarithmic
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.WindowMulBounded
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeFactorsCardLeDyadic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.LinearMetricChains
-import group_theory.polycyclic_recognition.geometry.ContinuousFlowDistortion
+import GroupTheory.PolycyclicRecognition.Analysis.LinearMetricChains
+import GroupTheory.PolycyclicRecognition.Geometry.ContinuousFlowDistortion
 import Mathlib.Analysis.Normed.Group.Constructions
 import Mathlib.Analysis.Normed.Module.Basic
 

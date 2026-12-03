@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousDuhamelDerivative
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearizedSemigroup
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDuhamelDerivative
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearizedSemigroup
 import Mathlib.Analysis.Calculus.Deriv.Add
 
 namespace OAI

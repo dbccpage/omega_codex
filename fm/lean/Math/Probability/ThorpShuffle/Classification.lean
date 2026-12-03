@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.Irreducibility
+import Probability.ThorpShuffle.Irreducibility
 
 namespace OAI
 

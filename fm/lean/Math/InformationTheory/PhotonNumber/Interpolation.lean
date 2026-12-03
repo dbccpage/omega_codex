@@ -1,5 +1,5 @@
-import analysis.Herglotz
-import analysis.DiagonalForms
+import Analysis.Herglotz
+import Analysis.DiagonalForms
 
 namespace OAI
 

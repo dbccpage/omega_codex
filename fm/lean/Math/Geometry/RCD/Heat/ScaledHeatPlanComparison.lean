@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ScaledHeatAveragedPlan
-import geometry.rcd.harmonic.ContinuousHamiltonJacobiComparison
+import Geometry.RCD.Heat.ScaledHeatAveragedPlan
+import Geometry.RCD.Harmonic.ContinuousHamiltonJacobiComparison
 
 namespace OAI
 

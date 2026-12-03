@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.flows.FlowChart
-import geometry.isometric_immersion.flows.FlowTransport
+import Geometry.IsometricImmersion.Flows.FlowChart
+import Geometry.IsometricImmersion.Flows.FlowTransport
 import Mathlib.MeasureTheory.Function.Jacobian
 import Mathlib.LinearAlgebra.Determinant
 

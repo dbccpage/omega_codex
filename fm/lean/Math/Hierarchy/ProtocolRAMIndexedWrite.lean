@@ -1,4 +1,4 @@
-import three_flat.ram.OrdinalOpLoop
+import ThreeFlat.RAM.OrdinalOpLoop
 
 namespace OAI
 /-! # Native scatter from parallel destination and value columns -/

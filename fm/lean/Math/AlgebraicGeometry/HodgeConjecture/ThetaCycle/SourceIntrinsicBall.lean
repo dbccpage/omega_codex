@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallArithmetic
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallLineAction
-import representation_theory.theta.adelic.GeometricGroup
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallArithmetic
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallLineAction
+import RepresentationTheory.Theta.Adelic.GeometricGroup
 
 /-! # Source Intrinsic Ball -/
 

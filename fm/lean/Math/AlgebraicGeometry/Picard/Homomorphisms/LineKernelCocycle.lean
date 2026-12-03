@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.FramedDescentScalars
-import algebraic_geometry.picard.homomorphisms.KernelScalar
+import AlgebraicGeometry.Picard.Homomorphisms.FramedDescentScalars
+import AlgebraicGeometry.Picard.Homomorphisms.KernelScalar
 
 /-! # Line Kernel Cocycle -/
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.Feasibility
-import optimization.linear_programming.primal_dual.FrameOptimization
+import Optimization.LinearProgramming.Feasibility
+import Optimization.LinearProgramming.PrimalDual.FrameOptimization
 
 /-! Corollary 1.2 of *A strongly polynomial algorithm for linear programming*. -/
 

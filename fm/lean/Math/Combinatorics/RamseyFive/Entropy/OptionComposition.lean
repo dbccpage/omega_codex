@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.SequentialLaw
+import Combinatorics.RamseyFive.Entropy.SequentialLaw
 
 namespace OAI
 

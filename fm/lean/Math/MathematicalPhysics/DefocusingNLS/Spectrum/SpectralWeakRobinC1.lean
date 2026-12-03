@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFirstClosedBoundary
-import mathematical_physics.defocusing_nls.spectrum.SpectralClosedExtensionRegularity
-import mathematical_physics.defocusing_nls.spectrum.SpectralFluxRobin
-import mathematical_physics.defocusing_nls.spectrum.SpectralRepresentativeTrace
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFirstClosedBoundary
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralClosedExtensionRegularity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFluxRobin
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRepresentativeTrace
 
 namespace OAI
 

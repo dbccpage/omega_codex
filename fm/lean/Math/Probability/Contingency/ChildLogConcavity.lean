@@ -1,6 +1,6 @@
 import Mathlib
-import probability.contingency.LawComposition
-import probability.contingency.RootTransport
+import Probability.Contingency.LawComposition
+import Probability.Contingency.RootTransport
 
 namespace OAI
 

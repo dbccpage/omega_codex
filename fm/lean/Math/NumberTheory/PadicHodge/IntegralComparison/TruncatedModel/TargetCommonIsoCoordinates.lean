@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismCommonIsoCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismFrameTypedHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismCommonIsoCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismFrameTypedHomology
 
 /-! # Target Common Iso Coordinates -/
 

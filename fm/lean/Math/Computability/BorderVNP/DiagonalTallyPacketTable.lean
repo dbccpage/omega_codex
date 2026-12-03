@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyPacketDigits
+import Computability.BorderVNP.DiagonalTallyPacketDigits
 
 /-! # The fixed directory of all cube table positions
 

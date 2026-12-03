@@ -1,6 +1,6 @@
 import Mathlib.CategoryTheory.Generator.Sheaf
 import Mathlib.Topology.Sheaves.Flasque
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.Cohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.Cohomology
 
 /-! # Injective Sheaf Flasqueness -/
 

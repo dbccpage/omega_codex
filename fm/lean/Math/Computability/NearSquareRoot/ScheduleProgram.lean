@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleUniversal
+import Computability.NearSquareRoot.ScheduleUniversal
 import Mathlib.Data.List.FinRange
 
 /-!

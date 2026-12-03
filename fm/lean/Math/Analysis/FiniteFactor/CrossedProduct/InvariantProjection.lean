@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.EventPositive
-import analysis.finite_factor.crossed_product.EventMassUpper
+import Analysis.FiniteFactor.CrossedProduct.EventPositive
+import Analysis.FiniteFactor.CrossedProduct.EventMassUpper
 
 namespace OAI
 

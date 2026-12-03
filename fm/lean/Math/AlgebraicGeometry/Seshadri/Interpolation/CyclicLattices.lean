@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.interpolation.PrimitiveDirections
-import algebraic_geometry.seshadri.interpolation.LaurentMoments
+import AlgebraicGeometry.Seshadri.Interpolation.PrimitiveDirections
+import AlgebraicGeometry.Seshadri.Interpolation.LaurentMoments
 
 namespace OAI
 

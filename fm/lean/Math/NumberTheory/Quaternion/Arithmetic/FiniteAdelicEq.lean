@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.FiniteAdelicLattice
-import number_theory.arithmetic_groups.lattices.integral.Matrices
+import NumberTheory.Quaternion.Arithmetic.FiniteAdelicLattice
+import NumberTheory.ArithmeticGroups.Lattices.Integral.Matrices
 
 /-! # Finite Adelic Eq -/
 

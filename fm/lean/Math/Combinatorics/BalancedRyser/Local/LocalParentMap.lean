@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.LocalAnchorExclusion
-import combinatorics.balanced_ryser.local.LocalPrescribedGeometry
+import Combinatorics.BalancedRyser.Local.LocalAnchorExclusion
+import Combinatorics.BalancedRyser.Local.LocalPrescribedGeometry
 
 namespace OAI
 

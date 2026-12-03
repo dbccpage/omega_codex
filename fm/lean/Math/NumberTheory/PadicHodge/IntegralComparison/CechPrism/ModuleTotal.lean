@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech_prism.AugmentationHomotopy
-import number_theory.padic_hodge.integral_comparison.FlippedTotalHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.AugmentationHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.FlippedTotalHomotopy
 
 /-! # Module Total -/
 

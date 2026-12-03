@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedLabelThird
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedPrivate
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedLabelThird
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedPrivate
 
 namespace OAI
 

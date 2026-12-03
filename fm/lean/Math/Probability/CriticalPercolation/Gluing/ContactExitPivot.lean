@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.product_measure.Delta
-import probability.critical_percolation.exploration.ReachableIncidenceImp
-import probability.critical_percolation.graph_geometry.ReachableReplaceTail
-import probability.critical_percolation.gluing.ContactPivot
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.ProductMeasure.Delta
+import Probability.CriticalPercolation.Exploration.ReachableIncidenceImp
+import Probability.CriticalPercolation.GraphGeometry.ReachableReplaceTail
+import Probability.CriticalPercolation.Gluing.ContactPivot
 
 namespace OAI
 

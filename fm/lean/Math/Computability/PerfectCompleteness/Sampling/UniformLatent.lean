@@ -1,5 +1,5 @@
-import computability.perfect_completeness.repetition.CleanConditioning
-import computability.unique_games.foundations.SamplingLemmas
+import Computability.PerfectCompleteness.Repetition.CleanConditioning
+import Computability.UniqueGames.Foundations.SamplingLemmas
 
 namespace OAI
 

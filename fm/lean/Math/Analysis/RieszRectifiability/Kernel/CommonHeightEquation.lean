@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.UniformBallMoments
-import analysis.riesz_rectifiability.limits.RenormalizedLimitEquation
-import analysis.riesz_rectifiability.limits.CorrectedRieszLimit
+import Analysis.RieszRectifiability.Kernel.UniformBallMoments
+import Analysis.RieszRectifiability.Limits.RenormalizedLimitEquation
+import Analysis.RieszRectifiability.Limits.CorrectedRieszLimit
 
 namespace OAI
 

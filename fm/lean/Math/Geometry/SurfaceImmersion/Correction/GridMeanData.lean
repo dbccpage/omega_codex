@@ -1,10 +1,10 @@
-import geometry.surface_immersion.correction.PolynomialSupportedMeanData
-import geometry.surface_immersion.atlas.GridCutoffBounds
-import geometry.surface_immersion.geometry.UniformCoefficientMargins
-import geometry.surface_immersion.atlas.AtlasOuterDomains
-import geometry.surface_immersion.atlas.MetricAtlasReference
-import geometry.surface_immersion.correction.TensorAtlasMean
-import geometry.surface_immersion.atlas.AtlasFiniteCancellation
+import Geometry.SurfaceImmersion.Correction.PolynomialSupportedMeanData
+import Geometry.SurfaceImmersion.Atlas.GridCutoffBounds
+import Geometry.SurfaceImmersion.Geometry.UniformCoefficientMargins
+import Geometry.SurfaceImmersion.Atlas.AtlasOuterDomains
+import Geometry.SurfaceImmersion.Atlas.MetricAtlasReference
+import Geometry.SurfaceImmersion.Correction.TensorAtlasMean
+import Geometry.SurfaceImmersion.Atlas.AtlasFiniteCancellation
 
 namespace OAI
 

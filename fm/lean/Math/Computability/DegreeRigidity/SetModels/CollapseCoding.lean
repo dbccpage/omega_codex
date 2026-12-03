@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.CollapseCollection
+import Computability.DegreeRigidity.SetModels.CollapseCollection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.replicas.TripleFiniteExpansion
-import probability.sk_barriers.locking.NarrowRetainedFactor
+import Probability.SKBarriers.Replicas.TripleFiniteExpansion
+import Probability.SKBarriers.Locking.NarrowRetainedFactor
 
 namespace OAI
 

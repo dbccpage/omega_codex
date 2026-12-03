@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.IteratedModuleLocalization
+import AlgebraicGeometry.HilbertScheme.Presentations.IteratedModuleLocalization
 
 /-! # Iterated Localization Restriction -/
 

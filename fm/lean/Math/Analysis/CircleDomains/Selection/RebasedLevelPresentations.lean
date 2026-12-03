@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.SelectedLevelPresentation
-import analysis.circle_domains.modulus.BarrierRebase
+import Analysis.CircleDomains.Selection.SelectedLevelPresentation
+import Analysis.CircleDomains.Modulus.BarrierRebase
 
 namespace OAI
 

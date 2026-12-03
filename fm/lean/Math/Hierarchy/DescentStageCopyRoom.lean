@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarNumbers
-import hierarchy.DescentPrivateClockScale
+import Hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentPrivateClockScale
 
 namespace OAI
 /-! # Address bits of the original stack of copies -/

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.RationalThresholds
-import number_theory.joint_dickman.arithmetic.RationalBinSmoothDischarge
+import NumberTheory.JointDickman.Amplification.RationalThresholds
+import NumberTheory.JointDickman.Arithmetic.RationalBinSmoothDischarge
 
 namespace OAI
 

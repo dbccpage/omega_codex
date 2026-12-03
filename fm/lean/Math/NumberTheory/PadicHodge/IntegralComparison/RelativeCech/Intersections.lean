@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.Indices
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Projection
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.Indices
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Projection
 import Mathlib.Topology.Category.TopCat.Limits.Products
 
 /-! # Intersections -/

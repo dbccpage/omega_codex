@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticProgressionExtraction
+import NumberTheory.Ostmann.Quadratic.QuadraticProgressionExtraction
 
 namespace OAI
 

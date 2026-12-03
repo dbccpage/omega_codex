@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.RetainedWidth
+import NumberTheory.DirichletL.Reflection.RetainedWidth
 
 namespace OAI
 

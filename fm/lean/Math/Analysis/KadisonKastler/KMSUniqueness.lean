@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.CommutingKMSActions
-import analysis.kadison_kastler.StateGroupDetermination
-import analysis.kadison_kastler.ConstructedModularData
-import analysis.kadison_kastler.ModularNormalization
+import Analysis.KadisonKastler.CommutingKMSActions
+import Analysis.KadisonKastler.StateGroupDetermination
+import Analysis.KadisonKastler.ConstructedModularData
+import Analysis.KadisonKastler.ModularNormalization
 
 namespace OAI
 

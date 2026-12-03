@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.IntegralPairZero
-import algebraic_geometry.divisor_class.chern.holomorphic.VariableMetricIntegral
-import algebraic_geometry.divisor_class.chern.holomorphic.FormCompletion
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.IntegralPairZero
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.VariableMetricIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FormCompletion
 import Mathlib.Analysis.Normed.Operator.Extend
 
 /-! # Equivalence -/

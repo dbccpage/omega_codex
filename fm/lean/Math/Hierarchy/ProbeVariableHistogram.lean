@@ -1,4 +1,4 @@
-import hierarchy.ProbeHistogramNative
+import Hierarchy.ProbeHistogramNative
 
 namespace OAI
 /-! # One fixed compactor exposing all histogram target wires -/

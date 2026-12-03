@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.ContinuousJet
-import analysis.pde.dirichlet.path.LimitData
+import Analysis.PDE.Elliptic.Boundary.ContinuousJet
+import Analysis.PDE.Dirichlet.Path.LimitData
 
 /-! Tangential boundary data for the actual compactness limit. -/
 

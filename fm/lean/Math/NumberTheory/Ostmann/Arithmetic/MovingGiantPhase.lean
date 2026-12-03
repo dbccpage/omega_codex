@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingOriginalStatistic
-import number_theory.ostmann.construction.PhaseGiantTest
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalStatistic
+import NumberTheory.Ostmann.Construction.PhaseGiantTest
 
 namespace OAI
 

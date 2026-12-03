@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularDroppedMaximum
-import measure_theory.falconer.recursion.InheritedPolicyState
+import MeasureTheory.Falconer.Angular.AngularDroppedMaximum
+import MeasureTheory.Falconer.Recursion.InheritedPolicyState
 
 namespace OAI
 

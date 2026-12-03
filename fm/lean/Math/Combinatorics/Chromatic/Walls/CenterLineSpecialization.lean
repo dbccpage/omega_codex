@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.histories.KernelEvaluation
+import Combinatorics.Chromatic.Histories.KernelEvaluation
 
 namespace OAI
 

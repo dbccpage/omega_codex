@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CollisionScale
-import number_theory.totient_asymptotic.BandComparison
+import NumberTheory.TotientAsymptotic.CollisionScale
+import NumberTheory.TotientAsymptotic.BandComparison
 
 namespace OAI
 

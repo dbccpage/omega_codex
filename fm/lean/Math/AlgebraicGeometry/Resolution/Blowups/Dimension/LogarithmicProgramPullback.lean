@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.dimension.CoefficientNamedPullback
-import algebraic_geometry.resolution.blowups.dimension.LogarithmicProgram
-import algebraic_geometry.resolution.blowups.uniform.SurfaceProgramEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.Dimension.CoefficientNamedPullback
+import AlgebraicGeometry.Resolution.Blowups.Dimension.LogarithmicProgram
+import AlgebraicGeometry.Resolution.Blowups.Uniform.SurfaceProgramEtalePullback
 
 /-! # Logarithmic Program Pullback -/
 

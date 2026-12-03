@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.ExtAdjunction
-import algebraic_geometry.sheaf_cohomology.ExtLeft
+import AlgebraicGeometry.SheafCohomology.ExtAdjunction
+import AlgebraicGeometry.SheafCohomology.ExtLeft
 
 /-! # Ext Naturality -/
 

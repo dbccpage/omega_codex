@@ -1,6 +1,6 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.ultrapower.QuasiValue
-import analysis.kaplansky.ultrapower.PolarScalar
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Ultrapower.QuasiValue
+import Analysis.Kaplansky.Ultrapower.PolarScalar
 
 namespace OAI
 

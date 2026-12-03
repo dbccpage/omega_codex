@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.AttachedEndGradientL2
-import analysis.conductivity.geometry.CollarLip
+import Analysis.Conductivity.Branching.AttachedEndGradientL2
+import Analysis.Conductivity.Geometry.CollarLip
 
 namespace OAI
 

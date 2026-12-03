@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.ColoredSplit
-import analysis.free_words.PatchTraceBounds
-import analysis.free_words.PatchingTermTrace
+import Analysis.FreeWords.ColoredSplit
+import Analysis.FreeWords.PatchTraceBounds
+import Analysis.FreeWords.PatchingTermTrace
 
 namespace OAI
 

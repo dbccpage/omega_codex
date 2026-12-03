@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.TracePairing
-import representation_theory.weil.unitary_splitting.Characters
+import RepresentationTheory.Weil.UnitarySplitting.TracePairing
+import RepresentationTheory.Weil.UnitarySplitting.Characters
 
 /-! # Quadratic Norm -/
 

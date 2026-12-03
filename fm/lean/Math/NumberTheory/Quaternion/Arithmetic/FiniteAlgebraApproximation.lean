@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.UnitsWeakApproximation
+import NumberTheory.Quaternion.Arithmetic.UnitsWeakApproximation
 
 /-! # Finite Algebra Approximation -/
 

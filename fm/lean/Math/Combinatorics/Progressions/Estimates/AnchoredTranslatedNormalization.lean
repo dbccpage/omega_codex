@@ -1,6 +1,6 @@
-import combinatorics.progressions.polynomial.AnchoredPolynomialDensityMass
-import combinatorics.progressions.probability.AnchoredMixtureBoxTail
-import combinatorics.progressions.sampling.ExplicitSpatialSampler
+import Combinatorics.Progressions.Polynomial.AnchoredPolynomialDensityMass
+import Combinatorics.Progressions.Probability.AnchoredMixtureBoxTail
+import Combinatorics.Progressions.Sampling.ExplicitSpatialSampler
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.spatial.SpatialBudget
-import combinatorics.sharp_ramsey.selection.SourceGridShape
+import Combinatorics.SharpRamsey.Spatial.SpatialBudget
+import Combinatorics.SharpRamsey.Selection.SourceGridShape
 
 namespace OAI
 

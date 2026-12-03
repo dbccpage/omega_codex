@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ProxySeriesCost
-import optimization.linear_programming.compression.ProxyRegisterBits
-import optimization.linear_programming.compression.RationalMinorSize
+import Optimization.LinearProgramming.Compression.ProxySeriesCost
+import Optimization.LinearProgramming.Compression.ProxyRegisterBits
+import Optimization.LinearProgramming.Compression.RationalMinorSize
 
 /-! Encoding lengths of the exact rational operands of each odd-series round. -/
 

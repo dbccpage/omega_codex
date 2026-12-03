@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrobeniusSectionComposition
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrobeniusTransport
-import algebraic_geometry.crystalline.cohomology.SheafificationRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrobeniusSectionComposition
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrobeniusTransport
+import AlgebraicGeometry.Crystalline.Cohomology.SheafificationRestriction
 
 /-! # Frobenius Section Generators -/
 

@@ -1,5 +1,5 @@
-import information_theory.entanglement.HilbertLawDistance
-import information_theory.entanglement.HilbertTraceDifference
+import InformationTheory.Entanglement.HilbertLawDistance
+import InformationTheory.Entanglement.HilbertTraceDifference
 
 namespace OAI
 

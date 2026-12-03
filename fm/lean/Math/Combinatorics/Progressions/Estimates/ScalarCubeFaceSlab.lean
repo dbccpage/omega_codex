@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.NormalizedRestrictionTransport
-import combinatorics.progressions.probability.ScalarCubeBoundaryMass
+import Combinatorics.Progressions.Geometry.NormalizedRestrictionTransport
+import Combinatorics.Progressions.Probability.ScalarCubeBoundaryMass
 
 namespace OAI
 

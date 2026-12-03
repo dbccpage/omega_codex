@@ -1,5 +1,5 @@
-import analysis.cotype.KConvexDuality
-import analysis.cotype.Moments
+import Analysis.Cotype.KConvexDuality
+import Analysis.Cotype.Moments
 import Mathlib.Analysis.Normed.Module.DoubleDual
 
 namespace OAI

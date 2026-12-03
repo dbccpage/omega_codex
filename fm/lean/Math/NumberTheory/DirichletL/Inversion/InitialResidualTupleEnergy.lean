@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialOriginalHeight
-import number_theory.dirichlet_l.inversion.InitialInputReindex
-import number_theory.dirichlet_l.inversion.InitialExcludedFourier
+import NumberTheory.DirichletL.Inversion.InitialOriginalHeight
+import NumberTheory.DirichletL.Inversion.InitialInputReindex
+import NumberTheory.DirichletL.Inversion.InitialExcludedFourier
 
 namespace OAI
 

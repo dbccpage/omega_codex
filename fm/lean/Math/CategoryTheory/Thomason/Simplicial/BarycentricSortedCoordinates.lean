@@ -1,8 +1,8 @@
-import category_theory.thomason.simplicial.FinitePosetCoordinates
-import category_theory.thomason.simplicial.FiniteSingularRelativeLifting
-import category_theory.thomason.simplicial.KanBaseChangeExhaustion
-import category_theory.thomason.simplicial.SingularCubeNaturality
-import category_theory.thomason.transfer.NonsingularFaceGluing
+import CategoryTheory.Thomason.Simplicial.FinitePosetCoordinates
+import CategoryTheory.Thomason.Simplicial.FiniteSingularRelativeLifting
+import CategoryTheory.Thomason.Simplicial.KanBaseChangeExhaustion
+import CategoryTheory.Thomason.Simplicial.SingularCubeNaturality
+import CategoryTheory.Thomason.Transfer.NonsingularFaceGluing
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.AlgebraicTopology.SimplicialSet.Presentable
 import Mathlib.CategoryTheory.Limits.FilteredColimitCommutesFiniteLimit

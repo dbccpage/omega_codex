@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.GeometricComparison
-import number_theory.padic_hodge.IntrinsicPurity
+import NumberTheory.PadicHodge.GeometricComparison
+import NumberTheory.PadicHodge.IntrinsicPurity
 
 /-! # Extreme Slopes Newton Summands -/
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CommonEigenspaceCommutators
+import GroupTheory.PolycyclicRecognition.Algebra.CommonEigenspaceCommutators
 import Mathlib.GroupTheory.FiniteAbelian.Basic
 
 namespace OAI

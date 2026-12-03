@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalResidueRAMBoardNetwork
-import computability.border_vnp.DiagonalResidueRAMEntry
+import Computability.BorderVNP.DiagonalResidueRAMBoardNetwork
+import Computability.BorderVNP.DiagonalResidueRAMEntry
 
 /-!
 # A fixed native reader for every padded residue matrix entry

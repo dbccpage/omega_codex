@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.ChartGerm
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ChartGerm
 
 /-! # Chart Equations -/
 

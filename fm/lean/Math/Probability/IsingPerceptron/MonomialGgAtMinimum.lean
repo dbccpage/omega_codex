@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.ReplicaEnergyCovarianceBound
+import Probability.IsingPerceptron.ReplicaEnergyCovarianceBound
 
 namespace OAI
 

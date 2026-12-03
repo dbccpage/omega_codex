@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.NormalizationRebase
+import Geometry.RCD.Coordinates.NormalizationRebase
 
 namespace OAI
 

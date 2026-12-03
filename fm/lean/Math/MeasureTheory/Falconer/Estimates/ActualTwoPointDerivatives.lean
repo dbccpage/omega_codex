@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.ActualTwoPointStationary
+import MeasureTheory.Falconer.Angular.ActualTwoPointStationary
 
 namespace OAI
 

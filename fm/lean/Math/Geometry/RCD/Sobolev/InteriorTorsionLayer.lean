@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.InteriorTorsionBounds
+import Geometry.RCD.Sobolev.InteriorTorsionBounds
 
 namespace OAI
 

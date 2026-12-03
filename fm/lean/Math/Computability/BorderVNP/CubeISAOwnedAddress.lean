@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedPacketRank
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.CubeISAOwnedPacketRank
+import Computability.BorderVNP.RoutingISATableState
 
 /-! # Native address preparation on one local packet trial
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.SplitCoordinateFlatness
-import algebraic_geometry.comparison.betti.NoetherianHolomorphicGerms
-import algebraic_geometry.comparison.betti.GermPolynomialNe
-import algebraic_geometry.comparison.betti.GermSliceDivision
+import AlgebraicGeometry.Comparison.Betti.SplitCoordinateFlatness
+import AlgebraicGeometry.Comparison.Betti.NoetherianHolomorphicGerms
+import AlgebraicGeometry.Comparison.Betti.GermPolynomialNe
+import AlgebraicGeometry.Comparison.Betti.GermSliceDivision
 import Mathlib.RingTheory.RingHom.Flat
 
 /-! # Coordinate Flatness -/

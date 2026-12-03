@@ -1,6 +1,6 @@
-import hierarchy.DescentDonatedPublicRead
-import hierarchy.DescentOrdinaryPublicReindex
-import hierarchy.DescentDatedSelectedCableKey
+import Hierarchy.DescentDonatedPublicRead
+import Hierarchy.DescentOrdinaryPublicReindex
+import Hierarchy.DescentDatedSelectedCableKey
 
 namespace OAI
 /-! The literal cable and p-block at the registered source index are the original

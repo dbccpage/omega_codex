@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.FunctionFieldOpenPoint
-import algebraic_geometry.hilbert_scheme.presentations.projective.OverlapFunctionField
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.FunctionFieldOpenPoint
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.OverlapFunctionField
 
 /-! # Field Point Factors -/
 

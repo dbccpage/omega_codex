@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstUnequalPhysicalEnergy
+import NumberTheory.DirichletL.Descent.FirstUnequalPhysicalEnergy
 
 namespace OAI
 

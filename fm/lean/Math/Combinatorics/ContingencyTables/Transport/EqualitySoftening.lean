@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.BalancedFamily
-import combinatorics.contingency_tables.transport.ScalarPenalty
+import Combinatorics.ContingencyTables.Transport.BalancedFamily
+import Combinatorics.ContingencyTables.Transport.ScalarPenalty
 
 namespace OAI
 

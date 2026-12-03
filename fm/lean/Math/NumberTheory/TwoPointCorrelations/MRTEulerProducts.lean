@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.PretentiousDistance
+import NumberTheory.TwoPointCorrelations.PretentiousDistance
 import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
 
 namespace OAI

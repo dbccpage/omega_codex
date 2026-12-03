@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LineHomRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LineHomRigidity
 
 /-! # Rigidified Formula Equivariance -/
 

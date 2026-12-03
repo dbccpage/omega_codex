@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.PoissonCaccioppoli
+import Geometry.RCD.Sobolev.PoissonCaccioppoli
 
 namespace OAI
 

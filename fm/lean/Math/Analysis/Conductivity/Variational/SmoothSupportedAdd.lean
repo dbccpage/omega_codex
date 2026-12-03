@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.SmoothPrimitive
-import analysis.conductivity.flux.LocalizedTwoFlux
+import Analysis.Conductivity.Variational.SmoothPrimitive
+import Analysis.Conductivity.Flux.LocalizedTwoFlux
 
 namespace OAI
 

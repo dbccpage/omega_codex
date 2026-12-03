@@ -1,4 +1,4 @@
-import analysis.group_determinants.DefectProjections
+import Analysis.GroupDeterminants.DefectProjections
 
 namespace OAI
 

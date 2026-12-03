@@ -1,5 +1,5 @@
-import computability.integer_multiplication.net.Bank
-import computability.integer_multiplication.net.Wiring
+import Computability.IntegerMultiplication.Net.Bank
+import Computability.IntegerMultiplication.Net.Wiring
 
 namespace OAI
 namespace Computability

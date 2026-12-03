@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.assembly.AssemblyProfiles
-import geometry.isometric_immersion.assembly.DiagonalAmplitudes
+import Geometry.IsometricImmersion.Assembly.AssemblyProfiles
+import Geometry.IsometricImmersion.Assembly.DiagonalAmplitudes
 
 namespace OAI
 

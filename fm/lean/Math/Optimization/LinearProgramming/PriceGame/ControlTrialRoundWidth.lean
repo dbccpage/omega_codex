@@ -1,10 +1,10 @@
-import optimization.linear_programming.price_game.ControlTrialSourceWire
-import optimization.linear_programming.price_game.ControlTrialSourceGuarded
-import optimization.linear_programming.price_game.ControlTrialEnvelope
-import optimization.linear_programming.price_game.ControlTrialCost
-import optimization.linear_programming.price_game.ControlCampaignArrayBounds
-import optimization.linear_programming.price_game.ControlCampaignNative
-import optimization.linear_programming.price_game.ControlEncodingGuard
+import Optimization.LinearProgramming.PriceGame.ControlTrialSourceWire
+import Optimization.LinearProgramming.PriceGame.ControlTrialSourceGuarded
+import Optimization.LinearProgramming.PriceGame.ControlTrialEnvelope
+import Optimization.LinearProgramming.PriceGame.ControlTrialCost
+import Optimization.LinearProgramming.PriceGame.ControlCampaignArrayBounds
+import Optimization.LinearProgramming.PriceGame.ControlCampaignNative
+import Optimization.LinearProgramming.PriceGame.ControlEncodingGuard
 
 /-! Numerical bit bounds on every intermediate first-order trial instruction reached
 from the actual evolving campaign catalogue, including both branches of every query. -/

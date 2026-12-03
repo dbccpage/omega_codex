@@ -1,7 +1,7 @@
-import analysis.circle_domains.modulus.ReversedArclength
-import analysis.circle_domains.topology.AllowedPathReversal
-import analysis.circle_domains.topology.ReversedBoundaryTolls
-import analysis.circle_domains.modulus.InterleavedCollarCost
+import Analysis.CircleDomains.Modulus.ReversedArclength
+import Analysis.CircleDomains.Topology.AllowedPathReversal
+import Analysis.CircleDomains.Topology.ReversedBoundaryTolls
+import Analysis.CircleDomains.Modulus.InterleavedCollarCost
 
 namespace OAI
 

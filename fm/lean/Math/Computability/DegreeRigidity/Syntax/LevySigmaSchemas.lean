@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.LevySigmaNormalization
+import Computability.DegreeRigidity.Syntax.LevySigmaNormalization
 
 namespace OAI
 

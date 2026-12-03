@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.ProjectiveAmbient
-import algebraic_geometry.hilbert_scheme.presentations.global.PolynomialInclusion
-import algebraic_geometry.hilbert_scheme.presentations.projective.Properness
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.Transport
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.ProjectiveAmbient
+import AlgebraicGeometry.HilbertScheme.Presentations.Global.PolynomialInclusion
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Properness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.Transport
 
 /-! # Intrinsic Polynomial Family -/
 

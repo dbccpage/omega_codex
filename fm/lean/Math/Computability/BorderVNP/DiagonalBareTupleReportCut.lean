@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalRoutedBareOwnerHistory
-import computability.border_vnp.DiagonalAdmittedReportCut
+import Computability.BorderVNP.DiagonalRoutedBareOwnerHistory
+import Computability.BorderVNP.DiagonalAdmittedReportCut
 
 namespace OAI
 namespace Computability

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.RelativePointSubgroups
-import algebraic_geometry.abelian_scheme.tate_comparison.PELAdapters
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsProjectorSum
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Unit
-import algebraic_geometry.abelian_scheme.torsion_quotient.Etale
+import AlgebraicGeometry.AbelianScheme.TateComparison.RelativePointSubgroups
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELAdapters
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsProjectorSum
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Unit
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Etale
 
 /-! # Kernel Choice -/
 

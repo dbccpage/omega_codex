@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.FiniteFactorization
+import Combinatorics.MatchingPSD.FiniteFactorization
 
 namespace OAI
 

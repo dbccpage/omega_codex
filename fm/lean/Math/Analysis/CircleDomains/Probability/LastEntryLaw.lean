@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.ExitTimeMeasurability
-import analysis.circle_domains.probability.PathHitLaws
+import Analysis.CircleDomains.Probability.ExitTimeMeasurability
+import Analysis.CircleDomains.Probability.PathHitLaws
 
 namespace OAI
 

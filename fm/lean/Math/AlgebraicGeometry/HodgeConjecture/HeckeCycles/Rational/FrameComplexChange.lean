@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PhaseMatrixReindex
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RingSymplecticPairing
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PhaseMatrixReindex
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RingSymplecticPairing
 
 /-! # Frame Complex Change -/
 

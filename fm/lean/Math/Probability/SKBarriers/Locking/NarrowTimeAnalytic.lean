@@ -1,9 +1,9 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.TimeChainOnAnalytic
-import probability.sk_barriers.scalar.SuffixPartitionSusceptibility
-import probability.sk_barriers.locking.NarrowTimeBlocks
-import probability.sk_barriers.locking.NarrowMomentBound
-import probability.sk_barriers.parisi.CDFJointBridge
+import Probability.SKBarriers.Hierarchy.TimeChainOnAnalytic
+import Probability.SKBarriers.Scalar.SuffixPartitionSusceptibility
+import Probability.SKBarriers.Locking.NarrowTimeBlocks
+import Probability.SKBarriers.Locking.NarrowMomentBound
+import Probability.SKBarriers.Parisi.CDFJointBridge
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.affine.CanonicalGluing
-import algebraic_geometry.picard.poincare_bundle.cech.DescentRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.CanonicalGluing
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.DescentRecovery
 
 /-! # Cech Canonical Coordinates -/
 

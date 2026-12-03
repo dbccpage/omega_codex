@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleCanonicalReader
-import computability.vpvnp.PairShrinkMapRowJobCount
+import Computability.VPVNP.PairShrinkRoleCanonicalReader
+import Computability.VPVNP.PairShrinkMapRowJobCount
 
 /-!
 # Histogram increment at one physical resident of a shrinking site

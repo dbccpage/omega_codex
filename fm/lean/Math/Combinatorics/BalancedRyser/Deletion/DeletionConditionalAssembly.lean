@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.deletion.DeletionProbabilityBridge
-import combinatorics.balanced_ryser.deletion.DeletionSequential
-import combinatorics.balanced_ryser.probability.PatternMomentsLemmas
+import Combinatorics.BalancedRyser.Deletion.DeletionProbabilityBridge
+import Combinatorics.BalancedRyser.Deletion.DeletionSequential
+import Combinatorics.BalancedRyser.Probability.PatternMomentsLemmas
 
 namespace OAI
 

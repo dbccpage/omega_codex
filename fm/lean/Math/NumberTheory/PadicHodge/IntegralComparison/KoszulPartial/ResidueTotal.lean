@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.koszul.CoefficientResidue
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.CoefficientResidue
 
 /-! # Residue Total -/
 

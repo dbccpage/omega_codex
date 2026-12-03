@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.MultiplierReal
-import algebraic_geometry.divisor_class.chern.holomorphic.FormPartition
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.MultiplierReal
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FormPartition
 
 /-! # Gluing -/
 

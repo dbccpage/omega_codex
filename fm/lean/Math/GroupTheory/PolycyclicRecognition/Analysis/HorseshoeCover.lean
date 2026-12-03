@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PresentationKernelMap
-import group_theory.polycyclic_recognition.algebra.RepCofiber
+import GroupTheory.PolycyclicRecognition.Algebra.PresentationKernelMap
+import GroupTheory.PolycyclicRecognition.Algebra.RepCofiber
 
 namespace OAI
 

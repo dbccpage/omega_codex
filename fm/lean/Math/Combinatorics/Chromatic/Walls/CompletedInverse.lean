@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.SplitContinuity
+import Combinatorics.Chromatic.GradedAlgebra.SplitContinuity
 
 namespace OAI
 

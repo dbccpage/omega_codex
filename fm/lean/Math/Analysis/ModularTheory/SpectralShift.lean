@@ -1,4 +1,4 @@
-import analysis.modular_theory.SpectralGaussian
+import Analysis.ModularTheory.SpectralGaussian
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.candidates.CandidateExposure
+import Combinatorics.BalancedRyser.Candidates.CandidateExposure
 
 namespace OAI
 

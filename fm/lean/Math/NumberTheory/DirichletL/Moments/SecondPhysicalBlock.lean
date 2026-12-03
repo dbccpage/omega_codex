@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondRadicalBlock
+import NumberTheory.DirichletL.Moments.SecondRadicalBlock
 
 namespace OAI
 

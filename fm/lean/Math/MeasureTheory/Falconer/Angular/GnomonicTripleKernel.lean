@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.GnomonicTripleAngle
-import measure_theory.falconer.slicing.GaussianTruncatedTriple
+import MeasureTheory.Falconer.Angular.GnomonicTripleAngle
+import MeasureTheory.Falconer.Slicing.GaussianTruncatedTriple
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CyclicBilinearBound
+import Combinatorics.Progressions.Estimates.CyclicBilinearBound
 
 namespace OAI
 

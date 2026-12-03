@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryGeometryBranch
-import computability.border_vnp.PackedRoutingCompiled
+import Computability.BorderVNP.PackedHistoryGeometryBranch
+import Computability.BorderVNP.PackedRoutingCompiled
 
 /-! # The routed sparse memory image for each accepted original history
 

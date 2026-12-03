@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hypersurface_germs.Differentials
+import Geometry.HypersurfaceGerms.Differentials
 
 namespace OAI
 

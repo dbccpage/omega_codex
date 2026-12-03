@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.VoronoiDischargedMains
-import number_theory.cubic_moment.estimates.PrimitiveHeckeProof
+import NumberTheory.CubicMoment.Estimates.VoronoiDischargedMains
+import NumberTheory.CubicMoment.Estimates.PrimitiveHeckeProof
 
 namespace OAI
 

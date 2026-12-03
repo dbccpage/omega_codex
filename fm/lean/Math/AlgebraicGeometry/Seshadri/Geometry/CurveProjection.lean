@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.CurvePencil
+import AlgebraicGeometry.Seshadri.Geometry.CurvePencil
 
 namespace OAI
 

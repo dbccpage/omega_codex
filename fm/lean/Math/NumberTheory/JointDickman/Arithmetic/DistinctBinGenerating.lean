@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.BinStateExtraction
-import number_theory.joint_dickman.arithmetic.DistinctBinDistribution
+import NumberTheory.JointDickman.Amplification.BinStateExtraction
+import NumberTheory.JointDickman.Arithmetic.DistinctBinDistribution
 
 namespace OAI
 

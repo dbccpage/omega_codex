@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.algorithms.IntegralDispatchLaws
-import combinatorics.k_median_recovery.strictness.MetricSurplus
+import Combinatorics.KMedianRecovery.Algorithms.IntegralDispatchLaws
+import Combinatorics.KMedianRecovery.Strictness.MetricSurplus
 
 namespace OAI
 

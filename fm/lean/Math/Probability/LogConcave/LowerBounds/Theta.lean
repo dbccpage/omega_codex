@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.lower_bounds.CouplingNoise
-import probability.log_concave.sampling.PiAppendLaw
+import Probability.LogConcave.LowerBounds.CouplingNoise
+import Probability.LogConcave.Sampling.PiAppendLaw
 
 namespace OAI
 

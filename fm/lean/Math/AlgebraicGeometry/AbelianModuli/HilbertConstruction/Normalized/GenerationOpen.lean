@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.GenerationCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.SurjectivityOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.GenerationCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.SurjectivityOpen
 
 /-! # Generation Open -/
 

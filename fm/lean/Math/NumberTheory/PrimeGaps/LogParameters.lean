@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.ConductorBounds
+import NumberTheory.PrimeGaps.ConductorBounds
 
 namespace OAI
 

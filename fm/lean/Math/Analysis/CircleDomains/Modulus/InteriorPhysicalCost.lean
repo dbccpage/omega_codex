@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.JoinedPhysicalCost
-import analysis.circle_domains.probability.ReversedPhysicalOccupation
-import analysis.circle_domains.selection.LastEntryCuts
+import Analysis.CircleDomains.Modulus.JoinedPhysicalCost
+import Analysis.CircleDomains.Probability.ReversedPhysicalOccupation
+import Analysis.CircleDomains.Selection.LastEntryCuts
 
 namespace OAI
 

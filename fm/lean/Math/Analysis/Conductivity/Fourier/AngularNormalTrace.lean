@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.IntervalTraceEnergy
-import analysis.conductivity.sources.AngularTrace
+import Analysis.Conductivity.Sobolev.IntervalTraceEnergy
+import Analysis.Conductivity.Sources.AngularTrace
 
 namespace OAI
 

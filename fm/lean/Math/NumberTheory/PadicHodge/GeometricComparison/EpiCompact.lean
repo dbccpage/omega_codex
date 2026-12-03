@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cohomology.ExtensionCompactCover
-import number_theory.padic_hodge.geometric_comparison.ProEtaleIs
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.ExtensionCompactCover
+import NumberTheory.PadicHodge.GeometricComparison.ProEtaleIs
 
 /-! # Epi Compact -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.InvariantPolynomialOf
-import algebraic_geometry.quotients.finite_descent.InvariantLocalizationIs
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantPolynomialOf
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantLocalizationIs
 import Mathlib.RingTheory.Localization.Module
 import Mathlib.RingTheory.Localization.Away.Basic
 

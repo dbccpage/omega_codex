@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiNearZero
+import Geometry.EinsteinFour.JacobiNearZero
 import Mathlib.Analysis.Normed.Ring.Units
 
 namespace OAI

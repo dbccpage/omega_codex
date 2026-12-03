@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.modulus.BinNearCard
-import geometry.cannon.flows.Lower
-import geometry.cannon.modulus.PositiveCapacityTransitions
+import Geometry.Cannon.Modulus.BinNearCard
+import Geometry.Cannon.Flows.Lower
+import Geometry.Cannon.Modulus.PositiveCapacityTransitions
 
 namespace OAI
 

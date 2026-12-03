@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.HessianL1LimitUniqueness
+import Geometry.RCD.Sobolev.HessianL1LimitUniqueness
 
 namespace OAI
 

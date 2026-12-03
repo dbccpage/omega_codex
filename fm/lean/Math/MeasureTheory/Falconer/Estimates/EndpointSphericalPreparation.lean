@@ -1,7 +1,7 @@
-import measure_theory.falconer.radial.EndpointRadialPreparation
-import measure_theory.falconer.estimates.EndpointSelectionLosses
-import measure_theory.falconer.geometry.ChartFiniteScaleBounds
-import measure_theory.falconer.angular.SmallGnomonicCap
+import MeasureTheory.Falconer.Radial.EndpointRadialPreparation
+import MeasureTheory.Falconer.Estimates.EndpointSelectionLosses
+import MeasureTheory.Falconer.Geometry.ChartFiniteScaleBounds
+import MeasureTheory.Falconer.Angular.SmallGnomonicCap
 
 namespace OAI
 

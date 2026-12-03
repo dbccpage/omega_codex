@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.MixedDerivativeL2
+import Geometry.IsometricImmersion.Energy.MixedDerivativeL2
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.SliceArithmeticStreamWord
-import computability.vpvnp.SliceArithmeticLoop
-import computability.vpvnp.RAMTapeUnaryWordValue
+import Computability.VPVNP.SliceArithmeticStreamWord
+import Computability.VPVNP.SliceArithmeticLoop
+import Computability.VPVNP.RAMTapeUnaryWordValue
 
 /-!
 # Emitting a prime-field coefficient in the extension-field representation

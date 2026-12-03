@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.GeneratedAntiholomorphic
-import algebraic_geometry.complex_multiplication.hodge_comparison.OneSpanning
-import algebraic_topology.de_rham.comparison.ProjectiveNaturality
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GeneratedAntiholomorphic
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.OneSpanning
+import AlgebraicTopology.DeRham.Comparison.ProjectiveNaturality
 
 /-! # Generated Injective -/
 

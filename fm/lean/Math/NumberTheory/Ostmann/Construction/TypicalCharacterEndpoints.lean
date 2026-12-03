@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TypicalTailAssembly
-import number_theory.ostmann.characters.CharacterMeanRotation
+import NumberTheory.Ostmann.Construction.TypicalTailAssembly
+import NumberTheory.Ostmann.Characters.CharacterMeanRotation
 
 namespace OAI
 

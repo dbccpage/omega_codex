@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.HeatLiYauRegularized
+import Geometry.RCD.Coordinates.HeatLiYauRegularized
 
 namespace OAI
 

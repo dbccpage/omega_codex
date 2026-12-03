@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.product.MonoidHomAxes
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PointedMapsAreHomomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Product.MonoidHomAxes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PointedMapsAreHomomorphisms
 
 /-! # Monoid Uniqueness -/
 

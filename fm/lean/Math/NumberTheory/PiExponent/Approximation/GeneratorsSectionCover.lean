@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AmpleAllPowersGeneration
-import number_theory.pi_exponent.approximation.SectionOpens
-import number_theory.pi_exponent.cohomology.FiniteCoverCohomology
+import NumberTheory.PiExponent.Ampleness.AmpleAllPowersGeneration
+import NumberTheory.PiExponent.Approximation.SectionOpens
+import NumberTheory.PiExponent.Cohomology.FiniteCoverCohomology
 
 namespace OAI
 

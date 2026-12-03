@@ -1,4 +1,4 @@
-import probability.signed_sweeps.WordIsotypic
+import Probability.SignedSweeps.WordIsotypic
 
 namespace OAI
 

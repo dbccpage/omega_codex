@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.FiniteHomotopySetoid
-import topology.artin_groups.complexes.PacketConsEquiv
+import Topology.ArtinGroups.Complexes.FiniteHomotopySetoid
+import Topology.ArtinGroups.Complexes.PacketConsEquiv
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedFailureWords
-import hierarchy.ProtocolRAMCalendarStockActual
+import Hierarchy.ProbeFixedFailureWords
+import Hierarchy.ProtocolRAMCalendarStockActual
 
 namespace OAI
 /-! # A physical nonrepair attempt writes a zero to every spill cell -/

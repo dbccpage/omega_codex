@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.BandNumericalBits
-import combinatorics.edit_approximation.geometry.BandEnvelopes
+import Combinatorics.EditApproximation.Geometry.BandNumericalBits
+import Combinatorics.EditApproximation.Geometry.BandEnvelopes
 
 namespace OAI
 

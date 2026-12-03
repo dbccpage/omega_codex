@@ -1,6 +1,6 @@
-import information_theory.boolean_noise.CubeSplits
-import information_theory.boolean_noise.JensenGaps
-import information_theory.boolean_noise.PairEntropy
+import InformationTheory.BooleanNoise.CubeSplits
+import InformationTheory.BooleanNoise.JensenGaps
+import InformationTheory.BooleanNoise.PairEntropy
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 namespace OAI

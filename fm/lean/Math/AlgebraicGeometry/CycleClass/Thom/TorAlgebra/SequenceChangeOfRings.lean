@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.regular.EquationQuotients
-import algebraic_geometry.cycle_class.thom.tor_algebra.ElementChangeOfRings
-import algebraic_geometry.cycle_class.thom.tor_algebra.IsolatedEuler
+import AlgebraicGeometry.CycleClass.Thom.Regular.EquationQuotients
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.ElementChangeOfRings
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.IsolatedEuler
 
 /-! # Sequence Change Of Rings -/
 

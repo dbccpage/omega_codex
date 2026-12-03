@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderPaddingReject
-import computability.vpvnp.LiveHeaderModeReject
+import Computability.VPVNP.LiveHeaderPaddingReject
+import Computability.VPVNP.LiveHeaderModeReject
 
 /-!
 # Exact native acceptance and path multiplicity for live headers

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.WittTotalProduct
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.ReducedTotalProduct
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.FrameProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.WittTotalProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.ReducedTotalProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.FrameProduct
 
 /-! # Small Product Map -/
 

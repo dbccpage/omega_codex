@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.PrimeLogBlockMass
-import number_theory.ostmann.supply.PrimeBandSelectionBalance
-import number_theory.ostmann.supply.ResidueBudgetScale
+import NumberTheory.Ostmann.Construction.PrimeLogBlockMass
+import NumberTheory.Ostmann.Supply.PrimeBandSelectionBalance
+import NumberTheory.Ostmann.Supply.ResidueBudgetScale
 
 namespace OAI
 

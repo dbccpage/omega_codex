@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.VaryingDualReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.VaryingDualReduction
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-! # Varying Dual Affine Intersections -/

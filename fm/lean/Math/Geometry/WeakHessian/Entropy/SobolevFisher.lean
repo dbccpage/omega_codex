@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.calculus.NormalizedRoots
-import geometry.weak_hessian.local_bounds.CostConvergence
-import geometry.weak_hessian.entropy.EntropyLimits
+import Geometry.WeakHessian.Calculus.NormalizedRoots
+import Geometry.WeakHessian.LocalBounds.CostConvergence
+import Geometry.WeakHessian.Entropy.EntropyLimits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.ram.ExpressionScan
-import three_flat.diagonal.CompressorNativeSweep
+import ThreeFlat.RAM.ExpressionScan
+import ThreeFlat.Diagonal.CompressorNativeSweep
 
 namespace OAI
 /-! # Row and frame properties of chronological native memory scans -/

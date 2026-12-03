@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundMainConditionalTotality
-import set_theory.partition_principle.transfinite.MainPrefixSelectedTraceLaws
+import SetTheory.PartitionPrinciple.Forcing.GroundMainConditionalTotality
+import SetTheory.PartitionPrinciple.Transfinite.MainPrefixSelectedTraceLaws
 
 namespace OAI
 

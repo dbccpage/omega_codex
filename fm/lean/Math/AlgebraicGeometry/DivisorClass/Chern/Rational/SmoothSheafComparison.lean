@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.rational.ComplexAugmentation
-import algebraic_geometry.divisor_class.chern.manifold.SmoothZeroResolution
-import algebraic_geometry.divisor_class.chern.intrinsic.AugmentationNaturality
+import AlgebraicGeometry.DivisorClass.Chern.Rational.ComplexAugmentation
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.SmoothZeroResolution
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.AugmentationNaturality
 
 /-! # Smooth Sheaf Comparison -/
 

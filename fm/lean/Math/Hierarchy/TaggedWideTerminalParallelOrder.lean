@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideSparseOrdinal
-import hierarchy.TaggedWireDistinctChords
+import Hierarchy.TaggedWideSparseOrdinal
+import Hierarchy.TaggedWireDistinctChords
 
 namespace OAI
 /-! # Agreement of the native and chronological order on parallel wires -/

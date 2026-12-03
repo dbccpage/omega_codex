@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.UniversalMap
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.UniversalMap
 
 /-! # Category -/
 

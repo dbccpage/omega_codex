@@ -1,4 +1,4 @@
-import probability.sle.mass.RadonProcessUniqueness
+import Probability.SLE.Mass.RadonProcessUniqueness
 
 namespace OAI
 

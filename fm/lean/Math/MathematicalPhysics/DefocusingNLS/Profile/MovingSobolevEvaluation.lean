@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalCharacter
-import mathematical_physics.defocusing_nls.linear.TorusDerivatives
-import mathematical_physics.defocusing_nls.linear.SobolevEvaluationContinuity
-import mathematical_physics.defocusing_nls.profile.MovingEvaluationDerivative
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalCharacter
+import MathematicalPhysics.DefocusingNLS.Linear.TorusDerivatives
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevEvaluationContinuity
+import MathematicalPhysics.DefocusingNLS.Profile.MovingEvaluationDerivative
 
 namespace OAI
 

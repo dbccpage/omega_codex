@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.AntiHarmonicGaussian
-import number_theory.cubic_moment.estimates.ResidueGaussianScale
+import NumberTheory.CubicMoment.Estimates.AntiHarmonicGaussian
+import NumberTheory.CubicMoment.Estimates.ResidueGaussianScale
 
 namespace OAI
 

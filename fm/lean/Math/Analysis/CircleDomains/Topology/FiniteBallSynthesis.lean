@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.BallMaximalPayment
-import analysis.circle_domains.modulus.DisjointBallPayments
+import Analysis.CircleDomains.Modulus.BallMaximalPayment
+import Analysis.CircleDomains.Modulus.DisjointBallPayments
 
 namespace OAI
 

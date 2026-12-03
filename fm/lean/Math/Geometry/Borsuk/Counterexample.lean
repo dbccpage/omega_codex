@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.projectors.Within
-import geometry.borsuk.finite_cases.Cases145
+import Geometry.Borsuk.Projectors.Within
+import Geometry.Borsuk.FiniteCases.Cases145
 
 namespace OAI
 

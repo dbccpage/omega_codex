@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMDateSpillMounted
-import hierarchy.ProtocolRAMTurnOperands
+import Hierarchy.ProtocolRAMDateSpillMounted
+import Hierarchy.ProtocolRAMTurnOperands
 
 namespace OAI
 /-! # Compiler-tagged turn roles address the same dated local slot -/

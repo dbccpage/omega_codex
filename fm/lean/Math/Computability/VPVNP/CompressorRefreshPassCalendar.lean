@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshHeaderGroup
-import computability.vpvnp.CompressorPassTimeline
+import Computability.VPVNP.CompressorRefreshHeaderGroup
+import Computability.VPVNP.CompressorPassTimeline
 
 /-! # The initial, selector and final ordinals of a refresh pass -/
 

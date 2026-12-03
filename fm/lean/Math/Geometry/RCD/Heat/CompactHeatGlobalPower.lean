@@ -1,7 +1,7 @@
-import geometry.rcd.heat.CompactHeatPowerDerivative
-import geometry.rcd.heat.KernelHeatGlobalPowerDerivative
-import geometry.rcd.metric.CompactFactorIntegrableEnvelope
-import geometry.rcd.heat.BoundedProductPowerIntegrable
+import Geometry.RCD.Heat.CompactHeatPowerDerivative
+import Geometry.RCD.Heat.KernelHeatGlobalPowerDerivative
+import Geometry.RCD.Metric.CompactFactorIntegrableEnvelope
+import Geometry.RCD.Heat.BoundedProductPowerIntegrable
 
 namespace OAI
 

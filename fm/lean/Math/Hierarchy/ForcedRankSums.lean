@@ -1,5 +1,5 @@
-import hierarchy.OneSummandForces
-import hierarchy.ABPFirstCutRegroup
+import Hierarchy.OneSummandForces
+import Hierarchy.ABPFirstCutRegroup
 
 namespace OAI
 /-! # A large prescribed cut load forces a rank lower bound on a border sum -/

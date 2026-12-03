@@ -1,6 +1,6 @@
-import geometry.immersion.closed_surface.ImmersionJets
-import geometry.immersion.closed_surface.PhaseCoordinates
-import geometry.immersion.closed_surface.FreeCharts
+import Geometry.Immersion.ClosedSurface.ImmersionJets
+import Geometry.Immersion.ClosedSurface.PhaseCoordinates
+import Geometry.Immersion.ClosedSurface.FreeCharts
 
 namespace OAI
 

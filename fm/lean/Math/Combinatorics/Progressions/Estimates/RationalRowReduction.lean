@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 import Mathlib.LinearAlgebra.Matrix.Rank
-import combinatorics.progressions.dynamics.CandidateFrontSourceLossBudget
-import combinatorics.progressions.lattices.IntegerColumnMinor
+import Combinatorics.Progressions.Dynamics.CandidateFrontSourceLossBudget
+import Combinatorics.Progressions.Lattices.IntegerColumnMinor
 
 namespace OAI
 

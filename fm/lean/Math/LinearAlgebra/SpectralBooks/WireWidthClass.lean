@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.WireCutRank
-import linear_algebra.spectral_books.GroupedPower
-import linear_algebra.spectral_books.SpectralSpace
+import LinearAlgebra.SpectralBooks.WireCutRank
+import LinearAlgebra.SpectralBooks.GroupedPower
+import LinearAlgebra.SpectralBooks.SpectralSpace
 
 /-! # Factorization of a wire by its width
 

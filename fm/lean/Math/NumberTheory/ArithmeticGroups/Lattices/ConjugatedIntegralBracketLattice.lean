@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.integral.BracketQRFiniteCover
-import number_theory.arithmetic_groups.lattices.bracket.UnitGroupTopology
-import number_theory.arithmetic_groups.lattices.HaarFiniteCoverLattice
+import NumberTheory.ArithmeticGroups.Lattices.Integral.BracketQRFiniteCover
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.UnitGroupTopology
+import NumberTheory.ArithmeticGroups.Lattices.HaarFiniteCoverLattice
 
 /-! # Conjugated Integral Bracket Lattice -/
 

@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.FiberDimension
-import algebraic_geometry.pel_moduli.integral_model.group.FamilyDimension
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiberDimension
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.FamilyDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
 
 /-! # Relative Abelian Dimension -/
 

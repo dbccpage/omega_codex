@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.PolynomialFamily
-import algebraic_geometry.hilbert_scheme.presentations.projective.QuotientStructure
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.PolynomialFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.QuotientStructure
 
 /-! # Polynomial Inclusion -/
 

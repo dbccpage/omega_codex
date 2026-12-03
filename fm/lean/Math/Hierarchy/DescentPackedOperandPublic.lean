@@ -1,7 +1,7 @@
-import hierarchy.DescentTicketFragment
-import hierarchy.DescentPackedOperand
-import hierarchy.DescentOrdinarySiblingSerial
-import hierarchy.DescentSharedCableExchange
+import Hierarchy.DescentTicketFragment
+import Hierarchy.DescentPackedOperand
+import Hierarchy.DescentOrdinarySiblingSerial
+import Hierarchy.DescentSharedCableExchange
 
 namespace OAI
 /-! # Surviving operands at the measured parallel serial of each actual endpoint -/

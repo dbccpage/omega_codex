@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryRoleRetile
-import hierarchy.DescentOrdinaryHostPad
+import Hierarchy.DescentOrdinaryRoleRetile
+import Hierarchy.DescentOrdinaryHostPad
 
 namespace OAI
 /-! Repitch primitive roles on the predecessor's genuine host rectangle, then pad them to the current

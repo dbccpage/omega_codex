@@ -1,6 +1,6 @@
-import geometry.nikodym.abstract.Metric
-import geometry.riemannian.NikodymAmbientDistance
-import geometry.nikodym.chart.Localization
+import Geometry.Nikodym.Abstract.Metric
+import Geometry.Riemannian.NikodymAmbientDistance
+import Geometry.Nikodym.Chart.Localization
 
 noncomputable section
 open Set Bundle Manifold Filter Metric

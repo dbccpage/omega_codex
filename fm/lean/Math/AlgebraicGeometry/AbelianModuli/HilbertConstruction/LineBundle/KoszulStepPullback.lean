@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.SectionMultiplicationPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.SectionKoszulStep
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.SectionMultiplicationPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.SectionKoszulStep
 
 /-! # Koszul Step Pullback -/
 

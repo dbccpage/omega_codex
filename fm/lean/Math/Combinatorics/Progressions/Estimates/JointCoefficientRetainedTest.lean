@@ -1,9 +1,9 @@
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.MeasureTheory.Integral.Prod
-import combinatorics.progressions.geometry.SupportedFiniteComparison
-import combinatorics.progressions.lattices.PrincipalResidueMixture
-import combinatorics.progressions.probability.RetainedWeightedDensityTest
-import combinatorics.progressions.probability.ScalarCubeHistogramMeasure
+import Combinatorics.Progressions.Geometry.SupportedFiniteComparison
+import Combinatorics.Progressions.Lattices.PrincipalResidueMixture
+import Combinatorics.Progressions.Probability.RetainedWeightedDensityTest
+import Combinatorics.Progressions.Probability.ScalarCubeHistogramMeasure
 
 namespace OAI
 

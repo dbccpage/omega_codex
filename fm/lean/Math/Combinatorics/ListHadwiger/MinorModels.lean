@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.Routing
+import Combinatorics.ListHadwiger.Routing
 
 namespace OAI
 

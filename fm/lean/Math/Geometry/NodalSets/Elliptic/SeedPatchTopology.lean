@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.SeedCoordinateCube
+import Geometry.NodalSets.Elliptic.SeedCoordinateCube
 
 namespace OAI
 

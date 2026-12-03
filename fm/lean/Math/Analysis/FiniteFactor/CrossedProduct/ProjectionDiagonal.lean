@@ -1,7 +1,7 @@
-import analysis.finite_factor.crossed_product.ScalarCenter
-import analysis.finite_factor.fiber.ProjectionDiagonal
-import analysis.finite_factor.crossed_product.OrbitNormalization
-import analysis.finite_factor.crossed_product.VacuumSeparating
+import Analysis.FiniteFactor.CrossedProduct.ScalarCenter
+import Analysis.FiniteFactor.Fiber.ProjectionDiagonal
+import Analysis.FiniteFactor.CrossedProduct.OrbitNormalization
+import Analysis.FiniteFactor.CrossedProduct.VacuumSeparating
 
 namespace OAI
 

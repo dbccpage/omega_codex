@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.CountableUnavailableEndpoints
-import analysis.circle_domains.modulus.SelectedBarrierTest
-import analysis.circle_domains.selection.SelectedRealFamily
+import Analysis.CircleDomains.Selection.CountableUnavailableEndpoints
+import Analysis.CircleDomains.Modulus.SelectedBarrierTest
+import Analysis.CircleDomains.Selection.SelectedRealFamily
 
 namespace OAI
 

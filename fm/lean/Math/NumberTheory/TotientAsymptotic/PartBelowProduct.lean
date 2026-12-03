@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PrimeFactorBands
+import NumberTheory.TotientAsymptotic.PrimeFactorBands
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.NormalizeChains
+import Combinatorics.Ramsey.CycleClique.Construction.NormalizeChains
 
 namespace OAI
 

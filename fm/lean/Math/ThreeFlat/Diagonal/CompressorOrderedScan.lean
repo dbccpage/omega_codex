@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorColoring
+import ThreeFlat.Diagonal.CompressorColoring
 import Mathlib.Data.Finset.Card
 
 namespace OAI

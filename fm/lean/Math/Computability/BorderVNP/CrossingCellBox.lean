@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingCellWord
-import computability.border_vnp.CrossingProfileValue
-import computability.border_vnp.CellSparseSemantics
+import Computability.BorderVNP.CrossingCellWord
+import Computability.BorderVNP.CrossingProfileValue
+import Computability.BorderVNP.CellSparseSemantics
 
 /-!
 # Reading one-copy gadget entries from a repeated private box

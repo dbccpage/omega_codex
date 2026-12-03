@@ -1,4 +1,4 @@
-import geometry.kahler.BaseLogFactor
+import Geometry.Kahler.BaseLogFactor
 
 namespace OAI
 

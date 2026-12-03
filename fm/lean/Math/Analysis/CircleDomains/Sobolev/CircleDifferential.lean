@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.LiftDifferentials
+import Analysis.CircleDomains.Sobolev.LiftDifferentials
 
 namespace OAI
 

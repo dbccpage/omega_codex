@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.KrullTranscendenceDimension
-import algebraic_geometry.sheaf_cohomology.DimensionBound
+import AlgebraicGeometry.SheafCohomology.Projective.KrullTranscendenceDimension
+import AlgebraicGeometry.SheafCohomology.DimensionBound
 
 /-! # Intrinsic Dimension -/
 

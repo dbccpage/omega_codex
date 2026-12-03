@@ -1,4 +1,4 @@
-import analysis.mahler.WedgeCalculus
+import Analysis.Mahler.WedgeCalculus
 import Mathlib.Analysis.Normed.Module.Alternating.Basic
 import Mathlib.LinearAlgebra.Multilinear.FiniteDimensional
 import Mathlib.Analysis.Normed.Module.FiniteDimension

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.cech.AdjunctionChange
-import algebraic_geometry.picard.poincare_bundle.PresentedMapNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.AdjunctionChange
+import AlgebraicGeometry.Picard.PoincareBundle.PresentedMapNaturality
 import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-! # Overlap Gluing -/

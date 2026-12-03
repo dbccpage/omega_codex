@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.RationalAcyclicKernelHomology
-import group_theory.polycyclic_recognition.finiteness.RationalNilpotentHomologyVanishing
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalAcyclicKernelHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalNilpotentHomologyVanishing
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.CavityLabelAnnealed
-import probability.perceptron.cavity.CavityResidualFormula
-import probability.perceptron.variational.IndexedFractionalLog
+import Probability.Perceptron.Cavity.CavityLabelAnnealed
+import Probability.Perceptron.Cavity.CavityResidualFormula
+import Probability.Perceptron.Variational.IndexedFractionalLog
 
 namespace OAI
 

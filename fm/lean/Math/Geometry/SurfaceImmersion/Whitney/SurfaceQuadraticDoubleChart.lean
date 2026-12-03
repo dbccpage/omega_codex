@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.FiniteQuadraticCrosscaps
-import geometry.surface_immersion.whitney.QuadraticCrosscapIsolation
+import Geometry.SurfaceImmersion.Whitney.FiniteQuadraticCrosscaps
+import Geometry.SurfaceImmersion.Whitney.QuadraticCrosscapIsolation
 
 namespace OAI
 

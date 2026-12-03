@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.StoredTopCoordinates
-import combinatorics.low_space_subset_sum.storage.StoredOrderedMixers
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredTopCoordinates
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredOrderedMixers
 
 namespace OAI
 

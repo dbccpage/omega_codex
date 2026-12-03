@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.entropy.GaussianChannel
-import probability.sk_ratio.entropy.FiniteEntropy
+import Probability.SKRatio.Entropy.GaussianChannel
+import Probability.SKRatio.Entropy.FiniteEntropy
 
 namespace OAI
 

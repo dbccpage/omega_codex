@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.estimates.MixedRemainderFactors
+import Geometry.IsometricImmersion.Estimates.MixedRemainderFactors
 
 namespace OAI
 

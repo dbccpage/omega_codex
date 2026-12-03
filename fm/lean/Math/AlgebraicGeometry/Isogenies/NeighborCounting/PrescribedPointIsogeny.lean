@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.PointQuotientWitness
-import algebraic_geometry.isogenies.neighbor_counting.PELKernelTargetTransport
-import algebraic_geometry.isogenies.neighbor_counting.PrescribedMapKernel
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OperatorSpecification
+import AlgebraicGeometry.Isogenies.NeighborCounting.PointQuotientWitness
+import AlgebraicGeometry.Isogenies.NeighborCounting.PELKernelTargetTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.PrescribedMapKernel
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OperatorSpecification
 
 /-! # Prescribed Point Isogeny -/
 

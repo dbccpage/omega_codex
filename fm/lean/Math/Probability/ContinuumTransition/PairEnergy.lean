@@ -1,4 +1,4 @@
-import probability.continuum_transition.FiniteBounds
+import Probability.ContinuumTransition.FiniteBounds
 
 namespace OAI
 

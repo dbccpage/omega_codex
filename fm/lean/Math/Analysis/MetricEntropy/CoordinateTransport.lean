@@ -1,4 +1,4 @@
-import analysis.metric_entropy.Basic
+import Analysis.MetricEntropy.Basic
 import Mathlib.Topology.Algebra.Module.Equiv
 import Mathlib.Analysis.Convex.Basic
 import Mathlib.Data.Fintype.EquivFin

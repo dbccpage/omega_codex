@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SquarefreeExponents
-import combinatorics.progressions.polynomial.VectorPolynomialReconstruction
+import Combinatorics.Progressions.Estimates.SquarefreeExponents
+import Combinatorics.Progressions.Polynomial.VectorPolynomialReconstruction
 
 namespace OAI
 

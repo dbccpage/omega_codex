@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsCursorRAM
-import computability.vpvnp.RAMBuckets
+import Computability.VPVNP.CompressorRecordsCursorRAM
+import Computability.VPVNP.RAMBuckets
 
 /-!
 # Native scan of the initial cursor graph

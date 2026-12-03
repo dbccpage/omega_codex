@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedNineGauss
-import number_theory.cubic_moment.theta.CubicThetaUnitCharacterFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedNineGauss
+import NumberTheory.CubicMoment.Theta.CubicThetaUnitCharacterFourier
 
 namespace OAI
 

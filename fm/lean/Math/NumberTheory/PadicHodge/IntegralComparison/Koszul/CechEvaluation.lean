@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.koszul.OrientedTopCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.OrientedTopCohomology
 import Mathlib.Data.Fin.Tuple.Basic
 
 /-! # Cech Evaluation -/

@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.NormalizedInverseIntegration
-import measure_theory.falconer.fourier.StationaryFactorShell
+import MeasureTheory.Falconer.Fourier.NormalizedInverseIntegration
+import MeasureTheory.Falconer.Fourier.StationaryFactorShell
 
 namespace OAI
 

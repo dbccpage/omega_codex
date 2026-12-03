@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.OperatorProperties
+import Analysis.IrrationalRotation.Model.OperatorProperties
 import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
 import Mathlib.Topology.Order.OrderClosed
 

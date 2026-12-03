@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedResetOperands
-import hierarchy.DescentResetKeptWidth
+import Hierarchy.DescentDatedResetOperands
+import Hierarchy.DescentResetKeptWidth
 
 namespace OAI
 /-! # Executing the prepared seven-field operand scan at the actual end of the signed publication -/

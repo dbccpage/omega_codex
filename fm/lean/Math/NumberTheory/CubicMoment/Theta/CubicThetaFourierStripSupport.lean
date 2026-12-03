@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFourierStripSeed
-import number_theory.cubic_moment.theta.CubicThetaPoincareUnfolding
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierStripSeed
+import NumberTheory.CubicMoment.Theta.CubicThetaPoincareUnfolding
 
 namespace OAI
 

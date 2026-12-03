@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.LaminarCover
+import Analysis.PDE.Elliptic.LaminarCover
 import Mathlib.Analysis.BoxIntegral.Box.SubboxInduction
 
 open Set BoxIntegral

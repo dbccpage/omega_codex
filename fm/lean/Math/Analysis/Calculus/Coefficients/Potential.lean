@@ -1,4 +1,4 @@
-import analysis.calculus.coefficients.Bounds
+import Analysis.Calculus.Coefficients.Bounds
 
 open Set Filter _root_.MeasureTheory Module
 open scoped Topology ContDiff

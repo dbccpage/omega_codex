@@ -1,4 +1,4 @@
-import probability.switch_chain.DisjointProjectionCell
+import Probability.SwitchChain.DisjointProjectionCell
 
 namespace OAI
 

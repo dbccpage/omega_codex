@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.PolynomialFilteredAlgebra
-import arithmetic_geometry.ordinary_locus.openness.NoetherNormalizationDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.PolynomialFilteredAlgebra
+import ArithmeticGeometry.OrdinaryLocus.Openness.NoetherNormalizationDimension
 
 /-! # Filtered Algebra Lower Growth -/
 

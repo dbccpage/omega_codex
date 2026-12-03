@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorDescriptorSpace
-import computability.vpvnp.CompressorFormulaRow
+import Computability.VPVNP.CompressorDescriptorSpace
+import Computability.VPVNP.CompressorFormulaRow
 
 /-!
 # Publishing the pointer words of a compressor level

@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.AbsorptionCanonicalTensor
-import analysis.o_infinity.ConnectedHalfFlipTheorem
+import Analysis.PureInfiniteness.AbsorptionCanonicalTensor
+import Analysis.OInfinity.ConnectedHalfFlipTheorem
 
 namespace OAI
 

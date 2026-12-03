@@ -1,5 +1,5 @@
-import computability.near_square_root.BoxProgram
-import computability.near_square_root.CRTTablePhysical
+import Computability.NearSquareRoot.BoxProgram
+import Computability.NearSquareRoot.CRTTablePhysical
 
 /-! # Generating a CRT level's lookup tables from the address width -/
 

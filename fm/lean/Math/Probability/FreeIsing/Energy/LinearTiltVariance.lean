@@ -1,5 +1,5 @@
-import probability.free_ising.energy.TiltedVariance
-import probability.free_ising.gaussian.LinearSignalTilt
+import Probability.FreeIsing.Energy.TiltedVariance
+import Probability.FreeIsing.Gaussian.LinearSignalTilt
 
 namespace OAI
 

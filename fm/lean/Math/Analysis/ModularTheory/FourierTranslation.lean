@@ -1,4 +1,4 @@
-import analysis.modular_theory.ScalarCompression
+import Analysis.ModularTheory.ScalarCompression
 import Mathlib.Analysis.Fourier.LpSpace
 
 namespace OAI

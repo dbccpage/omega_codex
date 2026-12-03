@@ -1,4 +1,4 @@
-import probability.directional_walk.ThreeChunks
+import Probability.DirectionalWalk.ThreeChunks
 
 namespace OAI
 

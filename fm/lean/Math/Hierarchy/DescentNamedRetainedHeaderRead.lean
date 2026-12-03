@@ -1,10 +1,10 @@
-import hierarchy.DescentOriginalRetainedFields
-import hierarchy.DescentRegisteredPrimarySigned
-import hierarchy.DescentRegisteredWindowSelectors
-import hierarchy.DescentCalendarRetainedOperandHeaders
-import hierarchy.DescentNamedPrimaryShape
-import hierarchy.DescentOriginalOperandLocation
-import hierarchy.DescentNamedCableHeaderRoom
+import Hierarchy.DescentOriginalRetainedFields
+import Hierarchy.DescentRegisteredPrimarySigned
+import Hierarchy.DescentRegisteredWindowSelectors
+import Hierarchy.DescentCalendarRetainedOperandHeaders
+import Hierarchy.DescentNamedPrimaryShape
+import Hierarchy.DescentOriginalOperandLocation
+import Hierarchy.DescentNamedCableHeaderRoom
 
 namespace OAI
 /-! The registered four pointer fields for one formal argument of an actual retained node. -/

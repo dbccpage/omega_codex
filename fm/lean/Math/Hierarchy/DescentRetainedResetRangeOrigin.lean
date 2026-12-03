@@ -1,5 +1,5 @@
-import hierarchy.DescentArchiveSliceLayout
-import hierarchy.DescentRetainedRangeDigits
+import Hierarchy.DescentArchiveSliceLayout
+import Hierarchy.DescentRetainedRangeDigits
 
 namespace OAI
 /-! # Range words at the actual old, relay and fresh origins of an installed reset -/

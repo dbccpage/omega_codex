@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryLeftTensorMaps
-import algebra.finitistic.ordinary.OrdinaryBalancedCongruence
+import Algebra.Finitistic.Ordinary.OrdinaryLeftTensorMaps
+import Algebra.Finitistic.Ordinary.OrdinaryBalancedCongruence
 
 namespace OAI
 noncomputable section

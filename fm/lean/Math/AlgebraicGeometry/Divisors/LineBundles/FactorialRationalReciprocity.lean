@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.PrimePairReciprocity
+import AlgebraicGeometry.Divisors.LineBundles.PrimePairReciprocity
 import Mathlib.RingTheory.UniqueFactorizationDomain.Defs
 
 /-! # Factorial Rational Reciprocity -/

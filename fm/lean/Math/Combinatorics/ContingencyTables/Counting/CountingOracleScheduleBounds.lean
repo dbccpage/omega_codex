@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CountingOracleScheduleProgram
+import Combinatorics.ContingencyTables.Counting.CountingOracleScheduleProgram
 
 namespace OAI
 

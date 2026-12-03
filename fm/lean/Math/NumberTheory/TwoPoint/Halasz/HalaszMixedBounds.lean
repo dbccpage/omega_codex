@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszMixedInner
-import number_theory.two_point.halasz.HalaszGroupedBounds
+import NumberTheory.TwoPoint.Halasz.HalaszMixedInner
+import NumberTheory.TwoPoint.Halasz.HalaszGroupedBounds
 
 namespace OAI
 

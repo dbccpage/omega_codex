@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.finite.AbelianFamilyIsoDescent
+import RepresentationTheory.Theta.Geometric.Finite.AbelianFamilyIsoDescent
 
 /-! # Double Iso Descent -/
 

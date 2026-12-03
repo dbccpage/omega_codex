@@ -1,9 +1,9 @@
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
-import number_theory.pi_exponent.geometry.ConePrimeProperties
-import number_theory.pi_exponent.local_algebra.ConeRegularSequence
-import number_theory.pi_exponent.local_algebra.LocalLength
-import number_theory.pi_exponent.local_algebra.LocalizedRadical
-import number_theory.pi_exponent.polynomials.HomogeneousListHistory
+import NumberTheory.PiExponent.Geometry.ConePrimeProperties
+import NumberTheory.PiExponent.LocalAlgebra.ConeRegularSequence
+import NumberTheory.PiExponent.LocalAlgebra.LocalLength
+import NumberTheory.PiExponent.LocalAlgebra.LocalizedRadical
+import NumberTheory.PiExponent.Polynomials.HomogeneousListHistory
 
 namespace OAI
 

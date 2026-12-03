@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshSwapData
-import computability.near_square_root.PhysicalWalshSwapIdle
-import computability.near_square_root.PhysicalWalshSwapRulers
-import computability.near_square_root.PhysicalWalshNodeConjugate
+import Computability.NearSquareRoot.PhysicalWalshSwapData
+import Computability.NearSquareRoot.PhysicalWalshSwapIdle
+import Computability.NearSquareRoot.PhysicalWalshSwapRulers
+import Computability.NearSquareRoot.PhysicalWalshNodeConjugate
 
 /-! # Near-root interchange of the upper parts of two Walsh slots
 

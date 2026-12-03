@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.ChartCoordinates
-import measure_theory.falconer.angular.GnomonicInverse
-import measure_theory.falconer.angular.GnomonicLaw
+import MeasureTheory.Falconer.Geometry.ChartCoordinates
+import MeasureTheory.Falconer.Angular.GnomonicInverse
+import MeasureTheory.Falconer.Angular.GnomonicLaw
 
 namespace OAI
 

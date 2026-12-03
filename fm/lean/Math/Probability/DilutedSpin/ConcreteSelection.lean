@@ -1,5 +1,5 @@
-import probability.diluted_spin.CountableTagSelection
-import probability.diluted_spin.ExternalRoot
+import Probability.DilutedSpin.CountableTagSelection
+import Probability.DilutedSpin.ExternalRoot
 
 namespace OAI
 

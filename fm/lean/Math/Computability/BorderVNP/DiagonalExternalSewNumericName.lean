@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalOriginalRowOuter
-import computability.border_vnp.DiagonalExternalSewStoredRow
-import computability.border_vnp.DiagonalExternalGridBlockHosts
-import computability.border_vnp.ShortenPublicBottomCapacity
+import Computability.BorderVNP.DiagonalOriginalRowOuter
+import Computability.BorderVNP.DiagonalExternalSewStoredRow
+import Computability.BorderVNP.DiagonalExternalGridBlockHosts
+import Computability.BorderVNP.ShortenPublicBottomCapacity
 
 /-! # History-independent numeric site names in the exterior field writer
 

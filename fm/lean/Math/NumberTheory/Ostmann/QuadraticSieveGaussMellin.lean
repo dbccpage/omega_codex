@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveGaussMellinBasic
+import NumberTheory.Ostmann.QuadraticSieveGaussMellinBasic
 
 namespace OAI
 

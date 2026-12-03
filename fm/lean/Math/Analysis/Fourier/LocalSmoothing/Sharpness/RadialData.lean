@@ -1,4 +1,4 @@
-import analysis.fourier.local_smoothing.sharpness.Profile
+import Analysis.Fourier.LocalSmoothing.Sharpness.Profile
 
 noncomputable section
 namespace OAI.Analysis.Fourier.LocalSmoothing.Sharpness

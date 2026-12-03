@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.SeparableAlgebraPair
-import analysis.kadison_kastler.SequentialConjugacyTests
-import analysis.kadison_kastler.PublishedKaplansky
-import analysis.kadison_kastler.SeparableTests
+import Analysis.KadisonKastler.SeparableAlgebraPair
+import Analysis.KadisonKastler.SequentialConjugacyTests
+import Analysis.KadisonKastler.PublishedKaplansky
+import Analysis.KadisonKastler.SeparableTests
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FieldCyclicKernelRank
-import group_theory.polycyclic_recognition.analysis.FiniteIntegralTorsion
+import GroupTheory.PolycyclicRecognition.Algebra.FieldCyclicKernelRank
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteIntegralTorsion
 import Mathlib.RingTheory.Finiteness.Cardinality
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.GroupTheory.Torsion

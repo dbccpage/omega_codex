@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedReleasedBits
-import hierarchy.ProbeFixedPrintedRole
-import hierarchy.ProtocolRAMCatalystStripDates
+import Hierarchy.ProbeFixedReleasedBits
+import Hierarchy.ProbeFixedPrintedRole
+import Hierarchy.ProtocolRAMCatalystStripDates
 
 namespace OAI
 /-! # Every signed release in the terminal invoice is a real catalyst occurrence -/

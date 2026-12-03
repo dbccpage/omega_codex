@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicHolomorphicExponential
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicMorphismOverlap
-import algebraic_geometry.pel_moduli.cm_points.HolomorphicPowerContinuation
-import algebraic_geometry.pel_moduli.cm_points.ChartExponentialPowers
-import arithmetic_geometry.descent.cm_variety.FiberChartProjection
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicHolomorphicExponential
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicMorphismOverlap
+import AlgebraicGeometry.PELModuli.CMPoints.HolomorphicPowerContinuation
+import AlgebraicGeometry.PELModuli.CMPoints.ChartExponentialPowers
+import ArithmeticGeometry.Descent.CMVariety.FiberChartProjection
 
 /-! # Intrinsic Holomorphic Exponential On -/
 

@@ -1,4 +1,4 @@
-import geometry.relativity.cks.SphericalCharts
+import Geometry.Relativity.CKS.SphericalCharts
 
 namespace OAI
 

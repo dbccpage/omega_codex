@@ -1,4 +1,4 @@
-import computability.vpvnp.PairVertexControl
+import Computability.VPVNP.PairVertexControl
 
 /-! # The exact DFS hook of the assembled three-role image -/
 

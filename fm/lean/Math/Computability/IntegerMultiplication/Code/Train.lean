@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Carry
+import Computability.IntegerMultiplication.Code.Carry
 
 namespace OAI
 namespace Computability

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.ControlledTranslation
-import computability.quantum_factoring.CleanPermutation
+import Computability.QuantumFactoring.ControlledTranslation
+import Computability.QuantumFactoring.CleanPermutation
 
 namespace OAI
 

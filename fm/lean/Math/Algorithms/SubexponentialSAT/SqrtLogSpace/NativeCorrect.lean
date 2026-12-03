@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeProgram
-import algorithms.subexponential_sat.sqrt_log_space.EncodingBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.EncodingBounds
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.Native
 

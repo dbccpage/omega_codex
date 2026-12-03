@@ -1,6 +1,6 @@
-import computability.vpvnp.PairNodeChildLoop
-import computability.vpvnp.PairSimulationResidentMapDispatch
-import computability.vpvnp.RAMProcessorReportPrefix
+import Computability.VPVNP.PairNodeChildLoop
+import Computability.VPVNP.PairSimulationResidentMapDispatch
+import Computability.VPVNP.RAMProcessorReportPrefix
 
 /-!
 # Visiting a selected node's resident map entries

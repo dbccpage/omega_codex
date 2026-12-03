@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.SampledSiteResponse
+import NumberTheory.JointDickman.Probability.SampledSiteResponse
 
 namespace OAI
 

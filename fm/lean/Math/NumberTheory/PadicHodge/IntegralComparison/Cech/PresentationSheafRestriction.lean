@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cech.PresentationRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresentationRestriction
 import Mathlib.CategoryTheory.Sites.CoverLifting
 
 /-! # Presentation Sheaf Restriction -/

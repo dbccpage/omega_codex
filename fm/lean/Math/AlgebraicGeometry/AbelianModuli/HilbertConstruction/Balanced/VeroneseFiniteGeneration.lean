@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.CommonDegreeGenerators
-import algebraic_geometry.abelian_moduli.hilbert_construction.veronese.Grading
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.CommonDegreeGenerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Veronese.Grading
 
 /-! # Veronese Finite Generation -/
 

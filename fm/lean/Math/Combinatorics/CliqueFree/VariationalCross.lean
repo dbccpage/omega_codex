@@ -1,5 +1,5 @@
-import combinatorics.clique_free.Optimizer
-import combinatorics.clique_free.SparseMultipliers
+import Combinatorics.CliqueFree.Optimizer
+import Combinatorics.CliqueFree.SparseMultipliers
 
 namespace OAI
 

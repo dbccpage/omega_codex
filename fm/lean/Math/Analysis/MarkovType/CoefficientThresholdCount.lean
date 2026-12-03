@@ -1,5 +1,5 @@
-import analysis.markov_type.CoefficientBlockIteration
-import analysis.markov_type.CoefficientSelectedBlocks
+import Analysis.MarkovType.CoefficientBlockIteration
+import Analysis.MarkovType.CoefficientSelectedBlocks
 import Mathlib.Data.Finset.Sort
 import Mathlib.Tactic.Positivity
 

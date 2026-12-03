@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.gadgets.ValuePolynomial
-import computability.max_cut.estimates.CorrectSum
+import Computability.MaxCut.Gadgets.ValuePolynomial
+import Computability.MaxCut.Estimates.CorrectSum
 
 namespace OAI
 

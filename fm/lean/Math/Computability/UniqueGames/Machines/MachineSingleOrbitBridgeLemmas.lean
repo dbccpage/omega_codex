@@ -1,7 +1,7 @@
-import computability.unique_games.decoding.TableKeysAddressGameLemmas
-import computability.unique_games.machines.GraphCounterStartLemmas
-import computability.unique_games.machines.MachineSingleOrbitFinishLemmas
-import computability.unique_games.reduction.AddressMachineLoopLemmas
+import Computability.UniqueGames.Decoding.TableKeysAddressGameLemmas
+import Computability.UniqueGames.Machines.GraphCounterStartLemmas
+import Computability.UniqueGames.Machines.MachineSingleOrbitFinishLemmas
+import Computability.UniqueGames.Reduction.AddressMachineLoopLemmas
 
 namespace OAI
 

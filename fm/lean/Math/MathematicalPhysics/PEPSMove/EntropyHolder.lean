@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_move.NormalizedRows
+import MathematicalPhysics.PEPSMove.NormalizedRows
 
 namespace OAI
 

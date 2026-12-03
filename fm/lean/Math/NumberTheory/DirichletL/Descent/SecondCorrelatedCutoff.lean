@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondWholeCutoff
+import NumberTheory.DirichletL.Descent.SecondWholeCutoff
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkPhysicalSourceBounds
-import computability.vpvnp.PairShrinkCallABI
-import computability.vpvnp.PairShrinkPartyOutputHeader
+import Computability.VPVNP.PairShrinkPhysicalSourceBounds
+import Computability.VPVNP.PairShrinkCallABI
+import Computability.VPVNP.PairShrinkPartyOutputHeader
 
 /-!
 # The resident job at a physical shrinking substep

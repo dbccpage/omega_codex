@@ -1,4 +1,4 @@
-import analysis.pde.weak.boundary.SmoothBounded
+import Analysis.PDE.Weak.Boundary.SmoothBounded
 
 noncomputable section
 open Set

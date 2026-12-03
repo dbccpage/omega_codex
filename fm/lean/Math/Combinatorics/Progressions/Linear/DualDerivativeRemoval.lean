@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.FilteredAdjointFirstBracket
+import Combinatorics.Progressions.Nilpotent.FilteredAdjointFirstBracket
 
 namespace OAI
 

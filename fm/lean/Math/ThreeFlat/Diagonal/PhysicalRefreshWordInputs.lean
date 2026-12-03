@@ -1,7 +1,7 @@
-import three_flat.diagonal.PhysicalWordAssembly
-import three_flat.diagonal.PhysicalStageRefresh
-import three_flat.diagonal.RefreshStageAssembly
-import three_flat.diagonal.CompressorHalfPorts
+import ThreeFlat.Diagonal.PhysicalWordAssembly
+import ThreeFlat.Diagonal.PhysicalStageRefresh
+import ThreeFlat.Diagonal.RefreshStageAssembly
+import ThreeFlat.Diagonal.CompressorHalfPorts
 
 namespace OAI
 /-! # Ordered physical refresh words and the origin of each inherited bit -/

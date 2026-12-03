@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedCubeRows
-import number_theory.cubic_moment.theta.CubicThetaPrimeValuation
-import number_theory.cubic_moment.theta.CubicThetaRamifiedCoordinates
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedCubeRows
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeValuation
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedCoordinates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.machines.Iteration
-import computability.vertex_cover.machines.FinalCNF
+import Computability.VertexCover.Machines.Iteration
+import Computability.VertexCover.Machines.FinalCNF
 
 namespace OAI
 

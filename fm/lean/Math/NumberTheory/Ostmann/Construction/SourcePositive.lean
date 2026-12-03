@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.HalfSupport
+import NumberTheory.Ostmann.Construction.HalfSupport
 
 namespace OAI
 

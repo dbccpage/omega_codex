@@ -1,4 +1,4 @@
-import analysis.hot_spots.Potentials
+import Analysis.HotSpots.Potentials
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.ReductionPoint
-import algebraic_geometry.pel_moduli.cm_points.GeometricSectionLift
-import algebraic_geometry.pel_moduli.cm_points.ReductionOrdinaryIs
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Transport
+import AlgebraicGeometry.PELModuli.CMPoints.ReductionPoint
+import AlgebraicGeometry.PELModuli.CMPoints.GeometricSectionLift
+import AlgebraicGeometry.PELModuli.CMPoints.ReductionOrdinaryIs
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Transport
 
 /-! # Reduction Ordinary -/
 

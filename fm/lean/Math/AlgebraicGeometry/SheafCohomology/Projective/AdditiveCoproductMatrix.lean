@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductSections
-import algebraic_geometry.sheaf_cohomology.projective.CoproductTotal
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductSections
+import AlgebraicGeometry.SheafCohomology.Projective.CoproductTotal
 
 /-! # Additive Coproduct Matrix -/
 

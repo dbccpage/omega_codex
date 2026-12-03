@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.FiniteStringReordering
+import Combinatorics.Chromatic.Walls.FiniteStringReordering
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPairBounds
+import Computability.NearSquareRoot.SynchronizedPairBounds
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic

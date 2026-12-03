@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.BulkCompactGG
+import Probability.Perceptron.Cavity.BulkCompactGG
 
 namespace OAI
 

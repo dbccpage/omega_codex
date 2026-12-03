@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.BoundedSampling
-import combinatorics.low_space_subset_sum.storage.PermutationSampling
+import Combinatorics.LowSpaceSubsetSum.Counting.BoundedSampling
+import Combinatorics.LowSpaceSubsetSum.Storage.PermutationSampling
 import Mathlib.Data.Fintype.Powerset
 import Mathlib.Data.Nat.Choose.Sum
 

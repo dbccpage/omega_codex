@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.GoodProfileSegment
-import group_theory.polycyclic_recognition.analysis.RescaledProfileLegs
+import GroupTheory.PolycyclicRecognition.Analysis.GoodProfileSegment
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledProfileLegs
 
 namespace OAI
 

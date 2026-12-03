@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkCallCapacity
-import computability.vpvnp.PairShrinkGeometryLimit
-import computability.vpvnp.PairShrinkRoleHandoff
+import Computability.VPVNP.PairShrinkCallCapacity
+import Computability.VPVNP.PairShrinkGeometryLimit
+import Computability.VPVNP.PairShrinkRoleHandoff
 
 /-!
 # Shrinking workspace capacity for a rectangular descriptor allocation

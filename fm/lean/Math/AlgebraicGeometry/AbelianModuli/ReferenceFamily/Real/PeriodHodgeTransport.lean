@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.MixedPeriodCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PeriodProjection
-import algebraic_geometry.abelian_moduli.reference_family.RankThreeEmbeddingCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.MixedPeriodCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PeriodProjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RankThreeEmbeddingCoordinates
 
 /-! # Period Hodge Transport -/
 

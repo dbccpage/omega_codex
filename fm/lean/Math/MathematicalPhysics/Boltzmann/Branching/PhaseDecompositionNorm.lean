@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.approximation.PositiveIntegralTime
-import mathematical_physics.boltzmann.branching.FlightMeasure
+import MathematicalPhysics.Boltzmann.Approximation.PositiveIntegralTime
+import MathematicalPhysics.Boltzmann.Branching.FlightMeasure
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 
 namespace OAI

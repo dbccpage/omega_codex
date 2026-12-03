@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.IndependentRecenterMap
-import probability.ballisticity.estimates.SignedPrefixComparison
+import Probability.Ballisticity.Estimates.IndependentRecenterMap
+import Probability.Ballisticity.Estimates.SignedPrefixComparison
 
 namespace OAI
 

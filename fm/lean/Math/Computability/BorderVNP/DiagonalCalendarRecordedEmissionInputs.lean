@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarCandidateEmissionInputs
+import Computability.BorderVNP.DiagonalCalendarCandidateEmissionInputs
 
 /-! # The emission operands stored in an original candidate return -/
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPassComputableSyntax
+import Computability.NearSquareRoot.KernelPassComputableSyntax
 
 /-! # Dimensions, child-call counts and finite validation bounds in the bytecode -/
 

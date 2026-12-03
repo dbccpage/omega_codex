@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalChosenBootPinStart
-import computability.border_vnp.DiagonalJointBootedSupport
+import Computability.BorderVNP.DiagonalChosenBootPinStart
+import Computability.BorderVNP.DiagonalJointBootedSupport
 
 /-! # Positive pre-call support on the chosen residue reader's installed tape -/
 

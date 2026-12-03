@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.Archimedean.Basic
-import computability.perfect_completeness.foundations.GlobalityLemmas
-import computability.perfect_completeness.foundations.LinearEvaluationLemmas
+import Computability.PerfectCompleteness.Foundations.GlobalityLemmas
+import Computability.PerfectCompleteness.Foundations.LinearEvaluationLemmas
 
 namespace OAI
 

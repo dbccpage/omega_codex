@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CircularPrefixMetrics
+import Geometry.SurfaceImmersion.Primitive.CircularPrefixMetrics
 
 namespace OAI
 

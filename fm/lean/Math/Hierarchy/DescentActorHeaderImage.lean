@@ -1,5 +1,5 @@
-import hierarchy.DescentActorHeaderRAM
-import hierarchy.DescentDatedImage
+import Hierarchy.DescentActorHeaderRAM
+import Hierarchy.DescentDatedImage
 
 namespace OAI
 /-! # Static addresses and numeric lookup tables for physical actor headers -/

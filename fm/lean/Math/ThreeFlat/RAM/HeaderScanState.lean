@@ -1,5 +1,5 @@
-import three_flat.ram.HeaderScan
-import three_flat.diagonal.CompressorNativeSweep
+import ThreeFlat.RAM.HeaderScan
+import ThreeFlat.Diagonal.CompressorNativeSweep
 
 namespace OAI
 /-! # Chronological, state-dependent semantics of a stage-header scan -/

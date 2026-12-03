@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.KernelLinearization
-import algebraic_geometry.picard.poincare_bundle.affine.Composition
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.KernelLinearization
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.Composition
 
 /-! # Pull Hom -/
 

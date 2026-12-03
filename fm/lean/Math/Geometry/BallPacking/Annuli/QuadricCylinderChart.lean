@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.annuli.SurfacePathPositivity
+import Geometry.BallPacking.Annuli.SurfacePathPositivity
 
 namespace OAI
 

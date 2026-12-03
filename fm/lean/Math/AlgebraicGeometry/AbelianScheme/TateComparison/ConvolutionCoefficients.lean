@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IntegralCartan
-import algebraic_geometry.abelian_scheme.tate_comparison.HeckeKernel
-import algebraic_geometry.abelian_scheme.tate_comparison.Support
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntegralCartan
+import AlgebraicGeometry.AbelianScheme.TateComparison.HeckeKernel
+import AlgebraicGeometry.AbelianScheme.TateComparison.Support
 
 /-! # Convolution Coefficients -/
 

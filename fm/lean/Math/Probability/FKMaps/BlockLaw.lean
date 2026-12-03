@@ -1,5 +1,5 @@
-import probability.fk_maps.BlockCritical
-import probability.fk_maps.ExcursionLaw
+import Probability.FKMaps.BlockCritical
+import Probability.FKMaps.ExcursionLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialCoreInverse
-import mathematical_physics.defocusing_nls.spectrum.SpectralCompactWeak
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialCoreInverse
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCompactWeak
 
 namespace OAI
 

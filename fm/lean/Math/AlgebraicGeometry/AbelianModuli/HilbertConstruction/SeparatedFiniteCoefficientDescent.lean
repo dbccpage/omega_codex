@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ImmersionFiniteCoefficientDescent
-import arithmetic_geometry.models.spreading_out.SeparatedDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ImmersionFiniteCoefficientDescent
+import ArithmeticGeometry.Models.SpreadingOut.SeparatedDescent
 
 /-! # Separated Finite Coefficient Descent -/
 

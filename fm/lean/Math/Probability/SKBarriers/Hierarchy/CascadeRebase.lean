@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.calculus.ParameterSpace
-import probability.sk_barriers.hierarchy.CascadeProbability
+import Probability.SKBarriers.Calculus.ParameterSpace
+import Probability.SKBarriers.Hierarchy.CascadeProbability
 
 namespace OAI
 

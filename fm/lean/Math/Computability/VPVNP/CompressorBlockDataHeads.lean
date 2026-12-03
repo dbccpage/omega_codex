@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorBlockSlices
+import Computability.VPVNP.CompressorBlockSlices
 
 /-!
 # Cached physical addresses for a shrinking node reader

@@ -1,6 +1,6 @@
-import three_flat.diagonal.HistogramPartyNetwork
-import three_flat.diagonal.MotifNativeCompactors
-import three_flat.diagonal.HistogramPartyArithmetic
+import ThreeFlat.Diagonal.HistogramPartyNetwork
+import ThreeFlat.Diagonal.MotifNativeCompactors
+import ThreeFlat.Diagonal.HistogramPartyArithmetic
 
 namespace OAI
 /-! # Width-uniform charge for the complete local histogram network -/

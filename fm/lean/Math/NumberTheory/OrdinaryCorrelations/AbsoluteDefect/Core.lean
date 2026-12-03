@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.Cutoff
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Cutoff
 
 namespace OAI
 

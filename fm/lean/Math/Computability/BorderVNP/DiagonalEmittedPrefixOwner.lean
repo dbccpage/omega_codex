@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalEmittedOwnerTable
-import computability.border_vnp.DiagonalJointSparseWindow
+import Computability.BorderVNP.DiagonalEmittedOwnerTable
+import Computability.BorderVNP.DiagonalJointSparseWindow
 
 /-! # The complete sparse owner table on the original native prefix -/
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNodeBasisExecution
-import algorithms.subexponential_sat.SubexpNodeBankReady
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNodeBasisExecution
+import Algorithms.SubexponentialSAT.SubexpNodeBankReady
 
 namespace OAI.Algorithms
 

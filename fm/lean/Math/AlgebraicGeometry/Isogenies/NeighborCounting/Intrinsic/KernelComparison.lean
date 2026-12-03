@@ -1,8 +1,8 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.KernelPoints
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.OppositeFamily
-import algebraic_geometry.isogenies.neighbor_counting.OppositeBlockTransport
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.CMPointsBlockComparison
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Models
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.KernelPoints
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.OppositeFamily
+import AlgebraicGeometry.Isogenies.NeighborCounting.OppositeBlockTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.CMPointsBlockComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Models
 
 /-! # Kernel Comparison -/
 

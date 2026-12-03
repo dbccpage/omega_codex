@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.GeneratedDegreeRelations
-import algebraic_geometry.hilbert_scheme.presentations.normalized.PolynomialGenerators
-import algebraic_geometry.hilbert_scheme.presentations.normalized.Quotients
+import AlgebraicGeometry.HilbertScheme.Presentations.GeneratedDegreeRelations
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.PolynomialGenerators
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.Quotients
 
 /-! # Polynomial Kernel -/
 

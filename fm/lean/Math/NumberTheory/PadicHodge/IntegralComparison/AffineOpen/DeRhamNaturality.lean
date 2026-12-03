@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.etale_zero.GlobalOpenRestriction
-import number_theory.padic_hodge.integral_comparison.affine_open.DeRhamRestriction
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.GlobalOpenRestriction
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.DeRhamRestriction
 
 /-! # De Rham Naturality -/
 

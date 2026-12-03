@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTCorrectionEuler
+import NumberTheory.TwoPointCorrelations.MRTCorrectionEuler
 
 namespace OAI
 

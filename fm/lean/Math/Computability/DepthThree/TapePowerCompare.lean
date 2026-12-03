@@ -1,6 +1,6 @@
-import computability.depth_three.TapePower
-import computability.depth_three.TapeStoreRepresentation
-import computability.depth_three.TapeUnaryCompare
+import Computability.DepthThree.TapePower
+import Computability.DepthThree.TapeStoreRepresentation
+import Computability.DepthThree.TapeUnaryCompare
 
 namespace OAI
 

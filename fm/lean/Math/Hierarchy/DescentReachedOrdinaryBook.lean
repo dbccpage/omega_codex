@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedCommonChart
-import hierarchy.DescentOrdinaryRosterEquiv
+import Hierarchy.DescentIssuedCommonChart
+import Hierarchy.DescentOrdinaryRosterEquiv
 
 namespace OAI
 /-! # The true native local scalar book of an ordinary successor -/

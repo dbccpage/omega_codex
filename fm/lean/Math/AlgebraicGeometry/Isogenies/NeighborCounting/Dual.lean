@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.DualComparison
-import algebraic_geometry.albanese.construction.Rigidity
-import algebraic_geometry.abelian_scheme.HomExtensionLocalRings
+import AlgebraicGeometry.Isogenies.NeighborCounting.DualComparison
+import AlgebraicGeometry.Albanese.Construction.Rigidity
+import AlgebraicGeometry.AbelianScheme.HomExtensionLocalRings
 
 /-! # Dual -/
 

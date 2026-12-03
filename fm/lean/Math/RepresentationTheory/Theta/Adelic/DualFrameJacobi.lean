@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.CoordinateFrameAction
+import RepresentationTheory.Theta.Adelic.CoordinateFrameAction
 
 /-! # Dual Frame Jacobi -/
 

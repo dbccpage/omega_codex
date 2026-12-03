@@ -1,6 +1,6 @@
-import probability.sle.multipoint.MultipointPhaseProcess
-import probability.sle.multipoint.MultipointStoppedCoordinates
-import probability.sle.FiniteRadiusStop
+import Probability.SLE.Multipoint.MultipointPhaseProcess
+import Probability.SLE.Multipoint.MultipointStoppedCoordinates
+import Probability.SLE.FiniteRadiusStop
 
 namespace OAI
 

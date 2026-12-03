@@ -1,4 +1,4 @@
-import computability.fourier_circuit.PairFamilies
+import Computability.FourierCircuit.PairFamilies
 
 namespace OAI
 

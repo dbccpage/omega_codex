@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterCheckedPayload
-import computability.border_vnp.CubeTeamRawDeclaration
+import Computability.BorderVNP.CubeScatterCheckedPayload
+import Computability.BorderVNP.CubeTeamRawDeclaration
 
 /-! # Recovering the common payload from raw received prefixes and native returns -/
 

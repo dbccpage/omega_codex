@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.BatchLovasz
+import Combinatorics.CycleDecomposition.BatchLovasz
 
 namespace OAI
 

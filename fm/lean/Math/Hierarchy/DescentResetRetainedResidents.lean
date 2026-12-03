@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRetainedSetup
-import hierarchy.DescentTerminalExecUnique
-import hierarchy.DescentResetChannelSubwords
+import Hierarchy.DescentResetRetainedSetup
+import Hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentResetChannelSubwords
 
 namespace OAI
 /-! # Exact origin of each native retained operand after the saved basis change -/

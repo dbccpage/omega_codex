@@ -1,6 +1,6 @@
-import representation_theory.weil.local.ComplexFieldHaar
-import representation_theory.weil.local.ComplexNormalization
-import representation_theory.weil.local.FieldFourier
+import RepresentationTheory.Weil.Local.ComplexFieldHaar
+import RepresentationTheory.Weil.Local.ComplexNormalization
+import RepresentationTheory.Weil.Local.FieldFourier
 
 /-! # Complex Field Normalization -/
 

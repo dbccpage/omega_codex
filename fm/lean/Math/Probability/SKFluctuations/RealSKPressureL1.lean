@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.OrderedSKRateDirection
+import Probability.SKFluctuations.OrderedSKRateDirection
 
 namespace OAI
 

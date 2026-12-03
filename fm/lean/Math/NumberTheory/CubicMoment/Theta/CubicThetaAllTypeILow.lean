@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularTypeILow
-import number_theory.cubic_moment.estimates.RadialTypeILow
-import number_theory.cubic_moment.theta.CubicThetaRadialTypeILow
-import number_theory.cubic_moment.theta.CubicThetaTypeILow
+import NumberTheory.CubicMoment.Angular.AngularTypeILow
+import NumberTheory.CubicMoment.Estimates.RadialTypeILow
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialTypeILow
+import NumberTheory.CubicMoment.Theta.CubicThetaTypeILow
 
 namespace OAI
 

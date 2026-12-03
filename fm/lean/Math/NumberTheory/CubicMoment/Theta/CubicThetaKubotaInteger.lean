@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaKubotaConjugation
+import NumberTheory.CubicMoment.Theta.CubicThetaKubotaConjugation
 import Mathlib.LinearAlgebra.Matrix.FixedDetMatrices
 
 namespace OAI

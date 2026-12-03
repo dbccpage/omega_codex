@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.geometry.PatternInvariant
-import combinatorics.independent_sets.machines.MachineEmbedding
+import Combinatorics.IndependentSets.Geometry.PatternInvariant
+import Combinatorics.IndependentSets.Machines.MachineEmbedding
 
 namespace OAI
 

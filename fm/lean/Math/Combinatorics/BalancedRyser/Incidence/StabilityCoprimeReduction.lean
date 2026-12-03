@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.EuclideanDomain
-import combinatorics.balanced_ryser.incidence.StabilityLeadingPart
+import Combinatorics.BalancedRyser.Incidence.StabilityLeadingPart
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.SeparatedAdditiveSieve
-import number_theory.ostmann.preliminaries.ReducedFractionSeparation
+import NumberTheory.Ostmann.Preliminaries.SeparatedAdditiveSieve
+import NumberTheory.Ostmann.Preliminaries.ReducedFractionSeparation
 
 namespace OAI
 

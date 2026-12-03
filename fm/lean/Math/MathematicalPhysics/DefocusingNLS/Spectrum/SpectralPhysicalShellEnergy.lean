@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleShellEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleShellEnergy
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 namespace OAI

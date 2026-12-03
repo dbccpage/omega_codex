@@ -2,9 +2,9 @@ import Mathlib.Algebra.MvPolynomial.Eval
 import Mathlib.Algebra.MvPolynomial.Rename
 import Mathlib.Algebra.Ring.Subring.Basic
 import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
-import combinatorics.progressions.lattices.IntegerAffineResidues
-import combinatorics.progressions.polynomial.VectorPolynomialReconstruction
-import combinatorics.progressions.sampling.RationalSpanGrid
+import Combinatorics.Progressions.Lattices.IntegerAffineResidues
+import Combinatorics.Progressions.Polynomial.VectorPolynomialReconstruction
+import Combinatorics.Progressions.Sampling.RationalSpanGrid
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.posterior.FinitePosterior
-import probability.free_ising.spins.Kernel
+import Probability.FreeIsing.Posterior.FinitePosterior
+import Probability.FreeIsing.Spins.Kernel
 
 namespace OAI
 

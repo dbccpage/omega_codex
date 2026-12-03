@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarSymmetry
-import probability.sk_barriers.scalar.ScalarCDFLimit
-import probability.sk_barriers.scalar.ScalarSplit
+import Probability.SKBarriers.Scalar.ScalarSymmetry
+import Probability.SKBarriers.Scalar.ScalarCDFLimit
+import Probability.SKBarriers.Scalar.ScalarSplit
 
 namespace OAI
 

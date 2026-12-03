@@ -1,4 +1,4 @@
-import analysis.laughlin.spin.CompactAverage
+import Analysis.Laughlin.Spin.CompactAverage
 
 namespace OAI
 

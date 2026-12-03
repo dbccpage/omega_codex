@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.joint.CoordinateData
-import algebraic_geometry.isogenies.neighbor_counting.CoordinateKernelDetection
+import AlgebraicGeometry.Isogenies.NeighborCounting.Joint.CoordinateData
+import AlgebraicGeometry.Isogenies.NeighborCounting.CoordinateKernelDetection
 
 /-! # Kernel Parameters -/
 

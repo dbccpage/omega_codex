@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.pd.ThickeningTopology
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Functor
+import AlgebraicGeometry.Crystalline.Cohomology.PD.ThickeningTopology
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Functor
 
 /-! # Topology -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeLabelTable
-import combinatorics.matching_count.algorithm.OnlineScheduleNat
+import Combinatorics.MatchingCount.Machines.TreeLabelTable
+import Combinatorics.MatchingCount.Algorithm.OnlineScheduleNat
 
 namespace OAI
 

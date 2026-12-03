@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CechBaseTmul
-import algebraic_geometry.quotients.finite_descent.PullbackSectionRestrict
+import AlgebraicGeometry.Quotients.FiniteDescent.CechBaseTmul
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionRestrict
 
 /-! # Base Section -/
 

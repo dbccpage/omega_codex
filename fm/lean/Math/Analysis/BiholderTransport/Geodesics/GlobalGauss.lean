@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.SprayProjection
-import analysis.biholder_transport.coordinates.IntrinsicGradient
-import analysis.biholder_transport.coordinates.CoordinatePairingDerivative
+import Analysis.BiholderTransport.Geodesics.SprayProjection
+import Analysis.BiholderTransport.Coordinates.IntrinsicGradient
+import Analysis.BiholderTransport.Coordinates.CoordinatePairingDerivative
 
 namespace OAI
 

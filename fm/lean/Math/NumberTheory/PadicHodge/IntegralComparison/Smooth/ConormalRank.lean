@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.quotient.ConormalProjective
+import AlgebraicGeometry.Resolution.Blowups.Quotient.ConormalProjective
 import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-! # Conormal Rank -/

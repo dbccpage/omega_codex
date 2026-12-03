@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.ProductCharacters
-import algebraic_geometry.pel_moduli.cm_points.HeightOneCounts
-import algebraic_geometry.pel_moduli.cm_points.CartierDualityCanonicalPairing
-import algebraic_geometry.pel_moduli.cm_points.EtaleRank
+import AlgebraicGeometry.PELModuli.CMPoints.ProductCharacters
+import AlgebraicGeometry.PELModuli.CMPoints.HeightOneCounts
+import AlgebraicGeometry.PELModuli.CMPoints.CartierDualityCanonicalPairing
+import AlgebraicGeometry.PELModuli.CMPoints.EtaleRank
 
 /-! # Ordinary From Factors -/
 

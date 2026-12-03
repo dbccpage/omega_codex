@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalFieldSize
+import Hierarchy.DescentTerminalFieldSize
 import Mathlib.Data.Fintype.BigOperators
 
 namespace OAI

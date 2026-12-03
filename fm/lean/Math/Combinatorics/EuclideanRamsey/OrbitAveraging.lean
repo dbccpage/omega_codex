@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.NormalCost
+import Combinatorics.EuclideanRamsey.NormalCost
 
 namespace OAI
 

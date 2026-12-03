@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.ProperGlobalSections
-import arithmetic_geometry.ordinary_locus.openness.OpenCechDegreeZero
-import arithmetic_geometry.ordinary_locus.openness.LineBundle
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProperGlobalSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenCechDegreeZero
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundle
 import Mathlib.CategoryTheory.Sites.Whiskering
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 

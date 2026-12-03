@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpFieldNodeStaging
-import algorithms.subexponential_sat.SubexpMainPreparedRings
-import algorithms.subexponential_sat.BitProgramSpace
-import algorithms.subexponential_sat.BitProgramCompile
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpFieldNodeStaging
+import Algorithms.SubexponentialSAT.SubexpMainPreparedRings
+import Algorithms.SubexponentialSAT.BitProgramSpace
+import Algorithms.SubexponentialSAT.BitProgramCompile
 
 namespace OAI.Algorithms
 

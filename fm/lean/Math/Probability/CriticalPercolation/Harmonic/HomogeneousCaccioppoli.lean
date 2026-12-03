@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.growth.HomogeneousGeometry
-import probability.critical_percolation.harmonic.CayleyCaccioppoli
+import Probability.CriticalPercolation.Growth.HomogeneousGeometry
+import Probability.CriticalPercolation.Harmonic.CayleyCaccioppoli
 
 namespace OAI
 

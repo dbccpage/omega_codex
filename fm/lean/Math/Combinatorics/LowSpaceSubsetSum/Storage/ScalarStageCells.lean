@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationScalarCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationScalarCells
 
 namespace OAI
 

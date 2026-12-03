@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.rotation.DiagonalGauge
-import analysis.irrational_rotation.operators.StrongOperatorIntegral
-import analysis.irrational_rotation.analysis.FejerKernel
-import analysis.irrational_rotation.operators.LpOperatorExt
+import Analysis.IrrationalRotation.Rotation.DiagonalGauge
+import Analysis.IrrationalRotation.Operators.StrongOperatorIntegral
+import Analysis.IrrationalRotation.Analysis.FejerKernel
+import Analysis.IrrationalRotation.Operators.LpOperatorExt
 
 namespace OAI
 

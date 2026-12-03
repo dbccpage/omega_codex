@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.Entropy
+import Probability.GaussianInformation.Kernel.Entropy
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.FastPhaseBounds
-import geometry.surface_immersion.primitive.LocalPeriodicFiniteAnsatz
+import Geometry.SurfaceImmersion.Atlas.FastPhaseBounds
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicFiniteAnsatz
 
 namespace OAI
 

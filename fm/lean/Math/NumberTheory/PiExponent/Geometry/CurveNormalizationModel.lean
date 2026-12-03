@@ -3,7 +3,7 @@ import Mathlib.AlgebraicGeometry.FunctionField
 import Mathlib.AlgebraicGeometry.Gluing
 import Mathlib.AlgebraicGeometry.Limits
 import Mathlib.AlgebraicGeometry.Normalization
-import number_theory.pi_exponent.geometry.CurveZeroPole
+import NumberTheory.PiExponent.Geometry.CurveZeroPole
 
 namespace OAI
 

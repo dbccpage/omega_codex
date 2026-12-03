@@ -1,4 +1,4 @@
-import analysis.rcd_heat.DynamicalPlan
+import Analysis.RCDHeat.DynamicalPlan
 import Mathlib.Topology.Sequences
 
 namespace OAI

@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ProjectiveCechFlat
-import algebraic_geometry.quotients.finite_descent.ProjectiveCohomology
-import algebraic_geometry.quotients.finite_descent.BoundedProjectiveComplex
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveCechFlat
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveCohomology
+import AlgebraicGeometry.Quotients.FiniteDescent.BoundedProjectiveComplex
 
 /-! # Projective Perfect Cech -/
 

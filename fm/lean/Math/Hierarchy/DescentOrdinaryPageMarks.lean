@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryReferenceInputs
-import hierarchy.DescentOrdinaryOriginMask
+import Hierarchy.DescentOrdinaryReferenceInputs
+import Hierarchy.DescentOrdinaryOriginMask
 
 namespace OAI
 /-! Ordinary operand pages use a single actor census at each returned low ordinal. -/

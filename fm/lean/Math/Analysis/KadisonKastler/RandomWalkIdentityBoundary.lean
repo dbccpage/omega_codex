@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ShiftBoundarySpace
+import Analysis.KadisonKastler.ShiftBoundarySpace
 
 namespace OAI
 

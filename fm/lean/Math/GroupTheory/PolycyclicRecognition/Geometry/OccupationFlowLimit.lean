@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.OccupationFlowMicrosteps
+import GroupTheory.PolycyclicRecognition.Geometry.OccupationFlowMicrosteps
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.FullPrimeOverlapEnergy
-import number_theory.cubic_moment.estimates.FullPrimeMellin
-import number_theory.cubic_gram.SieveMajorant
+import NumberTheory.CubicMoment.Estimates.FullPrimeOverlapEnergy
+import NumberTheory.CubicMoment.Estimates.FullPrimeMellin
+import NumberTheory.CubicGram.SieveMajorant
 
 namespace OAI
 

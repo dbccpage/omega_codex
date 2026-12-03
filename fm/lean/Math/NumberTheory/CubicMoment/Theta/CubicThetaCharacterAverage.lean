@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaSelectedGaussSum
-import number_theory.cubic_moment.theta.CubicThetaSmoothPairSupport
-import number_theory.cubic_gram.MixedPoisson
-import number_theory.cubic_gram.CubeExtraction
+import NumberTheory.CubicMoment.Theta.CubicThetaSelectedGaussSum
+import NumberTheory.CubicMoment.Theta.CubicThetaSmoothPairSupport
+import NumberTheory.CubicGram.MixedPoisson
+import NumberTheory.CubicGram.CubeExtraction
 
 namespace OAI
 

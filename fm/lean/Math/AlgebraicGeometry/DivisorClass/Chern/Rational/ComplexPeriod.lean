@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.rational.HolomorphicPeriod
-import algebraic_geometry.divisor_class.chern.manifold.DolbeaultComparison
+import AlgebraicGeometry.DivisorClass.Chern.Rational.HolomorphicPeriod
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DolbeaultComparison
 
 /-! # Complex Period -/
 

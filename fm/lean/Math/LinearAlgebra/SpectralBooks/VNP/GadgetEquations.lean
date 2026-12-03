@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.vnp_cube.CubeNetworks
-import linear_algebra.spectral_books.ProfileShortening
+import LinearAlgebra.SpectralBooks.VNPCube.CubeNetworks
+import LinearAlgebra.SpectralBooks.ProfileShortening
 
 /-! # Integral equations for the two fixed network gadgets
 

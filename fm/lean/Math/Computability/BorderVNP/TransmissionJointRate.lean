@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionJointPacket
-import computability.border_vnp.ResidueStagedRates
-import computability.border_vnp.DiagonalAdvice
+import Computability.BorderVNP.TransmissionJointPacket
+import Computability.BorderVNP.ResidueStagedRates
+import Computability.BorderVNP.DiagonalAdvice
 
 /-! # Uniform startup and common-prefix charges for the stretched batch in §11
 

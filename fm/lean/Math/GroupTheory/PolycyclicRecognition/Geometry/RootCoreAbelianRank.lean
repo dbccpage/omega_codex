@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.RationalRootSurjection
-import group_theory.polycyclic_recognition.algebra.NilpotentPolyZ
+import GroupTheory.PolycyclicRecognition.Geometry.RationalRootSurjection
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentPolyZ
 
 namespace OAI
 

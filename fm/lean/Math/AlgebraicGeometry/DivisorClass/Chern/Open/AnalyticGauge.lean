@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.open.MixedFrames
-import algebraic_geometry.divisor_class.chern.AnalyticCover
-import algebraic_geometry.divisor_class.chern.MixedAnalyticFrames
+import AlgebraicGeometry.DivisorClass.Chern.Open.MixedFrames
+import AlgebraicGeometry.DivisorClass.Chern.AnalyticCover
+import AlgebraicGeometry.DivisorClass.Chern.MixedAnalyticFrames
 
 /-! # Analytic Gauge -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationSelectorReindex
-import computability.vpvnp.CompressorTermWorkerDispatch
+import Computability.VPVNP.PairSimulationSelectorReindex
+import Computability.VPVNP.CompressorTermWorkerDispatch
 
 /-!
 # Uniform costs for the selected ordinal-native motif passes

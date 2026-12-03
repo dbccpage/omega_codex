@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.EventualIrrelevantTorsion
-import algebraic_geometry.hilbert_scheme.presentations.graded.TensorInclusions
+import AlgebraicGeometry.HilbertScheme.Presentations.EventualIrrelevantTorsion
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.TensorInclusions
 
 /-! # Augmentation Map -/
 

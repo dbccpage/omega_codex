@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Diagonal
+import Analysis.InterpolatedFactors.Diagonal
 
 namespace OAI
 

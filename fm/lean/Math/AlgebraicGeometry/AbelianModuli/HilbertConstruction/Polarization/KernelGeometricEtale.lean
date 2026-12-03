@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FieldPointRankCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.KernelScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FieldPointRankCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.KernelScheme
 
 /-! # Kernel Geometric Etale -/
 

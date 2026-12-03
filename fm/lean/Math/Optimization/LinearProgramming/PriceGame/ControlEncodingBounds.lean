@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlWire
-import optimization.linear_programming.price_game.LearningBits
-import optimization.linear_programming.price_game.LearningPool
-import optimization.linear_programming.ram.Basic
+import Optimization.LinearProgramming.PriceGame.ControlWire
+import Optimization.LinearProgramming.PriceGame.LearningBits
+import Optimization.LinearProgramming.PriceGame.LearningPool
+import Optimization.LinearProgramming.RAM.Basic
 
 /-! Bounds for the actual bit-stack codes of the numeric records of a suspended trial.
 Product and list bounds include the bytes used to delimit each item. -/

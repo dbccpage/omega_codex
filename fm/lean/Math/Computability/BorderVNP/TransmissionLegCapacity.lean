@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingCapacity
-import computability.border_vnp.TransmissionScheduled
+import Computability.BorderVNP.RoutingCapacity
+import Computability.BorderVNP.TransmissionScheduled
 
 /-! # Capacity of the two-hop schedule of the actual descriptor table -/
 

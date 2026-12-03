@@ -1,4 +1,4 @@
-import analysis.cotype.RankWalsh
+import Analysis.Cotype.RankWalsh
 
 namespace OAI
 

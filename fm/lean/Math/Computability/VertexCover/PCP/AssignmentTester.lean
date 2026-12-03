@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.fourier.Decoder
+import Computability.VertexCover.Fourier.Decoder
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.finite.Comparison
+import Analysis.FourierLLogL.Finite.Comparison
 /-! # Entropy of mixtures -/
 open Function Set Filter
 open scoped BigOperators

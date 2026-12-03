@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.Supported
-import combinatorics.independent_sets.reduction.SliceDifferenceVariation
+import Combinatorics.IndependentSets.Expansion.Supported
+import Combinatorics.IndependentSets.Reduction.SliceDifferenceVariation
 
 namespace OAI
 

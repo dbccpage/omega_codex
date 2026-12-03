@@ -1,6 +1,6 @@
-import computability.border_vnp.CellAddressLength
-import computability.border_vnp.CellPrefixGenerator
-import computability.border_vnp.CellSparseTable
+import Computability.BorderVNP.CellAddressLength
+import Computability.BorderVNP.CellPrefixGenerator
+import Computability.BorderVNP.CellSparseTable
 
 /-! # Lexical indices of prefix counters and Boolean tests
 

@@ -1,4 +1,4 @@
-import analysis.separable_quotients.CoherentClosures
+import Analysis.SeparableQuotients.CoherentClosures
 
 namespace OAI
 

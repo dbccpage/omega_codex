@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.CubeSource
-import number_theory.dirichlet_l.descent.FirstWholeMarkedColumns
+import NumberTheory.DirichletL.Descent.CubeSource
+import NumberTheory.DirichletL.Descent.FirstWholeMarkedColumns
 
 namespace OAI
 

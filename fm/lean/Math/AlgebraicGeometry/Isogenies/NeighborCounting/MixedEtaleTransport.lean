@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.MixedKernels
+import AlgebraicGeometry.Isogenies.NeighborCounting.MixedKernels
 
 /-! # Mixed Etale Transport -/
 

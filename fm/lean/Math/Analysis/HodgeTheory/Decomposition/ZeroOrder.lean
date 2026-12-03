@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.RestrictedCoordinate
-import analysis.hodge_theory.decomposition.CoordinateLp
+import Analysis.HodgeTheory.Decomposition.RestrictedCoordinate
+import Analysis.HodgeTheory.Decomposition.CoordinateLp
 
 /-! # Zero Order -/
 

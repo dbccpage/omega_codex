@@ -1,7 +1,7 @@
-import analysis.hodge_theory.decomposition.CovariantAdjointPair
-import analysis.hodge_theory.decomposition.EuclideanBilinearMetric
-import analysis.hodge_theory.decomposition.FormalAdjointPairDerivative
-import analysis.hodge_theory.decomposition.ProjectiveConnectionSmooth
+import Analysis.HodgeTheory.Decomposition.CovariantAdjointPair
+import Analysis.HodgeTheory.Decomposition.EuclideanBilinearMetric
+import Analysis.HodgeTheory.Decomposition.FormalAdjointPairDerivative
+import Analysis.HodgeTheory.Decomposition.ProjectiveConnectionSmooth
 
 /-! # Projective Covariant Numerator -/
 

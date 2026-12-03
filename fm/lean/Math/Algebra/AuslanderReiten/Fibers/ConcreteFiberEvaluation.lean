@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.fibers.FiberEvaluationMap
-import algebra.auslander_reiten.evaluation.TensorTwistEvaluation
+import Algebra.AuslanderReiten.Fibers.FiberEvaluationMap
+import Algebra.AuslanderReiten.Evaluation.TensorTwistEvaluation
 
 namespace OAI
 

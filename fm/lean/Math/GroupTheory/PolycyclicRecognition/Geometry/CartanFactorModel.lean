@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanFactorization
-import group_theory.polycyclic_recognition.geometry.NilpotentLieModel
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorization
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentLieModel
 
 namespace OAI
 

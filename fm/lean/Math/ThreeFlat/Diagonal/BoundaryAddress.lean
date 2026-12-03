@@ -1,5 +1,5 @@
-import three_flat.diagonal.BoundaryWire
-import three_flat.ram.ContractionMemory
+import ThreeFlat.Diagonal.BoundaryWire
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # Arithmetic addresses of the shared block wires -/

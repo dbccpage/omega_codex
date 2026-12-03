@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.TensorFormDecomposition
-import mathematical_physics.continuum_coulomb.one_particle.OneElectronFormDecomposition
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.TensorFormDecomposition
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OneElectronFormDecomposition
 
 namespace OAI
 

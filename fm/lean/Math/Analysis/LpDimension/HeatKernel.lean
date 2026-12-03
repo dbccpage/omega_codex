@@ -1,4 +1,4 @@
-import analysis.lp_dimension.Entropy
+import Analysis.LpDimension.Entropy
 
 namespace OAI
 

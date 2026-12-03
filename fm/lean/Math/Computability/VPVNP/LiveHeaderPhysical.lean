@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveHeaderShapes
+import Computability.VPVNP.LiveHeaderShapes
 
 /-!
 # Typed cut fields at their physical processor sites

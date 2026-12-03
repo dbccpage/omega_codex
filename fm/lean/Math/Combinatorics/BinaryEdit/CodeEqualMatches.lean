@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.binary_edit.MatchingSublist
-import combinatorics.tree_edit.Alignments
+import Combinatorics.BinaryEdit.MatchingSublist
+import Combinatorics.TreeEdit.Alignments
 
 namespace OAI
 

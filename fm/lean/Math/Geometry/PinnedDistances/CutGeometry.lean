@@ -1,4 +1,4 @@
-import geometry.pinned_distances.TreeTransport
+import Geometry.PinnedDistances.TreeTransport
 
 namespace OAI
 

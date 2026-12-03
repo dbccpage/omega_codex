@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.RetractionSupport
-import algebraic_geometry.cycle_class.thom.immersion.LocalSupportCup
-import algebraic_geometry.hodge_conjecture.degree_two.NormalRetractionSplit
+import AlgebraicGeometry.CycleClass.Thom.RetractionSupport
+import AlgebraicGeometry.CycleClass.Thom.Immersion.LocalSupportCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalRetractionSplit
 
 /-! # Retraction -/
 

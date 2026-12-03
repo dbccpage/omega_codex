@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicLocalGaussianCoordinates
+import RepresentationTheory.Theta.Kernel.IntrinsicLocalGaussianCoordinates
 
 /-! # Intrinsic Local Position Blocks -/
 

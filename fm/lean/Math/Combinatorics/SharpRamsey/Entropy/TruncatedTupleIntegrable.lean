@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.ComponentLabelWitness
+import Combinatorics.SharpRamsey.Entropy.ComponentLabelWitness
 
 namespace OAI
 

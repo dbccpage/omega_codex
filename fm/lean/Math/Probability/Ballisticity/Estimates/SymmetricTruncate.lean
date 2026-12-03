@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.CommonWordIncrement
+import Probability.Ballisticity.Estimates.CommonWordIncrement
 
 namespace OAI
 

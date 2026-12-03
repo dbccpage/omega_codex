@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.Pullback
-import probability.free_ising.estimates.TwoSeparatorRegression
-import probability.free_ising.trees.RootRegression
+import Probability.FreeIsing.Conditioning.Pullback
+import Probability.FreeIsing.Estimates.TwoSeparatorRegression
+import Probability.FreeIsing.Trees.RootRegression
 
 namespace OAI
 

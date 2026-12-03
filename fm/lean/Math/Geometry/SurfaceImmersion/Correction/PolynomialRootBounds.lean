@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.WeightedInverseSqrt
-import geometry.surface_immersion.atlas.WeightedRealAlgebra
-import geometry.immersion.closed_surface.RootMean
+import Geometry.SurfaceImmersion.Atlas.WeightedInverseSqrt
+import Geometry.SurfaceImmersion.Atlas.WeightedRealAlgebra
+import Geometry.Immersion.ClosedSurface.RootMean
 
 namespace OAI
 

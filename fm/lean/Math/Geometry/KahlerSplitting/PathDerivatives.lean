@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.Removable
+import Geometry.KahlerSplitting.Removable
 
 namespace OAI
 

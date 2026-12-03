@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.FinSuccessorBasisLift
+import NumberTheory.ArithmeticGroups.Lattices.FinSuccessorBasisLift
 import Mathlib.LinearAlgebra.Basis.SMul
 
 /-! # Normalize Orthogonal Basis -/

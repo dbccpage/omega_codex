@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.GaussianVectorMoments
-import probability.sk_gap.localization.LocalWhitening
+import Probability.SKGap.Gaussian.GaussianVectorMoments
+import Probability.SKGap.Localization.LocalWhitening
 
 namespace OAI
 

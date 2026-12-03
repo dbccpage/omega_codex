@@ -1,7 +1,7 @@
-import hierarchy.DescentFiniteWordRead
-import hierarchy.DescentQuotientHistory
-import hierarchy.DescentNetworkSubstitution
-import hierarchy.DescentLocalAdapters
+import Hierarchy.DescentFiniteWordRead
+import Hierarchy.DescentQuotientHistory
+import Hierarchy.DescentNetworkSubstitution
+import Hierarchy.DescentLocalAdapters
 import Mathlib.Data.List.GetD
 
 namespace OAI

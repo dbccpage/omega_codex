@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateFeeBudget
-import hierarchy.DescentChronologicalPrivate
+import Hierarchy.DescentPrivateFeeBudget
+import Hierarchy.DescentChronologicalPrivate
 import Mathlib.Data.Nat.Log
 
 namespace OAI

@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.MixedAccuracyBudget
+import Combinatorics.Progressions.Dynamics.MixedAccuracyBudget
 
 namespace OAI
 

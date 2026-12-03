@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.arithmetic.LatticeCount
+import NumberTheory.DirichletL.Arithmetic.LatticeCount
 
 namespace OAI
 

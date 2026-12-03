@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.FourierNormalization
+import NumberTheory.PrimeGaps.FourierNormalization
 
 namespace OAI
 

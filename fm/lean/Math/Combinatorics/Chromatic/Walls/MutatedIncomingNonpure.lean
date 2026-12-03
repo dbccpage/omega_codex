@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.MutationIncomingProbes
+import Combinatorics.Chromatic.Walls.MutationIncomingProbes
 
 namespace OAI
 

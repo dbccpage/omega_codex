@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedMatchedTicketValues
-import hierarchy.DescentDatedTicketPreparationTotal
-import hierarchy.DescentDatedPriorHeaderHeld
+import Hierarchy.DescentDatedMatchedTicketValues
+import Hierarchy.DescentDatedTicketPreparationTotal
+import Hierarchy.DescentDatedPriorHeaderHeld
 
 namespace OAI
 /-! # The same original one-hop board supplies the matched fields and both narrow fields

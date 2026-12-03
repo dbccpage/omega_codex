@@ -1,7 +1,7 @@
-import category_theory.thomason.simplicial.KanFiberComponentTransport
-import category_theory.thomason.simplicial.RealizationTopology
-import category_theory.thomason.simplicial.SingularKanComplex
-import category_theory.thomason.simplicial.SkeletalWeakEquivalences
+import CategoryTheory.Thomason.Simplicial.KanFiberComponentTransport
+import CategoryTheory.Thomason.Simplicial.RealizationTopology
+import CategoryTheory.Thomason.Simplicial.SingularKanComplex
+import CategoryTheory.Thomason.Simplicial.SkeletalWeakEquivalences
 import Mathlib.AlgebraicTopology.SimplicialSet.FiniteProd
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.Pasting
 

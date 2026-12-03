@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.ConnectingResolutionCocycle
+import AlgebraicGeometry.DivisorClass.Chern.ConnectingResolutionCocycle
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExtClass
 
 /-! # Connecting Ext -/

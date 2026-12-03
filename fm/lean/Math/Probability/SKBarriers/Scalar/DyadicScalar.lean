@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarTimeChain
+import Probability.SKBarriers.Scalar.ScalarTimeChain
 
 namespace OAI
 

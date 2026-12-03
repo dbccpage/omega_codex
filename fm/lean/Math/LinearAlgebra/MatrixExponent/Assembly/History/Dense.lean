@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.assembly.Neighborhood
-import linear_algebra.matrix_exponent.diagram.Replacement
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
 import Mathlib.Data.Nat.Log
-import linear_algebra.matrix_exponent.transcript.match.Runs
+import LinearAlgebra.MatrixExponent.Transcript.Match.Runs
 
 /-!
 # Decoding the weight of a contracted station

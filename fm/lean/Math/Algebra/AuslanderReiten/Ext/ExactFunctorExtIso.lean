@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.ext.ExactFunctorExtNaturality
-import algebra.auslander_reiten.ext.ExtIsoFunctor
+import Algebra.AuslanderReiten.Ext.ExactFunctorExtNaturality
+import Algebra.AuslanderReiten.Ext.ExtIsoFunctor
 
 namespace OAI
 

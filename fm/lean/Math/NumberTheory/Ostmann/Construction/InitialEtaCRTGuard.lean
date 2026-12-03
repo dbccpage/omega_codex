@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialEtaCRTLeaf
+import NumberTheory.Ostmann.Construction.InitialEtaCRTLeaf
 
 namespace OAI
 

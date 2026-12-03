@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.ModelKoszulDualComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar_koszul.TopCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.ModelKoszulDualComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ScalarKoszul.TopCohomology
 
 /-! # Model Top Cohomology -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.RigidifiedUniqueness
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.SquareFrame
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.RigidifiedUniqueness
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.SquareFrame
 
 /-! # Normalized Global Frames -/
 

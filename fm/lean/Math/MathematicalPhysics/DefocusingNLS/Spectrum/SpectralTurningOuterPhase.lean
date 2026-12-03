@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningNearPhase
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningFarPhase
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningNearPhase
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningFarPhase
 
 namespace OAI
 

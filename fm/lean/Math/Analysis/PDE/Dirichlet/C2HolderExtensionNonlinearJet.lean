@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.C2HolderExtensionJets
-import analysis.pde.dirichlet.NonlinearParameterJetReindex
+import Analysis.Normed.Function.Holder.C2HolderExtensionJets
+import Analysis.PDE.Dirichlet.NonlinearParameterJetReindex
 
 noncomputable section
 open Set

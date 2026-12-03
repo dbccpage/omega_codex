@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFiniteRankCriterion
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFiniteRankCriterion
 import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 namespace OAI

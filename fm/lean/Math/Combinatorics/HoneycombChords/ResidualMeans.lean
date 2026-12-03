@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.TaylorInterpolation
+import Combinatorics.HoneycombChords.TaylorInterpolation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CovectorMetric
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalMetricCoefficient
-import algebraic_geometry.complex_multiplication.hodge_comparison.OneFormFrameChange
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CovectorMetric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalMetricCoefficient
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.OneFormFrameChange
 
 /-! # Metric Energy Invariant -/
 

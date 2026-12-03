@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.WordTransferCoefficient
-import number_theory.ostmann.arithmetic.GuardedHistoryPair
-import number_theory.ostmann.construction.DyadicGuardedGraph
+import NumberTheory.Ostmann.Construction.WordTransferCoefficient
+import NumberTheory.Ostmann.Arithmetic.GuardedHistoryPair
+import NumberTheory.Ostmann.Construction.DyadicGuardedGraph
 
 namespace OAI
 

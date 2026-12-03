@@ -1,7 +1,7 @@
 import Mathlib.Data.List.OfFn
 import Mathlib.Data.Nat.Basic
-import computability.perfect_completeness.machines.CircuitEncodingLemmas
-import computability.unique_games.machines.MachineUnaryAffineAt
+import Computability.PerfectCompleteness.Machines.CircuitEncodingLemmas
+import Computability.UniqueGames.Machines.MachineUnaryAffineAt
 
 namespace OAI
 

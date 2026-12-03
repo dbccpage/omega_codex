@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.NonvanishingFunctorComparison
+import RepresentationTheory.Theta.Geometric.NonvanishingFunctorComparison
 
 /-! # Nonvanishing Scalar Pullback -/
 

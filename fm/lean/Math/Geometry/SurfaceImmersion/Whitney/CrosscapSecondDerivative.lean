@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.StandardCrosscapDerivative
-import geometry.surface_immersion.correction.NormalizedJetCorrection
+import Geometry.SurfaceImmersion.Whitney.StandardCrosscapDerivative
+import Geometry.SurfaceImmersion.Correction.NormalizedJetCorrection
 
 namespace OAI
 

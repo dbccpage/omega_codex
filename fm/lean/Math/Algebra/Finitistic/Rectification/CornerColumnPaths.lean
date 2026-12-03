@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.CornerColumnComplex
+import Algebra.Finitistic.Rectification.CornerColumnComplex
 
 namespace OAI
 noncomputable section

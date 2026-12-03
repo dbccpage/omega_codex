@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.complex.LinearDolbeaultPullback
-import algebraic_geometry.divisor_class.chern.open.DolbeaultPrime
-import analysis.differential_forms.manifold.OpenPullback
+import AlgebraicGeometry.DivisorClass.Chern.Complex.LinearDolbeaultPullback
+import AlgebraicGeometry.DivisorClass.Chern.Open.DolbeaultPrime
+import Analysis.DifferentialForms.Manifold.OpenPullback
 
 /-! # Linear Open Pullback -/
 

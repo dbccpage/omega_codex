@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.ProjectionPositivity
+import Analysis.BoundedHochschild.ProjectionPositivity
 
 namespace OAI
 

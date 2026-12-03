@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatBridgePairingDerivative
-import geometry.rcd.heat.HeatGeneratorSecondDerivative
+import Geometry.RCD.Heat.HeatBridgePairingDerivative
+import Geometry.RCD.Heat.HeatGeneratorSecondDerivative
 
 namespace OAI
 

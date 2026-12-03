@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalOriginalRowExecution
-import computability.border_vnp.DiagonalDenseTerminal
+import Computability.BorderVNP.DiagonalOriginalRowExecution
+import Computability.BorderVNP.DiagonalDenseTerminal
 
 /-! # Physical sparse row arrays on the sorted site factory's exact histograms -/
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentOrdinaryRateData
-import hierarchy.DescentResetRateNumbers
-import hierarchy.DescentResetPublicDepth
-import hierarchy.DescentRoundQuota
-import hierarchy.DescentRotorTables
-import hierarchy.NonlinearExpanders
+import Hierarchy.DescentOrdinaryRateData
+import Hierarchy.DescentResetRateNumbers
+import Hierarchy.DescentResetPublicDepth
+import Hierarchy.DescentRoundQuota
+import Hierarchy.DescentRotorTables
+import Hierarchy.NonlinearExpanders
 
 namespace OAI
 /-! # A common physical rotor and its word size for an entire reset period -/

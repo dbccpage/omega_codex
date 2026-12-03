@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCandidateAfterOwned
-import computability.border_vnp.DiagonalRecoveredFrameCandidate
+import Computability.BorderVNP.DiagonalCandidateAfterOwned
+import Computability.BorderVNP.DiagonalRecoveredFrameCandidate
 
 /-! # The actual returned report certificate of the chosen source prefix -/
 

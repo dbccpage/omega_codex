@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.Total
-import number_theory.padic_hodge.geometric_comparison.finite.CechCoefficientTransformation
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.Total
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.Total
+import NumberTheory.PadicHodge.GeometricComparison.Finite.CechCoefficientTransformation
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.Total
 
 /-! # Complex Diagram Coordinates -/
 

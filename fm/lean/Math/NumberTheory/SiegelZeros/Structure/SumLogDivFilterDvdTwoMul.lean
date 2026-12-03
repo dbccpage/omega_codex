@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.characters.IntegerCharacter
-import number_theory.siegel_zeros.structure.SumLogPrimeFactors
+import NumberTheory.SiegelZeros.Characters.IntegerCharacter
+import NumberTheory.SiegelZeros.Structure.SumLogPrimeFactors
 
 namespace OAI
 

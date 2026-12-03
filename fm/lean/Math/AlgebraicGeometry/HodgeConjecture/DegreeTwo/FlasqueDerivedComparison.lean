@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.FlasqueResolutionComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FlasqueResolutionComparison
 import Mathlib.CategoryTheory.Abelian.RightDerived
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
 

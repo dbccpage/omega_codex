@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicCoefficientHodge
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicCoefficientRealization
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicCoefficientHodge
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicCoefficientRealization
 
 /-! # Intrinsic Coefficient Comparison -/
 

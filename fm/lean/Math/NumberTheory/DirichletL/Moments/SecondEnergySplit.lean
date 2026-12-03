@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondLiveBlock
-import number_theory.dirichlet_l.moments.SecondActivePhysicalDictionary
-import number_theory.dirichlet_l.moments.RestrictedEnergy
+import NumberTheory.DirichletL.Moments.SecondLiveBlock
+import NumberTheory.DirichletL.Moments.SecondActivePhysicalDictionary
+import NumberTheory.DirichletL.Moments.RestrictedEnergy
 
 namespace OAI
 

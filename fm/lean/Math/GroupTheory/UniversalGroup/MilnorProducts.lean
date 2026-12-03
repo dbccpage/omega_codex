@@ -1,4 +1,4 @@
-import group_theory.universal_group.CellularApproximation
+import GroupTheory.UniversalGroup.CellularApproximation
 
 namespace OAI
 

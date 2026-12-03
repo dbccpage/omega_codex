@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.NormalizedFrames
-import algebraic_geometry.hilbert_scheme.presentations.projective.OverlapRatioUnits
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.NormalizedFrames
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.OverlapRatioUnits
 
 /-! # Normalized Transitions -/
 

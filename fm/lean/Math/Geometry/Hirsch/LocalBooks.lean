@@ -1,4 +1,4 @@
-import geometry.hirsch.Relabel
+import Geometry.Hirsch.Relabel
 
 noncomputable section
 

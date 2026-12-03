@@ -1,5 +1,5 @@
-import analysis.laughlin.fock.FourLabels
-import analysis.laughlin.four_body.Quadruples
+import Analysis.Laughlin.Fock.FourLabels
+import Analysis.Laughlin.FourBody.Quadruples
 
 namespace OAI
 

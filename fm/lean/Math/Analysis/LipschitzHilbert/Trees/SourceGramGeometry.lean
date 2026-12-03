@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourcePlanarPlancherel
+import Analysis.LipschitzHilbert.Trees.SourcePlanarPlancherel
 
 namespace OAI
 

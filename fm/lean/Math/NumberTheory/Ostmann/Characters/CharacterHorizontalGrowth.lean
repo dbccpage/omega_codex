@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterLogDerivativeGrowth
-import number_theory.ostmann.characters.CharacterSeparatedHeights
+import NumberTheory.Ostmann.Characters.CharacterLogDerivativeGrowth
+import NumberTheory.Ostmann.Characters.CharacterSeparatedHeights
 
 namespace OAI
 

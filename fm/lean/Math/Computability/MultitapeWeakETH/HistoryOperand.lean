@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.HistoryIncidence
-import computability.multitape_weak_eth.HistoryPacket
+import Computability.MultitapeWeakETH.HistoryIncidence
+import Computability.MultitapeWeakETH.HistoryPacket
 
 /-! # Reading a selected child packet length directly from the execution log -/
 

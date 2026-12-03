@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryOrderedPins
+import Computability.BorderVNP.CellPacketGeometryOrderedPins
 
 /-! # Native execution with exact physical site-major record order -/
 

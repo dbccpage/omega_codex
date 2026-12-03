@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.MarkedFourier
+import NumberTheory.DirichletL.Descent.MarkedFourier
 
 namespace OAI
 

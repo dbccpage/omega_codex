@@ -1,5 +1,5 @@
-import analysis.finite_factor.sampling.TestedSecondMoment
-import analysis.finite_factor.orbit_sampling.Weights
+import Analysis.FiniteFactor.Sampling.TestedSecondMoment
+import Analysis.FiniteFactor.OrbitSampling.Weights
 
 namespace OAI
 

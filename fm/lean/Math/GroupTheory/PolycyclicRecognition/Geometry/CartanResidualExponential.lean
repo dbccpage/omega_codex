@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanResidualDerivation
-import group_theory.polycyclic_recognition.geometry.CartanResidualAction
-import group_theory.polycyclic_recognition.geometry.CartanRootWidths
+import GroupTheory.PolycyclicRecognition.Geometry.CartanResidualDerivation
+import GroupTheory.PolycyclicRecognition.Geometry.CartanResidualAction
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRootWidths
 
 namespace OAI
 

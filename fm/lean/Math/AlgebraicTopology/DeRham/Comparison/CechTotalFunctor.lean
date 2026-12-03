@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.CechDoubleComplexFunctor
-import algebraic_topology.de_rham.comparison.DoubleComplexSigns
+import AlgebraicTopology.DeRham.Comparison.CechDoubleComplexFunctor
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexSigns
 
 /-! # Cech Total Functor -/
 

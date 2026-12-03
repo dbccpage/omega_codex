@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.MultilinearSlicePolynomial
+import Combinatorics.Progressions.Polynomial.MultilinearSlicePolynomial
 
 namespace OAI
 

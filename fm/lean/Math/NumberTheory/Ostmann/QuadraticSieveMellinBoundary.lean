@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveMellinConvergence
+import NumberTheory.Ostmann.QuadraticSieveMellinConvergence
 
 namespace OAI
 

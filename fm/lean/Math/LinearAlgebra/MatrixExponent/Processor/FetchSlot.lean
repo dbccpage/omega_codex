@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.processor.PinIndexRead
-import linear_algebra.matrix_exponent.processor.Slots
-import linear_algebra.matrix_exponent.processor.vector.Cases
-import linear_algebra.matrix_exponent.processor.LocalBank
+import LinearAlgebra.MatrixExponent.Processor.PinIndexRead
+import LinearAlgebra.MatrixExponent.Processor.Slots
+import LinearAlgebra.MatrixExponent.Processor.Vector.Cases
+import LinearAlgebra.MatrixExponent.Processor.LocalBank
 
 /-! # Reading old physical bits at either endpoint -/
 

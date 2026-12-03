@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseOffsetTrial
-import combinatorics.contingency_tables.dense.DenseWordProgram
-import combinatorics.contingency_tables.machines.DependentWordProgram
+import Combinatorics.ContingencyTables.Dense.DenseOffsetTrial
+import Combinatorics.ContingencyTables.Dense.DenseWordProgram
+import Combinatorics.ContingencyTables.Machines.DependentWordProgram
 
 namespace OAI
 

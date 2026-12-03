@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Prod
-import combinatorics.progressions.polynomial.SlicedPolynomialPerturbation
+import Combinatorics.Progressions.Polynomial.SlicedPolynomialPerturbation
 
 namespace OAI
 

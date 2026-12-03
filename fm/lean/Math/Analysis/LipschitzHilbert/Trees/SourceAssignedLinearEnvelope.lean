@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceSupportedLinearEnvelope
-import analysis.lipschitz_hilbert.trees.SourceAssignedVertexPath
+import Analysis.LipschitzHilbert.Packets.SourceSupportedLinearEnvelope
+import Analysis.LipschitzHilbert.Trees.SourceAssignedVertexPath
 
 namespace OAI
 

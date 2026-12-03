@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.StagePacking
+import Combinatorics.ListHadwiger.StagePacking
 
 namespace OAI
 

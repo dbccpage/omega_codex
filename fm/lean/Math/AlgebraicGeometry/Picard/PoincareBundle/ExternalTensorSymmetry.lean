@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.ExchangedRestriction
-import algebraic_geometry.picard.poincare_bundle.FiberPullbackComposition
-import algebraic_geometry.abelian_scheme.isogeny_quotient.DiagonalLineSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.ExchangedRestriction
+import AlgebraicGeometry.Picard.PoincareBundle.FiberPullbackComposition
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.DiagonalLineSymmetry
 
 /-! # External Tensor Symmetry -/
 

@@ -1,6 +1,6 @@
-import computability.degree_rigidity.effective.CodingForcing
-import computability.degree_rigidity.computability.OracleEnumeration
-import computability.degree_rigidity.computability.Joins
+import Computability.DegreeRigidity.Effective.CodingForcing
+import Computability.DegreeRigidity.Computability.OracleEnumeration
+import Computability.DegreeRigidity.Computability.Joins
 
 namespace OAI
 

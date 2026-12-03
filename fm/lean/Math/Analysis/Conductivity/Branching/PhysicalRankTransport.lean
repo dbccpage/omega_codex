@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalJoin
-import analysis.conductivity.sobolev.FiniteEndPhysicalH1
-import analysis.conductivity.branching.PhysicalNullTransport
-import analysis.conductivity.geometry.PhysicalCollarRegularity
-import analysis.conductivity.geometry.RegularPatchCoordinates
-import analysis.conductivity.variational.FlatSpliceRegularity
+import Analysis.Conductivity.Branching.PhysicalJoin
+import Analysis.Conductivity.Sobolev.FiniteEndPhysicalH1
+import Analysis.Conductivity.Branching.PhysicalNullTransport
+import Analysis.Conductivity.Geometry.PhysicalCollarRegularity
+import Analysis.Conductivity.Geometry.RegularPatchCoordinates
+import Analysis.Conductivity.Variational.FlatSpliceRegularity
 
 namespace OAI
 

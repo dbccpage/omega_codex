@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.AmplitudeCount
-import analysis.fourier.wave_packets.SectorMultiplier
-import analysis.pde.concentration.SectorCutoffs
+import Analysis.Fourier.WavePackets.AmplitudeCount
+import Analysis.Fourier.WavePackets.SectorMultiplier
+import Analysis.PDE.Concentration.SectorCutoffs
 
 open OAI.Analysis.Fourier.Wave
 

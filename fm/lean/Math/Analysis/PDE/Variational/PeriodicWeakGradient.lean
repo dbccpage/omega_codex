@@ -1,4 +1,4 @@
-import analysis.pde.variational.PeriodicH1
+import Analysis.PDE.Variational.PeriodicH1
 
 open Set Filter _root_.MeasureTheory
 open scoped ContDiff InnerProductSpace

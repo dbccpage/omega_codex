@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.ConeRegularity
-import analysis.vlasov_maxwell.retarded.MagneticBoundaryJets
+import Analysis.VlasovMaxwell.Retarded.ConeRegularity
+import Analysis.VlasovMaxwell.Retarded.MagneticBoundaryJets
 
 namespace OAI
 

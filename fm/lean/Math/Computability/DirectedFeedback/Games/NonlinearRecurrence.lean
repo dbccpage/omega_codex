@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.probability.DescentProbability
+import Computability.DirectedFeedback.Probability.DescentProbability
 
 namespace OAI
 

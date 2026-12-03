@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.FiniteFreeLocalFrames
-import algebraic_geometry.abelian_moduli.reference_family.CoherentScalarAlgebraization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FiniteFreeLocalFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoherentScalarAlgebraization
 
 /-! # Unit Extension Coherence -/
 

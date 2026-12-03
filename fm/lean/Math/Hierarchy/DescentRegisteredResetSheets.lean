@@ -1,9 +1,9 @@
-import hierarchy.DescentRegisteredLocalSheets
-import hierarchy.DescentRegisteredRankedSheetCharge
-import hierarchy.DescentRegisteredControlSheet
-import hierarchy.DescentRegisteredSevenTariff
-import hierarchy.DescentRegisteredPacketSheets
-import hierarchy.DescentRegisteredResetSum
+import Hierarchy.DescentRegisteredLocalSheets
+import Hierarchy.DescentRegisteredRankedSheetCharge
+import Hierarchy.DescentRegisteredControlSheet
+import Hierarchy.DescentRegisteredSevenTariff
+import Hierarchy.DescentRegisteredPacketSheets
+import Hierarchy.DescentRegisteredResetSum
 
 namespace OAI
 /-! All six native costs of the reset candidate and operand sheets at the registered date. -/

@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AdmissibleBlowupGeometry
-import number_theory.pi_exponent.approximation.WeightedSliceDegree
-import number_theory.pi_exponent.geometry.ProjectiveCharts
+import NumberTheory.PiExponent.Ampleness.AdmissibleBlowupGeometry
+import NumberTheory.PiExponent.Approximation.WeightedSliceDegree
+import NumberTheory.PiExponent.Geometry.ProjectiveCharts
 
 namespace OAI
 

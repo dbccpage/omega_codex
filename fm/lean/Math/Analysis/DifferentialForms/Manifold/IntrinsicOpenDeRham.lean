@@ -1,6 +1,6 @@
-import analysis.differential_forms.manifold.IntrinsicOpenEquivalence
-import analysis.differential_forms.manifold.OpenDeRham
-import analysis.differential_forms.manifold.ManifoldDeRhamPullback
+import Analysis.DifferentialForms.Manifold.IntrinsicOpenEquivalence
+import Analysis.DifferentialForms.Manifold.OpenDeRham
+import Analysis.DifferentialForms.Manifold.ManifoldDeRhamPullback
 
 /-! # Intrinsic Open De Rham -/
 

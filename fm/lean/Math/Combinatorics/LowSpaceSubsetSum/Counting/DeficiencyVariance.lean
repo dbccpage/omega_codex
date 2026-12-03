@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.Deficiency
-import combinatorics.balanced_ryser.probability.FiniteUniformVariance
+import Combinatorics.LowSpaceSubsetSum.Counting.Deficiency
+import Combinatorics.BalancedRyser.Probability.FiniteUniformVariance
 
 namespace OAI
 

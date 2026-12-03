@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AffineOneSiteNormalizedLaw
-import combinatorics.progressions.probability.AnchoredOneSiteDensityComparison
+import Combinatorics.Progressions.Lattices.AffineOneSiteNormalizedLaw
+import Combinatorics.Progressions.Probability.AnchoredOneSiteDensityComparison
 
 namespace OAI
 

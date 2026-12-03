@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.FieldExtension
-import linear_algebra.spectral_books.SquareExponent
+import LinearAlgebra.MatrixExponent.FieldExtension
+import LinearAlgebra.SpectralBooks.SquareExponent
 
 /-! # Square tensor rank in the rational and division-free circuit models -/
 

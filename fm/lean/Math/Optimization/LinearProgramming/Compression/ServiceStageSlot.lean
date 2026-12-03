@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ServiceStageSlotBlock
-import optimization.linear_programming.compression.ServiceCanonicalWords
+import Optimization.LinearProgramming.Compression.ServiceStageSlotBlock
+import Optimization.LinearProgramming.Compression.ServiceCanonicalWords
 
 namespace OAI
 namespace Optimization

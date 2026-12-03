@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionDispatch
+import Computability.BorderVNP.TransmissionDispatch
 import Mathlib.Tactic.IntervalCases
 
 /-! # The transmission interval as a physical memory operation -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.IdempotentIdealLocalization
+import AlgebraicGeometry.CycleClass.Thom.IdempotentIdealLocalization
 import Mathlib.RingTheory.Unramified.Basic
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 

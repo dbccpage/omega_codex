@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.UniformSpreadSequences
+import Probability.Ballisticity.Estimates.UniformSpreadSequences
 
 namespace OAI
 

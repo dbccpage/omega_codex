@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledHomogeneousBaseChange
-import algebraic_geometry.formal_geometry.completion.FppfPairLift
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FppfSheafRestriction
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledHomogeneousBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.FppfPairLift
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FppfSheafRestriction
 
 /-! # Homogeneous Picard Descent -/
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.WeightedGraph
+import Analysis.LipschitzEquivalence.WeightedGraph
 
 namespace OAI
 

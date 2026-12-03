@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.TraceCohomologyVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.ScalingDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.LineCohomologyVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.PowerBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.TraceCohomologyVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.ScalingDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.LineCohomologyVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.PowerBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.Powers
 
 /-! # Expanding Line Bundle Cohomology -/
 

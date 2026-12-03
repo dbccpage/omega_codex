@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.RealClip
-import geometry.weak_hessian.local_bounds.BoundedMulLp
+import Geometry.WeakHessian.LocalBounds.RealClip
+import Geometry.WeakHessian.LocalBounds.BoundedMulLp
 
 namespace OAI
 

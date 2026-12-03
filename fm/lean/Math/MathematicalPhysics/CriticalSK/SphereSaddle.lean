@@ -1,5 +1,5 @@
-import mathematical_physics.critical_sk.GaussianMoments
-import mathematical_physics.critical_sk.SphereGeometry
+import MathematicalPhysics.CriticalSK.GaussianMoments
+import MathematicalPhysics.CriticalSK.SphereGeometry
 
 namespace OAI
 

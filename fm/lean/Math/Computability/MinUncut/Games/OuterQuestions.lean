@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.estimates.FaceUpdateSelf
-import computability.min_uncut.games.AffineLabels
-import computability.min_uncut.machines.OuterAlphabets
+import Computability.MinUncut.Estimates.FaceUpdateSelf
+import Computability.MinUncut.Games.AffineLabels
+import Computability.MinUncut.Machines.OuterAlphabets
 
 namespace OAI
 

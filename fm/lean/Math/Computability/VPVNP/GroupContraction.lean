@@ -1,5 +1,5 @@
-import computability.vpvnp.ChainAssignments
-import computability.vpvnp.RAMValidatorPaths
+import Computability.VPVNP.ChainAssignments
+import Computability.VPVNP.RAMValidatorPaths
 
 /-! # Replacing live groups by native RAM computations
 

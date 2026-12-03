@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.DescentSets
+import NumberTheory.ShortEgyptian.DescentSets
 
 namespace OAI
 

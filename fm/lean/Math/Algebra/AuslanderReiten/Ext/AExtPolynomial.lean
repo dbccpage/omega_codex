@@ -1,8 +1,8 @@
-import algebra.auslander_reiten.ext.ExtKunneth
-import algebra.auslander_reiten.ext.TTensorPolynomial
-import algebra.auslander_reiten.tensor.ExternalTensorScalarExt
-import algebra.auslander_reiten.algebras.TensorSimple
-import algebra.auslander_reiten.bar.ModuleBarTensorExt
+import Algebra.AuslanderReiten.Ext.ExtKunneth
+import Algebra.AuslanderReiten.Ext.TTensorPolynomial
+import Algebra.AuslanderReiten.Tensor.ExternalTensorScalarExt
+import Algebra.AuslanderReiten.Algebras.TensorSimple
+import Algebra.AuslanderReiten.Bar.ModuleBarTensorExt
 
 namespace OAI
 

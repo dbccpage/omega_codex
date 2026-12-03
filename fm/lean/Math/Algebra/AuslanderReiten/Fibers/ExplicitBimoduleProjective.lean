@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.fibers.ExplicitBimoduleFiber
+import Algebra.AuslanderReiten.Fibers.ExplicitBimoduleFiber
 
 namespace OAI
 

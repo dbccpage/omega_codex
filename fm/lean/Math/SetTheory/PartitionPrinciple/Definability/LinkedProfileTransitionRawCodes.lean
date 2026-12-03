@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundLinkedProfilePreservation
+import SetTheory.PartitionPrinciple.Geometry.GroundLinkedProfilePreservation
 
 namespace OAI
 

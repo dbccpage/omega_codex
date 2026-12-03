@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.LinearFormalComparison
+import RepresentationTheory.RestrictedTilting.LinearFormalComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.FlatSwitchSamples
-import group_theory.polycyclic_recognition.algebra.ParameterDensityMass
+import GroupTheory.PolycyclicRecognition.Analysis.FlatSwitchSamples
+import GroupTheory.PolycyclicRecognition.Algebra.ParameterDensityMass
 import Mathlib.Probability.ConditionalProbability
 
 namespace OAI

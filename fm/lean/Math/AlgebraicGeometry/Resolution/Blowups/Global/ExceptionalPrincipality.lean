@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.locally.PrincipalIdealSheaf
-import algebraic_geometry.resolution.blowups.global_controlled.Factorization
-import algebraic_geometry.resolution.blowups.affine.OpenBoundaryTransport
-import algebraic_geometry.resolution.blowups.global.GlobalUnitSequenceGeometry
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalIdealSheaf
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Factorization
+import AlgebraicGeometry.Resolution.Blowups.Affine.OpenBoundaryTransport
+import AlgebraicGeometry.Resolution.Blowups.Global.GlobalUnitSequenceGeometry
 
 /-! # Exceptional Principality -/
 

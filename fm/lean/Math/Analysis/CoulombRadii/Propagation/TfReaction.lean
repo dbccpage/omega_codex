@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.variational.CorrectionDensity
+import Analysis.CoulombRadii.Variational.CorrectionDensity
 
 namespace OAI
 

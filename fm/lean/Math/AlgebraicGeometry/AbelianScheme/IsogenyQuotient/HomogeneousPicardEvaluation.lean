@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormalizedRelativePicardInjection
-import algebraic_geometry.picard.homomorphisms.UnbundledHomogeneous
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormalizedRelativePicardInjection
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledHomogeneous
 
 /-! # Homogeneous Picard Evaluation -/
 

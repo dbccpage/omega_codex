@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySelectedResidualBudgetBasic
-import number_theory.ostmann.arithmetic.HistorySmoothWeightScaleNumerics
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedResidualBudgetBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightScaleNumerics
 
 namespace OAI
 

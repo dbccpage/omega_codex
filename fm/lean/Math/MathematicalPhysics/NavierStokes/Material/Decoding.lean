@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.material.MachineEncoding
-import mathematical_physics.navier_stokes.material.Selectors
+import MathematicalPhysics.NavierStokes.Material.MachineEncoding
+import MathematicalPhysics.NavierStokes.Material.Selectors
 
 namespace OAI
 

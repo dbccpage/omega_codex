@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombQuadrature
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombQuadrature
 
 namespace OAI
 

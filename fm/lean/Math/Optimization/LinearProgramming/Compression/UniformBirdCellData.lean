@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.Elimination
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.Compression.Elimination
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! The data and frame invariants for a dimension-independent Bird entry loop. -/
 

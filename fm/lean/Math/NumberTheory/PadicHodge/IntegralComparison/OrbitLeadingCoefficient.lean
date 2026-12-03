@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.EndomorphismOrbitPolynomial
+import AlgebraicGeometry.SheafCohomology.Projective.EndomorphismOrbitPolynomial
 
 /-! # Orbit Leading Coefficient -/
 

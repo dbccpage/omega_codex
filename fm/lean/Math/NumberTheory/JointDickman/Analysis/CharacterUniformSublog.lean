@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.CharacterLogarithmicBound
-import number_theory.joint_dickman.analysis.CharacterLogFrequency
+import NumberTheory.JointDickman.Analysis.CharacterLogarithmicBound
+import NumberTheory.JointDickman.Analysis.CharacterLogFrequency
 
 namespace OAI
 

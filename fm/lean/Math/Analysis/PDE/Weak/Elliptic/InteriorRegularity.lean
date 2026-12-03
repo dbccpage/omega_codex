@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.RegularSource
+import Analysis.PDE.Weak.Elliptic.RegularSource
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

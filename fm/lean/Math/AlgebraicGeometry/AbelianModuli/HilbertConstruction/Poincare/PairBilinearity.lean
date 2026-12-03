@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PointPairing
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.TranslationIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.MultiplicationIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PointPairing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.TranslationIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.MultiplicationIsomorphism
 
 /-! # Pair Bilinearity -/
 

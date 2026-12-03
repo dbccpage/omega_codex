@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CanonicalEmptyLayerGeometry
+import Combinatorics.Progressions.Estimates.CanonicalEmptyLayerGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SharedParameterArcJoin
+import Geometry.SurfaceImmersion.Whitney.SharedParameterArcJoin
 
 namespace OAI
 

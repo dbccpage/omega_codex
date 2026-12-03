@@ -1,7 +1,7 @@
-import geometry.rcd.metric.LocalSignedMeasureEquality
-import geometry.rcd.sobolev.MeasureLaplacianProduct
-import geometry.rcd.sobolev.CompactLipschitzTests
-import geometry.rcd.sobolev.SupportedEnergyLocality
+import Geometry.RCD.Metric.LocalSignedMeasureEquality
+import Geometry.RCD.Sobolev.MeasureLaplacianProduct
+import Geometry.RCD.Sobolev.CompactLipschitzTests
+import Geometry.RCD.Sobolev.SupportedEnergyLocality
 
 namespace OAI
 

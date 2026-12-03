@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sobolev.AxialPairRank
+import Analysis.Conductivity.Sobolev.AxialPairRank
 
 namespace OAI
 

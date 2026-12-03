@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.PairedFrequencyProjection
-import number_theory.ostmann.arithmetic.VariableModulusSupport
+import NumberTheory.Ostmann.Tree.PairedFrequencyProjection
+import NumberTheory.Ostmann.Arithmetic.VariableModulusSupport
 
 namespace OAI
 

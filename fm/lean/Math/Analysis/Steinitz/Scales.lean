@@ -1,4 +1,4 @@
-import analysis.steinitz.Filter
+import Analysis.Steinitz.Filter
 
 namespace OAI
 

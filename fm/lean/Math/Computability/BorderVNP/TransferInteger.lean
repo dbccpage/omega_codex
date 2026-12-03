@@ -1,5 +1,5 @@
-import computability.border_vnp.TransferIntegerUniform
-import computability.border_vnp.TransferIntegerCNF
+import Computability.BorderVNP.TransferIntegerUniform
+import Computability.BorderVNP.TransferIntegerCNF
 
 /-!
 # Characteristic-independent projection orders for the signed witness

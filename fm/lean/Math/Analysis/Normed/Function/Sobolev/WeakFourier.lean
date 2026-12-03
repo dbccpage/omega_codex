@@ -1,5 +1,5 @@
-import analysis.pde.weak.SobolevWeakComplexTest
-import analysis.normed.function.sobolev.FourierRegularity
+import Analysis.PDE.Weak.SobolevWeakComplexTest
+import Analysis.Normed.Function.Sobolev.FourierRegularity
 
 open OAI.Analysis.Fourier.Wave
 

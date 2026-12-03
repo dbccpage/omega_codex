@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorFunctor
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 
 /-! # Differential Kernels -/

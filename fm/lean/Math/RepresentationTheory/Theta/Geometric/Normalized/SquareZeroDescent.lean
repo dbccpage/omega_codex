@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.square_zero.FamilyIsoDescent
-import algebraic_geometry.pel_moduli.integral_model.NormalizedPicardDescent
-import algebraic_geometry.pel_moduli.integral_model.picard.ProductOpenCover
-import algebraic_geometry.foundations.scheme.AffineSchemeComplexPoints
+import RepresentationTheory.Theta.Geometric.SquareZero.FamilyIsoDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.NormalizedPicardDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.ProductOpenCover
+import AlgebraicGeometry.Foundations.Scheme.AffineSchemeComplexPoints
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! # Square Zero Descent -/

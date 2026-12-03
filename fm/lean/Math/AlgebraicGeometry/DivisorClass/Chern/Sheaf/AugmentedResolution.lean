@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.AugmentedResolutionComparison
-import algebraic_geometry.divisor_class.chern.sheaf.ResolutionQuotientBoundary
+import AlgebraicGeometry.DivisorClass.Chern.AugmentedResolutionComparison
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.ResolutionQuotientBoundary
 
 /-! # Augmented Resolution -/
 

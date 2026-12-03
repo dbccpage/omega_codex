@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.GlobalBaseChange
+import AlgebraicGeometry.SurfaceCones.GlobalBaseChange
 
 namespace OAI
 

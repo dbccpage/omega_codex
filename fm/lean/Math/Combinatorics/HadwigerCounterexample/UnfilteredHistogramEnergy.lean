@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.HistogramEnergyScales
+import Combinatorics.HadwigerCounterexample.HistogramEnergyScales
 
 namespace OAI
 

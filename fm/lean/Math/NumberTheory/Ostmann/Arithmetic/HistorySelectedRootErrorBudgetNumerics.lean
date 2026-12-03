@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantFrequencyCount
-import number_theory.ostmann.arithmetic.HistorySelectedResidualBudget
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantFrequencyCount
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedResidualBudget
 
 namespace OAI
 

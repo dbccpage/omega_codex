@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.MeanExclusionRadius
-import analysis.circle_domains.transfer.SelectedMixedModels
+import Analysis.CircleDomains.Selection.MeanExclusionRadius
+import Analysis.CircleDomains.Transfer.SelectedMixedModels
 
 namespace OAI
 

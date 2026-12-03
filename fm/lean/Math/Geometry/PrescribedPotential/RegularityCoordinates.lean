@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalMetricEntries
-import geometry.prescribed_potential.GlobalParametrixEquation
-import geometry.prescribed_potential.LocalizedDerivations
-import geometry.prescribed_potential.RegularityJets
+import Geometry.PrescribedPotential.GlobalMetricEntries
+import Geometry.PrescribedPotential.GlobalParametrixEquation
+import Geometry.PrescribedPotential.LocalizedDerivations
+import Geometry.PrescribedPotential.RegularityJets
 
 namespace OAI
 

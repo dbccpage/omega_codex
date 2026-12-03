@@ -1,9 +1,9 @@
-import hierarchy.DescentResetRosterFunctions
-import hierarchy.DescentClosedReset
-import hierarchy.DescentOccurrenceAllowance
-import hierarchy.DescentPackedFallbackWidthBits
-import hierarchy.DescentResetCableSlots
-import hierarchy.DescentStackScale
+import Hierarchy.DescentResetRosterFunctions
+import Hierarchy.DescentClosedReset
+import Hierarchy.DescentOccurrenceAllowance
+import Hierarchy.DescentPackedFallbackWidthBits
+import Hierarchy.DescentResetCableSlots
+import Hierarchy.DescentStackScale
 
 namespace OAI
 /-! # Local width of the fallback panel of a physically issued reset -/

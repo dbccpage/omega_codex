@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormSquareComposition
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LocalNormSections
-import algebraic_geometry.abelian_scheme.isogeny_quotient.OpenSectionGluing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormSquareComposition
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LocalNormSections
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.OpenSectionGluing
 
 /-! # Local Norm Refinement -/
 

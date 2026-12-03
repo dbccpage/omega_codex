@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedModes
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedModes
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 
 namespace OAI

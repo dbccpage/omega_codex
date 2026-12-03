@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.MetricDensity
-import geometry.taming_compatibility.differential_forms.Form
-import geometry.taming_compatibility.differential_forms.TopForms
+import Geometry.TamingCompatibility.DifferentialForms.MetricDensity
+import Geometry.TamingCompatibility.DifferentialForms.Form
+import Geometry.TamingCompatibility.DifferentialForms.TopForms
 
 namespace OAI
 

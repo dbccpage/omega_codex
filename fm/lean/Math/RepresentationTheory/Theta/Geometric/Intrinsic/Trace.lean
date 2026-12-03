@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.intrinsic.Action
-import representation_theory.theta.geometric.BranchTrace
-import representation_theory.theta.geometric.PELTrace
+import RepresentationTheory.Theta.Geometric.Intrinsic.Action
+import RepresentationTheory.Theta.Geometric.BranchTrace
+import RepresentationTheory.Theta.Geometric.PELTrace
 
 /-! # Trace -/
 

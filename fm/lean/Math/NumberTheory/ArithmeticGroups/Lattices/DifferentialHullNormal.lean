@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.DifferentialDerivationCore
-import number_theory.arithmetic_groups.lattices.PolynomialConjugation
-import number_theory.arithmetic_groups.lattices.DifferentialHullGroup
+import NumberTheory.ArithmeticGroups.Lattices.DifferentialDerivationCore
+import NumberTheory.ArithmeticGroups.Lattices.PolynomialConjugation
+import NumberTheory.ArithmeticGroups.Lattices.DifferentialHullGroup
 
 /-! # Differential Hull Normal -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbePaidPurchasedHoriz
-import hierarchy.ProtocolRAMStripBoughtHit
+import Hierarchy.ProbePaidPurchasedHoriz
+import Hierarchy.ProtocolRAMStripBoughtHit
 
 namespace OAI
 /-! # The original positive purchase ordinal and the serializer's measured endpoint -/

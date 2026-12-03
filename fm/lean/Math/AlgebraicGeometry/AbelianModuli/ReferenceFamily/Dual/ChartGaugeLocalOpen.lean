@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ChartGaugeLocalMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ChartGaugeLocalMaps
 
 /-! # Chart Gauge Local Open -/
 

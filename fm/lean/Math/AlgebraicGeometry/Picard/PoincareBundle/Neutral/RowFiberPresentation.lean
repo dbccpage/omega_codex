@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.neutral.RowContractionFormula
-import algebraic_geometry.picard.poincare_bundle.PresentedFramedProductNaturality
-import algebraic_geometry.picard.poincare_bundle.kernel.NeutralRowFrame
+import AlgebraicGeometry.Picard.PoincareBundle.Neutral.RowContractionFormula
+import AlgebraicGeometry.Picard.PoincareBundle.PresentedFramedProductNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.NeutralRowFrame
 
 /-! # Row Fiber Presentation -/
 

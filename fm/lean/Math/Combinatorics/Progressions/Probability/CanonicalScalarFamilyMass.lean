@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.ComparableScalarSelectedBudget
+import Combinatorics.Progressions.Dynamics.ComparableScalarSelectedBudget
 
 namespace OAI
 

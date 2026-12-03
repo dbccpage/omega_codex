@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.uniform.CoefficientCarrierProgram
-import algebraic_geometry.resolution.blowups.uniform.CoefficientPrefixLift
-import algebraic_geometry.resolution.blowups.InitialRetractedCoefficientCover
-import algebraic_geometry.resolution.blowups.global_boundary.CarrierDimensionClearance
+import AlgebraicGeometry.Resolution.Blowups.Uniform.CoefficientCarrierProgram
+import AlgebraicGeometry.Resolution.Blowups.Uniform.CoefficientPrefixLift
+import AlgebraicGeometry.Resolution.Blowups.InitialRetractedCoefficientCover
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.CarrierDimensionClearance
 
 /-! # Uniform Coefficient Carrier Programs -/
 

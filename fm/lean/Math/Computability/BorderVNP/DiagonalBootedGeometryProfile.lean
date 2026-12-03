@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalBootedGeometryReturn
-import computability.border_vnp.PackedHistoryGeometryBranch
+import Computability.BorderVNP.DiagonalBootedGeometryReturn
+import Computability.BorderVNP.PackedHistoryGeometryBranch
 
 /-! # The actual full geometry return for a fixed booted private pin -/
 

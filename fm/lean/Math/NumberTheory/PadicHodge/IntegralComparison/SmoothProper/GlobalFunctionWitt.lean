@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.GlobalFunctionAlgebra
-import number_theory.padic_hodge.period_invariants.FiniteEtaleWittLift
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.GlobalFunctionAlgebra
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteEtaleWittLift
 
 /-! # Global Function Witt -/
 

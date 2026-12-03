@@ -1,5 +1,5 @@
-import probability.cube_shuffle.ShapeSpectral
-import representation_theory.finite_unitary.Fourier
+import Probability.CubeShuffle.ShapeSpectral
+import RepresentationTheory.FiniteUnitary.Fourier
 
 namespace OAI
 

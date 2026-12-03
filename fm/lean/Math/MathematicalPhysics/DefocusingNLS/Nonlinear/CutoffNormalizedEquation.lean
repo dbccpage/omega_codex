@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffTransport
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffTransport
 
 namespace OAI
 

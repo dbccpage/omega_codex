@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.LipschitzMulDist
-import geometry.weak_hessian.local_bounds.Confinement
-import geometry.weak_hessian.heat_flow.HeatContraction
+import Geometry.WeakHessian.LocalBounds.LipschitzMulDist
+import Geometry.WeakHessian.LocalBounds.Confinement
+import Geometry.WeakHessian.HeatFlow.HeatContraction
 
 namespace OAI
 

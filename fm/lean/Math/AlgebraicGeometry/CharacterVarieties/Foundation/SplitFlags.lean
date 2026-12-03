@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.VertexFrames
+import AlgebraicGeometry.CharacterVarieties.Foundation.VertexFrames
 
 namespace OAI
 

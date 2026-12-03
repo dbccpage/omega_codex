@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SectionCounit
-import algebraic_geometry.abelian_moduli.hilbert_construction.AdjunctionSectionNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SectionCounit
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AdjunctionSectionNormalization
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-! # Geometric Sections -/

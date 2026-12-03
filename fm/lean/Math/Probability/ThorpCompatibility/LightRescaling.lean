@@ -1,6 +1,6 @@
 import Mathlib
-import probability.thorp_compatibility.FiniteLaw
-import probability.thorp_compatibility.ConditionalEntropy
+import Probability.ThorpCompatibility.FiniteLaw
+import Probability.ThorpCompatibility.ConditionalEntropy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.InternalHomRestriction
+import AlgebraicGeometry.Picard.Homomorphisms.InternalHomRestriction
 
 /-! # Line Bundle Dual -/
 

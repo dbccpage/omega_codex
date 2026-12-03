@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.curvature.Nonbranching
-import geometry.weak_hessian.calculus.RnDerivSmul
+import Geometry.WeakHessian.Curvature.Nonbranching
+import Geometry.WeakHessian.Calculus.RnDerivSmul
 
 namespace OAI
 

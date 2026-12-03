@@ -1,7 +1,7 @@
-import hierarchy.DescentPreparedFallbackWord
-import hierarchy.DescentIndexedRootState
-import hierarchy.DescentFundedJobCalendar
-import hierarchy.DescentNamedPrivatePageRooms
+import Hierarchy.DescentPreparedFallbackWord
+import Hierarchy.DescentIndexedRootState
+import Hierarchy.DescentFundedJobCalendar
+import Hierarchy.DescentNamedPrivatePageRooms
 
 namespace OAI
 /-! # Original gathered root words retain their addresses through receiver reindexing -/

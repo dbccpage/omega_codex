@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.FiniteAnnularCarleson
+import Analysis.RieszRectifiability.Packing.FiniteAnnularCarleson
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pure_infiniteness.AbelianRangeExtension
-import analysis.pure_infiniteness.CommutativeCoefficientAlgebra
-import analysis.pure_infiniteness.RelativeOneStep
+import Analysis.PureInfiniteness.AbelianRangeExtension
+import Analysis.PureInfiniteness.CommutativeCoefficientAlgebra
+import Analysis.PureInfiniteness.RelativeOneStep
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.ProjectedGraphRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.IsomorphicFactorizationRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.ProjectedGraphRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IsomorphicFactorizationRepresentation
 
 /-! # Locus Universal Morphism -/
 

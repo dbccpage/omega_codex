@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.FirstDeclaredCapacityLossBudget
-import number_theory.dirichlet_l.moments.SectorLocalization
+import NumberTheory.DirichletL.Energy.FirstDeclaredCapacityLossBudget
+import NumberTheory.DirichletL.Moments.SectorLocalization
 
 namespace OAI
 

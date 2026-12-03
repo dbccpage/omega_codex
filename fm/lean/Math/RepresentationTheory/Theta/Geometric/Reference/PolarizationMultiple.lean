@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.Datum
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Datum
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Polarization Multiple -/

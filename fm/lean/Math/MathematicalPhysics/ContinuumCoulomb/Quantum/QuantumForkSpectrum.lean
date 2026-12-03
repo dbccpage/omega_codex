@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkEffective
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingPhysical
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkEffective
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingPhysical
 
 namespace OAI
 

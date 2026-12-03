@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.Main
-import analysis.fourier.restriction.LocalSmoothing
-import measure_theory.kakeya.Hausdorff
+import Analysis.Fourier.LocalSmoothing.Main
+import Analysis.Fourier.Restriction.LocalSmoothing
+import MeasureTheory.Kakeya.Hausdorff
 
 /-! # Kakeya maximal estimates and full Hausdorff dimension -/
 

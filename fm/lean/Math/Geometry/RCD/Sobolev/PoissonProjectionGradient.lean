@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.PoissonCommonRegion
-import geometry.rcd.harmonic.ActualProjectionUnits
-import geometry.rcd.coordinates.AffineFitPerturbation
+import Geometry.RCD.Sobolev.PoissonCommonRegion
+import Geometry.RCD.Harmonic.ActualProjectionUnits
+import Geometry.RCD.Coordinates.AffineFitPerturbation
 
 namespace OAI
 

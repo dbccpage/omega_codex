@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.probability.MarkovLaw
+import Combinatorics.TriangleRemoval.Probability.MarkovLaw
 
 namespace OAI
 

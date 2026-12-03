@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.IntrinsicLocalPeriods
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicHolomorphicExponentialOn
-import algebraic_geometry.pel_moduli.cm_points.HolomorphicLocalPeriodFamily
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicLocalPeriods
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicHolomorphicExponentialOn
+import AlgebraicGeometry.PELModuli.CMPoints.HolomorphicLocalPeriodFamily
 
 /-! # Intrinsic Holomorphic Local Periods -/
 

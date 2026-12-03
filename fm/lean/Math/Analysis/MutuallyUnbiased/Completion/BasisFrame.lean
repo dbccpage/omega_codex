@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.bases.Basic
-import analysis.mutually_unbiased.completion.Frame
-import analysis.mutually_unbiased.completion.OrthogonalPinching
+import Analysis.MutuallyUnbiased.Bases.Basic
+import Analysis.MutuallyUnbiased.Completion.Frame
+import Analysis.MutuallyUnbiased.Completion.OrthogonalPinching
 
 namespace OAI
 

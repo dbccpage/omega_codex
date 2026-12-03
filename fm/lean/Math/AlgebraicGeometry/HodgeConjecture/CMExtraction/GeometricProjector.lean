@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.TateComparisonCompletion
-import algebraic_geometry.hodge_conjecture.cm_extraction.CommutingComparisonProjectors
-import number_theory.padic_hodge.IntrinsicModel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TateComparisonCompletion
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CommutingComparisonProjectors
+import NumberTheory.PadicHodge.IntrinsicModel
 
 /-! # Geometric Projector -/
 

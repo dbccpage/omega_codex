@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterBoolBatch
-import three_flat.diagonal.TracePairInputs
+import Hierarchy.TaggedShorterBoolBatch
+import ThreeFlat.Diagonal.TracePairInputs
 
 namespace OAI
 /-! # A shared linear-size transcript checking every bit of a CPU add or subtract result -/

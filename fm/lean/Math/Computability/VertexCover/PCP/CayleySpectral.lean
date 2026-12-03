@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.fourier.Walsh
-import computability.vertex_cover.pcp.SpectralReturn
+import Computability.VertexCover.Fourier.Walsh
+import Computability.VertexCover.PCP.SpectralReturn
 
 namespace OAI
 

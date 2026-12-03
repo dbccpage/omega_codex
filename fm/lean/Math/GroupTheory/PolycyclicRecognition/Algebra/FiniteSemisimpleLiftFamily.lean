@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CommonCentralizerSurjection
-import group_theory.polycyclic_recognition.geometry.InnerCorrectedJordanFactor
+import GroupTheory.PolycyclicRecognition.Algebra.CommonCentralizerSurjection
+import GroupTheory.PolycyclicRecognition.Geometry.InnerCorrectedJordanFactor
 
 namespace OAI
 

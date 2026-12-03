@@ -1,4 +1,4 @@
-import hierarchy.DescentSixPartyProfiles
+import Hierarchy.DescentSixPartyProfiles
 
 namespace OAI
 /-! # Powering a six-party wire replacement with a fixed summand set

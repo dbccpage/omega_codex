@@ -1,8 +1,8 @@
-import topology.coarse_assembly.MultiplierBoundaryClass
-import topology.coarse_assembly.CayleyNonunitalNaturality
-import topology.coarse_assembly.RelativeNaturality
-import topology.coarse_assembly.IsometricExtension
-import topology.coarse_assembly.RoeTransfer
+import Topology.CoarseAssembly.MultiplierBoundaryClass
+import Topology.CoarseAssembly.CayleyNonunitalNaturality
+import Topology.CoarseAssembly.RelativeNaturality
+import Topology.CoarseAssembly.IsometricExtension
+import Topology.CoarseAssembly.RoeTransfer
 
 namespace OAI
 

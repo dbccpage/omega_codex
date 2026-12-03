@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.FiniteTargetFieldDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.ReverseFiniteHomomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.FiniteTargetFieldDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.ReverseFiniteHomomorphism
 
 /-! # Polarized Dual Field Detection -/
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.ProfilePublicSemantics
-import combinatorics.contingency_tables.machines.FiniteWordOutput
-import combinatorics.contingency_tables.sampling.GreedyPublicMachine
+import Combinatorics.ContingencyTables.Sampling.ProfilePublicSemantics
+import Combinatorics.ContingencyTables.Machines.FiniteWordOutput
+import Combinatorics.ContingencyTables.Sampling.GreedyPublicMachine
 
 namespace OAI
 

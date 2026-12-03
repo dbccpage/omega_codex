@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.Residue
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicSectionNormalPair
-import algebraic_geometry.hodge_conjecture.degree_two.DivisorSmooth
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.Residue
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicSectionNormalPair
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.DivisorSmooth
 
 /-! # Divisor Model -/
 

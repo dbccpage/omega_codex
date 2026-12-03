@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.IncomingGlobal
-import number_theory.padic_hodge.integral_comparison.PropertySections
+import NumberTheory.PadicHodge.GeometricComparison.IncomingGlobal
+import NumberTheory.PadicHodge.IntegralComparison.PropertySections
 
 /-! # Global Section Top -/
 

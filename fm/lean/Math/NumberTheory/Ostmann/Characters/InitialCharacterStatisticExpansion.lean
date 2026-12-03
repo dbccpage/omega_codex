@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterRepeatedTuplesPoisson
-import number_theory.ostmann.characters.CharacterRepeatedTuplesSeries
-import number_theory.ostmann.characters.InitialCharacterStatisticDouble
+import NumberTheory.Ostmann.Characters.CharacterRepeatedTuplesPoisson
+import NumberTheory.Ostmann.Characters.CharacterRepeatedTuplesSeries
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticDouble
 
 namespace OAI
 

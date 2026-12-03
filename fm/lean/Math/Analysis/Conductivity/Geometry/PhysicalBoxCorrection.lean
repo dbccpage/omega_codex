@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.geometry.CoordinateWeakCorrection
-import analysis.conductivity.sources.LocalPiola
+import Analysis.Conductivity.Geometry.CoordinateWeakCorrection
+import Analysis.Conductivity.Sources.LocalPiola
 
 namespace OAI
 

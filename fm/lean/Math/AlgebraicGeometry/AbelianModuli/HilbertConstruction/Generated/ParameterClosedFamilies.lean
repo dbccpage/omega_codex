@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.IdealFamilies
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.PullbackAffineCharts
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.Pullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.IdealFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.PullbackAffineCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.Pullbacks
 
 /-! # Parameter Closed Families -/
 

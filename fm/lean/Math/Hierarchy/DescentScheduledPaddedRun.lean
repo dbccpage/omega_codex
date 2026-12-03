@@ -1,5 +1,5 @@
-import hierarchy.DescentScheduledPaddedDate
-import hierarchy.DescentScheduledResetFromPorts
+import Hierarchy.DescentScheduledPaddedDate
+import Hierarchy.DescentScheduledResetFromPorts
 
 namespace OAI
 /-! The actual old archive and its measured height suffice on every previous date. -/

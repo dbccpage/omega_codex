@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.SourceGuardedHardCount
+import NumberTheory.Jacobsthal.Estimates.SourceGuardedHardCount
 
 namespace OAI
 

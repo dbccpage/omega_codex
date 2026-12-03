@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.PairExpCoordinates
-import geometry.weak_mtw.coordinates.ChartGlobalVariation
+import Geometry.WeakMTW.Coordinates.PairExpCoordinates
+import Geometry.WeakMTW.Coordinates.ChartGlobalVariation
 
 namespace OAI
 

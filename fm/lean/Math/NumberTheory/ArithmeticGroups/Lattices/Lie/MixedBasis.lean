@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.MatrixSubmoduleAlgebraEquiv
-import number_theory.arithmetic_groups.lattices.archimedean.LieMem
+import NumberTheory.ArithmeticGroups.Lattices.MatrixSubmoduleAlgebraEquiv
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.LieMem
 
 /-! # Mixed Basis -/
 

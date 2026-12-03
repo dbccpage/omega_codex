@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.cech.FlasqueProducts
-import algebraic_geometry.sheaf_cohomology.cech.Resolution
+import AlgebraicGeometry.SheafCohomology.Cech.FlasqueProducts
+import AlgebraicGeometry.SheafCohomology.Cech.Resolution
 
 /-! # Flasque Resolution -/
 

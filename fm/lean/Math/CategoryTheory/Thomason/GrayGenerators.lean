@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.SquareClassification
+import CategoryTheory.Thomason.SquareClassification
 
 namespace OAI
 

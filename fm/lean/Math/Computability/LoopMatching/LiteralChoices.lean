@@ -1,4 +1,4 @@
-import computability.loop_matching.Model
+import Computability.LoopMatching.Model
 import Mathlib.Data.Fintype.BigOperators
 
 namespace OAI

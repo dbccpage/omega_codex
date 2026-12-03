@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOrdinaryBirthArea
-import hierarchy.DescentPrivateWholeDonorEnd
+import Hierarchy.DescentDatedOrdinaryBirthArea
+import Hierarchy.DescentPrivateWholeDonorEnd
 
 namespace OAI
 /-! # The complete ordinary date from the physical chooser to the private fee meter -/

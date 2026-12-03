@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.ScalarLineVariation
-import analysis.lipschitz_hilbert.fourier.BandOrthogonality
-import analysis.lipschitz_hilbert.fourier.ShiftedLineAverage
+import Analysis.LipschitzHilbert.Fourier.ScalarLineVariation
+import Analysis.LipschitzHilbert.Fourier.BandOrthogonality
+import Analysis.LipschitzHilbert.Fourier.ShiftedLineAverage
 
 namespace OAI
 

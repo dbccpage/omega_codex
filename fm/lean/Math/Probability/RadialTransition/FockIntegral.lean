@@ -1,4 +1,4 @@
-import probability.radial_transition.PerturbationMoments
+import Probability.RadialTransition.PerturbationMoments
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenNativePort
-import computability.border_vnp.PackedFrozenNativeFrames
-import computability.border_vnp.PackedFrozenSeedFormatSize
+import Computability.BorderVNP.PackedFrozenNativePort
+import Computability.BorderVNP.PackedFrozenNativeFrames
+import Computability.BorderVNP.PackedFrozenSeedFormatSize
 
 /-! # The measured chronological history of one physical seed plan -/
 

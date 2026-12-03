@@ -1,4 +1,4 @@
-import hierarchy.DescentContactSenderRead
+import Hierarchy.DescentContactSenderRead
 
 namespace OAI
 /-! # Uniform scalar work, clock and native code bounds for sender publication -/

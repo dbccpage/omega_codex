@@ -1,4 +1,4 @@
-import computability.rational_hitting.BlockDivision
+import Computability.RationalHitting.BlockDivision
 
 namespace OAI
 

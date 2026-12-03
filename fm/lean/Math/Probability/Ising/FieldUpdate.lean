@@ -1,5 +1,5 @@
-import probability.ising.GibbsMeasure
-import probability.ising.Interpolation
+import Probability.Ising.GibbsMeasure
+import Probability.Ising.Interpolation
 
 namespace OAI
 

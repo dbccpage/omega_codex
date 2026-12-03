@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.DualMaps
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.DualPoincare
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.DualMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.DualPoincare
 
 /-! # Universal Function Dual Iso -/
 

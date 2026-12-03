@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.algebraic.CechHypercohomology
-import algebraic_geometry.comparison.betti.algebraic.CechSectionsTotal
-import algebraic_geometry.comparison.betti.finite.AffineCover
+import AlgebraicGeometry.Comparison.Betti.Algebraic.CechHypercohomology
+import AlgebraicGeometry.Comparison.Betti.Algebraic.CechSectionsTotal
+import AlgebraicGeometry.Comparison.Betti.Finite.AffineCover
 
 /-! # Cech Sections Hypercohomology -/
 

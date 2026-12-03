@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.graphs.GraphWordCodec
-import computability.min_uncut.estimates.FiberPrefix
+import Computability.MinUncut.Graphs.GraphWordCodec
+import Computability.MinUncut.Estimates.FiberPrefix
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.TranslatedLineIsoPullback
-import representation_theory.theta.geometric.normalized.PullbackComposition
+import RepresentationTheory.Theta.Geometric.TranslatedLineIsoPullback
+import RepresentationTheory.Theta.Geometric.Normalized.PullbackComposition
 
 /-! # Translated Line Iso Composition -/
 

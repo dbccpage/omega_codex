@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.packets.PhysicalRetainedMean
+import Analysis.CoulombRadii.Packets.PhysicalRetainedMean
 
 namespace OAI
 

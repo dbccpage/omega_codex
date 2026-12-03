@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.TensorCoding
+import Computability.MultitapeWeakETH.TensorCoding
 
 /-! # Finite restriction from repeated pinned outputs to independent equality wires -/
 

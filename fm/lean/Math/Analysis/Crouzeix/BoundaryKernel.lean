@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.crouzeix.CircleCoordinate
-import analysis.crouzeix.ExteriorKernel
+import Analysis.Crouzeix.CircleCoordinate
+import Analysis.Crouzeix.ExteriorKernel
 
 namespace OAI
 

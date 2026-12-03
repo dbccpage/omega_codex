@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedNativeTicketWork
-import hierarchy.DescentDatedSortedOperandCharge
-import hierarchy.DescentDatedReadPipelineFee
-import hierarchy.DescentFundedResolverCharge
-import hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentDatedNativeTicketWork
+import Hierarchy.DescentDatedSortedOperandCharge
+import Hierarchy.DescentDatedReadPipelineFee
+import Hierarchy.DescentFundedResolverCharge
+import Hierarchy.DescentOrdinaryDatedEntry
 
 namespace OAI
 /-! # The native resolver prices the eight genuine final ticket expressions -/

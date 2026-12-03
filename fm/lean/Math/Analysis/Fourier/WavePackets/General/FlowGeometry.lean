@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.general.family.Solution
-import analysis.fourier.wave_packets.FlowInverse
-import analysis.pde.dirichlet.rough.parameter.Pushback
+import Analysis.Fourier.WavePackets.General.Family.Solution
+import Analysis.Fourier.WavePackets.FlowInverse
+import Analysis.PDE.Dirichlet.Rough.Parameter.Pushback
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

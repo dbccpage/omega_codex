@@ -1,5 +1,5 @@
-import number_theory.ostmann.dirichlet.ContourZeroCount
-import number_theory.ostmann.dirichlet.WideLocalEstimates
+import NumberTheory.Ostmann.Dirichlet.ContourZeroCount
+import NumberTheory.Ostmann.Dirichlet.WideLocalEstimates
 
 namespace OAI
 

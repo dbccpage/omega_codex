@@ -1,9 +1,9 @@
 import Mathlib
-import probability.perceptron.variational.LabelProfileReferenceFull
-import probability.perceptron.cavity.BulkMarkedMoments
-import probability.perceptron.interpolation.RestorationReplicaBlocks
-import probability.perceptron.variational.LabelRestorationMoments2
-import probability.perceptron.variational.LabelRestoredValue
+import Probability.Perceptron.Variational.LabelProfileReferenceFull
+import Probability.Perceptron.Cavity.BulkMarkedMoments
+import Probability.Perceptron.Interpolation.RestorationReplicaBlocks
+import Probability.Perceptron.Variational.LabelRestorationMoments2
+import Probability.Perceptron.Variational.LabelRestoredValue
 
 namespace OAI
 

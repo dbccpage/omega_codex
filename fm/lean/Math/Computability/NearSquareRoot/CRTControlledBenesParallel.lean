@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledBenesRun
-import computability.near_square_root.CRTControlledDispatch
+import Computability.NearSquareRoot.CRTControlledBenesRun
+import Computability.NearSquareRoot.CRTControlledDispatch
 
 /-! # Simultaneous execution of the compiled switches
 

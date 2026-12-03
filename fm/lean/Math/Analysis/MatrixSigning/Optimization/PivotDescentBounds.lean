@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.optimization.PivotDescentMachine
-import analysis.matrix_signing.machines.TerminalInputBounds
-import analysis.matrix_signing.complexity.SchurPolynomialBound
+import Analysis.MatrixSigning.Optimization.PivotDescentMachine
+import Analysis.MatrixSigning.Machines.TerminalInputBounds
+import Analysis.MatrixSigning.Complexity.SchurPolynomialBound
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.TestPolarizationGraphRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.CanonicalDualGroup
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.CanonicalDualPoincare
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.PolarizationEnhancement
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.DualTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.TestPolarizationGraphRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.CanonicalDualGroup
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.CanonicalDualPoincare
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.PolarizationEnhancement
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.DualTransport
 
 /-! # Graph Power Enhancement Uniqueness -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.RelativeForms
-import algebraic_geometry.crystalline.cohomology.koszul.AugmentationFormula
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.RelativeForms
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.AugmentationFormula
 
 /-! # Relative Augmentation -/
 

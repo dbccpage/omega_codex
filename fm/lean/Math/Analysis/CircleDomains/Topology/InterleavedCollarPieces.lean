@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.CollarConcatenationCost
+import Analysis.CircleDomains.Modulus.CollarConcatenationCost
 
 namespace OAI
 

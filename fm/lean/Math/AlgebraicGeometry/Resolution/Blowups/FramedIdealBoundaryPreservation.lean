@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.finite.BoundaryBlowupEveryPoint
+import AlgebraicGeometry.Resolution.Blowups.Finite.BoundaryBlowupEveryPoint
 
 /-! # Framed Ideal Boundary Preservation -/
 

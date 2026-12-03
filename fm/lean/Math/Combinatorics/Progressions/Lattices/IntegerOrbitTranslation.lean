@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ProjectedNativeCoefficient
+import Combinatorics.Progressions.Estimates.ProjectedNativeCoefficient
 
 namespace OAI
 

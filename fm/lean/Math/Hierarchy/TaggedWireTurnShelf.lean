@@ -1,6 +1,6 @@
-import hierarchy.TaggedBinaryBarrelTurns
-import hierarchy.TaggedWideHost
-import three_flat.routing.CompareWord
+import Hierarchy.TaggedBinaryBarrelTurns
+import Hierarchy.TaggedWideHost
+import ThreeFlat.Routing.CompareWord
 
 namespace OAI
 /-! # Fixed per-site router for the five ordinary native turn columns -/

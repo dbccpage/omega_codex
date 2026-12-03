@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledRepair
-import computability.integer_multiplication.code.Pace
+import Computability.NearSquareRoot.CRTControlledRepair
+import Computability.IntegerMultiplication.Code.Pace
 
 /-! # Packed XOR of a computed Boolean control vector
 

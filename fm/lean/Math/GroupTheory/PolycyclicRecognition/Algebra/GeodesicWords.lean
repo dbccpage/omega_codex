@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CocycleGrowth
+import GroupTheory.PolycyclicRecognition.Algebra.CocycleGrowth
 import Mathlib.Algebra.Order.Floor.Semiring
 
 namespace OAI

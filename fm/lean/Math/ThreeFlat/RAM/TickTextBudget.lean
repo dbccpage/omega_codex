@@ -1,4 +1,4 @@
-import three_flat.ram.TickMachine
+import ThreeFlat.RAM.TickMachine
 
 namespace OAI
 /-! # Fixed text sizes for every physical phase of an age-dependent tick -/

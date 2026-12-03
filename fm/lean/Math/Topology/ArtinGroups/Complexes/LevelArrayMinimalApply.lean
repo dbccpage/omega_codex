@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.LevelArrayComplexMinimal
-import topology.artin_groups.quivers.ClosedNeighborhood
+import Topology.ArtinGroups.Complexes.LevelArrayComplexMinimal
+import Topology.ArtinGroups.Quivers.ClosedNeighborhood
 
 namespace OAI
 

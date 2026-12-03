@@ -1,4 +1,4 @@
-import computability.wl_identification.Model
+import Computability.WLIdentification.Model
 
 namespace OAI
 

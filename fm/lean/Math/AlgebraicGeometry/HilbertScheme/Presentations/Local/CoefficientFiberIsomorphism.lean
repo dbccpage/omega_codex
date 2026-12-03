@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ScalarTowerFiberIsomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.ScalarTowerFiberIsomorphism
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 import Mathlib.RingTheory.Noetherian.Basic

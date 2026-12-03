@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.MinimizingChartParameters
+import Analysis.BiholderTransport.Geodesics.MinimizingChartParameters
 
 namespace OAI
 

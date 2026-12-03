@@ -1,6 +1,6 @@
-import number_theory.ostmann.QuadraticSieveGauss
-import number_theory.ostmann.QuadraticSieveGaussBridge
-import number_theory.ostmann.QuadraticSieveGaussEvaluationNormalization
+import NumberTheory.Ostmann.QuadraticSieveGauss
+import NumberTheory.Ostmann.QuadraticSieveGaussBridge
+import NumberTheory.Ostmann.QuadraticSieveGaussEvaluationNormalization
 
 namespace OAI
 

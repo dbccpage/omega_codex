@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projection.PointIdeal
-import algebraic_geometry.intersection_theory.projection_formula.projective.ConePreimage
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.PointIdeal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ConePreimage
 
 /-! # Generic -/
 

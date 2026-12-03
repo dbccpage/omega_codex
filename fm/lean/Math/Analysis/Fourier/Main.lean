@@ -1,10 +1,10 @@
-import analysis.fourier.local_smoothing.Main
-import analysis.pde.wave_equation.Main
-import analysis.fourier.bochner_riesz.Main
-import analysis.fourier.restriction.Main
-import analysis.fourier.cone.Main
-import measure_theory.kakeya.Main
-import analysis.fourier.square_function.Main
+import Analysis.Fourier.LocalSmoothing.Main
+import Analysis.PDE.WaveEquation.Main
+import Analysis.Fourier.BochnerRiesz.Main
+import Analysis.Fourier.Restriction.Main
+import Analysis.Fourier.Cone.Main
+import MeasureTheory.Kakeya.Main
+import Analysis.Fourier.SquareFunction.Main
 
 namespace OAI.Analysis.Fourier
 

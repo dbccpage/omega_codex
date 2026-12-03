@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.RetainedWitnessProbability
+import NumberTheory.TwoPoint.Walks.RetainedWitnessProbability
 
 namespace OAI
 

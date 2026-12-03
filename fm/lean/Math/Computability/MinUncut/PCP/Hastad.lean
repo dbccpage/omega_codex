@@ -1,9 +1,9 @@
 import Mathlib
-import computability.min_uncut.pcp.TableIteration
-import computability.min_uncut.pcp.RoundComputation
-import computability.min_uncut.games.IncidenceProbability
-import computability.min_uncut.machines.MachineLazyTableRuntime
-import computability.min_uncut.machines.MachineTableIteration
+import Computability.MinUncut.PCP.TableIteration
+import Computability.MinUncut.PCP.RoundComputation
+import Computability.MinUncut.Games.IncidenceProbability
+import Computability.MinUncut.Machines.MachineLazyTableRuntime
+import Computability.MinUncut.Machines.MachineTableIteration
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.Bound
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.Localization
-import algebraic_geometry.divisor_class.chern.VectorSobolevMembership
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.Bound
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.Localization
+import AlgebraicGeometry.DivisorClass.Chern.VectorSobolevMembership
 
 /-! # Frame Localization -/
 

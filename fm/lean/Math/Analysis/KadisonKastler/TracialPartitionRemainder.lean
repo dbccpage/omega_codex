@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteTraceMatrix
+import Analysis.KadisonKastler.FiniteTraceMatrix
 
 namespace OAI
 

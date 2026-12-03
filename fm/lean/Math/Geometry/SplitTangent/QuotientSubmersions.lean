@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.split_tangent.ActualQuotientCharts
-import geometry.split_tangent.BasicSubmersionTransport
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.SwappedProductChart
-import geometry.split_tangent.ChartSubmersion
-import geometry.split_tangent.BasicDerivativeKernel
+import Geometry.SplitTangent.ActualQuotientCharts
+import Geometry.SplitTangent.BasicSubmersionTransport
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.SwappedProductChart
+import Geometry.SplitTangent.ChartSubmersion
+import Geometry.SplitTangent.BasicDerivativeKernel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech.TotalRestrictionAugmentation
-import number_theory.padic_hodge.geometric_comparison.semilattice.ChartTotal
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TotalRestrictionAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.ChartTotal
 
 /-! # Total Restriction Chart Factorization -/
 

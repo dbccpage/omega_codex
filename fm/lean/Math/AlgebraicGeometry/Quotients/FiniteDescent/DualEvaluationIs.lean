@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.DualEvaluationEq
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.LineBundles
+import AlgebraicGeometry.Quotients.FiniteDescent.DualEvaluationEq
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.LineBundles
 
 /-! # Dual Evaluation Is -/
 

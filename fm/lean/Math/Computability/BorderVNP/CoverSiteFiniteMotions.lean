@@ -1,7 +1,7 @@
-import computability.border_vnp.CoverSiteRoundingLaw
-import computability.border_vnp.CoverRelativeChart
-import computability.border_vnp.CoverFiniteMotions
-import computability.border_vnp.CoverLorentzMotion
+import Computability.BorderVNP.CoverSiteRoundingLaw
+import Computability.BorderVNP.CoverRelativeChart
+import Computability.BorderVNP.CoverFiniteMotions
+import Computability.BorderVNP.CoverLorentzMotion
 
 /-!
 # Finite rational motions for the last rounding of an epoch

@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.AdjacentDuplicates
+import LinearAlgebra.MatrixExponent.AdjacentDuplicates
 import Mathlib.Data.Prod.Lex
-import linear_algebra.matrix_exponent.BitonicMerge
-import linear_algebra.matrix_exponent.diagram.Permute
-import linear_algebra.matrix_exponent.diagram.Wide
+import LinearAlgebra.MatrixExponent.BitonicMerge
+import LinearAlgebra.MatrixExponent.Diagram.Permute
+import LinearAlgebra.MatrixExponent.Diagram.Wide
 import Mathlib.Data.Fin.Tuple.Sort
 import Mathlib.Logic.Equiv.Fin.Basic
-import linear_algebra.matrix_exponent.diagram.Substitute
-import linear_algebra.matrix_exponent.tagged.Tags
-import linear_algebra.matrix_exponent.CompareExchange
+import LinearAlgebra.MatrixExponent.Diagram.Substitute
+import LinearAlgebra.MatrixExponent.Tagged.Tags
+import LinearAlgebra.MatrixExponent.CompareExchange
 
 section
 /-!

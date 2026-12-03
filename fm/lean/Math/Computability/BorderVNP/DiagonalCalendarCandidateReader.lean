@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarPreparedNativeNext
-import computability.border_vnp.DiagonalCalendarRoutedInputs
-import computability.border_vnp.DiagonalCalendarIssuedHistory
-import computability.border_vnp.DiagonalNativeSelectedContinuation
-import computability.border_vnp.DiagonalSelectedSupportedKept
+import Computability.BorderVNP.DiagonalCalendarPreparedNativeNext
+import Computability.BorderVNP.DiagonalCalendarRoutedInputs
+import Computability.BorderVNP.DiagonalCalendarIssuedHistory
+import Computability.BorderVNP.DiagonalNativeSelectedContinuation
+import Computability.BorderVNP.DiagonalSelectedSupportedKept
 
 /-! # The reader on every supported prefix of the attained native candidates -/
 

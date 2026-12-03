@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.RelativeSubgroupProductCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.RelativeSubgroupProductCoordinates
 import Mathlib.Topology.Algebra.ContinuousMonoidHom
 
 /-! # Subgroup Relative Equiv -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.matrices.InnerRight
+import Analysis.MatrixSigning.Matrices.InnerRight
 
 namespace OAI
 

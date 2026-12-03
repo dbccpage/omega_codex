@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.NonemptyFiniteProducts
+import NumberTheory.PadicHodge.IntegralComparison.NonemptyFiniteProducts
 
 /-! # Nonempty Product Property -/
 

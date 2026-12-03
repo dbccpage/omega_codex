@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.EtaleTargetMaps
+import AlgebraicGeometry.Isogenies.NeighborCounting.EtaleTargetMaps
 
 /-! # Affine Special Fiber -/
 

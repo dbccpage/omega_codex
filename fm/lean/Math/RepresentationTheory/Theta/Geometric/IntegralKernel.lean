@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.active.Cosets
-import representation_theory.theta.geometric.KernelCoefficients
+import RepresentationTheory.Theta.Geometric.Active.Cosets
+import RepresentationTheory.Theta.Geometric.KernelCoefficients
 
 /-! # Integral Kernel -/
 

@@ -1,5 +1,5 @@
-import analysis.nuclearity.CommutingMatrixPositive
-import analysis.nuclearity.MatrixCPAmplification
+import Analysis.Nuclearity.CommutingMatrixPositive
+import Analysis.Nuclearity.MatrixCPAmplification
 
 namespace OAI
 

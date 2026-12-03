@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.Parameters
+import Algebra.AuslanderReiten.Parameters
 import Mathlib.LinearAlgebra.Prod
 
 namespace OAI

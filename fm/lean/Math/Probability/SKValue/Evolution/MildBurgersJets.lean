@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.equations.BurgersMild
-import probability.sk_value.equations.DuhamelJets
+import Probability.SKValue.Equations.BurgersMild
+import Probability.SKValue.Equations.DuhamelJets
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.transport.SubplanReduced
-import geometry.rcd.transport.ReducedChordScaling
+import Geometry.RCD.Transport.SubplanReduced
+import Geometry.RCD.Transport.ReducedChordScaling
 
 namespace OAI
 

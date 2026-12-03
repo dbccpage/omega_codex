@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.ostmann.construction.LogCellDefs
-import number_theory.ostmann.Section07SmoothPartition
+import NumberTheory.Ostmann.Construction.LogCellDefs
+import NumberTheory.Ostmann.Section07SmoothPartition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.MetricCoords
-import geometry.taming_compatibility.currents.GeometricSeparatingProbability
+import Geometry.TamingCompatibility.DifferentialForms.MetricCoords
+import Geometry.TamingCompatibility.Currents.GeometricSeparatingProbability
 
 namespace OAI
 

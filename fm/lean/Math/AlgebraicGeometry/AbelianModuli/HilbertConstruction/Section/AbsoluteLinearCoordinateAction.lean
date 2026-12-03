@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.LinearSectionCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.linear.ProjectiveChartCoordinateChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.MorphismOpenFrame
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.PowerLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.LinearSectionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Linear.ProjectiveChartCoordinateChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.MorphismOpenFrame
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.PowerLocus
 
 /-! # Absolute Linear Coordinate Action -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.KernelHeatComplementMonotone
-import geometry.rcd.coordinates.KernelHeatBoundedRegularity
+import Geometry.RCD.Heat.KernelHeatComplementMonotone
+import Geometry.RCD.Coordinates.KernelHeatBoundedRegularity
 
 namespace OAI
 

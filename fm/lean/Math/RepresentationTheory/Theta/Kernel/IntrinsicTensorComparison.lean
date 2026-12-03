@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicComparison
-import representation_theory.theta.kernel.IntrinsicSplitFactorization
-import representation_theory.theta.kernel.IntrinsicDeterminantComparison
+import RepresentationTheory.Theta.Kernel.IntrinsicComparison
+import RepresentationTheory.Theta.Kernel.IntrinsicSplitFactorization
+import RepresentationTheory.Theta.Kernel.IntrinsicDeterminantComparison
 
 /-! # Intrinsic Tensor Comparison -/
 

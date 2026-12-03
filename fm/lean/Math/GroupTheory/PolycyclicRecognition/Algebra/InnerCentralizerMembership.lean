@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.InnerCentralizerProduct
-import group_theory.polycyclic_recognition.algebra.PolynomialInnerLogarithm
+import GroupTheory.PolycyclicRecognition.Algebra.InnerCentralizerProduct
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialInnerLogarithm
 
 namespace OAI
 

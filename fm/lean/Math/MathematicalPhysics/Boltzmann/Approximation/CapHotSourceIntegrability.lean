@@ -1,11 +1,11 @@
-import mathematical_physics.boltzmann.approximation.CapDilationCompactness
-import mathematical_physics.boltzmann.approximation.CapHotUndamped
-import mathematical_physics.boltzmann.approximation.CapLabelFreeLimit
-import mathematical_physics.boltzmann.approximation.CapLossScaling
-import mathematical_physics.boltzmann.branching.HotWindowGeometry
-import mathematical_physics.boltzmann.branching.WeightedNetLoss
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
-import mathematical_physics.boltzmann.jets.GeometricDampedRetention
+import MathematicalPhysics.Boltzmann.Approximation.CapDilationCompactness
+import MathematicalPhysics.Boltzmann.Approximation.CapHotUndamped
+import MathematicalPhysics.Boltzmann.Approximation.CapLabelFreeLimit
+import MathematicalPhysics.Boltzmann.Approximation.CapLossScaling
+import MathematicalPhysics.Boltzmann.Branching.HotWindowGeometry
+import MathematicalPhysics.Boltzmann.Branching.WeightedNetLoss
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Jets.GeometricDampedRetention
 
 namespace OAI
 

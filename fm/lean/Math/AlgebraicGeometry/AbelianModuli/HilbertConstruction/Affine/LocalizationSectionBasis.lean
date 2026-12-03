@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.localized.BasisCoefficientTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.SectionBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.GlobalSectionsFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Localized.BasisCoefficientTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.SectionBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.GlobalSectionsFunctor
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 

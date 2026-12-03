@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.reduction.LocalCompletion
-import combinatorics.k_median.reduction.DeletionGeometry
+import Combinatorics.KMedian.Reduction.LocalCompletion
+import Combinatorics.KMedian.Reduction.DeletionGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.ExpectResampleRow
+import Computability.MinUncut.Estimates.ExpectResampleRow
 
 namespace OAI
 

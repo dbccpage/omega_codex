@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.ModelArithmeticTreeDescent
+import Computability.DegreeRigidity.SetModels.ModelArithmeticTreeDescent
 
 namespace OAI
 

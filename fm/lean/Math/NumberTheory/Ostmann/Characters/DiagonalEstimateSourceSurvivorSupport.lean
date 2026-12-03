@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateSourcePivotCoprime
-import number_theory.ostmann.characters.TemplateOneSidedPhasePriorJoinFullSupport
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSourcePivotCoprime
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePriorJoinFullSupport
 
 namespace OAI
 

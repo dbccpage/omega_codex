@@ -1,5 +1,5 @@
-import geometry.relativity.cks.ConstraintCoordinateCovariance
-import geometry.relativity.cks.ConstraintInterior
+import Geometry.Relativity.CKS.ConstraintCoordinateCovariance
+import Geometry.Relativity.CKS.ConstraintInterior
 
 namespace OAI
 

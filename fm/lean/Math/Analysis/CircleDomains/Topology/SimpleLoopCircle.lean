@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.DiskCrossingInput
-import analysis.circle_domains.topology.JordanContours
-import analysis.circle_domains.probability.PathHitLaws
+import Analysis.CircleDomains.Topology.DiskCrossingInput
+import Analysis.CircleDomains.Topology.JordanContours
+import Analysis.CircleDomains.Probability.PathHitLaws
 
 namespace OAI
 

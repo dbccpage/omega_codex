@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.MatrixInverse
+import Analysis.Quantum.PPTSquare.MatrixInverse
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryFieldEvaluation
-import number_theory.ostmann.arithmetic.HistorySymbolicScope
-import number_theory.ostmann.characters.RationalHistoryDegree
+import NumberTheory.Ostmann.Arithmetic.HistoryFieldEvaluation
+import NumberTheory.Ostmann.Arithmetic.HistorySymbolicScope
+import NumberTheory.Ostmann.Characters.RationalHistoryDegree
 
 namespace OAI
 

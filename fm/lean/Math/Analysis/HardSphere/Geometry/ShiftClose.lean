@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.geometry.LocalCloseLabelsMeasurable
-import analysis.hard_sphere.allocation.FinsetSeparatedNet
-import analysis.hard_sphere.path_bounds.InteractingVisits
+import Analysis.HardSphere.Geometry.LocalCloseLabelsMeasurable
+import Analysis.HardSphere.Allocation.FinsetSeparatedNet
+import Analysis.HardSphere.PathBounds.InteractingVisits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.waves.AffineGaussianSmallBall
-import geometry.nodal_sets.waves.GaussianFactorBound
+import Geometry.NodalSets.Waves.AffineGaussianSmallBall
+import Geometry.NodalSets.Waves.GaussianFactorBound
 
 namespace OAI
 

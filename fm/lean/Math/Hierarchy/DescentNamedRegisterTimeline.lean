@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredPrefixRooms
-import hierarchy.DescentNamedBranchMachine
+import Hierarchy.DescentRegisteredPrefixRooms
+import Hierarchy.DescentNamedBranchMachine
 
 namespace OAI
 /-! # Original branch-independent registers through the first failure of the named ballot -/

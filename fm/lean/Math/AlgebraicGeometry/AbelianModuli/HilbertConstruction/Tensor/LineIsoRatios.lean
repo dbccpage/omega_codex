@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.line.IsoRatios
-import algebraic_geometry.picard.poincare_bundle.tensor.CongrComposition
-import algebraic_geometry.picard.poincare_bundle.tensor.LineBundles
+import AlgebraicGeometry.Picard.PoincareBundle.Line.IsoRatios
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.CongrComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LineBundles
 
 /-! # Line Iso Ratios -/
 

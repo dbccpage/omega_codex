@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.algebra.ExchangeDegrees
-import combinatorics.polynomial_vacuum.algebra.TensorActions
-import combinatorics.polynomial_vacuum.algebra.SpectatorList
+import Combinatorics.PolynomialVacuum.Algebra.ExchangeDegrees
+import Combinatorics.PolynomialVacuum.Algebra.TensorActions
+import Combinatorics.PolynomialVacuum.Algebra.SpectatorList
 
 namespace OAI
 

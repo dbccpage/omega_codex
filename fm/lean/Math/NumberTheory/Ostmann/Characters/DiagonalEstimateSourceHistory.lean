@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateSourceDefs
-import number_theory.ostmann.characters.DiagonalEstimateUnitHistory
-import number_theory.ostmann.construction.OffDiagonalExpectations
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSourceDefs
+import NumberTheory.Ostmann.Characters.DiagonalEstimateUnitHistory
+import NumberTheory.Ostmann.Construction.OffDiagonalExpectations
 
 namespace OAI
 

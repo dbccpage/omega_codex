@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.ProjectiveVectorScale
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveVectorScale
 
 /-! # Projective Point Injective -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.FreeSectionLifting
-import algebraic_geometry.quotients.finite_descent.ResidueCyclesNakayama
+import AlgebraicGeometry.Quotients.FiniteDescent.FreeSectionLifting
+import AlgebraicGeometry.Quotients.FiniteDescent.ResidueCyclesNakayama
 
 /-! # Cohomology Section Lifting -/
 

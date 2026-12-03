@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.EliminationCompleteness
-import analysis.matrix_signing.optimization.SqSum
+import Analysis.MatrixSigning.Matrices.EliminationCompleteness
+import Analysis.MatrixSigning.Optimization.SqSum
 
 namespace OAI
 

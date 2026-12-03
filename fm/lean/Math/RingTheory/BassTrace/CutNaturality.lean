@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.CanonicalCells
+import RingTheory.BassTrace.CanonicalCells
 
 namespace OAI
 

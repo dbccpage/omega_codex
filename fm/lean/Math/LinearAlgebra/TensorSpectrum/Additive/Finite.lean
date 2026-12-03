@@ -1,4 +1,4 @@
-import linear_algebra.tensor_spectrum.additive.States
+import LinearAlgebra.TensorSpectrum.Additive.States
 import Mathlib.Data.Finset.Union
 import Mathlib.Tactic.Positivity
 

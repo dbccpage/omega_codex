@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.RegularMapPieces
+import Analysis.CircleDomains.Selection.RegularMapPieces
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.LaneCursorReverse
-import three_flat.diagonal.TraceBitNetwork
+import ThreeFlat.Diagonal.LaneCursorReverse
+import ThreeFlat.Diagonal.TraceBitNetwork
 
 namespace OAI
 /-! # The receiver address of a reserved trace wire is row-major -/

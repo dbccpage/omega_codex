@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CommonRankOperatorFields
-import analysis.kadison_kastler.HilbertSumFieldClosure
-import analysis.kadison_kastler.RepresentationCommutantInclusion
+import Analysis.KadisonKastler.CommonRankOperatorFields
+import Analysis.KadisonKastler.HilbertSumFieldClosure
+import Analysis.KadisonKastler.RepresentationCommutantInclusion
 
 namespace OAI
 

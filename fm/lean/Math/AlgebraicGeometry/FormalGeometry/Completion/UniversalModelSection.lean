@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.geometric.SectionScheme
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.SectionScheme
 
 /-! # Universal Model Section -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RowExtraction
+import Analysis.KadisonKastler.RowExtraction
 
 namespace OAI
 

@@ -1,10 +1,10 @@
 import Mathlib
-import computability.finite_compiler.TapeFolding
-import group_theory.simple_overgroups.BoundedFamilyTests
-import group_theory.simple_overgroups.CommonCompiler
-import group_theory.simple_overgroups.DoubleEffective
-import group_theory.simple_overgroups.FamilyProgram
-import group_theory.simple_overgroups.EffectiveFamilies
+import Computability.FiniteCompiler.TapeFolding
+import GroupTheory.SimpleOvergroups.BoundedFamilyTests
+import GroupTheory.SimpleOvergroups.CommonCompiler
+import GroupTheory.SimpleOvergroups.DoubleEffective
+import GroupTheory.SimpleOvergroups.FamilyProgram
+import GroupTheory.SimpleOvergroups.EffectiveFamilies
 
 namespace OAI
 

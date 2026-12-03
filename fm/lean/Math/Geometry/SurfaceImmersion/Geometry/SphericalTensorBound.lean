@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SphericalPointFlattening
+import Geometry.SurfaceImmersion.Geometry.SphericalPointFlattening
 
 namespace OAI
 

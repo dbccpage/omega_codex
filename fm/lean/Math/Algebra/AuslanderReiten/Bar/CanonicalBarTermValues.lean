@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.CanonicalBarEvaluation
+import Algebra.AuslanderReiten.Bar.CanonicalBarEvaluation
 
 namespace OAI
 

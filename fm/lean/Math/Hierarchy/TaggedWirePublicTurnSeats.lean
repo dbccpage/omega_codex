@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePublicSeatOrder
-import hierarchy.TaggedWireHistoryRoles
+import Hierarchy.TaggedWirePublicSeatOrder
+import Hierarchy.TaggedWireHistoryRoles
 
 namespace OAI
 

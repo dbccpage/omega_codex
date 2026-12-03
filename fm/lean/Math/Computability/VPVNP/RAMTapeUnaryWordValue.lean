@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeWordSlice
+import Computability.VPVNP.RAMTapeWordSlice
 
 /-!
 # Binary word increment for the unary input routine

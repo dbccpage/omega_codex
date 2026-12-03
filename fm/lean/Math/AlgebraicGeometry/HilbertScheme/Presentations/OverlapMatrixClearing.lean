@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix.LocalizationClearing
+import AlgebraicGeometry.HilbertScheme.Presentations.Matrix.LocalizationClearing
 
 /-! # Overlap Matrix Clearing -/
 

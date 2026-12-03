@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RawProductArrayNormalization
+import Combinatorics.Progressions.Estimates.RawProductArrayNormalization
 
 namespace OAI
 

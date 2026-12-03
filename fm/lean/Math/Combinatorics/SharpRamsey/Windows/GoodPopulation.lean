@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.execution.ExecutedOutputCount
-import combinatorics.sharp_ramsey.trees.PreparedChronology
+import Combinatorics.SharpRamsey.Execution.ExecutedOutputCount
+import Combinatorics.SharpRamsey.Trees.PreparedChronology
 
 namespace OAI
 

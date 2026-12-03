@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.RealMarkedModels
-import analysis.circle_domains.modulus.RealBarrierCollapse
+import Analysis.CircleDomains.Transfer.RealMarkedModels
+import Analysis.CircleDomains.Modulus.RealBarrierCollapse
 
 namespace OAI
 

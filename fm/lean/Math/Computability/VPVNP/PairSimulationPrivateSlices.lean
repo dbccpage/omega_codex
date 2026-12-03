@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationPrivateFields
-import computability.vpvnp.CompressorSliceSchedule
+import Computability.VPVNP.PairSimulationPrivateFields
+import Computability.VPVNP.CompressorSliceSchedule
 
 /-!
 # Reading slice records inside a final-site call

@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.probability.FairSplitChannel
-import number_theory.joint_dickman.probability.LowExclusiveKernel
-import number_theory.joint_dickman.probability.FlatExclusiveKernel
+import NumberTheory.JointDickman.Probability.FairSplitChannel
+import NumberTheory.JointDickman.Probability.LowExclusiveKernel
+import NumberTheory.JointDickman.Probability.FlatExclusiveKernel
 
 namespace OAI
 

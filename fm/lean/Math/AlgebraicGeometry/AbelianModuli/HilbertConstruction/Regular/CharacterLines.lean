@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CharacterAlgebraBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CharacterAlgebraBasis
 
 /-! # Character Lines -/
 

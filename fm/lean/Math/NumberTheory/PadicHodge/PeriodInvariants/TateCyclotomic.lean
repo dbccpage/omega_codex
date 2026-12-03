@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.Galois
-import number_theory.padic_hodge.period_invariants.Logarithm
+import NumberTheory.PadicHodge.PeriodInvariants.Galois
+import NumberTheory.PadicHodge.PeriodInvariants.Logarithm
 
 /-! # Tate Cyclotomic -/
 

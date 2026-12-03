@@ -1,5 +1,5 @@
-import probability.matroid_secretary.secretary.MaskModel
-import probability.matroid_prophet.Main
+import Probability.MatroidSecretary.Secretary.MaskModel
+import Probability.MatroidProphet.Main
 
 namespace OAI
 

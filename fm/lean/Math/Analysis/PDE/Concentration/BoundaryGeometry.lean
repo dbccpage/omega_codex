@@ -1,7 +1,7 @@
-import analysis.pde.concentration.physical.Flux
-import analysis.pde.concentration.physical.Extension
-import analysis.pde.dirichlet.boundary.Normal
-import analysis.pde.green.physical.Propagation
+import Analysis.PDE.Concentration.Physical.Flux
+import Analysis.PDE.Concentration.Physical.Extension
+import Analysis.PDE.Dirichlet.Boundary.Normal
+import Analysis.PDE.Green.Physical.Propagation
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

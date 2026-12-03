@@ -1,5 +1,5 @@
-import hierarchy.DescentResetTrunkSource
-import hierarchy.DescentRelaySavedPacket
+import Hierarchy.DescentResetTrunkSource
+import Hierarchy.DescentRelaySavedPacket
 
 namespace OAI
 /-! # Occupancy and the shape register at a genuine incoming relay -/

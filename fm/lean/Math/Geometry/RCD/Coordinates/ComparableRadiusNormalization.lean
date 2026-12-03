@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.InitialAnalyticBounds
-import geometry.rcd.coordinates.NormalizedMeanDirectionError
-import geometry.rcd.metric.RescaledBallVolume
-import geometry.rcd.harmonic.FirstOrderLocalization
+import Geometry.RCD.Coordinates.InitialAnalyticBounds
+import Geometry.RCD.Coordinates.NormalizedMeanDirectionError
+import Geometry.RCD.Metric.RescaledBallVolume
+import Geometry.RCD.Harmonic.FirstOrderLocalization
 
 namespace OAI
 

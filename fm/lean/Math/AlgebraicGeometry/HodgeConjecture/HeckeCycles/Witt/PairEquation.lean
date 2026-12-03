@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.ComponentIntrinsicLift
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.CanonicalLabels
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.EvaluationData
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ComparisonCanonicalTestEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.ComponentIntrinsicLift
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.CanonicalLabels
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.EvaluationData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ComparisonCanonicalTestEquation
 
 /-! # Pair Equation -/
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.PairTerminalLayout
-import computability.vpvnp.PairTraversalArena
-import computability.vpvnp.PairTerminalPrefixLayout
-import computability.vpvnp.PairSimulationFinalBitScan
+import Computability.VPVNP.PairTerminalLayout
+import Computability.VPVNP.PairTraversalArena
+import Computability.VPVNP.PairTerminalPrefixLayout
+import Computability.VPVNP.PairSimulationFinalBitScan
 
 /-!
 # The shared-bit worker on the selected terminal layout

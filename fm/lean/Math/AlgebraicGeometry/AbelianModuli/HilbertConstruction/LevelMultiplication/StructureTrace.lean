@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally_noetherian.FiniteFlatTrace
-import algebraic_geometry.abelian_moduli.hilbert_construction.level_multiplication.Degree
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocallyNoetherian.FiniteFlatTrace
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LevelMultiplication.Degree
 
 /-! # Structure Trace -/
 

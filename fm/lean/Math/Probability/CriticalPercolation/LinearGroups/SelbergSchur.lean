@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.SelbergCongruence
-import probability.critical_percolation.linear_groups.FgMatrixRing
+import Probability.CriticalPercolation.LinearGroups.SelbergCongruence
+import Probability.CriticalPercolation.LinearGroups.FgMatrixRing
 
 namespace OAI
 

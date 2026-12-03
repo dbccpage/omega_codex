@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterLoomColumn
-import computability.near_square_root.ScheduleRegisterWitness
+import Computability.NearSquareRoot.ScheduleRegisterLoomColumn
+import Computability.NearSquareRoot.ScheduleRegisterWitness
 
 /-!
 # Register-preserving traversal of a P192 forest

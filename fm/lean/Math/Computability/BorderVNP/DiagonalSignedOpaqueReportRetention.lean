@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeReportBindingReadback
-import computability.border_vnp.CellPacketSources
+import Computability.BorderVNP.DiagonalNativeReportBindingReadback
+import Computability.BorderVNP.CellPacketSources
 
 /-! # Received original descriptions survive arbitrary signed report choices -/
 

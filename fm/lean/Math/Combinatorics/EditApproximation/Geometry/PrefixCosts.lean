@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.SharedActions
-import combinatorics.edit_approximation.geometry.Bellman
+import Combinatorics.EditApproximation.Geometry.SharedActions
+import Combinatorics.EditApproximation.Geometry.Bellman
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.MainPrefixConditionalStepCodes
-import set_theory.partition_principle.transfinite.PreservedMainPrefixHistoryValues
+import SetTheory.PartitionPrinciple.Forcing.MainPrefixConditionalStepCodes
+import SetTheory.PartitionPrinciple.Transfinite.PreservedMainPrefixHistoryValues
 
 namespace OAI
 

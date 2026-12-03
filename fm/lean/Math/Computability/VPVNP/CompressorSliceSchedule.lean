@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorSlicePairVisit
-import computability.vpvnp.CompressorSlicePreparation
-import computability.vpvnp.CompressorSliceAdjacency
-import computability.vpvnp.RAMChain
+import Computability.VPVNP.CompressorSlicePairVisit
+import Computability.VPVNP.CompressorSlicePreparation
+import Computability.VPVNP.CompressorSliceAdjacency
+import Computability.VPVNP.RAMChain
 import Mathlib.Data.List.OfFn
 
 /-!

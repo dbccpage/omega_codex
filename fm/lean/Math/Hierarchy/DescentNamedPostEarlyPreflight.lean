@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalCableSourceFrame
-import hierarchy.DescentNamedOriginalPreflight
-import hierarchy.DescentObservedBootReel
+import Hierarchy.DescentTerminalCableSourceFrame
+import Hierarchy.DescentNamedOriginalPreflight
+import Hierarchy.DescentObservedBootReel
 
 namespace OAI
 /-! # The native suffix following the sole matrix and seventeen-column early relocation -/

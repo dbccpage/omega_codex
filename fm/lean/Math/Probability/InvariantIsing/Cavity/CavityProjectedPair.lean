@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityPosteriorPair
-import probability.invariant_ising.cavity.CavityLabeledSpin
+import Probability.InvariantIsing.Cavity.CavityPosteriorPair
+import Probability.InvariantIsing.Cavity.CavityLabeledSpin
 
 namespace OAI
 

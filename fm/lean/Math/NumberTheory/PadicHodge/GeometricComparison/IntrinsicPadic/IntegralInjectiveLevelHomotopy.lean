@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameInjectiveLevelHomotopy
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralSourceAssemblyLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameInjectiveLevelHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralSourceAssemblyLevel
 
 /-! # Integral Injective Level Homotopy -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointFiberColumn
-import computability.border_vnp.DiagonalNativePositivePacket
+import Computability.BorderVNP.DiagonalJointFiberColumn
+import Computability.BorderVNP.DiagonalNativePositivePacket
 
 /-! # The live column from the accepted physical executions of the chosen signed program -/
 

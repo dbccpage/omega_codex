@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.SubmoduleCoordinateHeight
-import combinatorics.progressions.nilpotent.SquarefreeBracketHeight
+import Combinatorics.Progressions.Geometry.SubmoduleCoordinateHeight
+import Combinatorics.Progressions.Nilpotent.SquarefreeBracketHeight
 
 namespace OAI
 

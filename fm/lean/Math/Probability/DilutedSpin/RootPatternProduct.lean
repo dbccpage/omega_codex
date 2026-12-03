@@ -1,5 +1,5 @@
-import probability.diluted_spin.RootEncoding
-import probability.diluted_spin.RootPatternComparison
+import Probability.DilutedSpin.RootEncoding
+import Probability.DilutedSpin.RootPatternComparison
 
 namespace OAI
 

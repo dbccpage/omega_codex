@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSelectedPreCallSources
-import computability.border_vnp.DiagonalCalendarRoutedInputs
-import computability.border_vnp.DiagonalCalendarIssuedHistory
-import computability.border_vnp.DiagonalCalendarNativeCalls
+import Computability.BorderVNP.DiagonalSelectedPreCallSources
+import Computability.BorderVNP.DiagonalCalendarRoutedInputs
+import Computability.BorderVNP.DiagonalCalendarIssuedHistory
+import Computability.BorderVNP.DiagonalCalendarNativeCalls
 
 /-! # Decoded preparations of the actual signed calendar's native calls -/
 

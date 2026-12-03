@@ -1,7 +1,7 @@
-import computability.vpvnp.PrimedCounterDispatchNative
-import computability.vpvnp.PrimedCounterFold
-import computability.vpvnp.PrimedCounterChronology
-import computability.vpvnp.PrimedCounterItemAgreementBlocks
+import Computability.VPVNP.PrimedCounterDispatchNative
+import Computability.VPVNP.PrimedCounterFold
+import Computability.VPVNP.PrimedCounterChronology
+import Computability.VPVNP.PrimedCounterItemAgreementBlocks
 
 /-!
 # Each native parser call executes its chronological logical transition

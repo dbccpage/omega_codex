@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.NodalExchange
-import combinatorics.strip_mass.Specialization
+import Combinatorics.StripMass.NodalExchange
+import Combinatorics.StripMass.Specialization
 
 namespace OAI
 

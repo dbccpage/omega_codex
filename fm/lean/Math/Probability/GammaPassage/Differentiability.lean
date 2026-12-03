@@ -1,7 +1,7 @@
-import probability.gamma_passage.ActualNoCorner
-import probability.gamma_passage.AnalyticSpecialization
-import probability.gamma_passage.ActualTimeConstant
-import probability.gamma_passage.Target
+import Probability.GammaPassage.ActualNoCorner
+import Probability.GammaPassage.AnalyticSpecialization
+import Probability.GammaPassage.ActualTimeConstant
+import Probability.GammaPassage.Target
 
 namespace OAI
 

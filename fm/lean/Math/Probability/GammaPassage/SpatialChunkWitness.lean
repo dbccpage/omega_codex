@@ -1,5 +1,5 @@
-import probability.gamma_passage.SpatialChunks
-import probability.first_passage.PathWitnesses
+import Probability.GammaPassage.SpatialChunks
+import Probability.FirstPassage.PathWitnesses
 
 namespace OAI
 

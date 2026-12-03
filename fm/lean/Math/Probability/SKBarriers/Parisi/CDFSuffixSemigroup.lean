@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFSemigroup
+import Probability.SKBarriers.Parisi.CDFSemigroup
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.CoordinateVolumeComparison
-import geometry.prescribed_ricci.GlobalKahlerIntegral
+import Geometry.PrescribedRicci.CoordinateVolumeComparison
+import Geometry.PrescribedRicci.GlobalKahlerIntegral
 
 namespace OAI
 

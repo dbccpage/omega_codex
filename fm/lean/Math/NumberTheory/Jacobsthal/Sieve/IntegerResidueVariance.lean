@@ -1,7 +1,7 @@
 import Mathlib
-import number_theory.jacobsthal.estimates.ReducedFractions
-import number_theory.jacobsthal.harmonic.FourierDerivative
-import number_theory.jacobsthal.harmonic.HyperbolaFourier
+import NumberTheory.Jacobsthal.Estimates.ReducedFractions
+import NumberTheory.Jacobsthal.Harmonic.FourierDerivative
+import NumberTheory.Jacobsthal.Harmonic.HyperbolaFourier
 
 namespace OAI
 

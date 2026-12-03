@@ -1,8 +1,8 @@
-import computability.vpvnp.RankCursorSchurFields
-import computability.vpvnp.RankQueryStackEngineRun
-import computability.vpvnp.RankQueryStackScan
-import computability.vpvnp.ParseOracleResources
-import computability.vpvnp.RoutineSpace
+import Computability.VPVNP.RankCursorSchurFields
+import Computability.VPVNP.RankQueryStackEngineRun
+import Computability.VPVNP.RankQueryStackScan
+import Computability.VPVNP.ParseOracleResources
+import Computability.VPVNP.RoutineSpace
 
 /-!
 # Calling the Schur coefficient machine from the rank cursor

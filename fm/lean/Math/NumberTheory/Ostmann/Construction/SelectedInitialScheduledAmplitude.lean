@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.SelectedInitialMovingAmplitude
-import number_theory.ostmann.construction.ScheduledAmplitude
-import number_theory.ostmann.construction.SmoothLogCellProfile
+import NumberTheory.Ostmann.Construction.SelectedInitialMovingAmplitude
+import NumberTheory.Ostmann.Construction.ScheduledAmplitude
+import NumberTheory.Ostmann.Construction.SmoothLogCellProfile
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sobolev.OriginalH1VoltageRestriction
+import Analysis.Conductivity.Sobolev.OriginalH1VoltageRestriction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.SourceQuotientMoments
-import analysis.kadison_similarity.tracial.SourceUltrapowerInclusion
+import Analysis.KadisonSimilarity.Tracial.SourceQuotientMoments
+import Analysis.KadisonSimilarity.Tracial.SourceUltrapowerInclusion
 
 namespace OAI
 

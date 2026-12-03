@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.FinitePolyhedronVoltage
-import geometry.hyperbolic_groups.FinitePolygonModel
-import geometry.hyperbolic_groups.IntegralCellularBoundary
-import geometry.hyperbolic_groups.FiniteFlatFacets
+import Geometry.HyperbolicGroups.FinitePolyhedronVoltage
+import Geometry.HyperbolicGroups.FinitePolygonModel
+import Geometry.HyperbolicGroups.IntegralCellularBoundary
+import Geometry.HyperbolicGroups.FiniteFlatFacets
 
 namespace OAI
 

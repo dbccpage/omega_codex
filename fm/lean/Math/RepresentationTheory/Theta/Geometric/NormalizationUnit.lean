@@ -1,11 +1,11 @@
-import representation_theory.theta.geometric.ModelAxisNormalization
-import representation_theory.theta.geometric.MinimalSections
-import representation_theory.theta.geometric.MinimalFieldExtensionRanks
-import representation_theory.theta.geometric.local.NormalizationUnit
-import representation_theory.theta.geometric.TrivialFamilySectionRank
-import representation_theory.theta.geometric.normalized.ClosedFiberFrames
-import representation_theory.theta.geometric.SectionAxisBaseChange
-import algebraic_geometry.formal_geometry.completion.frame.Normalization
+import RepresentationTheory.Theta.Geometric.ModelAxisNormalization
+import RepresentationTheory.Theta.Geometric.MinimalSections
+import RepresentationTheory.Theta.Geometric.MinimalFieldExtensionRanks
+import RepresentationTheory.Theta.Geometric.Local.NormalizationUnit
+import RepresentationTheory.Theta.Geometric.TrivialFamilySectionRank
+import RepresentationTheory.Theta.Geometric.Normalized.ClosedFiberFrames
+import RepresentationTheory.Theta.Geometric.SectionAxisBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.Normalization
 
 /-! # Normalization Unit -/
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionBlockPhaseRank
-import computability.near_square_root.SynchronizedBoxBatchProgram
-import computability.near_square_root.CRTTablePadded
+import Computability.NearSquareRoot.PrecisionBlockPhaseRank
+import Computability.NearSquareRoot.SynchronizedBoxBatchProgram
+import Computability.NearSquareRoot.CRTTablePadded
 
 /-! # Extracting a local block field from a phase-table rank
 

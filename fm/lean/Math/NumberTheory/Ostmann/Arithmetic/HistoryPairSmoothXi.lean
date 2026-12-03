@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryPairPattern
-import number_theory.ostmann.arithmetic.HistoryRepeatedSmoothPullback
-import number_theory.ostmann.arithmetic.HistorySmoothWeightPairSmooth
-import number_theory.ostmann.arithmetic.HistorySmoothWeightQuantitative
+import NumberTheory.Ostmann.Arithmetic.HistoryPairPattern
+import NumberTheory.Ostmann.Arithmetic.HistoryRepeatedSmoothPullback
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightPairSmooth
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightQuantitative
 
 namespace OAI
 

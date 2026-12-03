@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ConeProfileOffsetPacking
-import group_theory.polycyclic_recognition.algebra.ConeQuotientRestriction
+import GroupTheory.PolycyclicRecognition.Analysis.ConeProfileOffsetPacking
+import GroupTheory.PolycyclicRecognition.Algebra.ConeQuotientRestriction
 
 namespace OAI
 

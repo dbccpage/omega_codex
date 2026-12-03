@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.AveragedBadTripleBound
-import geometry.heilbronn_triangle.MainDigitLaw
-import geometry.heilbronn_triangle.MainDigitObstruction
+import Geometry.HeilbronnTriangle.AveragedBadTripleBound
+import Geometry.HeilbronnTriangle.MainDigitLaw
+import Geometry.HeilbronnTriangle.MainDigitObstruction
 
 namespace OAI
 

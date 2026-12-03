@@ -1,5 +1,5 @@
-import three_flat.ram.TickPaddedTail
-import three_flat.ram.ContinuationLink
+import ThreeFlat.RAM.TickPaddedTail
+import ThreeFlat.RAM.ContinuationLink
 
 namespace OAI
 /-! # Fixed coefficient and padding ROM for all selected forests -/

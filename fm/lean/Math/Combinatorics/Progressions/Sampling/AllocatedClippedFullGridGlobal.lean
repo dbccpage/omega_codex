@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.AllocatedMixedFixedSupport
-import combinatorics.progressions.probability.AllocatedConditionalSampledError
-import combinatorics.progressions.sampling.AllocatedPhysicalGridMask
-import combinatorics.progressions.sampling.AllocatedSupportedSlicedGridMarginal
+import Combinatorics.Progressions.Geometry.AllocatedMixedFixedSupport
+import Combinatorics.Progressions.Probability.AllocatedConditionalSampledError
+import Combinatorics.Progressions.Sampling.AllocatedPhysicalGridMask
+import Combinatorics.Progressions.Sampling.AllocatedSupportedSlicedGridMarginal
 
 namespace OAI
 

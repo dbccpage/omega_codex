@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.specht.NoMixedColumns
-import representation_theory.universal_square.contraction.BandContractions
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Specht.NoMixedColumns
+import RepresentationTheory.UniversalSquare.Contraction.BandContractions
 
 namespace OAI
 

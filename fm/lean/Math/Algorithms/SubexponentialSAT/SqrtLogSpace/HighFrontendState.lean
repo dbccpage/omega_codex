@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighMarkedFrontend
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryEntry
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryFrontState
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighMarkedFrontend
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryEntry
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryFrontState
 
 /-! Complete physical preparation facts derived from the actual marked and
 unmarked frontend command outputs. No precomputed FrontState is supplied. -/

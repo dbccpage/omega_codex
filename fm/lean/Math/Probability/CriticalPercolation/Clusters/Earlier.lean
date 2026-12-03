@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.clusters.ComponentSelf
+import Probability.CriticalPercolation.Clusters.ComponentSelf
 
 namespace OAI
 

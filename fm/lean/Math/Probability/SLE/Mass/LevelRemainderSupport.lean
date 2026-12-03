@@ -1,6 +1,6 @@
-import probability.sle.geometry.RandomKernelSupport
-import probability.sle.mass.GreenMeasureSupport
-import probability.sle.geometry.CountableRemainderKernels
+import Probability.SLE.Geometry.RandomKernelSupport
+import Probability.SLE.Mass.GreenMeasureSupport
+import Probability.SLE.Geometry.CountableRemainderKernels
 
 namespace OAI
 

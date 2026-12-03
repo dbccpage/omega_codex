@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.HeckePrimeControlled
-import number_theory.cubic_moment.estimates.PrimeContourOptimization
-import number_theory.cubic_moment.estimates.PrimeDyadicError
+import NumberTheory.CubicMoment.Estimates.HeckePrimeControlled
+import NumberTheory.CubicMoment.Estimates.PrimeContourOptimization
+import NumberTheory.CubicMoment.Estimates.PrimeDyadicError
 
 namespace OAI
 

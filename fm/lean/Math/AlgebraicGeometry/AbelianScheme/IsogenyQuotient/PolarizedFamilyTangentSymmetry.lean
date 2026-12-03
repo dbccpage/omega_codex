@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PolarizedTangentFrameSymmetry
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FamilyTangentCoverIndependence
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PolarizedTangentFrameSymmetry
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FamilyTangentCoverIndependence
 
 /-! # Polarized Family Tangent Symmetry -/
 

@@ -1,10 +1,10 @@
-import hierarchy.DescentArchiveCellRead
-import hierarchy.DescentDatedRegisteredPages
-import hierarchy.DescentNodeCellRoleCount
-import hierarchy.DescentRetainedRangeDigits
-import hierarchy.DescentOrdinaryPrimitiveWords
-import hierarchy.DescentPrimitivePaletteToken
-import hierarchy.DescentDatePortArchiveFits
+import Hierarchy.DescentArchiveCellRead
+import Hierarchy.DescentDatedRegisteredPages
+import Hierarchy.DescentNodeCellRoleCount
+import Hierarchy.DescentRetainedRangeDigits
+import Hierarchy.DescentOrdinaryPrimitiveWords
+import Hierarchy.DescentPrimitivePaletteToken
+import Hierarchy.DescentDatePortArchiveFits
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.QuadraticNewton
+import NumberTheory.Quaternion.Arithmetic.QuadraticNewton
 
 /-! # Local Square Root -/
 

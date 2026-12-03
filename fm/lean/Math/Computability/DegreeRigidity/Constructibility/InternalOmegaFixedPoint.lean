@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalSigmaSequence
+import Computability.DegreeRigidity.SetModels.InternalSigmaSequence
 import Mathlib.SetTheory.Ordinal.FixedPoint
 
 namespace OAI

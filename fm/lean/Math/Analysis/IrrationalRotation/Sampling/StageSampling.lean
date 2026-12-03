@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.SamplingHorizon
-import analysis.irrational_rotation.sampling.SyndeticSampling
+import Analysis.IrrationalRotation.Sampling.SamplingHorizon
+import Analysis.IrrationalRotation.Sampling.SyndeticSampling
 
 namespace OAI
 

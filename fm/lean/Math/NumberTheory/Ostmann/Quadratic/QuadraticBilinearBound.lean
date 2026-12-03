@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticBilinearExpansion
+import NumberTheory.Ostmann.Quadratic.QuadraticBilinearExpansion
 
 namespace OAI
 

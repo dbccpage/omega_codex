@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.UnfoldedInclusionRangeMono
-import topology.artin_groups.harmonic.GroupProbeEuler
+import Topology.ArtinGroups.Harmonic.UnfoldedInclusionRangeMono
+import Topology.ArtinGroups.Harmonic.GroupProbeEuler
 
 namespace OAI
 

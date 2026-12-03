@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedCandidateFrame
-import computability.near_square_root.ProductRealization
-import computability.near_square_root.PrecisionLayerReadout
+import Computability.NearSquareRoot.FixedCandidateFrame
+import Computability.NearSquareRoot.ProductRealization
+import Computability.NearSquareRoot.PrecisionLayerReadout
 
 /-! # Ordered stream semantics of a fixed-exponent multiplication command -/
 

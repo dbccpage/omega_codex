@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.PlanarDiagrams
+import RingTheory.DirectFiniteness.PlanarDiagrams
 
 namespace OAI
 

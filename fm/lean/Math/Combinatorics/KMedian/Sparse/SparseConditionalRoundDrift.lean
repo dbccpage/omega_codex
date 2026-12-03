@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.PhysicalRound
-import combinatorics.k_median.rounding.RationalProposalBound
+import Combinatorics.KMedian.Process.PhysicalRound
+import Combinatorics.KMedian.Rounding.RationalProposalBound
 
 namespace OAI
 

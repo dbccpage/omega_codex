@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.PositiveDiagonalModel
-import analysis.irrational_rotation.rotation.RepresentedPositiveDiagonal
-import analysis.irrational_rotation.rotation.WeightedShiftAlgebra
+import Analysis.IrrationalRotation.Model.PositiveDiagonalModel
+import Analysis.IrrationalRotation.Rotation.RepresentedPositiveDiagonal
+import Analysis.IrrationalRotation.Rotation.WeightedShiftAlgebra
 
 namespace OAI
 

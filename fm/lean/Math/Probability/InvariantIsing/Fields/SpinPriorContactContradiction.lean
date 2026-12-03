@@ -1,8 +1,8 @@
-import probability.invariant_ising.fields.SpinPriorContactTailOrder
-import probability.invariant_ising.fields.SpinPriorContactTemperature
-import probability.invariant_ising.arrays.TensorSingleObservable
-import probability.invariant_ising.fields.SpinPriorEnergyLimit
-import probability.invariant_ising.spectral.SpectralContactContradiction
+import Probability.InvariantIsing.Fields.SpinPriorContactTailOrder
+import Probability.InvariantIsing.Fields.SpinPriorContactTemperature
+import Probability.InvariantIsing.Arrays.TensorSingleObservable
+import Probability.InvariantIsing.Fields.SpinPriorEnergyLimit
+import Probability.InvariantIsing.Spectral.SpectralContactContradiction
 
 namespace OAI
 

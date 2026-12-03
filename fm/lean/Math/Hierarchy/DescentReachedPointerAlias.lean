@@ -1,4 +1,4 @@
-import hierarchy.DescentReachedArgumentPointer
+import Hierarchy.DescentReachedArgumentPointer
 
 namespace OAI
 /-! Extracting the archived private address from the operand at a real argument slot. -/

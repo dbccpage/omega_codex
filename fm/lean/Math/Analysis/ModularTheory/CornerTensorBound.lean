@@ -1,7 +1,7 @@
-import analysis.modular_theory.CornerRepresentedBound
-import analysis.operator_algebra.TracialCanonicalCornerBound
-import analysis.operator_algebra.CanonicalLpOperations
-import analysis.operator_algebra.StrongCompressionBound
+import Analysis.ModularTheory.CornerRepresentedBound
+import Analysis.OperatorAlgebra.TracialCanonicalCornerBound
+import Analysis.OperatorAlgebra.CanonicalLpOperations
+import Analysis.OperatorAlgebra.StrongCompressionBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.CocycleCompactWords
-import group_theory.polycyclic_recognition.geometry.CartanWordLifts
-import group_theory.polycyclic_recognition.analysis.MetricChainWords
+import GroupTheory.PolycyclicRecognition.Analysis.CocycleCompactWords
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWordLifts
+import GroupTheory.PolycyclicRecognition.Analysis.MetricChainWords
 
 namespace OAI
 

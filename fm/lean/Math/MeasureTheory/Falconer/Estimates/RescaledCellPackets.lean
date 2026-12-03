@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.LocalDirectionPackets
-import measure_theory.falconer.estimates.LocalLineResolution
+import MeasureTheory.Falconer.Angular.LocalDirectionPackets
+import MeasureTheory.Falconer.Estimates.LocalLineResolution
 
 namespace OAI
 

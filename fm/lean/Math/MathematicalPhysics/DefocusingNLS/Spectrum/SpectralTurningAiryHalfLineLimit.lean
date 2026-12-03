@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningAiryLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningAiryLimit
 
 namespace OAI
 

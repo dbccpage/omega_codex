@@ -1,4 +1,4 @@
-import combinatorics.boolean_functions.Walsh
+import Combinatorics.BooleanFunctions.Walsh
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealModelCharts
-import algebraic_geometry.cycle_class.geometric.ComplexCoordinateComparison
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealModelCharts
+import AlgebraicGeometry.CycleClass.Geometric.ComplexCoordinateComparison
 
 /-! # Rechart Local Class -/
 

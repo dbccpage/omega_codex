@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.Positive
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AlgebraicallyClosedKernelType
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.Positive
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AlgebraicallyClosedKernelType
 
 /-! # Polarization -/
 

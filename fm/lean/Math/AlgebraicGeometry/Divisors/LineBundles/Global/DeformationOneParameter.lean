@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.global.DeformationOneSection
-import algebraic_geometry.divisors.line_bundles.deformation.UnitParameter
-import algebraic_geometry.divisors.line_bundles.global.Specialization
+import AlgebraicGeometry.Divisors.LineBundles.Global.DeformationOneSection
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.UnitParameter
+import AlgebraicGeometry.Divisors.LineBundles.Global.Specialization
 
 /-! # Deformation One Parameter -/
 

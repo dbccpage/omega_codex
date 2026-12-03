@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PublishedFock
-import analysis.kadison_kastler.SpectralClipping
-import analysis.kadison_kastler.ClippedLimits
+import Analysis.KadisonKastler.PublishedFock
+import Analysis.KadisonKastler.SpectralClipping
+import Analysis.KadisonKastler.ClippedLimits
 import Mathlib.Topology.ContinuousMap.Bounded.Star
 
 namespace OAI

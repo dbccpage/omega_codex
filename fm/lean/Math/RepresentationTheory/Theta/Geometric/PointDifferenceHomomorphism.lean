@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.PointBundleClasses
-import representation_theory.theta.geometric.TestDifferenceClasses
+import RepresentationTheory.Theta.Geometric.PointBundleClasses
+import RepresentationTheory.Theta.Geometric.TestDifferenceClasses
 
 /-! # Point Difference Homomorphism -/
 

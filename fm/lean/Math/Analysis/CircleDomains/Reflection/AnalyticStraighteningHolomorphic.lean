@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.AnalyticStraighteningResidual
-import analysis.circle_domains.sobolev.RectangularL2
+import Analysis.CircleDomains.Reflection.AnalyticStraighteningResidual
+import Analysis.CircleDomains.Sobolev.RectangularL2
 
 namespace OAI
 

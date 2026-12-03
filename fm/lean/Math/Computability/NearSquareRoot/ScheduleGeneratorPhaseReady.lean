@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorPhase
+import Computability.NearSquareRoot.ScheduleGeneratorPhase
 
 /-! # The simulated source transition in the generated alphabet controller -/
 

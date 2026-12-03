@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralArrayGeometry
+import Probability.InvariantIsing.Spectral.SpectralArrayGeometry
 
 namespace OAI
 

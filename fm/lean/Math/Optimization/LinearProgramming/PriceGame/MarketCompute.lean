@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.MarketExecutablePrices
-import optimization.linear_programming.price_game.MarketAugmentSolver
-import optimization.linear_programming.price_game.MarketPotentialsCost
+import Optimization.LinearProgramming.PriceGame.MarketExecutablePrices
+import Optimization.LinearProgramming.PriceGame.MarketAugmentSolver
+import Optimization.LinearProgramming.PriceGame.MarketPotentialsCost
 
 /-! # Deterministic balanced prices by binary-scaled transshipment
 

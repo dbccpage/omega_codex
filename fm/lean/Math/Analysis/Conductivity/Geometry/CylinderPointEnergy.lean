@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.ParentFullEndH1
-import analysis.conductivity.sources.AngularJet
+import Analysis.Conductivity.Sobolev.ParentFullEndH1
+import Analysis.Conductivity.Sources.AngularJet
 
 namespace OAI
 

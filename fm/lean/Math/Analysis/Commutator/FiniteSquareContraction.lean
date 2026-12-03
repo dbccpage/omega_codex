@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.FiniteSquareConditionalBound
-import analysis.commutator.MatrixFlattenRepresentation
-import analysis.commutator.DoubleCopies
-import analysis.commutator.AmplificationIsometry
+import Analysis.Commutator.FiniteSquareConditionalBound
+import Analysis.Commutator.MatrixFlattenRepresentation
+import Analysis.Commutator.DoubleCopies
+import Analysis.Commutator.AmplificationIsometry
 
 namespace OAI
 

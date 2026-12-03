@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.duality.SymmetricHomology
-import algebra.auslander_reiten.complete.FiniteCompleteResolution
-import algebra.auslander_reiten.stable.StableHomEquiv
+import Algebra.AuslanderReiten.Duality.SymmetricHomology
+import Algebra.AuslanderReiten.Complete.FiniteCompleteResolution
+import Algebra.AuslanderReiten.Stable.StableHomEquiv
 
 namespace OAI
 

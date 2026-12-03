@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityTensorLogLaw
-import probability.invariant_ising.cavity.CavityTreeLogMeasurability
-import probability.invariant_ising.cavity.CavityBasePerturbedLaw
-import probability.invariant_ising.arrays.TensorTemperatureModulus
+import Probability.InvariantIsing.Cavity.CavityTensorLogLaw
+import Probability.InvariantIsing.Cavity.CavityTreeLogMeasurability
+import Probability.InvariantIsing.Cavity.CavityBasePerturbedLaw
+import Probability.InvariantIsing.Arrays.TensorTemperatureModulus
 
 namespace OAI
 

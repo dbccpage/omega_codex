@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import three_flat.diagonal.CompressorNativeGraph
+import ThreeFlat.Diagonal.CompressorNativeGraph
 
 namespace OAI
 /-! # Change of syntax for the compressor's parameterized word operations -/

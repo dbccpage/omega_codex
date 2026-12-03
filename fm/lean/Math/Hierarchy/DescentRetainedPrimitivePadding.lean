@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedPrimitiveOrigin
-import hierarchy.DescentRetainedHomePrefix
+import Hierarchy.DescentRetainedPrimitiveOrigin
+import Hierarchy.DescentRetainedHomePrefix
 
 namespace OAI
 /-! # Empty retained slots and the exact count of the preceding primitive register -/

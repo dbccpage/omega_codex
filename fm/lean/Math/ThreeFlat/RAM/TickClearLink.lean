@@ -1,6 +1,6 @@
-import three_flat.ram.ContinuationLink
-import three_flat.ram.TickClearFrame
-import three_flat.ram.NativeRelocate
+import ThreeFlat.RAM.ContinuationLink
+import ThreeFlat.RAM.TickClearFrame
+import ThreeFlat.RAM.NativeRelocate
 
 namespace OAI
 /-! # A concrete native ROM with an initialized register frame -/

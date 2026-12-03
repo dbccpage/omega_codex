@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.PartitionMerging
+import RingTheory.DirectFiniteness.PartitionMerging
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.weight.RaisingExponential
+import NumberTheory.ArithmeticGroups.Lattices.Weight.RaisingExponential
 
 /-! # Operator Exponential Units -/
 

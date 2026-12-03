@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SieveCRT
-import number_theory.joint_dickman.counting.PeriodicRectangle
+import NumberTheory.JointDickman.Arithmetic.SieveCRT
+import NumberTheory.JointDickman.Counting.PeriodicRectangle
 
 namespace OAI
 

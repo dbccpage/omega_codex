@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.jet_estimates.PolySmooth
+import Probability.LogConcave.JetEstimates.PolySmooth
 
 namespace OAI
 

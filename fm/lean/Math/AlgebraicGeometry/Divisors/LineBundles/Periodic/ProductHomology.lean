@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.periodic.Exact
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.Exact
 import Mathlib.LinearAlgebra.Quotient.Pi
 
 /-! # Product Homology -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.PairSmoothSourceChart
-import algebraic_geometry.hodge_conjecture.degree_two.PairIntrinsicTraceDimension
-import algebraic_geometry.complex_points.analytic.IntrinsicImmersionNormalPair
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PairSmoothSourceChart
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PairIntrinsicTraceDimension
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicImmersionNormalPair
 
 /-! # Normal Pair Source Trace -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.CurveSupports
-import algebraic_geometry.intersection_theory.projection_formula.local.Principal
-import algebraic_geometry.intersection_theory.projection_formula.local.SupportSpectrum
-import algebraic_geometry.intersection_theory.projection_formula.smooth.Normal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CurveSupports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.Principal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.SupportSpectrum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.Normal
 import Mathlib.RingTheory.Ideal.Height
 
 /-! # Stalk -/

@@ -1,8 +1,8 @@
-import hierarchy.DescentOrdinaryDateArguments
-import hierarchy.DescentOrdinaryVenueClipRun
-import hierarchy.DescentOrdinaryBirthChip
-import hierarchy.DescentOrdinaryRoleHostPad
-import hierarchy.DescentOrdinaryRoleControlPrice
+import Hierarchy.DescentOrdinaryDateArguments
+import Hierarchy.DescentOrdinaryVenueClipRun
+import Hierarchy.DescentOrdinaryBirthChip
+import Hierarchy.DescentOrdinaryRoleHostPad
+import Hierarchy.DescentOrdinaryRoleControlPrice
 
 namespace OAI
 /-! # Compilation of the original ordinary receiving phase after the signed panel -/

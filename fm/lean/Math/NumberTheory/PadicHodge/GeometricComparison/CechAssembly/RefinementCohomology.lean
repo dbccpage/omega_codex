@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.TotalFunctor
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.OneComponentHomology
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.TotalFunctor
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.OneComponentHomology
 
 /-! # Refinement Cohomology -/
 

@@ -1,8 +1,8 @@
-import measure_theory.falconer.estimates.PlanarSelectedGain
-import measure_theory.falconer.slicing.GaussianFrostmanTransfer
-import measure_theory.falconer.geometry.PolynomialNormalization
-import measure_theory.falconer.slicing.GaussianBandRestriction
-import measure_theory.falconer.slicing.GaussianPrunedMass
+import MeasureTheory.Falconer.Estimates.PlanarSelectedGain
+import MeasureTheory.Falconer.Slicing.GaussianFrostmanTransfer
+import MeasureTheory.Falconer.Geometry.PolynomialNormalization
+import MeasureTheory.Falconer.Slicing.GaussianBandRestriction
+import MeasureTheory.Falconer.Slicing.GaussianPrunedMass
 
 namespace OAI
 

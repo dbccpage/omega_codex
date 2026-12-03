@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.CutBucketTransportLemmas
-import computability.perfect_completeness.sampling.OriginalCutBucketLaw
+import Computability.PerfectCompleteness.Construction.CutBucketTransportLemmas
+import Computability.PerfectCompleteness.Sampling.OriginalCutBucketLaw
 
 namespace OAI
 

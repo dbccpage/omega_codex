@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Basic
-import combinatorics.progressions.nilpotent.WeightedTranslationNilmanifold
+import Combinatorics.Progressions.Nilpotent.WeightedTranslationNilmanifold
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundMainFinalFulfillmentConstruction
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalFulfillmentConstruction
 
 namespace OAI
 

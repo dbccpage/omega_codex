@@ -1,5 +1,5 @@
-import analysis.pde.variational.WeakGradient
-import analysis.pde.dirichlet.VariationalEnergy
+import Analysis.PDE.Variational.WeakGradient
+import Analysis.PDE.Dirichlet.VariationalEnergy
 
 open Set _root_.MeasureTheory
 open scoped ContDiff InnerProductSpace

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.BundleWordImage
-import group_theory.polycyclic_recognition.analysis.RescaledTupleVolume
-import group_theory.polycyclic_recognition.analysis.RescaledAlternatingEndpoints
-import group_theory.polycyclic_recognition.analysis.LinearHaarCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.BundleWordImage
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledTupleVolume
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledAlternatingEndpoints
+import GroupTheory.PolycyclicRecognition.Analysis.LinearHaarCoordinates
 
 namespace OAI
 

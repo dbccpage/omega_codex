@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_geometric.ThetaCandidate
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ActiveWeilProjection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.AwayPhase
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceGeometric.ThetaCandidate
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ActiveWeilProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.AwayPhase
 
 /-! # Theta Radial Coordinates -/
 

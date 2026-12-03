@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingKernelAssembly
-import computability.border_vnp.CrossingWordFrame
+import Computability.BorderVNP.CrossingKernelAssembly
+import Computability.BorderVNP.CrossingWordFrame
 
 /-!
 # The signed Boolean verifier for each integral mode entry

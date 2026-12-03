@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.module.IdealQuotientProduct
-import number_theory.padic_hodge.integral_comparison.cochain.CupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Module.IdealQuotientProduct
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.CupNaturality
 
 /-! # Ideal Quotient Cochain Product -/
 

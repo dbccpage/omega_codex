@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DivisorFrequencyDyads
-import number_theory.cubic_moment.estimates.LogPoissonEnvelope
+import NumberTheory.CubicMoment.Estimates.DivisorFrequencyDyads
+import NumberTheory.CubicMoment.Estimates.LogPoissonEnvelope
 
 namespace OAI
 

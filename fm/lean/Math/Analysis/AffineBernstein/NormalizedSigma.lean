@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.UniformSigmaCaps
-import analysis.affine_bernstein.NormalizedCaps
-import analysis.affine_bernstein.NormalizedCellGeometry
+import Analysis.AffineBernstein.UniformSigmaCaps
+import Analysis.AffineBernstein.NormalizedCaps
+import Analysis.AffineBernstein.NormalizedCellGeometry
 
 namespace OAI
 

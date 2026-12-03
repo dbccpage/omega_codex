@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.FlatFermionMollify
+import Analysis.CoulombIonization.ThomasFermi.FlatFermionMollify
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.boundary.TransverseRegularity
-import algebraic_geometry.resolution.blowups.mixed_boundary.AdmissiblePreservation
-import algebraic_geometry.resolution.blowups.global.MixedBoundary
+import AlgebraicGeometry.Resolution.Blowups.Boundary.TransverseRegularity
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.AdmissiblePreservation
+import AlgebraicGeometry.Resolution.Blowups.Global.MixedBoundary
 
 /-! # Canonical Boundary Transform -/
 

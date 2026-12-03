@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.SignConcentration
+import NumberTheory.GaussianMoat.SignConcentration
 
 namespace OAI
 

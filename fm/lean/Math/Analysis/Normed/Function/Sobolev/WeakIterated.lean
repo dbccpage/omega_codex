@@ -1,4 +1,4 @@
-import analysis.normed.function.sobolev.WeakFourier
+import Analysis.Normed.Function.Sobolev.WeakFourier
 
 open OAI.Analysis.Fourier.Wave
 

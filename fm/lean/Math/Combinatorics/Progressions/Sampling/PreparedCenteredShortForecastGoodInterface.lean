@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.PreparedCenteredShortJointGoodPolynomial
-import combinatorics.progressions.sampling.PreparedCenteredForecastModelExtensionAnd
+import Combinatorics.Progressions.Polynomial.PreparedCenteredShortJointGoodPolynomial
+import Combinatorics.Progressions.Sampling.PreparedCenteredForecastModelExtensionAnd
 
 namespace OAI
 

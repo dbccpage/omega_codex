@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.connected.ReducedGlobalRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Connected.ReducedGlobalRigidity
 
 /-! # Reduced Cartesian Rigidity -/
 

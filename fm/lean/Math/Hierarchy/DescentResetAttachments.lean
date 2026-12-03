@@ -1,4 +1,4 @@
-import hierarchy.DescentRouterBank
+import Hierarchy.DescentRouterBank
 
 namespace OAI
 /-! # Reattaching the retained local tensor tables to the physical reset bank -/

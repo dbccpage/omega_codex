@@ -1,8 +1,8 @@
-import hierarchy.DescentProfiledLastSlice
-import hierarchy.DescentTerminalLastOverlapPitch
-import hierarchy.DescentNamedProfiledNumbers
-import hierarchy.DescentResetSlotIndex
-import hierarchy.DescentChronologicalFinalEvent
+import Hierarchy.DescentProfiledLastSlice
+import Hierarchy.DescentTerminalLastOverlapPitch
+import Hierarchy.DescentNamedProfiledNumbers
+import Hierarchy.DescentResetSlotIndex
+import Hierarchy.DescentChronologicalFinalEvent
 
 namespace OAI
 /-! # The final normalized calendar cursor buys its own packed slice lookup and signed columns -/

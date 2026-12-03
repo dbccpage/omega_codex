@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.AdaptiveArrayDivisor
-import number_theory.ostmann.quadratic_center.DivisorGram
-import number_theory.ostmann.quadratic_center.HighWeightRankin
+import NumberTheory.Ostmann.QuadraticCenter.AdaptiveArrayDivisor
+import NumberTheory.Ostmann.QuadraticCenter.DivisorGram
+import NumberTheory.Ostmann.QuadraticCenter.HighWeightRankin
 
 namespace OAI
 

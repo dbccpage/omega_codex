@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.KernelResidueCount
-import number_theory.ostmann.arithmetic.ResiduePopulationCount
-import number_theory.ostmann.arithmetic.UnitResidueGrowth
+import NumberTheory.Ostmann.Quadratic.KernelResidueCount
+import NumberTheory.Ostmann.Arithmetic.ResiduePopulationCount
+import NumberTheory.Ostmann.Arithmetic.UnitResidueGrowth
 
 namespace OAI
 

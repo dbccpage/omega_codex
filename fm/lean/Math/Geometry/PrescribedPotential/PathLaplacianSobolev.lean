@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.PathLaplaceJets
-import geometry.prescribed_potential.SchwartzFamilyBounds
+import Geometry.PrescribedPotential.PathLaplaceJets
+import Geometry.PrescribedPotential.SchwartzFamilyBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.ConstantGroupBaseChange
-import algebraic_geometry.abelian_scheme.torsion_quotient.Group
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.PELModuli.IntegralModel.ConstantGroupBaseChange
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Group
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Torsion Base -/
 

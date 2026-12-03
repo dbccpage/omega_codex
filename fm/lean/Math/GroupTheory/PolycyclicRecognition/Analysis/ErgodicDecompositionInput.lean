@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.StationaryProbability
+import GroupTheory.PolycyclicRecognition.Analysis.StationaryProbability
 import Mathlib.Dynamics.Ergodic.Action.Basic
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 

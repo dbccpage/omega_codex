@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.PivotPrefixContract
+import Optimization.LinearProgramming.Geometry.PivotPrefixContract
 
 /-! The prefix loop uses the same control and storage induction for ordinary traces and
 for traces that additionally validate an ABI at each scalar query instruction. -/

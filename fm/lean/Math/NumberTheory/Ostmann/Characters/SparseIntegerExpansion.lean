@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.SparsePrimitiveExpansion
+import NumberTheory.Ostmann.Characters.SparsePrimitiveExpansion
 
 namespace OAI
 

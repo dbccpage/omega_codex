@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.sparse_saving.BlockProduct
+import Probability.ThorpRouting.SparseSaving.BlockProduct
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceWindowAverage
-import analysis.lipschitz_hilbert.estimates.TopWeight
+import Analysis.LipschitzHilbert.Trees.SourceWindowAverage
+import Analysis.LipschitzHilbert.Estimates.TopWeight
 
 namespace OAI
 

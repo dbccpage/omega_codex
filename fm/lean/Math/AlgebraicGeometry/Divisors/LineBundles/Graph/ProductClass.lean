@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.global.ProductOpenChart
-import algebraic_geometry.divisors.line_bundles.graph.PuncturedClass
-import algebraic_geometry.divisors.line_bundles.PresentationComponentSupportClass
-import algebraic_geometry.divisors.line_bundles.affine_space.OpenProductChart
+import AlgebraicGeometry.Divisors.LineBundles.Global.ProductOpenChart
+import AlgebraicGeometry.Divisors.LineBundles.Graph.PuncturedClass
+import AlgebraicGeometry.Divisors.LineBundles.PresentationComponentSupportClass
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.OpenProductChart
 
 /-! # Product Class -/
 

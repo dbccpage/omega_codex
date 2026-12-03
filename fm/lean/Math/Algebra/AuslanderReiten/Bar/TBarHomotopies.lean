@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cones.BimoduleTwoCone
-import algebra.auslander_reiten.homology.TNullhomotopy
+import Algebra.AuslanderReiten.Cones.BimoduleTwoCone
+import Algebra.AuslanderReiten.Homology.TNullhomotopy
 
 namespace OAI
 

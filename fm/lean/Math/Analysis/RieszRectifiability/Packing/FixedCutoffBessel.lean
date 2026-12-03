@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.FixedCutoffPairingLimit
-import analysis.riesz_rectifiability.packing.OriginalVectorTestBessel
+import Analysis.RieszRectifiability.Limits.FixedCutoffPairingLimit
+import Analysis.RieszRectifiability.Packing.OriginalVectorTestBessel
 
 namespace OAI
 

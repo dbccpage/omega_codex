@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.InternalHomCechConcentration
+import NumberTheory.PadicHodge.IntegralComparison.InternalHomCechConcentration
 
 /-! # Concentrated Serre -/
 

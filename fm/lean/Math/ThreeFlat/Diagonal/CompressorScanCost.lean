@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorTagScan
-import three_flat.diagonal.CompressorLaneSplit
+import ThreeFlat.Diagonal.CompressorTagScan
+import ThreeFlat.Diagonal.CompressorLaneSplit
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

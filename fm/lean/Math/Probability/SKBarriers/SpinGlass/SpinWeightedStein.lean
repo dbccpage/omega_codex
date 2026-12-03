@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.SpinStein
-import probability.sk_barriers.scalar.GrowthOperations
+import Probability.SKBarriers.SpinGlass.SpinStein
+import Probability.SKBarriers.Scalar.GrowthOperations
 
 namespace OAI
 

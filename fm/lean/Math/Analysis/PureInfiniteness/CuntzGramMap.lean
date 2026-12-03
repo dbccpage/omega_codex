@@ -1,5 +1,5 @@
-import analysis.weak_infiniteness.NuclearCoefficients
-import analysis.nuclearity.UnitalCPContraction
+import Analysis.WeakInfiniteness.NuclearCoefficients
+import Analysis.Nuclearity.UnitalCPContraction
 
 namespace OAI
 

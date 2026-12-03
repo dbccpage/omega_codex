@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.LocallyNilpotentDimension
+import GroupTheory.PolycyclicRecognition.Algebra.LocallyNilpotentDimension
 import Mathlib.Order.Zorn
 
 namespace OAI

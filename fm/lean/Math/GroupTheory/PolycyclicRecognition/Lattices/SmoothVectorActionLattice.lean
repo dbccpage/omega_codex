@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.SmoothVectorActionModel
-import group_theory.polycyclic_recognition.lattices.SemidirectLatticeEmbedding
-import group_theory.polycyclic_recognition.lattices.IntegralLatticeGenerators
-import group_theory.polycyclic_recognition.lattices.UniformLatticeTransport
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothVectorActionModel
+import GroupTheory.PolycyclicRecognition.Lattices.SemidirectLatticeEmbedding
+import GroupTheory.PolycyclicRecognition.Lattices.IntegralLatticeGenerators
+import GroupTheory.PolycyclicRecognition.Lattices.UniformLatticeTransport
 
 namespace OAI
 

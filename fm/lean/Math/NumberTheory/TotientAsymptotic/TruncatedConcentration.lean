@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CenterComparison
+import NumberTheory.TotientAsymptotic.CenterComparison
 
 namespace OAI
 

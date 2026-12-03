@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.ImageLine
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FppfSheafRestriction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.ImageLine
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FppfSheafRestriction
 
 /-! # Image Line Value -/
 

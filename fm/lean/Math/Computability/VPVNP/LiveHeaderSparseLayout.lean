@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveAuxiliaryHeaders
+import Computability.VPVNP.LiveAuxiliaryHeaders
 import Mathlib.Tactic.FinCases
 
 /-!

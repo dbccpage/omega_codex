@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.FiniteModelGraph
-import computability.degree_rigidity.representation.GenericFilterName
+import Computability.DegreeRigidity.Syntax.FiniteModelGraph
+import Computability.DegreeRigidity.Representation.GenericFilterName
 
 namespace OAI
 

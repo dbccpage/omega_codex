@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetDateOperands
-import hierarchy.DescentReachedContactFrame
+import Hierarchy.DescentPhysicalResetDateOperands
+import Hierarchy.DescentReachedContactFrame
 
 namespace OAI
 /-! # Authentic private pages through the peer, trunk, contact and joint publication -/

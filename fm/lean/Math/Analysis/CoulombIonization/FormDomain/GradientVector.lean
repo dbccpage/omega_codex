@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.InsertTest
-import analysis.coulomb_ionization.localization.FermionGradient
+import Analysis.CoulombIonization.Fermionic.InsertTest
+import Analysis.CoulombIonization.Localization.FermionGradient
 
 namespace OAI
 

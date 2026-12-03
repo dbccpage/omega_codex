@@ -1,5 +1,5 @@
 import Mathlib.Tactic.DeriveFintype
-import computability.bin_packing.information.SourceFieldArray
+import Computability.BinPacking.Information.SourceFieldArray
 
 namespace OAI
 

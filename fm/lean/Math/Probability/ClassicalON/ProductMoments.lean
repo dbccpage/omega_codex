@@ -1,4 +1,4 @@
-import probability.classical_on.MomentCone
+import Probability.ClassicalON.MomentCone
 
 namespace OAI
 

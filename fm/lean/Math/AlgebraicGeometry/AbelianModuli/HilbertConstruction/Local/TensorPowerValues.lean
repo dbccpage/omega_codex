@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.TensorPowerComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.RefinementNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.TensorPowerComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.RefinementNaturality
 
 /-! # Tensor Power Values -/
 

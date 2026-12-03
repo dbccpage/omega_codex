@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.fourier_extension.SmoothCharts
-import analysis.fourier_extension.ConvexExtension
+import Analysis.FourierExtension.SmoothCharts
+import Analysis.FourierExtension.ConvexExtension
 
 namespace OAI
 

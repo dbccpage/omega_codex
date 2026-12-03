@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.UpperLowTailUniform
-import number_theory.cubic_moment.theta.CubicThetaRadialUpperNoStopNegligible
+import NumberTheory.CubicMoment.Estimates.UpperLowTailUniform
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialUpperNoStopNegligible
 
 namespace OAI
 

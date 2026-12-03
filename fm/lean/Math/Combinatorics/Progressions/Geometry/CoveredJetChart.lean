@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.NormalizedCoveredDensity
+import Combinatorics.Progressions.Probability.NormalizedCoveredDensity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.LocusOpen
-import representation_theory.theta.geometric.CompatibleReferenceModuli
+import RepresentationTheory.Theta.Geometric.Reference.LocusOpen
+import RepresentationTheory.Theta.Geometric.CompatibleReferenceModuli
 
 /-! # Locus Closed -/
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.signed_program.SignedProgramTable
-import linear_algebra.spectral_books.program_code.SignedProgramDecoding
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramTable
+import LinearAlgebra.SpectralBooks.ProgramCode.SignedProgramDecoding
 
 /-! # Canonical padding of decoded transition tables -/
 

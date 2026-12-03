@@ -1,4 +1,4 @@
-import computability.wl_identification.ExponentialComputation
+import Computability.WLIdentification.ExponentialComputation
 
 namespace OAI
 

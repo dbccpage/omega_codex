@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FiniteCellRefinement
-import combinatorics.progressions.probability.SiftingDensityBudget
+import Combinatorics.Progressions.Estimates.FiniteCellRefinement
+import Combinatorics.Progressions.Probability.SiftingDensityBudget
 
 namespace OAI
 

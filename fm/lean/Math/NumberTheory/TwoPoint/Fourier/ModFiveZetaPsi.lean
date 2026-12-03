@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFivePrincipalPsi
+import NumberTheory.TwoPoint.Fourier.ModFivePrincipalPsi
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedCounts
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedCounts
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.crossing.TriangleFactorization
-import combinatorics.crossing.DetectorRank
+import Combinatorics.Crossing.TriangleFactorization
+import Combinatorics.Crossing.DetectorRank
 
 namespace OAI
 

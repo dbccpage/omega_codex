@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.MeshMass
+import Analysis.TriangularHilbert.MeshMass
 
 namespace OAI
 

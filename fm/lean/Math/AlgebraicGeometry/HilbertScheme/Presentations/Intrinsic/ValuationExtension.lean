@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ValuationClosureFinitePresentation
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.GenericUniqueness
+import AlgebraicGeometry.HilbertScheme.Presentations.ValuationClosureFinitePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.GenericUniqueness
 
 /-! # Valuation Extension -/
 

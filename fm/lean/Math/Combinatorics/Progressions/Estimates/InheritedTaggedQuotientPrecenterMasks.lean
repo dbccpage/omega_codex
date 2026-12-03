@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.MarkedRefilteredLowerNativeDiagram
-import combinatorics.progressions.linear.ExternalKernelPrecenterNativePointPartners
-import combinatorics.progressions.sampling.AllocatedExternalCandidatePhysicalScore
+import Combinatorics.Progressions.Estimates.MarkedRefilteredLowerNativeDiagram
+import Combinatorics.Progressions.Linear.ExternalKernelPrecenterNativePointPartners
+import Combinatorics.Progressions.Sampling.AllocatedExternalCandidatePhysicalScore
 
 namespace OAI
 

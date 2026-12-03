@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.RationalInflatedShape
-import combinatorics.k_median_recovery.encoding.Words
+import Combinatorics.KMedianRecovery.Encoding.RationalInflatedShape
+import Combinatorics.KMedianRecovery.Encoding.Words
 
 namespace OAI
 

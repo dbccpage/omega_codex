@@ -1,5 +1,5 @@
-import probability.free_ising.ising.InnovationIndependence
-import probability.free_ising.ising.ObservationLaw
+import Probability.FreeIsing.Ising.InnovationIndependence
+import Probability.FreeIsing.Ising.ObservationLaw
 
 namespace OAI
 

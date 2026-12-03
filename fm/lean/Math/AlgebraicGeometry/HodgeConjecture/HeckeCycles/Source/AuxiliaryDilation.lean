@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.Scalar
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.Dilation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.Scalar
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.Dilation
 
 /-! # Auxiliary Dilation -/
 

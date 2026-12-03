@@ -1,4 +1,4 @@
-import geometry.projection_body.NullHyperplane
+import Geometry.ProjectionBody.NullHyperplane
 import Mathlib.Analysis.InnerProductSpace.NormDet
 
 namespace OAI

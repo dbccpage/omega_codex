@@ -1,5 +1,5 @@
-import analysis.weak_infiniteness.NuclearExact
-import analysis.weak_infiniteness.OInfinityCriterion
+import Analysis.WeakInfiniteness.NuclearExact
+import Analysis.WeakInfiniteness.OInfinityCriterion
 
 namespace OAI
 

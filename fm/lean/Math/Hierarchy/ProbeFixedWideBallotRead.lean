@@ -1,10 +1,10 @@
-import hierarchy.ProbeFixedWideBallotFields
-import hierarchy.ProbeFixedPaidSlabCell
-import hierarchy.ProbeFixedFailureEconomy
-import hierarchy.ProtocolRAMCalendarPricedBallot
-import hierarchy.TaggedWireFixedAdmission
-import hierarchy.TaggedWireBranchRead
-import hierarchy.ProbeFixedWideBallotOperandFits
+import Hierarchy.ProbeFixedWideBallotFields
+import Hierarchy.ProbeFixedPaidSlabCell
+import Hierarchy.ProbeFixedFailureEconomy
+import Hierarchy.ProtocolRAMCalendarPricedBallot
+import Hierarchy.TaggedWireFixedAdmission
+import Hierarchy.TaggedWireBranchRead
+import Hierarchy.ProbeFixedWideBallotOperandFits
 
 namespace OAI
 /-! # Authenticated native site ballot at a completed dated memory -/

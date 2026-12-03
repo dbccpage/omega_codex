@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.process.ActualActions
-import combinatorics.k_median.process.FullBatchBound
-import combinatorics.k_median.process.ForcedTransition
+import Combinatorics.KMedian.Process.ActualActions
+import Combinatorics.KMedian.Process.FullBatchBound
+import Combinatorics.KMedian.Process.ForcedTransition
 
 namespace OAI
 

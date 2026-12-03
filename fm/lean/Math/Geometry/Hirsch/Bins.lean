@@ -1,4 +1,4 @@
-import geometry.hirsch.Decoration
+import Geometry.Hirsch.Decoration
 
 noncomputable section
 

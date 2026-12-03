@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPublicSegmentStage
-import computability.border_vnp.ShortenPublicPopulationBudget
-import computability.border_vnp.PackedResources
+import Computability.BorderVNP.ShortenPublicSegmentStage
+import Computability.BorderVNP.ShortenPublicPopulationBudget
+import Computability.BorderVNP.PackedResources
 
 /-!
 # Sparse work bound for the public endpoint join and geometric reader

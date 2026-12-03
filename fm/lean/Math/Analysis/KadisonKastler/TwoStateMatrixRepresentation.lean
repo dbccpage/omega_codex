@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.HilbertPairRepresentation
-import analysis.kadison_kastler.MatrixVonNeumann
-import analysis.kadison_kastler.BoundaryFiniteIsomorphism
+import Analysis.KadisonKastler.HilbertPairRepresentation
+import Analysis.KadisonKastler.MatrixVonNeumann
+import Analysis.KadisonKastler.BoundaryFiniteIsomorphism
 
 namespace OAI
 

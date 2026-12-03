@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsShrinkGreedyPhases
-import computability.vpvnp.CompressorRecordsShrinkTagColumn
+import Computability.VPVNP.CompressorRecordsShrinkGreedyPhases
+import Computability.VPVNP.CompressorRecordsShrinkTagColumn
 
 /-!
 # Computing the shrinking placement directory from the old incidence table

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_level.FrameRestriction
-import number_theory.padic_hodge.integral_comparison.bounded.CohomologyTransition
-import number_theory.padic_hodge.integral_comparison.bounded.RelativeSheafComplex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.FrameRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.CohomologyTransition
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.RelativeSheafComplex
 
 /-! # Frame Sheaves -/
 

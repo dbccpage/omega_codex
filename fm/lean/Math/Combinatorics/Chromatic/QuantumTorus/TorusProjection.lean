@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.PowerSeriesThreeFactors
-import combinatorics.chromatic.graded_algebra.HNSeries
-import combinatorics.chromatic.graded_algebra.ProjectionRecursion
+import Combinatorics.Chromatic.Walls.PowerSeriesThreeFactors
+import Combinatorics.Chromatic.GradedAlgebra.HNSeries
+import Combinatorics.Chromatic.GradedAlgebra.ProjectionRecursion
 
 namespace OAI
 

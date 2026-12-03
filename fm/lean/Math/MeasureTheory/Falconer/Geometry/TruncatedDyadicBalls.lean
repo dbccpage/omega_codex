@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.RescaledConditional
+import MeasureTheory.Falconer.Estimates.RescaledConditional
 
 namespace OAI
 

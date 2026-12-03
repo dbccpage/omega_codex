@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedZip
-import hierarchy.DescentStaticWordCheap
-import hierarchy.ProtocolRAMRowChoice
+import Hierarchy.DescentPackedZip
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.ProtocolRAMRowChoice
 
 namespace OAI
 /-! # Reading packed sparse reset operands in true compact actor order -/

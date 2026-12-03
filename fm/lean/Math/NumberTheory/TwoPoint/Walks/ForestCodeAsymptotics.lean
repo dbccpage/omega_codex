@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ColumnCode
+import NumberTheory.TwoPoint.Walks.ColumnCode
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

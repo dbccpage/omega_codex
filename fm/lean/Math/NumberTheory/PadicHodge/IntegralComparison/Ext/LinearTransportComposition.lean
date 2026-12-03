@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.etale.Frobenius
-import number_theory.padic_hodge.period_invariants.ExtFunctoriality
+import NumberTheory.PadicHodge.IntegralComparison.Etale.Frobenius
+import NumberTheory.PadicHodge.PeriodInvariants.ExtFunctoriality
 
 /-! # Linear Transport Composition -/
 

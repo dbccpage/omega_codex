@@ -1,4 +1,4 @@
-import number_theory.adeles.LocalCompletions
+import NumberTheory.Adeles.LocalCompletions
 
 /-! # Local Norms -/
 

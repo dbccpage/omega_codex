@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective.TwistResidueDuality
+import NumberTheory.PadicHodge.IntegralComparison.Projective.TwistResidueDuality
 import Mathlib.Algebra.MonoidAlgebra.Basic
 
 /-! # Laurent Residue Pairing -/

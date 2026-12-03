@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicWeakLaplacian
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicWeakLaplacian
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Analysis.Calculus.IteratedDeriv.FaaDiBruno
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.VariableMetricIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.VariableMetricIntegral
 import Mathlib.Analysis.InnerProductSpace.Completion
 
 /-! # Integral Pair Zero -/

@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldGaussianFamilyGenerator
+import Probability.InvariantIsing.Fields.FieldGaussianFamilyGenerator
 
 namespace OAI
 

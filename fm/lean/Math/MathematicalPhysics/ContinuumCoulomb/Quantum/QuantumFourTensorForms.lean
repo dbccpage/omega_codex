@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorInverse
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorInverse
 
 namespace OAI
 

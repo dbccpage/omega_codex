@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.LowGramScale
-import number_theory.dirichlet_l.detector.LowTupleGram
-import number_theory.dirichlet_l.detector.PhysicalCrudeMass
+import NumberTheory.DirichletL.Detector.LowGramScale
+import NumberTheory.DirichletL.Detector.LowTupleGram
+import NumberTheory.DirichletL.Detector.PhysicalCrudeMass
 
 namespace OAI
 

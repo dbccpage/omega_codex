@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.GapCompactness
+import NumberTheory.ArithmeticGroups.Lattices.GapCompactness
 
 /-! # Faithful Gap Compact Image -/
 

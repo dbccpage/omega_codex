@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AdaptiveCorrectionSequence
-import geometry.surface_immersion.correction.AtlasCorrectionLimit
+import Geometry.SurfaceImmersion.Correction.AdaptiveCorrectionSequence
+import Geometry.SurfaceImmersion.Correction.AtlasCorrectionLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.concentration.EuclideanLattice
-import analysis.pde.green.CellFaces
+import Analysis.PDE.Concentration.EuclideanLattice
+import Analysis.PDE.Green.CellFaces
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

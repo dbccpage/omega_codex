@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamOwnedGroups
-import computability.border_vnp.TransmissionPinsPositive
-import computability.border_vnp.RoutingISACubeConstantRun
+import Computability.BorderVNP.CubeTeamOwnedGroups
+import Computability.BorderVNP.TransmissionPinsPositive
+import Computability.BorderVNP.RoutingISACubeConstantRun
 
 /-! # Event signs of the native owned-group traversal -/
 

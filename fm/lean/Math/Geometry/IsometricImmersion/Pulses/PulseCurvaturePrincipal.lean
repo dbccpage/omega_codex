@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.darboux.CurvaturePrincipalPart
-import geometry.isometric_immersion.pulses.PulseProfiles
-import geometry.isometric_immersion.curvature.AffineCurvature
+import Geometry.IsometricImmersion.Darboux.CurvaturePrincipalPart
+import Geometry.IsometricImmersion.Pulses.PulseProfiles
+import Geometry.IsometricImmersion.Curvature.AffineCurvature
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanConeIdeal
-import group_theory.polycyclic_recognition.algebra.QuotientWordBasis
+import GroupTheory.PolycyclicRecognition.Geometry.CartanConeIdeal
+import GroupTheory.PolycyclicRecognition.Algebra.QuotientWordBasis
 
 namespace OAI
 

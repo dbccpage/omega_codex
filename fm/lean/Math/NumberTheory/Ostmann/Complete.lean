@@ -1,5 +1,5 @@
-import number_theory.ostmann.MainWithoutQuadraticSieve
-import number_theory.ostmann.zero_density.ComplexDensityProof
+import NumberTheory.Ostmann.MainWithoutQuadraticSieve
+import NumberTheory.Ostmann.ZeroDensity.ComplexDensityProof
 
 namespace OAI
 

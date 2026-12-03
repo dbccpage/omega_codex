@@ -1,5 +1,5 @@
-import hierarchy.DescentCompleteBootReel
-import hierarchy.DescentObservedMountedBootReel
+import Hierarchy.DescentCompleteBootReel
+import Hierarchy.DescentObservedMountedBootReel
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.SeedNamed

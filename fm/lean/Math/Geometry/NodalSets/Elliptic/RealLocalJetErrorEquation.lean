@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealJetErrorEquation
-import geometry.nodal_sets.elliptic.RealLocalEquationDifferentiation
+import Geometry.NodalSets.Elliptic.RealJetErrorEquation
+import Geometry.NodalSets.Elliptic.RealLocalEquationDifferentiation
 
 namespace OAI
 

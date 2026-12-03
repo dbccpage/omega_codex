@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleGeneratorROM
-import computability.near_square_root.ScheduleGeneratorExecution
-import computability.near_square_root.ScheduleProgramLoaderRun
-import computability.near_square_root.CommonTapes
+import Computability.NearSquareRoot.ScheduleGeneratorROM
+import Computability.NearSquareRoot.ScheduleGeneratorExecution
+import Computability.NearSquareRoot.ScheduleProgramLoaderRun
+import Computability.NearSquareRoot.CommonTapes
 
 /-!
 # Common tape layout for generation, ROM decoding and interpretation

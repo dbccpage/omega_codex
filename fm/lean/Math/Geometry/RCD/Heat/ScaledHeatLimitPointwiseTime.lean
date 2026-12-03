@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ScaledHeatLimitTimeBound
-import geometry.rcd.sobolev.ContinuousSobolevPairingBound
+import Geometry.RCD.Heat.ScaledHeatLimitTimeBound
+import Geometry.RCD.Sobolev.ContinuousSobolevPairingBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.gauge.SerpentineMarkedReflection
-import probability.sle.BrownianStrongMarkov
+import Probability.SLE.Gauge.SerpentineMarkedReflection
+import Probability.SLE.BrownianStrongMarkov
 
 namespace OAI
 

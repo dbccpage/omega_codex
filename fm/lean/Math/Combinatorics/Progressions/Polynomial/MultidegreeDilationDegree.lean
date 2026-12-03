@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.MultidegreePredecessor
+import Combinatorics.Progressions.Estimates.MultidegreePredecessor
 
 namespace OAI
 

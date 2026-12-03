@@ -1,4 +1,4 @@
-import computability.unique_games.pcp.AlphabetTableBoundsLemmas
+import Computability.UniqueGames.PCP.AlphabetTableBoundsLemmas
 
 namespace OAI
 

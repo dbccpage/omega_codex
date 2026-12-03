@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledMaskRowCommand
-import computability.near_square_root.PhysicalWalshXorRowsTotal
-import computability.near_square_root.PhysicalWalshAgendaOps
+import Computability.NearSquareRoot.CRTControlledMaskRowCommand
+import Computability.NearSquareRoot.PhysicalWalshXorRowsTotal
+import Computability.NearSquareRoot.PhysicalWalshAgendaOps
 
 /-! # Uniformly generated controlled masks on whole fixed-prefix rows -/
 

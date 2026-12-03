@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.SinglePositionExpansion
+import Combinatorics.HadwigerCounterexample.SinglePositionExpansion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MapSliceComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MapSliceComposition
 
 /-! # Iso Slice Pullback -/
 

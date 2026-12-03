@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.FiniteFairBits
-import combinatorics.contingency_tables.machines.FairBits
-import combinatorics.matroid_counting.CommonBases
+import Combinatorics.ContingencyTables.Machines.FiniteFairBits
+import Combinatorics.ContingencyTables.Machines.FairBits
+import Combinatorics.MatroidCounting.CommonBases
 
 namespace OAI
 

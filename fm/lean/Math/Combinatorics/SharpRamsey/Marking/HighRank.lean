@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.ProjectiveTransport
-import combinatorics.sharp_ramsey.parameters.EndpointScales
+import Combinatorics.SharpRamsey.Geometry.ProjectiveTransport
+import Combinatorics.SharpRamsey.Parameters.EndpointScales
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentResetReceivedEvidencePrice
-import hierarchy.DescentResetReceiverPitch
-import hierarchy.DescentDatedLocalScale
-import hierarchy.DescentCanonicalFrontSources
-import three_flat.routing.CallBatches
+import Hierarchy.DescentResetReceivedEvidencePrice
+import Hierarchy.DescentResetReceiverPitch
+import Hierarchy.DescentDatedLocalScale
+import Hierarchy.DescentCanonicalFrontSources
+import ThreeFlat.Routing.CallBatches
 
 namespace OAI
 /-! # Packed reset stems at the attained input and output pitches -/

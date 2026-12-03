@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.TwoDegreeExtVanishing
-import algebra.finitistic.localization.SingleDegreeNaturality
+import Algebra.Finitistic.Localization.TwoDegreeExtVanishing
+import Algebra.Finitistic.Localization.SingleDegreeNaturality
 
 namespace OAI
 noncomputable section

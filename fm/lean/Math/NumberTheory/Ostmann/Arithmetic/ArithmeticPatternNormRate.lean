@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.ArithmeticPatternErrorRate
-import number_theory.ostmann.arithmetic.PatternFrequencyNormSum
+import NumberTheory.Ostmann.Arithmetic.ArithmeticPatternErrorRate
+import NumberTheory.Ostmann.Arithmetic.PatternFrequencyNormSum
 
 namespace OAI
 

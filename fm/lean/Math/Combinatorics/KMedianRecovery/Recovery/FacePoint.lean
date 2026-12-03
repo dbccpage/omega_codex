@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.CoordinateRow
+import Combinatorics.KMedianRecovery.Recovery.CoordinateRow
 
 namespace OAI
 

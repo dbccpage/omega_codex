@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.exterior.ModuleSheaf
-import algebraic_geometry.comparison.betti.algebraic.Sheaves
+import AlgebraicGeometry.Comparison.Betti.Exterior.ModuleSheaf
+import AlgebraicGeometry.Comparison.Betti.Algebraic.Sheaves
 
 /-! # Exterior Presheaf -/
 

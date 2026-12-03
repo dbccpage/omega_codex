@@ -1,4 +1,4 @@
-import analysis.product_spaces.ExponentialExcess
+import Analysis.ProductSpaces.ExponentialExcess
 
 namespace OAI
 

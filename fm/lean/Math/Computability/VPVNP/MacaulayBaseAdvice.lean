@@ -1,4 +1,4 @@
-import computability.vpvnp.MacaulayAdvicePreload
+import Computability.VPVNP.MacaulayAdvicePreload
 
 /-! # Initial advice of the augmented Macaulay matrix reader
 

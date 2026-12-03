@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistoryPartyTrees
+import ThreeFlat.Diagonal.HistoryPartyTrees
 
 namespace OAI
 /-! # Ordered postorder traversal of occupied motifs and active sites -/

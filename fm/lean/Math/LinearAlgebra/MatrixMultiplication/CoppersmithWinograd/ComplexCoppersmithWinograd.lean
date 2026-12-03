@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialApproximation
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialApproximation
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
 import Lean.Elab.Tactic.Omega

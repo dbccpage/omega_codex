@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedHigherMoments
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedHigherMoments
 
 namespace OAI
 

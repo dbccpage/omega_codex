@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.RootSimilarityMeasures
+import MeasureTheory.Falconer.Measures.RootSimilarityMeasures
 
 namespace OAI
 

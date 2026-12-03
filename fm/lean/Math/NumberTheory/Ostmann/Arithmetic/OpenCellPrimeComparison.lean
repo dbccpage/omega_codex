@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeExceptionalPoints
-import number_theory.ostmann.arithmetic.ContinuousPrimeComparison
+import NumberTheory.Ostmann.Construction.PrimeExceptionalPoints
+import NumberTheory.Ostmann.Arithmetic.ContinuousPrimeComparison
 
 namespace OAI
 

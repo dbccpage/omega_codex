@@ -1,8 +1,8 @@
-import computability.vpvnp.LiveHeaderScalarProtected
-import computability.vpvnp.LiveHeaderPrimedProtected
-import computability.vpvnp.LiveHeaderScanProtected
-import computability.vpvnp.LiveHeaderAdviceStages
-import computability.vpvnp.LiveStageLinkInversion
+import Computability.VPVNP.LiveHeaderScalarProtected
+import Computability.VPVNP.LiveHeaderPrimedProtected
+import Computability.VPVNP.LiveHeaderScanProtected
+import Computability.VPVNP.LiveHeaderAdviceStages
+import Computability.VPVNP.LiveStageLinkInversion
 
 /-!
 # The native header machine preserves every address below its scratch base

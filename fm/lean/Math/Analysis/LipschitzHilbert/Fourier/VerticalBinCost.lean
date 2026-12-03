@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.VerticalBinVector
+import Analysis.LipschitzHilbert.Fourier.VerticalBinVector
 
 namespace OAI
 

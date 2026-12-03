@@ -1,4 +1,4 @@
-import group_theory.universal_group.TorusSpheres
+import GroupTheory.UniversalGroup.TorusSpheres
 
 namespace OAI
 

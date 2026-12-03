@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.cohomology.SingularSheafComparison
+import AlgebraicGeometry.Cohomology.SingularSheafComparison
 
 /-! # Sheaf Cochain Resolution -/
 

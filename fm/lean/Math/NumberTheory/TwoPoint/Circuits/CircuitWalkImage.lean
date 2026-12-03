@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitQueryWalk
-import number_theory.two_point.circuits.CircuitRestrictionLaw
+import NumberTheory.TwoPoint.Circuits.CircuitQueryWalk
+import NumberTheory.TwoPoint.Circuits.CircuitRestrictionLaw
 
 namespace OAI
 

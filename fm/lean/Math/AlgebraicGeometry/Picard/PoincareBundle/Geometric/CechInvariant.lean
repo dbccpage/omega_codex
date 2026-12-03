@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.AdjointCechInvariant
-import algebraic_geometry.picard.poincare_bundle.geometric.KernelLinearization
+import AlgebraicGeometry.Picard.PoincareBundle.AdjointCechInvariant
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.KernelLinearization
 import Mathlib.AlgebraicGeometry.Pullbacks
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.Limits
 

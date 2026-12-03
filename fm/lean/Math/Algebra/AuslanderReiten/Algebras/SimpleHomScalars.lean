@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.fibers.FiberFullHomCoordinates
-import algebra.auslander_reiten.hom_complex.FullHomShiftedIdentity
+import Algebra.AuslanderReiten.Fibers.FiberFullHomCoordinates
+import Algebra.AuslanderReiten.HomComplex.FullHomShiftedIdentity
 
 namespace OAI
 

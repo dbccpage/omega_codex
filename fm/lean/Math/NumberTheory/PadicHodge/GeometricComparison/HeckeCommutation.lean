@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.HeckeSummandStability
-import number_theory.padic_hodge.geometric_comparison.WeakAdmissibilityTransport
+import NumberTheory.PadicHodge.GeometricComparison.HeckeSummandStability
+import NumberTheory.PadicHodge.GeometricComparison.WeakAdmissibilityTransport
 
 /-! # Hecke Commutation -/
 

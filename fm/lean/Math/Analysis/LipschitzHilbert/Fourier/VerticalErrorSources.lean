@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.PositiveErrorMajorant
+import Analysis.LipschitzHilbert.Estimates.PositiveErrorMajorant
 
 namespace OAI
 

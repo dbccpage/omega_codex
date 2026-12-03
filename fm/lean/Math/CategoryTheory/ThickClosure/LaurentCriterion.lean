@@ -1,5 +1,5 @@
-import category_theory.thick_closure.LaurentModules
-import category_theory.thick_closure.Criterion
+import CategoryTheory.ThickClosure.LaurentModules
+import CategoryTheory.ThickClosure.Criterion
 
 namespace OAI
 

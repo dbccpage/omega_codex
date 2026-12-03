@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.UniformPolynomialMoments
-import analysis.lipschitz_hilbert.estimates.NeighborhoodGeometric
+import Analysis.LipschitzHilbert.Estimates.UniformPolynomialMoments
+import Analysis.LipschitzHilbert.Estimates.NeighborhoodGeometric
 
 namespace OAI
 

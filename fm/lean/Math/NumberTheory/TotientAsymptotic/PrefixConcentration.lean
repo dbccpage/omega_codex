@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PrefixSimplexMap
-import number_theory.totient_asymptotic.SimplexConcentration
+import NumberTheory.TotientAsymptotic.PrefixSimplexMap
+import NumberTheory.TotientAsymptotic.SimplexConcentration
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CollarFragmentSelection
+import Analysis.CircleDomains.Topology.CollarFragmentSelection
 
 namespace OAI
 

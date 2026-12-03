@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PeriodicCancellation
+import NumberTheory.Ostmann.Characters.PeriodicCancellation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.mahler.RescaledHolomorphic
+import Analysis.Mahler.RescaledHolomorphic
 
 namespace OAI
 

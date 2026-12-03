@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.angular.AngularDivisorNoncubeTotal
-import number_theory.cubic_moment.angular.AngularHeightDivisorBounds
-import number_theory.cubic_moment.estimates.DivisorPoissonSplit
-import number_theory.cubic_moment.estimates.FullPrimeSmallCoprime
-import number_theory.cubic_moment.angular.AngularCubeLogSaving
+import NumberTheory.CubicMoment.Angular.AngularDivisorNoncubeTotal
+import NumberTheory.CubicMoment.Angular.AngularHeightDivisorBounds
+import NumberTheory.CubicMoment.Estimates.DivisorPoissonSplit
+import NumberTheory.CubicMoment.Estimates.FullPrimeSmallCoprime
+import NumberTheory.CubicMoment.Angular.AngularCubeLogSaving
 
 namespace OAI
 

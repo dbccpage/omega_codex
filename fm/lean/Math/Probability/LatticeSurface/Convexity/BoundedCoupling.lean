@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.convexity.HeatBathInvariant
-import probability.lattice_surface.dynamics.CompactCoupling
+import Probability.LatticeSurface.Convexity.HeatBathInvariant
+import Probability.LatticeSurface.Dynamics.CompactCoupling
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.closed.SupportedSurvivor
-import number_theory.padic_hodge.integral_comparison.cech.ZeroSections
-import number_theory.padic_hodge.integral_comparison.trace.PureFunctorNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Closed.SupportedSurvivor
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ZeroSections
+import NumberTheory.PadicHodge.IntegralComparison.Trace.PureFunctorNaturality
 
 /-! # Sheaf Global Cohomology -/
 

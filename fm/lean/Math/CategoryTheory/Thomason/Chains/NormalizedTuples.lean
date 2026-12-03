@@ -1,5 +1,5 @@
-import category_theory.thomason.chains.FinalPositiveSimplexSupport
-import category_theory.thomason.strict.StrictIsomorphisms
+import CategoryTheory.Thomason.Chains.FinalPositiveSimplexSupport
+import CategoryTheory.Thomason.Strict.StrictIsomorphisms
 import Mathlib.Order.Fin.InsertNth
 
 namespace OAI

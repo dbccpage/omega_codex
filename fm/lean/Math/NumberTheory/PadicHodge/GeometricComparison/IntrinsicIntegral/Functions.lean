@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral.GlobalFunctions
-import number_theory.padic_hodge.geometric_comparison.Geometry
+import NumberTheory.PadicHodge.GeometricComparison.Integral.GlobalFunctions
+import NumberTheory.PadicHodge.GeometricComparison.Geometry
 
 /-! # Functions -/
 

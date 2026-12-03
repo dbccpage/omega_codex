@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
-import combinatorics.progressions.estimates.ScalarCubeDomain
+import Combinatorics.Progressions.Estimates.ScalarCubeDomain
 
 namespace OAI
 

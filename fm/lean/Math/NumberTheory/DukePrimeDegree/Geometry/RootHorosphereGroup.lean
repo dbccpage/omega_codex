@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ShearingHorosphere
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingHorosphere
 
 namespace OAI
 

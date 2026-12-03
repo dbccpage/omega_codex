@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.geometry.PhysicalCollarTrace
-import analysis.conductivity.branching.ChildCoordinateAnalysis
+import Analysis.Conductivity.Geometry.PhysicalCollarTrace
+import Analysis.Conductivity.Branching.ChildCoordinateAnalysis
 
 namespace OAI
 

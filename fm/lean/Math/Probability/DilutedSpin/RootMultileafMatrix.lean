@@ -1,6 +1,6 @@
-import probability.diluted_spin.ExternalCoefficientLaw
-import probability.diluted_spin.MultileafMatrixPointwise
-import probability.diluted_spin.RootMatrixTriple
+import Probability.DilutedSpin.ExternalCoefficientLaw
+import Probability.DilutedSpin.MultileafMatrixPointwise
+import Probability.DilutedSpin.RootMatrixTriple
 
 namespace OAI
 

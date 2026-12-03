@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedNativeStartup
-import hierarchy.DescentSeedInitialTariff
+import Hierarchy.DescentSeedNativeStartup
+import Hierarchy.DescentSeedInitialTariff
 
 namespace OAI
 /-! # Instruction and time bounds of public zero-date geometry -/

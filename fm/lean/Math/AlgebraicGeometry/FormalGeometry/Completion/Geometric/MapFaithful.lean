@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.geometric.MapBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.MapBaseChange
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-! # Map Faithful -/

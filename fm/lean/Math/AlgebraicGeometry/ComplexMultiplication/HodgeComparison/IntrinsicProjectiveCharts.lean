@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveScheme
-import algebraic_geometry.complex_multiplication.hodge_comparison.PolynomialCharts
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveScheme
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PolynomialCharts
 
 /-! # Intrinsic Projective Charts -/
 

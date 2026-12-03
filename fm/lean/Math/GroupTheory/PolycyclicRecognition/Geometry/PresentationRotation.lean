@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.CompleteCohomologyMiddleExact
-import group_theory.polycyclic_recognition.finiteness.CompleteCohomologyConnecting
+import GroupTheory.PolycyclicRecognition.Finiteness.CompleteCohomologyMiddleExact
+import GroupTheory.PolycyclicRecognition.Finiteness.CompleteCohomologyConnecting
 
 namespace OAI
 

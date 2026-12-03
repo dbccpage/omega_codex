@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISALoops
-import computability.border_vnp.RoutingISABlockAppend
+import Computability.BorderVNP.RoutingISALoops
+import Computability.BorderVNP.RoutingISABlockAppend
 
 /-! # Checking all incident partners in the native routing program
 

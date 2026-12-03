@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.AffineSlices
-import mathematical_physics.boltzmann.branching.ShiftedStripe
-import mathematical_physics.boltzmann.compactness.PeriodicMildApproximation
-import mathematical_physics.boltzmann.compactness.WeakL1ToWeakStar
+import MathematicalPhysics.Boltzmann.Branching.AffineSlices
+import MathematicalPhysics.Boltzmann.Branching.ShiftedStripe
+import MathematicalPhysics.Boltzmann.Compactness.PeriodicMildApproximation
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1ToWeakStar
 
 namespace OAI
 

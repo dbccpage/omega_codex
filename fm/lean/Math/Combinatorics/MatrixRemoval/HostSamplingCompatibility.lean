@@ -1,6 +1,6 @@
-import combinatorics.matrix_removal.HostSampling
-import combinatorics.matrix_removal.HostSampledPath
-import combinatorics.matrix_removal.GuardContainment
+import Combinatorics.MatrixRemoval.HostSampling
+import Combinatorics.MatrixRemoval.HostSampledPath
+import Combinatorics.MatrixRemoval.GuardContainment
 
 namespace OAI
 

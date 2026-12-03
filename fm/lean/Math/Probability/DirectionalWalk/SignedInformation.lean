@@ -1,4 +1,4 @@
-import probability.directional_walk.TotalEntropy
+import Probability.DirectionalWalk.TotalEntropy
 
 namespace OAI
 

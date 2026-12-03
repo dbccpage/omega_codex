@@ -1,4 +1,4 @@
-import combinatorics.coboundary.Links
+import Combinatorics.Coboundary.Links
 
 namespace OAI
 

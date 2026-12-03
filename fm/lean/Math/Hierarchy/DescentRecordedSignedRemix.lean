@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedCanvas
-import hierarchy.DescentResetRowsAfterSolver
+import Hierarchy.DescentRecordedCanvas
+import Hierarchy.DescentResetRowsAfterSolver
 
 namespace OAI
 /-! # From original packed sockets through the measured basis to the actual remixed fields -/

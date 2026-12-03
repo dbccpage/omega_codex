@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.FrequencyModelValidity
-import number_theory.ostmann.arithmetic.MovingAdaptiveSupport
+import NumberTheory.Ostmann.Arithmetic.FrequencyModelValidity
+import NumberTheory.Ostmann.Arithmetic.MovingAdaptiveSupport
 
 namespace OAI
 

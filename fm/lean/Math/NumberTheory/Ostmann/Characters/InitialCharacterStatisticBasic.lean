@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterRepeatedTuplesDefs
-import number_theory.ostmann.construction.SmoothedStatistic
+import NumberTheory.Ostmann.Characters.CharacterRepeatedTuplesDefs
+import NumberTheory.Ostmann.Construction.SmoothedStatistic
 
 namespace OAI
 

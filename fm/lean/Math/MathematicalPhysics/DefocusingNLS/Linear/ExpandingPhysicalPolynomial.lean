@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalDerivativeBound
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalDerivativeBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMSiteCounts
-import hierarchy.ProtocolRAMEndpointPrefix
-import hierarchy.ProtocolRAMEndpointScatter
+import Hierarchy.ProtocolRAMSiteCounts
+import Hierarchy.ProtocolRAMEndpointPrefix
+import Hierarchy.ProtocolRAMEndpointScatter
 
 namespace OAI
 /-! # Linear-time stable native sorting of endpoint ordinals -/

@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.AbelianCyclicCommutant
-import analysis.kadison_kastler.AbelianInvariantMean
-import analysis.kadison_kastler.FixedPointGap
-import analysis.kadison_kastler.Amenable
+import Analysis.KadisonKastler.AbelianCyclicCommutant
+import Analysis.KadisonKastler.AbelianInvariantMean
+import Analysis.KadisonKastler.FixedPointGap
+import Analysis.KadisonKastler.Amenable
 import Mathlib.Analysis.CStarAlgebra.Unitary.Span
 
 namespace OAI

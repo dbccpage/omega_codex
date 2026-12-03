@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.CoupledInitial
-import combinatorics.k_median_recovery.machines.MergeResources
-import combinatorics.k_median_recovery.strictness.Dual
+import Combinatorics.KMedianRecovery.Recovery.CoupledInitial
+import Combinatorics.KMedianRecovery.Machines.MergeResources
+import Combinatorics.KMedianRecovery.Strictness.Dual
 
 namespace OAI
 

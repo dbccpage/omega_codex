@@ -1,6 +1,6 @@
 import Mathlib
-import probability.three_state_clauses.RadialCalculus
-import probability.three_state_clauses.BranchMoments
+import Probability.ThreeStateClauses.RadialCalculus
+import Probability.ThreeStateClauses.BranchMoments
 
 namespace OAI
 

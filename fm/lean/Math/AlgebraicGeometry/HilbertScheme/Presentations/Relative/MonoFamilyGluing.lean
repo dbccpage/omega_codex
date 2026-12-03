@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.MonoFamilyGlueData
+import AlgebraicGeometry.HilbertScheme.Presentations.MonoFamilyGlueData
 import Mathlib.AlgebraicGeometry.Gluing
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 import Mathlib.AlgebraicGeometry.Morphisms.SurjectiveOnStalks

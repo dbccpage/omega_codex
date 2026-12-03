@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.IdealSheafPowers
-import number_theory.pi_exponent.local_algebra.IdealPowerAnnihilator
+import NumberTheory.PiExponent.Geometry.IdealSheafPowers
+import NumberTheory.PiExponent.LocalAlgebra.IdealPowerAnnihilator
 
 namespace OAI
 

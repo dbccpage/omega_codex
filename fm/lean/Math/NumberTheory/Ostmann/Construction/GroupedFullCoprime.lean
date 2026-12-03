@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduleFullCoprime
-import number_theory.ostmann.construction.GroupedCoprimeCoefficient
-import number_theory.ostmann.construction.AtomTopSupport
+import NumberTheory.Ostmann.Construction.ScheduleFullCoprime
+import NumberTheory.Ostmann.Construction.GroupedCoprimeCoefficient
+import NumberTheory.Ostmann.Construction.AtomTopSupport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.differential_forms.Coordinates
-import analysis.differential_forms.WeakApproximation
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoefficientSigns
+import Analysis.DifferentialForms.Coordinates
+import Analysis.DifferentialForms.WeakApproximation
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoefficientSigns
 
 /-! # Rational Splitting -/
 

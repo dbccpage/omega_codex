@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.OpenSupportConeComparison
-import algebraic_geometry.complex_multiplication.CanonicalRelativeConeCoefficients
+import AlgebraicGeometry.ComplexMultiplication.OpenSupportConeComparison
+import AlgebraicGeometry.ComplexMultiplication.CanonicalRelativeConeCoefficients
 
 /-! # Open Supported Cohomology Normalization -/
 

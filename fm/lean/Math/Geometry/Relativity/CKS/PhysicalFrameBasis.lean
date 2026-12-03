@@ -1,4 +1,4 @@
-import geometry.relativity.cks.PhysicalFrameCalculus
+import Geometry.Relativity.CKS.PhysicalFrameCalculus
 
 namespace OAI
 

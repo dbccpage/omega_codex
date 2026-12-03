@@ -1,5 +1,5 @@
-import hierarchy.TraceResourcePipeline
-import three_flat.diagonal.TraceJournalScanner
+import Hierarchy.TraceResourcePipeline
+import ThreeFlat.Diagonal.TraceJournalScanner
 
 namespace OAI
 /-! # Native registration of each true terminal factor of a parsed history -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.ScalarQuotient
-import algebraic_geometry.intersection_theory.projection_formula.tor.FiniteLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.ScalarQuotient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.FiniteLength
 import Mathlib.RingTheory.Spectrum.Prime.Module
 
 /-! # Fiber Finiteness -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.TransportCocycle
-import algebraic_geometry.pel_moduli.integral_model.family.PointEq
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.TransportCocycle
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.PointEq
 
 /-! # Inverse Relation -/
 

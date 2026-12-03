@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NilpotentCechConstants
-import algebraic_geometry.quotients.finite_descent.CochainZero
-import algebraic_geometry.quotients.finite_descent.ModuleTensor
-import algebraic_geometry.quotients.finite_descent.LocalComplexRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NilpotentCechConstants
+import AlgebraicGeometry.Quotients.FiniteDescent.CochainZero
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleTensor
+import AlgebraicGeometry.Quotients.FiniteDescent.LocalComplexRigidity
 import Mathlib.RingTheory.Finiteness.Prod
 import Mathlib.RingTheory.Flat.EquationalCriterion
 

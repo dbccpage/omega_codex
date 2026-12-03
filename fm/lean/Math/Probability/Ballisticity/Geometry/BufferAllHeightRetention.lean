@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.estimates.BufferRootRetention
-import probability.ballisticity.walk.BufferHistoryBracket
-import probability.ballisticity.estimates.RawPairMassComposition
+import Probability.Ballisticity.Estimates.BufferRootRetention
+import Probability.Ballisticity.Walk.BufferHistoryBracket
+import Probability.Ballisticity.Estimates.RawPairMassComposition
 
 namespace OAI
 

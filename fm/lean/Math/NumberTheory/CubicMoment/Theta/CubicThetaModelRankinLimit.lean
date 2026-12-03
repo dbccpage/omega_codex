@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRankinConvergence
-import number_theory.cubic_moment.theta.CubicThetaModelGlobalL2
-import number_theory.cubic_moment.theta.CubicThetaResidueNorm
+import NumberTheory.CubicMoment.Theta.CubicThetaRankinConvergence
+import NumberTheory.CubicMoment.Theta.CubicThetaModelGlobalL2
+import NumberTheory.CubicMoment.Theta.CubicThetaResidueNorm
 
 namespace OAI
 

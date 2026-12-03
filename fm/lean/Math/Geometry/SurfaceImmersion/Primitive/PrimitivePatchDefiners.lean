@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.PrimitivePatchCurves
-import geometry.surface_immersion.primitive.CircularPatchDefiners
-import geometry.surface_immersion.atlas.SurfaceRealPhaseChart
+import Geometry.SurfaceImmersion.Primitive.PrimitivePatchCurves
+import Geometry.SurfaceImmersion.Primitive.CircularPatchDefiners
+import Geometry.SurfaceImmersion.Atlas.SurfaceRealPhaseChart
 
 namespace OAI
 

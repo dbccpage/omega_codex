@@ -1,8 +1,8 @@
-import geometry.cylinder_covering.barycentric.EmbeddingArea
-import geometry.cylinder_covering.barycentric.Coverage
-import geometry.cylinder_covering.barycentric.Correspondence
-import geometry.cylinder_covering.barycentric.Cost
-import geometry.cylinder_covering.barycentric.Closure
+import Geometry.CylinderCovering.Barycentric.EmbeddingArea
+import Geometry.CylinderCovering.Barycentric.Coverage
+import Geometry.CylinderCovering.Barycentric.Correspondence
+import Geometry.CylinderCovering.Barycentric.Cost
+import Geometry.CylinderCovering.Barycentric.Closure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.ClockPeriodizationLocal
-import dynamics.entropy_counterexample.ClockLocalExtension
+import Dynamics.EntropyCounterexample.ClockPeriodizationLocal
+import Dynamics.EntropyCounterexample.ClockLocalExtension
 
 namespace OAI
 

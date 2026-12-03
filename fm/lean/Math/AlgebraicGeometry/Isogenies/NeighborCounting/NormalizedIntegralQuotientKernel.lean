@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.IntegralCanonicalQuotientKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntegralCanonicalQuotientKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupTransport
 
 /-! # Normalized Integral Quotient Kernel -/
 

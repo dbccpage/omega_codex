@@ -1,8 +1,8 @@
-import hierarchy.DescentResetPeerCorrectionRoom
-import hierarchy.DescentPriorFundedRegisters
-import hierarchy.DescentFundedPreviousBank
-import hierarchy.DescentNamedPaidMemory
-import hierarchy.DescentFundedInputTransport
+import Hierarchy.DescentResetPeerCorrectionRoom
+import Hierarchy.DescentPriorFundedRegisters
+import Hierarchy.DescentFundedPreviousBank
+import Hierarchy.DescentNamedPaidMemory
+import Hierarchy.DescentFundedInputTransport
 
 namespace OAI
 /-! # The original dated paid and signed channels on the attained prefix memory -/

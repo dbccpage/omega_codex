@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedCensusPacketLimits
-import hierarchy.DescentAttainedPostedActorPlanes
-import hierarchy.DescentNamedPacketRankRead
+import Hierarchy.DescentNamedCensusPacketLimits
+import Hierarchy.DescentAttainedPostedActorPlanes
+import Hierarchy.DescentNamedPacketRankRead
 
 namespace OAI
 /-! # A physical reset posts its recorded venue and its actor event in the shared history -/

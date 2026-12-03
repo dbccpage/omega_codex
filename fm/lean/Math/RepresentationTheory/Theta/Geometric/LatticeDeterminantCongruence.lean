@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.CharacteristicDeterminantCongruence
-import representation_theory.theta.geometric.LatticeIntegralOperator
+import RepresentationTheory.Theta.Geometric.CharacteristicDeterminantCongruence
+import RepresentationTheory.Theta.Geometric.LatticeIntegralOperator
 
 /-! # Lattice Determinant Congruence -/
 

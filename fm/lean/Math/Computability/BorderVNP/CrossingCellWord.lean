@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparse
+import Computability.BorderVNP.CellSparse
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.List.OfFn
 

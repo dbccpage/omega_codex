@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.ReciprocalLossBudget
+import Combinatorics.RamseyFive.Entropy.ReciprocalLossBudget
 
 namespace OAI
 

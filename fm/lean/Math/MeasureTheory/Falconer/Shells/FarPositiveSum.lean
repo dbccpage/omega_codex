@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.FarCellCount
-import measure_theory.falconer.shells.PositiveSpatialKernel
+import MeasureTheory.Falconer.Estimates.FarCellCount
+import MeasureTheory.Falconer.Shells.PositiveSpatialKernel
 
 namespace OAI
 

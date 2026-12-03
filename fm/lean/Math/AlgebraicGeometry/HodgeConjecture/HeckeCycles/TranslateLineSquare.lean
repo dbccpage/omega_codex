@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.GeometricCubeIs
-import algebraic_geometry.quotients.finite_descent.PicardPowersAdd
-import algebraic_geometry.quotients.finite_descent.GroupAffine
+import AlgebraicGeometry.Quotients.FiniteDescent.GeometricCubeIs
+import AlgebraicGeometry.Quotients.FiniteDescent.PicardPowersAdd
+import AlgebraicGeometry.Quotients.FiniteDescent.GroupAffine
 
 /-! # Translate Line Square -/
 

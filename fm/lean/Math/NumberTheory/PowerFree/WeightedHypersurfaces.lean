@@ -1,4 +1,4 @@
-import number_theory.power_free.WeightedSlabs
+import NumberTheory.PowerFree.WeightedSlabs
 
 namespace OAI
 

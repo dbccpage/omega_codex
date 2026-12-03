@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.coding.DecodedTowerCopy
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Coding.DecodedTowerCopy
 
 namespace OAI
 

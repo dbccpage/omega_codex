@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.PriorityMovingRadiusWindowOrder
-import number_theory.dirichlet_l.descent.PriorityMovingRadius
-import number_theory.dirichlet_l.descent.PrioritySourceBudget
+import NumberTheory.DirichletL.Descent.PriorityMovingRadiusWindowOrder
+import NumberTheory.DirichletL.Descent.PriorityMovingRadius
+import NumberTheory.DirichletL.Descent.PrioritySourceBudget
 
 namespace OAI
 

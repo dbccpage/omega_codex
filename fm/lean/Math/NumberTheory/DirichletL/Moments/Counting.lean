@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.Cancellation
+import NumberTheory.DirichletL.Moments.Cancellation
 
 namespace OAI
 

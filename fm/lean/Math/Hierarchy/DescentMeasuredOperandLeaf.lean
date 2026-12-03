@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackOperandBranch
-import hierarchy.DescentFundedRootObservation
+import Hierarchy.DescentFallbackOperandBranch
+import Hierarchy.DescentFundedRootObservation
 
 namespace OAI
 /-! # The fallback item leaf read from its issued operand packet -/

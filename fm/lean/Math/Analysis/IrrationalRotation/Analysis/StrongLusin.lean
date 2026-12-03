@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.SimultaneousLusin
-import analysis.irrational_rotation.analysis.StrongContinuityFromColumns
+import Analysis.IrrationalRotation.Analysis.SimultaneousLusin
+import Analysis.IrrationalRotation.Analysis.StrongContinuityFromColumns
 
 namespace OAI
 

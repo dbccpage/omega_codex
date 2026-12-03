@@ -1,9 +1,9 @@
-import hierarchy.DescentColonyScorePermutation
-import hierarchy.DescentColonyScoreCore
-import hierarchy.DescentColonySelection
-import hierarchy.DescentColonyFinScan
-import hierarchy.DescentIrreducibleSearch
-import hierarchy.DescentResidueMultiplication
+import Hierarchy.DescentColonyScorePermutation
+import Hierarchy.DescentColonyScoreCore
+import Hierarchy.DescentColonySelection
+import Hierarchy.DescentColonyFinScan
+import Hierarchy.DescentIrreducibleSearch
+import Hierarchy.DescentResidueMultiplication
 
 namespace OAI
 /-! # Uniform field preprocessing and the shared field multiplier colony scan -/

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_witt.WittFrame
-import number_theory.padic_hodge.integral_comparison.bounded_open.Equivalence
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.WittFrame
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Equivalence
 
 /-! # Witt Frame Generators -/
 

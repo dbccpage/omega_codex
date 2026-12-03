@@ -1,5 +1,5 @@
-import topology.coarse_assembly.SummandComplement
-import topology.coarse_assembly.ProjectionBlocks
+import Topology.CoarseAssembly.SummandComplement
+import Topology.CoarseAssembly.ProjectionBlocks
 
 namespace OAI
 

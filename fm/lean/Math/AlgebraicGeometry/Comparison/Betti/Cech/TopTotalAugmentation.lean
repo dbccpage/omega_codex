@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.cech.RowSectionsProduct
-import algebraic_geometry.comparison.betti.cech.TopAugmentationPullback
+import AlgebraicGeometry.Comparison.Betti.Cech.RowSectionsProduct
+import AlgebraicGeometry.Comparison.Betti.Cech.TopAugmentationPullback
 
 /-! # Top Total Augmentation -/
 

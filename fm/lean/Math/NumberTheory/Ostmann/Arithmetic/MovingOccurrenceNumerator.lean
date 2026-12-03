@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingOccurrenceIntegrality
-import number_theory.ostmann.arithmetic.MovingOccurrenceUnits
+import NumberTheory.Ostmann.Arithmetic.MovingOccurrenceIntegrality
+import NumberTheory.Ostmann.Arithmetic.MovingOccurrenceUnits
 
 namespace OAI
 

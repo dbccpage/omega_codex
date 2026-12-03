@@ -1,4 +1,4 @@
-import hierarchy.DescentResetHaloBroadcast
+import Hierarchy.DescentResetHaloBroadcast
 
 namespace OAI
 /-! # Reading a shared packed broadcast dictionary after later scalar writes -/

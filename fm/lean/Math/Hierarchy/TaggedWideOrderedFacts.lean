@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideScatterOrder
-import hierarchy.TaggedWideOrderedPrefix
+import Hierarchy.TaggedWideScatterOrder
+import Hierarchy.TaggedWideOrderedPrefix
 
 namespace OAI
 /-! # Simultaneous readback after the dependent sparse phases -/

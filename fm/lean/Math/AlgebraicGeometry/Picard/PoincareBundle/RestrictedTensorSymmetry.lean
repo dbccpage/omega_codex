@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.SquareComparison
-import algebraic_geometry.picard.poincare_bundle.tensor.LineBundles
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.SquareComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LineBundles
 
 /-! # Restricted Tensor Symmetry -/
 

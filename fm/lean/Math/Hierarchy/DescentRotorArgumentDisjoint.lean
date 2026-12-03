@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPublicOperandBook
+import Hierarchy.DescentResetPublicOperandBook
 
 namespace OAI
 /-! Public tap operands start after all copies of the private back edge. -/

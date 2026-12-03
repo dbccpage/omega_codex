@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideFullGates
-import hierarchy.TaggedWideKeepBit
+import Hierarchy.TaggedWideFullGates
+import Hierarchy.TaggedWideKeepBit
 
 namespace OAI
 /-! # The positive retention bit at the final installed paid memory address -/

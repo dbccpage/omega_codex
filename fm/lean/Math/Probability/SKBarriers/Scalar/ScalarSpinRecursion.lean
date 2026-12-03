@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.SpinSiteTensorization
-import probability.sk_barriers.scalar.ScalarHierarchy
-import probability.sk_barriers.scalar.ScalarCurvature
+import Probability.SKBarriers.SpinGlass.SpinSiteTensorization
+import Probability.SKBarriers.Scalar.ScalarHierarchy
+import Probability.SKBarriers.Scalar.ScalarCurvature
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialInitialEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialInitialEquation
 import Mathlib.Algebra.Order.Ring.Abs
 
 namespace OAI

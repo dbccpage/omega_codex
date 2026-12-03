@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.DirectedWeightJetCost
+import Geometry.IsometricImmersion.Energy.DirectedWeightJetCost
 
 namespace OAI
 

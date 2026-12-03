@@ -1,6 +1,6 @@
-import hierarchy.DescentResetSuffixScale
-import hierarchy.DescentResetSuffixFee
-import hierarchy.DescentPhysicalResetReceipt
+import Hierarchy.DescentResetSuffixScale
+import Hierarchy.DescentResetSuffixFee
+import Hierarchy.DescentPhysicalResetReceipt
 
 namespace OAI
 /-! # The public reset date selects the post-Walsh pitch and both output widths -/

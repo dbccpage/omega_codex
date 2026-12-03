@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.Affine
+import AlgebraicGeometry.ComplexPoints.Analytic.Affine
 import Mathlib.Algebra.Category.CommAlgCat.Basic
 import Mathlib.Topology.Category.TopCat.Basic
 

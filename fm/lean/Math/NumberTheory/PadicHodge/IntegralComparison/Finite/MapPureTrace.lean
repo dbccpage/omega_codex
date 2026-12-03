@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective.PureTrace
-import number_theory.padic_hodge.integral_comparison.smooth.ProjectiveSerre
-import number_theory.padic_hodge.integral_comparison.IteratedCechStructureUnit
-import number_theory.padic_hodge.integral_comparison.finite.PushforwardCoherence
+import NumberTheory.PadicHodge.IntegralComparison.Projective.PureTrace
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ProjectiveSerre
+import NumberTheory.PadicHodge.IntegralComparison.IteratedCechStructureUnit
+import NumberTheory.PadicHodge.IntegralComparison.Finite.PushforwardCoherence
 
 /-! # Map Pure Trace -/
 

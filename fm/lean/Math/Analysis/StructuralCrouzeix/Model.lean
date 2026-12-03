@@ -1,9 +1,9 @@
-import analysis.numerical_range.Model
-import analysis.numerical_range.ConvexBarrier
-import analysis.numerical_range.BoundaryNormals
-import analysis.numerical_range.DiskCalculus
-import analysis.numerical_range.CompleteResolvent
-import analysis.numerical_range.MetricFeasibility
+import Analysis.NumericalRange.Model
+import Analysis.NumericalRange.ConvexBarrier
+import Analysis.NumericalRange.BoundaryNormals
+import Analysis.NumericalRange.DiskCalculus
+import Analysis.NumericalRange.CompleteResolvent
+import Analysis.NumericalRange.MetricFeasibility
 
 namespace OAI
 

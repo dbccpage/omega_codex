@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.KernelCompletionHeight
-import group_theory.polycyclic_recognition.algebra.FactorExtensionTopology
+import GroupTheory.PolycyclicRecognition.Lattices.KernelCompletionHeight
+import GroupTheory.PolycyclicRecognition.Algebra.FactorExtensionTopology
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 
 namespace OAI

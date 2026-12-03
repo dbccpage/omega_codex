@@ -1,4 +1,4 @@
-import combinatorics.ryser.selection.SmallCertificates
+import Combinatorics.Ryser.Selection.SmallCertificates
 import Mathlib.Data.Finset.Prod
 
 namespace OAI

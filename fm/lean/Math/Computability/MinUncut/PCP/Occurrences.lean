@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.pcp.HonestTest
-import computability.min_uncut.pcp.ClauseVerifier
-import computability.min_uncut.encoding.Serialization
+import Computability.MinUncut.PCP.HonestTest
+import Computability.MinUncut.PCP.ClauseVerifier
+import Computability.MinUncut.Encoding.Serialization
 
 namespace OAI
 

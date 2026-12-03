@@ -1,7 +1,7 @@
-import probability.free_ising.brownian.FiltrationUniformIntegral
-import probability.free_ising.brownian.RationalHorizon
-import probability.free_ising.brownian.UniformErrorContinuity
-import probability.free_ising.estimates.MeanSquareContinuity
+import Probability.FreeIsing.Brownian.FiltrationUniformIntegral
+import Probability.FreeIsing.Brownian.RationalHorizon
+import Probability.FreeIsing.Brownian.UniformErrorContinuity
+import Probability.FreeIsing.Estimates.MeanSquareContinuity
 
 namespace OAI
 

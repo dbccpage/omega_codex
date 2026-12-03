@@ -1,5 +1,5 @@
-import hierarchy.DescentSubwordReturn
-import hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentSubwordReturn
+import Hierarchy.DescentPackedColumnBatch
 
 namespace OAI
 /-! # One shared packed-word splitting dictionary for all incoming signed port columns -/

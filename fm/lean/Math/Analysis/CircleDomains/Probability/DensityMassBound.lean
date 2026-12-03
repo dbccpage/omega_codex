@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.BorelDensityBudget
+import Analysis.CircleDomains.Probability.BorelDensityBudget
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 
 namespace OAI

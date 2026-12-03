@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMLeafMasksSingle
-import computability.near_square_root.InterchangeROMLeafMasksShape
-import computability.near_square_root.InterchangeROMAddressBank
-import computability.near_square_root.InterchangeROMLeaf
+import Computability.NearSquareRoot.InterchangeROMLeafMasksSingle
+import Computability.NearSquareRoot.InterchangeROMLeafMasksShape
+import Computability.NearSquareRoot.InterchangeROMAddressBank
+import Computability.NearSquareRoot.InterchangeROMLeaf
 
 /-! # Compiling all leaf masks in physical request order -/
 

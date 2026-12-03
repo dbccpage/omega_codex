@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceCanonical
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceLabels
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceUnitEnergy
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceCanonical
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceLabels
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceUnitEnergy
 
 namespace OAI
 

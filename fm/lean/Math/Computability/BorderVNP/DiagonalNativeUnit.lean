@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISAEvaluator
-import computability.border_vnp.RoutingISAPaddingProof
-import computability.border_vnp.TransmissionPinsIdentity
-import computability.border_vnp.TransmissionPinsPositive
+import Computability.BorderVNP.RoutingISAEvaluator
+import Computability.BorderVNP.RoutingISAPaddingProof
+import Computability.BorderVNP.TransmissionPinsIdentity
+import Computability.BorderVNP.TransmissionPinsPositive
 import Mathlib.SetTheory.Cardinal.Finite
 
 /-! # The unit branch of the native diagonal evaluator

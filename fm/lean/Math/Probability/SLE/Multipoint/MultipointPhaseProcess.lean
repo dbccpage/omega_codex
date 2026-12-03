@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointPatternProduct
-import probability.sle.multipoint.MultipointPiecewiseClock
+import Probability.SLE.Multipoint.MultipointPatternProduct
+import Probability.SLE.Multipoint.MultipointPiecewiseClock
 
 namespace OAI
 

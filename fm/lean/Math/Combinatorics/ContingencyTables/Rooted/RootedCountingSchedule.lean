@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedCountingWords
-import combinatorics.contingency_tables.counting.CountingPhaseSchedule
+import Combinatorics.ContingencyTables.Rooted.RootedCountingWords
+import Combinatorics.ContingencyTables.Counting.CountingPhaseSchedule
 
 namespace OAI
 

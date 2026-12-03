@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.TotalFunctorial
+import Algebra.Finitistic.Rectification.TotalFunctorial
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits HomologicalComplex CochainComplex

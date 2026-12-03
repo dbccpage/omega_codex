@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMStoredColumnFits
-import hierarchy.ProtocolRAMBoughtPositionColumn
-import hierarchy.ProtocolRAMBoughtCatalogueCost
-import hierarchy.ProtocolRAMBoughtCatalogueFits
+import Hierarchy.ProtocolRAMStoredColumnFits
+import Hierarchy.ProtocolRAMBoughtPositionColumn
+import Hierarchy.ProtocolRAMBoughtCatalogueCost
+import Hierarchy.ProtocolRAMBoughtCatalogueFits
 
 namespace OAI
 /-! # Constant-size global column instructions for chronological role writers -/

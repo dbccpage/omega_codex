@@ -1,7 +1,7 @@
-import analysis.fourier.Estimates
-import analysis.fourier.wave.Multiplier
-import analysis.fourier.wave.AngularTransform
-import analysis.fourier.wave.Compatibility
+import Analysis.Fourier.Estimates
+import Analysis.Fourier.Wave.Multiplier
+import Analysis.Fourier.Wave.AngularTransform
+import Analysis.Fourier.Wave.Compatibility
 
 open OAI.Analysis.Fourier.Wave
 

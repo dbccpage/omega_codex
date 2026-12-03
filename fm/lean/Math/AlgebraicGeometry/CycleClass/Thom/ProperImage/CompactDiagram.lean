@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.proper_image.Projection
-import algebraic_geometry.cycle_class.thom.proper_image.FundamentalDegreeTransport
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.Projection
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.FundamentalDegreeTransport
 
 /-! # Compact Diagram -/
 

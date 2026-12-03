@@ -1,6 +1,6 @@
 import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
-import number_theory.pi_exponent.ampleness.ReesPushdown
+import NumberTheory.PiExponent.Ampleness.ReesPushdown
 
 namespace OAI
 

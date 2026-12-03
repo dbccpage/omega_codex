@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.koszul_point.SupportedLift
-import number_theory.padic_hodge.integral_comparison.koszul.HomPresheafMap
-import number_theory.padic_hodge.integral_comparison.koszul.SupportedUniqueness
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.SupportedLift
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.HomPresheafMap
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.SupportedUniqueness
 
 /-! # Duplicate Fraction -/
 

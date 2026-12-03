@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorOpenComparison
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorOpenComparison
 import Mathlib.Topology.Sheaves.SheafCondition.Sites
 
 /-! # Module Local Iso -/

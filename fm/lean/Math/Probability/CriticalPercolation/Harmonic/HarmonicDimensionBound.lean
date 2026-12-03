@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.harmonic.CoverPoincare
-import probability.critical_percolation.harmonic.GramGrowthScales
-import probability.critical_percolation.linear_groups.MatrixLowGrowthSubspace
+import Probability.CriticalPercolation.Harmonic.CoverPoincare
+import Probability.CriticalPercolation.Harmonic.GramGrowthScales
+import Probability.CriticalPercolation.LinearGroups.MatrixLowGrowthSubspace
 
 namespace OAI
 

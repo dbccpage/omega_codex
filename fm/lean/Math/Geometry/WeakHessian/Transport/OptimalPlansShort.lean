@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.BoundedEndpointTube
-import geometry.weak_hessian.transport.PlanEnergy
+import Geometry.WeakHessian.LocalBounds.BoundedEndpointTube
+import Geometry.WeakHessian.Transport.PlanEnergy
 
 namespace OAI
 

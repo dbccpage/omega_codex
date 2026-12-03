@@ -1,6 +1,6 @@
-import geometry.convex.general_mahler.scalar.Moments
-import geometry.convex.general_mahler.scalar.HSeries
-import geometry.convex.general_mahler.Packet
+import Geometry.Convex.GeneralMahler.Scalar.Moments
+import Geometry.Convex.GeneralMahler.Scalar.HSeries
+import Geometry.Convex.GeneralMahler.Packet
 
 namespace OAI
 /-! §07 stable algebra shared by finite and infinite estimates. -/

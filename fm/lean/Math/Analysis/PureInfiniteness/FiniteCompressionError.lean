@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.ColumnReturnEstimates
+import Analysis.PureInfiniteness.ColumnReturnEstimates
 
 namespace OAI
 

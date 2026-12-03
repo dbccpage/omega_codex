@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.SquarefreeRieszKernel
-import number_theory.joint_dickman.analysis.RieszDenominatorBounds
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszKernel
+import NumberTheory.JointDickman.Analysis.RieszDenominatorBounds
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 
 namespace OAI

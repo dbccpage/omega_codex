@@ -1,4 +1,4 @@
-import analysis.matrix_scaling.Spectrum
+import Analysis.MatrixScaling.Spectrum
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 import Mathlib.Analysis.Matrix.Hermitian
 import Mathlib.Analysis.Normed.Module.Normalize

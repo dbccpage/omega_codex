@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.HarmonicReflection
+import Analysis.Crouzeix.HarmonicReflection
 
 namespace OAI
 

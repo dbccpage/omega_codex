@@ -1,4 +1,4 @@
-import analysis.jiang_su.absorption.ConnectedUnitaryLift
+import Analysis.JiangSu.Absorption.ConnectedUnitaryLift
 
 namespace OAI
 

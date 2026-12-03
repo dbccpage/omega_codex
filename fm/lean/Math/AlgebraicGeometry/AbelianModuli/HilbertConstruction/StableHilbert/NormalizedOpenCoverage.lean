@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.FramedEmbeddingCoverage
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.BaseMapCoverage
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally_noetherian.EmbeddingCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.MarkedFiberFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.FramedEmbeddingCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.BaseMapCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocallyNoetherian.EmbeddingCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.MarkedFiberFrames
 
 /-! # Normalized Open Coverage -/
 

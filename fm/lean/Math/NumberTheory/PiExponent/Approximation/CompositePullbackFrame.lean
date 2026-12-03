@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.ClosedAmpleRestriction
-import number_theory.pi_exponent.polynomials.PullbackFrameCoefficient
+import NumberTheory.PiExponent.Ampleness.ClosedAmpleRestriction
+import NumberTheory.PiExponent.Polynomials.PullbackFrameCoefficient
 
 namespace OAI
 

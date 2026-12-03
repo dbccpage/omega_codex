@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.EventuallyConstPowLeExp
-import number_theory.ordinary_correlations.high_trace.LocalIndicator
-import number_theory.ordinary_correlations.high_trace.SpecificationPrefactor
+import NumberTheory.OrdinaryCorrelations.HighTrace.EventuallyConstPowLeExp
+import NumberTheory.OrdinaryCorrelations.HighTrace.LocalIndicator
+import NumberTheory.OrdinaryCorrelations.HighTrace.SpecificationPrefactor
 
 namespace OAI
 

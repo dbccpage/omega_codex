@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.SuffixMachine
-import combinatorics.k_median_recovery.encoding.WordExtras
+import Combinatorics.KMedianRecovery.Machines.SuffixMachine
+import Combinatorics.KMedianRecovery.Encoding.WordExtras
 
 namespace OAI
 

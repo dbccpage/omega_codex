@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.pcp.FiniteTest
+import Combinatorics.KMedian.PCP.FiniteTest
 
 namespace OAI
 

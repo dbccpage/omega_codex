@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ScaledNoiseGradient
-import geometry.rcd.sobolev.ContinuousLocalGradientBound
+import Geometry.RCD.Heat.ScaledNoiseGradient
+import Geometry.RCD.Sobolev.ContinuousLocalGradientBound
 
 namespace OAI
 

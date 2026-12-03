@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TypeIProductLow
-import number_theory.cubic_moment.theta.CubicThetaCentralTypeILowIntegral
+import NumberTheory.CubicMoment.Estimates.TypeIProductLow
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralTypeILowIntegral
 
 namespace OAI
 

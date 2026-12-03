@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.Basic
+import Combinatorics.ListHadwiger.Basic
 
 namespace OAI
 

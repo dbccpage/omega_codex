@@ -1,5 +1,5 @@
-import analysis.o_infinity.FockCompression
-import analysis.pure_infiniteness.CuntzGramMap
+import Analysis.OInfinity.FockCompression
+import Analysis.PureInfiniteness.CuntzGramMap
 
 namespace OAI
 

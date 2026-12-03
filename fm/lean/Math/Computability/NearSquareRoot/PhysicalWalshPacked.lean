@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPassMixPhysical
+import Computability.NearSquareRoot.KernelPassMixPhysical
 
 /-! # Complete packed semantics of a fixed dyadic row mix -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentFallbackPeriodTariff
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentFallbackPeriodTariff
 
 namespace OAI
 /-! # The installed fallback window as one native chronological phase -/

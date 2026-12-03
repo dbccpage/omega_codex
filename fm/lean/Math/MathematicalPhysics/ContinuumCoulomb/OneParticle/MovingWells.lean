@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.IsolatedForms
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.IsolatedForms
 
 namespace OAI
 

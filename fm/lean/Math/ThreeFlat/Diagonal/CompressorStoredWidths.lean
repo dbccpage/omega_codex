@@ -1,8 +1,8 @@
-import three_flat.diagonal.CompressorDemandROM
-import three_flat.diagonal.CompressorDenseMotifs
-import three_flat.diagonal.CompressorStageAddress
-import three_flat.diagonal.CompressorShiftSlices
-import three_flat.diagonal.SlotImage
+import ThreeFlat.Diagonal.CompressorDemandROM
+import ThreeFlat.Diagonal.CompressorDenseMotifs
+import ThreeFlat.Diagonal.CompressorStageAddress
+import ThreeFlat.Diagonal.CompressorShiftSlices
+import ThreeFlat.Diagonal.SlotImage
 
 namespace OAI
 /-! # Reading the old physical width image through a shrinking lane decomposition -/

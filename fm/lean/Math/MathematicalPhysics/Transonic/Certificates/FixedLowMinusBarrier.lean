@@ -1,5 +1,5 @@
 import Mathlib.Tactic.IntervalCases
-import mathematical_physics.transonic.Core
+import MathematicalPhysics.Transonic.Core
 
 namespace OAI
 

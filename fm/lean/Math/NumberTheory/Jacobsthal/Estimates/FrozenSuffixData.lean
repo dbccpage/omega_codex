@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.ActualNearFullStopGroup
+import NumberTheory.Jacobsthal.Paths.ActualNearFullStopGroup
 
 namespace OAI
 

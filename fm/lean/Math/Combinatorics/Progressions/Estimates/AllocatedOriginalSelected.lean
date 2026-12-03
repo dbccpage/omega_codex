@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedCommonWeightedOriginal
+import Combinatorics.Progressions.Estimates.AllocatedCommonWeightedOriginal
 
 namespace OAI
 

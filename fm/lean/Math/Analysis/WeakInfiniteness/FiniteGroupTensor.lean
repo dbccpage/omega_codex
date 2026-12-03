@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.weak_infiniteness.FiniteDiagonalState
-import analysis.weak_infiniteness.FullGroupAlgebra
-import analysis.weak_infiniteness.LiftedHilbert
-import analysis.weak_infiniteness.SpatialVectorStates
+import Analysis.WeakInfiniteness.FiniteDiagonalState
+import Analysis.WeakInfiniteness.FullGroupAlgebra
+import Analysis.WeakInfiniteness.LiftedHilbert
+import Analysis.WeakInfiniteness.SpatialVectorStates
 
 namespace OAI
 

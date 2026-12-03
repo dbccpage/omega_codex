@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.dynamics.FullProbabilityFlow
-import probability.log_concave.sampling.TerminalBackward
+import Probability.LogConcave.Dynamics.FullProbabilityFlow
+import Probability.LogConcave.Sampling.TerminalBackward
 
 namespace OAI
 

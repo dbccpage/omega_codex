@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPRDecode
-import computability.near_square_root.ScheduleGeneratorCode
+import Computability.NearSquareRoot.InterchangeROMRepairPRDecode
+import Computability.NearSquareRoot.ScheduleGeneratorCode
 
 /-!
 # A primitive recursive checker for the complete repair matrix tape

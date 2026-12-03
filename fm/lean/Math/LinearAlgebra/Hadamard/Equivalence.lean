@@ -1,4 +1,4 @@
-import linear_algebra.hadamard.Fourier
+import LinearAlgebra.Hadamard.Fourier
 
 namespace OAI
 

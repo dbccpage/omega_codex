@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.FreshTupleWitness
+import Combinatorics.BalancedRyser.Probability.FreshTupleWitness
 
 namespace OAI
 

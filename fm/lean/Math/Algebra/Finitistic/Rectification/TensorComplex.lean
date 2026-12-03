@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
-import algebra.finitistic.rectification.TensorProjection
-import algebra.finitistic.encoding.RelationSequence
+import Algebra.Finitistic.Rectification.TensorProjection
+import Algebra.Finitistic.Encoding.RelationSequence
 
 namespace OAI
 noncomputable section

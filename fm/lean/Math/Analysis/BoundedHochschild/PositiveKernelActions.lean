@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.PositiveKernelSpace
+import Analysis.BoundedHochschild.PositiveKernelSpace
 
 namespace OAI
 

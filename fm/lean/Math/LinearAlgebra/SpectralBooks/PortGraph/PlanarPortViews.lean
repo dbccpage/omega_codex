@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.PortNetwork
+import LinearAlgebra.SpectralBooks.PortNetwork
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Nat.Log
 

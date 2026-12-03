@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorReferenceRawEvaluation
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseSkeletonDecode
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorReferenceRawEvaluation
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseSkeletonDecode
 
 namespace OAI
 

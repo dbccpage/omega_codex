@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.MeasureFamilyIncreasing
+import Analysis.CircleDomains.Probability.MeasureFamilyIncreasing
 import Mathlib.Topology.MetricSpace.Pseudo.Basic
 
 namespace OAI

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafBranchProgramWideControl
-import algorithms.subexponential_sat.sqrt_log.LeafBranchProgramCount
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafBranchProgramWideControl
+import Algorithms.SubexponentialSAT.SqrtLog.LeafBranchProgramCount
 
 namespace OAI.Algorithms
 

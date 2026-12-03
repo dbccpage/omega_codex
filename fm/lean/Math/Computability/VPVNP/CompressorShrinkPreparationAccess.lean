@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkRankAccess
+import Computability.VPVNP.CompressorShrinkRankAccess
 
 /-! # Guarded source traces for the six bundle preparation visits
 

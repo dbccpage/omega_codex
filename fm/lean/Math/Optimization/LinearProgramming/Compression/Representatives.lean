@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.Basic
-import optimization.linear_programming.compression.Signed
-import optimization.linear_programming.compression.ProjectionCramer
+import Optimization.LinearProgramming.Compression.Basic
+import Optimization.LinearProgramming.Compression.Signed
+import Optimization.LinearProgramming.Compression.ProjectionCramer
 
 /-! Completing affine answers on a fixed generator set to simultaneous minor representatives (§3). -/
 

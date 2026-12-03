@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.deformation.Hessian
-import analysis.pde.schauder.calculus.deformation.Periodic
-import analysis.pde.schauder.calculus.LatticeJets
+import Analysis.PDE.Schauder.Calculus.Deformation.Hessian
+import Analysis.PDE.Schauder.Calculus.Deformation.Periodic
+import Analysis.PDE.Schauder.Calculus.LatticeJets
 
 open Set Module
 open scoped Matrix.Norms.Elementwise

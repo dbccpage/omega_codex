@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.DualCenterPowerRoot
-import algebraic_geometry.resolution.blowups.smooth.ClosedPointPowerRoot
-import algebraic_geometry.resolution.blowups.CompanionCenter
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DualCenterPowerRoot
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ClosedPointPowerRoot
+import AlgebraicGeometry.Resolution.Blowups.CompanionCenter
 
 /-! # Marked Intersection -/
 

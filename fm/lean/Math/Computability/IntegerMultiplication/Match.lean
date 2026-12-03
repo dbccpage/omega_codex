@@ -1,4 +1,4 @@
-import computability.integer_multiplication.Peel
+import Computability.IntegerMultiplication.Peel
 
 namespace OAI
 namespace Computability

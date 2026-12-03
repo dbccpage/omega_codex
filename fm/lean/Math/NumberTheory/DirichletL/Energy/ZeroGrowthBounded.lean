@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.ZeroGrowthBounds
+import NumberTheory.DirichletL.Energy.ZeroGrowthBounds
 
 namespace OAI
 

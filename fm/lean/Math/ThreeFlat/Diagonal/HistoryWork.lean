@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistoryReplayCost
+import ThreeFlat.Diagonal.HistoryReplayCost
 
 namespace OAI
 /-! # Counting each local table and guessed bit once in an adaptive history -/

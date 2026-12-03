@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.balanced.RationalCupAlgebra
-import number_theory.padic_hodge.integral_comparison.balanced.CupUnit
-import number_theory.padic_hodge.integral_comparison.GradedCupAlgebra
-import number_theory.padic_hodge.integral_comparison.ScalarGradedCupData
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.RationalCupAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.CupUnit
+import NumberTheory.PadicHodge.IntegralComparison.GradedCupAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.ScalarGradedCupData
 
 /-! # Rational Cup Unit -/
 

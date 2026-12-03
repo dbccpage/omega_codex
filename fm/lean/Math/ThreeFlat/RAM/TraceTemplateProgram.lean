@@ -1,4 +1,4 @@
-import three_flat.ram.TraceTemplateReaders
+import ThreeFlat.RAM.TraceTemplateReaders
 
 namespace OAI
 /-! # Polynomial native program for all rows of a repeated local gate table -/

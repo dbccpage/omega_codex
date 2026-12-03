@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.SmoothAffineGlobalCoordinates
-import algebraic_geometry.cycle_class.thom.finite.TypeCharacters
-import algebraic_geometry.betti.ProjectiveCohomology
-import algebraic_geometry.complex_points.analytic.FiniteTypeSchemeTopology
-import algebraic_geometry.foundations.scheme.OpenFunctionField
+import AlgebraicGeometry.CycleClass.Thom.SmoothAffineGlobalCoordinates
+import AlgebraicGeometry.CycleClass.Thom.Finite.TypeCharacters
+import AlgebraicGeometry.Betti.ProjectiveCohomology
+import AlgebraicGeometry.ComplexPoints.Analytic.FiniteTypeSchemeTopology
+import AlgebraicGeometry.Foundations.Scheme.OpenFunctionField
 import Mathlib.RingTheory.Kaehler.Polynomial
 
 /-! # Etale Coordinate Dimension -/

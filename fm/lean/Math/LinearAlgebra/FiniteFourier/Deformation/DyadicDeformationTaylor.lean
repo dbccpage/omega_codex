@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.deformation.ConvolutionDeformation
-import linear_algebra.finite_fourier.ConvolutionJetCyclotomic
-import linear_algebra.finite_fourier.TaylorShiftCircuit
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionDeformation
+import LinearAlgebra.FiniteFourier.ConvolutionJetCyclotomic
+import LinearAlgebra.FiniteFourier.TaylorShiftCircuit
 
 /-! # Coordinate circuits for the Taylor stages of jet deformation
 

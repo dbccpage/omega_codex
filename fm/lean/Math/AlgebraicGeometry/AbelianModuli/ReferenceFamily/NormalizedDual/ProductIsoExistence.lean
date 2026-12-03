@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ProductIsoExistence
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.OpenProductData
-import algebraic_geometry.abelian_moduli.reference_family.normalized_product.MapComparison
-import algebraic_geometry.abelian_moduli.reference_family.normalized_product.Witness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ProductIsoExistence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.OpenProductData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedProduct.MapComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedProduct.Witness
 
 /-! # Product Iso Existence -/
 

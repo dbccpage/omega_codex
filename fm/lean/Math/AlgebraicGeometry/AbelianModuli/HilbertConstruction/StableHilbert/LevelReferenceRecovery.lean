@@ -1,7 +1,7 @@
-import algebraic_geometry.projective.PresentationMono
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelReferenceTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelTransitionRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.ParameterIsoLocality
+import AlgebraicGeometry.Projective.PresentationMono
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelReferenceTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelTransitionRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.ParameterIsoLocality
 
 /-! # Level Reference Recovery -/
 

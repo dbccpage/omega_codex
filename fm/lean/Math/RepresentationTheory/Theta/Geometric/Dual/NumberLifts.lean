@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.DualNumbers
-import algebraic_geometry.abelian_scheme.torsion_quotient.SquareZero
+import RepresentationTheory.Theta.Geometric.DualNumbers
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SquareZero
 import Mathlib.RingTheory.DualNumber
 
 /-! # Number Lifts -/

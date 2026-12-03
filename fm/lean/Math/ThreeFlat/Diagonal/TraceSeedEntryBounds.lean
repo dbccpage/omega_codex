@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceSeedEntryFrame
-import three_flat.diagonal.TraceBumpedSeedBanks
+import ThreeFlat.Diagonal.TraceSeedEntryFrame
+import ThreeFlat.Diagonal.TraceBumpedSeedBanks
 
 namespace OAI
 /-! # Endpoint frames and workspace bounds at the selected initial node -/

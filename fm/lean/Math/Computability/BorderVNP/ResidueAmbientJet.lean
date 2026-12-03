@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueAmbientCartier
+import Computability.BorderVNP.ResidueAmbientCartier
 import Mathlib.Data.Nat.Choose.Sum
 import Mathlib.Algebra.MonoidAlgebra.Lift
 

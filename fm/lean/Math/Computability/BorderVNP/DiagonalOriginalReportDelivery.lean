@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalFrozenOwnedBundleTransport
+import Computability.BorderVNP.DiagonalFrozenOwnedBundleTransport
 
 /-! # Complete received original reports on the actual owned control entry -/
 

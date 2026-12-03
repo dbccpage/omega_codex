@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceTreeCells
+import Analysis.LipschitzHilbert.Trees.SourceTreeCells
 import Mathlib.Data.Int.Interval
 
 namespace OAI

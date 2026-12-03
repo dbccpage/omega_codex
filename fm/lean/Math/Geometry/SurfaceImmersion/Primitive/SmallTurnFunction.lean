@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.LocalDefiningFunction
-import geometry.surface_immersion.primitive.BlendedSpatialTurns
+import Geometry.SurfaceImmersion.Geometry.LocalDefiningFunction
+import Geometry.SurfaceImmersion.Primitive.BlendedSpatialTurns
 
 namespace OAI
 

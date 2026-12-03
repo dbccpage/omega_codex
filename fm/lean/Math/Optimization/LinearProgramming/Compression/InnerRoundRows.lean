@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.BitRoundControl
+import Optimization.LinearProgramming.Lattice.BitRoundControl
 
 /-! The native rounding controller before its final serialization of a signed row. Both
 the query and the return row can be used by a surrounding finite pure controller. -/

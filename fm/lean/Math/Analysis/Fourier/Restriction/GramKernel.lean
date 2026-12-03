@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.IntegralKernel
+import Analysis.Fourier.Restriction.IntegralKernel
 
 open _root_.MeasureTheory Set
 open scoped ENNReal

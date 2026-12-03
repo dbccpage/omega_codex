@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularFrameDefect
-import geometry.rcd.coordinates.LocalPoissonRegularExtension
+import Geometry.RCD.Coordinates.RegularFrameDefect
+import Geometry.RCD.Coordinates.LocalPoissonRegularExtension
 
 namespace OAI
 

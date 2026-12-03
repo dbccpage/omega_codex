@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.UnitFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.UnitFaithfulness
 
 /-! # Unit Subgroup -/
 

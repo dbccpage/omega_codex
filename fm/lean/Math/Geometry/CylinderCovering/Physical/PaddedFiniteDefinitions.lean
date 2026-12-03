@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.physical.CapNormalizedDefinitions
+import Geometry.CylinderCovering.Physical.CapNormalizedDefinitions
 
 namespace OAI
 

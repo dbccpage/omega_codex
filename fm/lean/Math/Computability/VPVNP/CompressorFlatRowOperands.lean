@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedStackRAMCode
-import computability.vpvnp.LiveStageLinkPaths
-import computability.vpvnp.CompressorRecordsBlockPlanner
+import Computability.VPVNP.PrimedStackRAMCode
+import Computability.VPVNP.LiveStageLinkPaths
+import Computability.VPVNP.CompressorRecordsBlockPlanner
 
 /-!
 # Loading local worker operands in a whole-level scan

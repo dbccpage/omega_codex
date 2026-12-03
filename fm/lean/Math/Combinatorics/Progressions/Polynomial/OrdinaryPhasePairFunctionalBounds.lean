@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RealSymbolGradeQuotientSplitting
-import combinatorics.progressions.linear.NativePairSymbolProjection
+import Combinatorics.Progressions.Estimates.RealSymbolGradeQuotientSplitting
+import Combinatorics.Progressions.Linear.NativePairSymbolProjection
 
 namespace OAI
 

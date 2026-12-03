@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeSetWeights
+import NumberTheory.JointDickman.Arithmetic.PrimeSetWeights
 import Mathlib.Data.Nat.Factorization.Basic
 import Mathlib.Analysis.SpecialFunctions.Exp
 

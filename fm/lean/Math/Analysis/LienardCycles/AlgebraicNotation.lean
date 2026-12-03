@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.AlgebraicFlow
+import Analysis.LienardCycles.AlgebraicFlow
 
 namespace OAI
 

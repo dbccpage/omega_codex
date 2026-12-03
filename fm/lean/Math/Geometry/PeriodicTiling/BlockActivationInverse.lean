@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.LabeledDigitBlocks
-import geometry.periodic_tiling.ShiftMultiplicity
+import Geometry.PeriodicTiling.LabeledDigitBlocks
+import Geometry.PeriodicTiling.ShiftMultiplicity
 import Mathlib.Tactic.Abel
 
 namespace OAI

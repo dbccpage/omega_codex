@@ -1,6 +1,6 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.SchwarzschildPosition
-import geometry.relativity.cks.CutSurface
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.SchwarzschildPosition
+import Geometry.Relativity.CKS.CutSurface
 
 namespace OAI
 

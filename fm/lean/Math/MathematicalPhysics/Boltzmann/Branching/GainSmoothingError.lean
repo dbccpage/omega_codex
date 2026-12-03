@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.HotQuadraticGain
-import mathematical_physics.boltzmann.collision.CollisionMeasure
-import mathematical_physics.boltzmann.collision.VelocitySmoothingError
-import mathematical_physics.boltzmann.compactness.UniformGainTranslation
+import MathematicalPhysics.Boltzmann.Branching.HotQuadraticGain
+import MathematicalPhysics.Boltzmann.Collision.CollisionMeasure
+import MathematicalPhysics.Boltzmann.Collision.VelocitySmoothingError
+import MathematicalPhysics.Boltzmann.Compactness.UniformGainTranslation
 
 namespace OAI
 

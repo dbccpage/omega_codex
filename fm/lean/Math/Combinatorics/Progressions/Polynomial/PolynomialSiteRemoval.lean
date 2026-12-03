@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AffineCoefficientSubspace
+import Combinatorics.Progressions.Lattices.AffineCoefficientSubspace
 
 namespace OAI
 

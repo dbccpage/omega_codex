@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.ReferenceHomogeneousError
+import NumberTheory.DirichletL.Energy.ReferenceHomogeneousError
 
 namespace OAI
 

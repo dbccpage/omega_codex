@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.beams.NeighborhoodArea
-import geometry.cylinder_covering.beams.NeighborhoodRiemann
-import geometry.cylinder_covering.radial.ActualEndpoint
+import Geometry.CylinderCovering.Beams.NeighborhoodArea
+import Geometry.CylinderCovering.Beams.NeighborhoodRiemann
+import Geometry.CylinderCovering.Radial.ActualEndpoint
 
 namespace OAI
 

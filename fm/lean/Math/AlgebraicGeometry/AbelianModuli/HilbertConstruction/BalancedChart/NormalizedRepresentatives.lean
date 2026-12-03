@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced_chart.EvaluationNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.BalancedChartIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BalancedChart.EvaluationNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.BalancedChartIdentity
 
 /-! # Normalized Representatives -/
 

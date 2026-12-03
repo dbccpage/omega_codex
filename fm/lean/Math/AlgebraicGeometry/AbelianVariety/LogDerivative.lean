@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.AveragingDerivative
-import algebraic_topology.de_rham.comparison.NormedManifoldPullback
+import AlgebraicGeometry.AbelianVariety.AveragingDerivative
+import AlgebraicTopology.DeRham.Comparison.NormedManifoldPullback
 
 /-! # Log Derivative -/
 

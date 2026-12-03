@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalPolynomial
-import mathematical_physics.defocusing_nls.certificates.InteriorDerivativeLipschitz
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalPolynomial
+import MathematicalPhysics.DefocusingNLS.Certificates.InteriorDerivativeLipschitz
 
 namespace OAI
 

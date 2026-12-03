@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrencePrimeSizeBasic
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWindowsBins
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWindowsTargets
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrencePrimeSizeBasic
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWindowsBins
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWindowsTargets
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedNativeReset
-import hierarchy.DescentMeasuredSparseMixer
+import Hierarchy.DescentIssuedNativeReset
+import Hierarchy.DescentMeasuredSparseMixer
 
 namespace OAI
 /-! # From original branch measurements through the programmed optimizer to its installed geometry -/

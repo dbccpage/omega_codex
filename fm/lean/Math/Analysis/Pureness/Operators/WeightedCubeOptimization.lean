@@ -1,4 +1,4 @@
-import analysis.pureness.operators.WeightedScalarOptimization
+import Analysis.Pureness.Operators.WeightedScalarOptimization
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 
 namespace OAI

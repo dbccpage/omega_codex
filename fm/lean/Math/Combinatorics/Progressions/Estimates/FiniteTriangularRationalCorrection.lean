@@ -1,6 +1,6 @@
 import Mathlib.Data.Finset.Union
-import combinatorics.progressions.estimates.TriangularCorrectionRows
-import combinatorics.progressions.sampling.BoundedKernelGridEnumerationBudget
+import Combinatorics.Progressions.Estimates.TriangularCorrectionRows
+import Combinatorics.Progressions.Sampling.BoundedKernelGridEnumerationBudget
 
 namespace OAI
 

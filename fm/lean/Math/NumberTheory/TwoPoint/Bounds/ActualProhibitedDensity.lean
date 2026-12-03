@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ActualPrimeMatrix
-import number_theory.two_point.bounds.PrimeTraceParameters
-import number_theory.two_point.walks.ProhibitedDensity
+import NumberTheory.TwoPoint.Bounds.ActualPrimeMatrix
+import NumberTheory.TwoPoint.Bounds.PrimeTraceParameters
+import NumberTheory.TwoPoint.Walks.ProhibitedDensity
 
 namespace OAI
 

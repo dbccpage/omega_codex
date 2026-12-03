@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.LocalGaussianStep
+import AlgebraicGeometry.Quotients.FiniteDescent.LocalGaussianStep
 import Mathlib.Algebra.Category.ModuleCat.Basic
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.RingTheory.Finiteness.Prod

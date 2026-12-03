@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.closed.ChowPushforward
-import algebraic_geometry.divisors.line_bundles.DimensionChow
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ChowPushforward
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChow
 
 /-! # Chow Over -/
 

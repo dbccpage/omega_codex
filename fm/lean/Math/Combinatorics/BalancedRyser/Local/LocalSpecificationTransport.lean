@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.LocalConditionUnusedSupport
-import combinatorics.balanced_ryser.local.LocalPrecoverageTransport
-import combinatorics.balanced_ryser.local.LocalSpecificationProbability
+import Combinatorics.BalancedRyser.Local.LocalConditionUnusedSupport
+import Combinatorics.BalancedRyser.Local.LocalPrecoverageTransport
+import Combinatorics.BalancedRyser.Local.LocalSpecificationProbability
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSelectedTermCountBounds
-import computability.border_vnp.DiagonalFixedSignedSites
-import computability.border_vnp.DiagonalSelectedDecodedPath
-import computability.border_vnp.DiagonalGuardedReportTransport
+import Computability.BorderVNP.DiagonalSelectedTermCountBounds
+import Computability.BorderVNP.DiagonalFixedSignedSites
+import Computability.BorderVNP.DiagonalSelectedDecodedPath
+import Computability.BorderVNP.DiagonalGuardedReportTransport
 
 /-! # The protected physical return of a canonical assigned term -/
 

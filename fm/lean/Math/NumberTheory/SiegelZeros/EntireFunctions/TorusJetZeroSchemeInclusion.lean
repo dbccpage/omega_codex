@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.entire_functions.AffineZeroScheme
+import NumberTheory.SiegelZeros.EntireFunctions.AffineZeroScheme
 
 namespace OAI
 

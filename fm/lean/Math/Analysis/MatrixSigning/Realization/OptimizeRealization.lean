@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.optimization.Level
-import analysis.matrix_signing.realization.SearchRealization
-import analysis.matrix_signing.realization.LevelPencilRealization
-import analysis.matrix_signing.realization.WitnessRealization
+import Analysis.MatrixSigning.Optimization.Level
+import Analysis.MatrixSigning.Realization.SearchRealization
+import Analysis.MatrixSigning.Realization.LevelPencilRealization
+import Analysis.MatrixSigning.Realization.WitnessRealization
 
 namespace OAI
 

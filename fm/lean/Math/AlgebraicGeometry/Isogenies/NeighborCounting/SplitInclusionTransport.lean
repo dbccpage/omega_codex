@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.AnnihilatorSheaf
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GroupPullbackComposition
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.AnnihilatorSheaf
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GroupPullbackComposition
 
 /-! # Split Inclusion Transport -/
 

@@ -1,6 +1,6 @@
-import analysis.pureness.quasitrace.ComplexQuasitraceBounds
-import analysis.pureness.states.NormalizedMatrixStateDiagonal
-import analysis.pureness.states.RegularizedStateCStarValue
+import Analysis.Pureness.Quasitrace.ComplexQuasitraceBounds
+import Analysis.Pureness.States.NormalizedMatrixStateDiagonal
+import Analysis.Pureness.States.RegularizedStateCStarValue
 
 namespace OAI
 noncomputable section

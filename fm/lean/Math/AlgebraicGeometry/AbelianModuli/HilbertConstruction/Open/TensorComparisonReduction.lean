@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.TensorSource
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorCompositionValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorRefinementValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ComparisonBijectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.TensorSource
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorCompositionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorRefinementValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ComparisonBijectivity
 
 /-! # Tensor Comparison Reduction -/
 

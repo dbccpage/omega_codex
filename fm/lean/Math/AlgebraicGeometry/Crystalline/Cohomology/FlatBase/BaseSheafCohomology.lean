@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.flat_base.SheafCoefficients
-import number_theory.padic_hodge.integral_comparison.CoefficientConstants
-import algebraic_geometry.sheaf_cohomology.ExtNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.FlatBase.SheafCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.CoefficientConstants
+import AlgebraicGeometry.SheafCohomology.ExtNaturality
 
 /-! # Base Sheaf Cohomology -/
 

@@ -1,4 +1,4 @@
-import probability.diluted_spin.GlobalSelectedAverage
+import Probability.DilutedSpin.GlobalSelectedAverage
 
 namespace OAI
 

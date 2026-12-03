@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.DegreeFlatRank
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.DegreeProjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.DegreeFlatRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.DegreeProjection
 
 /-! # Degree Affine Lifting -/
 

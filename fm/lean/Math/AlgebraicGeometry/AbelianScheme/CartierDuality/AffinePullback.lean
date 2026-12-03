@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.Characters
-import algebraic_geometry.abelian_scheme.cartier_duality.SliceCharacters
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Characters
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SliceCharacters
 import Mathlib.RingTheory.TensorProduct.MonoidAlgebra
 
 /-! # Affine Pullback -/

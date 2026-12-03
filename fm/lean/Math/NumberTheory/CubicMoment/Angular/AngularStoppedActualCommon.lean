@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.angular.AngularStoppedCharacterRows
-import number_theory.cubic_moment.angular.AngularStoppedCoefficient
-import number_theory.cubic_moment.decomposition.StoppedActualCommon
-import number_theory.cubic_moment.decomposition.StoppedCommonLogSaving
-import number_theory.cubic_moment.decomposition.StoppedCommonEnergy
+import NumberTheory.CubicMoment.Angular.AngularStoppedCharacterRows
+import NumberTheory.CubicMoment.Angular.AngularStoppedCoefficient
+import NumberTheory.CubicMoment.Decomposition.StoppedActualCommon
+import NumberTheory.CubicMoment.Decomposition.StoppedCommonLogSaving
+import NumberTheory.CubicMoment.Decomposition.StoppedCommonEnergy
 
 namespace OAI
 

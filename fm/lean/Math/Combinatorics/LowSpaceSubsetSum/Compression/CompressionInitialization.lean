@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.compression.CompressionReader
-import combinatorics.low_space_subset_sum.streams.MeasuredInitialization
-import combinatorics.low_space_subset_sum.streams.MeasuredRow
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionReader
+import Combinatorics.LowSpaceSubsetSum.Streams.MeasuredInitialization
+import Combinatorics.LowSpaceSubsetSum.Streams.MeasuredRow
 
 namespace OAI
 

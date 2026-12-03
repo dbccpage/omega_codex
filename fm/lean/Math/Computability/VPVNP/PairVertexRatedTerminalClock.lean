@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveCompressedPairSourceCaps
-import computability.vpvnp.LiveCompressedPairHandoff
-import computability.vpvnp.LiveProgramCompressedPairPaths
+import Computability.VPVNP.LiveCompressedPairSourceCaps
+import Computability.VPVNP.LiveCompressedPairHandoff
+import Computability.VPVNP.LiveProgramCompressedPairPaths
 
 /-! # The reduced terminal cutoff covers the selected physical ordinal -/
 

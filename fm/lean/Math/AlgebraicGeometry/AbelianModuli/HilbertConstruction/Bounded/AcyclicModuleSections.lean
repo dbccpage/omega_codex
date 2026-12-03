@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.AcyclicSheafSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.UnderlyingAdditiveSheafExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.Cohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.AcyclicSheafSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.UnderlyingAdditiveSheafExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.Cohomology
 
 /-! # Acyclic Module Sections -/
 

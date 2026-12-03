@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaFunctionCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.ThetaFiniteFunctionAction
-import representation_theory.hecke.radial_dilation.TensorCommutant
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaFunctionCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.ThetaFiniteFunctionAction
+import RepresentationTheory.Hecke.RadialDilation.TensorCommutant
 
 /-! # Theta Intrinsic Action -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.RegularPieceReturn
+import Analysis.CircleDomains.Selection.RegularPieceReturn
 import Mathlib.Topology.Algebra.Order.Archimedean
 
 namespace OAI

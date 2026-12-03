@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.FilteredFutureIndependence
-import probability.free_ising.ising.InnovationLaw
+import Probability.FreeIsing.Estimates.FilteredFutureIndependence
+import Probability.FreeIsing.Ising.InnovationLaw
 
 namespace OAI
 

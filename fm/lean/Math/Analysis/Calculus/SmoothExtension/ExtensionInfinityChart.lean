@@ -1,4 +1,4 @@
-import analysis.calculus.smooth_extension.HalfspaceExtension
+import Analysis.Calculus.SmoothExtension.HalfspaceExtension
 
 /-! Infinite-order halfspace extension in fixed smooth boundary charts. -/
 noncomputable section

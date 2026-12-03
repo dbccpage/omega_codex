@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.TFExponent
+import Analysis.CoulombRadii.ThomasFermi.TFExponent
 
 namespace OAI
 

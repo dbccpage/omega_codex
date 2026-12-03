@@ -1,5 +1,5 @@
-import analysis.hot_spots.Hodge
-import analysis.hot_spots.Pullback
+import Analysis.HotSpots.Hodge
+import Analysis.HotSpots.Pullback
 
 namespace OAI
 

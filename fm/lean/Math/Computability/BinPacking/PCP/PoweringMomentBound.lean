@@ -4,8 +4,8 @@ import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Algebra.Order.BigOperators.Expect
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Ring
-import computability.bin_packing.expanders.LazySmoothing
-import computability.bin_packing.expanders.SpectralCut
+import Computability.BinPacking.Expanders.LazySmoothing
+import Computability.BinPacking.Expanders.SpectralCut
 
 namespace OAI
 

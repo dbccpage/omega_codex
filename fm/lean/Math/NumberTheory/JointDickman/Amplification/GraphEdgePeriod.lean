@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.GraphEndpointDensity
+import NumberTheory.JointDickman.Amplification.GraphEndpointDensity
 
 namespace OAI
 

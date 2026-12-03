@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.OddBoundary
-import optimization.linear_programming.bit_ram.NativePriceEpoch
-import optimization.linear_programming.bit_ram.IndexScript
+import Optimization.LinearProgramming.Recovery.OddBoundary
+import Optimization.LinearProgramming.BitRAM.NativePriceEpoch
+import Optimization.LinearProgramming.BitRAM.IndexScript
 
 /-! Restarting clears the learner and rebuilds the exact polynomial-length input
 word while leaving every scalar and address of the numerical service untouched. -/

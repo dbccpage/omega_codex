@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.CanonicalChoiceEnergy
-import number_theory.dirichlet_l.reflection.InactiveSource
+import NumberTheory.DirichletL.Reflection.CanonicalChoiceEnergy
+import NumberTheory.DirichletL.Reflection.InactiveSource
 
 namespace OAI
 

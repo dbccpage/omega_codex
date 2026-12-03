@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AllocatedSupportedResidueGrid
-import combinatorics.progressions.probability.FiniteSpatialReferenceMass
+import Combinatorics.Progressions.Lattices.AllocatedSupportedResidueGrid
+import Combinatorics.Progressions.Probability.FiniteSpatialReferenceMass
 
 namespace OAI
 

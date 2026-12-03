@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_bundle.GradedPointPreimage
-import algebraic_geometry.divisors.line_bundles.point.CycleDimensionDecomposition
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.GradedPointPreimage
+import AlgebraicGeometry.Divisors.LineBundles.Point.CycleDimensionDecomposition
 
 /-! # Point Preimage -/
 

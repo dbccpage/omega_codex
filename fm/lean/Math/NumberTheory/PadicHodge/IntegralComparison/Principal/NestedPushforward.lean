@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.principal.CechPushforwardSingle
-import number_theory.padic_hodge.integral_comparison.cech.ComplexCoefficientIso
-import number_theory.padic_hodge.integral_comparison.cech.ReindexIsomorphism
-import number_theory.padic_hodge.integral_comparison.NestedSinglePushforward
-import number_theory.padic_hodge.integral_comparison.affine.OrderedInjective
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CechPushforwardSingle
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ComplexCoefficientIso
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ReindexIsomorphism
+import NumberTheory.PadicHodge.IntegralComparison.NestedSinglePushforward
+import NumberTheory.PadicHodge.IntegralComparison.Affine.OrderedInjective
 
 /-! # Nested Pushforward -/
 

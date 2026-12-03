@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.Mod139Data
+import Analysis.Quantum.PPTSquare.Mod139Data
 
 namespace OAI
 

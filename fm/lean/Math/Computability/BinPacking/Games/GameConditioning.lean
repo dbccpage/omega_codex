@@ -1,4 +1,4 @@
-import computability.bin_packing.games.Reindexing
+import Computability.BinPacking.Games.Reindexing
 
 namespace OAI
 

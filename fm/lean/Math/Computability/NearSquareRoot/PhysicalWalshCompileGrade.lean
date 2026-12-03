@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileSwapLiteral
-import computability.near_square_root.PhysicalWalshCompileElementaryAgenda
+import Computability.NearSquareRoot.PhysicalWalshCompileSwapLiteral
+import Computability.NearSquareRoot.PhysicalWalshCompileElementaryAgenda
 
 /-! # Computing a Walsh reserve degree from the runtime descriptor
 

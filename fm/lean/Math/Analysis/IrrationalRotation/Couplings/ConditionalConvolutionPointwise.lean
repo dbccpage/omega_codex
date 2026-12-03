@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.ConditionalConvolution
-import analysis.irrational_rotation.analysis.PointwiseConvolution
+import Analysis.IrrationalRotation.Model.ConditionalConvolution
+import Analysis.IrrationalRotation.Analysis.PointwiseConvolution
 
 namespace OAI
 

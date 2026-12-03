@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.UniformFixedCrossing
-import analysis.biholder_transport.calculus.SamplePoleDerivative
-import analysis.biholder_transport.regularity.NonnegativeTransfer
+import Analysis.BiholderTransport.Geodesics.UniformFixedCrossing
+import Analysis.BiholderTransport.Calculus.SamplePoleDerivative
+import Analysis.BiholderTransport.Regularity.NonnegativeTransfer
 
 namespace OAI
 

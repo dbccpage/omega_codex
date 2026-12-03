@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.search.PreparedAsymptotics
+import Combinatorics.LowSpaceSubsetSum.Search.PreparedAsymptotics
 
 namespace OAI
 

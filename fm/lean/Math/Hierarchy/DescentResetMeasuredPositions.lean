@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedSignedRemix
-import hierarchy.DescentPaddedFlowRoster
+import Hierarchy.DescentRecordedSignedRemix
+import Hierarchy.DescentPaddedFlowRoster
 
 namespace OAI
 /-! # The actual depth and first Walsh addresses in the chosen staggered reset directory -/

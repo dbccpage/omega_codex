@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.CyclicDiscrepancy
-import number_theory.egyptian_fractions.FourierFrequencyGap
+import NumberTheory.EgyptianFractions.CyclicDiscrepancy
+import NumberTheory.EgyptianFractions.FourierFrequencyGap
 
 namespace OAI
 noncomputable section

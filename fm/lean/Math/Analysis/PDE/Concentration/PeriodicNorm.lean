@@ -1,5 +1,5 @@
-import analysis.pde.concentration.NormConversion
-import analysis.fourier.wave_packets.Lp
+import Analysis.PDE.Concentration.NormConversion
+import Analysis.Fourier.WavePackets.Lp
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

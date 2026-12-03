@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.Pullback
-import analysis.coulomb_radii.localization.ConfigSupported
-import analysis.coulomb_radii.field_analysis.CommonIsometryApply
-import analysis.coulomb_radii.field_analysis.Rotation
+import Analysis.CoulombRadii.FormDomain.Pullback
+import Analysis.CoulombRadii.Localization.ConfigSupported
+import Analysis.CoulombRadii.FieldAnalysis.CommonIsometryApply
+import Analysis.CoulombRadii.FieldAnalysis.Rotation
 
 namespace OAI
 

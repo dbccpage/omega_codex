@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularPointwiseConjugation
+import Analysis.KadisonKastler.RegularPointwiseConjugation
 
 namespace OAI
 

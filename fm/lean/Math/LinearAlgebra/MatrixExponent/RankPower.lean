@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.rectangle.sparse.Law
+import LinearAlgebra.MatrixExponent.Rectangle.Sparse.Law
 
 /-! Square specializations of the rectangular rank constructions. -/
 

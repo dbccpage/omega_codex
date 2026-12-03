@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_drop.IteratedSpectrum
-import analysis.jiang_su.dimension_drop.SortingNetwork
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionDrop.IteratedSpectrum
+import Analysis.JiangSu.DimensionDrop.SortingNetwork
 
 namespace OAI
 

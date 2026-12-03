@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ext.SourceDimensionShift
-import number_theory.padic_hodge.integral_comparison.ext.ContravariantModuleFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Ext.SourceDimensionShift
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ContravariantModuleFunctor
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-! # Source Zero Cokernel -/

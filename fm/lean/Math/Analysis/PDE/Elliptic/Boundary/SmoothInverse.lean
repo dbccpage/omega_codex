@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.Flattening
-import analysis.pde.green.LocalExtension
+import Analysis.PDE.Elliptic.Boundary.Flattening
+import Analysis.PDE.Green.LocalExtension
 
 /-! A genuinely smooth inverse chart on a fixed neighborhood.  Smoothness
 at the base point alone is not used as a substitute for this assertion. -/

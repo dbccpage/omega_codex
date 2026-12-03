@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.LineValuedKoszulPurity
-import number_theory.padic_hodge.integral_comparison.LineFrameRefinement
-import algebraic_geometry.picard.poincare_bundle.recovered.SquareDescent
+import NumberTheory.PadicHodge.IntegralComparison.LineValuedKoszulPurity
+import NumberTheory.PadicHodge.IntegralComparison.LineFrameRefinement
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.SquareDescent
 
 /-! # Line Frame Base Change -/
 

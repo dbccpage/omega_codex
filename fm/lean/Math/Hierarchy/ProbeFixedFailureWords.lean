@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedPostings
-import hierarchy.ProtocolRAMCalendarFailedWords
-import hierarchy.ProtocolRAMCommittedTape
-import hierarchy.ProtocolRAMCalendarStockActual
+import Hierarchy.ProbeFixedPostings
+import Hierarchy.ProtocolRAMCalendarFailedWords
+import Hierarchy.ProtocolRAMCommittedTape
+import Hierarchy.ProtocolRAMCalendarStockActual
 
 namespace OAI
 /-! # Literal event operands for an actual paid failure in the fixed chart -/

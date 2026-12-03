@@ -1,6 +1,6 @@
-import optimization.linear_programming.primal_dual.Basic
-import optimization.linear_programming.farkas.Basic
-import optimization.linear_programming.Specification
+import Optimization.LinearProgramming.PrimalDual.Basic
+import Optimization.LinearProgramming.Farkas.Basic
+import Optimization.LinearProgramming.Specification
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Tactic.NormNum
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.MultiplicativeFamilyCriterion
+import RepresentationTheory.Theta.Geometric.MultiplicativeFamilyCriterion
 
 /-! # Homogeneous Normalization -/
 

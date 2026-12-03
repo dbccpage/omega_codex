@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.Sections
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleSubgroups
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.Sections
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleSubgroups
 
 /-! # Constant Sections -/
 

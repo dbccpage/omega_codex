@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.supported.SectionsLeftExact
-import algebraic_geometry.hodge_conjecture.degree_two.FlasqueSectionCokernels
-import algebraic_geometry.hodge_conjecture.degree_two.GoodShiftFunctor
-import algebraic_geometry.hodge_conjecture.degree_two.ThomShiftSections
+import AlgebraicGeometry.DivisorClass.Chern.Supported.SectionsLeftExact
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FlasqueSectionCokernels
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GoodShiftFunctor
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ThomShiftSections
 
 /-! # Flasque Exactness -/
 

@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.DenseBins
+import NumberTheory.GaussianMoat.DenseBins
 
 namespace OAI
 

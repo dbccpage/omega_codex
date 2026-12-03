@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualBSquareReplacementBasic
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantApproximationReferenceBasic
-import number_theory.ostmann.arithmetic.HistoryDiagonalSmallOriginalMeanDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualBSquareReplacementBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantApproximationReferenceBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalSmallOriginalMeanDefs
 
 namespace OAI
 

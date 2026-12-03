@@ -1,4 +1,4 @@
-import probability.sle.mass.MassUniquenessSeparation
+import Probability.SLE.Mass.MassUniquenessSeparation
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

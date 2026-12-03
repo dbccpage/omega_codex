@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CrossingChoiceScaling
+import Geometry.SurfaceImmersion.Primitive.CrossingChoiceScaling
 
 namespace OAI
 

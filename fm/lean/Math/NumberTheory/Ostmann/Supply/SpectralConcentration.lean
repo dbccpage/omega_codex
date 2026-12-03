@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.FiniteParseval
+import NumberTheory.Ostmann.Supply.FiniteParseval
 
 namespace OAI
 

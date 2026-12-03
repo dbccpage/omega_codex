@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.material.Scales
+import MathematicalPhysics.NavierStokes.Material.Scales
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.ChargedRandomCost
+import Combinatorics.EditApproximation.Geometry.ChargedRandomCost
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.ABPFirstCutRank
-import hierarchy.FlatPrices
-import linear_algebra.spectral_books.RawLogPrice
-import linear_algebra.spectral_books.site_tensor.Diagonal
+import Hierarchy.ABPFirstCutRank
+import Hierarchy.FlatPrices
+import LinearAlgebra.SpectralBooks.RawLogPrice
+import LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
 import Mathlib.Tactic
 
 namespace OAI

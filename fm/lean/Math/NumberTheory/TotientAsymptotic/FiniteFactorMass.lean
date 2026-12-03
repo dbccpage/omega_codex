@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SquarefreeBandTail
+import NumberTheory.TotientAsymptotic.SquarefreeBandTail
 
 namespace OAI
 

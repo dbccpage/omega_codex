@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.LocalUniformGraphEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GraphEmbeddingCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.LocalUniformGraphEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GraphEmbeddingCover
 
 /-! # Uniform Graph Embedding Cover -/
 

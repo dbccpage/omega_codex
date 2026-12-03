@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationPreparedFields
-import combinatorics.low_space_subset_sum.word.WordWidthBounds
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationPreparedFields
+import Combinatorics.LowSpaceSubsetSum.Word.WordWidthBounds
 
 namespace OAI
 

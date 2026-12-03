@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PositiveMatrixAveraging
-import analysis.kadison_kastler.ProjectionCommutatorEnergy
+import Analysis.KadisonKastler.PositiveMatrixAveraging
+import Analysis.KadisonKastler.ProjectionCommutatorEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.Interpolation
+import LinearAlgebra.SpectralBooks.Interpolation
 
 /-! # Local coefficient maps for the common-label restriction
 

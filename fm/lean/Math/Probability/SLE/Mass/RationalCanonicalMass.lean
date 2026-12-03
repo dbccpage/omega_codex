@@ -1,7 +1,7 @@
-import probability.sle.mass.LevelRemainderSupport
-import probability.sle.mass.RationalMassFromSupports
-import probability.sle.mass.CountableLevelAdapted
-import probability.sle.mass.LevelRadonNonatomic
+import Probability.SLE.Mass.LevelRemainderSupport
+import Probability.SLE.Mass.RationalMassFromSupports
+import Probability.SLE.Mass.CountableLevelAdapted
+import Probability.SLE.Mass.LevelRadonNonatomic
 
 namespace OAI
 

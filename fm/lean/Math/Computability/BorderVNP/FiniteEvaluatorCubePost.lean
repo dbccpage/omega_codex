@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCellsPost
-import computability.border_vnp.FiniteEvaluatorCubeReadSet
+import Computability.BorderVNP.FiniteEvaluatorCellsPost
+import Computability.BorderVNP.FiniteEvaluatorCubeReadSet
 
 /-! # The cube evaluator on the actual memory left by the cell routines
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeEvaluate
-import computability.border_vnp.DiagonalNativeCellValue
-import computability.border_vnp.RoutingISAStageLink
+import Computability.BorderVNP.DiagonalNativeEvaluate
+import Computability.BorderVNP.DiagonalNativeCellValue
+import Computability.BorderVNP.RoutingISAStageLink
 
 /-! # The native expansion as a sum of owned-cell products and checked residues
 

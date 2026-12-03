@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.integral_cech.CechQuotientTotal
-import number_theory.padic_hodge.geometric_comparison.first_three.MappedTotal
-import number_theory.padic_hodge.integral_comparison.InverseCoordinateHomology
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.CechQuotientTotal
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.MappedTotal
+import NumberTheory.PadicHodge.IntegralComparison.InverseCoordinateHomology
 
 /-! # Quotient -/
 

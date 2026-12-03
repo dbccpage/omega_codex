@@ -1,4 +1,4 @@
-import hierarchy.DescentContactSenderRead
+import Hierarchy.DescentContactSenderRead
 
 namespace OAI
 /-! # A sender keeps the predecessor board across installations above it -/

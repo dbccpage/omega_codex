@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairScaledKernelReplacementSelected
-import number_theory.ostmann.arithmetic.HistoryPairSourceLaws
-import number_theory.ostmann.arithmetic.HistoryPairSourceLawsSupport
+import NumberTheory.Ostmann.Arithmetic.HistoryPairScaledKernelReplacementSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceLawsSupport
 
 namespace OAI
 

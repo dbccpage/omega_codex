@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.SpectralSupport
-import number_theory.dirichlet_l.detector.HighAbsolute
-import number_theory.dirichlet_l.detector.IdealUnit
+import NumberTheory.DirichletL.Detector.SpectralSupport
+import NumberTheory.DirichletL.Detector.HighAbsolute
+import NumberTheory.DirichletL.Detector.IdealUnit
 
 namespace OAI
 

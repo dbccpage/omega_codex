@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.PointFiberTensorLifts
-import algebraic_geometry.abelian_moduli.reference_family.TangentCoefficientProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PointFiberTensorLifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TangentCoefficientProduct
 
 /-! # Tangent Derivation Product -/
 

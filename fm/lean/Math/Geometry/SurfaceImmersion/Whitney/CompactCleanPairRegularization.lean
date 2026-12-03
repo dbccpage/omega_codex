@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.UncleanPairPatchCover
-import geometry.surface_immersion.whitney.FiniteCleanPairRegularization
+import Geometry.SurfaceImmersion.Geometry.UncleanPairPatchCover
+import Geometry.SurfaceImmersion.Whitney.FiniteCleanPairRegularization
 
 namespace OAI
 

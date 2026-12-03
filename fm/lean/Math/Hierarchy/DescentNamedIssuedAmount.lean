@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedIssuedOrdinal
-import hierarchy.DescentOrdinalReadAmount
+import Hierarchy.DescentNamedIssuedOrdinal
+import Hierarchy.DescentOrdinalReadAmount
 
 namespace OAI
 /-! Same-snapshot query and field values for every certified choice of the seven reset operands. -/

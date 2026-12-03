@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PELLevel
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.UnitaryAwayDensity
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PrincipalCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.IntegralLattice
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PELLevel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.UnitaryAwayDensity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PrincipalCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.IntegralLattice
 
 /-! # Marked Level -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.elasticity.Conic
+import MathematicalPhysics.Elasticity.Conic
 
 namespace OAI
 

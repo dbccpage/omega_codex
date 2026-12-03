@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.RegularizedLogDifferential
+import AlgebraicGeometry.DivisorClass.Chern.RegularizedLogDifferential
 import Mathlib.Analysis.Calculus.Deriv.Inv
 
 /-! # Regularized Log Hessian -/

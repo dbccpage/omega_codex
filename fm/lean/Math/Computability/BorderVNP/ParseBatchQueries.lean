@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchVerifierTrees
-import computability.border_vnp.ParseBatchVerifierNetwork
+import Computability.BorderVNP.ParseBatchVerifierTrees
+import Computability.BorderVNP.ParseBatchVerifierNetwork
 
 /-! # Lemma 2.3 of the border-circuit paper -/
 

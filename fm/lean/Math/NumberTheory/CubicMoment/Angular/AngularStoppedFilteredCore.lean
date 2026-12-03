@@ -1,11 +1,11 @@
-import number_theory.cubic_moment.angular.AngularStoppedCharacterRows
-import number_theory.cubic_moment.angular.AngularStoppedDivisorRows
-import number_theory.cubic_moment.angular.AngularStoppedMellinRows
-import number_theory.cubic_moment.decomposition.StoppedFilteredCore
-import number_theory.cubic_moment.decomposition.StoppedDivisorRows
-import number_theory.cubic_moment.estimates.SmallBCoreHybrid
-import number_theory.cubic_moment.estimates.NoncubeCutoffMass
-import number_theory.cubic_moment.estimates.AllFrequencyOuterSieve
+import NumberTheory.CubicMoment.Angular.AngularStoppedCharacterRows
+import NumberTheory.CubicMoment.Angular.AngularStoppedDivisorRows
+import NumberTheory.CubicMoment.Angular.AngularStoppedMellinRows
+import NumberTheory.CubicMoment.Decomposition.StoppedFilteredCore
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorRows
+import NumberTheory.CubicMoment.Estimates.SmallBCoreHybrid
+import NumberTheory.CubicMoment.Estimates.NoncubeCutoffMass
+import NumberTheory.CubicMoment.Estimates.AllFrequencyOuterSieve
 
 namespace OAI
 

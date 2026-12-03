@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SeparatedCircleDivergence
-import geometry.nodal_sets.elliptic.ProductFlux
+import Geometry.NodalSets.Charts.SeparatedCircleDivergence
+import Geometry.NodalSets.Elliptic.ProductFlux
 
 namespace OAI
 

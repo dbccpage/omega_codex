@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HigherBiasSourceCellsBounded
-import number_theory.ostmann.characters.HigherBiasSourceWordStatistic
-import number_theory.ostmann.characters.PivotProductNormalizationCells
+import NumberTheory.Ostmann.Characters.HigherBiasSourceCellsBounded
+import NumberTheory.Ostmann.Characters.HigherBiasSourceWordStatistic
+import NumberTheory.Ostmann.Characters.PivotProductNormalizationCells
 
 namespace OAI
 

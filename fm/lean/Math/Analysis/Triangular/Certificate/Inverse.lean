@@ -1,5 +1,5 @@
-import analysis.triangular.certificate.JetMatrix
-import analysis.triangular.certificate.MatrixInterval
+import Analysis.Triangular.Certificate.JetMatrix
+import Analysis.Triangular.Certificate.MatrixInterval
 
 namespace OAI
 

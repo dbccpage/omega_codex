@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ReversedSegments
+import NumberTheory.TwoPoint.Walks.ReversedSegments
 
 namespace OAI
 

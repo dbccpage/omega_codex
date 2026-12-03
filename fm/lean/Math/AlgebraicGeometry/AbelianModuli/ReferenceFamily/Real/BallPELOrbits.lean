@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.reference_family.real.BallPELHecke
-import algebraic_geometry.abelian_moduli.reference_family.marked.IsoCoordinates
-import representation_theory.theta.geometric.MarkedPolarizationIsometry
-import representation_theory.theta.geometric.LatticeDeterminantCongruence
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.IsometryDeterminant
-import algebraic_geometry.abelian_moduli.reference_family.DeterminantCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.BallPELHecke
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Marked.IsoCoordinates
+import RepresentationTheory.Theta.Geometric.MarkedPolarizationIsometry
+import RepresentationTheory.Theta.Geometric.LatticeDeterminantCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.IsometryDeterminant
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DeterminantCongruence
 
 /-! # Ball PEL Orbits -/
 

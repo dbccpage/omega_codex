@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.LipschitzTracePairs
+import Analysis.CircleDomains.Rigidity.LipschitzTracePairs
 
 namespace OAI
 

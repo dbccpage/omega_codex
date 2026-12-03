@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorRefreshGraph
+import ThreeFlat.Diagonal.CompressorRefreshGraph
 
 namespace OAI
 /-! # Source and target annotations of the padded lifted slot graph -/

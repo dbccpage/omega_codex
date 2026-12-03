@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.LargeSummandTails
-import number_theory.ostmann.zero_density.PrimeSumInputs
+import NumberTheory.Ostmann.Preliminaries.LargeSummandTails
+import NumberTheory.Ostmann.ZeroDensity.PrimeSumInputs
 
 namespace OAI
 

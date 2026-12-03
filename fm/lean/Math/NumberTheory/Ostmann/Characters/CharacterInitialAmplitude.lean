@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.InitialScheduleRangeAmplitude
-import number_theory.ostmann.construction.InitialWordPriorIntervals
-import number_theory.ostmann.characters.CharacterInitialProduct
-import number_theory.ostmann.characters.CharacterWordIntervals
+import NumberTheory.Ostmann.Construction.InitialScheduleRangeAmplitude
+import NumberTheory.Ostmann.Construction.InitialWordPriorIntervals
+import NumberTheory.Ostmann.Characters.CharacterInitialProduct
+import NumberTheory.Ostmann.Characters.CharacterWordIntervals
 
 namespace OAI
 

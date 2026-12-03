@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTMixedCoefficients
-import number_theory.two_point.short_intervals.MRTWeightedTail
+import NumberTheory.TwoPoint.ShortIntervals.MRTMixedCoefficients
+import NumberTheory.TwoPoint.ShortIntervals.MRTWeightedTail
 
 namespace OAI
 

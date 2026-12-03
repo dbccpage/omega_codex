@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.CMAbelianVariety
-import algebraic_geometry.foundations.scheme.SupportDimension
-import algebraic_geometry.divisor_class.chern.line.Bundles
-import algebraic_geometry.sheaf_cohomology.Ext
+import AlgebraicGeometry.ComplexMultiplication.CMAbelianVariety
+import AlgebraicGeometry.Foundations.Scheme.SupportDimension
+import AlgebraicGeometry.DivisorClass.Chern.Line.Bundles
+import AlgebraicGeometry.SheafCohomology.Ext
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.Monoidal
 import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear

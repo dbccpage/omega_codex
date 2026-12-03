@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.Transform
+import LinearAlgebra.FiniteFourier.Transform
 import Mathlib.Data.Matrix.ColumnRowPartitioned
 
 /-! # The Gram matrix of the doubled Fourier list -/

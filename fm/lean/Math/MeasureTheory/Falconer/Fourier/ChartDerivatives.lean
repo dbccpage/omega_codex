@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ChartGeometry
+import MeasureTheory.Falconer.Geometry.ChartGeometry
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import Mathlib.Topology.Order.Compact
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv

@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.DilatedVolumeTest
-import geometry.perimeter.regularity.BlowupHomeomorph
+import Geometry.Perimeter.Regularity.DilatedVolumeTest
+import Geometry.Perimeter.Regularity.BlowupHomeomorph
 
 namespace OAI
 

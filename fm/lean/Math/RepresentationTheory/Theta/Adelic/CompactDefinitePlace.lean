@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.UnitaryCoordinateTopology
-import representation_theory.theta.adelic.CompactStandardUnitary
-import representation_theory.theta.adelic.BallGeometryData
+import RepresentationTheory.Theta.Adelic.UnitaryCoordinateTopology
+import RepresentationTheory.Theta.Adelic.CompactStandardUnitary
+import RepresentationTheory.Theta.Adelic.BallGeometryData
 
 /-! # Compact Definite Place -/
 

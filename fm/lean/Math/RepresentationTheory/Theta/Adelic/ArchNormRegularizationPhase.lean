@@ -1,7 +1,7 @@
-import representation_theory.weil.unitary_splitting.ComplexGaussianRegularization
-import representation_theory.weil.unitary_splitting.QuadraticGaussianRegularization
-import representation_theory.weil.unitary_splitting.RealGaussianPhase
-import representation_theory.weil.unitary_splitting.RealCharacter
+import RepresentationTheory.Weil.UnitarySplitting.ComplexGaussianRegularization
+import RepresentationTheory.Weil.UnitarySplitting.QuadraticGaussianRegularization
+import RepresentationTheory.Weil.UnitarySplitting.RealGaussianPhase
+import RepresentationTheory.Weil.UnitarySplitting.RealCharacter
 
 /-! # Arch Norm Regularization Phase -/
 

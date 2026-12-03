@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.IdealCartesianLocus
-import algebraic_geometry.hilbert_scheme.presentations.EqualizerIdealCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.IdealCartesianLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.EqualizerIdealCriterion
 
 /-! # Morphism Equality Locus -/
 

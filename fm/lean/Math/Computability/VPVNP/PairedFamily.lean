@@ -1,4 +1,4 @@
-import computability.vpvnp.ChoiceWitness
+import Computability.VPVNP.ChoiceWitness
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!

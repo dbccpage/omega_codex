@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeISAPorts
+import Computability.VPVNP.RAMTapeISAPorts
 
 /-!
 # Returning the result bit of a circuit evaluation

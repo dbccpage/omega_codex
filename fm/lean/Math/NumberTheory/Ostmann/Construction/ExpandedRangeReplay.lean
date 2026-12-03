@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ExpandedScheduleRanges
-import number_theory.ostmann.construction.WordRangePolynomial
+import NumberTheory.Ostmann.Construction.ExpandedScheduleRanges
+import NumberTheory.Ostmann.Construction.WordRangePolynomial
 
 namespace OAI
 

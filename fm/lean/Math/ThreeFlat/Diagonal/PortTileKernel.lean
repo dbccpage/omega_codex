@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.PortChordWidths
+import LinearAlgebra.SpectralBooks.PortGraph.PortChordWidths
 
 namespace OAI
 /-! # Reading a finite tensor identity as maps on the incident ports

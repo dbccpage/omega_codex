@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.real.TestReindex
-import representation_theory.theta.AdelicTopology
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Real.TestReindex
+import RepresentationTheory.Theta.AdelicTopology
 
 /-! # Reindex Measure -/
 

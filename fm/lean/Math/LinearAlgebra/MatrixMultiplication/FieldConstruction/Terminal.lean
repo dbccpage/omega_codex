@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_construction.FiniteFamily
-import linear_algebra.matrix_multiplication.tensor.TerminalRelabel
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.FiniteFamily
+import LinearAlgebra.MatrixMultiplication.Tensor.TerminalRelabel
 
 namespace OAI
 

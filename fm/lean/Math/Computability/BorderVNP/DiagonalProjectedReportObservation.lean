@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalProjectedOwnedReplay
+import Computability.BorderVNP.DiagonalProjectedOwnedReplay
 
 /-! # Report observations on the canonical writer of an actual replay -/
 

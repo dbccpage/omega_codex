@@ -1,4 +1,4 @@
-import three_flat.ram.TraceBucketProjection
+import ThreeFlat.RAM.TraceBucketProjection
 
 namespace OAI
 /-! # Exact values of the scalar operands reused in initial bucket records -/

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TracialProducts
+import Analysis.KadisonKastler.TracialProducts
 
 namespace OAI
 

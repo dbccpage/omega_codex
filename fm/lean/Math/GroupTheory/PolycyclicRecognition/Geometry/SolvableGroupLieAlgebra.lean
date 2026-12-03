@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AlgebraTangentSolvable
-import group_theory.polycyclic_recognition.geometry.IntrinsicAdjointExponential
+import GroupTheory.PolycyclicRecognition.Algebra.AlgebraTangentSolvable
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicAdjointExponential
 
 namespace OAI
 

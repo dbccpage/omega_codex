@@ -1,8 +1,8 @@
 import Mathlib
-import probability.gaussian_regression.Main
-import probability.memory_precision.CubeGeometry
-import probability.memory_precision.WeightedImage
-import probability.memory_precision.WeightedSelection
+import Probability.GaussianRegression.Main
+import Probability.MemoryPrecision.CubeGeometry
+import Probability.MemoryPrecision.WeightedImage
+import Probability.MemoryPrecision.WeightedSelection
 
 namespace OAI
 

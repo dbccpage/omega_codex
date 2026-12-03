@@ -1,4 +1,4 @@
-import analysis.pde.green.CellGreen
+import Analysis.PDE.Green.CellGreen
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 
 /-! Periodic cells in Euclidean spaces with an arbitrary finite coordinate index. -/

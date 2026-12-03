@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatHessianUniformBound
-import geometry.rcd.heat.CompactHeatScaledHessian
+import Geometry.RCD.Heat.CompactHeatHessianUniformBound
+import Geometry.RCD.Heat.CompactHeatScaledHessian
 
 namespace OAI
 /-! # Uniform bounds on the actual second derivatives of interpolation -/

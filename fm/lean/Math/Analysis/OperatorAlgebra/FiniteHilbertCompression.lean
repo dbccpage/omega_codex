@@ -1,5 +1,5 @@
-import analysis.weak_infiniteness.MatrixRepresentation
-import analysis.weak_infiniteness.CentralState
+import Analysis.WeakInfiniteness.MatrixRepresentation
+import Analysis.WeakInfiniteness.CentralState
 
 namespace OAI
 

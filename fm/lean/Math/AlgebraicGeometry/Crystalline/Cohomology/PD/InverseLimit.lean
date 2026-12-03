@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.PadicPDP
+import AlgebraicGeometry.Crystalline.Cohomology.PadicPDP
 import Mathlib.Algebra.Algebra.Pi
 
 /-! # Inverse Limit -/

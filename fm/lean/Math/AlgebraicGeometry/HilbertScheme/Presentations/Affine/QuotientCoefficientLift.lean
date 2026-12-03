@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.IdealCoefficientTests
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.IdealCoefficientTests
 
 /-! # Quotient Coefficient Lift -/
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CompactCollarPositivity
+import Geometry.SurfaceImmersion.Whitney.CompactCollarPositivity
 
 namespace OAI
 

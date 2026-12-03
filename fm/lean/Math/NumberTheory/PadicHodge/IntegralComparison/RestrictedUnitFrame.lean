@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.OpenFrames
+import AlgebraicGeometry.SheafCohomology.Projective.OpenFrames
 
 /-! # Restricted Unit Frame -/
 

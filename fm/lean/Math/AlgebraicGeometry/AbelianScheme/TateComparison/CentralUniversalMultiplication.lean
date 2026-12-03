@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralMarkingFamily
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralFiberFactor
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricPullbackExt
-import algebraic_geometry.abelian_scheme.tate_comparison.MultiplicationDualFactor
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseTrace
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralMarkingFamily
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralFiberFactor
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricPullbackExt
+import AlgebraicGeometry.AbelianScheme.TateComparison.MultiplicationDualFactor
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseTrace
 
 /-! # Central Universal Multiplication -/
 

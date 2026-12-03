@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.stability.ResidualRoot
-import probability.sk_gap.localization.ConstantRecipe
+import Probability.SKGap.Stability.ResidualRoot
+import Probability.SKGap.Localization.ConstantRecipe
 
 namespace OAI
 

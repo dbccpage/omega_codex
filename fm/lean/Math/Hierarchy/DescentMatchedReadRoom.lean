@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedMatchedRooms
-import hierarchy.DescentDatedMatcherOutputRoom
-import hierarchy.DescentIssuedDonorReadRoom
-import hierarchy.DescentIssuedPublicDonorRoom
-import hierarchy.DescentIssuedPublicCounterRoom
+import Hierarchy.DescentNamedMatchedRooms
+import Hierarchy.DescentDatedMatcherOutputRoom
+import Hierarchy.DescentIssuedDonorReadRoom
+import Hierarchy.DescentIssuedPublicDonorRoom
+import Hierarchy.DescentIssuedPublicCounterRoom
 
 namespace OAI
 /-! # Every physical matcher output is readable by the actual donor and private counter -/

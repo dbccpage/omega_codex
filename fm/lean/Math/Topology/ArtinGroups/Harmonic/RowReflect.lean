@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.geometry.Cartan
-import topology.artin_groups.harmonic.FusionFold
+import Topology.ArtinGroups.Geometry.Cartan
+import Topology.ArtinGroups.Harmonic.FusionFold
 
 namespace OAI
 

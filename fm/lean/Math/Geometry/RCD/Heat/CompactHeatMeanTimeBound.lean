@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatLogarithmicContinuity
-import geometry.rcd.sobolev.LocalProbabilityGammaBound
+import Geometry.RCD.Heat.CompactHeatLogarithmicContinuity
+import Geometry.RCD.Sobolev.LocalProbabilityGammaBound
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

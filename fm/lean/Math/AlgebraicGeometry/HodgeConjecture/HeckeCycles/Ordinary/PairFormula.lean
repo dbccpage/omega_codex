@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CommonPairFormula
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ComponentEvaluation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.CountImages
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CommonPairFormula
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ComponentEvaluation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.CountImages
 
 /-! # Pair Formula -/
 

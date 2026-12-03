@@ -1,9 +1,9 @@
-import hierarchy.DescentResetPeerOldCorrection
-import hierarchy.DescentResetStemObservedInputs
-import hierarchy.DescentResetTrunkCompactSuffix
-import hierarchy.DescentResetCompactGeometryRead
-import hierarchy.DescentGenuineRosterDistinct
-import hierarchy.DescentOrdinaryRosterRead
+import Hierarchy.DescentResetPeerOldCorrection
+import Hierarchy.DescentResetStemObservedInputs
+import Hierarchy.DescentResetTrunkCompactSuffix
+import Hierarchy.DescentResetCompactGeometryRead
+import Hierarchy.DescentGenuineRosterDistinct
+import Hierarchy.DescentOrdinaryRosterRead
 
 namespace OAI
 /-! The physically issued predecessor-loop correction is the original numbered

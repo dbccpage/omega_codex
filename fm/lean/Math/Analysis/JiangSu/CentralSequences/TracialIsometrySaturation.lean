@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.comparison.CoefficientSplit
-import analysis.jiang_su.c_star_algebras.ContractionLift
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Comparison.CoefficientSplit
+import Analysis.JiangSu.CStarAlgebras.ContractionLift
 
 namespace OAI
 

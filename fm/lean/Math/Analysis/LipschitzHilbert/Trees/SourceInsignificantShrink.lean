@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceSnapshotPolynomial
-import analysis.lipschitz_hilbert.phase.SourcePredictionShrink
+import Analysis.LipschitzHilbert.Trees.SourceSnapshotPolynomial
+import Analysis.LipschitzHilbert.Phase.SourcePredictionShrink
 
 namespace OAI
 

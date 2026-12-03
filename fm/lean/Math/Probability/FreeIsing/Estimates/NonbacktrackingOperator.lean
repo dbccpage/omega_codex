@@ -1,4 +1,4 @@
-import probability.free_ising.spectral.ChebyshevRecurrence
+import Probability.FreeIsing.Spectral.ChebyshevRecurrence
 
 namespace OAI
 

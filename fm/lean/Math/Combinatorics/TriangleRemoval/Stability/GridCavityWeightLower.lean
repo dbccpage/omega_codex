@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.triangle_removal.queries.CanonicalCollisionSingletonSum
-import combinatorics.triangle_removal.stability.ActiveCavityFactorProduct
-import combinatorics.triangle_removal.stability.ContinuousCavityWeightClip
-import combinatorics.triangle_removal.probability.PmfMeanLiminfTendsto
+import Combinatorics.TriangleRemoval.Queries.CanonicalCollisionSingletonSum
+import Combinatorics.TriangleRemoval.Stability.ActiveCavityFactorProduct
+import Combinatorics.TriangleRemoval.Stability.ContinuousCavityWeightClip
+import Combinatorics.TriangleRemoval.Probability.PmfMeanLiminfTendsto
 
 namespace OAI
 

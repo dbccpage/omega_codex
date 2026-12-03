@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.gaussian.GaussianAverageProduct
-import probability.sk_barriers.scalar.PathExponentialAverage
+import Probability.SKBarriers.Gaussian.GaussianAverageProduct
+import Probability.SKBarriers.Scalar.PathExponentialAverage
 
 namespace OAI
 

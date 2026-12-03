@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateFormBasis
-import number_theory.padic_hodge.integral_comparison.zero_level.DeRhamComplex
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateFormBasis
+import NumberTheory.PadicHodge.IntegralComparison.ZeroLevel.DeRhamComplex
 
 /-! # Frame Form Basis -/
 

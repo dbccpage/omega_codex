@@ -1,5 +1,5 @@
-import geometry.rcd.heat.GaussianContinuousComparison
-import analysis.rcd_heat.ExistingAnalytic
+import Geometry.RCD.Heat.GaussianContinuousComparison
+import Analysis.RCDHeat.ExistingAnalytic
 import Mathlib.Topology.Order.ProjIcc
 
 namespace OAI

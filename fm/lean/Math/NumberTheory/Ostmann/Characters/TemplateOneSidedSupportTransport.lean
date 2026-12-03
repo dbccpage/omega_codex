@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.SourceTemplatePrefix
-import number_theory.ostmann.characters.TemplateOneSidedSupportTransportActual
-import number_theory.ostmann.characters.TemplateOneSidedSupportTransportPrior
+import NumberTheory.Ostmann.Characters.SourceTemplatePrefix
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportTransportActual
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportTransportPrior
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.FixedTop
+import SetTheory.PartitionPrinciple.Forcing.FixedTop
 
 namespace OAI
 

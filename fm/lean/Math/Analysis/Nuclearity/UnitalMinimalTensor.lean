@@ -1,4 +1,4 @@
-import analysis.weak_infiniteness.TensorAbsorption
+import Analysis.WeakInfiniteness.TensorAbsorption
 
 namespace OAI
 

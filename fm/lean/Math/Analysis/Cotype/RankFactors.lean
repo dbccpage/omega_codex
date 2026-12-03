@@ -1,4 +1,4 @@
-import analysis.cotype.FrameOrbit
+import Analysis.Cotype.FrameOrbit
 import Mathlib.LinearAlgebra.Matrix.Rank
 
 namespace OAI

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityScalarFieldLaw
-import probability.invariant_ising.cavity.CavityMarkDepthLaw
+import Probability.InvariantIsing.Cavity.CavityScalarFieldLaw
+import Probability.InvariantIsing.Cavity.CavityMarkDepthLaw
 
 namespace OAI
 

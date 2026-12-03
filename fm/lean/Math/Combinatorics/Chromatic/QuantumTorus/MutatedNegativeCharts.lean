@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.MutatedHalfspaceTransport
-import combinatorics.chromatic.quantum_torus.MutatedCanonicalCharts
-import combinatorics.chromatic.walls.IncomingTransportTrace
+import Combinatorics.Chromatic.Walls.MutatedHalfspaceTransport
+import Combinatorics.Chromatic.QuantumTorus.MutatedCanonicalCharts
+import Combinatorics.Chromatic.Walls.IncomingTransportTrace
 
 namespace OAI
 

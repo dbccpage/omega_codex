@@ -1,4 +1,4 @@
-import representation_theory.theta.PoissonAutomorphyFiniteFourier
+import RepresentationTheory.Theta.PoissonAutomorphyFiniteFourier
 
 /-! # Rational Linearity -/
 

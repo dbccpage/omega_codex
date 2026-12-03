@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.SparseCoefficientMajorant
-import number_theory.ostmann.supply.TruncatedBilinearCube
+import NumberTheory.Ostmann.Characters.SparseCoefficientMajorant
+import NumberTheory.Ostmann.Supply.TruncatedBilinearCube
 
 namespace OAI
 

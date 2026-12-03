@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.half.wave.NormalizedKernel
+import Analysis.Fourier.WavePackets.Half.Wave.NormalizedKernel
 import Mathlib.Analysis.Analytic.IsolatedZeros
 
 open OAI.Analysis.Fourier.Wave

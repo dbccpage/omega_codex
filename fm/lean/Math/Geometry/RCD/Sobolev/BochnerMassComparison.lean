@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.GoodLaplacianCutoff
-import geometry.rcd.sobolev.BochnerCutoffIdentity
+import Geometry.RCD.Sobolev.GoodLaplacianCutoff
+import Geometry.RCD.Sobolev.BochnerCutoffIdentity
 
 namespace OAI
 

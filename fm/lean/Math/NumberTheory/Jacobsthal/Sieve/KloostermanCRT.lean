@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.harmonic.KloostermanCRTCharacter
+import NumberTheory.Jacobsthal.Harmonic.KloostermanCRTCharacter
 
 namespace OAI
 

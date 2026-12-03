@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.CoprimeOrthogonalProduct
+import AlgebraicGeometry.Picard.PoincareBundle.CoprimeOrthogonalProduct
 import Mathlib.CategoryTheory.EffectiveEpi.Basic
 
 /-! # Kernel Quotient -/

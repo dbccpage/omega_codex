@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.GridInputs
-import linear_algebra.finite_fourier.CircuitParallel
-import linear_algebra.finite_fourier.ShearLayer
+import LinearAlgebra.FiniteFourier.GridInputs
+import LinearAlgebra.FiniteFourier.CircuitParallel
+import LinearAlgebra.FiniteFourier.ShearLayer
 
 /-! # Binary gate count of a shear layer
 

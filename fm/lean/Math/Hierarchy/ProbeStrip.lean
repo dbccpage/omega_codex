@@ -1,4 +1,4 @@
-import hierarchy.ProbeBallPrices
+import Hierarchy.ProbeBallPrices
 
 namespace OAI
 /-! # One physical price-test format for a strip of tile links and free joins -/

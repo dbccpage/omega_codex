@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.WeightedStripOperator
-import analysis.kadison_kastler.ModularCyclicGroup
+import Analysis.KadisonKastler.WeightedStripOperator
+import Analysis.KadisonKastler.ModularCyclicGroup
 
 namespace OAI
 

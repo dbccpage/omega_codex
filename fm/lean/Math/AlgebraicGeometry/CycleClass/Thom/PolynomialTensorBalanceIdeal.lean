@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tensor.BalanceIdeal
+import AlgebraicGeometry.CycleClass.Thom.Tensor.BalanceIdeal
 import Mathlib.Algebra.MvPolynomial.CommRing
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 

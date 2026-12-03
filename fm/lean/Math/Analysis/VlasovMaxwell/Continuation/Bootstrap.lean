@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.BulkTestWeight
-import analysis.vlasov_maxwell.population.BulkReceiverResidual
+import Analysis.VlasovMaxwell.Population.BulkTestWeight
+import Analysis.VlasovMaxwell.Population.BulkReceiverResidual
 
 namespace OAI
 

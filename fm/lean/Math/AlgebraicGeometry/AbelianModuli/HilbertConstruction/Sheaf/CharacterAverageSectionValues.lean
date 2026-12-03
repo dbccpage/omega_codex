@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.CharacterAverageFormula
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.SectionEndomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.CharacterAverageFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.SectionEndomorphisms
 
 /-! # Character Average Section Values -/
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.FieldCharacterTransport
-import representation_theory.weil.adelic_splitting.TensorSpace
+import RepresentationTheory.Theta.Adelic.FieldCharacterTransport
+import RepresentationTheory.Weil.AdelicSplitting.TensorSpace
 
 /-! # Field Frame Transport -/
 

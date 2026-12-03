@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.GeometricNewton
-import linear_algebra.finite_fourier.ProtectedShears
+import LinearAlgebra.FiniteFourier.GeometricNewton
+import LinearAlgebra.FiniteFourier.ProtectedShears
 
 /-! # Newton factors over a protected coefficient domain
 

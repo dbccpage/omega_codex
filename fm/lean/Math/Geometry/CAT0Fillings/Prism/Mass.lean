@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.charts.CurrentAxioms
-import geometry.cat0_fillings.prism.Action
-import geometry.cat0_fillings.prism.TimeCoordinate
+import Geometry.CAT0Fillings.Charts.CurrentAxioms
+import Geometry.CAT0Fillings.Prism.Action
+import Geometry.CAT0Fillings.Prism.TimeCoordinate
 
 namespace OAI
 

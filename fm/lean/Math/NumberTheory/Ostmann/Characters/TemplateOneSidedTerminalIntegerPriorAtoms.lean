@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateMarginalScales
-import number_theory.ostmann.characters.TemplateOneSidedTerminalIntegerPriorProperties
+import NumberTheory.Ostmann.Characters.DiagonalEstimateMarginalScales
+import NumberTheory.Ostmann.Characters.TemplateOneSidedTerminalIntegerPriorProperties
 
 namespace OAI
 

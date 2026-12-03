@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AnisotropicSpatialLaw
+import Combinatorics.Progressions.Probability.AnisotropicSpatialLaw
 
 namespace OAI
 

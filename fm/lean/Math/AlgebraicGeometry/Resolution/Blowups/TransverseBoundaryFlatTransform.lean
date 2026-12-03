@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.FlatQuotientRegularity
-import algebraic_geometry.resolution.blowups.TransverseCoordinateBoundaryTransform
-import algebraic_geometry.resolution.blowups.ControlledTransformMap
+import AlgebraicGeometry.Resolution.Blowups.FlatQuotientRegularity
+import AlgebraicGeometry.Resolution.Blowups.TransverseCoordinateBoundaryTransform
+import AlgebraicGeometry.Resolution.Blowups.ControlledTransformMap
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Transverse Boundary Flat Transform -/

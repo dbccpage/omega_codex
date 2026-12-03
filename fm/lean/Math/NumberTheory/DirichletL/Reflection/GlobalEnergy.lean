@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.WholePair
+import NumberTheory.DirichletL.Reflection.WholePair
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.ram.TickTerminalRoot
-import three_flat.ram.TickTerminalRecords
+import ThreeFlat.RAM.TickTerminalRoot
+import ThreeFlat.RAM.TickTerminalRecords
 
 namespace OAI
 /-! # Width-independent native emission of an ordered forest of selected roots -/

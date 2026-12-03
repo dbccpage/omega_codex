@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.TotalDegreeCombination
+import Combinatorics.SharpRamsey.Geometry.TotalDegreeCombination
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_history.Counts
-import linear_algebra.matrix_multiplication.field_parameters.HalfLaws
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWCompleteStatistics
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Counts
+import LinearAlgebra.MatrixMultiplication.FieldParameters.HalfLaws
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWCompleteStatistics
 
 namespace OAI
 

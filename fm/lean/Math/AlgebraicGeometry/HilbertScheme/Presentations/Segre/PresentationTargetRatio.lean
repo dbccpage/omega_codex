@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.segre.PresentationRowColumn
-import algebraic_geometry.hilbert_scheme.presentations.projective.ReindexSections
+import AlgebraicGeometry.HilbertScheme.Presentations.Segre.PresentationRowColumn
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.ReindexSections
 
 /-! # Presentation Target Ratio -/
 

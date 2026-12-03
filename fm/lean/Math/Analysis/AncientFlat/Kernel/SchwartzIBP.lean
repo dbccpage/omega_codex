@@ -1,4 +1,4 @@
-import analysis.ancient_flat.energy.EnergyLaplacian
+import Analysis.AncientFlat.Energy.EnergyLaplacian
 
 namespace OAI
 noncomputable section

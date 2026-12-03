@@ -1,4 +1,4 @@
-import analysis.disk_maximal.WeakLimits
+import Analysis.DiskMaximal.WeakLimits
 
 namespace OAI
 

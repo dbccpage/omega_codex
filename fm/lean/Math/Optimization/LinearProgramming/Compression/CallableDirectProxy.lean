@@ -1,7 +1,7 @@
-import optimization.linear_programming.ram.CallableControl
-import optimization.linear_programming.ram.CallableOddCalls
-import optimization.linear_programming.ram.CallableWindow
-import optimization.linear_programming.compression.ProxyQueryRAM
+import Optimization.LinearProgramming.RAM.CallableControl
+import Optimization.LinearProgramming.RAM.CallableOddCalls
+import Optimization.LinearProgramming.RAM.CallableWindow
+import Optimization.LinearProgramming.Compression.ProxyQueryRAM
 
 /-! Native comparison of a raw minor-log query at a reentrant call site. -/
 

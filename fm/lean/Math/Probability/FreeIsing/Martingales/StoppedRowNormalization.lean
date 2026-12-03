@@ -1,6 +1,6 @@
-import probability.free_ising.martingales.L2MartingaleRightContinuation
-import probability.free_ising.martingales.SpatialRandomEvaluation
-import probability.free_ising.stochastic.StoppedIntegralLocality
+import Probability.FreeIsing.Martingales.L2MartingaleRightContinuation
+import Probability.FreeIsing.Martingales.SpatialRandomEvaluation
+import Probability.FreeIsing.Stochastic.StoppedIntegralLocality
 
 namespace OAI
 

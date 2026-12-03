@@ -1,5 +1,5 @@
-import hierarchy.GridThroughIdle
-import hierarchy.UniversalTick
+import Hierarchy.GridThroughIdle
+import Hierarchy.UniversalTick
 import Mathlib.Data.Fin.Tuple.Basic
 
 namespace OAI

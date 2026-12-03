@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStemReindexed
+import Hierarchy.DescentResetStemReindexed
 
 namespace OAI
 /-! # The shared broadcast tables remain resident after the complete stem issuer -/

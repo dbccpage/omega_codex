@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.search.FiniteAverageBounds
-import computability.min_uncut.estimates.LiteralTestQueries
-import computability.min_uncut.analysis.RationalRowNoise
+import Computability.MinUncut.Search.FiniteAverageBounds
+import Computability.MinUncut.Estimates.LiteralTestQueries
+import Computability.MinUncut.Analysis.RationalRowNoise
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideSpillRank
-import hierarchy.ProbeFixedWideSpillOffsets
-import hierarchy.ProtocolRAMDateSpillTurnPage
-import hierarchy.TaggedWideProgramRates
+import Hierarchy.ProbeFixedWideSpillRank
+import Hierarchy.ProbeFixedWideSpillOffsets
+import Hierarchy.ProtocolRAMDateSpillTurnPage
+import Hierarchy.TaggedWideProgramRates
 
 namespace OAI
 /-! # The original native calendar's per-date five-field boards -/

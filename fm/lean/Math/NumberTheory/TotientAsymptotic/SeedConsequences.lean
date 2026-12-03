@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SeedMinimum
-import number_theory.totient_asymptotic.ConditionalCompanion
+import NumberTheory.TotientAsymptotic.SeedMinimum
+import NumberTheory.TotientAsymptotic.ConditionalCompanion
 
 namespace OAI
 

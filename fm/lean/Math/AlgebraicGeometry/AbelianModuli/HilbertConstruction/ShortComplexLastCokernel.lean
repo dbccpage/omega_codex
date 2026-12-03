@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.ShortComplexHomotopy
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.ShortComplexHomotopy
 
 /-! # Short Complex Last Cokernel -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.StructureRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.CharacterAverages
-import algebraic_geometry.abelian_moduli.hilbert_construction.TameCharacters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.StructureRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.CharacterAverages
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TameCharacters
 
 /-! # Projectors -/
 

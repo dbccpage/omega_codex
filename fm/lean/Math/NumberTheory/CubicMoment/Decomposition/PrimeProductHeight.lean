@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.PrimeProductEnvelope
-import number_theory.cubic_moment.estimates.TypeIProductFourier
-import number_theory.cubic_moment.estimates.CenteredPrimeKernel
+import NumberTheory.CubicMoment.Decomposition.PrimeProductEnvelope
+import NumberTheory.CubicMoment.Estimates.TypeIProductFourier
+import NumberTheory.CubicMoment.Estimates.CenteredPrimeKernel
 
 namespace OAI
 

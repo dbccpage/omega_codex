@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.optimization.FractionalDual
+import Combinatorics.KMedian.Optimization.FractionalDual
 
 namespace OAI
 

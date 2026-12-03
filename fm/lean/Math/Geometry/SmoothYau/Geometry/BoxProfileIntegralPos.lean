@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.MiddleBox
+import Geometry.SmoothYau.Estimates.MiddleBox
 
 namespace OAI
 

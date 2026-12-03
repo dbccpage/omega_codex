@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.games.Basic
-import computability.vertex_cover.information.Finite
+import Computability.VertexCover.Games.Basic
+import Computability.VertexCover.Information.Finite
 
 namespace OAI
 

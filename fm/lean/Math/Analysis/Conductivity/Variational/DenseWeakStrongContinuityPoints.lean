@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.SymmetricCorrection
+import Analysis.Conductivity.Variational.SymmetricCorrection
 
 namespace OAI
 

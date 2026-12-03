@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.ReducedCNF
+import Combinatorics.ParityLifts.ReducedCNF
 
 namespace OAI
 

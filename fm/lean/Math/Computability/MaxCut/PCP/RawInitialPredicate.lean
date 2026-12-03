@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.pcp.RawInitialTables
+import Computability.MaxCut.PCP.RawInitialTables
 
 namespace OAI
 

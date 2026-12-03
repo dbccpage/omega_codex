@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.TemplateWeightRays
+import GroupTheory.PolycyclicRecognition.Geometry.TemplateWeightRays
 
 namespace OAI
 

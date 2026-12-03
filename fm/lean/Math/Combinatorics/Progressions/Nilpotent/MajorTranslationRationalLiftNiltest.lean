@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.CanonicalReducedMajorTwistedNiltest
+import Combinatorics.Progressions.Nilpotent.CanonicalReducedMajorTwistedNiltest
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.signed_sweeps.ProjectionTrace
-import probability.signed_sweeps.MarkedMultiplicity
-import probability.signed_sweeps.CoefficientAlgebra
+import Probability.SignedSweeps.ProjectionTrace
+import Probability.SignedSweeps.MarkedMultiplicity
+import Probability.SignedSweeps.CoefficientAlgebra
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkPreparedCall
-import computability.vpvnp.PairShrinkCallFamily
-import computability.vpvnp.PairSimulationMapHandlerOperand
+import Computability.VPVNP.PairShrinkPreparedCall
+import Computability.VPVNP.PairShrinkCallFamily
+import Computability.VPVNP.PairSimulationMapHandlerOperand
 
 /-!
 # Preparing the selected shrink handler's fixed map image

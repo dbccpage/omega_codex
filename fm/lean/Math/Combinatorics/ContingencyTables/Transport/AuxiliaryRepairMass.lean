@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.ExcessContextDefects
-import combinatorics.contingency_tables.sampling.FirstPaperChildMass
+import Combinatorics.ContingencyTables.Transport.ExcessContextDefects
+import Combinatorics.ContingencyTables.Sampling.FirstPaperChildMass
 
 namespace OAI
 

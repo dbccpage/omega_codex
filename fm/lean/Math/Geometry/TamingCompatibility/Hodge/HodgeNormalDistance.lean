@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeWedgeQuantitative
-import geometry.taming_compatibility.hodge.HodgeGlobalAngular
+import Geometry.TamingCompatibility.Hodge.HodgeWedgeQuantitative
+import Geometry.TamingCompatibility.Hodge.HodgeGlobalAngular
 
 namespace OAI
 

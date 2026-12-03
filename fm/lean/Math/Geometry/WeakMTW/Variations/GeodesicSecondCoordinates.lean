@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.CoordinateEquation
-import geometry.weak_mtw.variations.SecondCurveChain
+import Geometry.WeakMTW.Coordinates.CoordinateEquation
+import Geometry.WeakMTW.Variations.SecondCurveChain
 
 namespace OAI
 

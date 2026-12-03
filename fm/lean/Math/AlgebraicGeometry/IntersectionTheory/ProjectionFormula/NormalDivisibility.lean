@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.NormalPrincipalAssociated
-import algebraic_geometry.intersection_theory.projection_formula.local.FactorialTwo
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NormalPrincipalAssociated
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.FactorialTwo
 import Mathlib.RingTheory.OrderOfVanishing.Noetherian
 
 /-! # Normal Divisibility -/

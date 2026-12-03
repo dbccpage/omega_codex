@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkPartyNative
-import computability.vpvnp.PairSimulationMapHandlerImage
+import Computability.VPVNP.PairShrinkPartyNative
+import Computability.VPVNP.PairSimulationMapHandlerImage
 
 /-!
 # Relocatable gather code before each shrinking map writer

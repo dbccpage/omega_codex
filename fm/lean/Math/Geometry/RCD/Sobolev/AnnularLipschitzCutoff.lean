@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CompactLipschitzTests
+import Geometry.RCD.Sobolev.CompactLipschitzTests
 
 namespace OAI
 

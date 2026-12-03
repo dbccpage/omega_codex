@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireHeaderRestore
-import computability.vpvnp.LiveHeaderBits
+import Hierarchy.TaggedWireHeaderRestore
+import Computability.VPVNP.LiveHeaderBits
 
 namespace OAI
 /-! # A header pin is wired to its original chronological selector bit -/

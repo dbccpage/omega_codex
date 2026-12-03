@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BimoduleBoundedPresentation
-import algebra.finitistic.ordinary.OrdinaryShiftDerivedTensor
+import Algebra.Finitistic.Bimodule.BimoduleBoundedPresentation
+import Algebra.Finitistic.Ordinary.OrdinaryShiftDerivedTensor
 
 namespace OAI
 noncomputable section

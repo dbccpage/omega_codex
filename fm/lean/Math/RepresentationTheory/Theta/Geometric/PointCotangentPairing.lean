@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.CotangentValueExt
-import algebraic_geometry.abelian_moduli.reference_family.PointDerivations
+import RepresentationTheory.Theta.Geometric.CotangentValueExt
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PointDerivations
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Point Cotangent Pairing -/

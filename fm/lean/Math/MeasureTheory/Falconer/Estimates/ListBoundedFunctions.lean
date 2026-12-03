@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.NormalizedHighShellError
+import MeasureTheory.Falconer.Shells.NormalizedHighShellError
 
 namespace OAI
 

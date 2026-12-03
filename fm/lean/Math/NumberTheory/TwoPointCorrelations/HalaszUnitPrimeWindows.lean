@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.HalaszTranslatedMeanSquare
-import number_theory.two_point_correlations.HalaszPrimeMass
+import NumberTheory.TwoPointCorrelations.HalaszTranslatedMeanSquare
+import NumberTheory.TwoPointCorrelations.HalaszPrimeMass
 
 namespace OAI
 

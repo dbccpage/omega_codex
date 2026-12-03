@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireCalendarShelf
-import hierarchy.TaggedWireTelescope
+import Hierarchy.TaggedWireCalendarShelf
+import Hierarchy.TaggedWireTelescope
 
 namespace OAI
 /-! # The native admission flag recognizes the telescope's chronological private words -/

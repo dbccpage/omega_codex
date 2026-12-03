@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.planar_face.PlanarFaceCertificate
-import linear_algebra.spectral_books.planar_patch.PlanarTreeNames
-import linear_algebra.spectral_books.planar_patch.PlanarPatchCertificates
-import linear_algebra.spectral_books.port_graph.PlanarPortViews
+import LinearAlgebra.SpectralBooks.PlanarFace.PlanarFaceCertificate
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarTreeNames
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchCertificates
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPortViews
 
 /-! # Size of the base fields in the map certificate
 

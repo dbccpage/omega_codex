@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMAddressAffineClock
+import Computability.NearSquareRoot.InterchangeROMAddressAffineClock
 
 /-! # Executing a signed gather instruction from its literal and live header -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SplitKernelProjection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.NeutralCharacters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SplitKernelProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NeutralCharacters
 
 /-! # Neutral Character Equiv -/
 

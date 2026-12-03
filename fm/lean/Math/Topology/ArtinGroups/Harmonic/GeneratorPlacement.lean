@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.quivers.VertexHom
+import Topology.ArtinGroups.Quivers.VertexHom
 
 namespace OAI
 

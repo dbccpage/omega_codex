@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ReducedGroupRigidity
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardCommutativeSheaf
-import algebraic_geometry.picard.poincare_bundle.canonical.DualDataEquality
-import algebraic_geometry.abelian_scheme.cartier_duality.RepresentedMorphisms
-import algebraic_geometry.picard.homomorphisms.DualGroupComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ReducedGroupRigidity
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardCommutativeSheaf
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.DualDataEquality
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RepresentedMorphisms
+import AlgebraicGeometry.Picard.Homomorphisms.DualGroupComparison
 
 /-! # Reduced Picard Sheaf Representation -/
 

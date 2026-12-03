@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.OrdinaryPolynomialEq
+import AlgebraicGeometry.Crystalline.Cohomology.OrdinaryPolynomialEq
 
 /-! # Ordinary Polynomial Symbols -/
 

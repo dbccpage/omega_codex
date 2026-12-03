@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_value.processes.FiniteGaussianFixedStrip
-import probability.sk_value.evolution.IntegralPrimitiveTerminal
-import probability.sk_value.processes.GradientSquareIntegral
-import probability.sk_value.ground_state.WeakGuerra
+import Probability.SKValue.Processes.FiniteGaussianFixedStrip
+import Probability.SKValue.Evolution.IntegralPrimitiveTerminal
+import Probability.SKValue.Processes.GradientSquareIntegral
+import Probability.SKValue.GroundState.WeakGuerra
 
 namespace OAI
 

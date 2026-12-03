@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.SphericalWeightedLength
-import analysis.circle_domains.sobolev.ExtendedWeightedCoarea
-import analysis.circle_domains.topology.CircleAlmostEverywhere
+import Analysis.CircleDomains.Modulus.SphericalWeightedLength
+import Analysis.CircleDomains.Sobolev.ExtendedWeightedCoarea
+import Analysis.CircleDomains.Topology.CircleAlmostEverywhere
 
 namespace OAI
 

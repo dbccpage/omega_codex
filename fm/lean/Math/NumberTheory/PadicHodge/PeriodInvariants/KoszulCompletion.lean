@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.period_invariants.FiniteTensorCompletion
-import number_theory.padic_hodge.period_invariants.ComplexExtension
-import number_theory.padic_hodge.period_invariants.CompletionLinearDensity
-import number_theory.padic_hodge.period_invariants.EquivariantKoszul
-import algebraic_geometry.crystalline.cohomology.koszul.TensorMap
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteTensorCompletion
+import NumberTheory.PadicHodge.PeriodInvariants.ComplexExtension
+import NumberTheory.PadicHodge.PeriodInvariants.CompletionLinearDensity
+import NumberTheory.PadicHodge.PeriodInvariants.EquivariantKoszul
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.TensorMap
 
 /-! # Koszul Completion -/
 

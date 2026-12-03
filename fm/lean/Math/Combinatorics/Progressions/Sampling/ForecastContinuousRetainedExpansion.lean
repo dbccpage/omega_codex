@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.AllocatedFixedPathLiftSupport
-import combinatorics.progressions.probability.CanonicalZeroSpatialDensity
-import combinatorics.progressions.sampling.ForecastContinuousNormalization
+import Combinatorics.Progressions.Geometry.AllocatedFixedPathLiftSupport
+import Combinatorics.Progressions.Probability.CanonicalZeroSpatialDensity
+import Combinatorics.Progressions.Sampling.ForecastContinuousNormalization
 
 namespace OAI
 

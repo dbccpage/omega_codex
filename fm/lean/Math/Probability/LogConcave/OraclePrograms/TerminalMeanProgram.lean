@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.analysis.GaussianAffineNormMoment
-import probability.log_concave.dynamics.Squared
-import probability.log_concave.oracle_programs.ReservedProgram
+import Probability.LogConcave.Analysis.GaussianAffineNormMoment
+import Probability.LogConcave.Dynamics.Squared
+import Probability.LogConcave.OraclePrograms.ReservedProgram
 
 namespace OAI
 

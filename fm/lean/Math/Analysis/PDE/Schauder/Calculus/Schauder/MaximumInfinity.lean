@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.Maximum
-import analysis.pde.schauder.calculus.schauder.Decay
+import Analysis.PDE.Dirichlet.Maximum
+import Analysis.PDE.Schauder.Calculus.Schauder.Decay
 
 /-! Maximum principles and uniqueness for solutions decaying at infinity. -/
 

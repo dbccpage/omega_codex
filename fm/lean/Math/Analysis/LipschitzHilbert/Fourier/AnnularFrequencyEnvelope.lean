@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.PartitionedFrequencySymbol
-import analysis.lipschitz_hilbert.fourier.L1FrequencyMultiplier
+import Analysis.LipschitzHilbert.Fourier.PartitionedFrequencySymbol
+import Analysis.LipschitzHilbert.Fourier.L1FrequencyMultiplier
 
 namespace OAI
 

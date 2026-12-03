@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.TransportNew
-import algebraic_geometry.hodge_conjecture.theta_cycle.SurfaceFamily
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicRefinement
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoordinateComparison
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.TransportNew
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SurfaceFamily
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicRefinement
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoordinateComparison
 
 /-! # Period Total -/
 

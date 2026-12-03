@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.PairLawAssembly
-import group_theory.simple_amenable.central_covers.FullSector
-import group_theory.simple_amenable.central_covers.CentralRangeReflection
+import GroupTheory.SimpleAmenable.CentralCovers.PairLawAssembly
+import GroupTheory.SimpleAmenable.CentralCovers.FullSector
+import GroupTheory.SimpleAmenable.CentralCovers.CentralRangeReflection
 
 namespace OAI
 

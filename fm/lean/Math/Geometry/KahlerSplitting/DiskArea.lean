@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.MovingStokes
+import Geometry.KahlerSplitting.MovingStokes
 
 namespace OAI
 

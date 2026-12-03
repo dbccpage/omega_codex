@@ -1,9 +1,9 @@
-import geometry.plane_coloring.Assembly
-import geometry.plane_coloring.Lattice
-import geometry.plane_coloring.Metric
-import geometry.plane_coloring.Covering
-import geometry.plane_coloring.MeasurableAssembly
-import geometry.plane_coloring.MeasurableProper
+import Geometry.PlaneColoring.Assembly
+import Geometry.PlaneColoring.Lattice
+import Geometry.PlaneColoring.Metric
+import Geometry.PlaneColoring.Covering
+import Geometry.PlaneColoring.MeasurableAssembly
+import Geometry.PlaneColoring.MeasurableProper
 
 namespace OAI
 

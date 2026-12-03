@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalGraphPurchase
-import hierarchy.DescentExteriorTokenLedger
-import hierarchy.DescentIntegralSiteLoad
+import Hierarchy.DescentTerminalGraphPurchase
+import Hierarchy.DescentExteriorTokenLedger
+import Hierarchy.DescentIntegralSiteLoad
 
 namespace OAI
 /-! # Site-local terminal arity from the two real cable ledgers -/

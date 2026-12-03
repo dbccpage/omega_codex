@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.Column
-import probability.critical_percolation.graph_geometry.UpdateKernel
+import Probability.CriticalPercolation.GraphGeometry.Column
+import Probability.CriticalPercolation.GraphGeometry.UpdateKernel
 
 namespace OAI
 

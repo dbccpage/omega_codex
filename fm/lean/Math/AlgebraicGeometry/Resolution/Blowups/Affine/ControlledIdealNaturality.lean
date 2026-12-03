@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_controlled.Chart
-import algebraic_geometry.resolution.blowups.affine.IdealChartDescent
-import algebraic_geometry.resolution.blowups.ControlledTransformMap
-import algebraic_geometry.resolution.blowups.blowup.FlatBaseChange
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Chart
+import AlgebraicGeometry.Resolution.Blowups.Affine.IdealChartDescent
+import AlgebraicGeometry.Resolution.Blowups.ControlledTransformMap
+import AlgebraicGeometry.Resolution.Blowups.Blowup.FlatBaseChange
 
 /-! # Controlled Ideal Naturality -/
 

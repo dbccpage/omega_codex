@@ -1,6 +1,6 @@
-import algebraic_geometry.group_schemes.CoordinatePoints
-import algebraic_geometry.group_schemes.SplitAlgebra
-import algebraic_geometry.group_schemes.DualMultiplication
+import AlgebraicGeometry.GroupSchemes.CoordinatePoints
+import AlgebraicGeometry.GroupSchemes.SplitAlgebra
+import AlgebraicGeometry.GroupSchemes.DualMultiplication
 
 /-! # Power Coordinates -/
 

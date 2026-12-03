@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.Model
+import Analysis.LaughlinFock.Model
 
 namespace OAI
 

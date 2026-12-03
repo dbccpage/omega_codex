@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorRowCoordinates
+import ThreeFlat.Diagonal.CompressorRowCoordinates
 
 namespace OAI
 /-! # A complete successor graph cell, including the chosen orientation and padding branch -/

@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszGeneralTwist
-import number_theory.two_point.short_intervals.MRTCountMean
+import NumberTheory.TwoPoint.Halasz.HalaszGeneralTwist
+import NumberTheory.TwoPoint.ShortIntervals.MRTCountMean
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

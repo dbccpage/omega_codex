@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedPostings
-import hierarchy.ProtocolRAMCalendarStripSeen
-import hierarchy.ProtocolRAMCatalystStripDates
+import Hierarchy.ProbeFixedPostings
+import Hierarchy.ProtocolRAMCalendarStripSeen
+import Hierarchy.ProtocolRAMCatalystStripDates
 
 namespace OAI
 /-! # Original verdict and signed cash columns remain inside each genuine dated stratum -/

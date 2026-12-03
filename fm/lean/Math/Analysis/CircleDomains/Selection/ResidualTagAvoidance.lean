@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.ParametricNullTuples
-import analysis.circle_domains.selection.CodeResidualAvoidance
+import Analysis.CircleDomains.Probability.ParametricNullTuples
+import Analysis.CircleDomains.Selection.CodeResidualAvoidance
 
 namespace OAI
 

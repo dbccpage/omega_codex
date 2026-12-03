@@ -1,4 +1,4 @@
-import computability.integer_multiplication.halo.Color
+import Computability.IntegerMultiplication.Halo.Color
 
 namespace OAI
 namespace Computability

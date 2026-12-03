@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoordinateFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraTensorFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.TensorIsoNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoordinateFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraTensorFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.TensorIsoNaturality
 
 /-! # Tensor Diagram Iso -/
 

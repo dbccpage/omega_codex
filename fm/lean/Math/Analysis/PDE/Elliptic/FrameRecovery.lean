@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.SignedFrame
+import Analysis.PDE.Elliptic.SignedFrame
 
 open InnerProductSpace
 noncomputable section

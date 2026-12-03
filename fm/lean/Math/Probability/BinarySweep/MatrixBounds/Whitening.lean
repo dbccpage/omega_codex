@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.tensor_bounds.TensorProductMatrices
-import probability.binary_sweep.representations.IsotypicSpectral
+import Probability.BinarySweep.TensorBounds.TensorProductMatrices
+import Probability.BinarySweep.Representations.IsotypicSpectral
 
 namespace OAI
 

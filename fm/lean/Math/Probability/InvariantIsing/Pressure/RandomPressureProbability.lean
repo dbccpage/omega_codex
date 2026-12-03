@@ -1,6 +1,6 @@
-import probability.invariant_ising.spectral.SelectedSpectralPressure
-import probability.invariant_ising.spectral.SelectedOrbitAlmostSure
-import probability.invariant_ising.spectral.SelectedSpectralExcess
+import Probability.InvariantIsing.Spectral.SelectedSpectralPressure
+import Probability.InvariantIsing.Spectral.SelectedOrbitAlmostSure
+import Probability.InvariantIsing.Spectral.SelectedSpectralExcess
 import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 

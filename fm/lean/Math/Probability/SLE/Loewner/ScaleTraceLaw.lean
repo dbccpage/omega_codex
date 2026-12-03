@@ -1,5 +1,5 @@
-import probability.sle.StoppedMeasures
-import probability.sle.InteriorDiskProof
+import Probability.SLE.StoppedMeasures
+import Probability.SLE.InteriorDiskProof
 
 namespace OAI
 

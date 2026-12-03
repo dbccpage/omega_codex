@@ -1,7 +1,7 @@
-import geometry.rcd.metric.LocalSignedMeasureOrder
-import geometry.rcd.sobolev.FiniteDimensionalBochnerAE
-import geometry.rcd.sobolev.BochnerMeasureIdentity
-import geometry.rcd.coordinates.LaplacianCoordinateForm
+import Geometry.RCD.Metric.LocalSignedMeasureOrder
+import Geometry.RCD.Sobolev.FiniteDimensionalBochnerAE
+import Geometry.RCD.Sobolev.BochnerMeasureIdentity
+import Geometry.RCD.Coordinates.LaplacianCoordinateForm
 
 namespace OAI
 

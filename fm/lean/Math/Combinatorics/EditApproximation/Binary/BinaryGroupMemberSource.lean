@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryGroupSourcePort
-import combinatorics.edit_approximation.binary.BinaryReadCostBounds
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryGroupSourcePort
+import Combinatorics.EditApproximation.Binary.BinaryReadCostBounds
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

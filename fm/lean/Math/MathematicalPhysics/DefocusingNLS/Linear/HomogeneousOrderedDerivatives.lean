@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousEnergyInterpolation
-import mathematical_physics.defocusing_nls.profile.RadianFourierDerivatives
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousEnergyInterpolation
+import MathematicalPhysics.DefocusingNLS.Profile.RadianFourierDerivatives
 
 namespace OAI
 

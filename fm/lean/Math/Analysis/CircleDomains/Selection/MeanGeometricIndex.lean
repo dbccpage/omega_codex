@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.GeometricIndexMeasurable
+import Analysis.CircleDomains.Probability.GeometricIndexMeasurable
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

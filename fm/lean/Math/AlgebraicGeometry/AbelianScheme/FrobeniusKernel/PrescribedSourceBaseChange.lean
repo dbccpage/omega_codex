@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedSourceIso
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicBlockSourceIso
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteCartierSubgroupTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedSourceIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicBlockSourceIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteCartierSubgroupTransport
 
 /-! # Prescribed Source Base Change -/
 

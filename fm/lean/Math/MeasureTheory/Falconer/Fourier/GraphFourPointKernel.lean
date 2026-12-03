@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphEndpointContinuity
-import measure_theory.falconer.graphs.GraphGlobalPhase
+import MeasureTheory.Falconer.Graphs.GraphEndpointContinuity
+import MeasureTheory.Falconer.Graphs.GraphGlobalPhase
 
 namespace OAI
 

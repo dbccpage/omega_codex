@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SeparateConnectedGeneration
+import GroupTheory.PolycyclicRecognition.Algebra.SeparateConnectedGeneration
 import Mathlib.GroupTheory.Solvable
 
 namespace OAI

@@ -1,7 +1,7 @@
-import computability.border_vnp.CubePhysicalNumberedRows
-import computability.border_vnp.DiagonalPhysicalAssignments
-import computability.border_vnp.DiagonalAssignedRows
-import computability.border_vnp.BranchAdviceBitsTable
+import Computability.BorderVNP.CubePhysicalNumberedRows
+import Computability.BorderVNP.DiagonalPhysicalAssignments
+import Computability.BorderVNP.DiagonalAssignedRows
+import Computability.BorderVNP.BranchAdviceBitsTable
 
 /-! # Numbered native rows at the public placement selected by an assigned path -/
 

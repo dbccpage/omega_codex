@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.ExtResolutionCoordinates
-import algebraic_geometry.divisor_class.chern.HomComplexCycleCoordinates
-import algebraic_geometry.divisor_class.chern.ExtendedCycleCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.ExtResolutionCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.HomComplexCycleCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.ExtendedCycleCoordinates
 
 /-! # Resolution Injective -/
 

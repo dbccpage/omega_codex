@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedFallbackSocket
-import hierarchy.DescentObservedTreeAbsent
-import hierarchy.DescentMountedFallTransport
-import hierarchy.DescentReachedBankPadding
+import Hierarchy.DescentNamedFallbackSocket
+import Hierarchy.DescentObservedTreeAbsent
+import Hierarchy.DescentMountedFallTransport
+import Hierarchy.DescentReachedBankPadding
 
 namespace OAI
 /-! Zero range digits on an unoccupied node of an installed exceptional tree. -/

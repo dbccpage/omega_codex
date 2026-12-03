@@ -1,4 +1,4 @@
-import computability.integer_multiplication.star.Clock
+import Computability.IntegerMultiplication.Star.Clock
 
 namespace OAI
 namespace Computability

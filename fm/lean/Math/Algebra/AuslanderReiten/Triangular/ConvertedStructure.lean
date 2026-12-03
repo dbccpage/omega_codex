@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.algebras.TensorStructure
-import algebra.auslander_reiten.triangular.TriangularRadical
-import algebra.auslander_reiten.homology.SplitQuotient
+import Algebra.AuslanderReiten.Algebras.TensorStructure
+import Algebra.AuslanderReiten.Triangular.TriangularRadical
+import Algebra.AuslanderReiten.Homology.SplitQuotient
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.continuum_transition.PhysicalPerturbation
+import Probability.ContinuumTransition.PhysicalPerturbation
 
 namespace OAI
 

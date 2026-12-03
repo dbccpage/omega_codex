@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.UpperUnitriangularGroup
+import NumberTheory.ArithmeticGroups.Lattices.UpperUnitriangularGroup
 
 /-! # Bounded Upper Unipotent Set -/
 

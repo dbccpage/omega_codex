@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.Montel
+import Analysis.Crouzeix.Montel
 
 namespace OAI
 

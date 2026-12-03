@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSitePost
+import Computability.VPVNP.RAMTapeSitePost
 
 /-! # Applying the physical memory pass to the emitted reports and decoded edge records -/
 

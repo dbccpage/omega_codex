@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralCechLevel
-import algebraic_geometry.crystalline.cohomology.cech.TotalHomotopySquare
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralCechLevel
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.TotalHomotopySquare
 
 /-! # Level Naturality -/
 

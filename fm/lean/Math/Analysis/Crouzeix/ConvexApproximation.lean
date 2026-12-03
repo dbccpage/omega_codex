@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.DiskBoundaryChart
+import Analysis.Crouzeix.DiskBoundaryChart
 
 namespace OAI
 

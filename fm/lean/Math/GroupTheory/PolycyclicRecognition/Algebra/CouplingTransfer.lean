@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.InverseSection
-import group_theory.polycyclic_recognition.geometry.PairHeightCocycle
+import GroupTheory.PolycyclicRecognition.Algebra.InverseSection
+import GroupTheory.PolycyclicRecognition.Geometry.PairHeightCocycle
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.FiniteFieldMatching
+import Probability.InvariantIsing.Core.FiniteFieldMatching
 
 namespace OAI
 

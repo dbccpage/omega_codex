@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.decomposition.StoppedDivisorTotal
-import number_theory.cubic_moment.decomposition.StoppedDivisorCube
-import number_theory.cubic_moment.estimates.DivisorPoissonSplit
-import number_theory.cubic_moment.decomposition.StoppedCubeModel
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorTotal
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorCube
+import NumberTheory.CubicMoment.Estimates.DivisorPoissonSplit
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeModel
 
 namespace OAI
 

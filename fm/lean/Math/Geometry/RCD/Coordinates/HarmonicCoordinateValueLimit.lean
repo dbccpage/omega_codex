@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.HarmonicBoundaryIdentification
-import geometry.rcd.coordinates.EuclideanCoordinateTests
-import geometry.rcd.harmonic.PointedRadialDistance
+import Geometry.RCD.Harmonic.HarmonicBoundaryIdentification
+import Geometry.RCD.Coordinates.EuclideanCoordinateTests
+import Geometry.RCD.Harmonic.PointedRadialDistance
 
 namespace OAI
 

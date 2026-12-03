@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeGlobalCorrection
-import geometry.taming_compatibility.hodge.HodgeGammaSplit
+import Geometry.TamingCompatibility.Hodge.HodgeGlobalCorrection
+import Geometry.TamingCompatibility.Hodge.HodgeGammaSplit
 
 namespace OAI
 

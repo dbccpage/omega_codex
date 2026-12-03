@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.PowerSeriesPresentation
-import algebraic_geometry.hilbert_scheme.presentations.CompletionQuotientCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.PowerSeriesPresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.CompletionQuotientCoordinates
 
 /-! # Completion Noetherian -/
 

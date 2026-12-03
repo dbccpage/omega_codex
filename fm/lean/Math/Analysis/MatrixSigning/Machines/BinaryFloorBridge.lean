@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.BinaryDivision
-import analysis.matrix_signing.machines.DirectedRounding
+import Analysis.MatrixSigning.Arithmetic.BinaryDivision
+import Analysis.MatrixSigning.Machines.DirectedRounding
 
 namespace OAI
 

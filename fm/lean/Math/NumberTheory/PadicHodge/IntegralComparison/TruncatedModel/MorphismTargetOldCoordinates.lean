@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismRawEq
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismTargetIsoCoordinates
-import number_theory.padic_hodge.integral_comparison.witt.ReferenceRefinedCechComposite
-import number_theory.padic_hodge.integral_comparison.truncated_model.OldFrameIsoCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismRawEq
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismTargetIsoCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Witt.ReferenceRefinedCechComposite
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OldFrameIsoCoordinates
 
 /-! # Morphism Target Old Coordinates -/
 

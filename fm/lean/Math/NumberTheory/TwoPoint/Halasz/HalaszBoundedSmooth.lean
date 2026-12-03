@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszTriplePrefix
+import NumberTheory.TwoPoint.Halasz.HalaszTriplePrefix
 
 namespace OAI
 

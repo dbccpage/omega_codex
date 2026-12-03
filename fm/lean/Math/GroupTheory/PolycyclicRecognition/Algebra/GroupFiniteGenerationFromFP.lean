@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.FiniteAugmentationFromFP
-import group_theory.polycyclic_recognition.finiteness.FiniteAugmentationKernel
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteAugmentationFromFP
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteAugmentationKernel
 import Mathlib.GroupTheory.GroupAction.Quotient
 
 namespace OAI

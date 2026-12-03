@@ -1,5 +1,5 @@
-import probability.diluted_spin.SubsetTree
-import probability.diluted_spin.TopologyDecay
+import Probability.DilutedSpin.SubsetTree
+import Probability.DilutedSpin.TopologyDecay
 
 namespace OAI
 

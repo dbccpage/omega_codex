@@ -1,5 +1,5 @@
-import hierarchy.DescentPacketPullInvoiceVolume
-import hierarchy.DescentResetReceivedVolume
+import Hierarchy.DescentPacketPullInvoiceVolume
+import Hierarchy.DescentResetReceivedVolume
 
 namespace OAI
 /-! # Both prepared root packet invoices on the actual dated reset -/

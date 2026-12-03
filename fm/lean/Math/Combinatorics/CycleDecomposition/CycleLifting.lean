@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.BatchRouting
+import Combinatorics.CycleDecomposition.BatchRouting
 
 namespace OAI
 

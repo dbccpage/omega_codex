@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTTailAlignment
-import number_theory.totient_asymptotic.PPTComparisonBridge
+import NumberTheory.TotientAsymptotic.PPTTailAlignment
+import NumberTheory.TotientAsymptotic.PPTComparisonBridge
 
 namespace OAI
 

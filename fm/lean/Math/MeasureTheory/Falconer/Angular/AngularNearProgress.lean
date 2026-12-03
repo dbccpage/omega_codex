@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.DirectPolicyWitness
+import MeasureTheory.Falconer.Recursion.DirectPolicyWitness
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.SawtoothSmoothing
+import Analysis.IrrationalRotation.Model.SawtoothSmoothing
 import Mathlib.Topology.Instances.AddCircle.Defs
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.HalfPlanePathSides
-import analysis.circle_domains.selection.MeanGeometricIndex
+import Analysis.CircleDomains.Topology.HalfPlanePathSides
+import Analysis.CircleDomains.Selection.MeanGeometricIndex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.directional_walk.ContactGeometry
+import Probability.DirectionalWalk.ContactGeometry
 
 namespace OAI
 

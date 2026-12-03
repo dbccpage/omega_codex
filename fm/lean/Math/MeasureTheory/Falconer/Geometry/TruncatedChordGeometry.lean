@@ -1,6 +1,6 @@
-import measure_theory.falconer.incidence.TruncatedBlockCover
-import measure_theory.falconer.estimates.LocalPrefixCenters
-import measure_theory.falconer.recursion.ProfileChordBounds
+import MeasureTheory.Falconer.Incidence.TruncatedBlockCover
+import MeasureTheory.Falconer.Estimates.LocalPrefixCenters
+import MeasureTheory.Falconer.Recursion.ProfileChordBounds
 
 namespace OAI
 

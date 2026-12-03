@@ -1,4 +1,4 @@
-import probability.sle.loewner.HydrodynamicAsymptotics
+import Probability.SLE.Loewner.HydrodynamicAsymptotics
 
 namespace OAI
 

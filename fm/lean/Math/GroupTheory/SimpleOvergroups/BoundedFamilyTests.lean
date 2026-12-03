@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_overgroups.FirstFamilies
-import group_theory.simple_overgroups.NamedActions
-import group_theory.simple_overgroups.ThreeCodes
+import GroupTheory.SimpleOvergroups.FirstFamilies
+import GroupTheory.SimpleOvergroups.NamedActions
+import GroupTheory.SimpleOvergroups.ThreeCodes
 
 namespace OAI
 

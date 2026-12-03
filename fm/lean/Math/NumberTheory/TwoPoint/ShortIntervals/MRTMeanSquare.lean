@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTMeanSquareKernel
-import number_theory.two_point.short_intervals.MRTMeanSquareRows
+import NumberTheory.TwoPoint.ShortIntervals.MRTMeanSquareKernel
+import NumberTheory.TwoPoint.ShortIntervals.MRTMeanSquareRows
 
 namespace OAI
 

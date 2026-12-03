@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarDeployment
-import computability.border_vnp.DiagonalFrozenOwnedBundleTransport
-import computability.border_vnp.DiagonalDeployedOriginalMarked
-import computability.border_vnp.DiagonalCalendarSourceRoom
-import computability.border_vnp.PackedRetainedReportUse
+import Computability.BorderVNP.DiagonalCalendarDeployment
+import Computability.BorderVNP.DiagonalFrozenOwnedBundleTransport
+import Computability.BorderVNP.DiagonalDeployedOriginalMarked
+import Computability.BorderVNP.DiagonalCalendarSourceRoom
+import Computability.BorderVNP.PackedRetainedReportUse
 
 /-! # The original marked report returned by the calendar's installed signed site -/
 

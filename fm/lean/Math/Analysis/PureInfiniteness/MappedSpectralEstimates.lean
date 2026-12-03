@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.JointSpectralQuadratic
-import analysis.pure_infiniteness.ScalarSampling
+import Analysis.PureInfiniteness.JointSpectralQuadratic
+import Analysis.PureInfiniteness.ScalarSampling
 
 namespace OAI
 

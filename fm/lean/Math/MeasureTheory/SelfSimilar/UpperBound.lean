@@ -1,4 +1,4 @@
-import measure_theory.self_similar.ExactDimension
+import MeasureTheory.SelfSimilar.ExactDimension
 
 namespace OAI
 

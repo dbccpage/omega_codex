@@ -1,4 +1,4 @@
-import computability.mean_payoff.CountedTraversal
+import Computability.MeanPayoff.CountedTraversal
 
 namespace OAI
 

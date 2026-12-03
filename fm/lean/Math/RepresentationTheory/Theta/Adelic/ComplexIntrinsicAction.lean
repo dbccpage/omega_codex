@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.IntrinsicGeometricAction
-import representation_theory.theta.adelic.IntrinsicRealPhase
-import representation_theory.theta.adelic.RealSymplecticAction
+import RepresentationTheory.Theta.Adelic.IntrinsicGeometricAction
+import RepresentationTheory.Theta.Adelic.IntrinsicRealPhase
+import RepresentationTheory.Theta.Adelic.RealSymplecticAction
 
 /-! # Complex Intrinsic Action -/
 

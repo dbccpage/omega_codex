@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativePrepared
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.DFSCountProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativePrepared
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.DFSCountProgram
 
 /-! Connect the actual produced setup frame to canonical exact counting.
 The remaining finite leaf-command and numerical-envelope premises are explicit

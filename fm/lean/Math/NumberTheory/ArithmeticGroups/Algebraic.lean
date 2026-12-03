@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.CongruenceLevelL
-import number_theory.arithmetic_groups.AlgebraicDatum
+import NumberTheory.ArithmeticGroups.CongruenceLevelL
+import NumberTheory.ArithmeticGroups.AlgebraicDatum
 
 /-! # Algebraic -/
 

@@ -1,10 +1,10 @@
 import Mathlib.Analysis.Normed.Group.Quotient
 import Mathlib.MeasureTheory.Measure.Haar.Unique
-import combinatorics.progressions.estimates.CanonicalCoefficientCoverLift
-import combinatorics.progressions.estimates.HaarShiftImage
-import combinatorics.progressions.lattices.AffineCoefficientCoverTilt
-import combinatorics.progressions.lattices.AffineCubePositiveComparison
-import combinatorics.progressions.linear.CoefficientCoverKernel
+import Combinatorics.Progressions.Estimates.CanonicalCoefficientCoverLift
+import Combinatorics.Progressions.Estimates.HaarShiftImage
+import Combinatorics.Progressions.Lattices.AffineCoefficientCoverTilt
+import Combinatorics.Progressions.Lattices.AffineCubePositiveComparison
+import Combinatorics.Progressions.Linear.CoefficientCoverKernel
 
 namespace OAI
 

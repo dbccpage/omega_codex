@@ -1,5 +1,5 @@
-import hierarchy.DescentArchiveRegisterFlag
-import hierarchy.DescentReachedCensusCount
+import Hierarchy.DescentArchiveRegisterFlag
+import Hierarchy.DescentReachedCensusCount
 
 namespace OAI
 /-! # The stored paid count at each noninitial archive checkpoint -/

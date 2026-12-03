@@ -1,6 +1,6 @@
-import combinatorics.crossing.OffsetSegments
-import combinatorics.crossing.ParallelDirection
-import combinatorics.crossing.FiniteSeparation
+import Combinatorics.Crossing.OffsetSegments
+import Combinatorics.Crossing.ParallelDirection
+import Combinatorics.Crossing.FiniteSeparation
 
 namespace OAI
 

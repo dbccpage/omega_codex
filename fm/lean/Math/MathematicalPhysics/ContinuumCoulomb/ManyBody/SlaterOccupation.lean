@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.MixedSlater
-import mathematical_physics.continuum_coulomb.many_body.HalfFilledSector
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.MixedSlater
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HalfFilledSector
 import Mathlib.Order.Hom.PowersetCard
 
 namespace OAI

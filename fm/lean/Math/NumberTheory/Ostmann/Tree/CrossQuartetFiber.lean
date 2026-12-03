@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.QuartetCrossBound
+import NumberTheory.Ostmann.Characters.QuartetCrossBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverPrices
-import hierarchy.TraceFactorWork
+import Hierarchy.TraceReceiverPrices
+import Hierarchy.TraceFactorWork
 
 namespace OAI
 /-! # Paying the persistent terminal maps out of the same registered resource word -/

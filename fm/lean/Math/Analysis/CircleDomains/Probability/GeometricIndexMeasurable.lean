@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.MeasurableRaySides
-import analysis.circle_domains.selection.GeometricIndexLocal
+import Analysis.CircleDomains.Probability.MeasurableRaySides
+import Analysis.CircleDomains.Selection.GeometricIndexLocal
 
 namespace OAI
 

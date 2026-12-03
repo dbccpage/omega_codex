@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.ExtendUnitLabels
+import AlgebraicGeometry.Resolution.Blowups.Boundary.ExtendUnitLabels
 
 /-! # Unit Labels Unused -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCubeSelectedWorkspace
-import computability.border_vnp.DiagonalCommonRouteHeader
+import Computability.BorderVNP.DiagonalCubeSelectedWorkspace
+import Computability.BorderVNP.DiagonalCommonRouteHeader
 
 /-! # The selected cube's public workspace before routing the actual descriptors -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.ZeroComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ZeroComponents
 
 /-! # Fundamental -/
 

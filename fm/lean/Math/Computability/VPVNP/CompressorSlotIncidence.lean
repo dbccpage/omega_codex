@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSlotState
-import computability.vpvnp.CompressorSlotOwnerPass
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.CompressorSlotState
+import Computability.VPVNP.CompressorSlotOwnerPass
+import Computability.VPVNP.CompressorSourceTransport
 
 /-!
 # Expanding base incidence into the actual slot columns

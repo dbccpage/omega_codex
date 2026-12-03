@@ -1,5 +1,5 @@
-import computability.vpvnp.MacaulayLeafBudgets
-import computability.vpvnp.RankCoordinateTargetRead
+import Computability.VPVNP.MacaulayLeafBudgets
+import Computability.VPVNP.RankCoordinateTargetRead
 
 /-! # The staged target reader uses the common raw matrix-reader budgets -/
 

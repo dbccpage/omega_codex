@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.support.Specialization
-import algebraic_geometry.cycle_class.geometric.GenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.Support.Specialization
+import AlgebraicGeometry.CycleClass.Geometric.GenericPoint
 
 /-! # Cycle Specialization -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ExhaustiveSheafSectionComplex
-import number_theory.padic_hodge.integral_comparison.bounded_section.Reconstruction
-import number_theory.padic_hodge.integral_comparison.crystalline.SheafInjectives
+import NumberTheory.PadicHodge.IntegralComparison.ExhaustiveSheafSectionComplex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSection.Reconstruction
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SheafInjectives
 
 /-! # Bounded Resolution -/
 

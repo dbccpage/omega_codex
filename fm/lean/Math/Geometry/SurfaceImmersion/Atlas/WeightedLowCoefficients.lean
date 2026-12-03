@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.WeightedActualJets
-import geometry.surface_immersion.correction.HigherJetPolynomial
+import Geometry.SurfaceImmersion.Atlas.WeightedActualJets
+import Geometry.SurfaceImmersion.Correction.HigherJetPolynomial
 
 namespace OAI
 

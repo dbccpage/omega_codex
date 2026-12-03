@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialTaylorBounds
-import geometry.surface_immersion.correction.PolynomialPerturbationCalculus
+import Geometry.SurfaceImmersion.Correction.PolynomialTaylorBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialPerturbationCalculus
 
 namespace OAI
 

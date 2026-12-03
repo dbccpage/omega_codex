@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.AdditiveCohomologyFormula
-import number_theory.padic_hodge.geometric_comparison.ConstantCoefficientPaste
-import number_theory.padic_hodge.geometric_comparison.ConstantForget
+import NumberTheory.PadicHodge.GeometricComparison.AdditiveCohomologyFormula
+import NumberTheory.PadicHodge.GeometricComparison.ConstantCoefficientPaste
+import NumberTheory.PadicHodge.GeometricComparison.ConstantForget
 
 /-! # Additive Cohomology Generators -/
 

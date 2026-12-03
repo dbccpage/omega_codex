@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.FiniteCover
-import linear_algebra.matrix_fields.tensors.ComplexDotPairing
+import LinearAlgebra.MatrixFields.Construction.FiniteCover
+import LinearAlgebra.MatrixFields.Tensors.ComplexDotPairing
 
 namespace OAI
 

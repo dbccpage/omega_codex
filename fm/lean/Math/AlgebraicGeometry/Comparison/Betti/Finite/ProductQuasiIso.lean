@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.cech.FunctorAdditive
+import AlgebraicGeometry.Comparison.Betti.Cech.FunctorAdditive
 import Mathlib.Algebra.Homology.HomologicalComplexLimits
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 

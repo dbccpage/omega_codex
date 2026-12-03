@@ -1,5 +1,5 @@
-import analysis.pureness.operators.FaithfulHilbertChoice
-import analysis.pureness.tensor.SpatialSliceNaturality
+import Analysis.Pureness.Operators.FaithfulHilbertChoice
+import Analysis.Pureness.Tensor.SpatialSliceNaturality
 
 namespace OAI
 noncomputable section

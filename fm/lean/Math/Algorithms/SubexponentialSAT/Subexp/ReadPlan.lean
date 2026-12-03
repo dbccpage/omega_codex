@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.AssignmentEnumeration
-import algorithms.subexponential_sat.subexp.CollisionProgram
-import algorithms.subexponential_sat.subexp.PaddedCompletion
-import algorithms.subexponential_sat.subexp.NaturalAssignment
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.AssignmentEnumeration
+import Algorithms.SubexponentialSAT.Subexp.CollisionProgram
+import Algorithms.SubexponentialSAT.Subexp.PaddedCompletion
+import Algorithms.SubexponentialSAT.Subexp.NaturalAssignment
 
 namespace OAI.Algorithms
 

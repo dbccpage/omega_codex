@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.Fibers
+import Dynamics.ConditionalShuffle.Fibers
 
 namespace OAI
 

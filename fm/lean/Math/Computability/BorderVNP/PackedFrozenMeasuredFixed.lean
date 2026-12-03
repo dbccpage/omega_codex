@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenMeasuredNode
+import Computability.BorderVNP.PackedFrozenMeasuredNode
 
 /-! # Running the same selected shortening-node frame at its fixed public row capacity -/
 

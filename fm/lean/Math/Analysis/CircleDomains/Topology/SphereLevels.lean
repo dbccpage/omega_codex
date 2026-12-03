@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.QuotientTopology
-import analysis.circle_domains.topology.LevelQuotient
+import Analysis.CircleDomains.Topology.QuotientTopology
+import Analysis.CircleDomains.Topology.LevelQuotient
 
 namespace OAI
 

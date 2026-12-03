@@ -1,5 +1,5 @@
-import hierarchy.DescentRestrictedCalendarDegree
-import hierarchy.DescentGroupStageData
+import Hierarchy.DescentRestrictedCalendarDegree
+import Hierarchy.DescentGroupStageData
 
 namespace OAI
 /-! # Paying the public degree for the reachable addresses of a grouped stage -/

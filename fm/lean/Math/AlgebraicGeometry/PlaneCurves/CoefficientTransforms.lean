@@ -1,4 +1,4 @@
-import algebraic_geometry.plane_curves.SectionOrder
+import AlgebraicGeometry.PlaneCurves.SectionOrder
 
 namespace OAI
 

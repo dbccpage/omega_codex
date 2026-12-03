@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateRetentionTransport
-import combinatorics.balanced_ryser.candidates.CandidateRootFibers
+import Combinatorics.BalancedRyser.Candidates.CandidateRetentionTransport
+import Combinatorics.BalancedRyser.Candidates.CandidateRootFibers
 
 namespace OAI
 

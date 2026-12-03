@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialMovingSmallPermutation
-import number_theory.ostmann.arithmetic.MovingTemplateAmplitude
-import number_theory.ostmann.construction.FiniteFormulaRenaming
+import NumberTheory.Ostmann.Construction.InitialMovingSmallPermutation
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateAmplitude
+import NumberTheory.Ostmann.Construction.FiniteFormulaRenaming
 
 namespace OAI
 

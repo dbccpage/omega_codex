@@ -1,6 +1,6 @@
-import analysis.pde.concentration.packet.Multiplier
-import analysis.pde.concentration.lattice.Smoothing
-import analysis.pde.concentration.FourierPeriodicity
+import Analysis.PDE.Concentration.Packet.Multiplier
+import Analysis.PDE.Concentration.Lattice.Smoothing
+import Analysis.PDE.Concentration.FourierPeriodicity
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

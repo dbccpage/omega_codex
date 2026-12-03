@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.rotation.RotationTrace
-import analysis.irrational_rotation.rotation.RotationAlgebra
-import analysis.irrational_rotation.spectral.RotationDeterminant
-import analysis.irrational_rotation.spectral.VectorSpectral
+import Analysis.IrrationalRotation.Rotation.RotationTrace
+import Analysis.IrrationalRotation.Rotation.RotationAlgebra
+import Analysis.IrrationalRotation.Spectral.RotationDeterminant
+import Analysis.IrrationalRotation.Spectral.VectorSpectral
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryThreeLocalEnergy
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedXZEnergy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryThreeLocalEnergy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedXZEnergy
 
 namespace OAI
 

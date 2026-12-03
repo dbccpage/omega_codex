@@ -1,4 +1,4 @@
-import analysis.mahler.Faces
+import Analysis.Mahler.Faces
 import Mathlib.Analysis.Normed.Module.DoubleDual
 
 namespace OAI

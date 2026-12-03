@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.Basic
-import computability.max_cut.games.RawPrivateTable
+import Computability.MaxCut.Games.Basic
+import Computability.MaxCut.Games.RawPrivateTable
 
 namespace OAI
 

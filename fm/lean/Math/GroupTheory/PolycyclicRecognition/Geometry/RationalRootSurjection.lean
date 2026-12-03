@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.AbelianFiniteRankRootCore
-import group_theory.polycyclic_recognition.algebra.TensorMultilinearGenerators
+import GroupTheory.PolycyclicRecognition.Geometry.AbelianFiniteRankRootCore
+import GroupTheory.PolycyclicRecognition.Algebra.TensorMultilinearGenerators
 
 namespace OAI
 

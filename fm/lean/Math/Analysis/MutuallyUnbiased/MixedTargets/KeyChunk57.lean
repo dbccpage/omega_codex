@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.mixed_targets.KeySound57
-import analysis.mutually_unbiased.mixed_targets.KeyTable
+import Analysis.MutuallyUnbiased.MixedTargets.KeySound57
+import Analysis.MutuallyUnbiased.MixedTargets.KeyTable
 
 namespace OAI
 

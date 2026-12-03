@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCoverDomain
-import number_theory.cubic_moment.theta.CubicThetaPrimeAtkinAction
-import number_theory.cubic_moment.theta.CubicThetaComplexPointMeasure
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCoverDomain
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeAtkinAction
+import NumberTheory.CubicMoment.Theta.CubicThetaComplexPointMeasure
 
 namespace OAI
 

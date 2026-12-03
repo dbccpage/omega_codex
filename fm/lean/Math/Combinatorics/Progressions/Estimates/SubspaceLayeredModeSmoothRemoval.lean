@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.SelectedResidueApproximation
-import combinatorics.progressions.linear.CoefficientModeRankContradiction
+import Combinatorics.Progressions.Lattices.SelectedResidueApproximation
+import Combinatorics.Progressions.Linear.CoefficientModeRankContradiction
 
 namespace OAI
 

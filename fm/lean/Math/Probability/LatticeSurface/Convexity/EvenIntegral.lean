@@ -1,16 +1,16 @@
 import Mathlib
-import probability.lattice_surface.convexity.CubePrekopa
-import probability.lattice_surface.convexity.DensityPrekopa
-import probability.lattice_surface.convexity.QuantileTransport
-import probability.lattice_surface.convexity.Survival
-import probability.lattice_surface.convexity.USCEnvelope
-import probability.lattice_surface.convexity.USCGlobal
-import probability.lattice_surface.convexity.USCMarginal
-import probability.lattice_surface.convexity.USCPrekopa
-import probability.lattice_surface.convexity.USCProduct
-import probability.lattice_surface.convexity.Unimodal
-import probability.lattice_surface.convexity.WeightedPrekopa
-import probability.lattice_surface.dynamics.DisplacementInequality
+import Probability.LatticeSurface.Convexity.CubePrekopa
+import Probability.LatticeSurface.Convexity.DensityPrekopa
+import Probability.LatticeSurface.Convexity.QuantileTransport
+import Probability.LatticeSurface.Convexity.Survival
+import Probability.LatticeSurface.Convexity.USCEnvelope
+import Probability.LatticeSurface.Convexity.USCGlobal
+import Probability.LatticeSurface.Convexity.USCMarginal
+import Probability.LatticeSurface.Convexity.USCPrekopa
+import Probability.LatticeSurface.Convexity.USCProduct
+import Probability.LatticeSurface.Convexity.Unimodal
+import Probability.LatticeSurface.Convexity.WeightedPrekopa
+import Probability.LatticeSurface.Dynamics.DisplacementInequality
 
 namespace OAI
 

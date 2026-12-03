@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalEnrichedNativeRowBounds
-import computability.border_vnp.DiagonalPositiveCoreReadback
-import computability.border_vnp.DiagonalCanonicalFinishImage
-import computability.border_vnp.DiagonalCompletedReader
+import Computability.BorderVNP.DiagonalEnrichedNativeRowBounds
+import Computability.BorderVNP.DiagonalPositiveCoreReadback
+import Computability.BorderVNP.DiagonalCanonicalFinishImage
+import Computability.BorderVNP.DiagonalCompletedReader
 
 /-! # Actual assigned rows in the signed native finish -/
 

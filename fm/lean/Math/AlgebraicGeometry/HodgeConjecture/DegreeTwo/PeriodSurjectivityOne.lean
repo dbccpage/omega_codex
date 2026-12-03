@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SingularPeriodsD
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SingularPeriodsD
 import Mathlib.Algebra.Category.Grp.Injective
 
 /-! # Period Surjectivity One -/

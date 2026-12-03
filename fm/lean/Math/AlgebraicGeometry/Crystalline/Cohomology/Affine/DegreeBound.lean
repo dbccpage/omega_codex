@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.affine.Comparison
-import algebraic_geometry.crystalline.cohomology.finite.PDForms
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.Comparison
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.PDForms
 
 /-! # Degree Bound -/
 

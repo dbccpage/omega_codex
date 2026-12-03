@@ -1,7 +1,7 @@
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
-import computability.unique_games.inverse.ShortcodeFiberLemmas
+import Computability.UniqueGames.Inverse.ShortcodeFiberLemmas
 
 namespace OAI
 

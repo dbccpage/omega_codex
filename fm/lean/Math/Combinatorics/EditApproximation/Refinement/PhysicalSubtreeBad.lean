@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalSubtreeCharges
-import combinatorics.edit_approximation.refinement.StageComparisonBad
+import Combinatorics.EditApproximation.Refinement.PhysicalSubtreeCharges
+import Combinatorics.EditApproximation.Refinement.StageComparisonBad
 
 namespace OAI
 

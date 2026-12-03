@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.selection.EventuallyPivots
+import NumberTheory.SiegelZeros.Selection.EventuallyPivots
 
 namespace OAI
 

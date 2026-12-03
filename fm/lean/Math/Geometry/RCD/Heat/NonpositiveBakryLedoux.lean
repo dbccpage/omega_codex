@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatSobolevWeightedBochner
-import geometry.rcd.heat.CanonicalKernelConstruction
-import geometry.rcd.heat.BakryLedouxInput
+import Geometry.RCD.Heat.HeatSobolevWeightedBochner
+import Geometry.RCD.Heat.CanonicalKernelConstruction
+import Geometry.RCD.Heat.BakryLedouxInput
 
 namespace OAI
 

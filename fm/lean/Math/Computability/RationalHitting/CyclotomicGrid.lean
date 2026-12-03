@@ -1,4 +1,4 @@
-import computability.rational_hitting.Deformation
+import Computability.RationalHitting.Deformation
 
 namespace OAI
 

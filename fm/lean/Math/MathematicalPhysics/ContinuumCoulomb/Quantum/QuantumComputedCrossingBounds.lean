@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingCompiled
-import mathematical_physics.continuum_coulomb.quantum.QuantumGraphCoefficientBound
-import mathematical_physics.continuum_coulomb.quantum.QuantumCoefficientPrograms
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingCompiled
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGraphCoefficientBound
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCoefficientPrograms
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FiniteExceptionalTransverse
+import Geometry.SurfaceImmersion.Geometry.FiniteExceptionalTransverse
 
 namespace OAI
 

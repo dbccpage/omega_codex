@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeMeanLoads
+import Computability.BorderVNP.CubeMeanLoads
 
 /-! # Uniform load bounds of the public mean-increment labeling -/
 

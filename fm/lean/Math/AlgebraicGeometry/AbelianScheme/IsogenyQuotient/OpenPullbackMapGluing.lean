@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.OpenMapGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.RefinementNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.OpenMapGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.RefinementNaturality
 
 /-! # Open Pullback Map Gluing -/
 

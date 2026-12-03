@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RankSubrectangles
+import Combinatorics.HadwigerCounterexample.RankSubrectangles
 
 namespace OAI
 

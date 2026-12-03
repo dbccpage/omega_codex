@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.WeakWeyl
+import Analysis.Conductivity.Variational.WeakWeyl
 
 namespace OAI
 

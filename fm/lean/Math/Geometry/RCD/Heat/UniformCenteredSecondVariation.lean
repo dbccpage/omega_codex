@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatLocalizedSecondVariation
-import geometry.rcd.heat.HeatActionBasepoint
-import geometry.rcd.sobolev.CanonicalHessianConstantShift
+import Geometry.RCD.Heat.CompactHeatLocalizedSecondVariation
+import Geometry.RCD.Heat.HeatActionBasepoint
+import Geometry.RCD.Sobolev.CanonicalHessianConstantShift
 
 namespace OAI
 

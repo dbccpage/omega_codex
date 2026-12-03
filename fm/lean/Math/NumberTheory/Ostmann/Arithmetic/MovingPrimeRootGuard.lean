@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingFrequencyCoefficient
-import number_theory.ostmann.arithmetic.MovingTransferSupport
-import number_theory.ostmann.zero_density.MovingZeroFrequency
+import NumberTheory.Ostmann.Arithmetic.MovingFrequencyCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingTransferSupport
+import NumberTheory.Ostmann.ZeroDensity.MovingZeroFrequency
 
 namespace OAI
 

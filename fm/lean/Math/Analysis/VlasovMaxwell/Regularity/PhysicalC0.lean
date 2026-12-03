@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.AffineRetardedBound
+import Analysis.VlasovMaxwell.Retarded.AffineRetardedBound
 
 namespace OAI
 

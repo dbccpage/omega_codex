@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CoefficientSliceEmbedding
+import Combinatorics.Progressions.Estimates.CoefficientSliceEmbedding
 
 namespace OAI
 

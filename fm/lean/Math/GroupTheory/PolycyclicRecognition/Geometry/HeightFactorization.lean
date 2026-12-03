@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.TriangularChainPacking
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularChainPacking
 import Mathlib.Topology.Instances.RealVectorSpace
 import Mathlib.Algebra.Group.Subgroup.Basic
 

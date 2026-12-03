@@ -1,5 +1,5 @@
-import computability.unique_games.reduction.OutputSize
-import computability.unique_games.reduction.OutputTranslationsLemmas
+import Computability.UniqueGames.Reduction.OutputSize
+import Computability.UniqueGames.Reduction.OutputTranslationsLemmas
 
 namespace OAI
 

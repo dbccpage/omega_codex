@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.BufferRestorationScript
-import probability.ballisticity.coupling.SeedOrder
+import Probability.Ballisticity.Estimates.BufferRestorationScript
+import Probability.Ballisticity.Coupling.SeedOrder
 
 namespace OAI
 

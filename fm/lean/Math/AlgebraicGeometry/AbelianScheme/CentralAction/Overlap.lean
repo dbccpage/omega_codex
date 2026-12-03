@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.TensorKernelPair
-import algebraic_geometry.abelian_scheme.central_action.PoincareNormalization
+import AlgebraicGeometry.AbelianScheme.CentralAction.TensorKernelPair
+import AlgebraicGeometry.AbelianScheme.CentralAction.PoincareNormalization
 
 /-! # Overlap -/
 

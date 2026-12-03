@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SpatialReducingProjection
-import analysis.kadison_kastler.IsometricRestriction
+import Analysis.KadisonKastler.SpatialReducingProjection
+import Analysis.KadisonKastler.IsometricRestriction
 
 namespace OAI
 

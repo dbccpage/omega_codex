@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.SplitPullback
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.SplitPullback
 
 namespace OAI
 

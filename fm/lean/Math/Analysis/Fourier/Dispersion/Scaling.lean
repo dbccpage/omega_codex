@@ -1,4 +1,4 @@
-import analysis.fourier.dispersion.Symbol
+import Analysis.Fourier.Dispersion.Symbol
 
 open OAI.Analysis.Fourier.Wave
 

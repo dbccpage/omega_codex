@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.ExtExtensions
-import algebraic_geometry.formal_geometry.completion.pro_etale.CechSections
+import AlgebraicGeometry.FormalGeometry.Completion.ExtExtensions
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.CechSections
 
 /-! # Cover Cocycles -/
 

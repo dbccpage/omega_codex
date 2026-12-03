@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.TotalBarFunctor
-import algebra.finitistic.bimodule.BimoduleDerived
+import Algebra.Finitistic.Bar.TotalBarFunctor
+import Algebra.Finitistic.Bimodule.BimoduleDerived
 import Mathlib.Algebra.Homology.DerivedCategory.KProjective
 
 namespace OAI

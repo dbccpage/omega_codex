@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.integral.ActionExtension
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.Reconstruction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.ActionExtension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.Reconstruction
 
 /-! # Rosati Extension -/
 

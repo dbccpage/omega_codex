@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.certificates.NativeInterior
+import LinearAlgebra.MatrixFields.Certificates.NativeInterior
 
 namespace OAI
 

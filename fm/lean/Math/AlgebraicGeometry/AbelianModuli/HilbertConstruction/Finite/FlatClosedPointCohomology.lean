@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FlatCochainSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.PointCochainLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FlatCochainSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.PointCochainLocalization
 
 /-! # Flat Closed Point Cohomology -/
 

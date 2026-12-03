@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.AnalyticDerivationFlow
-import group_theory.polycyclic_recognition.algebra.PolynomialDerivationAction
-import group_theory.polycyclic_recognition.geometry.ExponentialProductCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticDerivationFlow
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialDerivationAction
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialProductCoordinates
 
 namespace OAI
 

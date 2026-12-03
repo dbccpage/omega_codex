@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.pullback.FrameComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.line.Bundles
+import RepresentationTheory.Theta.Geometric.Pullback.FrameComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Line.Bundles
 
 /-! # Line Bundle Field Triviality -/
 

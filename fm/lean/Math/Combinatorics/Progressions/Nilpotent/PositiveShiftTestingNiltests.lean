@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.ShiftFailurePositiveBasis
+import Combinatorics.Progressions.Linear.ShiftFailurePositiveBasis
 
 namespace OAI
 

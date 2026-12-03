@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeSpectralPacked
-import computability.near_square_root.KernelSwapRepair
+import Computability.NearSquareRoot.InterchangeSpectralPacked
+import Computability.NearSquareRoot.KernelSwapRepair
 
 /-!
 # Spectral sweeps on ground-alphabet rows

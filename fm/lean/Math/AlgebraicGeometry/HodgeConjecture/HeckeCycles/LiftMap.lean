@@ -1,5 +1,5 @@
-import algebraic_geometry.smooth_morphisms.DVRLifting
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.PointExt
+import AlgebraicGeometry.SmoothMorphisms.DVRLifting
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.PointExt
 
 /-! # Lift Map -/
 

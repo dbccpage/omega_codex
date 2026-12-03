@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DyadicScaled
+import NumberTheory.DirichletL.Hecke.DyadicScaled
 
 namespace OAI
 

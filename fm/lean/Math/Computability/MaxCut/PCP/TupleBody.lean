@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.HeaderAccumulate
-import computability.max_cut.pcp.ContextClear
+import Computability.MaxCut.PCP.HeaderAccumulate
+import Computability.MaxCut.PCP.ContextClear
 
 namespace OAI
 

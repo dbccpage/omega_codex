@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.GeneralTransverseGrid
-import measure_theory.falconer.geometry.TripleGridRounding
+import MeasureTheory.Falconer.Geometry.GeneralTransverseGrid
+import MeasureTheory.Falconer.Geometry.TripleGridRounding
 
 namespace OAI
 

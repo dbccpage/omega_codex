@@ -1,6 +1,6 @@
-import representation_theory.weil.local.SymmetricSquareLift
-import representation_theory.weil.local.ComplexCover
-import representation_theory.weil.local.SpecialLinearCommutators
+import RepresentationTheory.Weil.Local.SymmetricSquareLift
+import RepresentationTheory.Weil.Local.ComplexCover
+import RepresentationTheory.Weil.Local.SpecialLinearCommutators
 
 /-! # Complex Levi -/
 

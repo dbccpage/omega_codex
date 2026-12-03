@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderRuns
-import computability.vpvnp.GroupContraction
+import Computability.VPVNP.LiveHeaderRuns
+import Computability.VPVNP.GroupContraction
 
 /-!
 # Scanning the index in the physical live-group headers

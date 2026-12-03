@@ -1,5 +1,5 @@
-import combinatorics.ryser.line_cover.FailureNumerics
-import combinatorics.ryser.line_cover.RigidityNumerics
+import Combinatorics.Ryser.LineCover.FailureNumerics
+import Combinatorics.Ryser.LineCover.RigidityNumerics
 
 namespace OAI
 

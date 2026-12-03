@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideCalendarShelf
-import hierarchy.TaggedWideCalendarPreviousBit
-import hierarchy.TaggedWideCalendarOutputBit
-import hierarchy.TaggedWideCalendarTurnBounds
+import Hierarchy.TaggedWideCalendarShelf
+import Hierarchy.TaggedWideCalendarPreviousBit
+import Hierarchy.TaggedWideCalendarOutputBit
+import Hierarchy.TaggedWideCalendarTurnBounds
 
 namespace OAI
 /-! # The complete terminal site factor at the original native route and both shared output planes -/

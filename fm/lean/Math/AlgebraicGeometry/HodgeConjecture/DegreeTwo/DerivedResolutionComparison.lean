@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.FlasqueDerivedNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FlasqueDerivedNaturality
 
 /-! # Derived Resolution Comparison -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentOpenSplitStageCount
-import hierarchy.DescentOpenHostRate
+import Hierarchy.DescentOpenSplitStageCount
+import Hierarchy.DescentOpenHostRate
 
 namespace OAI
 /-! # Discharging the descent quantifiers from one compiled host at each priced input -/

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ComplexGraphUpper
+import NumberTheory.TwoPoint.Bounds.ComplexGraphUpper
 
 namespace OAI
 

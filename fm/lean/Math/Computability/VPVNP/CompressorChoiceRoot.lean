@@ -1,5 +1,5 @@
-import computability.vpvnp.MotifAdmission
-import computability.vpvnp.PrimedInputRAMOnce
+import Computability.VPVNP.MotifAdmission
+import Computability.VPVNP.PrimedInputRAMOnce
 
 /-!
 # Native computation of the number of motif copies

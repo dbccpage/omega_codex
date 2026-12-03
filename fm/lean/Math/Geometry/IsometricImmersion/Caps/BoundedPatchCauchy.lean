@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.coordinates.ActualPatchQRectangle
-import geometry.isometric_immersion.caps.QPointwiseCauchyJets
-import geometry.isometric_immersion.calculus.ShearMetricJets
+import Geometry.IsometricImmersion.Coordinates.ActualPatchQRectangle
+import Geometry.IsometricImmersion.Caps.QPointwiseCauchyJets
+import Geometry.IsometricImmersion.Calculus.ShearMetricJets
 
 namespace OAI
 

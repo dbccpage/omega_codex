@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.FiniteResolutionTruncation
-import group_theory.polycyclic_recognition.finiteness.NormalInductionDimension
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteResolutionTruncation
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalInductionDimension
 
 namespace OAI
 

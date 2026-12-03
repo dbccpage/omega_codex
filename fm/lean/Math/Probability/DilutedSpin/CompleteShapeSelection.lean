@@ -1,4 +1,4 @@
-import probability.diluted_spin.ZeroShape
+import Probability.DilutedSpin.ZeroShape
 
 namespace OAI
 

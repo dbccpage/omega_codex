@@ -1,4 +1,4 @@
-import dynamics.standard_map.GraphUniqueness
+import Dynamics.StandardMap.GraphUniqueness
 
 namespace OAI
 

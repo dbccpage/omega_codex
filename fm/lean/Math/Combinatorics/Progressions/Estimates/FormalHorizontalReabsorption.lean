@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.FormalKernelAbsorption
-import combinatorics.progressions.polynomial.PolynomialLiftMatching
+import Combinatorics.Progressions.Linear.FormalKernelAbsorption
+import Combinatorics.Progressions.Polynomial.PolynomialLiftMatching
 
 namespace OAI
 

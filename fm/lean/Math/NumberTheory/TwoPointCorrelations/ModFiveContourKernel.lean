@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFiveLFunctions
+import NumberTheory.TwoPointCorrelations.ModFiveLFunctions
 import Mathlib.Analysis.MellinInversion
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity

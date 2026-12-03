@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarPaidSlices
-import hierarchy.ProtocolRAMCalendarFeedRead
-import hierarchy.ProtocolRAMCalendarPhysicalCharges
+import Hierarchy.ProtocolRAMCalendarPaidSlices
+import Hierarchy.ProtocolRAMCalendarFeedRead
+import Hierarchy.ProtocolRAMCalendarPhysicalCharges
 
 namespace OAI
 /-! # Charging every actual boundary overflow by its physical core walk -/

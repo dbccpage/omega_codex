@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.BoundedProjectionCoordinates
-import measure_theory.falconer.geometry.PlanarGridRegularity
-import measure_theory.falconer.graphs.CoordinateGraph
+import MeasureTheory.Falconer.Geometry.BoundedProjectionCoordinates
+import MeasureTheory.Falconer.Geometry.PlanarGridRegularity
+import MeasureTheory.Falconer.Graphs.CoordinateGraph
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.BadPredecessorCount
-import number_theory.egyptian_fractions.DescentHolder
+import NumberTheory.EgyptianFractions.BadPredecessorCount
+import NumberTheory.EgyptianFractions.DescentHolder
 
 namespace OAI
 noncomputable section

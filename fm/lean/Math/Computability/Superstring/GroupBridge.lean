@@ -1,4 +1,4 @@
-import computability.superstring.LexCode
+import Computability.Superstring.LexCode
 
 namespace OAI
 

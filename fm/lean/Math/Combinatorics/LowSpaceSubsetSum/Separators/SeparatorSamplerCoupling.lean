@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationSamplerCoupling
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationSamplerCoupling
 
 namespace OAI
 

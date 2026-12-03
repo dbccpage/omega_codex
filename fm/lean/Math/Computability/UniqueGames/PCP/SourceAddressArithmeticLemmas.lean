@@ -1,9 +1,9 @@
 import Mathlib.Algebra.Polynomial.Eval.Defs
 import Mathlib.Data.List.OfFn
 import Mathlib.Tactic.Ring
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.pcp.SourceOccurrences
-import computability.unique_games.reduction.CanonicalBodyTemplateLemmas
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.PCP.SourceOccurrences
+import Computability.UniqueGames.Reduction.CanonicalBodyTemplateLemmas
 
 namespace OAI
 

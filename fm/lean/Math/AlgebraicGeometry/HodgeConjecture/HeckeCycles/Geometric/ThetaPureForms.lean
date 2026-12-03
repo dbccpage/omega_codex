@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.KaehlerPureRepresentative
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PeriodForms
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.KaehlerPureRepresentative
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PeriodForms
 
 /-! # Theta Pure Forms -/
 

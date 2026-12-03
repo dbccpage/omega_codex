@@ -1,5 +1,5 @@
-import hierarchy.DescentResetLaneIssue
-import hierarchy.DescentPublicOperandFlatTap
+import Hierarchy.DescentResetLaneIssue
+import Hierarchy.DescentPublicOperandFlatTap
 
 namespace OAI
 /-! # The signed-row order of both ends of a rotor tap is the order of the installed public socket -/

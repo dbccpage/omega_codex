@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.PolynomialFrameEnvelope
-import geometry.surface_immersion.correction.PolynomialModeBudgets
-import geometry.immersion.closed_surface.RealBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialFrameEnvelope
+import Geometry.SurfaceImmersion.Correction.PolynomialModeBudgets
+import Geometry.Immersion.ClosedSurface.RealBounds
 
 namespace OAI
 

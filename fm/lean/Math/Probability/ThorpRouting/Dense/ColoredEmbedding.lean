@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.dense.ProjectCycle
+import Probability.ThorpRouting.Dense.ProjectCycle
 
 namespace OAI
 

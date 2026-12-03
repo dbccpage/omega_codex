@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.BorderScanLoop
-import optimization.linear_programming.geometry.MarkedSegments
+import Optimization.LinearProgramming.Geometry.BorderScanLoop
+import Optimization.LinearProgramming.Geometry.MarkedSegments
 
 /-! The signed-minor column loop retains the caller-memory certificate at every exchange. -/
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.SmallFiniteCost
-import combinatorics.ramsey_five.geometry.ThreePublicDefs
+import Combinatorics.RamseyFive.Entropy.SmallFiniteCost
+import Combinatorics.RamseyFive.Geometry.ThreePublicDefs
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.scheduling.SplitPaths
+import Computability.Scheduling.SplitPaths
 
 namespace OAI
 

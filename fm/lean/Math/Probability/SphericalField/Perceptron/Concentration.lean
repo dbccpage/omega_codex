@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.perceptron.Variance
+import Probability.SphericalField.Perceptron.Variance
 
 namespace OAI
 

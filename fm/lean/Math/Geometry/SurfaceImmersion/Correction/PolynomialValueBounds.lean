@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.CoordinateTaylorIdentity
-import geometry.surface_immersion.atlas.WeightedPhaseExpressions
-import geometry.surface_immersion.geometry.LocalIsometryBounds
-import geometry.surface_immersion.correction.PolynomialPerturbationCalculus
+import Geometry.SurfaceImmersion.Atlas.CoordinateTaylorIdentity
+import Geometry.SurfaceImmersion.Atlas.WeightedPhaseExpressions
+import Geometry.SurfaceImmersion.Geometry.LocalIsometryBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialPerturbationCalculus
 
 namespace OAI
 

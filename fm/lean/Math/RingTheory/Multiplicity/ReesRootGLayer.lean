@@ -1,9 +1,9 @@
 import Mathlib
-import ring_theory.multiplicity.CechCartierZRange
-import ring_theory.multiplicity.ComplexReduction
-import ring_theory.multiplicity.ExceptionalRootCohomology
-import ring_theory.multiplicity.IdealFilteredLayers
-import ring_theory.multiplicity.ReesRootRows
+import RingTheory.Multiplicity.CechCartierZRange
+import RingTheory.Multiplicity.ComplexReduction
+import RingTheory.Multiplicity.ExceptionalRootCohomology
+import RingTheory.Multiplicity.IdealFilteredLayers
+import RingTheory.Multiplicity.ReesRootRows
 
 namespace OAI
 

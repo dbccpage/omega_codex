@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.InnerCentralizerLieSubalgebra
-import group_theory.polycyclic_recognition.algebra.PolynomialSubalgebraGroup
-import group_theory.polycyclic_recognition.algebra.PolynomialCommutingProduct
+import GroupTheory.PolycyclicRecognition.Geometry.InnerCentralizerLieSubalgebra
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialSubalgebraGroup
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialCommutingProduct
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ScalingFactorMassBound
+import Geometry.RCD.Metric.ScalingFactorMassBound
 
 namespace OAI
 

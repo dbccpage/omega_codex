@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.deformation.DyadicDeformation
+import LinearAlgebra.FiniteFourier.Deformation.DyadicDeformation
 
 /-! # Diagonal transport at the two binomial deformation endpoints
 

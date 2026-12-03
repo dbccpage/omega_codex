@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverDeckPackRunBounds
+import Computability.BorderVNP.CoverDeckPackRunBounds
 
 /-!
 # A logarithmic count width for the physical pack selector

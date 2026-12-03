@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseIntegerTable
-import combinatorics.contingency_tables.Model
+import Combinatorics.ContingencyTables.Dense.DenseIntegerTable
+import Combinatorics.ContingencyTables.Model
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

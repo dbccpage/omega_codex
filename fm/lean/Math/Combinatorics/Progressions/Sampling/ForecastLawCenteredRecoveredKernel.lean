@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ForecastLawRecoveredRationalCardinalityCap
+import Combinatorics.Progressions.Sampling.ForecastLawRecoveredRationalCardinalityCap
 
 namespace OAI
 

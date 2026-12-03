@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffDiagonalTransfer
-import mathematical_physics.defocusing_nls.nonlinear.ContinuousTorusCoordinateTransfer
-import mathematical_physics.defocusing_nls.certificates.ContinuousDiagonalLinearStep
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffDiagonalTransfer
+import MathematicalPhysics.DefocusingNLS.Nonlinear.ContinuousTorusCoordinateTransfer
+import MathematicalPhysics.DefocusingNLS.Certificates.ContinuousDiagonalLinearStep
 
 namespace OAI
 

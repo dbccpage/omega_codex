@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairGiantCoordinatesBasic
-import number_theory.ostmann.arithmetic.HistoryPairMixedReplacementCorrectedBounds
-import number_theory.ostmann.arithmetic.HistoryPairMixedReplacementCorrectedSample
+import NumberTheory.Ostmann.Arithmetic.HistoryPairGiantCoordinatesBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairMixedReplacementCorrectedBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryPairMixedReplacementCorrectedSample
 
 namespace OAI
 

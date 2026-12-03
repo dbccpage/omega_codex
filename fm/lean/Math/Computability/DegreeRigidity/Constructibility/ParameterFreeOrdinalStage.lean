@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.NumericStage
+import Computability.DegreeRigidity.OrdinalCodes.NumericStage
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Prescription
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientWitness
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsCoefficientSplitting
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Prescription
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientWitness
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsCoefficientSplitting
 
 /-! # Operator Specification -/
 

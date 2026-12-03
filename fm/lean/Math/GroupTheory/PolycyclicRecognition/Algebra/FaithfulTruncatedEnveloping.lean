@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.TruncatedSemidirectRepresentation
-import group_theory.polycyclic_recognition.algebra.NilpotentFaithfulRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.TruncatedSemidirectRepresentation
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentFaithfulRepresentation
 
 namespace OAI
 

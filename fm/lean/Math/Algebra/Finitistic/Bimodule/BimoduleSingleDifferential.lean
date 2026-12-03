@@ -1,6 +1,6 @@
-import algebra.finitistic.bimodule.BimoduleSingleTerms
-import algebra.finitistic.bimodule.BimoduleInputNaturality
-import algebra.finitistic.bimodule.BimoduleTotalDifferential
+import Algebra.Finitistic.Bimodule.BimoduleSingleTerms
+import Algebra.Finitistic.Bimodule.BimoduleInputNaturality
+import Algebra.Finitistic.Bimodule.BimoduleTotalDifferential
 
 namespace OAI
 noncomputable section

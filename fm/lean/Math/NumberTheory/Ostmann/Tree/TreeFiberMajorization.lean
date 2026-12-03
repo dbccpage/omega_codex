@@ -1,8 +1,8 @@
-import number_theory.ostmann.tree.CycleFiberProjection
-import number_theory.ostmann.tree.CycleLocalMajorantsFrames
-import number_theory.ostmann.tree.HorizontalProjectionBound
-import number_theory.ostmann.tree.TensorActionMajorization
-import number_theory.ostmann.tree.TreeMajorant
+import NumberTheory.Ostmann.Tree.CycleFiberProjection
+import NumberTheory.Ostmann.Tree.CycleLocalMajorantsFrames
+import NumberTheory.Ostmann.Tree.HorizontalProjectionBound
+import NumberTheory.Ostmann.Tree.TensorActionMajorization
+import NumberTheory.Ostmann.Tree.TreeMajorant
 
 namespace OAI
 

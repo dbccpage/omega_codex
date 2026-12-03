@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticSmallUnitGrowth
-import number_theory.ostmann.quadratic.QuadraticSmallCorrectionGeometry
-import number_theory.ostmann.quadratic.QuadraticCorrectionBlocks
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallUnitGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallCorrectionGeometry
+import NumberTheory.Ostmann.Quadratic.QuadraticCorrectionBlocks
 
 namespace OAI
 

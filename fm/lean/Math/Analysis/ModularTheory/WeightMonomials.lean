@@ -1,6 +1,6 @@
-import analysis.modular_theory.WeightGNS
-import analysis.modular_theory.TranslationWeight
-import analysis.operator_algebra.VectorLpStrongConvergence
+import Analysis.ModularTheory.WeightGNS
+import Analysis.ModularTheory.TranslationWeight
+import Analysis.OperatorAlgebra.VectorLpStrongConvergence
 
 namespace OAI
 

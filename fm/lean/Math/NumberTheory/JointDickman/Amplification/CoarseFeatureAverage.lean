@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.amplification.CoarseCellUnion
-import number_theory.joint_dickman.arithmetic.PrimeCoarseFeatures
-import number_theory.joint_dickman.arithmetic.LogarithmicMarginal
-import number_theory.joint_dickman.amplification.FairAverageContraction
+import NumberTheory.JointDickman.Amplification.CoarseCellUnion
+import NumberTheory.JointDickman.Arithmetic.PrimeCoarseFeatures
+import NumberTheory.JointDickman.Arithmetic.LogarithmicMarginal
+import NumberTheory.JointDickman.Amplification.FairAverageContraction
 
 namespace OAI
 

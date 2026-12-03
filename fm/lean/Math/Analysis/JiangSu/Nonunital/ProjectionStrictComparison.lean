@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.central_sequences.ApproximateCentralMatrixSupply
-import analysis.jiang_su.nonunital.ProjectionGapUltrapower
-import analysis.jiang_su.matrix_algebras.FamilyProjectionLiftTraces
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CentralSequences.ApproximateCentralMatrixSupply
+import Analysis.JiangSu.Nonunital.ProjectionGapUltrapower
+import Analysis.JiangSu.MatrixAlgebras.FamilyProjectionLiftTraces
 
 namespace OAI
 

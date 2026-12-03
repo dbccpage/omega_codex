@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.ParentSupportCodes
+import SetTheory.PartitionPrinciple.Definability.ParentSupportCodes
 
 namespace OAI
 

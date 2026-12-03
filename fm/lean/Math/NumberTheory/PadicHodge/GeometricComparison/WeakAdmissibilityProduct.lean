@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.geometric_comparison.FiltrationBounds
-import number_theory.padic_hodge.geometric_comparison.FilteredImageDimension
-import number_theory.padic_hodge.geometric_comparison.ProductKernel
-import number_theory.padic_hodge.geometric_comparison.KernelImageDeterminant
-import number_theory.padic_hodge.FilteredProjection
-import number_theory.padic_hodge.geometric_comparison.SplitFiltration
+import NumberTheory.PadicHodge.GeometricComparison.FiltrationBounds
+import NumberTheory.PadicHodge.GeometricComparison.FilteredImageDimension
+import NumberTheory.PadicHodge.GeometricComparison.ProductKernel
+import NumberTheory.PadicHodge.GeometricComparison.KernelImageDeterminant
+import NumberTheory.PadicHodge.FilteredProjection
+import NumberTheory.PadicHodge.GeometricComparison.SplitFiltration
 
 /-! # Weak Admissibility Product -/
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.DoubleCurveVelocities
+import Geometry.SurfaceImmersion.Whitney.DoubleCurveVelocities
 
 namespace OAI
 

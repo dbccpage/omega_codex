@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.PolarizedPeriodDuality
-import algebraic_geometry.complex_multiplication.hodge_comparison.CanonicalHolomorphicCoordinates
-import algebraic_geometry.complex_multiplication.hodge_comparison.PeriodLattice
-import algebraic_geometry.hodge_conjecture.cm_variety.ProjectiveTorusData
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PolarizedPeriodDuality
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CanonicalHolomorphicCoordinates
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PeriodLattice
+import AlgebraicGeometry.HodgeConjecture.CMVariety.ProjectiveTorusData
 
 /-! # Polarized Period -/
 

@@ -1,15 +1,15 @@
-import hierarchy.DescentTerminalRoleTableFrame
-import hierarchy.DescentTerminalRolePairFields
-import hierarchy.DescentTerminalFixedPointerCast
-import hierarchy.DescentTerminalPointerPair
-import hierarchy.DescentTerminalFrozenPointerWords
-import hierarchy.DescentTerminalPrimitivePublicFrame
-import hierarchy.DescentNamedTerminalPopulation
-import hierarchy.DescentPackedCensusInvoice
-import hierarchy.DescentPaidResidentCensus
-import hierarchy.DescentNamedPreflightFrames
-import hierarchy.DescentTerminalPriorActorWords
-import hierarchy.DescentTerminalObservedRoster
+import Hierarchy.DescentTerminalRoleTableFrame
+import Hierarchy.DescentTerminalRolePairFields
+import Hierarchy.DescentTerminalFixedPointerCast
+import Hierarchy.DescentTerminalPointerPair
+import Hierarchy.DescentTerminalFrozenPointerWords
+import Hierarchy.DescentTerminalPrimitivePublicFrame
+import Hierarchy.DescentNamedTerminalPopulation
+import Hierarchy.DescentPackedCensusInvoice
+import Hierarchy.DescentPaidResidentCensus
+import Hierarchy.DescentNamedPreflightFrames
+import Hierarchy.DescentTerminalPriorActorWords
+import Hierarchy.DescentTerminalObservedRoster
 
 namespace OAI
 /-! # The six-Book roster on the attained physical primitive memory -/

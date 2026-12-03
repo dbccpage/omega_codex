@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedDirectoryBudget
+import Computability.BorderVNP.PackedDirectoryBudget
 
 /-! # Recovering populated data candidates from destination keys and lanes -/
 

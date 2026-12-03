@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.FreeWordExpectation
-import analysis.kadison_similarity.free_product.ExpectationWordClosure
-import analysis.kadison_similarity.free_product.SymmetryExpectation
+import Analysis.KadisonSimilarity.FreeProduct.FreeWordExpectation
+import Analysis.KadisonSimilarity.FreeProduct.ExpectationWordClosure
+import Analysis.KadisonSimilarity.FreeProduct.SymmetryExpectation
 
 namespace OAI
 

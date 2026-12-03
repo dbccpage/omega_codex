@@ -1,5 +1,5 @@
-import probability.sat_computability.PoissonSemigroup
-import probability.sat_computability.MarkovOccupation
+import Probability.SATComputability.PoissonSemigroup
+import Probability.SATComputability.MarkovOccupation
 
 namespace OAI
 

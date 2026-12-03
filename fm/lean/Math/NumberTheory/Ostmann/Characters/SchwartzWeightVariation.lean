@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 import Mathlib.Analysis.Calculus.MeanValue
-import number_theory.ostmann.characters.RescaledWeightVariation
+import NumberTheory.Ostmann.Characters.RescaledWeightVariation
 
 namespace OAI
 

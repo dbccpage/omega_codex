@@ -1,4 +1,4 @@
-import probability.ising_perceptron.RetainedDisplacement
+import Probability.IsingPerceptron.RetainedDisplacement
 import Mathlib.Probability.Kernel.Representation
 
 namespace OAI

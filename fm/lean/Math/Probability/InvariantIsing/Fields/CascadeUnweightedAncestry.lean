@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.CoordinateReplicaAncestry
+import Probability.InvariantIsing.Arrays.CoordinateReplicaAncestry
 
 namespace OAI
 

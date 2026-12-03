@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.GatePenaltySeparation
-import analysis.circle_domains.topology.SafeGateNeighborhood
+import Analysis.CircleDomains.Topology.GatePenaltySeparation
+import Analysis.CircleDomains.Topology.SafeGateNeighborhood
 
 namespace OAI
 

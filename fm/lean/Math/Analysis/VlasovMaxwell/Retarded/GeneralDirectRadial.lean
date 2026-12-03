@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.RadialSummation
+import Analysis.VlasovMaxwell.Population.RadialSummation
 
 namespace OAI
 

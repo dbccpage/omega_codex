@@ -1,4 +1,4 @@
-import geometry.einstein_four.ComplexPairAlignment
+import Geometry.EinsteinFour.ComplexPairAlignment
 import Mathlib.Geometry.Euclidean.Angle.Unoriented.TriangleInequality
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.Freeness
-import algebraic_geometry.abelian_moduli.reference_family.pure.AutomorphismDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.Freeness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.AutomorphismDescent
 
 /-! # Rigidity Pullback -/
 

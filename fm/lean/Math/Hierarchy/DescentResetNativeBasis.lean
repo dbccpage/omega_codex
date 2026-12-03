@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedWalshPhysicalBasis
-import hierarchy.DescentPackedWalshGlobalWidth
-import hierarchy.DescentResetWalshPrecision
-import hierarchy.DescentIssuedCanonicalReset
+import Hierarchy.DescentPackedWalshPhysicalBasis
+import Hierarchy.DescentPackedWalshGlobalWidth
+import Hierarchy.DescentResetWalshPrecision
+import Hierarchy.DescentIssuedCanonicalReset
 
 namespace OAI
 /-! # Measured reset basis on the exact original numbered multi-epoch chronological branch -/

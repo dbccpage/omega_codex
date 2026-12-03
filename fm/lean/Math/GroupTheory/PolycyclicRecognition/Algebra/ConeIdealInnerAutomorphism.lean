@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.ConeIdealInsideAdjoint
-import group_theory.polycyclic_recognition.algebra.ConeIdealStrictWidth
-import group_theory.polycyclic_recognition.geometry.NilpotentCoordinateFlow
-import group_theory.polycyclic_recognition.geometry.CartanJacobian
+import GroupTheory.PolycyclicRecognition.Geometry.ConeIdealInsideAdjoint
+import GroupTheory.PolycyclicRecognition.Algebra.ConeIdealStrictWidth
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentCoordinateFlow
+import GroupTheory.PolycyclicRecognition.Geometry.CartanJacobian
 
 namespace OAI
 

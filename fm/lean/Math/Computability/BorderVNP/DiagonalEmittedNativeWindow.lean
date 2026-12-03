@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPairedIssuedWindow
+import Computability.BorderVNP.DiagonalPairedIssuedWindow
 
 /-! # The paid window on the original emitted report -/
 

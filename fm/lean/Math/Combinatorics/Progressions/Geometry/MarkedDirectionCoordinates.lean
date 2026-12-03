@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.MarkedProjectionBounds
+import Combinatorics.Progressions.Linear.MarkedProjectionBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.FiniteLawMapping
-import number_theory.two_point.bounds.PrimeResidueLift
-import number_theory.two_point.bounds.FiniteAverages
+import NumberTheory.TwoPoint.Bounds.FiniteLawMapping
+import NumberTheory.TwoPoint.Bounds.PrimeResidueLift
+import NumberTheory.TwoPoint.Bounds.FiniteAverages
 
 namespace OAI
 

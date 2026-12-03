@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.tensor.TwistedTensorResolution
-import algebra.auslander_reiten.tensor.ExternalTensorAugmentation
-import algebra.auslander_reiten.evaluation.TensorEndpointEvaluation
+import Algebra.AuslanderReiten.Tensor.TwistedTensorResolution
+import Algebra.AuslanderReiten.Tensor.ExternalTensorAugmentation
+import Algebra.AuslanderReiten.Evaluation.TensorEndpointEvaluation
 
 namespace OAI
 

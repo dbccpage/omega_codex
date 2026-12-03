@@ -1,4 +1,4 @@
-import probability.sle.gauge.RibbonCoordinateCompactness
+import Probability.SLE.Gauge.RibbonCoordinateCompactness
 
 namespace OAI
 

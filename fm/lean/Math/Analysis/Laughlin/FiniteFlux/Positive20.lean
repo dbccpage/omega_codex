@@ -1,5 +1,5 @@
-import analysis.laughlin.finite_flux.GramData20
-import analysis.laughlin.finite_flux.LDLData20
+import Analysis.Laughlin.FiniteFlux.GramData20
+import Analysis.Laughlin.FiniteFlux.LDLData20
 
 namespace OAI
 

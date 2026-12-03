@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.RealEndCorrespondence
-import analysis.circle_domains.topology.ComponentLocalization
+import Analysis.CircleDomains.Transfer.RealEndCorrespondence
+import Analysis.CircleDomains.Topology.ComponentLocalization
 
 namespace OAI
 

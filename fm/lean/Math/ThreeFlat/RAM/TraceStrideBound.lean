@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceSourceDigits
-import three_flat.diagonal.TraceRecordWord
+import ThreeFlat.Diagonal.TraceSourceDigits
+import ThreeFlat.Diagonal.TraceRecordWord
 
 namespace OAI
 /-! # The local hidden reservation fits the physical trace port budget -/

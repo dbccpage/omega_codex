@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.IntervalTransport
+import AlgebraicGeometry.CharacterVarieties.Foundation.IntervalTransport
 
 namespace OAI
 

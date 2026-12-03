@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexSiteSegments
-import computability.vpvnp.PairSimulationVertexJobs
-import computability.vpvnp.PairCounterReadFootprint
+import Computability.VPVNP.PairVertexSiteSegments
+import Computability.VPVNP.PairSimulationVertexJobs
+import Computability.VPVNP.PairCounterReadFootprint
 
 /-!
 # The actual report of a selected final vertex

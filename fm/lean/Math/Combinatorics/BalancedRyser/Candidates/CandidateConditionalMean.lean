@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.candidates.CandidateFirstMoment
+import Combinatorics.BalancedRyser.Candidates.CandidateFirstMoment
 
 namespace OAI
 

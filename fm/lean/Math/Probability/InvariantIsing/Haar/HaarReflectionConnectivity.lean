@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.ReflectionPairPath
-import probability.invariant_ising.haar.ReflectionParity
+import Probability.InvariantIsing.Haar.ReflectionPairPath
+import Probability.InvariantIsing.Haar.ReflectionParity
 
 namespace OAI
 

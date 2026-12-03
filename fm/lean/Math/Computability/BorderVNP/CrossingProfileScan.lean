@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingProfileSize
+import Computability.BorderVNP.CrossingProfileSize
 import Mathlib.Order.Interval.Finset.Fin
 
 /-!

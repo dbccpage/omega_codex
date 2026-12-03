@@ -1,7 +1,7 @@
-import hierarchy.ABPFirstCutCoeff
-import hierarchy.ABPFirstCutPrefix
-import hierarchy.ABPFirstCutRank
-import hierarchy.ABPFirstCutSuffix
+import Hierarchy.ABPFirstCutCoeff
+import Hierarchy.ABPFirstCutPrefix
+import Hierarchy.ABPFirstCutRank
+import Hierarchy.ABPFirstCutSuffix
 
 namespace OAI
 /-! # First-cut decomposition of an affine branching program

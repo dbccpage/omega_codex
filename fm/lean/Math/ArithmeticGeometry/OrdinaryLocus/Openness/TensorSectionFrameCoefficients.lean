@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorUnitCoefficient
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorUnitCoefficient
 
 /-! # Tensor Section Frame Coefficients -/
 

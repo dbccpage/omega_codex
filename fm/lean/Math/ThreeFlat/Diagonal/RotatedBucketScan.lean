@@ -1,5 +1,5 @@
-import three_flat.diagonal.RotatedChunkGuards
-import three_flat.diagonal.BucketIntervalCodes
+import ThreeFlat.Diagonal.RotatedChunkGuards
+import ThreeFlat.Diagonal.BucketIntervalCodes
 
 namespace OAI
 /-! # The chronological scan of actual history-owned external intervals -/

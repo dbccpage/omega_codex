@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.torus.Hom
-import representation_theory.theta.geometric.CMIsogenies
+import RepresentationTheory.Theta.Geometric.Torus.Hom
+import RepresentationTheory.Theta.Geometric.CMIsogenies
 
 /-! # Isogeny -/
 

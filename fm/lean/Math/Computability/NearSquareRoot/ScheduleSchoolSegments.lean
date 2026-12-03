@@ -1,4 +1,4 @@
-import computability.integer_multiplication.sm.Stack
+import Computability.IntegerMultiplication.SM.Stack
 
 /-!
 # Space accounting for a sequence of short stack-machine calls

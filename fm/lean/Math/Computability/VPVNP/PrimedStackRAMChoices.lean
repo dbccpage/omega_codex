@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedStackRAMBinaryVisit
+import Computability.VPVNP.PrimedStackRAMBinaryVisit
 
 /-!
 # Complete word choices at a parser node

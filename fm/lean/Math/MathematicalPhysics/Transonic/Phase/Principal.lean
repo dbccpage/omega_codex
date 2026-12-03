@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.phase.Transport
+import MathematicalPhysics.Transonic.Phase.Transport
 
 namespace OAI
 

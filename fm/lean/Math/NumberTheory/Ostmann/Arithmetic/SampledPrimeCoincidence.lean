@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.OmittedCoordinate
+import NumberTheory.Ostmann.Tree.OmittedCoordinate
 
 namespace OAI
 

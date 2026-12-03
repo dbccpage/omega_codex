@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverLorentzSubdivisionRecords
+import Computability.BorderVNP.CoverLorentzSubdivisionRecords
 
 /-!
 # Per-tile descriptor and expanded bounds for the actual subdivided pack

@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.RefilteredKernelConstantBounds
+import Combinatorics.Progressions.Linear.RefilteredKernelConstantBounds
 
 namespace OAI
 

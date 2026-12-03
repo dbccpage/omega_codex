@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshPlan
+import Computability.NearSquareRoot.PhysicalWalshPlan
 
 /-! # Compiling only the inputs reached by a rounded Walsh pass
 

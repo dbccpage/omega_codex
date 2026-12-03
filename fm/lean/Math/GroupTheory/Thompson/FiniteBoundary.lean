@@ -1,5 +1,5 @@
-import group_theory.thompson.TransportFamily
-import group_theory.thompson.FiniteCorrelationBoundary
+import GroupTheory.Thompson.TransportFamily
+import GroupTheory.Thompson.FiniteCorrelationBoundary
 
 namespace OAI
 

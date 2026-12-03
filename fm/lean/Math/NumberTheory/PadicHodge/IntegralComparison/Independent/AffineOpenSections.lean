@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.independent.AffineSections
+import NumberTheory.PadicHodge.IntegralComparison.Independent.AffineSections
 
 /-! # Affine Open Sections -/
 

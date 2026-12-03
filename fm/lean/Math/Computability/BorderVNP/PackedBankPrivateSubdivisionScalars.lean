@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankInheritedScalarBounds
-import computability.border_vnp.PackedHistoryOuterPrivateSites
+import Computability.BorderVNP.PackedBankInheritedScalarBounds
+import Computability.BorderVNP.PackedHistoryOuterPrivateSites
 
 /-! # Scalar words in the installed subdivision programs
 

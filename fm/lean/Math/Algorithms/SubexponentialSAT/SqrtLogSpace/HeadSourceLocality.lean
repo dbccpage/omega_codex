@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.sqrt_log_space.HeadEvaluation
-import algorithms.subexponential_sat.sqrt_log_space.HeadSignatureLocality
-import algorithms.subexponential_sat.sqrt_log_space.QueryEvaluation
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteBaseline
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteResidualProduct
-import algorithms.subexponential_sat.sqrt_log.LeafProgramAssignmentConcreteEmbedding
-import algorithms.subexponential_sat.sqrt_log.LayoutSignatureBound
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadEvaluation
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSignatureLocality
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryEvaluation
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteBaseline
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteResidualProduct
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramAssignmentConcreteEmbedding
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutSignatureBound
 
 /-! Concrete source locality for the streamed head evaluation.
 The source correspondence is `NodeConcrete.fixedSourceRow_baseline_eq` in

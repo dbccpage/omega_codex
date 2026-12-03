@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.LowerDirectionFiber
-import computability.perfect_completeness.foundations.WholeArrayInteriorExteriorLemmas
+import Computability.PerfectCompleteness.Decoding.LowerDirectionFiber
+import Computability.PerfectCompleteness.Foundations.WholeArrayInteriorExteriorLemmas
 
 namespace OAI
 

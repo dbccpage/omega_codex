@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.SphereStationary
-import measure_theory.falconer.measures.InverseSupport
-import measure_theory.falconer.estimates.InverseBudget
+import MeasureTheory.Falconer.Angular.SphereStationary
+import MeasureTheory.Falconer.Measures.InverseSupport
+import MeasureTheory.Falconer.Estimates.InverseBudget
 
 namespace OAI
 

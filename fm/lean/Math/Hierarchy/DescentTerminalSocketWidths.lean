@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalHeaderSockets
+import Hierarchy.DescentTerminalHeaderSockets
 
 namespace OAI
 /-! # Source row and size read directly from the issued cable and exterior prefix words -/

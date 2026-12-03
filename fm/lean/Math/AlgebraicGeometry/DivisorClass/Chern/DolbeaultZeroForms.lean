@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.DolbeaultFunctionKernel
-import analysis.differential_forms.manifold.DolbeaultLocal
-import analysis.differential_forms.manifold.DegreeZero
+import AlgebraicGeometry.DivisorClass.Chern.DolbeaultFunctionKernel
+import Analysis.DifferentialForms.Manifold.DolbeaultLocal
+import Analysis.DifferentialForms.Manifold.DegreeZero
 
 /-! # Dolbeault Zero Forms -/
 

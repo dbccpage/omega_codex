@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveLevelWeights
-import analysis.riesz_rectifiability.packing.LatticeMassPacking
+import Analysis.RieszRectifiability.Restart.ActiveLevelWeights
+import Analysis.RieszRectifiability.Packing.LatticeMassPacking
 
 namespace OAI
 

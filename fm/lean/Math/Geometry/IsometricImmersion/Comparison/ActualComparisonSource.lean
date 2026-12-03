@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.estimates.ActualQMomentPositive
-import geometry.isometric_immersion.taylor.TaylorResidual
+import Geometry.IsometricImmersion.Estimates.ActualQMomentPositive
+import Geometry.IsometricImmersion.Taylor.TaylorResidual
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Scheme
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Scheme
 
 /-! # Degree One Cover -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentResetCanvasInputBanks
-import hierarchy.DescentNamedIngressCode
-import hierarchy.DescentCalendarResetIngress
-import hierarchy.DescentNamedActorDirectory
+import Hierarchy.DescentResetCanvasInputBanks
+import Hierarchy.DescentNamedIngressCode
+import Hierarchy.DescentCalendarResetIngress
+import Hierarchy.DescentNamedActorDirectory
 
 namespace OAI
 /-! # The calendar and the named reset read the same packed predecessor tokens -/

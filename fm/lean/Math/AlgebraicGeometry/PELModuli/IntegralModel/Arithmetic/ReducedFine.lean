@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ReducedFamily
-import algebraic_geometry.pel_moduli.integral_model.prescribed.ReducedClassification
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ReducedFamily
+import AlgebraicGeometry.PELModuli.IntegralModel.Prescribed.ReducedClassification
 
 /-! # Reduced Fine -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_green.Mem
-import analysis.hodge_theory.decomposition.VectorCutoffDifferential
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicGreen.Mem
+import Analysis.HodgeTheory.Decomposition.VectorCutoffDifferential
 
 /-! # Cutoff -/
 

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.routing.Algorithm
+import LinearAlgebra.MatrixExponent.Routing.Algorithm
 
 /-!
 # The local sorting protocol with charged advice

@@ -1,5 +1,5 @@
-import topology.coarse_assembly.UnrestrictedBoundedHomotopy
-import topology.coarse_assembly.BoundedRipsTransform
+import Topology.CoarseAssembly.UnrestrictedBoundedHomotopy
+import Topology.CoarseAssembly.BoundedRipsTransform
 
 namespace OAI
 

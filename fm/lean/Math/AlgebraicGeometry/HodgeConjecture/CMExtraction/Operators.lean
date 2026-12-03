@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.CosetsKernel
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralConvolution
-import algebraic_geometry.abelian_scheme.tate_comparison.HeckeKernel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CosetsKernel
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralConvolution
+import AlgebraicGeometry.AbelianScheme.TateComparison.HeckeKernel
 
 /-! # Operators -/
 

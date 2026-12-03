@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.C2HolderQuaternion
-import analysis.normed.function.holder.C2HolderExt
+import Analysis.PDE.Dirichlet.C2HolderQuaternion
+import Analysis.Normed.Function.Holder.C2HolderExt
 
 open Set
 open scoped Matrix Matrix.Norms.Elementwise

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapCallSetup
+import Computability.VPVNP.PairSimulationMapCallSetup
 
 /-!
 # A native motif call from its private descriptor

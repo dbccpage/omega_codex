@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.SortedObservable
+import Analysis.CoulombRadii.FieldAnalysis.SortedObservable
 
 namespace OAI
 

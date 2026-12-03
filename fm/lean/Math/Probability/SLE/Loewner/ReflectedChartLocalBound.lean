@@ -1,6 +1,6 @@
-import probability.sle.loewner.ReflectedExteriorAnalytic
-import probability.sle.loewner.UnivalentLocalBound
-import probability.sle.loewner.SlitCapacityRemainder
+import Probability.SLE.Loewner.ReflectedExteriorAnalytic
+import Probability.SLE.Loewner.UnivalentLocalBound
+import Probability.SLE.Loewner.SlitCapacityRemainder
 
 namespace OAI
 

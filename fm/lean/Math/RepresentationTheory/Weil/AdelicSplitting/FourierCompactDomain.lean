@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.CompactCharacter
+import RepresentationTheory.Weil.AdelicSplitting.CompactCharacter
 
 /-! # Fourier Compact Domain -/
 

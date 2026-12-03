@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ShearingCoefficientBounds
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingCoefficientBounds
 
 namespace OAI
 

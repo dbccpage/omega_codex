@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.EquationEmit
-import computability.min_uncut.machines.MachineFiniteTable
+import Computability.MinUncut.PCP.EquationEmit
+import Computability.MinUncut.Machines.MachineFiniteTable
 
 namespace OAI
 

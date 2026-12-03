@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.ExternalSquareEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.Ampleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.MorphismGraphSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.ExternalSquareEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.Ampleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.MorphismGraphSections
 
 /-! # Automorphism Graph Polynomial -/
 

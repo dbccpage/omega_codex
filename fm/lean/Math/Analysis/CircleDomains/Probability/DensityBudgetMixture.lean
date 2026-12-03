@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.BorelDensityBudget
-import analysis.circle_domains.probability.ProbabilitySquareBounds
+import Analysis.CircleDomains.Probability.BorelDensityBudget
+import Analysis.CircleDomains.Probability.ProbabilitySquareBounds
 
 namespace OAI
 

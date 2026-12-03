@@ -1,6 +1,6 @@
-import probability.sle.geometry.DiagonalComplexLimit
-import probability.sle.loewner.InitialDrivingRightContinuity
-import probability.sle.loewner.InitialForwardTimeContinuity
+import Probability.SLE.Geometry.DiagonalComplexLimit
+import Probability.SLE.Loewner.InitialDrivingRightContinuity
+import Probability.SLE.Loewner.InitialForwardTimeContinuity
 
 namespace OAI
 

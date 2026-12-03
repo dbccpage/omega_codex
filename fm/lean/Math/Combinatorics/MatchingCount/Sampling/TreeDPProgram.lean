@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeDPCounts
+import Combinatorics.MatchingCount.Sampling.TreeDPCounts
 
 namespace OAI
 

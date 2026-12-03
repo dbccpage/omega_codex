@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CountableMatrixHomotopy
-import analysis.bounded_hochschild.ClassicalVanishingReduction
+import Analysis.BoundedHochschild.CountableMatrixHomotopy
+import Analysis.BoundedHochschild.ClassicalVanishingReduction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.analysis.CollisionCombinatorics
+import NumberTheory.PiExponent.Analysis.CollisionCombinatorics
 
 namespace OAI
 

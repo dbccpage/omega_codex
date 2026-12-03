@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.GeometricUniformLimit
+import Analysis.CircleDomains.Uniformization.GeometricUniformLimit
 import Mathlib.Topology.MetricSpace.HausdorffDistance
 
 namespace OAI

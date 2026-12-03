@@ -1,5 +1,5 @@
-import computability.border_vnp.CellBoxResolutionMeter
-import computability.border_vnp.CellLocalFactorLength
+import Computability.BorderVNP.CellBoxResolutionMeter
+import Computability.BorderVNP.CellLocalFactorLength
 
 /-! # Bit length of the resolved one-copy block directory -/
 

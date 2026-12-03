@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.ExpMulLp
-import geometry.weak_hessian.local_bounds.VolumeLower
+import Geometry.WeakHessian.LocalBounds.ExpMulLp
+import Geometry.WeakHessian.LocalBounds.VolumeLower
 
 namespace OAI
 

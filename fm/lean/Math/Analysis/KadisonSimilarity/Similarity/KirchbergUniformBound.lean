@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.similarity.KirchbergCompleteBound
-import analysis.kadison_similarity.similarity.KirchbergScalarDerivation
-import analysis.kadison_similarity.representation.KaplanskyDischarge
+import Analysis.KadisonSimilarity.Similarity.KirchbergCompleteBound
+import Analysis.KadisonSimilarity.Similarity.KirchbergScalarDerivation
+import Analysis.KadisonSimilarity.Representation.KaplanskyDischarge
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanLinkedProbeChains
+import GroupTheory.PolycyclicRecognition.Geometry.CartanLinkedProbeChains
 
 namespace OAI
 

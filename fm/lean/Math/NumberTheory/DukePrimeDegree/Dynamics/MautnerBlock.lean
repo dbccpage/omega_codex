@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.MautnerRootPair
-import number_theory.duke_prime_degree.geometry.RootCurveExtraction
+import NumberTheory.DukePrimeDegree.Dynamics.MautnerRootPair
+import NumberTheory.DukePrimeDegree.Geometry.RootCurveExtraction
 
 namespace OAI
 

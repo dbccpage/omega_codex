@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.geometry.RestrictionLength
-import topology.artin_groups.geometry.CartanForm
+import Topology.ArtinGroups.Geometry.RestrictionLength
+import Topology.ArtinGroups.Geometry.CartanForm
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.etale_zero.GlobalRestriction
-import number_theory.padic_hodge.integral_comparison.etale_zero.OpenEvaluation
-import number_theory.padic_hodge.integral_comparison.bounded.ChartSectionSquare
-import number_theory.padic_hodge.integral_comparison.functor.SectionSquare
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.GlobalRestriction
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.OpenEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.ChartSectionSquare
+import NumberTheory.PadicHodge.IntegralComparison.Functor.SectionSquare
 
 /-! # Global Open Restriction -/
 

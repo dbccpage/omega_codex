@@ -1,7 +1,7 @@
 import Mathlib.Data.Matrix.ColumnRowPartitioned
 import Mathlib.Logic.Equiv.Set
-import combinatorics.progressions.lattices.IntegerFiberUniformBound
-import combinatorics.progressions.linear.RootDifferenceMatrix
+import Combinatorics.Progressions.Lattices.IntegerFiberUniformBound
+import Combinatorics.Progressions.Linear.RootDifferenceMatrix
 
 namespace OAI
 

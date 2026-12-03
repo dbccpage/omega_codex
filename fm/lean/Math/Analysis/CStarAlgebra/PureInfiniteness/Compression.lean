@@ -1,4 +1,4 @@
-import analysis.c_star_algebra.pure_infiniteness.Nonvanishing
+import Analysis.CStarAlgebra.PureInfiniteness.Nonvanishing
 
 namespace OAI
 

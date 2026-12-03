@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.PropagationExpectedDeficit
-import analysis.coulomb_radii.packets.PhysicalInteriorTransfer
+import Analysis.CoulombRadii.Propagation.PropagationExpectedDeficit
+import Analysis.CoulombRadii.Packets.PhysicalInteriorTransfer
 
 namespace OAI
 

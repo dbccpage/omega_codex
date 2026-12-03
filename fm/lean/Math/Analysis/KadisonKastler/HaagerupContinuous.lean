@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CompleteLinearLimits
+import Analysis.KadisonKastler.CompleteLinearLimits
 
 namespace OAI
 

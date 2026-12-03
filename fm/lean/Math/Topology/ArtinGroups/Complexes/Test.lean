@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.NormalizedInverseTwistHomotopy
-import topology.artin_groups.complexes.TokenShift
+import Topology.ArtinGroups.Complexes.NormalizedInverseTwistHomotopy
+import Topology.ArtinGroups.Complexes.TokenShift
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.programs.GreedyPackingProgram
-import combinatorics.k_median.programs.ScoreProgram
-import combinatorics.k_median.programs.TaggedBestProgram
+import Combinatorics.KMedian.Programs.GreedyPackingProgram
+import Combinatorics.KMedian.Programs.ScoreProgram
+import Combinatorics.KMedian.Programs.TaggedBestProgram
 
 namespace OAI
 

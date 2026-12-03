@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.FourierPrimeCutoff
+import NumberTheory.TwoPoint.Bounds.FourierPrimeCutoff
 
 namespace OAI
 

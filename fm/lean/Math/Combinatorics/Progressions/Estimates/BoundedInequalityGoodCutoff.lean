@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
-import combinatorics.progressions.estimates.LocalImageComparison
-import combinatorics.progressions.estimates.ScalarCubeDomain
-import combinatorics.progressions.estimates.SmoothSublevelCutoff
+import Combinatorics.Progressions.Estimates.LocalImageComparison
+import Combinatorics.Progressions.Estimates.ScalarCubeDomain
+import Combinatorics.Progressions.Estimates.SmoothSublevelCutoff
 
 namespace OAI
 

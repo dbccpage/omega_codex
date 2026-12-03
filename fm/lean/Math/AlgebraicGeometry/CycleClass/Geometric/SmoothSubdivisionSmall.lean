@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.SmoothSubdivisionHomotopy
-import algebraic_geometry.cycle_class.geometric.SmoothSmallSpaces
+import AlgebraicGeometry.CycleClass.Geometric.SmoothSubdivisionHomotopy
+import AlgebraicGeometry.CycleClass.Geometric.SmoothSmallSpaces
 
 /-! # Smooth Subdivision Small -/
 

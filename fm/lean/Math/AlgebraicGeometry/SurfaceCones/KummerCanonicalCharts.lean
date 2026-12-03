@@ -1,5 +1,5 @@
-import algebraic_geometry.surface_cones.ExteriorFunctor
-import algebraic_geometry.surface_cones.KummerShiftedDiagonalNormalization
+import AlgebraicGeometry.SurfaceCones.ExteriorFunctor
+import AlgebraicGeometry.SurfaceCones.KummerShiftedDiagonalNormalization
 
 namespace OAI
 

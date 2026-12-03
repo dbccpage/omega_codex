@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.DuffyCoordinates
+import AlgebraicTopology.DeRham.Comparison.DuffyCoordinates
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.LinearAlgebra.Matrix.Block
 

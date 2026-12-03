@@ -1,5 +1,5 @@
-import hierarchy.TaggedAlignWord
-import hierarchy.TaggedAlign
+import Hierarchy.TaggedAlignWord
+import Hierarchy.TaggedAlign
 
 namespace OAI
 /-! # The adjacent real-row check for packed routing

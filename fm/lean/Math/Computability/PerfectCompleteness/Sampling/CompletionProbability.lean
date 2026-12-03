@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Group.Fin.Basic
 import Mathlib.Basic.Real.Basic
 import Mathlib.SetTheory.Cardinal.Finite
-import computability.perfect_completeness.reduction.CompletionLemmas
+import Computability.PerfectCompleteness.Reduction.CompletionLemmas
 
 namespace OAI
 

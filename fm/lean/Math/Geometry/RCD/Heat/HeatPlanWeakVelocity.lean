@@ -1,8 +1,8 @@
-import geometry.rcd.heat.HeatPlanFirstVariation
-import geometry.rcd.transport.SubpathMeanVariation
-import geometry.rcd.harmonic.LocalVelocityIdentification
-import geometry.rcd.heat.LocalHeatRepresentative
-import geometry.rcd.transport.BoundedGeodesicPlan
+import Geometry.RCD.Heat.HeatPlanFirstVariation
+import Geometry.RCD.Transport.SubpathMeanVariation
+import Geometry.RCD.Harmonic.LocalVelocityIdentification
+import Geometry.RCD.Heat.LocalHeatRepresentative
+import Geometry.RCD.Transport.BoundedGeodesicPlan
 
 namespace OAI
 

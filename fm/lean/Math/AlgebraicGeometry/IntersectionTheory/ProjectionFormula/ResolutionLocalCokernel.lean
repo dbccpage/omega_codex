@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.ResolutionLocalExact
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ResolutionLocalExact
 import Mathlib.LinearAlgebra.Isomorphisms
 
 /-! # Resolution Local Cokernel -/

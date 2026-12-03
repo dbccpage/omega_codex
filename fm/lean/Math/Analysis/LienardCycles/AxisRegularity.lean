@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.AxisBranches
+import Analysis.LienardCycles.AxisBranches
 
 namespace OAI
 

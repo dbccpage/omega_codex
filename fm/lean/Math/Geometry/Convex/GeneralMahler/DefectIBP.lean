@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.DefectLayer
+import Geometry.Convex.GeneralMahler.DefectLayer
 
 namespace OAI
 /-! Scalar layer δ integration identities (including Eq 12). -/

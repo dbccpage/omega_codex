@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.FiniteTransfer
-import number_theory.ostmann.construction.WeightedSelection
-import number_theory.ostmann.preliminaries.PrimeSums
+import NumberTheory.Ostmann.Construction.FiniteTransfer
+import NumberTheory.Ostmann.Construction.WeightedSelection
+import NumberTheory.Ostmann.Preliminaries.PrimeSums
 
 namespace OAI
 

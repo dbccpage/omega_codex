@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TensorUnitPolynomial
-import number_theory.ostmann.characters.SparseUnitMassBounds
+import NumberTheory.Ostmann.Characters.TensorUnitPolynomial
+import NumberTheory.Ostmann.Characters.SparseUnitMassBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.BlueTableSize
-import combinatorics.k_median_recovery.recovery.LogSubsetBound
+import Combinatorics.KMedianRecovery.Branching.BlueTableSize
+import Combinatorics.KMedianRecovery.Recovery.LogSubsetBound
 
 namespace OAI
 

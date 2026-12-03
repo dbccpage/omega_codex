@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.WeightedChainMetric
+import GroupTheory.PolycyclicRecognition.Geometry.WeightedChainMetric
 
 namespace OAI
 

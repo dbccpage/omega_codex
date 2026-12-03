@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.BurstTotalForce
-import mathematical_physics.navier_stokes.velocity_detection.TorusClass
+import MathematicalPhysics.NavierStokes.VelocityDetection.BurstTotalForce
+import MathematicalPhysics.NavierStokes.VelocityDetection.TorusClass
 
 namespace OAI
 

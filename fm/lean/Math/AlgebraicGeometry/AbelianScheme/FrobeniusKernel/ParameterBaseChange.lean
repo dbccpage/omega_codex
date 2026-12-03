@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GroupPullbackComposition
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterSourceMap
-import algebraic_geometry.abelian_scheme.cartier_duality.SliceCharacters
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GroupPullbackComposition
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterSourceMap
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SliceCharacters
 
 /-! # Parameter Base Change -/
 

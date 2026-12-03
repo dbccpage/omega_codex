@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.Martingale
-import probability.free_ising.cavity.BaseMoments
+import Probability.FreeIsing.Brownian.Martingale
+import Probability.FreeIsing.Cavity.BaseMoments
 
 namespace OAI
 

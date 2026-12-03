@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.SpectralMaps
-import analysis.pure_infiniteness.FiniteSpectralCompression
+import Analysis.PureInfiniteness.SpectralMaps
+import Analysis.PureInfiniteness.FiniteSpectralCompression
 
 namespace OAI
 

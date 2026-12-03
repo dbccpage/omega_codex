@@ -1,4 +1,4 @@
-import geometry.kahler.BaseGaussian
+import Geometry.Kahler.BaseGaussian
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.gaussian.GaussianPatternPublishedInputs
-import probability.invariant_ising.gaussian.GaussianPatternZeroOrbit
-import probability.invariant_ising.fields.CanonicalOrthogonalLaw
+import Probability.InvariantIsing.Gaussian.GaussianPatternPublishedInputs
+import Probability.InvariantIsing.Gaussian.GaussianPatternZeroOrbit
+import Probability.InvariantIsing.Fields.CanonicalOrthogonalLaw
 
 namespace OAI
 

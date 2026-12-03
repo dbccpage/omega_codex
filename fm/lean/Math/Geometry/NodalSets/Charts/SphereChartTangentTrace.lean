@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereChartConformal
-import geometry.nodal_sets.charts.SphereTangentTrace
+import Geometry.NodalSets.Charts.SphereChartConformal
+import Geometry.NodalSets.Charts.SphereTangentTrace
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalTileLookup
+import Computability.BorderVNP.DiagonalExternalTileLookup
 
 /-! # Convexity of the free literal and pin lanes within one initial block -/
 

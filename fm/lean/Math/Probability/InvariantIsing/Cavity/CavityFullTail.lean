@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityReplicaUpper
-import probability.invariant_ising.cavity.CavityFullProjectionMoment
-import probability.invariant_ising.cavity.CavityFrameTails
+import Probability.InvariantIsing.Cavity.CavityReplicaUpper
+import Probability.InvariantIsing.Cavity.CavityFullProjectionMoment
+import Probability.InvariantIsing.Cavity.CavityFrameTails
 
 namespace OAI
 

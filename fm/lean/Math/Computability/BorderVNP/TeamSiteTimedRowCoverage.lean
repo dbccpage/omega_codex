@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteTimedRowStart
+import Computability.BorderVNP.TeamSiteTimedRowStart
 
 /-! # Complete timed processor coverage on arbitrary physical supplies -/
 

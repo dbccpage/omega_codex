@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.affine.PointDifferentialRank
-import algebraic_geometry.comparison.betti.affine.RegularDifferentialsSpan
+import AlgebraicGeometry.Comparison.Betti.Affine.PointDifferentialRank
+import AlgebraicGeometry.Comparison.Betti.Affine.RegularDifferentialsSpan
 
 /-! # Chart Cotangent Realization -/
 

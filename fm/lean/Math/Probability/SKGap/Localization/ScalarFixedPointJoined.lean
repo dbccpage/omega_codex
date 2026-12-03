@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.StandardGaussianProduct
-import probability.sk_gap.localization.ScalarParametersJoined
+import Probability.SKGap.Gaussian.StandardGaussianProduct
+import Probability.SKGap.Localization.ScalarParametersJoined
 
 namespace OAI
 

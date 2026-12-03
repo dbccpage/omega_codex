@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedPacketTape
-import computability.border_vnp.DiagonalResidueRAMReplay
+import Computability.BorderVNP.CubeISAOwnedPacketTape
+import Computability.BorderVNP.DiagonalResidueRAMReplay
 
 /-! # Inverting every returning native packet row into physical bit assignments -/
 

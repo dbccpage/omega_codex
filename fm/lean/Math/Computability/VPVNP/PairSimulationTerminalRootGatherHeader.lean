@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationTerminalRootGatherCode
-import computability.vpvnp.PairSimulationTerminalRootGatherReads
+import Computability.VPVNP.PairSimulationTerminalRootGatherCode
+import Computability.VPVNP.PairSimulationTerminalRootGatherReads
 
 /-! # Native endpoint headers for outgoing and incoming terminal slots -/
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.CrossAtlasRestoredPolynomial
-import geometry.surface_immersion.correction.AtlasPolynomialRepresentation
-import geometry.surface_immersion.correction.AtlasPolynomialMetric
+import Geometry.SurfaceImmersion.Correction.CrossAtlasRestoredPolynomial
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialRepresentation
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialMetric
 
 namespace OAI
 

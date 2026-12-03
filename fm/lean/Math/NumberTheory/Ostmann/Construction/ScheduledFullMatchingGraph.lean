@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledSampleQuotient
-import number_theory.ostmann.construction.ScheduledFinalInteraction
+import NumberTheory.Ostmann.Construction.ScheduledSampleQuotient
+import NumberTheory.Ostmann.Construction.ScheduledFinalInteraction
 
 namespace OAI
 

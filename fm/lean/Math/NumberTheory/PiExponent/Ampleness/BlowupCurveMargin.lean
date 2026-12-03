@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.ampleness.AmpleCurveDegreePositive
-import number_theory.pi_exponent.ampleness.NefAmple
-import number_theory.pi_exponent.approximation.ConstantPullbackDegree
-import number_theory.pi_exponent.geometry.AdmissibleCurveInequality
-import number_theory.pi_exponent.local_algebra.InvertibleIdealAway
+import NumberTheory.PiExponent.Ampleness.AmpleCurveDegreePositive
+import NumberTheory.PiExponent.Ampleness.NefAmple
+import NumberTheory.PiExponent.Approximation.ConstantPullbackDegree
+import NumberTheory.PiExponent.Geometry.AdmissibleCurveInequality
+import NumberTheory.PiExponent.LocalAlgebra.InvertibleIdealAway
 
 namespace OAI
 

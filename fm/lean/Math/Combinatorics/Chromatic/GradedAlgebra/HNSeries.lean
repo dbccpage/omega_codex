@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.QuantumTorusSignFactors
-import combinatorics.chromatic.graded_algebra.WeightedTorusSeries
-import combinatorics.chromatic.shuffle.HNSlope
+import Combinatorics.Chromatic.GradedAlgebra.QuantumTorusSignFactors
+import Combinatorics.Chromatic.GradedAlgebra.WeightedTorusSeries
+import Combinatorics.Chromatic.Shuffle.HNSlope
 
 namespace OAI
 

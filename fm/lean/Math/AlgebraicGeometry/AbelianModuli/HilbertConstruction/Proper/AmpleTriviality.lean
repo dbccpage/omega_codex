@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TrivialAmpleAffine
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.ConnectedReducedConstants
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.PowerStability
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TrivialAmpleAffine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.ConnectedReducedConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.PowerStability
 
 /-! # Ample Triviality -/
 

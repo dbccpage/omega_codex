@@ -1,6 +1,6 @@
-import computability.border_vnp.ResidueEntryOutputEvaluation
-import computability.border_vnp.ResidueEntryBudgetJoint
-import computability.border_vnp.ResiduePinsBasis
+import Computability.BorderVNP.ResidueEntryOutputEvaluation
+import Computability.BorderVNP.ResidueEntryBudgetJoint
+import Computability.BorderVNP.ResiduePinsBasis
 
 /-! # The single advised matrix-entry circuit
 

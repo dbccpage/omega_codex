@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.QuadraticFamily
-import geometry.nodal_sets.elliptic.SpatialJetFamily
+import Geometry.NodalSets.Elliptic.QuadraticFamily
+import Geometry.NodalSets.Elliptic.SpatialJetFamily
 
 namespace OAI
 

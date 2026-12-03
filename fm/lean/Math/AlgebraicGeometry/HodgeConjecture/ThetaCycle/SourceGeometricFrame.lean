@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceFrameComponents
-import algebraic_geometry.hodge_conjecture.cm_extraction.NormalizedFrame
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceFrameComponents
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.NormalizedFrame
 
 /-! # Source Geometric Frame -/
 

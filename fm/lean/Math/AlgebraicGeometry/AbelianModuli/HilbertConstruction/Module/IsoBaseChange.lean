@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.IsoPresheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.HomBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.IsoPresheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.HomBaseChange
 
 /-! # Iso Base Change -/
 

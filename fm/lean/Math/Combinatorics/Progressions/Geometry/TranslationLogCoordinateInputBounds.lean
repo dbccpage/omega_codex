@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.TranslationLogCoordinatePolynomials
+import Combinatorics.Progressions.Polynomial.TranslationLogCoordinatePolynomials
 
 namespace OAI
 

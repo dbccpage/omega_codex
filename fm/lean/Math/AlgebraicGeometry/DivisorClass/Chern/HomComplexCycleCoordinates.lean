@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.abelian.CycleCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.CycleCoordinates
 
 /-! # Hom Complex Cycle Coordinates -/
 

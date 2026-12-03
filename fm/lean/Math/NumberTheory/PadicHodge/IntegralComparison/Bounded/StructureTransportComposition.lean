@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded.RestrictionComposition
-import number_theory.padic_hodge.integral_comparison.bounded.StructureCoordinateApply
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.RestrictionComposition
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.StructureCoordinateApply
 
 /-! # Structure Transport Composition -/
 

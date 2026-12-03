@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingMassDerivativeEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingMassDerivativeEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.OddSections
-import representation_theory.theta.geometric.QuadraticSections
+import RepresentationTheory.Theta.Geometric.OddSections
+import RepresentationTheory.Theta.Geometric.QuadraticSections
 
 /-! # Consecutive Sections -/
 

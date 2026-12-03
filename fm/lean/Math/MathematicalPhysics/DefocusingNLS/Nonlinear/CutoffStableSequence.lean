@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.TorusDiscreteLinearData
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphSmallRemainder
-import mathematical_physics.defocusing_nls.nonlinear.CutoffStepRemainder
+import MathematicalPhysics.DefocusingNLS.Linear.TorusDiscreteLinearData
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphSmallRemainder
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffStepRemainder
 
 namespace OAI
 

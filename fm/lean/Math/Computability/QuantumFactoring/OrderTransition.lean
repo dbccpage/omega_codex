@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RepeatedTrials
-import computability.quantum_factoring.OrderCandidateLaw
+import Computability.QuantumFactoring.RepeatedTrials
+import Computability.QuantumFactoring.OrderCandidateLaw
 
 namespace OAI
 

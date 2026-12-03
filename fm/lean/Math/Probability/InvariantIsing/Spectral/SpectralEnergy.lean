@@ -1,8 +1,8 @@
-import probability.invariant_ising.spectral.SpectralPrimitive
-import probability.invariant_ising.spectral.SpectralDensityContinuity
-import probability.invariant_ising.spectral.SpectralConvexity
-import probability.invariant_ising.fields.Field
-import probability.invariant_ising.core.TailOrder
+import Probability.InvariantIsing.Spectral.SpectralPrimitive
+import Probability.InvariantIsing.Spectral.SpectralDensityContinuity
+import Probability.InvariantIsing.Spectral.SpectralConvexity
+import Probability.InvariantIsing.Fields.Field
+import Probability.InvariantIsing.Core.TailOrder
 
 namespace OAI
 

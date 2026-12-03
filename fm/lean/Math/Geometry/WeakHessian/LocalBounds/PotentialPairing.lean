@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.entropy.LocalGradientParallelogramCheeger
-import geometry.weak_hessian.local_bounds.RootApproximation
-import geometry.weak_hessian.sobolev.SquareSobolev
-import geometry.weak_hessian.sobolev.SobolevPairing
+import Geometry.WeakHessian.Entropy.LocalGradientParallelogramCheeger
+import Geometry.WeakHessian.LocalBounds.RootApproximation
+import Geometry.WeakHessian.Sobolev.SquareSobolev
+import Geometry.WeakHessian.Sobolev.SobolevPairing
 
 namespace OAI
 

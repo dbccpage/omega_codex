@@ -1,4 +1,4 @@
-import analysis.separable_quotients.WindowCharges
+import Analysis.SeparableQuotients.WindowCharges
 
 namespace OAI
 

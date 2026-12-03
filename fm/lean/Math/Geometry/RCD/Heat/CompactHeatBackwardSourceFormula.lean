@@ -1,6 +1,6 @@
-import geometry.rcd.heat.GlobalScaledLogSource
-import geometry.rcd.heat.CompactHeatBackwardSource
-import geometry.rcd.coordinates.KernelHeatBoundedRegularity
+import Geometry.RCD.Heat.GlobalScaledLogSource
+import Geometry.RCD.Heat.CompactHeatBackwardSource
+import Geometry.RCD.Coordinates.KernelHeatBoundedRegularity
 
 namespace OAI
 

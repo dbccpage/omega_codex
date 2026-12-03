@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarStripOrigin
-import hierarchy.ProtocolRAMBoughtCatalogue
+import Hierarchy.ProtocolRAMCalendarStripOrigin
+import Hierarchy.ProtocolRAMBoughtCatalogue
 
 namespace OAI
 /-! # Pre-settlement historical rows use real CT sites and the same occurrence IDs -/

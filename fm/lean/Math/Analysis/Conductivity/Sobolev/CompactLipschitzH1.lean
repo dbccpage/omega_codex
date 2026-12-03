@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.CompactBridge
+import Analysis.Conductivity.Variational.CompactBridge
 
 namespace OAI
 

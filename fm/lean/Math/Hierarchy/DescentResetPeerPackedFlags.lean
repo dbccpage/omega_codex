@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPeerUnionRAM
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentResetPeerUnionRAM
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Shared lookup tables reduce short raw-parent fields across all packed groups -/

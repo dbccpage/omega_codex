@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.BoundRow
-import combinatorics.k_median_recovery.encoding.Encode3
+import Combinatorics.KMedianRecovery.Recovery.BoundRow
+import Combinatorics.KMedianRecovery.Encoding.Encode3
 
 namespace OAI
 

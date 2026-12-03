@@ -1,6 +1,6 @@
-import analysis.pde.green.physical.Fubini
-import analysis.pde.green.physical.Cutoff
-import analysis.pde.green.Periodicity
+import Analysis.PDE.Green.Physical.Fubini
+import Analysis.PDE.Green.Physical.Cutoff
+import Analysis.PDE.Green.Periodicity
 
 /-! The actual physical fiber as a regular sublevel in a rectangular periodic
 cell. The rational defining function is replaced only outside its closed

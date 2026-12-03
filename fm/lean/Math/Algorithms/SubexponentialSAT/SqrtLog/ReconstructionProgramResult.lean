@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpCRTAtZero
-import algorithms.subexponential_sat.sqrt_log.RingModel
-import algorithms.subexponential_sat.sqrt_log.Reconstruction
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpCRTAtZero
+import Algorithms.SubexponentialSAT.SqrtLog.RingModel
+import Algorithms.SubexponentialSAT.SqrtLog.Reconstruction
 
 namespace OAI.Algorithms
 

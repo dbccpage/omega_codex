@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteCellCounts
+import Computability.BorderVNP.FiniteCellCounts
 
 /-! # Exact physical field factors on cells of the substituted input network
 

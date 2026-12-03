@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.FrozenGradient
-import analysis.hodge_theory.decomposition.IntegratedFreezing
-import analysis.hodge_theory.decomposition.LocalSchwartzDelta
+import Analysis.HodgeTheory.Decomposition.FrozenGradient
+import Analysis.HodgeTheory.Decomposition.IntegratedFreezing
+import Analysis.HodgeTheory.Decomposition.LocalSchwartzDelta
 
 /-! # Local Garding -/
 

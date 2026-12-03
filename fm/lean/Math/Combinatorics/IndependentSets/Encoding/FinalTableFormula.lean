@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.FinalCNFPattern
-import combinatorics.independent_sets.encoding.GraphTableComplexity
-import combinatorics.independent_sets.fourier.Gap
-import combinatorics.independent_sets.pcp.PCPIteration
+import Combinatorics.IndependentSets.PCP.FinalCNFPattern
+import Combinatorics.IndependentSets.Encoding.GraphTableComplexity
+import Combinatorics.IndependentSets.Fourier.Gap
+import Combinatorics.IndependentSets.PCP.PCPIteration
 
 namespace OAI
 

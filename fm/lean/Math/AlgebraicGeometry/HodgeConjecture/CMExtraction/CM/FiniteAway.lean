@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.RestrictedAwaySame
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.OneTheta
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.OneUnitary
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RestrictedAwaySame
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.OneTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.OneUnitary
 
 /-! # Finite Away -/
 

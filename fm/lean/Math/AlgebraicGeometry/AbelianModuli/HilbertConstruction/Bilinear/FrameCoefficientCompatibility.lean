@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bilinear.FrameCoefficientTuples
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.TransitionEquations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bilinear.FrameCoefficientTuples
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.TransitionEquations
 
 /-! # Frame Coefficient Compatibility -/
 

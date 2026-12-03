@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.differentiation.ScalarBound
-import geometry.cat0_fillings.radial.ScalarDerivative
-import geometry.cat0_fillings.radial.SpatialBound
-import geometry.cat0_fillings.radial.TotalDeterminant
+import Geometry.CAT0Fillings.Differentiation.ScalarBound
+import Geometry.CAT0Fillings.Radial.ScalarDerivative
+import Geometry.CAT0Fillings.Radial.SpatialBound
+import Geometry.CAT0Fillings.Radial.TotalDeterminant
 
 namespace OAI
 

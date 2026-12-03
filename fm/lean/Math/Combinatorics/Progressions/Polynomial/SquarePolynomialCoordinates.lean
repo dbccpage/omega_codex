@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.SquareSymbolProjection
+import Combinatorics.Progressions.Linear.SquareSymbolProjection
 
 namespace OAI
 

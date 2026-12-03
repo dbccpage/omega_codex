@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.ComputedPreparedInputBounds
-import combinatorics.edit_approximation.refinement.ComputedRefinementWords
+import Combinatorics.EditApproximation.Refinement.ComputedPreparedInputBounds
+import Combinatorics.EditApproximation.Refinement.ComputedRefinementWords
 
 namespace OAI
 

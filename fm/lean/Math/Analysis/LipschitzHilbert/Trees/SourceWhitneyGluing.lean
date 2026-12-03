@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceWhitneyIntervals
+import Analysis.LipschitzHilbert.Trees.SourceWhitneyIntervals
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 

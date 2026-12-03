@@ -1,5 +1,5 @@
-import probability.posterior_replicas.regression.EuclideanNets
-import probability.posterior_replicas.regression.InverseMoments
+import Probability.PosteriorReplicas.Regression.EuclideanNets
+import Probability.PosteriorReplicas.Regression.InverseMoments
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.GlobalGrowth
-import analysis.riesz_rectifiability.restart.ActiveRegionStopCoreLowerArea
+import Analysis.RieszRectifiability.Kernel.GlobalGrowth
+import Analysis.RieszRectifiability.Restart.ActiveRegionStopCoreLowerArea
 
 namespace OAI
 

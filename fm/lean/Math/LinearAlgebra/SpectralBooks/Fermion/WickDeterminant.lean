@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.fermion.WickOrder
-import linear_algebra.spectral_books.fermion.WickKernel
-import linear_algebra.spectral_books.fermion.Pascal
+import LinearAlgebra.SpectralBooks.Fermion.WickOrder
+import LinearAlgebra.SpectralBooks.Fermion.WickKernel
+import LinearAlgebra.SpectralBooks.Fermion.Pascal
 
 /-! # The full contractions in the fermionic crossing identity
 

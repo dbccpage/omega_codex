@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchRationalSubstitution
-import computability.border_vnp.BranchCurveGraphDimension
+import Computability.BorderVNP.BranchRationalSubstitution
+import Computability.BorderVNP.BranchCurveGraphDimension
 
 /-! # Exceptional hypersurfaces for the projective graph chart
 

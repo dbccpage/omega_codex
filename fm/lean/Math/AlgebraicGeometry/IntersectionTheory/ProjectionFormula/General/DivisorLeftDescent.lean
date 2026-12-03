@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.Integral
-import algebraic_geometry.intersection_theory.projection_formula.PrincipalCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.Integral
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PrincipalCycle
 
 /-! # Divisor Left Descent -/
 

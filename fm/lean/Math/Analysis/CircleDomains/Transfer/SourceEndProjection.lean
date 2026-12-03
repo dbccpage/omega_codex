@@ -1,6 +1,6 @@
-import analysis.circle_domains.transfer.RealEndCorrespondence
-import analysis.circle_domains.selection.ScalarEndCaps
-import analysis.circle_domains.uniformization.ConformalInverse
+import Analysis.CircleDomains.Transfer.RealEndCorrespondence
+import Analysis.CircleDomains.Selection.ScalarEndCaps
+import Analysis.CircleDomains.Uniformization.ConformalInverse
 
 namespace OAI
 

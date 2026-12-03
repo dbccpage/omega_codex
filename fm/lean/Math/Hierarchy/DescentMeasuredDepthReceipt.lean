@@ -1,4 +1,4 @@
-import hierarchy.DescentMeasuredDepthSource
+import Hierarchy.DescentMeasuredDepthSource
 
 namespace OAI
 /-! # The freshly written reset depths and all old data in the same memory -/

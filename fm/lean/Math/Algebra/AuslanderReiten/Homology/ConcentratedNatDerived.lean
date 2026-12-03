@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.homology.DerivedSingle
+import Algebra.AuslanderReiten.Homology.DerivedSingle
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 namespace OAI

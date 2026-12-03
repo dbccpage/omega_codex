@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.ZariskiOpenModules
+import AlgebraicGeometry.Crystalline.Cohomology.ZariskiOpenModules
 import Mathlib.CategoryTheory.Adjunction.Whiskering
 import Mathlib.CategoryTheory.Adjunction.Restrict
 import Mathlib.Topology.Sheaves.Functors

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.Continuation
-import number_theory.dirichlet_l.prime_rows.FirstAnalytic
-import number_theory.dirichlet_l.detector.HighRowsFirstRamified
+import NumberTheory.DirichletL.PrimeRows.Continuation
+import NumberTheory.DirichletL.PrimeRows.FirstAnalytic
+import NumberTheory.DirichletL.Detector.HighRowsFirstRamified
 
 namespace OAI
 

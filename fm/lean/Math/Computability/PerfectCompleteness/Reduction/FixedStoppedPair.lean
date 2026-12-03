@@ -1,5 +1,5 @@
-import computability.perfect_completeness.reduction.FixedStoppedError
-import computability.perfect_completeness.reduction.PreliminaryOutputLemmas
+import Computability.PerfectCompleteness.Reduction.FixedStoppedError
+import Computability.PerfectCompleteness.Reduction.PreliminaryOutputLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePublicPorts
-import hierarchy.TaggedWireIncidentDegree
+import Hierarchy.TaggedWirePublicPorts
+import Hierarchy.TaggedWireIncidentDegree
 
 namespace OAI
 /-! # Size of the immutable signed-turn role directory -/

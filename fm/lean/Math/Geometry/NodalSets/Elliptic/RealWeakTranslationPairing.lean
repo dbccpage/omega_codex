@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealL2PairingRepresentatives
-import geometry.nodal_sets.elliptic.RealSmoothDifferenceLimit
+import Geometry.NodalSets.Elliptic.RealL2PairingRepresentatives
+import Geometry.NodalSets.Elliptic.RealSmoothDifferenceLimit
 
 namespace OAI
 

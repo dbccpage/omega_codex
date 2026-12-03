@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.machines.Profile
-import computability.vertex_cover.reduction.HonestLargeSumIndependent
+import Computability.VertexCover.Machines.Profile
+import Computability.VertexCover.Reduction.HonestLargeSumIndependent
 
 namespace OAI
 

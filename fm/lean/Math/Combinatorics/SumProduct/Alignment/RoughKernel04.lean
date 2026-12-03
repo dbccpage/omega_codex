@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.RegularResidue01
-import combinatorics.sum_product.alignment.UniformSlow01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.RegularResidue01
+import Combinatorics.SumProduct.Alignment.UniformSlow01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

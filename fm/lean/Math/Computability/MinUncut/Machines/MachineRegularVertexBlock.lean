@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.SelectorMachine
-import computability.min_uncut.pcp.PreprocessingPaddingWords
+import Computability.MinUncut.Machines.SelectorMachine
+import Computability.MinUncut.PCP.PreprocessingPaddingWords
 
 namespace OAI
 

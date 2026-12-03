@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.reciprocal.ReciprocalTree
-import combinatorics.sharp_ramsey.parameters.ReciprocalScales
-import combinatorics.sharp_ramsey.execution.VariableOutput
+import Combinatorics.SharpRamsey.Reciprocal.ReciprocalTree
+import Combinatorics.SharpRamsey.Parameters.ReciprocalScales
+import Combinatorics.SharpRamsey.Execution.VariableOutput
 
 namespace OAI
 

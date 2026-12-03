@@ -1,5 +1,5 @@
 import Mathlib.Topology.Algebra.InfiniteSum.Real
-import number_theory.ostmann.zero_density.SmoothZeroTermBounds
+import NumberTheory.Ostmann.ZeroDensity.SmoothZeroTermBounds
 
 namespace OAI
 

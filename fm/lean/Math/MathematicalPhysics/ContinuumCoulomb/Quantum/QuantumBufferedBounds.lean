@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedSupport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedSupport
 
 namespace OAI
 

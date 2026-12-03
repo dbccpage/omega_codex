@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialEulerScaling
-import number_theory.cubic_moment.theta.CubicThetaRadialWeightScaling
-import number_theory.cubic_moment.theta.CubicThetaHighWindowSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialEulerScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialWeightScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaHighWindowSmooth
 
 namespace OAI
 

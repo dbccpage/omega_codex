@@ -1,7 +1,7 @@
-import analysis.hodge_theory.decomposition.GradientCoefficient
-import analysis.hodge_theory.decomposition.SchwartzGradientSupport
-import analysis.hodge_theory.decomposition.GradientGarding
-import analysis.hodge_theory.decomposition.LocalSchwartzDelta
+import Analysis.HodgeTheory.Decomposition.GradientCoefficient
+import Analysis.HodgeTheory.Decomposition.SchwartzGradientSupport
+import Analysis.HodgeTheory.Decomposition.GradientGarding
+import Analysis.HodgeTheory.Decomposition.LocalSchwartzDelta
 
 /-! # Hodge Frozen Gradient -/
 

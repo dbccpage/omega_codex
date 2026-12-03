@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingTemplateAmplitudeRestore
-import number_theory.ostmann.arithmetic.MovingTemplateWeightedSupport
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateAmplitudeRestore
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateWeightedSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.JointGridAccuracy
+import Combinatorics.Progressions.Sampling.JointGridAccuracy
 
 namespace OAI
 

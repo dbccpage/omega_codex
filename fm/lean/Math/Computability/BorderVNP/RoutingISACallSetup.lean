@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISACallModel
+import Computability.BorderVNP.RoutingISACallModel
 
 /-! # Exact ordinary executions for the cell-call directory -/
 

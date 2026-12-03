@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionZeroSection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionZeroSection
 
 /-! # Difference -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenTapeRows
+import Computability.BorderVNP.PackedFrozenTapeRows
 
 /-! # Translation of the frozen rows to a successor site directory -/
 

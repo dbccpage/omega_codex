@@ -1,4 +1,4 @@
-import probability.classical_on.AnnulusLabels
+import Probability.ClassicalON.AnnulusLabels
 
 namespace OAI
 

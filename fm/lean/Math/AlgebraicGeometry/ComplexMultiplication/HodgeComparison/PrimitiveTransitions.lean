@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.FiniteLocalPrimitives
-import analysis.differential_forms.manifold.LocallyConstant
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.FiniteLocalPrimitives
+import Analysis.DifferentialForms.Manifold.LocallyConstant
 
 /-! # Primitive Transitions -/
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.SpectralSectorDistance
-import computability.vpvnp.SpectralOppositeRays
-import computability.vpvnp.TangentRatio
-import computability.vpvnp.SpectralMidpointToCAT
-import computability.vpvnp.RealizedTransport
+import Computability.VPVNP.SpectralSectorDistance
+import Computability.VPVNP.SpectralOppositeRays
+import Computability.VPVNP.TangentRatio
+import Computability.VPVNP.SpectralMidpointToCAT
+import Computability.VPVNP.RealizedTransport
 
 /-!
 # The squared midpoint inequality for wire metric spaces

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.AdjacentMeanComparison
+import Geometry.RCD.Coordinates.AdjacentMeanComparison
 import Mathlib.Analysis.InnerProductSpace.Rayleigh
 
 namespace OAI

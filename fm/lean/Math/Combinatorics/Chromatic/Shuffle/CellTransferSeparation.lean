@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.CenterLineSpecialization
-import combinatorics.chromatic.shuffle.SymbolDetection
-import combinatorics.chromatic.shuffle.CellSeparation
+import Combinatorics.Chromatic.Walls.CenterLineSpecialization
+import Combinatorics.Chromatic.Shuffle.SymbolDetection
+import Combinatorics.Chromatic.Shuffle.CellSeparation
 
 namespace OAI
 

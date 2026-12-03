@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ContinuousSobolevTestOrder
+import Geometry.RCD.Sobolev.ContinuousSobolevTestOrder
 
 namespace OAI
 

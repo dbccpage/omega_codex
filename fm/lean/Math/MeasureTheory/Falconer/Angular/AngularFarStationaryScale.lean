@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.UniformSymbolScale
-import measure_theory.falconer.angular.ActualFullCircleStationary
+import MeasureTheory.Falconer.Fourier.UniformSymbolScale
+import MeasureTheory.Falconer.Angular.ActualFullCircleStationary
 
 namespace OAI
 

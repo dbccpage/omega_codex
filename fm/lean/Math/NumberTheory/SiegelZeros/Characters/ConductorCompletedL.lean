@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.entire_functions.MellinConvergentTopIndicator
+import NumberTheory.SiegelZeros.EntireFunctions.MellinConvergentTopIndicator
 
 namespace OAI
 

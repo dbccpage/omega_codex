@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.PrimeToDegreeTorsion
-import algebraic_geometry.pel_moduli.cm_points.OrdinaryFiberCount
-import algebraic_geometry.pel_moduli.cm_points.AbelianProducts
+import AlgebraicGeometry.PELModuli.CMPoints.PrimeToDegreeTorsion
+import AlgebraicGeometry.PELModuli.CMPoints.OrdinaryFiberCount
+import AlgebraicGeometry.PELModuli.CMPoints.AbelianProducts
 
 /-! # Ordinary Isogeny -/
 

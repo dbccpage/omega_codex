@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.AffineFitDifference
+import Geometry.RCD.Coordinates.AffineFitDifference
 
 namespace OAI
 

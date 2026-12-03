@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedRangeDigits
-import hierarchy.DescentBundleLanes
-import hierarchy.DescentLaneGates
+import Hierarchy.DescentRetainedRangeDigits
+import Hierarchy.DescentBundleLanes
+import Hierarchy.DescentLaneGates
 
 namespace OAI
 /-! # Range digits at each word of a two-lane equality gate -/

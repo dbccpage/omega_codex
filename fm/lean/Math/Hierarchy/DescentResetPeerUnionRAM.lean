@@ -1,6 +1,6 @@
-import hierarchy.DescentPeerRankFits
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.DescentNativeBankLookup
+import Hierarchy.DescentPeerRankFits
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentNativeBankLookup
 
 namespace OAI
 /-! # Three shared peer rows from packed incidence flags of all reset groups -/

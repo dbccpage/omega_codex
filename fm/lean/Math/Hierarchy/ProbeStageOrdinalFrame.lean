@@ -1,6 +1,6 @@
-import hierarchy.ProbeStagePhysicalCommit
-import hierarchy.ProbeStagePhysicalStart
-import hierarchy.ProbeStageRecordContract
+import Hierarchy.ProbeStagePhysicalCommit
+import Hierarchy.ProbeStagePhysicalStart
+import Hierarchy.ProbeStageRecordContract
 
 namespace OAI
 /-! # The complete write frame of the allocator at one ordinal -/

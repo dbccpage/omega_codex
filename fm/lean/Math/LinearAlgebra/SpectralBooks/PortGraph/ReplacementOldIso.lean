@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.ReplacementAssemblyIso
-import linear_algebra.spectral_books.port_graph.ReplacementPairRecovery
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementAssemblyIso
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementPairRecovery
 
 /-! # Reindexing an assembly of old records
 

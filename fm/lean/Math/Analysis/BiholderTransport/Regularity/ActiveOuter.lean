@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.BranchCost2
-import analysis.biholder_transport.cost_geometry.OuterNonconjugacy
-import analysis.biholder_transport.regularity.ParametricActive
+import Analysis.BiholderTransport.CostGeometry.BranchCost2
+import Analysis.BiholderTransport.CostGeometry.OuterNonconjugacy
+import Analysis.BiholderTransport.Regularity.ParametricActive
 
 namespace OAI
 

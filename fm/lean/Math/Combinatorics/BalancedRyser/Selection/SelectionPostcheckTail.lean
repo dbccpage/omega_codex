@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.selection.SelectionFlagTail
+import Combinatorics.BalancedRyser.Selection.SelectionFlagTail
 
 namespace OAI
 

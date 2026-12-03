@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LabelledFilterCard
+import Combinatorics.SharpRamsey.Entropy.LabelledFilterCard
 
 namespace OAI
 

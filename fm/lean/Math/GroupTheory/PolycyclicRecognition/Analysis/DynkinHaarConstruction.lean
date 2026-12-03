@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.DynkinJacobian
-import group_theory.polycyclic_recognition.analysis.JacobianMeasure
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinJacobian
+import GroupTheory.PolycyclicRecognition.Analysis.JacobianMeasure
 import Mathlib.MeasureTheory.Group.Measure
 
 namespace OAI

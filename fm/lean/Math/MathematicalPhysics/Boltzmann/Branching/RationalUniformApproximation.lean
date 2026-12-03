@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.RenormalizationBounds
-import mathematical_physics.boltzmann.compactness.EntropyUniformIntegrability
-import mathematical_physics.boltzmann.compactness.RenormalizedIntegrability
+import MathematicalPhysics.Boltzmann.Branching.RenormalizationBounds
+import MathematicalPhysics.Boltzmann.Compactness.EntropyUniformIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.RenormalizedIntegrability
 
 namespace OAI
 

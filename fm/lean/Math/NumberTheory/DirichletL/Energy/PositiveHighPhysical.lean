@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.energy.CanonicalHighPhysical
-import number_theory.dirichlet_l.energy.PositiveBalancedAdmission
-import number_theory.dirichlet_l.energy.PositiveHighSourceBound
-import number_theory.dirichlet_l.energy.FirstSourceParameters
+import NumberTheory.DirichletL.Energy.CanonicalHighPhysical
+import NumberTheory.DirichletL.Energy.PositiveBalancedAdmission
+import NumberTheory.DirichletL.Energy.PositiveHighSourceBound
+import NumberTheory.DirichletL.Energy.FirstSourceParameters
 
 namespace OAI
 

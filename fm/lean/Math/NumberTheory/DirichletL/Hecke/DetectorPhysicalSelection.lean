@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorPhysicalBins
-import number_theory.dirichlet_l.hecke.DetectorRelativePrime
+import NumberTheory.DirichletL.Hecke.DetectorPhysicalBins
+import NumberTheory.DirichletL.Hecke.DetectorRelativePrime
 
 namespace OAI
 

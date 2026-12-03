@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.isotropic.InducingProductSymmetry
-import algebraic_geometry.picard.poincare_bundle.reference.FormulaSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.InducingProductSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.FormulaSymmetry
 
 /-! # Isotropic Inducing Product -/
 

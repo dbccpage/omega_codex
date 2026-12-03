@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.IntegralLineAbsoluteContinuity
+import Analysis.CircleDomains.Sobolev.IntegralLineAbsoluteContinuity
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm
 

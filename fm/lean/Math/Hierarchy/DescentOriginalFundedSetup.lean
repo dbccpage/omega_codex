@@ -1,7 +1,7 @@
-import hierarchy.DescentOriginalReceiverWidth
-import hierarchy.DescentDatedScheduleSpace
-import hierarchy.DescentNamedFrontWords
-import hierarchy.DescentFundedSetupRate
+import Hierarchy.DescentOriginalReceiverWidth
+import Hierarchy.DescentDatedScheduleSpace
+import Hierarchy.DescentNamedFrontWords
+import Hierarchy.DescentFundedSetupRate
 
 namespace OAI
 /-! # Uniform tariff of the signed and paid census setup on every original dated reset -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateGateCalendar
-import hierarchy.DescentTerminalPackingScale
+import Hierarchy.DescentPrivateGateCalendar
+import Hierarchy.DescentTerminalPackingScale
 
 namespace OAI
 /-! # The authenticated terminal lookup on every actual common host and radix block -/

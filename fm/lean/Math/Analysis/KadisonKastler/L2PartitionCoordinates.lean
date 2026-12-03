@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.L2StrataSum
+import Analysis.KadisonKastler.L2StrataSum
 
 namespace OAI
 

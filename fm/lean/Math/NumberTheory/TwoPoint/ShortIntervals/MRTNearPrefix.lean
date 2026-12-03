@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTTypicalDensity
-import number_theory.two_point.halasz.HalaszPhaseTranslation
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalDensity
+import NumberTheory.TwoPoint.Halasz.HalaszPhaseTranslation
 
 namespace OAI
 

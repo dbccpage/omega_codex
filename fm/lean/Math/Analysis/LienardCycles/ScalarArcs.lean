@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PartialCalculus
+import Analysis.LienardCycles.PartialCalculus
 
 namespace OAI
 

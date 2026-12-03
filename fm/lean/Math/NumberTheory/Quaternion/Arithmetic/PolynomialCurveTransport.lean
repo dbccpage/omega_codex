@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.AdelicPolynomialCurves
-import number_theory.quaternion.arithmetic.ApproximationTopology
-import number_theory.quaternion.arithmetic.AlgebraicHypotheses
+import NumberTheory.Quaternion.Arithmetic.AdelicPolynomialCurves
+import NumberTheory.Quaternion.Arithmetic.ApproximationTopology
+import NumberTheory.Quaternion.Arithmetic.AlgebraicHypotheses
 
 /-! # Polynomial Curve Transport -/
 

@@ -1,4 +1,4 @@
-import probability.sle.BrownianStrongMarkov
+import Probability.SLE.BrownianStrongMarkov
 
 namespace OAI
 

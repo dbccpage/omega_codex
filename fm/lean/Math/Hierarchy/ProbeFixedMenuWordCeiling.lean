@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedRowPages
-import hierarchy.ProbeStripThreshold
+import Hierarchy.ProbeFixedRowPages
+import Hierarchy.ProbeStripThreshold
 
 namespace OAI
 /-! # A uniform bound on every word of the fixed discrepancy ROMs -/

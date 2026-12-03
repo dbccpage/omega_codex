@@ -1,4 +1,4 @@
-import geometry.hirsch.Neighborhood
+import Geometry.Hirsch.Neighborhood
 
 noncomputable section
 

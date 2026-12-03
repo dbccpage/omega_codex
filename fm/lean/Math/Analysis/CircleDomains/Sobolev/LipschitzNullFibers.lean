@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.LipschitzLengthFiberMajorant
-import analysis.circle_domains.topology.PlaneCriticalFibers
+import Analysis.CircleDomains.Sobolev.LipschitzLengthFiberMajorant
+import Analysis.CircleDomains.Topology.PlaneCriticalFibers
 
 namespace OAI
 

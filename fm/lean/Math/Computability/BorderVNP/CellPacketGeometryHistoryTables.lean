@@ -1,7 +1,7 @@
-import computability.border_vnp.CellPacketGeometryHistoryKeys
-import computability.border_vnp.PackedCellAddressOutputs
-import computability.border_vnp.PackedFrozenLayerCost
-import computability.border_vnp.PackedFinalTieNatural
+import Computability.BorderVNP.CellPacketGeometryHistoryKeys
+import Computability.BorderVNP.PackedCellAddressOutputs
+import Computability.BorderVNP.PackedFrozenLayerCost
+import Computability.BorderVNP.PackedFinalTieNatural
 
 /-! # The terminal site table for the native history-operand lookup
 

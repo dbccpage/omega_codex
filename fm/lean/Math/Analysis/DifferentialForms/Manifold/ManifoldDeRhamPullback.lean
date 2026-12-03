@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.ManifoldDeRham
-import analysis.differential_forms.manifold.PullbackLaws
+import Analysis.DifferentialForms.Manifold.ManifoldDeRham
+import Analysis.DifferentialForms.Manifold.PullbackLaws
 
 /-! # Manifold De Rham Pullback -/
 

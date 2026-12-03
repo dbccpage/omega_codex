@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.ValueEnclosures2921To3142
+import Geometry.CubicTorus.Profiles.ValueEnclosures2921To3142
 
 namespace OAI
 

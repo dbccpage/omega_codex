@@ -1,6 +1,6 @@
-import number_theory.ostmann.QuadraticSieveSquarefreeKernel
-import number_theory.ostmann.QuadraticSieveWeight
-import number_theory.ostmann.QuadraticSieveWeightedNorm
+import NumberTheory.Ostmann.QuadraticSieveSquarefreeKernel
+import NumberTheory.Ostmann.QuadraticSieveWeight
+import NumberTheory.Ostmann.QuadraticSieveWeightedNorm
 
 namespace OAI
 

@@ -4,8 +4,8 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic_cech.Cochains
-import algebraic_geometry.abelian_moduli.hilbert_construction.TopologicalSheafRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntrinsicCech.Cochains
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TopologicalSheafRestriction
 
 /-! # Sheaf Terms -/
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal_residue.SymbolCoordinates
-import number_theory.padic_hodge.integral_comparison.principal_source.OpenReindex
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechReindexTop
-import number_theory.padic_hodge.integral_comparison.koszul_partial.ReciprocalTransport
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.SymbolCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.OpenReindex
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechReindexTop
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.ReciprocalTransport
 
 /-! # Residue Restriction -/
 

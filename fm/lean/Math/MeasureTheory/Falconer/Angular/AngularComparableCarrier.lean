@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularFourCellMass
+import MeasureTheory.Falconer.Angular.AngularFourCellMass
 
 namespace OAI
 

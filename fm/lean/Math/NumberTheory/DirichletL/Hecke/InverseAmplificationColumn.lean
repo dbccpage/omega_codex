@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.InverseAmplificationRows
-import number_theory.dirichlet_l.hecke.DyadicContour
+import NumberTheory.DirichletL.Hecke.InverseAmplificationRows
+import NumberTheory.DirichletL.Hecke.DyadicContour
 
 namespace OAI
 

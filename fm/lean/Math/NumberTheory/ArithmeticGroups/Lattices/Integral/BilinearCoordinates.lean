@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.bilinear.DiagonalCoordinates
-import number_theory.arithmetic_groups.lattices.integral.RealCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.DiagonalCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Integral.RealCoordinates
 
 /-! # Bilinear Coordinates -/
 

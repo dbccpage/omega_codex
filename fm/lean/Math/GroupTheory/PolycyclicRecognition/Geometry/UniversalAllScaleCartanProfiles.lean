@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanDMetric
-import group_theory.polycyclic_recognition.analysis.AllScaleProfileEquicontinuity
-import group_theory.polycyclic_recognition.analysis.ProfilePointwiseBounds
+import GroupTheory.PolycyclicRecognition.Geometry.CartanDMetric
+import GroupTheory.PolycyclicRecognition.Analysis.AllScaleProfileEquicontinuity
+import GroupTheory.PolycyclicRecognition.Analysis.ProfilePointwiseBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireCoreSpillLayout
-import hierarchy.TaggedWireTurnPaidCoordinates
+import Hierarchy.TaggedWireCoreSpillLayout
+import Hierarchy.TaggedWireTurnPaidCoordinates
 
 namespace OAI
 /-! # The authenticated ordinary boundaries in the original chronological turn ROM -/

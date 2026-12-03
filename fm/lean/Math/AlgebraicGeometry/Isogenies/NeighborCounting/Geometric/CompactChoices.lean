@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.CompactChoiceExistence
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.TateChoices
+import AlgebraicGeometry.Isogenies.NeighborCounting.CompactChoiceExistence
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.TateChoices
 
 /-! # Compact Choices -/
 

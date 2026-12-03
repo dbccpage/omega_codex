@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.field_construction.ScheduledYield
-import linear_algebra.matrix_multiplication.field_construction.ScheduledPositivity
-import linear_algebra.matrix_multiplication.field_construction.TerminalRates
-import linear_algebra.matrix_multiplication.entropy.FloorExponentialRates
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ScheduledYield
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ScheduledPositivity
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.TerminalRates
+import LinearAlgebra.MatrixMultiplication.Entropy.FloorExponentialRates
 
 namespace OAI
 

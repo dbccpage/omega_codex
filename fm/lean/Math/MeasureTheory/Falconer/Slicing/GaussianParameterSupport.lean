@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.GaussianControlledRows
-import measure_theory.falconer.slicing.GaussianPointClose
-import measure_theory.falconer.slicing.GaussianBox
+import MeasureTheory.Falconer.Slicing.GaussianControlledRows
+import MeasureTheory.Falconer.Slicing.GaussianPointClose
+import MeasureTheory.Falconer.Slicing.GaussianBox
 
 namespace OAI
 

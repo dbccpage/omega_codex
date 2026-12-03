@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedStageObserved
+import Hierarchy.DescentDatedStageObserved
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology.PhysicalOrdinary

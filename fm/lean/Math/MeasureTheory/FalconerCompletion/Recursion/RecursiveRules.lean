@@ -1,11 +1,11 @@
 import Mathlib
-import measure_theory.falconer.estimates.ActualDirectBuffer
-import measure_theory.falconer.estimates.ActualOuterMasks
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.BranchTransitions
-import measure_theory.falconer.recursion.InteriorPolicy
-import measure_theory.falconer.recursion.Potential
-import measure_theory.falconer_completion.recursion.RecursiveSuffixRule
+import MeasureTheory.Falconer.Estimates.ActualDirectBuffer
+import MeasureTheory.Falconer.Estimates.ActualOuterMasks
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.BranchTransitions
+import MeasureTheory.Falconer.Recursion.InteriorPolicy
+import MeasureTheory.Falconer.Recursion.Potential
+import MeasureTheory.FalconerCompletion.Recursion.RecursiveSuffixRule
 
 namespace OAI
 

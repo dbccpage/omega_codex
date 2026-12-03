@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.AtlasGlobalFreeModes
-import geometry.surface_immersion.atlas.ChartedUniformSeed
-import geometry.surface_immersion.geometry.VectorReadBounds
+import Geometry.SurfaceImmersion.Correction.AtlasGlobalFreeModes
+import Geometry.SurfaceImmersion.Atlas.ChartedUniformSeed
+import Geometry.SurfaceImmersion.Geometry.VectorReadBounds
 
 namespace OAI
 

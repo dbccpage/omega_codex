@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.HomSectionEquivEvaluation
+import AlgebraicGeometry.SheafCohomology.Projective.HomSectionEquivEvaluation
 
 /-! # Global Sections Mono -/
 

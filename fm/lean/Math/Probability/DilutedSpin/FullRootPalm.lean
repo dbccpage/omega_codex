@@ -1,4 +1,4 @@
-import probability.diluted_spin.FullPalm
+import Probability.DilutedSpin.FullPalm
 
 namespace OAI
 

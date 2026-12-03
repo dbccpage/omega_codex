@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ActualError
+import Analysis.LienardCycles.ActualError
 
 namespace OAI
 

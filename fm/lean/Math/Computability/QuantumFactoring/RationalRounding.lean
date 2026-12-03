@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.RationalExpressions
+import Computability.QuantumFactoring.RationalExpressions
 
 namespace OAI
 

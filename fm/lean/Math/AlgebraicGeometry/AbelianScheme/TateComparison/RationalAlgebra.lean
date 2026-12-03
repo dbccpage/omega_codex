@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.RationalExtension
-import algebraic_geometry.abelian_scheme.tate_comparison.Commutativity
+import AlgebraicGeometry.AbelianScheme.TateComparison.RationalExtension
+import AlgebraicGeometry.AbelianScheme.TateComparison.Commutativity
 
 /-! # Rational Algebra -/
 

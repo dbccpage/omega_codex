@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeCrossFactorization
-import combinatorics.progressions.nilpotent.NiltestComplement
+import Combinatorics.Progressions.Estimates.NativeCrossFactorization
+import Combinatorics.Progressions.Nilpotent.NiltestComplement
 
 namespace OAI
 

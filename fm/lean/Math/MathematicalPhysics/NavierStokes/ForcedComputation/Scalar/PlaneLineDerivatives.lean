@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneTaylorControl
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarInput
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneTaylorControl
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarInput
 
 namespace OAI
 

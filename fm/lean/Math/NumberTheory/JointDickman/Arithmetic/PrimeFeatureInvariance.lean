@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeFeatureShortError
-import number_theory.joint_dickman.arithmetic.ScaledRoughCoefficients
+import NumberTheory.JointDickman.Arithmetic.PrimeFeatureShortError
+import NumberTheory.JointDickman.Arithmetic.ScaledRoughCoefficients
 
 namespace OAI
 

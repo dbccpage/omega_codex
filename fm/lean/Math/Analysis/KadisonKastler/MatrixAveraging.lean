@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteAveraging
-import analysis.kadison_kastler.SignedPermutation
+import Analysis.KadisonKastler.FiniteAveraging
+import Analysis.KadisonKastler.SignedPermutation
 
 namespace OAI
 

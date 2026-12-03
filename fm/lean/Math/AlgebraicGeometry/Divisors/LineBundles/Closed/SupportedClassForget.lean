@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.OpenSupportedCycle
-import algebraic_geometry.divisors.line_bundles.scheme.GradedAbsoluteClass
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.OpenSupportedCycle
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.GradedAbsoluteClass
 
 /-! # Supported Class Forget -/
 

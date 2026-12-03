@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.ClosedCancellation
-import combinatorics.polynomial_vacuum.cylinder.LayerCurrent
+import Combinatorics.PolynomialVacuum.Cylinder.ClosedCancellation
+import Combinatorics.PolynomialVacuum.Cylinder.LayerCurrent
 
 namespace OAI
 

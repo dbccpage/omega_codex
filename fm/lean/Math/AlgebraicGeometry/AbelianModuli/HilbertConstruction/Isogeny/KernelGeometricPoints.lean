@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.KernelGeometricEtale
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.KernelGeometricEtale
 
 /-! # Kernel Geometric Points -/
 

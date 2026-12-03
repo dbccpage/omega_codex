@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMRows
-import computability.vpvnp.PrimedInputRAMCopy
+import Computability.VPVNP.PrimedInputRAMRows
+import Computability.VPVNP.PrimedInputRAMCopy
 
 /-!
 # Two-pass assembly of the inputs to the primed coefficient counter

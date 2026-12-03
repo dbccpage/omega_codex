@@ -1,5 +1,5 @@
-import combinatorics.crossing.TruncatedSignedIntersections
-import combinatorics.crossing.TrackEndpointConnections
+import Combinatorics.Crossing.TruncatedSignedIntersections
+import Combinatorics.Crossing.TrackEndpointConnections
 
 namespace OAI
 

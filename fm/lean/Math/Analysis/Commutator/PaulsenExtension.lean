@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.ChoiGNS
-import analysis.commutator.CpMapOperations
-import analysis.commutator.PaulsenPositive
-import analysis.commutator.ArvesonExtension
-import analysis.commutator.HilbertMatrixCorner
+import Analysis.Commutator.ChoiGNS
+import Analysis.Commutator.CpMapOperations
+import Analysis.Commutator.PaulsenPositive
+import Analysis.Commutator.ArvesonExtension
+import Analysis.Commutator.HilbertMatrixCorner
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.ScaledHeightData
-import analysis.riesz_rectifiability.limits.DyadicCommonAffineStrongLimit
+import Analysis.RieszRectifiability.Nets.ScaledHeightData
+import Analysis.RieszRectifiability.Limits.DyadicCommonAffineStrongLimit
 
 namespace OAI
 

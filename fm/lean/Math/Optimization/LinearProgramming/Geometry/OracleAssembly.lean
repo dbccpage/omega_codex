@@ -1,12 +1,12 @@
-import optimization.linear_programming.geometry.LabelResult
-import optimization.linear_programming.geometry.LabelRAMCode
-import optimization.linear_programming.geometry.AfterPrefix
-import optimization.linear_programming.geometry.LabelBits
-import optimization.linear_programming.geometry.LabelControl
-import optimization.linear_programming.price_game.Model
-import optimization.linear_programming.oracle_spec.Compression
-import optimization.linear_programming.geometry.PivotPrefixRAM
-import optimization.linear_programming.geometry.PivotAlwaysFrame
+import Optimization.LinearProgramming.Geometry.LabelResult
+import Optimization.LinearProgramming.Geometry.LabelRAMCode
+import Optimization.LinearProgramming.Geometry.AfterPrefix
+import Optimization.LinearProgramming.Geometry.LabelBits
+import Optimization.LinearProgramming.Geometry.LabelControl
+import Optimization.LinearProgramming.PriceGame.Model
+import Optimization.LinearProgramming.OracleSpec.Compression
+import Optimization.LinearProgramming.Geometry.PivotPrefixRAM
+import Optimization.LinearProgramming.Geometry.PivotAlwaysFrame
 
 /-! Assembly of the physical prefix collector, postprocessing RAM, restart branch,
 and tagged exit for a designated price query. -/

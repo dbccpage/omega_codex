@@ -1,4 +1,4 @@
-import computability.depth_three.TapeCopy
+import Computability.DepthThree.TapeCopy
 
 namespace OAI
 

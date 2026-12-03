@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.CoefficientProductChart
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualMapReductionSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CoefficientProductChart
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualMapReductionSquare
 
 /-! # Translation Affine Chart -/
 

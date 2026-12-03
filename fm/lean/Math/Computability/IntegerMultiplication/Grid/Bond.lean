@@ -1,5 +1,5 @@
-import computability.integer_multiplication.grid.Moon
-import computability.integer_multiplication.dusk.Nerve
+import Computability.IntegerMultiplication.Grid.Moon
+import Computability.IntegerMultiplication.Dusk.Nerve
 
 namespace OAI
 namespace Computability

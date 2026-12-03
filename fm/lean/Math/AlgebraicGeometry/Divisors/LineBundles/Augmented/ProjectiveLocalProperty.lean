@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.projective.ModuleLocalBasis
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.ProjectivePullback
-import algebraic_geometry.divisors.line_bundles.augmented.ModuleLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Projective.ModuleLocalBasis
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.ProjectivePullback
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.ModuleLocalization
 import Mathlib.LinearAlgebra.Basis.Prod
-import algebraic_geometry.divisors.line_bundles.global.DeformationProperties
+import AlgebraicGeometry.Divisors.LineBundles.Global.DeformationProperties
 
 /-! # Projective Local Property -/
 

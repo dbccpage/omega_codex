@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.FiniteExceptionalDoublePairs
-import geometry.surface_immersion.whitney.CrosscapOrderedArc
+import Geometry.SurfaceImmersion.Whitney.FiniteExceptionalDoublePairs
+import Geometry.SurfaceImmersion.Whitney.CrosscapOrderedArc
 
 namespace OAI
 

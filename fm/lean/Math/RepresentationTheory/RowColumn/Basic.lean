@@ -1,4 +1,4 @@
-import representation_theory.young_symmetry.UnitaryModel
+import RepresentationTheory.YoungSymmetry.UnitaryModel
 
 namespace OAI
 

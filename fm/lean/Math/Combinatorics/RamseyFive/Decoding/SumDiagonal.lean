@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.probability.PositiveTailMoment
+import Combinatorics.RamseyFive.Probability.PositiveTailMoment
 
 namespace OAI
 

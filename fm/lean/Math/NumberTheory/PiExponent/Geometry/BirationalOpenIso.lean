@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.CurveStalkGluing
+import NumberTheory.PiExponent.Geometry.CurveStalkGluing
 
 namespace OAI
 

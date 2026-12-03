@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusInjectiveCech
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.InjectiveGlobalLevel
-import number_theory.padic_hodge.geometric_comparison.level_zero.FlasqueFrobenius
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusInjectiveCech
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.InjectiveGlobalLevel
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.FlasqueFrobenius
 
 /-! # Frobenius Injective Global -/
 

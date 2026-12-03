@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeReciprocalInterval
-import number_theory.joint_dickman.arithmetic.OrderedPrimeSubsets
+import NumberTheory.JointDickman.Arithmetic.PrimeReciprocalInterval
+import NumberTheory.JointDickman.Arithmetic.OrderedPrimeSubsets
 
 namespace OAI
 

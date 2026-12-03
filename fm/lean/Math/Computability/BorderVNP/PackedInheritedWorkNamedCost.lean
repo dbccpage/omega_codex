@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkNamedKernel
-import computability.border_vnp.PackedInheritedWorkNodeCost
+import Computability.BorderVNP.PackedInheritedWorkNamedKernel
+import Computability.BorderVNP.PackedInheritedWorkNodeCost
 
 /-! # Sparse work overhead on the named compiler's canonical histogram pins -/
 

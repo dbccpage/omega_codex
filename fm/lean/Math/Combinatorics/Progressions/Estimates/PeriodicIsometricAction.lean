@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.CircleActionFourierMetric
+import Combinatorics.Progressions.Fourier.CircleActionFourierMetric
 
 namespace OAI
 

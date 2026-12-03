@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.InitialProbe
-import topology.artin_groups.harmonic.ProbePositiveWordPositive
+import Topology.ArtinGroups.Harmonic.InitialProbe
+import Topology.ArtinGroups.Harmonic.ProbePositiveWordPositive
 
 namespace OAI
 

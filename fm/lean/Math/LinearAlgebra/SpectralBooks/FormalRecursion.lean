@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.ArithmeticExponent
-import linear_algebra.spectral_books.FormalPadding
-import linear_algebra.spectral_books.FormalBlockStep
-import linear_algebra.matrix_multiplication.rectangular.Growth
+import LinearAlgebra.SpectralBooks.ArithmeticExponent
+import LinearAlgebra.SpectralBooks.FormalPadding
+import LinearAlgebra.SpectralBooks.FormalBlockStep
+import LinearAlgebra.MatrixMultiplication.Rectangular.Growth
 
 /-! # Formal circuit cost of powering a square rank decomposition -/
 

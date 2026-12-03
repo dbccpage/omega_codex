@@ -1,9 +1,9 @@
-import computability.unique_games.games.ProductMachineSemantics
-import computability.unique_games.machines.GraphCounterStartLemmas
-import computability.unique_games.machines.MachineProductFieldLemmas
-import computability.unique_games.machines.MachineProductSeed
-import computability.unique_games.pcp.SourceLoopInitLemmas
-import computability.unique_games.pcp.SourceQueryLoopLemmas
+import Computability.UniqueGames.Games.ProductMachineSemantics
+import Computability.UniqueGames.Machines.GraphCounterStartLemmas
+import Computability.UniqueGames.Machines.MachineProductFieldLemmas
+import Computability.UniqueGames.Machines.MachineProductSeed
+import Computability.UniqueGames.PCP.SourceLoopInitLemmas
+import Computability.UniqueGames.PCP.SourceQueryLoopLemmas
 
 namespace OAI
 

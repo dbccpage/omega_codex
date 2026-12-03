@@ -1,6 +1,6 @@
-import hierarchy.BinarySampling
-import hierarchy.GrassmannTransitivity
-import three_flat.ExpanderFiberKernel
+import Hierarchy.BinarySampling
+import Hierarchy.GrassmannTransitivity
+import ThreeFlat.ExpanderFiberKernel
 
 namespace OAI
 /-! # Joint observations on a Grassmann pair

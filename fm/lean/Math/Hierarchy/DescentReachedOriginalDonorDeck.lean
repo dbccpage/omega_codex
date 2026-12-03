@@ -1,5 +1,5 @@
-import hierarchy.DescentResetOriginalDonorMemory
-import hierarchy.DescentOriginalDonorDenseRead
+import Hierarchy.DescentResetOriginalDonorMemory
+import Hierarchy.DescentOriginalDonorDenseRead
 
 namespace OAI
 /-! The measured previous signed-slot fields in the dense original-number bank. -/

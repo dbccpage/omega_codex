@@ -1,7 +1,7 @@
 import Mathlib
-import algebra.group_ring.WordCursor
-import algebra.group_ring.ConeBoundaryPaths
-import algebra.group_ring.ConeChains
+import Algebra.GroupRing.WordCursor
+import Algebra.GroupRing.ConeBoundaryPaths
+import Algebra.GroupRing.ConeChains
 
 namespace OAI
 

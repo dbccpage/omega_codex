@@ -1,6 +1,6 @@
-import geometry.immersion.closed_surface.GridCover
-import geometry.immersion.closed_surface.PolynomialPhases
-import geometry.immersion.closed_surface.LengthMargins
+import Geometry.Immersion.ClosedSurface.GridCover
+import Geometry.Immersion.ClosedSurface.PolynomialPhases
+import Geometry.Immersion.ClosedSurface.LengthMargins
 
 namespace OAI
 

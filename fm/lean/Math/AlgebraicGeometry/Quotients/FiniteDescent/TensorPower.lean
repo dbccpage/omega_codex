@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.BinaryTensorConstructionAssociativity
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.Powers
+import AlgebraicGeometry.Quotients.FiniteDescent.BinaryTensorConstructionAssociativity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.Powers
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! # Tensor Power -/

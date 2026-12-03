@@ -1,5 +1,5 @@
-import optimization.linear_programming.oracle_spec.PaddedDialogue
-import optimization.linear_programming.oracle_spec.PriceRealization
+import Optimization.LinearProgramming.OracleSpec.PaddedDialogue
+import Optimization.LinearProgramming.OracleSpec.PriceRealization
 
 /-! Uniform running-time transfer for the independent principal PCG specification. The
 input encodings, terminating interactive session and its mathematical correctness stay

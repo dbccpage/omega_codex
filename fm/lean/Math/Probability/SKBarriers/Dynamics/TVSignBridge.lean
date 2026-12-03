@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.Basic
-import probability.sk_barriers.dynamics.HeatBathChoice
+import Probability.SKBarriers.SpinGlass.Basic
+import Probability.SKBarriers.Dynamics.HeatBathChoice
 
 namespace OAI
 

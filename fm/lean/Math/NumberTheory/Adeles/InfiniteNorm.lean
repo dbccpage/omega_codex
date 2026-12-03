@@ -1,4 +1,4 @@
-import number_theory.adeles.LocalNorms
+import NumberTheory.Adeles.LocalNorms
 
 /-! # Infinite Norm -/
 

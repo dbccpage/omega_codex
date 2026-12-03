@@ -1,7 +1,7 @@
-import three_flat.ram.TickGroupScanROM
-import three_flat.ram.TickChunkCheck
-import three_flat.ram.TickCheckedBank
-import three_flat.ram.TickFuel
+import ThreeFlat.RAM.TickGroupScanROM
+import ThreeFlat.RAM.TickChunkCheck
+import ThreeFlat.RAM.TickCheckedBank
+import ThreeFlat.RAM.TickFuel
 
 namespace OAI
 /-! # A single relocatable ROM bank for the history scan phase -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.PullbackSource
-import algebraic_geometry.cycle_class.thom.HolomorphicHomeomorphDerivative
+import AlgebraicGeometry.Divisors.LineBundles.Open.PullbackSource
+import AlgebraicGeometry.CycleClass.Thom.HolomorphicHomeomorphDerivative
 
 /-! # Pullback Immersion -/
 

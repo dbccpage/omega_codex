@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.Lattice
+import Analysis.Fourier.Restriction.Lattice
 
 open OAI.Analysis.Fourier.Wave
 

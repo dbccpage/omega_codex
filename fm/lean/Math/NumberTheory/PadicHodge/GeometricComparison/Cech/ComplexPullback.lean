@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech.CechPullback
-import algebraic_geometry.crystalline.cohomology.cech.CochainLimits
+import NumberTheory.PadicHodge.GeometricComparison.Cech.CechPullback
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CochainLimits
 
 /-! # Complex Pullback -/
 

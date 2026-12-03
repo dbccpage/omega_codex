@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryVenueIngress
+import Hierarchy.DescentOrdinaryVenueIngress
 
 namespace OAI
 /-! # Physical donor and all six matched ticket rows read at the ordinary entrance -/

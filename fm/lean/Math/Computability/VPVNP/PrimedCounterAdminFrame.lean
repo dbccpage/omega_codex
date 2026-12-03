@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedStackRAMState
+import Computability.VPVNP.PrimedStackRAMState
 
 /-!
 # Memory updates at the boundaries of the primed parser

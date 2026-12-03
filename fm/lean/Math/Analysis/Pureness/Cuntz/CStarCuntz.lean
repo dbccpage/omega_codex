@@ -1,4 +1,4 @@
-import analysis.pureness.cuntz.CuntzSubequivalence
+import Analysis.Pureness.Cuntz.CuntzSubequivalence
 import Mathlib.Analysis.CStarAlgebra.ApproximateUnit
 import Mathlib.Tactic.NoncommRing
 import Mathlib.Tactic.Linarith

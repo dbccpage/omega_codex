@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSlotOwnerDecode
-import computability.vpvnp.CompressorSlotOwners
+import Computability.VPVNP.CompressorSlotOwnerDecode
+import Computability.VPVNP.CompressorSlotOwners
 
 /-!
 # The physical endpoint owner stream for a selected layout

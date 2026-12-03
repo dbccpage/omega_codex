@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.SourceQuotientAction
-import algebra.finitistic.localization.ConcreteFixedDiagram
+import Algebra.Finitistic.Localization.SourceQuotientAction
+import Algebra.Finitistic.Localization.ConcreteFixedDiagram
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import geometry.einstein_four.WeylGeometry
+import Geometry.EinsteinFour.WeylGeometry
 import Mathlib.Geometry.Manifold.Riemannian.Basic
 
 namespace OAI

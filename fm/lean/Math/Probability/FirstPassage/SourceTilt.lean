@@ -1,4 +1,4 @@
-import probability.first_passage.CrossingTilt
+import Probability.FirstPassage.CrossingTilt
 
 namespace OAI
 

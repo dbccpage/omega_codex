@@ -1,7 +1,7 @@
-import three_flat.diagonal.RefreshSlotRewrite
-import three_flat.diagonal.RefreshConnectedSupply
-import three_flat.diagonal.FixedMotifTile
-import three_flat.diagonal.HistogramPortKernel
+import ThreeFlat.Diagonal.RefreshSlotRewrite
+import ThreeFlat.Diagonal.RefreshConnectedSupply
+import ThreeFlat.Diagonal.FixedMotifTile
+import ThreeFlat.Diagonal.HistogramPortKernel
 
 namespace OAI
 /-! # Histogram-indexed history rewrite with one external bundle per refresh port -/

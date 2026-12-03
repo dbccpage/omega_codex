@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Factorization.Basic
-import number_theory.ostmann.characters.RademacherMoments
+import NumberTheory.Ostmann.Characters.RademacherMoments
 
 namespace OAI
 

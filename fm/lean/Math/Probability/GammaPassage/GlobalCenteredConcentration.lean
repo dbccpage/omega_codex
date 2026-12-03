@@ -1,5 +1,5 @@
-import probability.gamma_passage.LocalLawTransfer
-import probability.gamma_passage.LocalizationProbability
+import Probability.GammaPassage.LocalLawTransfer
+import Probability.GammaPassage.LocalizationProbability
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.ShrinkingJumpLimits
-import analysis.circle_domains.selection.FiniteJunctionBlock
+import Analysis.CircleDomains.Uniformization.ShrinkingJumpLimits
+import Analysis.CircleDomains.Selection.FiniteJunctionBlock
 
 namespace OAI
 

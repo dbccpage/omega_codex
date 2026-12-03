@@ -1,8 +1,8 @@
-import computability.near_square_root.InterchangeROMRoute
-import computability.near_square_root.ScheduleRegisterSelect
-import computability.integer_multiplication.strip.Cars
-import computability.integer_multiplication.code.Dup
-import computability.integer_multiplication.Match
+import Computability.NearSquareRoot.InterchangeROMRoute
+import Computability.NearSquareRoot.ScheduleRegisterSelect
+import Computability.IntegerMultiplication.Strip.Cars
+import Computability.IntegerMultiplication.Code.Dup
+import Computability.IntegerMultiplication.Match
 
 /-! # Copying a comparison mark across its contiguous record payload
 

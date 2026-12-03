@@ -1,5 +1,5 @@
-import probability.matroid_prophet.WeightedAccounting
-import probability.matroid_prophet.residual.Probability
+import Probability.MatroidProphet.WeightedAccounting
+import Probability.MatroidProphet.Residual.Probability
 import Mathlib.Tactic.Positivity
 
 namespace OAI

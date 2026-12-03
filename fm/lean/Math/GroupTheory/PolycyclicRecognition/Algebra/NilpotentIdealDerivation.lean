@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentCodimensionOne
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentCodimensionOne
 import Mathlib.Algebra.Lie.Derivation.Basic
 
 namespace OAI

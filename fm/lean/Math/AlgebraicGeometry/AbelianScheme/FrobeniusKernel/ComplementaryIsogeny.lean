@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Power
-import algebraic_geometry.picard.poincare_bundle.PositiveScalar
-import algebraic_geometry.picard.poincare_bundle.scalar.Complement
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.GroupHomFlat
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Power
+import AlgebraicGeometry.Picard.PoincareBundle.PositiveScalar
+import AlgebraicGeometry.Picard.PoincareBundle.Scalar.Complement
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.GroupHomFlat
 
 /-! # Complementary Isogeny -/
 

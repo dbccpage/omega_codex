@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeHostScatterCache
-import computability.border_vnp.CubeCableHostScatterRun
+import Computability.BorderVNP.CubeHostScatterCache
+import Computability.BorderVNP.CubeCableHostScatterRun
 
 /-! # Skipping empty, internal and nonowned cable intervals before the bit traversal -/
 

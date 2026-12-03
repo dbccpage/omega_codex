@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.Overlap
-import algebraic_geometry.abelian_scheme.central_action.LinePullHom
+import AlgebraicGeometry.AbelianScheme.CentralAction.Overlap
+import AlgebraicGeometry.AbelianScheme.CentralAction.LinePullHom
 
 /-! # Normalized Overlap -/
 

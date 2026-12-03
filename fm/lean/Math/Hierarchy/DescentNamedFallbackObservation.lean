@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedFallbackSocket
-import hierarchy.DescentNamedFreshMenus
-import hierarchy.DescentLocatedOperandRow
-import hierarchy.DescentFreshOperandObservation
+import Hierarchy.DescentNamedFallbackSocket
+import Hierarchy.DescentNamedFreshMenus
+import Hierarchy.DescentLocatedOperandRow
+import Hierarchy.DescentFreshOperandObservation
 
 namespace OAI
 /-! # The actual fallback register, packet and donor readings at an original operand slot -/

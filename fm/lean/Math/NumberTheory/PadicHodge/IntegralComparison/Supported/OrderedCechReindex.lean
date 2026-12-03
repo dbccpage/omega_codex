@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.supported.OrderedCechEdge
-import number_theory.padic_hodge.integral_comparison.supported.SectionsOpenEquality
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechReindexTotal
+import NumberTheory.PadicHodge.IntegralComparison.Supported.OrderedCechEdge
+import NumberTheory.PadicHodge.IntegralComparison.Supported.SectionsOpenEquality
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechReindexTotal
 
 /-! # Ordered Cech Reindex -/
 

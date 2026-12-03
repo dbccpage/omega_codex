@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.SectionIdealExt
-import algebraic_geometry.seshadri.divisors.CenteredSections
-import algebraic_geometry.seshadri.projective.QuarticSubsystem
+import AlgebraicGeometry.Seshadri.Cohomology.SectionIdealExt
+import AlgebraicGeometry.Seshadri.Divisors.CenteredSections
+import AlgebraicGeometry.Seshadri.Projective.QuarticSubsystem
 
 namespace OAI
 

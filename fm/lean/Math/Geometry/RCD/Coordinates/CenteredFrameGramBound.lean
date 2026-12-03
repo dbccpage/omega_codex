@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.CenteredFirstOrderFrame
+import Geometry.RCD.Coordinates.CenteredFirstOrderFrame
 
 namespace OAI
 

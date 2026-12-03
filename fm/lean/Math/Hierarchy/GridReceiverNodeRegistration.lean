@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceNodePublish
-import hierarchy.GridReceiverHistoryRecovery
-import hierarchy.TraceResourceGridScale
+import ThreeFlat.Diagonal.TraceNodePublish
+import Hierarchy.GridReceiverHistoryRecovery
+import Hierarchy.TraceResourceGridScale
 
 namespace OAI
 /-! # Publishing and scheduling the receiver's selected roots from its own input -/

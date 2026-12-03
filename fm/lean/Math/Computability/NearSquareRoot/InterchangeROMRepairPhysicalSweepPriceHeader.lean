@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepPrice
-import computability.near_square_root.InterchangeROMRepairPhysicalMaskPrice
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepPrice
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalMaskPrice
 
 /-! # Computable row support for the mask, pivot and saved headers -/
 

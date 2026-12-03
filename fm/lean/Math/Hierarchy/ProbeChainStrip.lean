@@ -1,5 +1,5 @@
-import hierarchy.ProbeStrip
-import hierarchy.ProbeScore
+import Hierarchy.ProbeStrip
+import Hierarchy.ProbeScore
 
 namespace OAI
 /-! # The common coordinate frame of an actual purchased H-tile strip -/

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedFiniteNestedEndpointRequirement
-import combinatorics.progressions.estimates.PreparedScalarNestedPowerDetection
+import Combinatorics.Progressions.Estimates.PreparedFiniteNestedEndpointRequirement
+import Combinatorics.Progressions.Estimates.PreparedScalarNestedPowerDetection
 
 namespace OAI
 

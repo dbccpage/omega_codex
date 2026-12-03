@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.IntervalOscillation
-import analysis.lipschitz_hilbert.estimates.SegmentAmplitudes
+import Analysis.LipschitzHilbert.Estimates.IntervalOscillation
+import Analysis.LipschitzHilbert.Estimates.SegmentAmplitudes
 
 namespace OAI
 

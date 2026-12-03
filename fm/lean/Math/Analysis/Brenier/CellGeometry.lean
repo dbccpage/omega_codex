@@ -1,5 +1,5 @@
-import analysis.brenier.Argmax
-import analysis.brenier.Uniform
+import Analysis.Brenier.Argmax
+import Analysis.Brenier.Uniform
 
 namespace OAI
 

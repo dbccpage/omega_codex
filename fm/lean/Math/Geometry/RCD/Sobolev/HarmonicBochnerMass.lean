@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BochnerCutoffIdentity
-import geometry.rcd.sobolev.BochnerMassEstimate
+import Geometry.RCD.Sobolev.BochnerCutoffIdentity
+import Geometry.RCD.Sobolev.BochnerMassEstimate
 
 namespace OAI
 

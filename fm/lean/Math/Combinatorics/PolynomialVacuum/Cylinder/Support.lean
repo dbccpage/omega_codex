@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.Indicator
+import Combinatorics.PolynomialVacuum.Cylinder.Indicator
 
 namespace OAI
 

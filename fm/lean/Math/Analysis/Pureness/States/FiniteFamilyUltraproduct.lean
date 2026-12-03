@@ -1,6 +1,6 @@
-import analysis.pureness.states.FiniteFamilyNormalizedMatrices
-import analysis.pureness.states.NormalizedMatrixStateDiagonal
-import analysis.pureness.projections.UltralimitAWNormality
+import Analysis.Pureness.States.FiniteFamilyNormalizedMatrices
+import Analysis.Pureness.States.NormalizedMatrixStateDiagonal
+import Analysis.Pureness.Projections.UltralimitAWNormality
 
 namespace OAI
 noncomputable section

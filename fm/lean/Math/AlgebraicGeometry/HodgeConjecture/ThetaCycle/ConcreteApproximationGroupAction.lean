@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicPairedAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationComplexComponents
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationLevel
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceFrameAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicPairedAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationComplexComponents
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationLevel
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceFrameAction
 
 /-! # Concrete Approximation Group Action -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousGluedMatchingMode
-import mathematical_physics.defocusing_nls.profile.RadialMatchedSymmetryLocalization
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGluedMatchingMode
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedSymmetryLocalization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredWindowRooms
-import hierarchy.DescentDatePortInitialHeader
+import Hierarchy.DescentRegisteredWindowRooms
+import Hierarchy.DescentDatePortInitialHeader
 
 namespace OAI
 /-! # The selected initial register on the physical ballot header -/

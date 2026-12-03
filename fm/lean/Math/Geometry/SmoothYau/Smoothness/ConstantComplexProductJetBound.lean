@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.LocalIntegrationParts
-import geometry.smooth_yau.smoothness.LpNormTwoBounds
-import geometry.smooth_yau.spectrum.SmoothExtension
+import Geometry.SmoothYau.Smoothness.LocalIntegrationParts
+import Geometry.SmoothYau.Smoothness.LpNormTwoBounds
+import Geometry.SmoothYau.Spectrum.SmoothExtension
 
 namespace OAI
 

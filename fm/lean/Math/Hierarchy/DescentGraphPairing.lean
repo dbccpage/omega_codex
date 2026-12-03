@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalBundles
-import computability.border_vnp.CrossingNetwork
+import Hierarchy.DescentOriginalBundles
+import Computability.BorderVNP.CrossingNetwork
 
 namespace OAI
 /-! # Recovering literal original network wires from the whole-pack matching -/

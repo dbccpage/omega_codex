@@ -1,6 +1,6 @@
-import analysis.quantum.dimension_ten.AlphaMinors
-import analysis.quantum.dimension_ten.GaloisField
-import analysis.quantum.dimension_ten.IndependentMinor
+import Analysis.Quantum.DimensionTen.AlphaMinors
+import Analysis.Quantum.DimensionTen.GaloisField
+import Analysis.Quantum.DimensionTen.IndependentMinor
 
 namespace OAI
 

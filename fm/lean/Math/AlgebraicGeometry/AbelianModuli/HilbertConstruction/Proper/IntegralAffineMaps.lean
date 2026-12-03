@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.IntegralGlobalSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FactorThroughConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.IntegralGlobalSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FactorThroughConstants
 
 /-! # Integral Affine Maps -/
 

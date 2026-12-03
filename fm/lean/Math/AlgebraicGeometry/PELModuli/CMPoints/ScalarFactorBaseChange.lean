@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.TorsionFactorIso
-import algebraic_geometry.pel_moduli.cm_points.GroupMapReflection
+import AlgebraicGeometry.PELModuli.CMPoints.TorsionFactorIso
+import AlgebraicGeometry.PELModuli.CMPoints.GroupMapReflection
 
 /-! # Scalar Factor Base Change -/
 

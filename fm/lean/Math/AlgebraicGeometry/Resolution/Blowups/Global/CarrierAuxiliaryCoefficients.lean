@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_boundary.Auxiliary
-import algebraic_geometry.resolution.blowups.global_coefficient.CoefficientSheaf
-import algebraic_geometry.resolution.blowups.relative.DifferentialProducts
-import algebraic_geometry.resolution.blowups.global_coefficient.ZeroCenter
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.Auxiliary
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.CoefficientSheaf
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialProducts
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.ZeroCenter
 
 /-! # Carrier Auxiliary Coefficients -/
 

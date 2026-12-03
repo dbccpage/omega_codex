@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.RadialEligibleEnergy
+import NumberTheory.DirichletL.Moments.RadialEligibleEnergy
 
 namespace OAI
 

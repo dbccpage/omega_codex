@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ScalarLocalizedRange
-import analysis.circle_domains.topology.RangePreservingCutoff
+import Analysis.CircleDomains.Selection.ScalarLocalizedRange
+import Analysis.CircleDomains.Topology.RangePreservingCutoff
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.ModuleBarTwistCocycle
+import Algebra.AuslanderReiten.Bar.ModuleBarTwistCocycle
 
 namespace OAI
 

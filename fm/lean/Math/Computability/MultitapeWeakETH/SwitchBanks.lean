@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.LaneValidator
-import computability.multitape_weak_eth.TerminalFields
+import Computability.MultitapeWeakETH.LaneValidator
+import Computability.MultitapeWeakETH.TerminalFields
 
 /-! # Four physical banks in an original switch's half-wire packet -/
 

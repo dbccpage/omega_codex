@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.IteratedCup
+import AlgebraicGeometry.HodgeConjecture.CMReduction.IteratedCup
 
 /-! # Cup Append -/
 

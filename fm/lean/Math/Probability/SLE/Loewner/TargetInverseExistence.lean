@@ -1,5 +1,5 @@
-import probability.sle.angle.TargetPositiveFlow
-import probability.sle.loewner.TargetInverseMeasurability
+import Probability.SLE.Angle.TargetPositiveFlow
+import Probability.SLE.Loewner.TargetInverseMeasurability
 
 namespace OAI
 

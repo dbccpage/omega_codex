@@ -1,4 +1,4 @@
-import computability.superstring.Arithmetic
+import Computability.Superstring.Arithmetic
 
 namespace OAI
 

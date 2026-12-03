@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.GroupIntertwining
+import Analysis.Laughlin.FourBody.GroupIntertwining
 
 namespace OAI
 

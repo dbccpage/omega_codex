@@ -1,4 +1,4 @@
-import analysis.quantum.dimension_ten.Annihilator
+import Analysis.Quantum.DimensionTen.Annihilator
 
 namespace OAI
 

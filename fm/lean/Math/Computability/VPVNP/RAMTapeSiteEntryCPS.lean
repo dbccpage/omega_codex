@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSiteEntryFrame
-import computability.vpvnp.RAMTapeSiteEntryZero
-import computability.vpvnp.RAMProcessorChoices
+import Computability.VPVNP.RAMTapeSiteEntryFrame
+import Computability.VPVNP.RAMTapeSiteEntryZero
+import Computability.VPVNP.RAMProcessorChoices
 
 /-!
 # The guarded site entry and its continuation

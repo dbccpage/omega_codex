@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMTapeUnaryWord
-import computability.vpvnp.RAMTapeSuccessorRecord
-import computability.vpvnp.StructuredStackCall
-import computability.vpvnp.RoutineSpace
+import Computability.VPVNP.RAMTapeUnaryWord
+import Computability.VPVNP.RAMTapeSuccessorRecord
+import Computability.VPVNP.StructuredStackCall
+import Computability.VPVNP.RoutineSpace
 
 /-! # Encoding the one-based label in a Cramer target row
 

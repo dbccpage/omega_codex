@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.BundleKernelFrameComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.BundleSecondFrameFormula
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.SymmetryFrameFormula
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FrameSymmetryTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.BundleKernelFrameComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.BundleSecondFrameFormula
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.SymmetryFrameFormula
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FrameSymmetryTransport
 
 /-! # Bundle Second Frame Comparison -/
 

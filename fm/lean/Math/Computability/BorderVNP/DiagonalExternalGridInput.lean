@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalGridHosts
-import computability.border_vnp.DiagonalExternalFinePack
+import Computability.BorderVNP.DiagonalExternalGridHosts
+import Computability.BorderVNP.DiagonalExternalFinePack
 
 /-! # The real input read by each packed bottom copy
 

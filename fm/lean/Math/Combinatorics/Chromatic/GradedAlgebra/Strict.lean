@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.TruncatedChart
-import combinatorics.chromatic.walls.RootProducts
+import Combinatorics.Chromatic.GradedAlgebra.TruncatedChart
+import Combinatorics.Chromatic.Walls.RootProducts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.Inv
-import algebraic_geometry.abelian_moduli.reference_family.relative.NormalizedPicardInjection
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.Inv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.NormalizedPicardInjection
 
 /-! # Homogeneous Picard Evaluation -/
 

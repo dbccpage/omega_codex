@@ -1,7 +1,7 @@
-import probability.invariant_ising.pressure.RandomCoefficientGG
-import probability.invariant_ising.arrays.OverlapBounds
-import probability.ising_perceptron.MonomialGgAtMinimum
-import probability.ising_perceptron.BoundedTiltAverage
+import Probability.InvariantIsing.Pressure.RandomCoefficientGG
+import Probability.InvariantIsing.Arrays.OverlapBounds
+import Probability.IsingPerceptron.MonomialGgAtMinimum
+import Probability.IsingPerceptron.BoundedTiltAverage
 
 namespace OAI
 

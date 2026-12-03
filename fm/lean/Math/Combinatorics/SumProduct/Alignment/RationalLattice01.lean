@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.TriangularDenominators01
-import geometry.nilpotent_charts.Coordinates
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.TriangularDenominators01
+import Geometry.NilpotentCharts.Coordinates
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

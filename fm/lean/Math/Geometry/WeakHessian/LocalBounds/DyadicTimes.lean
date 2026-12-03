@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.HalfTime
+import Geometry.WeakHessian.LocalBounds.HalfTime
 
 namespace OAI
 

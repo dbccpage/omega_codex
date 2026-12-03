@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityProjectorCutoffLaw
-import probability.invariant_ising.cavity.CavityProjectorJointHaar
+import Probability.InvariantIsing.Cavity.CavityProjectorCutoffLaw
+import Probability.InvariantIsing.Cavity.CavityProjectorJointHaar
 
 namespace OAI
 

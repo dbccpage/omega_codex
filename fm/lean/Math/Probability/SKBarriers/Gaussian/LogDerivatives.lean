@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.gaussian.BoundedDerivatives
+import Probability.SKBarriers.Gaussian.BoundedDerivatives
 
 namespace OAI
 

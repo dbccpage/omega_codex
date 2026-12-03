@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.WeightedLieUpperSpan
-import combinatorics.progressions.nilpotent.FreeNilpotentSourceBounds
+import Combinatorics.Progressions.Linear.WeightedLieUpperSpan
+import Combinatorics.Progressions.Nilpotent.FreeNilpotentSourceBounds
 
 namespace OAI
 

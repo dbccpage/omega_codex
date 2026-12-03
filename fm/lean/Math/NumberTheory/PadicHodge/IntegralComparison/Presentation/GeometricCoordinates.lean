@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.presentation.GeometricRefinement
-import number_theory.padic_hodge.integral_comparison.frame.TupleRefinement
-import number_theory.padic_hodge.integral_comparison.presentation.SheafRestrictionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.GeometricRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Frame.TupleRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.SheafRestrictionCoordinates
 
 /-! # Geometric Coordinates -/
 

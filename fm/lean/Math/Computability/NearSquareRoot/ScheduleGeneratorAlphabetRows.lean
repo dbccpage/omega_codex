@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleGeneratorPhaseReady
-import computability.near_square_root.ScheduleGeneratorPhaseRead
-import computability.near_square_root.ScheduleGeneratorPhaseWork
-import computability.near_square_root.ScheduleGeneratorNumberedTable
+import Computability.NearSquareRoot.ScheduleGeneratorPhaseReady
+import Computability.NearSquareRoot.ScheduleGeneratorPhaseRead
+import Computability.NearSquareRoot.ScheduleGeneratorPhaseWork
+import Computability.NearSquareRoot.ScheduleGeneratorNumberedTable
 
 /-! # Compiling a varying finite source alphabet to one computable ROM family -/
 

@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.CircuitBatchLemmas
-import computability.perfect_completeness.machines.PositionLemmas
+import Computability.PerfectCompleteness.Machines.CircuitBatchLemmas
+import Computability.PerfectCompleteness.Machines.PositionLemmas
 
 namespace OAI
 

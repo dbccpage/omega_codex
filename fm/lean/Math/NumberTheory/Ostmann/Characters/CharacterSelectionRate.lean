@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterTargetSelectionRate
-import number_theory.ostmann.construction.CommonAnchorCells
+import NumberTheory.Ostmann.Characters.CharacterTargetSelectionRate
+import NumberTheory.Ostmann.Construction.CommonAnchorCells
 
 namespace OAI
 

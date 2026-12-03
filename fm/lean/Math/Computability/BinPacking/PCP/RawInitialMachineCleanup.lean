@@ -1,4 +1,4 @@
-import computability.bin_packing.pcp.RawInitialMachineReadClause
+import Computability.BinPacking.PCP.RawInitialMachineReadClause
 
 namespace OAI
 

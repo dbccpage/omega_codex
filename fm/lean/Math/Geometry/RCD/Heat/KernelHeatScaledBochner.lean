@@ -1,5 +1,5 @@
-import geometry.rcd.heat.KernelHeatTemporalBound
-import geometry.rcd.harmonic.SpaceTimeLocalSlope
+import Geometry.RCD.Heat.KernelHeatTemporalBound
+import Geometry.RCD.Harmonic.SpaceTimeLocalSlope
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.LatticeDescendantGeometry
-import analysis.riesz_rectifiability.foundations.OriginalDyadicTests
-import analysis.riesz_rectifiability.foundations.OriginalOscillationWitness
+import Analysis.RieszRectifiability.Nets.LatticeDescendantGeometry
+import Analysis.RieszRectifiability.Foundations.OriginalDyadicTests
+import Analysis.RieszRectifiability.Foundations.OriginalOscillationWitness
 
 namespace OAI
 

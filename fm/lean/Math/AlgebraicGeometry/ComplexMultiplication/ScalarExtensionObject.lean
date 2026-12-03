@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.SingularBaseChange
+import AlgebraicGeometry.ComplexMultiplication.SingularBaseChange
 import Mathlib.Algebra.Module.LinearMap.Rat
 
 /-! # Scalar Extension Object -/

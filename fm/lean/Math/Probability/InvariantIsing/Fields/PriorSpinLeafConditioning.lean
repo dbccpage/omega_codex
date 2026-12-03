@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.NSpinTensorPairConditioning
+import Probability.InvariantIsing.Arrays.NSpinTensorPairConditioning
 
 namespace OAI
 

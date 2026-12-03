@@ -1,4 +1,4 @@
-import analysis.pde.weak.boundary.weak.Coordinates
+import Analysis.PDE.Weak.Boundary.Weak.Coordinates
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-! The actual gradient transformation associated to a boundary chart. -/

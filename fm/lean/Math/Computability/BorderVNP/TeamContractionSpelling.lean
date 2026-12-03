@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamContractionReadout
-import computability.border_vnp.TeamSiteConsistencyPaths
-import computability.border_vnp.TeamSiteEvents
+import Computability.BorderVNP.TeamContractionReadout
+import Computability.BorderVNP.TeamSiteConsistencyPaths
+import Computability.BorderVNP.TeamSiteEvents
 
 /-! # Exact shared links, local branch scripts and signed weights
 

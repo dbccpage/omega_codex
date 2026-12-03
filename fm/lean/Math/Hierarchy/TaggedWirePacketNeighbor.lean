@@ -1,6 +1,6 @@
-import hierarchy.TaggedWirePacketScan
-import hierarchy.TaggedWidePortPartition
-import linear_algebra.spectral_books.chord_graph.BoundedPatchReplacementWiring
+import Hierarchy.TaggedWirePacketScan
+import Hierarchy.TaggedWidePortPartition
+import LinearAlgebra.SpectralBooks.ChordGraph.BoundedPatchReplacementWiring
 import Mathlib.Data.List.Forall2
 
 namespace OAI

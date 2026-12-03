@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPermutationBudgetMask
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetMask
 
 /-! # The packed spectator suffix of a Beneš mask -/
 

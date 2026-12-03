@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.ConditionalPrimeParameters
+import NumberTheory.JointDickman.Arithmetic.ConditionalPrimeParameters
 
 namespace OAI
 

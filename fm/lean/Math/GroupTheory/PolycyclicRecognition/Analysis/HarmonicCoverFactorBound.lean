@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.HarmonicCoverEnergy
+import GroupTheory.PolycyclicRecognition.Analysis.HarmonicCoverEnergy
 
 namespace OAI
 

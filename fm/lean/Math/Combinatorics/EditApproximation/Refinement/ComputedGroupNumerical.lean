@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.GroupNumerical
-import combinatorics.edit_approximation.geometry.BandGroupSampling
+import Combinatorics.EditApproximation.Geometry.GroupNumerical
+import Combinatorics.EditApproximation.Geometry.BandGroupSampling
 
 namespace OAI
 

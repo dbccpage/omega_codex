@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.selection.GreedyPivots
+import NumberTheory.SiegelZeros.Selection.GreedyPivots
 
 namespace OAI
 

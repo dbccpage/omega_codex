@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarized.Projectivity
-import algebraic_geometry.divisor_class.chern.Iso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.Projectivity
+import AlgebraicGeometry.DivisorClass.Chern.Iso
 
 /-! # Chern Classes -/
 

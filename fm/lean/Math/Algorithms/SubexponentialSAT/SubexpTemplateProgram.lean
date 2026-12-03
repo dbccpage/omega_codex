@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpBlueprintFactorProgram
-import algorithms.subexponential_sat.SubexpPointBank
-import algorithms.subexponential_sat.subexp.FactorBlueprint
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpBlueprintFactorProgram
+import Algorithms.SubexponentialSAT.SubexpPointBank
+import Algorithms.SubexponentialSAT.Subexp.FactorBlueprint
 
 namespace OAI.Algorithms
 

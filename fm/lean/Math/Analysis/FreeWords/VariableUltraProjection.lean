@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.VariableUltraBundle
+import Analysis.FreeWords.VariableUltraBundle
 
 namespace OAI
 

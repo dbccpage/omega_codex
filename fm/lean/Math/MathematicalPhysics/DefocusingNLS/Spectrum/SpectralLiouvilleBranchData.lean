@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleBranchMargin
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleBranchMargin
 
 namespace OAI
 

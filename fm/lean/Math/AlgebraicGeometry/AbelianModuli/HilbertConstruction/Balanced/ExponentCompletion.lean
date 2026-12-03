@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.ExponentFiniteGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.ExponentFiniteGeneration
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 /-! # Exponent Completion -/

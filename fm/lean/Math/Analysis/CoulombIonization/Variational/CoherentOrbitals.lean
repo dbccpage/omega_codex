@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.CompactEigenbasis
-import analysis.coulomb_ionization.variational.SmoothCompactIntegral
+import Analysis.CoulombIonization.FormDomain.CompactEigenbasis
+import Analysis.CoulombIonization.Variational.SmoothCompactIntegral
 
 namespace OAI
 

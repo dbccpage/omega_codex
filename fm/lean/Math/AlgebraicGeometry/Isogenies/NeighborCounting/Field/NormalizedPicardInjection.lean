@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.AffineComparison
-import algebraic_geometry.isogenies.neighbor_counting.field.NormalizedPicardDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.AffineComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Field.NormalizedPicardDescent
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-! # Normalized Picard Injection -/

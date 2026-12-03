@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.zero_level.LevelFrame
-import number_theory.padic_hodge.integral_comparison.crystalline.OpenPresentation
+import NumberTheory.PadicHodge.IntegralComparison.ZeroLevel.LevelFrame
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.OpenPresentation
 
 /-! # Open Frame -/
 

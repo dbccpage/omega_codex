@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.DistinguishedPrimeGeometry
+import NumberTheory.CubicMoment.Decomposition.DistinguishedPrimeGeometry
 
 namespace OAI
 

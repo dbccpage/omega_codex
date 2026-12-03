@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatBridgePairingDerivative
-import geometry.rcd.sobolev.WeakLaplacianFluxIdentity
-import geometry.rcd.coordinates.KernelHeatBoundedRegularity
+import Geometry.RCD.Heat.HeatBridgePairingDerivative
+import Geometry.RCD.Sobolev.WeakLaplacianFluxIdentity
+import Geometry.RCD.Coordinates.KernelHeatBoundedRegularity
 
 namespace OAI
 

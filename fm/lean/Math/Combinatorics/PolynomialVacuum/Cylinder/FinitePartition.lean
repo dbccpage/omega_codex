@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.FlowPhase
+import Combinatorics.PolynomialVacuum.Cylinder.FlowPhase
 
 namespace OAI
 

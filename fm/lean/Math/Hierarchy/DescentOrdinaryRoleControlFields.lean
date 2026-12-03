@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryRoleControlPrice
+import Hierarchy.DescentOrdinaryRoleControlPrice
 
 namespace OAI
 /-! # The two actual `Measured` population fields after mounting the receiver ROM -/

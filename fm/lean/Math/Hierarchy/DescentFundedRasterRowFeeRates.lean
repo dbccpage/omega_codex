@@ -1,5 +1,5 @@
-import hierarchy.DescentPaidSweepWordVolume
-import hierarchy.DescentArgumentWidthArithmetic
+import Hierarchy.DescentPaidSweepWordVolume
+import Hierarchy.DescentArgumentWidthArithmetic
 
 namespace OAI
 /-! # A fixed polynomial for the funded raster coefficients -/

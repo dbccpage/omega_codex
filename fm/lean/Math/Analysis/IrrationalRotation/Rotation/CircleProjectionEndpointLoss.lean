@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.rotation.ParameterPositiveDiagonal
-import analysis.irrational_rotation.sampling.CircleDigitEndpointLoss
-import analysis.irrational_rotation.sampling.CircleDigitMarginalLaws
+import Analysis.IrrationalRotation.Rotation.ParameterPositiveDiagonal
+import Analysis.IrrationalRotation.Sampling.CircleDigitEndpointLoss
+import Analysis.IrrationalRotation.Sampling.CircleDigitMarginalLaws
 
 namespace OAI
 

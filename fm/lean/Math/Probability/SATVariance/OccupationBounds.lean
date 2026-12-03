@@ -1,4 +1,4 @@
-import probability.sat_variance.FiniteVariance
+import Probability.SATVariance.FiniteVariance
 
 namespace OAI
 

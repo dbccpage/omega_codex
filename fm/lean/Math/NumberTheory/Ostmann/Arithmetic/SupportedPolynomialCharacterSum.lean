@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PolynomialCharacterSum
-import number_theory.ostmann.characters.PolynomialCellSupports
+import NumberTheory.Ostmann.Characters.PolynomialCharacterSum
+import NumberTheory.Ostmann.Characters.PolynomialCellSupports
 
 namespace OAI
 

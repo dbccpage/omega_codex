@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchDegreeGraph
-import computability.vpvnp.PerronRelation
+import Computability.BorderVNP.BranchDegreeGraph
+import Computability.VPVNP.PerronRelation
 import Mathlib.Algebra.MvPolynomial.Funext
 import Mathlib.Tactic.FieldSimp
 

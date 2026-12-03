@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalReachedOrder
-import hierarchy.DescentTerminalCableSlots
-import hierarchy.DescentGroupNextDigit
+import Hierarchy.DescentTerminalReachedOrder
+import Hierarchy.DescentTerminalCableSlots
+import Hierarchy.DescentGroupNextDigit
 
 namespace OAI
 /-! # The receiver's ordered vertex ordinal is the physical calendar's masked prefix -/

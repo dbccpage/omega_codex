@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.fourier.Affine
+import Analysis.FourierLLogL.Fourier.Affine
 /-! # The finite spatial model -/
 
 open MeasureTheory Filter Set Function

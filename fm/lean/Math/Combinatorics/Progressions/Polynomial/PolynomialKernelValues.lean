@@ -2,8 +2,8 @@ import Mathlib.Algebra.Algebra.Tower
 import Mathlib.Combinatorics.Nullstellensatz
 import Mathlib.Basic.Real.Basic
 import Mathlib.LinearAlgebra.Basis.VectorSpace
-import combinatorics.progressions.estimates.PrincipalCoefficientMarginal
-import combinatorics.progressions.linear.RationalMatrixSeparation
+import Combinatorics.Progressions.Estimates.PrincipalCoefficientMarginal
+import Combinatorics.Progressions.Linear.RationalMatrixSeparation
 
 namespace OAI
 

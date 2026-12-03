@@ -1,5 +1,5 @@
-import geometry.einstein_four.MetricChartLipschitz
-import geometry.einstein_four.RiemannianVolumeFinite
+import Geometry.EinsteinFour.MetricChartLipschitz
+import Geometry.EinsteinFour.RiemannianVolumeFinite
 
 namespace OAI
 

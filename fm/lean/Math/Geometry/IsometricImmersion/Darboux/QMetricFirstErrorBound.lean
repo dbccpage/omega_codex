@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.comparison.QFirstJetComparison
+import Geometry.IsometricImmersion.Comparison.QFirstJetComparison
 
 namespace OAI
 

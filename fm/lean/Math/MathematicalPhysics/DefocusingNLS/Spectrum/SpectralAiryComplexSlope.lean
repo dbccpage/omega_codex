@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralAirySlopeLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarRatio
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralAirySlopeLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarRatio
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

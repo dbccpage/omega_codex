@@ -1,6 +1,6 @@
-import topology.eilenberg_ganea.SeedContraction
-import topology.eilenberg_ganea.LevelBasis
-import topology.eilenberg_ganea.CliqueCohomology
+import Topology.EilenbergGanea.SeedContraction
+import Topology.EilenbergGanea.LevelBasis
+import Topology.EilenbergGanea.CliqueCohomology
 
 namespace OAI
 

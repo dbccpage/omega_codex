@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialChartMap
-import algebraic_geometry.sheaf_cohomology.projective.HomogeneousPolynomialCoefficientFormula
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialChartMap
+import AlgebraicGeometry.SheafCohomology.Projective.HomogeneousPolynomialCoefficientFormula
 
 /-! # Polynomial Chart Homogeneous -/
 

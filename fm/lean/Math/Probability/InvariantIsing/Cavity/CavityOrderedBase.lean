@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityOrderedGroups
-import probability.invariant_ising.cavity.CavityBaseGroups
+import Probability.InvariantIsing.Cavity.CavityOrderedGroups
+import Probability.InvariantIsing.Cavity.CavityBaseGroups
 
 namespace OAI
 

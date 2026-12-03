@@ -1,4 +1,4 @@
-import probability.sle.loewner.SmoothReverseContraction
+import Probability.SLE.Loewner.SmoothReverseContraction
 
 namespace OAI
 

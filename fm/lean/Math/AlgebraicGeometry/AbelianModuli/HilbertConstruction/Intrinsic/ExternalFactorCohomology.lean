@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.AmbientCechTensor
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.CommonCoverCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.ExternalFactorAcyclicity
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.ModuleTensorHomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.ZariskiLinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.AmbientCechTensor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.CommonCoverCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.ExternalFactorAcyclicity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.ModuleTensorHomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.ZariskiLinearity
 
 /-! # External Factor Cohomology -/
 

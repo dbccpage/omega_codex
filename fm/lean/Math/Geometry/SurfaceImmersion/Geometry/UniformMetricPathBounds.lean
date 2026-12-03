@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.ShortMetricPath
-import geometry.surface_immersion.geometry.ScaledInitialMap
-import geometry.surface_immersion.atlas.AtlasNormalizationBounds
+import Geometry.SurfaceImmersion.Geometry.ShortMetricPath
+import Geometry.SurfaceImmersion.Geometry.ScaledInitialMap
+import Geometry.SurfaceImmersion.Atlas.AtlasNormalizationBounds
 
 namespace OAI
 

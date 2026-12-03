@@ -1,5 +1,5 @@
-import computability.perfect_completeness.algebra.UniformLinearImage
-import computability.perfect_completeness.decoding.ChildBlockProjection
+import Computability.PerfectCompleteness.Algebra.UniformLinearImage
+import Computability.PerfectCompleteness.Decoding.ChildBlockProjection
 
 namespace OAI
 

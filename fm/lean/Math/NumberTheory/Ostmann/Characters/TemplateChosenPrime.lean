@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAdaptedCoordinates
-import number_theory.ostmann.characters.TemplateAmplitudePriorDefs
+import NumberTheory.Ostmann.Characters.TemplateAdaptedCoordinates
+import NumberTheory.Ostmann.Characters.TemplateAmplitudePriorDefs
 
 namespace OAI
 

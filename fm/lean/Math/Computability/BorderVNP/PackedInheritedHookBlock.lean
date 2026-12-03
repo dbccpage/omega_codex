@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedHookLive
-import computability.border_vnp.ShortenStaticRowsOccupancy
+import Computability.BorderVNP.PackedInheritedHookLive
+import Computability.BorderVNP.ShortenStaticRowsOccupancy
 
 /-! # All and only the hook rows of the immutable terminal block
 

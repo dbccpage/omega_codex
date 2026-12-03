@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.Floor.Ring
-import geometry.nodal_sets.elliptic.CorrugationAssembly
+import Geometry.NodalSets.Elliptic.CorrugationAssembly
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.NormalEquiv
+import Analysis.InterpolatedFactors.NormalEquiv
 
 namespace OAI
 

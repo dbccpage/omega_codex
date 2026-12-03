@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.fourier.RectangularTorusAtlas
-import analysis.conductivity.geometry.TorusLipschitzTrace
-import analysis.conductivity.fourier.RectangularRayTrace
+import Analysis.Conductivity.Fourier.RectangularTorusAtlas
+import Analysis.Conductivity.Geometry.TorusLipschitzTrace
+import Analysis.Conductivity.Fourier.RectangularRayTrace
 
 namespace OAI
 

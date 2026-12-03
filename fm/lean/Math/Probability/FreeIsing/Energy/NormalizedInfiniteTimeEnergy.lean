@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.EntropyEnergy
-import probability.free_ising.energy.NormalizedResponseEnergy
-import probability.free_ising.energy.NormalizedResponseTime
+import Probability.FreeIsing.Brownian.EntropyEnergy
+import Probability.FreeIsing.Energy.NormalizedResponseEnergy
+import Probability.FreeIsing.Energy.NormalizedResponseTime
 
 namespace OAI
 

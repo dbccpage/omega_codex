@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.Homotopy
-import algebraic_topology.cohomology.singular.Functor
+import AlgebraicTopology.Cohomology.Singular.Homotopy
+import AlgebraicTopology.Cohomology.Singular.Functor
 
 /-! # Singular Coefficient Homeomorphism -/
 

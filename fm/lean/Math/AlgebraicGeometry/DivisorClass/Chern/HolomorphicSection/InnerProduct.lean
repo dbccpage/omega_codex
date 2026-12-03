@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_section.IntegralPair
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSection.IntegralPair
 import Mathlib.Analysis.InnerProductSpace.Defs
 
 /-! # Inner Product -/

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarPartition
-import mathematical_physics.continuum_coulomb.one_particle.PlanarModeH1
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarPartition
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarModeH1
 
 namespace OAI
 

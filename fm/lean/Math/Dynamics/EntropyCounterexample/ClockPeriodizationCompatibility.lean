@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.ClockQuotient
+import Dynamics.EntropyCounterexample.ClockQuotient
 
 namespace OAI
 

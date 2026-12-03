@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.LocalH2
-import analysis.pde.weak.elliptic.CutoffExistence
+import Analysis.PDE.Weak.Elliptic.LocalH2
+import Analysis.PDE.Weak.Elliptic.CutoffExistence
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

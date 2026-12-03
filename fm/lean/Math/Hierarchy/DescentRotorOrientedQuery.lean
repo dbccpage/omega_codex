@@ -1,6 +1,6 @@
-import hierarchy.DescentFullRotorQuery
-import hierarchy.DescentInstalledRotorHeader
-import hierarchy.DescentSignedRosterWindows
+import Hierarchy.DescentFullRotorQuery
+import Hierarchy.DescentInstalledRotorHeader
+import Hierarchy.DescentSignedRosterWindows
 
 namespace OAI
 /-! # Directed rotor arguments and their native signed receiver addresses -/

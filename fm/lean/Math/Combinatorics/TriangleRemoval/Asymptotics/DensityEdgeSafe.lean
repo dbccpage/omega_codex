@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.process.TriangleDegreeMean
-import combinatorics.triangle_removal.process.HistoryAlive
-import combinatorics.triangle_removal.asymptotics.LogStepSandwich
+import Combinatorics.TriangleRemoval.Process.TriangleDegreeMean
+import Combinatorics.TriangleRemoval.Process.HistoryAlive
+import Combinatorics.TriangleRemoval.Asymptotics.LogStepSandwich
 
 namespace OAI
 

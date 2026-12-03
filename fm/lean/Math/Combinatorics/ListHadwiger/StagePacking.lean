@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.RoleRouting
+import Combinatorics.ListHadwiger.RoleRouting
 
 namespace OAI
 

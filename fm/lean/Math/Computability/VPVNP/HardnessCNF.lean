@@ -1,4 +1,4 @@
-import computability.vpvnp.QueryProgram
+import Computability.VPVNP.QueryProgram
 import Mathlib.Data.Fintype.Card
 
 /-!

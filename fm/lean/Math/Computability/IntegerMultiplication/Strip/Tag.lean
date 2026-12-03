@@ -1,5 +1,5 @@
-import computability.integer_multiplication.strip.Bearing
-import computability.integer_multiplication.code.Filter
+import Computability.IntegerMultiplication.Strip.Bearing
+import Computability.IntegerMultiplication.Code.Filter
 
 namespace OAI
 namespace Computability

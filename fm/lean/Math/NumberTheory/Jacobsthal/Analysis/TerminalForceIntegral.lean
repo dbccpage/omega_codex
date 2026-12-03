@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.ScalarTailRecurrence
+import NumberTheory.Jacobsthal.Estimates.ScalarTailRecurrence
 
 namespace OAI
 

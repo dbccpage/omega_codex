@@ -1,8 +1,8 @@
-import hierarchy.DescentResetPublicParentRead
-import hierarchy.DescentResetCompactSourceTicket
-import hierarchy.DescentPrivateCandidateShelf
-import hierarchy.DescentResetOriginalPosted
-import hierarchy.DescentUniformSlotOperands
+import Hierarchy.DescentResetPublicParentRead
+import Hierarchy.DescentResetCompactSourceTicket
+import Hierarchy.DescentPrivateCandidateShelf
+import Hierarchy.DescentResetOriginalPosted
+import Hierarchy.DescentUniformSlotOperands
 
 namespace OAI
 /-! # Original chronology of the private wire at a rooted candidate -/

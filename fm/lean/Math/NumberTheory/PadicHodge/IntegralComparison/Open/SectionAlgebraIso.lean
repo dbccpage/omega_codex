@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.SectionBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.SectionBaseChange
 import Mathlib.AlgebraicGeometry.OpenImmersion
 
 /-! # Section Algebra Iso -/

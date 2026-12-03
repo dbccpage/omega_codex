@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.projective.LinearChartKernel
-import algebraic_geometry.divisors.line_bundles.cartier.EquationComparison
-import algebraic_geometry.divisors.line_bundles.cartier.IdealBundle
+import AlgebraicGeometry.Divisors.LineBundles.Projective.LinearChartKernel
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.EquationComparison
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealBundle
 
 /-! # Linear Divisor Ideal Iso -/
 

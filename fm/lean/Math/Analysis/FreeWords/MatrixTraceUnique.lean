@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.MatrixAverageBasic
+import Analysis.FreeWords.MatrixAverageBasic
 
 namespace OAI
 

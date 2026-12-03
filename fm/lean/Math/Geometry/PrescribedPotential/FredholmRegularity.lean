@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.CompletedResolvent
-import geometry.prescribed_potential.GlobalCompletion
+import Geometry.PrescribedPotential.CompletedResolvent
+import Geometry.PrescribedPotential.GlobalCompletion
 
 namespace OAI
 

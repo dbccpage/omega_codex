@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.BoundedSetTheory
+import Computability.DegreeRigidity.Syntax.BoundedSetTheory
 
 namespace OAI
 

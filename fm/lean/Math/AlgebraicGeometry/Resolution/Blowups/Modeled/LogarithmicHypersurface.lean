@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.boundary_model.AtPrime
-import algebraic_geometry.resolution.blowups.relative.LogarithmicTransverseEquation
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.AtPrime
+import AlgebraicGeometry.Resolution.Blowups.Relative.LogarithmicTransverseEquation
 
 /-! # Logarithmic Hypersurface -/
 

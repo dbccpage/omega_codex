@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMStageSelectStep
-import computability.near_square_root.InterchangeROMStageSelectFactor
-import computability.near_square_root.InterchangeROMRepairPhysicalSelectedRelease
+import Computability.NearSquareRoot.InterchangeROMStageSelectStep
+import Computability.NearSquareRoot.InterchangeROMStageSelectFactor
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelectedRelease
 
 /-! # The selected chart on a complete native repair bank -/
 

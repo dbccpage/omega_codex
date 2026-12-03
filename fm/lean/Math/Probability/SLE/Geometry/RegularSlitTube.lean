@@ -1,6 +1,6 @@
-import probability.sle.loewner.RealCharacteristicAvoidance
-import probability.sle.loewner.LoewnerTipVisit
-import probability.sle.geometry.ActualCompactAvoidance
+import Probability.SLE.Loewner.RealCharacteristicAvoidance
+import Probability.SLE.Loewner.LoewnerTipVisit
+import Probability.SLE.Geometry.ActualCompactAvoidance
 
 namespace OAI
 

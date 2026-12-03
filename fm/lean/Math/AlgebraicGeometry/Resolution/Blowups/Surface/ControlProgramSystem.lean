@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.uniform.ControlProgramSystem
+import AlgebraicGeometry.Resolution.Blowups.Uniform.ControlProgramSystem
 
 /-! # Control Program System -/
 

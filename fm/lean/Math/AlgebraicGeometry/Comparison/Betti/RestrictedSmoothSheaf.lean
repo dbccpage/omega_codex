@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.open.SmoothScalarExtension
-import algebraic_geometry.comparison.betti.open.Image
-import algebraic_geometry.comparison.betti.smooth.LocalPartition
+import AlgebraicGeometry.Comparison.Betti.Open.SmoothScalarExtension
+import AlgebraicGeometry.Comparison.Betti.Open.Image
+import AlgebraicGeometry.Comparison.Betti.Smooth.LocalPartition
 
 /-! # Restricted Smooth Sheaf -/
 

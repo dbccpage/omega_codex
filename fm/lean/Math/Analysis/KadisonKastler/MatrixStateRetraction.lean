@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixTraceRetraction
-import analysis.kadison_kastler.TomiyamaPositive
+import Analysis.KadisonKastler.MatrixTraceRetraction
+import Analysis.KadisonKastler.TomiyamaPositive
 
 namespace OAI
 

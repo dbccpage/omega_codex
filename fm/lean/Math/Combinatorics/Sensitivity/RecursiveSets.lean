@@ -1,4 +1,4 @@
-import combinatorics.sensitivity.RecursiveFlips
+import Combinatorics.Sensitivity.RecursiveFlips
 
 namespace OAI
 

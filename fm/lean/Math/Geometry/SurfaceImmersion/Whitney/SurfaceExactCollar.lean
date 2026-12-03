@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SupportedExactCollar
-import geometry.surface_immersion.atlas.CoordinateRegularReplacement
+import Geometry.SurfaceImmersion.Whitney.SupportedExactCollar
+import Geometry.SurfaceImmersion.Atlas.CoordinateRegularReplacement
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceCenteredSquareTail
-import analysis.lipschitz_hilbert.trees.SourceCenteredMaskedVariation
+import Analysis.LipschitzHilbert.Trees.SourceCenteredSquareTail
+import Analysis.LipschitzHilbert.Trees.SourceCenteredMaskedVariation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.fourier.StationaryInverseUnit3
+import MeasureTheory.FalconerCompletion.Fourier.StationaryInverseUnit3
 
 namespace OAI
 

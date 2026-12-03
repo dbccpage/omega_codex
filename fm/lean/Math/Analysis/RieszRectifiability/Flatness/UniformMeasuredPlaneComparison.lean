@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.MeasuredPlaneComparison
-import analysis.riesz_rectifiability.nets.ScaleAnchorConditioning
+import Analysis.RieszRectifiability.Flatness.MeasuredPlaneComparison
+import Analysis.RieszRectifiability.Nets.ScaleAnchorConditioning
 
 namespace OAI
 

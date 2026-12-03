@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.CoherentGluing
+import CategoryTheory.Thomason.CoherentGluing
 
 namespace OAI
 

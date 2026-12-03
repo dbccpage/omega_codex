@@ -1,5 +1,5 @@
-import computability.bin_packing.search.ExtensionVerifier
-import computability.bin_packing.search.SearchStageMachines
+import Computability.BinPacking.Search.ExtensionVerifier
+import Computability.BinPacking.Search.SearchStageMachines
 
 namespace OAI
 

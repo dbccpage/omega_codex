@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalFundedRows
-import hierarchy.DescentFundedStageReturn
-import hierarchy.DescentRecordedVenueDateImage
+import Hierarchy.DescentPhysicalFundedRows
+import Hierarchy.DescentFundedStageReturn
+import Hierarchy.DescentRecordedVenueDateImage
 
 namespace OAI
 /-! # The genuine pre-compaction paid array in the returned reset date -/

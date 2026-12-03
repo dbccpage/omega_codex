@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalJointPositiveProgram
-import computability.border_vnp.DiagonalNativeRootProduct
-import computability.border_vnp.DiagonalNativeTimedModes
-import computability.border_vnp.TransmissionPinsComplete
+import Computability.BorderVNP.DiagonalJointPositiveProgram
+import Computability.BorderVNP.DiagonalNativeRootProduct
+import Computability.BorderVNP.DiagonalNativeTimedModes
+import Computability.BorderVNP.TransmissionPinsComplete
 
 /-! # Positive teams at the actual post-broadcast signed packet state -/
 

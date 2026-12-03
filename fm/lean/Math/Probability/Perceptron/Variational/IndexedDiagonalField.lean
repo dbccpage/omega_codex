@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.pressure.VectorPartition
-import probability.perceptron.variational.FiniteGaussianRow
-import probability.perceptron.variational.TensorFeatures
+import Probability.Perceptron.Pressure.VectorPartition
+import Probability.Perceptron.Variational.FiniteGaussianRow
+import Probability.Perceptron.Variational.TensorFeatures
 
 namespace OAI
 

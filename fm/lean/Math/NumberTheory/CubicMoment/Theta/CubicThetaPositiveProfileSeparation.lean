@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveGramDiagonal
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveGramDiagonal
 
 namespace OAI
 

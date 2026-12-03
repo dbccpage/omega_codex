@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAOwnedPrepare
-import computability.border_vnp.CubeISAOwnedTraceScan
-import computability.border_vnp.RoutingISARegisterFrame
+import Computability.BorderVNP.CubeISAOwnedPrepare
+import Computability.BorderVNP.CubeISAOwnedTraceScan
+import Computability.BorderVNP.RoutingISARegisterFrame
 
 /-! # Routed cursors through the singleton address and validity test -/
 

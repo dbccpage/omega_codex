@@ -1,5 +1,5 @@
-import three_flat.routing.SpillLinks
-import three_flat.concentrator.Greedy
+import ThreeFlat.Routing.SpillLinks
+import ThreeFlat.Concentrator.Greedy
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

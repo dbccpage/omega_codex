@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.certificate.Integer
+import Analysis.MutuallyUnbiased.Certificate.Integer
 
 namespace OAI
 

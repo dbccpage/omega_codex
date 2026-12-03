@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.SmoothProjectiveParameters
-import algebraic_geometry.pel_moduli.integral_model.coefficient.GroupModels
+import AlgebraicGeometry.PELModuli.IntegralModel.SmoothProjectiveParameters
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.GroupModels
 
 /-! # Embedded Group Parameters -/
 

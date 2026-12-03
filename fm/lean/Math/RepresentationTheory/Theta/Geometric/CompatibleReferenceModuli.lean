@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.TransportedBall
-import representation_theory.theta.geometric.reference_fiber.ModuliPoint
+import RepresentationTheory.Theta.Geometric.Reference.TransportedBall
+import RepresentationTheory.Theta.Geometric.ReferenceFiber.ModuliPoint
 
 /-! # Compatible Reference Moduli -/
 

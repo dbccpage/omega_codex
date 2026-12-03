@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.FamilyBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.FamilyBaseChange
 
 /-! # Product Projection -/
 

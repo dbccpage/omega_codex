@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedOrbitalGram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedOrbitalGram
 import Mathlib.Analysis.Matrix.Order
 
 namespace OAI

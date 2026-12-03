@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarGreenRepresentation
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarTransferKernel
-import mathematical_physics.defocusing_nls.spectrum.SpectralShellIntegral
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarGreenRepresentation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarTransferKernel
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralShellIntegral
 
 namespace OAI
 

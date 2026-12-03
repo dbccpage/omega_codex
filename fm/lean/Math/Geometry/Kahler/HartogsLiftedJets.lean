@@ -1,4 +1,4 @@
-import geometry.kahler.HartogsJetLinearity
+import Geometry.Kahler.HartogsJetLinearity
 
 namespace OAI
 

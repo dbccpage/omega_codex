@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingNonlinearStepError
-import mathematical_physics.defocusing_nls.linear.ExpandingLocalDependence
-import mathematical_physics.defocusing_nls.linear.ExpandingPerturbationExistence
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingNonlinearStepError
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingLocalDependence
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPerturbationExistence
 
 namespace OAI
 

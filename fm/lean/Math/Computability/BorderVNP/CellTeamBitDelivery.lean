@@ -1,5 +1,5 @@
-import computability.border_vnp.CellTeamIncomingCharge
-import computability.border_vnp.PackedDirectoryKeys
+import Computability.BorderVNP.CellTeamIncomingCharge
+import Computability.BorderVNP.PackedDirectoryKeys
 
 /-! # Charging source bits to genuinely split physical delivery rows -/
 

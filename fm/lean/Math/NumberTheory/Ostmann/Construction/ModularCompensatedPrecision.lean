@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.CompensatedPivotPrecision
+import NumberTheory.Ostmann.Arithmetic.CompensatedPivotPrecision
 
 namespace OAI
 

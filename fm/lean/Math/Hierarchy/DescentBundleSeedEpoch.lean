@@ -1,7 +1,7 @@
-import hierarchy.DescentOriginalRetainedSeed
-import hierarchy.DescentBundleEpoch
-import hierarchy.DescentBundleSeed
-import hierarchy.DescentGrainCalendar
+import Hierarchy.DescentOriginalRetainedSeed
+import Hierarchy.DescentBundleEpoch
+import Hierarchy.DescentBundleSeed
+import Hierarchy.DescentGrainCalendar
 
 namespace OAI
 /-! # Complete bundled local coefficients starting at the actual census and equality hubs -/

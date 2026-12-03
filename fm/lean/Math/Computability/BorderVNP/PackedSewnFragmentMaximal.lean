@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedSewnFragmentPair
-import computability.border_vnp.PackedSewnFragmentCanonical
-import computability.border_vnp.PackedSewnFragmentScanImage
-import computability.border_vnp.PackedSewnFragmentSortCover
+import Computability.BorderVNP.PackedSewnFragmentPair
+import Computability.BorderVNP.PackedSewnFragmentCanonical
+import Computability.BorderVNP.PackedSewnFragmentScanImage
+import Computability.BorderVNP.PackedSewnFragmentSortCover
 
 /-! # Public sparse circuit for the maximal exterior sewing intervals
 

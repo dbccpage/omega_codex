@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.FullNativePersistence
-import computability.degree_rigidity.representation.NativeModelCompatibility
-import computability.degree_rigidity.set_models.ModelDegreeOrder
+import Computability.DegreeRigidity.Representation.FullNativePersistence
+import Computability.DegreeRigidity.Representation.NativeModelCompatibility
+import Computability.DegreeRigidity.SetModels.ModelDegreeOrder
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.SmallMayerVietoris
-import algebraic_geometry.cycle_class.geometric.SphereCover
-import algebraic_geometry.cycle_class.geometric.ContractibleModel
+import AlgebraicGeometry.CycleClass.Geometric.SmallMayerVietoris
+import AlgebraicGeometry.CycleClass.Geometric.SphereCover
+import AlgebraicGeometry.CycleClass.Geometric.ContractibleModel
 
 /-! # Small Sphere Homology -/
 

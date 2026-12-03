@@ -1,7 +1,7 @@
-import analysis.markov_type.SpreadingModel
-import analysis.markov_type.SubdivisionProfiles
-import analysis.markov_type.SubdivisionSpreading
-import analysis.markov_type.AntitoneSeminormLimit
+import Analysis.MarkovType.SpreadingModel
+import Analysis.MarkovType.SubdivisionProfiles
+import Analysis.MarkovType.SubdivisionSpreading
+import Analysis.MarkovType.AntitoneSeminormLimit
 
 namespace OAI
 

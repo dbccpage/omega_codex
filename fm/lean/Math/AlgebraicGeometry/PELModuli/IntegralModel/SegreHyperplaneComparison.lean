@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.SegreTensorFrames
-import representation_theory.theta.geometric.EqualFrameTransitionGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.SegreTensorFrames
+import RepresentationTheory.Theta.Geometric.EqualFrameTransitionGluing
 
 /-! # Segre Hyperplane Comparison -/
 

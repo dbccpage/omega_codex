@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.vertical.ProductRecoveryCompatibility
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.ProductRecoveryCompatibility
 
 /-! # Equivariant Vertical Product -/
 

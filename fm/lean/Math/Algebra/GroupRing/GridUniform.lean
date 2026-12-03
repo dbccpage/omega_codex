@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.StageEntropy
+import Algebra.GroupRing.StageEntropy
 
 namespace OAI
 

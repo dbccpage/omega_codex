@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.CurrentLayerBudget
-import combinatorics.progressions.estimates.FormalCurrentDerivativeAdvance
-import combinatorics.progressions.geometry.CoordinateDerivativeBounds
-import combinatorics.progressions.polynomial.ControlledCurrentLayerPolynomialStep
+import Combinatorics.Progressions.Dynamics.CurrentLayerBudget
+import Combinatorics.Progressions.Estimates.FormalCurrentDerivativeAdvance
+import Combinatorics.Progressions.Geometry.CoordinateDerivativeBounds
+import Combinatorics.Progressions.Polynomial.ControlledCurrentLayerPolynomialStep
 
 namespace OAI
 

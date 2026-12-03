@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.ActualWedgeCost
-import analysis.circle_domains.sobolev.OriginalDomainMetric
+import Analysis.CircleDomains.Modulus.ActualWedgeCost
+import Analysis.CircleDomains.Sobolev.OriginalDomainMetric
 import Mathlib.Topology.Compactness.SigmaCompact
 
 namespace OAI

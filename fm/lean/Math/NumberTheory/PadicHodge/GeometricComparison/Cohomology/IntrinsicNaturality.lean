@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cohomology.FractionNaturality
-import number_theory.padic_hodge.geometric_comparison.cohomology.SmallNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.FractionNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.SmallNaturality
 
 /-! # Intrinsic Naturality -/
 

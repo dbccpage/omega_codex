@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.graph.ComponentAmbient
-import algebraic_geometry.divisors.line_bundles.graph.ProjectionComponentPoint
-import algebraic_geometry.divisors.line_bundles.graph.ProductClass
-import algebraic_geometry.divisors.line_bundles.integral.FiberOpen
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ComponentAmbient
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ProjectionComponentPoint
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ProductClass
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberOpen
 
 /-! # Component Projection Lift -/
 

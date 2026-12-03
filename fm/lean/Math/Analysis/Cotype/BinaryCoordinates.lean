@@ -1,5 +1,5 @@
-import analysis.cotype.WalshSymmetry
-import analysis.cotype.FrameOrbit
+import Analysis.Cotype.WalshSymmetry
+import Analysis.Cotype.FrameOrbit
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Tactic.FinCases
 

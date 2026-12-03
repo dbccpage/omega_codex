@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceUniformPackets
-import three_flat.diagonal.TracePacketArray
+import ThreeFlat.Diagonal.TraceUniformPackets
+import ThreeFlat.Diagonal.TracePacketArray
 
 namespace OAI
 /-! # One trivalent network for every setting of the open program and input bits -/

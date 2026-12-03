@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RelativePatchPositivePowerInduction
+import Combinatorics.Progressions.Estimates.RelativePatchPositivePowerInduction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.OscillatorForms
+import MathematicalPhysics.BFSS.OscillatorForms
 
 namespace OAI
 

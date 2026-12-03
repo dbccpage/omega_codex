@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.EuclideanFarNormalizedRestrictedSum
-import measure_theory.falconer_completion.graphs.AmbientDescendants
+import MeasureTheory.FalconerCompletion.Estimates.EuclideanFarNormalizedRestrictedSum
+import MeasureTheory.FalconerCompletion.Graphs.AmbientDescendants
 
 namespace OAI
 

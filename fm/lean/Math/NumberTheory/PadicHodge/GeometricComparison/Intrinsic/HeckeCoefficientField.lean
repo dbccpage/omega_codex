@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.rational.HeckeAction
-import number_theory.padic_hodge.geometric_comparison.rational.ComplexBetti
-import number_theory.padic_hodge.geometric_comparison.ConjugateCharacterField
+import NumberTheory.PadicHodge.GeometricComparison.Rational.HeckeAction
+import NumberTheory.PadicHodge.GeometricComparison.Rational.ComplexBetti
+import NumberTheory.PadicHodge.GeometricComparison.ConjugateCharacterField
 
 /-! # Hecke Coefficient Field -/
 

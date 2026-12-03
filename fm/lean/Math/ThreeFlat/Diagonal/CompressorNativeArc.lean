@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorNativePlacement
+import ThreeFlat.Diagonal.CompressorNativePlacement
 
 namespace OAI
 /-! # Local old-arc descriptors for a shrinking step

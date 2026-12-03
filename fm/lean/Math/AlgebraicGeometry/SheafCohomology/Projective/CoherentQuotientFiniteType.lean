@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
-import algebraic_geometry.sheaf_cohomology.projective.AffineSectionExact
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
+import AlgebraicGeometry.SheafCohomology.Projective.AffineSectionExact
 
 /-! # Coherent Quotient Finite Type -/
 

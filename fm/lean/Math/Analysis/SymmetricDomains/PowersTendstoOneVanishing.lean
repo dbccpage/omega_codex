@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.VariableEulerAutomorphismFamily
+import Analysis.SymmetricDomains.VariableEulerAutomorphismFamily
 
 namespace OAI
 

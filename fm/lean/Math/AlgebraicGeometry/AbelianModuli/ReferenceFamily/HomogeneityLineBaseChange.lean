@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.HomogeneityUniversalTest
-import algebraic_geometry.abelian_moduli.reference_family.HomogeneousBaseTwists
-import algebraic_geometry.pel_moduli.integral_model.NormalizedPicardInjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomogeneityUniversalTest
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomogeneousBaseTwists
+import AlgebraicGeometry.PELModuli.IntegralModel.NormalizedPicardInjection
 
 /-! # Homogeneity Line Base Change -/
 

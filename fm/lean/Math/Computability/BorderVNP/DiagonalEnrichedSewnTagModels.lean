@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedHistorySewnTagModels
-import computability.border_vnp.DiagonalExternalSewEnrichedSum
-import computability.border_vnp.DiagonalEnrichedHistoryTags
-import computability.border_vnp.FiniteCandidateSewnRows
+import Computability.BorderVNP.PackedHistorySewnTagModels
+import Computability.BorderVNP.DiagonalExternalSewEnrichedSum
+import Computability.BorderVNP.DiagonalEnrichedHistoryTags
+import Computability.BorderVNP.FiniteCandidateSewnRows
 
 /-! # The actual signed private programs at the exterior-sewn grid
 

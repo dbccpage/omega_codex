@@ -1,4 +1,4 @@
-import analysis.mahler.SphereCoordinateIntegral
+import Analysis.Mahler.SphereCoordinateIntegral
 
 namespace OAI
 

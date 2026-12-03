@@ -1,9 +1,9 @@
 import Mathlib
-import probability.sle_localization.AngularClock
-import probability.sle.ClippedCoordinates
-import probability.sle.IntegralLimits
-import probability.sle.ItoIsometry
-import probability.sle.StochasticIntegrals
+import Probability.SLELocalization.AngularClock
+import Probability.SLE.ClippedCoordinates
+import Probability.SLE.IntegralLimits
+import Probability.SLE.ItoIsometry
+import Probability.SLE.StochasticIntegrals
 
 namespace OAI
 

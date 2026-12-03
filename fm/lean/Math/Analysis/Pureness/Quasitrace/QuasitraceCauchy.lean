@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitraceMetricContinuity
+import Analysis.Pureness.Quasitrace.QuasitraceMetricContinuity
 import Mathlib.Topology.MetricSpace.Cauchy
 
 namespace OAI

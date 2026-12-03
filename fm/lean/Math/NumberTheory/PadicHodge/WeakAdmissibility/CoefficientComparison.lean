@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.CoefficientFiniteness
-import number_theory.padic_hodge.weak_admissibility.DeRhamField
+import NumberTheory.PadicHodge.WeakAdmissibility.CoefficientFiniteness
+import NumberTheory.PadicHodge.WeakAdmissibility.DeRhamField
 
 /-! # Coefficient Comparison -/
 

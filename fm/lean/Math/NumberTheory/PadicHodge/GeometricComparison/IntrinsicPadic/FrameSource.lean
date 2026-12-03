@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameDiagram
-import number_theory.padic_hodge.geometric_comparison.crystalline.FrameDiagramPullback
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralInjective
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameDiagram
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FrameDiagramPullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralInjective
 
 /-! # Frame Source -/
 

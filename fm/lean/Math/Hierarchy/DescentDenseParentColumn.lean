@@ -1,4 +1,4 @@
-import hierarchy.DescentSparseHubBits
+import Hierarchy.DescentSparseHubBits
 
 namespace OAI
 /-! # Native compaction of a natural-valued public column along occupied rows -/

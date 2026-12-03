@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityRationalAllSizes
-import probability.invariant_ising.cavity.CavityCanonicalMass
-import probability.invariant_ising.cavity.CavityMultiplicityTransport
+import Probability.InvariantIsing.Cavity.CavityRationalAllSizes
+import Probability.InvariantIsing.Cavity.CavityCanonicalMass
+import Probability.InvariantIsing.Cavity.CavityMultiplicityTransport
 
 namespace OAI
 

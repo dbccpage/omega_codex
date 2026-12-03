@@ -1,7 +1,7 @@
-import probability.benjamini_schramm.HalfspaceFiniteShiftProfile
-import probability.benjamini_schramm.UpwardFractionalSlabProfile
-import probability.benjamini_schramm.FractionalBandEstimate
-import probability.benjamini_schramm.BoundedLayerShift
+import Probability.BenjaminiSchramm.HalfspaceFiniteShiftProfile
+import Probability.BenjaminiSchramm.UpwardFractionalSlabProfile
+import Probability.BenjaminiSchramm.FractionalBandEstimate
+import Probability.BenjaminiSchramm.BoundedLayerShift
 
 namespace OAI
 

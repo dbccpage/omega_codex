@@ -1,4 +1,4 @@
-import combinatorics.crossing.SegmentSymmetries
+import Combinatorics.Crossing.SegmentSymmetries
 
 namespace OAI
 

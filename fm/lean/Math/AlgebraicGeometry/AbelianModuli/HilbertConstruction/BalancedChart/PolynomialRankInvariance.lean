@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.FrameRankInvariance
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced_chart.OrbitPointEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.FrameRankInvariance
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BalancedChart.OrbitPointEquivalence
 
 /-! # Polynomial Rank Invariance -/
 

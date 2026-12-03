@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFourierPairing
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFourierPairing
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

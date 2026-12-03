@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.ClausePolynomial
-import combinatorics.independent_sets.encoding.BitsValue
+import Combinatorics.IndependentSets.PCP.ClausePolynomial
+import Combinatorics.IndependentSets.Encoding.BitsValue
 
 namespace OAI
 

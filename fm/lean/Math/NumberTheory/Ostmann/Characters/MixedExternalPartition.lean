@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.MixedExternalAverage
-import number_theory.ostmann.arithmetic.MovingSampleDiagonalExpansion
+import NumberTheory.Ostmann.Characters.MixedExternalAverage
+import NumberTheory.Ostmann.Arithmetic.MovingSampleDiagonalExpansion
 
 namespace OAI
 

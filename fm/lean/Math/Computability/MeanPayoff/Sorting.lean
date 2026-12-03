@@ -1,4 +1,4 @@
-import computability.mean_payoff.OperatorDevices
+import Computability.MeanPayoff.OperatorDevices
 
 namespace OAI
 

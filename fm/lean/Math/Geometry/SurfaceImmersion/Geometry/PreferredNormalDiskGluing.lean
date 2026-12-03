@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.NormalBoundaryCollar
+import Geometry.SurfaceImmersion.Whitney.NormalBoundaryCollar
 
 namespace OAI
 

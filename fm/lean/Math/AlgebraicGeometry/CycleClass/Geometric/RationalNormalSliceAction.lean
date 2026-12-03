@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.geometric.NormalSliceLocalAction
-import algebraic_geometry.cycle_class.geometric.NormalProductPurity
-import algebraic_geometry.cycle_class.geometric.RelativeUniversalCoefficientNaturality
-import algebraic_geometry.cycle_class.geometric.NormalNeighborhoodRestriction
-import algebraic_geometry.cycle_class.geometric.NormalDerivative
+import AlgebraicGeometry.CycleClass.Geometric.NormalSliceLocalAction
+import AlgebraicGeometry.CycleClass.Geometric.NormalProductPurity
+import AlgebraicGeometry.CycleClass.Geometric.RelativeUniversalCoefficientNaturality
+import AlgebraicGeometry.CycleClass.Geometric.NormalNeighborhoodRestriction
+import AlgebraicGeometry.CycleClass.Geometric.NormalDerivative
 
 /-! # Rational Normal Slice Action -/
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.RestrictedNoStopParameters
-import number_theory.cubic_moment.estimates.RoughProductTwoStage
-import number_theory.cubic_moment.decomposition.DistinguishedScaleRows
+import NumberTheory.CubicMoment.Estimates.RestrictedNoStopParameters
+import NumberTheory.CubicMoment.Estimates.RoughProductTwoStage
+import NumberTheory.CubicMoment.Decomposition.DistinguishedScaleRows
 
 namespace OAI
 

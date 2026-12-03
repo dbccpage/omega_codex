@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.CommonTrueRecord
+import Probability.Ballisticity.Estimates.CommonTrueRecord
 
 namespace OAI
 

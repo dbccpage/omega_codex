@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.SiegelRestriction
+import RepresentationTheory.Theta.Adelic.SiegelRestriction
 
 /-! # Local Position Inclusion -/
 

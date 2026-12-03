@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.StoredPreparationCells
-import combinatorics.low_space_subset_sum.storage.PreparedContextCells
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredPreparationCells
+import Combinatorics.LowSpaceSubsetSum.Storage.PreparedContextCells
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.ScalarErrorBudget
+import NumberTheory.Jacobsthal.Estimates.ScalarErrorBudget
 
 namespace OAI
 

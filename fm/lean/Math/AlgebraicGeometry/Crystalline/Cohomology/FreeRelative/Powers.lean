@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.pd.CharacteristicZeroPresentation
-import algebraic_geometry.crystalline.cohomology.RelativeDivided
+import AlgebraicGeometry.Crystalline.Cohomology.PD.CharacteristicZeroPresentation
+import AlgebraicGeometry.Crystalline.Cohomology.RelativeDivided
 
 /-! # Powers -/
 

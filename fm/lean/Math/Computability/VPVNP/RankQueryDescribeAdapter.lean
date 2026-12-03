@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryGramAlias
-import computability.vpvnp.RankQueryDescribeWords
+import Computability.VPVNP.RankQueryGramAlias
+import Computability.VPVNP.RankQueryDescribeWords
 
 /-! # Executable Schur description on a Macaulay relation matrix
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.FinitePresentationSequentialLimit
+import GroupTheory.PolycyclicRecognition.Finiteness.FinitePresentationSequentialLimit
 
 namespace OAI
 

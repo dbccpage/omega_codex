@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.InnerBarTranslation
+import GroupTheory.PolycyclicRecognition.Algebra.InnerBarTranslation
 
 namespace OAI
 

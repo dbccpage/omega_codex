@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ConormalSheafClass
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.ClassAddition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ConormalSheafClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.ClassAddition
 
 /-! # Conormal Class Addition -/
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.comparison.betti.OrderedEmptySupportValues
-import algebraic_geometry.comparison.betti.PositiveAnalyticMonomial
-import algebraic_geometry.comparison.betti.projective.ZeroCoefficientValues
-import algebraic_geometry.comparison.betti.projective.LaurentModelMonomial
-import algebraic_geometry.comparison.betti.laurent.WeightInclusionFactors
+import AlgebraicGeometry.Comparison.Betti.OrderedEmptySupportValues
+import AlgebraicGeometry.Comparison.Betti.PositiveAnalyticMonomial
+import AlgebraicGeometry.Comparison.Betti.Projective.ZeroCoefficientValues
+import AlgebraicGeometry.Comparison.Betti.Projective.LaurentModelMonomial
+import AlgebraicGeometry.Comparison.Betti.Laurent.WeightInclusionFactors
 
 /-! # Positive Weight Coefficient -/
 

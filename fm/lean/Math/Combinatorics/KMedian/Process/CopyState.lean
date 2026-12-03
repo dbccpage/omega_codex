@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.process.PhysicalPotential
+import Combinatorics.KMedian.Process.PhysicalPotential
 
 namespace OAI
 

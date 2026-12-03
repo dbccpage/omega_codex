@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.pressure.GaussianPressureDerivative
+import Probability.Perceptron.Pressure.GaussianPressureDerivative
 
 namespace OAI
 

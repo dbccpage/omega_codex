@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanSuffixGeneratorSequence
-import group_theory.polycyclic_recognition.analysis.RescaledBasisScaleChange
-import group_theory.polycyclic_recognition.algebra.WordExponentBounds
-import group_theory.polycyclic_recognition.analysis.BoxCoordinateChanges
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSuffixGeneratorSequence
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledBasisScaleChange
+import GroupTheory.PolycyclicRecognition.Algebra.WordExponentBounds
+import GroupTheory.PolycyclicRecognition.Analysis.BoxCoordinateChanges
 
 namespace OAI
 

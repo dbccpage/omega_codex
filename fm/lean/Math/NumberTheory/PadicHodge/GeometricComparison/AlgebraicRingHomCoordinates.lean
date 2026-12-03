@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.AlgebraicRingHomExt
+import NumberTheory.PadicHodge.GeometricComparison.AlgebraicRingHomExt
 
 /-! # Algebraic Ring Hom Coordinates -/
 

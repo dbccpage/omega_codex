@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.BernsteinEnergyInterior
-import geometry.prescribed_potential.CompactSmoothCutoff
+import Geometry.PrescribedPotential.BernsteinEnergyInterior
+import Geometry.PrescribedPotential.CompactSmoothCutoff
 
 namespace OAI
 

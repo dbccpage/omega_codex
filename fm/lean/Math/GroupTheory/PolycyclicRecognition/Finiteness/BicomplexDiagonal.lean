@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.ProjectiveCoefficientHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.ProjectiveCoefficientHomology
 import Mathlib.Data.Finset.NatAntidiagonal
 import Mathlib.LinearAlgebra.Pi
 

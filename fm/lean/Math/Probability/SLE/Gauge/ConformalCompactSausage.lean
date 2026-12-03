@@ -1,4 +1,4 @@
-import probability.sle.gauge.ConformalSausageTransfer
+import Probability.SLE.Gauge.ConformalSausageTransfer
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 
 namespace OAI

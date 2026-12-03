@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenEnrichedPacketGeometry
-import computability.border_vnp.DiagonalCalendarPacketNumerals
+import Computability.BorderVNP.PackedFrozenEnrichedPacketGeometry
+import Computability.BorderVNP.DiagonalCalendarPacketNumerals
 
 /-! # The exact issued report geometry on the selected native calendar -/
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.CollapseDenseWithoutChoice
-import computability.degree_rigidity.set_models.InternalCollapseCounting
+import Computability.DegreeRigidity.SetModels.CollapseDenseWithoutChoice
+import Computability.DegreeRigidity.SetModels.InternalCollapseCounting
 
 namespace OAI
 

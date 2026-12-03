@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameRingSquare
-import number_theory.padic_hodge.geometric_comparison.bounded.FrameSquare
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameRingSquare
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.FrameSquare
 
 /-! # Frame Naturality -/
 

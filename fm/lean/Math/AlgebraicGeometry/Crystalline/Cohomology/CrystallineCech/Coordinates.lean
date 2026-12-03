@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.large_zariski.CechFunctorCoordinates
-import algebraic_geometry.crystalline.cohomology.GlobalCech
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.CechFunctorCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.GlobalCech
 
 /-! # Coordinates -/
 

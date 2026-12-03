@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ChosenOrdinaryKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ChosenOrdinaryKernels
 
 /-! # Compact Kernels -/
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationLeafGuard
-import computability.vpvnp.RAMTapeVirtualSiteGraph
-import computability.vpvnp.RAMTapeSiteValidated
+import Computability.VPVNP.PairSimulationLeafGuard
+import Computability.VPVNP.RAMTapeVirtualSiteGraph
+import Computability.VPVNP.RAMTapeSiteValidated
 
 /-! # The call and sorting passes of the full-word virtual leaf validator -/
 

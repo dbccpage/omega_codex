@@ -1,4 +1,4 @@
-import probability.free_ising.brownian.ContinuousAssociativity
+import Probability.FreeIsing.Brownian.ContinuousAssociativity
 
 namespace OAI
 

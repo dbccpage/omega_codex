@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.HubbardExcitation
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HubbardExcitation
 
 namespace OAI
 

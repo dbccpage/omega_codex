@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.C2HolderIsometry
+import Analysis.Normed.Function.Holder.C2HolderIsometry
 
 open Set
 open scoped BoundedContinuousFunction

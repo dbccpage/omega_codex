@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNativeBootPinStart
-import computability.border_vnp.DiagonalNativeProfilePrefix
-import computability.border_vnp.DiagonalPositiveExteriorRoutes
-import computability.border_vnp.DiagonalPositiveHeaderClaims
+import Computability.BorderVNP.DiagonalNativeBootPinStart
+import Computability.BorderVNP.DiagonalNativeProfilePrefix
+import Computability.BorderVNP.DiagonalPositiveExteriorRoutes
+import Computability.BorderVNP.DiagonalPositiveHeaderClaims
 
 /-! # Geometry returns forced by a jointly prepared exterior -/
 

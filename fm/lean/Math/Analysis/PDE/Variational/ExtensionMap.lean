@@ -1,4 +1,4 @@
-import analysis.pde.variational.ZeroExtension
+import Analysis.PDE.Variational.ZeroExtension
 
 open Set Filter _root_.MeasureTheory
 noncomputable section

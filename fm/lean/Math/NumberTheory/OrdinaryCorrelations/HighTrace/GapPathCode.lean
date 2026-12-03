@@ -1,10 +1,10 @@
-import number_theory.ordinary_correlations.high_trace.HarmonicCongruenceBound
-import number_theory.ordinary_correlations.high_trace.FirstSlot
-import number_theory.ordinary_correlations.high_trace.ExtFields
-import number_theory.ordinary_correlations.high_trace.RowFactors
-import number_theory.ordinary_correlations.high_trace.EdgeInjective
-import number_theory.ordinary_correlations.high_trace.LinePrimeCode
-import number_theory.ordinary_correlations.high_trace.Spec
+import NumberTheory.OrdinaryCorrelations.HighTrace.HarmonicCongruenceBound
+import NumberTheory.OrdinaryCorrelations.HighTrace.FirstSlot
+import NumberTheory.OrdinaryCorrelations.HighTrace.ExtFields
+import NumberTheory.OrdinaryCorrelations.HighTrace.RowFactors
+import NumberTheory.OrdinaryCorrelations.HighTrace.EdgeInjective
+import NumberTheory.OrdinaryCorrelations.HighTrace.LinePrimeCode
+import NumberTheory.OrdinaryCorrelations.HighTrace.Spec
 
 namespace OAI
 

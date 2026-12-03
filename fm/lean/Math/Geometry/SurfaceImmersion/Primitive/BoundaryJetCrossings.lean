@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.BoundaryJetPositivity
+import Geometry.SurfaceImmersion.Geometry.BoundaryJetPositivity
 
 namespace OAI
 

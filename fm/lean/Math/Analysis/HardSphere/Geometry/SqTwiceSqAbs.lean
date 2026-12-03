@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.InjectiveNear
+import Analysis.HardSphere.Geometry.InjectiveNear
 
 namespace OAI
 

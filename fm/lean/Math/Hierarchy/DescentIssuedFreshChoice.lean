@@ -1,4 +1,4 @@
-import hierarchy.DescentIssuedRoleChoice
+import Hierarchy.DescentIssuedRoleChoice
 
 namespace OAI
 /-! # Positive public and private requests in the attained operand lookup -/

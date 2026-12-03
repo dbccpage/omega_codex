@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledHistoryError
-import number_theory.ostmann.construction.FinalExponentialContradiction
+import NumberTheory.Ostmann.Construction.ScheduledHistoryError
+import NumberTheory.Ostmann.Construction.FinalExponentialContradiction
 
 namespace OAI
 

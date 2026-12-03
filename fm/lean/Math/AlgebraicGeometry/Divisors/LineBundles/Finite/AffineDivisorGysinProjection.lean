@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.DivisorGysinThom
-import algebraic_geometry.divisors.line_bundles.finite_support.AffineGraphClass
-import algebraic_geometry.cycle_class.thom.ProjectedDegree
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.DivisorGysinThom
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.AffineGraphClass
+import AlgebraicGeometry.CycleClass.Thom.ProjectedDegree
 
 /-! # Affine Divisor Gysin Projection -/
 

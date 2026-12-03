@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.closed.FactorizationCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.FactorizationCriterion
 
 /-! # Equality By Parameter Tests -/
 

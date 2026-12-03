@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteTarget
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeSemanticsCode
-import algorithms.subexponential_sat.sqrt_log.IdempotentProgramFinal
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteTarget
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeSemanticsCode
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentProgramFinal
 
 namespace OAI.Algorithms
 

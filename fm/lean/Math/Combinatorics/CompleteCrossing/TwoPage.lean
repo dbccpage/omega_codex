@@ -1,4 +1,4 @@
-import combinatorics.complete_crossing.CirclePlacement
+import Combinatorics.CompleteCrossing.CirclePlacement
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic
 

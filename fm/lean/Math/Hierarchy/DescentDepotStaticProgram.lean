@@ -1,7 +1,7 @@
-import hierarchy.DescentDepotZipInstall
-import hierarchy.DescentDonorFreshTables
-import hierarchy.DescentPrivateFreshDepot
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentDepotZipInstall
+import Hierarchy.DescentDonorFreshTables
+import Hierarchy.DescentPrivateFreshDepot
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # A finite public opcode block mounts the fresh and binary donor books, with full frames -/

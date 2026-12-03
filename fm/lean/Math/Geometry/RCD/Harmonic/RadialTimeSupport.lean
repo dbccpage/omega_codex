@@ -1,4 +1,4 @@
-import geometry.rcd.transport.AsymmetricMidpoint
+import Geometry.RCD.Transport.AsymmetricMidpoint
 
 namespace OAI
 

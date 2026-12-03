@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateParityActionsAnchors
-import number_theory.ostmann.characters.TemplateParityActionsPrior
+import NumberTheory.Ostmann.Characters.TemplateParityActionsAnchors
+import NumberTheory.Ostmann.Characters.TemplateParityActionsPrior
 
 namespace OAI
 

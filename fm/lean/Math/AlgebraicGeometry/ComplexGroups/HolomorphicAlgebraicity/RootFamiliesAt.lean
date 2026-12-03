@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ClosedDiskFactorization
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.HolomorphicRegularity
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ClosedDiskFactorization
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.HolomorphicRegularity
 
 /-! # Root Families At -/
 

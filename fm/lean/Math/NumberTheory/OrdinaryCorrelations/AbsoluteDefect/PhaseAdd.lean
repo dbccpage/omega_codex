@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.SmoothedPrimeEnergy
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SmoothedPrimeEnergy
 
 namespace OAI
 

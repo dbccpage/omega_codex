@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalPopulationDigits
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentPackedZip
-import hierarchy.DescentColonySplitRAM
+import Hierarchy.DescentTerminalPopulationDigits
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentPackedZip
+import Hierarchy.DescentColonySplitRAM
 
 namespace OAI
 /-! # Terminal population from the paid pages and the already counted cohort headers -/

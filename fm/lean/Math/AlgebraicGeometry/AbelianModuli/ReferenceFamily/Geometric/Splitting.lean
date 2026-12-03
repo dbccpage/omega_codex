@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.GroupSplittingAt
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GroupSplittingAt
 import Mathlib.AlgebraicGeometry.Sites.EtalePoint
 
 /-! # Splitting -/

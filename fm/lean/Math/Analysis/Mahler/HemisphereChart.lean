@@ -1,4 +1,4 @@
-import analysis.mahler.CoordinateEuclidean
+import Analysis.Mahler.CoordinateEuclidean
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 import Mathlib.MeasureTheory.Function.Jacobian

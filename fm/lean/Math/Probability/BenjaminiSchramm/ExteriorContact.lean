@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.ExteriorExposure
+import Probability.BenjaminiSchramm.ExteriorExposure
 
 namespace OAI
 

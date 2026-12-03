@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceSelectedTopEstimate
-import analysis.lipschitz_hilbert.trees.SourceDeletionForest
+import Analysis.LipschitzHilbert.Trees.SourceSelectedTopEstimate
+import Analysis.LipschitzHilbert.Trees.SourceDeletionForest
 
 namespace OAI
 

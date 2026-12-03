@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.conductivity.scalarization.DenseClosureApprox
-import analysis.conductivity.sobolev.VoltageJetCompletion
-import analysis.conductivity.variational.AffineWeakConstraints
-import analysis.conductivity.flux.VoltageFluxConstraints
+import Analysis.Conductivity.Scalarization.DenseClosureApprox
+import Analysis.Conductivity.Sobolev.VoltageJetCompletion
+import Analysis.Conductivity.Variational.AffineWeakConstraints
+import Analysis.Conductivity.Flux.VoltageFluxConstraints
 
 namespace OAI
 

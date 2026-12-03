@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FiniteImageProducts
-import combinatorics.progressions.linear.IntegralCoefficientBasis
+import Combinatorics.Progressions.Estimates.FiniteImageProducts
+import Combinatorics.Progressions.Linear.IntegralCoefficientBasis
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.evolution.EvolutionPatch
-import probability.sk_value.evolution.TestEvolution
+import Probability.SKValue.Evolution.EvolutionPatch
+import Probability.SKValue.Evolution.TestEvolution
 
 namespace OAI
 

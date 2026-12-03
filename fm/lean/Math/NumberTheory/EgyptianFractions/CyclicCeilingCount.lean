@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.CyclicDiscrepancyAutomatic
-import number_theory.egyptian_fractions.LeastResidueBridge
+import NumberTheory.EgyptianFractions.CyclicDiscrepancyAutomatic
+import NumberTheory.EgyptianFractions.LeastResidueBridge
 
 namespace OAI
 noncomputable section

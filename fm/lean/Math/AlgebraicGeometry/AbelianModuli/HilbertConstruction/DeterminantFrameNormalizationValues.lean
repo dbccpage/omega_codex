@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DeterminantFrameLinearMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DeterminantFrameLinearMap
 
 /-! # Determinant Frame Normalization Values -/
 

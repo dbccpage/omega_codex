@@ -1,4 +1,4 @@
-import computability.fourier_circuit.BoundaryActiveCircuit
+import Computability.FourierCircuit.BoundaryActiveCircuit
 
 namespace OAI
 

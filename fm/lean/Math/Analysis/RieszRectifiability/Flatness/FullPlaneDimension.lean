@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.FullPlaneLowerDimension
-import analysis.riesz_rectifiability.kernel.NonconcentrationPoint
+import Analysis.RieszRectifiability.Flatness.FullPlaneLowerDimension
+import Analysis.RieszRectifiability.Kernel.NonconcentrationPoint
 
 namespace OAI
 

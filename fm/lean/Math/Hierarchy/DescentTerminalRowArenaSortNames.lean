@@ -1,6 +1,6 @@
-import hierarchy.DescentStaticWordColumn
-import hierarchy.DescentTerminalPacketSlotRAM
-import hierarchy.DescentTerminalSiteOffsets
+import Hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentTerminalPacketSlotRAM
+import Hierarchy.DescentTerminalSiteOffsets
 
 namespace OAI
 /-! # Exact native hardware counts for site offsets and packet ordinals -/

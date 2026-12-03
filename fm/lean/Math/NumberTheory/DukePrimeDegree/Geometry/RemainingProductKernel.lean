@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.FiniteRealProductKernel
-import number_theory.duke_prime_degree.entropy.RemainingFutureShift
+import NumberTheory.DukePrimeDegree.Geometry.FiniteRealProductKernel
+import NumberTheory.DukePrimeDegree.Entropy.RemainingFutureShift
 import Mathlib.Probability.Kernel.MeasurableLIntegral
 
 namespace OAI

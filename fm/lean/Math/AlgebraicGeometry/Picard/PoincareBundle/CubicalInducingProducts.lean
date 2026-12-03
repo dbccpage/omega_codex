@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.CubicalInducingPointClasses
-import algebraic_geometry.picard.poincare_bundle.vertical.ProductParameters
-import algebraic_geometry.picard.poincare_bundle.line.Comparison
+import AlgebraicGeometry.Picard.PoincareBundle.CubicalInducingPointClasses
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.ProductParameters
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Comparison
 
 /-! # Cubical Inducing Products -/
 

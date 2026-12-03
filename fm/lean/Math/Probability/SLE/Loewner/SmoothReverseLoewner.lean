@@ -1,4 +1,4 @@
-import probability.sle.loewner.ReverseSmoothBounds
+import Probability.SLE.Loewner.ReverseSmoothBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.poincare.LineClasses
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.LineClasses
 
 /-! # Diagonal Line Class -/
 

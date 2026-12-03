@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RegularizationCardinality
-import measure_theory.falconer.recursion.LeafMassBins
+import MeasureTheory.Falconer.Estimates.RegularizationCardinality
+import MeasureTheory.Falconer.Recursion.LeafMassBins
 
 namespace OAI
 

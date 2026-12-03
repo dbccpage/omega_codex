@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedGaugeCoefficients
-import mathematical_physics.defocusing_nls.spectrum.SpectralClassicalFluxTesting
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedGaugeCoefficients
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralClassicalFluxTesting
 
 namespace OAI
 

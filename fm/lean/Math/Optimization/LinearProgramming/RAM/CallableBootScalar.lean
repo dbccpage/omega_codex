@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableBootScalarStage
-import optimization.linear_programming.ram.ArrayFill
+import Optimization.LinearProgramming.RAM.CallableBootScalarStage
+import Optimization.LinearProgramming.RAM.ArrayFill
 
 /-! Scatter staged scalars to the odd bank, then erase the high buffer and the
 even slots. Every scalar written is an input value or zero. -/

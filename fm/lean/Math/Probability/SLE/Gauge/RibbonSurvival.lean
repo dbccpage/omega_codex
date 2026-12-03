@@ -1,5 +1,5 @@
-import probability.sle.geometry.GuideTube
-import probability.sle.NearRealContraction
+import Probability.SLE.Geometry.GuideTube
+import Probability.SLE.NearRealContraction
 
 namespace OAI
 

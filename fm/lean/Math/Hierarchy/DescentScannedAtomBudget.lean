@@ -1,5 +1,5 @@
-import hierarchy.DescentAtomSchedule
-import hierarchy.DescentStagePairCensus
+import Hierarchy.DescentAtomSchedule
+import Hierarchy.DescentStagePairCensus
 
 namespace OAI
 /-! # The grouped physical stage contributes at most one scheduled batch of atoms -/

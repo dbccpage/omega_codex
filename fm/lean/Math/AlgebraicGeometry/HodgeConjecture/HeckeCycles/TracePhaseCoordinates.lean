@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.AdelicTestCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ComplexAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.AdelicTestCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ComplexAction
 
 /-! # Trace Phase Coordinates -/
 

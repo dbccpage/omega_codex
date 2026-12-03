@@ -1,4 +1,4 @@
-import projection_obstruction.higher_cell.Core
+import ProjectionObstruction.HigherCell.Core
 
 /-!
   # HigherCell.Theorem41_Idempotence — Theorem 4.1 Formalization

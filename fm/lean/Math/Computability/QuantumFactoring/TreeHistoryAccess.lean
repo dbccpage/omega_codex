@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalTreeMachine
-import computability.quantum_factoring.PhysicalTreeMass
+import Computability.QuantumFactoring.PhysicalTreeMachine
+import Computability.QuantumFactoring.PhysicalTreeMass
 
 namespace OAI
 

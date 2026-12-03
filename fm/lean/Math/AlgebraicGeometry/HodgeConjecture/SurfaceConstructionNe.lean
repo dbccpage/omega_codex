@@ -1,12 +1,12 @@
-import algebraic_geometry.hodge_conjecture.SurfaceConstructionQ
-import algebraic_geometry.hodge_conjecture.Pairs
-import algebraic_geometry.hodge_conjecture.TensorContraction
-import algebraic_geometry.hodge_conjecture.Intersections
-import algebraic_geometry.hodge_conjecture.Correspondence
-import algebraic_geometry.hodge_conjecture.Connected
-import algebraic_geometry.hodge_conjecture.SurfaceScalar
-import algebraic_geometry.hodge_conjecture.Normalize
-import algebraic_geometry.hodge_conjecture.SurfaceConstructionOne
+import AlgebraicGeometry.HodgeConjecture.SurfaceConstructionQ
+import AlgebraicGeometry.HodgeConjecture.Pairs
+import AlgebraicGeometry.HodgeConjecture.TensorContraction
+import AlgebraicGeometry.HodgeConjecture.Intersections
+import AlgebraicGeometry.HodgeConjecture.Correspondence
+import AlgebraicGeometry.HodgeConjecture.Connected
+import AlgebraicGeometry.HodgeConjecture.SurfaceScalar
+import AlgebraicGeometry.HodgeConjecture.Normalize
+import AlgebraicGeometry.HodgeConjecture.SurfaceConstructionOne
 
 /-! # Surface Construction Ne -/
 

@@ -1,4 +1,4 @@
-import computability.finite_compiler.UniformMachines
+import Computability.FiniteCompiler.UniformMachines
 
 namespace OAI
 

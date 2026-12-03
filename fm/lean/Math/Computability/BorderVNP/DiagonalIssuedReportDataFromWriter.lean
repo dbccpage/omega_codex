@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalIssuedReportDataFromHistory
-import computability.border_vnp.DiagonalIssuedDeliveryGeometry
-import computability.border_vnp.PackedNativeDemandLabels
-import computability.border_vnp.DiagonalSupportedSeedRoster
+import Computability.BorderVNP.DiagonalIssuedReportDataFromHistory
+import Computability.BorderVNP.DiagonalIssuedDeliveryGeometry
+import Computability.BorderVNP.PackedNativeDemandLabels
+import Computability.BorderVNP.DiagonalSupportedSeedRoster
 
 /-! # The complete sparse report input from one physical writer and the frozen VNP seed -/
 

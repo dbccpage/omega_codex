@@ -1,4 +1,4 @@
-import geometry.ruled_covering.TipCylinders
+import Geometry.RuledCovering.TipCylinders
 
 namespace OAI
 

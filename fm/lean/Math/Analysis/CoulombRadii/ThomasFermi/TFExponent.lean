@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.Gaussian
+import Analysis.CoulombRadii.FieldAnalysis.Gaussian
 
 namespace OAI
 

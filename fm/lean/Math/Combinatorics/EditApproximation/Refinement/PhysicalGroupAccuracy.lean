@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.ComputedGroupAccuracy
-import combinatorics.edit_approximation.refinement.PhysicalRefinementSpatial
+import Combinatorics.EditApproximation.Refinement.ComputedGroupAccuracy
+import Combinatorics.EditApproximation.Refinement.PhysicalRefinementSpatial
 
 namespace OAI
 

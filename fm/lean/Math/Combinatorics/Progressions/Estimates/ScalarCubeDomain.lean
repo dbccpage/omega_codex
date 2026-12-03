@@ -1,8 +1,8 @@
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Topology.MetricSpace.Bounded
-import combinatorics.progressions.dynamics.ProductCutoffBudget
-import combinatorics.progressions.estimates.SmoothHalfspaceCutoff
-import combinatorics.progressions.polynomial.PolynomialDeterminantDerivativeBound
+import Combinatorics.Progressions.Dynamics.ProductCutoffBudget
+import Combinatorics.Progressions.Estimates.SmoothHalfspaceCutoff
+import Combinatorics.Progressions.Polynomial.PolynomialDeterminantDerivativeBound
 
 namespace OAI
 

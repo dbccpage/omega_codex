@@ -1,4 +1,4 @@
-import combinatorics.crossing.StraightChainIntersections
+import Combinatorics.Crossing.StraightChainIntersections
 
 namespace OAI
 

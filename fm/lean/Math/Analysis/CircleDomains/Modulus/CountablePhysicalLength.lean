@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.PhysicalPieceLength
+import Analysis.CircleDomains.Modulus.PhysicalPieceLength
 
 namespace OAI
 

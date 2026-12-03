@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineFrameAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineLevel
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleSourceCotangentAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceBallCovariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineFrameAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineLevel
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleSourceCotangentAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceBallCovariance
 
 /-! # Single Line Descent -/
 

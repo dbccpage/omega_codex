@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedCutWalkRoster
-import hierarchy.DescentNamedOrdinaryPublishedTags
-import hierarchy.DescentNamedCutArchiveHeaders
-import hierarchy.DescentDatedBookedChip
+import Hierarchy.DescentNamedCutWalkRoster
+import Hierarchy.DescentNamedOrdinaryPublishedTags
+import Hierarchy.DescentNamedCutArchiveHeaders
+import Hierarchy.DescentDatedBookedChip
 
 namespace OAI
 /-! The registered W sheets, original sorted paths and newborn chip on one named cut. -/

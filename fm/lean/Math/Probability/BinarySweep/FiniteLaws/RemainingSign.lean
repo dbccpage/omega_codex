@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.conditional.Placement
+import Probability.BinarySweep.Conditional.Placement
 
 namespace OAI
 

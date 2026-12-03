@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QadicTopology
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.LocalSplitImage
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QadicTopology
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.LocalSplitImage
 
 /-! # Quaternion Local Image -/
 

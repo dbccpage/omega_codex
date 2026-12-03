@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.ScalarOpenConnection
+import AlgebraicGeometry.DivisorClass.Chern.ScalarOpenConnection
 
 /-! # Real Scalar Curvature -/
 

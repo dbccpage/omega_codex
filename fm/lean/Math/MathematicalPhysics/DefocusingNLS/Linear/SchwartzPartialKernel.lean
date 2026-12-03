@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzPartialDerivative
-import mathematical_physics.defocusing_nls.linear.SchwartzFrequencyCutoff
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzPartialDerivative
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzFrequencyCutoff
 
 namespace OAI
 

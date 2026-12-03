@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.localized.FreeCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.FreeCoordinates
 
 /-! # Free Degrees -/
 

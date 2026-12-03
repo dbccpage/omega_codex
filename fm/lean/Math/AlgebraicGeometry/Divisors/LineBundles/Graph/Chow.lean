@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.graph_normal.ConeProperties
-import algebraic_geometry.divisors.line_bundles.global.ChowSpecialization
-import algebraic_geometry.divisors.line_bundles.FiberFundamentalCycle
-import algebraic_geometry.divisors.line_bundles.integral.FiberGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.GraphNormal.ConeProperties
+import AlgebraicGeometry.Divisors.LineBundles.Global.ChowSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.FiberFundamentalCycle
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberGenericPoint
 
 /-! # Chow -/
 

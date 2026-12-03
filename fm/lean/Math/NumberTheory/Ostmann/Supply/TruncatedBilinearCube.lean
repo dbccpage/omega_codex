@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.BilinearCube
-import number_theory.ostmann.supply.ElementaryPolynomial
+import NumberTheory.Ostmann.Supply.BilinearCube
+import NumberTheory.Ostmann.Supply.ElementaryPolynomial
 
 namespace OAI
 

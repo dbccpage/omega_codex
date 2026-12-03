@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.OppositeKernelFromChosen
-import algebraic_geometry.isogenies.neighbor_counting.PrescribedBlockCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.OppositeKernelFromChosen
+import AlgebraicGeometry.Isogenies.NeighborCounting.PrescribedBlockCoordinates
 
 /-! # From Chosen -/
 

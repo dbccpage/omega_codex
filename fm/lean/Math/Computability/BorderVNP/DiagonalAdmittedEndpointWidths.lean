@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSharedDeclarationCapacity
-import computability.border_vnp.RoutingISAScheduleClockFiniteIncidence
+import Computability.BorderVNP.DiagonalSharedDeclarationCapacity
+import Computability.BorderVNP.RoutingISAScheduleClockFiniteIncidence
 
 /-! # Actual source and receiver incidence of the admitted signed declaration -/
 

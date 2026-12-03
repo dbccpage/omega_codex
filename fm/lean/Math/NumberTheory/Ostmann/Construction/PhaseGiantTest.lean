@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.NormalizedResidueIndicator
-import number_theory.ostmann.zero_density.DensityFourierBounds
+import NumberTheory.Ostmann.Characters.NormalizedResidueIndicator
+import NumberTheory.Ostmann.ZeroDensity.DensityFourierBounds
 
 namespace OAI
 

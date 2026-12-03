@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.CompactChoiceDetection
-import algebraic_geometry.isogenies.neighbor_counting.HeckeExponents
-import algebraic_geometry.isogenies.neighbor_counting.ChoiceTypeTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.CompactChoiceDetection
+import AlgebraicGeometry.Isogenies.NeighborCounting.HeckeExponents
+import AlgebraicGeometry.Isogenies.NeighborCounting.ChoiceTypeTransport
 
 /-! # Compact Detection -/
 

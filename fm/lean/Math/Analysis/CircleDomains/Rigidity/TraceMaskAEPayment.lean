@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.TraceMaskLinePayment
+import Analysis.CircleDomains.Rigidity.TraceMaskLinePayment
 
 namespace OAI
 

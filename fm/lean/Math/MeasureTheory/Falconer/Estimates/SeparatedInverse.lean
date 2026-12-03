@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.SeparatedJets
-import measure_theory.falconer.fourier.SafeStationaryChart
-import measure_theory.falconer.estimates.LocalInverse
+import MeasureTheory.Falconer.Fourier.SeparatedJets
+import MeasureTheory.Falconer.Fourier.SafeStationaryChart
+import MeasureTheory.Falconer.Estimates.LocalInverse
 
 namespace OAI
 

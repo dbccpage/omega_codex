@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousClassicalLinearization
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousClassicalLinearization
 import Mathlib.Analysis.Calculus.FDeriv.Star
 
 namespace OAI

@@ -1,10 +1,10 @@
-import number_theory.totient_asymptotic.FirstFailedRows
-import number_theory.totient_asymptotic.TopRowCount
-import number_theory.totient_asymptotic.SmallTerminalTail
-import number_theory.totient_asymptotic.BootstrapLargeValues
-import number_theory.totient_asymptotic.SecondPrimeBound
-import number_theory.totient_asymptotic.FordSimplexRows
-import number_theory.totient_asymptotic.Normalization
+import NumberTheory.TotientAsymptotic.FirstFailedRows
+import NumberTheory.TotientAsymptotic.TopRowCount
+import NumberTheory.TotientAsymptotic.SmallTerminalTail
+import NumberTheory.TotientAsymptotic.BootstrapLargeValues
+import NumberTheory.TotientAsymptotic.SecondPrimeBound
+import NumberTheory.TotientAsymptotic.FordSimplexRows
+import NumberTheory.TotientAsymptotic.Normalization
 
 namespace OAI
 

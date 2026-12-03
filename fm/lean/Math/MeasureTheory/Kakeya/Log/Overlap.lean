@@ -1,4 +1,4 @@
-import measure_theory.kakeya.Scaling
+import MeasureTheory.Kakeya.Scaling
 
 open OAI.Analysis.Fourier.Wave
 

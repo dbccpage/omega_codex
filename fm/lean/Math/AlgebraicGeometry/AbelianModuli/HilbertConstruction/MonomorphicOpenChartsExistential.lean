@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonomorphicOpenChartPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonomorphicOpenChartPullback
 
 /-! # Monomorphic Open Charts Existential -/
 

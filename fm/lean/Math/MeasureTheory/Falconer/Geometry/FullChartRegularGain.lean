@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.NormalizedRegularGain
-import measure_theory.falconer.incidence.SquashedPencils
-import measure_theory.falconer.estimates.SquashGainBudget
+import MeasureTheory.Falconer.Geometry.NormalizedRegularGain
+import MeasureTheory.Falconer.Incidence.SquashedPencils
+import MeasureTheory.Falconer.Estimates.SquashGainBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.ConditionalFiberRecoding
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalFiberRecoding
 
 namespace OAI
 

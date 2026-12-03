@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.MeasureTheory.Measure.Haar.Unique
-import combinatorics.progressions.fourier.EuclideanJetTorus
+import Combinatorics.Progressions.Fourier.EuclideanJetTorus
 
 namespace OAI
 

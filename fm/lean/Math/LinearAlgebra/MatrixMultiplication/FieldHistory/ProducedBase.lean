@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_history.Positions
-import linear_algebra.matrix_multiplication.joint_extraction.CanonicalCW
-import linear_algebra.matrix_multiplication.field_construction.FiniteFamily
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Positions
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CanonicalCW
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.FiniteFamily
 
 namespace OAI
 

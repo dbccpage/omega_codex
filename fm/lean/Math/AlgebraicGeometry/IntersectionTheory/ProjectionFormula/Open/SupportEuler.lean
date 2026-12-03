@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.open.PrincipalIsolation
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.PrincipalIsolation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportTor
 
 /-! # Support Euler -/
 

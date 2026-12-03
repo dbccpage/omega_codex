@@ -1,5 +1,5 @@
-import analysis.quasitrace.Matrix
-import analysis.quasitrace.Order
+import Analysis.Quasitrace.Matrix
+import Analysis.Quasitrace.Order
 
 namespace OAI
 

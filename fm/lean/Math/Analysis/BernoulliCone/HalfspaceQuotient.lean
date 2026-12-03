@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.LipschitzProduct
+import Analysis.BernoulliCone.LipschitzProduct
 
 namespace OAI
 

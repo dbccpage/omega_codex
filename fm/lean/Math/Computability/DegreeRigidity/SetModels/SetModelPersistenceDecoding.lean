@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.SetModelActionDecoding
+import Computability.DegreeRigidity.SetModels.SetModelActionDecoding
 
 namespace OAI
 

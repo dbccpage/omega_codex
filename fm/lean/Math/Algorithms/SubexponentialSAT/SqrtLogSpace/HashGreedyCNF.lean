@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyCandidate
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyCandidate
 
 /-! The concrete streamed selector uses the original ternary row semantics.
 Its exact scores and normalized reference coverage discharge the greedy

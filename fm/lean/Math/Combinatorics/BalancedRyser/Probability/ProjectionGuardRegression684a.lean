@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Basic
-import combinatorics.balanced_ryser.incidence.AffineDirectionCounting
+import Combinatorics.BalancedRyser.Incidence.AffineDirectionCounting
 
 namespace OAI
 

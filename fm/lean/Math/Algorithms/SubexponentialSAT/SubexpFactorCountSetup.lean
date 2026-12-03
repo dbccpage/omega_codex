@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.PowerCalls
-import algorithms.subexponential_sat.CounterPrograms
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.PowerCalls
+import Algorithms.SubexponentialSAT.CounterPrograms
 
 namespace OAI.Algorithms
 

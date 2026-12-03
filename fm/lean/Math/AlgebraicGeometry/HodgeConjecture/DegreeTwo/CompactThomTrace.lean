@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CompactThomTopIntrinsic
-import algebraic_geometry.hodge_conjecture.degree_two.CompactThomProperCup
-import algebraic_geometry.hodge_conjecture.degree_two.CompactLeftCupTrace
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicGysinTopTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactThomTopIntrinsic
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactThomProperCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactLeftCupTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicGysinTopTrace
 
 /-! # Compact Thom Trace -/
 

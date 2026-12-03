@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalAcceptedGuardedCores
-import computability.border_vnp.DiagonalPreparedOwnedJoin
+import Computability.BorderVNP.DiagonalAcceptedGuardedCores
+import Computability.BorderVNP.DiagonalPreparedOwnedJoin
 
 /-! # Report rows on the private bank of the decoded owned dispatch -/
 

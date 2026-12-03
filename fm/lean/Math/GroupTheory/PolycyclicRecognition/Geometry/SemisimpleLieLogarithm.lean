@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.SpectralLieDerivation
-import group_theory.polycyclic_recognition.geometry.SpectralLogExponential
+import GroupTheory.PolycyclicRecognition.Geometry.SpectralLieDerivation
+import GroupTheory.PolycyclicRecognition.Geometry.SpectralLogExponential
 
 namespace OAI
 

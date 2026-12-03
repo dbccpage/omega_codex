@@ -1,4 +1,4 @@
-import probability.posterior_replicas.measures.ReferenceMoments
+import Probability.PosteriorReplicas.Measures.ReferenceMoments
 
 namespace OAI
 

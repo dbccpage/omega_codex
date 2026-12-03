@@ -1,4 +1,4 @@
-import hierarchy.TaggedAlignmentContract
+import Hierarchy.TaggedAlignmentContract
 
 namespace OAI
 /-! # Local row rules determine the permutation of a whole padded block -/

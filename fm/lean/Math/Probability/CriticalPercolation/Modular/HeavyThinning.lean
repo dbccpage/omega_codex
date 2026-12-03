@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.modular.PeakReturn
-import probability.critical_percolation.modular.PeakRatioTransport
-import probability.critical_percolation.modular.MarkedTiltedTransport
+import Probability.CriticalPercolation.Modular.PeakReturn
+import Probability.CriticalPercolation.Modular.PeakRatioTransport
+import Probability.CriticalPercolation.Modular.MarkedTiltedTransport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideDatedAmounts
-import hierarchy.ProtocolRAMBoughtCatalogueCost
+import Hierarchy.ProbeFixedWideDatedAmounts
+import Hierarchy.ProtocolRAMBoughtCatalogueCost
 
 namespace OAI
 /-! # Static resource bounds for the original dated role operands -/

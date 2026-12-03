@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.taylor.TaylorPolynomialJetBounds
+import Geometry.IsometricImmersion.Taylor.TaylorPolynomialJetBounds
 
 namespace OAI
 

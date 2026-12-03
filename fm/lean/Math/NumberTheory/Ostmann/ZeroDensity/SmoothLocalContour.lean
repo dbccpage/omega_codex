@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.CauchyIntegral
-import number_theory.ostmann.zero_density.SmoothContourResidue
+import NumberTheory.Ostmann.ZeroDensity.SmoothContourResidue
 
 namespace OAI
 

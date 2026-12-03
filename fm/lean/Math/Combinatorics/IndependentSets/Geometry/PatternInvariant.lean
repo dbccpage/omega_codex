@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.ListIndex
-import combinatorics.independent_sets.reduction.ExtendPartialIso
+import Combinatorics.IndependentSets.Reduction.ListIndex
+import Combinatorics.IndependentSets.Reduction.ExtendPartialIso
 
 namespace OAI
 

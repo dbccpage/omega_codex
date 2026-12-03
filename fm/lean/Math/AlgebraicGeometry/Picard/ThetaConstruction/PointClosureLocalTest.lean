@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.ClosedSupport
-import algebraic_geometry.picard.theta_construction.ProperLocalBaseSmoothness
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ClosedSupport
+import AlgebraicGeometry.Picard.ThetaConstruction.ProperLocalBaseSmoothness
 import Mathlib.AlgebraicGeometry.Stalk
 
 /-! # Point Closure Local Test -/

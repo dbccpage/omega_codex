@@ -1,8 +1,8 @@
-import combinatorics.sharp_threshold.BlockSymmetry
-import combinatorics.sharp_threshold.InfluenceReindex
-import combinatorics.sharp_threshold.BlockRestrictionSymmetry
-import combinatorics.sharp_threshold.Permutation
-import combinatorics.sharp_threshold.BlockOrbitSubtype
+import Combinatorics.SharpThreshold.BlockSymmetry
+import Combinatorics.SharpThreshold.InfluenceReindex
+import Combinatorics.SharpThreshold.BlockRestrictionSymmetry
+import Combinatorics.SharpThreshold.Permutation
+import Combinatorics.SharpThreshold.BlockOrbitSubtype
 
 namespace OAI
 

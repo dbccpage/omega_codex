@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.TorsionSuperlevel
-import geometry.rcd.sobolev.StampacchiaBound
+import Geometry.RCD.Sobolev.TorsionSuperlevel
+import Geometry.RCD.Sobolev.StampacchiaBound
 
 namespace OAI
 

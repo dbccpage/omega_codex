@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffStableTransfer
-import mathematical_physics.defocusing_nls.linear.ExpandingProfileOperator
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffStableTransfer
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfileOperator
 
 namespace OAI
 

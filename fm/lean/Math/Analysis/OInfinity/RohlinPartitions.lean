@@ -1,4 +1,4 @@
-import analysis.o_infinity.DyadicProjections
+import Analysis.OInfinity.DyadicProjections
 
 namespace OAI
 

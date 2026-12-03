@@ -1,7 +1,7 @@
-import hierarchy.TaggedShorterALU
-import hierarchy.TaggedShorterCheapCPU
-import hierarchy.TaggedShorterCPURead
-import three_flat.routing.TypedWiring
+import Hierarchy.TaggedShorterALU
+import Hierarchy.TaggedShorterCheapCPU
+import Hierarchy.TaggedShorterCPURead
+import ThreeFlat.Routing.TypedWiring
 
 namespace OAI
 /-! # A physical linear-size step check with shared ALU and comparison buses -/

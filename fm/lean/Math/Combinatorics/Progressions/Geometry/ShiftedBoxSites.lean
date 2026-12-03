@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.SitePhaseCauchySchwarz
+import Combinatorics.Progressions.Polynomial.SitePhaseCauchySchwarz
 
 namespace OAI
 

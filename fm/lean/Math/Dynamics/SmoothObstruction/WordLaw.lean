@@ -1,5 +1,5 @@
-import dynamics.smooth_obstruction.Sampling
-import dynamics.smooth_obstruction.FiniteLaw
+import Dynamics.SmoothObstruction.Sampling
+import Dynamics.SmoothObstruction.FiniteLaw
 
 namespace OAI
 

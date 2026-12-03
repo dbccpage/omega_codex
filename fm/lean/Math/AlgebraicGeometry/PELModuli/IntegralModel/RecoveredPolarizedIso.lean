@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.LevelPullbackFaithful
-import algebraic_geometry.abelian_moduli.reference_family.level.IsoPoincareDescent
-import algebraic_geometry.abelian_moduli.reference_family.level.IsoCalculus
+import AlgebraicGeometry.PELModuli.IntegralModel.LevelPullbackFaithful
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.IsoPoincareDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.IsoCalculus
 
 /-! # Recovered Polarized Iso -/
 

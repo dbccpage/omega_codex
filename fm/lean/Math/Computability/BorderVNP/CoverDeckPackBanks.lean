@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedChoiceMux
-import computability.border_vnp.PackedDeckWeightedChoice
-import computability.border_vnp.CoverDeckRefinementFrame
+import Computability.BorderVNP.PackedChoiceMux
+import Computability.BorderVNP.PackedDeckWeightedChoice
+import Computability.BorderVNP.CoverDeckRefinementFrame
 
 /-!
 # The two count banks supplied to deck refinement

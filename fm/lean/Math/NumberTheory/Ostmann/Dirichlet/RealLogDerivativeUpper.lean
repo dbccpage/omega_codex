@@ -6,14 +6,14 @@ import Mathlib.Analysis.Complex.Schwarz
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import Mathlib.Tactic
 import Mathlib.Tactic.FinCases
-import number_theory.jacobsthal.primes.RieszMellinKernel
-import number_theory.ostmann.dirichlet.EntireJensen
-import number_theory.ostmann.dirichlet.GrowthIntegral
-import number_theory.ostmann.dirichlet.LogDerivativeRight
-import number_theory.ostmann.dirichlet.LogZeroFree
-import number_theory.ostmann.dirichlet.PrincipalHeightBound
-import number_theory.ostmann.dirichlet.ZeroKernelComparison
-import number_theory.ostmann.reuse.SiegelGap
+import NumberTheory.Jacobsthal.Primes.RieszMellinKernel
+import NumberTheory.Ostmann.Dirichlet.EntireJensen
+import NumberTheory.Ostmann.Dirichlet.GrowthIntegral
+import NumberTheory.Ostmann.Dirichlet.LogDerivativeRight
+import NumberTheory.Ostmann.Dirichlet.LogZeroFree
+import NumberTheory.Ostmann.Dirichlet.PrincipalHeightBound
+import NumberTheory.Ostmann.Dirichlet.ZeroKernelComparison
+import NumberTheory.Ostmann.Reuse.SiegelGap
 
 namespace OAI
 

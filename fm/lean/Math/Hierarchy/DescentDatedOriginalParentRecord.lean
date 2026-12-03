@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOriginalParentPaths
-import hierarchy.DescentOrdinaryMaterialParentRecord
-import hierarchy.DescentOrdinaryIssuedTicket
+import Hierarchy.DescentDatedOriginalParentPaths
+import Hierarchy.DescentOrdinaryMaterialParentRecord
+import Hierarchy.DescentOrdinaryIssuedTicket
 
 namespace OAI
 /-! # Retained ordinary parent mass and exact support in the original finite address raster -/

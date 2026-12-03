@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.NativePolynomialOrbit
-import combinatorics.progressions.polynomial.RealSquarePolynomialFactors
+import Combinatorics.Progressions.Polynomial.NativePolynomialOrbit
+import Combinatorics.Progressions.Polynomial.RealSquarePolynomialFactors
 
 namespace OAI
 

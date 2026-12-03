@@ -1,4 +1,4 @@
-import algebra.determinantal.KernelCharts
+import Algebra.Determinantal.KernelCharts
 
 namespace OAI
 

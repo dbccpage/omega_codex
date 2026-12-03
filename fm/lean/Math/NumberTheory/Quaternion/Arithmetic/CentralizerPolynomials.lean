@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.DifferentialGenerators
-import number_theory.arithmetic_groups.lattices.MatrixDifferential
+import NumberTheory.Quaternion.Arithmetic.DifferentialGenerators
+import NumberTheory.ArithmeticGroups.Lattices.MatrixDifferential
 
 /-! # Centralizer Polynomials -/
 

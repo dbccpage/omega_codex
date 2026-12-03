@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingGiantFormulas
+import NumberTheory.Ostmann.Arithmetic.MovingGiantFormulas
 
 namespace OAI
 

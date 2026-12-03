@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.FiniteEnergyModification
-import probability.benjamini_schramm.PeakExposureComparison
-import probability.benjamini_schramm.PeakSurgeryGeometry
+import Probability.BenjaminiSchramm.FiniteEnergyModification
+import Probability.BenjaminiSchramm.PeakExposureComparison
+import Probability.BenjaminiSchramm.PeakSurgeryGeometry
 
 namespace OAI
 

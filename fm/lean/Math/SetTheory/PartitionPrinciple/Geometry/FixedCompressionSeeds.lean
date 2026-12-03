@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.InitialRecursiveActionAgreement
-import set_theory.partition_principle.forcing.RecursiveNextTaskActions
+import SetTheory.PartitionPrinciple.Forcing.InitialRecursiveActionAgreement
+import SetTheory.PartitionPrinciple.Forcing.RecursiveNextTaskActions
 
 namespace OAI
 

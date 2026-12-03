@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.InnerCapStatistic
+import Analysis.CoulombIonization.FieldAnalysis.InnerCapStatistic
 
 namespace OAI
 

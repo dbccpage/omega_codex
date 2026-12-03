@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.MulBounded
+import Geometry.WeakHessian.LocalBounds.MulBounded
 
 namespace OAI
 

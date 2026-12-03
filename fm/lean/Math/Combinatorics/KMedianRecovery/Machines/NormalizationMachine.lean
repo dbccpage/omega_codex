@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.RoundingMatrix
-import combinatorics.k_median_recovery.encoding.DuplicateMatrix
-import combinatorics.k_median_recovery.encoding.RationalConstants
+import Combinatorics.KMedianRecovery.Geometry.RoundingMatrix
+import Combinatorics.KMedianRecovery.Encoding.DuplicateMatrix
+import Combinatorics.KMedianRecovery.Encoding.RationalConstants
 
 namespace OAI
 

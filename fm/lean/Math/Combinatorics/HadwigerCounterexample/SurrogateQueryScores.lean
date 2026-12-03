@@ -1,6 +1,6 @@
-import combinatorics.hadwiger_counterexample.ConditionalSignaturePositivity
-import combinatorics.hadwiger_counterexample.WeakProductComparison
-import combinatorics.hadwiger_counterexample.BinaryMixingBounds
+import Combinatorics.HadwigerCounterexample.ConditionalSignaturePositivity
+import Combinatorics.HadwigerCounterexample.WeakProductComparison
+import Combinatorics.HadwigerCounterexample.BinaryMixingBounds
 
 namespace OAI
 

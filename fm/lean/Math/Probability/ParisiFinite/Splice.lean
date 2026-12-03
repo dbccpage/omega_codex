@@ -1,7 +1,7 @@
 import Mathlib
-import probability.parisi_finite.ContinuousTiltedMeanJoint
-import probability.parisi_finite.Nnwidth
-import probability.parisi_finite.TimeCubicTest
+import Probability.ParisiFinite.ContinuousTiltedMeanJoint
+import Probability.ParisiFinite.Nnwidth
+import Probability.ParisiFinite.TimeCubicTest
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.PeriodicIntervalDiscrepancy
+import Analysis.IrrationalRotation.Analysis.PeriodicIntervalDiscrepancy
 import Mathlib.Analysis.Normed.Module.HahnBanach
 
 namespace OAI

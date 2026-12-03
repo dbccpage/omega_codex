@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszLogTaylor
-import number_theory.two_point.halasz.HalaszScaledFrequency
+import NumberTheory.TwoPoint.Halasz.HalaszLogTaylor
+import NumberTheory.TwoPoint.Halasz.HalaszScaledFrequency
 
 namespace OAI
 

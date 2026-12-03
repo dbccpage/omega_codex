@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.SupportSelectionPrimitives
-import algorithms.subexponential_sat.subexp.TypeBitProgram
-import algorithms.subexponential_sat.SubexpHeadColorProgram
-import algorithms.subexponential_sat.ProgramEncoding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.SupportSelectionPrimitives
+import Algorithms.SubexponentialSAT.Subexp.TypeBitProgram
+import Algorithms.SubexponentialSAT.SubexpHeadColorProgram
+import Algorithms.SubexponentialSAT.ProgramEncoding
 
 namespace OAI.Algorithms
 

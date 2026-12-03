@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubeRiesz
-import number_theory.cubic_moment.transform.MetaplecticRadialLattice
+import NumberTheory.CubicMoment.Estimates.CubeRiesz
+import NumberTheory.CubicMoment.Transform.MetaplecticRadialLattice
 
 namespace OAI
 

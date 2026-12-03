@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.DominantFunctionField
-import algebraic_geometry.intersection_theory.projection_formula.support.Fields
+import AlgebraicGeometry.SheafCohomology.Projective.DominantFunctionField
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Fields
 
 /-! # Dominant Residue Degree -/
 

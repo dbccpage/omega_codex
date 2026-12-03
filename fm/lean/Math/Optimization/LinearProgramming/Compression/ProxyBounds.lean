@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ProxyOracle
+import Optimization.LinearProgramming.Compression.ProxyOracle
 import Mathlib.Data.Nat.Size
 
 /-! Exponent bounds for the mixed product and dependence on rational input length. -/

@@ -1,5 +1,5 @@
-import three_flat.diagonal.TracePublicMemoryControls
-import three_flat.diagonal.TraceMemoryPacketInputs
+import ThreeFlat.Diagonal.TracePublicMemoryControls
+import ThreeFlat.Diagonal.TraceMemoryPacketInputs
 
 namespace OAI
 /-! # A common circuit for the initial memory slots at all physical sites -/

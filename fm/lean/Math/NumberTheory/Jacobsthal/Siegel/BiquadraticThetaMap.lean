@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.IntegralDeterminantTransport
-import number_theory.jacobsthal.siegel.JetRowAutCongr
+import NumberTheory.Jacobsthal.Siegel.IntegralDeterminantTransport
+import NumberTheory.Jacobsthal.Siegel.JetRowAutCongr
 
 namespace OAI
 

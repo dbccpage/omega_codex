@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.RectanglePoincare
-import analysis.circle_domains.sobolev.ProductAverage
+import Analysis.CircleDomains.Sobolev.RectanglePoincare
+import Analysis.CircleDomains.Sobolev.ProductAverage
 
 namespace OAI
 

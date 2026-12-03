@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.UniformTangentTransport
-import group_theory.simple_amenable.homology.GlobalTangentChain
-import group_theory.simple_amenable.polygon_geometry.TangentChartTemplates
+import GroupTheory.SimpleAmenable.CentralCovers.UniformTangentTransport
+import GroupTheory.SimpleAmenable.Homology.GlobalTangentChain
+import GroupTheory.SimpleAmenable.PolygonGeometry.TangentChartTemplates
 
 namespace OAI
 

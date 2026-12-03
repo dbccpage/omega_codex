@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsCore
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsCore
 
 /-! # The bounded numeric alphabet of simultaneous map records -/
 

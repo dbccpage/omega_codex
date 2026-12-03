@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedCoercivity
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedCoercivity
 
 namespace OAI
 

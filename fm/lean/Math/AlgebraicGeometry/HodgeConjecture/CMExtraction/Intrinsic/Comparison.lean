@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Forms
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.ComparisonAction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Forms
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.ComparisonAction
 
 /-! # Comparison -/
 

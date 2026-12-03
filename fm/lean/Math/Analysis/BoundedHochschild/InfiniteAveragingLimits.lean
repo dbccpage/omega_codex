@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.NormalInfiniteAverages
-import analysis.bounded_hochschild.RightAveragingOrbit
+import Analysis.BoundedHochschild.NormalInfiniteAverages
+import Analysis.BoundedHochschild.RightAveragingOrbit
 
 namespace OAI
 

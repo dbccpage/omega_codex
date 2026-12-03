@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.locally.ClosedImageRestriction
+import AlgebraicGeometry.Resolution.Blowups.Locally.ClosedImageRestriction
 
 /-! # Closed Open Intermediate -/
 

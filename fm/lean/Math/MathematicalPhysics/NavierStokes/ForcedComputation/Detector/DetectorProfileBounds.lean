@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.shear_flows.EffectiveProfiles
-import mathematical_physics.navier_stokes.shear_flows.Extension
-import mathematical_physics.navier_stokes.shear_flows.PeriodicExpressions
+import MathematicalPhysics.NavierStokes.ShearFlows.EffectiveProfiles
+import MathematicalPhysics.NavierStokes.ShearFlows.Extension
+import MathematicalPhysics.NavierStokes.ShearFlows.PeriodicExpressions
 import Mathlib.Analysis.Calculus.Deriv.Support
 
 namespace OAI

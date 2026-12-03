@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.Periodic
-import analysis.pde.concentration.SpatialL2
+import Analysis.Fourier.WavePackets.Periodic
+import Analysis.PDE.Concentration.SpatialL2
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

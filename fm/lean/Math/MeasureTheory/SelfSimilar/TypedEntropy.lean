@@ -1,4 +1,4 @@
-import measure_theory.self_similar.KernelEntropy
+import MeasureTheory.SelfSimilar.KernelEntropy
 
 namespace OAI
 

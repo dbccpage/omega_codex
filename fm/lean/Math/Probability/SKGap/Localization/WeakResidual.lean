@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.ScalarVariance
-import probability.sk_gap.stability.ConditionalMean
+import Probability.SKGap.Localization.ScalarVariance
+import Probability.SKGap.Stability.ConditionalMean
 
 namespace OAI
 

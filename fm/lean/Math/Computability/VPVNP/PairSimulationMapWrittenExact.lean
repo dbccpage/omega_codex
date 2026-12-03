@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationMapWrittenCall
-import computability.vpvnp.PairSimulationMapCallExact
-import computability.vpvnp.PairSimulationMapWriterClock
+import Computability.VPVNP.PairSimulationMapWrittenCall
+import Computability.VPVNP.PairSimulationMapCallExact
+import Computability.VPVNP.PairSimulationMapWriterClock
 
 /-!
 # Exact chronological trace of a successful descriptor writer and map

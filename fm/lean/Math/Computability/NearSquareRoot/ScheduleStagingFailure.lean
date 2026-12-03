@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleStagingProtection
-import computability.near_square_root.ScheduleInterpreterSpace
+import Computability.NearSquareRoot.ScheduleStagingProtection
+import Computability.NearSquareRoot.ScheduleInterpreterSpace
 
 /-!
 # The first overflowing digit call in the physical controller

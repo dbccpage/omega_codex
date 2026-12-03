@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.ChannelProducts
+import Probability.GaussianInformation.Dyadic.ChannelProducts
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

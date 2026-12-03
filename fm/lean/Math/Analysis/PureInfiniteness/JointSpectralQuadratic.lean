@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.JointSpectralPartition
+import Analysis.PureInfiniteness.JointSpectralPartition
 
 namespace OAI
 

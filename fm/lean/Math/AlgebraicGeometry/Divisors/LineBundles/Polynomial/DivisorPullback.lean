@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.polynomial.Projection
-import algebraic_geometry.divisors.line_bundles.affine.ExtendedPrimeStalk
-import algebraic_geometry.divisors.line_bundles.GenericFiberDivisorZero
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.Projection
+import AlgebraicGeometry.Divisors.LineBundles.Affine.ExtendedPrimeStalk
+import AlgebraicGeometry.Divisors.LineBundles.GenericFiberDivisorZero
 
 /-! # Divisor Pullback -/
 

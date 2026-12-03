@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamTapeSortingFields
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.BorderVNP.TeamTapeSortingFields
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-! # Named-stack canonicality checks on the two boundary records
 

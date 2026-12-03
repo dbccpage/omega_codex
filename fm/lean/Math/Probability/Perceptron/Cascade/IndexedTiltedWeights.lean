@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.MarkedBlockParameter
-import probability.perceptron.cascade.IndexedTiltedLeaves
+import Probability.Perceptron.Variational.MarkedBlockParameter
+import Probability.Perceptron.Cascade.IndexedTiltedLeaves
 
 namespace OAI
 

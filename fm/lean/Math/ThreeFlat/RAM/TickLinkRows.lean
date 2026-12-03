@@ -1,4 +1,4 @@
-import three_flat.ram.OrdinalOpLoop
+import ThreeFlat.RAM.OrdinalOpLoop
 
 namespace OAI
 /-! # Three fixed row kernels for streaming the raw tick predecessor links -/

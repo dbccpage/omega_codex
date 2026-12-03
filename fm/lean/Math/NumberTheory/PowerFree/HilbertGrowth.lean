@@ -1,4 +1,4 @@
-import number_theory.power_free.NormalMonomials
+import NumberTheory.PowerFree.NormalMonomials
 
 namespace OAI
 

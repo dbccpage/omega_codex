@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.CoefficientRow
+import Probability.SKGap.Localization.CoefficientRow
 
 namespace OAI
 

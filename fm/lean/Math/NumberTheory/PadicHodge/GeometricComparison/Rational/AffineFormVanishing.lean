@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.affine.ChartExtVanishing
+import NumberTheory.PadicHodge.GeometricComparison.Affine.ChartExtVanishing
 
 /-! # Affine Form Vanishing -/
 

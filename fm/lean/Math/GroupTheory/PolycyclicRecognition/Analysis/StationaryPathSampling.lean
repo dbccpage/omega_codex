@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.StationarySampling
-import group_theory.polycyclic_recognition.analysis.CoarsePathMesh
-import group_theory.polycyclic_recognition.analysis.CoarsePathRadius
+import GroupTheory.PolycyclicRecognition.Analysis.StationarySampling
+import GroupTheory.PolycyclicRecognition.Analysis.CoarsePathMesh
+import GroupTheory.PolycyclicRecognition.Analysis.CoarsePathRadius
 
 namespace OAI
 

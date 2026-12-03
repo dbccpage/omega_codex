@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RetainedSliceAverages
+import Combinatorics.Progressions.Estimates.RetainedSliceAverages
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.CountableGaussianResampling
-import probability.perceptron.interpolation.IntegrableReplicaGibbs
+import Probability.Perceptron.Variational.CountableGaussianResampling
+import Probability.Perceptron.Interpolation.IntegrableReplicaGibbs
 
 namespace OAI
 

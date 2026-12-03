@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.InverseLimit
-import analysis.commutator.WeightedSubsequence
+import Analysis.Commutator.InverseLimit
+import Analysis.Commutator.WeightedSubsequence
 
 namespace OAI
 

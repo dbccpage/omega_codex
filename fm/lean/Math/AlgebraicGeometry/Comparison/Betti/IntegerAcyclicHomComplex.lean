@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.acyclic.HomComplex
-import algebraic_geometry.comparison.betti.RestrictionAcyclicity
+import AlgebraicGeometry.Comparison.Betti.Acyclic.HomComplex
+import AlgebraicGeometry.Comparison.Betti.RestrictionAcyclicity
 import Mathlib.Algebra.Homology.Embedding.CochainComplex
 
 /-! # Integer Acyclic Hom Complex -/

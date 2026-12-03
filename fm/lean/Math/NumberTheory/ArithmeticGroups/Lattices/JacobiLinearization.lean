@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.KillingCocycleContraction
+import NumberTheory.ArithmeticGroups.Lattices.KillingCocycleContraction
 
 /-! # Jacobi Linearization -/
 

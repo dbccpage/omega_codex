@@ -1,4 +1,4 @@
-import probability.sle.geometry.HarmonicLimitData
+import Probability.SLE.Geometry.HarmonicLimitData
 
 namespace OAI
 

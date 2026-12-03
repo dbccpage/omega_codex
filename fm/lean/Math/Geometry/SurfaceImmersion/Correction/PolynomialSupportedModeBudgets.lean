@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.PolynomialModeBudgets
-import geometry.surface_immersion.geometry.CorrectedNormalSeed
-import geometry.surface_immersion.correction.UniformNormalizedMean
+import Geometry.SurfaceImmersion.Correction.PolynomialModeBudgets
+import Geometry.SurfaceImmersion.Geometry.CorrectedNormalSeed
+import Geometry.SurfaceImmersion.Correction.UniformNormalizedMean
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.ShortComplexEndpointHomotopy
+import ArithmeticGeometry.OrdinaryLocus.Openness.ShortComplexEndpointHomotopy
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-! # Short Complex First Cycles -/

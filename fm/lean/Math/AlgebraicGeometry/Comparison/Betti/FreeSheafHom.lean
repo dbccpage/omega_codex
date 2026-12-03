@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.module.FrameBases
+import AlgebraicGeometry.Comparison.Betti.Module.FrameBases
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.Free
 
 /-! # Free Sheaf Hom -/

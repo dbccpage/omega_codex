@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SelectedDiagonalBudget
+import NumberTheory.Ostmann.Construction.SelectedDiagonalBudget
 
 namespace OAI
 

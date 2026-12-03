@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.LipschitzTracePairs
+import Analysis.CircleDomains.Rigidity.LipschitzTracePairs
 import Mathlib.MeasureTheory.Measure.Prod
 
 namespace OAI

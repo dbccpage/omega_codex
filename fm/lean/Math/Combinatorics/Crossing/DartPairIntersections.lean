@@ -1,6 +1,6 @@
-import combinatorics.crossing.DartPathRealizations
-import combinatorics.crossing.ShiftedEdgeIntersections
-import combinatorics.crossing.ChordEdgeIntersections
+import Combinatorics.Crossing.DartPathRealizations
+import Combinatorics.Crossing.ShiftedEdgeIntersections
+import Combinatorics.Crossing.ChordEdgeIntersections
 
 namespace OAI
 

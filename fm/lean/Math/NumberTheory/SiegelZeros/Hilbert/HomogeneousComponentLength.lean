@@ -4,7 +4,7 @@ import Mathlib.RingTheory.Ideal.AssociatedPrime.Finiteness
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.RingTheory.Polynomial.Basic
 import Mathlib.RingTheory.PrincipalIdealDomain
-import number_theory.siegel_zeros.local_algebra.LocalizedFiltrationLength
+import NumberTheory.SiegelZeros.LocalAlgebra.LocalizedFiltrationLength
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.balance.WordPackingGeometry
-import representation_theory.universal_square.band.OutputBands
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Balance.WordPackingGeometry
+import RepresentationTheory.UniversalSquare.Band.OutputBands
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.FiniteAtlas
+import AlgebraicGeometry.Seshadri.Projective.FiniteAtlas
 
 namespace OAI
 

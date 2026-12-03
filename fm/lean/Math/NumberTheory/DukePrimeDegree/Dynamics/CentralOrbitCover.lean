@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.QuotientLogDistance
-import number_theory.prime_packets.IdealNorms
+import NumberTheory.DukePrimeDegree.Geometry.QuotientLogDistance
+import NumberTheory.PrimePackets.IdealNorms
 
 namespace OAI
 

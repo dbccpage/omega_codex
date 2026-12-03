@@ -1,6 +1,6 @@
-import hierarchy.DescentResetSourceTicketPair
-import hierarchy.DescentResetSourceSeekRAM
-import hierarchy.DescentResetLocalRankRAM
+import Hierarchy.DescentResetSourceTicketPair
+import Hierarchy.DescentResetSourceSeekRAM
+import Hierarchy.DescentResetLocalRankRAM
 
 namespace OAI
 /-! # Numeric reset dates for source-ticket publication, transport, and both receiver positions -/

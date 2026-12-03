@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeRadixSpace
-import computability.near_square_root.BoundedProgramForget
+import Computability.NearSquareRoot.InterchangeRadixSpace
+import Computability.NearSquareRoot.BoundedProgramForget
 
 /-! # The physical recursive interchange of two radix fields -/
 

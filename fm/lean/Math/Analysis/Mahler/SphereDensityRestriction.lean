@@ -1,4 +1,4 @@
-import analysis.mahler.ReferenceSphereIntegral
+import Analysis.Mahler.ReferenceSphereIntegral
 
 namespace OAI
 

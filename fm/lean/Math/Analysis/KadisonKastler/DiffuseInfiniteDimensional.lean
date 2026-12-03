@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteDimensionalGap
-import analysis.factor_generation.Target
+import Analysis.KadisonKastler.FiniteDimensionalGap
+import Analysis.FactorGeneration.Target
 
 namespace OAI
 

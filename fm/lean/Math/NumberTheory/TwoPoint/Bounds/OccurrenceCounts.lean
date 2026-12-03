@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.LitOccurrenceWeights
+import NumberTheory.TwoPoint.Bounds.LitOccurrenceWeights
 
 namespace OAI
 

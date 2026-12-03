@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.OddEpochAdvance
-import optimization.linear_programming.recovery.MeasuredLoop
+import Optimization.LinearProgramming.Recovery.OddEpochAdvance
+import Optimization.LinearProgramming.Recovery.MeasuredLoop
 
 namespace OAI
 namespace Optimization

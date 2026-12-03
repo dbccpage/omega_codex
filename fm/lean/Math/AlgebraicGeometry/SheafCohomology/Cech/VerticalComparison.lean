@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.cech.InjectiveResolutionSections
-import algebraic_geometry.sheaf_cohomology.cech.CochainExact
-import algebraic_geometry.sheaf_cohomology.cech.InjectiveAugmentation
-import algebraic_geometry.sheaf_cohomology.cech.UpNatVerticalComparison
+import AlgebraicGeometry.SheafCohomology.Cech.InjectiveResolutionSections
+import AlgebraicGeometry.SheafCohomology.Cech.CochainExact
+import AlgebraicGeometry.SheafCohomology.Cech.InjectiveAugmentation
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatVerticalComparison
 
 /-! # Vertical Comparison -/
 

@@ -1,5 +1,5 @@
-import computability.depth_three.EntropyThreshold
-import computability.depth_three.SparsePrefix
+import Computability.DepthThree.EntropyThreshold
+import Computability.DepthThree.SparsePrefix
 import Mathlib.Algebra.BigOperators.Intervals
 
 namespace OAI

@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.velocity_detection.SpatialCalculus
-import mathematical_physics.navier_stokes.velocity_detection.CompactIntegral
-import mathematical_physics.navier_stokes.velocity_detection.CutoffDecay
+import MathematicalPhysics.NavierStokes.VelocityDetection.SpatialCalculus
+import MathematicalPhysics.NavierStokes.VelocityDetection.CompactIntegral
+import MathematicalPhysics.NavierStokes.VelocityDetection.CutoffDecay
 
 namespace OAI
 

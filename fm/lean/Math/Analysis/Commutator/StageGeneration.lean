@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.BicommutantOrbit
-import analysis.commutator.StageDensity
+import Analysis.Commutator.BicommutantOrbit
+import Analysis.Commutator.StageDensity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.OddCuts
+import Combinatorics.MatchingEntropy.OddCuts
 
 namespace OAI
 

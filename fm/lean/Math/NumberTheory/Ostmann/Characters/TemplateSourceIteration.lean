@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.SourceTemplateCharacterLaw
-import number_theory.ostmann.characters.TemplateScheduledIteration
-import number_theory.ostmann.characters.TemplateSourceAmplitude
+import NumberTheory.Ostmann.Characters.SourceTemplateCharacterLaw
+import NumberTheory.Ostmann.Characters.TemplateScheduledIteration
+import NumberTheory.Ostmann.Characters.TemplateSourceAmplitude
 
 namespace OAI
 

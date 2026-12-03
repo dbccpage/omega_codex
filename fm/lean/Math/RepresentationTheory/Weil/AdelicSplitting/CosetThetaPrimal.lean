@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.CosetExpansion
-import representation_theory.weil.adelic_splitting.MixedIntegerBasis
+import RepresentationTheory.Weil.AdelicSplitting.CosetExpansion
+import RepresentationTheory.Weil.AdelicSplitting.MixedIntegerBasis
 
 /-! # Coset Theta Primal -/
 

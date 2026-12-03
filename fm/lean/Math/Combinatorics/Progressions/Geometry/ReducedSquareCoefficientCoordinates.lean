@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FastCoefficientImage
+import Combinatorics.Progressions.Estimates.FastCoefficientImage
 
 namespace OAI
 

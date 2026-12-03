@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.profile.WindowDenominator
+import MathematicalPhysics.Transonic.Profile.WindowDenominator
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.SandwichNormControl
+import Topology.CoarseAssembly.SandwichNormControl
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.MinorProxyCacheStart
+import Optimization.LinearProgramming.Compression.MinorProxyCacheStart
 import Mathlib.Algebra.Polynomial.Eval.Defs
 
 /-! Uniform polynomial envelopes for the prepared cache entry and its ordinary finite tape. -/

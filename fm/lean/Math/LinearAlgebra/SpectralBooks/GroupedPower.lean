@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.PowerSpan
-import linear_algebra.spectral_books.TensorSemiring
+import LinearAlgebra.SpectralBooks.PowerSpan
+import LinearAlgebra.SpectralBooks.TensorSemiring
 
 /-! # Tensor powers in a fixed coordinate representation
 

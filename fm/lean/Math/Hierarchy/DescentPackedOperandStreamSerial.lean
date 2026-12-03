@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedOperandPublic
-import hierarchy.DescentParallelBaseStream
+import Hierarchy.DescentPackedOperandPublic
+import Hierarchy.DescentParallelBaseStream
 
 namespace OAI
 /-! # Small-ROM streamed first serials of the true ordinary cable operands -/

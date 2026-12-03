@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.FrameTransitionUnitCoherence
-import representation_theory.theta.geometric.FrameGlobalIsoRestriction
+import RepresentationTheory.Theta.Geometric.FrameTransitionUnitCoherence
+import RepresentationTheory.Theta.Geometric.FrameGlobalIsoRestriction
 
 /-! # Module Iso Frame Units -/
 

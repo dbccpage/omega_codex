@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideDatedEmitters
+import Hierarchy.TaggedWideDatedEmitters
 
 namespace OAI
 /-! # Work and contiguous space of each immutable dated metadata replay -/

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaAllTypeILow
-import number_theory.cubic_moment.theta.CubicThetaTypeIMixedLow
+import NumberTheory.CubicMoment.Theta.CubicThetaAllTypeILow
+import NumberTheory.CubicMoment.Theta.CubicThetaTypeIMixedLow
 
 namespace OAI
 

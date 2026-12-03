@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.CircleSmoothingTolerance
+import Analysis.CircleDomains.Sobolev.CircleSmoothingTolerance
 import Mathlib.Topology.Algebra.Order.LiminfLimsup
 
 namespace OAI

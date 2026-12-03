@@ -1,6 +1,6 @@
-import mathematical_physics.critical_sk.PathSpectra
-import mathematical_physics.critical_sk.Powers
-import mathematical_physics.critical_sk.TriNoise
+import MathematicalPhysics.CriticalSK.PathSpectra
+import MathematicalPhysics.CriticalSK.Powers
+import MathematicalPhysics.CriticalSK.TriNoise
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.SobolevSmoothDensity
-import algebraic_geometry.complex_multiplication.hodge_comparison.EuclideanGradient
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SobolevSmoothDensity
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.EuclideanGradient
 
 /-! # Cutoff Differential -/
 

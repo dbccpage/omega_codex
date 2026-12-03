@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.MemSobolevSum
-import geometry.taming_compatibility.functional.GeometricCompact
-import geometry.taming_compatibility.differential_forms.ScalarJet
+import Geometry.TamingCompatibility.Elliptic.MemSobolevSum
+import Geometry.TamingCompatibility.Functional.GeometricCompact
+import Geometry.TamingCompatibility.DifferentialForms.ScalarJet
 
 namespace OAI
 

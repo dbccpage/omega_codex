@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.PrimeBlockFourier
-import number_theory.ostmann.preliminaries.ResidueSupports
+import NumberTheory.Ostmann.Preliminaries.PrimeBlockFourier
+import NumberTheory.Ostmann.Preliminaries.ResidueSupports
 
 namespace OAI
 

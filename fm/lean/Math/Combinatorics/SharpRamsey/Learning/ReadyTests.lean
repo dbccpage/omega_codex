@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.reciprocal.AuxiliaryFamilies
-import combinatorics.sharp_ramsey.selection.FreshFamilies
+import Combinatorics.SharpRamsey.Reciprocal.AuxiliaryFamilies
+import Combinatorics.SharpRamsey.Selection.FreshFamilies
 
 namespace OAI
 

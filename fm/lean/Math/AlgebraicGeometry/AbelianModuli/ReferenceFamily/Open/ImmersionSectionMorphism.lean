@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.open.ImmersionGlobalSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.ImmersionGlobalSections
 
 /-! # Immersion Section Morphism -/
 

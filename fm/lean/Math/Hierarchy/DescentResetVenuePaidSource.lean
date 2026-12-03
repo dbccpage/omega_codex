@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedResetVenueRun
-import hierarchy.DescentStageVenuePaidPages
+import Hierarchy.DescentDatedResetVenueRun
+import Hierarchy.DescentStageVenuePaidPages
 
 namespace OAI
 /-! # The compact count page at the end of a reset venue -/

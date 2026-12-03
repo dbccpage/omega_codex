@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.ambient.UnipotentTripleProduct
-import number_theory.arithmetic_groups.lattices.ZeroWeightBlockCentralizer
-import number_theory.arithmetic_groups.lattices.positive.SplitConjugation
+import NumberTheory.ArithmeticGroups.Lattices.Ambient.UnipotentTripleProduct
+import NumberTheory.ArithmeticGroups.Lattices.ZeroWeightBlockCentralizer
+import NumberTheory.ArithmeticGroups.Lattices.Positive.SplitConjugation
 
 /-! # Unipotent Product Data -/
 

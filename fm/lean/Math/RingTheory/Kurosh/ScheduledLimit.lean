@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.kurosh.AlgebraicClosure
-import ring_theory.kurosh.FiniteDescent
-import ring_theory.kurosh.InfiniteDimension
+import RingTheory.Kurosh.AlgebraicClosure
+import RingTheory.Kurosh.FiniteDescent
+import RingTheory.Kurosh.InfiniteDimension
 
 namespace OAI
 

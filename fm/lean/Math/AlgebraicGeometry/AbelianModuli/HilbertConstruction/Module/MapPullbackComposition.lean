@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.AssociativityFusion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.AssociativityFusion
 import Mathlib.CategoryTheory.HomCongr
 
 /-! # Map Pullback Composition -/

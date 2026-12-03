@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.thermodynamics.PhysicalScaleData
+import Analysis.HardSphere.Thermodynamics.PhysicalScaleData
 
 namespace OAI
 

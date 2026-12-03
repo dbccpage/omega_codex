@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.acyclic.ResolutionNaturality
-import number_theory.padic_hodge.integral_comparison.acyclic.ResolutionZero
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.ResolutionNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ResolutionZero
 
 /-! # Zero Naturality -/
 

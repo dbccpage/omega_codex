@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMSiteLoop
-import computability.vpvnp.RAMFinite
+import Computability.VPVNP.RAMSiteLoop
+import Computability.VPVNP.RAMFinite
 
 /-!
 # Binary paths of a site validator

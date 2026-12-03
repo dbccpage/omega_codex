@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.BasedComplexComplex
-import topology.artin_groups.functors.PacketTwistComparison
+import Topology.ArtinGroups.Complexes.BasedComplexComplex
+import Topology.ArtinGroups.Functors.PacketTwistComparison
 
 namespace OAI
 

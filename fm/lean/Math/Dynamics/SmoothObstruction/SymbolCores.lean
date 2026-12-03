@@ -1,5 +1,5 @@
-import dynamics.smooth_obstruction.Recognition
-import dynamics.smooth_obstruction.PairLaw
+import Dynamics.SmoothObstruction.Recognition
+import Dynamics.SmoothObstruction.PairLaw
 
 namespace OAI
 

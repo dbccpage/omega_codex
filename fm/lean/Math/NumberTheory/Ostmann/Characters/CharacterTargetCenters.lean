@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterHBounds
-import number_theory.ostmann.characters.CharacterTargetGaps
+import NumberTheory.Ostmann.Characters.CharacterHBounds
+import NumberTheory.Ostmann.Characters.CharacterTargetGaps
 
 namespace OAI
 

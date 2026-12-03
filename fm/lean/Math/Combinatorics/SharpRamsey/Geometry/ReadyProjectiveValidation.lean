@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.GeometricInduction
+import Combinatorics.SharpRamsey.Geometry.GeometricInduction
 
 namespace OAI
 

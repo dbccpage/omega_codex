@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinalReadAmount
-import hierarchy.DescentResetPostedRange
-import hierarchy.DescentPrimitiveBirthDigits
+import Hierarchy.DescentOrdinalReadAmount
+import Hierarchy.DescentResetPostedRange
+import Hierarchy.DescentPrimitiveBirthDigits
 
 namespace OAI
 /-! # The three range words of a physically issued operand -/

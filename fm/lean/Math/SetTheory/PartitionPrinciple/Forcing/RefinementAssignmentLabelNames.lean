@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.EquivalenceClassCodes
-import set_theory.partition_principle.forcing.GroundNiceNameNormalization
-import set_theory.partition_principle.transfinite.StageOneDataBoundLaws
+import SetTheory.PartitionPrinciple.Definability.EquivalenceClassCodes
+import SetTheory.PartitionPrinciple.Forcing.GroundNiceNameNormalization
+import SetTheory.PartitionPrinciple.Transfinite.StageOneDataBoundLaws
 
 namespace OAI
 

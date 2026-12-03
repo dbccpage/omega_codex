@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.coarse.CoarseInitialAllocation
-import combinatorics.edit_approximation.refinement.ComputedCoarseHistorySpace
-import combinatorics.edit_approximation.refinement.ComputedCoarseBitWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Coarse.CoarseInitialAllocation
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseHistorySpace
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseBitWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedInputRAMFlowEval
+import Computability.VPVNP.PrimedInputRAMFlowEval
 
 /-!
 # Running acyclic opcode fragments of the input assembler

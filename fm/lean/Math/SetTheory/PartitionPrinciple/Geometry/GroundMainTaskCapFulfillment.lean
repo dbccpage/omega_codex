@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.TaskCapFamilyCodes
-import set_theory.partition_principle.geometry.GroundIdentityInsertionTasks
-import set_theory.partition_principle.transfinite.GroundMainSuccessorProfilePreservation
+import SetTheory.PartitionPrinciple.Definability.TaskCapFamilyCodes
+import SetTheory.PartitionPrinciple.Geometry.GroundIdentityInsertionTasks
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainSuccessorProfilePreservation
 
 namespace OAI
 

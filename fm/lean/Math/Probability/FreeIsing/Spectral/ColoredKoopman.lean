@@ -1,5 +1,5 @@
-import probability.free_ising.spectral.KoopmanInvolutions
-import probability.free_ising.trees.ColoredEdgeLifts
+import Probability.FreeIsing.Spectral.KoopmanInvolutions
+import Probability.FreeIsing.Trees.ColoredEdgeLifts
 
 namespace OAI
 

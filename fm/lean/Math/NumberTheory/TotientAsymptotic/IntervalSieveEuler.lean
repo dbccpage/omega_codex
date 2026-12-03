@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.IntervalSieveDenominator
-import number_theory.totient_asymptotic.SieveEulerProduct
-import number_theory.totient_asymptotic.MertensProduct
+import NumberTheory.TotientAsymptotic.IntervalSieveDenominator
+import NumberTheory.TotientAsymptotic.SieveEulerProduct
+import NumberTheory.TotientAsymptotic.MertensProduct
 
 namespace OAI
 

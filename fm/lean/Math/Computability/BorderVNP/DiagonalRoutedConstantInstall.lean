@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorSignedLookupWriter
-import computability.border_vnp.RoutingISACubeConstantRun
-import computability.border_vnp.RoutingISASignedPrepBuilder
+import Computability.BorderVNP.FiniteEvaluatorSignedLookupWriter
+import Computability.BorderVNP.RoutingISACubeConstantRun
+import Computability.BorderVNP.RoutingISASignedPrepBuilder
 
 /-! # Installing the signed cube dictionary on the actual returned shared routes -/
 

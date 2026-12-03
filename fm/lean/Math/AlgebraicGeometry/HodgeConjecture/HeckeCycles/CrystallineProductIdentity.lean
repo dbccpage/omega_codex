@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProductEndomorphisms
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CrystallineMonoidAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProductEndomorphisms
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CrystallineMonoidAction
 
 /-! # Crystalline Product Identity -/
 

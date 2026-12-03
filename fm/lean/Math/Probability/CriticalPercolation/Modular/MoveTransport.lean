@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.GraphBalls
-import probability.critical_percolation.gluing.CorridorNormalization
-import probability.critical_percolation.gluing.MoveWitness
+import Probability.CriticalPercolation.GraphGeometry.GraphBalls
+import Probability.CriticalPercolation.Gluing.CorridorNormalization
+import Probability.CriticalPercolation.Gluing.MoveWitness
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.SpectralProjections
+import Analysis.BackwardIntertwiners.SpectralProjections
 
 namespace OAI
 

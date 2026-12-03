@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaGaussFactor
-import number_theory.cubic_moment.theta.CubicThetaPrimeGauss
-import number_theory.cubic_moment.theta.CubicThetaFrequencyTwist
+import NumberTheory.CubicMoment.Theta.CubicThetaGaussFactor
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeGauss
+import NumberTheory.CubicMoment.Theta.CubicThetaFrequencyTwist
 
 namespace OAI
 

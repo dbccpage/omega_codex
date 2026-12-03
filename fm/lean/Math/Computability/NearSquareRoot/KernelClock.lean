@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeWindow
+import LinearAlgebra.FiniteFourier.PrimeWindow
 import Mathlib.Data.Rat.Floor
 
 /-! # Integer generation of the repair period

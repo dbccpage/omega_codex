@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRoutePreparedEntry
-import computability.border_vnp.PackedCableColumns
-import computability.border_vnp.PackedRoutingControls
+import Computability.BorderVNP.CubeRoutePreparedEntry
+import Computability.BorderVNP.PackedCableColumns
+import Computability.BorderVNP.PackedRoutingControls
 
 /-! # Retained original-description pairs at the entered signed writer -/
 

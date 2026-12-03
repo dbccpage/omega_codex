@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleCommutatorBounds
+import RepresentationTheory.VertexAlgebra.ModuleCommutatorBounds
 
 namespace OAI
 

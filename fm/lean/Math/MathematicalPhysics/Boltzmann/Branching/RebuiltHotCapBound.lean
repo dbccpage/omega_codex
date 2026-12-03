@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.FamilyHotBounds
-import mathematical_physics.boltzmann.compactness.PeriodicMildApproximation
+import MathematicalPhysics.Boltzmann.Branching.FamilyHotBounds
+import MathematicalPhysics.Boltzmann.Compactness.PeriodicMildApproximation
 
 namespace OAI
 

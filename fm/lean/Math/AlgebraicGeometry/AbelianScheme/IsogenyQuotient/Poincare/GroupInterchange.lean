@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberInterchangeOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ProductParameterOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FramedProductLaws
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberInterchangeOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ProductParameterOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FramedProductLaws
 
 /-! # Group Interchange -/
 

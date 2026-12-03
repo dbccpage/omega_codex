@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.energy.RawFunction
+import Geometry.Cannon.Energy.RawFunction
 
 namespace OAI
 

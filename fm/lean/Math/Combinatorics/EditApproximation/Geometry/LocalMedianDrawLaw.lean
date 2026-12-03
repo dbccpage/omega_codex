@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalLocalJointProgram
-import combinatorics.edit_approximation.refinement.PhysicalSeedTables
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalJointProgram
+import Combinatorics.EditApproximation.Refinement.PhysicalSeedTables
 
 namespace OAI
 

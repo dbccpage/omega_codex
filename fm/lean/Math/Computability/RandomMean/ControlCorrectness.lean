@@ -1,4 +1,4 @@
-import computability.random_mean.Control
+import Computability.RandomMean.Control
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedCanonicalRelativeEndpointBounds
-import combinatorics.progressions.fourier.PreparedCoefficientTorusCompact
+import Combinatorics.Progressions.Estimates.PreparedCanonicalRelativeEndpointBounds
+import Combinatorics.Progressions.Fourier.PreparedCoefficientTorusCompact
 
 namespace OAI
 

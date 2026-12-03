@@ -1,6 +1,6 @@
-import hierarchy.DescentRecordedActorDirectoryAfterRoots
-import hierarchy.DescentPhysicalResetAtlas
-import hierarchy.DescentDatedActorGateRoom
+import Hierarchy.DescentRecordedActorDirectoryAfterRoots
+import Hierarchy.DescentPhysicalResetAtlas
+import Hierarchy.DescentDatedActorGateRoom
 
 namespace OAI
 /-! # Running the recorded actor directory on the public opcode alphabet -/

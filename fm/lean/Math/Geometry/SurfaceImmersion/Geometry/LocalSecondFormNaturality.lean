@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.ChartSecondFormBounds
-import geometry.surface_immersion.geometry.PureRadialGauss
+import Geometry.SurfaceImmersion.Atlas.ChartSecondFormBounds
+import Geometry.SurfaceImmersion.Geometry.PureRadialGauss
 
 namespace OAI
 

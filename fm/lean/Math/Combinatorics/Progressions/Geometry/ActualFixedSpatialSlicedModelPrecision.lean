@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ActualFixedSpatialSlicedGridErrorIdentification
+import Combinatorics.Progressions.Sampling.ActualFixedSpatialSlicedGridErrorIdentification
 
 namespace OAI
 

@@ -26,7 +26,7 @@
     factor of p ∘ T (E012). Estate E013 remains OPEN. Not PROVEN.
 -/
 
-import projection_obstruction.factorization.projection_factor.fibers.Core
+import ProjectionObstruction.Factorization.ProjectionFactor.Fibers.Core
 
 namespace ProjectionFiber.E013
 

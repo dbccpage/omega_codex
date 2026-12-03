@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.SurfacePrimitiveError
+import Geometry.SurfaceImmersion.Primitive.SurfacePrimitiveError
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.reflection.AxialWeightedHeight
+import Geometry.CubicTorus.Reflection.AxialWeightedHeight
 
 namespace OAI
 

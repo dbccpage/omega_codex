@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.IntegrableCutTower
+import Analysis.CoulombIonization.Variational.IntegrableCutTower
 
 namespace OAI
 

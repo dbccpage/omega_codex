@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.FramedDescent
-import algebraic_geometry.isogenies.neighbor_counting.PullHomCommonFactor
+import AlgebraicGeometry.Isogenies.NeighborCounting.FramedDescent
+import AlgebraicGeometry.Isogenies.NeighborCounting.PullHomCommonFactor
 
 /-! # Cech Hom Compatibility -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.FieldArray
-import computability.min_uncut.machines.MachineUnaryCounter
+import Computability.MinUncut.PCP.FieldArray
+import Computability.MinUncut.Machines.MachineUnaryCounter
 
 namespace OAI
 

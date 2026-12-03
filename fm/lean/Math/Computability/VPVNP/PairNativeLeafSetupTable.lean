@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNativeFrameRun
-import computability.vpvnp.PairNativeCacheRun
+import Computability.VPVNP.PairNativeFrameRun
+import Computability.VPVNP.PairNativeCacheRun
 
 /-! # One native instruction block for initializing a vertex's leaf verifier
 

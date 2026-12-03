@@ -1,7 +1,7 @@
-import probability.matroid_prophet.Main
-import probability.matroid_secretary.accounting.MainFeasibilityContract
-import probability.matroid_secretary.selection.FeasibilitySpec
-import probability.matroid_secretary.selection.GreedyExecution
+import Probability.MatroidProphet.Main
+import Probability.MatroidSecretary.Accounting.MainFeasibilityContract
+import Probability.MatroidSecretary.Selection.FeasibilitySpec
+import Probability.MatroidSecretary.Selection.GreedyExecution
 
 namespace OAI
 

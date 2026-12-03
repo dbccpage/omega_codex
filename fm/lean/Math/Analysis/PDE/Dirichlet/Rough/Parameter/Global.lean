@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.parameter.BoundaryPoint
-import analysis.pde.dirichlet.rough.RegularityInfinity
+import Analysis.PDE.Dirichlet.Rough.Parameter.BoundaryPoint
+import Analysis.PDE.Dirichlet.Rough.RegularityInfinity
 
 noncomputable section
 open Set Module

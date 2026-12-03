@@ -1,5 +1,5 @@
-import analysis.triangular.envelope.KernelBounds
-import analysis.triangular.construction.L1Kernel
+import Analysis.Triangular.Envelope.KernelBounds
+import Analysis.Triangular.Construction.L1Kernel
 
 namespace OAI
 

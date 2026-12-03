@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.ScalarRingTensorEquiv
+import ArithmeticGeometry.OrdinaryLocus.Openness.ScalarRingTensorEquiv
 
 /-! # Scalar Ring Cycle Equiv -/
 

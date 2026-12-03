@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.potentials.ChartLocalLipschitz
+import Geometry.WeakMTW.Potentials.ChartLocalLipschitz
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.RegionRepresentativeGeometry
-import analysis.riesz_rectifiability.restart.SelectedStopChildGluing
-import analysis.riesz_rectifiability.surfaces.BoundedNormalizedBallCharts
-import analysis.riesz_rectifiability.projections.ProjectionDiskCoordinates
+import Analysis.RieszRectifiability.Foundations.RegionRepresentativeGeometry
+import Analysis.RieszRectifiability.Restart.SelectedStopChildGluing
+import Analysis.RieszRectifiability.Surfaces.BoundedNormalizedBallCharts
+import Analysis.RieszRectifiability.Projections.ProjectionDiskCoordinates
 
 namespace OAI
 

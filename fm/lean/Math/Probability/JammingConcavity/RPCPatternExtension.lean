@@ -1,6 +1,6 @@
 import Mathlib
-import probability.jamming_concavity.RPCSamplePattern
-import probability.jamming_concavity.RowCommonRankContinuity
+import Probability.JammingConcavity.RPCSamplePattern
+import Probability.JammingConcavity.RowCommonRankContinuity
 
 namespace OAI
 

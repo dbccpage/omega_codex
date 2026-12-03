@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedNativeReadout
-import hierarchy.DescentSeedResidentPorts
-import hierarchy.DescentSeedOriginIdentity
-import hierarchy.DescentSeedNamedSigned
+import Hierarchy.DescentSeedNativeReadout
+import Hierarchy.DescentSeedResidentPorts
+import Hierarchy.DescentSeedOriginIdentity
+import Hierarchy.DescentSeedNamedSigned
 
 namespace OAI
 /-! The literal signed startup pages realize precisely the named initial

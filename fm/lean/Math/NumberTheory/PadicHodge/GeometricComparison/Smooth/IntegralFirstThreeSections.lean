@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeFlat
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeFlat
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Integral First Three Sections -/

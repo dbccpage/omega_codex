@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.FinitePositiveExtension
-import analysis.bounded_hochschild.OperatorSystemCompression
-import analysis.bounded_hochschild.CompletelyPositiveNorm
+import Analysis.BoundedHochschild.FinitePositiveExtension
+import Analysis.BoundedHochschild.OperatorSystemCompression
+import Analysis.BoundedHochschild.CompletelyPositiveNorm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.Models
+import AlgebraicGeometry.PELModuli.CMPoints.Models
 import Mathlib.Data.Fintype.EquivFin
 
 /-! # Chosen Labels -/

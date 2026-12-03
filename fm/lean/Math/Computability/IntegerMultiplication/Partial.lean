@@ -1,5 +1,5 @@
-import computability.integer_multiplication.bits.Multiply
-import computability.integer_multiplication.Interface
+import Computability.IntegerMultiplication.Bits.Multiply
+import Computability.IntegerMultiplication.Interface
 
 namespace OAI
 namespace Computability

@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTGeneralPrimeMean
+import NumberTheory.TwoPoint.ShortIntervals.MRTGeneralPrimeMean
 
 namespace OAI
 

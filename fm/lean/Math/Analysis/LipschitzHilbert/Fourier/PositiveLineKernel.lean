@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.LocalizedEnvelope
-import analysis.lipschitz_hilbert.estimates.EnvelopeDerivative
+import Analysis.LipschitzHilbert.Estimates.LocalizedEnvelope
+import Analysis.LipschitzHilbert.Estimates.EnvelopeDerivative
 
 namespace OAI
 

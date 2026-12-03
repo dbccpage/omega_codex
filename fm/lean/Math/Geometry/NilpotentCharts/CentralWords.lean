@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nilpotent_charts.Coordinates
-import geometry.nilpotent_charts.SmoothCalculus
+import Geometry.NilpotentCharts.Coordinates
+import Geometry.NilpotentCharts.SmoothCalculus
 
 namespace OAI
 

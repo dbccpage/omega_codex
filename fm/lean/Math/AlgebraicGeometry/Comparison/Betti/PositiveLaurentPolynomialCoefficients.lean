@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.NonnegativeLaurentPolynomials
+import AlgebraicGeometry.SheafCohomology.Projective.NonnegativeLaurentPolynomials
 
 /-! # Positive Laurent Polynomial Coefficients -/
 

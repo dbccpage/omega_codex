@@ -1,6 +1,6 @@
-import topology.coarse_assembly.RegularConstants
-import topology.coarse_assembly.KazhdanInput
-import analysis.nuclear_ultrapower.Kazhdan
+import Topology.CoarseAssembly.RegularConstants
+import Topology.CoarseAssembly.KazhdanInput
+import Analysis.NuclearUltrapower.Kazhdan
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.CoverCupTensor
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PolarizationGraphPairing
-import algebraic_geometry.abelian_moduli.reference_family.polarization.GraphIntrinsicCupConstraint
-import algebraic_geometry.abelian_moduli.reference_family.polarized.TangentBilinear
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.CoverCupTensor
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PolarizationGraphPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.GraphIntrinsicCupConstraint
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.TangentBilinear
 
 /-! # Family Reference Cup Tensor -/
 

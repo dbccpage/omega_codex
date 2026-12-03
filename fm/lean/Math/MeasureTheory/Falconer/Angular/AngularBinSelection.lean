@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularBinKernel
+import MeasureTheory.Falconer.Angular.AngularBinKernel
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 import Mathlib.Data.Int.Interval
 

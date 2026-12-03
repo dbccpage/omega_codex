@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.PositiveAuxiliaryAverages
-import analysis.lipschitz_hilbert.geometry.LaceyLiSelectionCover
+import Analysis.LipschitzHilbert.Estimates.PositiveAuxiliaryAverages
+import Analysis.LipschitzHilbert.Geometry.LaceyLiSelectionCover
 
 namespace OAI
 

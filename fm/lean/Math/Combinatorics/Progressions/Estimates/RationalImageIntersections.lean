@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Quotient.Basic
-import combinatorics.progressions.linear.RationalKernelBudget
+import Combinatorics.Progressions.Linear.RationalKernelBudget
 
 namespace OAI
 

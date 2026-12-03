@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.cones.ConcreteTwoTwistRows
-import algebra.auslander_reiten.fibers.TensorFiberCoordinateIso
-import algebra.auslander_reiten.complete.ConcreteTateModel
+import Algebra.AuslanderReiten.Cones.ConcreteTwoTwistRows
+import Algebra.AuslanderReiten.Fibers.TensorFiberCoordinateIso
+import Algebra.AuslanderReiten.Complete.ConcreteTateModel
 
 namespace OAI
 

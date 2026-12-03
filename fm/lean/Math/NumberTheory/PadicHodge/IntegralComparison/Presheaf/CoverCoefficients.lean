@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.CoefficientHomology
-import number_theory.padic_hodge.integral_comparison.principal.PresheafCover
-import number_theory.padic_hodge.integral_comparison.functor.InverseSquare
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CoefficientHomology
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PresheafCover
+import NumberTheory.PadicHodge.IntegralComparison.Functor.InverseSquare
 
 /-! # Cover Coefficients -/
 

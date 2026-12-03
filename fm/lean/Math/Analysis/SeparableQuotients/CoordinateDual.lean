@@ -1,4 +1,4 @@
-import analysis.separable_quotients.NormCompletion
+import Analysis.SeparableQuotients.NormCompletion
 
 namespace OAI
 

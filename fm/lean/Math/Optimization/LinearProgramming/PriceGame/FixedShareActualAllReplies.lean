@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.FixedShareActualBounds
-import optimization.linear_programming.price_game.TrialExecutionComplexity
+import Optimization.LinearProgramming.PriceGame.FixedShareActualBounds
+import Optimization.LinearProgramming.PriceGame.TrialExecutionComplexity
 
 /-! Public size invariants of the whole campaign on arbitrary adaptive answers. -/
 namespace OAI

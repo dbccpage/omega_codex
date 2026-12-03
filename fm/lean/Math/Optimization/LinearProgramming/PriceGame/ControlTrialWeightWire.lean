@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.TrialMarketFractionSize
-import optimization.linear_programming.price_game.ControlEncodingPackets
+import Optimization.LinearProgramming.PriceGame.TrialMarketFractionSize
+import Optimization.LinearProgramming.PriceGame.ControlEncodingPackets
 
 /-! Concrete weight and allocation arrays in the serialized trial packets. -/
 namespace OAI

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeParentTable
-import combinatorics.matching_count.graphs.TreeHierarchyReindex
-import combinatorics.matching_count.graphs.TreeRankPlan
+import Combinatorics.MatchingCount.Machines.TreeParentTable
+import Combinatorics.MatchingCount.Graphs.TreeHierarchyReindex
+import Combinatorics.MatchingCount.Graphs.TreeRankPlan
 
 namespace OAI
 

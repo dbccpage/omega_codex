@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.graph_normal.ComponentCycleClass
-import algebraic_geometry.divisors.line_bundles.affine_bundle.GradedCycleClass
+import AlgebraicGeometry.Divisors.LineBundles.GraphNormal.ComponentCycleClass
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.GradedCycleClass
 
 /-! # Component Graded Class -/
 

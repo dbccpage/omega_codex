@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstIdealFamily
-import number_theory.dirichlet_l.moments.Smooth
+import NumberTheory.DirichletL.Moments.FirstIdealFamily
+import NumberTheory.DirichletL.Moments.Smooth
 
 namespace OAI
 

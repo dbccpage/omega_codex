@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Score
-import combinatorics.k_median_recovery.branching.CategoricalScore
+import Combinatorics.KMedianRecovery.Recovery.Score
+import Combinatorics.KMedianRecovery.Branching.CategoricalScore
 
 namespace OAI
 

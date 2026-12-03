@@ -1,5 +1,5 @@
-import hierarchy.DescentSparseDirectoryHeaders
-import hierarchy.DescentGLPermutationRAM
+import Hierarchy.DescentSparseDirectoryHeaders
+import Hierarchy.DescentGLPermutationRAM
 
 namespace OAI
 /-! # A fixed local aperture over the measured source and its old neighbor ports -/

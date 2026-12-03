@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.doubling_hilbert.FinitePlacement
-import geometry.doubling_hilbert.CoverTransfer
-import geometry.doubling_hilbert.Main
+import Geometry.DoublingHilbert.FinitePlacement
+import Geometry.DoublingHilbert.CoverTransfer
+import Geometry.DoublingHilbert.Main
 
 namespace OAI
 

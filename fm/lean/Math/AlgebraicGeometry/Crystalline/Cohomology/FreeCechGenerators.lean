@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.FreeCech
-import algebraic_geometry.crystalline.cohomology.crystalline_cech.ArrowSimplicial
+import AlgebraicGeometry.Crystalline.Cohomology.FreeCech
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineCech.ArrowSimplicial
 
 /-! # Free Cech Generators -/
 

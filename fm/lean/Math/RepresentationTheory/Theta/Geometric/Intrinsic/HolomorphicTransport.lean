@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.CompatibleTransportRestriction
-import representation_theory.theta.geometric.holomorphic.MarkedTransport
+import RepresentationTheory.Theta.Geometric.CompatibleTransportRestriction
+import RepresentationTheory.Theta.Geometric.Holomorphic.MarkedTransport
 
 /-! # Holomorphic Transport -/
 

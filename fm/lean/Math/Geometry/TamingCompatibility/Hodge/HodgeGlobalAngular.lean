@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeIntrinsicUnitLine
-import geometry.taming_compatibility.hodge.HodgeGammaLinearTransfer
+import Geometry.TamingCompatibility.Hodge.HodgeIntrinsicUnitLine
+import Geometry.TamingCompatibility.Hodge.HodgeGammaLinearTransfer
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.streams.BinaryPivot
-import combinatorics.low_space_subset_sum.streams.CountedSort
-import combinatorics.low_space_subset_sum.representation.RepresentationLeafSpace
+import Combinatorics.LowSpaceSubsetSum.Streams.BinaryPivot
+import Combinatorics.LowSpaceSubsetSum.Streams.CountedSort
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationLeafSpace
 
 namespace OAI
 

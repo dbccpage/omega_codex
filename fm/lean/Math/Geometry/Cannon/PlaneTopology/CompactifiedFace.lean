@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.FacewiseCompactSurjectiveRealization
-import geometry.cannon.topology.ExteriorConnected
+import Geometry.Cannon.PlaneTopology.FacewiseCompactSurjectiveRealization
+import Geometry.Cannon.Topology.ExteriorConnected
 
 namespace OAI
 

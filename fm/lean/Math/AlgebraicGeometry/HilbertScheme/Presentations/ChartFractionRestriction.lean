@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.FractionDegrees
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.FractionDegrees
 
 /-! # Chart Fraction Restriction -/
 

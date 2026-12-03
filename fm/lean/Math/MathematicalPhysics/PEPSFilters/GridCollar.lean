@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_filters.EnergyOptimizer
+import MathematicalPhysics.PEPSFilters.EnergyOptimizer
 
 namespace OAI
 

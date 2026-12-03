@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementWeightedDefs
-import number_theory.ostmann.arithmetic.HistorySignedResiduesComparisonNorm
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementWeightedDefs
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesComparisonNorm
 
 namespace OAI
 

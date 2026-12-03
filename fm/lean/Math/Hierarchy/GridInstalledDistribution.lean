@@ -1,8 +1,8 @@
-import hierarchy.GridInstalledEvaluator
-import hierarchy.GridNativeDispatch
-import hierarchy.GridMountedDistribution
-import hierarchy.GridTickInstalled
-import hierarchy.FlatDiagonal
+import Hierarchy.GridInstalledEvaluator
+import Hierarchy.GridNativeDispatch
+import Hierarchy.GridMountedDistribution
+import Hierarchy.GridTickInstalled
+import Hierarchy.FlatDiagonal
 
 namespace OAI
 /-! # Interpreting the installed evaluator and receiver on one selection -/

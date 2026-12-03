@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankSitePhysicalHooks
+import Computability.BorderVNP.PackedBankSitePhysicalHooks
 
 /-! # Exact field factors checked by the emitted profile-site records
 

@@ -1,5 +1,5 @@
-import computability.bin_packing.cook_levin.OutputOrder
-import computability.vpvnp.VerifierMachineCook
+import Computability.BinPacking.CookLevin.OutputOrder
+import Computability.VPVNP.VerifierMachineCook
 
 /-!
 # Compiling finite arrays of local Boolean formulas

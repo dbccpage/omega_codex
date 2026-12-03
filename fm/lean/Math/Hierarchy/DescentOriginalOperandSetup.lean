@@ -1,7 +1,7 @@
-import hierarchy.DescentOriginalRetainedControls
-import hierarchy.DescentDatedOperandSetupRate
+import Hierarchy.DescentOriginalRetainedControls
+import Hierarchy.DescentDatedOperandSetupRate
 
-import hierarchy.DescentUniformOperandSetup
+import Hierarchy.DescentUniformOperandSetup
 
 namespace OAI
 /-! # Complete operand-setup address room on the actual reset calendar -/

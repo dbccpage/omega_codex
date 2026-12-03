@@ -1,6 +1,6 @@
-import hierarchy.ProbeChains
-import three_flat.concentrator.GreedyMixing
-import three_flat.concentrator.ExpanderSize
+import Hierarchy.ProbeChains
+import ThreeFlat.Concentrator.GreedyMixing
+import ThreeFlat.Concentrator.ExpanderSize
 
 namespace OAI
 /-! # A bounded-degree sampler at every group size -/

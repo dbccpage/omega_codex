@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.Matrix
-import optimization.linear_programming.recovery.Slack
-import optimization.linear_programming.farkas.Sparse
+import Optimization.LinearProgramming.Recovery.Matrix
+import Optimization.LinearProgramming.Recovery.Slack
+import Optimization.LinearProgramming.Farkas.Sparse
 
 /-! The oracle reduction in §2. The output is a vector computed by the algorithm. On the
 dual side, sparsity is proved for this very vector, using uniqueness on the recovered line. -/

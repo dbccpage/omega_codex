@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.SheafInverseImageComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.SheafInverseImageComposition
 
 /-! # Inverse Image Coherence -/
 

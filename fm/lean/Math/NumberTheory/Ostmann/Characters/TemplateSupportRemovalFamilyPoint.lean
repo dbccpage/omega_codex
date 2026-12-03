@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateSupportRemovalCoprime
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalCoprime
 
 namespace OAI
 

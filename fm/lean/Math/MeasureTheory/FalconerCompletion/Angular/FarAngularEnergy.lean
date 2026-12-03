@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.NearAngularEnergyProfileBound
-import measure_theory.falconer_completion.graphs.AmbientDescendants
-import measure_theory.falconer_completion.sphere.SpherePlaneWave3
+import MeasureTheory.FalconerCompletion.Angular.NearAngularEnergyProfileBound
+import MeasureTheory.FalconerCompletion.Graphs.AmbientDescendants
+import MeasureTheory.FalconerCompletion.Sphere.SpherePlaneWave3
 
 namespace OAI
 

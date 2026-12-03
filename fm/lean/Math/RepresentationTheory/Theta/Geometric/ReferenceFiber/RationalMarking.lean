@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference_fiber.IntrinsicRational
-import representation_theory.theta.geometric.reference_fiber.MarkingValues
+import RepresentationTheory.Theta.Geometric.ReferenceFiber.IntrinsicRational
+import RepresentationTheory.Theta.Geometric.ReferenceFiber.MarkingValues
 
 /-! # Rational Marking -/
 

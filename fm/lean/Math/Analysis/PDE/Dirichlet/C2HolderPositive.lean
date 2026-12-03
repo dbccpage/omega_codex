@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.C2HolderNonlinear
-import linear_algebra.moore.Positive
+import Analysis.PDE.Dirichlet.C2HolderNonlinear
+import LinearAlgebra.Moore.Positive
 
 open Set
 open scoped Matrix.Norms.Elementwise MatrixOrder ComplexOrder

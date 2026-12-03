@@ -1,5 +1,5 @@
-import computability.bin_packing.cook_levin.InitializationMachineAt
-import computability.bin_packing.cook_levin.ValidityComposition
+import Computability.BinPacking.CookLevin.InitializationMachineAt
+import Computability.BinPacking.CookLevin.ValidityComposition
 
 namespace OAI
 

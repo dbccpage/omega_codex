@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.GridPartition
-import linear_algebra.finite_fourier.CircuitParallel
-import linear_algebra.finite_fourier.OccupiedAxes
-import linear_algebra.finite_fourier.WorkingGroup
+import LinearAlgebra.FiniteFourier.GridPartition
+import LinearAlgebra.FiniteFourier.CircuitParallel
+import LinearAlgebra.FiniteFourier.OccupiedAxes
+import LinearAlgebra.FiniteFourier.WorkingGroup
 
 /-! # Reassembling the grouped transforms on the original grid of coordinates -/
 

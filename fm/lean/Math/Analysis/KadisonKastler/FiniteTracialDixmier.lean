@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TracialSpectralAveraging
+import Analysis.KadisonKastler.TracialSpectralAveraging
 
 namespace OAI
 

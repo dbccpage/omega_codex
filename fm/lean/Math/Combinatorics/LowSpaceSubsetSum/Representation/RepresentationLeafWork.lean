@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.counting.CountedSubsets
-import combinatorics.low_space_subset_sum.streams.StreamPrimitiveWork
-import combinatorics.low_space_subset_sum.representation.RepresentationTaskSpace
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedSubsets
+import Combinatorics.LowSpaceSubsetSum.Streams.StreamPrimitiveWork
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationTaskSpace
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.DensityHorizontal
+import NumberTheory.Ostmann.Tree.DensityHorizontal
 
 namespace OAI
 

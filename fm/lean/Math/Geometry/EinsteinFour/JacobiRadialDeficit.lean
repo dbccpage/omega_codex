@@ -1,6 +1,6 @@
-import geometry.einstein_four.JacobiRadialODE
-import geometry.einstein_four.JacobiMatrixLoss
-import geometry.einstein_four.JacobiAverage
+import Geometry.EinsteinFour.JacobiRadialODE
+import Geometry.EinsteinFour.JacobiMatrixLoss
+import Geometry.EinsteinFour.JacobiAverage
 
 namespace OAI
 

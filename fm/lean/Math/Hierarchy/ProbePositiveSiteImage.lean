@@ -1,4 +1,4 @@
-import hierarchy.ProbePositiveSiteROM
+import Hierarchy.ProbePositiveSiteROM
 
 namespace OAI
 /-! # Common immutable input image and charged footprint of the socket decoder -/

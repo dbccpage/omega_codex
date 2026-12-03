@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.SpecPrimeSlot
-import number_theory.ordinary_correlations.high_trace.ActiveComponents
+import NumberTheory.OrdinaryCorrelations.HighTrace.SpecPrimeSlot
+import NumberTheory.OrdinaryCorrelations.HighTrace.ActiveComponents
 
 namespace OAI
 

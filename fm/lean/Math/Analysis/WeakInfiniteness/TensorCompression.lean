@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.FaithfulTensorNorm
+import Analysis.WeakInfiniteness.FaithfulTensorNorm
 
 namespace OAI
 

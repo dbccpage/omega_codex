@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme_divisor.GysinLocal
-import algebraic_geometry.cycle_class.thom.normal_pair.SourceNeighborhood
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.GysinLocal
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.SourceNeighborhood
 
 /-! # Outer Pair -/
 

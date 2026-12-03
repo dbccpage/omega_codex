@@ -1,4 +1,4 @@
-import analysis.daugavet.WholeBallConcentration
+import Analysis.Daugavet.WholeBallConcentration
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.FourGridBandErrors
+import Analysis.LipschitzHilbert.Trees.FourGridBandErrors
 
 namespace OAI
 

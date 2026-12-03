@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SmallPrimeSupply
+import NumberTheory.Ostmann.Construction.SmallPrimeSupply
 
 namespace OAI
 

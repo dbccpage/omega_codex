@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundStructuralForcingActionGraphs
+import SetTheory.PartitionPrinciple.Forcing.GroundStructuralForcingActionGraphs
 
 namespace OAI
 

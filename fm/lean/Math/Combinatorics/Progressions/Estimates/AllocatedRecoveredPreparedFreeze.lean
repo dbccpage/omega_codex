@@ -1,7 +1,7 @@
-import combinatorics.progressions.lattices.CoefficientIntegerFloorRemainder
-import combinatorics.progressions.lattices.SpatialAffineFullMass
-import combinatorics.progressions.linear.AllocatedCenteredMeasurableFramedBadTail
-import combinatorics.progressions.sampling.PreparedLayerScore
+import Combinatorics.Progressions.Lattices.CoefficientIntegerFloorRemainder
+import Combinatorics.Progressions.Lattices.SpatialAffineFullMass
+import Combinatorics.Progressions.Linear.AllocatedCenteredMeasurableFramedBadTail
+import Combinatorics.Progressions.Sampling.PreparedLayerScore
 
 namespace OAI
 

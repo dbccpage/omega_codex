@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.WeightedCollarLevels
+import Analysis.CircleDomains.Modulus.WeightedCollarLevels
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 
 namespace OAI

@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.OwnInputAffineSliceLemmas
-import computability.perfect_completeness.machines.WholeArrayInteriorOwnInputLaw
+import Computability.PerfectCompleteness.Machines.OwnInputAffineSliceLemmas
+import Computability.PerfectCompleteness.Machines.WholeArrayInteriorOwnInputLaw
 
 namespace OAI
 

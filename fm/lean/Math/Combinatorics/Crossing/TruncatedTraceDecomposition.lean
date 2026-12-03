@@ -1,4 +1,4 @@
-import combinatorics.crossing.TruncatedChainPath
+import Combinatorics.Crossing.TruncatedChainPath
 
 namespace OAI
 

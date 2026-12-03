@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.PELModel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FinePELPolarization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.PELModel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FinePELPolarization
 import Mathlib.Algebra.CharP.Algebra
 
 /-! # Fine PEL Points -/

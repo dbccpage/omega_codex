@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceSortSelect
-import computability.vpvnp.RAMSortCostLayout
+import ThreeFlat.Diagonal.TraceSortSelect
+import Computability.VPVNP.RAMSortCostLayout
 
 namespace OAI
 /-! # The two-track site's gate program for all bitonic phases -/

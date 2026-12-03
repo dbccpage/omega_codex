@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.EnsembleMoments
-import analysis.coulomb_radii.screening.AtomicCapRaw
-import analysis.coulomb_radii.random_fields.EnsembleCauchy
+import Analysis.CoulombRadii.Propagation.EnsembleMoments
+import Analysis.CoulombRadii.Screening.AtomicCapRaw
+import Analysis.CoulombRadii.RandomFields.EnsembleCauchy
 
 namespace OAI
 

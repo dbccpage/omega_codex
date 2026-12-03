@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MinorArcEnergyKernel
-import number_theory.two_point.fourier.MinorArcSignedKernel
+import NumberTheory.TwoPoint.Fourier.MinorArcEnergyKernel
+import NumberTheory.TwoPoint.Fourier.MinorArcSignedKernel
 
 namespace OAI
 

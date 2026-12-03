@@ -1,5 +1,5 @@
-import analysis.weak_infiniteness.NuclearTensorMap
-import analysis.weak_infiniteness.TensorFlipEquivalence
+import Analysis.WeakInfiniteness.NuclearTensorMap
+import Analysis.WeakInfiniteness.TensorFlipEquivalence
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffStableSequence
-import mathematical_physics.defocusing_nls.nonlinear.CutoffStepLinearization
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphStepDecay
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffStableSequence
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffStepLinearization
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphStepDecay
 
 namespace OAI
 

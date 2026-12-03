@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CompactHilbertCenter
+import Analysis.KadisonKastler.CompactHilbertCenter
 
 namespace OAI
 

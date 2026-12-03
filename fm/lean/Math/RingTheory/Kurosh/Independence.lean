@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.kurosh.LimitEvaluation
+import RingTheory.Kurosh.LimitEvaluation
 
 namespace OAI
 

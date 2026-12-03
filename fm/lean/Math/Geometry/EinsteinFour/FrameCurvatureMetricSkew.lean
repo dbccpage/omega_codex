@@ -1,4 +1,4 @@
-import geometry.einstein_four.CurvatureFirstBianchi
+import Geometry.EinsteinFour.CurvatureFirstBianchi
 
 namespace OAI
 

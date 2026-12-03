@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.ToricPresentation
+import AlgebraicGeometry.Seshadri.Cohomology.ToricPresentation
 
 namespace OAI
 

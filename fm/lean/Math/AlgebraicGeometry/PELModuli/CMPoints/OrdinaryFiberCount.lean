@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.Models
-import algebraic_geometry.pel_moduli.cm_points.OrdinaryFromFactors
-import arithmetic_geometry.ordinary_locus.openness.FiberDimensionCharts
+import AlgebraicGeometry.PELModuli.CMPoints.Models
+import AlgebraicGeometry.PELModuli.CMPoints.OrdinaryFromFactors
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiberDimensionCharts
 
 /-! # Ordinary Fiber Count -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedSeedEntryHeld
+import Hierarchy.DescentNamedSeedEntryHeld
 
 namespace OAI
 /-! # Uniform address and input registers for the complete physical seed -/

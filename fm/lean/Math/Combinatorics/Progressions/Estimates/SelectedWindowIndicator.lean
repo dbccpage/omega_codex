@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
-import combinatorics.progressions.probability.PMFPointMassMixture
+import Combinatorics.Progressions.Probability.PMFPointMassMixture
 
 namespace OAI
 

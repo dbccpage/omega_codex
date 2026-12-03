@@ -1,4 +1,4 @@
-import analysis.signed_disk.LabelSwitches1
+import Analysis.SignedDisk.LabelSwitches1
 
 namespace OAI
 

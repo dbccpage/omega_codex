@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFinalAssignedReport
-import computability.border_vnp.PackedBottomRetainedBudget
+import Computability.BorderVNP.PackedFinalAssignedReport
+import Computability.BorderVNP.PackedBottomRetainedBudget
 
 /-! # Authentic private report fibers for all sufficiently large orders -/
 

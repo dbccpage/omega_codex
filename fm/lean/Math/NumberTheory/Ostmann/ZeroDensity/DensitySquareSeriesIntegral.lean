@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import number_theory.ostmann.zero_density.DensitySquareTerms
+import NumberTheory.Ostmann.ZeroDensity.DensitySquareTerms
 
 namespace OAI
 

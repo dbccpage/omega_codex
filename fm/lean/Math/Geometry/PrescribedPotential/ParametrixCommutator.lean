@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.ChartParametrix
-import geometry.prescribed_potential.ParameterLocal
-import geometry.prescribed_potential.SobolevLocalization
+import Geometry.PrescribedPotential.ChartParametrix
+import Geometry.PrescribedPotential.ParameterLocal
+import Geometry.PrescribedPotential.SobolevLocalization
 
 namespace OAI
 

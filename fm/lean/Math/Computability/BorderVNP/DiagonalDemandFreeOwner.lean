@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalFreeCell
-import computability.border_vnp.CubeRouteNativePlacement
+import Computability.BorderVNP.DiagonalExternalFreeCell
+import Computability.BorderVNP.CubeRouteNativePlacement
 
 /-! # A real free lane reads its own emitting directory's receiver -/
 

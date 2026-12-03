@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Models
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Models
 
 /-! # Coefficient Models -/
 

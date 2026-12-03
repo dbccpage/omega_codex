@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.RoeCalculus
-import topology.coarse_assembly.LocallyCompactAlgebra
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.RoeCalculus
+import Topology.CoarseAssembly.LocallyCompactAlgebra
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryNodeReverse
+import ThreeFlat.RAM.HistoryNodeReverse
 
 namespace OAI
 /-! # Every stored ownership index follows the actual chronological parent chain -/

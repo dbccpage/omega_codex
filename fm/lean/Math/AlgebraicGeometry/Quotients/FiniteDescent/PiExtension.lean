@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.TensorProducts
-import algebraic_geometry.quotients.finite_descent.NormalizedScalar
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorProducts
+import AlgebraicGeometry.Quotients.FiniteDescent.NormalizedScalar
 import Mathlib.Algebra.Category.ModuleCat.Products
 
 /-! # Pi Extension -/

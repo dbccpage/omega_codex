@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.BoundedInnerNull
+import MathematicalPhysics.DefocusingNLS.Nonlinear.BoundedInnerNull
 
 namespace OAI
 

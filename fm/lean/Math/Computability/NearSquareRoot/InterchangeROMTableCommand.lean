@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMTableDecode
-import computability.near_square_root.InterchangeROMRepairPRDecode
-import computability.near_square_root.ScheduleRegisterTableEffective
+import Computability.NearSquareRoot.InterchangeROMTableDecode
+import Computability.NearSquareRoot.InterchangeROMRepairPRDecode
+import Computability.NearSquareRoot.ScheduleRegisterTableEffective
 
 /-! # Effective two-register code for each matrix slot of a searched repair ROM -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PreparedCanonicalGeometryBudget
-import combinatorics.progressions.dynamics.PreparedFiniteScheduleGeometryBudget
+import Combinatorics.Progressions.Dynamics.PreparedCanonicalGeometryBudget
+import Combinatorics.Progressions.Dynamics.PreparedFiniteScheduleGeometryBudget
 
 namespace OAI
 

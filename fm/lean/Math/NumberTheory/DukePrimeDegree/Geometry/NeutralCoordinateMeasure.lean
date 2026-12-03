@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.NeutralUpperRootHomeomorph
-import number_theory.duke_prime_degree.geometry.QuotientLiftInvariance
+import NumberTheory.DukePrimeDegree.Geometry.NeutralUpperRootHomeomorph
+import NumberTheory.DukePrimeDegree.Geometry.QuotientLiftInvariance
 import Mathlib.MeasureTheory.Measure.Comap
 
 namespace OAI

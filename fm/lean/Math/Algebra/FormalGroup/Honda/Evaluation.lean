@@ -1,4 +1,4 @@
-import algebra.formal_group.honda.ArtinianRigidity
+import Algebra.FormalGroup.Honda.ArtinianRigidity
 
 namespace OAI
 

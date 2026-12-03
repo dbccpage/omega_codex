@@ -1,11 +1,11 @@
-import hierarchy.DescentDatedOrdinaryPrimitiveRate
-import hierarchy.DescentDatedOrdinaryMaterial
-import hierarchy.DescentDatedOrdinaryRasterExtent
-import hierarchy.DescentOrdinaryFinalRate
-import hierarchy.DescentDatedVenueRate
-import hierarchy.DescentDatedPhysicalOrdinary
-import hierarchy.DescentOrdinaryCountScan
-import hierarchy.DescentOrdinaryVenueExtent
+import Hierarchy.DescentDatedOrdinaryPrimitiveRate
+import Hierarchy.DescentDatedOrdinaryMaterial
+import Hierarchy.DescentDatedOrdinaryRasterExtent
+import Hierarchy.DescentOrdinaryFinalRate
+import Hierarchy.DescentDatedVenueRate
+import Hierarchy.DescentDatedPhysicalOrdinary
+import Hierarchy.DescentOrdinaryCountScan
+import Hierarchy.DescentOrdinaryVenueExtent
 
 namespace OAI
 /-! # The real dated ordinary selector reads the final prefix of issued pairs -/

@@ -1,5 +1,5 @@
-import geometry.conjugate_points.Index
-import geometry.conjugate_points.Curvature
+import Geometry.ConjugatePoints.Index
+import Geometry.ConjugatePoints.Curvature
 
 namespace OAI
 

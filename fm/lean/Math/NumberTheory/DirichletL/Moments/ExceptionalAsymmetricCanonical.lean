@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.ExceptionalAsymmetricSource
-import number_theory.dirichlet_l.moments.ExceptionalCanonicalShell
+import NumberTheory.DirichletL.Moments.ExceptionalAsymmetricSource
+import NumberTheory.DirichletL.Moments.ExceptionalCanonicalShell
 
 namespace OAI
 

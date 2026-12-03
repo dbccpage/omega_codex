@@ -1,5 +1,5 @@
-import computability.border_vnp.CellSparse
-import computability.border_vnp.ShortenSeedDescriptor
+import Computability.BorderVNP.CellSparse
+import Computability.BorderVNP.ShortenSeedDescriptor
 
 /-!
 # Wiring the compressed interval descriptors into sparse cells

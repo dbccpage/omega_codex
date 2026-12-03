@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.TransformReversal
+import NumberTheory.Ostmann.Construction.TransformReversal
 
 namespace OAI
 

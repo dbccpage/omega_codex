@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.CyclicContinuation
-import number_theory.duke_prime_degree.arithmetic.StarkCharacters
+import NumberTheory.DukePrimeDegree.Arithmetic.CyclicContinuation
+import NumberTheory.DukePrimeDegree.Arithmetic.StarkCharacters
 
 namespace OAI
 

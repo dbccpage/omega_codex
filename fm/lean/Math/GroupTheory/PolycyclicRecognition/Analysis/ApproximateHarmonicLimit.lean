@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.HarmonicTranslationImage
+import GroupTheory.PolycyclicRecognition.Analysis.HarmonicTranslationImage
 import Mathlib.Topology.Ultrafilter
 import Mathlib.Topology.Compactness.Compact
 

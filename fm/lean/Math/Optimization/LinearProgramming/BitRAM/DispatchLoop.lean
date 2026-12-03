@@ -1,4 +1,4 @@
-import optimization.linear_programming.bit_ram.Dispatch
+import Optimization.LinearProgramming.BitRAM.Dispatch
 
 /-! Iterating a real encoded transition, including the RAM loop tests and access to the
 fixed halt sentinel, simulates a complete bit-program run with a uniform step bound. -/

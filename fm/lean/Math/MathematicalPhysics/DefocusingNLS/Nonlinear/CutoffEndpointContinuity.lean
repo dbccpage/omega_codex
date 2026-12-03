@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffProfileEndpoint
-import mathematical_physics.defocusing_nls.nonlinear.CutoffPathContinuity
-import mathematical_physics.defocusing_nls.linear.ExpandingProfileContinuity
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffProfileEndpoint
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffPathContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfileContinuity
 
 namespace OAI
 

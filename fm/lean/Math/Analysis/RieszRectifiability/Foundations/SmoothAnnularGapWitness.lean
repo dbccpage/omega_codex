@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.SmoothAnnularIntegrability
+import Analysis.RieszRectifiability.Foundations.SmoothAnnularIntegrability
 
 namespace OAI
 

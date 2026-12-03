@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedPaidChannels
-import hierarchy.DescentRecordedFundingTaps
-import hierarchy.DescentPhysicalResetHeadFrame
+import Hierarchy.DescentNamedPaidChannels
+import Hierarchy.DescentRecordedFundingTaps
+import Hierarchy.DescentPhysicalResetHeadFrame
 
 namespace OAI
 /-! # Post-stencil paid arrival reads from the original stage-venue and selected physical basis -/

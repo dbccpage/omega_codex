@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.FrobeniusFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.Quasicoherence
+import AlgebraicGeometry.FormalGeometry.Completion.FrobeniusFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.Quasicoherence
 
 /-! # Frobenius Diagonal -/
 

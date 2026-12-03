@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.triangle_removal.queries.CanonicalCollisionSum
-import combinatorics.triangle_removal.process.IndexedWitnessCodeCard
-import combinatorics.triangle_removal.process.WitnessDimensionEquiv
-import combinatorics.triangle_removal.probability.UniformDistinctRootSet
+import Combinatorics.TriangleRemoval.Queries.CanonicalCollisionSum
+import Combinatorics.TriangleRemoval.Process.IndexedWitnessCodeCard
+import Combinatorics.TriangleRemoval.Process.WitnessDimensionEquiv
+import Combinatorics.TriangleRemoval.Probability.UniformDistinctRootSet
 
 namespace OAI
 

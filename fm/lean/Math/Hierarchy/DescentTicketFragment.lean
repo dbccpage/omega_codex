@@ -1,4 +1,4 @@
-import hierarchy.DescentOperandStateCodec
+import Hierarchy.DescentOperandStateCodec
 
 namespace OAI
 /-! # Resolving the four retained operand-header words and the eight measured ordinary ticket fields -/

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.process.TriangleHypergraph
-import combinatorics.triangle_removal.spectral.TracedGridQuerySeparated
-import combinatorics.triangle_removal.spectral.TracedGridQueryAddress
+import Combinatorics.TriangleRemoval.Process.TriangleHypergraph
+import Combinatorics.TriangleRemoval.Spectral.TracedGridQuerySeparated
+import Combinatorics.TriangleRemoval.Spectral.TracedGridQueryAddress
 
 namespace OAI
 

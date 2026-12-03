@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.caps.EllipticAbsorption
+import Geometry.IsometricImmersion.Caps.EllipticAbsorption
 
 namespace OAI
 

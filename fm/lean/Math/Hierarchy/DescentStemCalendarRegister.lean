@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalCalendarStem
-import hierarchy.DescentStemOriginalChannel
+import Hierarchy.DescentPhysicalCalendarStem
+import Hierarchy.DescentStemOriginalChannel
 
 namespace OAI
 /-! # The original signed chip on a reached reset calendar -/

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.SmoothCoefficientMinorArc
+import NumberTheory.JointDickman.Arithmetic.SmoothCoefficientMinorArc
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 
 namespace OAI

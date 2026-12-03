@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarOriginalPrefixRuns
-import computability.border_vnp.DiagonalCalendarSubstantiatedRuns
+import Computability.BorderVNP.DiagonalCalendarOriginalPrefixRuns
+import Computability.BorderVNP.DiagonalCalendarSubstantiatedRuns
 
 /-! # Verified source runs on their original frozen prefix -/
 

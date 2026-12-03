@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneHeatOperator
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedSpatialJetKernelDependence
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneHeatOperator
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedSpatialJetKernelDependence
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Logic.Equiv.Option
-import set_theory.partition_principle.definability.GroundPairedCompositionRows
-import set_theory.partition_principle.geometry.GroundMainDiagramAppend
-import set_theory.partition_principle.transfinite.GroundMainPrefixFieldFamilies
+import SetTheory.PartitionPrinciple.Definability.GroundPairedCompositionRows
+import SetTheory.PartitionPrinciple.Geometry.GroundMainDiagramAppend
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixFieldFamilies
 
 namespace OAI
 

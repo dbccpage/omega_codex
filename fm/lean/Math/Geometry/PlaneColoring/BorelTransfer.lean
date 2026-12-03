@@ -1,5 +1,5 @@
-import analysis.plane_spectrum.Ergodicity
-import geometry.plane_coloring.Coloring
+import Analysis.PlaneSpectrum.Ergodicity
+import Geometry.PlaneColoring.Coloring
 
 namespace OAI
 

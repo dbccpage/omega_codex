@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaInversionEnergy
-import number_theory.cubic_moment.theta.CubicThetaInversionInvolutive
-import number_theory.cubic_moment.theta.CubicThetaWeakUniqueness
-import number_theory.cubic_moment.theta.CubicThetaCoordinatePairing
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionInvolutive
+import NumberTheory.CubicMoment.Theta.CubicThetaWeakUniqueness
+import NumberTheory.CubicMoment.Theta.CubicThetaCoordinatePairing
 
 namespace OAI
 

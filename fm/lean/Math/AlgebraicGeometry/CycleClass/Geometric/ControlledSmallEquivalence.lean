@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.ControlledSmallificationMap
-import algebraic_geometry.cycle_class.geometric.SubspaceOperationLocality
+import AlgebraicGeometry.CycleClass.Geometric.ControlledSmallificationMap
+import AlgebraicGeometry.CycleClass.Geometric.SubspaceOperationLocality
 
 /-! # Controlled Small Equivalence -/
 

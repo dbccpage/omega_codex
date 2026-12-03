@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterAssignment
-import computability.border_vnp.PackedCellAddressExecution
-import computability.border_vnp.DiagonalNativeCellProduct
+import Computability.BorderVNP.CubeScatterAssignment
+import Computability.BorderVNP.PackedCellAddressExecution
+import Computability.BorderVNP.DiagonalNativeCellProduct
 
 /-! # Reconstructing one physical cube path from routed payloads and staged private cell bits
 

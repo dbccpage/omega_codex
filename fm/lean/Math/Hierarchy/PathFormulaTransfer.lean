@@ -1,8 +1,8 @@
-import hierarchy.HereditaryWitnesses
-import hierarchy.GraphClassification
-import hierarchy.GraphBaseChange
-import hierarchy.FormulaHomogeneous
-import hierarchy.FormulaProjection
+import Hierarchy.HereditaryWitnesses
+import Hierarchy.GraphClassification
+import Hierarchy.GraphBaseChange
+import Hierarchy.FormulaHomogeneous
+import Hierarchy.FormulaProjection
 
 namespace OAI
 /-! # Transfer fixed path formula lower bounds to the growing path family -/

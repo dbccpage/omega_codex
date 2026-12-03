@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteIndexNormalExtension
-import group_theory.polycyclic_recognition.algebra.Polycyclic
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteIndexNormalExtension
+import GroupTheory.PolycyclicRecognition.Algebra.Polycyclic
 
 namespace OAI
 

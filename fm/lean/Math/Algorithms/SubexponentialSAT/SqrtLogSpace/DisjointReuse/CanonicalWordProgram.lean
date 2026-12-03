@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.CounterForPrograms
-import algorithms.subexponential_sat.ListRegisterProgram
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.CountModel
-import algorithms.subexponential_sat.BitProgramSpace
+import Algorithms.SubexponentialSAT.CounterForPrograms
+import Algorithms.SubexponentialSAT.ListRegisterProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.CountModel
+import Algorithms.SubexponentialSAT.BitProgramSpace
 
 /-! Canonical unsigned binary output by a fixed finite word program.
 The program reverses its input, removes high zeroes, reverses back, and emits

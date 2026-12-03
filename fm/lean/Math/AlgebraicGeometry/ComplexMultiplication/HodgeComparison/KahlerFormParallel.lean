@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.WedgeCovariantDerivative
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricDerivative
-import analysis.hodge_theory.decomposition.ProjectiveCovectorConnection
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.WedgeCovariantDerivative
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricDerivative
+import Analysis.HodgeTheory.Decomposition.ProjectiveCovectorConnection
 
 /-! # Kahler Form Parallel -/
 

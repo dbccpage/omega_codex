@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.conductivity.geometry.RegularPatch
-import analysis.conductivity.fourier.AnalyticNullEuclidean
-import analysis.conductivity.fourier.TorusPoissonContinuous
-import analysis.conductivity.fourier.AnalyticDerivativeBounds
+import Analysis.Conductivity.Geometry.RegularPatch
+import Analysis.Conductivity.Fourier.AnalyticNullEuclidean
+import Analysis.Conductivity.Fourier.TorusPoissonContinuous
+import Analysis.Conductivity.Fourier.AnalyticDerivativeBounds
 
 namespace OAI
 

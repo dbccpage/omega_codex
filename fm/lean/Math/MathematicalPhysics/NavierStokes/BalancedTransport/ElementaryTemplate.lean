@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.balanced_transport.ElementaryFields
-import mathematical_physics.navier_stokes.balanced_transport.ElementaryRouting
-import mathematical_physics.navier_stokes.balanced_transport.CompiledGeometry
+import MathematicalPhysics.NavierStokes.BalancedTransport.ElementaryFields
+import MathematicalPhysics.NavierStokes.BalancedTransport.ElementaryRouting
+import MathematicalPhysics.NavierStokes.BalancedTransport.CompiledGeometry
 
 namespace OAI
 

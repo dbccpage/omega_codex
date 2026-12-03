@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapSelectors
+import Computability.VPVNP.PairSimulationMapSelectors
 
 /-!
 # Relocatable finite text of the complete motif selector phase

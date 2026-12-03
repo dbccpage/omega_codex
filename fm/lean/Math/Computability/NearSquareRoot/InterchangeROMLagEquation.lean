@@ -1,4 +1,4 @@
-import computability.integer_multiplication.adic.Suffix
+import Computability.IntegerMultiplication.Adic.Suffix
 
 /-! # Directed natural-number congruences for signed address opcodes
 

@@ -1,4 +1,4 @@
-import analysis.cotype.ComplexProjectionPolynomial
+import Analysis.Cotype.ComplexProjectionPolynomial
 
 namespace OAI
 

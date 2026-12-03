@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.tao.TaoSparse
+import Analysis.MutuallyUnbiased.Tao.TaoSparse
 
 namespace OAI
 

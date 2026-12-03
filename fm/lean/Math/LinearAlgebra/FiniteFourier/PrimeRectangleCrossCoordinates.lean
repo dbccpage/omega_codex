@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeEndpointBridgeCoordinates
-import linear_algebra.finite_fourier.PrimeRectangleGeometry
+import LinearAlgebra.FiniteFourier.PrimeEndpointBridgeCoordinates
+import LinearAlgebra.FiniteFourier.PrimeRectangleGeometry
 
 /-! # The cross pairing at two local rectangle endpoints
 

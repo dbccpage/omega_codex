@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.OrderedModular
+import Algebra.OddKaplansky.OrderedModular
 
 namespace OAI
 

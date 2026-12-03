@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.HistogramLossBound
-import number_theory.joint_dickman.amplification.RetainedErrorSum
+import NumberTheory.JointDickman.Probability.HistogramLossBound
+import NumberTheory.JointDickman.Amplification.RetainedErrorSum
 
 namespace OAI
 

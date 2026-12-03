@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.affine_bernstein.AffineGaussSurjectivity
-import analysis.affine_bernstein.SphericalAreaContinuity
-import analysis.affine_bernstein.ProductAreaChart
-import analysis.affine_bernstein.FlatGraphCoverage
+import Analysis.AffineBernstein.AffineGaussSurjectivity
+import Analysis.AffineBernstein.SphericalAreaContinuity
+import Analysis.AffineBernstein.ProductAreaChart
+import Analysis.AffineBernstein.FlatGraphCoverage
 
 namespace OAI
 

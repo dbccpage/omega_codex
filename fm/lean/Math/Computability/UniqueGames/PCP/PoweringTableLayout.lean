@@ -1,5 +1,5 @@
 import Mathlib.Data.List.OfFn
-import computability.unique_games.pcp.PoweringTablesLemmas
+import Computability.UniqueGames.PCP.PoweringTablesLemmas
 
 namespace OAI
 

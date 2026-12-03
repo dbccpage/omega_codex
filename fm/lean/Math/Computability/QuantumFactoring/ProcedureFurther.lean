@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.BitStackDivision
-import computability.quantum_factoring.BitStackGCD
+import Computability.QuantumFactoring.BitStackDivision
+import Computability.QuantumFactoring.BitStackGCD
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseCompleteArrayWork
-import combinatorics.edit_approximation.geometry.TreeParameters
+import Combinatorics.EditApproximation.Coarse.CoarseCompleteArrayWork
+import Combinatorics.EditApproximation.Geometry.TreeParameters
 
 namespace OAI
 

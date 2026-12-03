@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Predicates
+import Computability.WeisfeilerLeman.Predicates
 
 namespace OAI
 

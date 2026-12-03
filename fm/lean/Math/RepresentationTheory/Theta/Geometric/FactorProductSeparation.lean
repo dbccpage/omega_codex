@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.AutomorphicFamilyProducts
+import RepresentationTheory.Theta.Geometric.AutomorphicFamilyProducts
 
 /-! # Factor Product Separation -/
 

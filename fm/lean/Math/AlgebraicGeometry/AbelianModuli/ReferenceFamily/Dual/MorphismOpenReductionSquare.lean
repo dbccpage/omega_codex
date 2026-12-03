@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.KernelMorphism
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.Product
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.KernelMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.Product
 
 /-! # Morphism Open Reduction Square -/
 

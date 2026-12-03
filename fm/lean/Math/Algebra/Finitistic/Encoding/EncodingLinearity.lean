@@ -1,4 +1,4 @@
-import algebra.finitistic.encoding.EncodingGenerators
+import Algebra.Finitistic.Encoding.EncodingGenerators
 import Mathlib.Algebra.Algebra.Tower
 
 namespace OAI

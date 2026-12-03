@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.UniformFrozenCells
-import measure_theory.falconer.measures.RescaledScaleProduct
+import MeasureTheory.Falconer.Incidence.UniformFrozenCells
+import MeasureTheory.Falconer.Measures.RescaledScaleProduct
 
 namespace OAI
 

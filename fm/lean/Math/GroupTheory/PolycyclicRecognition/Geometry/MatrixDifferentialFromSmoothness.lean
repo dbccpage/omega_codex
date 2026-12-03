@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.AlgebraHomLieDifferential
-import group_theory.polycyclic_recognition.geometry.TriangularLieDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraHomLieDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularLieDifferential
 
 namespace OAI
 

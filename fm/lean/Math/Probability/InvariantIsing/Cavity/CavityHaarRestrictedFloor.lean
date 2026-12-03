@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityHaarRestrictedWeight
-import probability.invariant_ising.cavity.CavityRestrictedFactorIndicator
-import probability.invariant_ising.cavity.CavityRestrictedAverage
-import probability.invariant_ising.cavity.CavityPriorFourthTail
+import Probability.InvariantIsing.Cavity.CavityHaarRestrictedWeight
+import Probability.InvariantIsing.Cavity.CavityRestrictedFactorIndicator
+import Probability.InvariantIsing.Cavity.CavityRestrictedAverage
+import Probability.InvariantIsing.Cavity.CavityPriorFourthTail
 
 namespace OAI
 

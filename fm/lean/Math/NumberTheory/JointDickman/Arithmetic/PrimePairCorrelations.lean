@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimePairAllCutoffs
+import NumberTheory.JointDickman.Arithmetic.PrimePairAllCutoffs
 
 namespace OAI
 

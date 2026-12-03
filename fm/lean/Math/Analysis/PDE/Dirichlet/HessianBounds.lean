@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.SecondDerivative
+import Analysis.PDE.Dirichlet.SecondDerivative
 
 open Set
 open scoped ComplexOrder

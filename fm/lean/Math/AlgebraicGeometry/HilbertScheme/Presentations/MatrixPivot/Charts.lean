@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix_pivot.Condition
-import algebraic_geometry.hilbert_scheme.presentations.relative.UnitOpen
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixPivot.Condition
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.UnitOpen
 import Mathlib.AlgebraicGeometry.Morphisms.SurjectiveOnStalks
 
 /-! # Charts -/

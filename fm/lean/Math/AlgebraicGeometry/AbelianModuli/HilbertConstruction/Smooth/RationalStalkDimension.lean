@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.PointStalkRegularParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.GeneratorHeightBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.PointStalkRegularParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.GeneratorHeightBound
 
 /-! # Rational Stalk Dimension -/
 

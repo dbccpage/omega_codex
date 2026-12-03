@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTResolution
-import number_theory.two_point.short_intervals.MRTBandPowerSaving
-import number_theory.two_point.short_intervals.MRTBinMomentSum
+import NumberTheory.TwoPoint.ShortIntervals.MRTResolution
+import NumberTheory.TwoPoint.ShortIntervals.MRTBandPowerSaving
+import NumberTheory.TwoPoint.ShortIntervals.MRTBinMomentSum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteProfilePublishedLabels
-import computability.border_vnp.CubeRoutePackedExteriorLayouts
+import Computability.BorderVNP.FiniteProfilePublishedLabels
+import Computability.BorderVNP.CubeRoutePackedExteriorLayouts
 
 /-! # One common delivery traffic array across positive finite exteriors -/
 

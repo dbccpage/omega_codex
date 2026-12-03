@@ -1,10 +1,10 @@
-import number_theory.padic_hodge.integral_comparison.projective_finite.SelectedFixed
-import number_theory.padic_hodge.integral_comparison.finite_etale.ResidueRecovery
-import number_theory.padic_hodge.integral_comparison.projective_finite.EtalePointResidue
-import number_theory.padic_hodge.integral_comparison.principal_point.SourceIntrinsicRecovery
-import number_theory.padic_hodge.integral_comparison.finite.FiberPrincipalSupport
-import number_theory.padic_hodge.integral_comparison.projective_point.ParameterSource
-import number_theory.padic_hodge.integral_comparison.projective_point.SectionSourceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.SelectedFixed
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.ResidueRecovery
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.EtalePointResidue
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.SourceIntrinsicRecovery
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FiberPrincipalSupport
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ParameterSource
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.SectionSourceCoordinates
 
 /-! # Selected Source Recovery -/
 

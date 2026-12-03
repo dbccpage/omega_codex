@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedCatalystFee
-import hierarchy.ProbeFixedStockOriginal
+import Hierarchy.ProbeFixedCatalystFee
+import Hierarchy.ProbeFixedStockOriginal
 
 namespace OAI
 /-! # Native classifier on every final paid record, including dormant role slots -/

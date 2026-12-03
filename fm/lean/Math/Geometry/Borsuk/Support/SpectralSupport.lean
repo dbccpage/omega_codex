@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.SignedExtension
-import geometry.borsuk.matrix_geometry.Rank
+import Geometry.Borsuk.MatrixGeometry.SignedExtension
+import Geometry.Borsuk.MatrixGeometry.Rank
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.IteratedPullbackIsomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.IteratedPullbackIsomorphism
 
 /-! # On Open Base Change -/
 

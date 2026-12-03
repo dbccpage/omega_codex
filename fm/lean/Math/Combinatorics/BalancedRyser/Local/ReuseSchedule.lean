@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.ReuseOrdering
-import combinatorics.balanced_ryser.probability.PatternMoments
+import Combinatorics.BalancedRyser.Local.ReuseOrdering
+import Combinatorics.BalancedRyser.Probability.PatternMoments
 
 namespace OAI
 

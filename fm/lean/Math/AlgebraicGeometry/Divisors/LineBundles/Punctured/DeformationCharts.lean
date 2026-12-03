@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.global.PuncturedLaurentChart
-import algebraic_geometry.divisors.line_bundles.open.LiftRange
+import AlgebraicGeometry.Divisors.LineBundles.Global.PuncturedLaurentChart
+import AlgebraicGeometry.Divisors.LineBundles.Open.LiftRange
 
 /-! # Deformation Charts -/
 

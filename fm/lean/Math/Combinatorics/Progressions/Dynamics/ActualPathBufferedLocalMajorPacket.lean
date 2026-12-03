@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.AllocatedKeptCommonCurrentGradeLocalNiltest
+import Combinatorics.Progressions.Nilpotent.AllocatedKeptCommonCurrentGradeLocalNiltest
 
 namespace OAI
 

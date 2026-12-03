@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.ExpWeightedMultiplier
+import Analysis.HardSphere.Geometry.ExpWeightedMultiplier
 
 namespace OAI
 

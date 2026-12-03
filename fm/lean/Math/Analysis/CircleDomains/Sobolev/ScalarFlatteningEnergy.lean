@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ScalarFlatteningWeak
+import Analysis.CircleDomains.Sobolev.ScalarFlatteningWeak
 
 namespace OAI
 

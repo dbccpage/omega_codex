@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitComparison
+import NumberTheory.TwoPoint.Circuits.CircuitComparison
 
 namespace OAI
 

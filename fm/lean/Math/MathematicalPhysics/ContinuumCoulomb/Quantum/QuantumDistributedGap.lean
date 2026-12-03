@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumQuadraticReindex
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumQuadraticReindex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.KernelFourierIdentity
+import MeasureTheory.Falconer.Fourier.KernelFourierIdentity
 import Mathlib.Analysis.Fourier.LpSpace
 
 namespace OAI

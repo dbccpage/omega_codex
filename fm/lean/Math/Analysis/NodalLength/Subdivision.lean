@@ -1,4 +1,4 @@
-import analysis.nodal_length.GridImprovement
+import Analysis.NodalLength.GridImprovement
 
 namespace OAI
 

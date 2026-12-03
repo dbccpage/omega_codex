@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.MassUpper
-import analysis.affine_bernstein.MassIntegral
+import Analysis.AffineBernstein.MassUpper
+import Analysis.AffineBernstein.MassIntegral
 
 namespace OAI
 

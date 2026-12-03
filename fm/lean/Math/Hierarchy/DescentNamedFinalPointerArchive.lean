@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalTaggedArchiveFinal
-import hierarchy.DescentIssuedLastReset
+import Hierarchy.DescentOriginalTaggedArchiveFinal
+import Hierarchy.DescentIssuedLastReset
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology.RegisterTimeline

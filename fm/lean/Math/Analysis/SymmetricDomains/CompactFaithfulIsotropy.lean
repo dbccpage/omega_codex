@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.CartanUniqueness
-import analysis.symmetric_domains.ActionAutomorphismHomRange
-import analysis.symmetric_domains.UniformLatticeHaarRight
+import Analysis.SymmetricDomains.CartanUniqueness
+import Analysis.SymmetricDomains.ActionAutomorphismHomRange
+import Analysis.SymmetricDomains.UniformLatticeHaarRight
 
 namespace OAI
 

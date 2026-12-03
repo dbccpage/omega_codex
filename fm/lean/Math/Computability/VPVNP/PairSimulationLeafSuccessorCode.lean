@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafIncidentLoad
-import computability.vpvnp.PairSimulationLeafSuccessorClass
+import Computability.VPVNP.PairSimulationLeafIncidentLoad
+import Computability.VPVNP.PairSimulationLeafSuccessorClass
 
 /-!
 # Native table for the successor fields at cursor zero

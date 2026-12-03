@@ -1,8 +1,8 @@
-import hierarchy.DescentPostedPrimitiveRoles
-import hierarchy.DescentAcquiredSpanRegister
-import hierarchy.DescentRegisteredSevenSpans
-import hierarchy.DescentResetPublicationGeometry
-import hierarchy.DescentDateTaggedOrdinals
+import Hierarchy.DescentPostedPrimitiveRoles
+import Hierarchy.DescentAcquiredSpanRegister
+import Hierarchy.DescentRegisteredSevenSpans
+import Hierarchy.DescentResetPublicationGeometry
+import Hierarchy.DescentDateTaggedOrdinals
 
 namespace OAI
 /-! # Both funded census and primitive role pages from the actual seven-field publication -/

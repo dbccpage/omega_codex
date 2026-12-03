@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.DenseHilbert
-import representation_theory.weil.adelic_splitting.ArchimedeanWeakLinearity
-import representation_theory.weil.adelic_splitting.WeakCayleyBound
+import RepresentationTheory.Weil.AdelicSplitting.DenseHilbert
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanWeakLinearity
+import RepresentationTheory.Weil.AdelicSplitting.WeakCayleyBound
 
 /-! # Archimedean Cayley -/
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.CommonDenominator
+import ArithmeticGeometry.Models.SpreadingOut.CommonDenominator
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-! # Common Open Algebra -/

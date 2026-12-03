@@ -1,5 +1,5 @@
-import algebra.affine_cancellation.TorsorEuler
-import algebra.affine_cancellation.BundleGrading
+import Algebra.AffineCancellation.TorsorEuler
+import Algebra.AffineCancellation.BundleGrading
 
 namespace OAI
 

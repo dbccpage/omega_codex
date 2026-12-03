@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshPartyWidth
+import ThreeFlat.Diagonal.RefreshPartyWidth
 
 namespace OAI
 /-! # Widths produced by the installed per-party RAM address expression -/

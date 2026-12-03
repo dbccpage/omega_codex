@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryExecution
-import algorithms.subexponential_sat.sqrt_log_space.HashReturnBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryExecution
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashReturnBounds
 
 /-! Source-only local costs for the physical high-count controller. Retained
 caller words, including the outer marked accumulator322, do not enter them. -/

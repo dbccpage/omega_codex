@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Averaging
-import topology.coarse_assembly.SpatialBlocks
+import Topology.CoarseAssembly.Averaging
+import Topology.CoarseAssembly.SpatialBlocks
 
 namespace OAI
 

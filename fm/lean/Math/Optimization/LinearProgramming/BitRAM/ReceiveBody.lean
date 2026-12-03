@@ -1,6 +1,6 @@
-import optimization.linear_programming.bit_ram.HeapPush
-import optimization.linear_programming.bit_ram.HeapAccess
-import optimization.linear_programming.bit_ram.PacketLayout
+import Optimization.LinearProgramming.BitRAM.HeapPush
+import Optimization.LinearProgramming.BitRAM.HeapAccess
+import Optimization.LinearProgramming.BitRAM.PacketLayout
 
 /-! An actual incoming scalar bit becomes one immutable node in the linked binary stack. -/
 namespace OAI

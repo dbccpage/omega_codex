@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryFieldEvaluation
-import number_theory.ostmann.characters.RationalHistoryVariables
+import NumberTheory.Ostmann.Arithmetic.HistoryFieldEvaluation
+import NumberTheory.Ostmann.Characters.RationalHistoryVariables
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import analysis.kadison_kastler.SimpleExtensionClosure
-import analysis.kadison_kastler.GeneratedDerivationExtension
-import analysis.kadison_kastler.HermitianSeparation
-import analysis.kadison_kastler.SignedCyclicFunctional
-import analysis.kadison_kastler.ExtremeDerivationFactor
-import analysis.kadison_kastler.DerivationCyclicPowers
+import Analysis.KadisonKastler.SimpleExtensionClosure
+import Analysis.KadisonKastler.GeneratedDerivationExtension
+import Analysis.KadisonKastler.HermitianSeparation
+import Analysis.KadisonKastler.SignedCyclicFunctional
+import Analysis.KadisonKastler.ExtremeDerivationFactor
+import Analysis.KadisonKastler.DerivationCyclicPowers
 
 namespace OAI
 

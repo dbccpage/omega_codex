@@ -1,6 +1,6 @@
-import algebraic_geometry.albanese.construction.SegreCoordinates
-import algebraic_geometry.albanese.construction.ProjectiveCoordinates
-import algebraic_geometry.foundations.scheme.ProjectivePointInjective
+import AlgebraicGeometry.Albanese.Construction.SegreCoordinates
+import AlgebraicGeometry.Albanese.Construction.ProjectiveCoordinates
+import AlgebraicGeometry.Foundations.Scheme.ProjectivePointInjective
 
 /-! # Segre Compatibility -/
 

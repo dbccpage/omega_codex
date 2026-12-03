@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.TargetCoherence
-import combinatorics.ramsey_five.entropy.IndependentTargetLoss
-import combinatorics.ramsey_five.geometry.LevelTargetBounds
+import Combinatorics.RamseyFive.Geometry.TargetCoherence
+import Combinatorics.RamseyFive.Entropy.IndependentTargetLoss
+import Combinatorics.RamseyFive.Geometry.LevelTargetBounds
 
 namespace OAI
 

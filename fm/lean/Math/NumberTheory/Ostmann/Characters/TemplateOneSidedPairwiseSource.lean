@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HigherBiasSourcePrimeSets
-import number_theory.ostmann.characters.TemplateOneSidedPairwiseActual
+import NumberTheory.Ostmann.Characters.HigherBiasSourcePrimeSets
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPairwiseActual
 
 namespace OAI
 

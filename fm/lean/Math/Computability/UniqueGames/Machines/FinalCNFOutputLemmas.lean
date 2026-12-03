@@ -1,9 +1,9 @@
 import Mathlib.Tactic.Ring
-import computability.unique_games.machines.FinalCNFLoopLemmas
-import computability.unique_games.machines.FinalCNFMachineLemmas
-import computability.unique_games.machines.FinalCNFRowPlanLemmas
-import computability.unique_games.machines.FinalCNFStream
-import computability.unique_games.pcp.FinalTableFormula
+import Computability.UniqueGames.Machines.FinalCNFLoopLemmas
+import Computability.UniqueGames.Machines.FinalCNFMachineLemmas
+import Computability.UniqueGames.Machines.FinalCNFRowPlanLemmas
+import Computability.UniqueGames.Machines.FinalCNFStream
+import Computability.UniqueGames.PCP.FinalTableFormula
 
 namespace OAI
 

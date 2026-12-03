@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.Reciprocal
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Reciprocal
 
 namespace OAI
 

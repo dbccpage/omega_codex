@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.TripleSymbols
+import Combinatorics.Chromatic.Walls.TripleSymbols
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.PolynomialSheafResolution
+import AlgebraicGeometry.Crystalline.Cohomology.PolynomialSheafResolution
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 

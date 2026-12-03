@@ -1,4 +1,4 @@
-import hierarchy.DescentPreparedRootInputs
+import Hierarchy.DescentPreparedRootInputs
 
 namespace OAI
 /-! # Complete packed output words from the original prepared private root books -/

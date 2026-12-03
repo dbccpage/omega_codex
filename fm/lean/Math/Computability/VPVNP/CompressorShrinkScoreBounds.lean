@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkScoreWalk
-import computability.vpvnp.CompressorSourceOnline
+import Computability.VPVNP.CompressorShrinkScoreWalk
+import Computability.VPVNP.CompressorSourceOnline
 
 /-! # Memory footprints and cursor progress of the ten score stages -/
 

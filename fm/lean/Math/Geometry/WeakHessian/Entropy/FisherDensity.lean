@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.AbsGammaLipschitz
+import Geometry.WeakHessian.LocalBounds.AbsGammaLipschitz
 
 namespace OAI
 

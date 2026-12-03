@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.flows.Subdivision
+import Geometry.Cannon.Flows.Subdivision
 
 namespace OAI
 

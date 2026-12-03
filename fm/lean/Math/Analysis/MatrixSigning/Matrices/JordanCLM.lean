@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.matrices.SandwichCLM
+import Analysis.MatrixSigning.Matrices.SandwichCLM
 
 namespace OAI
 

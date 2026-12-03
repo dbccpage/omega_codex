@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeUnaryWordValue
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapeUnaryWordValue
+import Computability.VPVNP.RAMTapeRoutinePorts
 import Mathlib.Tactic.DeriveFintype
 
 /-!

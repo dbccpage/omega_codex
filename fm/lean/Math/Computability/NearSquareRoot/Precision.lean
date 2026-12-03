@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionDiagonal
+import Computability.NearSquareRoot.PrecisionDiagonal
 import Mathlib.Algebra.Order.Round
 
 /-! # Fixed-point convolution and exact recovery

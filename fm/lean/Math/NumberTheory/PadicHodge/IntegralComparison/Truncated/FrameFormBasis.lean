@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated.SmoothFrame
-import number_theory.padic_hodge.integral_comparison.principal.BaseFormCoordinates
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateFormBasis
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.SmoothFrame
+import NumberTheory.PadicHodge.IntegralComparison.Principal.BaseFormCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateFormBasis
 
 /-! # Frame Form Basis -/
 

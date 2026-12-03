@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.DiagonalEstimateSourceHistory
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSourceHistory
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.LowActualIdealLists
-import number_theory.dirichlet_l.detector.LowCentralGeometry
-import number_theory.dirichlet_l.detector.GaussianPhysicalMass
+import NumberTheory.DirichletL.Detector.LowActualIdealLists
+import NumberTheory.DirichletL.Detector.LowCentralGeometry
+import NumberTheory.DirichletL.Detector.GaussianPhysicalMass
 
 namespace OAI
 

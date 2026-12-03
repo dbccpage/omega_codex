@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.beams.NeighborhoodDefinitions
-import geometry.cylinder_covering.radial.SweepDefinitions
-import geometry.cylinder_covering.beams.sDefinitions
-import geometry.cylinder_covering.beams.CostDefinitions
+import Geometry.CylinderCovering.Beams.NeighborhoodDefinitions
+import Geometry.CylinderCovering.Radial.SweepDefinitions
+import Geometry.CylinderCovering.Beams.sDefinitions
+import Geometry.CylinderCovering.Beams.CostDefinitions
 
 namespace OAI
 

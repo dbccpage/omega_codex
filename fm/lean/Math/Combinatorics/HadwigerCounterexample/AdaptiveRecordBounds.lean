@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.IndependentTestWitnesses
+import Combinatorics.HadwigerCounterexample.IndependentTestWitnesses
 
 namespace OAI
 

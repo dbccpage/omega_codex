@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.DirectedPhaseQuotient
-import number_theory.ostmann.construction.ScheduledFullFinalPermutation
+import NumberTheory.Ostmann.Construction.DirectedPhaseQuotient
+import NumberTheory.Ostmann.Construction.ScheduledFullFinalPermutation
 
 namespace OAI
 

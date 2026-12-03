@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.EuclideanConvolutionLaplacian
+import Geometry.RCD.Sobolev.EuclideanConvolutionLaplacian
 
 namespace OAI
 

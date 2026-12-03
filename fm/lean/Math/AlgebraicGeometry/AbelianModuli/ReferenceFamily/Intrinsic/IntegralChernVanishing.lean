@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.reference_family.IntegralSheafCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.SingularCoefficientHomeomorphism
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicChernComparison
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Torsion
-import algebraic_geometry.divisor_class.chern.holomorphic.Additive
-import representation_theory.theta.geometric.holomorphic.PicardZero
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntegralSheafCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SingularCoefficientHomeomorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicChernComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Torsion
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Additive
+import RepresentationTheory.Theta.Geometric.Holomorphic.PicardZero
 
 /-! # Integral Chern Vanishing -/
 

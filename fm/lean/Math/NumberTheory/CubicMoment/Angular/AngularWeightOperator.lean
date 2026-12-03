@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularLogCutoff
-import number_theory.cubic_moment.transform.MetaplecticUniformWeights
+import NumberTheory.CubicMoment.Angular.AngularLogCutoff
+import NumberTheory.CubicMoment.Transform.MetaplecticUniformWeights
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalStrongEmbedding
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.RealSobolev
-import geometry.prescribed_potential.SmoothSequenceCompactness
+import Geometry.PrescribedPotential.GlobalStrongEmbedding
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.RealSobolev
+import Geometry.PrescribedPotential.SmoothSequenceCompactness
 
 namespace OAI
 

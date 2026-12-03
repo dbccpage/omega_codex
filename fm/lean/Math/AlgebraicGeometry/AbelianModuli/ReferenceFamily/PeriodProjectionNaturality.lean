@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.IntrinsicPeriodHodgeStructure
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicPeriodHodgeStructure
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralMaps
 
 /-! # Period Projection Naturality -/
 

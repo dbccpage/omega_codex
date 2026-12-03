@@ -1,4 +1,4 @@
-import hierarchy.DescentResetActorWindow
+import Hierarchy.DescentResetActorWindow
 
 namespace OAI
 /-! # Querying a physical reset actor from its remixed stencil digits -/

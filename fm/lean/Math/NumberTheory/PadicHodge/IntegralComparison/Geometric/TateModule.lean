@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.TorsionPointAction
-import algebraic_geometry.formal_geometry.completion.RationalPointLift
-import algebraic_geometry.abelian_scheme.tate_comparison.FiniteGeneration
-import algebraic_geometry.abelian_scheme.tate_comparison.Functor
+import AlgebraicGeometry.FormalGeometry.Completion.TorsionPointAction
+import AlgebraicGeometry.FormalGeometry.Completion.RationalPointLift
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiniteGeneration
+import AlgebraicGeometry.AbelianScheme.TateComparison.Functor
 import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-! # Tate Module -/

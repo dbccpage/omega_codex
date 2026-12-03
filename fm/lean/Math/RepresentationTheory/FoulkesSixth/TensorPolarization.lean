@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.foulkes_sixth.Differential
-import representation_theory.foulkes_sixth.GenericShift
+import RepresentationTheory.FoulkesSixth.Differential
+import RepresentationTheory.FoulkesSixth.GenericShift
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.JointLimitRamification
+import Analysis.SymmetricDomains.JointLimitRamification
 
 namespace OAI
 

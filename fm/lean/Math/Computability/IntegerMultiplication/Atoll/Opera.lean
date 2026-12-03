@@ -1,5 +1,5 @@
-import computability.integer_multiplication.atoll.Port
-import computability.integer_multiplication.atoll.Squall
+import Computability.IntegerMultiplication.Atoll.Port
+import Computability.IntegerMultiplication.Atoll.Squall
 
 namespace OAI
 namespace Computability

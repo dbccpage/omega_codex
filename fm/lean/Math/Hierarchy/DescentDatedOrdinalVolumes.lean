@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedIssuedOrdinalRead
-import hierarchy.DescentIssuedSerialCap
+import Hierarchy.DescentDatedIssuedOrdinalRead
+import Hierarchy.DescentIssuedSerialCap
 
 namespace OAI
 /-! Native prior and issued offsets share a single public serial allowance. -/

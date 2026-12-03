@@ -1,4 +1,4 @@
-import computability.vpvnp.WireGeodesic
+import Computability.VPVNP.WireGeodesic
 import Mathlib.Analysis.Convex.Basic
 import Mathlib.Tactic.FunProp
 import Mathlib.Tactic.Linarith

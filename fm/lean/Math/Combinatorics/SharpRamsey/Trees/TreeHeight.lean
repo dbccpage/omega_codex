@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.windows.BalancedWindows
+import Combinatorics.SharpRamsey.Windows.BalancedWindows
 
 namespace OAI
 

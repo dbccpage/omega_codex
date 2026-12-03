@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
-import geometry.nodal_sets.coefficients.GlobalCorrection
+import Geometry.NodalSets.Coefficients.GlobalCorrection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeHostScatterPhysicalEnds
-import computability.border_vnp.CubeRouteCommonOwners
+import Computability.BorderVNP.CubeHostScatterPhysicalEnds
+import Computability.BorderVNP.CubeRouteCommonOwners
 
 /-! # Recovering the host's source columns from the native interval and pair-directory images -/
 

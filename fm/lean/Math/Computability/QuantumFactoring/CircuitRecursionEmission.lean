@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.CircuitEncodingSize
-import computability.quantum_factoring.CircuitEmissionModel
-import computability.quantum_factoring.EmissionCombinators
+import Computability.QuantumFactoring.CircuitEncodingSize
+import Computability.QuantumFactoring.CircuitEmissionModel
+import Computability.QuantumFactoring.EmissionCombinators
 
 namespace OAI
 

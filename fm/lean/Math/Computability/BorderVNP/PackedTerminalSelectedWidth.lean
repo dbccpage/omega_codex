@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedTerminalNativeWidth
-import computability.border_vnp.PackedInheritedWorkSelected
+import Computability.BorderVNP.PackedTerminalNativeWidth
+import Computability.BorderVNP.PackedInheritedWorkSelected
 
 /-! # Auxiliary address widths of every selected native history
 

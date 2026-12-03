@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.WordTransferGuardPolynomial
+import NumberTheory.Ostmann.Construction.WordTransferGuardPolynomial
 
 namespace OAI
 

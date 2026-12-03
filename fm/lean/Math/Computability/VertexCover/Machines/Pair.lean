@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.analysis.Restriction
-import computability.vertex_cover.machines.Composition
+import Computability.VertexCover.Analysis.Restriction
+import Computability.VertexCover.Machines.Composition
 
 namespace OAI
 

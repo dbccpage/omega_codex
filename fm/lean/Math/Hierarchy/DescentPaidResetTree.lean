@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedIssuedFallback
-import hierarchy.DescentTreeLaneProgram
+import Hierarchy.DescentPackedIssuedFallback
+import Hierarchy.DescentTreeLaneProgram
 
 namespace OAI
 /-! # The exact funded subtree population of every installed exceptional actor -/

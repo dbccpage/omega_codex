@@ -1,5 +1,5 @@
-import computability.vpvnp.FixedProgramModelData
-import computability.vpvnp.CompressorEvaluatorInput
+import Computability.VPVNP.FixedProgramModelData
+import Computability.VPVNP.CompressorEvaluatorInput
 
 /-!
 # Tail obligations supplied by the literal scalar evaluator

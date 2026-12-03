@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.Span
-import algebraic_topology.products.CupCohomology
+import AlgebraicGeometry.CycleClass.Geometric.Span
+import AlgebraicTopology.Products.CupCohomology
 
 /-! # Degree -/
 

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.L2IntegralRepresentative
+import Geometry.RCD.Metric.L2IntegralRepresentative
 
 namespace OAI
 

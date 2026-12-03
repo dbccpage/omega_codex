@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.TruncatedTaylor
-import algebraic_geometry.resolution.blowups.retracted.CoefficientStep
+import AlgebraicGeometry.Resolution.Blowups.TruncatedTaylor
+import AlgebraicGeometry.Resolution.Blowups.Retracted.CoefficientStep
 
 /-! # Horizontal Derivation -/
 

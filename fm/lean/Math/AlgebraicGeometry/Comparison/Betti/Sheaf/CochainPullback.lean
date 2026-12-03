@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.algebraic.Sheaves
-import algebraic_geometry.comparison.betti.complex.Adjunction
+import AlgebraicGeometry.Comparison.Betti.Algebraic.Sheaves
+import AlgebraicGeometry.Comparison.Betti.Complex.Adjunction
 
 /-! # Cochain Pullback -/
 

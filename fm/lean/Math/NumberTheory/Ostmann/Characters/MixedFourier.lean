@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.UniformMellin
+import NumberTheory.Ostmann.Characters.UniformMellin
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledEffectiveRectPrep
-import computability.near_square_root.CRTControlledEffectiveRectRate
+import Computability.NearSquareRoot.CRTControlledEffectiveRectPrep
+import Computability.NearSquareRoot.CRTControlledEffectiveRectRate
 
 /-! # Calling a named physical rectangle from a packed swap
 

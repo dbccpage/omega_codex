@@ -1,8 +1,8 @@
-import probability.diluted_spin.AnchorExtension
-import probability.diluted_spin.FullPalm
-import probability.diluted_spin.MeasurableEnergy
-import probability.diluted_spin.ParameterConcentration
-import probability.diluted_spin.SingletonRoot
+import Probability.DilutedSpin.AnchorExtension
+import Probability.DilutedSpin.FullPalm
+import Probability.DilutedSpin.MeasurableEnergy
+import Probability.DilutedSpin.ParameterConcentration
+import Probability.DilutedSpin.SingletonRoot
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.Coset
-import topology.artin_groups.coxeter.ParabolicProductMap
+import Topology.ArtinGroups.Harmonic.Coset
+import Topology.ArtinGroups.Coxeter.ParabolicProductMap
 
 namespace OAI
 

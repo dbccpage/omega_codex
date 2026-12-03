@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.PairedProfileSemantics
-import combinatorics.contingency_tables.machines.FractionAggregateProgram
-import combinatorics.matching_count.complexity.TreeNumericCosts
+import Combinatorics.ContingencyTables.Transport.PairedProfileSemantics
+import Combinatorics.ContingencyTables.Machines.FractionAggregateProgram
+import Combinatorics.MatchingCount.Complexity.TreeNumericCosts
 
 namespace OAI
 

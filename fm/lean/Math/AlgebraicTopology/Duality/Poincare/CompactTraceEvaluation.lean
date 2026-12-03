@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.CompactFundamentalTrace
-import algebraic_topology.duality.poincare.CompactSupportDualCohomology
-import algebraic_topology.products.CapTranspose
+import AlgebraicTopology.Duality.Poincare.CompactFundamentalTrace
+import AlgebraicTopology.Duality.Poincare.CompactSupportDualCohomology
+import AlgebraicTopology.Products.CapTranspose
 
 /-! # Compact Trace Evaluation -/
 

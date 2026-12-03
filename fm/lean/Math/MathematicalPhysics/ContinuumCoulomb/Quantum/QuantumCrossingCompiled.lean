@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingRetention
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingListMatrix
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingRetention
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingListMatrix
 
 namespace OAI
 

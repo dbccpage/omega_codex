@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.assembly.Fragments
-import linear_algebra.matrix_exponent.assembly.RetagStore
-import linear_algebra.matrix_exponent.assembly.Hold
-import linear_algebra.matrix_exponent.assembly.Volumes
+import LinearAlgebra.MatrixExponent.Assembly.Fragments
+import LinearAlgebra.MatrixExponent.Assembly.RetagStore
+import LinearAlgebra.MatrixExponent.Assembly.Hold
+import LinearAlgebra.MatrixExponent.Assembly.Volumes
 
 /-! # Logical fragments at a slot and their packed coordinates -/
 

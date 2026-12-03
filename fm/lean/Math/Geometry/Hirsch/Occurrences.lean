@@ -1,4 +1,4 @@
-import geometry.hirsch.Frequency
+import Geometry.Hirsch.Frequency
 
 noncomputable section
 

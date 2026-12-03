@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.FreshCutBarrier
+import Analysis.CoulombIonization.RadialBounds.FreshCutBarrier
 
 namespace OAI
 

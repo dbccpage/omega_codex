@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.WeightedArithmeticSupport
-import number_theory.ostmann.construction.SpectatorSmoothNorm
+import NumberTheory.Ostmann.Arithmetic.WeightedArithmeticSupport
+import NumberTheory.Ostmann.Construction.SpectatorSmoothNorm
 
 namespace OAI
 

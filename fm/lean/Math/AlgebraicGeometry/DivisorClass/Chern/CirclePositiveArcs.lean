@@ -1,6 +1,6 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.divisor_class.chern.CircleEquatorOrientation
-import algebraic_geometry.divisor_class.chern.WindingLoop
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.DivisorClass.Chern.CircleEquatorOrientation
+import AlgebraicGeometry.DivisorClass.Chern.WindingLoop
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-! # Circle Positive Arcs -/

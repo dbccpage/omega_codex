@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedPlacement
-import hierarchy.DescentStageReindex
-import hierarchy.DescentGroupStage
+import Hierarchy.DescentNamedPlacement
+import Hierarchy.DescentStageReindex
+import Hierarchy.DescentGroupStage
 
 namespace OAI
 /-! # Carrying the ordinary placement and executable cable order through renaming -/

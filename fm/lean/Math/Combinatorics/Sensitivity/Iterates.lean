@@ -1,5 +1,5 @@
-import combinatorics.sensitivity.Composition
-import combinatorics.sensitivity.Reindex
+import Combinatorics.Sensitivity.Composition
+import Combinatorics.Sensitivity.Reindex
 
 namespace OAI
 

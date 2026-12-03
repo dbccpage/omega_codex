@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.WitnessProbabilityBounds
-import number_theory.ostmann.quadratic_center.WitnessStatistics
+import NumberTheory.Ostmann.QuadraticCenter.WitnessProbabilityBounds
+import NumberTheory.Ostmann.QuadraticCenter.WitnessStatistics
 
 namespace OAI
 

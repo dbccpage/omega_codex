@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryStackCodegen
-import computability.vpvnp.DeterminantQueries
+import Computability.VPVNP.RankQueryStackCodegen
+import Computability.VPVNP.DeterminantQueries
 
 /-!
 # Descending bidegree scan for rank

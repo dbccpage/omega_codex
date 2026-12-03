@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarWhole
-import hierarchy.ProtocolRAMCalendarPriced
+import Hierarchy.ProtocolRAMCalendarWhole
+import Hierarchy.ProtocolRAMCalendarPriced
 
 namespace OAI
 /-! # The priced physical calendar from the private header to the terminal reporter -/

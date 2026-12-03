@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveExponentRows
-import computability.vpvnp.RAMSuccessor
+import Computability.VPVNP.LiveExponentRows
+import Computability.VPVNP.RAMSuccessor
 import Mathlib.SetTheory.Cardinal.Finite
 
 /-!

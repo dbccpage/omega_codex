@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.finite.EndomorphismTransport
-import representation_theory.theta.geometric.family.FieldActions
-import representation_theory.theta.geometric.IntegralBasisIntertwining
+import RepresentationTheory.Theta.Geometric.Finite.EndomorphismTransport
+import RepresentationTheory.Theta.Geometric.Family.FieldActions
+import RepresentationTheory.Theta.Geometric.IntegralBasisIntertwining
 
 /-! # Field Transport -/
 

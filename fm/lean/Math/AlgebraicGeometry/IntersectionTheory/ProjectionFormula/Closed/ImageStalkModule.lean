@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.integral.StalkImage
-import algebraic_geometry.intersection_theory.projection_formula.closed.ImmersionSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.StalkImage
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.ImmersionSupport
 
 /-! # Image Stalk Module -/
 

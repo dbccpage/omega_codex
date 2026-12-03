@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import combinatorics.balanced_ryser.selection.SelectionOccupancyAgreement
-import combinatorics.balanced_ryser.selection.SelectionScales
+import Combinatorics.BalancedRyser.Selection.SelectionOccupancyAgreement
+import Combinatorics.BalancedRyser.Selection.SelectionScales
 
 namespace OAI
 

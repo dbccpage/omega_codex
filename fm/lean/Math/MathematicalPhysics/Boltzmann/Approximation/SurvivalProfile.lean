@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.approximation.CapActualLossDensity
-import mathematical_physics.boltzmann.branching.HotWindowGeometry
-import mathematical_physics.boltzmann.compactness.StrongCompactPairTests
+import MathematicalPhysics.Boltzmann.Approximation.CapActualLossDensity
+import MathematicalPhysics.Boltzmann.Branching.HotWindowGeometry
+import MathematicalPhysics.Boltzmann.Compactness.StrongCompactPairTests
 
 namespace OAI
 

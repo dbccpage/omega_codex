@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.isogeny_quotient.FineClassification
-import algebraic_geometry.hodge_conjecture.hecke_cycles.isogeny_quotient.FineProjectors
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.KernelBlocks
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IsogenyQuotient.FineClassification
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IsogenyQuotient.FineProjectors
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.KernelBlocks
 
 /-! # Parameter Classification -/
 

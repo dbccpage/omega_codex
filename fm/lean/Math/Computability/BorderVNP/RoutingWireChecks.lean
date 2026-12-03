@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingWireBroadcast
-import computability.border_vnp.RoutingWirePadding
-import computability.border_vnp.RoutingWireRelay
+import Computability.BorderVNP.RoutingWireBroadcast
+import Computability.BorderVNP.RoutingWirePadding
+import Computability.BorderVNP.RoutingWireRelay
 
 /-! # Reading the complete routing condition in the actual team memories
 

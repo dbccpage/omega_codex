@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.trees.TreeDecoder
-import combinatorics.sharp_ramsey.reciprocal.ReciprocalPotential
-import combinatorics.sharp_ramsey.trees.TreePotential
+import Combinatorics.SharpRamsey.Trees.TreeDecoder
+import Combinatorics.SharpRamsey.Reciprocal.ReciprocalPotential
+import Combinatorics.SharpRamsey.Trees.TreePotential
 
 namespace OAI
 

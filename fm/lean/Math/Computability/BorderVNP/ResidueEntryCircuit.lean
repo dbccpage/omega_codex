@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueEntryCircuitPower
-import computability.border_vnp.ResidueFourierCount
+import Computability.BorderVNP.ResidueEntryCircuitPower
+import Computability.BorderVNP.ResidueFourierCount
 import Mathlib.Algebra.MvPolynomial.Rename
 
 /-! # One field circuit for the variable residue-matrix entry

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.fermion.WickClearMatching
-import linear_algebra.spectral_books.fermion.WickMatchingApprox
+import LinearAlgebra.SpectralBooks.Fermion.WickClearMatching
+import LinearAlgebra.SpectralBooks.Fermion.WickMatchingApprox
 
 /-! # Cancellation of individual forward and reverse fermionic contractions -/
 

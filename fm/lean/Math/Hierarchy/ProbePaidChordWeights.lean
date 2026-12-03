@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.PortChordWidths
+import LinearAlgebra.SpectralBooks.PortGraph.PortChordWidths
 
 namespace OAI
 /-! # Positive paid widths determine their parallel-edge tensor counts -/

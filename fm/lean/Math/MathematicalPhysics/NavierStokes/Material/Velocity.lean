@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.material.Plateaus
-import mathematical_physics.navier_stokes.material.Scheduling
+import MathematicalPhysics.NavierStokes.Material.Plateaus
+import MathematicalPhysics.NavierStokes.Material.Scheduling
 
 namespace OAI
 

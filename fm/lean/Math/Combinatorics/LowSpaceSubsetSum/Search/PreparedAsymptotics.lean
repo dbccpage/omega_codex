@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.search.PreparedDecisionWordBounds
+import Combinatorics.LowSpaceSubsetSum.Search.PreparedDecisionWordBounds
 
 namespace OAI
 

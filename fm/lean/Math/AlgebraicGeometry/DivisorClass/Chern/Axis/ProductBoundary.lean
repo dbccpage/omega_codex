@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.rational.AxisInterval
+import AlgebraicGeometry.DivisorClass.Chern.Rational.AxisInterval
 
 /-! # Product Boundary -/
 

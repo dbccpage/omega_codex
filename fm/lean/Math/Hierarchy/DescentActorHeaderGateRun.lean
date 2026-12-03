@@ -1,5 +1,5 @@
-import hierarchy.DescentActorHeaderBroadcast
-import hierarchy.DescentActorGateImage
+import Hierarchy.DescentActorHeaderBroadcast
+import Hierarchy.DescentActorGateImage
 
 namespace OAI
 /-! # Issuing the physical local scalar headers and the packed reset actor gates -/

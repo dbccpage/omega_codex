@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.KernelSource
-import number_theory.dirichlet_l.descent.ReflectedDual
+import NumberTheory.DirichletL.Reflection.KernelSource
+import NumberTheory.DirichletL.Descent.ReflectedDual
 
 namespace OAI
 

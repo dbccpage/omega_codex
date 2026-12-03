@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.GradedClassification
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.GradedRelations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.GradedClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.GradedRelations
 import Mathlib.Algebra.Module.FinitePresentation
 
 /-! # Ideal Extension -/

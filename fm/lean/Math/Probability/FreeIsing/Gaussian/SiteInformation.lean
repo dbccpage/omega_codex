@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.ComponentFusionRecurrence
-import probability.free_ising.posterior.ProgressiveIsingPosterior
-import probability.free_ising.posterior.SelectedPosteriorField
+import Probability.FreeIsing.Estimates.ComponentFusionRecurrence
+import Probability.FreeIsing.Posterior.ProgressiveIsingPosterior
+import Probability.FreeIsing.Posterior.SelectedPosteriorField
 
 namespace OAI
 

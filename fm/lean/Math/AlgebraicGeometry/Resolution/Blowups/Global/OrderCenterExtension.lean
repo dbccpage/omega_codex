@@ -1,10 +1,10 @@
-import algebraic_geometry.resolution.blowups.SupportedGlobalCenter
-import algebraic_geometry.resolution.blowups.global.SmoothCenterCriterion
-import algebraic_geometry.resolution.blowups.global.OrderLocusPreservation
-import algebraic_geometry.resolution.blowups.smooth.DifferentialSheafRestriction
-import algebraic_geometry.resolution.blowups.integral.SchemeImage
-import algebraic_geometry.resolution.blowups.global.PointedSmoothCenter
-import algebraic_geometry.resolution.blowups.global.DifferentialFiltration
+import AlgebraicGeometry.Resolution.Blowups.SupportedGlobalCenter
+import AlgebraicGeometry.Resolution.Blowups.Global.SmoothCenterCriterion
+import AlgebraicGeometry.Resolution.Blowups.Global.OrderLocusPreservation
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialSheafRestriction
+import AlgebraicGeometry.Resolution.Blowups.Integral.SchemeImage
+import AlgebraicGeometry.Resolution.Blowups.Global.PointedSmoothCenter
+import AlgebraicGeometry.Resolution.Blowups.Global.DifferentialFiltration
 
 /-! # Order Center Extension -/
 

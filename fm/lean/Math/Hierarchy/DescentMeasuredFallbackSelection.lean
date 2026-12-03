@@ -1,6 +1,6 @@
-import hierarchy.DescentMeasuredOperandLeaf
-import hierarchy.DescentMeasuredOperandDigits
-import hierarchy.DescentFallbackItemChronology
+import Hierarchy.DescentMeasuredOperandLeaf
+import Hierarchy.DescentMeasuredOperandDigits
+import Hierarchy.DescentFallbackItemChronology
 
 namespace OAI
 /-! # Actual old-word selection inside a reached fallback tree cell -/

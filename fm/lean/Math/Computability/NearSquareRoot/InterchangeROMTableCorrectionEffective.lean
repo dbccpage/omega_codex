@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMTableCorrection
+import Computability.NearSquareRoot.InterchangeROMTableCorrection
 
 /-! # Effective control generation for the complete four-slot correction -/
 

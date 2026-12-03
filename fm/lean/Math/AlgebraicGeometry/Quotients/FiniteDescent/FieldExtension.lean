@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.TensorProducts
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorProducts
 import Mathlib.CategoryTheory.Abelian.Exact
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 

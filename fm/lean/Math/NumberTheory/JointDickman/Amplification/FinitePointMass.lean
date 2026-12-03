@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.FiniteEventUnion
-import number_theory.joint_dickman.probability.TwoSplitLaw
+import NumberTheory.JointDickman.Amplification.FiniteEventUnion
+import NumberTheory.JointDickman.Probability.TwoSplitLaw
 
 namespace OAI
 

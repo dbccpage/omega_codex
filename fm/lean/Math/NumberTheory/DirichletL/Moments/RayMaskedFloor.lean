@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.RayMaskedFloorSource
+import NumberTheory.DirichletL.Moments.RayMaskedFloorSource
 
 namespace OAI
 

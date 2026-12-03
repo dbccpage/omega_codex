@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisterRoleRows
-import hierarchy.DescentRegisterResetRolePitch
-import hierarchy.DescentNamedPrimitiveCharge
+import Hierarchy.DescentRegisterRoleRows
+import Hierarchy.DescentRegisterResetRolePitch
+import Hierarchy.DescentNamedPrimitiveCharge
 
 namespace OAI
 /-! # Positivity and address room of the previous role register on every purchased date -/

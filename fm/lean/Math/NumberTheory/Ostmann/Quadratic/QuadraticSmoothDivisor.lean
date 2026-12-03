@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticLogFourierBound
-import number_theory.ostmann.quadratic.QuadraticWeightedGaussBound
+import NumberTheory.Ostmann.Quadratic.QuadraticLogFourierBound
+import NumberTheory.Ostmann.Quadratic.QuadraticWeightedGaussBound
 
 namespace OAI
 

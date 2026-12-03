@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.PolynomialEvaluation
+import Geometry.NodalSets.Elliptic.PolynomialEvaluation
 
 namespace OAI
 

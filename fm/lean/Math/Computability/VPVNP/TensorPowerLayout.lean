@@ -1,5 +1,5 @@
-import computability.vpvnp.ProjectedPowerObstruction
-import computability.vpvnp.TensorPowerCNFBounds
+import Computability.VPVNP.ProjectedPowerObstruction
+import Computability.VPVNP.TensorPowerCNFBounds
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-!

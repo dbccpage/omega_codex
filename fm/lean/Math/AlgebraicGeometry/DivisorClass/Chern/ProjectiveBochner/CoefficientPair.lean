@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.projective_bochner.Functional
-import algebraic_geometry.divisor_class.chern.projective.LowerCoefficient
-import algebraic_geometry.divisor_class.chern.CompactOperatorLpPair
-import algebraic_geometry.divisor_class.chern.BoundedAdjointLpPair
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.Functional
+import AlgebraicGeometry.DivisorClass.Chern.Projective.LowerCoefficient
+import AlgebraicGeometry.DivisorClass.Chern.CompactOperatorLpPair
+import AlgebraicGeometry.DivisorClass.Chern.BoundedAdjointLpPair
 
 /-! # Coefficient Pair -/
 

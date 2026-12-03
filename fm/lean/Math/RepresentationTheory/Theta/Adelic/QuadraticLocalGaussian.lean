@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.QuadraticLocalCharacter
-import representation_theory.theta.adelic.GaussianCutoffTransport
+import RepresentationTheory.Theta.Adelic.QuadraticLocalCharacter
+import RepresentationTheory.Theta.Adelic.GaussianCutoffTransport
 
 /-! # Quadratic Local Gaussian -/
 

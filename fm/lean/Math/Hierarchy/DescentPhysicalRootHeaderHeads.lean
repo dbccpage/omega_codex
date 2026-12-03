@@ -1,6 +1,6 @@
-import hierarchy.DescentRecordedRootHeads
-import hierarchy.DescentPhysicalResetAtlas
-import hierarchy.DescentResetMiddleCalendar
+import Hierarchy.DescentRecordedRootHeads
+import Hierarchy.DescentPhysicalResetAtlas
+import Hierarchy.DescentResetMiddleCalendar
 
 namespace OAI
 /-! # The reset root reads its host ordinal from the preceding physical stencil -/

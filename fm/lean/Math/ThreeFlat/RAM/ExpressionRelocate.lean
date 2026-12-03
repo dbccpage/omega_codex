@@ -1,5 +1,5 @@
-import three_flat.ram.ExpressionContraction
-import three_flat.ram.NativeRelocate
+import ThreeFlat.RAM.ExpressionContraction
+import ThreeFlat.RAM.NativeRelocate
 
 namespace OAI
 /-! # Relocation of the compiled descriptor and contraction instruction table -/

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialSubsetVolume
-import group_theory.polycyclic_recognition.geometry.ExponentialBoxCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialSubsetVolume
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBoxCoordinates
 
 namespace OAI
 

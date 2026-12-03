@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.BanachData
+import Analysis.PDE.Schauder.Calculus.Schauder.BanachData
 
 /-! The genuine Newtonian and Poisson inverses as bounded linear maps of Hölder spaces. -/
 

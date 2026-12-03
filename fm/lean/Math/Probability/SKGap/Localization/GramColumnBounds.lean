@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.BilinearUnion
+import Probability.SKGap.Localization.BilinearUnion
 
 namespace OAI
 

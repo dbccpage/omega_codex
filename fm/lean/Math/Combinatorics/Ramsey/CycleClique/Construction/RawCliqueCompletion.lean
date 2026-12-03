@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.RawPathSystem
+import Combinatorics.Ramsey.CycleClique.Construction.RawPathSystem
 
 namespace OAI
 

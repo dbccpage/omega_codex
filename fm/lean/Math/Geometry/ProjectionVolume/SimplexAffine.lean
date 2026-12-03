@@ -1,5 +1,5 @@
-import geometry.projection_volume.SimplexValue
-import geometry.projection_volume.AffineCovariance
+import Geometry.ProjectionVolume.SimplexValue
+import Geometry.ProjectionVolume.AffineCovariance
 import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
 
 namespace OAI

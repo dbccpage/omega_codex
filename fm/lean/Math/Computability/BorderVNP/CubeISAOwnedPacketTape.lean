@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedScatterRow
-import computability.border_vnp.CubeScatterChoiceTape
+import Computability.BorderVNP.CubeISAOwnedScatterRow
+import Computability.BorderVNP.CubeScatterChoiceTape
 
 /-! # Realizing a complete chronological choice tape on a fixed packet row -/
 

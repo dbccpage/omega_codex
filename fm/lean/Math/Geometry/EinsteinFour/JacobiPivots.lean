@@ -1,4 +1,4 @@
-import geometry.einstein_four.DirichletFactorization
+import Geometry.EinsteinFour.DirichletFactorization
 
 namespace OAI
 

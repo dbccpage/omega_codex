@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.Ideal.Cotangent
-import number_theory.siegel_zeros.structure.GradedGeneration
+import NumberTheory.SiegelZeros.Structure.GradedGeneration
 
 namespace OAI
 

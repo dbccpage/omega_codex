@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.ZeroInjection
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.FinitenessProperty
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.FiniteExact
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.ZeroInjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.FinitenessProperty
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.FiniteExact
 import Mathlib.CategoryTheory.ObjectProperty.Extensions
 
 /-! # Exact Finiteness -/

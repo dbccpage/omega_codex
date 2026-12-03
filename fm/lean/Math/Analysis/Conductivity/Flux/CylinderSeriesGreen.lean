@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.fourier.CylinderModeGreen
+import Analysis.Conductivity.Fourier.CylinderModeGreen
 
 namespace OAI
 

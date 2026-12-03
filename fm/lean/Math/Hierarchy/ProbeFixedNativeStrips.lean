@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedFailureWords
-import hierarchy.ProbeFixedBranchFunds
-import hierarchy.ProbeFixedStripCurvature
+import Hierarchy.ProbeFixedFailureWords
+import Hierarchy.ProbeFixedBranchFunds
+import Hierarchy.ProbeFixedStripCurvature
 
 namespace OAI
 /-! # Literal strip inputs extracted from both branches of the fixed native chart -/

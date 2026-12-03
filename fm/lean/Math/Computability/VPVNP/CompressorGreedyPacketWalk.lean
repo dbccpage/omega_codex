@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorGreedyPlannerFootprint
+import Computability.VPVNP.CompressorGreedyPlannerFootprint
 
 /-! # Evaluating each greedy packet in its own source memory
 

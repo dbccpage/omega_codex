@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.CompatibleRealBarrier
+import Analysis.CircleDomains.Modulus.CompatibleRealBarrier
 
 namespace OAI
 

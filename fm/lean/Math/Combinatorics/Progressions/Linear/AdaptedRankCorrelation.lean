@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RebasedUnitVerticalObservable
+import Combinatorics.Progressions.Estimates.RebasedUnitVerticalObservable
 
 namespace OAI
 

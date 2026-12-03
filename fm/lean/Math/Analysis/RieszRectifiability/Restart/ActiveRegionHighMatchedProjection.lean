@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.CenteredPerturbedBallCoverage
-import analysis.riesz_rectifiability.restart.ActiveRegionAllScaleForwardFlatness
-import analysis.riesz_rectifiability.projections.ChartProjectionResidual
+import Analysis.RieszRectifiability.Surfaces.CenteredPerturbedBallCoverage
+import Analysis.RieszRectifiability.Restart.ActiveRegionAllScaleForwardFlatness
+import Analysis.RieszRectifiability.Projections.ChartProjectionResidual
 
 namespace OAI
 

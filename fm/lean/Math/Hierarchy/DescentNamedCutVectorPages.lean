@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedCutResolverMemory
-import hierarchy.DescentDatedPreviousPagesBeforeWrite
-import hierarchy.DescentDatedRegisteredPointerRows
-import hierarchy.DescentRegisteredOrdinaryMemories
+import Hierarchy.DescentNamedCutResolverMemory
+import Hierarchy.DescentDatedPreviousPagesBeforeWrite
+import Hierarchy.DescentDatedRegisteredPointerRows
+import Hierarchy.DescentRegisteredOrdinaryMemories
 
 namespace OAI
 /-! The genuine registered scalar vector books at a chronological cut. -/

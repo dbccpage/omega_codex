@@ -1,7 +1,7 @@
-import computability.perfect_completeness.machines.CircuitProducerStagesLemmas
-import computability.perfect_completeness.machines.ProducerTimeLemmas
-import computability.unique_games.machines.GraphCounterStartLemmas
-import computability.unique_games.machines.MachineFiniteAlphabet
+import Computability.PerfectCompleteness.Machines.CircuitProducerStagesLemmas
+import Computability.PerfectCompleteness.Machines.ProducerTimeLemmas
+import Computability.UniqueGames.Machines.GraphCounterStartLemmas
+import Computability.UniqueGames.Machines.MachineFiniteAlphabet
 
 namespace OAI
 

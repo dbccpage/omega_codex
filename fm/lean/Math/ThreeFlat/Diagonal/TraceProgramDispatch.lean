@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceDecodeShape
-import three_flat.ram.InstructionShapes
-import three_flat.diagonal.TraceProgramText
+import ThreeFlat.Diagonal.TraceDecodeShape
+import ThreeFlat.RAM.InstructionShapes
+import ThreeFlat.Diagonal.TraceProgramText
 
 namespace OAI
 /-! # Boolean dispatch from a program supplied as data

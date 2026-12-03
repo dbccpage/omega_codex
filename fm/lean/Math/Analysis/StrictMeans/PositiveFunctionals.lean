@@ -1,4 +1,4 @@
-import analysis.strict_means.SpectralGrowth
+import Analysis.StrictMeans.SpectralGrowth
 
 namespace OAI
 

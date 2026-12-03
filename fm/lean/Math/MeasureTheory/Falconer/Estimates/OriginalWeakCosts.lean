@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.IncidencePowerBudget
+import MeasureTheory.Falconer.Incidence.IncidencePowerBudget
 
 namespace OAI
 

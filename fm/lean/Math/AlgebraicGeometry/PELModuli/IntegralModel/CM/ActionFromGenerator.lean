@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.cm.ActionGeneratorFaithfulness
+import AlgebraicGeometry.PELModuli.IntegralModel.CM.ActionGeneratorFaithfulness
 import Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed
 
 /-! # Action From Generator -/

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.resolutions.FiniteCochainResolution
-import algebra.auslander_reiten.homology.ShortExactTriangle
+import Algebra.AuslanderReiten.Resolutions.FiniteCochainResolution
+import Algebra.AuslanderReiten.Homology.ShortExactTriangle
 
 namespace OAI
 

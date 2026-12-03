@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.approximation.ClosedPullbackUnit
+import NumberTheory.PiExponent.Approximation.ClosedPullbackUnit
 
 namespace OAI
 

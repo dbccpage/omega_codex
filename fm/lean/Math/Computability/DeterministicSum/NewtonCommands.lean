@@ -1,6 +1,6 @@
 import Mathlib
-import computability.deterministic_sum.AxisMaps
-import computability.deterministic_sum.DegreeFilter
+import Computability.DeterministicSum.AxisMaps
+import Computability.DeterministicSum.DegreeFilter
 
 namespace OAI
 

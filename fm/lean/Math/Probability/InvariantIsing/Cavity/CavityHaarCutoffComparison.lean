@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityPhysicalCutoffComparison
-import probability.invariant_ising.cavity.CavityPhysicalCavityHaar
-import probability.invariant_ising.cavity.CavityOrientedProjectors
-import probability.invariant_ising.cavity.CavityGeometricMean
+import Probability.InvariantIsing.Cavity.CavityPhysicalCutoffComparison
+import Probability.InvariantIsing.Cavity.CavityPhysicalCavityHaar
+import Probability.InvariantIsing.Cavity.CavityOrientedProjectors
+import Probability.InvariantIsing.Cavity.CavityGeometricMean
 
 namespace OAI
 

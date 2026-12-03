@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.LatticeCellGeometry
-import analysis.pde.dirichlet.periodic.Calculus
-import analysis.pde.weak.PeriodicDirichletSublevel
+import Analysis.PDE.Dirichlet.LatticeCellGeometry
+import Analysis.PDE.Dirichlet.Periodic.Calculus
+import Analysis.PDE.Weak.PeriodicDirichletSublevel
 
 open Set Module InnerProductSpace
 open scoped ContDiff Topology Matrix.Norms.Elementwise

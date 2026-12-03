@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.AdmissibleBlowupGeometry
-import number_theory.pi_exponent.jets.AffineJetFramedPackets
+import NumberTheory.PiExponent.Ampleness.AdmissibleBlowupGeometry
+import NumberTheory.PiExponent.Jets.AffineJetFramedPackets
 
 namespace OAI
 

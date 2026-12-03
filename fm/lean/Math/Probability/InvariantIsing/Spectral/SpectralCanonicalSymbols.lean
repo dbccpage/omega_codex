@@ -1,6 +1,6 @@
-import probability.invariant_ising.spectral.SpectralCanonicalWard
-import probability.invariant_ising.spectral.SpectralReconstruction
-import probability.invariant_ising.arrays.PathSymbolCongruence
+import Probability.InvariantIsing.Spectral.SpectralCanonicalWard
+import Probability.InvariantIsing.Spectral.SpectralReconstruction
+import Probability.InvariantIsing.Arrays.PathSymbolCongruence
 
 namespace OAI
 

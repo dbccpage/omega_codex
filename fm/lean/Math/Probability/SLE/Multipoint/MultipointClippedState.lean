@@ -1,4 +1,4 @@
-import probability.sle.BoundaryDensity
+import Probability.SLE.BoundaryDensity
 
 namespace OAI
 

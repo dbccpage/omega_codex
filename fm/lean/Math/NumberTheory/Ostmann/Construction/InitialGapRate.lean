@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialRepeatRate
-import number_theory.ostmann.construction.InitialEndpointRate
+import NumberTheory.Ostmann.Construction.InitialRepeatRate
+import NumberTheory.Ostmann.Construction.InitialEndpointRate
 
 namespace OAI
 

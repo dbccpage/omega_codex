@@ -1,4 +1,4 @@
-import dynamics.standard_map.MiddleObservationBridge
+import Dynamics.StandardMap.MiddleObservationBridge
 
 namespace OAI
 

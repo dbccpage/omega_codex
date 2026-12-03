@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.detector.LocalPhysical
-import number_theory.dirichlet_l.detector.Sextic
-import number_theory.dirichlet_l.detector.SixthFrequency
-import number_theory.dirichlet_l.moments.Unequal
+import NumberTheory.DirichletL.Detector.LocalPhysical
+import NumberTheory.DirichletL.Detector.Sextic
+import NumberTheory.DirichletL.Detector.SixthFrequency
+import NumberTheory.DirichletL.Moments.Unequal
 
 namespace OAI
 

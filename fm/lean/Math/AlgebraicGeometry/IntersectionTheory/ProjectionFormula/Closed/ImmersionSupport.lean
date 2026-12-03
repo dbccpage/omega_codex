@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.Graph
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Graph
 
 /-! # Immersion Support -/
 

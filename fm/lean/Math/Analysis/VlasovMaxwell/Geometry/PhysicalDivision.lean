@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.PhysicalAngularBound
+import Analysis.VlasovMaxwell.Retarded.PhysicalAngularBound
 
 namespace OAI
 

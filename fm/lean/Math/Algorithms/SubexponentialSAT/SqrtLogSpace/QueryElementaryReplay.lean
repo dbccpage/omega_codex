@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeLayoutLoad
-import algorithms.subexponential_sat.sqrt_log.ProgramTapeReplayMacros
-import algorithms.subexponential_sat.sqrt_log.LeafProgramLayoutMasters
-import algorithms.subexponential_sat.sqrt_log_space.PairNativeSetup
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryAdapter
-import algorithms.subexponential_sat.sqrt_log_space.DifferencePairsProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLayoutLoad
+import Algorithms.SubexponentialSAT.SqrtLog.ProgramTapeReplayMacros
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramLayoutMasters
+import Algorithms.SubexponentialSAT.SqrtLogSpace.PairNativeSetup
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryAdapter
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DifferencePairsProgram
 
 /-! Actual elementary query commands never inspect the two retained marked
 polynomial tapes. These certificates exclude peeks as well as writes. -/

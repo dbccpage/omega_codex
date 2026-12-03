@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.analysis.Collision
-import number_theory.pi_exponent.analysis.CollisionOccupancy
+import NumberTheory.PiExponent.Analysis.Collision
+import NumberTheory.PiExponent.Analysis.CollisionOccupancy
 
 namespace OAI
 

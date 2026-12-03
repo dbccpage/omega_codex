@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianPatternRotation
+import Probability.InvariantIsing.Gaussian.GaussianPatternRotation
 import Mathlib.Analysis.CStarAlgebra.Matrix
 
 namespace OAI

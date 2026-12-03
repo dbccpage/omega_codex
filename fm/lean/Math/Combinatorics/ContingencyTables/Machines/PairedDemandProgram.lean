@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.transport.PairedProfileSemantics
-import combinatorics.contingency_tables.machines.SparseViewMatrixProgram
-import combinatorics.contingency_tables.machines.MatrixSubtractProgram
-import combinatorics.contingency_tables.rooted.RootedOracleWalkProgram
+import Combinatorics.ContingencyTables.Transport.PairedProfileSemantics
+import Combinatorics.ContingencyTables.Machines.SparseViewMatrixProgram
+import Combinatorics.ContingencyTables.Machines.MatrixSubtractProgram
+import Combinatorics.ContingencyTables.Rooted.RootedOracleWalkProgram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlPhaseMachine
-import optimization.linear_programming.price_game.ControlCampaignGuarded
+import Optimization.LinearProgramming.PriceGame.ControlPhaseMachine
+import Optimization.LinearProgramming.PriceGame.ControlCampaignGuarded
 
 /-! A physical reply-replay engine. The only retained control values are the public
 unary dimension, the remaining Boolean word, and the finite campaign stack. -/

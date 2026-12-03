@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.CurveContactFamily
-import number_theory.pi_exponent.geometry.CurveFieldRigidity
+import NumberTheory.PiExponent.Geometry.CurveContactFamily
+import NumberTheory.PiExponent.Geometry.CurveFieldRigidity
 
 namespace OAI
 

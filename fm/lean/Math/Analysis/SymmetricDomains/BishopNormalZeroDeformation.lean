@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.TransverseCutoffs
+import Analysis.SymmetricDomains.TransverseCutoffs
 
 namespace OAI
 

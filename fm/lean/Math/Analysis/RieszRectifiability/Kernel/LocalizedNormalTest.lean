@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.UncenteredEnergy
+import Analysis.RieszRectifiability.Kernel.UncenteredEnergy
 
 namespace OAI
 

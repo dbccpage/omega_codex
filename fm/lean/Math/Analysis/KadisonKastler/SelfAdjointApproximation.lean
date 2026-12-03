@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MatrixCommutantDistance
+import Analysis.KadisonKastler.MatrixCommutantDistance
 
 namespace OAI
 

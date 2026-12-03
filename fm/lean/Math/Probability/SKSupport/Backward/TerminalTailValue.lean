@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.diffusion.FiniteTransition
+import Probability.SKSupport.Diffusion.FiniteTransition
 
 namespace OAI
 

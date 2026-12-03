@@ -1,10 +1,10 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.cycle_class.geometric.SphereCover
-import algebraic_geometry.cycle_class.geometric.SphereHomologyInduction
-import algebraic_topology.cohomology.singular.ChainDual
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.CycleClass.Geometric.SphereCover
+import AlgebraicGeometry.CycleClass.Geometric.SphereHomologyInduction
+import AlgebraicTopology.Cohomology.Singular.ChainDual
 import Mathlib.AlgebraicTopology.TopologicalSimplex
 import Mathlib.AlgebraicTopology.SingularSet
-import algebraic_topology.cohomology.singular.ContinuousFormulas
+import AlgebraicTopology.Cohomology.Singular.ContinuousFormulas
 
 /-! # Orthant Sphere Equator -/
 

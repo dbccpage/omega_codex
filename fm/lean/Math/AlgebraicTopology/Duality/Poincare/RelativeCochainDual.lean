@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.RelativeSequence
-import algebraic_topology.cohomology.singular.InjectiveChainDual
-import algebraic_topology.cohomology.singular.IntegralCoefficientInjective
+import AlgebraicTopology.Cohomology.Singular.RelativeSequence
+import AlgebraicTopology.Cohomology.Singular.InjectiveChainDual
+import AlgebraicTopology.Cohomology.Singular.IntegralCoefficientInjective
 import Mathlib.CategoryTheory.Preadditive.Yoneda.Limits
 import Mathlib.CategoryTheory.Limits.Shapes.Opposites.Kernels
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Kernels

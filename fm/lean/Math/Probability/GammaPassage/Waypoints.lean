@@ -1,4 +1,4 @@
-import probability.gamma_passage.PathChain
+import Probability.GammaPassage.PathChain
 import Mathlib.Analysis.Convex.Segment
 
 namespace OAI

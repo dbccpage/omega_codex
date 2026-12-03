@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AtlasPolynomialLinearized
-import geometry.surface_immersion.correction.FinitePolynomialCancellation
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialLinearized
+import Geometry.SurfaceImmersion.Correction.FinitePolynomialCancellation
 
 namespace OAI
 

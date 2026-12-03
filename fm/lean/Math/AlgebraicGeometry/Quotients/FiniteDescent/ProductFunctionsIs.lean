@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ProperIntegral
-import algebraic_geometry.abelian_moduli.hilbert_construction.line.Bundles
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperIntegral
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Line.Bundles
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.FieldTheory.IsAlgClosed.Basic
 

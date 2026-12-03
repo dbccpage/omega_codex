@@ -1,6 +1,6 @@
-import optimization.linear_programming.oracle_spec.PolynomialFuel
-import optimization.linear_programming.oracle_spec.ArithmeticEncoding
-import optimization.linear_programming.price_game.ControlEncodingPad
+import Optimization.LinearProgramming.OracleSpec.PolynomialFuel
+import Optimization.LinearProgramming.OracleSpec.ArithmeticEncoding
+import Optimization.LinearProgramming.PriceGame.ControlEncodingPad
 
 /-! Compute the trial count in the actual PCG algorithm. Public N, R and anchor are
 provided in binary. Only N has already been expanded by the native dimension bootstrap. -/

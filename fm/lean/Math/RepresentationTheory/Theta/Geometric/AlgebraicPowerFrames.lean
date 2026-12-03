@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.pullback.Algebraic
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Units
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.RestrictionMaps
+import RepresentationTheory.Theta.Geometric.Pullback.Algebraic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Units
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.RestrictionMaps
 
 /-! # Algebraic Power Frames -/
 

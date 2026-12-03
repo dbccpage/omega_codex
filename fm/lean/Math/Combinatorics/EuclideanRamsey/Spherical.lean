@@ -1,6 +1,6 @@
-import combinatorics.euclidean_ramsey.TensorSphere
-import combinatorics.euclidean_ramsey.SphereTransport
-import combinatorics.euclidean_ramsey.Main
+import Combinatorics.EuclideanRamsey.TensorSphere
+import Combinatorics.EuclideanRamsey.SphereTransport
+import Combinatorics.EuclideanRamsey.Main
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAPacketTallyRow
-import computability.border_vnp.CubeISASingleTallyPhysical
+import Computability.BorderVNP.CubeISAPacketTallyRow
+import Computability.BorderVNP.CubeISASingleTallyPhysical
 
 /-! # Native recomputation of the actual physical declaration row
 

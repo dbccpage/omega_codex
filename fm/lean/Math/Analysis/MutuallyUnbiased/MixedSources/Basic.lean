@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.mixed_semantics.PairAverage
+import Analysis.MutuallyUnbiased.MixedSemantics.PairAverage
 
 namespace OAI
 

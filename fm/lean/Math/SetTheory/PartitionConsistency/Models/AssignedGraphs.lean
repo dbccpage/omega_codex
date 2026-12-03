@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.models.OrbitAssignments
+import SetTheory.PartitionConsistency.Models.OrbitAssignments
 
 namespace OAI
 

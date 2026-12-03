@@ -1,6 +1,6 @@
-import representation_theory.restricted_tilting.PiPlaneOrigin
-import representation_theory.restricted_tilting.CoordinateTensor
-import representation_theory.restricted_tilting.AssociatedPlaneJet
+import RepresentationTheory.RestrictedTilting.PiPlaneOrigin
+import RepresentationTheory.RestrictedTilting.CoordinateTensor
+import RepresentationTheory.RestrictedTilting.AssociatedPlaneJet
 
 namespace OAI
 

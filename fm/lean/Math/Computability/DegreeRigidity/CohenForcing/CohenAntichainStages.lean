@@ -1,6 +1,6 @@
-import computability.degree_rigidity.cohen_forcing.CohenSizeLevels
-import computability.degree_rigidity.cohen_forcing.CohenFiniteAntichains
-import computability.degree_rigidity.cohen_forcing.CohenGroundGeneric
+import Computability.DegreeRigidity.CohenForcing.CohenSizeLevels
+import Computability.DegreeRigidity.CohenForcing.CohenFiniteAntichains
+import Computability.DegreeRigidity.CohenForcing.CohenGroundGeneric
 
 namespace OAI
 

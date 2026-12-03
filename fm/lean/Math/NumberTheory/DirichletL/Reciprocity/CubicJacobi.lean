@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.arithmetic.IdealMobius
+import NumberTheory.DirichletL.Arithmetic.IdealMobius
 
 namespace OAI
 

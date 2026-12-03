@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.weak_infiniteness.IdealComparison2
-import analysis.weak_infiniteness.PrimitiveIdealTest
-import analysis.weak_infiniteness.SquareZero6
-import analysis.weak_infiniteness.SquareZeroComparison
+import Analysis.WeakInfiniteness.IdealComparison2
+import Analysis.WeakInfiniteness.PrimitiveIdealTest
+import Analysis.WeakInfiniteness.SquareZero6
+import Analysis.WeakInfiniteness.SquareZeroComparison
 
 namespace OAI
 

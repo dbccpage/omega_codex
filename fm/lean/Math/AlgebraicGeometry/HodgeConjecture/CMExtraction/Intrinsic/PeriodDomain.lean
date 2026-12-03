@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PeriodFamily
-import geometry.complex_ball.ArithmeticQuotientBoostBall
-import representation_theory.theta.PoissonAutomorphyNormalizationData
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PeriodFamily
+import Geometry.ComplexBall.ArithmeticQuotientBoostBall
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
 
 /-! # Period Domain -/
 

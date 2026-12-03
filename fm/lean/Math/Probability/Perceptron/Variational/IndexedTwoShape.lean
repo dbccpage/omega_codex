@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.DecoratedShapeLaw
-import probability.perceptron.variational.IndexedVisit
+import Probability.Perceptron.Variational.DecoratedShapeLaw
+import Probability.Perceptron.Variational.IndexedVisit
 
 namespace OAI
 

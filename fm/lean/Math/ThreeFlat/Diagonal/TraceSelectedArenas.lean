@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceVirtualBanks
-import three_flat.diagonal.TickWorkspace
-import three_flat.ram.HistoryStageBody
+import ThreeFlat.Diagonal.TraceVirtualBanks
+import ThreeFlat.Diagonal.TickWorkspace
+import ThreeFlat.RAM.HistoryStageBody
 
 namespace OAI
 /-! # Physical S12, S13, S14 and virtual trace region separation -/

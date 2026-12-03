@@ -1,4 +1,4 @@
-import geometry.hirsch.Stencil
+import Geometry.Hirsch.Stencil
 
 noncomputable section
 

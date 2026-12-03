@@ -1,5 +1,5 @@
 import Mathlib.Topology.UniformSpace.UniformApproximation
-import geometry.nodal_sets.elliptic.RealFiniteBallJetSubsequenceLemmas
+import Geometry.NodalSets.Elliptic.RealFiniteBallJetSubsequenceLemmas
 
 namespace OAI
 

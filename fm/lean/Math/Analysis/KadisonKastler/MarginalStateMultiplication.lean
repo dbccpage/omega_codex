@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PureStateExtension
-import analysis.kadison_kastler.CornerStatePullback
+import Analysis.KadisonKastler.PureStateExtension
+import Analysis.KadisonKastler.CornerStatePullback
 
 namespace OAI
 

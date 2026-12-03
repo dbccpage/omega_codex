@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ConstantLaplacianBochnerInput
+import Geometry.RCD.Sobolev.ConstantLaplacianBochnerInput
 
 namespace OAI
 

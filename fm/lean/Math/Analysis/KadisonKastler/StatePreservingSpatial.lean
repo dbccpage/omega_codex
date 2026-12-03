@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BoundaryFiniteIsomorphism
-import analysis.kadison_kastler.SpatialAssociatorTransport
+import Analysis.KadisonKastler.BoundaryFiniteIsomorphism
+import Analysis.KadisonKastler.SpatialAssociatorTransport
 import Mathlib.Analysis.Normed.Operator.Extend
 
 namespace OAI

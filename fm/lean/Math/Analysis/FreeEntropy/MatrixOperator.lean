@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixParseval
+import Analysis.FreeEntropy.MatrixParseval
 
 namespace OAI
 

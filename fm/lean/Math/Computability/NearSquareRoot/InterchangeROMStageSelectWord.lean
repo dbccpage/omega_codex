@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMAddressWordRaw
-import computability.near_square_root.InterchangeROMStageVerifyCost
-import computability.near_square_root.InterchangeROMStageQuote
+import Computability.NearSquareRoot.InterchangeROMAddressWordRaw
+import Computability.NearSquareRoot.InterchangeROMStageVerifyCost
+import Computability.NearSquareRoot.InterchangeROMStageQuote
 
 /-! # Executing the exact address word selected by a stage operand
 

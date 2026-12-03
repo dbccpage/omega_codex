@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.HeckeExponents
+import AlgebraicGeometry.Isogenies.NeighborCounting.HeckeExponents
 import Mathlib.LinearAlgebra.Dimension.Free
 import Mathlib.FieldTheory.Finiteness
 import Mathlib.Algebra.Field.ZMod

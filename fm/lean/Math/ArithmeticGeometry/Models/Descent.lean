@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.Foundations
+import ArithmeticGeometry.Models.Foundations
 import Mathlib.AlgebraicGeometry.AffineTransitionLimit
 import Mathlib.CategoryTheory.Filtered.Final
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected

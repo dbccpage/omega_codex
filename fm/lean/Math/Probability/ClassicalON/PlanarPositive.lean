@@ -1,4 +1,4 @@
-import probability.classical_on.PlanarGinibre
+import Probability.ClassicalON.PlanarGinibre
 
 namespace OAI
 

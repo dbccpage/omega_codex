@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.IteratedRootShear
-import number_theory.duke_prime_degree.geometry.ExtremalRemainingEntries
+import NumberTheory.DukePrimeDegree.Geometry.IteratedRootShear
+import NumberTheory.DukePrimeDegree.Geometry.ExtremalRemainingEntries
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Normed.Module.Connected
-import geometry.nodal_sets.charts.SphereChartOpenMap
-import geometry.nodal_sets.elliptic.IntrinsicCompactWeakEquation
-import geometry.nodal_sets.persistence.RealWeakUniqueContinuation
+import Geometry.NodalSets.Charts.SphereChartOpenMap
+import Geometry.NodalSets.Elliptic.IntrinsicCompactWeakEquation
+import Geometry.NodalSets.Persistence.RealWeakUniqueContinuation
 
 namespace OAI
 

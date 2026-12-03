@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteScalarCell
-import computability.border_vnp.RoutingISACompactWriteBurst
+import Computability.BorderVNP.FiniteScalarCell
+import Computability.BorderVNP.RoutingISACompactWriteBurst
 
 /-! # One ordinary packed burst for all finite-field subtotals
 

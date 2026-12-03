@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.beams.StatementsDefinitions
-import geometry.cylinder_covering.beams.StripDefinitions
-import geometry.cylinder_covering.convexity.GlobalDefinitions
+import Geometry.CylinderCovering.Beams.StatementsDefinitions
+import Geometry.CylinderCovering.Beams.StripDefinitions
+import Geometry.CylinderCovering.Convexity.GlobalDefinitions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Topology.Algebra.Polynomial
-import mathematical_physics.transonic.shooting.ParametricJets
+import MathematicalPhysics.Transonic.Shooting.ParametricJets
 
 namespace OAI
 

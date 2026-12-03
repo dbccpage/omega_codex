@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.FairBits
-import combinatorics.matching_count.complexity.OnlineWordCost
+import Combinatorics.ContingencyTables.Machines.FairBits
+import Combinatorics.MatchingCount.Complexity.OnlineWordCost
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.NonprincipalLogDerivative
-import number_theory.ostmann.zero_density.ComplexCharacterTrigonometric
+import NumberTheory.Ostmann.ZeroDensity.NonprincipalLogDerivative
+import NumberTheory.Ostmann.ZeroDensity.ComplexCharacterTrigonometric
 
 namespace OAI
 

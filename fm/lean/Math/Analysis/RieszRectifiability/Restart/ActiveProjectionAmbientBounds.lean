@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveLevelProjectionMaps
+import Analysis.RieszRectifiability.Restart.ActiveLevelProjectionMaps
 
 namespace OAI
 

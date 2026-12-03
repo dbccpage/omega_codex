@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarCompactnessEstimates
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarCompactnessEstimates
 
 namespace OAI
 

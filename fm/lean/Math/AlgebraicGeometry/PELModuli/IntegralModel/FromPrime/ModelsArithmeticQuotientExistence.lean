@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ModelsArithmeticOrbitExistence
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.QuotientOver
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ModelsArithmeticOrbitExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.QuotientOver
 
 /-! # Models Arithmetic Quotient Existence -/
 

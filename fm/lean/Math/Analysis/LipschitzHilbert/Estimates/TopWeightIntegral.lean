@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.TopWeight
-import analysis.lipschitz_hilbert.estimates.SlicedIntegral
+import Analysis.LipschitzHilbert.Estimates.TopWeight
+import Analysis.LipschitzHilbert.Estimates.SlicedIntegral
 import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 import Mathlib.MeasureTheory.Group.Integral

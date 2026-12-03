@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.rounding.TargetSubset
+import Combinatorics.KMedian.Rounding.TargetSubset
 
 namespace OAI
 

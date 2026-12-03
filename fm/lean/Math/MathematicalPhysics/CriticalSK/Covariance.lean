@@ -1,4 +1,4 @@
-import mathematical_physics.critical_sk.SmallBall
+import MathematicalPhysics.CriticalSK.SmallBall
 
 namespace OAI
 

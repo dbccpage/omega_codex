@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GramNumerator
+import NumberTheory.DirichletL.Detector.GramNumerator
 
 namespace OAI
 

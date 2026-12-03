@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.Supplemental
-import group_theory.simple_amenable.configurations.TrajectoryCoordinates
+import GroupTheory.SimpleAmenable.Simplicial.Supplemental
+import GroupTheory.SimpleAmenable.Configurations.TrajectoryCoordinates
 
 namespace OAI
 

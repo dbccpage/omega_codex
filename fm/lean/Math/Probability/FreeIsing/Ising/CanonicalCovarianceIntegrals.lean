@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.IntegralHorizon
-import probability.free_ising.ising.ContinuousRootResponse
-import probability.free_ising.ising.ObservationIndependence
+import Probability.FreeIsing.Brownian.IntegralHorizon
+import Probability.FreeIsing.Ising.ContinuousRootResponse
+import Probability.FreeIsing.Ising.ObservationIndependence
 
 namespace OAI
 

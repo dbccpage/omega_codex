@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.InterpolatedTubeKernel
-import measure_theory.falconer.incidence.PencilSecondMoment
+import MeasureTheory.Falconer.Estimates.InterpolatedTubeKernel
+import MeasureTheory.Falconer.Incidence.PencilSecondMoment
 
 namespace OAI
 

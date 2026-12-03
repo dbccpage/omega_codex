@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.PolynomialRootCells
-import number_theory.ostmann.construction.FiniteIntervalPartition
-import number_theory.ostmann.characters.ProductWeightVariation
+import NumberTheory.Ostmann.Characters.PolynomialRootCells
+import NumberTheory.Ostmann.Construction.FiniteIntervalPartition
+import NumberTheory.Ostmann.Characters.ProductWeightVariation
 
 namespace OAI
 

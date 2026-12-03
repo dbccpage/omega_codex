@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.CompletelyBoundedFactorization
-import analysis.kadison_kastler.RowVariance
-import analysis.kadison_kastler.CompleteConjugation
+import Analysis.BoundedHochschild.CompletelyBoundedFactorization
+import Analysis.KadisonKastler.RowVariance
+import Analysis.KadisonKastler.CompleteConjugation
 
 namespace OAI
 

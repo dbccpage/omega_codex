@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.BalancedTensorPi
+import Algebra.AuslanderReiten.Tensor.BalancedTensorPi
 import Mathlib.Algebra.Module.TransferInstance
 import Mathlib.Algebra.Module.Projective
 

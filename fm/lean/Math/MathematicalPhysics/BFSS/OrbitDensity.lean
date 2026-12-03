@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.SliceDensity
+import MathematicalPhysics.BFSS.SliceDensity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereChartCutoffApproximation
-import geometry.nodal_sets.elliptic.RealBallCubeContainmentLemmas
-import geometry.nodal_sets.elliptic.RealCubeCutoffs
+import Geometry.NodalSets.Charts.SphereChartCutoffApproximation
+import Geometry.NodalSets.Elliptic.RealBallCubeContainmentLemmas
+import Geometry.NodalSets.Elliptic.RealCubeCutoffs
 
 namespace OAI
 

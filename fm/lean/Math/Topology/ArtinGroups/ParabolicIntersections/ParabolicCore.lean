@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.UnconditionalMain
-import topology.artin_groups.parabolic_intersections.NormalParabolic
+import Topology.ArtinGroups.ParabolicIntersections.UnconditionalMain
+import Topology.ArtinGroups.ParabolicIntersections.NormalParabolic
 
 namespace OAI
 

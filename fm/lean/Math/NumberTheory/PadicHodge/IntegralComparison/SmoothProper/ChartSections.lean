@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.etale_zero.OpenSections
-import number_theory.padic_hodge.integral_comparison.smooth_proper.EtaleFrames
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.OpenSections
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.EtaleFrames
 
 /-! # Chart Sections -/
 

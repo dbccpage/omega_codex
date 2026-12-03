@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedPairwise
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPairwise
 
 namespace OAI
 

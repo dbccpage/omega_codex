@@ -1,6 +1,6 @@
-import hierarchy.ProbeDiscrepancyROM
-import hierarchy.ProbeInstalledReplayStock
-import hierarchy.ProtocolRAMCalendarScalarROM
+import Hierarchy.ProbeDiscrepancyROM
+import Hierarchy.ProbeInstalledReplayStock
+import Hierarchy.ProtocolRAMCalendarScalarROM
 
 namespace OAI
 /-! # Both vector-price tables in the common finite boot and actual replay snapshots -/

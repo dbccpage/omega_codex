@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.Bridge
+import Computability.MinUncut.Estimates.Bridge
 
 namespace OAI
 

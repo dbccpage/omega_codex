@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_variety.InvariantWedge
-import algebraic_topology.kunneth.RestrictedWedge
-import algebraic_topology.kunneth.RestrictedSimplexIntegration
+import AlgebraicGeometry.AbelianVariety.InvariantWedge
+import AlgebraicTopology.Kunneth.RestrictedWedge
+import AlgebraicTopology.Kunneth.RestrictedSimplexIntegration
 
 /-! # Simplex Wedge -/
 

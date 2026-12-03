@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.geometry.WordHeightGain
+import Probability.Ballisticity.Geometry.WordHeightGain
 
 namespace OAI
 

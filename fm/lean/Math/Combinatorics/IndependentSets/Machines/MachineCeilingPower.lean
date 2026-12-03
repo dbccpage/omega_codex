@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PreprocessingLevels
-import combinatorics.independent_sets.machines.MachineCopy
-import combinatorics.independent_sets.machines.MachineUnaryCounter
-import combinatorics.independent_sets.machines.PushWord
-import combinatorics.independent_sets.machines.MachineDrain
+import Combinatorics.IndependentSets.Expansion.PreprocessingLevels
+import Combinatorics.IndependentSets.Machines.MachineCopy
+import Combinatorics.IndependentSets.Machines.MachineUnaryCounter
+import Combinatorics.IndependentSets.Machines.PushWord
+import Combinatorics.IndependentSets.Machines.MachineDrain
 
 namespace OAI
 

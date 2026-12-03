@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.linear.CoordinateSubstitution
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.CoordinateTransform
-import algebraic_geometry.abelian_moduli.hilbert_construction.GradedCoordinateEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ConfigurationEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Linear.CoordinateSubstitution
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.CoordinateTransform
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GradedCoordinateEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ConfigurationEvaluation
 
 /-! # Coordinate Change Evaluation -/
 

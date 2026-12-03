@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.SobolevRepresentativeOrderCongr
+import Geometry.SmoothYau.Smoothness.SobolevRepresentativeOrderCongr
 
 namespace OAI
 

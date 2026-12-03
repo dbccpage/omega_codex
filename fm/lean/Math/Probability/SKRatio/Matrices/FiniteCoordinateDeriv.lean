@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.matrices.CoordinateDeriv
+import Probability.SKRatio.Matrices.CoordinateDeriv
 
 namespace OAI
 

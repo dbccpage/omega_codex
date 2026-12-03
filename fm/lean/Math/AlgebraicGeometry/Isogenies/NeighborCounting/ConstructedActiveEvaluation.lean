@@ -1,8 +1,8 @@
-import algebraic_geometry.isogenies.neighbor_counting.ActiveBlock
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ParameterEnumeration
-import algebraic_geometry.isogenies.neighbor_counting.lifted.OrdinarySplitting
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.LiftBlockIso
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.EvaluatedBlockSplitting
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActiveBlock
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ParameterEnumeration
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.OrdinarySplitting
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.LiftBlockIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.EvaluatedBlockSplitting
 
 /-! # Constructed Active Evaluation -/
 

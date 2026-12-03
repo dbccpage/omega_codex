@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix_pivot.Cokernel
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixPivot.Cokernel
 import Mathlib.RingTheory.LocalRing.Module
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 

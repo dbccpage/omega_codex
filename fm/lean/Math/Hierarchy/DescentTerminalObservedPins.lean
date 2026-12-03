@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPayloadContraction
-import hierarchy.DescentTerminalSeedFactors
+import Hierarchy.DescentTerminalPayloadContraction
+import Hierarchy.DescentTerminalSeedFactors
 
 namespace OAI
 /-! # Hardwired terminal observations of cutoffs, seed count words and scalar histograms -/

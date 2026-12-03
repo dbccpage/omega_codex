@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IdentityConormalLinear
-import algebraic_geometry.abelian_moduli.reference_family.SchemeDualNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IdentityConormalLinear
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SchemeDualNaturality
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Group Conormal Map -/

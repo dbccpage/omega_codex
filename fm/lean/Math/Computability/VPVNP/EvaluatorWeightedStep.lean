@@ -1,7 +1,7 @@
-import computability.vpvnp.EvaluatorIndexRegisters
-import computability.vpvnp.EvaluatorRoutineFrame
-import computability.vpvnp.SliceArithmeticEncoding
-import computability.vpvnp.SliceArithmeticMultiplyCall
+import Computability.VPVNP.EvaluatorIndexRegisters
+import Computability.VPVNP.EvaluatorRoutineFrame
+import Computability.VPVNP.SliceArithmeticEncoding
+import Computability.VPVNP.SliceArithmeticMultiplyCall
 
 /-!
 # The weighted matrix-step callback

@@ -1,6 +1,6 @@
-import computability.vpvnp.SplitWireExtension
-import computability.vpvnp.PlacedTensorComposition
-import computability.vpvnp.CubeStar
+import Computability.VPVNP.SplitWireExtension
+import Computability.VPVNP.PlacedTensorComposition
+import Computability.VPVNP.CubeStar
 
 /-!
 # Adjoining finitely many interpolated parties to a spectral point

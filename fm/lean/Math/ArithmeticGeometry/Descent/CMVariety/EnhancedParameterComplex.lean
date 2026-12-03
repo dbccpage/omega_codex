@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.EnhancedChart
-import arithmetic_geometry.descent.cm_variety.ComplexParameter
-import arithmetic_geometry.descent.cm_variety.PresentedTupleComparison
+import ArithmeticGeometry.Descent.CMVariety.EnhancedChart
+import ArithmeticGeometry.Descent.CMVariety.ComplexParameter
+import ArithmeticGeometry.Descent.CMVariety.PresentedTupleComparison
 
 /-! # Enhanced Parameter Complex -/
 

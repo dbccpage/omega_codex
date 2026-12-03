@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.ArithmeticModelDecoding
+import Computability.DegreeRigidity.Computability.ArithmeticModelDecoding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.FiniteDiagonalReverseL1
-import analysis.lipschitz_hilbert.phase.DiagonalGeometryChoice
+import Analysis.LipschitzHilbert.Phase.FiniteDiagonalReverseL1
+import Analysis.LipschitzHilbert.Phase.DiagonalGeometryChoice
 
 namespace OAI
 

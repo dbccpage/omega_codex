@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourceAngularEnvelope
-import analysis.lipschitz_hilbert.trees.SourceLengthRestriction
+import Analysis.LipschitzHilbert.Phase.SourceAngularEnvelope
+import Analysis.LipschitzHilbert.Trees.SourceLengthRestriction
 
 namespace OAI
 

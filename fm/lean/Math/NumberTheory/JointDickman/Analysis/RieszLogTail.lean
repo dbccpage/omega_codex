@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.RieszUnsmoothCoefficients
+import NumberTheory.JointDickman.Analysis.RieszUnsmoothCoefficients
 import Mathlib.Analysis.Asymptotics.Defs
 
 namespace OAI

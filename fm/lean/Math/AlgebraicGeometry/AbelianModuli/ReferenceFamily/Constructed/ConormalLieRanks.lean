@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.constructed.ConormalIntegralAction
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Lie
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.ConormalIntegralAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Lie
 
 /-! # Conormal Lie Ranks -/
 

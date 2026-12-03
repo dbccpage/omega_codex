@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedOrdinaryArgumentExit
+import Hierarchy.DescentDatedOrdinaryArgumentExit
 
 namespace OAI
 /-! The early native donor counter is below the seven writer banks. -/

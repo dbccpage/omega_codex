@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.affine.BaseCover
-import algebraic_geometry.formal_geometry.completion.SliceSectionMaps
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.BaseCover
+import AlgebraicGeometry.FormalGeometry.Completion.SliceSectionMaps
 
 /-! # Section To Glued -/
 

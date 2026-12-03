@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.StabilizationIso
+import Analysis.InterpolatedFactors.StabilizationIso
 
 namespace OAI
 

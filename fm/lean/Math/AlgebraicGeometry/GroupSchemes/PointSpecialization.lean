@@ -1,5 +1,5 @@
-import algebraic_geometry.group_schemes.FiniteAlgebra
-import algebraic_geometry.group_schemes.EtaleCyclic
+import AlgebraicGeometry.GroupSchemes.FiniteAlgebra
+import AlgebraicGeometry.GroupSchemes.EtaleCyclic
 
 /-! # Point Specialization -/
 

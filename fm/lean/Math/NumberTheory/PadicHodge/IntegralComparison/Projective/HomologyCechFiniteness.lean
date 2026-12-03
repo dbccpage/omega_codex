@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.affine.HomologyPresheaf
-import number_theory.padic_hodge.integral_comparison.projective.CechFiniteness
-import number_theory.padic_hodge.integral_comparison.BaseCechTotalForget
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChange
+import NumberTheory.PadicHodge.IntegralComparison.Affine.HomologyPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.Projective.CechFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.BaseCechTotalForget
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChange
 import Mathlib.RingTheory.Finiteness.Cardinality
 
 /-! # Homology Cech Finiteness -/

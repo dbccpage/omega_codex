@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ConeCoefficientScaling
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.HomogeneousExtension
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ConeCoefficientScaling
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.HomogeneousExtension
 
 /-! # Cone Fiber Equation -/
 

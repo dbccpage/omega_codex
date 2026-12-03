@@ -1,4 +1,4 @@
-import dynamics.standard_map.GridPartition
+import Dynamics.StandardMap.GridPartition
 
 namespace OAI
 

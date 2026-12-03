@@ -1,6 +1,6 @@
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
-import computability.bin_packing.reductions.BinaryRenameWords
+import Computability.BinPacking.Reductions.BinaryRenameWords
 
 namespace OAI
 

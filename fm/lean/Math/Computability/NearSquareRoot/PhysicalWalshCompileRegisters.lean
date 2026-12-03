@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshCompile
-import computability.near_square_root.ScheduleRegisterWitness
-import computability.near_square_root.KernelPassComputableRelation
+import Computability.NearSquareRoot.PhysicalWalshCompile
+import Computability.NearSquareRoot.ScheduleRegisterWitness
+import Computability.NearSquareRoot.KernelPassComputableRelation
 
 /-! # The template compiler preserves fixed data-register bounds -/
 

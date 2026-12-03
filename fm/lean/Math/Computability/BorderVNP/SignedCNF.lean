@@ -1,5 +1,5 @@
-import computability.border_vnp.TransferIntegerCNF
-import computability.vpvnp.CNFNormalization
+import Computability.BorderVNP.TransferIntegerCNF
+import Computability.VPVNP.CNFNormalization
 
 /-!
 # Bounded signed clauses for the ordered two-pass verifier

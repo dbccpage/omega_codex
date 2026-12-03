@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.DifferentiableExp
+import Probability.Ballisticity.Estimates.DifferentiableExp
 
 namespace OAI
 

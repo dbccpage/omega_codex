@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_frame.Transitions
-import algebraic_geometry.hilbert_scheme.presentations.projective.Quotient
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveFrame.Transitions
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Quotient
 
 /-! # Coordinate Pullback -/
 

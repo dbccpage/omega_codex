@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawProgram
-import mathematical_physics.continuum_coulomb.programs.SourcePrograms
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.SourcePrograms
 
 namespace OAI
 

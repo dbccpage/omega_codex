@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeWordComparison
-import computability.vpvnp.RAMTapeWordOperands
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapeWordComparison
+import Computability.VPVNP.RAMTapeWordOperands
+import Computability.VPVNP.RAMTapeRoutinePorts
 
 /-!
 # Read-only word comparisons in the outer site processor

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.TensorRootPhases
-import geometry.immersion.closed_surface.MetricCoordinates
+import Geometry.SurfaceImmersion.Atlas.TensorRootPhases
+import Geometry.Immersion.ClosedSurface.MetricCoordinates
 
 namespace OAI
 

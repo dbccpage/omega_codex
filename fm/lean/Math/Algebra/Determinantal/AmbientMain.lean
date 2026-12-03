@@ -1,6 +1,6 @@
-import algebra.determinantal.AmbientPersistence
-import algebra.determinantal.AmbientCoefficient
-import algebra.determinantal.AmbientNumerical
+import Algebra.Determinantal.AmbientPersistence
+import Algebra.Determinantal.AmbientCoefficient
+import Algebra.Determinantal.AmbientNumerical
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceLabelScaleEnergy
-import analysis.lipschitz_hilbert.trees.SourceSlottedLattice
-import analysis.lipschitz_hilbert.trees.SourceLatticeScaleEnergy
+import Analysis.LipschitzHilbert.Trees.SourceLabelScaleEnergy
+import Analysis.LipschitzHilbert.Trees.SourceSlottedLattice
+import Analysis.LipschitzHilbert.Trees.SourceLatticeScaleEnergy
 
 namespace OAI
 

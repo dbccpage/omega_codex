@@ -1,8 +1,8 @@
-import hierarchy.DescentOrdinaryPriorRetile
-import hierarchy.DescentOrdinaryRoleRetileRate
-import hierarchy.DescentDatedOverlapAperture
-import hierarchy.DescentDatedPriorOperandRate
-import hierarchy.DescentOrdinaryOverlapReserve
+import Hierarchy.DescentOrdinaryPriorRetile
+import Hierarchy.DescentOrdinaryRoleRetileRate
+import Hierarchy.DescentDatedOverlapAperture
+import Hierarchy.DescentDatedPriorOperandRate
+import Hierarchy.DescentOrdinaryOverlapReserve
 
 namespace OAI
 /-! Address and instruction counts for the standard seven pages of every previous operand. -/

@@ -1,4 +1,4 @@
-import analysis.brenier.Difference
+import Analysis.Brenier.Difference
 
 namespace OAI
 

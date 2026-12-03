@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaHighHeatNonzero
-import number_theory.cubic_moment.theta.CubicThetaRadialMellinIdentity
+import NumberTheory.CubicMoment.Theta.CubicThetaHighHeatNonzero
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialMellinIdentity
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 
 namespace OAI

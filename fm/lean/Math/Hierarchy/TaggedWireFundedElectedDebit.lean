@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireFundedTargetStage
-import hierarchy.TaggedWireElectedDebitWire
-import hierarchy.TaggedWireChosenStripSource
+import Hierarchy.TaggedWireFundedTargetStage
+import Hierarchy.TaggedWireElectedDebitWire
+import Hierarchy.TaggedWireChosenStripSource
 
 namespace OAI
 /-! # Native padded debits on the same original row as the reference ballot operator -/

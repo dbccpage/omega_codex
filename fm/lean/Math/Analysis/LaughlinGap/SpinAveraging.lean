@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.Averaging
-import analysis.laughlin_gap.IntertwiningSpin
+import Analysis.LaughlinGap.Averaging
+import Analysis.LaughlinGap.IntertwiningSpin
 
 namespace OAI
 

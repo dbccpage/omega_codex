@@ -1,4 +1,4 @@
-import computability.depth_three.TapeArithmetic
+import Computability.DepthThree.TapeArithmetic
 import Mathlib.Data.Fintype.Sigma
 
 namespace OAI

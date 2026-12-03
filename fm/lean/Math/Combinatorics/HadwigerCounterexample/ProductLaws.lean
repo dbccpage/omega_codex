@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FiniteLaws
+import Combinatorics.HadwigerCounterexample.FiniteLaws
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 

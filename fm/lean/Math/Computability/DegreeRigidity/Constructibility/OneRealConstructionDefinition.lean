@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.DecodedConstructionSyntax
+import Computability.DegreeRigidity.Constructibility.DecodedConstructionSyntax
 
 namespace OAI
 

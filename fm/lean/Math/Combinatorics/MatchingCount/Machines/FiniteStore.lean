@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.machines.RegisterProc
+import Combinatorics.MatchingCount.Machines.RegisterProc
 
 namespace OAI
 

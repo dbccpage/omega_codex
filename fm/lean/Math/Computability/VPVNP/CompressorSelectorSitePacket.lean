@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationWorkspaceSelectorPost
-import computability.vpvnp.PairSimulationWorkerRebase
+import Computability.VPVNP.PairSimulationWorkspaceSelectorPost
+import Computability.VPVNP.PairSimulationWorkerRebase
 
 /-! # Installing a native selector from its prepared source visit
 

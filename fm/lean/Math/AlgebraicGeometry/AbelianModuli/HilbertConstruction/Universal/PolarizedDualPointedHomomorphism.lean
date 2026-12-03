@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.FiniteTargetPointedHomomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.ReverseFiniteHomomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.FiniteTargetPointedHomomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.ReverseFiniteHomomorphism
 
 /-! # Polarized Dual Pointed Homomorphism -/
 

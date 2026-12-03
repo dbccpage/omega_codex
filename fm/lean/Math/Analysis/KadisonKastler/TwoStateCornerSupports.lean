@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.TwoStateMatrixState
-import analysis.kadison_kastler.TwoStateCornerCompression
-import analysis.kadison_kastler.NormalTwoStateSupports
-import analysis.kadison_kastler.PartialIsometryCorner
-import analysis.kadison_kastler.ModularPositiveCone
+import Analysis.KadisonKastler.TwoStateMatrixState
+import Analysis.KadisonKastler.TwoStateCornerCompression
+import Analysis.KadisonKastler.NormalTwoStateSupports
+import Analysis.KadisonKastler.PartialIsometryCorner
+import Analysis.KadisonKastler.ModularPositiveCone
 
 namespace OAI
 

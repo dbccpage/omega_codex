@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISAOffsetControl
+import Computability.BorderVNP.RoutingISAOffsetControl
 
 /-! # Iterating the partner-prefix calculation over all three team coordinates -/
 

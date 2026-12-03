@@ -1,4 +1,4 @@
-import analysis.segment_lenses.EndpointBounds
+import Analysis.SegmentLenses.EndpointBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityDeficitGap
-import probability.invariant_ising.spectral.SpectralGroupRoots
+import Probability.InvariantIsing.Cavity.CavityDeficitGap
+import Probability.InvariantIsing.Spectral.SpectralGroupRoots
 
 namespace OAI
 

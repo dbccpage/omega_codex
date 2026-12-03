@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.WittFrobeniusGeometry
-import algebraic_geometry.formal_geometry.completion.Frobenius
+import NumberTheory.PadicHodge.PeriodInvariants.WittFrobeniusGeometry
+import AlgebraicGeometry.FormalGeometry.Completion.Frobenius
 
 /-! # Prime Field Scheme Frobenius -/
 

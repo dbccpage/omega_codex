@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingSelectedFullEnergy
-import number_theory.ostmann.arithmetic.MovingAmplitudeOriginalEnergyNorm
-import number_theory.ostmann.arithmetic.MovingRestoredPrimeLaws
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedFullEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeOriginalEnergyNorm
+import NumberTheory.Ostmann.Arithmetic.MovingRestoredPrimeLaws
 
 namespace OAI
 

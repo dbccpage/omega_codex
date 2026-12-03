@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.PolynomialQuadratic
-import algebraic_geometry.formal_geometry.completion.QuadraticQuotientDescent
+import AlgebraicGeometry.FormalGeometry.Completion.PolynomialQuadratic
+import AlgebraicGeometry.FormalGeometry.Completion.QuadraticQuotientDescent
 
 /-! # Polynomial Height Descent -/
 

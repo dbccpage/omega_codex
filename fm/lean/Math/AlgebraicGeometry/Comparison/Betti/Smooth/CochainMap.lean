@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.smooth.SymbolPointwise
-import analysis.differential_forms.manifold.ManifoldDeRham
+import AlgebraicGeometry.Comparison.Betti.Smooth.SymbolPointwise
+import Analysis.DifferentialForms.Manifold.ManifoldDeRham
 
 /-! # Cochain Map -/
 

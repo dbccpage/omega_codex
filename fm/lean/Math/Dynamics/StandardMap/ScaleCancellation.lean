@@ -1,4 +1,4 @@
-import dynamics.standard_map.BridgePattern
+import Dynamics.StandardMap.BridgePattern
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.FiniteApproximation
-import representation_theory.weil.adelic_splitting.IntegralAdeles
+import RepresentationTheory.Weil.AdelicSplitting.FiniteApproximation
+import RepresentationTheory.Weil.AdelicSplitting.IntegralAdeles
 
 /-! # Strong Approximation -/
 

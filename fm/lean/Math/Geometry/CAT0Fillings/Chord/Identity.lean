@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.chord.NonnegativeMeasure
-import geometry.cat0_fillings.chord.Fubini
-import geometry.cat0_fillings.sobolev.CriticalNorm
-import geometry.cat0_fillings.chord.Bubble
+import Geometry.CAT0Fillings.Chord.NonnegativeMeasure
+import Geometry.CAT0Fillings.Chord.Fubini
+import Geometry.CAT0Fillings.Sobolev.CriticalNorm
+import Geometry.CAT0Fillings.Chord.Bubble
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.PrincipalCoverRegularRegularMap
+import RingTheory.Multiplicity.PrincipalCoverRegularRegularMap
 
 namespace OAI
 

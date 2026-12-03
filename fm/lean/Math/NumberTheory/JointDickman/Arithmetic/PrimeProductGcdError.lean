@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.RequiredPrimeSubset
-import number_theory.joint_dickman.amplification.FiniteEventUnion
-import number_theory.joint_dickman.amplification.ReciprocalTail
+import NumberTheory.JointDickman.Arithmetic.RequiredPrimeSubset
+import NumberTheory.JointDickman.Amplification.FiniteEventUnion
+import NumberTheory.JointDickman.Amplification.ReciprocalTail
 import Mathlib.Data.Nat.GCD.BigOperators
 
 namespace OAI

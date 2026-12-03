@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedFiniteNestedAnchorRequiredPower
+import Combinatorics.Progressions.Estimates.PreparedFiniteNestedAnchorRequiredPower
 
 namespace OAI
 

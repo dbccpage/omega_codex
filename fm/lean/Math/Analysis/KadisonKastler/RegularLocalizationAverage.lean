@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularPacketLocalization
-import analysis.kadison_kastler.RegularCoreDensePeriods
+import Analysis.KadisonKastler.RegularPacketLocalization
+import Analysis.KadisonKastler.RegularCoreDensePeriods
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PhysicalSamplingPartition
-import analysis.circle_domains.sobolev.RefinedShrinkingRectanglePartition
+import Analysis.CircleDomains.Sobolev.PhysicalSamplingPartition
+import Analysis.CircleDomains.Sobolev.RefinedShrinkingRectanglePartition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemPortData
-import hierarchy.DescentExprScale
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentResetStemPortData
+import Hierarchy.DescentExprScale
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Compile the public local endpoint templates of a closed reset to native row expressions -/

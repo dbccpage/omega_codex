@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.spectral_placement_prices.ShortenPrice
-import linear_algebra.spectral_books.SpectralSublevels
+import LinearAlgebra.SpectralBooks.SpectralPlacementPrices.ShortenPrice
+import LinearAlgebra.SpectralBooks.SpectralSublevels
 
 namespace OAI
 /-! # Selecting a summand at a fixed placement

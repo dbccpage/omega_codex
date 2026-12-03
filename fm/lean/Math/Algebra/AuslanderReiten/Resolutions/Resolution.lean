@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.algebras.BaseAlgebra
+import Algebra.AuslanderReiten.Algebras.BaseAlgebra
 import Mathlib.Algebra.Module.Projective
 import Mathlib.Algebra.CharP.Two
 import Mathlib.Algebra.Exact.Basic

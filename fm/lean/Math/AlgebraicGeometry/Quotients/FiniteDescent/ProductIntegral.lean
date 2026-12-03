@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.ProductBaseLift
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductBaseLift
 import Mathlib.AlgebraicGeometry.Geometrically.Integral
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import Mathlib.AlgebraicGeometry.Morphisms.Flat

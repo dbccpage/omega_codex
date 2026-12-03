@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.BasisCoordinateSplit
-import algebraic_geometry.divisors.line_bundles.symmetric.AffineCompactification
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Base
+import AlgebraicGeometry.Divisors.LineBundles.BasisCoordinateSplit
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.AffineCompactification
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Base
 
 /-! # Basis Chart -/
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.module_cech.CoefficientComposite
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.CoefficientComposite
 
 /-! # Intrinsic Cech Coefficient Composite -/
 

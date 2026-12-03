@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszSharpNearActual
+import NumberTheory.TwoPoint.Halasz.HalaszSharpNearActual
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.AuxiliaryWeights
+import Geometry.HeilbronnTriangle.AuxiliaryWeights
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.DescentReindexing
-import algebraic_geometry.picard.poincare_bundle.PullbackFiberComposition
+import AlgebraicGeometry.Picard.PoincareBundle.DescentReindexing
+import AlgebraicGeometry.Picard.PoincareBundle.PullbackFiberComposition
 
 /-! # Descent Reindex -/
 

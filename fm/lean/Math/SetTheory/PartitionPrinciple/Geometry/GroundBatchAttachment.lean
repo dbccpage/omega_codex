@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.BatchGraphSetFormulas
-import set_theory.partition_principle.definability.CodedTemplateShadowLaws
+import SetTheory.PartitionPrinciple.Definability.BatchGraphSetFormulas
+import SetTheory.PartitionPrinciple.Definability.CodedTemplateShadowLaws
 
 namespace OAI
 

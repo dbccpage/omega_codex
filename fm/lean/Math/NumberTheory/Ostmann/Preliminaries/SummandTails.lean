@@ -2,7 +2,7 @@ import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Data.Int.Cast.Basic
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.NormNum
-import number_theory.ostmann.Basic
+import NumberTheory.Ostmann.Basic
 
 namespace OAI
 

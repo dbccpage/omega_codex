@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.binary.BinaryPreparedOnline
-import combinatorics.edit_approximation.binary.BinaryOnlineSetupWork
-import combinatorics.edit_approximation.binary.BinarySampledOnlinePolynomial
-import combinatorics.edit_approximation.geometry.PreparedBandPolynomial
-import combinatorics.edit_approximation.geometry.LocalOnlineMassBound
+import Combinatorics.EditApproximation.Binary.BinaryPreparedOnline
+import Combinatorics.EditApproximation.Binary.BinaryOnlineSetupWork
+import Combinatorics.EditApproximation.Binary.BinarySampledOnlinePolynomial
+import Combinatorics.EditApproximation.Geometry.PreparedBandPolynomial
+import Combinatorics.EditApproximation.Geometry.LocalOnlineMassBound
 
 namespace OAI
 

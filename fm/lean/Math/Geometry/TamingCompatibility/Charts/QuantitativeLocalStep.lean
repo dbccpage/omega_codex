@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.MatrixH1Smooth
-import geometry.taming_compatibility.differential_forms.QuantitativeInterior
+import Geometry.TamingCompatibility.Elliptic.MatrixH1Smooth
+import Geometry.TamingCompatibility.DifferentialForms.QuantitativeInterior
 
 namespace OAI
 

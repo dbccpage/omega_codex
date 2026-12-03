@@ -1,8 +1,8 @@
-import algebraic_geometry.foundations.scheme.ProjectiveVectorPoint
-import algebraic_geometry.foundations.scheme.ProjectiveCoordinateCover
-import algebraic_geometry.foundations.scheme.DehomogenizationC
-import algebraic_geometry.foundations.scheme.ProjectiveChart
-import algebraic_geometry.foundations.scheme.ProjectiveChartPoint
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveVectorPoint
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveCoordinateCover
+import AlgebraicGeometry.Foundations.Scheme.DehomogenizationC
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveChart
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveChartPoint
 
 /-! # Projective Point Surjective -/
 

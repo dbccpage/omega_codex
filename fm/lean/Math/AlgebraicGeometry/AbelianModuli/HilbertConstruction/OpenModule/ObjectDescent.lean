@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.OpenModuleCech
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.OpenModuleCech
 
 /-! # Object Descent -/
 

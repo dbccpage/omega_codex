@@ -1,8 +1,8 @@
-import probability.benjamini_schramm.BoundedOrbitDescent
-import probability.benjamini_schramm.MixedHeightMoment
-import probability.benjamini_schramm.PeakExposureGeometry
-import probability.benjamini_schramm.CriticalPeakBand
-import probability.benjamini_schramm.PeakSurgeryProbability
+import Probability.BenjaminiSchramm.BoundedOrbitDescent
+import Probability.BenjaminiSchramm.MixedHeightMoment
+import Probability.BenjaminiSchramm.PeakExposureGeometry
+import Probability.BenjaminiSchramm.CriticalPeakBand
+import Probability.BenjaminiSchramm.PeakSurgeryProbability
 
 namespace OAI
 

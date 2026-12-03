@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.AlgebraicTensorSpan
-import analysis.weak_infiniteness.PolynomialSpan
-import analysis.weak_infiniteness.TensorFunctoriality
+import Analysis.WeakInfiniteness.AlgebraicTensorSpan
+import Analysis.WeakInfiniteness.PolynomialSpan
+import Analysis.WeakInfiniteness.TensorFunctoriality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.Int.Interval
-import number_theory.ostmann.construction.LocalSmoothGiantSelection
+import NumberTheory.Ostmann.Construction.LocalSmoothGiantSelection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.harmonic.PolynomialStripPoints
+import NumberTheory.Jacobsthal.Harmonic.PolynomialStripPoints
 
 namespace OAI
 

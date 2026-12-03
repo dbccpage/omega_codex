@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstAnnularInput
+import NumberTheory.DirichletL.Moments.FirstAnnularInput
 
 namespace OAI
 

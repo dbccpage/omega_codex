@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sobolev.CylinderSobolevGraph
+import Analysis.Conductivity.Sobolev.CylinderSobolevGraph
 
 namespace OAI
 

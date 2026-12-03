@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteSewnFieldLanes
-import computability.border_vnp.FiniteSewnFieldStaging
-import computability.border_vnp.FiniteHistoryFieldDirectories
+import Computability.BorderVNP.FiniteSewnFieldLanes
+import Computability.BorderVNP.FiniteSewnFieldStaging
+import Computability.BorderVNP.FiniteHistoryFieldDirectories
 
 /-! # Actual executable field directories at the exterior-sewn terminal
 

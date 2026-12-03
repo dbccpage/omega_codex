@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
-import algebraic_geometry.crystalline.cohomology.mapped.LeftHomologyIso
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.LeftHomologyIso
 
 /-! # Complex Homology -/
 

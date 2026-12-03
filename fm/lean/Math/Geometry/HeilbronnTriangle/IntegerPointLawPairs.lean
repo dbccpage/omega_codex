@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.IntegerPointLaw
-import geometry.heilbronn_triangle.IntegerSharedCollisions
+import Geometry.HeilbronnTriangle.IntegerPointLaw
+import Geometry.HeilbronnTriangle.IntegerSharedCollisions
 
 namespace OAI
 

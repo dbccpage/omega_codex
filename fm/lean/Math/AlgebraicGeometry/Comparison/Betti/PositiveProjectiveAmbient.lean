@@ -1,6 +1,6 @@
-import algebraic_geometry.foundations.scheme.ClosedProjective
-import algebraic_geometry.foundations.scheme.ProjectiveChart
-import algebraic_geometry.foundations.scheme.ProjectiveVectorPoint
+import AlgebraicGeometry.Foundations.Scheme.ClosedProjective
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveChart
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveVectorPoint
 
 /-! # Positive Projective Ambient -/
 

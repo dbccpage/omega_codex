@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.density.GaussianTails
+import Probability.SKSupport.Density.GaussianTails
 
 namespace OAI
 

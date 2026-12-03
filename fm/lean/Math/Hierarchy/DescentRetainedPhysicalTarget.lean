@@ -1,5 +1,5 @@
-import hierarchy.DescentResetActorClassIssued
-import hierarchy.DescentRetainedPrimaryToken
+import Hierarchy.DescentResetActorClassIssued
+import Hierarchy.DescentRetainedPrimaryToken
 
 namespace OAI
 /-! # Recover precisely the selected old endpoint key at the compact retained actor -/

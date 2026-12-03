@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.stationary.ArrayMap
-import probability.ballisticity.estimates.TwoStopSplice
+import Probability.Ballisticity.Stationary.ArrayMap
+import Probability.Ballisticity.Estimates.TwoStopSplice
 
 namespace OAI
 

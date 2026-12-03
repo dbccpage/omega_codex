@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.finite.TotalIso
-import number_theory.padic_hodge.geometric_comparison.InverseHom
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.GeometricComparison.Finite.TotalIso
+import NumberTheory.PadicHodge.GeometricComparison.InverseHom
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Total Finite -/
 

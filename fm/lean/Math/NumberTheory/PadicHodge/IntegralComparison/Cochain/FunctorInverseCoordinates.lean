@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.FixedFrameEq
+import NumberTheory.PadicHodge.GeometricComparison.FixedFrameEq
 
 /-! # Functor Inverse Coordinates -/
 

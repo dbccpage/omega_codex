@@ -1,8 +1,8 @@
 import Mathlib
-import ring_theory.multiplicity.ExceptionalRootEulerZ
-import ring_theory.multiplicity.ReesRootEulerRank
-import ring_theory.multiplicity.ReesRootQuotientEuler
-import ring_theory.multiplicity.ScalarCechEuler
+import RingTheory.Multiplicity.ExceptionalRootEulerZ
+import RingTheory.Multiplicity.ReesRootEulerRank
+import RingTheory.Multiplicity.ReesRootQuotientEuler
+import RingTheory.Multiplicity.ScalarCechEuler
 
 namespace OAI
 

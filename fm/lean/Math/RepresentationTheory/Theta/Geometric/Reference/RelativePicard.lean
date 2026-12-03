@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.ReferenceComplexPicardConstruction
-import representation_theory.theta.geometric.FamilyReferenceStructureBound
-import representation_theory.theta.geometric.dual.PicardData
-import representation_theory.theta.geometric.relative.ParameterSeparation
-import representation_theory.theta.geometric.AbelianIntegrality
+import RepresentationTheory.Theta.Geometric.ReferenceComplexPicardConstruction
+import RepresentationTheory.Theta.Geometric.FamilyReferenceStructureBound
+import RepresentationTheory.Theta.Geometric.Dual.PicardData
+import RepresentationTheory.Theta.Geometric.Relative.ParameterSeparation
+import RepresentationTheory.Theta.Geometric.AbelianIntegrality
 
 /-! # Relative Picard -/
 

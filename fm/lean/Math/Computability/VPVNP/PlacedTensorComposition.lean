@@ -1,4 +1,4 @@
-import computability.vpvnp.PlacedTensor
+import Computability.VPVNP.PlacedTensor
 
 /-! # Composing placements of tensor legs
 

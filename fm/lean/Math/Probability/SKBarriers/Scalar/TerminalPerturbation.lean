@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarHierarchy
-import probability.sk_barriers.hierarchy.RootCalculus
+import Probability.SKBarriers.Scalar.ScalarHierarchy
+import Probability.SKBarriers.Hierarchy.RootCalculus
 
 namespace OAI
 

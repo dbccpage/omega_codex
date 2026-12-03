@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryGeometryPaths
+import Computability.BorderVNP.PackedHistoryGeometryPaths
 
 /-! # Native profile acceptance and output for each actual outer pack history
 

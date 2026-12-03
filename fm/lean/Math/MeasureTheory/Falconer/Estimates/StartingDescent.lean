@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.OddDescent
+import MeasureTheory.Falconer.Estimates.OddDescent
 
 namespace OAI
 

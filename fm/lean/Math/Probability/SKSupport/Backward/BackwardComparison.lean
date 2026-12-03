@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.parabolic.FullLineComparison
-import probability.sk_support.moments.BurgersJets
+import Probability.SKSupport.Parabolic.FullLineComparison
+import Probability.SKSupport.Moments.BurgersJets
 
 namespace OAI
 

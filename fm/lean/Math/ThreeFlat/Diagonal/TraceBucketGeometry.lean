@@ -1,6 +1,6 @@
-import three_flat.diagonal.LaneBucketAddresses
-import three_flat.diagonal.LaneCursorRelay
-import three_flat.diagonal.TraceMaskDictionary
+import ThreeFlat.Diagonal.LaneBucketAddresses
+import ThreeFlat.Diagonal.LaneCursorRelay
+import ThreeFlat.Diagonal.TraceMaskDictionary
 
 namespace OAI
 /-! # Mixed-radix receipt and emission fields of a local bucket -/

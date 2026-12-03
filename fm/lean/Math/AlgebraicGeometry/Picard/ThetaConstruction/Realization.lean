@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.ProjectivePeriodData
-import representation_theory.theta.geometric.torus.AbelianModel
+import AlgebraicGeometry.Picard.ThetaConstruction.ProjectivePeriodData
+import RepresentationTheory.Theta.Geometric.Torus.AbelianModel
 
 /-! # Realization -/
 

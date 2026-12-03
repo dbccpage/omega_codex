@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gram.CubicOperator
-import number_theory.cubic_gram.MellinDecay
+import NumberTheory.CubicGram.CubicOperator
+import NumberTheory.CubicGram.MellinDecay
 
 namespace OAI
 

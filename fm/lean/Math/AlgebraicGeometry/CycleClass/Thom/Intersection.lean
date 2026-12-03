@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.immersion.IntersectionCoordinates
-import algebraic_geometry.cycle_class.thom.intersection.NormalRestriction
+import AlgebraicGeometry.CycleClass.Thom.Immersion.IntersectionCoordinates
+import AlgebraicGeometry.CycleClass.Thom.Intersection.NormalRestriction
 
 /-! # Intersection -/
 

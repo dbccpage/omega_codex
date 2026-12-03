@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.cones.TwoConeEvaluatedBoundary
-import algebra.auslander_reiten.coordinates.TensorFiniteLift
-import algebra.auslander_reiten.algebras.TensorSimple
+import Algebra.AuslanderReiten.Cones.TwoConeEvaluatedBoundary
+import Algebra.AuslanderReiten.Coordinates.TensorFiniteLift
+import Algebra.AuslanderReiten.Algebras.TensorSimple
 
 namespace OAI
 

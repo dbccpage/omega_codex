@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.TrialExecutionSchedule
-import optimization.linear_programming.price_game.TrialExecutionTypes
-import optimization.linear_programming.price_game.TrialExecutionWeights
+import Optimization.LinearProgramming.PriceGame.TrialExecutionSchedule
+import Optimization.LinearProgramming.PriceGame.TrialExecutionTypes
+import Optimization.LinearProgramming.PriceGame.TrialExecutionWeights
 
 /-! Assembly of one internal price-game node from the actual sequential schedule
 of probes and final calls. -/

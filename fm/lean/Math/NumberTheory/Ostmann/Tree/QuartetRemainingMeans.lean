@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.QuartetUniformMeans
+import NumberTheory.Ostmann.Tree.QuartetUniformMeans
 
 namespace OAI
 

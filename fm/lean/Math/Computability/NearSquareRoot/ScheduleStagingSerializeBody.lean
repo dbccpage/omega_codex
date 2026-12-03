@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleStagingSerializeTape
+import Computability.NearSquareRoot.ScheduleStagingSerializeTape
 
 /-! # The finite header and streaming word encoder -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.LocalModels
+import NumberTheory.PrimePackets.LocalModels
 
 namespace OAI
 

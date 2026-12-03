@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.BinaryTape
+import Combinatorics.UniformKServer.BinaryTape
 
 namespace OAI
 

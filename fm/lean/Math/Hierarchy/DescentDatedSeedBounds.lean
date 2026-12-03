@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSeedStartup
-import hierarchy.DescentSeedNativeHardware
+import Hierarchy.DescentDatedSeedStartup
+import Hierarchy.DescentSeedNativeHardware
 
 namespace OAI
 

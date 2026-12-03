@@ -1,7 +1,7 @@
 import Mathlib
-import algebra.group_ring.IndexedCells
-import algebra.group_ring.FixedGraph
-import algebra.group_ring.GraphLabels
+import Algebra.GroupRing.IndexedCells
+import Algebra.GroupRing.FixedGraph
+import Algebra.GroupRing.GraphLabels
 
 namespace OAI
 

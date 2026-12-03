@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.ParameterBoxHomotopy
-import mathematical_physics.defocusing_nls.certificates.OutgoingHalfPlaneCount
+import MathematicalPhysics.DefocusingNLS.Nonlinear.ParameterBoxHomotopy
+import MathematicalPhysics.DefocusingNLS.Certificates.OutgoingHalfPlaneCount
 
 namespace OAI
 

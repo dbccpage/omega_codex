@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticUniformRootDivisor
-import number_theory.ostmann.quadratic.QuadraticMiddleArgument
-import number_theory.ostmann.quadratic.QuadraticHybridPoisson
+import NumberTheory.Ostmann.Quadratic.QuadraticUniformRootDivisor
+import NumberTheory.Ostmann.Quadratic.QuadraticMiddleArgument
+import NumberTheory.Ostmann.Quadratic.QuadraticHybridPoisson
 
 namespace OAI
 

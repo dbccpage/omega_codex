@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.affine.OpenPrincipalIdealModule
+import AlgebraicGeometry.Divisors.LineBundles.Affine.OpenPrincipalIdealModule
 
 /-! # Ideal Bundle -/
 

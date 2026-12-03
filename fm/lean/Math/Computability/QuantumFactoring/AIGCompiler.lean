@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.BooleanVector
+import Computability.QuantumFactoring.BooleanVector
 
 namespace OAI
 

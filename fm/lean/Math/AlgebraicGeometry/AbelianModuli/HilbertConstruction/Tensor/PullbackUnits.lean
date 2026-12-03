@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.PullbackComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.PullbackComparison
 
 /-! # Pullback Units -/
 

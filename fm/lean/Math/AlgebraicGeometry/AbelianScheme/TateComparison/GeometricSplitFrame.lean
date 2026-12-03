@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricFieldModel
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitFrameTransport
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexSplitEquivariance
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricFieldModel
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitFrameTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexSplitEquivariance
 
 /-! # Geometric Split Frame -/
 

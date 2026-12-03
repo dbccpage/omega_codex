@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.Star.Pi
-import analysis.pureness.stabilization.ProductCuts
-import analysis.pureness.stabilization.MatrixTrace
+import Analysis.Pureness.Stabilization.ProductCuts
+import Analysis.Pureness.Stabilization.MatrixTrace
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Pi
 
 namespace OAI

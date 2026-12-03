@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.ContainedKernelPhysicalDisplacement
-import combinatorics.progressions.linear.PreparedSpatialKernelBlocks
+import Combinatorics.Progressions.Linear.ContainedKernelPhysicalDisplacement
+import Combinatorics.Progressions.Linear.PreparedSpatialKernelBlocks
 
 namespace OAI
 

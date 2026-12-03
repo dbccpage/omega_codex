@@ -1,5 +1,5 @@
-import analysis.nonexpansive.CandidateStages
-import analysis.nonexpansive.GlobalCandidateOrdinals
+import Analysis.Nonexpansive.CandidateStages
+import Analysis.Nonexpansive.GlobalCandidateOrdinals
 
 namespace OAI
 

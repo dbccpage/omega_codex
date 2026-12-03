@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.NumberCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.LieRanks
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NumberCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LieRanks
 
 /-! # Coefficient Scalars -/
 

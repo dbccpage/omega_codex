@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarPhysicalLookup
-import computability.border_vnp.DiagonalFrozenReportKTerm
+import Computability.BorderVNP.DiagonalCalendarPhysicalLookup
+import Computability.BorderVNP.DiagonalFrozenReportKTerm
 
 /-! # Report states on the physically selected calendar frame -/
 

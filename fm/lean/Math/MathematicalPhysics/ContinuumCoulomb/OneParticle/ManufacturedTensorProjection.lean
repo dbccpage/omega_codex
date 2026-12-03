@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.many_body.FiniteTensorDiagonal
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedSpinOperator
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedCoercivity
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteTensorDiagonal
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedSpinOperator
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedCoercivity
 
 namespace OAI
 

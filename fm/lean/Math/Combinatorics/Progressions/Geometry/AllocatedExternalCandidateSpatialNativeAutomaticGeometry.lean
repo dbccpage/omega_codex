@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedExternalCandidateSpatialNativeAutomaticLongGeometry
+import Combinatorics.Progressions.Geometry.AllocatedExternalCandidateSpatialNativeAutomaticLongGeometry
 
 namespace OAI
 

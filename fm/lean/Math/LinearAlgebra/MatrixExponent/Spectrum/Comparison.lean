@@ -1,8 +1,8 @@
 import Mathlib.Topology.Instances.NNReal.Lemmas
 import Mathlib.Topology.Order.Compact
-import linear_algebra.tensor_spectrum.additive.Catalyst
-import linear_algebra.tensor_spectrum.additive_cone.Encoding
-import linear_algebra.tensor_spectrum.multiplicative.Character
+import LinearAlgebra.TensorSpectrum.Additive.Catalyst
+import LinearAlgebra.TensorSpectrum.AdditiveCone.Encoding
+import LinearAlgebra.TensorSpectrum.Multiplicative.Character
 import Mathlib.RingTheory.Congruence.Defs
 
 section

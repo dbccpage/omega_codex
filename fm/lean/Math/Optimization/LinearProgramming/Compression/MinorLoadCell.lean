@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.MinorLoadData
-import optimization.linear_programming.compression.UniformIndex
+import Optimization.LinearProgramming.Compression.MinorLoadData
+import Optimization.LinearProgramming.Compression.UniformIndex
 
 namespace OAI
 namespace Optimization

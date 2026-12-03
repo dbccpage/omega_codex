@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.PolarizedCoefficientChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.NormalizedCoefficientSquare
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.RingMapBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.PolarizedCoefficientChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.NormalizedCoefficientSquare
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.RingMapBaseChange
 
 /-! # Torsion Coefficient Coordinates -/
 

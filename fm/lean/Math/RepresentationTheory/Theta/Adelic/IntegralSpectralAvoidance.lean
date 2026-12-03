@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.QuadraticLocalRingAvoidance
-import representation_theory.theta.adelic.QuadraticOrderLift
+import RepresentationTheory.Theta.Adelic.QuadraticLocalRingAvoidance
+import RepresentationTheory.Theta.Adelic.QuadraticOrderLift
 
 /-! # Integral Spectral Avoidance -/
 

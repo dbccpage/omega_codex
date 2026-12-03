@@ -1,12 +1,12 @@
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Logic.Equiv.Fin.Basic
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.machines.MachineTupleOdometer
-import computability.unique_games.reduction.ActualCanonicalLemmas
-import computability.unique_games.reduction.ActualGame
-import computability.unique_games.reduction.EncodingLemmas
-import computability.unique_games.reduction.ExplicitLemmas
-import computability.unique_games.reduction.MachineFieldTemplate
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Machines.MachineTupleOdometer
+import Computability.UniqueGames.Reduction.ActualCanonicalLemmas
+import Computability.UniqueGames.Reduction.ActualGame
+import Computability.UniqueGames.Reduction.EncodingLemmas
+import Computability.UniqueGames.Reduction.ExplicitLemmas
+import Computability.UniqueGames.Reduction.MachineFieldTemplate
 
 namespace OAI
 

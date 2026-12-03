@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.ScalarForwardRegularization
-import measure_theory.falconer.measures.ScalarSubsetMass
-import measure_theory.falconer.estimates.ScalarLossAbsorption
+import MeasureTheory.Falconer.Estimates.ScalarForwardRegularization
+import MeasureTheory.Falconer.Measures.ScalarSubsetMass
+import MeasureTheory.Falconer.Estimates.ScalarLossAbsorption
 
 namespace OAI
 

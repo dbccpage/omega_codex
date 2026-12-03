@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.UniformDyadicEvent
-import analysis.coulomb_ionization.thomas_fermi.UniformFamilyEventBarrier
-import analysis.coulomb_ionization.localization.TailObservationEventBarrier
+import Analysis.CoulombIonization.Localization.UniformDyadicEvent
+import Analysis.CoulombIonization.ThomasFermi.UniformFamilyEventBarrier
+import Analysis.CoulombIonization.Localization.TailObservationEventBarrier
 
 namespace OAI
 

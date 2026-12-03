@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.search.UniformQuantifier
-import computability.min_uncut.encoding.SignatureEncoding
-import computability.min_uncut.machines.UniformAlphabet
+import Computability.MinUncut.Search.UniformQuantifier
+import Computability.MinUncut.Encoding.SignatureEncoding
+import Computability.MinUncut.Machines.UniformAlphabet
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.BoundedPlaneBoxes
+import Analysis.RieszRectifiability.Flatness.BoundedPlaneBoxes
 
 namespace OAI
 

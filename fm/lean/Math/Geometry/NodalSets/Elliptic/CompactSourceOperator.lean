@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CompactSourceRepresentatives
-import geometry.nodal_sets.elliptic.FiniteLinearity
+import Geometry.NodalSets.Elliptic.CompactSourceRepresentatives
+import Geometry.NodalSets.Elliptic.FiniteLinearity
 
 namespace OAI
 

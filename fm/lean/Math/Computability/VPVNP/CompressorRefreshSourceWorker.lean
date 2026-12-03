@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshSelectorPacket
-import computability.vpvnp.CompressorSelectorSitePacket
+import Computability.VPVNP.CompressorRefreshSelectorPacket
+import Computability.VPVNP.CompressorSelectorSitePacket
 
 /-! # Installing the refresh term worker at its actual calendar cut
 

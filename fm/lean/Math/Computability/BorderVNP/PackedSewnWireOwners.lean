@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSewnWireImage
+import Computability.BorderVNP.PackedSewnWireImage
 
 /-! # Every live retained-cable fragment has a genuine terminal site owner -/
 

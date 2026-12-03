@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.resolutions.MapResolutionCochain
-import algebra.auslander_reiten.resolutions.ResolutionExtAction
+import Algebra.AuslanderReiten.Resolutions.MapResolutionCochain
+import Algebra.AuslanderReiten.Resolutions.ResolutionExtAction
 
 namespace OAI
 

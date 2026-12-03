@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.PoincareWeilFrames
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.DiagonalTorsionFrame
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ZeroScalarFrame
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SliceTorsionCoordinates
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.PoincareWeilFrames
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.DiagonalTorsionFrame
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ZeroScalarFrame
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SliceTorsionCoordinates
 
 /-! # Canonical Alternation -/
 

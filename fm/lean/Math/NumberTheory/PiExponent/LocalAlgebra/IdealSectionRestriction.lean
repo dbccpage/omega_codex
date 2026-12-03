@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.IdealModuleRestriction
-import number_theory.pi_exponent.local_algebra.IdealPullbackMap
+import NumberTheory.PiExponent.LocalAlgebra.IdealModuleRestriction
+import NumberTheory.PiExponent.LocalAlgebra.IdealPullbackMap
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFOverlap
-import probability.sk_barriers.scalar.ScalarSpatialAverage
-import probability.sk_barriers.gaussian.LipschitzTerminalStability
-import probability.sk_barriers.gaussian.LipschitzCDFStability
+import Probability.SKBarriers.Parisi.CDFOverlap
+import Probability.SKBarriers.Scalar.ScalarSpatialAverage
+import Probability.SKBarriers.Gaussian.LipschitzTerminalStability
+import Probability.SKBarriers.Gaussian.LipschitzCDFStability
 
 namespace OAI
 

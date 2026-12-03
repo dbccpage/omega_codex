@@ -1,4 +1,4 @@
-import probability.classical_on.SignedSigns
+import Probability.ClassicalON.SignedSigns
 
 namespace OAI
 

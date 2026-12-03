@@ -1,6 +1,6 @@
-import analysis.normed.function.holder.C2HolderJointWithinLinear
-import analysis.normed.function.holder.C2HolderJointParameter
-import analysis.pde.dirichlet.closed.C2Regularity
+import Analysis.Normed.Function.Holder.C2HolderJointWithinLinear
+import Analysis.Normed.Function.Holder.C2HolderJointParameter
+import Analysis.PDE.Dirichlet.Closed.C2Regularity
 
 /-! Actual joint C² regularity up to the boundary of a regular physical domain. -/
 noncomputable section

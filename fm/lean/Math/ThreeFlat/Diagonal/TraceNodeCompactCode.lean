@@ -1,7 +1,7 @@
-import three_flat.diagonal.PhysicalNodeBankLayout
-import three_flat.ram.NavigationNodeRowProgram
-import three_flat.diagonal.NavigationScalar
-import three_flat.diagonal.NavigationCountedLoop
+import ThreeFlat.Diagonal.PhysicalNodeBankLayout
+import ThreeFlat.RAM.NavigationNodeRowProgram
+import ThreeFlat.Diagonal.NavigationScalar
+import ThreeFlat.Diagonal.NavigationCountedLoop
 
 namespace OAI
 /-! # Native code for directory compaction and the counted node row publisher -/

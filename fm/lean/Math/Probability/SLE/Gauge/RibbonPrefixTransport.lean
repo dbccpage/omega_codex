@@ -1,5 +1,5 @@
-import probability.sle.gauge.WholeSausageScaling
-import probability.sle.gauge.RibbonGoodPrefix
+import Probability.SLE.Gauge.WholeSausageScaling
+import Probability.SLE.Gauge.RibbonGoodPrefix
 
 namespace OAI
 

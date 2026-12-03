@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedHistoryBroadcastRAM
-import computability.border_vnp.GeometryAdviceAllocatedInput
-import computability.border_vnp.PackedHistoryPreparedInput
-import computability.border_vnp.TransmissionJointInstall
+import Computability.BorderVNP.PackedHistoryBroadcastRAM
+import Computability.BorderVNP.GeometryAdviceAllocatedInput
+import Computability.BorderVNP.PackedHistoryPreparedInput
+import Computability.BorderVNP.TransmissionJointInstall
 
 /-! # Geometry operands obtained from the booted site and the copied physical header
 

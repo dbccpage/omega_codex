@@ -1,4 +1,4 @@
-import analysis.finite_factor.FiniteMixtureAlgebra
+import Analysis.FiniteFactor.FiniteMixtureAlgebra
 import Mathlib.MeasureTheory.Measure.WithDensity
 
 namespace OAI

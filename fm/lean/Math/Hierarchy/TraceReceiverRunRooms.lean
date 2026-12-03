@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverOwnerRun
-import hierarchy.TraceReceiverOriginalFrame
-import hierarchy.HistorySelectedHighGeometry
+import Hierarchy.TraceReceiverOwnerRun
+import Hierarchy.TraceReceiverOriginalFrame
+import Hierarchy.HistorySelectedHighGeometry
 
 namespace OAI
 /-! # All fixed address conditions of the mounted receiver traversal -/

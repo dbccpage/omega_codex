@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.ExplicitSignedDifferential
-import algebra.finitistic.bar.SignedBlockModel
+import Algebra.Finitistic.Bar.ExplicitSignedDifferential
+import Algebra.Finitistic.Bar.SignedBlockModel
 
 namespace OAI
 open CategoryTheory TensorProduct TrivSqZeroExt

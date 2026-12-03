@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.thermal.Levels
+import Analysis.FourierLLogL.Thermal.Levels
 
 /-! # Selecting a flat coefficient -/
 open Function Set Filter

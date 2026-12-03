@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.FiniteOrderedSubsetSum
-import combinatorics.progressions.estimates.FiniteSectionVanishing
-import combinatorics.progressions.estimates.ProductMeanPullback
-import combinatorics.progressions.geometry.FiniteGoodSupport
-import combinatorics.progressions.linear.ProductANOVAEnergyOrder
+import Combinatorics.Progressions.Estimates.FiniteOrderedSubsetSum
+import Combinatorics.Progressions.Estimates.FiniteSectionVanishing
+import Combinatorics.Progressions.Estimates.ProductMeanPullback
+import Combinatorics.Progressions.Geometry.FiniteGoodSupport
+import Combinatorics.Progressions.Linear.ProductANOVAEnergyOrder
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalAttainedReportOperands
-import computability.border_vnp.DiagonalCandidateIssuedEmission
+import Computability.BorderVNP.DiagonalAttainedReportOperands
+import Computability.BorderVNP.DiagonalCandidateIssuedEmission
 
 /-! # The sparse fragment emitter on the recorded native visit -/
 

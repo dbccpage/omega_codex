@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterDiagonalDecay
-import number_theory.ostmann.characters.CharacterFinalContradiction
-import number_theory.ostmann.characters.CharacterLengthBounds
+import NumberTheory.Ostmann.Characters.CharacterDiagonalDecay
+import NumberTheory.Ostmann.Characters.CharacterFinalContradiction
+import NumberTheory.Ostmann.Characters.CharacterLengthBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.ProductFactorStructure
+import Analysis.IrrationalRotation.Model.ProductFactorStructure
 
 namespace OAI
 

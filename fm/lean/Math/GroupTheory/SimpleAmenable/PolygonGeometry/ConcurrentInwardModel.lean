@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.VaryingCellClassification
-import group_theory.simple_amenable.central_covers.LocalArrangementAssignments
-import group_theory.simple_amenable.polygon_geometry.InwardPlanarGerms
-import group_theory.simple_amenable.polygon_geometry.CompactFineGrid
+import GroupTheory.SimpleAmenable.PolygonGeometry.VaryingCellClassification
+import GroupTheory.SimpleAmenable.CentralCovers.LocalArrangementAssignments
+import GroupTheory.SimpleAmenable.PolygonGeometry.InwardPlanarGerms
+import GroupTheory.SimpleAmenable.PolygonGeometry.CompactFineGrid
 
 namespace OAI
 

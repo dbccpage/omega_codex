@@ -1,5 +1,5 @@
-import probability.sle.gauge.SerpentineCenteredMass
-import probability.sle.gauge.SerpentineConformalGeometry
+import Probability.SLE.Gauge.SerpentineCenteredMass
+import Probability.SLE.Gauge.SerpentineConformalGeometry
 
 namespace OAI
 

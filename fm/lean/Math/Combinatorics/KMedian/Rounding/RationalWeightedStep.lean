@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.rounding.WeightedRounding
+import Combinatorics.KMedian.Rounding.WeightedRounding
 
 namespace OAI
 

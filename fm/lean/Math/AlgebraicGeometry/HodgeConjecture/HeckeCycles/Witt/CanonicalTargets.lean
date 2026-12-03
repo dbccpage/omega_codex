@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.CanonicalLabels
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.BranchTargets
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EvaluationDVRTarget
-import algebraic_geometry.hodge_conjecture.hecke_cycles.neighbor.CountingEquationTarget
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.CanonicalLabels
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.BranchTargets
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EvaluationDVRTarget
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Neighbor.CountingEquationTarget
 
 /-! # Canonical Targets -/
 

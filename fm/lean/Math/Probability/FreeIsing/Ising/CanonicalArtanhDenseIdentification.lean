@@ -1,4 +1,4 @@
-import probability.free_ising.ising.CanonicalArtanhIdentification
+import Probability.FreeIsing.Ising.CanonicalArtanhIdentification
 
 namespace OAI
 

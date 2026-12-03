@@ -1,4 +1,4 @@
-import algebraic_geometry.cartier_duality.PolarizedTorsion
+import AlgebraicGeometry.CartierDuality.PolarizedTorsion
 
 /-! # Finite Over Field -/
 

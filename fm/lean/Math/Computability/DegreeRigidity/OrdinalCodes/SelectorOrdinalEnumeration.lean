@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalMinimalSelector
+import Computability.DegreeRigidity.SetModels.InternalMinimalSelector
 
 namespace OAI
 

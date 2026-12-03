@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.certificates.NativeSharp
-import linear_algebra.matrix_fields.construction.OrderedLimits
+import LinearAlgebra.MatrixFields.Certificates.NativeSharp
+import LinearAlgebra.MatrixFields.Construction.OrderedLimits
 
 namespace OAI
 

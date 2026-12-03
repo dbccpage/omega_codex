@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.KMSInjectionCountBounds
+import Computability.MaxCut.Games.KMSInjectionCountBounds
 
 namespace OAI
 

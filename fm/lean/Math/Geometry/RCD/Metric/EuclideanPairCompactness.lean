@@ -1,4 +1,4 @@
-import geometry.rcd.transport.GeodesicPlanTightness
+import Geometry.RCD.Transport.GeodesicPlanTightness
 
 namespace OAI
 

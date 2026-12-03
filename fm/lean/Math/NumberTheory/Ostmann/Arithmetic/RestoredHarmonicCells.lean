@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.HarmonicBoxMass
+import NumberTheory.Ostmann.Construction.HarmonicBoxMass
 
 namespace OAI
 

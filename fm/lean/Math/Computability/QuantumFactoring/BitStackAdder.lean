@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.BitStackBinaryBasics
-import computability.quantum_factoring.BitStackUnary
+import Computability.QuantumFactoring.BitStackBinaryBasics
+import Computability.QuantumFactoring.BitStackUnary
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.elimination.UniformAccess
-import optimization.linear_programming.elimination.UniformChoose
-import optimization.linear_programming.elimination.Mask
+import Optimization.LinearProgramming.Elimination.UniformAccess
+import Optimization.LinearProgramming.Elimination.UniformChoose
+import Optimization.LinearProgramming.Elimination.Mask
 
 /-! Materialization of a masked Gram cell by one fixed RAM block. Memory above the scalar
 scratch bank is only copied, and the caller may impose any predicate containing 0 and 1. -/

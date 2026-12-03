@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_support.CycleTrace
-import algebraic_geometry.divisors.line_bundles.scheme.CompactTraceDetection
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.CycleTrace
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.CompactTraceDetection
 
 /-! # Cycle Class Zero -/
 

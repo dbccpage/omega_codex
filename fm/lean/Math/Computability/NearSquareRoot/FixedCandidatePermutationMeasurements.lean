@@ -1,7 +1,7 @@
-import computability.near_square_root.FixedCandidateNativeFiles
-import computability.near_square_root.SelectedKernelProfiles
-import computability.near_square_root.SynchronizedPermutationPassProgram
-import computability.near_square_root.FixedLayerPermutationRunDataEffective
+import Computability.NearSquareRoot.FixedCandidateNativeFiles
+import Computability.NearSquareRoot.SelectedKernelProfiles
+import Computability.NearSquareRoot.SynchronizedPermutationPassProgram
+import Computability.NearSquareRoot.FixedLayerPermutationRunDataEffective
 
 /-! # The emitted permutation code on every arithmetic candidate -/
 

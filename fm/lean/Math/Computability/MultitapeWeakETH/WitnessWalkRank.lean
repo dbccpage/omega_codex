@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.WitnessWalkSpace
-import computability.multitape_weak_eth.WitnessForestCodes
+import Computability.MultitapeWeakETH.WitnessWalkSpace
+import Computability.MultitapeWeakETH.WitnessForestCodes
 
 /-! # Bounding every accepted traversal by a decreasing row weight -/
 

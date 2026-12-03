@@ -1,7 +1,7 @@
-import probability.free_ising.brownian.ArrayInnovation
-import probability.free_ising.posterior.ArrayPosteriorStationarity
-import probability.free_ising.posterior.ProgressiveIsingPosterior
-import probability.free_ising.stochastic.WienerSampler
+import Probability.FreeIsing.Brownian.ArrayInnovation
+import Probability.FreeIsing.Posterior.ArrayPosteriorStationarity
+import Probability.FreeIsing.Posterior.ProgressiveIsingPosterior
+import Probability.FreeIsing.Stochastic.WienerSampler
 
 namespace OAI
 

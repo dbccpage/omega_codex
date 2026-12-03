@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.VarianceOfConditionalCenterBound
+import Probability.IsingPerceptron.VarianceOfConditionalCenterBound
 
 namespace OAI
 

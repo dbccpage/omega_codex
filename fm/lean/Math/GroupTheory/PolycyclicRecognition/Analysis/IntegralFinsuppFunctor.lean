@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.CohomologicalFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.CohomologicalFiniteness
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.LinearAlgebra.Finsupp.Defs
 

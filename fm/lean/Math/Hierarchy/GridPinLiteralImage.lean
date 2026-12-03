@@ -1,5 +1,5 @@
-import hierarchy.FactorPinIntervals
-import three_flat.ram.PhysicalPinsNat
+import Hierarchy.FactorPinIntervals
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # Readback of the actual captured-source scatter for every input pin -/

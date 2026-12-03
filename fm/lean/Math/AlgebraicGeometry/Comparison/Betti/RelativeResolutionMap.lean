@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.RelativeQuotientMap
-import algebraic_geometry.comparison.betti.FunctorialResolution
+import AlgebraicGeometry.Comparison.Betti.RelativeQuotientMap
+import AlgebraicGeometry.Comparison.Betti.FunctorialResolution
 
 /-! # Relative Resolution Map -/
 

@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.FDeriv.Mul
-import geometry.nodal_sets.elliptic.CoordinatePartialJets
+import Geometry.NodalSets.Elliptic.CoordinatePartialJets
 
 namespace OAI
 

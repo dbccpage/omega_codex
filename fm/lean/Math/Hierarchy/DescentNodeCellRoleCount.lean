@@ -1,6 +1,6 @@
-import hierarchy.DescentNodeCellRolePage
-import hierarchy.DescentPaddedNodeCells
-import hierarchy.DescentScalarRoleCounts
+import Hierarchy.DescentNodeCellRolePage
+import Hierarchy.DescentPaddedNodeCells
+import Hierarchy.DescentScalarRoleCounts
 
 namespace OAI
 /-! Recover all original node counts, including uncharged sites, from the physical role page. -/

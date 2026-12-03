@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedGridWitnessUse
+import Computability.BorderVNP.PackedGridWitnessUse
 
 /-! # Original seed verifier terms carry no replacement gadget identifiers -/
 

@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.budget.Eq19
-import geometry.convex.general_mahler.budget.Klimit
+import Geometry.Convex.GeneralMahler.Budget.Eq19
+import Geometry.Convex.GeneralMahler.Budget.Klimit
 
 namespace OAI
 /-! §05 the two layer estimates, retained penalties. -/

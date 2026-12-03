@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMFlowComplete
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.PrimedInputRAMFlowComplete
+import Computability.VPVNP.RAMRecords
 
 /-!
 # Checking one tape cell of a live evaluator transition

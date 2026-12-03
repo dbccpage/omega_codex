@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.graded.CechVanishing
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.CechComplex
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.IntegerQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.CechVanishing
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.CechComplex
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.IntegerQuotient
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 
 /-! # Cech Exactness -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.FunctorPairComparison
-import algebraic_geometry.pel_moduli.integral_model.PairCoverProjection
+import AlgebraicGeometry.PELModuli.IntegralModel.FunctorPairComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.PairCoverProjection
 
 /-! # Functor Pair Cover -/
 

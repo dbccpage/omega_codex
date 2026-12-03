@@ -1,6 +1,6 @@
-import analysis.fourier.radial.sphere.ODE
-import analysis.fourier.radial.Bessel
-import measure_theory.kakeya.Hausdorff
+import Analysis.Fourier.Radial.Sphere.ODE
+import Analysis.Fourier.Radial.Bessel
+import MeasureTheory.Kakeya.Hausdorff
 
 open OAI.Analysis.Fourier.Wave
 

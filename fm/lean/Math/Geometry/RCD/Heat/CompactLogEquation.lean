@@ -1,5 +1,5 @@
-import geometry.rcd.heat.KernelHeatLogarithmicEquation
-import geometry.rcd.metric.CompactFactorL2
+import Geometry.RCD.Heat.KernelHeatLogarithmicEquation
+import Geometry.RCD.Metric.CompactFactorL2
 
 namespace OAI
 

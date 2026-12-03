@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.affine.PrincipalSchemeOrder
+import AlgebraicGeometry.CycleClass.Thom.Affine.PrincipalSchemeOrder
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 
 /-! # Order Minimal Prime -/

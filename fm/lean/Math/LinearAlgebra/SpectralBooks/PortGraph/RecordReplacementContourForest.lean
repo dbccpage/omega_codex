@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.RecordReplacementContour
-import linear_algebra.spectral_books.planar_surgery.PlanarForestEuler
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementContour
+import LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarForestEuler
 
 /-! # The forest involution of a numbered patch record
 

@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedPriorPaidPair
-import hierarchy.TaggedWireGuardedPortRead
-import hierarchy.TaggedWirePaidPrefixFrame
-import hierarchy.ProtocolRAMPaidProductFits
+import Hierarchy.ProbeFixedPriorPaidPair
+import Hierarchy.TaggedWireGuardedPortRead
+import Hierarchy.TaggedWirePaidPrefixFrame
+import Hierarchy.ProtocolRAMPaidProductFits
 
 namespace OAI
 /-! # Original broadcast forest after an elapsed purchase -/

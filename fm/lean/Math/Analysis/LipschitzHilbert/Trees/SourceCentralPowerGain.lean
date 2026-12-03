@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceParameters
-import analysis.lipschitz_hilbert.phase.ImprovedFourthMoment
+import Analysis.LipschitzHilbert.Trees.SourceParameters
+import Analysis.LipschitzHilbert.Phase.ImprovedFourthMoment
 
 namespace OAI
 

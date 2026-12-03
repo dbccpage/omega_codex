@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingBinaryBorderNetwork
-import computability.border_vnp.CrossingInputFit
-import computability.border_vnp.CrossingSplitProjection
+import Computability.BorderVNP.CrossingBinaryBorderNetwork
+import Computability.BorderVNP.CrossingInputFit
+import Computability.BorderVNP.CrossingSplitProjection
 
 /-!
 # From an exceptional border approximation to a fixed shortening

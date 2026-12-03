@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedNativeDirectory
-import hierarchy.DescentSeedActorRaster
+import Hierarchy.DescentSeedNativeDirectory
+import Hierarchy.DescentSeedActorRaster
 
 namespace OAI
 

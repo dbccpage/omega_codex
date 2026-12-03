@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.ReturnEmbedding
-import category_theory.functors.FunctorReturnIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.ReturnEmbedding
+import CategoryTheory.Functors.FunctorReturnIsomorphism
 
 /-! # Named Return Projection -/
 

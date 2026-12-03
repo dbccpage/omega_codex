@@ -1,7 +1,7 @@
-import analysis.coulomb_transport.GluedCertificate
-import analysis.coulomb_transport.CoulombLocalCertificate
-import analysis.coulomb_transport.CenterCertificate
-import analysis.coulomb_transport.CoulombEstimates
+import Analysis.CoulombTransport.GluedCertificate
+import Analysis.CoulombTransport.CoulombLocalCertificate
+import Analysis.CoulombTransport.CenterCertificate
+import Analysis.CoulombTransport.CoulombEstimates
 
 namespace OAI
 

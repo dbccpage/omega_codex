@@ -1,4 +1,4 @@
-import probability.gamma_passage.BoundaryGeometry
+import Probability.GammaPassage.BoundaryGeometry
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 

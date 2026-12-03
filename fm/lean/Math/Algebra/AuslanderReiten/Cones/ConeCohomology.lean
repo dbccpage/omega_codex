@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cones.ConeComparison
-import algebra.auslander_reiten.fibers.FiberExactness
+import Algebra.AuslanderReiten.Cones.ConeComparison
+import Algebra.AuslanderReiten.Fibers.FiberExactness
 
 namespace OAI
 

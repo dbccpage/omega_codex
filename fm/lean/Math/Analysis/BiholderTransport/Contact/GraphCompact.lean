@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.contact.GraphProjection
+import Analysis.BiholderTransport.Contact.GraphProjection
 
 namespace OAI
 

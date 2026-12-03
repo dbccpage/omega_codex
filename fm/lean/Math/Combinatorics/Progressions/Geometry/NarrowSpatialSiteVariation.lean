@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.SpatialFrameSlopeBudget
+import Combinatorics.Progressions.Linear.SpatialFrameSlopeBudget
 
 namespace OAI
 

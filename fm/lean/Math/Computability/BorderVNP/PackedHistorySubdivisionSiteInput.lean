@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryBoundaryPoints
+import Computability.BorderVNP.PackedHistoryBoundaryPoints
 
 /-! # The input of each geodesic subdivision site in the sparse rectangle -/
 

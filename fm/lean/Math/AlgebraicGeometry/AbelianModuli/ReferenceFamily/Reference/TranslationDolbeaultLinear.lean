@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.TranslationPrimitiveLinear
-import algebraic_geometry.abelian_moduli.reference_family.DolbeaultTransition
-import representation_theory.theta.geometric.DolbeaultQuotient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.TranslationPrimitiveLinear
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DolbeaultTransition
+import RepresentationTheory.Theta.Geometric.DolbeaultQuotient
 
 /-! # Translation Dolbeault Linear -/
 

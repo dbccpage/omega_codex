@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AnchoredReferenceDomination
+import Combinatorics.Progressions.Estimates.AnchoredReferenceDomination
 
 namespace OAI
 

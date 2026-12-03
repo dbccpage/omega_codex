@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityLabeledSpin
-import probability.invariant_ising.cavity.CavityRootedSpinTransport
+import Probability.InvariantIsing.Cavity.CavityLabeledSpin
+import Probability.InvariantIsing.Cavity.CavityRootedSpinTransport
 
 namespace OAI
 

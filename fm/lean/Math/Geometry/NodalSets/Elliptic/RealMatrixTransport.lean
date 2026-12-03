@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealTransportDerivatives
-import geometry.nodal_sets.elliptic.RealWeightedElliptic
+import Geometry.NodalSets.Elliptic.RealTransportDerivatives
+import Geometry.NodalSets.Elliptic.RealWeightedElliptic
 
 namespace OAI
 

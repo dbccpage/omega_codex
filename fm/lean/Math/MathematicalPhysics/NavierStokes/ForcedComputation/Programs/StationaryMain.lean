@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.StationaryProgram
-import mathematical_physics.navier_stokes.forced_computation.programs.StationaryObservation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.StationaryProgram
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.StationaryObservation
 
 namespace OAI
 

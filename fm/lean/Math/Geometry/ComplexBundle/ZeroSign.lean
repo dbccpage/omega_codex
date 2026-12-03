@@ -1,4 +1,4 @@
-import geometry.complex_bundle.HyperplaneProduct
+import Geometry.ComplexBundle.HyperplaneProduct
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 import Mathlib.Basic.Sign.Basic
 import Mathlib.LinearAlgebra.Orientation

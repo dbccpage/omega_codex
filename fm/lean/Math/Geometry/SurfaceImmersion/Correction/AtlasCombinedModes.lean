@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.AtlasModePolynomialQuadratic
-import geometry.surface_immersion.atlas.AtlasQuadraticTargets
-import geometry.surface_immersion.geometry.CombinedQuadraticExpansion
-import geometry.surface_immersion.correction.PolynomialQuadraticTargets
+import Geometry.SurfaceImmersion.Correction.AtlasModePolynomialQuadratic
+import Geometry.SurfaceImmersion.Atlas.AtlasQuadraticTargets
+import Geometry.SurfaceImmersion.Geometry.CombinedQuadraticExpansion
+import Geometry.SurfaceImmersion.Correction.PolynomialQuadraticTargets
 
 namespace OAI
 

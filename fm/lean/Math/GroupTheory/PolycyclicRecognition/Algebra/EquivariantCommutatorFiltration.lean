@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RelativeCommutatorSeries
-import group_theory.polycyclic_recognition.algebra.ActionDepth
+import GroupTheory.PolycyclicRecognition.Algebra.RelativeCommutatorSeries
+import GroupTheory.PolycyclicRecognition.Algebra.ActionDepth
 
 namespace OAI
 

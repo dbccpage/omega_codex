@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.PlacementPullback
+import LinearAlgebra.SpectralBooks.PlacementPullback
 import Mathlib.Tactic
 
 namespace OAI

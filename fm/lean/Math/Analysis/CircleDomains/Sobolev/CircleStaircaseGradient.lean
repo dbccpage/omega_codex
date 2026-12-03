@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CircleCovectors
+import Analysis.CircleDomains.Topology.CircleCovectors
 
 namespace OAI
 

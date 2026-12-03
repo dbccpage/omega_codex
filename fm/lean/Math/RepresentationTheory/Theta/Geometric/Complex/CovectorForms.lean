@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.HolomorphicContourF
-import analysis.differential_forms.manifold.Bidegree
-import analysis.differential_forms.manifold.OpenEquivalence
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicContourF
+import Analysis.DifferentialForms.Manifold.Bidegree
+import Analysis.DifferentialForms.Manifold.OpenEquivalence
 
 /-! # Covector Forms -/
 

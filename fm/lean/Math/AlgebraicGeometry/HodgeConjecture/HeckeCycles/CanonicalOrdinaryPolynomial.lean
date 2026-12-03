@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SpecialOrdinaryFrobenius
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PointwiseOrdinaryPolynomial
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SpecialOrdinaryFrobenius
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PointwiseOrdinaryPolynomial
 
 /-! # Canonical Ordinary Polynomial -/
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.ExactCorrectionRecurrence
-import geometry.surface_immersion.correction.CorrectionBudgetThresholds
+import Geometry.SurfaceImmersion.Correction.ExactCorrectionRecurrence
+import Geometry.SurfaceImmersion.Correction.CorrectionBudgetThresholds
 
 namespace OAI
 

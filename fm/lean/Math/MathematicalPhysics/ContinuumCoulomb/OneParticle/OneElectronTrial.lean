@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.Model
-import analysis.coulomb_radii.form_domain.SmoothCompact
+import MathematicalPhysics.ContinuumCoulomb.Reduction.Model
+import Analysis.CoulombRadii.FormDomain.SmoothCompact
 
 namespace OAI
 

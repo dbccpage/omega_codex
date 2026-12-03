@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialDirichletEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialDirichletEquation
 
 namespace OAI
 

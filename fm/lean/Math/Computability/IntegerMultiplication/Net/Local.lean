@@ -1,4 +1,4 @@
-import computability.integer_multiplication.net.NetworkBasic
+import Computability.IntegerMultiplication.Net.NetworkBasic
 
 /-! Cancellation motif at a single stage plane. T are triple indices (vary current
 tensor factor), C labels central scratch. Side scratch for all pairs of triples,

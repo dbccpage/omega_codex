@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPortPaddingCore
-import hierarchy.ProtocolRAMRepairHistogram
-import hierarchy.ProtocolRAMAdmission
+import Hierarchy.ProtocolRAMPortPaddingCore
+import Hierarchy.ProtocolRAMRepairHistogram
+import Hierarchy.ProtocolRAMAdmission
 
 namespace OAI
 /-! # A fixed native port count for different local packet geometries -/

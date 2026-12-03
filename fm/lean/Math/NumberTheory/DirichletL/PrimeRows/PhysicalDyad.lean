@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.SourceTransport
-import number_theory.dirichlet_l.prime_rows.SmallDyad
+import NumberTheory.DirichletL.PrimeRows.SourceTransport
+import NumberTheory.DirichletL.PrimeRows.SmallDyad
 
 namespace OAI
 

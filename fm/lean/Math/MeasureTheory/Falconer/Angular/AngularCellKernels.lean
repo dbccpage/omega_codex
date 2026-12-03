@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularRestrictedKernel
-import measure_theory.falconer.angular.AngularTransformSplitting
+import MeasureTheory.Falconer.Angular.AngularRestrictedKernel
+import MeasureTheory.Falconer.Angular.AngularTransformSplitting
 
 namespace OAI
 

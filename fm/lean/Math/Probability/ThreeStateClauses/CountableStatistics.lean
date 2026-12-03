@@ -1,6 +1,6 @@
 import Mathlib
-import probability.three_state_clauses.InformationLoss
-import probability.three_state_clauses.ObservedMixtures
+import Probability.ThreeStateClauses.InformationLoss
+import Probability.ThreeStateClauses.ObservedMixtures
 
 namespace OAI
 

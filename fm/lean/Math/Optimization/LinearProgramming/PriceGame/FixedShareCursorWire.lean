@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.FixedSharePopulationWire
-import optimization.linear_programming.price_game.ControlCampaignWireCursor
-import optimization.linear_programming.price_game.ControlCampaignWirePolynomial
+import Optimization.LinearProgramming.PriceGame.FixedSharePopulationWire
+import Optimization.LinearProgramming.PriceGame.ControlCampaignWireCursor
+import Optimization.LinearProgramming.PriceGame.ControlCampaignWirePolynomial
 
 /-! A uniform polynomial on the binary encoding of a campaign cursor, including
 all completed rounds' retained probe histories and the current expert roster. -/

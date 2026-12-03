@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.SelectedReceiverWeightBoundFinite
-import analysis.vlasov_maxwell.retarded.PhysicalProjectedRemainderDensity
-import analysis.vlasov_maxwell.regularity.NormalisedPartialCutoff
+import Analysis.VlasovMaxwell.Population.SelectedReceiverWeightBoundFinite
+import Analysis.VlasovMaxwell.Retarded.PhysicalProjectedRemainderDensity
+import Analysis.VlasovMaxwell.Regularity.NormalisedPartialCutoff
 
 namespace OAI
 

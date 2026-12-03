@@ -1,7 +1,7 @@
-import probability.sle.geometry.CanonicalInteriorBound
-import probability.sle.gauge.PrescribedInteriorCost
-import probability.sle.gauge.CanonicalCoverExpectation
-import probability.sle.gauge.ExactMomentGauge
+import Probability.SLE.Geometry.CanonicalInteriorBound
+import Probability.SLE.Gauge.PrescribedInteriorCost
+import Probability.SLE.Gauge.CanonicalCoverExpectation
+import Probability.SLE.Gauge.ExactMomentGauge
 
 namespace OAI
 

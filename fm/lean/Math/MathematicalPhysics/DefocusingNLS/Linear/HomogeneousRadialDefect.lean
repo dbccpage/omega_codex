@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRobinMatrix
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalCoupling
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRobinMatrix
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalCoupling
 import Mathlib.Analysis.Calculus.Deriv.Mul
 
 namespace OAI

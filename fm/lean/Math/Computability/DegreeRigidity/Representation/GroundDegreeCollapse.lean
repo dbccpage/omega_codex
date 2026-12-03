@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.GroundDegreePresentation
-import computability.degree_rigidity.representation.GlobalJumpRestriction
-import computability.degree_rigidity.computability.ArithmeticPersistenceDegreeModel
+import Computability.DegreeRigidity.Representation.GroundDegreePresentation
+import Computability.DegreeRigidity.Representation.GlobalJumpRestriction
+import Computability.DegreeRigidity.Computability.ArithmeticPersistenceDegreeModel
 
 namespace OAI
 

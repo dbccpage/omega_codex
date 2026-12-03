@@ -1,5 +1,5 @@
-import representation_theory.weil.local.SymmetricCongruenceDiagonal
-import representation_theory.weil.local.TransposeSubstitution
+import RepresentationTheory.Weil.Local.SymmetricCongruenceDiagonal
+import RepresentationTheory.Weil.Local.TransposeSubstitution
 
 /-! # Quadratic Diagonal Data -/
 

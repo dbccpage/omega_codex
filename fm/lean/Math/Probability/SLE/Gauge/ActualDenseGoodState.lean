@@ -1,7 +1,7 @@
-import probability.sle.gauge.ActualDenseIntegration
-import probability.sle.geometry.FiniteDensityAtRadiusState
-import probability.sle.geometry.StoppedMarkedStateMeasurability
-import probability.sle.geometry.FixedCanonicalRestart
+import Probability.SLE.Gauge.ActualDenseIntegration
+import Probability.SLE.Geometry.FiniteDensityAtRadiusState
+import Probability.SLE.Geometry.StoppedMarkedStateMeasurability
+import Probability.SLE.Geometry.FixedCanonicalRestart
 
 namespace OAI
 

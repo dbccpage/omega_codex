@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.eisenstein.LocalCutoffs
-import number_theory.dirichlet_l.mean_square.HarmonicAggregation
+import NumberTheory.DirichletL.Eisenstein.LocalCutoffs
+import NumberTheory.DirichletL.MeanSquare.HarmonicAggregation
 
 namespace OAI
 

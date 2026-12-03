@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.UnitaryPredualAction
-import analysis.bounded_hochschild.IsometricFixedPoint
+import Analysis.BoundedHochschild.UnitaryPredualAction
+import Analysis.BoundedHochschild.IsometricFixedPoint
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.Family
-import number_theory.dirichlet_l.ResidueCharacter
+import NumberTheory.DirichletL.Hecke.Family
+import NumberTheory.DirichletL.ResidueCharacter
 
 namespace OAI
 

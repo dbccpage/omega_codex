@@ -1,6 +1,6 @@
-import computability.vpvnp.RankQueryBoundedExecution
-import computability.vpvnp.RankCursorDimensions
-import computability.vpvnp.RankQueryStackGramRoot
+import Computability.VPVNP.RankQueryBoundedExecution
+import Computability.VPVNP.RankCursorDimensions
+import Computability.VPVNP.RankQueryStackGramRoot
 
 /-!
 # Rectangular rank on a streamed relation matrix

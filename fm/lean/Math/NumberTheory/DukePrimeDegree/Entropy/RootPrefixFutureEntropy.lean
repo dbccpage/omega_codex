@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.RootPrefixFutureFibers
-import number_theory.duke_prime_degree.entropy.FutureFiberEntropy
-import number_theory.duke_prime_degree.geometry.RootPrefixProductKernel
+import NumberTheory.DukePrimeDegree.Entropy.RootPrefixFutureFibers
+import NumberTheory.DukePrimeDegree.Entropy.FutureFiberEntropy
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixProductKernel
 
 namespace OAI
 

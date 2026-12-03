@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.Dialogue
+import Optimization.LinearProgramming.OracleSpec.Dialogue
 
 namespace OAI
 namespace Optimization

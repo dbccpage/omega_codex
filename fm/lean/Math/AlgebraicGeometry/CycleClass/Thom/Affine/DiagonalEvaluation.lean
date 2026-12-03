@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.affine.CoordinateSectionMaps
-import algebraic_geometry.cycle_class.thom.AnalyticCoordinateDifference
-import algebraic_geometry.cycle_class.thom.scheme.PointProduct
+import AlgebraicGeometry.CycleClass.Thom.Affine.CoordinateSectionMaps
+import AlgebraicGeometry.CycleClass.Thom.AnalyticCoordinateDifference
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PointProduct
 
 /-! # Diagonal Evaluation -/
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshCompileElementaryCharge
-import computability.near_square_root.PhysicalWalshCompileElementaryAgenda
-import computability.near_square_root.PhysicalWalshCompileLowWalk
+import Computability.NearSquareRoot.PhysicalWalshCompileElementaryCharge
+import Computability.NearSquareRoot.PhysicalWalshCompileElementaryAgenda
+import Computability.NearSquareRoot.PhysicalWalshCompileLowWalk
 
 /-! # Effective physical prefix-XOR commands for varying Walsh templates -/
 

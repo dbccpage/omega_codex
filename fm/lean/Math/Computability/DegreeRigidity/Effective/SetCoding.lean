@@ -1,6 +1,6 @@
-import computability.degree_rigidity.effective.IndependentFamily
-import computability.degree_rigidity.set_models.CountableBound
-import computability.degree_rigidity.effective.AntichainParameters
+import Computability.DegreeRigidity.Effective.IndependentFamily
+import Computability.DegreeRigidity.SetModels.CountableBound
+import Computability.DegreeRigidity.Effective.AntichainParameters
 
 namespace OAI
 

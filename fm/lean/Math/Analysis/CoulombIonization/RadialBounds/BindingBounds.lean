@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.BindingWeightContinuous
+import Analysis.CoulombIonization.Variational.BindingWeightContinuous
 
 namespace OAI
 

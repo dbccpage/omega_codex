@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldTerminalOne
-import probability.invariant_ising.magnetic.MagneticTailCongruence
-import probability.invariant_ising.magnetic.MagneticSquareInitial
+import Probability.InvariantIsing.Fields.FieldTerminalOne
+import Probability.InvariantIsing.Magnetic.MagneticTailCongruence
+import Probability.InvariantIsing.Magnetic.MagneticSquareInitial
 
 namespace OAI
 

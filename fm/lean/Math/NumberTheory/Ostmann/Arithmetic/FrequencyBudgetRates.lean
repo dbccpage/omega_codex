@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.arithmetic.ArithmeticFrequencyTree
-import number_theory.ostmann.quadratic_center.UniformDivisorBound
+import NumberTheory.Ostmann.Arithmetic.ArithmeticFrequencyTree
+import NumberTheory.Ostmann.QuadraticCenter.UniformDivisorBound
 
 namespace OAI
 

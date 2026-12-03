@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.TorusCircularPotential
-import mathematical_physics.defocusing_nls.linear.ExpandingOddCommutatorBound
+import MathematicalPhysics.DefocusingNLS.Linear.TorusCircularPotential
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingOddCommutatorBound
 
 namespace OAI
 

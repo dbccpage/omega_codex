@@ -1,6 +1,6 @@
 import Mathlib.Data.Fintype.Option
 import Mathlib.Data.Fintype.Sum
-import combinatorics.balanced_ryser.incidence.Affine
+import Combinatorics.BalancedRyser.Incidence.Affine
 
 namespace OAI
 

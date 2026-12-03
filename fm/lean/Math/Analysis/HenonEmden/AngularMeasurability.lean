@@ -1,4 +1,4 @@
-import analysis.henon_emden.AngularBounds
+import Analysis.HenonEmden.AngularBounds
 
 namespace OAI
 

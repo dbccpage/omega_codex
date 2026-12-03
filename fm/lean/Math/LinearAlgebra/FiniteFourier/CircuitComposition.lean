@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.CircuitLinearity
+import LinearAlgebra.FiniteFourier.CircuitLinearity
 
 /-!
 # Composition and shared inputs for binary linear circuits

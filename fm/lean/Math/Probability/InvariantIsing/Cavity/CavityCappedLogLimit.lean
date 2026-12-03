@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityUnflooredLog
-import probability.invariant_ising.cavity.CavityCappedLog
-import probability.invariant_ising.cavity.CavityRegularizedReweighting
+import Probability.InvariantIsing.Cavity.CavityUnflooredLog
+import Probability.InvariantIsing.Cavity.CavityCappedLog
+import Probability.InvariantIsing.Cavity.CavityRegularizedReweighting
 
 namespace OAI
 

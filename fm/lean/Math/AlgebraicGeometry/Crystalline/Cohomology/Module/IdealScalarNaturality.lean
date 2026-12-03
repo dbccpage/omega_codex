@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.module.IdealScalarChange
-import number_theory.padic_hodge.integral_comparison.module.IdealQuotient
-import number_theory.padic_hodge.geometric_comparison.FlatScalar
+import AlgebraicGeometry.Crystalline.Cohomology.Module.IdealScalarChange
+import NumberTheory.PadicHodge.IntegralComparison.Module.IdealQuotient
+import NumberTheory.PadicHodge.GeometricComparison.FlatScalar
 
 /-! # Ideal Scalar Naturality -/
 

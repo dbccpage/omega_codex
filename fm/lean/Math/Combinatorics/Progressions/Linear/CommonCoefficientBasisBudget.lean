@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CommonFreeSunflower
+import Combinatorics.Progressions.Estimates.CommonFreeSunflower
 
 namespace OAI
 

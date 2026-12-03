@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_points.analytic.JacobianRegularity
-import algebraic_geometry.complex_points.analytic.LocalGraphChart
-import algebraic_geometry.complex_points.analytic.PresentedPointTopology
-import algebraic_geometry.complex_points.analytic.LocalizationPointTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.JacobianRegularity
+import AlgebraicGeometry.ComplexPoints.Analytic.LocalGraphChart
+import AlgebraicGeometry.ComplexPoints.Analytic.PresentedPointTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.LocalizationPointTopology
 import Mathlib.Topology.OpenPartialHomeomorph.Constructions
 
 /-! # Smooth Affine Charts -/

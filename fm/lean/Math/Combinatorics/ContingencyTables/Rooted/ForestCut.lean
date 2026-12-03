@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.MaximumForest
-import combinatorics.contingency_tables.transport.RowColumnPenalties
+import Combinatorics.ContingencyTables.Rooted.MaximumForest
+import Combinatorics.ContingencyTables.Transport.RowColumnPenalties
 
 namespace OAI
 

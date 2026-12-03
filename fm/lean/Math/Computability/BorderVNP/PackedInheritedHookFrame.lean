@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedHookCode
-import computability.border_vnp.PackedLiveCuts
+import Computability.BorderVNP.PackedInheritedHookCode
+import Computability.BorderVNP.PackedLiveCuts
 
 /-! # Executing the full rectangular immutable hook packet
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedChildActiveResidueComparison
+import Combinatorics.Progressions.Lattices.AllocatedChildActiveResidueComparison
 
 namespace OAI
 

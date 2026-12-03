@@ -1,5 +1,5 @@
-import probability.diluted_spin.HierarchyBasic
-import probability.diluted_spin.QTreeLaw
+import Probability.DilutedSpin.HierarchyBasic
+import Probability.DilutedSpin.QTreeLaw
 
 namespace OAI
 

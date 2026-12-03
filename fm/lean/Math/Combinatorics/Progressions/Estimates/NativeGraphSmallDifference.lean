@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.BSGIndicator
-import combinatorics.progressions.estimates.NativeRoundedGraphEnergy
-import combinatorics.progressions.probability.BSGDensity
+import Combinatorics.Progressions.Estimates.BSGIndicator
+import Combinatorics.Progressions.Estimates.NativeRoundedGraphEnergy
+import Combinatorics.Progressions.Probability.BSGDensity
 
 namespace OAI
 

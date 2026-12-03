@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.ActiveAllocation
-import number_theory.dirichlet_l.moments.DivisorBoundary
+import NumberTheory.DirichletL.Moments.ActiveAllocation
+import NumberTheory.DirichletL.Moments.DivisorBoundary
 
 namespace OAI
 

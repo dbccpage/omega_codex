@@ -1,7 +1,7 @@
-import topology.artin_groups.harmonic.UnfoldedHom
-import topology.artin_groups.harmonic.UnfoldedInclusion
-import topology.artin_groups.harmonic.PositivePrefix
-import topology.artin_groups.complexes.PositiveTopDivisor
+import Topology.ArtinGroups.Harmonic.UnfoldedHom
+import Topology.ArtinGroups.Harmonic.UnfoldedInclusion
+import Topology.ArtinGroups.Harmonic.PositivePrefix
+import Topology.ArtinGroups.Complexes.PositiveTopDivisor
 
 namespace OAI
 

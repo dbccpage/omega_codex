@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.RelativeUpperSigns
+import Topology.ArtinGroups.ParabolicIntersections.RelativeUpperSigns
 
 namespace OAI
 

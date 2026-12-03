@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.ProjectiveCompactness
-import algebraic_geometry.complex_points.analytic.ProjectiveZeroLocus
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveCompactness
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveZeroLocus
 import Mathlib.Topology.Algebra.Module.Equiv
 import Mathlib.Topology.ContinuousMap.Basic
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorNativeGraph
+import ThreeFlat.Diagonal.CompressorNativeGraph
 
 namespace OAI
 /-! # The two geometries of a history party -/

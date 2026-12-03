@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.QResidualActive
-import geometry.isometric_immersion.metrics.MetricPBundleBounds
+import Geometry.IsometricImmersion.Darboux.QResidualActive
+import Geometry.IsometricImmersion.Metrics.MetricPBundleBounds
 
 namespace OAI
 

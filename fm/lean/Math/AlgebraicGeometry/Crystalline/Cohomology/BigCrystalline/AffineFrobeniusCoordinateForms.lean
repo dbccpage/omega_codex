@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.AffineFrobeniusFrames
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameCoordinateSquares
-import algebraic_geometry.crystalline.cohomology.big_crystalline.PullbackCoordinateForms
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.AffineFrobeniusFrames
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameCoordinateSquares
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.PullbackCoordinateForms
 
 /-! # Affine Frobenius Coordinate Forms -/
 

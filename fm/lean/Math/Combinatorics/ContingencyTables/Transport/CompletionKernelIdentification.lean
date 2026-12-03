@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.CompletionProposalLaw
+import Combinatorics.ContingencyTables.Transport.CompletionProposalLaw
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.UniformResidual
-import probability.sk_gap.localization.StartedPrimary
-import probability.sk_gap.localization.LocalRecipeClass
+import Probability.SKGap.Localization.UniformResidual
+import Probability.SKGap.Localization.StartedPrimary
+import Probability.SKGap.Localization.LocalRecipeClass
 
 namespace OAI
 

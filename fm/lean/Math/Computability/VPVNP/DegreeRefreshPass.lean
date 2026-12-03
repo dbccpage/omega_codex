@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressionState
-import computability.vpvnp.DegreeRefreshCosts
-import computability.vpvnp.LaneReindex
+import Computability.VPVNP.CompressionState
+import Computability.VPVNP.DegreeRefreshCosts
+import Computability.VPVNP.LaneReindex
 
 /-!
 # Degree refresh on dyadic compression states

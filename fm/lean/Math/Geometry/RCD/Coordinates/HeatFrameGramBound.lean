@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.HeatHarmonicFrameGram
-import geometry.rcd.heat.HeatFullMassBound
+import Geometry.RCD.Coordinates.HeatHarmonicFrameGram
+import Geometry.RCD.Heat.HeatFullMassBound
 
 namespace OAI
 

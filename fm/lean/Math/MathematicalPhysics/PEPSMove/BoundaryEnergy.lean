@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_move.Purification
+import MathematicalPhysics.PEPSMove.Purification
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.OriginalTupleLifts
+import NumberTheory.Ostmann.Construction.OriginalTupleLifts
 
 namespace OAI
 

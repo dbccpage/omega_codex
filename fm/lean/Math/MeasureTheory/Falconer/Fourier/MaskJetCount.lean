@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.InverseMaskJets
+import MeasureTheory.Falconer.Fourier.InverseMaskJets
 
 namespace OAI
 

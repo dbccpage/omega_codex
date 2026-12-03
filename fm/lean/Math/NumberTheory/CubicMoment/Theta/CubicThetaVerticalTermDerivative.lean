@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubicWhittakerDerivative
-import number_theory.cubic_moment.theta.CubicThetaAngularConvergence
+import NumberTheory.CubicMoment.Estimates.CubicWhittakerDerivative
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularConvergence
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.SeparatingLinearCoordinates
-import geometry.complex_torus.riemann_projectivity.GlobalEquation
-import geometry.complex_torus.riemann_projectivity.PolynomialSeparationFinite
+import Geometry.ComplexTorus.RiemannProjectivity.SeparatingLinearCoordinates
+import Geometry.ComplexTorus.RiemannProjectivity.GlobalEquation
+import Geometry.ComplexTorus.RiemannProjectivity.PolynomialSeparationFinite
 
 /-! # Algebraic Period -/
 

@@ -1,9 +1,9 @@
-import geometry.nodal_sets.charts.FixedChartSeedEquation
-import geometry.nodal_sets.coefficients.GlobalSeedResidualSupport
-import geometry.nodal_sets.coefficients.SeededResidual
-import geometry.nodal_sets.elliptic.IntrinsicRoundReference
-import geometry.nodal_sets.elliptic.IntrinsicSeedRegularity
-import geometry.nodal_sets.elliptic.SeedPatchTopology
+import Geometry.NodalSets.Charts.FixedChartSeedEquation
+import Geometry.NodalSets.Coefficients.GlobalSeedResidualSupport
+import Geometry.NodalSets.Coefficients.SeededResidual
+import Geometry.NodalSets.Elliptic.IntrinsicRoundReference
+import Geometry.NodalSets.Elliptic.IntrinsicSeedRegularity
+import Geometry.NodalSets.Elliptic.SeedPatchTopology
 
 namespace OAI
 

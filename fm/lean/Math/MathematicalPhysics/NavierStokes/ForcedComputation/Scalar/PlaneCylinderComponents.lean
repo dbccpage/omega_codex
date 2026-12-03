@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderLiftH2
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneClassicalRegularity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderLiftH2
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneClassicalRegularity
 
 namespace OAI
 

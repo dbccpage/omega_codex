@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CollisionInput
-import number_theory.totient_fibers.FiniteFiber
+import NumberTheory.TotientAsymptotic.CollisionInput
+import NumberTheory.TotientFibers.FiniteFiber
 
 namespace OAI
 

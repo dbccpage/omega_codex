@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.ShiftedRootProduct
-import number_theory.duke_prime_degree.geometry.RestrictedLeafProduct
+import NumberTheory.DukePrimeDegree.Geometry.ShiftedRootProduct
+import NumberTheory.DukePrimeDegree.Geometry.RestrictedLeafProduct
 
 namespace OAI
 

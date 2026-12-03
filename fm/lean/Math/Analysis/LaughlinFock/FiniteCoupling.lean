@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.SphereScaling
+import Analysis.LaughlinFock.SphereScaling
 
 namespace OAI
 

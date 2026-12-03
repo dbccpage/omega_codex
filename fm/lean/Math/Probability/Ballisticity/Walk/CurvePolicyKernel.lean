@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.estimates.CurvePolicyPMF
-import probability.ballisticity.estimates.CurvePolicyLateral
-import probability.ballisticity.estimates.BindIntegral
+import Probability.Ballisticity.Estimates.CurvePolicyPMF
+import Probability.Ballisticity.Estimates.CurvePolicyLateral
+import Probability.Ballisticity.Estimates.BindIntegral
 
 namespace OAI
 

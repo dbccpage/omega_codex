@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionPins
-import computability.border_vnp.DiagonalResidueRAMSteps
-import computability.border_vnp.RoutingISANatural
+import Computability.BorderVNP.TransmissionPins
+import Computability.BorderVNP.DiagonalResidueRAMSteps
+import Computability.BorderVNP.RoutingISANatural
 
 /-! # Store and choice effects of the pin preparation loop -/
 

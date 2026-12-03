@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.DyadicEvolutionGridBound
+import Probability.ParisiFinite.DyadicEvolutionGridBound
 
 namespace OAI
 

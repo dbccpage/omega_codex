@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.currents.Atoms
+import Geometry.CAT0Fillings.Currents.Atoms
 
 namespace OAI
 

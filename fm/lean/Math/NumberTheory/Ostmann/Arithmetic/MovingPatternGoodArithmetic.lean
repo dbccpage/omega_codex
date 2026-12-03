@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternMatchedPrimeRanges
-import number_theory.ostmann.arithmetic.MovingPatternGoodIdealIntegral
-import number_theory.ostmann.arithmetic.MovingPatternPriorArithmetic
+import NumberTheory.Ostmann.Arithmetic.MovingPatternMatchedPrimeRanges
+import NumberTheory.Ostmann.Arithmetic.MovingPatternGoodIdealIntegral
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPriorArithmetic
 
 namespace OAI
 

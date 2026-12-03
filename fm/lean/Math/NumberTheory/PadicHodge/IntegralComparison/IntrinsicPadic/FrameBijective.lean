@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.FrameConeQuasiIso
-import number_theory.padic_hodge.integral_comparison.balanced.SheafifiedBijective
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.FrameCohomologyProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.FrameConeQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.SheafifiedBijective
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.FrameCohomologyProduct
 
 /-! # Frame Bijective -/
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.ComponentRootPattern
+import NumberTheory.DukePrimeDegree.Geometry.ComponentRootPattern
 
 namespace OAI
 

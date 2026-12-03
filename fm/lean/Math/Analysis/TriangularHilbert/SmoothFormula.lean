@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.DiscretePairing
+import Analysis.TriangularHilbert.DiscretePairing
 
 namespace OAI
 

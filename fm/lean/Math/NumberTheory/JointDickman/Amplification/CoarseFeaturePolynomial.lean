@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.amplification.CoarseFeatureAverage
-import number_theory.joint_dickman.analysis.PolynomialLaplaceFeature
-import number_theory.joint_dickman.amplification.LogIntervalSquareError
-import number_theory.joint_dickman.arithmetic.PrimeCellBounds
+import NumberTheory.JointDickman.Amplification.CoarseFeatureAverage
+import NumberTheory.JointDickman.Analysis.PolynomialLaplaceFeature
+import NumberTheory.JointDickman.Amplification.LogIntervalSquareError
+import NumberTheory.JointDickman.Arithmetic.PrimeCellBounds
 
 namespace OAI
 

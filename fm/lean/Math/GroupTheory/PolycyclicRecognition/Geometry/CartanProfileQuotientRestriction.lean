@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanPathQuotientRestriction
-import group_theory.polycyclic_recognition.analysis.SequenceConeQuotientBoxes
-import group_theory.polycyclic_recognition.analysis.FactorProductPacking
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPathQuotientRestriction
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceConeQuotientBoxes
+import GroupTheory.PolycyclicRecognition.Analysis.FactorProductPacking
 
 namespace OAI
 

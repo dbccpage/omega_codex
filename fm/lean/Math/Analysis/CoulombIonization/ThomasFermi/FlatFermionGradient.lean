@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.FlatFermionAverage
+import Analysis.CoulombIonization.ThomasFermi.FlatFermionAverage
 
 namespace OAI
 

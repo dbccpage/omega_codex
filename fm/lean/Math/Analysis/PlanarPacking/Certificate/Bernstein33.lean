@@ -1,8 +1,8 @@
-import analysis.planar_packing.certificate.LowBlock33_0
-import analysis.planar_packing.certificate.LowBlock33_1
-import analysis.planar_packing.certificate.LowBlock33_10
-import analysis.planar_packing.certificate.MixedBound33
-import analysis.planar_packing.certificate.CoarseBound33
+import Analysis.PlanarPacking.Certificate.LowBlock33_0
+import Analysis.PlanarPacking.Certificate.LowBlock33_1
+import Analysis.PlanarPacking.Certificate.LowBlock33_10
+import Analysis.PlanarPacking.Certificate.MixedBound33
+import Analysis.PlanarPacking.Certificate.CoarseBound33
 
 namespace OAI
 

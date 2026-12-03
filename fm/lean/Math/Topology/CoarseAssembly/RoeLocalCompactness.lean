@@ -1,4 +1,4 @@
-import topology.coarse_assembly.DiagonalApproximation
+import Topology.CoarseAssembly.DiagonalApproximation
 
 namespace OAI
 

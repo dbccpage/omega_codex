@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.functor.SingleCoefficientChange
-import number_theory.padic_hodge.integral_comparison.functor.SingleMapCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Functor.SingleCoefficientChange
+import NumberTheory.PadicHodge.IntegralComparison.Functor.SingleMapCoordinates
 
 /-! # Single Coefficient Iso -/
 

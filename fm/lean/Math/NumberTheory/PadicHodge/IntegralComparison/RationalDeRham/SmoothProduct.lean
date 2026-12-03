@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.rational_de_rham.WedgeNaturality
-import number_theory.padic_hodge.integral_comparison.smooth.SymbolProducts
-import number_theory.padic_hodge.geometric_comparison.forms.Adapter
+import NumberTheory.PadicHodge.IntegralComparison.RationalDeRham.WedgeNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.SymbolProducts
+import NumberTheory.PadicHodge.GeometricComparison.Forms.Adapter
 
 /-! # Smooth Product -/
 

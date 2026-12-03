@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.UnperturbedSolverFromBounds
+import Geometry.SurfaceImmersion.Geometry.UnperturbedSolverFromBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumMergedOutputRoutes
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathScheduleSize
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumMergedOutputRoutes
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathScheduleSize
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafHighContextProgram
-import algorithms.subexponential_sat.ExecCNFTupleOdometer
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHighContextProgram
+import Algorithms.SubexponentialSAT.ExecCNFTupleOdometer
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.RealHeat
-import geometry.weak_hessian.heat_flow.EulerStepGenerator
+import Geometry.WeakHessian.HeatFlow.RealHeat
+import Geometry.WeakHessian.HeatFlow.EulerStepGenerator
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankSiteHooks
-import computability.border_vnp.PackedCellWireView
-import computability.border_vnp.ShortenPhysicalHookBank
+import Computability.BorderVNP.PackedBankSiteHooks
+import Computability.BorderVNP.PackedCellWireView
+import Computability.BorderVNP.ShortenPhysicalHookBank
 
 /-! # The sewn physical factors at an origin and a terminal
 

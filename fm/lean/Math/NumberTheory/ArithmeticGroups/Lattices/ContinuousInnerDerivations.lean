@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.ContinuousBracketConstraints
-import number_theory.arithmetic_groups.lattices.lie.JacobiTangent
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousBracketConstraints
+import NumberTheory.ArithmeticGroups.Lattices.Lie.JacobiTangent
 import Mathlib.Algebra.Lie.Derivation.Killing
 
 /-! # Continuous Inner Derivations -/

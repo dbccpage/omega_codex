@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveLeadingArithmetic
-import number_theory.ostmann.QuadraticSieveTotientRows
+import NumberTheory.Ostmann.QuadraticSieveLeadingArithmetic
+import NumberTheory.Ostmann.QuadraticSieveTotientRows
 
 namespace OAI
 

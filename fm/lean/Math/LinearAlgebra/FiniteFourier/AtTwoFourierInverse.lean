@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.deformation.AtTwoEndpointSplit
-import linear_algebra.finite_fourier.OccupiedWord
-import linear_algebra.finite_fourier.GeometricMatrix
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoEndpointSplit
+import LinearAlgebra.FiniteFourier.OccupiedWord
+import LinearAlgebra.FiniteFourier.GeometricMatrix
 
 /-! # Frequency reversal over a commutative ring
 

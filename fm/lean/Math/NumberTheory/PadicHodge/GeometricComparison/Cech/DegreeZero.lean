@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech.SheafDegreeZero
-import algebraic_geometry.crystalline.cohomology.cech.GlobalSectionsIso
+import NumberTheory.PadicHodge.GeometricComparison.Cech.SheafDegreeZero
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.GlobalSectionsIso
 
 /-! # Degree Zero -/
 

@@ -2,9 +2,9 @@ import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 import Mathlib.Algebra.Polynomial.Eval.Coeff
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
 import Mathlib.RingTheory.UniqueFactorizationDomain.Multiplicity
-import algebraic_geometry.plane_curves.ChartJets
-import algebraic_geometry.plane_curves.DividedFamilies
-import algebraic_geometry.plane_curves.NormalCoefficients
+import AlgebraicGeometry.PlaneCurves.ChartJets
+import AlgebraicGeometry.PlaneCurves.DividedFamilies
+import AlgebraicGeometry.PlaneCurves.NormalCoefficients
 
 namespace OAI
 

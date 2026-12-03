@@ -1,4 +1,4 @@
-import hierarchy.CatalystSubstitutionResidual
+import Hierarchy.CatalystSubstitutionResidual
 
 namespace OAI
 /-! # Physical installation and exact hardware counts for heterogeneous calls -/

@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.ProductAbsoluteGraphAssembly
-import measure_theory.falconer.graphs.GraphOriginalGraphRemoval
-import measure_theory.falconer.graphs.EligibleProductGraphSum
+import MeasureTheory.Falconer.Graphs.ProductAbsoluteGraphAssembly
+import MeasureTheory.Falconer.Graphs.GraphOriginalGraphRemoval
+import MeasureTheory.Falconer.Graphs.EligibleProductGraphSum
 
 namespace OAI
 

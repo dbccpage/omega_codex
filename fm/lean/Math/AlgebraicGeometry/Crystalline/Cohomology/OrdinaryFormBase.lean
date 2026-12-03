@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.OrdinaryFormScalars
-import number_theory.padic_hodge.integral_comparison.AlgebraPresheafScalars
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryFormScalars
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraPresheafScalars
 import Mathlib.AlgebraicGeometry.Modules.Sheaf
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.Sheafification
 

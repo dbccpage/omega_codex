@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.RepresentationAtlasIs
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RepresentationAtlasIs
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 import Mathlib.AlgebraicGeometry.Noetherian

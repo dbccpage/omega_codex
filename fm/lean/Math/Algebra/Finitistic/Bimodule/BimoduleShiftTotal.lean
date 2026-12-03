@@ -1,4 +1,4 @@
-import algebra.finitistic.bimodule.BimoduleShiftHorizontal
+import Algebra.Finitistic.Bimodule.BimoduleShiftHorizontal
 
 namespace OAI
 noncomputable section

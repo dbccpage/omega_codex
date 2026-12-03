@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSubdivisionBoxRoster
-import computability.border_vnp.PackedHistoryNormalizedCompilation
-import computability.border_vnp.PackedHistoryOuterPrivateSites
+import Computability.BorderVNP.PackedSubdivisionBoxRoster
+import Computability.BorderVNP.PackedHistoryNormalizedCompilation
+import Computability.BorderVNP.PackedHistoryOuterPrivateSites
 
 /-! # Box rosters at the named inputs of a compiled outer epoch
 

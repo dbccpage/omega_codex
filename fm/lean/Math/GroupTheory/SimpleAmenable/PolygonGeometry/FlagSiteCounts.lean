@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.FlagSites
-import group_theory.simple_amenable.arithmetic.QuadraticRectangleCounts
+import GroupTheory.SimpleAmenable.PolygonGeometry.FlagSites
+import GroupTheory.SimpleAmenable.Arithmetic.QuadraticRectangleCounts
 
 namespace OAI
 

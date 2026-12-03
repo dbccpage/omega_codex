@@ -1,5 +1,5 @@
-import analysis.cotype.DeletedTail
-import analysis.cotype.ChebyshevTruncation
+import Analysis.Cotype.DeletedTail
+import Analysis.Cotype.ChebyshevTruncation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.ancient_flat.regularity.FreezingResidual
+import Analysis.AncientFlat.Regularity.FreezingResidual
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.PicardMultiplication
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.PicardMultiplication
 
 /-! # Picard Points -/
 

@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.MarkedGrouping
+import NumberTheory.EgyptianFractions.MarkedGrouping
 
 namespace OAI
 noncomputable section

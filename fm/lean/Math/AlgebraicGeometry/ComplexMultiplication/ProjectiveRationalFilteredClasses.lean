@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge.FiltrationIntersection
-import analysis.hodge_theory.decomposition.Constructions
-import algebraic_geometry.complex_multiplication.hodge_comparison.PositiveBettiConjugation
+import AlgebraicGeometry.ComplexMultiplication.Hodge.FiltrationIntersection
+import Analysis.HodgeTheory.Decomposition.Constructions
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PositiveBettiConjugation
 
 /-! # Projective Rational Filtered Classes -/
 

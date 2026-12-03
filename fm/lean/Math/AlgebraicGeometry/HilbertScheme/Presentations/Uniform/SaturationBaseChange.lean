@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.uniform.SaturatedTensor
-import algebraic_geometry.hilbert_scheme.presentations.IntegerCoordinateBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.flat.ProjectiveCoordinatePieces
-import algebraic_geometry.hilbert_scheme.presentations.projective.Saturation
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.SaturatedTensor
+import AlgebraicGeometry.HilbertScheme.Presentations.IntegerCoordinateBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ProjectiveCoordinatePieces
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Saturation
 
 /-! # Saturation Base Change -/
 

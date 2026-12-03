@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.Unpadding
+import Probability.Contingency.Unpadding
 
 namespace OAI
 

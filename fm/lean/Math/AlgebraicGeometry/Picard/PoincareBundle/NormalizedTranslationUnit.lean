@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.subgroup.TranslationFibers
-import algebraic_geometry.picard.poincare_bundle.line.Comparison
+import AlgebraicGeometry.Picard.PoincareBundle.Subgroup.TranslationFibers
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Comparison
 
 /-! # Normalized Translation Unit -/
 

@@ -1,5 +1,5 @@
-import hierarchy.SupportingForces
-import hierarchy.ForceApproximation
+import Hierarchy.SupportingForces
+import Hierarchy.ForceApproximation
 
 namespace OAI
 /-! # Individual leg capacities and stability at near-optimal price -/

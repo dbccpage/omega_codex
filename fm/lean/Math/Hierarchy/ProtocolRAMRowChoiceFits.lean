@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMRowChoice
+import Hierarchy.ProtocolRAMRowChoice
 
 namespace OAI
 /-! # Input-bank bounds for a finite native field selector -/

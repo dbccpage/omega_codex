@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.MixerProductVariables
+import Combinatorics.HadwigerCounterexample.MixerProductVariables
 
 namespace OAI
 

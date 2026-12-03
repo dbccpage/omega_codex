@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalLeafPrice
-import hierarchy.DescentTerminalLeafFold
-import hierarchy.DescentTerminalHeaderScatter
-import hierarchy.DescentTerminalChronologicalIssue
+import Hierarchy.DescentTerminalLeafPrice
+import Hierarchy.DescentTerminalLeafFold
+import Hierarchy.DescentTerminalHeaderScatter
+import Hierarchy.DescentTerminalChronologicalIssue
 
 namespace OAI
 /-! # The bounded sparse control word stream in true paid-row, owner and operand order -/

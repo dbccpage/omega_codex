@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedReplayCalendar
-import hierarchy.DescentNamedPreflightFrames
-import hierarchy.DescentTerminalFixedSlices
-import hierarchy.DescentEarlyRotationReel
+import Hierarchy.DescentNamedReplayCalendar
+import Hierarchy.DescentNamedPreflightFrames
+import Hierarchy.DescentTerminalFixedSlices
+import Hierarchy.DescentEarlyRotationReel
 
 namespace OAI
 /-! A single fixed original terminal prefix from dated matrix replay through both sparse headers. -/

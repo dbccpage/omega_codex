@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finite_tensor.DeformedGraphs
-import algebra.finite_tensor.RelativeKoszul
+import Algebra.FiniteTensor.DeformedGraphs
+import Algebra.FiniteTensor.RelativeKoszul
 
 namespace OAI
 

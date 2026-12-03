@@ -1,6 +1,6 @@
-import three_flat.ram.AdmissionPrefix
-import three_flat.ram.CheckRowsBlock
-import three_flat.ram.AdmissionHeader
+import ThreeFlat.RAM.AdmissionPrefix
+import ThreeFlat.RAM.CheckRowsBlock
+import ThreeFlat.RAM.AdmissionHeader
 
 namespace OAI
 /-! # Deterministic admission of a packed stage histogram -/

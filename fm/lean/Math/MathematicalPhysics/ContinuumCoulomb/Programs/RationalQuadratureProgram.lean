@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.reduction.UniformSamples
-import mathematical_physics.continuum_coulomb.programs.RationalSumProgram
-import computability.quantum_factoring.BitStackTabulate
+import MathematicalPhysics.ContinuumCoulomb.Reduction.UniformSamples
+import MathematicalPhysics.ContinuumCoulomb.Programs.RationalSumProgram
+import Computability.QuantumFactoring.BitStackTabulate
 
 namespace OAI
 

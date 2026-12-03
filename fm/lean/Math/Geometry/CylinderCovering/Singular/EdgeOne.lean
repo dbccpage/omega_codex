@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.singular.EdgeOneDefinitions
+import Geometry.CylinderCovering.Singular.EdgeOneDefinitions
 
 namespace OAI
 

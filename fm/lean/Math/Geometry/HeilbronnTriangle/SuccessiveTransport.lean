@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.SuccessiveBox
+import Geometry.HeilbronnTriangle.SuccessiveBox
 
 namespace OAI
 

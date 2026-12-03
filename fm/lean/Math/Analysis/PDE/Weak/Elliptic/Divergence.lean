@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.Product
-import analysis.pde.weak.boundary.NormalFlux
+import Analysis.PDE.Weak.Elliptic.Product
+import Analysis.PDE.Weak.Boundary.NormalFlux
 
 noncomputable section
 open Set _root_.MeasureTheory InnerProductSpace

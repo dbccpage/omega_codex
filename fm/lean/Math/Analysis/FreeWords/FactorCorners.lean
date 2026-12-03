@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.FactorStructure
+import Analysis.FreeWords.FactorStructure
 
 namespace OAI
 

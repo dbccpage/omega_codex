@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.OrderedHaarRigidity
-import analysis.irrational_rotation.sampling.CircleSamplingKernelBridge
+import Analysis.IrrationalRotation.Analysis.OrderedHaarRigidity
+import Analysis.IrrationalRotation.Sampling.CircleSamplingKernelBridge
 
 namespace OAI
 

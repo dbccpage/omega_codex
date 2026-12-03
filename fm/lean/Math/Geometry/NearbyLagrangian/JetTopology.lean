@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nearby_lagrangian.HomogeneousFunctions
+import Geometry.NearbyLagrangian.HomogeneousFunctions
 
 namespace OAI
 

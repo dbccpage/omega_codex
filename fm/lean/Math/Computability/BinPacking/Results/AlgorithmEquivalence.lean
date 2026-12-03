@@ -1,6 +1,6 @@
-import computability.bin_packing.results.AdditiveHardness
-import computability.bin_packing.results.OptimalSearch
-import computability.bin_packing.results.StructuralGap
+import Computability.BinPacking.Results.AdditiveHardness
+import Computability.BinPacking.Results.OptimalSearch
+import Computability.BinPacking.Results.StructuralGap
 
 namespace OAI
 

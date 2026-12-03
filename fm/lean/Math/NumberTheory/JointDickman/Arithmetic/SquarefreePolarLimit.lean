@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.PrimeZetaLogReal
-import number_theory.joint_dickman.arithmetic.SquarefreeSingularFactor
+import NumberTheory.JointDickman.Analysis.PrimeZetaLogReal
+import NumberTheory.JointDickman.Arithmetic.SquarefreeSingularFactor
 
 namespace OAI
 

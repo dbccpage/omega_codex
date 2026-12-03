@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.Multiplication
+import AlgebraicGeometry.FormalGeometry.Completion.Multiplication
 
 /-! # Torsion Point Action -/
 

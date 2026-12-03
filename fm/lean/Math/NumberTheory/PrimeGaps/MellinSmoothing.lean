@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.RieszBounds
+import NumberTheory.PrimeGaps.RieszBounds
 
 namespace OAI
 

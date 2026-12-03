@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceSpatialSelectedTree
-import analysis.lipschitz_hilbert.trees.SourceDropTreeTransport
-import analysis.lipschitz_hilbert.trees.SourceEnclosingScale
+import Analysis.LipschitzHilbert.Trees.SourceSpatialSelectedTree
+import Analysis.LipschitzHilbert.Trees.SourceDropTreeTransport
+import Analysis.LipschitzHilbert.Trees.SourceEnclosingScale
 
 namespace OAI
 

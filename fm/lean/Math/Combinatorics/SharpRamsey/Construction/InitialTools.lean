@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.TrackedGeometry
-import combinatorics.sharp_ramsey.construction.RectangleStreamEvent
+import Combinatorics.SharpRamsey.Marking.TrackedGeometry
+import Combinatorics.SharpRamsey.Construction.RectangleStreamEvent
 
 namespace OAI
 

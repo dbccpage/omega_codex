@@ -1,5 +1,5 @@
-import probability.spanning_forest.GibbsField
-import probability.spanning_forest.ResponseLipschitz
+import Probability.SpanningForest.GibbsField
+import Probability.SpanningForest.ResponseLipschitz
 
 namespace OAI
 

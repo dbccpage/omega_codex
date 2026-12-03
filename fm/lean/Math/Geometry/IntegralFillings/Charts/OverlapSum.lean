@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.integral_fillings.charts.MultiplicityMass
-import geometry.integral_fillings.charts.Transitions
-import geometry.integral_fillings.charts.ContainingCharts
-import geometry.integral_fillings.charts.IntegerSeries
+import Geometry.IntegralFillings.Charts.MultiplicityMass
+import Geometry.IntegralFillings.Charts.Transitions
+import Geometry.IntegralFillings.Charts.ContainingCharts
+import Geometry.IntegralFillings.Charts.IntegerSeries
 
 namespace OAI
 

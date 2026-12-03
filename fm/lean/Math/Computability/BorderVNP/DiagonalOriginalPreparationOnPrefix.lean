@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalOpenedSourceCellRows
-import computability.border_vnp.DiagonalSameReportIntervals
+import Computability.BorderVNP.DiagonalOpenedSourceCellRows
+import Computability.BorderVNP.DiagonalSameReportIntervals
 
 /-! # Allocating and preparing the true original report rows before emission -/
 

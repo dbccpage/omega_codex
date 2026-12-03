@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.chart.Constants
-import analysis.pde.elliptic.boundary.chart.Bounds
+import Analysis.PDE.Elliptic.Boundary.Chart.Constants
+import Analysis.PDE.Elliptic.Boundary.Chart.Bounds
 
 /-! The normalized IFT charts cover genuine physical neighborhoods, and
 their inverse coordinates are Lipschitz there. -/

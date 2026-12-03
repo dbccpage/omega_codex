@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.FiniteProbability
+import NumberTheory.TwoPoint.Bounds.FiniteProbability
 import Mathlib.Data.Nat.Factorization.Basic
 import Mathlib.Data.Nat.Log
 

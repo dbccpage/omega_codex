@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.ProductTruncationError
-import probability.ballisticity.walk.OutwardKernelElementary
+import Probability.Ballisticity.Estimates.ProductTruncationError
+import Probability.Ballisticity.Walk.OutwardKernelElementary
 
 namespace OAI
 

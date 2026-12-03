@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.KernelPoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.KernelParameter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.MorphismKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.KernelPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.KernelParameter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.MorphismKernel
 
 /-! # Isotropy -/
 

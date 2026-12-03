@@ -1,6 +1,6 @@
-import algebraic_geometry.foundations.scheme.DehomogenizationC
-import algebraic_geometry.foundations.scheme.HomogeneousEvalMap
-import algebraic_geometry.foundations.ProjectiveSpaceIs
+import AlgebraicGeometry.Foundations.Scheme.DehomogenizationC
+import AlgebraicGeometry.Foundations.Scheme.HomogeneousEvalMap
+import AlgebraicGeometry.Foundations.ProjectiveSpaceIs
 
 /-! # CM Projective Charts -/
 

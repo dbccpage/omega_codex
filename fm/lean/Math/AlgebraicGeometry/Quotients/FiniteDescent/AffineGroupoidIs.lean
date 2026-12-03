@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.AffineRing
-import algebraic_geometry.quotients.finite_descent.GroupoidIs
-import algebraic_geometry.quotients.finite_descent.AffineSpanIs
-import algebraic_geometry.quotients.finite_descent.AffineKernelIs
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineRing
+import AlgebraicGeometry.Quotients.FiniteDescent.GroupoidIs
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineSpanIs
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineKernelIs
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import Mathlib.AlgebraicGeometry.Morphisms.Integral
 import Mathlib.AlgebraicGeometry.Morphisms.Finite

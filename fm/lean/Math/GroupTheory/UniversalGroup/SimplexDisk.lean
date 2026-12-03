@@ -1,4 +1,4 @@
-import group_theory.universal_group.UniversalPresentation
+import GroupTheory.UniversalGroup.UniversalPresentation
 
 namespace OAI
 

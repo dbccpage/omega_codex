@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.excision.PureStateExcisionNormUltrapower
-import analysis.jiang_su.nonunital.ControlledComparison
-import analysis.jiang_su.nonunital.EventualFullness
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Excision.PureStateExcisionNormUltrapower
+import Analysis.JiangSu.Nonunital.ControlledComparison
+import Analysis.JiangSu.Nonunital.EventualFullness
 
 namespace OAI
 

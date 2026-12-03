@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.NestedCutoffExistence
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.NestedCutoffExistence
 
 /-! # Neighborhood Test -/
 

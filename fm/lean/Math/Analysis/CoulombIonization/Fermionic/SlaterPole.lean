@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CoulombNear
-import analysis.coulomb_ionization.fermionic.SlaterRepulsion
+import Analysis.CoulombIonization.Variational.CoulombNear
+import Analysis.CoulombIonization.Fermionic.SlaterRepulsion
 
 namespace OAI
 

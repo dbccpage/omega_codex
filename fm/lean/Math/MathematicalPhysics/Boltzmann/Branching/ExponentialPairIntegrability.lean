@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.collision.CollisionWeakMarginals
+import MathematicalPhysics.Boltzmann.Collision.CollisionWeakMarginals
 
 namespace OAI
 

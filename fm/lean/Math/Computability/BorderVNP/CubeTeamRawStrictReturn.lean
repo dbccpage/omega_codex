@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamRawSideSpace
-import computability.border_vnp.CubeISAOwnedRawPacketStage
+import Computability.BorderVNP.CubeTeamRawSideSpace
+import Computability.BorderVNP.CubeISAOwnedRawPacketStage
 
 /-! # Reading a canonical declaration row from its real strict-side execution -/
 

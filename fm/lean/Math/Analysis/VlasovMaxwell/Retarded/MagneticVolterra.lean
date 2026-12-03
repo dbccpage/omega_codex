@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.SourceWeightedPacket
+import Analysis.VlasovMaxwell.Population.SourceWeightedPacket
 
 namespace OAI
 

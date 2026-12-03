@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.VaughanOptimized
-import number_theory.egyptian_fractions.VaughanTypeINormalized
+import NumberTheory.EgyptianFractions.VaughanOptimized
+import NumberTheory.EgyptianFractions.VaughanTypeINormalized
 
 namespace OAI
 noncomputable section

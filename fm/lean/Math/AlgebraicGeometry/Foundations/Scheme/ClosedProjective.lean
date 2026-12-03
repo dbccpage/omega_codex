@@ -1,8 +1,8 @@
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
 import Mathlib.AlgebraicGeometry.Noetherian
-import algebraic_geometry.foundations.scheme.ProjectiveSpace
-import algebraic_geometry.foundations.scheme.ProjectiveSpaceFiniteType
-import algebraic_geometry.foundations.scheme.SmoothProjective
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveSpace
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveSpaceFiniteType
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjective
 
 /-! # Closed Projective -/
 

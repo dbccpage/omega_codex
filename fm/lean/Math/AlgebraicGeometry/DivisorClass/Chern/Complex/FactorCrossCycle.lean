@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.complex.ProductFactorMaps
-import algebraic_geometry.divisor_class.chern.relative.CrossFilling
+import AlgebraicGeometry.DivisorClass.Chern.Complex.ProductFactorMaps
+import AlgebraicGeometry.DivisorClass.Chern.Relative.CrossFilling
 
 /-! # Factor Cross Cycle -/
 

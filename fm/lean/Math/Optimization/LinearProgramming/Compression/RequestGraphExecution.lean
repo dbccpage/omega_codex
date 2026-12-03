@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.RequestGraphNative
-import optimization.linear_programming.compression.RequestScreenCorrespondence
-import optimization.linear_programming.compression.RequestProbeClock
-import optimization.linear_programming.compression.RequestDyadicBudget
+import Optimization.LinearProgramming.Compression.RequestGraphNative
+import Optimization.LinearProgramming.Compression.RequestScreenCorrespondence
+import Optimization.LinearProgramming.Compression.RequestProbeClock
+import Optimization.LinearProgramming.Compression.RequestDyadicBudget
 
 /-! End-to-end correctness and a polynomial clock for the actual graph request
 dialogue. Oracle correctness is required only on physically reachable short rows. -/

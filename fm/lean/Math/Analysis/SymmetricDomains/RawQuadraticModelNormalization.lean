@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.symmetric_domains.HolQuadraticSmul
-import analysis.symmetric_domains.QuadraticDomainConnectedComponent
-import analysis.symmetric_domains.ComplexifyRealContinuousEquiv
-import analysis.symmetric_domains.AffineProductCoordinates
-import analysis.symmetric_domains.FiniteUnion
+import Analysis.SymmetricDomains.HolQuadraticSmul
+import Analysis.SymmetricDomains.QuadraticDomainConnectedComponent
+import Analysis.SymmetricDomains.ComplexifyRealContinuousEquiv
+import Analysis.SymmetricDomains.AffineProductCoordinates
+import Analysis.SymmetricDomains.FiniteUnion
 
 namespace OAI
 

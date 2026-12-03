@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.shells.RegularizationLeaves
+import MeasureTheory.FalconerCompletion.Shells.RegularizationLeaves
 
 namespace OAI
 

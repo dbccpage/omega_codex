@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.LocalSectionClass
-import number_theory.padic_hodge.integral_comparison.projective_point.ReferenceUnitClass
-import number_theory.padic_hodge.integral_comparison.projective_point.CoefficientLocalClass
-import number_theory.padic_hodge.integral_comparison.principal_point.PureCoordinates
-import number_theory.padic_hodge.integral_comparison.ScalarForgetEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.LocalSectionClass
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ReferenceUnitClass
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.CoefficientLocalClass
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.PureCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ScalarForgetEvaluation
 
 /-! # Local Section Coordinates Data -/
 

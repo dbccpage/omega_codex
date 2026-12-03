@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileInteriorNativeFamily
-import computability.near_square_root.PhysicalWalshFrontSquare
+import Computability.NearSquareRoot.PhysicalWalshCompileInteriorNativeFamily
+import Computability.NearSquareRoot.PhysicalWalshFrontSquare
 
 /-! # Named large-field XOR gates at a degree-independent threshold -/
 

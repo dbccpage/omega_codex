@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.CutoffResidualProductLemmas
-import geometry.nodal_sets.coefficients.SmoothFiniteResidual
-import geometry.nodal_sets.elliptic.CommutatorBounds
+import Geometry.NodalSets.Coefficients.CutoffResidualProductLemmas
+import Geometry.NodalSets.Coefficients.SmoothFiniteResidual
+import Geometry.NodalSets.Elliptic.CommutatorBounds
 
 namespace OAI
 

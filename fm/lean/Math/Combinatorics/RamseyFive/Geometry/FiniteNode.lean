@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.FiniteNodeCost
+import Combinatorics.RamseyFive.Entropy.FiniteNodeCost
 
 namespace OAI
 

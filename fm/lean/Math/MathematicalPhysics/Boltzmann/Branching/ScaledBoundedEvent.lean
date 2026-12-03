@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.branching.BoundedCollisionBlocks
-import mathematical_physics.boltzmann.branching.MediumStateCollision
-import mathematical_physics.boltzmann.branching.NormalGainMeasureActions
-import mathematical_physics.boltzmann.collision.KernelConjugacy
-import mathematical_physics.boltzmann.compactness.PhysicalGlobalRenormalized
-import mathematical_physics.boltzmann.jets.BeamNormalOutgoing
+import MathematicalPhysics.Boltzmann.Branching.BoundedCollisionBlocks
+import MathematicalPhysics.Boltzmann.Branching.MediumStateCollision
+import MathematicalPhysics.Boltzmann.Branching.NormalGainMeasureActions
+import MathematicalPhysics.Boltzmann.Collision.KernelConjugacy
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalGlobalRenormalized
+import MathematicalPhysics.Boltzmann.Jets.BeamNormalOutgoing
 
 namespace OAI
 

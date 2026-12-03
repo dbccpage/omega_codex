@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeSignedWindow
-import computability.border_vnp.DiagonalNativeEvalPacket
-import computability.border_vnp.DiagonalNativeSiteMacro
+import Computability.BorderVNP.DiagonalNativeSignedWindow
+import Computability.BorderVNP.DiagonalNativeEvalPacket
+import Computability.BorderVNP.DiagonalNativeSiteMacro
 
 /-! # The positive common-tag branch on the actual physical signed processor input -/
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTCharacterEulerTail
-import number_theory.two_point.short_intervals.MRTLiouvilleTheorem
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterEulerTail
+import NumberTheory.TwoPoint.ShortIntervals.MRTLiouvilleTheorem
 
 namespace OAI
 

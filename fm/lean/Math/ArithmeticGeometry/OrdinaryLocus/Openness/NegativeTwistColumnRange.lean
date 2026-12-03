@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.NegativeTwistMapCoefficients
-import arithmetic_geometry.ordinary_locus.openness.BaseOpenModuleTower
-import arithmetic_geometry.ordinary_locus.openness.HomogeneousGeneratorImage
+import ArithmeticGeometry.OrdinaryLocus.Openness.NegativeTwistMapCoefficients
+import ArithmeticGeometry.OrdinaryLocus.Openness.BaseOpenModuleTower
+import ArithmeticGeometry.OrdinaryLocus.Openness.HomogeneousGeneratorImage
 
 /-! # Negative Twist Column Range -/
 

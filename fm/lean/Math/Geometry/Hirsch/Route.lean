@@ -1,5 +1,5 @@
-import geometry.hirsch.Extension
-import geometry.hirsch.Motions
+import Geometry.Hirsch.Extension
+import Geometry.Hirsch.Motions
 
 noncomputable section
 

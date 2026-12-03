@@ -1,5 +1,5 @@
-import analysis.fourier.cone.Slicing
-import analysis.fourier.cone.TimeFourier
+import Analysis.Fourier.Cone.Slicing
+import Analysis.Fourier.Cone.TimeFourier
 
 open OAI.Analysis.Fourier.Wave
 

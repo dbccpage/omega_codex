@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.GlobalFiberBound
+import Combinatorics.Chromatic.QuantumTorus.GlobalFiberBound
 
 namespace OAI
 

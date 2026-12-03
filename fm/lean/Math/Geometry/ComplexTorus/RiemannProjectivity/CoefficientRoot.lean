@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.BranchCoefficientsAt
+import Geometry.ComplexTorus.RiemannProjectivity.BranchCoefficientsAt
 import Mathlib.Analysis.Polynomial.MahlerMeasure
 
 /-! # Coefficient Root -/

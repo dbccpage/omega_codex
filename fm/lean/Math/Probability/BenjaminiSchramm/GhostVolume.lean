@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.GhostTail
-import probability.benjamini_schramm.EventMeasurability
+import Probability.BenjaminiSchramm.GhostTail
+import Probability.BenjaminiSchramm.EventMeasurability
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.BlowupIdeal
-import number_theory.pi_exponent.approximation.PowerSectionExtension
+import NumberTheory.PiExponent.Ampleness.BlowupIdeal
+import NumberTheory.PiExponent.Approximation.PowerSectionExtension
 
 namespace OAI
 

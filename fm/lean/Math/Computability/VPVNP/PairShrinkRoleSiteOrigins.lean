@@ -1,8 +1,8 @@
-import computability.vpvnp.PairShrinkRoleSiteOperands
-import computability.vpvnp.PairShrinkRoleItemOrigins
-import computability.vpvnp.PairShrinkRoleParsed
-import computability.vpvnp.PairShrinkRoleChild
-import computability.vpvnp.PairShrinkRoleHidden
+import Computability.VPVNP.PairShrinkRoleSiteOperands
+import Computability.VPVNP.PairShrinkRoleItemOrigins
+import Computability.VPVNP.PairShrinkRoleParsed
+import Computability.VPVNP.PairShrinkRoleChild
+import Computability.VPVNP.PairShrinkRoleHidden
 
 /-!
 # The concrete origin retained throughout one selected shrinking map row

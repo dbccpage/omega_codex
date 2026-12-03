@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.MorphismIsomorphismLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.MorphismIsomorphismLocus
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import Mathlib.AlgebraicGeometry.Restrict
 

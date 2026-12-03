@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import analysis.mutually_unbiased.fourier.Characters
+import Analysis.MutuallyUnbiased.Fourier.Characters
 
 namespace OAI
 

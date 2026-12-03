@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.SelectedCountingEnergy
-import analysis.lipschitz_hilbert.geometry.LaceyLiCoveringReduction
+import Analysis.LipschitzHilbert.Geometry.SelectedCountingEnergy
+import Analysis.LipschitzHilbert.Geometry.LaceyLiCoveringReduction
 
 namespace OAI
 

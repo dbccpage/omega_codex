@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.PrimitiveCoefficientCoordinates
-import geometry.surface_immersion.atlas.PhaseCoordinateCovector
+import Geometry.SurfaceImmersion.Primitive.PrimitiveCoefficientCoordinates
+import Geometry.SurfaceImmersion.Atlas.PhaseCoordinateCovector
 
 namespace OAI
 

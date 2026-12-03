@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.FamilyPullbackPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.FamilyPointNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.FamilyPullbackPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.FamilyPointNaturality
 
 /-! # Family Local Points -/
 

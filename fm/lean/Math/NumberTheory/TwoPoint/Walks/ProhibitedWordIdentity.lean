@@ -1,7 +1,7 @@
-import number_theory.two_point.walks.ClosedVertexMask
-import number_theory.two_point.bounds.PrimeResidueLift
-import number_theory.two_point.walks.ProhibitedTraceTerms
-import number_theory.two_point.bounds.SuppliedTupleWords
+import NumberTheory.TwoPoint.Walks.ClosedVertexMask
+import NumberTheory.TwoPoint.Bounds.PrimeResidueLift
+import NumberTheory.TwoPoint.Walks.ProhibitedTraceTerms
+import NumberTheory.TwoPoint.Bounds.SuppliedTupleWords
 
 namespace OAI
 

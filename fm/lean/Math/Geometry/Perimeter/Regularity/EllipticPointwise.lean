@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.EllipticIteration
-import geometry.perimeter.regularity.EllipticGradientLimit
+import Geometry.Perimeter.Regularity.EllipticIteration
+import Geometry.Perimeter.Regularity.EllipticGradientLimit
 
 namespace OAI
 

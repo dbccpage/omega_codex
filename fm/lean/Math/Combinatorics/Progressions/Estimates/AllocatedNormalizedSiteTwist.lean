@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedGridResidueRefinement
+import Combinatorics.Progressions.Lattices.AllocatedGridResidueRefinement
 
 namespace OAI
 

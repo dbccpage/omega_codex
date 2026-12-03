@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramLift
-import algorithms.subexponential_sat.sqrt_log.HashFamily
-import algorithms.subexponential_sat.Encoding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramLift
+import Algorithms.SubexponentialSAT.SqrtLog.HashFamily
+import Algorithms.SubexponentialSAT.Encoding
 
 namespace OAI.Algorithms
 

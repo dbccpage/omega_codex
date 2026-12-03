@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.cartier.FiberPointClass
-import algebraic_geometry.divisors.line_bundles.open.CycleRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.FiberPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Open.CycleRestriction
 
 /-! # Specialization Cycle Forgetting -/
 

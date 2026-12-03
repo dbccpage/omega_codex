@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCoordinateOrdinal
-import computability.vpvnp.SliceArithmeticCallClear
+import Computability.VPVNP.RankCoordinateOrdinal
+import Computability.VPVNP.SliceArithmeticCallClear
 
 /-!
 # Entry reads for the selected Cramer submatrix

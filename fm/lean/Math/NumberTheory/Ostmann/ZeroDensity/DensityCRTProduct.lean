@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.GCD.BigOperators
-import number_theory.ostmann.zero_density.DensityFourier
+import NumberTheory.Ostmann.ZeroDensity.DensityFourier
 
 namespace OAI
 

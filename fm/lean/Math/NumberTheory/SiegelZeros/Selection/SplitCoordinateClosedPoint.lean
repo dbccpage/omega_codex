@@ -1,5 +1,5 @@
-import number_theory.siegel_zeros.local_algebra.CoefficientLocalizationMaximal
-import number_theory.siegel_zeros.local_algebra.PolynomialCoefficientLocalization
+import NumberTheory.SiegelZeros.LocalAlgebra.CoefficientLocalizationMaximal
+import NumberTheory.SiegelZeros.LocalAlgebra.PolynomialCoefficientLocalization
 
 namespace OAI
 

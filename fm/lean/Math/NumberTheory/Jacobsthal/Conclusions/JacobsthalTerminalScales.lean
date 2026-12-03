@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.conclusions.JacobsthalDeletionBudget
-import number_theory.jacobsthal.estimates.CorrectionFloorRemainder
+import NumberTheory.Jacobsthal.Conclusions.JacobsthalDeletionBudget
+import NumberTheory.Jacobsthal.Estimates.CorrectionFloorRemainder
 
 namespace OAI
 

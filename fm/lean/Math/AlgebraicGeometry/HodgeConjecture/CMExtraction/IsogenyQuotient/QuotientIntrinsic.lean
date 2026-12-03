@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IntegralHecke
-import algebraic_geometry.pel_moduli.integral_model.pel.Has
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IntegralHecke
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Has
 
 /-! # Quotient Intrinsic -/
 

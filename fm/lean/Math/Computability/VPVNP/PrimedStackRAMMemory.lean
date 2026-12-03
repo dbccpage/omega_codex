@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedStackRAMIndex
+import Computability.VPVNP.PrimedStackRAMIndex
 
 /-!
 # External memory and the preorder stack

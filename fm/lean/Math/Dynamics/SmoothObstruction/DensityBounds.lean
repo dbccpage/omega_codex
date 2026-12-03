@@ -1,4 +1,4 @@
-import dynamics.smooth_obstruction.Models
+import Dynamics.SmoothObstruction.Models
 
 namespace OAI
 

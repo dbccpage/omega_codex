@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.HistogramCellCoefficients
-import number_theory.joint_dickman.probability.ProjectedHistogram
+import NumberTheory.JointDickman.Counting.HistogramCellCoefficients
+import NumberTheory.JointDickman.Probability.ProjectedHistogram
 
 namespace OAI
 

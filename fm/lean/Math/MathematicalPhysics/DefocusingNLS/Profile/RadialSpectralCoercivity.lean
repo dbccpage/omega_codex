@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialSpectralTesting
-import mathematical_physics.defocusing_nls.profile.RadialPressureAbsorption
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralTesting
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressureAbsorption
 
 namespace OAI
 

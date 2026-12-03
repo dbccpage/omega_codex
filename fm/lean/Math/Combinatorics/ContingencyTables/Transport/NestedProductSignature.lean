@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.ProductIntegerSignature
+import Combinatorics.ContingencyTables.Transport.ProductIntegerSignature
 
 namespace OAI
 

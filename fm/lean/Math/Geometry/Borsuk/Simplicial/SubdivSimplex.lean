@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.simplicial.MemSupportSimplex
+import Geometry.Borsuk.Simplicial.MemSupportSimplex
 
 namespace OAI
 

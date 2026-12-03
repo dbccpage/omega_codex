@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshGridLeaves
-import computability.near_square_root.PhysicalWalshBase
-import computability.near_square_root.KernelScaleLayout
+import Computability.NearSquareRoot.PhysicalWalshGridLeaves
+import Computability.NearSquareRoot.PhysicalWalshBase
+import Computability.NearSquareRoot.KernelScaleLayout
 
 /-! # The rounded selected-piece transform on an ordered flat stream
 

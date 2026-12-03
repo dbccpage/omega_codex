@@ -1,6 +1,6 @@
-import hierarchy.DescentCanonicalObserved
-import hierarchy.DescentChosenContactBudget
-import hierarchy.DescentRelabeledRotor
+import Hierarchy.DescentCanonicalObserved
+import Hierarchy.DescentChosenContactBudget
+import Hierarchy.DescentRelabeledRotor
 
 namespace OAI
 /-! # Installed rotor peers in the common host of every surviving block -/

@@ -1,4 +1,4 @@
-import analysis.calculus.current.fiber.Bounds
+import Analysis.Calculus.Current.Fiber.Bounds
 
 /-! Dimension-uniform-in-scale crude size estimates for the actual current. -/
 

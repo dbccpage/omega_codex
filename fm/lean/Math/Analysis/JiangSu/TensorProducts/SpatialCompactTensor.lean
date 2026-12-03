@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.tensor_products.SpatialFiniteMatrices
-import analysis.jiang_su.trace_cone.CompactDensity
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.TensorProducts.SpatialFiniteMatrices
+import Analysis.JiangSu.TraceCone.CompactDensity
 
 namespace OAI
 

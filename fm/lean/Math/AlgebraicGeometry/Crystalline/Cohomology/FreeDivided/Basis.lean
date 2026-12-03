@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.free_divided.Powers
-import algebraic_geometry.crystalline.cohomology.base.IdealQuotient
+import AlgebraicGeometry.Crystalline.Cohomology.FreeDivided.Powers
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IdealQuotient
 
 /-! # Basis -/
 

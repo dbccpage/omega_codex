@@ -1,7 +1,7 @@
-import hierarchy.GridRegisteredSetting
-import hierarchy.GridPhysicalFactorBudget
-import hierarchy.GridSelfHeader
-import hierarchy.GridTickCapacity
+import Hierarchy.GridRegisteredSetting
+import Hierarchy.GridPhysicalFactorBudget
+import Hierarchy.GridSelfHeader
+import Hierarchy.GridTickCapacity
 
 namespace OAI
 /-! # Room for the chosen native registered setting and its real input tape -/

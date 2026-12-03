@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.ReducedBaseProduct
-import number_theory.padic_hodge.integral_comparison.OrdinaryQuotientDiagramProduct
-import number_theory.padic_hodge.integral_comparison.RestrictScalarsPresheafCup
-import number_theory.padic_hodge.integral_comparison.cech.ComplexDiagramIso
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechSliceResolution
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.ReducedBaseProduct
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryQuotientDiagramProduct
+import NumberTheory.PadicHodge.IntegralComparison.RestrictScalarsPresheafCup
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ComplexDiagramIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechSliceResolution
 
 /-! # Reduced Base Total Product -/
 

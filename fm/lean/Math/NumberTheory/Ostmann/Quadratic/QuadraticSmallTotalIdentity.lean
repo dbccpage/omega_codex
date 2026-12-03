@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticSmallCorrectionIdentity
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallCorrectionIdentity
 
 namespace OAI
 

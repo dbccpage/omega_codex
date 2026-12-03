@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.WalshExistenceCore
-import algorithms.subexponential_sat.sqrt_log.CayleyCharacters
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.WalshExistenceCore
+import Algorithms.SubexponentialSAT.SqrtLog.CayleyCharacters
 
 namespace OAI.Algorithms
 

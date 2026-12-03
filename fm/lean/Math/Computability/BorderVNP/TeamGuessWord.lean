@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamGuard
-import computability.vpvnp.RAMWordBits
+import Computability.BorderVNP.TeamGuard
+import Computability.VPVNP.RAMWordBits
 
 /-! # Guessing one previous word on the signed processor
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseSkeleton
-import number_theory.ostmann.arithmetic.HistoryPairBulkCoordinatesBasic
-import number_theory.ostmann.construction.CanonicalSourceLabels
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseSkeleton
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkCoordinatesBasic
+import NumberTheory.Ostmann.Construction.CanonicalSourceLabels
 
 namespace OAI
 

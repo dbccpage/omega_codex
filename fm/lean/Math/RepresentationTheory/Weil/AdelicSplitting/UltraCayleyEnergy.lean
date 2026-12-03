@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.PhaseFourier
-import representation_theory.weil.adelic_splitting.UltraWeylEnergy
-import representation_theory.weil.unitary_splitting.UltraCayleyMatrixCoefficient
+import RepresentationTheory.Weil.AdelicSplitting.PhaseFourier
+import RepresentationTheory.Weil.AdelicSplitting.UltraWeylEnergy
+import RepresentationTheory.Weil.UnitarySplitting.UltraCayleyMatrixCoefficient
 
 /-! # Ultra Cayley Energy -/
 

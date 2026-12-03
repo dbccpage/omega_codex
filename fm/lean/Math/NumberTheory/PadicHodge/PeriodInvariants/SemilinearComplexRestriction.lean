@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.SemilinearComplexMap
+import NumberTheory.PadicHodge.PeriodInvariants.SemilinearComplexMap
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-! # Semilinear Complex Restriction -/

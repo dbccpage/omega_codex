@@ -1,6 +1,6 @@
-import analysis.separable_quotients.positive.ScalarEvaluation
-import analysis.separable_quotients.positive.ScalarAdjoint
-import analysis.separable_quotients.positive.DualSequences
+import Analysis.SeparableQuotients.Positive.ScalarEvaluation
+import Analysis.SeparableQuotients.Positive.ScalarAdjoint
+import Analysis.SeparableQuotients.Positive.DualSequences
 
 namespace OAI
 

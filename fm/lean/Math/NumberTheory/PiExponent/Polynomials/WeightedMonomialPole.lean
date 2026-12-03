@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.polynomials.WeightedPolynomialPole
+import NumberTheory.PiExponent.Polynomials.WeightedPolynomialPole
 
 namespace OAI
 

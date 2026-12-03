@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.NatCast
+import Optimization.LinearProgramming.RAM.NatCast
 
 /-! Padded transfer of one ordered minor selector from the address bank to a scalar table row. -/
 namespace OAI

@@ -1,5 +1,5 @@
-import geometry.relativity.cks.TailDifferentiation
-import geometry.relativity.cks.TailSymbols
+import Geometry.Relativity.CKS.TailDifferentiation
+import Geometry.Relativity.CKS.TailSymbols
 
 namespace OAI
 

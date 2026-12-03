@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.harmonic.PolynomialLocalGraph
+import NumberTheory.Jacobsthal.Harmonic.PolynomialLocalGraph
 
 namespace OAI
 

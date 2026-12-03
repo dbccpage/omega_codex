@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedSpatialJetDifferentiation
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarMildSource
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedSpatialJetDifferentiation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarMildSource
 
 namespace OAI
 

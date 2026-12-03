@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.metrics.ModelProfile
-import geometry.isometric_immersion.energy.DirectedCoercivity
+import Geometry.IsometricImmersion.Metrics.ModelProfile
+import Geometry.IsometricImmersion.Energy.DirectedCoercivity
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 
 namespace OAI

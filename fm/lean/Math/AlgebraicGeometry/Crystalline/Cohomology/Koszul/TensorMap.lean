@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.koszul.Tensor
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.Tensor
 
 /-! # Tensor Map -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedPolynomialMap
-import algebraic_geometry.sheaf_cohomology.projective.TwistedCoproductComponents
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductProjectedMap
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialMatrixComponents
+import AlgebraicGeometry.SheafCohomology.Projective.GradedPolynomialMap
+import AlgebraicGeometry.SheafCohomology.Projective.TwistedCoproductComponents
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductProjectedMap
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialMatrixComponents
 
 /-! # Graded Polynomial Map Sections -/
 

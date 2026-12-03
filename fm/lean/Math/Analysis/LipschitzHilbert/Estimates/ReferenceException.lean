@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ReferenceChart
-import analysis.lipschitz_hilbert.fourier.LineCountSlab
+import Analysis.LipschitzHilbert.Estimates.ReferenceChart
+import Analysis.LipschitzHilbert.Fourier.LineCountSlab
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceSmallUnitDataReferenceActual
-import number_theory.ostmann.arithmetic.HistoryDiagonalSmallOriginalMeanDefs
-import number_theory.ostmann.arithmetic.HistorySignedResidueWeightedAverages
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceSmallUnitDataReferenceActual
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalSmallOriginalMeanDefs
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueWeightedAverages
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.SimplicialCochainOfValues
-import algebraic_topology.de_rham.comparison.SmoothSimplexIntegration
-import analysis.differential_forms.manifold.ManifoldDeRhamPullback
+import AlgebraicTopology.DeRham.Comparison.SimplicialCochainOfValues
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexIntegration
+import Analysis.DifferentialForms.Manifold.ManifoldDeRhamPullback
 
 /-! # Smooth Simplex Cochains -/
 

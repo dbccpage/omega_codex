@@ -1,7 +1,7 @@
-import analysis.markov_type.SelectedRows
-import analysis.markov_type.SpreadingLimitReal
-import analysis.markov_type.SpreadingModel
-import analysis.markov_type.SpreadingCoordinateEmbedding
+import Analysis.MarkovType.SelectedRows
+import Analysis.MarkovType.SpreadingLimitReal
+import Analysis.MarkovType.SpreadingModel
+import Analysis.MarkovType.SpreadingCoordinateEmbedding
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

@@ -1,2 +1,2 @@
-import number_theory.jacobsthal.conclusions.QuadraticBound
-import number_theory.jacobsthal.conclusions.IteratedLogBound
+import NumberTheory.Jacobsthal.Conclusions.QuadraticBound
+import NumberTheory.Jacobsthal.Conclusions.IteratedLogBound

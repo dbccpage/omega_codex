@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.UniformWeightMultiplier
-import number_theory.cubic_moment.estimates.LogDenominatorWeights
+import NumberTheory.CubicMoment.Estimates.UniformWeightMultiplier
+import NumberTheory.CubicMoment.Estimates.LogDenominatorWeights
 
 namespace OAI
 

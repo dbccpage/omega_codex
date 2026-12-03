@@ -1,6 +1,6 @@
-import hierarchy.TaggedBarrelTurns
-import hierarchy.TaggedPrefixMask
-import hierarchy.CatalystSubstitutionNetwork
+import Hierarchy.TaggedBarrelTurns
+import Hierarchy.TaggedPrefixMask
+import Hierarchy.CatalystSubstitutionNetwork
 
 namespace OAI
 /-! # A binary-length equality test between two variable packed ranges -/

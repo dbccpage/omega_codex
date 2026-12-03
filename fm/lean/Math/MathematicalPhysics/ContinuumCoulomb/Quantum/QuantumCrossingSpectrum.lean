@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingEffective
-import mathematical_physics.continuum_coulomb.quantum.QuantumSingletStarSpectrum
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingEffective
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSingletStarSpectrum
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.SegmentAdditivity
+import LinearAlgebra.SpectralBooks.SegmentAdditivity
 
 /-! # Adding a triangle to a polytope
 

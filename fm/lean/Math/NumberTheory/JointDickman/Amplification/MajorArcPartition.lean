@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.RationalArcSeparation
-import number_theory.joint_dickman.amplification.MinorArcMeasurable
+import NumberTheory.JointDickman.Amplification.RationalArcSeparation
+import NumberTheory.JointDickman.Amplification.MinorArcMeasurable
 
 namespace OAI
 

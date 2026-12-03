@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.NativeAIGIfProcedure
-import computability.quantum_factoring.NativeAIGCarry
+import Computability.QuantumFactoring.NativeAIGIfProcedure
+import Computability.QuantumFactoring.NativeAIGCarry
 
 namespace OAI
 

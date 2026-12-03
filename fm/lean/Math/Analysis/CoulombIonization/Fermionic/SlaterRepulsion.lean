@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.SpinSpaceIntegrable
+import Analysis.CoulombIonization.Variational.SpinSpaceIntegrable
 
 namespace OAI
 

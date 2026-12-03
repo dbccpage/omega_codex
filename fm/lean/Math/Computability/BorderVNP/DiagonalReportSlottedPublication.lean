@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalReturnedFragmentRawRows
+import Computability.BorderVNP.DiagonalReturnedFragmentRawRows
 
 namespace OAI
 namespace Computability

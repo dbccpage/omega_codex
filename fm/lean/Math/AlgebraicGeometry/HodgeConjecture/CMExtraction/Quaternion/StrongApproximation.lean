@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.RealSplit
-import number_theory.quaternion.arithmetic.StrongApproximation
-import number_theory.quaternion.arithmetic.FiniteAdelicComparison
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.RealSplit
+import NumberTheory.Quaternion.Arithmetic.StrongApproximation
+import NumberTheory.Quaternion.Arithmetic.FiniteAdelicComparison
 
 /-! # Strong Approximation -/
 

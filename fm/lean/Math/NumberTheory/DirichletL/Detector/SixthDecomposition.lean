@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.InverseAmplificationRows
-import number_theory.dirichlet_l.CenteredExceptionalCount
-import number_theory.dirichlet_l.detector.HighAbsolute
+import NumberTheory.DirichletL.Hecke.InverseAmplificationRows
+import NumberTheory.DirichletL.CenteredExceptionalCount
+import NumberTheory.DirichletL.Detector.HighAbsolute
 
 namespace OAI
 

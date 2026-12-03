@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.NerveChain
-import topology.artin_groups.realizations.NerveOrderRetractionEquiv
+import Topology.ArtinGroups.Realizations.NerveChain
+import Topology.ArtinGroups.Realizations.NerveOrderRetractionEquiv
 
 namespace OAI
 

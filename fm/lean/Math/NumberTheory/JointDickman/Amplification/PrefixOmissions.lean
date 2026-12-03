@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.CandidateCountScale
+import NumberTheory.JointDickman.Amplification.CandidateCountScale
 
 namespace OAI
 

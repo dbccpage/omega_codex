@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.parisi.QuantileVariation
+import Probability.SKBarriers.Parisi.QuantileVariation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.stochastic.PlanarHolomorphicTests
+import Probability.SLE.Stochastic.PlanarHolomorphicTests
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 
 namespace OAI

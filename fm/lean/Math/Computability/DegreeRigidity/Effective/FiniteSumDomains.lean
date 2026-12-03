@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.TrimmedSumDomains
+import Computability.DegreeRigidity.OrdinalCodes.TrimmedSumDomains
 
 namespace OAI
 

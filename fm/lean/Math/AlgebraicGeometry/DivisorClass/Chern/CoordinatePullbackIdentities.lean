@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.complex.LinearPullbackLaws
-import algebraic_geometry.divisor_class.chern.DolbeaultOneFormCorrection
+import AlgebraicGeometry.DivisorClass.Chern.Complex.LinearPullbackLaws
+import AlgebraicGeometry.DivisorClass.Chern.DolbeaultOneFormCorrection
 
 /-! # Coordinate Pullback Identities -/
 

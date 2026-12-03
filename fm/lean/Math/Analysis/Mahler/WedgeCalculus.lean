@@ -1,4 +1,4 @@
-import analysis.mahler.WedgeAlgebra
+import Analysis.Mahler.WedgeAlgebra
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Calculus.Deriv.Add
 

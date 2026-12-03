@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.UncenteredTerminal
-import number_theory.dirichlet_l.moments.SourceRectangleEnergy
-import number_theory.dirichlet_l.moments.RetainedEnergy
+import NumberTheory.DirichletL.Moments.UncenteredTerminal
+import NumberTheory.DirichletL.Moments.SourceRectangleEnergy
+import NumberTheory.DirichletL.Moments.RetainedEnergy
 
 namespace OAI
 

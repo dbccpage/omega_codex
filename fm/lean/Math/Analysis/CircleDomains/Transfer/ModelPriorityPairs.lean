@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.ModelSourceTracePairs
-import analysis.circle_domains.rigidity.PriorityTracePairs
+import Analysis.CircleDomains.Rigidity.ModelSourceTracePairs
+import Analysis.CircleDomains.Rigidity.PriorityTracePairs
 
 namespace OAI
 

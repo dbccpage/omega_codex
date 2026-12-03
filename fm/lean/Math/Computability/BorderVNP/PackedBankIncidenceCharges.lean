@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedCellCapacity
+import Computability.BorderVNP.PackedCellCapacity
 
 /-! # Pointwise and regional charges for local wire gathering
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.probability.Tv
-import combinatorics.matching_count.sampling.Component
+import Combinatorics.MatchingCount.Probability.Tv
+import Combinatorics.MatchingCount.Sampling.Component
 
 namespace OAI
 

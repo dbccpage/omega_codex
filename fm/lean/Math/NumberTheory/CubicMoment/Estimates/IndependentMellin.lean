@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.MellinHeightTail
+import NumberTheory.CubicMoment.Estimates.MellinHeightTail
 import Mathlib.MeasureTheory.Integral.Pi
 
 namespace OAI

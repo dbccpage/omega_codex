@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticPrimeTwist
+import NumberTheory.Ostmann.Quadratic.QuadraticPrimeTwist
 
 namespace OAI
 

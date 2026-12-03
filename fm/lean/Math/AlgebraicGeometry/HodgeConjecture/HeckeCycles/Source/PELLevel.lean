@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PELFiniteGroup
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.FactorSmoothness
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RepresentationOpenLevel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PELFiniteGroup
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.FactorSmoothness
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RepresentationOpenLevel
 
 /-! # PEL Level -/
 

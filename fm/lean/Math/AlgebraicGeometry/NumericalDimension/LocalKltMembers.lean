@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.OpenSections
+import AlgebraicGeometry.NumericalDimension.OpenSections
 
 namespace OAI
 

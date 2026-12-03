@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.generic.SmoothMorphism
-import algebraic_geometry.intersection_theory.projection_formula.etale.StalkNeighborhood
-import algebraic_geometry.cycles.functoriality.FunctionFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.SmoothMorphism
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Etale.StalkNeighborhood
+import AlgebraicGeometry.Cycles.Functoriality.FunctionFields
 import Mathlib.RingTheory.Etale.Field
 
 /-! # Etale Morphism -/

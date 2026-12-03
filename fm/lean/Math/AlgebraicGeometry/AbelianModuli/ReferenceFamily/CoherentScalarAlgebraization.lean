@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.FunctionalDescent
-import algebraic_geometry.abelian_moduli.reference_family.CoherentLineGenerators
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.FunctionalDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoherentLineGenerators
 import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-! # Coherent Scalar Algebraization -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelReferenceTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.FamilyTransportLaws
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelReferenceTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.FamilyTransportLaws
 
 /-! # Reference Transport Cocycle -/
 

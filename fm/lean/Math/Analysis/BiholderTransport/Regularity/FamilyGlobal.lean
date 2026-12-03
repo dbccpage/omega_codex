@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.calculus.SecondTaylorComposition
-import analysis.biholder_transport.convexity.FamilyShortEnvelope
+import Analysis.BiholderTransport.Calculus.SecondTaylorComposition
+import Analysis.BiholderTransport.Convexity.FamilyShortEnvelope
 
 namespace OAI
 

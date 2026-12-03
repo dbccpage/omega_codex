@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.EdgeMonomials
+import Combinatorics.MatchingPSD.EdgeMonomials
 
 namespace OAI
 

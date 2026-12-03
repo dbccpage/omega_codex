@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import number_theory.ostmann.arithmetic.FrequencyLCM
-import number_theory.ostmann.characters.FrequencyHarmonic
+import NumberTheory.Ostmann.Arithmetic.FrequencyLCM
+import NumberTheory.Ostmann.Characters.FrequencyHarmonic
 
 namespace OAI
 

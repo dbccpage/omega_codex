@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.rational.ConstructionDefinitions
-import geometry.cylinder_covering.rational.Realization
-import geometry.cylinder_covering.convexity.CylinderSimilarity
-import geometry.triangular_covering.Main
+import Geometry.CylinderCovering.Rational.ConstructionDefinitions
+import Geometry.CylinderCovering.Rational.Realization
+import Geometry.CylinderCovering.Convexity.CylinderSimilarity
+import Geometry.TriangularCovering.Main
 
 namespace OAI
 

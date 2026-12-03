@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.pairing.RowPeriodic
+import Combinatorics.PolynomialVacuum.Pairing.RowPeriodic
 
 namespace OAI
 

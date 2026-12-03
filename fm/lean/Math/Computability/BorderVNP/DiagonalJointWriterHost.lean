@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalJointWriterProfile
-import computability.border_vnp.DiagonalSignedWriterReceipt
-import computability.border_vnp.DiagonalReturnedRouteState
-import computability.border_vnp.DiagonalNativeOwnerBankObserved
-import computability.border_vnp.DiagonalSignedFragmentPublication
+import Computability.BorderVNP.DiagonalJointWriterProfile
+import Computability.BorderVNP.DiagonalSignedWriterReceipt
+import Computability.BorderVNP.DiagonalReturnedRouteState
+import Computability.BorderVNP.DiagonalNativeOwnerBankObserved
+import Computability.BorderVNP.DiagonalSignedFragmentPublication
 
 /-! # Delivery and retained host words of the chosen writer on a joint prefix -/
 

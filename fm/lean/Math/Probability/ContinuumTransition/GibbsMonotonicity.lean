@@ -1,4 +1,4 @@
-import probability.continuum_transition.ModifiedComparison
+import Probability.ContinuumTransition.ModifiedComparison
 
 namespace OAI
 

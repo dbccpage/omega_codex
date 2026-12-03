@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ScaledDyadicPacking
-import measure_theory.falconer.estimates.ProductOccupiedVertices
+import MeasureTheory.Falconer.Geometry.ScaledDyadicPacking
+import MeasureTheory.Falconer.Estimates.ProductOccupiedVertices
 
 namespace OAI
 

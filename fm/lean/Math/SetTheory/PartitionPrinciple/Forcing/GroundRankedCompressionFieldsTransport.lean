@@ -1,7 +1,7 @@
-import set_theory.partition_principle.forcing.GroundBatchEarlierLayerWitnesses
-import set_theory.partition_principle.forcing.GroundCompressionIncomingWitnessRanks
-import set_theory.partition_principle.geometry.GroundLayerSourceCongruence
-import set_theory.partition_principle.transfinite.CodedMainPrefixSystems
+import SetTheory.PartitionPrinciple.Forcing.GroundBatchEarlierLayerWitnesses
+import SetTheory.PartitionPrinciple.Forcing.GroundCompressionIncomingWitnessRanks
+import SetTheory.PartitionPrinciple.Geometry.GroundLayerSourceCongruence
+import SetTheory.PartitionPrinciple.Transfinite.CodedMainPrefixSystems
 
 namespace OAI
 

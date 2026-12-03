@@ -1,9 +1,9 @@
-import hierarchy.DescentDatedNativeTicketHeadRoom
-import hierarchy.DescentDatedRetainedMaterialBoards
-import hierarchy.DescentDatedSampledBirthRole
-import hierarchy.DescentDatedRegisteredHeaders
-import hierarchy.DescentDatedMatchedRoutedArguments
-import hierarchy.DescentDatedTicketRoleRoom
+import Hierarchy.DescentDatedNativeTicketHeadRoom
+import Hierarchy.DescentDatedRetainedMaterialBoards
+import Hierarchy.DescentDatedSampledBirthRole
+import Hierarchy.DescentDatedRegisteredHeaders
+import Hierarchy.DescentDatedMatchedRoutedArguments
+import Hierarchy.DescentDatedTicketRoleRoom
 
 namespace OAI
 /-! # Reading the actual ordinary scalar resolver from its registered operand pages -/

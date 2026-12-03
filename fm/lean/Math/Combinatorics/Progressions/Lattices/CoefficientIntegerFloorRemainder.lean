@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.CoefficientPolynomialLift
+import Combinatorics.Progressions.Polynomial.CoefficientPolynomialLift
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.strictness.Dual
-import combinatorics.k_median_recovery.strictness.StrictnessGapPos
-import combinatorics.k_median_recovery.recovery.NatConnection
+import Combinatorics.KMedianRecovery.Strictness.Dual
+import Combinatorics.KMedianRecovery.Strictness.StrictnessGapPos
+import Combinatorics.KMedianRecovery.Recovery.NatConnection
 
 namespace OAI
 

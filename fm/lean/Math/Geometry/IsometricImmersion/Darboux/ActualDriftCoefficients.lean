@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.metrics.MetricCompatibility
-import geometry.isometric_immersion.calculus.QuotientCalculus
-import geometry.isometric_immersion.darboux.DriftBounds
+import Geometry.IsometricImmersion.Metrics.MetricCompatibility
+import Geometry.IsometricImmersion.Calculus.QuotientCalculus
+import Geometry.IsometricImmersion.Darboux.DriftBounds
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
 

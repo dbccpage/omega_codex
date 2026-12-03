@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.FixedInterpreter
-import mathematical_physics.navier_stokes.forced_computation.programs.MachineDecisionInput
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.FixedInterpreter
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.MachineDecisionInput
 
 namespace OAI
 

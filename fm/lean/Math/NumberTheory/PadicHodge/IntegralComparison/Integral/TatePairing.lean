@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.TateCompatibleCharacters
-import number_theory.padic_hodge.integral_comparison.geometric.TateModule
-import number_theory.padic_hodge.integral_comparison.finite.PairingTransition
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientDetection
+import NumberTheory.PadicHodge.IntegralComparison.TateCompatibleCharacters
+import NumberTheory.PadicHodge.IntegralComparison.Geometric.TateModule
+import NumberTheory.PadicHodge.IntegralComparison.Finite.PairingTransition
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientDetection
 
 /-! # Tate Pairing -/
 

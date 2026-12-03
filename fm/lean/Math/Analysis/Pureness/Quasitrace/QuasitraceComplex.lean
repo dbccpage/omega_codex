@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitraceSelfAdjoint
+import Analysis.Pureness.Quasitrace.QuasitraceSelfAdjoint
 
 namespace OAI
 noncomputable section

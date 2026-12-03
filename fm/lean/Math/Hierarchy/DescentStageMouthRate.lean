@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedMouthBounds
-import hierarchy.DescentStageOriginAperture
+import Hierarchy.DescentDatedMouthBounds
+import Hierarchy.DescentStageOriginAperture
 
 namespace OAI
 /-! Stage-number specialization of the 20th-degree bound for the ordinary mouth.

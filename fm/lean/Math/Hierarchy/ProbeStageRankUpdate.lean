@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageWordStore
-import hierarchy.ProbeStageMaskUpdate
+import Hierarchy.ProbeStageWordStore
+import Hierarchy.ProbeStageMaskUpdate
 
 namespace OAI
 /-! # Store the occurrence rank, advance its counter, and scatter on first saturation -/

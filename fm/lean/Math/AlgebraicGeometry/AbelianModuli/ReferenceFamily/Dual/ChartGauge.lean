@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.TransitionCocycle
-import algebraic_geometry.abelian_moduli.reference_family.affine_product.GaugeNaturality
-import algebraic_geometry.abelian_moduli.reference_family.normalized_product.Gauge
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.TransitionCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AffineProduct.GaugeNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedProduct.Gauge
 
 /-! # Chart Gauge -/
 

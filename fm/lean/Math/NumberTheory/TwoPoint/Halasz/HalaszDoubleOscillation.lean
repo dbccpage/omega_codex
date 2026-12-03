@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszAffineAmplitude
+import NumberTheory.TwoPoint.Halasz.HalaszAffineAmplitude
 
 namespace OAI
 

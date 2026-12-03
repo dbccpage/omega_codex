@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.UnorderedDoubleCurveChart
-import geometry.surface_immersion.whitney.CrosscapHalfLineChart
-import geometry.surface_immersion.whitney.TransversePreparedCrosscaps
+import Geometry.SurfaceImmersion.Whitney.UnorderedDoubleCurveChart
+import Geometry.SurfaceImmersion.Whitney.CrosscapHalfLineChart
+import Geometry.SurfaceImmersion.Whitney.TransversePreparedCrosscaps
 
 namespace OAI
 

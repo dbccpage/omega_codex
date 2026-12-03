@@ -1,5 +1,5 @@
-import hierarchy.DescentOldHostBall
-import hierarchy.DescentNextCoordinates
+import Hierarchy.DescentOldHostBall
+import Hierarchy.DescentNextCoordinates
 
 namespace OAI
 /-! # An ordinary host's ten-hop directory separates into an old host and a public shape -/

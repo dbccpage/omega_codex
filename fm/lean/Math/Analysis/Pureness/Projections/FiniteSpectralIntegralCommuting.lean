@@ -1,5 +1,5 @@
-import analysis.pureness.projections.FiniteSpectralIntegralAbelian
-import analysis.pureness.operators.PositiveContinuousRepresentation
+import Analysis.Pureness.Projections.FiniteSpectralIntegralAbelian
+import Analysis.Pureness.Operators.PositiveContinuousRepresentation
 
 namespace OAI
 noncomputable section

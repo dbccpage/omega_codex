@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.ConditionalAsymptotic
-import number_theory.totient_asymptotic.ValueMass
+import NumberTheory.TotientAsymptotic.ConditionalAsymptotic
+import NumberTheory.TotientAsymptotic.ValueMass
 
 namespace OAI
 

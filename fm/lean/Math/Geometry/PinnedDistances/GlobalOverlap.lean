@@ -1,4 +1,4 @@
-import geometry.pinned_distances.FiberOverlap
+import Geometry.PinnedDistances.FiberOverlap
 
 namespace OAI
 

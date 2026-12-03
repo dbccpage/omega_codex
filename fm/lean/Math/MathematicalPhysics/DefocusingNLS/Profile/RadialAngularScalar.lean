@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialAngularForms
+import MathematicalPhysics.DefocusingNLS.Profile.RadialAngularForms
 
 namespace OAI
 

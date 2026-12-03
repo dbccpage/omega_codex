@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.base.IntrinsicCechCoordinatePullback
-import algebraic_geometry.crystalline.cohomology.base.IntrinsicCechScalarProjection
-import algebraic_geometry.crystalline.cohomology.base.FormsScalarOpenMap
-import number_theory.padic_hodge.geometric_comparison.finite.TotalIso
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IntrinsicCechCoordinatePullback
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IntrinsicCechScalarProjection
+import AlgebraicGeometry.Crystalline.Cohomology.Base.FormsScalarOpenMap
+import NumberTheory.PadicHodge.GeometricComparison.Finite.TotalIso
 
 /-! # Cech Scalar Geometric Naturality -/
 

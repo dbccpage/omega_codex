@@ -1,4 +1,4 @@
-import representation_theory.weil.local.FieldFourier
+import RepresentationTheory.Weil.Local.FieldFourier
 
 /-! # Field Generator Matrices -/
 

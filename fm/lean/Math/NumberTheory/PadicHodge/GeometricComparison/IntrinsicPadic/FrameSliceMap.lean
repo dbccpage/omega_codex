@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.LocalProduct
-import number_theory.padic_hodge.geometric_comparison.frame.ChangeOnSliceMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.LocalProduct
+import NumberTheory.PadicHodge.GeometricComparison.Frame.ChangeOnSliceMap
 
 /-! # Frame Slice Map -/
 

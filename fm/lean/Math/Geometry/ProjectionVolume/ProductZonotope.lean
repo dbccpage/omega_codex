@@ -1,5 +1,5 @@
-import geometry.projection_volume.SimplexZonotope
-import geometry.projection_volume.ProductVolume
+import Geometry.ProjectionVolume.SimplexZonotope
+import Geometry.ProjectionVolume.ProductVolume
 
 namespace OAI
 

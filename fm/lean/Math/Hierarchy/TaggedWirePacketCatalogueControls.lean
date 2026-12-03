@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidePacketMenuControls
-import hierarchy.TaggedWireStripPacketReads
+import Hierarchy.TaggedWidePacketMenuControls
+import Hierarchy.TaggedWireStripPacketReads
 
 namespace OAI
 /-! # Both actual strip ballots publish native install and low-carry columns -/

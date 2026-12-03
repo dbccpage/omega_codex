@@ -1,4 +1,4 @@
-import analysis.allen_cahn.PoissonEstimates
+import Analysis.AllenCahn.PoissonEstimates
 
 namespace OAI
 

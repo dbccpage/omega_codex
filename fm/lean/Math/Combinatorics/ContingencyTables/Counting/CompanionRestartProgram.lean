@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionRestartStageProgram
-import combinatorics.contingency_tables.machines.DependentWordProgram
+import Combinatorics.ContingencyTables.Counting.CompanionRestartStageProgram
+import Combinatorics.ContingencyTables.Machines.DependentWordProgram
 
 namespace OAI
 

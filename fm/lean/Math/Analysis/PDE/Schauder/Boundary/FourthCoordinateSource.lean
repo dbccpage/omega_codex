@@ -1,7 +1,7 @@
-import analysis.pde.elliptic.boundary.fourth.ChartSource
-import analysis.pde.schauder.calculus.interior.MooreEquation
-import analysis.pde.schauder.calculus.schauder.HolderPullback
-import analysis.normed.function.holder.boundary.LowerJetHolder
+import Analysis.PDE.Elliptic.Boundary.Fourth.ChartSource
+import Analysis.PDE.Schauder.Calculus.Interior.MooreEquation
+import Analysis.PDE.Schauder.Calculus.Schauder.HolderPullback
+import Analysis.Normed.Function.Holder.Boundary.LowerJetHolder
 
 noncomputable section
 open Set

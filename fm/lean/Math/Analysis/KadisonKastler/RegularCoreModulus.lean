@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularCoreSemifinite
+import Analysis.KadisonKastler.RegularCoreSemifinite
 
 namespace OAI
 

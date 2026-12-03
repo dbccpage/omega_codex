@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkSlotOperandFootprint
-import computability.vpvnp.CompressorShrinkSlotWindow
+import Computability.VPVNP.CompressorShrinkSlotOperandFootprint
+import Computability.VPVNP.CompressorShrinkSlotWindow
 
 /-!
 # Physical read addresses of the shrinking slot planners

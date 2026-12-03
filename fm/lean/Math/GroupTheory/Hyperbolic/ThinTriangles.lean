@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.DiscreteMetric
+import GroupTheory.Hyperbolic.DiscreteMetric
 
 namespace OAI
 

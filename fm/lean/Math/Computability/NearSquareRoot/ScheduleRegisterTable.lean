@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterLookup
-import computability.near_square_root.ScheduleGeneratorSyntaxFold
+import Computability.NearSquareRoot.ScheduleRegisterLookup
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxFold
 
 /-! # An effective two-register lookup over finite tree spelling tables -/
 

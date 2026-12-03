@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_cech.Values
-import algebraic_geometry.crystalline.cohomology.cech.PairIndices
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineCech.Values
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.PairIndices
 
 /-! # Face Compatibility -/
 

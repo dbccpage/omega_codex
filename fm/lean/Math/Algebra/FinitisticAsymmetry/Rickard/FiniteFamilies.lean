@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finitistic_asymmetry.Model
-import algebra.finitistic.dimension.PDDimension
+import Algebra.FinitisticAsymmetry.Model
+import Algebra.Finitistic.Dimension.PDDimension
 
 namespace OAI
 

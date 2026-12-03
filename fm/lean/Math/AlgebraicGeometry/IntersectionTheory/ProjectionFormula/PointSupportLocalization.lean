@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.MinimalPrimeFiltration
-import algebraic_geometry.intersection_theory.projection_formula.finite.Tor
-import algebraic_geometry.intersection_theory.projection_formula.BaseChangeSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.MinimalPrimeFiltration
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.Tor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BaseChangeSupport
 
 /-! # Point Support Localization -/
 

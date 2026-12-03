@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.AllocatedKernelPrimitiveBudget
-import combinatorics.progressions.linear.RootDifferenceMatrix
+import Combinatorics.Progressions.Linear.AllocatedKernelPrimitiveBudget
+import Combinatorics.Progressions.Linear.RootDifferenceMatrix
 
 namespace OAI
 

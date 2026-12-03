@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.ParameterBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.product.ParameterBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.BaseChangeNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.ParameterBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Product.ParameterBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.BaseChangeNaturality
 
 /-! # Parameter Projections -/
 

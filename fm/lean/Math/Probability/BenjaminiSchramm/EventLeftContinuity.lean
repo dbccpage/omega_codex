@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.PeakComparison
-import probability.critical_percolation.product_measure.MonotoneBernoulli
+import Probability.BenjaminiSchramm.PeakComparison
+import Probability.CriticalPercolation.ProductMeasure.MonotoneBernoulli
 
 namespace OAI
 

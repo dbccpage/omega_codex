@@ -1,4 +1,4 @@
-import analysis.numerical_range.HilbertSchmidt
+import Analysis.NumericalRange.HilbertSchmidt
 
 namespace OAI
 

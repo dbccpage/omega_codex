@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTDivisorPairs
-import number_theory.two_point_correlations.MRTEulerProducts
+import NumberTheory.TwoPointCorrelations.MRTDivisorPairs
+import NumberTheory.TwoPointCorrelations.MRTEulerProducts
 import Mathlib.NumberTheory.EulerProduct.Basic
 
 namespace OAI

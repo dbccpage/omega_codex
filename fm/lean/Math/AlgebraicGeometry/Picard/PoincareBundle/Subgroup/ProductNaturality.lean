@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.FramedSubgroupFiberProducts
-import algebraic_geometry.picard.poincare_bundle.FiberBilinearComposition
+import AlgebraicGeometry.Picard.PoincareBundle.FramedSubgroupFiberProducts
+import AlgebraicGeometry.Picard.PoincareBundle.FiberBilinearComposition
 
 /-! # Product Naturality -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataRootedTree
-import analysis.lipschitz_hilbert.packets.PacketDataTopReferenceGeometry
+import Analysis.LipschitzHilbert.Packets.PacketDataRootedTree
+import Analysis.LipschitzHilbert.Packets.PacketDataTopReferenceGeometry
 
 namespace OAI
 

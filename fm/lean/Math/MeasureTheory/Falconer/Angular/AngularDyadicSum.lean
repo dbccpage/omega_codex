@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.AngularCountMean
-import measure_theory.falconer.geometry.DyadicCenterSeparation
-import measure_theory.falconer.geometry.DyadicInverseDistance
+import MeasureTheory.Falconer.Angular.AngularCountMean
+import MeasureTheory.Falconer.Geometry.DyadicCenterSeparation
+import MeasureTheory.Falconer.Geometry.DyadicInverseDistance
 
 namespace OAI
 

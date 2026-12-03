@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TomitaCentralizerGraph
-import analysis.kadison_kastler.TomitaPolarResolventSymmetry
+import Analysis.KadisonKastler.TomitaCentralizerGraph
+import Analysis.KadisonKastler.TomitaPolarResolventSymmetry
 
 namespace OAI
 

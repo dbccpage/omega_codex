@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TypeILogCoefficients
-import number_theory.cubic_moment.estimates.TypeIShortConvolution
+import NumberTheory.CubicMoment.Estimates.TypeILogCoefficients
+import NumberTheory.CubicMoment.Estimates.TypeIShortConvolution
 
 namespace OAI
 

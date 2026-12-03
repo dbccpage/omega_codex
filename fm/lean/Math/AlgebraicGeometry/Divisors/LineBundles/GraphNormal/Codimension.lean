@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.graph.ConeCodimensionChow
-import algebraic_geometry.divisors.line_bundles.projective.CodimensionSet
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ConeCodimensionChow
+import AlgebraicGeometry.Divisors.LineBundles.Projective.CodimensionSet
 
 /-! # Codimension -/
 

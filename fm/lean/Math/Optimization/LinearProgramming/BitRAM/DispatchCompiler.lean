@@ -1,5 +1,5 @@
-import optimization.linear_programming.bit_ram.Dispatch
-import optimization.linear_programming.bit_ram.Ops
+import Optimization.LinearProgramming.BitRAM.Dispatch
+import Optimization.LinearProgramming.BitRAM.Ops
 
 /-! The finite RAM decision table, with the real linked-heap subprogram installed in
 every row. It implements all ordinary bit instructions and stages each oracle request. -/

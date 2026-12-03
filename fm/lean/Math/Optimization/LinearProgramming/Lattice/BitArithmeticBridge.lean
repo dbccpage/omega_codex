@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.BitArithmetic
+import Optimization.LinearProgramming.Lattice.BitArithmetic
 import HexLLL.Native
 
 /-! These identities relate the bit-stack scalar procedures to the integer arithmetic in

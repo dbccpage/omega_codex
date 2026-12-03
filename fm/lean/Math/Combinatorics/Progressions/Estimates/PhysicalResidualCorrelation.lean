@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.BoxPairCorrelation
-import combinatorics.progressions.geometry.PhysicalBoxControl
-import combinatorics.progressions.linear.PhysicalBoxKernel
+import Combinatorics.Progressions.Geometry.BoxPairCorrelation
+import Combinatorics.Progressions.Geometry.PhysicalBoxControl
+import Combinatorics.Progressions.Linear.PhysicalBoxKernel
 
 namespace OAI
 

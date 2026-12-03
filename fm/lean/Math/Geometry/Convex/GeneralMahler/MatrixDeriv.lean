@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.frame.Sec
+import Geometry.Convex.GeneralMahler.Frame.Sec
 
 namespace OAI
 /-! Derivative of spectral function of linear field. Avoid polynomial

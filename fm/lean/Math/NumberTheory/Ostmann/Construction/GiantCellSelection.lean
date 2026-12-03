@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.FavorableBlock
-import number_theory.ostmann.construction.LogCellPrimePrior
-import number_theory.ostmann.construction.LogCellSelection
+import NumberTheory.Ostmann.Construction.FavorableBlock
+import NumberTheory.Ostmann.Construction.LogCellPrimePrior
+import NumberTheory.Ostmann.Construction.LogCellSelection
 
 namespace OAI
 

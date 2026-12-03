@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.conductivity.scalarization.PhysicalScalarization
-import analysis.conductivity.sources.PhysicalGradient
-import analysis.conductivity.sources.PhysicalRoot
-import analysis.conductivity.variational.PhysicalTraceMean
+import Analysis.Conductivity.Scalarization.PhysicalScalarization
+import Analysis.Conductivity.Sources.PhysicalGradient
+import Analysis.Conductivity.Sources.PhysicalRoot
+import Analysis.Conductivity.Variational.PhysicalTraceMean
 
 namespace OAI
 

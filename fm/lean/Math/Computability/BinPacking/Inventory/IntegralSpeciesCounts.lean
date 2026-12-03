@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
-import computability.bin_packing.packing.LocalJobCounts
-import computability.bin_packing.packing.PackingCoordinates
+import Computability.BinPacking.Packing.LocalJobCounts
+import Computability.BinPacking.Packing.PackingCoordinates
 
 namespace OAI
 

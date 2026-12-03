@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.BaseCechTotalForget
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.Total
-import number_theory.padic_hodge.integral_comparison.frobenius.DeRhamSheafIso
+import NumberTheory.PadicHodge.IntegralComparison.BaseCechTotalForget
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.Total
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.DeRhamSheafIso
 import Mathlib.Algebra.Category.ModuleCat.AB
 
 /-! # De Rham Cech Total -/

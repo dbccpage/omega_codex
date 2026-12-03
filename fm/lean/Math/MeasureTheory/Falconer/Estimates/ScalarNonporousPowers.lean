@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarForkSumset
+import MeasureTheory.Falconer.Estimates.ScalarForkSumset
 
 namespace OAI
 

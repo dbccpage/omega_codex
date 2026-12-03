@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.ScalarVariance
-import probability.sk_gap.gaussian.PhiStein
+import Probability.SKGap.Localization.ScalarVariance
+import Probability.SKGap.Gaussian.PhiStein
 
 namespace OAI
 

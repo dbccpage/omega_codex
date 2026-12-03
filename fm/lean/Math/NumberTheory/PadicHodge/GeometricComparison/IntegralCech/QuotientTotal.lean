@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.integral_affine.CechCoordinateUnit
-import number_theory.padic_hodge.geometric_comparison.finite.CechCoefficientChange
-import algebraic_geometry.comparison.betti.finite.TotalFunctor
-import number_theory.padic_hodge.integral_comparison.module.IdealQuotient
+import NumberTheory.PadicHodge.GeometricComparison.IntegralAffine.CechCoordinateUnit
+import NumberTheory.PadicHodge.GeometricComparison.Finite.CechCoefficientChange
+import AlgebraicGeometry.Comparison.Betti.Finite.TotalFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Module.IdealQuotient
 
 /-! # Quotient Total -/
 

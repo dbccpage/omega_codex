@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.KaroubiEvaluation
-import algebra.finitistic.localization.DerivedActionCompatibility
+import Algebra.Finitistic.Localization.KaroubiEvaluation
+import Algebra.Finitistic.Localization.DerivedActionCompatibility
 
 namespace OAI
 noncomputable section

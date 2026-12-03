@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.lifted.SpecialCompactKernel
-import algebraic_geometry.isogenies.neighbor_counting.reference.IntegralKernelPresentation
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.SpecialCompactKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.IntegralKernelPresentation
 
 /-! # Integral Special Criteria -/
 

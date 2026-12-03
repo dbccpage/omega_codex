@@ -1,9 +1,9 @@
-import analysis.mahler.SphereFlux
-import analysis.mahler.SphereVolumeOrientation
-import analysis.mahler.SphereDensityRestriction
-import analysis.mahler.SphereOrientation
-import analysis.mahler.HomogeneousSphereIntegral
-import analysis.mahler.SmallSphereLimits
+import Analysis.Mahler.SphereFlux
+import Analysis.Mahler.SphereVolumeOrientation
+import Analysis.Mahler.SphereDensityRestriction
+import Analysis.Mahler.SphereOrientation
+import Analysis.Mahler.HomogeneousSphereIntegral
+import Analysis.Mahler.SmallSphereLimits
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 

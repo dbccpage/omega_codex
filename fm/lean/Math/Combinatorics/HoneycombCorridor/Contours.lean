@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.Excursions
-import combinatorics.honeycomb_corridor.EdgeFlow
+import Combinatorics.HoneycombCorridor.Excursions
+import Combinatorics.HoneycombCorridor.EdgeFlow
 
 namespace OAI
 

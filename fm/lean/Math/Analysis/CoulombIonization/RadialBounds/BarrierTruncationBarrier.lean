@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.MasterKernelFubini
+import Analysis.CoulombIonization.Variational.MasterKernelFubini
 
 namespace OAI
 

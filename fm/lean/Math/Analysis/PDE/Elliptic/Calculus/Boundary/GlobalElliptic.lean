@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.calculus.boundary.GlobalMatrix
-import analysis.pde.dirichlet.boundary.ChartData
+import Analysis.PDE.Elliptic.Calculus.Boundary.GlobalMatrix
+import Analysis.PDE.Dirichlet.Boundary.ChartData
 
 noncomputable section
 open Set Filter InnerProductSpace

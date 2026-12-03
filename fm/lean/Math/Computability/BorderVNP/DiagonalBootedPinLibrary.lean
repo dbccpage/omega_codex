@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalFrozenReturnInputs
+import Computability.BorderVNP.DiagonalFrozenReturnInputs
 
 /-! # The installed library of a returned native pin -/
 

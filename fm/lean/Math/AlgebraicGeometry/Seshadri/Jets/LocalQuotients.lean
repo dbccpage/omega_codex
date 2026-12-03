@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.analytic.CoordinateJets
-import algebraic_geometry.seshadri.jets.FormalAdic
+import AlgebraicGeometry.Seshadri.Analytic.CoordinateJets
+import AlgebraicGeometry.Seshadri.Jets.FormalAdic
 
 namespace OAI
 

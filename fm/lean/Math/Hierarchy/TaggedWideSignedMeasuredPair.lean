@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideSignedEndpointReads
-import hierarchy.TaggedWideCarriedRoom
+import Hierarchy.TaggedWideSignedEndpointReads
+import Hierarchy.TaggedWideCarriedRoom
 
 namespace OAI
 /-! Compiled before/preclip operands from both original role sheets on one native heap. -/

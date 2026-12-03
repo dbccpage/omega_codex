@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.proper.FlatCech
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.Frames
-import algebraic_geometry.abelian_moduli.reference_family.cech.ModelUnit
-import algebraic_geometry.abelian_moduli.reference_family.ActionData
+import AlgebraicGeometry.PELModuli.IntegralModel.Proper.FlatCech
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.Frames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.ModelUnit
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ActionData
 
 /-! # Structure Cech Model -/
 

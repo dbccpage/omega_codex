@@ -1,4 +1,4 @@
-import geometry.rcd.metric.InwardDistance
+import Geometry.RCD.Metric.InwardDistance
 
 namespace OAI
 

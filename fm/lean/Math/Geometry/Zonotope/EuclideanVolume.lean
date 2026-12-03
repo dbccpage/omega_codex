@@ -1,5 +1,5 @@
-import geometry.zonotope.Volume
-import geometry.zonotope.Product
+import Geometry.Zonotope.Volume
+import Geometry.Zonotope.Product
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 
 namespace OAI

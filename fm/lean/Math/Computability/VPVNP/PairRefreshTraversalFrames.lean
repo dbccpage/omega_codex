@@ -1,4 +1,4 @@
-import computability.vpvnp.PairRefreshTraversalAction
+import Computability.VPVNP.PairRefreshTraversalAction
 
 /-!
 # Private geometry and cache through the refresh map

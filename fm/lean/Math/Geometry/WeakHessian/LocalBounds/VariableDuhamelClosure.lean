@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.VariableEnergyClosure
+import Geometry.WeakHessian.LocalBounds.VariableEnergyClosure
 
 namespace OAI
 

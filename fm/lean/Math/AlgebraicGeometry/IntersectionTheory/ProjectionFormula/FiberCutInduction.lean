@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.SimultaneousFiberCut
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SimultaneousFiberCut
 
 /-! # Fiber Cut Induction -/
 

@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszClassicalDefect
-import number_theory.two_point.halasz.HalaszIterationConstants
-import number_theory.two_point.halasz.HalaszSmallMoment
+import NumberTheory.TwoPoint.Halasz.HalaszClassicalDefect
+import NumberTheory.TwoPoint.Halasz.HalaszIterationConstants
+import NumberTheory.TwoPoint.Halasz.HalaszSmallMoment
 
 namespace OAI
 

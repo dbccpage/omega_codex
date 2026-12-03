@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCompactRadialTest
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCompactRadialTest
 import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 namespace OAI

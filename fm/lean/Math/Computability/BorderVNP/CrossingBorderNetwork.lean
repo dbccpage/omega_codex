@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingNetworkSplit
-import computability.border_vnp.CrossingIdentity
-import computability.border_vnp.CrossingFusionTables
+import Computability.BorderVNP.CrossingNetworkSplit
+import Computability.BorderVNP.CrossingIdentity
+import Computability.BorderVNP.CrossingFusionTables
 
 /-!
 # The border identity with a strict wire saving

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyCoverSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyCoverSheaf
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Cover Pullbacks -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarOriginalCapture
-import hierarchy.DescentCalendarOriginalCandidates
+import Hierarchy.DescentCalendarOriginalCapture
+import Hierarchy.DescentCalendarOriginalCandidates
 
 namespace OAI
 /-! # The measured contact and private rows at the next physical sheet boundary -/

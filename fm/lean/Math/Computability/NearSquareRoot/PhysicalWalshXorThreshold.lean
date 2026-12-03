@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshXorGate
-import computability.near_square_root.PhysicalWalshXorThresholdLog
+import Computability.NearSquareRoot.PhysicalWalshXorGate
+import Computability.NearSquareRoot.PhysicalWalshXorThresholdLog
 
 /-! # Thresholds for the interior three-field XOR
 

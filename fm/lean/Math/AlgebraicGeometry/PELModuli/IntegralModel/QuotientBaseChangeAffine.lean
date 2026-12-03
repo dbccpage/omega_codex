@@ -1,10 +1,10 @@
-import algebraic_geometry.pel_moduli.integral_model.AuxiliaryAffineNeighborhoodDescent
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.KernelPair
-import algebraic_geometry.pel_moduli.integral_model.CharacteristicZeroPrescribedRigidity
-import algebraic_geometry.pel_moduli.integral_model.integral_added.FineBaseChange
-import algebraic_geometry.pel_moduli.integral_model.pel.FamilyComparisonBaseChange
-import algebraic_geometry.pel_moduli.integral_model.Specialization
-import algebraic_geometry.quotients.finite_descent.SchemeSmooth
+import AlgebraicGeometry.PELModuli.IntegralModel.AuxiliaryAffineNeighborhoodDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.KernelPair
+import AlgebraicGeometry.PELModuli.IntegralModel.CharacteristicZeroPrescribedRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.FineBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.FamilyComparisonBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Specialization
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeSmooth
 
 /-! # Quotient Base Change Affine -/
 

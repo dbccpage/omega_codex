@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.IdealMasks
+import NumberTheory.DirichletL.Descent.IdealMasks
 import Mathlib.Algebra.BigOperators.Group.Finset.Preimage
 
 namespace OAI

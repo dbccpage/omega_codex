@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.PrimeAuxiliarySlice
-import linear_algebra.finite_fourier.PrimeEndpointDual
-import linear_algebra.finite_fourier.PrimeEndpointGeometry
-import linear_algebra.finite_fourier.PrimeRectanglePairing
+import LinearAlgebra.FiniteFourier.PrimeAuxiliarySlice
+import LinearAlgebra.FiniteFourier.PrimeEndpointDual
+import LinearAlgebra.FiniteFourier.PrimeEndpointGeometry
+import LinearAlgebra.FiniteFourier.PrimeRectanglePairing
 
 /-! # Local and common coordinates on routing rectangles
 

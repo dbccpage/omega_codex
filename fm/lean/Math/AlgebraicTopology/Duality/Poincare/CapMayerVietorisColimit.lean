@@ -1,7 +1,7 @@
-import algebraic_topology.duality.poincare.CompactSupportMayerVietoris
-import algebraic_topology.duality.poincare.CompactSupportOpen
-import algebraic_topology.duality.poincare.OpenRational
-import algebraic_topology.duality.poincare.ComplexManifoldCap
+import AlgebraicTopology.Duality.Poincare.CompactSupportMayerVietoris
+import AlgebraicTopology.Duality.Poincare.CompactSupportOpen
+import AlgebraicTopology.Duality.Poincare.OpenRational
+import AlgebraicTopology.Duality.Poincare.ComplexManifoldCap
 
 /-! # Cap Mayer Vietoris Colimit -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticCompactCutoff
-import number_theory.ostmann.quadratic_center.PrimeSetQuadratic
+import NumberTheory.Ostmann.Quadratic.QuadraticCompactCutoff
+import NumberTheory.Ostmann.QuadraticCenter.PrimeSetQuadratic
 
 namespace OAI
 

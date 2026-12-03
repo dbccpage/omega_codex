@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.smooth_yau.geometry.SphereImmersionTangentSurjective
-import geometry.smooth_yau.limits.ManifoldChartPush
-import geometry.smooth_yau.spectrum.SphereProjection
-import geometry.smooth_yau.sphere_metric.RadialBaseEnvelope
+import Geometry.SmoothYau.Geometry.SphereImmersionTangentSurjective
+import Geometry.SmoothYau.Limits.ManifoldChartPush
+import Geometry.SmoothYau.Spectrum.SphereProjection
+import Geometry.SmoothYau.SphereMetric.RadialBaseEnvelope
 
 namespace OAI
 

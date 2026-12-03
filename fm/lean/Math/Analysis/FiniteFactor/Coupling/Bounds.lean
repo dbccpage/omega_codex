@@ -1,4 +1,4 @@
-import analysis.finite_factor.coupling.Mixture
+import Analysis.FiniteFactor.Coupling.Mixture
 
 namespace OAI
 

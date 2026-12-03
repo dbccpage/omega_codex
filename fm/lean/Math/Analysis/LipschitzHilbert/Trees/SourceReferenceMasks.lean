@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLongCellMask
-import analysis.lipschitz_hilbert.trees.SourceReferenceCoordinates
+import Analysis.LipschitzHilbert.Trees.SourceLongCellMask
+import Analysis.LipschitzHilbert.Trees.SourceReferenceCoordinates
 
 namespace OAI
 

@@ -4,11 +4,11 @@ import Mathlib.FieldTheory.Finiteness
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import Mathlib.SetTheory.Cardinal.Finite
 import Mathlib.Tactic.NormNum
-import computability.perfect_completeness.algebra.BilinearGramCompressionLemmas
-import computability.perfect_completeness.foundations.RecursiveSpaces
-import computability.unique_games.analysis.MatrixCharactersLemmas
-import computability.unique_games.foundations.FiniteTrialsLemmas
-import computability.unique_games.foundations.SamplingLemmas
+import Computability.PerfectCompleteness.Algebra.BilinearGramCompressionLemmas
+import Computability.PerfectCompleteness.Foundations.RecursiveSpaces
+import Computability.UniqueGames.Analysis.MatrixCharactersLemmas
+import Computability.UniqueGames.Foundations.FiniteTrialsLemmas
+import Computability.UniqueGames.Foundations.SamplingLemmas
 
 namespace OAI
 

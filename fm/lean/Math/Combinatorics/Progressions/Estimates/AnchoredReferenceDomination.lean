@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.EarlyFiberCapBudget
-import combinatorics.progressions.geometry.UnconditionedSpatialWidthBudget
-import combinatorics.progressions.lattices.StrideSelectedResidueBadProduct
+import Combinatorics.Progressions.Dynamics.EarlyFiberCapBudget
+import Combinatorics.Progressions.Geometry.UnconditionedSpatialWidthBudget
+import Combinatorics.Progressions.Lattices.StrideSelectedResidueBadProduct
 
 namespace OAI
 

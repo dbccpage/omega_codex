@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.SmoothPlaneEnergyTransport
-import analysis.circle_domains.sobolev.PlaneCovectorEnergy
-import analysis.circle_domains.rigidity.MatchedRealMaskSobolev
+import Analysis.CircleDomains.Sobolev.SmoothPlaneEnergyTransport
+import Analysis.CircleDomains.Sobolev.PlaneCovectorEnergy
+import Analysis.CircleDomains.Rigidity.MatchedRealMaskSobolev
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 namespace OAI

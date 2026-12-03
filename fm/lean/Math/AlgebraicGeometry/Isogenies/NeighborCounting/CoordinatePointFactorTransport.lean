@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.LiteralCoordinatePointPresentation
-import algebraic_geometry.isogenies.neighbor_counting.PointPresentationFactors
-import algebraic_geometry.isogenies.neighbor_counting.kernel.PresentationComposition
+import AlgebraicGeometry.Isogenies.NeighborCounting.LiteralCoordinatePointPresentation
+import AlgebraicGeometry.Isogenies.NeighborCounting.PointPresentationFactors
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.PresentationComposition
 
 /-! # Coordinate Point Factor Transport -/
 

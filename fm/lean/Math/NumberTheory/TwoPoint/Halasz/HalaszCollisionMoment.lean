@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszHolderPowers
-import number_theory.two_point.halasz.HalaszScaledMoment
+import NumberTheory.TwoPoint.Halasz.HalaszHolderPowers
+import NumberTheory.TwoPoint.Halasz.HalaszScaledMoment
 
 namespace OAI
 

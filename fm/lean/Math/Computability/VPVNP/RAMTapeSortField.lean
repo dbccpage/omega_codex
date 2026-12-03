@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSortDecision
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapeSortDecision
+import Computability.VPVNP.RAMTapeRoutinePorts
 
 /-! # Scanning and saving both words of one comparator field -/
 

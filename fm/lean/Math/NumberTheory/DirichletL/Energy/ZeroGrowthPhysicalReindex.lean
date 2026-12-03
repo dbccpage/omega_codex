@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.ZeroBalancedAdmission
-import number_theory.dirichlet_l.energy.SourceInputReindexGates
+import NumberTheory.DirichletL.Energy.ZeroBalancedAdmission
+import NumberTheory.DirichletL.Energy.SourceInputReindexGates
 
 namespace OAI
 

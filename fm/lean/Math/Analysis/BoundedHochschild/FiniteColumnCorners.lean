@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.CountableMatrixSpan
-import analysis.bounded_hochschild.SignedMatrixUnitaries
-import analysis.bounded_hochschild.MatrixAmplification
+import Analysis.BoundedHochschild.CountableMatrixSpan
+import Analysis.BoundedHochschild.SignedMatrixUnitaries
+import Analysis.BoundedHochschild.MatrixAmplification
 
 namespace OAI
 

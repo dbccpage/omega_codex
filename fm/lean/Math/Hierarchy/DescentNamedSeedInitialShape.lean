@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedOriginalArchive
-import hierarchy.DescentBundleWorld
-import hierarchy.DescentOriginalRetainedSeed
+import Hierarchy.DescentNamedOriginalArchive
+import Hierarchy.DescentBundleWorld
+import Hierarchy.DescentOriginalRetainedSeed
 
 namespace OAI
 /-! # The original retained bundle at the named seed's actual sites -/

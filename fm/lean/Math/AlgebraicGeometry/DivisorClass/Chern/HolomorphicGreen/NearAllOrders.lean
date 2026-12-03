@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_green.AllOrders
-import algebraic_geometry.divisor_class.chern.projective_line.Garding
-import algebraic_geometry.divisor_class.chern.compact.NeighborhoodTest
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicGreen.AllOrders
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.Garding
+import AlgebraicGeometry.DivisorClass.Chern.Compact.NeighborhoodTest
 
 /-! # Near All Orders -/
 

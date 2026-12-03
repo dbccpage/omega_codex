@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.GradedCompletion
+import AlgebraicGeometry.SurfaceCones.GradedCompletion
 
 namespace OAI
 

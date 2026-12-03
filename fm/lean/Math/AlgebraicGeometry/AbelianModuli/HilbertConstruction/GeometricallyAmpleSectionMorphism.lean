@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.AmplePullbackFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.TwistingBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.AmplePullbackFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.TwistingBundle
 
 /-! # Geometrically Ample Section Morphism -/
 

@@ -1,4 +1,4 @@
-import computability.fourier_transform.BinaryBasis
+import Computability.FourierTransform.BinaryBasis
 
 namespace OAI
 

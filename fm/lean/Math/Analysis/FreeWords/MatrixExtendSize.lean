@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.free_words.MatrixCommutantTrace
-import analysis.free_words.MatrixProduct
-import analysis.free_words.MatrixReindex
-import analysis.free_words.MatrixSubfactor
-import analysis.free_words.MatrixTraceUnique
+import Analysis.FreeWords.MatrixCommutantTrace
+import Analysis.FreeWords.MatrixProduct
+import Analysis.FreeWords.MatrixReindex
+import Analysis.FreeWords.MatrixSubfactor
+import Analysis.FreeWords.MatrixTraceUnique
 
 namespace OAI
 

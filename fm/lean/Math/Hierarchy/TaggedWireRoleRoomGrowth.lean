@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireLinearRoleRoom
-import hierarchy.TaggedWidePoolPrice
+import Hierarchy.TaggedWireLinearRoleRoom
+import Hierarchy.TaggedWidePoolPrice
 
 namespace OAI
 /-! # Finite signed-role storage appended after the paid calendar and its scratch rows -/

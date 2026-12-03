@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.LinearFormBasis
-import algebraic_geometry.intersection_theory.projection_formula.projective.LinearChart
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LinearFormBasis
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.LinearChart
 
 /-! # Linear Form Automorphism -/
 

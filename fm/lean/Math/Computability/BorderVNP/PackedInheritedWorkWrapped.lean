@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedWorkCompilationReturn
+import Computability.BorderVNP.PackedInheritedWorkCompilationReturn
 
 /-! # Width readback on the wrapped physical epoch -/
 

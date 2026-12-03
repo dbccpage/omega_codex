@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideOverlap
-import hierarchy.ProtocolRAMScan
+import Hierarchy.TaggedWideOverlap
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # Runtime generation of the three passive-overlap barrel controls -/

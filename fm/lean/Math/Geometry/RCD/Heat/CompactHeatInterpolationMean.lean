@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CompactHeatScalingDensity
+import Geometry.RCD.Heat.CompactHeatScalingDensity
 
 namespace OAI
 

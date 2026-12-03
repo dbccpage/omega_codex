@@ -1,4 +1,4 @@
-import information_theory.entanglement.HilbertCoarsegrain
+import InformationTheory.Entanglement.HilbertCoarsegrain
 
 namespace OAI
 

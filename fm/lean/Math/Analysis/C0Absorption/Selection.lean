@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Duality
+import Analysis.C0Absorption.Duality
 
 namespace OAI
 

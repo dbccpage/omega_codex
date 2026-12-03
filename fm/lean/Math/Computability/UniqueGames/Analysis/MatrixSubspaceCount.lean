@@ -1,4 +1,4 @@
-import computability.unique_games.analysis.CompressionCountLemmas
+import Computability.UniqueGames.Analysis.CompressionCountLemmas
 
 namespace OAI
 

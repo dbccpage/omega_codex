@@ -1,4 +1,4 @@
-import computability.wl_identification.MachinePresentation
+import Computability.WLIdentification.MachinePresentation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level_multiplication.Etale
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.Support
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LevelMultiplication.Etale
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.Support
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 
 /-! # Field Surjectivity -/

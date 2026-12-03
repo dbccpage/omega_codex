@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.mixed_cech.SheafResolution
-import algebraic_geometry.crystalline.cohomology.crystalline_zariski.DerivedSections
-import algebraic_geometry.crystalline.cohomology.ProperAffineCharts
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.SheafResolution
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineZariski.DerivedSections
+import AlgebraicGeometry.Crystalline.Cohomology.ProperAffineCharts
 
 /-! # Cech -/
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CoordinateOrbitRepresentation
-import group_theory.polycyclic_recognition.geometry.FiniteCoordinateSmoothness
-import group_theory.polycyclic_recognition.algebra.PolynomialFunctionSpace
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateOrbitRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.FiniteCoordinateSmoothness
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialFunctionSpace
 import Mathlib.Geometry.Manifold.Algebra.LieGroup
 
 namespace OAI

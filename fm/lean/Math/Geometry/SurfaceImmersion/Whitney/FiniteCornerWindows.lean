@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FinitePointNeighborhoods
+import Geometry.SurfaceImmersion.Geometry.FinitePointNeighborhoods
 import Mathlib.Topology.Instances.Real.Lemmas
 
 namespace OAI

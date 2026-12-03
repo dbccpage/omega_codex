@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.BorelImageCompactModulus
-import analysis.circle_domains.probability.CompactMeasureDuality
+import Analysis.CircleDomains.Probability.BorelImageCompactModulus
+import Analysis.CircleDomains.Probability.CompactMeasureDuality
 
 namespace OAI
 

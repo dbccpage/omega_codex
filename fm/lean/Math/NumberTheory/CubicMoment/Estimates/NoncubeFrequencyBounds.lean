@@ -1,5 +1,5 @@
-import number_theory.cubic_gram.SieveImprovement
-import number_theory.cubic_gram.FullCubeExtraction
+import NumberTheory.CubicGram.SieveImprovement
+import NumberTheory.CubicGram.FullCubeExtraction
 
 namespace OAI
 

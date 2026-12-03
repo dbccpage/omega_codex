@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricDirichlet
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalMetricCoefficient
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricDirichlet
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalMetricCoefficient
 
 /-! # Metric Normalization -/
 

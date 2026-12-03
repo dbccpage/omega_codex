@@ -1,4 +1,4 @@
-import analysis.laughlin.spin.Multidegree
+import Analysis.Laughlin.Spin.Multidegree
 
 namespace OAI
 

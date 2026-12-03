@@ -1,4 +1,4 @@
-import probability.signed_sweeps.BlockRestriction
+import Probability.SignedSweeps.BlockRestriction
 
 namespace OAI
 

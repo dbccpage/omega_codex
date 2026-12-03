@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.local.TorFinite
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.TorFinite
 import Mathlib.RingTheory.Support
 
 /-! # Support Spectrum -/

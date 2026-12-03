@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideEventCode
-import hierarchy.ProbeFixedRecordedCommodity
-import hierarchy.ProtocolRAMCataloguePaidSupport
+import Hierarchy.ProbeFixedWideEventCode
+import Hierarchy.ProbeFixedRecordedCommodity
+import Hierarchy.ProtocolRAMCataloguePaidSupport
 
 namespace OAI
 /-! All paid slices of an actual attempt address only earlier purchased candidates

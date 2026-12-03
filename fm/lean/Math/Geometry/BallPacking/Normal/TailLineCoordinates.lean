@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.normal.MovingPrimitiveNaturality
+import Geometry.BallPacking.Normal.MovingPrimitiveNaturality
 
 namespace OAI
 

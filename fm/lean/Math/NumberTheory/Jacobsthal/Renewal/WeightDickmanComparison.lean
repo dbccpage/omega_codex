@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.WeightFutureIntegrals
+import NumberTheory.Jacobsthal.Analysis.WeightFutureIntegrals
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TransferFrequencyRigidity
-import number_theory.ostmann.arithmetic.FrequencyTreeSum
+import NumberTheory.Ostmann.Construction.TransferFrequencyRigidity
+import NumberTheory.Ostmann.Arithmetic.FrequencyTreeSum
 
 namespace OAI
 

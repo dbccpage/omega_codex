@@ -1,6 +1,6 @@
-import computability.degree_rigidity.ordinal_codes.CodeBranchCertificates
-import computability.degree_rigidity.ordinal_codes.SumCertificateLevels
-import computability.degree_rigidity.constructibility.UniformOmegaLevels
+import Computability.DegreeRigidity.OrdinalCodes.CodeBranchCertificates
+import Computability.DegreeRigidity.OrdinalCodes.SumCertificateLevels
+import Computability.DegreeRigidity.Constructibility.UniformOmegaLevels
 
 namespace OAI
 

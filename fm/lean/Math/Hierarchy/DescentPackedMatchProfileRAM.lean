@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedMatchProfileTable
-import hierarchy.DescentPackedProfileCursor
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentPackedMatchProfileTable
+import Hierarchy.DescentPackedProfileCursor
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Resolving all lane-local profile references in one native two-word lookup per chunk -/

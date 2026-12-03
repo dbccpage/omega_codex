@@ -1,6 +1,6 @@
-import arithmetic_geometry.models.CommonStage
-import arithmetic_geometry.models.FiniteEquations
-import arithmetic_geometry.models.ModelFiniteness
+import ArithmeticGeometry.Models.CommonStage
+import ArithmeticGeometry.Models.FiniteEquations
+import ArithmeticGeometry.Models.ModelFiniteness
 
 /-! # Isomorphisms -/
 

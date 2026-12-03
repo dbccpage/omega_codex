@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.BerryGauge
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothScalarConstruction
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicPrimitive
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.BerryGauge
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothScalarConstruction
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicPrimitive
 
 /-! # Logarithmic Phase -/
 

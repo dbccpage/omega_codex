@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GlobalPBWBasis
-import combinatorics.chromatic.shuffle.GlobalLocalPrimitives
-import combinatorics.chromatic.walls.DirectSumSubtype
+import Combinatorics.Chromatic.Shuffle.GlobalPBWBasis
+import Combinatorics.Chromatic.Shuffle.GlobalLocalPrimitives
+import Combinatorics.Chromatic.Walls.DirectSumSubtype
 
 namespace OAI
 

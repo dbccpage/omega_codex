@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.HubbardEnergyLower
-import mathematical_physics.continuum_coulomb.many_body.TensorOccupationSector
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HubbardEnergyLower
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.TensorOccupationSector
 
 namespace OAI
 

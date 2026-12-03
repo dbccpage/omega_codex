@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.TerminalStateMass
+import NumberTheory.TotientAsymptotic.TerminalStateMass
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointwiseGeneratingPower
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.GeometricAmpleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.PowerBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.PowerStability
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointwiseGeneratingPower
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.GeometricAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.PowerBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.PowerStability
 
 /-! # Pointwise Geometric Projectivity -/
 

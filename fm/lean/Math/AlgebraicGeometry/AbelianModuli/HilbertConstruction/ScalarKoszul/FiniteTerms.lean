@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Finiteness.Prod
 import Mathlib.LinearAlgebra.Basis.Prod
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar_koszul.KoszulComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ScalarKoszul.KoszulComplex
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
 
 /-! # Finite Terms -/

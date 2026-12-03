@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueNumberedQuery
+import Computability.BorderVNP.ResidueNumberedQuery
 
 /-!
 # Variable numbering before the border construction

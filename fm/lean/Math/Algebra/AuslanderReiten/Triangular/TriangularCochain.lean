@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.triangular.TriangularCategory
-import algebra.auslander_reiten.complete.CompleteShiftDual
+import Algebra.AuslanderReiten.Triangular.TriangularCategory
+import Algebra.AuslanderReiten.Complete.CompleteShiftDual
 
 namespace OAI
 

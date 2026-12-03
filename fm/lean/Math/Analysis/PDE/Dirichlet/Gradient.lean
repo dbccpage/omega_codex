@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.MatrixBounds
+import Analysis.PDE.Dirichlet.MatrixBounds
 
 open Set
 open scoped ComplexOrder

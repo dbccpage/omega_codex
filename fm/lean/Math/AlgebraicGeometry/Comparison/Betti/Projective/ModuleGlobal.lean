@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.cech.PullbackGlobalIsomorphism
-import algebraic_geometry.comparison.betti.projective.ModuleClosure
+import AlgebraicGeometry.Comparison.Betti.Cech.PullbackGlobalIsomorphism
+import AlgebraicGeometry.Comparison.Betti.Projective.ModuleClosure
 
 /-! # Module Global -/
 

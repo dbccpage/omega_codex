@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.MixedCircleFillings
-import analysis.circle_domains.rigidity.MaskedTransferWithData
+import Analysis.CircleDomains.Topology.MixedCircleFillings
+import Analysis.CircleDomains.Rigidity.MaskedTransferWithData
 
 namespace OAI
 

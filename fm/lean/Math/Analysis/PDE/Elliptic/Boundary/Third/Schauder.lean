@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.third.Tensor
-import analysis.pde.elliptic.boundary.CommutatorHolder
+import Analysis.PDE.Elliptic.Boundary.Third.Tensor
+import Analysis.PDE.Elliptic.Boundary.CommutatorHolder
 
 /-! Closing the normal component of the third-order Schauder estimate.
 The full tensor bound is linear in the tangential Hessian bounds and the

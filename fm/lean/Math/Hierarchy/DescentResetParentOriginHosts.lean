@@ -1,7 +1,7 @@
-import hierarchy.DescentClosedStemRoster
-import hierarchy.DescentResetContactLocalRoster
-import hierarchy.DescentResetInstalledDigits
-import hierarchy.DescentResetStemCompactOrder
+import Hierarchy.DescentClosedStemRoster
+import Hierarchy.DescentResetContactLocalRoster
+import Hierarchy.DescentResetInstalledDigits
+import Hierarchy.DescentResetStemCompactOrder
 
 namespace OAI
 /-! # The old host digit inside every installed parent at a reset receiver -/

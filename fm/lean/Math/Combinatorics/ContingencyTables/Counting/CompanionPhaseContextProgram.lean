@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedOracleConfigSemantics
-import combinatorics.contingency_tables.counting.CountingPhaseParametersProgram
+import Combinatorics.ContingencyTables.Rooted.RootedOracleConfigSemantics
+import Combinatorics.ContingencyTables.Counting.CountingPhaseParametersProgram
 
 namespace OAI
 

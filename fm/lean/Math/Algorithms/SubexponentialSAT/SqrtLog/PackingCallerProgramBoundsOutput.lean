@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PackingCallerProgramBoundsBasic
-import algorithms.subexponential_sat.sqrt_log.PackingCallerProgramState
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PackingCallerProgramBoundsBasic
+import Algorithms.SubexponentialSAT.SqrtLog.PackingCallerProgramState
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CentralExtensionTransgressionKernel
-import group_theory.polycyclic_recognition.algebra.GroupCocycleCoboundary
+import GroupTheory.PolycyclicRecognition.Algebra.CentralExtensionTransgressionKernel
+import GroupTheory.PolycyclicRecognition.Algebra.GroupCocycleCoboundary
 
 namespace OAI
 

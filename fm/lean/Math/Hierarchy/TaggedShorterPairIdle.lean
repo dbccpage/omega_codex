@@ -1,6 +1,6 @@
-import hierarchy.TaggedShorterPairCut
-import three_flat.routing.OptionalSite
-import three_flat.bit_network.PinMap
+import Hierarchy.TaggedShorterPairCut
+import ThreeFlat.Routing.OptionalSite
+import ThreeFlat.BitNetwork.PinMap
 
 namespace OAI
 /-! # Idle shorter modules with identity tags and zero on every payload pin -/

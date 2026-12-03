@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.BrunPrimeBlocks
-import number_theory.joint_dickman.arithmetic.BrunGeometric
+import NumberTheory.JointDickman.Arithmetic.BrunPrimeBlocks
+import NumberTheory.JointDickman.Arithmetic.BrunGeometric
 
 namespace OAI
 

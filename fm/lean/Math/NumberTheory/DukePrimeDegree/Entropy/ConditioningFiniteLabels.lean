@@ -1,4 +1,4 @@
-import number_theory.prime_packets.ConditionalFibers
+import NumberTheory.PrimePackets.ConditionalFibers
 
 namespace OAI
 

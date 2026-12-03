@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideControlJoin
-import hierarchy.TaggedWideCutParts
+import Hierarchy.TaggedWideControlJoin
+import Hierarchy.TaggedWideCutParts
 
 namespace OAI
 /-! # Paid terminal evaluation of the fixed wide physical board -/

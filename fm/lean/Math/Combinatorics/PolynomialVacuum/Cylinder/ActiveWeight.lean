@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.LocalTurn
+import Combinatorics.PolynomialVacuum.Cylinder.LocalTurn
 
 namespace OAI
 

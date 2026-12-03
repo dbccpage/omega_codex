@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.AxialChordGeometry
+import Analysis.CircleDomains.Rigidity.AxialChordGeometry
 
 namespace OAI
 

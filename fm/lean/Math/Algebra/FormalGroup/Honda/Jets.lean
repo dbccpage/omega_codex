@@ -1,5 +1,5 @@
-import algebra.formal_group.honda.Cocycle
-import algebra.formal_group.honda.Canonical
+import Algebra.FormalGroup.Honda.Cocycle
+import Algebra.FormalGroup.Honda.Canonical
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpFactorProgram
-import algorithms.subexponential_sat.RankAssignmentLift
-import algorithms.subexponential_sat.SubexpEnumerationSchedule
-import algorithms.subexponential_sat.CounterWidth
-import algorithms.subexponential_sat.ListRegisterProgram
-import algorithms.subexponential_sat.ProgramFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpFactorProgram
+import Algorithms.SubexponentialSAT.RankAssignmentLift
+import Algorithms.SubexponentialSAT.SubexpEnumerationSchedule
+import Algorithms.SubexponentialSAT.CounterWidth
+import Algorithms.SubexponentialSAT.ListRegisterProgram
+import Algorithms.SubexponentialSAT.ProgramFrames
 
 namespace OAI.Algorithms
 

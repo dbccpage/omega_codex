@@ -1,5 +1,5 @@
-import hierarchy.DescentBoundedBitHistory
-import hierarchy.DescentRotorAlphabet
+import Hierarchy.DescentBoundedBitHistory
+import Hierarchy.DescentRotorAlphabet
 
 namespace OAI
 namespace Hierarchy.DescentLaneGates

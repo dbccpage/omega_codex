@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarEconomicSize
-import hierarchy.ProtocolRAMCalendarEconomicBoot
+import Hierarchy.ProtocolRAMCalendarEconomicSize
+import Hierarchy.ProtocolRAMCalendarEconomicBoot
 
 namespace OAI
 /-! # Addressing the complete header already bounds every integer lookup key -/

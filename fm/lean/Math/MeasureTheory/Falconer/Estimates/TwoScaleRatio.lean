@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.InterpolatedIncidence
+import MeasureTheory.Falconer.Incidence.InterpolatedIncidence
 
 namespace OAI
 

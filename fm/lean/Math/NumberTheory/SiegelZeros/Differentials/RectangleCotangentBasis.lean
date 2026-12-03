@@ -1,7 +1,7 @@
 import Lean.Elab.Tactic.Omega
 import Mathlib.LinearAlgebra.StdBasis
 import Mathlib.RingTheory.Ideal.Cotangent
-import number_theory.siegel_zeros.structure.Augmentation
+import NumberTheory.SiegelZeros.Structure.Augmentation
 
 namespace OAI
 

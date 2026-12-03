@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.RepeatedBlockSpinIdentity
-import probability.invariant_ising.cavity.CavityFullTail
+import Probability.InvariantIsing.Cavity.RepeatedBlockSpinIdentity
+import Probability.InvariantIsing.Cavity.CavityFullTail
 
 namespace OAI
 

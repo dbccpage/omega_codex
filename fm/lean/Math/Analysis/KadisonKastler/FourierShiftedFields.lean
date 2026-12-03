@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ShiftedFrequencyFields
-import analysis.kadison_kastler.L2Intertwining
+import Analysis.KadisonKastler.ShiftedFrequencyFields
+import Analysis.KadisonKastler.L2Intertwining
 
 namespace OAI
 

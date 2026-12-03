@@ -1,6 +1,6 @@
-import computability.degree_rigidity.syntax.CheckedDefSuccessor
-import computability.degree_rigidity.constructibility.DomainSyntaxClosure
-import computability.degree_rigidity.constructibility.UniformHierarchyStage
+import Computability.DegreeRigidity.Syntax.CheckedDefSuccessor
+import Computability.DegreeRigidity.Constructibility.DomainSyntaxClosure
+import Computability.DegreeRigidity.Constructibility.UniformHierarchyStage
 
 namespace OAI
 

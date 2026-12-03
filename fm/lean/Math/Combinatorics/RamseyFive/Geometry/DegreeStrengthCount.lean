@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.entropy.DegreeCountFour
-import combinatorics.ramsey_five.geometry.Outside
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Entropy.DegreeCountFour
+import Combinatorics.RamseyFive.Geometry.Outside
 
 namespace OAI
 

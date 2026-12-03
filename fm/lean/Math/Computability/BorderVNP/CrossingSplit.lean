@@ -1,5 +1,5 @@
-import computability.border_vnp.Model
-import computability.vpvnp.BalancedCircuit
+import Computability.BorderVNP.Model
+import Computability.VPVNP.BalancedCircuit
 
 /-!
 # Balanced cut factorizations at the border

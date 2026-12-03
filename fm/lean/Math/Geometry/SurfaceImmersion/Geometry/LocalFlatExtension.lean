@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FlatExtension
+import Geometry.SurfaceImmersion.Geometry.FlatExtension
 
 namespace OAI
 

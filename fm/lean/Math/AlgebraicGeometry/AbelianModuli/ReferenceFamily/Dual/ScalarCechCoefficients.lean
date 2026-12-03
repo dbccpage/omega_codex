@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.ScalarTransitions
-import algebraic_geometry.abelian_moduli.reference_family.dual.ScalarCoefficientSnd
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.ScalarTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ScalarCoefficientSnd
 
 /-! # Scalar Cech Coefficients -/
 

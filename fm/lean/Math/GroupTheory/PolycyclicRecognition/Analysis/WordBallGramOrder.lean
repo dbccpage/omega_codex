@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.WordBallGram
-import group_theory.polycyclic_recognition.algebra.RealGramDeterminantOrder
+import GroupTheory.PolycyclicRecognition.Analysis.WordBallGram
+import GroupTheory.PolycyclicRecognition.Algebra.RealGramDeterminantOrder
 
 namespace OAI
 

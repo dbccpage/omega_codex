@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RealNormalizedSquareFactorization
+import Combinatorics.Progressions.Estimates.RealNormalizedSquareFactorization
 
 namespace OAI
 

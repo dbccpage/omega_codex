@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.AuxiliaryExceptionalEnergy
-import number_theory.joint_dickman.amplification.ParameterEstimates
+import NumberTheory.JointDickman.Counting.AuxiliaryExceptionalEnergy
+import NumberTheory.JointDickman.Amplification.ParameterEstimates
 
 namespace OAI
 

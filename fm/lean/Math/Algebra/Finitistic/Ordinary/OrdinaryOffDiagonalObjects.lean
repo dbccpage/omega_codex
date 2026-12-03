@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryOffDiagonalComplexMaps
-import algebra.finitistic.ordinary.OrdinaryRetainedRestriction
+import Algebra.Finitistic.Ordinary.OrdinaryOffDiagonalComplexMaps
+import Algebra.Finitistic.Ordinary.OrdinaryRetainedRestriction
 
 namespace OAI
 noncomputable section

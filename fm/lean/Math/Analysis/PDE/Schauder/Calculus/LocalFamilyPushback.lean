@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.PacketPushbackCore
-import analysis.fourier.wave_packets.MovingPushback
+import Analysis.PDE.Schauder.Calculus.PacketPushbackCore
+import Analysis.Fourier.WavePackets.MovingPushback
 
 noncomputable section
 open Set Module

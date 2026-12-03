@@ -1,5 +1,5 @@
 import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
-import number_theory.ostmann.tree.PartitionMatching
+import NumberTheory.Ostmann.Tree.PartitionMatching
 
 namespace OAI
 

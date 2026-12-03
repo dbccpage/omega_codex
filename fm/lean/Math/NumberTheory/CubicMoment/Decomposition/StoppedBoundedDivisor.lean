@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedBoundedMass
-import number_theory.cubic_moment.estimates.WeightedDivisorEnergy
-import number_theory.cubic_moment.estimates.PrimeSubsetNormTail
+import NumberTheory.CubicMoment.Decomposition.StoppedBoundedMass
+import NumberTheory.CubicMoment.Estimates.WeightedDivisorEnergy
+import NumberTheory.CubicMoment.Estimates.PrimeSubsetNormTail
 
 namespace OAI
 

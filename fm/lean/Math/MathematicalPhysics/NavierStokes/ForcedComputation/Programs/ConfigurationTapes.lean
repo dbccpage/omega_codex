@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.Recorder
-import mathematical_physics.navier_stokes.forced_computation.programs.TapeCoordinates
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.Recorder
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.TapeCoordinates
 
 namespace OAI
 

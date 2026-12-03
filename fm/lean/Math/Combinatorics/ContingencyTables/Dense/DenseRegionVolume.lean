@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.AffineRegionVolume
-import combinatorics.contingency_tables.dense.DenseLocalGeometry
+import Combinatorics.ContingencyTables.Dense.AffineRegionVolume
+import Combinatorics.ContingencyTables.Dense.DenseLocalGeometry
 
 namespace OAI
 

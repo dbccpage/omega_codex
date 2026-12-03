@@ -1,4 +1,4 @@
-import combinatorics.perfect_matching.DyadicEnvelope
+import Combinatorics.PerfectMatching.DyadicEnvelope
 
 namespace OAI
 

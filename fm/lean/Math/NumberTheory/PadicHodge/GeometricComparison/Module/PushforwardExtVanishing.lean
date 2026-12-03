@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.module.PushforwardResolution
-import number_theory.padic_hodge.geometric_comparison.ConstantSheaf
-import algebraic_geometry.crystalline.cohomology.SheafGlobal
+import NumberTheory.PadicHodge.GeometricComparison.Module.PushforwardResolution
+import NumberTheory.PadicHodge.GeometricComparison.ConstantSheaf
+import AlgebraicGeometry.Crystalline.Cohomology.SheafGlobal
 
 /-! # Pushforward Ext Vanishing -/
 

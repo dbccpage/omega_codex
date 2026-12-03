@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleInterpreterCopy
-import computability.near_square_root.ShortWordSpace
+import Computability.NearSquareRoot.ScheduleInterpreterCopy
+import Computability.NearSquareRoot.ShortWordSpace
 
 /-!
 # Publishing the final staged word

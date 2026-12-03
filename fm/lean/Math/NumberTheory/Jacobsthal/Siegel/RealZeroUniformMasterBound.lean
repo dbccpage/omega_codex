@@ -1,9 +1,9 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.CharacterGlobalGreedyDeterminantMasterBounds
-import number_theory.jacobsthal.siegel.GlobalWeightSortedJetEquiv
-import number_theory.jacobsthal.siegel.NotEventuallyMaster
-import number_theory.jacobsthal.siegel.QuadraticEigencharacter
+import NumberTheory.Jacobsthal.Siegel.CharacterGlobalGreedyDeterminantMasterBounds
+import NumberTheory.Jacobsthal.Siegel.GlobalWeightSortedJetEquiv
+import NumberTheory.Jacobsthal.Siegel.NotEventuallyMaster
+import NumberTheory.Jacobsthal.Siegel.QuadraticEigencharacter
 
 namespace OAI
 

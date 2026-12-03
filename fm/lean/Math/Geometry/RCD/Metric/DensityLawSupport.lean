@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.PullbackDensityLaws
+import Geometry.RCD.Coordinates.PullbackDensityLaws
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.FactorBuckets
+import Hierarchy.FactorBuckets
 import Mathlib.Algebra.Order.Floor.Div
 
 namespace OAI

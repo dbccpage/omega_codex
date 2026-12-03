@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedTerminalPhysical
-import computability.border_vnp.PackedTerminalArgmin
+import Computability.BorderVNP.PackedTerminalPhysical
+import Computability.BorderVNP.PackedTerminalArgmin
 
 /-!
 # A complete public Boolean pass for the terminal site motion

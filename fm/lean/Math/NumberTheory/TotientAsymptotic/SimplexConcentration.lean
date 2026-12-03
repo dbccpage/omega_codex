@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SimplexFixedCaps
+import NumberTheory.TotientAsymptotic.SimplexFixedCaps
 
 namespace OAI
 

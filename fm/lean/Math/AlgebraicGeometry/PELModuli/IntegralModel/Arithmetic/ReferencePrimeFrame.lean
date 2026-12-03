@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.FrameExistence
-import algebraic_geometry.pel_moduli.integral_model.reduced.Generic
-import algebraic_geometry.pel_moduli.integral_model.integral.TwoLevelExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.FrameExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.Generic
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.TwoLevelExistence
 
 /-! # Reference Prime Frame -/
 

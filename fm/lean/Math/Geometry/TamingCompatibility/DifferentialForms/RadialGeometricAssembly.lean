@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.SmoothCorrection
-import geometry.taming_compatibility.differential_forms.RadialGeometricCoefficient
-import geometry.taming_compatibility.charts.RadialCutoffSupported
+import Geometry.TamingCompatibility.Hodge.SmoothCorrection
+import Geometry.TamingCompatibility.DifferentialForms.RadialGeometricCoefficient
+import Geometry.TamingCompatibility.Charts.RadialCutoffSupported
 
 namespace OAI
 

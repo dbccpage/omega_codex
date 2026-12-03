@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumLatticeSerialization
-import mathematical_physics.continuum_coulomb.quantum.QuantumLatticeSource
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLatticeSerialization
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLatticeSource
 import Mathlib.Data.List.OfFn
 
 namespace OAI

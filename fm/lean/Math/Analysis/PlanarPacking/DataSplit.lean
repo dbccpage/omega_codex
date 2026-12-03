@@ -1,4 +1,4 @@
-import analysis.planar_packing.ContactData
+import Analysis.PlanarPacking.ContactData
 
 namespace OAI
 

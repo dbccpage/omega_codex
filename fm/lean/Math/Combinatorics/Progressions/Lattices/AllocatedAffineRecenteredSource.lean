@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedRecenteredL1Source
-import combinatorics.progressions.lattices.AllocatedAffineFiniteModelL2
+import Combinatorics.Progressions.Estimates.AllocatedRecenteredL1Source
+import Combinatorics.Progressions.Lattices.AllocatedAffineFiniteModelL2
 
 namespace OAI
 

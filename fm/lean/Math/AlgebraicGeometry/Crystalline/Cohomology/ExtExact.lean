@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ext.ConnectingNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ConnectingNaturality
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 
 /-! # Ext Exact -/

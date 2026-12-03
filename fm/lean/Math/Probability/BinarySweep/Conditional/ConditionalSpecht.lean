@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.sparse_bounds.SparseAmplitude
-import probability.binary_sweep.sparse_bounds.ConditionalCentered
-import probability.binary_sweep.sparse_bounds.CenteredReindex
+import Probability.BinarySweep.SparseBounds.SparseAmplitude
+import Probability.BinarySweep.SparseBounds.ConditionalCentered
+import Probability.BinarySweep.SparseBounds.CenteredReindex
 
 namespace OAI
 

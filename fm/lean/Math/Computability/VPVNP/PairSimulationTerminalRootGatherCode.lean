@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationTerminalRootGatherLayout
-import computability.vpvnp.PairSimulationTerminalSiteLinear
-import computability.vpvnp.PairVertexImage
+import Computability.VPVNP.PairSimulationTerminalRootGatherLayout
+import Computability.VPVNP.PairSimulationTerminalSiteLinear
+import Computability.VPVNP.PairVertexImage
 
 /-! # Relocatable terminal endpoint gather
 

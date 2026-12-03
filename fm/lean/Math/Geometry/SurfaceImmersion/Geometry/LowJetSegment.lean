@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.JetVariations
-import geometry.immersion.closed_surface.MeanSupport
+import Geometry.SurfaceImmersion.Geometry.JetVariations
+import Geometry.Immersion.ClosedSurface.MeanSupport
 import Mathlib.Topology.MetricSpace.Thickening
 
 namespace OAI

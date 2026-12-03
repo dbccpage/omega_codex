@@ -1,7 +1,7 @@
-import three_flat.diagonal.HistogramOccupiedNetwork
-import three_flat.diagonal.HistoryCrossPort
-import three_flat.diagonal.ShrinkHistogramStep
-import three_flat.diagonal.ShrinkDemandPointer
+import ThreeFlat.Diagonal.HistogramOccupiedNetwork
+import ThreeFlat.Diagonal.HistoryCrossPort
+import ThreeFlat.Diagonal.ShrinkHistogramStep
+import ThreeFlat.Diagonal.ShrinkDemandPointer
 
 namespace OAI
 /-! # Both input words of an occupied shrink motif in numbered physical coordinates -/

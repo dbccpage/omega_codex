@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.prescribed_ricci.KaehlerLogTrace
-import geometry.prescribed_ricci.KaehlerTrace
-import geometry.prescribed_ricci.MongeAmpereC0
-import geometry.prescribed_ricci.UniformChernLu
-import geometry.prescribed_potential.SmoothPotentialDifference
-import geometry.prescribed_potential.VolumePath
+import Geometry.PrescribedRicci.KaehlerLogTrace
+import Geometry.PrescribedRicci.KaehlerTrace
+import Geometry.PrescribedRicci.MongeAmpereC0
+import Geometry.PrescribedRicci.UniformChernLu
+import Geometry.PrescribedPotential.SmoothPotentialDifference
+import Geometry.PrescribedPotential.VolumePath
 
 namespace OAI
 

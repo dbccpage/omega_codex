@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CoreBlockGeometry
-import number_theory.cubic_moment.angular.AngularSmallConductorLogSaving
+import NumberTheory.CubicMoment.Estimates.CoreBlockGeometry
+import NumberTheory.CubicMoment.Angular.AngularSmallConductorLogSaving
 
 namespace OAI
 

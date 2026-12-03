@@ -1,4 +1,4 @@
-import dynamics.smooth_obstruction.FiniteEntropy
+import Dynamics.SmoothObstruction.FiniteEntropy
 
 namespace OAI
 

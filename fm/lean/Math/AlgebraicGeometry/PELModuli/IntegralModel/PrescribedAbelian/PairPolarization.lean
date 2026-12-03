@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairPolarizationPositive
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairPolarizationType
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairPolarizationPositive
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairPolarizationType
 
 /-! # Pair Polarization -/
 

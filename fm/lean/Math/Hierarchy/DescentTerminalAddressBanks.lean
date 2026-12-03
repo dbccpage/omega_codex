@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalEmitter
-import hierarchy.DescentTerminalPositionGather
-import hierarchy.DescentTerminalEmitterSpace
-import hierarchy.DescentTerminalEmitterSources
-import hierarchy.DescentTerminalRowArenaSort
+import Hierarchy.DescentTerminalEmitter
+import Hierarchy.DescentTerminalPositionGather
+import Hierarchy.DescentTerminalEmitterSpace
+import Hierarchy.DescentTerminalEmitterSources
+import Hierarchy.DescentTerminalRowArenaSort
 
 namespace OAI
 /-! # Physical banks of the terminal emitter, data flights, and site directory -/

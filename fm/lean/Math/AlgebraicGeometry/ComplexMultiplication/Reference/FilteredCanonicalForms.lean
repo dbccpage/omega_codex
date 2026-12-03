@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.FilteredGlobalForms
-import algebraic_geometry.complex_multiplication.reference_smooth.CanonicalGlobalNormalization
+import AlgebraicGeometry.ComplexMultiplication.Reference.FilteredGlobalForms
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.CanonicalGlobalNormalization
 
 /-! # Filtered Canonical Forms -/
 

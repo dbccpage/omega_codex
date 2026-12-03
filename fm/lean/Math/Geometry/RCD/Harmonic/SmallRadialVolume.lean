@@ -1,4 +1,4 @@
-import geometry.rcd.metric.VolumeDensity
+import Geometry.RCD.Metric.VolumeDensity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATableSetup
+import Computability.BorderVNP.RoutingISATableSetup
 
 /-! # Installing the positional divisors for cube labels
 

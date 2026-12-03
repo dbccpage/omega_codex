@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.StoppedProjectedBuckets
-import computability.perfect_completeness.foundations.HierarchicalPairCoarse
-import computability.perfect_completeness.sampling.StoppedProjectedGlobalLawLemmas
+import Computability.PerfectCompleteness.Construction.StoppedProjectedBuckets
+import Computability.PerfectCompleteness.Foundations.HierarchicalPairCoarse
+import Computability.PerfectCompleteness.Sampling.StoppedProjectedGlobalLawLemmas
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundBelowMainGraphs
-import set_theory.partition_principle.geometry.GroundBelowExternalPoints
-import set_theory.partition_principle.transfinite.GroundMainSuccessorProfilePreservation
+import SetTheory.PartitionPrinciple.Definability.GroundBelowMainGraphs
+import SetTheory.PartitionPrinciple.Geometry.GroundBelowExternalPoints
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainSuccessorProfilePreservation
 
 namespace OAI
 

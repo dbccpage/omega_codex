@@ -1,4 +1,4 @@
-import analysis.nodal_length.Elliptic
+import Analysis.NodalLength.Elliptic
 
 namespace OAI
 

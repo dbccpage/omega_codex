@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.CavityFiniteIncrement
-import probability.perceptron.cavity.CavityUncappedLimit
+import Probability.Perceptron.Cavity.CavityFiniteIncrement
+import Probability.Perceptron.Cavity.CavityUncappedLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.poisson.PositiveMass
+import Probability.SphericalField.Poisson.PositiveMass
 
 namespace OAI
 

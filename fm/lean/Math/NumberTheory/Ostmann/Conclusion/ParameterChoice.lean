@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.FinalRateAbsorption
-import number_theory.ostmann.conclusion.ScaleReserves
+import NumberTheory.Ostmann.Conclusion.FinalRateAbsorption
+import NumberTheory.Ostmann.Conclusion.ScaleReserves
 
 namespace OAI
 

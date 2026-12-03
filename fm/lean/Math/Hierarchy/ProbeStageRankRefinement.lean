@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageRankUpdate
-import hierarchy.ProbeStageScatterRefinement
+import Hierarchy.ProbeStageRankUpdate
+import Hierarchy.ProbeStageScatterRefinement
 
 namespace OAI
 /-! # Actual per-endpoint ranks and first-saturation directory lengths -/

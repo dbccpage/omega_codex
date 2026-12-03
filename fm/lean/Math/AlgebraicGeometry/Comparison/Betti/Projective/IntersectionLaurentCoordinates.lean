@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.CechRegularLaurentEvaluation
-import algebraic_geometry.comparison.betti.projective_twist.ReferenceCechMap
+import AlgebraicGeometry.Comparison.Betti.Projective.CechRegularLaurentEvaluation
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.ReferenceCechMap
 
 /-! # Intersection Laurent Coordinates -/
 

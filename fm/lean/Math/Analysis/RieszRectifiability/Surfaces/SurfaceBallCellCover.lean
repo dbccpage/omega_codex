@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.CleanSupportPartition
-import analysis.riesz_rectifiability.packing.EuclideanPackingBound
+import Analysis.RieszRectifiability.Restart.CleanSupportPartition
+import Analysis.RieszRectifiability.Packing.EuclideanPackingBound
 
 namespace OAI
 

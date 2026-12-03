@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalAppendixNumbers
-import hierarchy.DescentTerminalChipBootPins
-import hierarchy.DescentTerminalDenseHeaderBoot
-import hierarchy.DescentExteriorAppendedWords
+import Hierarchy.DescentTerminalAppendixNumbers
+import Hierarchy.DescentTerminalChipBootPins
+import Hierarchy.DescentTerminalDenseHeaderBoot
+import Hierarchy.DescentExteriorAppendedWords
 
 namespace OAI
 /-! # One appended terminal header for proposal views and all shared static dictionaries -/

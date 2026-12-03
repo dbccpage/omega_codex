@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Lagrange
-import computability.depth_three.AlgebraFiniteFibers
+import Computability.DepthThree.AlgebraFiniteFibers
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.DyadicRadialFit
-import geometry.rcd.coordinates.FramedDyadicFit
-import geometry.rcd.coordinates.NormalizedFrameRadialSmallness
+import Geometry.RCD.Coordinates.DyadicRadialFit
+import Geometry.RCD.Coordinates.FramedDyadicFit
+import Geometry.RCD.Coordinates.NormalizedFrameRadialSmallness
 
 namespace OAI
 

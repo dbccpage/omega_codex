@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective_line.Kahler
-import algebraic_geometry.divisor_class.chern.MetricConnectionCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.Kahler
+import AlgebraicGeometry.DivisorClass.Chern.MetricConnectionCoordinates
 
 /-! # Metric Coordinates -/
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationBudgetRate
-import computability.near_square_root.PermutationLayoutMask
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetRate
+import Computability.NearSquareRoot.PermutationLayoutMask
 
 /-! # The complete control word in one fixed physical row -/
 

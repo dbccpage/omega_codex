@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.ActionData
-import algebraic_geometry.group_schemes.FiniteEtale
-import algebraic_geometry.pel_moduli.cm_points.Arithmetic
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ActionData
+import AlgebraicGeometry.GroupSchemes.FiniteEtale
+import AlgebraicGeometry.PELModuli.CMPoints.Arithmetic
 
 /-! # Blocks Projectors -/
 

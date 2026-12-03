@@ -1,5 +1,5 @@
-import analysis.laughlin.operators.Certificate
-import analysis.laughlin.pair.FockHaar
+import Analysis.Laughlin.Operators.Certificate
+import Analysis.Laughlin.Pair.FockHaar
 
 namespace OAI
 

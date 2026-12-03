@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.ContainedFamilyInvariance
-import algebraic_geometry.intersection_theory.projection_formula.MovingSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ContainedFamilyInvariance
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.MovingSupport
 
 /-! # Moving Family Invariance -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.NativeSurfaceStopCoverage
-import analysis.riesz_rectifiability.surfaces.NativeCoreAreaFraction
-import analysis.riesz_rectifiability.foundations.FiniteMassSurvival
+import Analysis.RieszRectifiability.Restart.NativeSurfaceStopCoverage
+import Analysis.RieszRectifiability.Surfaces.NativeCoreAreaFraction
+import Analysis.RieszRectifiability.Foundations.FiniteMassSurvival
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.RetainedInclusions
-import analysis.laughlin.operators.GenericPhysicalResolution
+import Analysis.Laughlin.FourBody.RetainedInclusions
+import Analysis.Laughlin.Operators.GenericPhysicalResolution
 
 namespace OAI
 

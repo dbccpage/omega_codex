@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.CharacterContourBounds
-import number_theory.joint_dickman.analysis.SquarefreeCharacterPerron
-import number_theory.joint_dickman.analysis.RieszContourBounds
+import NumberTheory.JointDickman.Analysis.CharacterContourBounds
+import NumberTheory.JointDickman.Analysis.SquarefreeCharacterPerron
+import NumberTheory.JointDickman.Analysis.RieszContourBounds
 
 namespace OAI
 

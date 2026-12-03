@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarMatrixOrigins
-import hierarchy.DescentOriginalOperandRow
-import hierarchy.DescentRecordedPublicBoard
+import Hierarchy.DescentCalendarMatrixOrigins
+import Hierarchy.DescentOriginalOperandRow
+import Hierarchy.DescentRecordedPublicBoard
 
 namespace OAI
 /-! # The original operand matrix of a real selected reset host -/

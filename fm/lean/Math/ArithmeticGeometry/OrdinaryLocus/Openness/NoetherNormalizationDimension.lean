@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.IntegralDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.IntegralDimension
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import Mathlib.RingTheory.NoetherNormalization
 import Mathlib.RingTheory.KrullDimension.Polynomial

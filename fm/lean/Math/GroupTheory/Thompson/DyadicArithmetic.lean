@@ -1,4 +1,4 @@
-import group_theory.thompson.Model
+import GroupTheory.Thompson.Model
 import Mathlib.Basic.Real.Basic
 import Mathlib.Data.Finset.Basic
 import Mathlib.Tactic.FieldSimp

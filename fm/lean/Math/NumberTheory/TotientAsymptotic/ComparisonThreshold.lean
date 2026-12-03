@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FordParameterBounds
+import NumberTheory.TotientAsymptotic.FordParameterBounds
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveCompressedPairClockBundle
-import computability.vpvnp.LiveVirtualPairCursorBoundary
-import computability.vpvnp.LiveVirtualPairCanonicalScan
-import computability.vpvnp.FixedProgramOperandFits
+import Computability.VPVNP.LiveCompressedPairClockBundle
+import Computability.VPVNP.LiveVirtualPairCursorBoundary
+import Computability.VPVNP.LiveVirtualPairCanonicalScan
+import Computability.VPVNP.FixedProgramOperandFits
 
 /-! # Actual group and finite-model clocks for a selected virtual pair -/
 

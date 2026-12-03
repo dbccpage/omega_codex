@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.PowerApproximationProgram
+import Combinatorics.ContingencyTables.Machines.PowerApproximationProgram
 
 namespace OAI
 

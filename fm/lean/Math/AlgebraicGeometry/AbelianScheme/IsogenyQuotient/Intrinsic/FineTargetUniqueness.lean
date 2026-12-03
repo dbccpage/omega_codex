@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IntrinsicFineTargetData
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.Comparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FinePELPolarization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IntrinsicFineTargetData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.Comparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FinePELPolarization
 
 /-! # Fine Target Uniqueness -/
 

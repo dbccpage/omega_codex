@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMGateColumnCore
+import Hierarchy.ProtocolRAMGateColumnCore
 import Mathlib.Data.Nat.Log
 
 namespace OAI

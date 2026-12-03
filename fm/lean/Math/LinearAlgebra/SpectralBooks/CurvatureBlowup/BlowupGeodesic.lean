@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.curvature_blowup.Blowup
+import LinearAlgebra.SpectralBooks.CurvatureBlowup.Blowup
 
 /-!
 # Geodesics in the space of limiting rays

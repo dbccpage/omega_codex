@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.MoserUniformVelocity
-import mathematical_physics.continuum_coulomb.nuclei.MoserDifferenceBudget
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserUniformVelocity
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserDifferenceBudget
 
 namespace OAI
 

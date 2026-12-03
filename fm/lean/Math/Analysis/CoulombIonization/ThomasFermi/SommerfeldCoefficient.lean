@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.RadialPower
+import Analysis.CoulombIonization.FieldAnalysis.RadialPower
 
 namespace OAI
 

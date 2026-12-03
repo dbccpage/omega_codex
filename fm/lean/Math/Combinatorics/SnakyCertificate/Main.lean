@@ -1,8 +1,8 @@
-import combinatorics.snaky_certificate.TableValidity
-import combinatorics.snaky_certificate.Invariants
-import combinatorics.snaky_certificate.Reconstruction
-import combinatorics.snaky_certificate.Heights
-import combinatorics.snaky_certificate.Summaries
+import Combinatorics.SnakyCertificate.TableValidity
+import Combinatorics.SnakyCertificate.Invariants
+import Combinatorics.SnakyCertificate.Reconstruction
+import Combinatorics.SnakyCertificate.Heights
+import Combinatorics.SnakyCertificate.Summaries
 
 namespace OAI
 

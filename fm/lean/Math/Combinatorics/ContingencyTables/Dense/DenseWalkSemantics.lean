@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseWalkProgram
-import combinatorics.contingency_tables.dense.DenseMetropolisSemantics
-import combinatorics.contingency_tables.dense.DenseBooleanWalk
+import Combinatorics.ContingencyTables.Dense.DenseWalkProgram
+import Combinatorics.ContingencyTables.Dense.DenseMetropolisSemantics
+import Combinatorics.ContingencyTables.Dense.DenseBooleanWalk
 
 namespace OAI
 

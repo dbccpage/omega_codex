@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.NearSelectionBound
+import Analysis.LipschitzHilbert.Geometry.NearSelectionBound
 import Mathlib.Topology.MetricSpace.Pseudo.Basic
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 

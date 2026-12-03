@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.LatticeOrderedGenerators
+import Combinatorics.Progressions.Lattices.LatticeOrderedGenerators
 
 namespace OAI
 

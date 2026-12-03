@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.NoNewOrdinals
-import computability.degree_rigidity.constructibility.RelativeModelComparison
-import computability.degree_rigidity.representation.SourceTGenericPersistence
+import Computability.DegreeRigidity.SetModels.NoNewOrdinals
+import Computability.DegreeRigidity.Constructibility.RelativeModelComparison
+import Computability.DegreeRigidity.Representation.SourceTGenericPersistence
 
 namespace OAI
 

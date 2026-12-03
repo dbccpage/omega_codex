@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenStaticRows
-import computability.border_vnp.PackedCoverScale
+import Computability.BorderVNP.ShortenStaticRows
+import Computability.BorderVNP.PackedCoverScale
 
 /-!
 # Padded site and cable capacities over the full shortening history

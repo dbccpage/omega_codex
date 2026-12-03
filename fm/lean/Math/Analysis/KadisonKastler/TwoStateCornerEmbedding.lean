@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TwoStateMatrixAlgebra
-import analysis.kadison_kastler.MatrixFixedCorners
+import Analysis.KadisonKastler.TwoStateMatrixAlgebra
+import Analysis.KadisonKastler.MatrixFixedCorners
 
 namespace OAI
 

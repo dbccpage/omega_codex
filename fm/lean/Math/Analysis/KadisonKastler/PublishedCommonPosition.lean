@@ -1,10 +1,10 @@
-import analysis.kadison_kastler.StandardTracialPosition
-import analysis.kadison_kastler.Amenable
-import analysis.kadison_kastler.NearInclusionDistance
-import analysis.kadison_kastler.CommonPositionConjugationBound
-import analysis.factor_generation.TracialInclusion
-import analysis.factor_generation.HilbertLimits
-import analysis.factor_generation.TraceTransport
+import Analysis.KadisonKastler.StandardTracialPosition
+import Analysis.KadisonKastler.Amenable
+import Analysis.KadisonKastler.NearInclusionDistance
+import Analysis.KadisonKastler.CommonPositionConjugationBound
+import Analysis.FactorGeneration.TracialInclusion
+import Analysis.FactorGeneration.HilbertLimits
+import Analysis.FactorGeneration.TraceTransport
 
 namespace OAI
 

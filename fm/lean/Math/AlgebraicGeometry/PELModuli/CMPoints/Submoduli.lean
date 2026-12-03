@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.Fine
+import AlgebraicGeometry.PELModuli.CMPoints.Fine
 
 /-! # Submoduli -/
 

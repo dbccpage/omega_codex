@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.GlobalChartNativeFactorization
+import Combinatorics.Progressions.Geometry.GlobalChartNativeFactorization
 
 namespace OAI
 

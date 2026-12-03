@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.ParameterKernels
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ReductionSpecification
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.ParameterKernels
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ReductionSpecification
 
 /-! # Counting Kernel Parameters -/
 

@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.Upper
-import linear_algebra.finite_fourier.MonomialLayer
-import linear_algebra.finite_fourier.ShearDescent
-import linear_algebra.finite_fourier.ShearLayerCost
+import LinearAlgebra.FiniteFourier.Upper
+import LinearAlgebra.FiniteFourier.MonomialLayer
+import LinearAlgebra.FiniteFourier.ShearDescent
+import LinearAlgebra.FiniteFourier.ShearLayerCost
 
 /-! # Word costs over protected coefficient rings
 

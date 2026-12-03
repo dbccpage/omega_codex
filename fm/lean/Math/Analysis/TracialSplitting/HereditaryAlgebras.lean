@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.OrthogonalElements
+import Analysis.TracialSplitting.OrthogonalElements
 
 namespace OAI
 

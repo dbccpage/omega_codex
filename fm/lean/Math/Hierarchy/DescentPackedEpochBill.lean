@@ -1,6 +1,6 @@
-import hierarchy.DescentOriginalEpochSheetCharge
-import hierarchy.DescentWideSeedCalendarFee
-import hierarchy.DescentPackedEpochPins
+import Hierarchy.DescentOriginalEpochSheetCharge
+import Hierarchy.DescentWideSeedCalendarFee
+import Hierarchy.DescentPackedEpochPins
 
 namespace OAI
 /-! # Lane-sized word, fixed ROM, and complete physical epoch admission bill -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.RestrictionCoefficientSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PushforwardSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.RestrictionCoefficientSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PushforwardSections
 
 /-! # Basic Open Module Restriction -/
 

@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.analysis.OrbitFiberNull
-import analysis.irrational_rotation.product.ProductBaseDynamics
-import analysis.irrational_rotation.product.ProductLogIntegral
+import Analysis.IrrationalRotation.Analysis.OrbitFiberNull
+import Analysis.IrrationalRotation.Product.ProductBaseDynamics
+import Analysis.IrrationalRotation.Product.ProductLogIntegral
 
 namespace OAI
 

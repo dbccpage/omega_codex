@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.Continuation
+import Combinatorics.HoneycombChords.Continuation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorRankSlots
-import three_flat.diagonal.CompressorNativeGraph
+import ThreeFlat.Diagonal.CompressorRankSlots
+import ThreeFlat.Diagonal.CompressorNativeGraph
 
 namespace OAI
 /-! # Reverse mate and payload of the sorted, elected physical edge -/

@@ -1,8 +1,8 @@
-import optimization.linear_programming.compression.Representatives
-import optimization.linear_programming.compression.AffineValue
-import optimization.linear_programming.compression.ProjectionSmallPoint
-import optimization.linear_programming.compression.MinorIndex
-import optimization.linear_programming.compression.OfflineBudget
+import Optimization.LinearProgramming.Compression.Representatives
+import Optimization.LinearProgramming.Compression.AffineValue
+import Optimization.LinearProgramming.Compression.ProjectionSmallPoint
+import Optimization.LinearProgramming.Compression.MinorIndex
+import Optimization.LinearProgramming.Compression.OfflineBudget
 
 /-! Offline existence part of the minor-log compression theorem. A single bounded rational
 assignment works simultaneously for the four-term comparisons on every nonzero minor. -/

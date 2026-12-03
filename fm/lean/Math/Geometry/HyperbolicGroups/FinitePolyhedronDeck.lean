@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.FinitePolyhedronVoltage
+import Geometry.HyperbolicGroups.FinitePolyhedronVoltage
 
 namespace OAI
 

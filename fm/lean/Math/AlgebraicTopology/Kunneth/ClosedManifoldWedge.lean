@@ -1,6 +1,6 @@
-import algebraic_topology.kunneth.ManifoldWedge
-import algebraic_topology.kunneth.WedgeAlternating
-import analysis.differential_forms.manifold.ManifoldDeRham
+import AlgebraicTopology.Kunneth.ManifoldWedge
+import AlgebraicTopology.Kunneth.WedgeAlternating
+import Analysis.DifferentialForms.Manifold.ManifoldDeRham
 
 /-! # Closed Manifold Wedge -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.ShiftedHomIsoNormalization
+import AlgebraicGeometry.ComplexMultiplication.ShiftedHomIsoNormalization
 
 /-! # Ext Small Comparison -/
 

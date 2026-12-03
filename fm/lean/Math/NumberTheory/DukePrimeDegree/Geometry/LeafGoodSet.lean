@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.LeafMeasurableBad
+import NumberTheory.DukePrimeDegree.Geometry.LeafMeasurableBad
 
 namespace OAI
 

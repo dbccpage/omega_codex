@@ -1,7 +1,7 @@
-import hierarchy.DescentRosterPaint
-import hierarchy.DescentPaddedPaint
-import hierarchy.DescentAffineOccupied
-import hierarchy.DescentStageMultiplier
+import Hierarchy.DescentRosterPaint
+import Hierarchy.DescentPaddedPaint
+import Hierarchy.DescentAffineOccupied
+import Hierarchy.DescentStageMultiplier
 
 namespace OAI
 /-! # Identifying a measured stage in the dyadically padded physical searches -/

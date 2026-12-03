@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.section.ConormalAction
-import algebraic_geometry.abelian_moduli.reference_family.ActionData
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.ConormalAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ActionData
 
 /-! # Abelian Conormal Charts -/
 

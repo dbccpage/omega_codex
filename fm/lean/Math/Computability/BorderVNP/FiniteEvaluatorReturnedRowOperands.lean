@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorGeometryFields
-import computability.border_vnp.FiniteEvaluatorMergedEmitted
-import computability.border_vnp.CellTeamGeometryCharge
-import computability.border_vnp.CellPacketSupplementalProducerRows
+import Computability.BorderVNP.FiniteEvaluatorGeometryFields
+import Computability.BorderVNP.FiniteEvaluatorMergedEmitted
+import Computability.BorderVNP.CellTeamGeometryCharge
+import Computability.BorderVNP.CellPacketSupplementalProducerRows
 
 /-! # The finite scalar cell's actual word counts and seven-word launch operands -/
 

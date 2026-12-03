@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantCompensationError
-import number_theory.ostmann.arithmetic.HistoryGiantCompensationProduct
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantCompensationError
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantCompensationProduct
 
 namespace OAI
 

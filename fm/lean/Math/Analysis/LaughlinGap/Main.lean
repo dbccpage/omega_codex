@@ -1,16 +1,16 @@
 import Mathlib
-import analysis.laughlin_gap.Certificate10
-import analysis.laughlin_gap.Certificate12
-import analysis.laughlin_gap.Certificate14
-import analysis.laughlin_gap.Certificate16
-import analysis.laughlin_gap.Certificate18
-import analysis.laughlin_gap.Certificate20
-import analysis.laughlin_gap.Certificate22
-import analysis.laughlin_gap.Certificate23
-import analysis.laughlin_gap.Certificate6
-import analysis.laughlin_gap.Certificate8
-import analysis.laughlin_gap.GlobalBound
-import analysis.laughlin_gap.ZeroCertificates
+import Analysis.LaughlinGap.Certificate10
+import Analysis.LaughlinGap.Certificate12
+import Analysis.LaughlinGap.Certificate14
+import Analysis.LaughlinGap.Certificate16
+import Analysis.LaughlinGap.Certificate18
+import Analysis.LaughlinGap.Certificate20
+import Analysis.LaughlinGap.Certificate22
+import Analysis.LaughlinGap.Certificate23
+import Analysis.LaughlinGap.Certificate6
+import Analysis.LaughlinGap.Certificate8
+import Analysis.LaughlinGap.GlobalBound
+import Analysis.LaughlinGap.ZeroCertificates
 
 namespace OAI
 

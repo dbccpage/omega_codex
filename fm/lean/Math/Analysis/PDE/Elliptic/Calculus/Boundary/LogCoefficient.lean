@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.boundary.LogCoefficient
+import Analysis.Normed.Function.Holder.Boundary.LogCoefficient
 
 noncomputable section
 open Set

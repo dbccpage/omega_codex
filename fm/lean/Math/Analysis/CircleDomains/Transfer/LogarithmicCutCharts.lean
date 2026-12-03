@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.LogarithmicDiskLift
+import Analysis.CircleDomains.Topology.LogarithmicDiskLift
 
 namespace OAI
 

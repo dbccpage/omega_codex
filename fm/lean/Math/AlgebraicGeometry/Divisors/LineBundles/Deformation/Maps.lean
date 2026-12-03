@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.SpecialFiber
+import AlgebraicGeometry.Divisors.LineBundles.SpecialFiber
 
 /-! # Maps -/
 

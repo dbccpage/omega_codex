@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StateOrbitComposition
+import Analysis.KadisonKastler.StateOrbitComposition
 
 namespace OAI
 

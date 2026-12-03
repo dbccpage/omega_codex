@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedCounterDispatchPrefix
+import Computability.VPVNP.PrimedCounterDispatchPrefix
 
 /-!
 # Dispatch within a site of the primed pair counter

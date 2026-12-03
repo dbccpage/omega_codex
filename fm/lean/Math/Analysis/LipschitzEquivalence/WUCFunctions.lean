@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.DetectingSequence
+import Analysis.LipschitzEquivalence.DetectingSequence
 
 namespace OAI
 

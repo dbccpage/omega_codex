@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.PackingVolumeWeight
-import geometry.nodal_sets.elliptic.SignScaleContinuity
+import Geometry.NodalSets.Elliptic.PackingVolumeWeight
+import Geometry.NodalSets.Elliptic.SignScaleContinuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.AnalytificationOpenFrames
-import algebraic_geometry.comparison.betti.finite.FreeSheafSections
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.AnalytificationOpenFrames
+import AlgebraicGeometry.Comparison.Betti.Finite.FreeSheafSections
 
 /-! # Analytified Open Section Bases -/
 

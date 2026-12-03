@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalReference
-import analysis.hard_sphere.geometry.SiteGroups
+import Analysis.HardSphere.Allocation.PhysicalReference
+import Analysis.HardSphere.Geometry.SiteGroups
 
 namespace OAI
 

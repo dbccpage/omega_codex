@@ -1,5 +1,5 @@
 import Mathlib.Order.Interval.Finset.Basic
-import number_theory.ostmann.construction.MatchedHarmonicPrior
+import NumberTheory.Ostmann.Construction.MatchedHarmonicPrior
 
 namespace OAI
 

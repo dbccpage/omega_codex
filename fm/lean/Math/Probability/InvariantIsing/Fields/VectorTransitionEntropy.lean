@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.VectorGaussianTransition
-import probability.invariant_ising.pressure.EntropyBudget
+import Probability.InvariantIsing.Fields.VectorGaussianTransition
+import Probability.InvariantIsing.Pressure.EntropyBudget
 
 namespace OAI
 

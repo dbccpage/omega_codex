@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SpatialMatrixDensity
+import Analysis.KadisonKastler.SpatialMatrixDensity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledReserveConjugate
-import computability.near_square_root.CRTPositionDescriptorEval
-import computability.integer_multiplication.code.Pace
+import Computability.NearSquareRoot.CRTControlledReserveConjugate
+import Computability.NearSquareRoot.CRTPositionDescriptorEval
+import Computability.IntegerMultiplication.Code.Pace
 
 /-! # Compiling small permutation tables into elementary exchanges -/
 

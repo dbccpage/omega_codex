@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeRefresh
-import combinatorics.matching_count.sampling.TreeLadderContext
-import combinatorics.matching_count.sampling.TreeLadderPost
+import Combinatorics.MatchingCount.Machines.TreeRefresh
+import Combinatorics.MatchingCount.Sampling.TreeLadderContext
+import Combinatorics.MatchingCount.Sampling.TreeLadderPost
 
 namespace OAI
 

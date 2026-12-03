@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.Moments
-import mathematical_physics.boltzmann.branching.PublishedInputs
-import mathematical_physics.boltzmann.branching.ReferenceMinorization
-import mathematical_physics.boltzmann.jets.TorusTransport
+import MathematicalPhysics.Boltzmann.Branching.Moments
+import MathematicalPhysics.Boltzmann.Branching.PublishedInputs
+import MathematicalPhysics.Boltzmann.Branching.ReferenceMinorization
+import MathematicalPhysics.Boltzmann.Jets.TorusTransport
 import Mathlib.Topology.MetricSpace.ProperSpace
 
 namespace OAI

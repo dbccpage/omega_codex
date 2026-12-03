@@ -1,4 +1,4 @@
-import computability.integer_multiplication.staff.Nat
+import Computability.IntegerMultiplication.Staff.Nat
 import Mathlib.Data.Int.GCD
 
 /-! Unary arithmetic for the small moduli of the CRT routing tables.

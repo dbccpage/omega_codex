@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.Prerequisites
-import representation_theory.weil.local.Formulas
-import representation_theory.theta.PoissonAutomorphyGaussianParabolic
+import RepresentationTheory.Hecke.RadialDilation.Prerequisites
+import RepresentationTheory.Weil.Local.Formulas
+import RepresentationTheory.Theta.PoissonAutomorphyGaussianParabolic
 
 /-! # Analytic -/
 

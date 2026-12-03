@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.GlobalPriorityMass
-import number_theory.dirichlet_l.descent.WholePriorityParentBounds
+import NumberTheory.DirichletL.Descent.GlobalPriorityMass
+import NumberTheory.DirichletL.Descent.WholePriorityParentBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.CorrectionMetricIdentity
-import geometry.immersion.closed_surface.WeightedBounds
+import Geometry.SurfaceImmersion.Correction.CorrectionMetricIdentity
+import Geometry.Immersion.ClosedSurface.WeightedBounds
 
 namespace OAI
 

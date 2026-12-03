@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularSourceWeight
+import Analysis.LipschitzHilbert.Phase.AngularSourceWeight
 
 namespace OAI
 

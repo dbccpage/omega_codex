@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.CanonicalPairCylinders
+import NumberTheory.Jacobsthal.Estimates.CanonicalPairCylinders
 
 namespace OAI
 

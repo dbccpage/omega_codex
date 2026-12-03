@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.FutureBlockConditionalInformation
-import number_theory.duke_prime_degree.entropy.FiniteFactorInformation
+import NumberTheory.DukePrimeDegree.Entropy.FutureBlockConditionalInformation
+import NumberTheory.DukePrimeDegree.Entropy.FiniteFactorInformation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.LaneCursorLayout
+import ThreeFlat.Diagonal.LaneCursorLayout
 import Mathlib.Data.Fin.Tuple.Basic
 
 namespace OAI

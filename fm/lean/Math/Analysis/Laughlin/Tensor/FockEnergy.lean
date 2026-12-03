@@ -1,5 +1,5 @@
-import analysis.laughlin.operators.PhysicalPairCounting
-import analysis.laughlin.pair.EnergyReturn
+import Analysis.Laughlin.Operators.PhysicalPairCounting
+import Analysis.Laughlin.Pair.EnergyReturn
 
 namespace OAI
 

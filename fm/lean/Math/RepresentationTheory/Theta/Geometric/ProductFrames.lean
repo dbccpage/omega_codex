@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.TwistFramesOnSubopens
-import representation_theory.theta.geometric.AlgebraicTensorFrames
+import RepresentationTheory.Theta.Geometric.TwistFramesOnSubopens
+import RepresentationTheory.Theta.Geometric.AlgebraicTensorFrames
 
 /-! # Product Frames -/
 

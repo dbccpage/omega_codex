@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.NormalizeOutput
-import analysis.matrix_signing.arithmetic.BinaryAdder
+import Analysis.MatrixSigning.Machines.NormalizeOutput
+import Analysis.MatrixSigning.Arithmetic.BinaryAdder
 
 namespace OAI
 

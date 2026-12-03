@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_controlled.Factorization
-import algebraic_geometry.resolution.blowups.global.DifferentialPermissibility
-import algebraic_geometry.resolution.blowups.smooth.DifferentialSheafRestriction
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Factorization
+import AlgebraicGeometry.Resolution.Blowups.Global.DifferentialPermissibility
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialSheafRestriction
 
 /-! # Isomorphic Blowup Clearance -/
 

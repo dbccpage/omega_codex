@@ -1,5 +1,5 @@
-import probability.first_passage.FiniteEdgeEvents
-import probability.first_passage.TiltComparison
+import Probability.FirstPassage.FiniteEdgeEvents
+import Probability.FirstPassage.TiltComparison
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.LabelDecomposition
-import probability.free_ising.spins.Twist
-import probability.free_ising.trees.RootedBroadcastLaw
+import Probability.FreeIsing.Estimates.LabelDecomposition
+import Probability.FreeIsing.Spins.Twist
+import Probability.FreeIsing.Trees.RootedBroadcastLaw
 
 namespace OAI
 

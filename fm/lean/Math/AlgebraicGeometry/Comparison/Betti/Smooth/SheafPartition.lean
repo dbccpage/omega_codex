@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.godement.Locality
-import analysis.differential_forms.manifold.ManifoldSheaf
-import analysis.differential_forms.manifold.FunctionMultiplication
-import analysis.differential_forms.manifold.FinitePartition
+import AlgebraicGeometry.Comparison.Betti.Godement.Locality
+import Analysis.DifferentialForms.Manifold.ManifoldSheaf
+import Analysis.DifferentialForms.Manifold.FunctionMultiplication
+import Analysis.DifferentialForms.Manifold.FinitePartition
 
 /-! # Sheaf Partition -/
 

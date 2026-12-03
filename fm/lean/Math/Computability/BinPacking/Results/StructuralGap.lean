@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.Floor.Semiring
-import computability.bin_packing.configurations.K4Soundness
-import computability.bin_packing.configurations.ReductionFractional
+import Computability.BinPacking.Configurations.K4Soundness
+import Computability.BinPacking.Configurations.ReductionFractional
 
 namespace OAI
 

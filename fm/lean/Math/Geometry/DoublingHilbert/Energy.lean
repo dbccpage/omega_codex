@@ -1,5 +1,5 @@
-import geometry.doubling_hilbert.SelectedSheets
-import geometry.doubling_hilbert.Extremal
+import Geometry.DoublingHilbert.SelectedSheets
+import Geometry.DoublingHilbert.Extremal
 
 namespace OAI
 

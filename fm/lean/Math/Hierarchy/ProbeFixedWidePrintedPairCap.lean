@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedWidePaidRows
-import hierarchy.ProbeFixedWideStockRun
-import hierarchy.ProbeFixedWidePayloadRows
-import hierarchy.ProbeFixedWideRowBoards
-import hierarchy.ProbeFixedModeLifetimes
+import Hierarchy.ProbeFixedWidePaidRows
+import Hierarchy.ProbeFixedWideStockRun
+import Hierarchy.ProbeFixedWidePayloadRows
+import Hierarchy.ProbeFixedWideRowBoards
+import Hierarchy.ProbeFixedModeLifetimes
 
 namespace OAI
 /-! # Uniform native paid widths at every admitted physical date and row -/

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PrimeTuplePool
-import number_theory.two_point.walks.ProhibitedWeightIndependence
+import NumberTheory.TwoPoint.Bounds.PrimeTuplePool
+import NumberTheory.TwoPoint.Walks.ProhibitedWeightIndependence
 
 namespace OAI
 

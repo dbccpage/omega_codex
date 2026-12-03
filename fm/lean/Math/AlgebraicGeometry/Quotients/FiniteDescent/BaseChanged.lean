@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CartesianBundle
-import algebraic_geometry.quotients.finite_descent.PullbackSectionCongr
+import AlgebraicGeometry.Quotients.FiniteDescent.CartesianBundle
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionCongr
 import Mathlib.AlgebraicGeometry.Restrict
 
 /-! # Base Changed -/

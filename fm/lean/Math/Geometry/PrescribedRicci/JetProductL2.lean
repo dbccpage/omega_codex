@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.FamilyJetNorm
-import geometry.prescribed_ricci.HolderFiniteProduct
+import Geometry.PrescribedRicci.FamilyJetNorm
+import Geometry.PrescribedRicci.HolderFiniteProduct
 
 namespace OAI
 

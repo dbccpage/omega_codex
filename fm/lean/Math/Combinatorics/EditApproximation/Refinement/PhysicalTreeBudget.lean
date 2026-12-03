@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalTreeNear
-import combinatorics.edit_approximation.refinement.PhysicalTreeExpectation
+import Combinatorics.EditApproximation.Refinement.PhysicalTreeNear
+import Combinatorics.EditApproximation.Refinement.PhysicalTreeExpectation
 
 namespace OAI
 

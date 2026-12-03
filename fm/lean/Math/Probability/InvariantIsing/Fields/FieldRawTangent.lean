@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldAffineMoments
+import Probability.InvariantIsing.Fields.FieldAffineMoments
 
 namespace OAI
 

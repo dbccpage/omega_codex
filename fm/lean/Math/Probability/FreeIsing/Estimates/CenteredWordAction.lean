@@ -1,4 +1,4 @@
-import probability.free_ising.trees.WordAction
+import Probability.FreeIsing.Trees.WordAction
 
 namespace OAI
 

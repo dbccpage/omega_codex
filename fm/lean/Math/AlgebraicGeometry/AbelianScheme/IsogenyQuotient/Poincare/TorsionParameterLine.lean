@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.TorsionPullbackFrame
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LineFramePullbackSquare
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ParameterFamilySource
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.TorsionPullbackFrame
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LineFramePullbackSquare
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ParameterFamilySource
 
 /-! # Torsion Parameter Line -/
 

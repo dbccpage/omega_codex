@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SlopePartitionGrid
-import analysis.lipschitz_hilbert.fourier.PartitionedFrequencySymbol
+import Analysis.LipschitzHilbert.Trees.SlopePartitionGrid
+import Analysis.LipschitzHilbert.Fourier.PartitionedFrequencySymbol
 
 namespace OAI
 

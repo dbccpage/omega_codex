@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.component.IncidenceCenters
-import algebraic_geometry.resolution.blowups.uniform.IncidenceSurfaceLength
+import AlgebraicGeometry.Resolution.Blowups.Component.IncidenceCenters
+import AlgebraicGeometry.Resolution.Blowups.Uniform.IncidenceSurfaceLength
 
 /-! # Logarithmic Program -/
 

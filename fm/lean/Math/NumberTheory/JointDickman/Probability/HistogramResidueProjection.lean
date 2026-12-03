@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.ManuscriptHistogramFourier
-import number_theory.joint_dickman.probability.ResidueChannelRate
+import NumberTheory.JointDickman.Probability.ManuscriptHistogramFourier
+import NumberTheory.JointDickman.Probability.ResidueChannelRate
 
 namespace OAI
 

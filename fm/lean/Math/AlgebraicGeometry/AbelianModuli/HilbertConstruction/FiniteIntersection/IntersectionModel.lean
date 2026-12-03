@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.Arrows
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SchemeDiagramDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.Arrows
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SchemeDiagramDescent
 
 /-! # Intersection Model -/
 

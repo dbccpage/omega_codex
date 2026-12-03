@@ -1,4 +1,4 @@
-import probability.random_sat.CenterComparison
+import Probability.RandomSAT.CenterComparison
 
 namespace OAI
 

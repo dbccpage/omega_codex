@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkTurnTransport
-import geometry.hyperbolic_groups.RelativeInstanceAt
-import geometry.hyperbolic_groups.RelativeApexProducer
-import geometry.hyperbolic_groups.RelativeTopTurns
+import Geometry.HyperbolicGroups.WalkTurnTransport
+import Geometry.HyperbolicGroups.RelativeInstanceAt
+import Geometry.HyperbolicGroups.RelativeApexProducer
+import Geometry.HyperbolicGroups.RelativeTopTurns
 
 namespace OAI
 

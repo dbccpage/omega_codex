@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FinalReassignments
-import number_theory.ostmann.characters.AnchorOneSidedEdge
+import NumberTheory.Ostmann.Construction.FinalReassignments
+import NumberTheory.Ostmann.Characters.AnchorOneSidedEdge
 
 namespace OAI
 

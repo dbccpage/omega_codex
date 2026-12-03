@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.Trace
+import Computability.MultitapeWeakETH.Trace
 
 /-! # Locality of a witness for an epoch
 

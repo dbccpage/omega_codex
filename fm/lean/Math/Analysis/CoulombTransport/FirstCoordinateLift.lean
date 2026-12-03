@@ -1,5 +1,5 @@
-import analysis.coulomb_transport.CoulombEstimates
-import analysis.coulomb_transport.GraphBridge
+import Analysis.CoulombTransport.CoulombEstimates
+import Analysis.CoulombTransport.GraphBridge
 
 namespace OAI
 

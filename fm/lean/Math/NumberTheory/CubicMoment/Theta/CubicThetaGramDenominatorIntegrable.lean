@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaGramJointKernel
+import NumberTheory.CubicMoment.Theta.CubicThetaGramJointKernel
 
 namespace OAI
 

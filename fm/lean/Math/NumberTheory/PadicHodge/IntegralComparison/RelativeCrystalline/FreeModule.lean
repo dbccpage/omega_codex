@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.ModuleMaps
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.ModuleMaps
 import Mathlib.LinearAlgebra.Basis.Defs
 
 /-! # Free Module -/

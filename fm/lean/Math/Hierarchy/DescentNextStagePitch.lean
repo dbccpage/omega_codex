@@ -1,7 +1,7 @@
-import hierarchy.DescentIncomingPitchNumber
-import hierarchy.DescentResetSignedTokenKey
-import hierarchy.DescentDatedOrdinaryArea
-import hierarchy.DescentGrainCalendar
+import Hierarchy.DescentIncomingPitchNumber
+import Hierarchy.DescentResetSignedTokenKey
+import Hierarchy.DescentDatedOrdinaryArea
+import Hierarchy.DescentGrainCalendar
 
 namespace OAI
 /-! # The normalized incoming width at a public epoch, ordinary slot or final tape -/

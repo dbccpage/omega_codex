@@ -1,6 +1,6 @@
-import geometry.convex.general_mahler.Normalize
-import geometry.convex.general_mahler.rigid.Rays
-import geometry.convex.general_mahler.SimplexVolume
+import Geometry.Convex.GeneralMahler.Normalize
+import Geometry.Convex.GeneralMahler.Rigid.Rays
+import Geometry.Convex.GeneralMahler.SimplexVolume
 
 namespace OAI
 /-! Geometric Mahler bounds from cone Laplace integrals and profile inequalities. -/

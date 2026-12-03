@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingAmplitudeSymmetrizedCost
-import number_theory.ostmann.arithmetic.MovingAmplitudeSupportedSymmetrization
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeSymmetrizedCost
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeSupportedSymmetrization
 
 namespace OAI
 

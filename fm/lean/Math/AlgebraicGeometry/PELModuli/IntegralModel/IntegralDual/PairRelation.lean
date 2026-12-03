@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.PairSpace
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.RelationLift
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.PairSpace
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.RelationLift
 
 /-! # Pair Relation -/
 

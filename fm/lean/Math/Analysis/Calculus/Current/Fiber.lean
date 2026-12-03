@@ -1,4 +1,4 @@
-import analysis.calculus.current.Strong
+import Analysis.Calculus.Current.Strong
 
 /-! The holomorphic coordinates and defining function of the periodic fibers.
 The fixed-time coordinate here is `T = Y - S₁ = √2 τ`, so that no choice of

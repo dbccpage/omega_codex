@@ -1,5 +1,5 @@
-import probability.spanning_forest.CanonicalDecoder
-import probability.spanning_forest.PicardUniqueness
-import probability.spanning_forest.DecoderRestriction
-import probability.spanning_forest.PicardNonnegativeTime
-import probability.spanning_forest.DecoderPathSpace
+import Probability.SpanningForest.CanonicalDecoder
+import Probability.SpanningForest.PicardUniqueness
+import Probability.SpanningForest.DecoderRestriction
+import Probability.SpanningForest.PicardNonnegativeTime
+import Probability.SpanningForest.DecoderPathSpace

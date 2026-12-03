@@ -1,6 +1,6 @@
-import geometry.rcd.heat.FirstOrderCompactHeatData
-import geometry.rcd.coordinates.NormalizedHarmonicHeatMass
-import geometry.rcd.sobolev.GoodCutoffFromResolvent
+import Geometry.RCD.Heat.FirstOrderCompactHeatData
+import Geometry.RCD.Coordinates.NormalizedHarmonicHeatMass
+import Geometry.RCD.Sobolev.GoodCutoffFromResolvent
 
 namespace OAI
 

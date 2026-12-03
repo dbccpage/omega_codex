@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundBelowInitialCompression
+import SetTheory.PartitionPrinciple.Geometry.GroundBelowInitialCompression
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismTargetEdgeCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismTargetEdgeCoordinates
 
 /-! # Morphism Target Edge -/
 

@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.analysis.AnalyticAggregate
-import number_theory.pi_exponent.analysis.FlintConsequence
-import number_theory.pi_exponent.approximation.Exponent
+import NumberTheory.PiExponent.Analysis.AnalyticAggregate
+import NumberTheory.PiExponent.Analysis.FlintConsequence
+import NumberTheory.PiExponent.Approximation.Exponent
 
 namespace OAI
 

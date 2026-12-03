@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshSelectedMeaning
+import Computability.NearSquareRoot.PhysicalWalshSelectedMeaning
 
 /-! # The Walsh action on the low address bits -/
 

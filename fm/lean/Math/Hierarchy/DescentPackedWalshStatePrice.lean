@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedWalshPhysicalBasis
-import hierarchy.DescentPackedWalshFullPrice
-import hierarchy.DescentGlobalControlBill
+import Hierarchy.DescentPackedWalshPhysicalBasis
+import Hierarchy.DescentPackedWalshFullPrice
+import Hierarchy.DescentGlobalControlBill
 
 namespace OAI
 /-! # The concrete two-transform, all-depth estimator pays once for each executed native pass -/

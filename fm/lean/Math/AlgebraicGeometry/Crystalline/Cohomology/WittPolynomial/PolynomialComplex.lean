@@ -1,8 +1,8 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.FrameCompletion
-import number_theory.padic_hodge.period_invariants.KoszulCompletion
-import algebraic_geometry.crystalline.cohomology.koszul.TensorEquivalence
-import algebraic_geometry.crystalline.cohomology.OrdinaryPolynomialEq
-import algebraic_geometry.crystalline.cohomology.affine.Comparison
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.FrameCompletion
+import NumberTheory.PadicHodge.PeriodInvariants.KoszulCompletion
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.TensorEquivalence
+import AlgebraicGeometry.Crystalline.Cohomology.OrdinaryPolynomialEq
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.Comparison
 
 /-! # Polynomial Complex -/
 

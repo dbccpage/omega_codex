@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.MultiHNN
+import RingTheory.DirectFiniteness.MultiHNN
 
 namespace OAI
 

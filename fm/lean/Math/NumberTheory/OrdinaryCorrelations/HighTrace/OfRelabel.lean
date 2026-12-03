@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.CoordinateEquiv
-import number_theory.ordinary_correlations.high_trace.ExtFields
+import NumberTheory.OrdinaryCorrelations.HighTrace.CoordinateEquiv
+import NumberTheory.OrdinaryCorrelations.HighTrace.ExtFields
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityKernelStrip
-import number_theory.ostmann.zero_density.DensityGaussianCauchy
+import NumberTheory.Ostmann.ZeroDensity.DensityKernelStrip
+import NumberTheory.Ostmann.ZeroDensity.DensityGaussianCauchy
 
 namespace OAI
 

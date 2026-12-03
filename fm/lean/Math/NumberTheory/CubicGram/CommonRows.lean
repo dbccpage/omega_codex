@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gram.DyadicRecurrence
+import NumberTheory.CubicGram.DyadicRecurrence
 
 namespace OAI
 

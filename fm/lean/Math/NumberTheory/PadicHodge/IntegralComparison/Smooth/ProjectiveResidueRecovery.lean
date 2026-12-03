@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth.ProjectiveResidueRecoveryData
-import number_theory.padic_hodge.integral_comparison.projective_point.LocalSectionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ProjectiveResidueRecoveryData
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.LocalSectionCoordinates
 
 /-! # Projective Residue Recovery -/
 

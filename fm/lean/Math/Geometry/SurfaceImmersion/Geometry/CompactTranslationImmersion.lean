@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CompactTranslationStability
-import geometry.surface_immersion.geometry.C1ImmersionJets
+import Geometry.SurfaceImmersion.Geometry.CompactTranslationStability
+import Geometry.SurfaceImmersion.Geometry.C1ImmersionJets
 
 namespace OAI
 

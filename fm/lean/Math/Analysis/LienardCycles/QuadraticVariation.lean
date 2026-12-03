@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ParameterVariation
+import Analysis.LienardCycles.ParameterVariation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.restricted_tilting.AssociatedNumerator
-import representation_theory.restricted_tilting.XChartLineEval
-import representation_theory.restricted_tilting.ClearedPolynomial
+import RepresentationTheory.RestrictedTilting.AssociatedNumerator
+import RepresentationTheory.RestrictedTilting.XChartLineEval
+import RepresentationTheory.RestrictedTilting.ClearedPolynomial
 
 namespace OAI
 

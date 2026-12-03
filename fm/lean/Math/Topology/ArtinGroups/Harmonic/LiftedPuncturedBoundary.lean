@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.realizations.CellDeligne
+import Topology.ArtinGroups.Realizations.CellDeligne
 
 namespace OAI
 

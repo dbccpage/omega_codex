@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.PeriodicSlotStars
-import group_theory.simple_amenable.configurations.PolygonStringGroupoid
+import GroupTheory.SimpleAmenable.PolygonGeometry.PeriodicSlotStars
+import GroupTheory.SimpleAmenable.Configurations.PolygonStringGroupoid
 
 namespace OAI
 

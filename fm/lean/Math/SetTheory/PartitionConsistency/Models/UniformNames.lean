@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.models.CodeLinks
-import set_theory.partition_consistency.forcing.SymmetricChoice
+import SetTheory.PartitionConsistency.Models.CodeLinks
+import SetTheory.PartitionConsistency.Forcing.SymmetricChoice
 
 namespace OAI
 

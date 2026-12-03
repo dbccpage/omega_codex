@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeResidual
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeResidual
 
 /-! # Factoring the full prime-axis coordinate changes
 

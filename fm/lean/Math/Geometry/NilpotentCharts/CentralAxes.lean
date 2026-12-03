@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nilpotent_charts.Flows
+import Geometry.NilpotentCharts.Flows
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.DiskLineIntegration
+import Analysis.CircleDomains.Topology.DiskLineIntegration
 import Mathlib.Analysis.Calculus.Deriv.Support
 
 namespace OAI

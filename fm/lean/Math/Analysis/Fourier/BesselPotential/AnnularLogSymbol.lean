@@ -1,4 +1,4 @@
-import analysis.fourier.bessel_potential.Annular
+import Analysis.Fourier.BesselPotential.Annular
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv
 
 open OAI.Analysis.Fourier.Wave

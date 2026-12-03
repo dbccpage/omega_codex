@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.PhysicalProjection
+import Probability.SKFluctuations.PhysicalProjection
 
 namespace OAI
 

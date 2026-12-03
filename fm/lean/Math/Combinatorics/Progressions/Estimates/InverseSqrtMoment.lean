@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.BoxWindowAveraging
+import Combinatorics.Progressions.Geometry.BoxWindowAveraging
 
 namespace OAI
 

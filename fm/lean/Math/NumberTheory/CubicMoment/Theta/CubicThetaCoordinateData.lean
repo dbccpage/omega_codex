@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaC1EnergyLinear
-import number_theory.cubic_moment.theta.CubicThetaPoincareLinear
-import number_theory.cubic_moment.theta.CubicThetaCoordinateSectionNorm
+import NumberTheory.CubicMoment.Theta.CubicThetaC1EnergyLinear
+import NumberTheory.CubicMoment.Theta.CubicThetaPoincareLinear
+import NumberTheory.CubicMoment.Theta.CubicThetaCoordinateSectionNorm
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemMuxROM
-import hierarchy.DescentSignedPrefixInvoice
+import Hierarchy.DescentResetStemMuxROM
+import Hierarchy.DescentSignedPrefixInvoice
 
 namespace OAI
 /-! # Publish all per-operand choices from one shared physical selection table -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryRegisteredRoleBank
-import hierarchy.DescentArchivePaddedNodes
+import Hierarchy.DescentOrdinaryRegisteredRoleBank
+import Hierarchy.DescentArchivePaddedNodes
 
 namespace OAI
 /-! Publish the physical primitive archive and carry it across the measured ordinary book chart. -/

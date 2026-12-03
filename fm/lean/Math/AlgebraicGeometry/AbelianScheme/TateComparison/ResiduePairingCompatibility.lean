@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.TorsionPairingCoordinates
+import AlgebraicGeometry.AbelianScheme.TateComparison.TorsionPairingCoordinates
 
 /-! # Residue Pairing Compatibility -/
 

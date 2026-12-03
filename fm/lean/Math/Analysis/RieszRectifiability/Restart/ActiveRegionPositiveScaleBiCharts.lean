@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionPositiveScaleCharts
-import analysis.riesz_rectifiability.restart.ActiveRegionTransitionDistortion
+import Analysis.RieszRectifiability.Restart.ActiveRegionPositiveScaleCharts
+import Analysis.RieszRectifiability.Restart.ActiveRegionTransitionDistortion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszFiniteHolder
-import number_theory.two_point.halasz.HalaszFiberEnergy
+import NumberTheory.TwoPoint.Halasz.HalaszFiniteHolder
+import NumberTheory.TwoPoint.Halasz.HalaszFiberEnergy
 
 namespace OAI
 

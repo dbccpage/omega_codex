@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PeelingReplacementPotential
-import combinatorics.progressions.estimates.FiniteCellRefinement
+import Combinatorics.Progressions.Dynamics.PeelingReplacementPotential
+import Combinatorics.Progressions.Estimates.FiniteCellRefinement
 
 namespace OAI
 

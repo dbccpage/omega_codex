@@ -1,5 +1,5 @@
-import geometry.nikodym.MetricGeodesic
-import analysis.ode.smooth_flow.Local
+import Geometry.Nikodym.MetricGeodesic
+import Analysis.ODE.SmoothFlow.Local
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

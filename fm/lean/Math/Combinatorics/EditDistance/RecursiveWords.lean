@@ -1,6 +1,6 @@
-import combinatorics.edit_distance.RecursiveControl
-import combinatorics.edit_distance.RowConstruction
-import combinatorics.edit_distance.PrimePeriods
+import Combinatorics.EditDistance.RecursiveControl
+import Combinatorics.EditDistance.RowConstruction
+import Combinatorics.EditDistance.PrimePeriods
 
 namespace OAI
 

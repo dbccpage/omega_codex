@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.RealCoefficientNeighborhoodEstimate
-import geometry.nodal_sets.elliptic.RealCompactInteriorPointwise
+import Geometry.NodalSets.Coefficients.RealCoefficientNeighborhoodEstimate
+import Geometry.NodalSets.Elliptic.RealCompactInteriorPointwise
 
 namespace OAI
 

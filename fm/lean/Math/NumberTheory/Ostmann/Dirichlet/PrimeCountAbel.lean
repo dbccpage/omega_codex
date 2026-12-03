@@ -4,7 +4,7 @@ An attribution header has been generated because the source file did not contain
 The applicable license information is stated below.
 -/
 
-import number_theory.ostmann.dirichlet.PrimeCountAbelDefinitions
+import NumberTheory.Ostmann.Dirichlet.PrimeCountAbelDefinitions
 
 namespace OAI
 

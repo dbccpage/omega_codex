@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondDeletedMovingMass
-import number_theory.dirichlet_l.descent.FreshWindows
+import NumberTheory.DirichletL.Descent.SecondDeletedMovingMass
+import NumberTheory.DirichletL.Descent.FreshWindows
 
 namespace OAI
 

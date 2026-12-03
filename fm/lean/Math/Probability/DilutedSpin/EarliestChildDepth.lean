@@ -1,4 +1,4 @@
-import probability.diluted_spin.ConditionalSpatialContinuity
+import Probability.DilutedSpin.ConditionalSpatialContinuity
 
 namespace OAI
 

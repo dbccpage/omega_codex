@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.etale.HypersurfaceTreeCover
-import algebraic_geometry.resolution.blowups.etale_line.RefinementCoefficientData
-import algebraic_geometry.resolution.blowups.etale_line.GeneratedFrame
-import algebraic_geometry.resolution.blowups.smooth.CoefficientTerminalBound
-import algebraic_geometry.resolution.blowups.NoetherianCoordinateTransform
+import AlgebraicGeometry.Resolution.Blowups.Etale.HypersurfaceTreeCover
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.RefinementCoefficientData
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.GeneratedFrame
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CoefficientTerminalBound
+import AlgebraicGeometry.Resolution.Blowups.NoetherianCoordinateTransform
 
 /-! # Open Coefficient Tree Lift -/
 

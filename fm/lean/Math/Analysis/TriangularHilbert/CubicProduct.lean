@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.Model
+import Analysis.TriangularHilbert.Model
 
 namespace OAI
 

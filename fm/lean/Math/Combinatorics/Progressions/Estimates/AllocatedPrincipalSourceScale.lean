@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedEnormousProfiles
-import combinatorics.progressions.geometry.PrincipalCoefficientPositiveSupport
+import Combinatorics.Progressions.Estimates.AllocatedEnormousProfiles
+import Combinatorics.Progressions.Geometry.PrincipalCoefficientPositiveSupport
 
 namespace OAI
 

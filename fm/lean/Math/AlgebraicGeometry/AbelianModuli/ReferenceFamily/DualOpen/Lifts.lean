@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.NumberSpectrum
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NumberSpectrum
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 import Mathlib.AlgebraicGeometry.OpenImmersion
 
 /-! # Lifts -/

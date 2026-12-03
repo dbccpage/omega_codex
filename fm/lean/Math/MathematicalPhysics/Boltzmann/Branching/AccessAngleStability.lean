@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.approximation.PositiveAccessAngles
-import mathematical_physics.boltzmann.branching.ReferenceCollisionGeometry
+import MathematicalPhysics.Boltzmann.Approximation.PositiveAccessAngles
+import MathematicalPhysics.Boltzmann.Branching.ReferenceCollisionGeometry
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPlacedCapacity
-import hierarchy.DescentTerminalEmitterNames
-import hierarchy.DescentTerminalMaskInvoice
+import Hierarchy.DescentTerminalPlacedCapacity
+import Hierarchy.DescentTerminalEmitterNames
+import Hierarchy.DescentTerminalMaskInvoice
 
 namespace OAI
 /-! # The complete fixed-width terminal invoice including every static instruction -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.CauchyKernel
+import AlgebraicGeometry.DivisorClass.Chern.CauchyKernel
 
 /-! # Vector Cauchy Transform -/
 

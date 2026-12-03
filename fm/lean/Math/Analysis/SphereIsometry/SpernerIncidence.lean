@@ -1,5 +1,5 @@
-import analysis.sphere_isometry.FiniteComplex
-import analysis.sphere_isometry.SpernerFacet
+import Analysis.SphereIsometry.FiniteComplex
+import Analysis.SphereIsometry.SpernerFacet
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 namespace OAI

@@ -1,4 +1,4 @@
-import probability.sat_computability.PoissonMarks
+import Probability.SATComputability.PoissonMarks
 
 namespace OAI
 

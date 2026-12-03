@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalResetRoleArity
-import hierarchy.DescentPhysicalResetRoleFrames
-import hierarchy.DescentPhysicalRoleRooms
+import Hierarchy.DescentTerminalResetRoleArity
+import Hierarchy.DescentPhysicalResetRoleFrames
+import Hierarchy.DescentPhysicalRoleRooms
 
 namespace OAI
 /-! # Paid and span operands at the exact input to the node metadata writer -/

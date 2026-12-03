@@ -1,8 +1,8 @@
-import geometry.rcd.sobolev.LocalPoissonGradientTest
-import geometry.rcd.sobolev.DenseCoreGradientBound
-import geometry.rcd.metric.ShiftedRadonSum
-import geometry.rcd.sobolev.PoissonShiftedMeasure
-import geometry.rcd.sobolev.GradientProductInput
+import Geometry.RCD.Sobolev.LocalPoissonGradientTest
+import Geometry.RCD.Sobolev.DenseCoreGradientBound
+import Geometry.RCD.Metric.ShiftedRadonSum
+import Geometry.RCD.Sobolev.PoissonShiftedMeasure
+import Geometry.RCD.Sobolev.GradientProductInput
 
 namespace OAI
 

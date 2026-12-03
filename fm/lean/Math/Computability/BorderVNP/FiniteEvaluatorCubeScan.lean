@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISAFiniteScalarBatch
+import Computability.BorderVNP.RoutingISAFiniteScalarBatch
 
 /-! # Finite-field scalar calls on the owned cube vertices
 

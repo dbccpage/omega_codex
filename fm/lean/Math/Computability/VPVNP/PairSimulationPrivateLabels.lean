@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationKernels
-import computability.vpvnp.PairSimulationCounters
+import Computability.VPVNP.PairSimulationKernels
+import Computability.VPVNP.PairSimulationCounters
 import Mathlib.Data.List.Count
 
 /-!

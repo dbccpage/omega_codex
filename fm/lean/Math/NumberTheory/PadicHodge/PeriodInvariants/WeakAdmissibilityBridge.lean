@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.AdicEstimates
-import number_theory.padic_hodge.weak_admissibility.Logarithm
+import NumberTheory.PadicHodge.PeriodInvariants.AdicEstimates
+import NumberTheory.PadicHodge.WeakAdmissibility.Logarithm
 
 /-! # Weak Admissibility Bridge -/
 

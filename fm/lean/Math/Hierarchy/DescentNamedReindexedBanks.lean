@@ -1,6 +1,6 @@
-import hierarchy.DescentIndexedRootState
-import hierarchy.DescentCalendarPrivatePages
-import hierarchy.DescentFrontEarlierRoot
+import Hierarchy.DescentIndexedRootState
+import Hierarchy.DescentCalendarPrivatePages
+import Hierarchy.DescentFrontEarlierRoot
 
 namespace OAI
 /-! # All preceding operand addresses survive transport to the reached reset coordinates -/

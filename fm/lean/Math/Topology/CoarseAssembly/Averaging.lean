@@ -1,6 +1,6 @@
-import topology.coarse_assembly.FiniteFiberMaps
+import Topology.CoarseAssembly.FiniteFiberMaps
 import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
-import topology.coarse_assembly.CongruenceMaps
+import Topology.CoarseAssembly.CongruenceMaps
 
 namespace OAI
 

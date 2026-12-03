@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ExactEntryBoxBound
-import combinatorics.contingency_tables.sampling.ExactResidualInput
+import Combinatorics.ContingencyTables.Sampling.ExactEntryBoxBound
+import Combinatorics.ContingencyTables.Sampling.ExactResidualInput
 
 namespace OAI
 

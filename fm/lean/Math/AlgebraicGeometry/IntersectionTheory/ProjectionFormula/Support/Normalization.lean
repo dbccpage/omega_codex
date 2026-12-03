@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.local.IntegralModelLift
-import algebraic_geometry.intersection_theory.projection_formula.ProperCycleLinearity
-import algebraic_geometry.foundations.scheme.SpecScalarTransport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.IntegralModelLift
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProperCycleLinearity
+import AlgebraicGeometry.Foundations.Scheme.SpecScalarTransport
 
 /-! # Normalization -/
 

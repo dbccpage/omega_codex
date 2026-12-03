@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedOracleMixing
-import combinatorics.contingency_tables.rooted.RootedOracleRational
-import combinatorics.contingency_tables.counting.CompanionOracleKernel
+import Combinatorics.ContingencyTables.Rooted.RootedOracleMixing
+import Combinatorics.ContingencyTables.Rooted.RootedOracleRational
+import Combinatorics.ContingencyTables.Counting.CompanionOracleKernel
 
 namespace OAI
 

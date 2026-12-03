@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.NormResidueField
-import number_theory.quaternion.arithmetic.FiniteUnitCoefficients
+import NumberTheory.Quaternion.Arithmetic.NormResidueField
+import NumberTheory.Quaternion.Arithmetic.FiniteUnitCoefficients
 
 /-! # Almost All Norm -/
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.ShiftedPrimePairBound
+import NumberTheory.TotientAsymptotic.ShiftedPrimePairBound
 
 namespace OAI
 

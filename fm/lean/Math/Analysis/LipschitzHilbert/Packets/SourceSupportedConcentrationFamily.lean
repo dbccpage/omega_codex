@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationFamily
-import analysis.lipschitz_hilbert.packets.SourceSupportedConcentrationSpectral
-import analysis.lipschitz_hilbert.estimates.TopThreshold
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationFamily
+import Analysis.LipschitzHilbert.Packets.SourceSupportedConcentrationSpectral
+import Analysis.LipschitzHilbert.Estimates.TopThreshold
 
 namespace OAI
 

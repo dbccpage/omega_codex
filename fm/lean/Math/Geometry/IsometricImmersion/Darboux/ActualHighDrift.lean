@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.estimates.ActualHighEquation
-import geometry.isometric_immersion.darboux.DriftOperatorIdentity
-import geometry.isometric_immersion.flows.ConstructedHeightFlow
+import Geometry.IsometricImmersion.Estimates.ActualHighEquation
+import Geometry.IsometricImmersion.Darboux.DriftOperatorIdentity
+import Geometry.IsometricImmersion.Flows.ConstructedHeightFlow
 
 namespace OAI
 

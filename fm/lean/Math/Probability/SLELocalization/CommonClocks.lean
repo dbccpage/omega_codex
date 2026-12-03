@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sle_localization.Charge
-import probability.sle_localization.PhysicalPast
-import probability.sle.IntegralLimits
-import probability.sle.StochasticIntegrals
+import Probability.SLELocalization.Charge
+import Probability.SLELocalization.PhysicalPast
+import Probability.SLE.IntegralLimits
+import Probability.SLE.StochasticIntegrals
 
 namespace OAI
 

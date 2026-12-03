@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.LowTruePeriodPuncture
+import NumberTheory.DirichletL.Detector.LowTruePeriodPuncture
 
 namespace OAI
 

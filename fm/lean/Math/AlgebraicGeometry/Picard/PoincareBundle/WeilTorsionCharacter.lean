@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.WeilIntrinsicCharacter
-import algebraic_geometry.picard.poincare_bundle.CartierSheafPoint
-import algebraic_geometry.picard.poincare_bundle.CartierTorsionRepresentative
-import algebraic_geometry.picard.poincare_bundle.CharacterSectionEvaluation
+import AlgebraicGeometry.Picard.PoincareBundle.WeilIntrinsicCharacter
+import AlgebraicGeometry.Picard.PoincareBundle.CartierSheafPoint
+import AlgebraicGeometry.Picard.PoincareBundle.CartierTorsionRepresentative
+import AlgebraicGeometry.Picard.PoincareBundle.CharacterSectionEvaluation
 
 /-! # Weil Torsion Character -/
 

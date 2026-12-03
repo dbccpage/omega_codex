@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ModelsReducedCommonFrames
-import algebraic_geometry.pel_moduli.integral_model.pel.CommonFrameProjection
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ModelsDeepReferenceArithmetic
-import algebraic_geometry.pel_moduli.integral_model.finite.CoverProperDescent
-import algebraic_geometry.pel_moduli.integral_model.finite.EtaleSmoothAlgebraDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ModelsReducedCommonFrames
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.CommonFrameProjection
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ModelsDeepReferenceArithmetic
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.CoverProperDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.EtaleSmoothAlgebraDescent
 
 /-! # Models Reduced Fine -/
 

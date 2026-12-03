@@ -1,8 +1,8 @@
-import number_theory.ordinary_correlations.high_trace.AllCoreLit
-import number_theory.ordinary_correlations.high_trace.EdgeInjective
-import number_theory.ordinary_correlations.high_trace.TreeEdgeInjective
-import number_theory.ordinary_correlations.high_trace.ActiveReachable
-import number_theory.ordinary_correlations.high_trace.ForestCuts
+import NumberTheory.OrdinaryCorrelations.HighTrace.AllCoreLit
+import NumberTheory.OrdinaryCorrelations.HighTrace.EdgeInjective
+import NumberTheory.OrdinaryCorrelations.HighTrace.TreeEdgeInjective
+import NumberTheory.OrdinaryCorrelations.HighTrace.ActiveReachable
+import NumberTheory.OrdinaryCorrelations.HighTrace.ForestCuts
 
 namespace OAI
 

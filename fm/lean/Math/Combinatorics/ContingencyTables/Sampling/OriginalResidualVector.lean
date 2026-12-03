@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.OriginalTableCardinality
-import combinatorics.contingency_tables.sampling.OriginalBoxLaw
-import combinatorics.contingency_tables.machines.ResidualWeightProgram
-import combinatorics.contingency_tables.transport.IntegerLawEmbedding
+import Combinatorics.ContingencyTables.Sampling.OriginalTableCardinality
+import Combinatorics.ContingencyTables.Sampling.OriginalBoxLaw
+import Combinatorics.ContingencyTables.Machines.ResidualWeightProgram
+import Combinatorics.ContingencyTables.Transport.IntegerLawEmbedding
 
 namespace OAI
 

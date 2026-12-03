@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorContinuousData
-import mathematical_physics.defocusing_nls.profile.RadialExteriorParameterContinuity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorContinuousData
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorParameterContinuity
 
 namespace OAI
 

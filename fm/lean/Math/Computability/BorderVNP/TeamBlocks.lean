@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMBuckets
+import Computability.VPVNP.RAMBuckets
 import Mathlib.Algebra.BigOperators.Group.List.Basic
 
 /-!

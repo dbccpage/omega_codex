@@ -1,7 +1,7 @@
-import hierarchy.DescentMaterialRootTariff
-import hierarchy.DescentMaterialOverlapFee
-import hierarchy.DescentMaterialIssuedDigit
-import hierarchy.DescentDatedBeforeSignedMaterial
+import Hierarchy.DescentMaterialRootTariff
+import Hierarchy.DescentMaterialOverlapFee
+import Hierarchy.DescentMaterialIssuedDigit
+import Hierarchy.DescentDatedBeforeSignedMaterial
 
 namespace OAI
 /-! # All six timed components of the native signed-material setup -/

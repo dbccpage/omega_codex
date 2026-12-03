@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.ValuativeCenterIs
-import algebraic_geometry.divisors.line_bundles.BirationalValuationComp
-import algebraic_geometry.divisors.line_bundles.MorphismOrderStalk
+import AlgebraicGeometry.Divisors.LineBundles.ValuativeCenterIs
+import AlgebraicGeometry.Divisors.LineBundles.BirationalValuationComp
+import AlgebraicGeometry.Divisors.LineBundles.MorphismOrderStalk
 
 /-! # Valuation Model Ord -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.peps_move.BoundaryEnergy
-import mathematical_physics.peps_move.ThreeLines
+import MathematicalPhysics.PEPSMove.BoundaryEnergy
+import MathematicalPhysics.PEPSMove.ThreeLines
 
 namespace OAI
 

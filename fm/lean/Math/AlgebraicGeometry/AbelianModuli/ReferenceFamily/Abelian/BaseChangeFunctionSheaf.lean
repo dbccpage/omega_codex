@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.AffineBaseChangeFunctions
-import algebraic_geometry.abelian_moduli.reference_family.CartesianOpenBasePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.FunctionSheafAffineCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.AffineBaseChangeFunctions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianOpenBasePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FunctionSheafAffineCriterion
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Base Change Function Sheaf -/

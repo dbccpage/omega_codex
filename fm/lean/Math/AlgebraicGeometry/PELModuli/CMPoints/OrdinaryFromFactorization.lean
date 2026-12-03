@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.TorsionFactorIso
-import algebraic_geometry.pel_moduli.cm_points.FlattenTorsionFactors
-import algebraic_geometry.pel_moduli.cm_points.OrdinaryCM
+import AlgebraicGeometry.PELModuli.CMPoints.TorsionFactorIso
+import AlgebraicGeometry.PELModuli.CMPoints.FlattenTorsionFactors
+import AlgebraicGeometry.PELModuli.CMPoints.OrdinaryCM
 
 /-! # Ordinary From Factorization -/
 

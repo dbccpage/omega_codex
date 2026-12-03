@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.CommonRawScale
+import NumberTheory.DirichletL.Moments.CommonRawScale
 
 namespace OAI
 

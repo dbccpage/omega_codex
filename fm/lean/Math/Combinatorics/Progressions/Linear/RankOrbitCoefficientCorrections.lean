@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.NativeCoefficientKernel
+import Combinatorics.Progressions.Linear.NativeCoefficientKernel
 
 namespace OAI
 

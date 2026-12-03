@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ShrinkingBallNeighborhoods
-import analysis.circle_domains.rigidity.TracePrimitivePlateau
+import Analysis.CircleDomains.Topology.ShrinkingBallNeighborhoods
+import Analysis.CircleDomains.Rigidity.TracePrimitivePlateau
 
 namespace OAI
 

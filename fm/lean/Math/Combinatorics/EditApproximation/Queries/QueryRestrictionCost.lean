@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.queries.QueryBoundedBody
+import Combinatorics.EditApproximation.Queries.QueryBoundedBody
 
 namespace OAI
 

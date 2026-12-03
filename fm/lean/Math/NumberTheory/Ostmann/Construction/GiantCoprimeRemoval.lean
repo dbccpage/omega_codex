@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Factorization.Basic
-import number_theory.ostmann.construction.GiantDiscreteTransport
+import NumberTheory.Ostmann.Construction.GiantDiscreteTransport
 
 namespace OAI
 

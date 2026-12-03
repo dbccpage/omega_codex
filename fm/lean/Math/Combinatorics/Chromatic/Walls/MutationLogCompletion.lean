@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.MutatedNegativeCharts
-import combinatorics.chromatic.graded_algebra.RegradeLog
+import Combinatorics.Chromatic.QuantumTorus.MutatedNegativeCharts
+import Combinatorics.Chromatic.GradedAlgebra.RegradeLog
 
 namespace OAI
 

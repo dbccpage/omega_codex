@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.SheafPairing
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafBlocks
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.SheafPairing
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafBlocks
 
 /-! # Intrinsic Adjoints -/
 

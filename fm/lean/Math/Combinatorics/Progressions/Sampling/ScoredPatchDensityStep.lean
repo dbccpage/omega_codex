@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.ResourceControlledPatchReset
-import combinatorics.progressions.probability.RelativeSourceDensityParameter
+import Combinatorics.Progressions.Dynamics.ResourceControlledPatchReset
+import Combinatorics.Progressions.Probability.RelativeSourceDensityParameter
 
 namespace OAI
 

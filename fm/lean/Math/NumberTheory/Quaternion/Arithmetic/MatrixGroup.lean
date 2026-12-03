@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.MatrixQuaternionDet
-import number_theory.quaternion.arithmetic.PolynomialGaloisNorm
+import NumberTheory.Quaternion.Arithmetic.MatrixQuaternionDet
+import NumberTheory.Quaternion.Arithmetic.PolynomialGaloisNorm
 
 /-! # Matrix Group -/
 

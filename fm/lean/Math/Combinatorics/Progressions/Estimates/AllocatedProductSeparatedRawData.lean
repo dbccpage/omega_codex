@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedGenuineCoverFromRaw
-import combinatorics.progressions.estimates.AllocatedProductEarlyCoarsening
+import Combinatorics.Progressions.Estimates.AllocatedGenuineCoverFromRaw
+import Combinatorics.Progressions.Estimates.AllocatedProductEarlyCoarsening
 
 namespace OAI
 

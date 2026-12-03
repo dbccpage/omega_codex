@@ -1,4 +1,4 @@
-import analysis.o_infinity.RelativeUnitaryPath
+import Analysis.OInfinity.RelativeUnitaryPath
 
 namespace OAI
 

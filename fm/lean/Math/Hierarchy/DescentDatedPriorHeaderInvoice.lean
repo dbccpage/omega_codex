@@ -1,6 +1,6 @@
-import hierarchy.DescentMaterialTariffNumbers
-import hierarchy.DescentDatedPriorHeaderProgram
-import hierarchy.DescentSignedPrefixInvoice
+import Hierarchy.DescentMaterialTariffNumbers
+import Hierarchy.DescentDatedPriorHeaderProgram
+import Hierarchy.DescentSignedPrefixInvoice
 
 namespace OAI
 /-! The complete native four/eight-hop prior header has one public

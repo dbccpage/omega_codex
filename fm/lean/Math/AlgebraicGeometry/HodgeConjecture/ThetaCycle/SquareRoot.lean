@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallConnected
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallConnected
 import Mathlib.Analysis.Convex.Contractible
 import Mathlib.Analysis.Complex.BranchLogRoot
 import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft

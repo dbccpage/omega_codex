@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.CellMaximumProgram
-import combinatorics.contingency_tables.machines.BoundedComplementProgram
+import Combinatorics.ContingencyTables.Machines.CellMaximumProgram
+import Combinatorics.ContingencyTables.Machines.BoundedComplementProgram
 
 namespace OAI
 

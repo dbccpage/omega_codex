@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CurveIncidenceGraph
-import geometry.surface_immersion.geometry.CurveEdgeParametrization
+import Geometry.SurfaceImmersion.Geometry.CurveIncidenceGraph
+import Geometry.SurfaceImmersion.Geometry.CurveEdgeParametrization
 import Mathlib.Analysis.Convex.PathConnected
 
 namespace OAI

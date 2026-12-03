@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.GlobalFunctions
-import algebraic_geometry.pel_moduli.integral_model.picard.ModuleHomSheaf
-import algebraic_geometry.picard.poincare_bundle.open.Adjunction
-import algebraic_geometry.pel_moduli.integral_model.picard.NormalizedSquares
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.GlobalFunctions
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.ModuleHomSheaf
+import AlgebraicGeometry.Picard.PoincareBundle.Open.Adjunction
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.NormalizedSquares
 
 /-! # Open Pullback Coherence -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CharacterBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CharacterBasis
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.reduction.SeparatorContinuousSumOdd
-import computability.vertex_cover.analysis.CanonicalGradientValid
-import computability.vertex_cover.analysis.BlockLawNegInvariant
+import Computability.VertexCover.Reduction.SeparatorContinuousSumOdd
+import Computability.VertexCover.Analysis.CanonicalGradientValid
+import Computability.VertexCover.Analysis.BlockLawNegInvariant
 
 namespace OAI
 

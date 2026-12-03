@@ -1,4 +1,4 @@
-import analysis.strict_means.PositiveFunctionals
+import Analysis.StrictMeans.PositiveFunctionals
 
 namespace OAI
 

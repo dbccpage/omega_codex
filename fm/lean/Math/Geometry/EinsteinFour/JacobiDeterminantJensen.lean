@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiExpectedLog
+import Geometry.EinsteinFour.JacobiExpectedLog
 
 namespace OAI
 

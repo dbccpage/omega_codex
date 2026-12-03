@@ -1,6 +1,6 @@
-import hierarchy.DescentVenueQuantityPrice
-import hierarchy.DescentResetStemFunded
-import hierarchy.DescentDatedResetVenue
+import Hierarchy.DescentVenueQuantityPrice
+import Hierarchy.DescentResetStemFunded
+import Hierarchy.DescentDatedResetVenue
 
 namespace OAI
 /-! # Row and dictionary costs of the two outgoing reset quantity planes -/

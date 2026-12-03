@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.Transport
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.FamilyBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.Transport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.FamilyBaseChange
 
 /-! # Pullback Recovery Iso -/
 

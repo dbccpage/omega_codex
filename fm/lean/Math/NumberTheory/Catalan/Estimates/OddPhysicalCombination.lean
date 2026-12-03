@@ -1,4 +1,4 @@
-import number_theory.catalan.arithmetic.SmallOddPrimePartition
+import NumberTheory.Catalan.Arithmetic.SmallOddPrimePartition
 
 namespace OAI
 

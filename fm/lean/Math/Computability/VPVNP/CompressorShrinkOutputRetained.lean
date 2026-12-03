@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsSelectedFinish
+import Computability.VPVNP.CompressorRecordsSelectedFinish
 
 /-! # Retaining the selected preimages below the output workspace
 

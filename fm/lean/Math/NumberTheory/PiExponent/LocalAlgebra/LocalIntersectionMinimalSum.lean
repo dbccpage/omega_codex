@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.cohomology.LocalIntersectionRegularEuler
+import NumberTheory.PiExponent.Cohomology.LocalIntersectionRegularEuler
 
 namespace OAI
 

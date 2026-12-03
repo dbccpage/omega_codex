@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.FiniteRayGeometry
+import Combinatorics.Chromatic.Walls.FiniteRayGeometry
 
 namespace OAI
 

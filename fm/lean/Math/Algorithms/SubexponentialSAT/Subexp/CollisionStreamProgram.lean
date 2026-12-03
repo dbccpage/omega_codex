@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.CollisionProgram
-import algorithms.subexponential_sat.subexp.GatherProgram
-import algorithms.subexponential_sat.subexp.ReadPlan
-import algorithms.subexponential_sat.StackRoutines
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.CollisionProgram
+import Algorithms.SubexponentialSAT.Subexp.GatherProgram
+import Algorithms.SubexponentialSAT.Subexp.ReadPlan
+import Algorithms.SubexponentialSAT.StackRoutines
 
 namespace OAI.Algorithms
 

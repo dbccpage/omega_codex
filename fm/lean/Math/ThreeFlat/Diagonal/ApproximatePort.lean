@@ -1,5 +1,5 @@
-import three_flat.diagonal.CanonicalFixing
-import three_flat.BitNetwork
+import ThreeFlat.Diagonal.CanonicalFixing
+import ThreeFlat.BitNetwork
 
 namespace OAI
 /-! # Address translation for the approximating block

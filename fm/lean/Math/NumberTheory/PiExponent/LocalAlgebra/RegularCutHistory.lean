@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.CompleteIntersectionComponentBound
-import number_theory.pi_exponent.local_algebra.MultiplicityCycles
+import NumberTheory.PiExponent.LocalAlgebra.CompleteIntersectionComponentBound
+import NumberTheory.PiExponent.LocalAlgebra.MultiplicityCycles
 
 namespace OAI
 

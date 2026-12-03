@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELQuotients
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.PELBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELQuotients
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.PELBaseChange
 
 /-! # PEL Quotient Base Change -/
 

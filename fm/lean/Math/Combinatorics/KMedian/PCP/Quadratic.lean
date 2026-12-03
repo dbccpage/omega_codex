@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.pcp.Hadamard
+import Combinatorics.KMedian.PCP.Hadamard
 
 namespace OAI
 

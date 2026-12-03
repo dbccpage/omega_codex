@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.GraphPowerIsoDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.ParameterFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.GraphPowerIsoDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.ParameterFunctoriality
 
 /-! # Graph Power Open Cover -/
 

@@ -1,5 +1,5 @@
-import information_theory.quantum_circuit.ApproximationBudget
-import information_theory.quantum_circuit.CommonAxes
+import InformationTheory.QuantumCircuit.ApproximationBudget
+import InformationTheory.QuantumCircuit.CommonAxes
 
 namespace OAI
 

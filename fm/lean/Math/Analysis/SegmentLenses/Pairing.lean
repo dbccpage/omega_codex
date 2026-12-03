@@ -1,4 +1,4 @@
-import analysis.segment_lenses.FiniteLaws
+import Analysis.SegmentLenses.FiniteLaws
 
 namespace OAI
 

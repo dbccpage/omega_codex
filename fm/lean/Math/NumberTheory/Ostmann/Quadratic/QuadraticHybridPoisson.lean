@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticFrequencyCutoff
-import number_theory.ostmann.quadratic.QuadraticCoprimeMain
+import NumberTheory.Ostmann.Quadratic.QuadraticFrequencyCutoff
+import NumberTheory.Ostmann.Quadratic.QuadraticCoprimeMain
 
 namespace OAI
 

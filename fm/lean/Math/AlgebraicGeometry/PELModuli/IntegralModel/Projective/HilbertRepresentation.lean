@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.PolynomialRepresentation
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.RepresentationProjectiveReduction
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.PolynomialRepresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.RepresentationProjectiveReduction
 
 /-! # Hilbert Representation -/
 

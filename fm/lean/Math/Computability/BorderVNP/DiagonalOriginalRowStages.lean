@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalOriginalRowTree
-import computability.border_vnp.DiagonalExternalSewNormalized
-import computability.border_vnp.PackedHistoryDenseReady
+import Computability.BorderVNP.DiagonalOriginalRowTree
+import Computability.BorderVNP.DiagonalExternalSewNormalized
+import Computability.BorderVNP.PackedHistoryDenseReady
 
 /-! # Original site numbers in the actual old-row and seed-row rectangles
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparsePreparedLaw
-import combinatorics.k_median.binary.BinaryNatSum
-import combinatorics.k_median.rounding.SignedPreparationProgram
+import Combinatorics.KMedian.Sparse.SparsePreparedLaw
+import Combinatorics.KMedian.Binary.BinaryNatSum
+import Combinatorics.KMedian.Rounding.SignedPreparationProgram
 
 namespace OAI
 

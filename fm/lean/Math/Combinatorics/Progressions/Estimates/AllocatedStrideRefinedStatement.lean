@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedRefinedSpatialData
+import Combinatorics.Progressions.Geometry.AllocatedRefinedSpatialData
 
 namespace OAI
 

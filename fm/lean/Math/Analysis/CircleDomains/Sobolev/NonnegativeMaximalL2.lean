@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.MaximalTruncations
+import Analysis.CircleDomains.Sobolev.MaximalTruncations
 
 namespace OAI
 

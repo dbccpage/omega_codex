@@ -1,5 +1,5 @@
-import geometry.projection_volume.ExposedProduct
-import geometry.projection_volume.ExposedBounds
+import Geometry.ProjectionVolume.ExposedProduct
+import Geometry.ProjectionVolume.ExposedBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMStaticPorts
-import hierarchy.TaggedWirePaidOperands
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMStaticPorts
+import Hierarchy.TaggedWirePaidOperands
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # The two normalized fixed-slot base banks over the entire original paid-edge board -/

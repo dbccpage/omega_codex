@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparsePhysicalCount
-import combinatorics.k_median.rounding.RationalBatchFacts
-import combinatorics.k_median.rounding.RationalCopyTransition
+import Combinatorics.KMedian.Sparse.SparsePhysicalCount
+import Combinatorics.KMedian.Rounding.RationalBatchFacts
+import Combinatorics.KMedian.Rounding.RationalCopyTransition
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.MarkedAwayLevel
-import algebraic_geometry.hodge_conjecture.hecke_cycles.rational.CoefficientTransport
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralOpen
-import algebraic_geometry.hodge_conjecture.cm_extraction.LocalEmbedding
-import representation_theory.theta.geometric.Data
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.MarkedAwayLevel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Rational.CoefficientTransport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralOpen
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LocalEmbedding
+import RepresentationTheory.Theta.Geometric.Data
 
 /-! # Theta Candidate -/
 

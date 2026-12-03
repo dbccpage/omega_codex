@@ -1,4 +1,4 @@
-import hierarchy.TaggedShorterNetwork
+import Hierarchy.TaggedShorterNetwork
 
 namespace OAI
 /-! # Physical cost of the two-level pool, including idle slots and hole pins -/

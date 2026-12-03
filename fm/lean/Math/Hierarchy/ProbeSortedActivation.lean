@@ -1,5 +1,5 @@
-import hierarchy.ProbeChainPlacement
-import hierarchy.ProbeNamedChainReads
+import Hierarchy.ProbeChainPlacement
+import Hierarchy.ProbeNamedChainReads
 
 namespace OAI
 /-! # Reading physical strip coordinates at the rank ordering of their actual sites -/

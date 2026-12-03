@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.UniformHeightDescent
-import probability.benjamini_schramm.FirstHeightPeakWalk
-import probability.benjamini_schramm.SlabFractionalProfileShift
+import Probability.BenjaminiSchramm.UniformHeightDescent
+import Probability.BenjaminiSchramm.FirstHeightPeakWalk
+import Probability.BenjaminiSchramm.SlabFractionalProfileShift
 
 namespace OAI
 

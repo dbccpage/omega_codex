@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorSpin
-import mathematical_physics.continuum_coulomb.quantum.QuantumTensorPair
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorSpin
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumTensorPair
 
 namespace OAI
 

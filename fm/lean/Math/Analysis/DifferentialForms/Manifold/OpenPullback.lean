@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.OpenD
-import analysis.differential_forms.manifold.Vectors
+import Analysis.DifferentialForms.Manifold.OpenD
+import Analysis.DifferentialForms.Manifold.Vectors
 
 /-! # Open Pullback -/
 

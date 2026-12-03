@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.rigidity.Correction
+import Geometry.BallPacking.Rigidity.Correction
 
 namespace OAI
 

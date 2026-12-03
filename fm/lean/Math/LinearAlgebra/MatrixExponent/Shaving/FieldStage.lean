@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Data.Nat.Log
 import Mathlib.FieldTheory.Finite.Extension
-import linear_algebra.matrix_exponent.shaving.Defs
+import LinearAlgebra.MatrixExponent.Shaving.Defs
 
 section
 /-! Logarithmic costs and subpolynomial batch sizes in the compression theorem. -/

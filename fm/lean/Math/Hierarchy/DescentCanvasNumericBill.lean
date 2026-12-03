@@ -1,6 +1,6 @@
-import hierarchy.DescentCanvasPricePolynomial
-import hierarchy.DescentPackedCanvasHardware
-import hierarchy.DescentPackedWalshPrice
+import Hierarchy.DescentCanvasPricePolynomial
+import Hierarchy.DescentPackedCanvasHardware
+import Hierarchy.DescentPackedWalshPrice
 
 namespace OAI
 /-! # Runtime and instruction words of the physically mounted reset canvas -/

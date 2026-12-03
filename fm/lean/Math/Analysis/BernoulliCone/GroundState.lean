@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.ConePicone
+import Analysis.BernoulliCone.ConePicone
 
 namespace OAI
 

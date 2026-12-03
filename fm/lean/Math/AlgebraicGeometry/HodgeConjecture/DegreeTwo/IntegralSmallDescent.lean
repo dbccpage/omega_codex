@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.HomologyWithSupports
+import AlgebraicGeometry.CycleClass.Geometric.HomologyWithSupports
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Biproducts
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.VariableDissipationFullDomain
+import Geometry.WeakHessian.LocalBounds.VariableDissipationFullDomain
 
 namespace OAI
 

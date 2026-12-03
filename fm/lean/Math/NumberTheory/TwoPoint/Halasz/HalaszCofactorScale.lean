@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszOffCenterCofactor
-import number_theory.two_point.halasz.HalaszSparseCost
+import NumberTheory.TwoPoint.Halasz.HalaszOffCenterCofactor
+import NumberTheory.TwoPoint.Halasz.HalaszSparseCost
 
 namespace OAI
 

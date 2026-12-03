@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.SplitLieQuotient
-import group_theory.polycyclic_recognition.algebra.BasisQuotientLifts
-import group_theory.polycyclic_recognition.geometry.TriangularHeight
+import GroupTheory.PolycyclicRecognition.Geometry.SplitLieQuotient
+import GroupTheory.PolycyclicRecognition.Algebra.BasisQuotientLifts
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularHeight
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.LinearAlgebra.Dimension.RankNullity
 

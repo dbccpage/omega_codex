@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.Stalk
-import algebraic_geometry.intersection_theory.projection_formula.stalk.KernelSquare
-import algebraic_geometry.intersection_theory.projection_formula.etale.StalkProperties
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Stalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.KernelSquare
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Etale.StalkProperties
 
 /-! # Module Square -/
 

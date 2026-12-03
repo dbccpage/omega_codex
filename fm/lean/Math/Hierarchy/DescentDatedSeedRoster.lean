@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedOriginCapacity
-import hierarchy.DescentSeedRenamedRoster
-import hierarchy.DescentVenueRosterDefinition
+import Hierarchy.DescentSeedOriginCapacity
+import Hierarchy.DescentSeedRenamedRoster
+import Hierarchy.DescentVenueRosterDefinition
 
 namespace OAI
 /-! # The original ranked neighbor roster in the named date-zero venue -/

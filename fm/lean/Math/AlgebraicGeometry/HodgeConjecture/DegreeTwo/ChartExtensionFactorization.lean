@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.OpenExtensionComposition
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenExtensionComposition
 
 /-! # Chart Extension Factorization -/
 

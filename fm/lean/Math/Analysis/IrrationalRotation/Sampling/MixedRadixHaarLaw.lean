@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.sampling.MixedRadixLaw
-import analysis.irrational_rotation.sampling.MixedRadixNonterminal
-import analysis.irrational_rotation.sampling.MixedRadixTransport
+import Analysis.IrrationalRotation.Sampling.MixedRadixLaw
+import Analysis.IrrationalRotation.Sampling.MixedRadixNonterminal
+import Analysis.IrrationalRotation.Sampling.MixedRadixTransport
 
 namespace OAI
 

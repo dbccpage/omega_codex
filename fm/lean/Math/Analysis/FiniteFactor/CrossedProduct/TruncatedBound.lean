@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.ProjectionErrors
+import Analysis.FiniteFactor.CrossedProduct.ProjectionErrors
 
 namespace OAI
 

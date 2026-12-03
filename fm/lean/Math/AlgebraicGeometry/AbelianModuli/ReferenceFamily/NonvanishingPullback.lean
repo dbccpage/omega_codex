@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.frame.CoordinatePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.CoordinatePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.Nonvanishing
 
 /-! # Nonvanishing Pullback -/
 

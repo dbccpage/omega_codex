@@ -1,4 +1,4 @@
-import three_flat.ram.DescriptorExpr
+import ThreeFlat.RAM.DescriptorExpr
 import Mathlib.Tactic.FinCases
 
 namespace OAI

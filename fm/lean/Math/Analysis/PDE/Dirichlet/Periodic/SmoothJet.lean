@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.SmoothJetBounds
-import analysis.normed.function.holder.C2HolderUniformConstruct
+import Analysis.PDE.Dirichlet.Periodic.SmoothJetBounds
+import Analysis.Normed.Function.Holder.C2HolderUniformConstruct
 
 open Set Module
 open scoped Topology ContDiff BoundedContinuousFunction

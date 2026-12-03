@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.RankPolynomialFactorization
+import Combinatorics.Progressions.Polynomial.RankPolynomialFactorization
 
 namespace OAI
 

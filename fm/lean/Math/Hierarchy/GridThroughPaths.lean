@@ -1,4 +1,4 @@
-import hierarchy.GridThroughDisjoint
+import Hierarchy.GridThroughDisjoint
 
 namespace OAI
 /-! # The geometric certificate of a native grid program -/

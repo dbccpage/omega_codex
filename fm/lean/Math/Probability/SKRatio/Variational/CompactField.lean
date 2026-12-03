@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.calculus.PlusSpin
-import probability.sk_ratio.variational.ScalarKernel
+import Probability.SKRatio.Calculus.PlusSpin
+import Probability.SKRatio.Variational.ScalarKernel
 
 namespace OAI
 

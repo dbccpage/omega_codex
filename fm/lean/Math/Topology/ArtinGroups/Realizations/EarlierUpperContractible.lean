@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.NerveOrderMap
-import topology.artin_groups.harmonic.EarlierUpper
+import Topology.ArtinGroups.Realizations.NerveOrderMap
+import Topology.ArtinGroups.Harmonic.EarlierUpper
 
 namespace OAI
 

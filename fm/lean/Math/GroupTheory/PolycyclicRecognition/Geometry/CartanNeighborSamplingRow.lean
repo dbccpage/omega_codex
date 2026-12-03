@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanNeighborRowChart
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNeighborRowChart
 
 namespace OAI
 

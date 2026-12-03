@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveVirtualPairDescriptorExecution
-import computability.vpvnp.CompressorCompiledResident
-import computability.vpvnp.LiveCompressedPairDescriptorPaths
-import computability.vpvnp.LiveCompressedPairPaperStartup
+import Computability.VPVNP.LiveVirtualPairDescriptorExecution
+import Computability.VPVNP.CompressorCompiledResident
+import Computability.VPVNP.LiveCompressedPairDescriptorPaths
+import Computability.VPVNP.LiveCompressedPairPaperStartup
 
 /-! # The descriptor path of the fixed physical compressed pair
 

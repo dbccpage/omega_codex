@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective_finite.EtalePointPairingCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.EtalePointPairingCoordinates
 
 /-! # Etale Point Pairing Aligned -/
 

@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.CharacterDistanceDivergence
-import number_theory.joint_dickman.arithmetic.PrimeDistanceComparison
-import number_theory.joint_dickman.arithmetic.MertensDischarge
+import NumberTheory.JointDickman.Analysis.CharacterDistanceDivergence
+import NumberTheory.JointDickman.Arithmetic.PrimeDistanceComparison
+import NumberTheory.JointDickman.Arithmetic.MertensDischarge
 
 namespace OAI
 

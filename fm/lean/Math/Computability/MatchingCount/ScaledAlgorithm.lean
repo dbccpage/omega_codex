@@ -1,4 +1,4 @@
-import combinatorics.perfect_matching.ParameterBounds
+import Combinatorics.PerfectMatching.ParameterBounds
 
 namespace OAI
 

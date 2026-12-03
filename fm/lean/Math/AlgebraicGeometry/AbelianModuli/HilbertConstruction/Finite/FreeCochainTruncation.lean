@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CochainTruncation
-import algebraic_geometry.abelian_moduli.hilbert_construction.residue.CochainVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CochainTruncation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Residue.CochainVanishing
 
 /-! # Free Cochain Truncation -/
 

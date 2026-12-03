@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialGreenOperator
+import MathematicalPhysics.DefocusingNLS.Profile.RadialGreenOperator
 import Mathlib.Topology.MetricSpace.Contracting
 
 namespace OAI

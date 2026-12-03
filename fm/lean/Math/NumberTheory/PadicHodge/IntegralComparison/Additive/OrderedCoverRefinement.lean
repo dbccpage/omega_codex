@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Refinement
-import number_theory.padic_hodge.integral_comparison.open.CoverRefinementQuasiIso
-import number_theory.padic_hodge.integral_comparison.additive.TotalQuasiIso
-import number_theory.padic_hodge.integral_comparison.additive.OrderedCechConcentration
-import number_theory.padic_hodge.integral_comparison.functor.RefinementMap
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Refinement
+import NumberTheory.PadicHodge.IntegralComparison.Open.CoverRefinementQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Additive.TotalQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Additive.OrderedCechConcentration
+import NumberTheory.PadicHodge.IntegralComparison.Functor.RefinementMap
 
 /-! # Ordered Cover Refinement -/
 

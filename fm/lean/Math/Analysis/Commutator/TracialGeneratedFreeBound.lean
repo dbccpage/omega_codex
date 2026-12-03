@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.TracialFreeOriginal
-import analysis.commutator.TracialGeneratedAlgebra
+import Analysis.Commutator.TracialFreeOriginal
+import Analysis.Commutator.TracialGeneratedAlgebra
 
 namespace OAI
 

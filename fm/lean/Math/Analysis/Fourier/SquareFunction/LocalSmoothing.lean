@@ -1,6 +1,6 @@
-import analysis.fourier.square_function.OperatorDecomposition
-import analysis.fourier.wave_packets.SteinAmplitude
-import analysis.fourier.wave_packets.SteinRemainder
+import Analysis.Fourier.SquareFunction.OperatorDecomposition
+import Analysis.Fourier.WavePackets.SteinAmplitude
+import Analysis.Fourier.WavePackets.SteinRemainder
 
 open OAI.Analysis.Fourier.Wave
 

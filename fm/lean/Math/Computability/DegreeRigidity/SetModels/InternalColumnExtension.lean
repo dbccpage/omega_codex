@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.InternalCohenSupportedValue
-import computability.degree_rigidity.set_models.InternalNameEvaluation
+import Computability.DegreeRigidity.CohenForcing.InternalCohenSupportedValue
+import Computability.DegreeRigidity.SetModels.InternalNameEvaluation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialSquareRegularity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSquareRegularity
 
 namespace OAI
 

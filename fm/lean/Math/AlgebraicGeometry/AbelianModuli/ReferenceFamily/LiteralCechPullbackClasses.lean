@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.LiteralCechPullback
-import algebraic_geometry.comparison.betti.cech.PullbackGlobalIsomorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LiteralCechPullback
+import AlgebraicGeometry.Comparison.Betti.Cech.PullbackGlobalIsomorphism
 
 /-! # Literal Cech Pullback Classes -/
 

@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.ActiveFirstForm
-import number_theory.joint_dickman.counting.ScaledPeriodicMeans
-import number_theory.joint_dickman.amplification.IndependentRegularityLoss
+import NumberTheory.JointDickman.Amplification.ActiveFirstForm
+import NumberTheory.JointDickman.Counting.ScaledPeriodicMeans
+import NumberTheory.JointDickman.Amplification.IndependentRegularityLoss
 
 namespace OAI
 

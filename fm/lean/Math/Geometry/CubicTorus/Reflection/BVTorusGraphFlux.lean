@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.BVColumnHeight
+import Geometry.CubicTorus.Regularity.BVColumnHeight
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.complex_ball.ArithmeticQuotientEquationsData
+import Geometry.ComplexBall.ArithmeticQuotientEquationsData
 
 /-! # Generation -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.complex_multiplication.GaloisCMType
+import AlgebraicGeometry.ComplexMultiplication.GaloisCMType
 
 /-! # Weak Approximation -/
 

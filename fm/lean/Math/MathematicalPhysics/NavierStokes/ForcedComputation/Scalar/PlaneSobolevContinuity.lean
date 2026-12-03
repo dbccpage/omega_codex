@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneSobolevSlices
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneCylinderCalculus
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneSquareContinuity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneSobolevSlices
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneCylinderCalculus
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneSquareContinuity
 
 namespace OAI
 

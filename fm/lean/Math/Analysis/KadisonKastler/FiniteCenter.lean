@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ConcreteTraceHilbert
-import analysis.kadison_kastler.BoundaryDiagonal
-import analysis.kadison_kastler.UnitaryBounds
+import Analysis.KadisonKastler.ConcreteTraceHilbert
+import Analysis.KadisonKastler.BoundaryDiagonal
+import Analysis.KadisonKastler.UnitaryBounds
 
 namespace OAI
 

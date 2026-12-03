@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.functors.Index
-import topology.artin_groups.functors.PathSwitchEquiv
+import Topology.ArtinGroups.Functors.Index
+import Topology.ArtinGroups.Functors.PathSwitchEquiv
 
 namespace OAI
 

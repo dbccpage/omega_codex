@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.MatrixSystem
+import Analysis.Pureness.Stabilization.MatrixSystem
 import Mathlib.Analysis.CStarAlgebra.Unitization
 import Mathlib.Tactic.Linarith
 

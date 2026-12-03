@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootCorrelationFormula
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootCorrelationFormula
 
 namespace OAI
 

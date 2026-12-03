@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TensorAssociativitySections
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairBilinearMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TensorAssociativitySections
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairBilinearMaps
 
 /-! # Quadrilinear Products -/
 

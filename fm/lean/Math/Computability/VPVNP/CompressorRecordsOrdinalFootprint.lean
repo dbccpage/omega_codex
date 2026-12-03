@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsOrdinalRun
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.CompressorRecordsOrdinalRun
+import Computability.VPVNP.CompressorSourceTransport
 
 /-!
 # External addresses of complete ordinal scans

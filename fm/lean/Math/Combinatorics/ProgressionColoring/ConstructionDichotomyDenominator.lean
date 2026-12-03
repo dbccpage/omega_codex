@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.ConstructionArithmetic
+import Combinatorics.ProgressionColoring.ConstructionArithmetic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.ruled_covering.OuterApproximation
-import geometry.ruled_covering.Lattice
+import Geometry.RuledCovering.OuterApproximation
+import Geometry.RuledCovering.Lattice
 
 namespace OAI
 

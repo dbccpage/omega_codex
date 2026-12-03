@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ParameterTriple
-import representation_theory.theta.geometric.TateComparison
-import algebraic_geometry.abelian_scheme.central_action.CentralRepresentatives
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ParameterTriple
+import RepresentationTheory.Theta.Geometric.TateComparison
+import AlgebraicGeometry.AbelianScheme.CentralAction.CentralRepresentatives
 
 /-! # Minuscule Parameters -/
 

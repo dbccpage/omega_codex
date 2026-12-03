@@ -1,4 +1,4 @@
-import information_theory.secret_key.Sampling
+import InformationTheory.SecretKey.Sampling
 
 namespace OAI
 

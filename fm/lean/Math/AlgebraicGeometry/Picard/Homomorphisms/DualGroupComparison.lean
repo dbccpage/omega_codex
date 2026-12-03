@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.GroupRigidity
-import algebraic_geometry.picard.homomorphisms.Polarization
-import algebraic_geometry.picard.homomorphisms.Verschiebung
+import AlgebraicGeometry.Picard.Homomorphisms.GroupRigidity
+import AlgebraicGeometry.Picard.Homomorphisms.Polarization
+import AlgebraicGeometry.Picard.Homomorphisms.Verschiebung
 
 /-! # Dual Group Comparison -/
 

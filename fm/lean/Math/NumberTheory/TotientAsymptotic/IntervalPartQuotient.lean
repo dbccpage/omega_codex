@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PrimeBandProducts
-import number_theory.totient_asymptotic.IntervalAvoidance
+import NumberTheory.TotientAsymptotic.PrimeBandProducts
+import NumberTheory.TotientAsymptotic.IntervalAvoidance
 
 namespace OAI
 

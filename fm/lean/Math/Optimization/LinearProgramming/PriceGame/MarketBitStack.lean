@@ -1,5 +1,5 @@
-import optimization.linear_programming.oracle_spec.Arithmetic
-import optimization.linear_programming.oracle_spec.BitStackDeployment
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
+import Optimization.LinearProgramming.OracleSpec.BitStackDeployment
 
 /-! Literal, polynomial-time bit-stack programs for a Bellman candidate and the
 lexicographic selection used in the residual-network longest-path table. -/

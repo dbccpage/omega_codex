@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.optimization.BlockScalar
-import analysis.matrix_signing.realization.PencilArrayRealization
+import Analysis.MatrixSigning.Optimization.BlockScalar
+import Analysis.MatrixSigning.Realization.PencilArrayRealization
 
 namespace OAI
 

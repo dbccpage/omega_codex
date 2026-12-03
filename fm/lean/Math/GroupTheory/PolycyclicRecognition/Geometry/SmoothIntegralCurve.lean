@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.SmoothAutonomousCurve
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothAutonomousCurve
 import Mathlib.Geometry.Manifold.IntegralCurve.Basic
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.OriginalHistoryPrivate
-import combinatorics.ramsey_five.streams.DependentPrivateStream
-import combinatorics.ramsey_five.streams.MiddleStream
-import combinatorics.ramsey_five.marking.AllHistoryWindowLoss
+import Combinatorics.RamseyFive.Entropy.OriginalHistoryPrivate
+import Combinatorics.RamseyFive.Streams.DependentPrivateStream
+import Combinatorics.RamseyFive.Streams.MiddleStream
+import Combinatorics.RamseyFive.Marking.AllHistoryWindowLoss
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.MeanIndexHorizontalACL
-import analysis.circle_domains.selection.RationalSliceCounts
+import Analysis.CircleDomains.Selection.MeanIndexHorizontalACL
+import Analysis.CircleDomains.Selection.RationalSliceCounts
 
 namespace OAI
 

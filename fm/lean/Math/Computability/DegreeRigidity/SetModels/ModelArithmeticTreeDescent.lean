@@ -1,6 +1,6 @@
-import computability.degree_rigidity.computability.ArithmeticTreeSequence
-import computability.degree_rigidity.constructibility.PersistenceWitnessTree
-import computability.degree_rigidity.ordinal_codes.NaturalRealRelation
+import Computability.DegreeRigidity.Computability.ArithmeticTreeSequence
+import Computability.DegreeRigidity.Constructibility.PersistenceWitnessTree
+import Computability.DegreeRigidity.OrdinalCodes.NaturalRealRelation
 
 namespace OAI
 

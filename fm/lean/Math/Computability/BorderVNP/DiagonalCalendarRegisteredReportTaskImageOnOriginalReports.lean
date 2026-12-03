@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalInstalledReturnMemory
-import computability.border_vnp.DiagonalIssuedEnumerations
-import computability.border_vnp.DiagonalSelectedLookupFrameFields
-import computability.border_vnp.DiagonalCalendarPlannerReportAtSite
-import computability.border_vnp.DiagonalCalendarRouteInputsOnOriginalReports
-import computability.border_vnp.DiagonalSelectedLookupHeader
+import Computability.BorderVNP.DiagonalInstalledReturnMemory
+import Computability.BorderVNP.DiagonalIssuedEnumerations
+import Computability.BorderVNP.DiagonalSelectedLookupFrameFields
+import Computability.BorderVNP.DiagonalCalendarPlannerReportAtSite
+import Computability.BorderVNP.DiagonalCalendarRouteInputsOnOriginalReports
+import Computability.BorderVNP.DiagonalSelectedLookupHeader
 
 /-! # Report operands on the actual returned site of the registered frame -/
 

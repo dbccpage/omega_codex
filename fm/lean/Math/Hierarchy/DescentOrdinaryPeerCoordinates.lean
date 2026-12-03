@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryPeerProduct
-import hierarchy.DescentIssuedChronology
-import hierarchy.DescentFullHostOrdinal
+import Hierarchy.DescentOrdinaryPeerProduct
+import Hierarchy.DescentIssuedChronology
+import Hierarchy.DescentFullHostOrdinal
 
 namespace OAI
 /-! # Ordinary neighbors in the actual numbered host rectangle -/

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.affine.PairOrdinaryForms
-import number_theory.padic_hodge.geometric_comparison.ProjectedCechTotal
+import NumberTheory.PadicHodge.GeometricComparison.Affine.PairOrdinaryForms
+import NumberTheory.PadicHodge.GeometricComparison.ProjectedCechTotal
 
 /-! # Pair Ordinary Pullback -/
 

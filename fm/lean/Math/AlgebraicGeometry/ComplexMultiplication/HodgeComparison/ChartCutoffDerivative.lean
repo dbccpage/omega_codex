@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartCutoffLp
-import algebraic_geometry.complex_multiplication.hodge_comparison.OneFormFrameChange
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartCutoffLp
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.OneFormFrameChange
 
 /-! # Chart Cutoff Derivative -/
 

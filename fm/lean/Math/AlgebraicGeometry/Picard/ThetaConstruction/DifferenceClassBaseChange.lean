@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.DifferenceTrivialityHomogeneity
-import algebraic_geometry.picard.theta_construction.RelativeNormalizationFibers
-import algebraic_geometry.picard.theta_construction.RelativeCubeClasses
-import representation_theory.theta.geometric.TestDifferenceClasses
+import AlgebraicGeometry.Picard.ThetaConstruction.DifferenceTrivialityHomogeneity
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeNormalizationFibers
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeCubeClasses
+import RepresentationTheory.Theta.Geometric.TestDifferenceClasses
 
 /-! # Difference Class Base Change -/
 

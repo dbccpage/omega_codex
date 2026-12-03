@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.RowNorm
-import number_theory.dirichlet_l.CenteredExceptionalProfile
+import NumberTheory.DirichletL.Moments.RowNorm
+import NumberTheory.DirichletL.CenteredExceptionalProfile
 
 namespace OAI
 

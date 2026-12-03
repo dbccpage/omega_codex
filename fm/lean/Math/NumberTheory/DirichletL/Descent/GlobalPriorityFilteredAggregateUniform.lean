@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.descent.GlobalPriorityFilteredAggregate
-import number_theory.dirichlet_l.descent.GlobalPriorityFilteredRaysUniform
-import number_theory.dirichlet_l.descent.GlobalPriorityAggregate
-import number_theory.dirichlet_l.descent.GlobalPriorityFilteredRays
-import number_theory.dirichlet_l.descent.GlobalPriorityPhysical
+import NumberTheory.DirichletL.Descent.GlobalPriorityFilteredAggregate
+import NumberTheory.DirichletL.Descent.GlobalPriorityFilteredRaysUniform
+import NumberTheory.DirichletL.Descent.GlobalPriorityAggregate
+import NumberTheory.DirichletL.Descent.GlobalPriorityFilteredRays
+import NumberTheory.DirichletL.Descent.GlobalPriorityPhysical
 
 namespace OAI
 

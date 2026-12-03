@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.TranslatedUnits
+import RingTheory.DirectFiniteness.TranslatedUnits
 
 namespace OAI
 

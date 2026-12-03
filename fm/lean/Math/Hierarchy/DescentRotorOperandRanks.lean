@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackItemSelect
-import hierarchy.DescentOrderedRotorItems
+import Hierarchy.DescentFallbackItemSelect
+import Hierarchy.DescentOrderedRotorItems
 
 namespace OAI
 /-! # Old grain order within the measured matrix cells and public sockets -/

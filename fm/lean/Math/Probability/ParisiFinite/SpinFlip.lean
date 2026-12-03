@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.YAdd
+import Probability.ParisiFinite.YAdd
 
 namespace OAI
 

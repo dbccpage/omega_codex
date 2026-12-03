@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedVerdictText
-import hierarchy.DescentPackedEpochRebased
-import hierarchy.DescentNamedVerdictPrice
-import hierarchy.DescentWideOriginalCalendarBill
+import Hierarchy.DescentPackedVerdictText
+import Hierarchy.DescentPackedEpochRebased
+import Hierarchy.DescentNamedVerdictPrice
+import Hierarchy.DescentWideOriginalCalendarBill
 
 namespace OAI
 /-! The verdict fold at its actual mutable destination, with the original packed selector lanes. -/

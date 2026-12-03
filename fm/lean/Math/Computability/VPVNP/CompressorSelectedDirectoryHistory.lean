@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorPlacementPersistence
-import computability.vpvnp.CompressorBlockMetadata
-import computability.vpvnp.PairTraversalControllerInputs
+import Computability.VPVNP.CompressorPlacementPersistence
+import Computability.VPVNP.CompressorBlockMetadata
+import Computability.VPVNP.PairTraversalControllerInputs
 
 /-!
 # Placement directories in the final memory of a selected branch

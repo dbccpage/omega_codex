@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.IncomingEquality
+import Combinatorics.Chromatic.Walls.IncomingEquality
 
 namespace OAI
 

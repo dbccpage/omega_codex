@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.finite.SectionEuler
-import algebraic_geometry.cycle_class.thom.PrincipalStepIsolation
+import AlgebraicGeometry.CycleClass.Thom.Finite.SectionEuler
+import AlgebraicGeometry.CycleClass.Thom.PrincipalStepIsolation
 
 /-! # Section Step Isolation -/
 

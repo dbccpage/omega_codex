@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.SprayScaling
-import analysis.biholder_transport.calculus.LocalMetricGradient
-import analysis.biholder_transport.coordinates.IntrinsicGradient
+import Analysis.BiholderTransport.Geodesics.SprayScaling
+import Analysis.BiholderTransport.Calculus.LocalMetricGradient
+import Analysis.BiholderTransport.Coordinates.IntrinsicGradient
 
 namespace OAI
 

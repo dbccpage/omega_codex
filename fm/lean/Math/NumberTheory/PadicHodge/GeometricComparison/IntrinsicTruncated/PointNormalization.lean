@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PointClass
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.TraceEquiv
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PointClass
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.TraceEquiv
 
 /-! # Point Normalization -/
 

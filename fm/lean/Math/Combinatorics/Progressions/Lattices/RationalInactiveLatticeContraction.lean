@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RationalInactivePartialReference
+import Combinatorics.Progressions.Estimates.RationalInactivePartialReference
 
 namespace OAI
 

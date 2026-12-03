@@ -1,5 +1,5 @@
-import analysis.kaplansky.MatrixImage
-import analysis.kaplansky.MatrixTest
+import Analysis.Kaplansky.MatrixImage
+import Analysis.Kaplansky.MatrixTest
 
 namespace OAI
 

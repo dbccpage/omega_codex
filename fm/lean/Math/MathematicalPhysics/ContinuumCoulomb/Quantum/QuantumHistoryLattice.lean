@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistorySpatial
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialLattice
-import mathematical_physics.continuum_coulomb.quantum.QuantumFinalPrecision
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistorySpatial
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialLattice
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFinalPrecision
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.ProbeLocalReplacement
+import Hierarchy.ProbeLocalReplacement
 
 namespace OAI
 /-! # The discrepancy of a connected spectral ball

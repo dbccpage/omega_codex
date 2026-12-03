@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PhysicalCubeNativeDetection
+import Combinatorics.Progressions.Estimates.PhysicalCubeNativeDetection
 
 namespace OAI
 

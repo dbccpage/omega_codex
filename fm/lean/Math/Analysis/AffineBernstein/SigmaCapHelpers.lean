@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.NewtonBasis
-import analysis.affine_bernstein.TiltedTrace
+import Analysis.AffineBernstein.NewtonBasis
+import Analysis.AffineBernstein.TiltedTrace
 
 namespace OAI
 

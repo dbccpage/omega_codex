@@ -1,5 +1,5 @@
-import computability.integer_multiplication.prog.Compile
-import computability.integer_multiplication.code.Tree
+import Computability.IntegerMultiplication.Prog.Compile
+import Computability.IntegerMultiplication.Code.Tree
 import Mathlib.Computability.Partrec
 import Mathlib.Computability.Primrec.List
 

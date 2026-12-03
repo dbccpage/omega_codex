@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.dictionary.InverseRawInitialGates
-import number_theory.dirichlet_l.inversion.InitialProfileBounds
+import NumberTheory.DirichletL.Dictionary.InverseRawInitialGates
+import NumberTheory.DirichletL.Inversion.InitialProfileBounds
 
 namespace OAI
 

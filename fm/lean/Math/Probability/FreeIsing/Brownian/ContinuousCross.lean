@@ -1,7 +1,7 @@
-import probability.free_ising.brownian.ArrayFiltrationIntegral
-import probability.free_ising.brownian.IntegralHorizon
-import probability.free_ising.estimates.CompensatedSquareLimit
-import probability.free_ising.stochastic.StoppedBrownianCross
+import Probability.FreeIsing.Brownian.ArrayFiltrationIntegral
+import Probability.FreeIsing.Brownian.IntegralHorizon
+import Probability.FreeIsing.Estimates.CompensatedSquareLimit
+import Probability.FreeIsing.Stochastic.StoppedBrownianCross
 
 namespace OAI
 

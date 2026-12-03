@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_drop.TraceExistence
-import analysis.jiang_su.dimension_drop.Matching
-import analysis.jiang_su.matrix_algebras.CStarProjectionRounding
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionDrop.TraceExistence
+import Analysis.JiangSu.DimensionDrop.Matching
+import Analysis.JiangSu.MatrixAlgebras.CStarProjectionRounding
 
 namespace OAI
 

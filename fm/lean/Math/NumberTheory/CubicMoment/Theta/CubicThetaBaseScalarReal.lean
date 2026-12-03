@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCoefficientConjugation
-import number_theory.cubic_moment.theta.CubicThetaMellinReciprocity
-import number_theory.cubic_moment.theta.CubicThetaConjugateProjection
+import NumberTheory.CubicMoment.Theta.CubicThetaCoefficientConjugation
+import NumberTheory.CubicMoment.Theta.CubicThetaMellinReciprocity
+import NumberTheory.CubicMoment.Theta.CubicThetaConjugateProjection
 
 namespace OAI
 

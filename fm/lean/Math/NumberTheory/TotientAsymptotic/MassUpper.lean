@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.FullPrimeGrid
-import number_theory.totient_asymptotic.UniformPrefactor
-import number_theory.totient_asymptotic.TailCofactor
-import number_theory.totient_asymptotic.Phase
+import NumberTheory.TotientAsymptotic.FullPrimeGrid
+import NumberTheory.TotientAsymptotic.UniformPrefactor
+import NumberTheory.TotientAsymptotic.TailCofactor
+import NumberTheory.TotientAsymptotic.Phase
 
 namespace OAI
 

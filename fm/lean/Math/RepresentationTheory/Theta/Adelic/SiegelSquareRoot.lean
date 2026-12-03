@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.ContinuousSquareRoot
-import representation_theory.theta.PoissonAutomorphyNormalizationData
+import RepresentationTheory.Theta.Adelic.ContinuousSquareRoot
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
 
 /-! # Siegel Square Root -/
 

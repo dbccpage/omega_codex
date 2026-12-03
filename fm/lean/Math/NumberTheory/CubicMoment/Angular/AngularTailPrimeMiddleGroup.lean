@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularPrimeGroupTailProductEnvelope
-import number_theory.cubic_moment.angular.AngularTailPrimeHeckeGroup
+import NumberTheory.CubicMoment.Angular.AngularPrimeGroupTailProductEnvelope
+import NumberTheory.CubicMoment.Angular.AngularTailPrimeHeckeGroup
 
 namespace OAI
 

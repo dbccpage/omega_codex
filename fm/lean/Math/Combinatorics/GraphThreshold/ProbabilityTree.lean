@@ -1,4 +1,4 @@
-import combinatorics.graph_threshold.Basic
+import Combinatorics.GraphThreshold.Basic
 import Mathlib.Data.List.Pairwise
 import Mathlib.Data.Fintype.Sigma
 

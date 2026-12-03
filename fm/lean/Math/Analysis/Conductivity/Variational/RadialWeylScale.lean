@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.sobolev.IntervalTraceEnergy
-import analysis.conductivity.variational.RadialLaplacian
-import analysis.conductivity.sobolev.KernelParamDerivative
+import Analysis.Conductivity.Sobolev.IntervalTraceEnergy
+import Analysis.Conductivity.Variational.RadialLaplacian
+import Analysis.Conductivity.Sobolev.KernelParamDerivative
 
 namespace OAI
 

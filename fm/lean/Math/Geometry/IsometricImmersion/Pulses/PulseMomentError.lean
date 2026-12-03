@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.pulses.ActualForcingMoment
+import Geometry.IsometricImmersion.Pulses.ActualForcingMoment
 
 namespace OAI
 

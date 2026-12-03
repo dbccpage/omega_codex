@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.HomOnOpenImages
+import AlgebraicGeometry.Picard.Homomorphisms.HomOnOpenImages
 
 /-! # Hom Image Restriction -/
 

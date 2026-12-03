@@ -1,5 +1,5 @@
-import group_theory.thompson.MeanApproximation
-import group_theory.thompson.FiniteCoarea
+import GroupTheory.Thompson.MeanApproximation
+import GroupTheory.Thompson.FiniteCoarea
 
 namespace OAI
 

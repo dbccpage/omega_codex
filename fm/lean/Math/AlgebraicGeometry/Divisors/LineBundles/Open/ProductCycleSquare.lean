@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.PreimageSupport
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.PreimageSupport
 
 /-! # Product Cycle Square -/
 

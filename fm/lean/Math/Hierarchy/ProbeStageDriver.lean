@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalExactRun
+import ThreeFlat.RAM.PhysicalExactRun
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 namespace OAI

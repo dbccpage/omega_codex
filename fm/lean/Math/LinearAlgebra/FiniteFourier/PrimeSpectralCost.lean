@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeEndpointCost
-import linear_algebra.finite_fourier.PrimeSpectrumEquiv
+import LinearAlgebra.FiniteFourier.PrimeEndpointCost
+import LinearAlgebra.FiniteFourier.PrimeSpectrumEquiv
 
 /-! # Converting a full work row and removing its quadratic chirps
 

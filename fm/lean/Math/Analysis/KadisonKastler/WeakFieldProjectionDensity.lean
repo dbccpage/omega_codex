@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.WeakFieldSpectralSupport
+import Analysis.KadisonKastler.WeakFieldSpectralSupport
 
 namespace OAI
 

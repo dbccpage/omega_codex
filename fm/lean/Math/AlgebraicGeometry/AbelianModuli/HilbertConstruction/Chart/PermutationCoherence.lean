@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.chart.CoordinatePermutations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chart.CoordinatePermutations
 
 /-! # Permutation Coherence -/
 

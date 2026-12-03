@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.NormalizedDistanceSourceLimit
-import geometry.rcd.sobolev.DistanceLaplacian
-import geometry.rcd.metric.ModelVolumeComparison
-import geometry.rcd.metric.DistanceSourceMeasure
+import Geometry.RCD.Coordinates.NormalizedDistanceSourceLimit
+import Geometry.RCD.Sobolev.DistanceLaplacian
+import Geometry.RCD.Metric.ModelVolumeComparison
+import Geometry.RCD.Metric.DistanceSourceMeasure
 
 namespace OAI
 

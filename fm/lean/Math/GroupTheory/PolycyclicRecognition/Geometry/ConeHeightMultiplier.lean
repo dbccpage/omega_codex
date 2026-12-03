@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ConeQuotientHaar
+import GroupTheory.PolycyclicRecognition.Analysis.ConeQuotientHaar
 
 namespace OAI
 

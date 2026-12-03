@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.programs.EncodingPrograms
-import computability.quantum_factoring.BitStackPowers
-import computability.quantum_factoring.BinaryRoots
+import MathematicalPhysics.ContinuumCoulomb.Programs.EncodingPrograms
+import Computability.QuantumFactoring.BitStackPowers
+import Computability.QuantumFactoring.BinaryRoots
 
 namespace OAI
 

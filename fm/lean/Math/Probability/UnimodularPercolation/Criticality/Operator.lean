@@ -1,8 +1,8 @@
 import Mathlib
-import probability.unimodular_percolation.criticality.Finiteness
-import probability.unimodular_percolation.criticality.ScaleLimits
-import probability.unimodular_percolation.deformation.FiniteScale
-import probability.unimodular_percolation.graph.Automorphisms
+import Probability.UnimodularPercolation.Criticality.Finiteness
+import Probability.UnimodularPercolation.Criticality.ScaleLimits
+import Probability.UnimodularPercolation.Deformation.FiniteScale
+import Probability.UnimodularPercolation.Graph.Automorphisms
 
 namespace OAI
 

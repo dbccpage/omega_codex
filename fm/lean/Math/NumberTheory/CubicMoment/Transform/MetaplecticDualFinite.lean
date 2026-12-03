@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticShiftedVoronoi
+import NumberTheory.CubicMoment.Transform.MetaplecticShiftedVoronoi
 
 namespace OAI
 

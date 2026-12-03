@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.ProbabilityProduct
+import Combinatorics.ExpectationThreshold.ProbabilityProduct
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring

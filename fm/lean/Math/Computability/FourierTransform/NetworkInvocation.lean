@@ -1,4 +1,4 @@
-import computability.fourier_transform.NetworkLabels
+import Computability.FourierTransform.NetworkLabels
 
 namespace OAI
 

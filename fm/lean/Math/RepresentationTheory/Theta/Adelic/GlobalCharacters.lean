@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.IdeleCharacterExtension
-import representation_theory.theta.adelic.BaseLocalIdele
+import RepresentationTheory.Theta.Adelic.IdeleCharacterExtension
+import RepresentationTheory.Theta.Adelic.BaseLocalIdele
 
 /-! # Global Characters -/
 

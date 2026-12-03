@@ -1,5 +1,5 @@
-import analysis.pureness.states.ScalarMatrixEmbedding
-import analysis.pureness.quasitrace.QuasitraceMetricSize
+import Analysis.Pureness.States.ScalarMatrixEmbedding
+import Analysis.Pureness.Quasitrace.QuasitraceMetricSize
 
 namespace OAI
 noncomputable section

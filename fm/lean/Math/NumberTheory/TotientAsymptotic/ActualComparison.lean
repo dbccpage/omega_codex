@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.ChosenCollision
-import number_theory.totient_asymptotic.ResidualTupleRecovery
-import number_theory.totient_asymptotic.CollisionCount
+import NumberTheory.TotientAsymptotic.ChosenCollision
+import NumberTheory.TotientAsymptotic.ResidualTupleRecovery
+import NumberTheory.TotientAsymptotic.CollisionCount
 
 namespace OAI
 

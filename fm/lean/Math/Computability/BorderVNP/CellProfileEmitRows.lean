@@ -1,9 +1,9 @@
-import computability.border_vnp.CellPrefixEmit
-import computability.border_vnp.CellProfileWordEmit
-import computability.border_vnp.CellProfileEmitAddress
-import computability.border_vnp.CellProfileWeaken
-import computability.quantum_factoring.BitStackMultiplier
-import computability.quantum_factoring.Procedure
+import Computability.BorderVNP.CellPrefixEmit
+import Computability.BorderVNP.CellProfileWordEmit
+import Computability.BorderVNP.CellProfileEmitAddress
+import Computability.BorderVNP.CellProfileWeaken
+import Computability.QuantumFactoring.BitStackMultiplier
+import Computability.QuantumFactoring.Procedure
 
 /-! # Private serializers for selector, histogram, and route checks
 

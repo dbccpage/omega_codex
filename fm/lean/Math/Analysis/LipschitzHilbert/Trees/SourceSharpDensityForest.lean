@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceHighDensityForest
+import Analysis.LipschitzHilbert.Trees.SourceHighDensityForest
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.translative_covering.CrossDeployment
+import Geometry.TranslativeCovering.CrossDeployment
 
 namespace OAI
 

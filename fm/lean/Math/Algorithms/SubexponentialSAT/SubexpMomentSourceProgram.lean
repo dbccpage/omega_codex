@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpWeightDescriptorProgram
-import algorithms.subexponential_sat.SubexpBlockAssemblyCorrectness
-import algorithms.subexponential_sat.SubexpKernelService
-import algorithms.subexponential_sat.SubexpMomentSourceFraming
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpWeightDescriptorProgram
+import Algorithms.SubexponentialSAT.SubexpBlockAssemblyCorrectness
+import Algorithms.SubexponentialSAT.SubexpKernelService
+import Algorithms.SubexponentialSAT.SubexpMomentSourceFraming
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 namespace OAI.Algorithms
 

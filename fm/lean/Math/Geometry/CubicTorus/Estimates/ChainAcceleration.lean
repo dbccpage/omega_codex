@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.TranslateNormal
+import Geometry.CubicTorus.Regularity.TranslateNormal
 
 namespace OAI
 

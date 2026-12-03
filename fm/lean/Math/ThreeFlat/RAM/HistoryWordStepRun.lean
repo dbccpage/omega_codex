@@ -1,10 +1,10 @@
-import three_flat.ram.HistoryStageTariff
-import three_flat.diagonal.ShrinkWordWires
-import three_flat.diagonal.NavigationRecordedWordStep
-import three_flat.ram.HistoryWordStepStored
-import three_flat.ram.HistoryWordStepResult
-import three_flat.diagonal.HistoryStageChartWires
-import three_flat.ram.HistoryStageNumericRun
+import ThreeFlat.RAM.HistoryStageTariff
+import ThreeFlat.Diagonal.ShrinkWordWires
+import ThreeFlat.Diagonal.NavigationRecordedWordStep
+import ThreeFlat.RAM.HistoryWordStepStored
+import ThreeFlat.RAM.HistoryWordStepResult
+import ThreeFlat.Diagonal.HistoryStageChartWires
+import ThreeFlat.RAM.HistoryStageNumericRun
 
 namespace OAI
 /-! # The native join and cache of a physical chronological word step -/

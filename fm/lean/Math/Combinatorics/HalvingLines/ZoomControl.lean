@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.LocalZoom
+import Combinatorics.HalvingLines.LocalZoom
 
 namespace OAI
 

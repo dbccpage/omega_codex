@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HuxleyGaussianEnergy
+import NumberTheory.CubicMoment.Estimates.HuxleyGaussianEnergy
 
 namespace OAI
 

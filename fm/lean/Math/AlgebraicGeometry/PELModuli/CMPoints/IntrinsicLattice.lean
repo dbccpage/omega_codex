@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PELMarking
-import algebraic_geometry.pel_moduli.cm_points.LatticeBlocks
-import algebraic_geometry.pel_moduli.cm_points.LatticeDivision
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PELMarking
+import AlgebraicGeometry.PELModuli.CMPoints.LatticeBlocks
+import AlgebraicGeometry.PELModuli.CMPoints.LatticeDivision
 
 /-! # Intrinsic Lattice -/
 

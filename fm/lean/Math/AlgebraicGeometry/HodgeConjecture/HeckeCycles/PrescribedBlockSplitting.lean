@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.DerivedBlockSplitting
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BlockSignature
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ZeroBlockSplitting
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.DerivedBlockSplitting
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BlockSignature
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ZeroBlockSplitting
 
 /-! # Prescribed Block Splitting -/
 

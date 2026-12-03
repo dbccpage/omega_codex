@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.ProductComparisonNaturality
-import algebraic_geometry.formal_geometry.completion.OverLinePullback
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ProductComparisonNaturality
+import AlgebraicGeometry.FormalGeometry.Completion.OverLinePullback
 
 /-! # Product Evaluation -/
 

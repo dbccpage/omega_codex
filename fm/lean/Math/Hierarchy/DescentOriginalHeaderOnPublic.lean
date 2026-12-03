@@ -1,8 +1,8 @@
-import hierarchy.DescentRecordedRootSnapshot
-import hierarchy.DescentRecordedPublicActorDirectory
-import hierarchy.DescentNamedRootReindex
-import hierarchy.DescentResetCanvasIngressRoster
-import hierarchy.DescentFallbackActorWordRoom
+import Hierarchy.DescentRecordedRootSnapshot
+import Hierarchy.DescentRecordedPublicActorDirectory
+import Hierarchy.DescentNamedRootReindex
+import Hierarchy.DescentResetCanvasIngressRoster
+import Hierarchy.DescentFallbackActorWordRoom
 
 namespace OAI
 /-! # The reached receiver's original header on its numbered actor input -/

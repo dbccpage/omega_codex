@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.DiagonalHessianJoined
+import Probability.SKGap.Localization.DiagonalHessianJoined
 
 namespace OAI
 

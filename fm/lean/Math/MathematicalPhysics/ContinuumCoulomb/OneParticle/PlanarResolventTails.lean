@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarSharpDecay
-import mathematical_physics.continuum_coulomb.one_particle.PlanarModeDerivatives
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarSharpDecay
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarModeDerivatives
 
 namespace OAI
 

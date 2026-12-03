@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.CoarsePlateAffineBound
-import measure_theory.falconer.estimates.CoarseFloorPowers
-import measure_theory.falconer.slicing.GramSchmidtSlab
+import MeasureTheory.Falconer.Radial.CoarsePlateAffineBound
+import MeasureTheory.Falconer.Estimates.CoarseFloorPowers
+import MeasureTheory.Falconer.Slicing.GramSchmidtSlab
 
 namespace OAI
 

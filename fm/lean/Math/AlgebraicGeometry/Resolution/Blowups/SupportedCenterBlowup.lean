@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.affine.BlowupComplement
-import algebraic_geometry.resolution.blowups.SupportedAffineCenterExtension
+import AlgebraicGeometry.Resolution.Blowups.Affine.BlowupComplement
+import AlgebraicGeometry.Resolution.Blowups.SupportedAffineCenterExtension
 
 /-! # Supported Center Blowup -/
 

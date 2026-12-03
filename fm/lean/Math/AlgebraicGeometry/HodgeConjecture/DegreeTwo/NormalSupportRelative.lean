@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedSourcePullback
-import algebraic_geometry.hodge_conjecture.degree_two.SupportSheafCupCohomology
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedSourceThomIso
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairSourceRetraction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedSourcePullback
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportSheafCupCohomology
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedSourceThomIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairSourceRetraction
 
 /-! # Normal Support Relative -/
 

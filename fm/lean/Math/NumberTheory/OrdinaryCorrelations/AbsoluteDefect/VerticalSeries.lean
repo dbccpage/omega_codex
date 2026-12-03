@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.UnnormalizedProductNormLe
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.UnnormalizedProductNormLe
 
 namespace OAI
 

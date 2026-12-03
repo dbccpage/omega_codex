@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.MellinDyadicLowFrequency
+import NumberTheory.JointDickman.Analysis.MellinDyadicLowFrequency
 
 namespace OAI
 

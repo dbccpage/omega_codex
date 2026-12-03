@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkSliceSweep
+import Computability.VPVNP.CompressorShrinkSliceSweep
 
 /-!
 # Cells written for each subdivision of a surviving wire

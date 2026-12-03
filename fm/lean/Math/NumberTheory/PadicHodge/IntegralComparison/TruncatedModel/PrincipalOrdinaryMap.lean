@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalPDSymbols
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalSmallIso
-import number_theory.padic_hodge.integral_comparison.truncated_model.OrdinarySymbols
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalPDSymbols
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalSmallIso
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OrdinarySymbols
 
 /-! # Principal Ordinary Map -/
 

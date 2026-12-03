@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.NonconcentrationPoint
+import Analysis.RieszRectifiability.Kernel.NonconcentrationPoint
 
 namespace OAI
 

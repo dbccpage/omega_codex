@@ -1,4 +1,4 @@
-import geometry.kahler.BaseLocalSmoothSeries
+import Geometry.Kahler.BaseLocalSmoothSeries
 
 namespace OAI
 

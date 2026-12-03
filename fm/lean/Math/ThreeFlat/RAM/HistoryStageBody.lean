@@ -1,11 +1,11 @@
-import three_flat.ram.HistorySelectedOwnerData
-import three_flat.ram.HistorySeedWindow
-import three_flat.ram.HistoryNodeAddress
-import three_flat.ram.HistoryMotifJoin
-import three_flat.ram.HistoryInitialBody
-import three_flat.ram.HistorySelectedCharge
-import three_flat.ram.PhysicalProcedureIf
-import three_flat.ram.TickPhysicalABI
+import ThreeFlat.RAM.HistorySelectedOwnerData
+import ThreeFlat.RAM.HistorySeedWindow
+import ThreeFlat.RAM.HistoryNodeAddress
+import ThreeFlat.RAM.HistoryMotifJoin
+import ThreeFlat.RAM.HistoryInitialBody
+import ThreeFlat.RAM.HistorySelectedCharge
+import ThreeFlat.RAM.PhysicalProcedureIf
+import ThreeFlat.RAM.TickPhysicalABI
 
 namespace OAI
 /-! # Executing the kernel/old-child join at a real physical stage -/

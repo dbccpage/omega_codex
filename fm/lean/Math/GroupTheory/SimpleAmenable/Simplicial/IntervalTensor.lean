@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.IntervalMap
-import group_theory.simple_amenable.simplicial.IntervalExtension
+import GroupTheory.SimpleAmenable.Simplicial.IntervalMap
+import GroupTheory.SimpleAmenable.Simplicial.IntervalExtension
 
 namespace OAI
 

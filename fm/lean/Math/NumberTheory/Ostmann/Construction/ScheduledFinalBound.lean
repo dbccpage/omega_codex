@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentFinalSymmetrization
-import number_theory.ostmann.construction.ConstituentScheduledEnergy
-import number_theory.ostmann.construction.ScheduledHistoryError
+import NumberTheory.Ostmann.Construction.ConstituentFinalSymmetrization
+import NumberTheory.Ostmann.Construction.ConstituentScheduledEnergy
+import NumberTheory.Ostmann.Construction.ScheduledHistoryError
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.mass.CanonicalMassExhaustion
+import Probability.SLE.Mass.CanonicalMassExhaustion
 
 namespace OAI
 

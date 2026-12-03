@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorGreedyColumns
+import ThreeFlat.Diagonal.CompressorGreedyColumns
 
 namespace OAI
 /-! # The native eight-way split of an old base displacement at a physical read address -/

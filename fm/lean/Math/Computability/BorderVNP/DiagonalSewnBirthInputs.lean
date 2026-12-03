@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedHistoryOuterPrivateSites
-import computability.border_vnp.DiagonalSewnTrackedPowerRead
-import computability.border_vnp.DiagonalFlatBirthInput
-import computability.border_vnp.DiagonalEnrichedSewnTagModels
+import Computability.BorderVNP.PackedHistoryOuterPrivateSites
+import Computability.BorderVNP.DiagonalSewnTrackedPowerRead
+import Computability.BorderVNP.DiagonalFlatBirthInput
+import Computability.BorderVNP.DiagonalEnrichedSewnTagModels
 
 /-! # The old native checker input on one exterior-sewn routed host
 

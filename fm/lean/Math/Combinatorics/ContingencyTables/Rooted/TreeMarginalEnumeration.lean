@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.TreeMarginalSignature
-import combinatorics.contingency_tables.transport.BalancedCellFibres
+import Combinatorics.ContingencyTables.Rooted.TreeMarginalSignature
+import Combinatorics.ContingencyTables.Transport.BalancedCellFibres
 
 namespace OAI
 

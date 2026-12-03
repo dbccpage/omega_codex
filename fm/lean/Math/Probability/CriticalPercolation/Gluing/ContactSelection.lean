@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.product_measure.TailProduct
-import probability.critical_percolation.product_measure.LevelContactMeasurability
-import probability.critical_percolation.gluing.HonestChoice
-import probability.critical_percolation.gluing.TrialSelection
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.ProductMeasure.TailProduct
+import Probability.CriticalPercolation.ProductMeasure.LevelContactMeasurability
+import Probability.CriticalPercolation.Gluing.HonestChoice
+import Probability.CriticalPercolation.Gluing.TrialSelection
 
 namespace OAI
 

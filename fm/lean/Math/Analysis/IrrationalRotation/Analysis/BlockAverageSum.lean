@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.BlockReciprocalSum
+import Analysis.IrrationalRotation.Analysis.BlockReciprocalSum
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.proper_image.AffineGenericRank
-import algebraic_geometry.cycle_class.thom.scheme.ProperSupport
-import algebraic_geometry.foundations.scheme.ClosedImmersionDimension
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.AffineGenericRank
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ProperSupport
+import AlgebraicGeometry.Foundations.Scheme.ClosedImmersionDimension
 import Mathlib.AlgebraicGeometry.Morphisms.Integral
 
 /-! # Map Dimension -/

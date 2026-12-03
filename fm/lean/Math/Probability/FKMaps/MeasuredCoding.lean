@@ -1,4 +1,4 @@
-import probability.fk_maps.CornerMass
+import Probability.FKMaps.CornerMass
 
 namespace OAI
 

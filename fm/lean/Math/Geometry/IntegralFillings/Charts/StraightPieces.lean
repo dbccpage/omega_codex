@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.integral_fillings.differentiation.FullRank
-import geometry.integral_fillings.charts.Straightening
+import Geometry.IntegralFillings.Differentiation.FullRank
+import Geometry.IntegralFillings.Charts.Straightening
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.H1Derivative
-import analysis.pde.weak.elliptic.VectorDifference
+import Analysis.PDE.Weak.Elliptic.H1Derivative
+import Analysis.PDE.Weak.Elliptic.VectorDifference
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

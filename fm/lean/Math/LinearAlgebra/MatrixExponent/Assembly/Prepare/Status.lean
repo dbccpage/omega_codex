@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.assembly.prepare.Contacts
-import linear_algebra.matrix_exponent.sphere.panel.Terminal
-import linear_algebra.matrix_exponent.batch_descent.trail.Hop
-import linear_algebra.matrix_exponent.batch_descent.trail.One
-import linear_algebra.matrix_exponent.assembly.template.Presents
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Contacts
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Terminal
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Hop
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.One
+import LinearAlgebra.MatrixExponent.Assembly.Template.Presents
 
 /-! # Preparing the common pattern and host chart for local concentration -/
 

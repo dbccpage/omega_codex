@@ -1,4 +1,4 @@
-import dynamics.smooth_obstruction.EndpointMass
+import Dynamics.SmoothObstruction.EndpointMass
 
 namespace OAI
 

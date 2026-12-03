@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.QStripJetControl
+import Geometry.IsometricImmersion.Darboux.QStripJetControl
 
 namespace OAI
 

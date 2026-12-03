@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.FourAlgebra
+import Probability.GaussianPropeller.FourAlgebra
 
 namespace OAI
 

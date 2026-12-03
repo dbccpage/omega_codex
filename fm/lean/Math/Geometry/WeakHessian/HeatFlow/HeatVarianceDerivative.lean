@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.HeatPositiveDerivative
-import geometry.weak_hessian.heat_flow.SquareGeneratorPairing
-import geometry.weak_hessian.local_bounds.SquareTimePairing
+import Geometry.WeakHessian.HeatFlow.HeatPositiveDerivative
+import Geometry.WeakHessian.HeatFlow.SquareGeneratorPairing
+import Geometry.WeakHessian.LocalBounds.SquareTimePairing
 
 namespace OAI
 

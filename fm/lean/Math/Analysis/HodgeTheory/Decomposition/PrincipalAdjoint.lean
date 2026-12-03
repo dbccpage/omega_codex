@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.ComplexMetric
-import analysis.hodge_theory.decomposition.SymbolEllipticity
+import Analysis.HodgeTheory.Decomposition.ComplexMetric
+import Analysis.HodgeTheory.Decomposition.SymbolEllipticity
 
 /-! # Principal Adjoint -/
 

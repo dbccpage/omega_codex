@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.thin_trees.encoding.GreedyRealization
-import combinatorics.thin_trees.encoding.SelectionRealization
-import combinatorics.thin_trees.sparsification.RationalIteration
+import Combinatorics.ThinTrees.Encoding.GreedyRealization
+import Combinatorics.ThinTrees.Encoding.SelectionRealization
+import Combinatorics.ThinTrees.Sparsification.RationalIteration
 
 namespace OAI
 

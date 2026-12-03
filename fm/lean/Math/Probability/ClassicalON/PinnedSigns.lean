@@ -1,4 +1,4 @@
-import probability.classical_on.BondPin
+import Probability.ClassicalON.BondPin
 
 namespace OAI
 

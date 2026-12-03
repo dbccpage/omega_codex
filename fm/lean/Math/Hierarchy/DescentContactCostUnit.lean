@@ -1,5 +1,5 @@
-import hierarchy.DescentResetCandidateShape
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentResetCandidateShape
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Linear cost of a finite contact sweep with a shared packed dictionary -/

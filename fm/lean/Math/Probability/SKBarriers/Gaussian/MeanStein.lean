@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.PrefixAlgebra
+import Probability.SKBarriers.Scalar.PrefixAlgebra
 
 namespace OAI
 

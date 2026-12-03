@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideInstalledFloors
-import hierarchy.ProbeFixedWidePrefixRoom
+import Hierarchy.TaggedWideInstalledFloors
+import Hierarchy.ProbeFixedWidePrefixRoom
 
 namespace OAI
 /-! # The permanent native directories precede the chronological spill replay -/

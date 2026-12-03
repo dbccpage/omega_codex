@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_server.RankProportions
+import Combinatorics.KServer.RankProportions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberAssociativity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ProductParameterOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FramedProductLaws
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberAssociativity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ProductParameterOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FramedProductLaws
 
 /-! # Group Associativity -/
 

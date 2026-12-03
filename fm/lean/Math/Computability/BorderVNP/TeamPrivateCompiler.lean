@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamPrivateCall
-import computability.border_vnp.TeamPrivateInput
+import Computability.BorderVNP.TeamPrivateCall
+import Computability.BorderVNP.TeamPrivateInput
 
 /-!
 # The complete private subroutine on raw binary data

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.OuterNativeTrial
-import algorithms.subexponential_sat.sqrt_log.OuterNativeHistoryServices
-import algorithms.subexponential_sat.sqrt_log.OuterNativeRuntimeAt
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.OuterNativeTrial
+import Algorithms.SubexponentialSAT.SqrtLog.OuterNativeHistoryServices
+import Algorithms.SubexponentialSAT.SqrtLog.OuterNativeRuntimeAt
 
 namespace OAI.Algorithms
 

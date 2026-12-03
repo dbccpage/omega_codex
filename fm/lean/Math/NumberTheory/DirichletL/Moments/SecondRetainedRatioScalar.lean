@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondNonexceptionalScalar
+import NumberTheory.DirichletL.Moments.SecondNonexceptionalScalar
 
 namespace OAI
 

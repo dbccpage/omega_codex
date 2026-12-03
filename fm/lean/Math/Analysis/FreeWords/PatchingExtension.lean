@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.free_words.LocalPatch
-import analysis.free_words.PatchingBudget
-import analysis.free_words.PatchingMaximal
-import analysis.free_words.PatchingTermBound
+import Analysis.FreeWords.LocalPatch
+import Analysis.FreeWords.PatchingBudget
+import Analysis.FreeWords.PatchingMaximal
+import Analysis.FreeWords.PatchingTermBound
 
 namespace OAI
 

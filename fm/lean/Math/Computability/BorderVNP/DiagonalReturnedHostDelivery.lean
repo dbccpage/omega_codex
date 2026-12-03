@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeOpenReadback
-import computability.border_vnp.DiagonalTallyAllocatedInputsBundle
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenReadback
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsBundle
 
 /-! # Reading a returned bundle at its observed host frame -/
 

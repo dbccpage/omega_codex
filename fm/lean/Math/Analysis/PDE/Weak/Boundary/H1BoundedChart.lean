@@ -1,5 +1,5 @@
-import analysis.pde.weak.boundary.H1Chart
-import analysis.pde.weak.boundary.chart.Measure
+import Analysis.PDE.Weak.Boundary.H1Chart
+import Analysis.PDE.Weak.Boundary.Chart.Measure
 
 /-! Bounded smooth coordinate neighborhoods give a genuine bounded H¹
 pullback without any supplied Jacobian or gradient-transport estimates. -/

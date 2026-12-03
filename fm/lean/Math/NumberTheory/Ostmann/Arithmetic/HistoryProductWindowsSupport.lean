@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryProductWindowsBulk
-import number_theory.ostmann.arithmetic.HistorySmoothWeightTree
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindowsBulk
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightTree
 
 namespace OAI
 

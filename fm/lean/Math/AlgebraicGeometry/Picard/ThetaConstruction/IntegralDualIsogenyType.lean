@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.IntegralDualTorusKernel
-import algebraic_geometry.picard.theta_construction.IntegralDualIsogenyKernel
-import representation_theory.theta.geometric.IsogenyKernelDegree
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualTorusKernel
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualIsogenyKernel
+import RepresentationTheory.Theta.Geometric.IsogenyKernelDegree
 
 /-! # Integral Dual Isogeny Type -/
 

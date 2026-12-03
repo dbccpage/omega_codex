@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.DifferenceHolder
+import Analysis.PDE.Schauder.Calculus.Schauder.DifferenceHolder
 import Mathlib.Analysis.Calculus.LineDeriv.Basic
 
 /-! Actual differentiation and limits of the classical difference quotients. -/

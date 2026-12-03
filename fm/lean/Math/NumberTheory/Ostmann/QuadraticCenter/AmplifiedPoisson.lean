@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.AmplifierPoissonExpansion
-import number_theory.ostmann.quadratic_center.CompositeCenter
-import number_theory.ostmann.quadratic_center.WeightedPoisson
+import NumberTheory.Ostmann.QuadraticCenter.AmplifierPoissonExpansion
+import NumberTheory.Ostmann.QuadraticCenter.CompositeCenter
+import NumberTheory.Ostmann.QuadraticCenter.WeightedPoisson
 
 namespace OAI
 

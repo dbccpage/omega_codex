@@ -1,6 +1,6 @@
-import computability.depth_three.LanguageInputBlockLists
-import computability.depth_three.LanguageBitHashUpdates
-import computability.depth_three.LanguageBitHornerLoop
+import Computability.DepthThree.LanguageInputBlockLists
+import Computability.DepthThree.LanguageBitHashUpdates
+import Computability.DepthThree.LanguageBitHornerLoop
 
 namespace OAI
 

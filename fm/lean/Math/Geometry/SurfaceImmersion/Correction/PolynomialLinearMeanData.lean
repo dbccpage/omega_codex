@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialLinearMeanBudgets
-import geometry.surface_immersion.correction.UnperturbedMeanDataFromBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialLinearMeanBudgets
+import Geometry.SurfaceImmersion.Correction.UnperturbedMeanDataFromBounds
 
 namespace OAI
 

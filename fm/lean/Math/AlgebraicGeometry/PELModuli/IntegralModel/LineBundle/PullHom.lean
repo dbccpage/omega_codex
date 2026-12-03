@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.NormalizedRestriction
-import algebraic_geometry.picard.poincare_bundle.geometric.KernelLinearization
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.NormalizedRestriction
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.KernelLinearization
 
 /-! # Pull Hom -/
 

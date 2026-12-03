@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.operators.FreeTransition
+import Analysis.HardSphere.Operators.FreeTransition
 
 namespace OAI
 

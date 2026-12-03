@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.RoughKummerLowHeight
-import number_theory.cubic_moment.estimates.StructuredResidualFrequencies
+import NumberTheory.CubicMoment.Estimates.RoughKummerLowHeight
+import NumberTheory.CubicMoment.Estimates.StructuredResidualFrequencies
 
 namespace OAI
 

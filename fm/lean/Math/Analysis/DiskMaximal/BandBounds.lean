@@ -1,4 +1,4 @@
-import analysis.disk_maximal.SpatialBudgets
+import Analysis.DiskMaximal.SpatialBudgets
 
 namespace OAI
 

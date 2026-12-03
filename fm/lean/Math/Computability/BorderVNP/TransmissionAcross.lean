@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionExteriorWire
-import computability.border_vnp.TransmissionSafe
-import computability.border_vnp.RoutingISARelayModel
+import Computability.BorderVNP.TransmissionExteriorWire
+import Computability.BorderVNP.TransmissionSafe
+import Computability.BorderVNP.RoutingISARelayModel
 
 /-! # Cross-team consistency of native endpoint reads
 

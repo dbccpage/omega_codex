@@ -1,6 +1,6 @@
-import hierarchy.DescentGroupStageData
-import hierarchy.DescentSelectedHubs
-import hierarchy.DescentSeedStage
+import Hierarchy.DescentGroupStageData
+import Hierarchy.DescentSelectedHubs
+import Hierarchy.DescentSeedStage
 
 namespace OAI
 /-! # The actual group invariant for measured subrounds, including exterior rows -/

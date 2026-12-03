@@ -1,5 +1,5 @@
-import three_flat.ram.PhysicalInputPhases
-import three_flat.ram.TickMountedPins
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.RAM.TickMountedPins
 
 namespace OAI
 /-! # Installing the two constant words on an unshifted universal-tick input -/

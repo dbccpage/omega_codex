@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.CechInvariant
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CechInvariant
 
 /-! # Cech Coordinate Change -/
 

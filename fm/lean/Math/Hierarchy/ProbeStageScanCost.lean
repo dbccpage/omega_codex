@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageMask
+import Hierarchy.ProbeStageMask
 
 namespace OAI
 /-! # Amortized scan cost for the actual endpoint residue masks -/

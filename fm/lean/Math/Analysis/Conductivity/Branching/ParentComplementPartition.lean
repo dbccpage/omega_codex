@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.branching.ParentCompletedEndJet
-import analysis.conductivity.variational.EndPartitionJet
-import analysis.conductivity.walls.CentralSeamCutoff
+import Analysis.Conductivity.Branching.ParentCompletedEndJet
+import Analysis.Conductivity.Variational.EndPartitionJet
+import Analysis.Conductivity.Walls.CentralSeamCutoff
 
 namespace OAI
 

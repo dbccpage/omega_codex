@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.EightProductConductor
-import number_theory.egyptian_fractions.RationalDivisorLift
-import number_theory.egyptian_fractions.RationalDivisorSupplyAlgebra
+import NumberTheory.EgyptianFractions.EightProductConductor
+import NumberTheory.EgyptianFractions.RationalDivisorLift
+import NumberTheory.EgyptianFractions.RationalDivisorSupplyAlgebra
 
 namespace OAI
 noncomputable section

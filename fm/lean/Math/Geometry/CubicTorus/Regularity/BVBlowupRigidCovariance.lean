@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.BVBlowupComplement
+import Geometry.CubicTorus.Regularity.BVBlowupComplement
 
 namespace OAI
 

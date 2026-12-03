@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.ComparisonSpecialization
-import number_theory.padic_hodge.geometric_comparison.HeckeScalar
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.ComparisonSpecialization
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalar
 
 /-! # Specialized -/
 

@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.PrimeFamilyGraph
-import number_theory.two_point.bounds.PositiveRowMajorant
-import number_theory.two_point.bounds.WeightedMatrixTest
+import NumberTheory.TwoPoint.Bounds.PrimeFamilyGraph
+import NumberTheory.TwoPoint.Bounds.PositiveRowMajorant
+import NumberTheory.TwoPoint.Bounds.WeightedMatrixTest
 
 namespace OAI
 

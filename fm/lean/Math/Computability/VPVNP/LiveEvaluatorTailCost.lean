@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveProgram
-import computability.vpvnp.LiveEvaluatorRAMSegmentCost
-import computability.vpvnp.LiveStageLinkPaths
+import Computability.VPVNP.LiveProgram
+import Computability.VPVNP.LiveEvaluatorRAMSegmentCost
+import Computability.VPVNP.LiveStageLinkPaths
 
 /-!
 # Cost of the evaluator stages in the linked live program

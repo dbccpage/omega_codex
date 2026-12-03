@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.SheafTensorFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ProductBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SheafTensorFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ProductBaseChange
 
 /-! # Frame Coordinates -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.MatrixAlgebraEquiv
-import analysis.commutator.MatrixEntryWOT
-import analysis.commutator.MatrixTraceFaithful
-import analysis.commutator.NormalGNS
+import Analysis.Commutator.MatrixAlgebraEquiv
+import Analysis.Commutator.MatrixEntryWOT
+import Analysis.Commutator.MatrixTraceFaithful
+import Analysis.Commutator.NormalGNS
 
 namespace OAI
 

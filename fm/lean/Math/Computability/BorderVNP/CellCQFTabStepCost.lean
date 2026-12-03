@@ -1,5 +1,5 @@
-import computability.border_vnp.CellCQFMeterPair
-import computability.quantum_factoring.BitStackTabulate
+import Computability.BorderVNP.CellCQFMeterPair
+import Computability.QuantumFactoring.BitStackTabulate
 
 /-! # Cost of the concrete native tabulation body at one actual list prefix -/
 

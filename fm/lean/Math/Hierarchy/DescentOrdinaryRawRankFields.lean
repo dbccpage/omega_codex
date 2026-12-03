@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryRawSeatWords
-import hierarchy.DescentHaloChartHeader
-import hierarchy.DescentHaloRebaseRAM
+import Hierarchy.DescentOrdinaryRawSeatWords
+import Hierarchy.DescentHaloChartHeader
+import Hierarchy.DescentHaloRebaseRAM
 
 namespace OAI
 /-! # The seat and reverse-rank fields of an ordinary donor -/

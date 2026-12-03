@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.GlobalAcyclic
-import number_theory.padic_hodge.integral_comparison.acyclic.ResolutionZero
-import number_theory.padic_hodge.integral_comparison.sheaf.PresheafSectionComplex
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.GlobalAcyclic
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ResolutionZero
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.PresheafSectionComplex
 
 /-! # Section Comparison -/
 

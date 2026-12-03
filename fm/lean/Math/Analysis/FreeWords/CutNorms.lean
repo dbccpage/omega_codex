@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.CutTuples
-import analysis.free_words.TupleMatrices
+import Analysis.FreeWords.CutTuples
+import Analysis.FreeWords.TupleMatrices
 
 namespace OAI
 

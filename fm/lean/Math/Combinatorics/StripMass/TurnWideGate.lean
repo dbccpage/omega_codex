@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.TurnShelling
+import Combinatorics.StripMass.TurnShelling
 
 namespace OAI
 

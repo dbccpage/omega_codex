@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SelfAdjointVectorCompactness
+import Analysis.KadisonKastler.SelfAdjointVectorCompactness
 import Mathlib.Topology.Semicontinuity.Basic
 
 namespace OAI

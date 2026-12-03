@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.QuarticPreciseSampledExchange
+import Combinatorics.Progressions.Estimates.QuarticPreciseSampledExchange
 
 namespace OAI
 

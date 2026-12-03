@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.BallPacking
-import geometry.nodal_sets.elliptic.FiniteCoverIntegral
+import Geometry.NodalSets.Elliptic.BallPacking
+import Geometry.NodalSets.Elliptic.FiniteCoverIntegral
 
 namespace OAI
 

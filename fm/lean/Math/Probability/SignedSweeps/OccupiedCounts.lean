@@ -1,5 +1,5 @@
-import probability.signed_sweeps.MarkedCompression
-import probability.signed_sweeps.OccupiedGeometry
+import Probability.SignedSweeps.MarkedCompression
+import Probability.SignedSweeps.OccupiedGeometry
 
 namespace OAI
 

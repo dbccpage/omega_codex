@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tensor.InvariantForms
-import analysis.kadison_similarity.tensor.StableMatrixStages
+import Analysis.KadisonSimilarity.Tensor.InvariantForms
+import Analysis.KadisonSimilarity.Tensor.StableMatrixStages
 import Mathlib.Algebra.Star.Module
 import Mathlib.Data.Matrix.Basis
 

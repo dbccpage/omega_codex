@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.duality.RightDual
+import Algebra.AuslanderReiten.Duality.RightDual
 import Mathlib.LinearAlgebra.Isomorphisms
 
 namespace OAI

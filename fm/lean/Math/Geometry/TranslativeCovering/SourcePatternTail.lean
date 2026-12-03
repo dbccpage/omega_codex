@@ -1,4 +1,4 @@
-import geometry.translative_covering.TailComparison
+import Geometry.TranslativeCovering.TailComparison
 
 namespace OAI
 

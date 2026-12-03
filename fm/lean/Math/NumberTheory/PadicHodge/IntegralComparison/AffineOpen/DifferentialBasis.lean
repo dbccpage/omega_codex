@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.SectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.SectionRestriction
 import Mathlib.RingTheory.Etale.Kaehler
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 

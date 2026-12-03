@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.pi_exponent.polynomials.GradedSerre
+import NumberTheory.PiExponent.Polynomials.GradedSerre
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import category_theory.globular.CutoffCells
+import CategoryTheory.Globular.CutoffCells
 
 namespace OAI
 

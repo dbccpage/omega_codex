@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.LocalFinite
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.LocalFinite
 import Mathlib.RingTheory.Support
 
 /-! # Local Support Spectrum -/

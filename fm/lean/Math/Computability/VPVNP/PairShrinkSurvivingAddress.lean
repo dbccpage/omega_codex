@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkOldHalfAddresses
-import computability.vpvnp.PairShrinkSurvivingOperands
+import Computability.VPVNP.PairShrinkOldHalfAddresses
+import Computability.VPVNP.PairShrinkSurvivingOperands
 
 /-!
 # Private argument addresses of surviving wire endpoints

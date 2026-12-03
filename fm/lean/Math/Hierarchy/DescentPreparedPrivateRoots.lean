@@ -1,4 +1,4 @@
-import hierarchy.DescentPrivateRootBook
+import Hierarchy.DescentPrivateRootBook
 
 namespace OAI
 /-! # Causal reset receiver with every private-root table mounted in the same memory -/

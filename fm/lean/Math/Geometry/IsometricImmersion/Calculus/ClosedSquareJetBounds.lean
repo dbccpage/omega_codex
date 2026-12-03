@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.calculus.HessianJetBounds
-import geometry.isometric_immersion.obstructions.PatchAdmissibility
+import Geometry.IsometricImmersion.Calculus.HessianJetBounds
+import Geometry.IsometricImmersion.Obstructions.PatchAdmissibility
 import Mathlib.Topology.Order.OrderClosed
 import Mathlib.Topology.Order.DenselyOrdered
 import Mathlib.Order.Interval.Set.Pi

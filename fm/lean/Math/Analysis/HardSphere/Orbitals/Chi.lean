@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.collisions.BalancedInsertion
-import analysis.hard_sphere.orbitals.Bump
+import Analysis.HardSphere.Collisions.BalancedInsertion
+import Analysis.HardSphere.Orbitals.Bump
 
 namespace OAI
 

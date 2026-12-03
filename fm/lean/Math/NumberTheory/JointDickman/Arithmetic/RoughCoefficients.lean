@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.CorrectionMoments
-import number_theory.joint_dickman.arithmetic.RpowTaylor
+import NumberTheory.JointDickman.Probability.CorrectionMoments
+import NumberTheory.JointDickman.Arithmetic.RpowTaylor
 
 namespace OAI
 

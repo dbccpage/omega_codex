@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticSmallKernelCharacter
-import number_theory.ostmann.quadratic.QuadraticSmoothDivisor
-import number_theory.ostmann.quadratic.QuadraticAmplificationBias
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallKernelCharacter
+import NumberTheory.Ostmann.Quadratic.QuadraticSmoothDivisor
+import NumberTheory.Ostmann.Quadratic.QuadraticAmplificationBias
 
 namespace OAI
 

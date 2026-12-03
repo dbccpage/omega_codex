@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavitySplitTreeSpinTest
+import Probability.InvariantIsing.Cavity.CavitySplitTreeSpinTest
 
 namespace OAI
 

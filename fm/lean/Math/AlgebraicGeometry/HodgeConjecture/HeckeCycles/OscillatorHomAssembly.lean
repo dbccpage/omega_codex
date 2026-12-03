@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.ReindexHeisenberg
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SymplecticCoordinateLemmas
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.ReindexHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SymplecticCoordinateLemmas
 
 /-! # Oscillator Hom Assembly -/
 

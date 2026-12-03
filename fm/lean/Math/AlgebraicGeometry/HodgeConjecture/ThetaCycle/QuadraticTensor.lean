@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.QuadraticModel
-import algebraic_geometry.hodge_conjecture.theta_cycle.TransportNew
-import representation_theory.weil.adelic_splitting.TensorSpace
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.QuadraticModel
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.TransportNew
+import RepresentationTheory.Weil.AdelicSplitting.TensorSpace
 
 /-! # Quadratic Tensor -/
 

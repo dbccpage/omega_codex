@@ -1,5 +1,5 @@
-import probability.sle.loewner.CapacityPointwiseLoewner
-import probability.sle.geometry.EndpointMonotonicity
+import Probability.SLE.Loewner.CapacityPointwiseLoewner
+import Probability.SLE.Geometry.EndpointMonotonicity
 
 namespace OAI
 

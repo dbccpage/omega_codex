@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.interpolation.CountableGaussianReplicaIBP
-import probability.perceptron.variational.GaussianEnergyMoments
+import Probability.Perceptron.Interpolation.CountableGaussianReplicaIBP
+import Probability.Perceptron.Variational.GaussianEnergyMoments
 
 namespace OAI
 

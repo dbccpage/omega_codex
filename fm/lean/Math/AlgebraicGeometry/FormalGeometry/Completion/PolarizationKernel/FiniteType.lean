@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.Has
-import algebraic_geometry.formal_geometry.completion.RepresentedSubfunctorCharts
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.Has
+import AlgebraicGeometry.FormalGeometry.Completion.RepresentedSubfunctorCharts
 
 /-! # Finite Type -/
 

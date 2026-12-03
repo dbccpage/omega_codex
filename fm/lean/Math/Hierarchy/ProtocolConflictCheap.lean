@@ -1,5 +1,5 @@
-import hierarchy.ProtocolConflictRAM
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolConflictRAM
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Boolean-checkable instructions of the native greedy conflict scan -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.FundamentalTrace
-import algebraic_geometry.cycle_class.thom.scheme.ClosedSupportPurity
-import algebraic_topology.duality.poincare.CompactSupportAnd
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.FundamentalTrace
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ClosedSupportPurity
+import AlgebraicTopology.Duality.Poincare.CompactSupportAnd
 
 /-! # Compact Trace Detection -/
 

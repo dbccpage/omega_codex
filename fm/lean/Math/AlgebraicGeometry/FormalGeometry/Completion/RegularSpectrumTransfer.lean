@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.Spectral
+import AlgebraicGeometry.FormalGeometry.Completion.Spectral
 
 /-! # Regular Spectrum Transfer -/
 

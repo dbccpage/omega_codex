@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalBooleanGeneric
-import computability.degree_rigidity.syntax.FiniteTerm
+import Computability.DegreeRigidity.SetModels.InternalBooleanGeneric
+import Computability.DegreeRigidity.Syntax.FiniteTerm
 
 namespace OAI
 

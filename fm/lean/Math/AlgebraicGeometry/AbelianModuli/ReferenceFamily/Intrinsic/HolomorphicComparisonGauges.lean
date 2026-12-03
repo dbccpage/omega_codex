@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FrameUnitCocycle
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicIsoClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FrameUnitCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicIsoClass
 
 /-! # Holomorphic Comparison Gauges -/
 

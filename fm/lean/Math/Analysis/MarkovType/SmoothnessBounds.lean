@@ -1,4 +1,4 @@
-import analysis.markov_type.RenormingBasic
+import Analysis.MarkovType.RenormingBasic
 import Mathlib.Analysis.Normed.Module.Seminorm.Norm
 import Mathlib.Analysis.Convex.SpecificFunctions.Basic
 import Mathlib.Order.ConditionallyCompleteLattice.Basic

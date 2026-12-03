@@ -1,5 +1,5 @@
 import Mathlib.Data.List.OfFn
-import computability.unique_games.pcp.PreprocessingOverlayTables
+import Computability.UniqueGames.PCP.PreprocessingOverlayTables
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.StandardEmbedding
-import topology.artin_groups.parabolic_intersections.ArtinRelabel
-import topology.artin_groups.parabolic_intersections.RelativeInitialStabilizer
+import Topology.ArtinGroups.ParabolicIntersections.StandardEmbedding
+import Topology.ArtinGroups.ParabolicIntersections.ArtinRelabel
+import Topology.ArtinGroups.ParabolicIntersections.RelativeInitialStabilizer
 
 namespace OAI
 

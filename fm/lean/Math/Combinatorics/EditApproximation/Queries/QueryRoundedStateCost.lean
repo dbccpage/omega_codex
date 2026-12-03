@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryGapStateCost
-import combinatorics.edit_approximation.binary.BinaryCellGridWork
-import combinatorics.edit_approximation.queries.QueryCodeBounds
+import Combinatorics.EditApproximation.Queries.QueryGapStateCost
+import Combinatorics.EditApproximation.Binary.BinaryCellGridWork
+import Combinatorics.EditApproximation.Queries.QueryCodeBounds
 
 namespace OAI
 

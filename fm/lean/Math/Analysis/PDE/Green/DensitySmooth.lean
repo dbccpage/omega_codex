@@ -1,5 +1,5 @@
-import analysis.pde.green.CombinedDensity
-import analysis.pde.green.ParametricSet
+import Analysis.PDE.Green.CombinedDensity
+import Analysis.PDE.Green.ParametricSet
 
 /-! Smoothness of the actual determinant-pencil and combined current energy
 densities, obtained by differentiating the compact pencil integral. -/

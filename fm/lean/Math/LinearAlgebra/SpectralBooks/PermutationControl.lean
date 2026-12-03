@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.PermutationStretch
+import LinearAlgebra.SpectralBooks.PermutationStretch
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 import Mathlib.LinearAlgebra.Pi
 import Mathlib.Data.Fintype.BigOperators

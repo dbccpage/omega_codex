@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite.EtaleHom
-import algebraic_geometry.formal_geometry.completion.MultiplicationDescent
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.EtaleHom
+import AlgebraicGeometry.FormalGeometry.Completion.MultiplicationDescent
 
 /-! # Torsion Scheme Restriction -/
 

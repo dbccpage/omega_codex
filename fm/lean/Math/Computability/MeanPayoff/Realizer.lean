@@ -1,4 +1,4 @@
-import computability.mean_payoff.Preparation
+import Computability.MeanPayoff.Preparation
 
 namespace OAI
 

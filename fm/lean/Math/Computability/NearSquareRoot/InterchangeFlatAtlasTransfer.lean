@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeFlatAtlasCodec
+import Computability.NearSquareRoot.InterchangeFlatAtlasCodec
 
 /-! # Serialization and reconstruction of verified address catalogs -/
 

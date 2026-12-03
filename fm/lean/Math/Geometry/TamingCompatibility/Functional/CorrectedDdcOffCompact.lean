@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.HermitianUnitMetric
-import geometry.taming_compatibility.functional.GeometricOffCompact
-import geometry.taming_compatibility.differential_forms.CorrectedDdcOff
+import Geometry.TamingCompatibility.DifferentialForms.HermitianUnitMetric
+import Geometry.TamingCompatibility.Functional.GeometricOffCompact
+import Geometry.TamingCompatibility.DifferentialForms.CorrectedDdcOff
 
 namespace OAI
 

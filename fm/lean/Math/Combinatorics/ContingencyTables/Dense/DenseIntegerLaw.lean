@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.dense.DenseTransitionCounts
-import combinatorics.contingency_tables.transport.IntegerLaw
-import combinatorics.contingency_tables.machines.OffsetCountProgram
-import combinatorics.contingency_tables.dense.DenseBooleanDraw
+import Combinatorics.ContingencyTables.Dense.DenseTransitionCounts
+import Combinatorics.ContingencyTables.Transport.IntegerLaw
+import Combinatorics.ContingencyTables.Machines.OffsetCountProgram
+import Combinatorics.ContingencyTables.Dense.DenseBooleanDraw
 
 namespace OAI
 

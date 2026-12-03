@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPositionGather
-import hierarchy.DescentTerminalVertexPanelRAM
+import Hierarchy.DescentTerminalPositionGather
+import Hierarchy.DescentTerminalVertexPanelRAM
 
 namespace OAI
 /-! # Actual native collection and framing of the primitive scalar field shelves -/

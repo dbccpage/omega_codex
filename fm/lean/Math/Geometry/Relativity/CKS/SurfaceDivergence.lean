@@ -1,6 +1,6 @@
-import geometry.relativity.cks.SchwarzschildMetric
-import geometry.relativity.cks.SchwarzschildHorizonExclusionDefinitions
-import geometry.relativity.cks.MetricPairDerivative
+import Geometry.Relativity.CKS.SchwarzschildMetric
+import Geometry.Relativity.CKS.SchwarzschildHorizonExclusionDefinitions
+import Geometry.Relativity.CKS.MetricPairDerivative
 
 namespace OAI
 

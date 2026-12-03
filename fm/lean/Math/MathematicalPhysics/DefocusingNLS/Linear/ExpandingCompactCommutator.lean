@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingCompactLowCommutator
-import mathematical_physics.defocusing_nls.linear.ExpandingProductSmoothRemainder
-import mathematical_physics.defocusing_nls.certificates.UniformCutoffLimit
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCompactLowCommutator
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProductSmoothRemainder
+import MathematicalPhysics.DefocusingNLS.Certificates.UniformCutoffLimit
 
 namespace OAI
 

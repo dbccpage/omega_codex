@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech_prism.Faces
-import number_theory.padic_hodge.geometric_comparison.cech_cone.Total
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.Faces
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.Total
 
 /-! # Global Augmentation -/
 

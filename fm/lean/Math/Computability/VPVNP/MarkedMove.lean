@@ -1,4 +1,4 @@
-import computability.vpvnp.MarkedTensor
+import Computability.VPVNP.MarkedTensor
 
 /-!
 # Moving one marked tensor index along an identity wire

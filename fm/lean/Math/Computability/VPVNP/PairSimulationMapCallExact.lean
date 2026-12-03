@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationMapEntryExact
-import computability.vpvnp.PairSimulationMapPost
-import computability.vpvnp.PairSimulationTickTerminal
+import Computability.VPVNP.PairSimulationMapEntryExact
+import Computability.VPVNP.PairSimulationMapPost
+import Computability.VPVNP.PairSimulationTickTerminal
 
 /-!
 # Exact successful clock of an initialized and inlined motif map

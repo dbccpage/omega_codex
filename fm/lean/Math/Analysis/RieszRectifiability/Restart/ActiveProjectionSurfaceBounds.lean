@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveProjectionLocalComparison
+import Analysis.RieszRectifiability.Restart.ActiveProjectionLocalComparison
 
 namespace OAI
 

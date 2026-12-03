@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.PathImageSimpleArc
-import analysis.circle_domains.topology.LastEntryContinua
-import analysis.circle_domains.topology.AffinePathTime
+import Analysis.CircleDomains.Topology.PathImageSimpleArc
+import Analysis.CircleDomains.Topology.LastEntryContinua
+import Analysis.CircleDomains.Topology.AffinePathTime
 
 namespace OAI
 

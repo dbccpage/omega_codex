@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryWordTariff
-import hierarchy.DescentOrdinaryOverlapReserve
-import hierarchy.DescentPackedChunkWork
-import hierarchy.DescentStageVenueTariff
+import Hierarchy.DescentOrdinaryWordTariff
+import Hierarchy.DescentOrdinaryOverlapReserve
+import Hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentStageVenueTariff
 
 namespace OAI
 /-! # Bus-word cost of the public signed, paid and actor retile instructions -/

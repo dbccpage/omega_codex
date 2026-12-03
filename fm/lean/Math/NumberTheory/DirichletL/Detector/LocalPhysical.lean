@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.CalibrationRemoval
-import number_theory.dirichlet_l.detector.ScalarTable
+import NumberTheory.DirichletL.Detector.CalibrationRemoval
+import NumberTheory.DirichletL.Detector.ScalarTable
 
 namespace OAI
 

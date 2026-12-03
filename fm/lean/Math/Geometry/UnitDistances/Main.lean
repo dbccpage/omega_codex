@@ -1,4 +1,4 @@
-import geometry.unit_distances.Obstruction
+import Geometry.UnitDistances.Obstruction
 
 namespace OAI
 

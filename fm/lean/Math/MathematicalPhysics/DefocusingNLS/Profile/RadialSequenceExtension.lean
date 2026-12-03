@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialParameterSubsequence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialParameterSubsequence
 
 namespace OAI
 

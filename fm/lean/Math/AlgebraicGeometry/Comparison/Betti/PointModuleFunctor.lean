@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.PointModulePresheaf
+import AlgebraicGeometry.Comparison.Betti.PointModulePresheaf
 import Mathlib.Algebra.Category.ModuleCat.Sheaf
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 

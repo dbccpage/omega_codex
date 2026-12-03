@@ -1,7 +1,7 @@
-import computability.degree_rigidity.set_models.ExtensionSigmaSeparation
-import computability.degree_rigidity.set_models.ExtensionPowerSet
-import computability.degree_rigidity.representation.SourceTheory
-import computability.degree_rigidity.set_models.SetModelFunctionGraphs
+import Computability.DegreeRigidity.SetModels.ExtensionSigmaSeparation
+import Computability.DegreeRigidity.SetModels.ExtensionPowerSet
+import Computability.DegreeRigidity.Representation.SourceTheory
+import Computability.DegreeRigidity.SetModels.SetModelFunctionGraphs
 
 namespace OAI
 

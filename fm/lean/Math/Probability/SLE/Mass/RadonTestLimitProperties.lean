@@ -1,4 +1,4 @@
-import probability.sle.mass.RadonTestFamily
+import Probability.SLE.Mass.RadonTestFamily
 
 namespace OAI
 

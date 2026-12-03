@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.MatrixAveraging
-import analysis.free_words.MatrixHilbertCore
+import Analysis.FreeWords.MatrixAveraging
+import Analysis.FreeWords.MatrixHilbertCore
 
 namespace OAI
 

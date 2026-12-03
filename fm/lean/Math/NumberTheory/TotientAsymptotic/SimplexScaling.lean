@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SimplexShell
+import NumberTheory.TotientAsymptotic.SimplexShell
 
 namespace OAI
 

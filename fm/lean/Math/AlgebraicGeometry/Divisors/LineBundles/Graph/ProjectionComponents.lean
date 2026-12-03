@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.graph.Chow
-import algebraic_geometry.divisors.line_bundles.smooth.IntegralGeometricFibers
-import algebraic_geometry.divisors.line_bundles.ClopenCoverBaseChange
-import algebraic_geometry.divisors.line_bundles.open.ImmersionNoetherian
+import AlgebraicGeometry.Divisors.LineBundles.Graph.Chow
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.IntegralGeometricFibers
+import AlgebraicGeometry.Divisors.LineBundles.ClopenCoverBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Open.ImmersionNoetherian
 
 /-! # Projection Components -/
 

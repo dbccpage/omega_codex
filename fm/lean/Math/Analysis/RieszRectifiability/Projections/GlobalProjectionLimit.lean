@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.OpenPlaneBoxes
-import analysis.riesz_rectifiability.projections.CountableProjectionLimits
-import analysis.riesz_rectifiability.limits.GlobalSignedLimit
+import Analysis.RieszRectifiability.Flatness.OpenPlaneBoxes
+import Analysis.RieszRectifiability.Projections.CountableProjectionLimits
+import Analysis.RieszRectifiability.Limits.GlobalSignedLimit
 
 namespace OAI
 

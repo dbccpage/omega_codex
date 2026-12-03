@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlCampaignNative
-import optimization.linear_programming.price_game.ControlTrialRefinement
+import Optimization.LinearProgramming.PriceGame.ControlCampaignNative
+import Optimization.LinearProgramming.PriceGame.ControlTrialRefinement
 
 namespace OAI
 namespace Optimization

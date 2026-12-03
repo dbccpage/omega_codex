@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISACellControlEmit
-import computability.border_vnp.RoutingISACellControlSetup
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.RoutingISACellControlEmit
+import Computability.BorderVNP.RoutingISACellControlSetup
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-! # Verified native pre-sidecar owned-cell header production -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixCentralCorner
-import analysis.kadison_kastler.ModularPositiveCone
+import Analysis.KadisonKastler.MatrixCentralCorner
+import Analysis.KadisonKastler.ModularPositiveCone
 
 namespace OAI
 

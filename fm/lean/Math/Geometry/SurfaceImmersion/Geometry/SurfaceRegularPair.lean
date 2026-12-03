@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.GenericSurfaceLevels
-import geometry.surface_immersion.geometry.RegularPairCovectors
+import Geometry.SurfaceImmersion.Geometry.GenericSurfaceLevels
+import Geometry.SurfaceImmersion.Geometry.RegularPairCovectors
 
 namespace OAI
 

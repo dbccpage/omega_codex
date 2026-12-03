@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTaggedStep
-import computability.border_vnp.ShortenRetable
+import Computability.BorderVNP.DiagonalTaggedStep
+import Computability.BorderVNP.ShortenRetable
 
 /-! # Tagged tables after specialization on fixed reference-field geometry
 

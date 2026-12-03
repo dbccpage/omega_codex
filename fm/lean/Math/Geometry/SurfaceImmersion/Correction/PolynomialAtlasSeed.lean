@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.FiniteAtlasFreeMetric
-import geometry.surface_immersion.correction.PolynomialChartedSeed
-import geometry.surface_immersion.geometry.VectorReadBounds
-import geometry.surface_immersion.atlas.AtlasFiniteCancellation
+import Geometry.SurfaceImmersion.Correction.FiniteAtlasFreeMetric
+import Geometry.SurfaceImmersion.Correction.PolynomialChartedSeed
+import Geometry.SurfaceImmersion.Geometry.VectorReadBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasFiniteCancellation
 
 namespace OAI
 

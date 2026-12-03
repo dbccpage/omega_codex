@@ -1,6 +1,6 @@
-import three_flat.ram.WordSegment
-import three_flat.ram.TraceTemplateReaders
-import three_flat.MaterializeMemory
+import ThreeFlat.RAM.WordSegment
+import ThreeFlat.RAM.TraceTemplateReaders
+import ThreeFlat.MaterializeMemory
 
 namespace OAI
 /-! # Native construction of the eleven-word X records read by the H program -/

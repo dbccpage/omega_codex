@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HighIncidenceProgramMass
-import algorithms.subexponential_sat.SubexpIncidenceSlotProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HighIncidenceProgramMass
+import Algorithms.SubexponentialSAT.SubexpIncidenceSlotProgram
 
 namespace OAI.Algorithms
 

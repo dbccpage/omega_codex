@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.tao_certificate.CubeTarget
-import analysis.mutually_unbiased.tao_certificate.KnownTarget0
+import Analysis.MutuallyUnbiased.TaoCertificate.CubeTarget
+import Analysis.MutuallyUnbiased.TaoCertificate.KnownTarget0
 
 namespace OAI
 

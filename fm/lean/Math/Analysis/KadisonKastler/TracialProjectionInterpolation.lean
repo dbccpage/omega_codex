@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialProjectionConjugacy
-import analysis.factor_generation.ProjectionLimits
+import Analysis.KadisonKastler.TracialProjectionConjugacy
+import Analysis.FactorGeneration.ProjectionLimits
 
 namespace OAI
 

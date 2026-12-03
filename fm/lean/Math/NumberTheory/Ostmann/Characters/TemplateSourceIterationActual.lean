@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWindowBudget
-import number_theory.ostmann.characters.TemplateSourceIteration
-import number_theory.ostmann.characters.TemplateSourcePivotLoss
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWindowBudget
+import NumberTheory.Ostmann.Characters.TemplateSourceIteration
+import NumberTheory.Ostmann.Characters.TemplateSourcePivotLoss
 
 namespace OAI
 

@@ -1,15 +1,15 @@
-import geometry.cylinder_covering.radial.VariantsCoreDefinitions
-import geometry.cylinder_covering.radial.CapVariants
-import geometry.cylinder_covering.radial.SqrtRealization
-import geometry.cylinder_covering.radial.PairedActual
-import geometry.cylinder_covering.footprints.Certificates
-import geometry.cylinder_covering.footprints.Convergence
-import geometry.cylinder_covering.physical.PhysicalFootprints
-import geometry.cylinder_covering.physical.Coordinates
-import geometry.cylinder_covering.barycentric.Core
-import geometry.cylinder_covering.radial.Overlap
-import geometry.cylinder_covering.caps.Caps
-import geometry.cylinder_covering.radial.InducedField
+import Geometry.CylinderCovering.Radial.VariantsCoreDefinitions
+import Geometry.CylinderCovering.Radial.CapVariants
+import Geometry.CylinderCovering.Radial.SqrtRealization
+import Geometry.CylinderCovering.Radial.PairedActual
+import Geometry.CylinderCovering.Footprints.Certificates
+import Geometry.CylinderCovering.Footprints.Convergence
+import Geometry.CylinderCovering.Physical.PhysicalFootprints
+import Geometry.CylinderCovering.Physical.Coordinates
+import Geometry.CylinderCovering.Barycentric.Core
+import Geometry.CylinderCovering.Radial.Overlap
+import Geometry.CylinderCovering.Caps.Caps
+import Geometry.CylinderCovering.Radial.InducedField
 
 namespace OAI
 

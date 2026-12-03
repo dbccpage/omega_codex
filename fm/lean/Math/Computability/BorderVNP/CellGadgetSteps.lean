@@ -1,4 +1,4 @@
-import computability.border_vnp.CellReportedWord
+import Computability.BorderVNP.CellReportedWord
 
 /-! # Traversing privately repeated boxes for gadget counts and range checks -/
 

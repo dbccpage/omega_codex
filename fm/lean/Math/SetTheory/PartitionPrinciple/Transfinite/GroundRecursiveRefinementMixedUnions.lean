@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundRecursiveRefinementBinaryUnions
+import SetTheory.PartitionPrinciple.Transfinite.GroundRecursiveRefinementBinaryUnions
 
 namespace OAI
 

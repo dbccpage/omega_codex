@@ -1,4 +1,4 @@
-import measure_theory.self_similar.SuffixLaw
+import MeasureTheory.SelfSimilar.SuffixLaw
 
 namespace OAI
 

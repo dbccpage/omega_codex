@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.MomentumDirection
-import analysis.vlasov_maxwell.geometry.UpperTimeCut
+import Analysis.VlasovMaxwell.Population.MomentumDirection
+import Analysis.VlasovMaxwell.Geometry.UpperTimeCut
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairNodeArguments
-import computability.vpvnp.CompressorRecordsCursorCoordinates
-import computability.vpvnp.SlotDemandSlices
+import Computability.VPVNP.PairNodeArguments
+import Computability.VPVNP.CompressorRecordsCursorCoordinates
+import Computability.VPVNP.SlotDemandSlices
 import Mathlib.Data.Fin.Tuple.Take
 
 /-!

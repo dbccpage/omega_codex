@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.cycle.RegularOpenImmersion
-import algebraic_geometry.cycle_class.thom.finite.Projection
+import AlgebraicGeometry.CycleClass.Thom.Cycle.RegularOpenImmersion
+import AlgebraicGeometry.CycleClass.Thom.Finite.Projection
 
 /-! # Regular Open Projection -/
 

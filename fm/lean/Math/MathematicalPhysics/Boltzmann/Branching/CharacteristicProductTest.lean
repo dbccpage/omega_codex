@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.CharacteristicCoordinates
-import mathematical_physics.boltzmann.branching.HotChartHomeomorph
+import MathematicalPhysics.Boltzmann.Branching.CharacteristicCoordinates
+import MathematicalPhysics.Boltzmann.Branching.HotChartHomeomorph
 
 namespace OAI
 

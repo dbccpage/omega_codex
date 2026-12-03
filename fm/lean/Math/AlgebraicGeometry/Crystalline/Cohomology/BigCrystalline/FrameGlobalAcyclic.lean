@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicExtComparison
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicSheafResolution
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.GlobalAcyclic
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicExtComparison
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicSheafResolution
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.GlobalAcyclic
 
 /-! # Frame Global Acyclic -/
 

@@ -1,5 +1,5 @@
-import three_flat.routing.SortNetwork
-import three_flat.routing.SpillHalvings
+import ThreeFlat.Routing.SortNetwork
+import ThreeFlat.Routing.SpillHalvings
 
 namespace OAI
 /-! # A deterministic stable sort with exposed input and output arrays

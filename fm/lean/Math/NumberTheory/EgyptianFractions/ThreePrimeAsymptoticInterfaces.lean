@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.ThreePrimeAnalyticReduction
-import number_theory.egyptian_fractions.ThreePrimeMangoldtAsymptotics
+import NumberTheory.EgyptianFractions.ThreePrimeAnalyticReduction
+import NumberTheory.EgyptianFractions.ThreePrimeMangoldtAsymptotics
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import probability.sle.loewner.RawRestartCanonical
-import probability.sle.loewner.StoppedInverseTerminalBound
-import probability.sle.mass.DominatedMassTestExhaustion
+import Probability.SLE.Loewner.RawRestartCanonical
+import Probability.SLE.Loewner.StoppedInverseTerminalBound
+import Probability.SLE.Mass.DominatedMassTestExhaustion
 
 namespace OAI
 

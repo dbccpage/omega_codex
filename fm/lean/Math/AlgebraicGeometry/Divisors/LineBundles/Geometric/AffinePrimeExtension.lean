@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.AlgebraSpectrumProjection
-import algebraic_geometry.divisors.line_bundles.QuotientFiber
+import AlgebraicGeometry.Divisors.LineBundles.AlgebraSpectrumProjection
+import AlgebraicGeometry.Divisors.LineBundles.QuotientFiber
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 
 /-! # Affine Prime Extension -/

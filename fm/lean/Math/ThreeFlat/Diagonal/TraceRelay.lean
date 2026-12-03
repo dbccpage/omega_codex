@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceUniformRow
-import three_flat.diagonal.TraceAdviceBroadcast
-import three_flat.ram.ProgramBits
-import computability.vpvnp.LiveHeaderBits
+import ThreeFlat.Diagonal.TraceUniformRow
+import ThreeFlat.Diagonal.TraceAdviceBroadcast
+import ThreeFlat.RAM.ProgramBits
+import Computability.VPVNP.LiveHeaderBits
 
 namespace OAI
 /-! # Unique physical copy histories for the program prefix -/

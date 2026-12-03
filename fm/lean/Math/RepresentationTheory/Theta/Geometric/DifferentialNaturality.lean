@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Branches
-import representation_theory.theta.geometric.LinearTheta
+import AlgebraicGeometry.AbelianScheme.TateComparison.Branches
+import RepresentationTheory.Theta.Geometric.LinearTheta
 
 /-! # Differential Naturality -/
 

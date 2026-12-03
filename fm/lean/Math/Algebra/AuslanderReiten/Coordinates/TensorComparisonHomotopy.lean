@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.coordinates.TensorComparisonNaturality
-import algebra.auslander_reiten.hom_complex.FullHomHomotopyMaps
+import Algebra.AuslanderReiten.Coordinates.TensorComparisonNaturality
+import Algebra.AuslanderReiten.HomComplex.FullHomHomotopyMaps
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.TripleSieveCRT
+import NumberTheory.TotientAsymptotic.TripleSieveCRT
 import PrimeNumberTheoremAnd.Mathlib.NumberTheory.Sieve.Selberg
 
 namespace OAI

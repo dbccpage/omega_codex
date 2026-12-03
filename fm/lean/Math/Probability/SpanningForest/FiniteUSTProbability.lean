@@ -1,4 +1,4 @@
-import probability.spanning_forest.FiniteUSTIntegrals
+import Probability.SpanningForest.FiniteUSTIntegrals
 
 namespace OAI
 

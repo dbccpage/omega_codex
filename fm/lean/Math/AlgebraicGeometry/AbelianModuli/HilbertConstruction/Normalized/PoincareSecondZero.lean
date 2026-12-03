@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.NormalizedLineOpenDescent
-import representation_theory.theta.geometric.HomogeneousSheafInjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.NormalizedLineOpenDescent
+import RepresentationTheory.Theta.Geometric.HomogeneousSheafInjection
 
 /-! # Poincare Second Zero -/
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshCursorRuns
+import ThreeFlat.Diagonal.RefreshCursorRuns
 
 namespace OAI
 /-! # Native procedure returns preserve the immutable chronological cursor -/

@@ -1,4 +1,4 @@
-import analysis.tree_potential.StartEnergy
+import Analysis.TreePotential.StartEnergy
 
 namespace OAI
 

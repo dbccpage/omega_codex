@@ -1,4 +1,4 @@
-import probability.sat_computability.ArithmeticEnclosures
+import Probability.SATComputability.ArithmeticEnclosures
 
 namespace OAI
 

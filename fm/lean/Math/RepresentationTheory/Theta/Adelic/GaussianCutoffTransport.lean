@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.GaussianCutoffHaar
-import representation_theory.theta.adelic.GaussianCutoffComparison
+import RepresentationTheory.Weil.UnitarySplitting.GaussianCutoffHaar
+import RepresentationTheory.Theta.Adelic.GaussianCutoffComparison
 
 /-! # Gaussian Cutoff Transport -/
 

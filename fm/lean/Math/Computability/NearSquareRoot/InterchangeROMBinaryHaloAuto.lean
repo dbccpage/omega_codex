@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMBinaryHaloPhysical
-import computability.near_square_root.InterchangeROMBinaryHaloRip
+import Computability.NearSquareRoot.InterchangeROMBinaryHaloPhysical
+import Computability.NearSquareRoot.InterchangeROMBinaryHaloRip
 
 /-! # Automatic filling from the first binary stock record -/
 

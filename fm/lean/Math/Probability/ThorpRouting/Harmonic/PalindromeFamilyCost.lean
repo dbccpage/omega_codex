@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.harmonic.CutoffMass
+import Probability.ThorpRouting.Harmonic.CutoffMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.EuclideanUpper
+import Analysis.BiholderTransport.Regularity.EuclideanUpper
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.OpenDescentComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.OpenDescentComparison
 
 /-! # Line Hom Descent -/
 

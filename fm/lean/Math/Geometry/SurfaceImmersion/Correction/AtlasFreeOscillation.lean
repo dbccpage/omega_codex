@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.ChartedFreeFamily
-import geometry.surface_immersion.correction.ChartedMeanFamilyData
-import geometry.surface_immersion.atlas.TensorPlaneCoordinates
-import geometry.surface_immersion.geometry.VectorPlaneRestore
+import Geometry.SurfaceImmersion.Correction.ChartedFreeFamily
+import Geometry.SurfaceImmersion.Correction.ChartedMeanFamilyData
+import Geometry.SurfaceImmersion.Atlas.TensorPlaneCoordinates
+import Geometry.SurfaceImmersion.Geometry.VectorPlaneRestore
 
 namespace OAI
 

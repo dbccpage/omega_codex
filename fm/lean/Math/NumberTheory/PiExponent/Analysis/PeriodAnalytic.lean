@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.analysis.LogTailAnalytic
-import number_theory.pi_exponent.approximation.MatrixTranslation
+import NumberTheory.PiExponent.Analysis.LogTailAnalytic
+import NumberTheory.PiExponent.Approximation.MatrixTranslation
 
 namespace OAI
 

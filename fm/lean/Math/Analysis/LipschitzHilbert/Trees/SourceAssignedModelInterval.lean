@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedPathIntegral
+import Analysis.LipschitzHilbert.Trees.SourceAssignedPathIntegral
 
 namespace OAI
 

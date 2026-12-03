@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.C2HolderRegularity
+import Analysis.Normed.Function.Holder.C2HolderRegularity
 import Mathlib.Analysis.Calculus.FDeriv.Extend
 
 /-! Boundary differentiation of continuous jets.  Derivatives on the closed

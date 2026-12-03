@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.WeightedWordBudget
-import number_theory.two_point.bounds.EventualResidueComparison
+import NumberTheory.TwoPoint.Walks.WeightedWordBudget
+import NumberTheory.TwoPoint.Bounds.EventualResidueComparison
 
 namespace OAI
 

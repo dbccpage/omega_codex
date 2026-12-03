@@ -1,8 +1,8 @@
 import Mathlib.Algebra.MvPolynomial.Equiv
-import combinatorics.progressions.estimates.ModularMultilinearSublevelFiber
-import combinatorics.progressions.estimates.ModularMultilinearSublevelNumerics
-import combinatorics.progressions.geometry.FiniteUniformCoordinateRefresh
-import combinatorics.progressions.polynomial.ModularMultilinearSublevelPolynomial
+import Combinatorics.Progressions.Estimates.ModularMultilinearSublevelFiber
+import Combinatorics.Progressions.Estimates.ModularMultilinearSublevelNumerics
+import Combinatorics.Progressions.Geometry.FiniteUniformCoordinateRefresh
+import Combinatorics.Progressions.Polynomial.ModularMultilinearSublevelPolynomial
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.MetricGaussInvariance
+import Geometry.SurfaceImmersion.Geometry.MetricGaussInvariance
 
 namespace OAI
 

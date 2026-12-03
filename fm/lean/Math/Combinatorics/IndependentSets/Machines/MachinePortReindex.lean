@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineDrain
-import combinatorics.independent_sets.machines.MachineUnaryAffine
-import combinatorics.independent_sets.machines.MachineFixedDivMod
+import Combinatorics.IndependentSets.Machines.MachineDrain
+import Combinatorics.IndependentSets.Machines.MachineUnaryAffine
+import Combinatorics.IndependentSets.Machines.MachineFixedDivMod
 
 namespace OAI
 

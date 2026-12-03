@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.Survivor
-import number_theory.padic_hodge.integral_comparison.projective_tower.ConcentrationTrace
-import number_theory.padic_hodge.integral_comparison.single.SheafGlobalCohomology
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.Survivor
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveTower.ConcentrationTrace
+import NumberTheory.PadicHodge.IntegralComparison.Single.SheafGlobalCohomology
 
 /-! # Supported Class -/
 

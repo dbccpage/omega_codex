@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.ComparisonSizes
-import number_theory.totient_asymptotic.NormalityIntervals
+import NumberTheory.TotientAsymptotic.ComparisonSizes
+import NumberTheory.TotientAsymptotic.NormalityIntervals
 import Mathlib.Data.Nat.Squarefree
 
 namespace OAI

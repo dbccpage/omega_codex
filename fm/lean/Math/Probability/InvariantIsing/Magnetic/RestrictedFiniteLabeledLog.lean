@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedFiniteLogEvaluation
-import probability.invariant_ising.cavity.CavityLabeledLog
+import Probability.InvariantIsing.Magnetic.RestrictedFiniteLogEvaluation
+import Probability.InvariantIsing.Cavity.CavityLabeledLog
 
 namespace OAI
 

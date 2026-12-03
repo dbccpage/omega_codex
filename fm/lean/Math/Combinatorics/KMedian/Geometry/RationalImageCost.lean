@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseSelect
-import combinatorics.k_median.geometry.RationalCompletedCost
+import Combinatorics.KMedian.Sparse.SparseSelect
+import Combinatorics.KMedian.Geometry.RationalCompletedCost
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.Eval
-import combinatorics.chromatic.walls.PolynomialCoeffLinear
+import Combinatorics.Chromatic.GradedAlgebra.Eval
+import Combinatorics.Chromatic.Walls.PolynomialCoeffLinear
 
 namespace OAI
 

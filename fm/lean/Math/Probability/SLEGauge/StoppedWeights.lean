@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.ReverseGenerators
-import probability.sle_gauge.RadialBounds
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.ReverseGenerators
+import Probability.SLEGauge.RadialBounds
 
 namespace OAI
 

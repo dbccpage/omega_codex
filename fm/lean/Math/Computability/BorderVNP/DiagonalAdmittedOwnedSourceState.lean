@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalRegisteredReportCut
-import computability.border_vnp.DiagonalAdmittedFrameOwnedState
-import computability.border_vnp.DiagonalPrefixFinishRun
+import Computability.BorderVNP.DiagonalRegisteredReportCut
+import Computability.BorderVNP.DiagonalAdmittedFrameOwnedState
+import Computability.BorderVNP.DiagonalPrefixFinishRun
 
 /-! # Original ownership states in the admitted supported route decoder -/
 

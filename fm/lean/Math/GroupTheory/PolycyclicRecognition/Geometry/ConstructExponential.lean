@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.InvariantIntegralCurve
+import GroupTheory.PolycyclicRecognition.Analysis.InvariantIntegralCurve
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.InvariantOperatorMean
+import Analysis.KadisonKastler.InvariantOperatorMean
 
 namespace OAI
 

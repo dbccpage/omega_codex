@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitChartBoundaryShrink
-import probability.sle.geometry.HalfPlaneBoundaryExtension
+import Probability.SLE.Loewner.SlitChartBoundaryShrink
+import Probability.SLE.Geometry.HalfPlaneBoundaryExtension
 
 namespace OAI
 

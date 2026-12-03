@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPhysicalGeometryClock
+import Computability.BorderVNP.DiagonalPhysicalGeometryClock
 
 /-! # Geometry-stripe placement at the selected RAM word on the true processor literal -/
 

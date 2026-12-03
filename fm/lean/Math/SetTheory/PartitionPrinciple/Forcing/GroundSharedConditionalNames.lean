@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundNiceNameNormalization
-import set_theory.partition_principle.geometry.RefinementValidityReindex
+import SetTheory.PartitionPrinciple.Forcing.GroundNiceNameNormalization
+import SetTheory.PartitionPrinciple.Geometry.RefinementValidityReindex
 
 namespace OAI
 

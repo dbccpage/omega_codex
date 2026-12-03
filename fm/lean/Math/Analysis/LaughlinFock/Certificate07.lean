@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.laughlin_fock.Certificate07Data
-import analysis.laughlin_fock.GramCache
-import analysis.laughlin_fock.TraceSymmetry
+import Analysis.LaughlinFock.Certificate07Data
+import Analysis.LaughlinFock.GramCache
+import Analysis.LaughlinFock.TraceSymmetry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.CanonicalCoverLaw
+import Combinatorics.Progressions.Probability.CanonicalCoverLaw
 
 namespace OAI
 

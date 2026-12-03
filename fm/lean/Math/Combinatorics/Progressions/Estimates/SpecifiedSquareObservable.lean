@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.ComparisonEquivalenceBudget
-import combinatorics.progressions.geometry.RealifiedSquareMetric
-import combinatorics.progressions.linear.NativeRankQuotientOrbit
+import Combinatorics.Progressions.Dynamics.ComparisonEquivalenceBudget
+import Combinatorics.Progressions.Geometry.RealifiedSquareMetric
+import Combinatorics.Progressions.Linear.NativeRankQuotientOrbit
 
 namespace OAI
 

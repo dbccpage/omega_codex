@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.ConvexOnPrice
+import LinearAlgebra.SpectralBooks.ConvexOnPrice
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

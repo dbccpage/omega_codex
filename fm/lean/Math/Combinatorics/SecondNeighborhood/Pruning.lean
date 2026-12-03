@@ -1,5 +1,5 @@
-import combinatorics.second_neighborhood.AugmentedRankBound
-import combinatorics.second_neighborhood.CoverPruning
+import Combinatorics.SecondNeighborhood.AugmentedRankBound
+import Combinatorics.SecondNeighborhood.CoverPruning
 
 namespace OAI
 

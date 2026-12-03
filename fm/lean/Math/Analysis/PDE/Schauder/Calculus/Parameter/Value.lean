@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.parameter.Hessian
-import analysis.pde.schauder.calculus.parameter.ValueCore
+import Analysis.PDE.Schauder.Calculus.Parameter.Hessian
+import Analysis.PDE.Schauder.Calculus.Parameter.ValueCore
 
 open Set Module
 open scoped ContDiff Matrix.Norms.Elementwise

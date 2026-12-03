@@ -1,4 +1,4 @@
-import analysis.markov_type.FiniteConditionalMartingale
+import Analysis.MarkovType.FiniteConditionalMartingale
 import Mathlib.Analysis.Normed.Operator.NormedSpace
 
 namespace OAI

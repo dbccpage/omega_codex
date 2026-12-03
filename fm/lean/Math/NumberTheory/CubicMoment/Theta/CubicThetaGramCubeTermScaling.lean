@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaGramCubeCoefficient
-import number_theory.cubic_moment.theta.CubicThetaGramCubeCutoff
-import number_theory.cubic_moment.theta.CubicThetaGramKernelIntegralScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaGramCubeCoefficient
+import NumberTheory.CubicMoment.Theta.CubicThetaGramCubeCutoff
+import NumberTheory.CubicMoment.Theta.CubicThetaGramKernelIntegralScaling
 
 namespace OAI
 

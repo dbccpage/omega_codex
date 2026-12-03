@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.CrossUniverseTensorMap
-import analysis.weak_infiniteness.WordTensorDensity
+import Analysis.WeakInfiniteness.CrossUniverseTensorMap
+import Analysis.WeakInfiniteness.WordTensorDensity
 
 namespace OAI
 

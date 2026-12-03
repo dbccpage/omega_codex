@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.CharacteristicProductTest
-import mathematical_physics.boltzmann.branching.ClippedCharacteristicGain
-import mathematical_physics.boltzmann.branching.HotPositiveRegion
-import mathematical_physics.boltzmann.branching.WindowLocalizedSource
+import MathematicalPhysics.Boltzmann.Branching.CharacteristicProductTest
+import MathematicalPhysics.Boltzmann.Branching.ClippedCharacteristicGain
+import MathematicalPhysics.Boltzmann.Branching.HotPositiveRegion
+import MathematicalPhysics.Boltzmann.Branching.WindowLocalizedSource
 
 namespace OAI
 

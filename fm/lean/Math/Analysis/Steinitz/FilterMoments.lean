@@ -1,4 +1,4 @@
-import analysis.steinitz.GaussianTail
+import Analysis.Steinitz.GaussianTail
 
 namespace OAI
 

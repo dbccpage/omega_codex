@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.TailSum
+import Combinatorics.SharpRamsey.Marking.TailSum
 
 namespace OAI
 

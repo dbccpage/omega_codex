@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourcePhysicalReferenceSquare
-import analysis.lipschitz_hilbert.trees.SourceReferenceThreshold
-import analysis.lipschitz_hilbert.trees.SourcePhysicalTail
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalReferenceSquare
+import Analysis.LipschitzHilbert.Trees.SourceReferenceThreshold
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalTail
 
 namespace OAI
 

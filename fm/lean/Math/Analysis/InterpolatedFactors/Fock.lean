@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.CornerRepresentation
+import Analysis.InterpolatedFactors.CornerRepresentation
 
 namespace OAI
 

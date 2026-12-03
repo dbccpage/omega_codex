@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.integral.MapDimension
-import algebraic_geometry.cycle_class.thom.scheme.SmoothSupportOpen
-import algebraic_geometry.cycle_class.thom.integral.SchemeProper
+import AlgebraicGeometry.CycleClass.Thom.Integral.MapDimension
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SmoothSupportOpen
+import AlgebraicGeometry.CycleClass.Thom.Integral.SchemeProper
 
 /-! # Support Good Open -/
 

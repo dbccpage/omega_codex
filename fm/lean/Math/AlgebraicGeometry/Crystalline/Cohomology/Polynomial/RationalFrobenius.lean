@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.polynomial.RationalComparison
-import algebraic_geometry.crystalline.cohomology.polynomial.IntegralFrobenius
-import algebraic_geometry.crystalline.cohomology.semilinear.BaseChangeHomology
-import algebraic_geometry.crystalline.cohomology.semilinear.BaseChangeNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.RationalComparison
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.IntegralFrobenius
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.BaseChangeHomology
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.BaseChangeNaturality
 
 /-! # Rational Frobenius -/
 

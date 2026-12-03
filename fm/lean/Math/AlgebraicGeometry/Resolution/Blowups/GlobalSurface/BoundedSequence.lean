@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_surface.BoundDecrease
-import algebraic_geometry.resolution.blowups.global_blowup.Dimension
-import algebraic_geometry.resolution.blowups.global.HomogenizedSequence
-import algebraic_geometry.resolution.blowups.global_component.Clearance
+import AlgebraicGeometry.Resolution.Blowups.GlobalSurface.BoundDecrease
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Dimension
+import AlgebraicGeometry.Resolution.Blowups.Global.HomogenizedSequence
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.Clearance
 
 /-! # Bounded Sequence -/
 

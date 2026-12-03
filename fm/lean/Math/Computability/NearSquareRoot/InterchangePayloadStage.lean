@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangePayloadTemplate
-import computability.near_square_root.InterchangeStageScriptCost
+import Computability.NearSquareRoot.InterchangePayloadTemplate
+import Computability.NearSquareRoot.InterchangeStageScriptCost
 
 /-!
 # Charged execution of a rectangle stage on packed data

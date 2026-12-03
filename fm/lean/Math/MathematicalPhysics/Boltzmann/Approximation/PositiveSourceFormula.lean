@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.approximation.CapLossScaling
-import mathematical_physics.boltzmann.branching.CompactParameterConvergence
-import mathematical_physics.boltzmann.branching.RadialReflectionChangeVariables
-import mathematical_physics.boltzmann.collision.SphereDirectionAbsolute
-import mathematical_physics.boltzmann.compactness.NormalizedKernelAction
-import mathematical_physics.boltzmann.Model
+import MathematicalPhysics.Boltzmann.Approximation.CapLossScaling
+import MathematicalPhysics.Boltzmann.Branching.CompactParameterConvergence
+import MathematicalPhysics.Boltzmann.Branching.RadialReflectionChangeVariables
+import MathematicalPhysics.Boltzmann.Collision.SphereDirectionAbsolute
+import MathematicalPhysics.Boltzmann.Compactness.NormalizedKernelAction
+import MathematicalPhysics.Boltzmann.Model
 import Mathlib.Analysis.Calculus.BumpFunction.SmoothApprox
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.MeasureTheory.Integral.Bochner.Basic

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTrackedReplayRead
-import computability.border_vnp.DiagonalTrackedSubdivisionRead
-import computability.border_vnp.DiagonalOuterPowerHosts
+import Computability.BorderVNP.DiagonalTrackedReplayRead
+import Computability.BorderVNP.DiagonalTrackedSubdivisionRead
+import Computability.BorderVNP.DiagonalOuterPowerHosts
 
 /-! # Pointwise original power bits on the complete enriched outer history
 

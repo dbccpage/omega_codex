@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.PulledMap
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexRestriction
-import number_theory.padic_hodge.geometric_comparison.NatIso
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.PulledMap
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexRestriction
+import NumberTheory.PadicHodge.GeometricComparison.NatIso
 
 /-! # Presheaf Sections -/
 

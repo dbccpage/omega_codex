@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FirstExitCuts
+import Analysis.CircleDomains.Selection.FirstExitCuts
 import Mathlib.Analysis.Complex.Basic
 
 namespace OAI

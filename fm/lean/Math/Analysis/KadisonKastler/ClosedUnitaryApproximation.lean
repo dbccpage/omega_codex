@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.UnitaryApproximation
-import analysis.kadison_kastler.Amenable
-import analysis.kadison_kastler.NearInclusionDistance
+import Analysis.KadisonKastler.UnitaryApproximation
+import Analysis.KadisonKastler.Amenable
+import Analysis.KadisonKastler.NearInclusionDistance
 import Mathlib.Analysis.CStarAlgebra.Spectrum
 
 namespace OAI

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamCheckedRowClock
-import computability.border_vnp.CubeGroupNativeEventually
+import Computability.BorderVNP.CubeTeamCheckedRowClock
+import Computability.BorderVNP.CubeGroupNativeEventually
 
 /-! # Eventual exterior-width clock of the actual owned-row traversal -/
 

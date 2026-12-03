@@ -1,8 +1,8 @@
-import computability.near_square_root.PrecisionDigitBounds
-import computability.integer_multiplication.brief.Launch
-import computability.integer_multiplication.lea.Crops
-import computability.integer_multiplication.code.Dup
-import computability.integer_multiplication.Partial
+import Computability.NearSquareRoot.PrecisionDigitBounds
+import Computability.IntegerMultiplication.Brief.Launch
+import Computability.IntegerMultiplication.Lea.Crops
+import Computability.IntegerMultiplication.Code.Dup
+import Computability.IntegerMultiplication.Partial
 
 /-!
 # Parsing the binary operands

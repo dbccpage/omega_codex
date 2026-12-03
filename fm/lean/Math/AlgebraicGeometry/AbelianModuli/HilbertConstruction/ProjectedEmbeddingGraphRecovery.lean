@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ProjectedFamilyGraphRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectedFamilyGraphRecovery
 
 /-! # Projected Embedding Graph Recovery -/
 

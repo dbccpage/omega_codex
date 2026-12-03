@@ -1,6 +1,6 @@
-import analysis.mahler.ExteriorFlux
-import analysis.mahler.HorizontalForms
-import analysis.mahler.MassTarget
+import Analysis.Mahler.ExteriorFlux
+import Analysis.Mahler.HorizontalForms
+import Analysis.Mahler.MassTarget
 import Mathlib.Analysis.Analytic.Polynomial
 
 namespace OAI

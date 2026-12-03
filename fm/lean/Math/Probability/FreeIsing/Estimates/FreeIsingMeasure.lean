@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.FreeLawUnique
-import probability.free_ising.trees.BroadcastJointLaw
+import Probability.FreeIsing.Estimates.FreeLawUnique
+import Probability.FreeIsing.Trees.BroadcastJointLaw
 
 namespace OAI
 

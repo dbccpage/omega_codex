@@ -1,5 +1,5 @@
 import Mathlib.Data.List.OfFn
-import computability.bin_packing.pcp.PoweringTableSemantics
+import Computability.BinPacking.PCP.PoweringTableSemantics
 
 namespace OAI
 

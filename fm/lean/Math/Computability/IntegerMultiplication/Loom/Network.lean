@@ -1,4 +1,4 @@
-import computability.integer_multiplication.loom.Horizon
+import Computability.IntegerMultiplication.Loom.Horizon
 
 namespace OAI
 namespace Computability

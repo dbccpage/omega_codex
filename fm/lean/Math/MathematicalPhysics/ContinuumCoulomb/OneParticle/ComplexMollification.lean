@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.RealMollification
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RealMollification
 
 namespace OAI
 

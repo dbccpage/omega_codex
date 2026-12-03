@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsCursor
+import Computability.VPVNP.CompressorRecordsCursor
 
 /-!
 # Shared incidence columns between compressor levels

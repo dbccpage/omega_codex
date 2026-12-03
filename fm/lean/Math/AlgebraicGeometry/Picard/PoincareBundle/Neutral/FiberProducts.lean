@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.FiberwiseMultiplicationPullback
-import algebraic_geometry.picard.poincare_bundle.bilinear.FrameProducts
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseMultiplicationPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.FrameProducts
 
 /-! # Fiber Products -/
 

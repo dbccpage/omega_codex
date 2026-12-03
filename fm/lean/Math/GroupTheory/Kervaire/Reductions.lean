@@ -1,4 +1,4 @@
-import group_theory.kervaire.Model
+import GroupTheory.Kervaire.Model
 
 namespace OAI
 

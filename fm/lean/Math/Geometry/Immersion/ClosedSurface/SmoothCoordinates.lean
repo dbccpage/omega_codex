@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.SecondForms
-import geometry.immersion.closed_surface.PhaseGrid
+import Geometry.Immersion.ClosedSurface.SecondForms
+import Geometry.Immersion.ClosedSurface.PhaseGrid
 
 namespace OAI
 

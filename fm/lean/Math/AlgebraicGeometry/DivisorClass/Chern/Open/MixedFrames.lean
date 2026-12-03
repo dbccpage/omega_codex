@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.open.FrameTransport
-import algebraic_geometry.divisor_class.chern.FramesFrame
+import AlgebraicGeometry.DivisorClass.Chern.Open.FrameTransport
+import AlgebraicGeometry.DivisorClass.Chern.FramesFrame
 
 /-! # Mixed Frames -/
 

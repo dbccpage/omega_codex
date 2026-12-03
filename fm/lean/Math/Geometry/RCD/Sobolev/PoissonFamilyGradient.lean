@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.PoissonCommonRegion
+import Geometry.RCD.Sobolev.PoissonCommonRegion
 
 namespace OAI
 

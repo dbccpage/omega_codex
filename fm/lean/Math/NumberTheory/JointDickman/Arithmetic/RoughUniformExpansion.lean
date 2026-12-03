@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.MovingRoughExpansion
+import NumberTheory.JointDickman.Arithmetic.MovingRoughExpansion
 
 namespace OAI
 

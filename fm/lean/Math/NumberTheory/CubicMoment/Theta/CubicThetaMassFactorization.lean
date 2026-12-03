@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedMassSeries
-import number_theory.cubic_moment.estimates.NormSeries
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedMassSeries
+import NumberTheory.CubicMoment.Estimates.NormSeries
 
 namespace OAI
 

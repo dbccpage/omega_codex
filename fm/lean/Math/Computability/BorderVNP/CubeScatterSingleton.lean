@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterSingletonLoop
-import computability.border_vnp.CubeDirectedIntervalInit
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.CubeScatterSingletonLoop
+import Computability.BorderVNP.CubeDirectedIntervalInit
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-! # Native scatter from a classified singleton row
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.MixedExternalStatistic
-import number_theory.ostmann.arithmetic.ResidueIntervals
-import number_theory.ostmann.construction.RoundedEnergyCutoffs
+import NumberTheory.Ostmann.Characters.MixedExternalStatistic
+import NumberTheory.Ostmann.Arithmetic.ResidueIntervals
+import NumberTheory.Ostmann.Construction.RoundedEnergyCutoffs
 
 namespace OAI
 

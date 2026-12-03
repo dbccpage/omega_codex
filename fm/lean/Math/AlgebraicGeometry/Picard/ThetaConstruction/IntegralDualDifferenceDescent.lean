@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.IntegralDualCubical
-import representation_theory.theta.geometric.DescendedDifferenceAxis
-import representation_theory.theta.geometric.cubical.DifferenceHomogeneity
-import representation_theory.theta.geometric.HomogeneousParameterDescent
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualCubical
+import RepresentationTheory.Theta.Geometric.DescendedDifferenceAxis
+import RepresentationTheory.Theta.Geometric.Cubical.DifferenceHomogeneity
+import RepresentationTheory.Theta.Geometric.HomogeneousParameterDescent
 
 /-! # Integral Dual Difference Descent -/
 

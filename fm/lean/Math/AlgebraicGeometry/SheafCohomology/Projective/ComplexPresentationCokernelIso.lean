@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.ComplexPresentationAugmentationSections
-import algebraic_geometry.sheaf_cohomology.projective.ComplexResolutionCokernel
-import algebraic_geometry.sheaf_cohomology.projective.ComplexMinimalResolutionFinite
+import AlgebraicGeometry.SheafCohomology.Projective.ComplexPresentationAugmentationSections
+import AlgebraicGeometry.SheafCohomology.Projective.ComplexResolutionCokernel
+import AlgebraicGeometry.SheafCohomology.Projective.ComplexMinimalResolutionFinite
 
 /-! # Complex Presentation Cokernel Iso -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.crystalline.FramePostcomposeComplex
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SectionChange
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FramePostcomposeComplex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SectionChange
 
 /-! # Frame Diagram Pullback -/
 

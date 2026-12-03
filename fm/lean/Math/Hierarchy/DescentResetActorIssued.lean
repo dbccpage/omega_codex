@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStencilActors
-import hierarchy.DescentResetActorCPU
-import hierarchy.DescentDenseHostTape
+import Hierarchy.DescentResetStencilActors
+import Hierarchy.DescentResetActorCPU
+import Hierarchy.DescentDenseHostTape
 
 namespace OAI
 /-! # Occupied reset rack bits read at their actual normalized host shape -/

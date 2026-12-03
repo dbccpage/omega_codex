@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSortRowPorts
-import computability.vpvnp.RAMTapeSortField
+import Computability.VPVNP.RAMTapeSortRowPorts
+import Computability.VPVNP.RAMTapeSortField
 
 /-!
 # Register layout and outcomes for a physical compare-exchange row

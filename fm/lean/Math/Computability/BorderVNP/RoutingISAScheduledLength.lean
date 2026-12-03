@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATableBounds
+import Computability.BorderVNP.RoutingISATableBounds
 
 /-! # Reading the scheduled partner length with unsigned word instructions
 

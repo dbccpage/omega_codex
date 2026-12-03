@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.FiniteMeasureSequentialCompactness
-import analysis.riesz_rectifiability.limits.CompactnessUnweighting
+import Analysis.RieszRectifiability.Limits.FiniteMeasureSequentialCompactness
+import Analysis.RieszRectifiability.Limits.CompactnessUnweighting
 
 namespace OAI
 

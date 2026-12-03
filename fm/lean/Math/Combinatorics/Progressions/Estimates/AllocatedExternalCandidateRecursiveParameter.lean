@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateUniformSuccessor
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateUniformSuccessor
 
 namespace OAI
 

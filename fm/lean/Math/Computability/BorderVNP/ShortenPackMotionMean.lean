@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPackMotions
-import computability.border_vnp.ShortenEpochMixingError
+import Computability.BorderVNP.ShortenPackMotions
+import Computability.BorderVNP.ShortenEpochMixingError
 
 /-!
 # The finite-motion law on the actual charged cables

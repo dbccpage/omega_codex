@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.TopCoverGlobalValue
-import number_theory.padic_hodge.integral_comparison.module_cech.PositiveCover
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TopCoverGlobalValue
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.PositiveCover
 
 /-! # Top Cover Positive Value -/
 

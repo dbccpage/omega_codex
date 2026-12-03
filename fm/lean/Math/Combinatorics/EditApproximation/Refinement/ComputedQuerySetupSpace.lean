@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.ComputedQuerySetup
-import combinatorics.edit_approximation.queries.QueryGroupSetupSpace
-import combinatorics.edit_approximation.binary.BinaryOptimizerSpace
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.ComputedQuerySetup
+import Combinatorics.EditApproximation.Queries.QueryGroupSetupSpace
+import Combinatorics.EditApproximation.Binary.BinaryOptimizerSpace
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

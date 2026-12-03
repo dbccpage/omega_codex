@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.FiniteRampMean
-import number_theory.joint_dickman.amplification.ArithmeticPatternMeans
-import number_theory.joint_dickman.amplification.CandidateExpectedDegree
+import NumberTheory.JointDickman.Amplification.FiniteRampMean
+import NumberTheory.JointDickman.Amplification.ArithmeticPatternMeans
+import NumberTheory.JointDickman.Amplification.CandidateExpectedDegree
 
 namespace OAI
 

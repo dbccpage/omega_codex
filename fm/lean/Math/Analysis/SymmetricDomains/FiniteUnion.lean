@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.NormalOffsetFamilyJoint
-import analysis.symmetric_domains.Pair
+import Analysis.SymmetricDomains.NormalOffsetFamilyJoint
+import Analysis.SymmetricDomains.Pair
 
 namespace OAI
 

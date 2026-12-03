@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshSwapRulers
+import Computability.NearSquareRoot.PhysicalWalshSwapRulers
 
 /-! # One Walsh ruler generator over explicit routing parameters
 

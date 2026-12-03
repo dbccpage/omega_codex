@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.MorphismLocalFormula
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.RegularDefects
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.RegularSections
-import algebraic_geometry.abelian_moduli.reference_family.family.CommonOpenRegularDifference
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.MorphismLocalFormula
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.RegularDefects
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.RegularSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CommonOpenRegularDifference
 
 /-! # Morphism Regular Formula -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CharacterAverageIdempotents
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.TranslationRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.CharacterProjectionRange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CharacterAverageIdempotents
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.TranslationRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CharacterProjectionRange
 
 /-! # Character Averages -/
 

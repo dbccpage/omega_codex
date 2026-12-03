@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideCalendarPinGeometry
+import Hierarchy.TaggedWideCalendarPinGeometry
 
 namespace OAI
 /-! # Fully charged gather and barrel circuits at a single transition -/

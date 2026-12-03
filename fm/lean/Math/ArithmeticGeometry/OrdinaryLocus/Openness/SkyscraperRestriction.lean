@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.AffineLocalCohomology
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineLocalCohomology
 import Mathlib.Topology.Sheaves.Over
 import Mathlib.CategoryTheory.Sites.Pullback
 

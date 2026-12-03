@@ -1,7 +1,7 @@
-import analysis.calculus.finite_extension.halfspace.extension.Chart
-import analysis.pde.elliptic.calculus.SmoothCoordinateChart
-import analysis.pde.elliptic.PeriodicChartCoverage
-import analysis.calculus.smooth_extension.periodic.extension.Local
+import Analysis.Calculus.FiniteExtension.Halfspace.Extension.Chart
+import Analysis.PDE.Elliptic.Calculus.SmoothCoordinateChart
+import Analysis.PDE.Elliptic.PeriodicChartCoverage
+import Analysis.Calculus.SmoothExtension.Periodic.Extension.Local
 
 /-! Genuine classical extensions of functions smooth up to a regular
 closed sublevel. No global extension is assumed in the hypotheses. -/

@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.geometric_comparison.BettiHalfDimension
-import number_theory.padic_hodge.geometric_comparison.AbelianDeRhamFinite
-import number_theory.padic_hodge.geometric_comparison.AbelianComparisonNaturality
-import number_theory.padic_hodge.geometric_comparison.SubspaceBaseI
-import number_theory.padic_hodge.geometric_comparison.AbelianDeRhamFiltration
-import number_theory.padic_hodge.geometric_comparison.FirstHodgeNumber
+import NumberTheory.PadicHodge.GeometricComparison.BettiHalfDimension
+import NumberTheory.PadicHodge.GeometricComparison.AbelianDeRhamFinite
+import NumberTheory.PadicHodge.GeometricComparison.AbelianComparisonNaturality
+import NumberTheory.PadicHodge.GeometricComparison.SubspaceBaseI
+import NumberTheory.PadicHodge.GeometricComparison.AbelianDeRhamFiltration
+import NumberTheory.PadicHodge.GeometricComparison.FirstHodgeNumber
 
 /-! # Half Dimension -/
 

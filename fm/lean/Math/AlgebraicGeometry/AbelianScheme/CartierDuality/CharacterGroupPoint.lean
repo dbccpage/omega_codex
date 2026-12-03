@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.GroupMap
+import AlgebraicGeometry.AbelianScheme.CartierDuality.GroupMap
 
 /-! # Character Group Point -/
 

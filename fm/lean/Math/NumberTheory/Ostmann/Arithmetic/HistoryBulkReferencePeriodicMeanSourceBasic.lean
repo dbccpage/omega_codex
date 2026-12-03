@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferencePeriodicMeanBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferencePeriodicMeanBasic
 
 namespace OAI
 

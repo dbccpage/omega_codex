@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankInheritedSiteCharges
-import computability.border_vnp.CellDirectoryRetained
+import Computability.BorderVNP.PackedBankInheritedSiteCharges
+import Computability.BorderVNP.CellDirectoryRetained
 
 /-! # Final placement of a retained sparse history
 

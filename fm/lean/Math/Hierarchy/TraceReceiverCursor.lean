@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalInputPhases
+import ThreeFlat.RAM.PhysicalInputPhases
 
 namespace OAI
 /-! # Starting the gather at the genuine command interval of the selected tick -/

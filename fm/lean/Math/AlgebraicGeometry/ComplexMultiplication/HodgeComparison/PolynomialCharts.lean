@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeMaps
-import algebraic_geometry.complex_points.analytic.PolynomialEvaluation
-import algebraic_geometry.complex_points.analytic.AffineOpenDifferential
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeMaps
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialEvaluation
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineOpenDifferential
 
 /-! # Polynomial Charts -/
 

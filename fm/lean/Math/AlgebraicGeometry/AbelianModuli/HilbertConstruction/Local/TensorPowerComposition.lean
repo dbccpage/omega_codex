@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.TensorPowerComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.TensorPowerComparison
 
 /-! # Tensor Power Composition -/
 

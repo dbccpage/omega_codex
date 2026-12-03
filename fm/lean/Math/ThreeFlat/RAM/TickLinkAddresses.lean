@@ -1,5 +1,5 @@
-import three_flat.ram.TickLinkRows
-import three_flat.collapse.TickLinkScan
+import ThreeFlat.RAM.TickLinkRows
+import ThreeFlat.Collapse.TickLinkScan
 
 namespace OAI
 /-! # Address and payload of every native predecessor-link write -/

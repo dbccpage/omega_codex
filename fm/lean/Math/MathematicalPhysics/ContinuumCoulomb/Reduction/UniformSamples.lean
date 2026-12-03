@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.UniformQuadrature
+import MathematicalPhysics.ContinuumCoulomb.Reduction.UniformQuadrature
 
 namespace OAI
 

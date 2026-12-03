@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.support.SupportIncidence
+import Geometry.Borsuk.Support.SupportIncidence
 
 namespace OAI
 

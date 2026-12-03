@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.FamilyLocality
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.FamilyLocality
 
 /-! # Ring Point Open Lift -/
 

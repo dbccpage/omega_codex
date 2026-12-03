@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.conductivity.walls.WallMomentIndependence
-import analysis.conductivity.variational.CompactMomentPerturbation
-import analysis.conductivity.variational.HarmonicRankAffine
-import analysis.conductivity.geometry.MatrixPerturbInverse
-import analysis.conductivity.fourier.SmoothHarmonicAnalytic
+import Analysis.Conductivity.Walls.WallMomentIndependence
+import Analysis.Conductivity.Variational.CompactMomentPerturbation
+import Analysis.Conductivity.Variational.HarmonicRankAffine
+import Analysis.Conductivity.Geometry.MatrixPerturbInverse
+import Analysis.Conductivity.Fourier.SmoothHarmonicAnalytic
 
 namespace OAI
 

@@ -1,11 +1,11 @@
 import Mathlib
-import number_theory.pi_exponent.approximation.Parameters
-import number_theory.pi_exponent.approximation.Sigma
-import number_theory.pi_exponent.approximation.SuccessiveApproximations
-import number_theory.pi_exponent.approximation.WeightErrorMargin
-import number_theory.pi_exponent.approximation.WeightSeparation
-import number_theory.pi_exponent.approximation.WeightSeparationConstant
-import number_theory.pi_exponent.local_algebra.Dimension
+import NumberTheory.PiExponent.Approximation.Parameters
+import NumberTheory.PiExponent.Approximation.Sigma
+import NumberTheory.PiExponent.Approximation.SuccessiveApproximations
+import NumberTheory.PiExponent.Approximation.WeightErrorMargin
+import NumberTheory.PiExponent.Approximation.WeightSeparation
+import NumberTheory.PiExponent.Approximation.WeightSeparationConstant
+import NumberTheory.PiExponent.LocalAlgebra.Dimension
 
 namespace OAI
 

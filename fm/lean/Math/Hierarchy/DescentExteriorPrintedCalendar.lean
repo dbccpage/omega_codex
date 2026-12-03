@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorPathReplay
-import hierarchy.DescentFrozenHistoryDigits
+import Hierarchy.DescentExteriorPathReplay
+import Hierarchy.DescentFrozenHistoryDigits
 
 namespace OAI
 /-! # Reconstructing the actual selected per-step frozen coordinates from one fixed tape -/

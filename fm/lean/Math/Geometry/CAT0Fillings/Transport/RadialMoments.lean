@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.transport.AbsoluteContinuity
+import Geometry.CAT0Fillings.Transport.AbsoluteContinuity
 
 namespace OAI
 

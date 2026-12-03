@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LargeTupleExceptionalHigh
+import NumberTheory.CubicMoment.Estimates.LargeTupleExceptionalHigh
 
 namespace OAI
 

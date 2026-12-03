@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.FiniteCrossingNormals
-import geometry.surface_immersion.primitive.FiniteCrossingNeighborhoods
-import geometry.surface_immersion.geometry.SecondFormNormalFields
+import Geometry.SurfaceImmersion.Primitive.FiniteCrossingNormals
+import Geometry.SurfaceImmersion.Primitive.FiniteCrossingNeighborhoods
+import Geometry.SurfaceImmersion.Geometry.SecondFormNormalFields
 
 namespace OAI
 

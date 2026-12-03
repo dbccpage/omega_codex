@@ -1,5 +1,5 @@
-import hierarchy.DescentLivePrivateWords
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentLivePrivateWords
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # First occurrence names for the live private words at one site -/

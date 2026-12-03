@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.section.Cup
-import algebraic_geometry.cycle_class.thom.BaseSectionChange
-import algebraic_geometry.cycle_class.thom.section.ClosedSupportRestriction
-import algebraic_geometry.cycle_class.thom.section.Principal
-import algebraic_geometry.cycle_class.thom.open.SupportTransport
+import AlgebraicGeometry.CycleClass.Thom.Section.Cup
+import AlgebraicGeometry.CycleClass.Thom.BaseSectionChange
+import AlgebraicGeometry.CycleClass.Thom.Section.ClosedSupportRestriction
+import AlgebraicGeometry.CycleClass.Thom.Section.Principal
+import AlgebraicGeometry.CycleClass.Thom.Open.SupportTransport
 
 /-! # Base Change -/
 

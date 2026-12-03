@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.LocalizationModels
-import algebraic_geometry.abelian_moduli.hilbert_construction.NaturalTensorMapDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.LocalizationModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NaturalTensorMapDescent
 
 /-! # Principal Localization Naturality -/
 

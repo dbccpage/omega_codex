@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSurvivingPass
-import computability.vpvnp.CompressorSurvivingVisit
-import computability.vpvnp.CompressorSurvivingReadback
+import Computability.VPVNP.CompressorSurvivingPass
+import Computability.VPVNP.CompressorSurvivingVisit
+import Computability.VPVNP.CompressorSurvivingReadback
 
 /-!
 # Chosen surviving intervals in one native shrinking step

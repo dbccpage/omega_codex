@@ -1,6 +1,6 @@
-import computability.vpvnp.GrammarCoefficientBounds
-import computability.vpvnp.ParseTreeBits
-import computability.vpvnp.ParseEventWeights
+import Computability.VPVNP.GrammarCoefficientBounds
+import Computability.VPVNP.ParseTreeBits
+import Computability.VPVNP.ParseEventWeights
 
 /-!
 # A fixed flag table for the integer label coefficient oracle

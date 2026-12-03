@@ -1,6 +1,6 @@
-import algebra.finitistic.bar.TotalMap
-import algebra.finitistic.bar.TwoSidedBarFunctor
-import algebra.finitistic.bar.TotalBarTensor
+import Algebra.Finitistic.Bar.TotalMap
+import Algebra.Finitistic.Bar.TwoSidedBarFunctor
+import Algebra.Finitistic.Bar.TotalBarTensor
 
 namespace OAI
 open CategoryTheory CategoryTheory.Preadditive

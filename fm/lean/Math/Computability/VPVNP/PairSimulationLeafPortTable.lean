@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafPortWalk
+import Computability.VPVNP.PairSimulationLeafPortWalk
 
 /-! # Finite instruction table allocating and filling every scalar leaf port -/
 

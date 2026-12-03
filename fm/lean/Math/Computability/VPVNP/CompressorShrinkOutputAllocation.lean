@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkSelectedSlices
-import computability.vpvnp.CompressorSlotBuild
+import Computability.VPVNP.CompressorShrinkSelectedSlices
+import Computability.VPVNP.CompressorSlotBuild
 
 /-! # Allocation of a selected shrinking pass
 

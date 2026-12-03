@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.LipschitzLengthFiberMajorant
-import analysis.circle_domains.sobolev.LocalDerivativeCover
+import Analysis.CircleDomains.Sobolev.LipschitzLengthFiberMajorant
+import Analysis.CircleDomains.Sobolev.LocalDerivativeCover
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 
 namespace OAI

@@ -1,8 +1,8 @@
-import hierarchy.DescentOriginalSectorRetention
-import hierarchy.DescentResetStemOriginalSlots
-import hierarchy.DescentResetPublicParentPosted
-import hierarchy.DescentPhysicalRankSheetIntake
-import hierarchy.DescentPhysicalMixedSectors
+import Hierarchy.DescentOriginalSectorRetention
+import Hierarchy.DescentResetStemOriginalSlots
+import Hierarchy.DescentResetPublicParentPosted
+import Hierarchy.DescentPhysicalRankSheetIntake
+import Hierarchy.DescentPhysicalMixedSectors
 
 namespace OAI
 /-! # All four chronological word sectors at the single reached ranking input -/

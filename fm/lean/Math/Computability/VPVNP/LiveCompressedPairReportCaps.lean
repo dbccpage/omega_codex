@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveVirtualPairStartupBudget
-import computability.vpvnp.PairSimulationTerminalReports
+import Computability.VPVNP.LiveVirtualPairStartupBudget
+import Computability.VPVNP.PairSimulationTerminalReports
 
 /-!
 # Burst and private-clock bounds on the complete native compressed pair

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeBQuestBank
-import computability.near_square_root.InterchangeStageScript
+import Computability.NearSquareRoot.InterchangeBQuestBank
+import Computability.NearSquareRoot.InterchangeStageScript
 
 /-!
 # Interpreting a finite interchange script by charged tape programs

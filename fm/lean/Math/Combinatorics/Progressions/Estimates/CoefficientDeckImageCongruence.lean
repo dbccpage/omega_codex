@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.CoefficientDeckCoordinates
-import combinatorics.progressions.geometry.CoefficientJetCoordinates
-import combinatorics.progressions.probability.CanonicalCoverLaw
-import combinatorics.progressions.probability.UniformImageLawCongruence
+import Combinatorics.Progressions.Geometry.CoefficientDeckCoordinates
+import Combinatorics.Progressions.Geometry.CoefficientJetCoordinates
+import Combinatorics.Progressions.Probability.CanonicalCoverLaw
+import Combinatorics.Progressions.Probability.UniformImageLawCongruence
 
 namespace OAI
 

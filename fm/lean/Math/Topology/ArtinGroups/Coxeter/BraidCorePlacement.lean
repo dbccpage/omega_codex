@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.complexes.Identity
-import topology.artin_groups.quivers.OrthogonalVertices
-import topology.artin_groups.coxeter.BraidSecondPivot
-import topology.artin_groups.quivers.ExtArrow
+import Topology.ArtinGroups.Complexes.Identity
+import Topology.ArtinGroups.Quivers.OrthogonalVertices
+import Topology.ArtinGroups.Coxeter.BraidSecondPivot
+import Topology.ArtinGroups.Quivers.ExtArrow
 
 namespace OAI
 

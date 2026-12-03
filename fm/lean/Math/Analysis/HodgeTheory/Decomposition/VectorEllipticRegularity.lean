@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.VectorStrongGradient
-import analysis.hodge_theory.decomposition.VectorDerivativeCoordinates
-import analysis.hodge_theory.decomposition.VectorDifferentiateFlux
+import Analysis.HodgeTheory.Decomposition.VectorStrongGradient
+import Analysis.HodgeTheory.Decomposition.VectorDerivativeCoordinates
+import Analysis.HodgeTheory.Decomposition.VectorDifferentiateFlux
 
 /-! # Vector Elliptic Regularity -/
 

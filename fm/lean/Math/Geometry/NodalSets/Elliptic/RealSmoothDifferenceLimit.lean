@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import geometry.nodal_sets.elliptic.RealSmoothDifferenceBound
+import Geometry.NodalSets.Elliptic.RealSmoothDifferenceBound
 
 namespace OAI
 

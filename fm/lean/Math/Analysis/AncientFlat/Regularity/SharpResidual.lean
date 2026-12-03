@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.SharpPrincipal
+import Analysis.AncientFlat.Evolution.SharpPrincipal
 
 namespace OAI
 noncomputable section

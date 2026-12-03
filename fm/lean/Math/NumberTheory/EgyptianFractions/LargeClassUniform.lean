@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.LargePrefixHarmonic
-import number_theory.egyptian_fractions.DivisorClasses
+import NumberTheory.EgyptianFractions.LargePrefixHarmonic
+import NumberTheory.EgyptianFractions.DivisorClasses
 
 namespace OAI
 noncomputable section

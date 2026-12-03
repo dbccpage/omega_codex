@@ -1,6 +1,6 @@
-import combinatorics.progressions.fourier.NormalizedTwistSingleSiteFourierHaar
-import combinatorics.progressions.probability.AllocatedAmbientProjectedDensityMultiple
-import combinatorics.progressions.probability.PhysicalRowsDensityTransport
+import Combinatorics.Progressions.Fourier.NormalizedTwistSingleSiteFourierHaar
+import Combinatorics.Progressions.Probability.AllocatedAmbientProjectedDensityMultiple
+import Combinatorics.Progressions.Probability.PhysicalRowsDensityTransport
 
 namespace OAI
 

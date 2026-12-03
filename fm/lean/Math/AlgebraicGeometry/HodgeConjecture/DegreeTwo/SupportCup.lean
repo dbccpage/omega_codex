@@ -1,7 +1,7 @@
-import algebraic_topology.duality.poincare.RelativeCapHomologyNaturality
-import algebraic_topology.duality.poincare.RelativeUniversalCoefficient
-import algebraic_geometry.cycle_class.geometric.RelativeUniversalCoefficientNaturality
-import algebraic_topology.products.CapBoundary
+import AlgebraicTopology.Duality.Poincare.RelativeCapHomologyNaturality
+import AlgebraicTopology.Duality.Poincare.RelativeUniversalCoefficient
+import AlgebraicGeometry.CycleClass.Geometric.RelativeUniversalCoefficientNaturality
+import AlgebraicTopology.Products.CapBoundary
 
 /-! # Support Cup -/
 

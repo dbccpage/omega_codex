@@ -1,4 +1,4 @@
-import geometry.complex_bundle.PointExpansion
+import Geometry.ComplexBundle.PointExpansion
 
 namespace OAI
 

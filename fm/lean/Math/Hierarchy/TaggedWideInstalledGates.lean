@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideInstalledLayout
-import hierarchy.TaggedWideOriginalMount
-import hierarchy.TaggedWideProgramGates
+import Hierarchy.TaggedWideInstalledLayout
+import Hierarchy.TaggedWideOriginalMount
+import Hierarchy.TaggedWideProgramGates
 
 namespace OAI
 /-! # Both original RAM programs on their shared mounted header and paid read frontier -/

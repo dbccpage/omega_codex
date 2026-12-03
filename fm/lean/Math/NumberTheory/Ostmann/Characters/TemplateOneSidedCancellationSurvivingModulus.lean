@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedBudget
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSurvivingModulusBasic
+import NumberTheory.Ostmann.Characters.TemplateOneSidedBudget
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSurvivingModulusBasic
 
 namespace OAI
 

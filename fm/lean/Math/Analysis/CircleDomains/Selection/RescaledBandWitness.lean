@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.AffineSobolevWitness
-import analysis.circle_domains.sobolev.RescaledScalarBump
-import analysis.circle_domains.sobolev.ScalarCutoffEnergy
+import Analysis.CircleDomains.Sobolev.AffineSobolevWitness
+import Analysis.CircleDomains.Sobolev.RescaledScalarBump
+import Analysis.CircleDomains.Sobolev.ScalarCutoffEnergy
 
 namespace OAI
 

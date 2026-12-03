@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPrimePatternBulkFubini
-import number_theory.ostmann.arithmetic.MovingPrimePatternFlagBound
-import number_theory.ostmann.arithmetic.MovingPatternBulkMean
+import NumberTheory.Ostmann.Arithmetic.MovingPrimePatternBulkFubini
+import NumberTheory.Ostmann.Arithmetic.MovingPrimePatternFlagBound
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkMean
 
 namespace OAI
 

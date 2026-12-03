@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.TorsionAction
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitBlocks
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitActionEigenvectors
-import algebraic_geometry.abelian_scheme.tate_comparison.ProductActionDecomposition
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricDivision
+import AlgebraicGeometry.AbelianScheme.TateComparison.TorsionAction
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitBlocks
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitActionEigenvectors
+import AlgebraicGeometry.AbelianScheme.TateComparison.ProductActionDecomposition
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricDivision
 
 /-! # Split Torsion Blocks -/
 

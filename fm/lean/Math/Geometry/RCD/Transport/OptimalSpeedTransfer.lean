@@ -1,4 +1,4 @@
-import geometry.rcd.transport.OptimalAveragePlan
+import Geometry.RCD.Transport.OptimalAveragePlan
 
 namespace OAI
 

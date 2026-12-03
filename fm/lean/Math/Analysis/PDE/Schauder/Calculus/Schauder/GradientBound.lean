@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.HessianBound
+import Analysis.PDE.Schauder.Calculus.Schauder.HessianBound
 
 /-! A genuine lower-order interpolation bound using the real mean-value theorem. -/
 

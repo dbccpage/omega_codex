@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.RationalTagProjectionComplement
+import Combinatorics.Progressions.Linear.RationalTagProjectionComplement
 
 namespace OAI
 

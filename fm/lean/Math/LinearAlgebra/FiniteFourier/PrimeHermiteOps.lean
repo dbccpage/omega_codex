@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.CircuitParallel
+import LinearAlgebra.FiniteFourier.CircuitParallel
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-! # Circuit bounds for operators on finite coordinate spaces -/

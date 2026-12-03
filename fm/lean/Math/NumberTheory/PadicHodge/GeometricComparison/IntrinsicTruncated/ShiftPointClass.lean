@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.ShiftSerreTrace
-import number_theory.padic_hodge.integral_comparison.finite_etale.SectionClass
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.ShiftSerreTrace
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.SectionClass
 
 /-! # Shift Point Class -/
 

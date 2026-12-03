@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedDonorCheap
-import hierarchy.DescentPrivatePanelFrame
-import hierarchy.DescentPrivateHeaderCheap
+import Hierarchy.DescentPackedDonorCheap
+import Hierarchy.DescentPrivatePanelFrame
+import Hierarchy.DescentPrivateHeaderCheap
 
 namespace OAI
 /-! # Two-sided memory frame and unconditional execution of the packed counter instructions -/

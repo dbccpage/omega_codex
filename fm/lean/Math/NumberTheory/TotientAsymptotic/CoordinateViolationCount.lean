@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.FullCoordinateCount
-import number_theory.totient_asymptotic.UniformRegularity
-import number_theory.totient_asymptotic.BootstrapNormalityDecay
+import NumberTheory.TotientAsymptotic.FullCoordinateCount
+import NumberTheory.TotientAsymptotic.UniformRegularity
+import NumberTheory.TotientAsymptotic.BootstrapNormalityDecay
 
 namespace OAI
 

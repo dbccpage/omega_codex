@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.Basic
+import Analysis.KadisonKastler.Basic
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Tactic.Linarith
 

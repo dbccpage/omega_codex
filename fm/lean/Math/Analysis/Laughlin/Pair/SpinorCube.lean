@@ -1,5 +1,5 @@
-import analysis.laughlin.pair.HomogeneousCube
-import analysis.laughlin.polynomial.Polynomial
+import Analysis.Laughlin.Pair.HomogeneousCube
+import Analysis.Laughlin.Polynomial.Polynomial
 
 namespace OAI
 

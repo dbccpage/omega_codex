@@ -1,5 +1,5 @@
-import analysis.mahler.SourceRawJets
-import analysis.mahler.RawAlternationDerivative
+import Analysis.Mahler.SourceRawJets
+import Analysis.Mahler.RawAlternationDerivative
 
 namespace OAI
 

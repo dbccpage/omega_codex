@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.infinitesimal.CechFaceRestriction
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.CechFaceRestriction
 
 /-! # Cech Faces -/
 

@@ -1,7 +1,7 @@
-import analysis.nuclearity.PureStateQuotient
-import analysis.nuclearity.ProductPureSeparation
-import analysis.weak_infiniteness.CrossUniverseTensorLaws
-import analysis.pure_infiniteness.InnerHomCompression
+import Analysis.Nuclearity.PureStateQuotient
+import Analysis.Nuclearity.ProductPureSeparation
+import Analysis.WeakInfiniteness.CrossUniverseTensorLaws
+import Analysis.PureInfiniteness.InnerHomCompression
 
 namespace OAI
 

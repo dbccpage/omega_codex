@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.CurvatureRicci
-import geometry.prescribed_potential.VolumePath
+import Geometry.PrescribedRicci.CurvatureRicci
+import Geometry.PrescribedPotential.VolumePath
 
 namespace OAI
 

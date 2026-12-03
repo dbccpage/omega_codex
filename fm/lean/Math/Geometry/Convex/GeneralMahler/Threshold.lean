@@ -1,6 +1,6 @@
-import geometry.convex.general_mahler.frame.Diagonal
-import geometry.convex.general_mahler.CovHerm
-import geometry.convex.general_mahler.Indicator
+import Geometry.Convex.GeneralMahler.Frame.Diagonal
+import Geometry.Convex.GeneralMahler.CovHerm
+import Geometry.Convex.GeneralMahler.Indicator
 
 namespace OAI
 /-! Thresholds of arbitrary moderate-growth random Hermitian fields

@@ -1,6 +1,6 @@
-import analysis.finite_factor.coupling.Infinite
-import analysis.finite_factor.coupling.FiniteLaw
-import analysis.finite_factor.ProductKernel
+import Analysis.FiniteFactor.Coupling.Infinite
+import Analysis.FiniteFactor.Coupling.FiniteLaw
+import Analysis.FiniteFactor.ProductKernel
 
 namespace OAI
 

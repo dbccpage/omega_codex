@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.QuantitativeImplementation
-import analysis.kadison_similarity.derivation.CyclicDerivations
+import Analysis.KadisonSimilarity.Representation.QuantitativeImplementation
+import Analysis.KadisonSimilarity.Derivation.CyclicDerivations
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.RationalDivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.RationalDivisorRestriction
 import Mathlib.RingTheory.LocalRing.Length
 import Mathlib.LinearAlgebra.TensorProduct.Quotient
 

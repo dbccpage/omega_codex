@@ -1,7 +1,7 @@
 import Mathlib.Data.Fin.Embedding
 import Mathlib.Tactic.Linarith
-import computability.perfect_completeness.machines.EncodingLemmas
-import computability.perfect_completeness.reduction.CanonicalGameLemmas
+import Computability.PerfectCompleteness.Machines.EncodingLemmas
+import Computability.PerfectCompleteness.Reduction.CanonicalGameLemmas
 
 namespace OAI
 

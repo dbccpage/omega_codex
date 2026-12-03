@@ -1,6 +1,6 @@
-import probability.sat_computability.RootEnergy
-import probability.random_sat.Transfer
-import probability.diluted_spin.RootProductLaw
+import Probability.SATComputability.RootEnergy
+import Probability.RandomSAT.Transfer
+import Probability.DilutedSpin.RootProductLaw
 
 namespace OAI
 

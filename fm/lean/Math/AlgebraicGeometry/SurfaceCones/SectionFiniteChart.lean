@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.KummerCMRestriction
+import AlgebraicGeometry.SurfaceCones.KummerCMRestriction
 
 namespace OAI
 

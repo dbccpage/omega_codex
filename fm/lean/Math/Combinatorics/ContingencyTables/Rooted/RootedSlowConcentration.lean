@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedBooleanKernel
-import combinatorics.contingency_tables.machines.FiniteTraceSlowdown
+import Combinatorics.ContingencyTables.Rooted.RootedBooleanKernel
+import Combinatorics.ContingencyTables.Machines.FiniteTraceSlowdown
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.StageWarmup
-import combinatorics.edit_approximation.numerics.RationalPruning
+import Combinatorics.EditApproximation.Refinement.StageWarmup
+import Combinatorics.EditApproximation.Numerics.RationalPruning
 
 namespace OAI
 

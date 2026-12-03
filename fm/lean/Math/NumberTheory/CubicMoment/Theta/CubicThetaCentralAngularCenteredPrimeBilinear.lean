@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularCenteredPrimeBilinear
-import number_theory.cubic_moment.theta.CubicThetaCentralAngularCorrectedPrimeBilinear
+import NumberTheory.CubicMoment.Angular.AngularCenteredPrimeBilinear
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralAngularCorrectedPrimeBilinear
 
 namespace OAI
 

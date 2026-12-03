@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.BoundedSystem
+import Algebra.GroupRing.BoundedSystem
 
 namespace OAI
 

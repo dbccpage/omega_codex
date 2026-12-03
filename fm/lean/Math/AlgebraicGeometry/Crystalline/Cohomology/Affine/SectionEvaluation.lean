@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.affine.Comparison
-import algebraic_geometry.crystalline.cohomology.affine.PolynomialEvaluation
-import algebraic_geometry.crystalline.cohomology.LiftedSectionEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.Comparison
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.PolynomialEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.LiftedSectionEvaluation
 
 /-! # Section Evaluation -/
 

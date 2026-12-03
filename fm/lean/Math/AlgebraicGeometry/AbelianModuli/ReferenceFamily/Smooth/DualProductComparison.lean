@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.smooth.SquareZeroAlgebraComparison
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorReductionEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.SquareZeroAlgebraComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorReductionEquiv
 
 /-! # Dual Product Comparison -/
 

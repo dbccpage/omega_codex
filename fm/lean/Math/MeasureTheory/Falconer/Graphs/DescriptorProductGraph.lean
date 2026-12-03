@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.DescriptorProduct
-import measure_theory.falconer.graphs.DescriptorGraph
+import MeasureTheory.Falconer.Measures.DescriptorProduct
+import MeasureTheory.Falconer.Graphs.DescriptorGraph
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalHomeExponent
-import hierarchy.DescentTerminalExecUnique
-import hierarchy.DescentPrivateHomeClock
+import Hierarchy.DescentTerminalHomeExponent
+import Hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentPrivateHomeClock
 
 namespace OAI
 /-! # Terminal execution on an arbitrary initial RAM -/

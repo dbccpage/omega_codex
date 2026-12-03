@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.BatchAttachmentRealization
+import SetTheory.PartitionPrinciple.Definability.BatchAttachmentRealization
 
 namespace OAI
 

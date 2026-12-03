@@ -1,4 +1,4 @@
-import hierarchy.ProbeReadout
+import Hierarchy.ProbeReadout
 
 namespace OAI
 /-! # Uniform local flattening of exact spectral price configurations -/

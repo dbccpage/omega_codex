@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.mass.Approximation
+import Geometry.CAT0Fillings.Mass.Approximation
 
 namespace OAI
 

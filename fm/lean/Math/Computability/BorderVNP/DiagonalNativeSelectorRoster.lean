@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeJoinedRows
-import computability.border_vnp.RoutingISACellBankPhysical
-import computability.border_vnp.CubePhysicalGreedyTally
+import Computability.BorderVNP.DiagonalNativeJoinedRows
+import Computability.BorderVNP.RoutingISACellBankPhysical
+import Computability.BorderVNP.CubePhysicalGreedyTally
 
 /-! # The selector-dependent physical owner of each joined signed cell -/
 

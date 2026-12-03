@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CompactPlaneElimination
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CompactPlaneElimination
 
 /-! # Compact Plane Perfect -/
 

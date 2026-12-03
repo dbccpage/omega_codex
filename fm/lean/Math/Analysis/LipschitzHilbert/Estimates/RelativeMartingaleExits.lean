@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.MartingaleExitTimes
+import Analysis.LipschitzHilbert.Estimates.MartingaleExitTimes
 
 namespace OAI
 

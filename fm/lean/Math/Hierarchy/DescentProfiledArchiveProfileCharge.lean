@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedProfileMatcherBill
-import hierarchy.DescentProfiledOrdinaryOffer
-import hierarchy.DescentNativePhaseInvoice
+import Hierarchy.DescentNamedProfileMatcherBill
+import Hierarchy.DescentProfiledOrdinaryOffer
+import Hierarchy.DescentNativePhaseInvoice
 
 namespace OAI
 /-! # Loading the selected epoch profile into its attained ordinary matcher -/

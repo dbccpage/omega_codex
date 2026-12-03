@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.RecorderFlow
-import mathematical_physics.navier_stokes.forced_computation.flow.SuspensionExpressions
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RecorderFlow
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.SuspensionExpressions
 
 namespace OAI
 

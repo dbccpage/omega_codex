@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.CompletedReopening
-import number_theory.dirichlet_l.descent.ReopenedPriority
+import NumberTheory.DirichletL.Descent.CompletedReopening
+import NumberTheory.DirichletL.Descent.ReopenedPriority
 
 namespace OAI
 

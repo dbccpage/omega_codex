@@ -1,8 +1,8 @@
-import representation_theory.weil.adelic_splitting.BaseChange
-import representation_theory.weil.adelic_splitting.UnitaryAlgebra
-import representation_theory.weil.adelic_splitting.CorrectedNormalizationAnalysis
-import representation_theory.weil.adelic_splitting.RationalLevi
-import representation_theory.weil.adelic_splitting.Normalization
+import RepresentationTheory.Weil.AdelicSplitting.BaseChange
+import RepresentationTheory.Weil.AdelicSplitting.UnitaryAlgebra
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalizationAnalysis
+import RepresentationTheory.Weil.AdelicSplitting.RationalLevi
+import RepresentationTheory.Weil.AdelicSplitting.Normalization
 
 /-! # Normalization Levi -/
 

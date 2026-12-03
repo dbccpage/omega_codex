@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.CanonicalOccurrenceTransport
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportScalarRename
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportScalarTree
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransport
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportScalarRename
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportScalarTree
 
 namespace OAI
 

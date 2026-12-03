@@ -1,6 +1,6 @@
-import analysis.periodic_lattice.ElementaryFunctions
-import mathematical_physics.rapid_forcing.RatOperations
-import mathematical_physics.rapid_forcing.RecursiveComputable
+import Analysis.PeriodicLattice.ElementaryFunctions
+import MathematicalPhysics.RapidForcing.RatOperations
+import MathematicalPhysics.RapidForcing.RecursiveComputable
 
 namespace OAI
 

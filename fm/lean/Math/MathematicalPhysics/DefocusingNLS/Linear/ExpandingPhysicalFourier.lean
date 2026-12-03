@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.FourierBoundedMultiplier
-import mathematical_physics.defocusing_nls.linear.TorusPhysicalL2
+import MathematicalPhysics.DefocusingNLS.Linear.FourierBoundedMultiplier
+import MathematicalPhysics.DefocusingNLS.Linear.TorusPhysicalL2
 
 namespace OAI
 

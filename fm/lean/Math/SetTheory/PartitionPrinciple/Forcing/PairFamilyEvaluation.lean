@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.RefinementValidityCodes
-import set_theory.partition_principle.forcing.GroundNiceNameNormalization
+import SetTheory.PartitionPrinciple.Definability.RefinementValidityCodes
+import SetTheory.PartitionPrinciple.Forcing.GroundNiceNameNormalization
 
 namespace OAI
 

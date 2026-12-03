@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.MultiplicativeUnitBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.MultiplicativeUnitBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BaseChange
 
 /-! # Character Base Change Values -/
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentNamedPublicSocketConfig
-import hierarchy.DescentRelayOperandRelabel
-import hierarchy.DescentRelaySavedPacket
-import hierarchy.DescentRelaySocketObserved
-import hierarchy.DescentRootObservationWidth
-import hierarchy.DescentPublicRelayPacket
+import Hierarchy.DescentNamedPublicSocketConfig
+import Hierarchy.DescentRelayOperandRelabel
+import Hierarchy.DescentRelaySavedPacket
+import Hierarchy.DescentRelaySocketObserved
+import Hierarchy.DescentRootObservationWidth
+import Hierarchy.DescentPublicRelayPacket
 
 namespace OAI
 /-! # The fallback packet at an original incoming relay on the named date -/

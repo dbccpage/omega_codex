@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FixedFrameAuxiliaryFamily
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ScalarTraceFrame
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FixedFrameAuxiliaryFamily
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ScalarTraceFrame
 
 /-! # Scalar -/
 

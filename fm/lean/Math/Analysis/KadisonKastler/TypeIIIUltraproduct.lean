@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PublishedTypeIIIProjection
-import analysis.kadison_kastler.CompressedUltraproductSimplicity
-import analysis.kadison_kastler.ApproximateCommutatorRange
+import Analysis.KadisonKastler.PublishedTypeIIIProjection
+import Analysis.KadisonKastler.CompressedUltraproductSimplicity
+import Analysis.KadisonKastler.ApproximateCommutatorRange
 
 namespace OAI
 

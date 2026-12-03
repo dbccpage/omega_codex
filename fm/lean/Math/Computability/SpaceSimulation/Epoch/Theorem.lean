@@ -1,7 +1,7 @@
-import computability.space_simulation.evaluation.Evaluate
-import computability.space_simulation.epoch.Uniform
-import computability.space_simulation.epoch.Agrees
-import computability.space_simulation.epoch.Meter
+import Computability.SpaceSimulation.Evaluation.Evaluate
+import Computability.SpaceSimulation.Epoch.Uniform
+import Computability.SpaceSimulation.Epoch.Agrees
+import Computability.SpaceSimulation.Epoch.Meter
 
 namespace OAI
 

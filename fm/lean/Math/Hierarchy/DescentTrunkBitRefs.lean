@@ -1,6 +1,6 @@
-import hierarchy.DescentBitDescription
-import hierarchy.DescentBitHistory
-import hierarchy.DescentOrderedResetTrunks
+import Hierarchy.DescentBitDescription
+import Hierarchy.DescentBitHistory
+import Hierarchy.DescentOrderedResetTrunks
 
 namespace OAI
 /-! # Which actual incident bits the reset feeds to old gates and router gates -/

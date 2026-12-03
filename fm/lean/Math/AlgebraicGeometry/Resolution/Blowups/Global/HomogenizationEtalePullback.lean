@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.HomogenizationRestriction
-import algebraic_geometry.resolution.blowups.smooth.GlobalCoefficientEtalePullback
-import algebraic_geometry.resolution.blowups.ideal_sheaf.ProductPullback
+import AlgebraicGeometry.Resolution.Blowups.Global.HomogenizationRestriction
+import AlgebraicGeometry.Resolution.Blowups.Smooth.GlobalCoefficientEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.ProductPullback
 
 /-! # Homogenization Etale Pullback -/
 

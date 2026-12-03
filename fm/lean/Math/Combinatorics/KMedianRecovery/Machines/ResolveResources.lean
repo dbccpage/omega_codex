@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.CopyAge
-import combinatorics.k_median_recovery.machines.CoupledLoop
-import combinatorics.k_median_recovery.machines.MergeResources
-import combinatorics.k_median_recovery.recovery.LengthHeight
+import Combinatorics.KMedianRecovery.Branching.CopyAge
+import Combinatorics.KMedianRecovery.Machines.CoupledLoop
+import Combinatorics.KMedianRecovery.Machines.MergeResources
+import Combinatorics.KMedianRecovery.Recovery.LengthHeight
 
 namespace OAI
 

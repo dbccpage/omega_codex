@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.GaussEightNodes
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.GaussEightNodes
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 namespace OAI

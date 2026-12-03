@@ -1,4 +1,4 @@
-import linear_algebra.moore.MooreRankDeterminant
+import LinearAlgebra.Moore.MooreRankDeterminant
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 
 noncomputable section

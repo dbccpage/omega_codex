@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.FarErrorOrder
+import MeasureTheory.Falconer.Estimates.FarErrorOrder
 
 namespace OAI
 

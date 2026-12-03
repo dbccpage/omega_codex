@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.ProjectiveChartOverlaps
+import NumberTheory.PiExponent.Geometry.ProjectiveChartOverlaps
 
 namespace OAI
 

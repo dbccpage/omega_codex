@@ -1,6 +1,6 @@
-import computability.vpvnp.MacaulayCallBank
-import computability.vpvnp.MacaulayExponentPack
-import computability.vpvnp.MacaulayScalarRoutines
+import Computability.VPVNP.MacaulayCallBank
+import Computability.VPVNP.MacaulayExponentPack
+import Computability.VPVNP.MacaulayScalarRoutines
 
 /-! # Physical ports shared by the two ordinal scans and their entry routine -/
 

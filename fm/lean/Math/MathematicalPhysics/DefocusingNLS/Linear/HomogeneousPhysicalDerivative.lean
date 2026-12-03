@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousOrderedDerivatives
-import mathematical_physics.defocusing_nls.linear.HomogeneousEnergyComponents
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOrderedDerivatives
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousEnergyComponents
 
 namespace OAI
 

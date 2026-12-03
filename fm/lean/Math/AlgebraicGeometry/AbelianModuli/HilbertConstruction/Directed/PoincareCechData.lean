@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.directed.PoincareTransitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.directed.RigidifiedFamilyLines
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Directed.PoincareTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Directed.RigidifiedFamilyLines
 
 /-! # Poincare Cech Data -/
 

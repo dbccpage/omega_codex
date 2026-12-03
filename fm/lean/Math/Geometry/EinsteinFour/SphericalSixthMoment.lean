@@ -1,4 +1,4 @@
-import geometry.einstein_four.SphericalMomentRecurrence
+import Geometry.EinsteinFour.SphericalMomentRecurrence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.separable_quotients.NormingOperations
+import Analysis.SeparableQuotients.NormingOperations
 
 namespace OAI
 

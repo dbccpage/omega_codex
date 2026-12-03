@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualBaseChangeComparison
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterizedCharacterLines
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualBaseChangeComparison
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterizedCharacterLines
 
 /-! # Reference Cartier Representation -/
 

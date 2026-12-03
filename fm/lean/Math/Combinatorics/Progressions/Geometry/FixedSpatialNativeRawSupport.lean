@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ForecastNativeRawSpatialFamily
+import Combinatorics.Progressions.Sampling.ForecastNativeRawSpatialFamily
 
 namespace OAI
 

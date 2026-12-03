@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.FlatTripleGeometry
+import NumberTheory.CubicMoment.Estimates.FlatTripleGeometry
 
 namespace OAI
 

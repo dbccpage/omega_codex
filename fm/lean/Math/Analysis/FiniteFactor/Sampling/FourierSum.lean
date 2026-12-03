@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.Smoothing
+import Analysis.FiniteFactor.Sampling.Smoothing
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 namespace OAI

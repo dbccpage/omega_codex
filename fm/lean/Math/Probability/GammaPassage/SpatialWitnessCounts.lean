@@ -1,4 +1,4 @@
-import probability.gamma_passage.ContiguousWitnesses
+import Probability.GammaPassage.ContiguousWitnesses
 
 namespace OAI
 

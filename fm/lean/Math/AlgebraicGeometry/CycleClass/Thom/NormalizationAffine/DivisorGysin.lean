@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.normalization_affine.DivisorGraphImage
-import algebraic_geometry.cycle_class.thom.normalization_affine.GraphDimension
-import algebraic_geometry.cycle_class.thom.normalization_divisor.AffineGraphClosed
-import algebraic_geometry.cycle_class.thom.scheme_divisor.GysinAmbient
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.DivisorGraphImage
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.GraphDimension
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.AffineGraphClosed
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.GysinAmbient
 
 /-! # Divisor Gysin -/
 

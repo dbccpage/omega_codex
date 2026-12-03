@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.OriginalPrimeCellExpansion
-import number_theory.ostmann.arithmetic.RestoredHarmonicCells
-import number_theory.ostmann.construction.OriginalBulkResidues
+import NumberTheory.Ostmann.Construction.OriginalPrimeCellExpansion
+import NumberTheory.Ostmann.Arithmetic.RestoredHarmonicCells
+import NumberTheory.Ostmann.Construction.OriginalBulkResidues
 
 namespace OAI
 

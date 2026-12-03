@@ -1,10 +1,10 @@
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittCanonicalSections
-import number_theory.padic_hodge.integral_comparison.CoefficientPresheafSections
-import number_theory.padic_hodge.integral_comparison.sheafified.SectionBijection
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexIso
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittFormDescent
-import number_theory.padic_hodge.integral_comparison.bounded_frame.DeRhamSections
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittCohomology
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittCanonicalSections
+import NumberTheory.PadicHodge.IntegralComparison.CoefficientPresheafSections
+import NumberTheory.PadicHodge.IntegralComparison.Sheafified.SectionBijection
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexIso
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittFormDescent
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.DeRhamSections
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittCohomology
 
 /-! # Witt Frame De Rham Iso -/
 

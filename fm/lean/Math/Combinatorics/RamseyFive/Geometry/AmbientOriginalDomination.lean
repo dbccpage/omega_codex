@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.TwoAmbientCaps
-import combinatorics.ramsey_five.entropy.ChronologicalCapDomination
+import Combinatorics.RamseyFive.Geometry.TwoAmbientCaps
+import Combinatorics.RamseyFive.Entropy.ChronologicalCapDomination
 
 namespace OAI
 

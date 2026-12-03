@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.NegativeChartCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeChartCoordinates
 
 /-! # Negative Twist Power Inclusion -/
 

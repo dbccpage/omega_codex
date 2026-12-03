@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.port_graph.PlanarPatchRecord
-import linear_algebra.spectral_books.port_graph.BoundedPatchReplacementClosure
-import linear_algebra.spectral_books.planar_patch.TrivalentStubNames
-import linear_algebra.spectral_books.uniform_decorations.UniformDecorations
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecord
+import LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementClosure
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentStubNames
+import LinearAlgebra.SpectralBooks.UniformDecorations.UniformDecorations
 
 /-! # Numbered old patch inputs and the stub names in polygon order -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularLocalizedGraph
-import analysis.kadison_kastler.PositiveGraphAlgebraicApproximation
+import Analysis.KadisonKastler.ModularLocalizedGraph
+import Analysis.KadisonKastler.PositiveGraphAlgebraicApproximation
 
 namespace OAI
 

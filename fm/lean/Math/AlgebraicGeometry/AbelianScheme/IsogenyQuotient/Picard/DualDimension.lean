@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Dimension
-import algebraic_geometry.picard.homomorphisms.UnbundledDualData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Dimension
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualData
 
 /-! # Dual Dimension -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterTargetCenters
-import number_theory.ostmann.construction.InitialWordAtomIntervals
+import NumberTheory.Ostmann.Characters.CharacterTargetCenters
+import NumberTheory.Ostmann.Construction.InitialWordAtomIntervals
 
 namespace OAI
 

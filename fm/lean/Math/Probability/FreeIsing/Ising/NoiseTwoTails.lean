@@ -1,5 +1,5 @@
-import probability.free_ising.ising.OrientedNoiseSplit
-import probability.free_ising.ising.PathReversalTransport
+import Probability.FreeIsing.Ising.OrientedNoiseSplit
+import Probability.FreeIsing.Ising.PathReversalTransport
 
 namespace OAI
 

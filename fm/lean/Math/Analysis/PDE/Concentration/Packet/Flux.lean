@@ -1,6 +1,6 @@
-import analysis.pde.concentration.packet.Normalization
-import analysis.pde.concentration.CrudeDensity
-import analysis.pde.concentration.physical.Extension
+import Analysis.PDE.Concentration.Packet.Normalization
+import Analysis.PDE.Concentration.CrudeDensity
+import Analysis.PDE.Concentration.Physical.Extension
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

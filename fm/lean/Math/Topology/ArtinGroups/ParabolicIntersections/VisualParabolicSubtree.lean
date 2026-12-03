@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.TreeConvex
-import topology.artin_groups.parabolic_intersections.ParabolicProductProper
-import topology.artin_groups.parabolic_intersections.VisualTreeProperties
+import Topology.ArtinGroups.ParabolicIntersections.TreeConvex
+import Topology.ArtinGroups.ParabolicIntersections.ParabolicProductProper
+import Topology.ArtinGroups.ParabolicIntersections.VisualTreeProperties
 
 namespace OAI
 

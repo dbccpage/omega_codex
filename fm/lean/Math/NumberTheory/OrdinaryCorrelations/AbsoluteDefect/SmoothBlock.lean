@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.SmoothPart
-import number_theory.ordinary_correlations.absolute_defect.IntervalDivisorCard
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SmoothPart
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.IntervalDivisorCard
 
 namespace OAI
 

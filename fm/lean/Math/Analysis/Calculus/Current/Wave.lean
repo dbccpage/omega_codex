@@ -1,4 +1,4 @@
-import analysis.calculus.current.Expansion
+import Analysis.Calculus.Current.Expansion
 
 namespace OAI.Analysis.Calculus.Current
 

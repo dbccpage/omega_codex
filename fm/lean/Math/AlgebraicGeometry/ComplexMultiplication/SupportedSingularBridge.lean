@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.ScalarSupported
-import algebraic_topology.support.SingularFlasqueModel
+import AlgebraicGeometry.ComplexMultiplication.ScalarSupported
+import AlgebraicTopology.Support.SingularFlasqueModel
 
 /-! # Supported Singular Bridge -/
 

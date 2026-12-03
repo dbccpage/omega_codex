@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.GradedOverRestriction
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.EmptyPullback
+import AlgebraicGeometry.Divisors.LineBundles.Open.GradedOverRestriction
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.EmptyPullback
 
 /-! # Graded Open Class -/
 

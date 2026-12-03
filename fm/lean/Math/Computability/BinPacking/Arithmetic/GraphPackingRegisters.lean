@@ -1,5 +1,5 @@
-import computability.bin_packing.machines.PackingJobLoop
-import computability.bin_packing.machines.PackingSetupGraph
+import Computability.BinPacking.Machines.PackingJobLoop
+import Computability.BinPacking.Machines.PackingSetupGraph
 
 namespace OAI
 

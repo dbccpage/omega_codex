@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkCanonicalPacketBounds
-import computability.vpvnp.PairShrinkPacketData
-import computability.vpvnp.PairShrinkPackedCapacity
-import computability.vpvnp.PairShrinkPackedParent
+import Computability.VPVNP.PairShrinkCanonicalPacketBounds
+import Computability.VPVNP.PairShrinkPacketData
+import Computability.VPVNP.PairShrinkPackedCapacity
+import Computability.VPVNP.PairShrinkPackedParent
 
 /-!
 # Fitted packet gathers on every selected packed shrinking level

@@ -19,7 +19,7 @@ import Mathlib.RingTheory.Localization.Submodule
 import Mathlib.RingTheory.RegularLocalRing.Defs
 import Mathlib.RingTheory.Smooth.Basic
 import Mathlib.RingTheory.Smooth.Field
-import number_theory.siegel_zeros.hilbert.ConeHomogeneousEquations
+import NumberTheory.SiegelZeros.Hilbert.ConeHomogeneousEquations
 
 namespace OAI
 

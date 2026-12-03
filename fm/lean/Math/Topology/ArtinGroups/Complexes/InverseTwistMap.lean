@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.ConeMap
-import topology.artin_groups.complexes.ReverseTwistIndexEquiv
+import Topology.ArtinGroups.Complexes.ConeMap
+import Topology.ArtinGroups.Complexes.ReverseTwistIndexEquiv
 
 namespace OAI
 

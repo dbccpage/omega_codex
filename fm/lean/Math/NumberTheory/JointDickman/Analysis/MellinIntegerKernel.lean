@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.LogPhaseSharpBounds
-import number_theory.joint_dickman.arithmetic.SeparatedHarmonicKernel
+import NumberTheory.JointDickman.Analysis.LogPhaseSharpBounds
+import NumberTheory.JointDickman.Arithmetic.SeparatedHarmonicKernel
 
 namespace OAI
 

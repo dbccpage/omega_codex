@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.SubsetReducedEnergy
+import NumberTheory.Ostmann.Supply.SubsetReducedEnergy
 
 namespace OAI
 

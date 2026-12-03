@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.PointEvaluation
-import combinatorics.chromatic.shuffle.LaurentKernel
+import Combinatorics.Chromatic.Shuffle.PointEvaluation
+import Combinatorics.Chromatic.Shuffle.LaurentKernel
 
 namespace OAI
 

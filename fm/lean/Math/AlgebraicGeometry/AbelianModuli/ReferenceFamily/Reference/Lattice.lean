@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.Action
-import number_theory.arithmetic_groups.Trace
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.Action
+import NumberTheory.ArithmeticGroups.Trace
 
 /-! # Lattice -/
 

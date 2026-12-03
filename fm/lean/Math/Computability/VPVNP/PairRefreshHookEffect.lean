@@ -1,8 +1,8 @@
-import computability.vpvnp.PairRefreshHookSite
-import computability.vpvnp.PairRefreshTraversalFrames
-import computability.vpvnp.PairRefreshTraversalHistogram
-import computability.vpvnp.PairRefreshTraversalValue
-import computability.vpvnp.PairVertexFrameData
+import Computability.VPVNP.PairRefreshHookSite
+import Computability.VPVNP.PairRefreshTraversalFrames
+import Computability.VPVNP.PairRefreshTraversalHistogram
+import Computability.VPVNP.PairRefreshTraversalValue
+import Computability.VPVNP.PairVertexFrameData
 
 /-!
 # Scratch effects of a refresh on the pending DFS frontier

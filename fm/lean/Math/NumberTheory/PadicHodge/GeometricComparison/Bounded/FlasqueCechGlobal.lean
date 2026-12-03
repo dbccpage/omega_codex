@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.FlasqueCechGlobal
-import number_theory.padic_hodge.integral_comparison.bounded_open.FlasqueComplex
+import NumberTheory.PadicHodge.GeometricComparison.FlasqueCechGlobal
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.FlasqueComplex
 
 /-! # Flasque Cech Global -/
 

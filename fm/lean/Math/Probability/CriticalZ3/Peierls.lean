@@ -1,4 +1,4 @@
-import probability.critical_z3.Matching
+import Probability.CriticalZ3.Matching
 
 namespace OAI
 

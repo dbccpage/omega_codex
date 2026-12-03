@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorCoordinates
-import hierarchy.DescentExteriorLookup
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentExteriorCoordinates
+import Hierarchy.DescentExteriorLookup
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Native cumulative GF(2) matrix update at a recorded reset or ordinary phase -/

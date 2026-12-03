@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleChunkGuard
-import computability.near_square_root.ScheduleInterpreterSpace
-import computability.near_square_root.ScheduleSchoolIO
+import Computability.NearSquareRoot.ScheduleChunkGuard
+import Computability.NearSquareRoot.ScheduleInterpreterSpace
+import Computability.NearSquareRoot.ScheduleSchoolIO
 
 /-!
 # Recovering callee stack bounds from physical space

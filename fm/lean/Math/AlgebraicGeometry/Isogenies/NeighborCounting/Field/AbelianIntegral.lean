@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
-import algebraic_geometry.abelian_scheme.HomExtensionLocalRings
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
+import AlgebraicGeometry.AbelianScheme.HomExtensionLocalRings
 
 /-! # Abelian Integral -/
 

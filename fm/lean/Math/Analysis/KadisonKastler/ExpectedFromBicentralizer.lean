@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ExpectedFromRelativeBicentralizers
-import analysis.kadison_kastler.RelativeMatrixSpatial
-import analysis.kadison_kastler.SpatialBicentralizer
+import Analysis.KadisonKastler.ExpectedFromRelativeBicentralizers
+import Analysis.KadisonKastler.RelativeMatrixSpatial
+import Analysis.KadisonKastler.SpatialBicentralizer
 
 namespace OAI
 

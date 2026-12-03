@@ -1,6 +1,6 @@
-import hierarchy.DescentResetTraffic
-import hierarchy.DescentResetPlacementPrice
-import hierarchy.DescentResetTreePrice
+import Hierarchy.DescentResetTraffic
+import Hierarchy.DescentResetPlacementPrice
+import Hierarchy.DescentResetTreePrice
 
 namespace OAI
 /-! # The paid reset placement for the current marked physical graph -/

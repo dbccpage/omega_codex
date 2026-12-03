@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensitySquareContour
+import NumberTheory.Ostmann.ZeroDensity.DensitySquareContour
 
 namespace OAI
 

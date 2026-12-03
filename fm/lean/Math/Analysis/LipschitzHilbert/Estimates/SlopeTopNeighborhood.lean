@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.TopLatticeDecay
-import analysis.lipschitz_hilbert.estimates.TopFamilyException
-import analysis.lipschitz_hilbert.estimates.SlicedIntegral
+import Analysis.LipschitzHilbert.Estimates.TopLatticeDecay
+import Analysis.LipschitzHilbert.Estimates.TopFamilyException
+import Analysis.LipschitzHilbert.Estimates.SlicedIntegral
 
 namespace OAI
 

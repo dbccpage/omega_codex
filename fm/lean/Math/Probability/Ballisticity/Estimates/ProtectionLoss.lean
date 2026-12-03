@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.estimates.LateMoment
-import probability.ballisticity.coupling.FreshMoment
-import probability.ballisticity.estimates.StageStopping
+import Probability.Ballisticity.Estimates.LateMoment
+import Probability.Ballisticity.Coupling.FreshMoment
+import Probability.Ballisticity.Estimates.StageStopping
 
 namespace OAI
 

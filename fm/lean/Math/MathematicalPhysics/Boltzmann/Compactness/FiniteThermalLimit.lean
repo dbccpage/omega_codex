@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.FiveGainConvergence
+import MathematicalPhysics.Boltzmann.Branching.FiveGainConvergence
 
 namespace OAI
 

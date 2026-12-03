@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.coxeter.PositiveBraidRel
-import topology.artin_groups.complexes.HomMono
+import Topology.ArtinGroups.Coxeter.PositiveBraidRel
+import Topology.ArtinGroups.Complexes.HomMono
 
 namespace OAI
 

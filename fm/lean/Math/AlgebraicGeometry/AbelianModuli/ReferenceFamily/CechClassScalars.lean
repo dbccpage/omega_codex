@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.CechComplexScalars
-import algebraic_geometry.abelian_moduli.reference_family.cech.Analytification
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.CechComplexScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.Analytification
 
 /-! # Cech Class Scalars -/
 

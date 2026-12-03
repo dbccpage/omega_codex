@@ -1,5 +1,5 @@
-import hierarchy.ProbeSocketDegree
-import hierarchy.ProbeReportedGeometry
+import Hierarchy.ProbeSocketDegree
+import Hierarchy.ProbeReportedGeometry
 
 namespace OAI
 /-! # The fixed public party's genuine incident socket count -/

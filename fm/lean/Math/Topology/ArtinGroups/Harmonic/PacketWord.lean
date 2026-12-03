@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.FiniteFusionEdge
-import topology.artin_groups.harmonic.DimensionPosMultiplicityPos
+import Topology.ArtinGroups.Harmonic.FiniteFusionEdge
+import Topology.ArtinGroups.Harmonic.DimensionPosMultiplicityPos
 
 namespace OAI
 

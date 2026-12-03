@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.period_invariants.Mem
-import number_theory.padic_hodge.period_invariants.Embedding
-import number_theory.padic_hodge.period_invariants.EtaleGalois
+import NumberTheory.PadicHodge.PeriodInvariants.Mem
+import NumberTheory.PadicHodge.PeriodInvariants.Embedding
+import NumberTheory.PadicHodge.PeriodInvariants.EtaleGalois
 
 /-! # Dcris Mem -/
 

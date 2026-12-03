@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeTeamPrivateKeysNative
+import Computability.BorderVNP.CubeTeamPrivateKeysNative
 
 /-! # Recovering the distributed cube assignment from all native team tapes
 

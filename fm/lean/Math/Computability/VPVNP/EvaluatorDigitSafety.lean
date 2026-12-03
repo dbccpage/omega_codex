@@ -1,5 +1,5 @@
-import computability.vpvnp.StructuredStackSafe
-import computability.vpvnp.EvaluatorDigitCallbacks
+import Computability.VPVNP.StructuredStackSafe
+import Computability.VPVNP.EvaluatorDigitCallbacks
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 

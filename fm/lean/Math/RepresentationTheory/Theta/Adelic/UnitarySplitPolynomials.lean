@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.UnitaryAlgebraicModel
-import representation_theory.theta.adelic.SplitUnitary
+import RepresentationTheory.Theta.Adelic.UnitaryAlgebraicModel
+import RepresentationTheory.Theta.Adelic.SplitUnitary
 
 /-! # Unitary Split Polynomials -/
 

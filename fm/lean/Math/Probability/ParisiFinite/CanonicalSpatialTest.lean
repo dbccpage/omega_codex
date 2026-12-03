@@ -1,6 +1,6 @@
 import Mathlib
-import probability.parisi_finite.HasDerivAtDeviation
-import probability.parisi_finite.WeightedGradientField
+import Probability.ParisiFinite.HasDerivAtDeviation
+import Probability.ParisiFinite.WeightedGradientField
 
 namespace OAI
 

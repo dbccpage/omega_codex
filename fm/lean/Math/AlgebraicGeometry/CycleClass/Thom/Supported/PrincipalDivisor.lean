@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.finite.DivisorDetection
-import algebraic_geometry.divisor_class.chern.SupportedDivisorSum
+import AlgebraicGeometry.CycleClass.Thom.Finite.DivisorDetection
+import AlgebraicGeometry.DivisorClass.Chern.SupportedDivisorSum
 
 /-! # Principal Divisor -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.curvature.LinearCMCEquation
+import Geometry.CubicTorus.Curvature.LinearCMCEquation
 
 namespace OAI
 

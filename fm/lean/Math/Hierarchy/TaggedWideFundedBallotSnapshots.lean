@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideFundedSelectedReturn
-import hierarchy.ProbeFixedWideSpillBallotObservation
+import Hierarchy.TaggedWideFundedSelectedReturn
+import Hierarchy.ProbeFixedWideSpillBallotObservation
 
 namespace OAI
 /-! # Both processing snapshots on the actual selected paid CPU -/

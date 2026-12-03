@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.UnitaryStateDefect
-import analysis.kadison_kastler.VectorBicentralizerTests
+import Analysis.KadisonKastler.UnitaryStateDefect
+import Analysis.KadisonKastler.VectorBicentralizerTests
 
 namespace OAI
 

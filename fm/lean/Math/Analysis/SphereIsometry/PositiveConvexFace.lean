@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.Supports
+import Analysis.SphereIsometry.Supports
 import Mathlib.Analysis.Normed.Module.Convex
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 

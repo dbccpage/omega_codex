@@ -1,6 +1,6 @@
-import hierarchy.DescentRotorMixedQuery
-import hierarchy.DescentResetLaneIssue
-import hierarchy.DescentBundleLanes
+import Hierarchy.DescentRotorMixedQuery
+import Hierarchy.DescentResetLaneIssue
+import Hierarchy.DescentBundleLanes
 
 namespace OAI
 /-! # Private rotor operands in the flattened list of addressed payload words -/

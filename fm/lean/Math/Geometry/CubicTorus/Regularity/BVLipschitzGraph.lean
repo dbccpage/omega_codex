@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.reflection.BVScaledFlux
+import Geometry.CubicTorus.Reflection.BVScaledFlux
 
 namespace OAI
 

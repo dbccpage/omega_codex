@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ChoiceFunctor
-import algebraic_geometry.isogenies.neighbor_counting.ActiveChoiceTorsion
-import algebraic_geometry.isogenies.neighbor_counting.PrimeProjectorSupport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.OppositeKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ChoiceFunctor
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActiveChoiceTorsion
+import AlgebraicGeometry.Isogenies.NeighborCounting.PrimeProjectorSupport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.OppositeKernel
 
 /-! # Active Choice Image -/
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereChartEllipticCompactness
-import geometry.nodal_sets.elliptic.FiniteSubsequenceSelection
+import Geometry.NodalSets.Charts.SphereChartEllipticCompactness
+import Geometry.NodalSets.Elliptic.FiniteSubsequenceSelection
 
 namespace OAI
 

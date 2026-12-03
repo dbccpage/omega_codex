@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.FlatTubeEuler
-import analysis.affine_bernstein.FlatLogCalculus
+import Analysis.AffineBernstein.FlatTubeEuler
+import Analysis.AffineBernstein.FlatLogCalculus
 
 namespace OAI
 

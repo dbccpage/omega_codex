@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondCellPhysical
+import NumberTheory.DirichletL.Descent.SecondCellPhysical
 
 namespace OAI
 

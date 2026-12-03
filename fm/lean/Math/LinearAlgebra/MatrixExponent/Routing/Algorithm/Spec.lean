@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.routing.algorithm.Code
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Code
 
 
 /-!

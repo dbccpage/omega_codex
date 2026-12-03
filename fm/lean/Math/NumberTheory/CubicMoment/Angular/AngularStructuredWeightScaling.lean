@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularPrimeMomentCoefficient
-import number_theory.cubic_moment.estimates.StructuredWeightScaling
+import NumberTheory.CubicMoment.Angular.AngularPrimeMomentCoefficient
+import NumberTheory.CubicMoment.Estimates.StructuredWeightScaling
 
 namespace OAI
 

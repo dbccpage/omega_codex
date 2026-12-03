@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.GaussianSquares
-import linear_algebra.spectral_books.StudentRatio
+import LinearAlgebra.SpectralBooks.GaussianSquares
+import LinearAlgebra.SpectralBooks.StudentRatio
 
 /-! # The finite-dimensional law of the coupled Student quotient -/
 

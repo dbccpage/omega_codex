@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.DegreeRankBCH
-import combinatorics.progressions.polynomial.AdaptedPolynomialSubstitution
+import Combinatorics.Progressions.Nilpotent.DegreeRankBCH
+import Combinatorics.Progressions.Polynomial.AdaptedPolynomialSubstitution
 
 namespace OAI
 

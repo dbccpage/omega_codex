@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.Projective
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.Projective
 
 /-! # Graded Renaming -/
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QuerySharedInputs
-import combinatorics.edit_approximation.queries.QueryGroupInputCost
+import Combinatorics.EditApproximation.Queries.QuerySharedInputs
+import Combinatorics.EditApproximation.Queries.QueryGroupInputCost
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeTraceEnergyBound
-import number_theory.cubic_moment.theta.CubicThetaPrimeTraceL2
-import number_theory.cubic_moment.theta.CubicThetaPrimeFiniteEnergy
-import number_theory.cubic_moment.theta.CubicThetaFiniteEnergySections
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeTraceEnergyBound
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeTraceL2
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeFiniteEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteEnergySections
 
 namespace OAI
 

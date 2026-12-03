@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarWriterTopology
-import computability.border_vnp.DiagonalCalendarPreparedPacket
-import computability.border_vnp.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarWriterTopology
+import Computability.BorderVNP.DiagonalCalendarPreparedPacket
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
 
 /-! # Native chart and address fields of the frozen report planner -/
 

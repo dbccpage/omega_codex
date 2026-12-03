@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.fibers.ConcreteFiberRow
-import algebra.auslander_reiten.fibers.FiberSequenceCoordinates
+import Algebra.AuslanderReiten.Fibers.ConcreteFiberRow
+import Algebra.AuslanderReiten.Fibers.FiberSequenceCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedFundedOwnedPrefix
-import computability.border_vnp.DiagonalIssuedReportDataFromWriter
+import Computability.BorderVNP.DiagonalSelectedFundedOwnedPrefix
+import Computability.BorderVNP.DiagonalIssuedReportDataFromWriter
 
 /-! # The complete issued report data on one selected frozen source -/
 

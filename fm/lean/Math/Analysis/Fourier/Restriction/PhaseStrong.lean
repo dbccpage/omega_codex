@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.PhaseInterpolation
+import Analysis.Fourier.Restriction.PhaseInterpolation
 
 open OAI.Analysis.Fourier.Wave
 

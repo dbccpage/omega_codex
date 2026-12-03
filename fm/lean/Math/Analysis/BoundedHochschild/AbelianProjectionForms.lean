@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.TypeIMatrixColumns
+import Analysis.BoundedHochschild.TypeIMatrixColumns
 
 namespace OAI
 

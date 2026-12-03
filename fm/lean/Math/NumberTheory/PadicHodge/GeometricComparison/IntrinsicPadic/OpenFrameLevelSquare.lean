@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameLevelSquare
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.RingSquare
-import number_theory.padic_hodge.geometric_comparison.bounded.LevelRingCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameLevelSquare
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.RingSquare
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.LevelRingCoordinates
 
 /-! # Open Frame Level Square -/
 

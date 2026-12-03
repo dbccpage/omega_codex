@@ -1,4 +1,4 @@
-import geometry.einstein_four.CP2PairUniqueness
+import Geometry.EinsteinFour.CP2PairUniqueness
 
 namespace OAI
 

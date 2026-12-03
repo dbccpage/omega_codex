@@ -6,7 +6,7 @@ This file has been modified.
 -/
 import Mathlib.Data.Fin.Tuple.Sort
 import Mathlib.LinearAlgebra.Finsupp.LSum
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechAlternating
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechAlternating
 
 /-! # Cech Tuple Alternating Homotopy -/
 

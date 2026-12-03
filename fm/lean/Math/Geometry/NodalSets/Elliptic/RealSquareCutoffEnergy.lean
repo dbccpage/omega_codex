@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.RealCompactH1Approximation
-import geometry.nodal_sets.elliptic.RealSquareCutoffWeakGradient
-import geometry.nodal_sets.elliptic.RealWeakDifferenceBound
+import Geometry.NodalSets.Elliptic.RealCompactH1Approximation
+import Geometry.NodalSets.Elliptic.RealSquareCutoffWeakGradient
+import Geometry.NodalSets.Elliptic.RealWeakDifferenceBound
 
 namespace OAI
 

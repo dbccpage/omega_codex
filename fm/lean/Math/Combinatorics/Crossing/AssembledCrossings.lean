@@ -1,5 +1,5 @@
-import combinatorics.crossing.MiddleEdgeIncidence
-import combinatorics.crossing.CrossingDiskCount
+import Combinatorics.Crossing.MiddleEdgeIncidence
+import Combinatorics.Crossing.CrossingDiskCount
 
 namespace OAI
 

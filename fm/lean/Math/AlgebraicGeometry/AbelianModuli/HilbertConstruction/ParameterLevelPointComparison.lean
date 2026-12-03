@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseChangeReferencePoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterPullbackMonoidIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Transport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseChangeReferencePoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterPullbackMonoidIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Transport
 
 /-! # Parameter Level Point Comparison -/
 

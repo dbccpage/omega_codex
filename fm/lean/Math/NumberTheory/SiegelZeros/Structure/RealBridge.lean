@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.DirichletCharacter.Bounds
-import number_theory.siegel_zeros.characters.PrimeTerms
-import number_theory.siegel_zeros.entire_functions.AnalyticBridge
+import NumberTheory.SiegelZeros.Characters.PrimeTerms
+import NumberTheory.SiegelZeros.EntireFunctions.AnalyticBridge
 
 namespace OAI
 

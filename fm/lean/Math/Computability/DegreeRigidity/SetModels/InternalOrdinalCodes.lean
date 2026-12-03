@@ -1,6 +1,6 @@
-import computability.degree_rigidity.constructibility.InternalOmegaPower
-import computability.degree_rigidity.ordinal_codes.OrdinalSumClosure
-import computability.degree_rigidity.ordinal_codes.OrdinalCodeDomains
+import Computability.DegreeRigidity.Constructibility.InternalOmegaPower
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalSumClosure
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalCodeDomains
 
 namespace OAI
 

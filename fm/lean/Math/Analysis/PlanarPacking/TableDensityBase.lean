@@ -1,6 +1,6 @@
-import analysis.planar_packing.Grid
-import analysis.planar_packing.BasisIntervals
-import analysis.planar_packing.certificate.TableData
+import Analysis.PlanarPacking.Grid
+import Analysis.PlanarPacking.BasisIntervals
+import Analysis.PlanarPacking.Certificate.TableData
 
 namespace OAI
 

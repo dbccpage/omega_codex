@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.AxisCases
+import Analysis.LienardCycles.AxisCases
 
 namespace OAI
 

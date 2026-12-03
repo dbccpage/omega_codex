@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.separation.Basic
-import linear_algebra.matrix_multiplication.auxiliary_separation.character.Degeneration
-import linear_algebra.matrix_multiplication.auxiliary_separation.character.Dot
-import linear_algebra.matrix_multiplication.auxiliary_separation.tensor.CharacterBounds
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Separation.Basic
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Character.Degeneration
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Character.Dot
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Tensor.CharacterBounds
 
 namespace OAI
 

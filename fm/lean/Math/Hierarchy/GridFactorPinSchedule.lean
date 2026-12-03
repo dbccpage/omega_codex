@@ -1,6 +1,6 @@
-import hierarchy.GridThroughPinAssignment
-import hierarchy.FactorOccurrences
-import hierarchy.GridTickAddresses
+import Hierarchy.GridThroughPinAssignment
+import Hierarchy.FactorOccurrences
+import Hierarchy.GridTickAddresses
 
 namespace OAI
 /-! # The interval pin assignment for the original factor-occurrence dispatch -/

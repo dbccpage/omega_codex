@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.BallProper
-import representation_theory.theta.adelic.CompactQuotientProjection
-import representation_theory.theta.adelic.TensorOrbitSetoid
+import RepresentationTheory.Theta.Adelic.BallProper
+import RepresentationTheory.Theta.Adelic.CompactQuotientProjection
+import RepresentationTheory.Theta.Adelic.TensorOrbitSetoid
 
 /-! # Ball Orbit Quotient -/
 

@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.ListSelection
+import NumberTheory.ShortEgyptian.ListSelection
 
 namespace OAI
 

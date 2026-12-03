@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.IdempotentApplyProgramScalar
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramConstant
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramControl
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentApplyProgramScalar
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramConstant
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramControl
 
 namespace OAI.Algorithms
 

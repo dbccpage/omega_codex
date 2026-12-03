@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.weak_hessian.geodesics.GeodesicPlanSupportedBall
-import geometry.weak_hessian.entropy.FiniteEntropy
-import geometry.weak_hessian.transport.OptimalPlansShort
-import geometry.weak_hessian.transport.RerouteFiniteSubplanShort
-import geometry.weak_hessian.local_bounds.CompressionRate
+import Geometry.WeakHessian.Geodesics.GeodesicPlanSupportedBall
+import Geometry.WeakHessian.Entropy.FiniteEntropy
+import Geometry.WeakHessian.Transport.OptimalPlansShort
+import Geometry.WeakHessian.Transport.RerouteFiniteSubplanShort
+import Geometry.WeakHessian.LocalBounds.CompressionRate
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMBoughtCatalogueActual
-import hierarchy.ProtocolRAMBoughtCatalogueFits
-import hierarchy.ProtocolRAMCalendarPaidReporter
+import Hierarchy.ProtocolRAMBoughtCatalogueActual
+import Hierarchy.ProtocolRAMBoughtCatalogueFits
+import Hierarchy.ProtocolRAMCalendarPaidReporter
 
 namespace OAI
 /-! # Original purchased edge rows at the final route reporter -/

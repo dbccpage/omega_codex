@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.affine.PresentedMorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.PresentedMorphisms
 
 /-! # Presented Map Fullness -/
 

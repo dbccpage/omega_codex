@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecSparsifyBoundary
-import algorithms.subexponential_sat.ExecSparsifySearchWitness
-import algorithms.subexponential_sat.ExecSparsifyChildSemantics
-import algorithms.subexponential_sat.ExecChildNormalizationInvariant
-import algorithms.subexponential_sat.SparsifyIntegrity
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecSparsifyBoundary
+import Algorithms.SubexponentialSAT.ExecSparsifySearchWitness
+import Algorithms.SubexponentialSAT.ExecSparsifyChildSemantics
+import Algorithms.SubexponentialSAT.ExecChildNormalizationInvariant
+import Algorithms.SubexponentialSAT.SparsifyIntegrity
 
 namespace OAI.Algorithms
 

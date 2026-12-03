@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.SphereInteriorJetBound
-import geometry.nodal_sets.elliptic.RealFinitePositiveBounds
-import geometry.nodal_sets.elliptic.RealSecondCommutatorBound
-import geometry.nodal_sets.elliptic.RealSecondScalarBound
+import Geometry.NodalSets.Charts.SphereInteriorJetBound
+import Geometry.NodalSets.Elliptic.RealFinitePositiveBounds
+import Geometry.NodalSets.Elliptic.RealSecondCommutatorBound
+import Geometry.NodalSets.Elliptic.RealSecondScalarBound
 
 namespace OAI
 

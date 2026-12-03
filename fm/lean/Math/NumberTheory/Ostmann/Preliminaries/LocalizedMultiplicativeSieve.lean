@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.LogWindowDiameter
+import NumberTheory.Ostmann.Construction.LogWindowDiameter
 
 namespace OAI
 

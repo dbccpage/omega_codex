@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingSupportedWeight
+import NumberTheory.Ostmann.Arithmetic.MovingSupportedWeight
 
 namespace OAI
 

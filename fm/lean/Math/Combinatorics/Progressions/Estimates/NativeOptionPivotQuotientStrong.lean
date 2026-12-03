@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ControlledPrescribedMarkedNativeFactorization
-import combinatorics.progressions.linear.ControlledProjectionUniformBudget
+import Combinatorics.Progressions.Estimates.ControlledPrescribedMarkedNativeFactorization
+import Combinatorics.Progressions.Linear.ControlledProjectionUniformBudget
 
 namespace OAI
 

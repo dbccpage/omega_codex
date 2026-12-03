@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.IntrinsicExponentialFamily
-import arithmetic_geometry.descent.cm_variety.FamilyLogarithm
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicExponentialFamily
+import ArithmeticGeometry.Descent.CMVariety.FamilyLogarithm
 
 /-! # Intrinsic Family Logarithm -/
 

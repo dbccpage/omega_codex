@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchCurveSeparable
-import computability.border_vnp.BranchCurveDVR
+import Computability.BorderVNP.BranchCurveSeparable
+import Computability.BorderVNP.BranchCurveDVR
 
 /-!
 # Function field and place of a branch of the deformation

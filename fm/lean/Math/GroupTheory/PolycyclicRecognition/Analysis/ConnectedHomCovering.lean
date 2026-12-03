@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.TranslationCovering
+import GroupTheory.PolycyclicRecognition.Analysis.TranslationCovering
 import Mathlib.Topology.Algebra.OpenSubgroup
 import Mathlib.Topology.Connected.Clopen
 

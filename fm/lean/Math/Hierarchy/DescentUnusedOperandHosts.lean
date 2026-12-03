@@ -1,5 +1,5 @@
-import hierarchy.DescentScalarBookColumns
-import hierarchy.DescentPaidSweepTargetPadding
+import Hierarchy.DescentScalarBookColumns
+import Hierarchy.DescentPaidSweepTargetPadding
 
 namespace OAI
 /-! # A ghost host cannot acquire an operand from any old or newly printed value -/

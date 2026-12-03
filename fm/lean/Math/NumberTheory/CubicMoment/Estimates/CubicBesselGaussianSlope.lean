@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicBesselSymmetricSlope
+import NumberTheory.CubicMoment.Estimates.CubicBesselSymmetricSlope
 
 namespace OAI
 

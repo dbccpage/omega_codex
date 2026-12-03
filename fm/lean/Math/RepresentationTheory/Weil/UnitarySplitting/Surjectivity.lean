@@ -1,7 +1,7 @@
-import representation_theory.weil.unitary_splitting.ArchimedeanBase
-import representation_theory.weil.unitary_splitting.ArchimedeanFourier
-import representation_theory.weil.unitary_splitting.ArchimedeanQuadratic
-import representation_theory.weil.unitary_splitting.GeneratorSurjectivity
+import RepresentationTheory.Weil.UnitarySplitting.ArchimedeanBase
+import RepresentationTheory.Weil.UnitarySplitting.ArchimedeanFourier
+import RepresentationTheory.Weil.UnitarySplitting.ArchimedeanQuadratic
+import RepresentationTheory.Weil.UnitarySplitting.GeneratorSurjectivity
 
 /-! # Surjectivity -/
 

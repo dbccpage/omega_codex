@@ -1,6 +1,6 @@
-import computability.degree_rigidity.computability.ArithmeticProgramGraph
-import computability.degree_rigidity.computability.ArithmeticShuffleGraph
-import computability.degree_rigidity.computability.ArithmeticPrincipalIntersection
+import Computability.DegreeRigidity.Computability.ArithmeticProgramGraph
+import Computability.DegreeRigidity.Computability.ArithmeticShuffleGraph
+import Computability.DegreeRigidity.Computability.ArithmeticPrincipalIntersection
 
 namespace OAI
 

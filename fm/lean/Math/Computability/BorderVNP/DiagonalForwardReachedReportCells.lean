@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReachedReportCells
-import computability.border_vnp.DiagonalPrefixSparseLauncher
+import Computability.BorderVNP.DiagonalReachedReportCells
+import Computability.BorderVNP.DiagonalPrefixSparseLauncher
 
 /-! # The sparse source on a returning jointly prepared team -/
 

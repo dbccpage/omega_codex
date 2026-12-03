@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorIncidenceTable
-import combinatorics.low_space_subset_sum.streams.WeightEncoding
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorIncidenceTable
+import Combinatorics.LowSpaceSubsetSum.Streams.WeightEncoding
 
 namespace OAI
 

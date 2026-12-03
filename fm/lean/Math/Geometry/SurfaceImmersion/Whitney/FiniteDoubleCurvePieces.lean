@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CompactCurvePieces
-import geometry.surface_immersion.atlas.TransverseCompactCurveCharts
+import Geometry.SurfaceImmersion.Geometry.CompactCurvePieces
+import Geometry.SurfaceImmersion.Atlas.TransverseCompactCurveCharts
 
 namespace OAI
 

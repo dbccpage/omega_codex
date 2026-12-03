@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.PairTarget
+import Analysis.Laughlin.FourBody.PairTarget
 
 namespace OAI
 

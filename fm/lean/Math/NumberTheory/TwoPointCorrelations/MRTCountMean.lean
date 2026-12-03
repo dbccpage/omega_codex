@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTCountMask
-import number_theory.two_point_correlations.HalaszGeneralTwist
+import NumberTheory.TwoPointCorrelations.MRTCountMask
+import NumberTheory.TwoPointCorrelations.HalaszGeneralTwist
 
 namespace OAI
 

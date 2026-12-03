@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ProxyProgramBits
+import Optimization.LinearProgramming.Compression.ProxyProgramBits
 
 namespace OAI
 namespace Optimization

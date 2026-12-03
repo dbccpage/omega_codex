@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.PredictableResample
+import Dynamics.ConditionalShuffle.PredictableResample
 
 namespace OAI
 

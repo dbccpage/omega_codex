@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.sum_product.alignment.LeibmanSquare02
-import combinatorics.sum_product.alignment.LeibmanSquare03
-import combinatorics.sum_product.alignment.PairTail05
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.LeibmanSquare02
+import Combinatorics.SumProduct.Alignment.LeibmanSquare03
+import Combinatorics.SumProduct.Alignment.PairTail05
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

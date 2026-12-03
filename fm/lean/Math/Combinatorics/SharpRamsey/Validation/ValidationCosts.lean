@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.validation.ValidationSchedule
+import Combinatorics.SharpRamsey.Validation.ValidationSchedule
 
 namespace OAI
 

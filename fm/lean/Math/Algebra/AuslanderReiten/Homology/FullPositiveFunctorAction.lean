@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.homology.FullPositiveNaturality
-import algebra.auslander_reiten.complete.CompleteTailCanonical
-import algebra.auslander_reiten.ext.ExtIsoFunctor
+import Algebra.AuslanderReiten.Homology.FullPositiveNaturality
+import Algebra.AuslanderReiten.Complete.CompleteTailCanonical
+import Algebra.AuslanderReiten.Ext.ExtIsoFunctor
 
 namespace OAI
 

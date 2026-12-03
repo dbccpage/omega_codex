@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.AdelicContainment
-import algebraic_geometry.abelian_moduli.reference_family.DeepLevels
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AdelicContainment
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DeepLevels
 
 /-! # Arithmetic Refinement -/
 

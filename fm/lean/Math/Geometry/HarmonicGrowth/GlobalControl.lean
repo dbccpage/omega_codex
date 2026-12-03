@@ -1,5 +1,5 @@
-import geometry.harmonic_growth.PulseSystem
-import geometry.harmonic_growth.AngularStream
+import Geometry.HarmonicGrowth.PulseSystem
+import Geometry.HarmonicGrowth.AngularStream
 
 namespace OAI
 

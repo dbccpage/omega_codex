@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.TangentMaps
-import algebraic_geometry.abelian_variety.InvariantClosed
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.TangentMaps
+import AlgebraicGeometry.AbelianVariety.InvariantClosed
 
 /-! # Positive Form Pullback -/
 

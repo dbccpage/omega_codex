@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRowInsertion
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRowInsertion
 
 namespace OAI
 

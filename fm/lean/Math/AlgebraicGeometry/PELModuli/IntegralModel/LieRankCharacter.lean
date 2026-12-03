@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.LieRanks
-import algebraic_geometry.hilbert_scheme.presentations.PointCoefficients
+import AlgebraicGeometry.PELModuli.IntegralModel.LieRanks
+import AlgebraicGeometry.HilbertScheme.Presentations.PointCoefficients
 
 /-! # Lie Rank Character -/
 

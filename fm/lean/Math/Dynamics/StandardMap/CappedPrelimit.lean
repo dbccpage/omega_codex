@@ -1,4 +1,4 @@
-import dynamics.standard_map.FineMoments
+import Dynamics.StandardMap.FineMoments
 
 namespace OAI
 

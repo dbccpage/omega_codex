@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.LocalizedFamily
-import arithmetic_geometry.descent.cm_variety.LocalizedSectionCharts
-import algebraic_geometry.foundations.scheme.AffineOpenSmooth
+import ArithmeticGeometry.Descent.CMVariety.LocalizedFamily
+import ArithmeticGeometry.Descent.CMVariety.LocalizedSectionCharts
+import AlgebraicGeometry.Foundations.Scheme.AffineOpenSmooth
 
 /-! # Smooth Base Neighborhood -/
 

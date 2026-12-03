@@ -1,4 +1,4 @@
-import measure_theory.kakeya.Volume
+import MeasureTheory.Kakeya.Volume
 
 open OAI.Analysis.Fourier.Wave
 

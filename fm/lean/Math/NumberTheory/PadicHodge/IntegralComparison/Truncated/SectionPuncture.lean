@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.SectionPuncturePullback
-import number_theory.padic_hodge.integral_comparison.truncated.WittFinite
+import NumberTheory.PadicHodge.IntegralComparison.SectionPuncturePullback
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.WittFinite
 import Mathlib.RingTheory.Artinian.Ring
 
 /-! # Section Puncture -/

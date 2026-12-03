@@ -1,6 +1,6 @@
-import measure_theory.falconer.incidence.LeafIncidenceGain
-import measure_theory.falconer.incidence.LeafPencilTransport
-import measure_theory.falconer.incidence.LeafPrefixPower
+import MeasureTheory.Falconer.Incidence.LeafIncidenceGain
+import MeasureTheory.Falconer.Incidence.LeafPencilTransport
+import MeasureTheory.Falconer.Incidence.LeafPrefixPower
 
 namespace OAI
 

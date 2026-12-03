@@ -1,5 +1,5 @@
-import three_flat.diagonal.NativeTrace
-import three_flat.ram.CapacityPadding
+import ThreeFlat.Diagonal.NativeTrace
+import ThreeFlat.RAM.CapacityPadding
 import Mathlib.Order.Filter.AtTopBot.Basic
 
 namespace OAI

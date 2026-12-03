@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalDeployedFrozenBoots
-import computability.border_vnp.DiagonalDeployedLeadClock
-import computability.border_vnp.DiagonalJointPhysicalPost
-import computability.border_vnp.DiagonalSupportedPrefixDomain
+import Computability.BorderVNP.DiagonalDeployedFrozenBoots
+import Computability.BorderVNP.DiagonalDeployedLeadClock
+import Computability.BorderVNP.DiagonalJointPhysicalPost
+import Computability.BorderVNP.DiagonalSupportedPrefixDomain
 
 /-! # The original supported native team clocks on the deployed signed site -/
 

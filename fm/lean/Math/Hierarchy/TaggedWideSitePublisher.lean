@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideSiteReplay
+import Hierarchy.TaggedWideSiteReplay
 
 namespace OAI
 /-! # A single native publication of every selected signed party's site control fields -/

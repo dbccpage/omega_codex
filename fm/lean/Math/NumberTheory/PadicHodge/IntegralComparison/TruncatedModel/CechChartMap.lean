@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.FrameProduct
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechGeometricTotal
-import number_theory.padic_hodge.geometric_comparison.semilattice.ChartTotalCoefficient
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.FrameProduct
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechGeometricTotal
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.ChartTotalCoefficient
 
 /-! # Cech Chart Map -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.constructed.IdentityConormal
-import algebraic_geometry.abelian_moduli.reference_family.SubtypeEquivCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.IdentityConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SubtypeEquivCongruence
 
 /-! # Conormal Congruence -/
 

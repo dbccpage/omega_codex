@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundSemanticOrdinalRowOrbitCovers
-import set_theory.partition_principle.forcing.GroundMainFinalStructuralSupportPreparation
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticOrdinalRowOrbitCovers
+import SetTheory.PartitionPrinciple.Forcing.GroundMainFinalStructuralSupportPreparation
 
 namespace OAI
 

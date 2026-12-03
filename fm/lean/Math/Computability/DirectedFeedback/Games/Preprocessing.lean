@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.encoding.PreprocessingRegularTables
-import computability.directed_feedback.encoding.PreprocessingOverlayTables
+import Computability.DirectedFeedback.Encoding.PreprocessingRegularTables
+import Computability.DirectedFeedback.Encoding.PreprocessingOverlayTables
 
 namespace OAI
 

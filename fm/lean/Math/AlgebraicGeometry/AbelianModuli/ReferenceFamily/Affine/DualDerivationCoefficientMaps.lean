@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualLiftConormal
-import algebraic_geometry.abelian_moduli.reference_family.dual.CoefficientLiftNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualLiftConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CoefficientLiftNaturality
 
 /-! # Dual Derivation Coefficient Maps -/
 

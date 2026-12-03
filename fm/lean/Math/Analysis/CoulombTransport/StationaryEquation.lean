@@ -1,4 +1,4 @@
-import analysis.coulomb_transport.GeometryJets
+import Analysis.CoulombTransport.GeometryJets
 
 namespace OAI
 

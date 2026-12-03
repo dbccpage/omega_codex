@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ObservationMatching
-import analysis.coulomb_radii.field_analysis.AtomicNear
+import Analysis.CoulombRadii.RandomFields.ObservationMatching
+import Analysis.CoulombRadii.FieldAnalysis.AtomicNear
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchExprSubstitution
+import Computability.BorderVNP.ParseBatchExprSubstitution
 
 /-!
 # Binary arithmetic for counts between sorted markers

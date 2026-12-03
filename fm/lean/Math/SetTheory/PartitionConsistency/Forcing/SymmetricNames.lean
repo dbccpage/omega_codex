@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.forcing.ForcingTruth
+import SetTheory.PartitionConsistency.Forcing.ForcingTruth
 
 namespace OAI
 

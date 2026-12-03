@@ -1,7 +1,7 @@
-import combinatorics.progressions.fourier.AllocatedIdealCoefficientFourier
-import combinatorics.progressions.probability.AllocatedErrorSampledMass
-import combinatorics.progressions.probability.AllocatedIdealCoefficientMass
-import combinatorics.progressions.probability.AllocatedMassTupleComparison
+import Combinatorics.Progressions.Fourier.AllocatedIdealCoefficientFourier
+import Combinatorics.Progressions.Probability.AllocatedErrorSampledMass
+import Combinatorics.Progressions.Probability.AllocatedIdealCoefficientMass
+import Combinatorics.Progressions.Probability.AllocatedMassTupleComparison
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.GrassmannFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.GenerationCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.GenerationOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.IncidenceReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.GrassmannFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.GenerationCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.GenerationOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.IncidenceReflection
 
 /-! # Generation Locus -/
 

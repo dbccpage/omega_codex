@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.PELActionBaseChange
-import algebraic_geometry.abelian_moduli.reference_family.open.BaseFunctorRepresentation
-import algebraic_geometry.abelian_moduli.reference_family.affine.RelativePELRepresentation
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.PELActionBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.BaseFunctorRepresentation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.RelativePELRepresentation
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Open PEL Representations -/

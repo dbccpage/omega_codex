@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingInternalLocalFactor
-import number_theory.ostmann.arithmetic.MovingRepresentativeSquares
+import NumberTheory.Ostmann.Arithmetic.MovingInternalLocalFactor
+import NumberTheory.Ostmann.Arithmetic.MovingRepresentativeSquares
 
 namespace OAI
 

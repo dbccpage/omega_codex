@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.boundary.SchauderZero
+import Analysis.PDE.Schauder.Calculus.Boundary.SchauderZero
 
 /-! On a fixed compact support, the halfspace Hölder seminorm controls Hessian size. -/
 

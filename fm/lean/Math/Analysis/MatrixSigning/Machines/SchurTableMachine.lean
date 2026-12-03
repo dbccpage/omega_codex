@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.machines.SchurDimension
-import analysis.matrix_signing.machines.ProgramTable
-import analysis.matrix_signing.machines.SchurEntryMachine
+import Analysis.MatrixSigning.Machines.SchurDimension
+import Analysis.MatrixSigning.Machines.ProgramTable
+import Analysis.MatrixSigning.Machines.SchurEntryMachine
 
 namespace OAI
 

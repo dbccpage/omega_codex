@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleRegisterWitness
+import Computability.NearSquareRoot.ScheduleRegisterWitness
 
 /-! # Common-register constructors for P192 commands -/
 

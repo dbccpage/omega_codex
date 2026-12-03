@@ -1,5 +1,5 @@
-import analysis.nuclearity.FactorTensorExtension
-import analysis.nuclearity.MinimalTensorAlgebraic
+import Analysis.Nuclearity.FactorTensorExtension
+import Analysis.Nuclearity.MinimalTensorAlgebraic
 
 namespace OAI
 

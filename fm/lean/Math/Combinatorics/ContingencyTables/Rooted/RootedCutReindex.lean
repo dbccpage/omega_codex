@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.FiniteGraphCutSemantics
-import combinatorics.contingency_tables.rooted.RootedIntegerEvaluation
+import Combinatorics.ContingencyTables.Transport.FiniteGraphCutSemantics
+import Combinatorics.ContingencyTables.Rooted.RootedIntegerEvaluation
 
 namespace OAI
 

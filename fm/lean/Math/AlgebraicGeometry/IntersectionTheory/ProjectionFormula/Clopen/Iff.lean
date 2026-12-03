@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.clopen.Cycle
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportTor
-import algebraic_geometry.intersection_theory.projection_formula.Truncation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.Cycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Truncation
 
 /-! # Iff -/
 

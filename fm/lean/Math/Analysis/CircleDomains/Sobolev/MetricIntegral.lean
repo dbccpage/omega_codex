@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.MetricEnergy
+import Analysis.CircleDomains.Sobolev.MetricEnergy
 
 namespace OAI
 

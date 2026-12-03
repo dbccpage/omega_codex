@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ChoiceKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TuplePoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ChoiceKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TuplePoints
 
 /-! # Block Intersection -/
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.haze.Song
+import Computability.IntegerMultiplication.Haze.Song
 
 namespace OAI
 namespace Computability

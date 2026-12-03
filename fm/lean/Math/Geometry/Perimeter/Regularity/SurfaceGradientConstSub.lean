@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.IntegralInnerEqInnerToLp
+import Geometry.Perimeter.Regularity.IntegralInnerEqInnerToLp
 
 namespace OAI
 

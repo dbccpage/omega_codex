@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.ResolutionMapExtension
+import AlgebraicGeometry.Comparison.Betti.ResolutionMapExtension
 
 /-! # Augmentation Extension -/
 

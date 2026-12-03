@@ -1,6 +1,6 @@
-import hierarchy.TraceRetainedRoom
-import hierarchy.TraceShrinkWordConstants
-import three_flat.diagonal.PhysicalShrinkOutputBounds
+import Hierarchy.TraceRetainedRoom
+import Hierarchy.TraceShrinkWordConstants
+import ThreeFlat.Diagonal.PhysicalShrinkOutputBounds
 
 namespace OAI
 /-! # Word-width bounds for the native shrinking records -/

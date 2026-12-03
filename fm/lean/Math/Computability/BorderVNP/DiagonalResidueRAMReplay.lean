@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalResidueRAMEvaluate
+import Computability.BorderVNP.DiagonalResidueRAMEvaluate
 
 /-!
 # Uniqueness of the residue reader on ordinary binary choices

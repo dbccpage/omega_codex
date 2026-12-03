@@ -1,7 +1,7 @@
 import Mathlib.Data.ZMod.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import computability.unique_games.Model
-import computability.unique_games.reduction.BinaryCoordinates
+import Computability.UniqueGames.Model
+import Computability.UniqueGames.Reduction.BinaryCoordinates
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousMatchedBoundedPair
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicPairEnergy
-import mathematical_physics.defocusing_nls.profile.RadialJordanSmoothness
-import mathematical_physics.defocusing_nls.profile.RadialJordanMode
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousMatchedBoundedPair
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicPairEnergy
+import MathematicalPhysics.DefocusingNLS.Profile.RadialJordanSmoothness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialJordanMode
 
 namespace OAI
 

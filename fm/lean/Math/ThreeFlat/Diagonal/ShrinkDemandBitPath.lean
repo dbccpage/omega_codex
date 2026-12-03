@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkBitLookup
-import three_flat.diagonal.ShrinkDemandPointer
+import ThreeFlat.Diagonal.ShrinkBitLookup
+import ThreeFlat.Diagonal.ShrinkDemandPointer
 
 namespace OAI
 /-! # Native AB/CD selection at an occupied party's raw demand edge -/

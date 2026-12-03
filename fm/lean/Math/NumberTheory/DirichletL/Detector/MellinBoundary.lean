@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.PrincipalMellinResidues
-import number_theory.dirichlet_l.ContinuationPolynomialContour
+import NumberTheory.DirichletL.PrincipalMellinResidues
+import NumberTheory.DirichletL.ContinuationPolynomialContour
 import Mathlib.MeasureTheory.Group.Prod
 
 namespace OAI

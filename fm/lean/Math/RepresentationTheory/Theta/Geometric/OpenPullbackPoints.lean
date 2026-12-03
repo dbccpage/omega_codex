@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.SchemePointClosedMap
-import algebraic_geometry.complex_points.analytic.SchemeImmersionPointTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointClosedMap
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeImmersionPointTopology
 
 /-! # Open Pullback Points -/
 

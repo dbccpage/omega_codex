@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.mixed_boundary.CenterCharts
-import algebraic_geometry.resolution.blowups.boundary_model.PrincipalEquations
-import algebraic_geometry.resolution.blowups.LocalBoundaryProperty
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.CenterCharts
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.PrincipalEquations
+import AlgebraicGeometry.Resolution.Blowups.LocalBoundaryProperty
 
 /-! # Center Principal Equations -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.CechTotalRefinement
-import algebraic_geometry.divisor_class.chern.cech.DegreeOneBoundary
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.CechTotalRefinement
+import AlgebraicGeometry.DivisorClass.Chern.Cech.DegreeOneBoundary
 
 /-! # Class Refinement -/
 

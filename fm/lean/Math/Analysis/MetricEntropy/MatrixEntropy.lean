@@ -1,8 +1,8 @@
-import analysis.metric_entropy.EntropyPair
-import analysis.metric_entropy.MatrixToBody
-import analysis.metric_entropy.EntropyBounds
-import analysis.metric_entropy.EntropyComparison
-import analysis.metric_entropy.PrimeChoice
+import Analysis.MetricEntropy.EntropyPair
+import Analysis.MetricEntropy.MatrixToBody
+import Analysis.MetricEntropy.EntropyBounds
+import Analysis.MetricEntropy.EntropyComparison
+import Analysis.MetricEntropy.PrimeChoice
 
 namespace OAI
 

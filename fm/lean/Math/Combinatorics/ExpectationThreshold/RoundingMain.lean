@@ -1,8 +1,8 @@
-import combinatorics.expectation_threshold.RoundingMasses
-import combinatorics.expectation_threshold.RoundingLowerBound
-import combinatorics.expectation_threshold.RoundingProbabilityContradiction
-import combinatorics.expectation_threshold.ColorMean
-import combinatorics.expectation_threshold.SelectorMain
+import Combinatorics.ExpectationThreshold.RoundingMasses
+import Combinatorics.ExpectationThreshold.RoundingLowerBound
+import Combinatorics.ExpectationThreshold.RoundingProbabilityContradiction
+import Combinatorics.ExpectationThreshold.ColorMean
+import Combinatorics.ExpectationThreshold.SelectorMain
 
 namespace OAI
 

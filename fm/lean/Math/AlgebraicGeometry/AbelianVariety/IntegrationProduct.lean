@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_variety.CupFunctional
-import algebraic_topology.kunneth.SimplexComparisonHomotopy
-import algebraic_topology.kunneth.ClosedManifoldWedge
-import algebraic_topology.de_rham.comparison.SmoothSimplexClass
-import algebraic_topology.products.CupCohomologyAlgebra
+import AlgebraicGeometry.AbelianVariety.CupFunctional
+import AlgebraicTopology.Kunneth.SimplexComparisonHomotopy
+import AlgebraicTopology.Kunneth.ClosedManifoldWedge
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexClass
+import AlgebraicTopology.Products.CupCohomologyAlgebra
 
 /-! # Integration Product -/
 

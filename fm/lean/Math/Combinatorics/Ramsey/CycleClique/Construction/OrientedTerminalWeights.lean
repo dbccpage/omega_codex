@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.NormalizedRepresentatives
-import combinatorics.ramsey.cycle_clique.construction.TerminalWeights
-import combinatorics.ramsey.cycle_clique.construction.TerminalClassification
+import Combinatorics.Ramsey.CycleClique.Construction.NormalizedRepresentatives
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalWeights
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalClassification
 
 namespace OAI
 

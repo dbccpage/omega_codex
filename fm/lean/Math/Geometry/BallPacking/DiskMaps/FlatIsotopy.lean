@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.disk_maps.SmoothInverse
+import Geometry.BallPacking.DiskMaps.SmoothInverse
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.algebraic_obstruction.AlgebraicInput
-import algebra.marked_tensor.Holonomy
+import Algebra.AlgebraicObstruction.AlgebraicInput
+import Algebra.MarkedTensor.Holonomy
 
 namespace OAI
 

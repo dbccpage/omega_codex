@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.SmoothGlobalSheafification
-import algebraic_geometry.divisor_class.chern.singular.Gamma
+import AlgebraicGeometry.DivisorClass.Chern.SmoothGlobalSheafification
+import AlgebraicGeometry.DivisorClass.Chern.Singular.Gamma
 
 /-! # Betti Sheaf Maps -/
 

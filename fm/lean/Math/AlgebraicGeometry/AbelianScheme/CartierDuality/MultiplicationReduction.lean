@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.Power
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Power
 import Mathlib.Data.Nat.Factorization.Induction
 
 /-! # Multiplication Reduction -/

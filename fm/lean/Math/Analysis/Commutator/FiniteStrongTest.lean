@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.VonNeumannCStar
+import Analysis.Commutator.VonNeumannCStar
 
 namespace OAI
 

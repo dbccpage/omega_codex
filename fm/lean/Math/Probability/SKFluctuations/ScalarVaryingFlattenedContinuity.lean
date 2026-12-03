@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ScalarZeroPlateau
+import Probability.SKFluctuations.ScalarZeroPlateau
 
 namespace OAI
 

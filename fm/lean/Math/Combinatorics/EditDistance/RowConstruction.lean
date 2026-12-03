@@ -1,4 +1,4 @@
-import combinatorics.edit_distance.RowSeparation
+import Combinatorics.EditDistance.RowSeparation
 
 namespace OAI
 

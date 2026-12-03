@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.AuxiliarySupport
-import geometry.heilbronn_triangle.PrimitiveNormal
+import Geometry.HeilbronnTriangle.AuxiliarySupport
+import Geometry.HeilbronnTriangle.PrimitiveNormal
 
 namespace OAI
 

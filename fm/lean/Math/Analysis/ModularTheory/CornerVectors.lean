@@ -1,5 +1,5 @@
-import analysis.modular_theory.TracialCorners
-import analysis.modular_theory.CornerRepresentation
+import Analysis.ModularTheory.TracialCorners
+import Analysis.ModularTheory.CornerRepresentation
 
 namespace OAI
 

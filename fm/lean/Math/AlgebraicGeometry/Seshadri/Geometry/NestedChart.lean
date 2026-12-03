@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.CurveH0Finite
-import algebraic_geometry.seshadri.sheaves.PlaneModules
+import AlgebraicGeometry.Seshadri.Cohomology.CurveH0Finite
+import AlgebraicGeometry.Seshadri.Sheaves.PlaneModules
 
 namespace OAI
 

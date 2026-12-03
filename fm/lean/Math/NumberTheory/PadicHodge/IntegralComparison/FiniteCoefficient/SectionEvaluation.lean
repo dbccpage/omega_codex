@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.PointCoordinates
-import number_theory.padic_hodge.integral_comparison.closed.PointScalarEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.PointCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Closed.PointScalarEvaluation
 
 /-! # Section Evaluation -/
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.WitnessLineAverage
+import Analysis.LipschitzHilbert.Fourier.WitnessLineAverage
 
 namespace OAI
 

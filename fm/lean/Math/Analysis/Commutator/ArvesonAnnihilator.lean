@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.BicommutantOrbit
-import analysis.commutator.OperatorAmplification
-import analysis.commutator.WOTFunctionals
+import Analysis.Commutator.BicommutantOrbit
+import Analysis.Commutator.OperatorAmplification
+import Analysis.Commutator.WOTFunctionals
 
 namespace OAI
 

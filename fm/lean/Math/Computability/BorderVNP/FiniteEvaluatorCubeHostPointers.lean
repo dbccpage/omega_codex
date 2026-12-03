@@ -1,10 +1,10 @@
-import computability.border_vnp.FiniteEvaluatorCubeHostFits
-import computability.border_vnp.FiniteEvaluatorCubeHostSource
-import computability.border_vnp.CubeRouteJointPacket
-import computability.border_vnp.CubeRoutePreparedEntry
-import computability.border_vnp.CubeRouteWriterReadback
-import computability.border_vnp.RoutingISASignedFrame
-import computability.border_vnp.CubeScatterOwnedStaticWords
+import Computability.BorderVNP.FiniteEvaluatorCubeHostFits
+import Computability.BorderVNP.FiniteEvaluatorCubeHostSource
+import Computability.BorderVNP.CubeRouteJointPacket
+import Computability.BorderVNP.CubeRoutePreparedEntry
+import Computability.BorderVNP.CubeRouteWriterReadback
+import Computability.BorderVNP.RoutingISASignedFrame
+import Computability.BorderVNP.CubeScatterOwnedStaticWords
 
 /-! # The host scatter's original and returned public operands
 

@@ -1,4 +1,4 @@
-import analysis.c_star_algebra.pure_infiniteness.Diagonalization
+import Analysis.CStarAlgebra.PureInfiniteness.Diagonalization
 
 namespace OAI
 

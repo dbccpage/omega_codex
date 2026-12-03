@@ -1,7 +1,7 @@
 import Mathlib
-import probability.lattice_surface.convexity.FreeHilbert
-import probability.lattice_surface.dynamics.ProjectionMesh
-import probability.lattice_surface.skorokhod.SkorokhodRegularity
+import Probability.LatticeSurface.Convexity.FreeHilbert
+import Probability.LatticeSurface.Dynamics.ProjectionMesh
+import Probability.LatticeSurface.Skorokhod.SkorokhodRegularity
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded_moduli.LocusClassifiers
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ParameterIntersectionLifts
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.PolarizedLevelIntersection
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded_moduli.InclusionComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BoundedModuli.LocusClassifiers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ParameterIntersectionLifts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.PolarizedLevelIntersection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BoundedModuli.InclusionComposition
 
 /-! # Inverse Classifier -/
 

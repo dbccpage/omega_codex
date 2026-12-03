@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical.QuotientCoordinateChart
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.MorphismOpenFrame
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectiveBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpecIsoProjections
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.EmbeddingBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Canonical.QuotientCoordinateChart
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.MorphismOpenFrame
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectiveBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpecIsoProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.EmbeddingBaseChange
 
 /-! # Quotient Section Morphism -/
 

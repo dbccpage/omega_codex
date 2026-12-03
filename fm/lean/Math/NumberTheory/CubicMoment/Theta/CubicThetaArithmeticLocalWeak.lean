@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaLocalGreen
-import number_theory.cubic_moment.theta.CubicThetaArithmeticAxisRegularity
-import number_theory.cubic_moment.theta.CubicThetaForcingSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaLocalGreen
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticAxisRegularity
+import NumberTheory.CubicMoment.Theta.CubicThetaForcingSmooth
 
 namespace OAI
 

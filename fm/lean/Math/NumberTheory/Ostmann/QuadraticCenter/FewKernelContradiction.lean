@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.KernelPopulationRetention
-import number_theory.ostmann.zero_density.PagePairCapacity
-import number_theory.ostmann.quadratic.QuadraticPopulationContradiction
+import NumberTheory.Ostmann.Quadratic.KernelPopulationRetention
+import NumberTheory.Ostmann.ZeroDensity.PagePairCapacity
+import NumberTheory.Ostmann.Quadratic.QuadraticPopulationContradiction
 
 namespace OAI
 

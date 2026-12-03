@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ConeFacetTemplate
+import GroupTheory.PolycyclicRecognition.Algebra.ConeFacetTemplate
 
 namespace OAI
 

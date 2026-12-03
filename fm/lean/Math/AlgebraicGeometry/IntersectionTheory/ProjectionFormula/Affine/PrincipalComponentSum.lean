@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.open.PrincipalComponentSum
-import algebraic_geometry.intersection_theory.projection_formula.CoveredPrincipalExpansion
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.PrincipalComponentSum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CoveredPrincipalExpansion
 
 /-! # Principal Component Sum -/
 

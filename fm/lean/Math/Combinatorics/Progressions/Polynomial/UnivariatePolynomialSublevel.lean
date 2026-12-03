@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import combinatorics.progressions.estimates.SeparatedInterpolationBound
-import combinatorics.progressions.estimates.SeparatedRealSamples
+import Combinatorics.Progressions.Estimates.SeparatedInterpolationBound
+import Combinatorics.Progressions.Estimates.SeparatedRealSamples
 
 namespace OAI
 

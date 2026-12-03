@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.certificates.FreeRadialEquation
-import mathematical_physics.defocusing_nls.profile.RadialFreeInitialField
-import mathematical_physics.defocusing_nls.certificates.HighAngularFluxDerivative
+import MathematicalPhysics.DefocusingNLS.Certificates.FreeRadialEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeInitialField
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularFluxDerivative
 
 namespace OAI
 

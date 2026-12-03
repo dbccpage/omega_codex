@@ -1,5 +1,5 @@
-import hierarchy.DescentResetEndpointTariff
-import hierarchy.DescentStageLedger
+import Hierarchy.DescentResetEndpointTariff
+import Hierarchy.DescentStageLedger
 
 namespace OAI
 /-! # Summing the measured endpoint procedures on the reset dates of the private calendar -/

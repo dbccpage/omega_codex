@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapePublicExprVector
-import computability.vpvnp.RAMTapePublicGeometryStartup
+import Computability.VPVNP.RAMTapePublicExprVector
+import Computability.VPVNP.RAMTapePublicGeometryStartup
 
 /-! # Computing the live table's public operands from the original site input
 

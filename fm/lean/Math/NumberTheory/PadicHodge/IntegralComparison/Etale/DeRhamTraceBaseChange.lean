@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.etale.DeRhamTraceCoordinates
-import number_theory.padic_hodge.period_invariants.AlgebraTraceBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Etale.DeRhamTraceCoordinates
+import NumberTheory.PadicHodge.PeriodInvariants.AlgebraTraceBaseChange
 
 /-! # De Rham Trace Base Change -/
 

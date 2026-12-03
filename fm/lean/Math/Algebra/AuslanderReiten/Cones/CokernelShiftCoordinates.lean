@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.cones.CokernelShift
+import Algebra.AuslanderReiten.Cones.CokernelShift
 
 namespace OAI
 

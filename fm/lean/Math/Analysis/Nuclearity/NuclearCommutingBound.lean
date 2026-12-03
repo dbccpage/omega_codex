@@ -1,5 +1,5 @@
-import analysis.nuclearity.CommutingMatrixNorm
-import analysis.weak_infiniteness.NuclearTensorMap
+import Analysis.Nuclearity.CommutingMatrixNorm
+import Analysis.WeakInfiniteness.NuclearTensorMap
 
 namespace OAI
 

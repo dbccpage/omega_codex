@@ -1,9 +1,9 @@
-import hierarchy.DescentVenueRosterDefinition
-import hierarchy.DescentDatedOrdinaryDateAny
-import hierarchy.DescentDatedVenueBelow
-import hierarchy.DescentDatedVenueFloor
-import hierarchy.DescentNormalizedVenueLower
-import hierarchy.DescentStageVenueWireRoom
+import Hierarchy.DescentVenueRosterDefinition
+import Hierarchy.DescentDatedOrdinaryDateAny
+import Hierarchy.DescentDatedVenueBelow
+import Hierarchy.DescentDatedVenueFloor
+import Hierarchy.DescentNormalizedVenueLower
+import Hierarchy.DescentStageVenueWireRoom
 
 namespace OAI
 /-! # The reached successor remains available after the private ordinary count update -/

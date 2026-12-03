@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.HomologyPreservationCompose
+import NumberTheory.PadicHodge.IntegralComparison.HomologyPreservationCompose
 import Mathlib.Algebra.Homology.ShortComplex.Abelian
 
 /-! # Map Homology Iso Compose -/

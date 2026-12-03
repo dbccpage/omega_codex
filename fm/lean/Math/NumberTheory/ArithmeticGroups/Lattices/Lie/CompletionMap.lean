@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.lie.MixedBasis
-import number_theory.arithmetic_groups.lattices.infinitesimal.ScalarEquiv
-import number_theory.arithmetic_groups.lattices.SemilinearBasisCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Lie.MixedBasis
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.ScalarEquiv
+import NumberTheory.ArithmeticGroups.Lattices.SemilinearBasisCoordinates
 
 /-! # Completion Map -/
 

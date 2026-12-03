@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.affine.PairQuotientPullback
-import number_theory.padic_hodge.geometric_comparison.OrdinaryQuotientProjectedReindex
-import number_theory.padic_hodge.geometric_comparison.affine.MapPairProducts
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.TotalFunctor
-import number_theory.padic_hodge.geometric_comparison.RefinementCoordinate
+import NumberTheory.PadicHodge.GeometricComparison.Affine.PairQuotientPullback
+import NumberTheory.PadicHodge.GeometricComparison.OrdinaryQuotientProjectedReindex
+import NumberTheory.PadicHodge.GeometricComparison.Affine.MapPairProducts
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.TotalFunctor
+import NumberTheory.PadicHodge.GeometricComparison.RefinementCoordinate
 
 /-! # Pair Quotient Cech Coordinates -/
 

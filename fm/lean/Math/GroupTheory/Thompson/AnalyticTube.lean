@@ -1,5 +1,5 @@
-import group_theory.thompson.TubeNearest
-import group_theory.thompson.TubeComparison
+import GroupTheory.Thompson.TubeNearest
+import GroupTheory.Thompson.TubeComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.CornerHolonomy
+import AlgebraicGeometry.CharacterVarieties.Foundation.CornerHolonomy
 import Mathlib.GroupTheory.FreeGroup.Basic
 
 namespace OAI

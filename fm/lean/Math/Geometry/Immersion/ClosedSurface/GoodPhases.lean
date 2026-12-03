@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.GoodDirections
-import geometry.immersion.closed_surface.PositiveBasis
+import Geometry.Immersion.ClosedSurface.GoodDirections
+import Geometry.Immersion.ClosedSurface.PositiveBasis
 
 namespace OAI
 

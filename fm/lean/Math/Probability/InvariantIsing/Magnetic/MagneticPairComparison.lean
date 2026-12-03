@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.CanonicalPairRootLaw
-import probability.invariant_ising.magnetic.ConstrainedBlockMagneticEstimate
+import Probability.InvariantIsing.Fields.CanonicalPairRootLaw
+import Probability.InvariantIsing.Magnetic.ConstrainedBlockMagneticEstimate
 
 namespace OAI
 

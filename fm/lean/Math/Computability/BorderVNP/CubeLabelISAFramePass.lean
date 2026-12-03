@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeLabelISABins
-import computability.border_vnp.CubeLabelISAPass
+import Computability.BorderVNP.CubeLabelISABins
+import Computability.BorderVNP.CubeLabelISAPass
 
 /-! # Running the bin-directory pass with the actual incident-chain scanner -/
 

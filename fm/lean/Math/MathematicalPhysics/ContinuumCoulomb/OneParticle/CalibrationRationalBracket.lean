@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalLogScale
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalLogScale
 
 namespace OAI
 

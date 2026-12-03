@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import number_theory.catalan.energy.BarrierTwoNormVPrefix144
+import NumberTheory.Catalan.Energy.BarrierTwoNormVPrefix144
 
 namespace OAI
 

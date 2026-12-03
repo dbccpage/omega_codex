@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.RealWeakDivergenceDifferentiation
-import geometry.nodal_sets.elliptic.RealWeakSecondCommutator
-import geometry.nodal_sets.elliptic.RealWeakSecondForcing
+import Geometry.NodalSets.Elliptic.RealWeakDivergenceDifferentiation
+import Geometry.NodalSets.Elliptic.RealWeakSecondCommutator
+import Geometry.NodalSets.Elliptic.RealWeakSecondForcing
 
 namespace OAI
 

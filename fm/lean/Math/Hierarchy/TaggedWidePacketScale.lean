@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Log
-import hierarchy.TaggedDyadicBanks
+import Hierarchy.TaggedDyadicBanks
 
 namespace OAI
 /-! # Scaling the genuine binary sorts of a repeated finite packet -/

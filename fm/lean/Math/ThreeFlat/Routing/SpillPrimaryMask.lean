@@ -1,4 +1,4 @@
-import three_flat.routing.SpillLinks
+import ThreeFlat.Routing.SpillLinks
 
 namespace OAI
 namespace ThreeFlat.Routing.Spill

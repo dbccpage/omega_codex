@@ -1,7 +1,7 @@
-import computability.finite_compiler.Selectors
-import computability.finite_compiler.Effectivity
-import group_theory.boone_higman.Basic
-import group_theory.boone_higman.WordProblem
+import Computability.FiniteCompiler.Selectors
+import Computability.FiniteCompiler.Effectivity
+import GroupTheory.BooneHigman.Basic
+import GroupTheory.BooneHigman.WordProblem
 
 namespace OAI
 

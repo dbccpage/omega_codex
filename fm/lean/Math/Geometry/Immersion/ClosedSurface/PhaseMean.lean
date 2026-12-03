@@ -1,6 +1,6 @@
-import geometry.immersion.closed_surface.RootMean
-import geometry.immersion.closed_surface.FiniteMean
-import geometry.immersion.closed_surface.CoordinateBounds
+import Geometry.Immersion.ClosedSurface.RootMean
+import Geometry.Immersion.ClosedSurface.FiniteMean
+import Geometry.Immersion.ClosedSurface.CoordinateBounds
 
 namespace OAI
 

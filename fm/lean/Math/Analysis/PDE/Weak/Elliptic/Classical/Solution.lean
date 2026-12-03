@@ -1,6 +1,6 @@
-import analysis.pde.weak.SobolevEllipticInterior
-import analysis.pde.weak.elliptic.classical.Glue
-import analysis.pde.weak.elliptic.classical.Locality
+import Analysis.PDE.Weak.SobolevEllipticInterior
+import Analysis.PDE.Weak.Elliptic.Classical.Glue
+import Analysis.PDE.Weak.Elliptic.Classical.Locality
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

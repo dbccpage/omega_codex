@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralSubunitCoefficients
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSubunitCoefficients
 
 namespace OAI
 

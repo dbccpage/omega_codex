@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.ActivityResidue
-import number_theory.ordinary_correlations.high_trace.FreeResidues
-import number_theory.ordinary_correlations.high_trace.PrivateMono
+import NumberTheory.OrdinaryCorrelations.HighTrace.ActivityResidue
+import NumberTheory.OrdinaryCorrelations.HighTrace.FreeResidues
+import NumberTheory.OrdinaryCorrelations.HighTrace.PrivateMono
 
 namespace OAI
 

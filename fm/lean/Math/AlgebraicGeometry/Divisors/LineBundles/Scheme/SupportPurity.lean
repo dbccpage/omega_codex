@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme.ClosedSupportPurity
-import algebraic_geometry.cycle_class.thom.scheme.RegularSupport
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ClosedSupportPurity
+import AlgebraicGeometry.CycleClass.Thom.Scheme.RegularSupport
 
 /-! # Support Purity -/
 

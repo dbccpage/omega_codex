@@ -1,4 +1,4 @@
-import hierarchy.DescentGLFiber
+import Hierarchy.DescentGLFiber
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaCoreMassCompact
+import NumberTheory.CubicMoment.Theta.CubicThetaCoreMassCompact
 import Mathlib.Analysis.InnerProductSpace.l2Space
 
 namespace OAI

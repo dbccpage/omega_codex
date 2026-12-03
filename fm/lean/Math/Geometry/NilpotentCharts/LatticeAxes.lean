@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.nilpotent_charts.Exponential
-import geometry.nilpotent_charts.LatticeQuotients
-import geometry.nilpotent_charts.LinearLattices
+import Geometry.NilpotentCharts.Exponential
+import Geometry.NilpotentCharts.LatticeQuotients
+import Geometry.NilpotentCharts.LinearLattices
 
 namespace OAI
 

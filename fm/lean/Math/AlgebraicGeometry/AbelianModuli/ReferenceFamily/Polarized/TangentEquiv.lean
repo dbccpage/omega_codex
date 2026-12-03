@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarized.TangentAction
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IsogenyTangent
-import algebraic_geometry.abelian_moduli.reference_family.dual.Projectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.TangentAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IsogenyTangent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.Projectivity
 
 /-! # Tangent Equiv -/
 

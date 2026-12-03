@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalFullAddress
-import hierarchy.DescentTerminalTrailingCensus
+import Hierarchy.DescentTerminalFullAddress
+import Hierarchy.DescentTerminalTrailingCensus
 
 namespace OAI
 /-! # The last readout word bounds its preceding mask allocation -/

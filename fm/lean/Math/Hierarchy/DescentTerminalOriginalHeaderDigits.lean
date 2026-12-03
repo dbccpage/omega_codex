@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalRegisteredHeaderDigit
-import hierarchy.DescentArchiveOriginalSlot
-import hierarchy.DescentTerminalOperandSlotNumber
-import hierarchy.DescentRegisteredOperandFields
+import Hierarchy.DescentTerminalRegisteredHeaderDigit
+import Hierarchy.DescentArchiveOriginalSlot
+import Hierarchy.DescentTerminalOperandSlotNumber
+import Hierarchy.DescentRegisteredOperandFields
 
 namespace OAI
 /-! # The four registered pointer digits at a reached operand site -/

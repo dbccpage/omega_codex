@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.SquareFrameTransitionRecovery
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SquareFrameTransitionRecovery
 
 /-! # Restricted Square Frame Transitions -/
 

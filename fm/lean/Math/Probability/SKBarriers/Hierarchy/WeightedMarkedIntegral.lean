@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarWeightedMean
-import probability.sk_barriers.hierarchy.WeightedSplitPath
+import Probability.SKBarriers.Scalar.ScalarWeightedMean
+import Probability.SKBarriers.Hierarchy.WeightedSplitPath
 
 namespace OAI
 

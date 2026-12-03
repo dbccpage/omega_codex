@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Dimension.Finite
 import Mathlib.LinearAlgebra.LinearIndependent.Defs
-import algebraic_geometry.plane_curves.BinaryForms
+import AlgebraicGeometry.PlaneCurves.BinaryForms
 
 namespace OAI
 

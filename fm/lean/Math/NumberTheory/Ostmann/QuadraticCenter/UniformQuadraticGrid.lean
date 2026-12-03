@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticGridRates
+import NumberTheory.Ostmann.Quadratic.QuadraticGridRates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.NativeSurfaceRegularity
-import analysis.riesz_rectifiability.restart.ActiveRegionMatchedProjection
+import Analysis.RieszRectifiability.Surfaces.NativeSurfaceRegularity
+import Analysis.RieszRectifiability.Restart.ActiveRegionMatchedProjection
 
 namespace OAI
 

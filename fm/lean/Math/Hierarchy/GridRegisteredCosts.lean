@@ -1,6 +1,6 @@
-import hierarchy.TraceRegisteredRows
-import hierarchy.GridPinResourceFiber
-import hierarchy.TraceReceiverPublishedWork
+import Hierarchy.TraceRegisteredRows
+import Hierarchy.GridPinResourceFiber
+import Hierarchy.TraceReceiverPublishedWork
 
 namespace OAI
 /-! # Work, input bits and directional pairs in the registered factor rows -/

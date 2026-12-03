@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.Polar
+import Probability.GaussianPropeller.Polar
 
 namespace OAI
 

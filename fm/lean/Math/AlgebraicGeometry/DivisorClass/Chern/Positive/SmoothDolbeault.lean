@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.DolbeaultBound
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.DolbeaultExact
-import algebraic_geometry.divisor_class.chern.positive.DolbeaultCoercivity
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.DolbeaultBound
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.DolbeaultExact
+import AlgebraicGeometry.DivisorClass.Chern.Positive.DolbeaultCoercivity
 
 /-! # Smooth Dolbeault -/
 

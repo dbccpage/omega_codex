@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.PrescribedSearch
+import RingTheory.DirectFiniteness.PrescribedSearch
 
 namespace OAI
 

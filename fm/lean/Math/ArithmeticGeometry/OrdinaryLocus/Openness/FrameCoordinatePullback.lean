@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.PullbackScalarsValue
-import arithmetic_geometry.ordinary_locus.openness.SectionFrameApps
-import algebraic_geometry.abelian_moduli.hilbert_construction.CoordinatesOnOpenSubschemes
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.PullbackCoherence
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackScalarsValue
+import ArithmeticGeometry.OrdinaryLocus.Openness.SectionFrameApps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoordinatesOnOpenSubschemes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.PullbackCoherence
 
 /-! # Frame Coordinate Pullback -/
 

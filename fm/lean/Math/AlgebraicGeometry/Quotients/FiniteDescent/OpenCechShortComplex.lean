@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CubeOpenCechCohomology
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeOpenCechCohomology
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-! # Open Cech Short Complex -/

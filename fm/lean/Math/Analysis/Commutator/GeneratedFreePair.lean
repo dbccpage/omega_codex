@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FreeMomentsTransport
-import analysis.commutator.MatrixTowerGNS
-import analysis.commutator.VectorFreeGeneration
+import Analysis.Commutator.FreeMomentsTransport
+import Analysis.Commutator.MatrixTowerGNS
+import Analysis.Commutator.VectorFreeGeneration
 
 namespace OAI
 

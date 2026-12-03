@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SaturatedFlatIdeals
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GeneratedReconstruction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SaturatedFlatIdeals
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GeneratedReconstruction
 
 /-! # Rank Necessity -/
 

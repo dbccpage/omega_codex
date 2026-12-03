@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticTwistedGrowth
-import number_theory.cubic_moment.transform.MetaplecticRegularMellin
+import NumberTheory.CubicMoment.Transform.MetaplecticTwistedGrowth
+import NumberTheory.CubicMoment.Transform.MetaplecticRegularMellin
 
 namespace OAI
 

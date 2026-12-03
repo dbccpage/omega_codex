@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.IdealSiteEnvelopeBudget
-import combinatorics.progressions.estimates.CanonicalEmptyLayerGeometry
-import combinatorics.progressions.geometry.BufferedActiveIdealSiteSupport
-import combinatorics.progressions.geometry.BufferedActiveSlicedIdealSiteSupport
+import Combinatorics.Progressions.Dynamics.IdealSiteEnvelopeBudget
+import Combinatorics.Progressions.Estimates.CanonicalEmptyLayerGeometry
+import Combinatorics.Progressions.Geometry.BufferedActiveIdealSiteSupport
+import Combinatorics.Progressions.Geometry.BufferedActiveSlicedIdealSiteSupport
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentResetLocalRankRun
-import hierarchy.DescentResetRankedWindows
-import hierarchy.DescentResetActualSourcePull
-import hierarchy.DescentResetOriginalFees
+import Hierarchy.DescentResetLocalRankRun
+import Hierarchy.DescentResetRankedWindows
+import Hierarchy.DescentResetActualSourcePull
+import Hierarchy.DescentResetOriginalFees
 
 namespace OAI
 /-! # Authentic mixed reset headers and original cable keys issue every fresh rank -/

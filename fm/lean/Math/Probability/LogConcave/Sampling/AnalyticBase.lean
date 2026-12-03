@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.jet_estimates.ReindexedMatrix
+import Probability.LogConcave.JetEstimates.ReindexedMatrix
 
 namespace OAI
 

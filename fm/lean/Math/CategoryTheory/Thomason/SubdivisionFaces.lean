@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.SkeletalCategories
+import CategoryTheory.Thomason.SkeletalCategories
 
 namespace OAI
 

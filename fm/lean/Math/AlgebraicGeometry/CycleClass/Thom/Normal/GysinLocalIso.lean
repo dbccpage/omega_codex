@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normal.RetractionZeroLocus
-import algebraic_geometry.cycle_class.thom.normal.RetractionComparison
-import algebraic_geometry.cycle_class.thom.immersion.RetractionComparison
+import AlgebraicGeometry.CycleClass.Thom.Normal.RetractionZeroLocus
+import AlgebraicGeometry.CycleClass.Thom.Normal.RetractionComparison
+import AlgebraicGeometry.CycleClass.Thom.Immersion.RetractionComparison
 
 /-! # Gysin Local Iso -/
 

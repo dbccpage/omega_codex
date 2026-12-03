@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupLocus
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Unit
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupLocus
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Unit
 
 /-! # Subgroup Representable -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.CoefficientTopology
-import algebraic_geometry.hodge_conjecture.cm_extraction.TensorEvaluation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.CoefficientTopology
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TensorEvaluation
 
 /-! # Coefficient Evaluation -/
 

@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarPhysicalLookup
-import computability.border_vnp.DiagonalCalendarIssuedFullReturnPrivateFields
-import computability.border_vnp.DiagonalFrozenReturnInputs
-import computability.border_vnp.DiagonalIssuedEnumerations
-import computability.border_vnp.DiagonalSelectedLookupProjections
+import Computability.BorderVNP.DiagonalCalendarPhysicalLookup
+import Computability.BorderVNP.DiagonalCalendarIssuedFullReturnPrivateFields
+import Computability.BorderVNP.DiagonalFrozenReturnInputs
+import Computability.BorderVNP.DiagonalIssuedEnumerations
+import Computability.BorderVNP.DiagonalSelectedLookupProjections
 
 /-! # The private report words at the selected lookup sites -/
 

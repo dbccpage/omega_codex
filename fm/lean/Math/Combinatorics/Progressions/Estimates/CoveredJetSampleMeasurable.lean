@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.CoveredJetSampler
+import Combinatorics.Progressions.Sampling.CoveredJetSampler
 
 namespace OAI
 

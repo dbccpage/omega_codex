@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.DistinguishedChartCancellation
-import algebraic_geometry.sheaf_cohomology.projective.FramedTensorMap
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistMaps
+import AlgebraicGeometry.SheafCohomology.Projective.DistinguishedChartCancellation
+import AlgebraicGeometry.SheafCohomology.Projective.FramedTensorMap
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistMaps
 
 /-! # Negative Chart Coordinates -/
 

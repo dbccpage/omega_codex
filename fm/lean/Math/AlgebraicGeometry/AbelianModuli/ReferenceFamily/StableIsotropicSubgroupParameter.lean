@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.StableUnmarkedSubgroups
-import algebraic_geometry.abelian_moduli.reference_family.SelfAnnihilatingSubgroupParameter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StableUnmarkedSubgroups
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SelfAnnihilatingSubgroupParameter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupTransport
 
 /-! # Stable Isotropic Subgroup Parameter -/
 

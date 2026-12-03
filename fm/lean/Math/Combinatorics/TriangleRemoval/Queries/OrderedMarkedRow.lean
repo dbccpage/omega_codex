@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.ProspectiveFailure
+import Combinatorics.TriangleRemoval.Process.ProspectiveFailure
 
 namespace OAI
 

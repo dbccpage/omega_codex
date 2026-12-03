@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalCommonSource
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalCommonSource
 
 namespace OAI
 

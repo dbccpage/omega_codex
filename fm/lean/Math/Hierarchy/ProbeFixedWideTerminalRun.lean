@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideTerminalSeated
-import hierarchy.ProtocolRAMTurnRoleRanks
+import Hierarchy.ProbeFixedWideTerminalSeated
+import Hierarchy.ProtocolRAMTurnRoleRanks
 
 namespace OAI
 /-! # Original charges, paid occurrence ranks, and the fixed party's final shelf in one program -/

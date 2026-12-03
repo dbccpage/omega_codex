@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaChartEnergyDomination
-import number_theory.cubic_moment.theta.CubicThetaCoordinateIntegral
-import number_theory.cubic_moment.theta.CubicThetaSectionCutoffEnergy
-import number_theory.cubic_moment.theta.CubicThetaLocalEnergyGraph
+import NumberTheory.CubicMoment.Theta.CubicThetaChartEnergyDomination
+import NumberTheory.CubicMoment.Theta.CubicThetaCoordinateIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaSectionCutoffEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaLocalEnergyGraph
 
 namespace OAI
 

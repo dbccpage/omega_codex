@@ -1,8 +1,8 @@
-import geometry.surface_immersion.correction.AtlasPolynomialInteractionBounds
-import geometry.surface_immersion.correction.AtlasPolynomialRemainderBounds
-import geometry.surface_immersion.primitive.AtlasJetProfiles
-import geometry.surface_immersion.atlas.AtlasJetReadBounds
-import geometry.surface_immersion.geometry.LowJetSegmentEnlargement
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialInteractionBounds
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialRemainderBounds
+import Geometry.SurfaceImmersion.Primitive.AtlasJetProfiles
+import Geometry.SurfaceImmersion.Atlas.AtlasJetReadBounds
+import Geometry.SurfaceImmersion.Geometry.LowJetSegmentEnlargement
 
 namespace OAI
 

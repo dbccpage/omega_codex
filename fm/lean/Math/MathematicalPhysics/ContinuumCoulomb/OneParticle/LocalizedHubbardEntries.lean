@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedOneBodyMatrix
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedHubbardTensor
-import mathematical_physics.continuum_coulomb.many_body.FockGraphEntries
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedOneBodyMatrix
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedHubbardTensor
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockGraphEntries
 
 namespace OAI
 

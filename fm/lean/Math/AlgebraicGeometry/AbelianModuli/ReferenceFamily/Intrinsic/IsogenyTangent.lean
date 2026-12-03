@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IsogenyPeriods
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.LiftDifferential
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.GroupConormalMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IsogenyPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.LiftDifferential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.GroupConormalMap
 
 /-! # Isogeny Tangent -/
 

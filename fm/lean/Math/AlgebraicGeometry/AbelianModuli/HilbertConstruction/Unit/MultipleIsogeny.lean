@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.unit.GroupDivisionLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Unit.GroupDivisionLocus
 
 /-! # Multiple Isogeny -/
 

@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.calculus.ExtremumHessian
-import geometry.isometric_immersion.darboux.HeightEquation
-import geometry.isometric_immersion.energy.HeightEnergy
+import Geometry.IsometricImmersion.Calculus.ExtremumHessian
+import Geometry.IsometricImmersion.Darboux.HeightEquation
+import Geometry.IsometricImmersion.Energy.HeightEnergy
 import Mathlib.Analysis.Matrix.PosDef
 
 namespace OAI

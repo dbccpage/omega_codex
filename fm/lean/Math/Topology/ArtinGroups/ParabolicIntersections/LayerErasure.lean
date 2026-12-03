@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.IncomingSpanning
+import Topology.ArtinGroups.ParabolicIntersections.IncomingSpanning
 
 namespace OAI
 

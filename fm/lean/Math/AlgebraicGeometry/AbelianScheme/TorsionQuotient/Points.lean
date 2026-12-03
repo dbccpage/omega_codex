@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.Unmarked
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.Points
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Unmarked
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.Points
 
 /-! # Points -/
 

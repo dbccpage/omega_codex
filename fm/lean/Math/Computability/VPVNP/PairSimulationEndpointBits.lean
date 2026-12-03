@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationFinalBits
+import Computability.VPVNP.PairSimulationFinalBits
 
 /-!
 # Reading a final arc inside a vertex call

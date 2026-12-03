@@ -1,5 +1,5 @@
-import probability.sle.geometry.PublishedConformalCompactness
-import probability.sle.gauge.ConformalCompactSausage
+import Probability.SLE.Geometry.PublishedConformalCompactness
+import Probability.SLE.Gauge.ConformalCompactSausage
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanGroupBoxes
-import group_theory.polycyclic_recognition.geometry.CartanFactorModel
-import group_theory.polycyclic_recognition.geometry.ExponentialCellMass
-import group_theory.polycyclic_recognition.analysis.SequenceCellProfiles
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGroupBoxes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorModel
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialCellMass
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceCellProfiles
 
 namespace OAI
 

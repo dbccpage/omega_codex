@@ -1,4 +1,4 @@
-import probability.continuum_transition.UniformMin
+import Probability.ContinuumTransition.UniformMin
 
 namespace OAI
 

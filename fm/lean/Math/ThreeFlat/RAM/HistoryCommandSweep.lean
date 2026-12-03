@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryJoinController
-import three_flat.ram.PhysicalScanLink
-import three_flat.ram.TickGenerateTable
+import ThreeFlat.RAM.HistoryJoinController
+import ThreeFlat.RAM.PhysicalScanLink
+import ThreeFlat.RAM.TickGenerateTable
 
 namespace OAI
 /-! # Execution of the selected scratch command tape -/

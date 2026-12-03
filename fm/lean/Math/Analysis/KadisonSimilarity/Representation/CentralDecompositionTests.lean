@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.CentralDecomposition
-import analysis.kadison_similarity.representation.CountablyGeneratedCStarAlgebra
+import Analysis.KadisonSimilarity.Representation.CentralDecomposition
+import Analysis.KadisonSimilarity.Representation.CountablyGeneratedCStarAlgebra
 
 namespace OAI
 

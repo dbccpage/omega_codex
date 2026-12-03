@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.CollapsePrefixAbsolute
-import computability.degree_rigidity.cohen_forcing.CohenRecursiveName
+import Computability.DegreeRigidity.SetModels.CollapsePrefixAbsolute
+import Computability.DegreeRigidity.CohenForcing.CohenRecursiveName
 
 namespace OAI
 

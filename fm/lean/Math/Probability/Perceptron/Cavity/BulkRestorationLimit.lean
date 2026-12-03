@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.BulkMarkedMoments
-import probability.perceptron.cavity.BulkRestoredObservables
+import Probability.Perceptron.Cavity.BulkMarkedMoments
+import Probability.Perceptron.Cavity.BulkRestoredObservables
 
 namespace OAI
 

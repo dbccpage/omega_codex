@@ -1,4 +1,4 @@
-import algebraic_geometry.plane_curves.CoverNormal
+import AlgebraicGeometry.PlaneCurves.CoverNormal
 
 namespace OAI
 

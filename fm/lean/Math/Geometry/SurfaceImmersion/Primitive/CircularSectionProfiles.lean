@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.CircularProfilePullback
-import geometry.surface_immersion.primitive.LeadingProfileStability
+import Geometry.SurfaceImmersion.Primitive.CircularProfilePullback
+import Geometry.SurfaceImmersion.Primitive.LeadingProfileStability
 
 namespace OAI
 

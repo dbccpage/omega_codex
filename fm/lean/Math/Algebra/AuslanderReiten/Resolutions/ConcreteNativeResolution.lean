@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.ConcreteNativeAugmentation
-import algebra.auslander_reiten.ext.ExternalNativeRegularAugmentation
+import Algebra.AuslanderReiten.Evaluation.ConcreteNativeAugmentation
+import Algebra.AuslanderReiten.Ext.ExternalNativeRegularAugmentation
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedRoleDecoded
-import hierarchy.DescentTerminalArchivedSliceChart
-import hierarchy.DescentTerminalArchivedPrintedNode
-import hierarchy.DescentPrimitiveAtNode
-import hierarchy.DescentOriginalPaddedNodes
+import Hierarchy.DescentNamedRoleDecoded
+import Hierarchy.DescentTerminalArchivedSliceChart
+import Hierarchy.DescentTerminalArchivedPrintedNode
+import Hierarchy.DescentPrimitiveAtNode
+import Hierarchy.DescentOriginalPaddedNodes
 
 namespace OAI
 /-! The selected terminal register directly supplies the raw role printed at every occupied venue. -/

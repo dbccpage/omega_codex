@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityDyadicArithmetic
+import NumberTheory.Ostmann.ZeroDensity.DensityDyadicArithmetic
 
 namespace OAI
 

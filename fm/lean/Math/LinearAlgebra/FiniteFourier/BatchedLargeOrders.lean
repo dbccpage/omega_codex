@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.BatchedAugment
-import linear_algebra.finite_fourier.BatchedDelayBounds
-import linear_algebra.finite_fourier.CharacterSaturation
-import linear_algebra.finite_fourier.RectangleWidth
+import LinearAlgebra.FiniteFourier.BatchedAugment
+import LinearAlgebra.FiniteFourier.BatchedDelayBounds
+import LinearAlgebra.FiniteFourier.CharacterSaturation
+import LinearAlgebra.FiniteFourier.RectangleWidth
 
 /-! # Joint geometric-border lower bound in the large-order range -/
 

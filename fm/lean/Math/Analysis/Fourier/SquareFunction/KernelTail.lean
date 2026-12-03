@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.KernelVariation
+import Analysis.Fourier.SquareFunction.KernelVariation
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedTokenSourceLayout
-import hierarchy.DescentSeedTokenLayout
-import hierarchy.DescentSeedPrintedPitch
-import hierarchy.DescentPackedEpochShelfLayout
+import Hierarchy.DescentSeedTokenSourceLayout
+import Hierarchy.DescentSeedTokenLayout
+import Hierarchy.DescentSeedPrintedPitch
+import Hierarchy.DescentPackedEpochShelfLayout
 
 namespace OAI
 /-! # The exact seed transposition end and row count of each dated shelf -/

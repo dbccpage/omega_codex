@@ -1,4 +1,4 @@
-import dynamics.standard_map.EndpointActions
+import Dynamics.StandardMap.EndpointActions
 
 namespace OAI
 

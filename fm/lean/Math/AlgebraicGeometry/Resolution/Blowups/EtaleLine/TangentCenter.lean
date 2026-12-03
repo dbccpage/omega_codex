@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.etale_line.CenterPreimage
-import algebraic_geometry.resolution.blowups.curve.IntrinsicCoefficientCenter
-import algebraic_geometry.resolution.blowups.etale_line.PersistentCoefficientStep
-import algebraic_geometry.resolution.blowups.smooth.DifferentialMap
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.CenterPreimage
+import AlgebraicGeometry.Resolution.Blowups.Curve.IntrinsicCoefficientCenter
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.PersistentCoefficientStep
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialMap
 
 /-! # Tangent Center -/
 

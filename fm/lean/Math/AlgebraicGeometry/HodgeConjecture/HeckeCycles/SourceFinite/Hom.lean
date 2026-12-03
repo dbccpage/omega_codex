@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.GaussianLift
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EstablishedPoissonAutomorphy
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.GaussianLift
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EstablishedPoissonAutomorphy
 
 /-! # Hom -/
 

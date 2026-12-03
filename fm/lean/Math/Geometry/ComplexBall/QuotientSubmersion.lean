@@ -1,5 +1,5 @@
-import geometry.complex_ball.QuotientAtlas
-import geometry.complex_ball.NormalizeSubmersion
+import Geometry.ComplexBall.QuotientAtlas
+import Geometry.ComplexBall.NormalizeSubmersion
 
 /-! # Quotient Submersion -/
 

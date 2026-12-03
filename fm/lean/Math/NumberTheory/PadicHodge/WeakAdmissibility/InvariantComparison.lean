@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.ComparisonScalars
-import number_theory.padic_hodge.weak_admissibility.DcrisD
+import NumberTheory.PadicHodge.WeakAdmissibility.ComparisonScalars
+import NumberTheory.PadicHodge.WeakAdmissibility.DcrisD
 
 /-! # Invariant Comparison -/
 

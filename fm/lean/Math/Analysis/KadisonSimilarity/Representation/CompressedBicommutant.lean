@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.IntertwinerExtension
-import analysis.kadison_similarity.tracial.MatrixVonNeumannRange
+import Analysis.KadisonSimilarity.Representation.IntertwinerExtension
+import Analysis.KadisonSimilarity.Tracial.MatrixVonNeumannRange
 
 namespace OAI
 

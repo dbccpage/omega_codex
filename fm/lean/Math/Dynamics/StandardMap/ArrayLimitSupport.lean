@@ -1,4 +1,4 @@
-import dynamics.standard_map.RealArrays
+import Dynamics.StandardMap.RealArrays
 
 namespace OAI
 

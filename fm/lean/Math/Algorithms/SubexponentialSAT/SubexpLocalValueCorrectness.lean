@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpLocalGeometricProgram
-import algorithms.subexponential_sat.SubexpLocalProductScan
-import algorithms.subexponential_sat.SubexpLocalProductAlgebra
-import algorithms.subexponential_sat.SubexpLocalSeriesCorrectness
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpLocalGeometricProgram
+import Algorithms.SubexponentialSAT.SubexpLocalProductScan
+import Algorithms.SubexponentialSAT.SubexpLocalProductAlgebra
+import Algorithms.SubexponentialSAT.SubexpLocalSeriesCorrectness
 
 namespace OAI.Algorithms
 

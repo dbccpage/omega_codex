@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.PrismGrid
-import topology.artin_groups.harmonic.PrismFlag
+import Topology.ArtinGroups.Harmonic.PrismGrid
+import Topology.ArtinGroups.Harmonic.PrismFlag
 
 namespace OAI
 

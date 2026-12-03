@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.BaseChange
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-! # Relative Translation Classes -/

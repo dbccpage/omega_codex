@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.PartialIsoAlgebra
+import Analysis.FreeWords.PartialIsoAlgebra
 
 namespace OAI
 

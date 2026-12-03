@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.RecordReplacementContourForest
-import linear_algebra.spectral_books.port_graph.PlanarAssemblyIncidence
-import geometry.hyperbolic_groups.IndexedFillingValue
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementContourForest
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
+import Geometry.HyperbolicGroups.IndexedFillingValue
 
 /-! # The record contour on the assembled piece's port names
 

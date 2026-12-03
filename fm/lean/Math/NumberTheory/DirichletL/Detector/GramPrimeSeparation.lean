@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GramJointPeriod
+import NumberTheory.DirichletL.Detector.GramJointPeriod
 
 namespace OAI
 

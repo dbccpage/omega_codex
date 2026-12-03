@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledSizes
+import Computability.NearSquareRoot.CRTControlledSizes
 import Mathlib.Analysis.Complex.ExponentialBounds
 
 /-! # Pass count of the three-field XOR window -/

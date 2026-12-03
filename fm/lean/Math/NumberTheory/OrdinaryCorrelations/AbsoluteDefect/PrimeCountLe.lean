@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.RationalApproximation
-import number_theory.ordinary_correlations.absolute_defect.OrdinaryTwistWidthBasic
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.RationalApproximation
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.OrdinaryTwistWidthBasic
 
 namespace OAI
 

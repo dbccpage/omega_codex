@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorJetLimit
-import mathematical_physics.defocusing_nls.profile.RadialExteriorTailData
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorJetLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorTailData
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ResidualCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.PhaseBasis
-import algebraic_geometry.hodge_conjecture.cm_extraction.RationalPhaseColumn
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ResidualCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.PhaseBasis
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RationalPhaseColumn
 
 /-! # Filled Phase Other -/
 

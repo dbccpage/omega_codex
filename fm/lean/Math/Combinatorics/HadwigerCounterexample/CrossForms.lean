@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.NominalSpaces
+import Combinatorics.HadwigerCounterexample.NominalSpaces
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.ComponentQuotientModel
-import analysis.circle_domains.transfer.FiniteChartConnectivity
-import analysis.circle_domains.topology.HomeomorphComponentTransport
+import Analysis.CircleDomains.Topology.ComponentQuotientModel
+import Analysis.CircleDomains.Transfer.FiniteChartConnectivity
+import Analysis.CircleDomains.Topology.HomeomorphComponentTransport
 
 namespace OAI
 

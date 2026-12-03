@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.geodesics.TwoLegEstimate
+import Geometry.WeakHessian.Geodesics.TwoLegEstimate
 
 namespace OAI
 

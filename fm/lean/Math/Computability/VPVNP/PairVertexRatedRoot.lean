@@ -1,8 +1,8 @@
-import computability.vpvnp.PairVertexRatedRow
-import computability.vpvnp.PairVertexOrdinalRoleCost
-import computability.vpvnp.PairVertexOrdinalLiveCosts
-import computability.vpvnp.PairVertexRootOrdinal
-import computability.vpvnp.PairVirtualVertexRoot
+import Computability.VPVNP.PairVertexRatedRow
+import Computability.VPVNP.PairVertexOrdinalRoleCost
+import Computability.VPVNP.PairVertexOrdinalLiveCosts
+import Computability.VPVNP.PairVertexRootOrdinal
+import Computability.VPVNP.PairVirtualVertexRoot
 
 /-! # Measured ordinal calls initialized by the physical root gather -/
 

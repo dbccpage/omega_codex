@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ConeCoordinateImage
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.FinitePullback
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ConeFiberEquation
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.RootContinuity
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ConeCoordinateImage
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.FinitePullback
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ConeFiberEquation
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.RootContinuity
 import Mathlib.Topology.Algebra.MvPolynomial
 
 /-! # Parametrized Cone Equation -/

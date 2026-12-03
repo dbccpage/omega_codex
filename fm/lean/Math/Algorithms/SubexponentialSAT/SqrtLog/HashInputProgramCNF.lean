@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HashInputProgramLookup
-import algorithms.subexponential_sat.sqrt_log.HashInputProgramOrigin
-import algorithms.subexponential_sat.ExecSparsifyEncoding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HashInputProgramLookup
+import Algorithms.SubexponentialSAT.SqrtLog.HashInputProgramOrigin
+import Algorithms.SubexponentialSAT.ExecSparsifyEncoding
 
 namespace OAI.Algorithms
 

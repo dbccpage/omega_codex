@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.FastChoose
-import analysis.laughlin.four_body.RowCompute
+import Analysis.Laughlin.FourBody.FastChoose
+import Analysis.Laughlin.FourBody.RowCompute
 
 namespace OAI
 

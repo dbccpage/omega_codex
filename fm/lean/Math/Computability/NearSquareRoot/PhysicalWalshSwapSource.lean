@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshNodeSwapBits
-import computability.near_square_root.PhysicalWalshSwapOrdinal
+import Computability.NearSquareRoot.PhysicalWalshNodeSwapBits
+import Computability.NearSquareRoot.PhysicalWalshSwapOrdinal
 
 namespace OAI
 namespace Computability

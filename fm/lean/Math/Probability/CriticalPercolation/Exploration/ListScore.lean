@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.exploration.Score
-import probability.critical_percolation.graph_geometry.EraseBond
+import Probability.CriticalPercolation.Exploration.Score
+import Probability.CriticalPercolation.GraphGeometry.EraseBond
 
 namespace OAI
 

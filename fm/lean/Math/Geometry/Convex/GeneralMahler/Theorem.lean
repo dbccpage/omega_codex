@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Main
+import Geometry.Convex.GeneralMahler.Main
 
 namespace OAI
 

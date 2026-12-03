@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarMeanOwner
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalRegisteredOwnerCoordinates
+import Computability.BorderVNP.DiagonalCalendarMeanOwner
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalRegisteredOwnerCoordinates
 
 /-! # The calendar's semantic team owner in the planner's coordinates -/
 

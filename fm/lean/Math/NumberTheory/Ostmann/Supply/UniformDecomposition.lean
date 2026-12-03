@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.CenteredProjection
-import number_theory.ostmann.supply.SpectralApproximation
+import NumberTheory.Ostmann.Supply.CenteredProjection
+import NumberTheory.Ostmann.Supply.SpectralApproximation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.ExceptionalIdeal
+import AlgebraicGeometry.Seshadri.Blowup.ExceptionalIdeal
 
 namespace OAI
 

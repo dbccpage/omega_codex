@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.KernelRootCount
+import NumberTheory.Ostmann.QuadraticCenter.KernelRootCount
 
 namespace OAI
 

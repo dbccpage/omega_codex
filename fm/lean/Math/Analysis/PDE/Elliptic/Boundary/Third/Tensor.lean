@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.third.Holder
-import analysis.pde.nonlinear.HolderComponents
+import Analysis.PDE.Elliptic.Boundary.Third.Holder
+import Analysis.PDE.Nonlinear.HolderComponents
 
 /-! Tangential third derivatives and the recovered pure-normal entry
 control the complete third derivative tensor, including its oscillation. -/

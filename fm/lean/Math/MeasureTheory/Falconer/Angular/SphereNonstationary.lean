@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.SphereChartIntegral
-import measure_theory.falconer.geometry.ChartCoordinates
-import measure_theory.falconer.measures.ChartDensityEstimate
+import MeasureTheory.Falconer.Angular.SphereChartIntegral
+import MeasureTheory.Falconer.Geometry.ChartCoordinates
+import MeasureTheory.Falconer.Measures.ChartDensityEstimate
 
 namespace OAI
 

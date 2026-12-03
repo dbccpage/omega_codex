@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.PiolaFour
-import geometry.nodal_sets.elliptic.JacobianCalculus
+import Geometry.NodalSets.Charts.PiolaFour
+import Geometry.NodalSets.Elliptic.JacobianCalculus
 
 namespace OAI
 

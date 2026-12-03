@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.fourier_extension.SurfaceBound
-import analysis.fourier_extension.AutomaticBound
+import Analysis.FourierExtension.SurfaceBound
+import Analysis.FourierExtension.AutomaticBound
 
 namespace OAI
 

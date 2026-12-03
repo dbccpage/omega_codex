@@ -1,5 +1,5 @@
-import algebra.depth_five.BidegreeShiftedOccupation
-import algebra.depth_five.InvalidOccupation
+import Algebra.DepthFive.BidegreeShiftedOccupation
+import Algebra.DepthFive.InvalidOccupation
 
 namespace OAI
 

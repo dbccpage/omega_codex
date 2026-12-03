@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.CoordinateConstantDecomposition
-import combinatorics.progressions.lattices.CommonIntegerSiteResidual
-import combinatorics.progressions.polynomial.CoefficientPolynomialLift
+import Combinatorics.Progressions.Geometry.CoordinateConstantDecomposition
+import Combinatorics.Progressions.Lattices.CommonIntegerSiteResidual
+import Combinatorics.Progressions.Polynomial.CoefficientPolynomialLift
 
 namespace OAI
 

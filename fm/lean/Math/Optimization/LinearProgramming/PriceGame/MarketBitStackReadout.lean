@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.MarketBitStackBridge
+import Optimization.LinearProgramming.PriceGame.MarketBitStackBridge
 
 /-! Decode the canonical signed prices from a complete Bellman table. The input frame stores
 the common denominator, the table, and the dummy vertex index. -/

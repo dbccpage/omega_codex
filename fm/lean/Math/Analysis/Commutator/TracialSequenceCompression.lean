@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.MainMatrix
-import analysis.commutator.ReducingCompression
-import analysis.commutator.TracialSequence
+import Analysis.Commutator.MainMatrix
+import Analysis.Commutator.ReducingCompression
+import Analysis.Commutator.TracialSequence
 
 namespace OAI
 

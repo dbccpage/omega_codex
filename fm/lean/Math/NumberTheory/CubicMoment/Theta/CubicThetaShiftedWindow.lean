@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaShiftedPeriodMeasure
-import number_theory.cubic_moment.theta.CubicThetaComplexIntegrability
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedPeriodMeasure
+import NumberTheory.CubicMoment.Theta.CubicThetaComplexIntegrability
 
 namespace OAI
 

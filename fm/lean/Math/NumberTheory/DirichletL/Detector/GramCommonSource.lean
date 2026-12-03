@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramWindowMobius
-import number_theory.dirichlet_l.detector.GramPhysicalScale
+import NumberTheory.DirichletL.Detector.GramWindowMobius
+import NumberTheory.DirichletL.Detector.GramPhysicalScale
 
 namespace OAI
 

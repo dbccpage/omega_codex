@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.DescentRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.DescentRecovery
 
 /-! # Morphism Descent -/
 

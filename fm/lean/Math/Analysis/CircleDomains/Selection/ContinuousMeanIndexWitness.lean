@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PhysicalMeanIndexWitness
-import analysis.circle_domains.topology.MeanIndexCircle
+import Analysis.CircleDomains.Selection.PhysicalMeanIndexWitness
+import Analysis.CircleDomains.Topology.MeanIndexCircle
 
 namespace OAI
 

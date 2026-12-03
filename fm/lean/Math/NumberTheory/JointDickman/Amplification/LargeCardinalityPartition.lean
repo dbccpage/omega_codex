@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.LargeAlternativeCount
+import NumberTheory.JointDickman.Amplification.LargeAlternativeCount
 
 namespace OAI
 

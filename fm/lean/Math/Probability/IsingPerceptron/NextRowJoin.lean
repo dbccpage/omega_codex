@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.MomentLogLimit
+import Probability.IsingPerceptron.MomentLogLimit
 
 namespace OAI
 

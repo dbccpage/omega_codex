@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.period_invariants.RingSequenceInitialAlgebra
-import number_theory.padic_hodge.period_invariants.FaithfullyFlatRingUnion
-import number_theory.padic_hodge.period_invariants.WeaklyEtaleUnion
-import number_theory.padic_hodge.period_invariants.WeaklyEtaleRingHom
+import NumberTheory.PadicHodge.PeriodInvariants.RingSequenceInitialAlgebra
+import NumberTheory.PadicHodge.PeriodInvariants.FaithfullyFlatRingUnion
+import NumberTheory.PadicHodge.PeriodInvariants.WeaklyEtaleUnion
+import NumberTheory.PadicHodge.PeriodInvariants.WeaklyEtaleRingHom
 import Mathlib.RingTheory.RingHom.FaithfullyFlat
 
 /-! # Ring Sequence Cover Colimit -/

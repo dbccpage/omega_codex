@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Rates
+import Geometry.LatticeCovering.Rates
 
 namespace OAI
 

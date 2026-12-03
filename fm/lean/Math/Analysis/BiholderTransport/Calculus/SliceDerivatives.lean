@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.SplitAction
-import analysis.biholder_transport.coordinates.BranchInverse
-import analysis.biholder_transport.calculus.JetPullback
-import analysis.biholder_transport.coordinates.FiberLog
+import Analysis.BiholderTransport.Coordinates.SplitAction
+import Analysis.BiholderTransport.Coordinates.BranchInverse
+import Analysis.BiholderTransport.Calculus.JetPullback
+import Analysis.BiholderTransport.Coordinates.FiberLog
 
 namespace OAI
 

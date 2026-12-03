@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.shell.Dilation
+import Analysis.Fourier.BochnerRiesz.Shell.Dilation
 
 open OAI.Analysis.Fourier.Wave
 

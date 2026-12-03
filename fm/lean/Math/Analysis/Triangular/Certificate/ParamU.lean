@@ -1,4 +1,4 @@
-import analysis.triangular.certificate.ParamRHS
+import Analysis.Triangular.Certificate.ParamRHS
 
 namespace OAI
 

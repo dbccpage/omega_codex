@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.LocalMetricJetContinuityLemmas
-import geometry.nodal_sets.charts.MetricCoercivity
-import geometry.nodal_sets.elliptic.CompactFreezing
+import Geometry.NodalSets.Charts.LocalMetricJetContinuityLemmas
+import Geometry.NodalSets.Charts.MetricCoercivity
+import Geometry.NodalSets.Elliptic.CompactFreezing
 
 namespace OAI
 

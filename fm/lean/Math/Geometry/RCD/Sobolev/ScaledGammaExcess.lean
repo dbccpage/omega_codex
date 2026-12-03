@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PositiveEnergyExcess
-import geometry.rcd.sobolev.SobolevLevelChain
+import Geometry.RCD.Sobolev.PositiveEnergyExcess
+import Geometry.RCD.Sobolev.SobolevLevelChain
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.SheafMap
-import algebraic_geometry.picard.homomorphisms.UnbundledPoincareDetection
-import algebraic_geometry.formal_geometry.completion.rigidified.PicardHomKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.SheafMap
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledPoincareDetection
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.PicardHomKernel
 
 /-! # Relative Value -/
 

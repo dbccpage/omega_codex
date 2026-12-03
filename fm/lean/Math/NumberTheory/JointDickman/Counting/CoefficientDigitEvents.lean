@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.CandidateCoefficientPrimes
-import number_theory.joint_dickman.amplification.DependentProductMean
-import number_theory.joint_dickman.arithmetic.HigherPrimeDigits
+import NumberTheory.JointDickman.Arithmetic.CandidateCoefficientPrimes
+import NumberTheory.JointDickman.Amplification.DependentProductMean
+import NumberTheory.JointDickman.Arithmetic.HigherPrimeDigits
 
 namespace OAI
 

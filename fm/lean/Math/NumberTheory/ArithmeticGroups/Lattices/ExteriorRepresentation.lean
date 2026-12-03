@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.integral.ExteriorVector
-import number_theory.arithmetic_groups.lattices.integral.Matrices
+import NumberTheory.ArithmeticGroups.Lattices.Integral.ExteriorVector
+import NumberTheory.ArithmeticGroups.Lattices.Integral.Matrices
 
 /-! # Exterior Representation -/
 

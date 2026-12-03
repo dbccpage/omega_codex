@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.surfaces.QuadricCurveManifold
-import geometry.ball_packing.forms.ChartSupportedDensity
+import Geometry.BallPacking.Surfaces.QuadricCurveManifold
+import Geometry.BallPacking.Forms.ChartSupportedDensity
 
 namespace OAI
 

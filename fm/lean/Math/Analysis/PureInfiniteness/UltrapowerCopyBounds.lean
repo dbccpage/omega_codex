@@ -1,7 +1,7 @@
-import analysis.pure_infiniteness.ReindexGramRow
-import analysis.pure_infiniteness.RepeatedSpectralError
-import analysis.pure_infiniteness.NonunitalCrossCompression
-import analysis.pure_infiniteness.NonunitalJointPartition
+import Analysis.PureInfiniteness.ReindexGramRow
+import Analysis.PureInfiniteness.RepeatedSpectralError
+import Analysis.PureInfiniteness.NonunitalCrossCompression
+import Analysis.PureInfiniteness.NonunitalJointPartition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ExteriorCupOpenExtension
-import algebraic_geometry.hodge_conjecture.degree_two.CompactProductTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExteriorCupOpenExtension
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactProductTrace
 
 /-! # Open Product Trace -/
 

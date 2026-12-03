@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.ModularSchur
+import Probability.BenjaminiSchramm.ModularSchur
 
 namespace OAI
 

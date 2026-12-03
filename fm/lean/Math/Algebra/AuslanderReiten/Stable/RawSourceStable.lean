@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.stable.RawSourceCoordinates
-import algebra.auslander_reiten.stable.StableIsomorphism
+import Algebra.AuslanderReiten.Stable.RawSourceCoordinates
+import Algebra.AuslanderReiten.Stable.StableIsomorphism
 
 namespace OAI
 

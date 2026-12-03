@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.CubeGrowth
-import analysis.pde.elliptic.CubeDomains
+import Analysis.PDE.Elliptic.CubeGrowth
+import Analysis.PDE.Elliptic.CubeDomains
 
 open Set BoxIntegral _root_.MeasureTheory
 open scoped ENNReal

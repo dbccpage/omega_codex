@@ -3,8 +3,8 @@ import Mathlib.Data.ZMod.Basic
 import Mathlib.FieldTheory.Finiteness
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.LinearAlgebra.Dual.Lemmas
-import computability.unique_games.inverse.KMSAnalyticHybridCoordinatesRankLemmas
-import computability.unique_games.inverse.MatrixChartLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticHybridCoordinatesRankLemmas
+import Computability.UniqueGames.Inverse.MatrixChartLemmas
 
 namespace OAI
 

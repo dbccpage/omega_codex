@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.MiddleTop
-import algebraic_geometry.hodge_conjecture.cm_reduction.PackedRegroup
-import algebraic_geometry.hodge_conjecture.cm_reduction.AmplePowers
+import AlgebraicGeometry.HodgeConjecture.CMReduction.MiddleTop
+import AlgebraicGeometry.HodgeConjecture.CMReduction.PackedRegroup
+import AlgebraicGeometry.HodgeConjecture.CMReduction.AmplePowers
 
 /-! # Packed Middle Top -/
 

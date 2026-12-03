@@ -1,8 +1,8 @@
-import combinatorics.balanced_ryser.local.AlignedCoordinateAveraging
-import combinatorics.balanced_ryser.local.AlignedPointLaw
-import combinatorics.balanced_ryser.local.LocalBadCoverSpecifications
-import combinatorics.balanced_ryser.local.LocalSpecificationTransport
-import combinatorics.balanced_ryser.probability.FiniteDependencyRank
+import Combinatorics.BalancedRyser.Local.AlignedCoordinateAveraging
+import Combinatorics.BalancedRyser.Local.AlignedPointLaw
+import Combinatorics.BalancedRyser.Local.LocalBadCoverSpecifications
+import Combinatorics.BalancedRyser.Local.LocalSpecificationTransport
+import Combinatorics.BalancedRyser.Probability.FiniteDependencyRank
 
 namespace OAI
 

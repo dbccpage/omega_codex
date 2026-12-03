@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.ExactNormalizationComparison
+import Geometry.RCD.Coordinates.ExactNormalizationComparison
 
 namespace OAI
 

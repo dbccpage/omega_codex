@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.RefreshEntry
-import computability.vpvnp.CompressorRefreshDiagonalFrame
+import Computability.MultitapeWeakETH.RefreshEntry
+import Computability.VPVNP.CompressorRefreshDiagonalFrame
 
 /-! # The two bit-string comparisons in a refresh entry -/
 

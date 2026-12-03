@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.ComplexLineAverage
-import analysis.lipschitz_hilbert.fourier.HighFrequencyAverage
-import analysis.lipschitz_hilbert.fourier.SchwartzBandPrimitive
+import Analysis.LipschitzHilbert.Fourier.ComplexLineAverage
+import Analysis.LipschitzHilbert.Fourier.HighFrequencyAverage
+import Analysis.LipschitzHilbert.Fourier.SchwartzBandPrimitive
 
 namespace OAI
 

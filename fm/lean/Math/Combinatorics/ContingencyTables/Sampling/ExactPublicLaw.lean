@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ExactPublicPrefix
-import combinatorics.contingency_tables.sampling.PhysicalPublicLaw
+import Combinatorics.ContingencyTables.Sampling.ExactPublicPrefix
+import Combinatorics.ContingencyTables.Sampling.PhysicalPublicLaw
 
 namespace OAI
 

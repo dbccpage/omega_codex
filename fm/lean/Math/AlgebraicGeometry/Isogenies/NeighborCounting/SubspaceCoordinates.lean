@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ActiveLevel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ActiveLevel
 import Mathlib.Algebra.Module.Submodule.Map
 import Mathlib.LinearAlgebra.Dimension.Finrank
 

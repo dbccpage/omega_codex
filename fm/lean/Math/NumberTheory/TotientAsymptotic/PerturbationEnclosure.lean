@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.AdditiveShellUnion
+import NumberTheory.TotientAsymptotic.AdditiveShellUnion
 
 namespace OAI
 

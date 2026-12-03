@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CoulombNear
-import analysis.coulomb_ionization.thomas_fermi.PatchGapMeasurable
+import Analysis.CoulombIonization.Variational.CoulombNear
+import Analysis.CoulombIonization.ThomasFermi.PatchGapMeasurable
 
 namespace OAI
 

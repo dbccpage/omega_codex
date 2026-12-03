@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianExponentialShift
+import Probability.InvariantIsing.Gaussian.GaussianExponentialShift
 
 namespace OAI
 

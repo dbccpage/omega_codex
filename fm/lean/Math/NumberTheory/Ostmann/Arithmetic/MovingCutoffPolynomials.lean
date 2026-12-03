@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.LogCutoffPolynomial
-import number_theory.ostmann.arithmetic.MovingGiantArchimedean
+import NumberTheory.Ostmann.Characters.LogCutoffPolynomial
+import NumberTheory.Ostmann.Arithmetic.MovingGiantArchimedean
 
 namespace OAI
 

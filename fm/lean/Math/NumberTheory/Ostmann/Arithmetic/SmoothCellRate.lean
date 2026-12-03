@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.SmoothCellDeletion
-import number_theory.ostmann.construction.SmoothLogCellProfile
-import number_theory.ostmann.construction.OneSidedDecayBudget
+import NumberTheory.Ostmann.Construction.SmoothCellDeletion
+import NumberTheory.Ostmann.Construction.SmoothLogCellProfile
+import NumberTheory.Ostmann.Construction.OneSidedDecayBudget
 
 namespace OAI
 

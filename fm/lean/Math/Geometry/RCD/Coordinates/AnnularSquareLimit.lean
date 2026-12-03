@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.OuterNormalizedSquareLimit
+import Geometry.RCD.Coordinates.OuterNormalizedSquareLimit
 
 namespace OAI
 

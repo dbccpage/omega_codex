@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledBaseChangePoints
-import algebraic_geometry.picard.homomorphisms.UnbundledHomogeneous
-import algebraic_geometry.abelian_moduli.hilbert_construction.TranslationBaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledBaseChangePoints
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledHomogeneous
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TranslationBaseChange
 
 /-! # Unbundled Translation Base Change -/
 

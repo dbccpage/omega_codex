@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.SmallConnectedMetricSets
+import Analysis.CircleDomains.Topology.SmallConnectedMetricSets
 import Mathlib.Analysis.Convex.PathConnected
 import Mathlib.Analysis.Normed.Affine.AddTorsor
 

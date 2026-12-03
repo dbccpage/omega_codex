@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.coordinates.ShiftedCoordinateProducts
+import Algebra.AuslanderReiten.Coordinates.ShiftedCoordinateProducts
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.free_ising.ising.ContinuousRootResponse
-import probability.free_ising.ising.CopyBrownian
-import probability.free_ising.ising.CopyEnergyIntegrability
+import Probability.FreeIsing.Ising.ContinuousRootResponse
+import Probability.FreeIsing.Ising.CopyBrownian
+import Probability.FreeIsing.Ising.CopyEnergyIntegrability
 
 namespace OAI
 

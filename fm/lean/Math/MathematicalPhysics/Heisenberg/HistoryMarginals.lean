@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.CyclicEnergy
+import MathematicalPhysics.Heisenberg.CyclicEnergy
 
 namespace OAI
 

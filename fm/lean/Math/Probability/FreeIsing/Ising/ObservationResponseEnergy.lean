@@ -1,6 +1,6 @@
-import probability.free_ising.critical.ResponseIntrinsic
-import probability.free_ising.energy.DiscrepancyRowEnergy
-import probability.free_ising.ising.CopyStationarity
+import Probability.FreeIsing.Critical.ResponseIntrinsic
+import Probability.FreeIsing.Energy.DiscrepancyRowEnergy
+import Probability.FreeIsing.Ising.CopyStationarity
 
 namespace OAI
 

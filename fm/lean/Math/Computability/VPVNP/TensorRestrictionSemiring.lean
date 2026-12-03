@@ -1,8 +1,8 @@
-import computability.vpvnp.TensorRestriction
-import computability.vpvnp.TensorDistributivity
-import computability.vpvnp.TensorUnitLaws
-import computability.vpvnp.WireSpectrum
-import computability.vpvnp.SpectralLocalizationCone
+import Computability.VPVNP.TensorRestriction
+import Computability.VPVNP.TensorDistributivity
+import Computability.VPVNP.TensorUnitLaws
+import Computability.VPVNP.WireSpectrum
+import Computability.VPVNP.SpectralLocalizationCone
 
 /-!
 # The restriction semiring on a finite party set

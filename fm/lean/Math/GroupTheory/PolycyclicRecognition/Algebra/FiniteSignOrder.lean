@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PositiveVariationEquality
+import GroupTheory.PolycyclicRecognition.Algebra.PositiveVariationEquality
 
 namespace OAI
 

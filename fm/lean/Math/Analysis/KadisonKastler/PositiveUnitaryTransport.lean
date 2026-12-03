@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PrescribedMatrixState
-import analysis.kadison_kastler.CornerStateConjugation
+import Analysis.KadisonKastler.PrescribedMatrixState
+import Analysis.KadisonKastler.CornerStateConjugation
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 
 namespace OAI

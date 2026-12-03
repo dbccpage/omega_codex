@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeArenaDictionary
-import computability.border_vnp.FiniteEvaluatorCubeTripleBoot
-import computability.border_vnp.CubeTeamOwnedScannerWords
+import Computability.BorderVNP.FiniteEvaluatorCubeArenaDictionary
+import Computability.BorderVNP.FiniteEvaluatorCubeTripleBoot
+import Computability.BorderVNP.CubeTeamOwnedScannerWords
 
 /-! # Actual initialization and group histories in the allocated field arena
 

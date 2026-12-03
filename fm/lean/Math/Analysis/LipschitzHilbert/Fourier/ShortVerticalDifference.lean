@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.VerticalProjectionDerivative
-import analysis.lipschitz_hilbert.estimates.ShortSlopeL1
+import Analysis.LipschitzHilbert.Fourier.VerticalProjectionDerivative
+import Analysis.LipschitzHilbert.Estimates.ShortSlopeL1
 
 namespace OAI
 

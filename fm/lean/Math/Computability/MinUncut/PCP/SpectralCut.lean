@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.PreprocessingRegularTables
-import computability.min_uncut.pcp.GraphGap
+import Computability.MinUncut.PCP.PreprocessingRegularTables
+import Computability.MinUncut.PCP.GraphGap
 
 namespace OAI
 

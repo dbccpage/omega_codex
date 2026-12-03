@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ActualFixedSpatialSlicedNumericalGridCap
+import Combinatorics.Progressions.Sampling.ActualFixedSpatialSlicedNumericalGridCap
 
 namespace OAI
 

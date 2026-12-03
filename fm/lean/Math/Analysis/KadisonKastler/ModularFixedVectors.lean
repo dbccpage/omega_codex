@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularStrongContinuity
+import Analysis.KadisonKastler.ModularStrongContinuity
 import Mathlib.Analysis.Normed.Operator.Banach
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 

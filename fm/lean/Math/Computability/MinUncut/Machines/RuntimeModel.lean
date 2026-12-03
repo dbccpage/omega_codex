@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.ContextPrepare
-import computability.min_uncut.pcp.DescriptorEmission
+import Computability.MinUncut.PCP.ContextPrepare
+import Computability.MinUncut.PCP.DescriptorEmission
 
 namespace OAI
 

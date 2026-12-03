@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.SeparationBasic
+import Optimization.LinearProgramming.Compression.SeparationBasic
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.Linarith

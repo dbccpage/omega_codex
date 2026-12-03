@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.GenericFamilyComparison
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.FineBaseChange
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.TowerEmbedding
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.GenericFamilyComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.FineBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.TowerEmbedding
 
 /-! # Spread Base Change -/
 

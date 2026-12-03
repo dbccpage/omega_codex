@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverHeaderMount
-import hierarchy.TraceReceiverMaskLoop
-import hierarchy.TraceReceiverVirtualLeaf
+import Hierarchy.TraceReceiverHeaderMount
+import Hierarchy.TraceReceiverMaskLoop
+import Hierarchy.TraceReceiverVirtualLeaf
 
 namespace OAI
 /-! # Executed receiver preparation of the local gates, table IDs and lane masks -/

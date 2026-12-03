@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlbaneseLift
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Projectors
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlbaneseLift
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Projectors
 
 /-! # Active -/
 

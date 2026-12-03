@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.geometry.WindowWeak
-import probability.ballisticity.estimates.BadOccupationLimit
-import probability.ballisticity.stationary.BadArraySampling
+import Probability.Ballisticity.Geometry.WindowWeak
+import Probability.Ballisticity.Estimates.BadOccupationLimit
+import Probability.Ballisticity.Stationary.BadArraySampling
 
 namespace OAI
 

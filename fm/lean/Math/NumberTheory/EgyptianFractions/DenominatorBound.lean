@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.Defs
-import number_theory.egyptian_fractions.PrefixGap
-import number_theory.egyptian_fractions.PrefixGrowth
+import NumberTheory.EgyptianFractions.Defs
+import NumberTheory.EgyptianFractions.PrefixGap
+import NumberTheory.EgyptianFractions.PrefixGrowth
 
 namespace OAI
 noncomputable section

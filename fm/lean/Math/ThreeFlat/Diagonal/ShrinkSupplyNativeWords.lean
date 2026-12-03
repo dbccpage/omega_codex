@@ -1,4 +1,4 @@
-import three_flat.diagonal.ShrinkSupplySend
+import ThreeFlat.Diagonal.ShrinkSupplySend
 
 namespace OAI
 /-! # Supply metadata points to the exact balanced edge in the tree's fresh callback -/

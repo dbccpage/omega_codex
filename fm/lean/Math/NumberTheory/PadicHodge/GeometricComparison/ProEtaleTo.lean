@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.ProEtaleFst
-import algebraic_geometry.formal_geometry.completion.ConstantCoherence
+import NumberTheory.PadicHodge.GeometricComparison.ProEtaleFst
+import AlgebraicGeometry.FormalGeometry.Completion.ConstantCoherence
 
 /-! # Pro Etale To -/
 

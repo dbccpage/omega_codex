@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.PreparedRadialBounds
+import Combinatorics.SharpRamsey.Geometry.PreparedRadialBounds
 
 namespace OAI
 

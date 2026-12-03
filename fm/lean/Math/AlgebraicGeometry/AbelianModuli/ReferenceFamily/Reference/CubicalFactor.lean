@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PolarizationFactor
-import representation_theory.theta.geometric.cubical.PullbackFactors
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PolarizationFactor
+import RepresentationTheory.Theta.Geometric.Cubical.PullbackFactors
 
 /-! # Cubical Factor -/
 

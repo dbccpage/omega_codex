@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionPinSlots
+import Computability.BorderVNP.TransmissionPinSlots
 
 /-! # Physical link reads of the wired signed contraction -/
 

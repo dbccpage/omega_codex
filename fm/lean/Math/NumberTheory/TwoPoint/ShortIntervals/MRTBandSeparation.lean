@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTBandParameters
-import number_theory.two_point.short_intervals.MRTTypicalRamare
+import NumberTheory.TwoPoint.ShortIntervals.MRTBandParameters
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalRamare
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.puncture.ExactMoments
+import Combinatorics.PolynomialVacuum.Puncture.ExactMoments
 
 namespace OAI
 

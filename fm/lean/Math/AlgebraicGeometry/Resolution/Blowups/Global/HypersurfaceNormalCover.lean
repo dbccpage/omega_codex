@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.IntrinsicAffineNormalFrames
-import algebraic_geometry.resolution.blowups.smooth.HypersurfaceNormalFrames
-import algebraic_geometry.resolution.blowups.global.SmoothHypersurfaceTransform
-import algebraic_geometry.resolution.blowups.ControlledIdealKernel
+import AlgebraicGeometry.Resolution.Blowups.IntrinsicAffineNormalFrames
+import AlgebraicGeometry.Resolution.Blowups.Smooth.HypersurfaceNormalFrames
+import AlgebraicGeometry.Resolution.Blowups.Global.SmoothHypersurfaceTransform
+import AlgebraicGeometry.Resolution.Blowups.ControlledIdealKernel
 
 /-! # Hypersurface Normal Cover -/
 

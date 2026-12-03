@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.TwoProfileInverseIntegration
-import measure_theory.falconer.fourier.ScaledInverseIntegration
+import MeasureTheory.Falconer.Fourier.TwoProfileInverseIntegration
+import MeasureTheory.Falconer.Fourier.ScaledInverseIntegration
 
 namespace OAI
 

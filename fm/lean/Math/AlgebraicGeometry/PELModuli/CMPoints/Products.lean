@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.Transport
+import AlgebraicGeometry.PELModuli.CMPoints.Transport
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 /-! # Products -/

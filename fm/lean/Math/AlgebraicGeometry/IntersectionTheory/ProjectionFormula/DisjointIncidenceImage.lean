@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.ResidualIntersection
-import algebraic_geometry.intersection_theory.projection_formula.projection.Generic
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ResidualIntersection
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.Generic
 
 /-! # Disjoint Incidence Image -/
 

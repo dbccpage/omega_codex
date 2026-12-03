@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.HermitianCutoffEstimates
-import geometry.taming_compatibility.differential_forms.HermitianGeometricAssembly
+import Geometry.TamingCompatibility.Charts.HermitianCutoffEstimates
+import Geometry.TamingCompatibility.DifferentialForms.HermitianGeometricAssembly
 
 namespace OAI
 

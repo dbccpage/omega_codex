@@ -1,6 +1,6 @@
-import algebraic_geometry.cycles.functoriality.Support
-import algebraic_geometry.cycles.functoriality.UnitProjection
-import algebraic_geometry.cycles.functoriality.FundamentalDegreeTransport
+import AlgebraicGeometry.Cycles.Functoriality.Support
+import AlgebraicGeometry.Cycles.Functoriality.UnitProjection
+import AlgebraicGeometry.Cycles.Functoriality.FundamentalDegreeTransport
 
 /-! # Support Class -/
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.HighEnergyTail
-import number_theory.cubic_moment.estimates.SmallBStoppedAlphaEnergy
-import number_theory.cubic_moment.estimates.ThinCellStoppedBilinear
+import NumberTheory.CubicMoment.Estimates.HighEnergyTail
+import NumberTheory.CubicMoment.Estimates.SmallBStoppedAlphaEnergy
+import NumberTheory.CubicMoment.Estimates.ThinCellStoppedBilinear
 
 namespace OAI
 

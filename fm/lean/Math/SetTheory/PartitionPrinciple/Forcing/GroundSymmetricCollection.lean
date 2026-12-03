@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.ForcingWitnessFormulas
-import set_theory.partition_principle.geometry.GroundMixtureTermBounds
+import SetTheory.PartitionPrinciple.Definability.ForcingWitnessFormulas
+import SetTheory.PartitionPrinciple.Geometry.GroundMixtureTermBounds
 
 namespace OAI
 

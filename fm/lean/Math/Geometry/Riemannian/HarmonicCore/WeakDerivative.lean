@@ -1,4 +1,4 @@
-import geometry.riemannian.harmonic_core.Energy
+import Geometry.Riemannian.HarmonicCore.Energy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPass
-import computability.integer_multiplication.grid.Value
+import Computability.NearSquareRoot.KernelPass
+import Computability.IntegerMultiplication.Grid.Value
 
 /-! # Common-denominator evaluation of a dyadic mixing row
 

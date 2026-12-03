@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryNode
+import Computability.BorderVNP.PackedHistoryNode
 
 /-! # An actual bottom-up Boolean circuit over all public shortening rounds
 

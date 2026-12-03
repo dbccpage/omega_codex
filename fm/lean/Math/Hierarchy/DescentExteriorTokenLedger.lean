@@ -1,6 +1,6 @@
-import hierarchy.DescentHubTetherLedger
-import hierarchy.DescentActorMass
-import hierarchy.DescentOccurrenceAllowance
+import Hierarchy.DescentHubTetherLedger
+import Hierarchy.DescentActorMass
+import Hierarchy.DescentOccurrenceAllowance
 
 namespace OAI
 /-! # Original exterior equality tokens survive exactly at their actual attached ports -/

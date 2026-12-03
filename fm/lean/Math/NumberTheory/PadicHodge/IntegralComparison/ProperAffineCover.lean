@@ -1,5 +1,5 @@
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
-import number_theory.padic_hodge.integral_comparison.finite.Generators
+import NumberTheory.PadicHodge.IntegralComparison.Finite.Generators
 
 /-! # Proper Affine Cover -/
 

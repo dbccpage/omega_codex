@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.godement.GlobalNormalization
+import AlgebraicGeometry.Comparison.Betti.Godement.GlobalNormalization
 
 /-! # Hypercohomology -/
 

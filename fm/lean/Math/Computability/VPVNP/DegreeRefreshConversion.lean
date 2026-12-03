@@ -1,8 +1,8 @@
-import computability.vpvnp.DegreeRefreshActualStep
-import computability.vpvnp.DegreeRefreshPorts
-import computability.vpvnp.DegreeRefreshSupply
-import computability.vpvnp.ExpanderSlots
-import computability.vpvnp.MotifConversion
+import Computability.VPVNP.DegreeRefreshActualStep
+import Computability.VPVNP.DegreeRefreshPorts
+import Computability.VPVNP.DegreeRefreshSupply
+import Computability.VPVNP.ExpanderSlots
+import Computability.VPVNP.MotifConversion
 
 /-!
 # Exact degree refresh from a spectral expander

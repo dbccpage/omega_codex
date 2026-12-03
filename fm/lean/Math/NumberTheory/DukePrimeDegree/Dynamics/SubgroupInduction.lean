@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.arithmetic.CyclicInduction
+import NumberTheory.DukePrimeDegree.Arithmetic.CyclicInduction
 
 namespace OAI
 

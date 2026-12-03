@@ -1,8 +1,8 @@
 import Mathlib
-import probability.gaussian_regression.Main
-import probability.memory_precision.FiniteDensity
-import probability.memory_precision.KernelModel
-import probability.memory_precision.LabelTranslations
+import Probability.GaussianRegression.Main
+import Probability.MemoryPrecision.FiniteDensity
+import Probability.MemoryPrecision.KernelModel
+import Probability.MemoryPrecision.LabelTranslations
 
 namespace OAI
 

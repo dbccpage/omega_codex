@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.derivation.QuadraticSandwich
-import analysis.kadison_similarity.derivation.OrbitSquareNormalization
+import Analysis.KadisonSimilarity.Derivation.QuadraticSandwich
+import Analysis.KadisonSimilarity.Derivation.OrbitSquareNormalization
 
 namespace OAI
 

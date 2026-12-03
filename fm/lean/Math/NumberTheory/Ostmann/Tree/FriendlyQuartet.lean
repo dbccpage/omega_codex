@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.QuartetOrientations
-import number_theory.ostmann.characters.QuartetFourier
+import NumberTheory.Ostmann.Characters.QuartetOrientations
+import NumberTheory.Ostmann.Characters.QuartetFourier
 
 namespace OAI
 

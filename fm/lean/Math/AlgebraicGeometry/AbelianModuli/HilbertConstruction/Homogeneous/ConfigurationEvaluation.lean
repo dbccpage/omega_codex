@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.PolynomialSectionEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.ConfigurationDeterminesIdeal
-import algebraic_geometry.abelian_moduli.hilbert_construction.BasisEvaluationMatrices
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.PolynomialSectionEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.ConfigurationDeterminesIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BasisEvaluationMatrices
 
 /-! # Configuration Evaluation -/
 

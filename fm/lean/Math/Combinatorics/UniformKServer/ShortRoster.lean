@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.FiniteProbability
-import combinatorics.uniform_k_server.ChronologicalBound
-import combinatorics.uniform_k_server.TierPilot
+import Combinatorics.UniformKServer.FiniteProbability
+import Combinatorics.UniformKServer.ChronologicalBound
+import Combinatorics.UniformKServer.TierPilot
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.FiniteNestedLaw
+import GroupTheory.SimpleAmenable.PolygonGeometry.FiniteNestedLaw
 
 namespace OAI
 

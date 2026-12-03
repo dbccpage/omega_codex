@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.FiniteDifferenceError
-import mathematical_physics.continuum_coulomb.nuclei.MoserChargeBounds
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteDifferenceError
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserChargeBounds
 
 namespace OAI
 

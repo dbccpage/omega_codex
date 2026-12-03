@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.Fin
-import representation_theory.theta.geometric.torus.Manifold
+import Geometry.ComplexTorus.RiemannProjectivity.Fin
+import RepresentationTheory.Theta.Geometric.Torus.Manifold
 
 /-! # Root -/
 

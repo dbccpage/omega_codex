@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.BinGeneratingDickman
+import NumberTheory.JointDickman.Arithmetic.BinGeneratingDickman
 
 namespace OAI
 

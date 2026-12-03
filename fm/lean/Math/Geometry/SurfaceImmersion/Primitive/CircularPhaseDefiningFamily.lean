@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.CircularPhaseLocalDefiner
-import geometry.surface_immersion.primitive.CircularDiskTopology
+import Geometry.SurfaceImmersion.Primitive.CircularPhaseLocalDefiner
+import Geometry.SurfaceImmersion.Primitive.CircularDiskTopology
 
 namespace OAI
 

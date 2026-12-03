@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.proper_image.FunctionFields
-import algebraic_geometry.foundations.scheme.SupportDimensionDrop
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.FunctionFields
+import AlgebraicGeometry.Foundations.Scheme.SupportDimensionDrop
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 
 /-! # Generic Fiber -/

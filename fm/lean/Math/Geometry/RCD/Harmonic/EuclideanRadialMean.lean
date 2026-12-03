@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.EuclideanLaplacianDilation
-import geometry.rcd.harmonic.EuclideanRadialAverageDerivative
+import Geometry.RCD.Sobolev.EuclideanLaplacianDilation
+import Geometry.RCD.Harmonic.EuclideanRadialAverageDerivative
 
 namespace OAI
 

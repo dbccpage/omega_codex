@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.exterior.Continuation
-import mathematical_physics.transonic.profile.PhysicalProfile
+import MathematicalPhysics.Transonic.Exterior.Continuation
+import MathematicalPhysics.Transonic.Profile.PhysicalProfile
 
 namespace OAI
 

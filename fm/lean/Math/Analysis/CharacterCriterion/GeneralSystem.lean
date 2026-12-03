@@ -1,5 +1,5 @@
-import analysis.character_criterion.Definitions
-import analysis.character_criterion.Traces
+import Analysis.CharacterCriterion.Definitions
+import Analysis.CharacterCriterion.Traces
 
 namespace OAI
 

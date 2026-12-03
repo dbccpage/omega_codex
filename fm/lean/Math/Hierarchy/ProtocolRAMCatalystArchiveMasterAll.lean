@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalystArchiveMaster
-import hierarchy.ProtocolRAMCalendarEconomicAll
+import Hierarchy.ProtocolRAMCatalystArchiveMaster
+import Hierarchy.ProtocolRAMCalendarEconomicAll
 
 namespace OAI
 /-! # Common subdivision for prices, selector charges, zero reserve and terminal archive -/

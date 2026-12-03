@@ -3,10 +3,10 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_topology.sheaf.HomologySection
-import algebraic_topology.support.DerivedSectionsExact
-import algebraic_topology.sheaf.FlasqueQuasiIso
+import Algebra.Homology.Notation
+import AlgebraicTopology.Sheaf.HomologySection
+import AlgebraicTopology.Support.DerivedSectionsExact
+import AlgebraicTopology.Sheaf.FlasqueQuasiIso
 import Mathlib.Algebra.Category.Grp.Zero
 
 /-! # Cohomology Stalk Vanishing -/

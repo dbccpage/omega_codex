@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticSmallKernelMain
-import number_theory.ostmann.quadratic.QuadraticSmallMomentError
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallKernelMain
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallMomentError
 
 namespace OAI
 

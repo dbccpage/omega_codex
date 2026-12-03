@@ -1,5 +1,5 @@
-import geometry.rcd.transport.MeasuredTransportData
-import geometry.rcd.transport.PrescribedPlanCompression
+import Geometry.RCD.Transport.MeasuredTransportData
+import Geometry.RCD.Transport.PrescribedPlanCompression
 
 namespace OAI
 

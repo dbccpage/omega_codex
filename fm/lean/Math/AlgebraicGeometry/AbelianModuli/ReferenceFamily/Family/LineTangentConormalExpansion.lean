@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.LineLogIntrinsicClass
-import algebraic_geometry.abelian_moduli.reference_family.family.LineIntrinsicClass
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.RegularCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.LineLogIntrinsicClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.LineIntrinsicClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.RegularCocycle
 
 /-! # Line Tangent Conormal Expansion -/
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.SheafificationLocalIso
+import ArithmeticGeometry.OrdinaryLocus.Openness.SheafificationLocalIso
 
 /-! # Line Bundle Evaluation -/
 

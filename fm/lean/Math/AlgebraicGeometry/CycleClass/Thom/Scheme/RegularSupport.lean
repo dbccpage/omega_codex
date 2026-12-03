@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.RegularLocusComplement
-import algebraic_geometry.cycle_class.thom.scheme.SectionEvaluation
+import AlgebraicGeometry.ComplexPoints.Analytic.RegularLocusComplement
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SectionEvaluation
 
 /-! # Regular Support -/
 

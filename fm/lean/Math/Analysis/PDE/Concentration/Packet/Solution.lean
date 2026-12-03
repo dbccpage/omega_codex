@@ -1,5 +1,5 @@
-import analysis.pde.concentration.packet.LocalCylinder
-import analysis.pde.concentration.packet.PeriodBasis
+import Analysis.PDE.Concentration.Packet.LocalCylinder
+import Analysis.PDE.Concentration.Packet.PeriodBasis
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

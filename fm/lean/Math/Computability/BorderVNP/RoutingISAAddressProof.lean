@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAAddress
-import computability.border_vnp.RoutingISANatural
+import Computability.BorderVNP.RoutingISAAddress
+import Computability.BorderVNP.RoutingISANatural
 
 /-! # The addressed word returned by each routing fragment -/
 

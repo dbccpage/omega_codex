@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.ContinuousTimeMarginals
+import Geometry.WeakHessian.LocalBounds.ContinuousTimeMarginals
 
 namespace OAI
 

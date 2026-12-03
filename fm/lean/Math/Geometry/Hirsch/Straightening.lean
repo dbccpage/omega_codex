@@ -1,5 +1,5 @@
-import geometry.hirsch.ClockTransfer
-import geometry.hirsch.Windows
+import Geometry.Hirsch.ClockTransfer
+import Geometry.Hirsch.Windows
 
 noncomputable section
 

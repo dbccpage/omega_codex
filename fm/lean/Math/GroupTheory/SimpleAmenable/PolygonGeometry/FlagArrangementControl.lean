@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.FlagSites
-import group_theory.simple_amenable.random_fields.UniformThresholdCDF
+import GroupTheory.SimpleAmenable.PolygonGeometry.FlagSites
+import GroupTheory.SimpleAmenable.RandomFields.UniformThresholdCDF
 
 namespace OAI
 

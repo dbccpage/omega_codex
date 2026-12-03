@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationAnchorDecode
+import Computability.VPVNP.PairSimulationAnchorDecode
 
 /-!
 # Exact native clock of a successful anchor scan

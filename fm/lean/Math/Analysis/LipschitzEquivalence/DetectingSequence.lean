@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.SelectionStep
+import Analysis.LipschitzEquivalence.SelectionStep
 
 namespace OAI
 

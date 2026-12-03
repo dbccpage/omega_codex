@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.SmoothPotentialDifference
-import geometry.prescribed_potential.VolumePath
-import geometry.prescribed_ricci.KahlerIntegralPos
-import geometry.prescribed_ricci.PathUniformSobolevBase
+import Geometry.PrescribedPotential.SmoothPotentialDifference
+import Geometry.PrescribedPotential.VolumePath
+import Geometry.PrescribedRicci.KahlerIntegralPos
+import Geometry.PrescribedRicci.PathUniformSobolevBase
 
 namespace OAI
 

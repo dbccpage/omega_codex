@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RelativeMatrixStateHomogeneity
-import analysis.kadison_kastler.RelativePositivePinching
+import Analysis.KadisonKastler.RelativeMatrixStateHomogeneity
+import Analysis.KadisonKastler.RelativePositivePinching
 
 namespace OAI
 

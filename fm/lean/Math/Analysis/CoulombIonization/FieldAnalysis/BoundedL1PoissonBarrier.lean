@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.PatchWeakPoisson
-import analysis.coulomb_ionization.field_analysis.WeakHarmonicL1Barrier
-import analysis.coulomb_ionization.field_analysis.BarrierNuclearBarrier
-import analysis.coulomb_ionization.radial_bounds.BoundedL1PotentialBarrier
+import Analysis.CoulombIonization.FieldAnalysis.PatchWeakPoisson
+import Analysis.CoulombIonization.FieldAnalysis.WeakHarmonicL1Barrier
+import Analysis.CoulombIonization.FieldAnalysis.BarrierNuclearBarrier
+import Analysis.CoulombIonization.RadialBounds.BoundedL1PotentialBarrier
 
 namespace OAI
 

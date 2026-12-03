@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.etale.ClosedOrder
-import algebraic_geometry.resolution.blowups.DifferentialOrderLocus
-import algebraic_geometry.resolution.blowups.ideal.Order
+import AlgebraicGeometry.Resolution.Blowups.Etale.ClosedOrder
+import AlgebraicGeometry.Resolution.Blowups.DifferentialOrderLocus
+import AlgebraicGeometry.Resolution.Blowups.Ideal.Order
 
 /-! # Order Bound -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.AdelicCanonicalAllowedStatement
-import number_theory.prime_packets.AdelicFullStatement
+import NumberTheory.PrimePackets.AdelicCanonicalAllowedStatement
+import NumberTheory.PrimePackets.AdelicFullStatement
 
 namespace OAI
 

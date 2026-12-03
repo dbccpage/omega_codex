@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.SurjectiveModuleDimension
+import AlgebraicGeometry.CycleClass.Thom.SurjectiveModuleDimension
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-! # Surjective Module Support -/

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.PhaseAnsatzNormal
-import geometry.surface_immersion.primitive.UniformPrimitiveProfiles
+import Geometry.SurfaceImmersion.Atlas.PhaseAnsatzNormal
+import Geometry.SurfaceImmersion.Primitive.UniformPrimitiveProfiles
 
 namespace OAI
 

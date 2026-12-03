@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideObserved
-import hierarchy.ProtocolRAMCalendarBoot
+import Hierarchy.TaggedWideObserved
+import Hierarchy.ProtocolRAMCalendarBoot
 
 namespace OAI
 /-! # Rejecting malformed raw selector words before using any paid terminal readout -/

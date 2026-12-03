@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.rational.GlobalQuantitative
+import Geometry.CylinderCovering.Rational.GlobalQuantitative
 
 namespace OAI
 

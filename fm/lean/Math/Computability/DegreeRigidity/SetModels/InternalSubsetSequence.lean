@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalSequenceRange
-import computability.degree_rigidity.syntax.BoundedFormulaRename
+import Computability.DegreeRigidity.SetModels.InternalSequenceRange
+import Computability.DegreeRigidity.Syntax.BoundedFormulaRename
 
 namespace OAI
 

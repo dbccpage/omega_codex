@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryGiantPriorExceptionalErrorBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorExceptionalErrorBasic
 
 namespace OAI
 

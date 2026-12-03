@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateDiagonalMatchingCount
+import NumberTheory.Ostmann.Characters.TemplateDiagonalMatchingCount
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.o_infinity.CentralBuffer
-import analysis.weak_infiniteness.OInfinityMap
+import Analysis.OInfinity.CentralBuffer
+import Analysis.WeakInfiniteness.OInfinityMap
 
 namespace OAI
 

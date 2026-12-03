@@ -1,4 +1,4 @@
-import analysis.operator_algebra.UnitaryOrbitMean
+import Analysis.OperatorAlgebra.UnitaryOrbitMean
 
 namespace OAI
 

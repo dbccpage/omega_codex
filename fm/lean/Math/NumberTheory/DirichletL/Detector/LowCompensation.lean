@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowSeparated
-import number_theory.dirichlet_l.detector.GaussianSubset
+import NumberTheory.DirichletL.Detector.LowSeparated
+import NumberTheory.DirichletL.Detector.GaussianSubset
 
 namespace OAI
 

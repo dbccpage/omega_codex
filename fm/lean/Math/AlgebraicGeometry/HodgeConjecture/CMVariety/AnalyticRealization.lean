@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.RationalPeriods
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicConjugation
+import AlgebraicGeometry.HodgeConjecture.CMVariety.RationalPeriods
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicConjugation
 
 /-! # Analytic Realization -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.harmonic.Shapes
+import Probability.ThorpRouting.Harmonic.Shapes
 
 namespace OAI
 

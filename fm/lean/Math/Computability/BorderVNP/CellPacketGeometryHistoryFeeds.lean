@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryHistorySource
-import computability.border_vnp.CellPacketGeometryHistoryGateCost
+import Computability.BorderVNP.CellPacketGeometryHistorySource
+import Computability.BorderVNP.CellPacketGeometryHistoryGateCost
 
 /-! # Joining the genuine public tapes and terminal geometric field programs once -/
 

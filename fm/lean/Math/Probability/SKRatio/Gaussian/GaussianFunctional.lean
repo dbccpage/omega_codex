@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.gaussian.GaussianEvents
-import probability.sk_ratio.entropy.GibbsObservation
-import probability.sk_ratio.finite_chain.StaticReduction
+import Probability.SKRatio.Gaussian.GaussianEvents
+import Probability.SKRatio.Entropy.GibbsObservation
+import Probability.SKRatio.FiniteChain.StaticReduction
 
 namespace OAI
 

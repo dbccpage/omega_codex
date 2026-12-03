@@ -1,5 +1,5 @@
-import algebra.determinantal.AmbientOperators
-import algebra.determinantal.AmbientMixedCount
+import Algebra.Determinantal.AmbientOperators
+import Algebra.Determinantal.AmbientMixedCount
 
 namespace OAI
 

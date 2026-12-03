@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.MixedPrimeBiasDefs
-import number_theory.ostmann.conclusion.ActualComparisonSourceDefs
-import number_theory.ostmann.construction.ActualTests
-import number_theory.ostmann.construction.SourcePositive
+import NumberTheory.Ostmann.Characters.MixedPrimeBiasDefs
+import NumberTheory.Ostmann.Conclusion.ActualComparisonSourceDefs
+import NumberTheory.Ostmann.Construction.ActualTests
+import NumberTheory.Ostmann.Construction.SourcePositive
 
 namespace OAI
 

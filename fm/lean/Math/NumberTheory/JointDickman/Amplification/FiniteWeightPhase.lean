@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimePresencePhase
-import number_theory.joint_dickman.amplification.FiniteWeightAverages
+import NumberTheory.JointDickman.Arithmetic.PrimePresencePhase
+import NumberTheory.JointDickman.Amplification.FiniteWeightAverages
 
 namespace OAI
 

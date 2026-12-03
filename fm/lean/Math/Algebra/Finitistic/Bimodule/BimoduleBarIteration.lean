@@ -1,4 +1,4 @@
-import algebra.finitistic.bimodule.BimoduleBarComparisonIso
+import Algebra.Finitistic.Bimodule.BimoduleBarComparisonIso
 
 namespace OAI
 noncomputable section

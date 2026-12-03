@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.WordMinimumDegree
-import group_theory.polycyclic_recognition.algebra.WordCutCounting
+import GroupTheory.PolycyclicRecognition.Algebra.WordMinimumDegree
+import GroupTheory.PolycyclicRecognition.Algebra.WordCutCounting
 import Mathlib.Tactic.NormNum
 
 namespace OAI

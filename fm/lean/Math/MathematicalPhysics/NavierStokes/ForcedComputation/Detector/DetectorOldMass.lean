@@ -1,7 +1,7 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorMass
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorSchedule
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarTimeWindow
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorMargins
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorMass
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorSchedule
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarTimeWindow
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorMargins
 
 namespace OAI
 

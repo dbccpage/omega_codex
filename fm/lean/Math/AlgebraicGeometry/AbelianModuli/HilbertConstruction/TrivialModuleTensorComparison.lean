@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.StructureModuleTensorComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorSheafNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.StructureModuleTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorSheafNaturality
 
 /-! # Trivial Module Tensor Comparison -/
 

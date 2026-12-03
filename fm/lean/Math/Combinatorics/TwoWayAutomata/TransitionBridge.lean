@@ -1,6 +1,6 @@
-import combinatorics.two_way_automata.DeterministicCore
-import combinatorics.two_way_automata.Normalization
-import combinatorics.automata.Model
+import Combinatorics.TwoWayAutomata.DeterministicCore
+import Combinatorics.TwoWayAutomata.Normalization
+import Combinatorics.Automata.Model
 
 namespace OAI
 

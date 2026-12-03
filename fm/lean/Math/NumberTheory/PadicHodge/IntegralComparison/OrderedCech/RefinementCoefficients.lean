@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Refinement
-import number_theory.padic_hodge.integral_comparison.ordered_cech.CoefficientChange
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Refinement
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.CoefficientChange
 
 /-! # Refinement Coefficients -/
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.FixedCuspArrays
+import NumberTheory.DirichletL.Eisenstein.FixedCuspArrays
 
 namespace OAI
 

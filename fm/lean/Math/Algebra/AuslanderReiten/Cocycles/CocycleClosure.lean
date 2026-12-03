@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.cocycles.CocycleFormula
-import algebra.auslander_reiten.cocycles.CocycleCertificate
-import algebra.auslander_reiten.cocycles.CocycleCorners
+import Algebra.AuslanderReiten.Cocycles.CocycleFormula
+import Algebra.AuslanderReiten.Cocycles.CocycleCertificate
+import Algebra.AuslanderReiten.Cocycles.CocycleCorners
 
 namespace OAI
 

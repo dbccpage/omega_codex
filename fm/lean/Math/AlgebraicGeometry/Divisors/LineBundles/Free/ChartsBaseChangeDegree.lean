@@ -1,11 +1,11 @@
-import algebraic_geometry.divisors.line_bundles.free.ProjectiveInfinityChart
-import algebraic_geometry.divisors.line_bundles.open.RelativeBaseChangeChart
-import algebraic_geometry.divisors.line_bundles.free.ProjectiveDegreeBaseChange
-import algebraic_geometry.divisors.line_bundles.augmented.BasisSourceCharts
-import algebraic_geometry.divisors.line_bundles.affine_source.RankCommonOpen
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowDegreeOpen
-import algebraic_geometry.divisors.line_bundles.TopDimensionChow
-import algebraic_geometry.divisors.line_bundles.affine_bundle.Localization
+import AlgebraicGeometry.Divisors.LineBundles.Free.ProjectiveInfinityChart
+import AlgebraicGeometry.Divisors.LineBundles.Open.RelativeBaseChangeChart
+import AlgebraicGeometry.Divisors.LineBundles.Free.ProjectiveDegreeBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.BasisSourceCharts
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.RankCommonOpen
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowDegreeOpen
+import AlgebraicGeometry.Divisors.LineBundles.TopDimensionChow
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.Localization
 
 /-! # Charts Base Change Degree -/
 

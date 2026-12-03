@@ -1,5 +1,5 @@
-import number_theory.catalan.arithmetic.FixedCanonicalIntegerBase
-import number_theory.catalan.polynomial.FixedCanonicalCoefficientTables
+import NumberTheory.Catalan.Arithmetic.FixedCanonicalIntegerBase
+import NumberTheory.Catalan.Polynomial.FixedCanonicalCoefficientTables
 
 namespace OAI
 

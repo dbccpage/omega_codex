@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.SpecializationEmbedding
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.OverlapCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.SpecializationEmbedding
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.OverlapCriterion
 
 /-! # Intrinsic Family -/
 

@@ -1,4 +1,4 @@
-import probability.first_passage.BKRepeated
+import Probability.FirstPassage.BKRepeated
 
 namespace OAI
 

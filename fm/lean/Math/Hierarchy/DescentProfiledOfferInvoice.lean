@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledOrdinaryOffer
-import hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentProfiledOrdinaryOffer
+import Hierarchy.DescentRegisteredOrdinaryStep
 
 namespace OAI
 /-! The native program priced for a particular funded profile is exactly the

@@ -1,6 +1,6 @@
-import probability.gaussian_replacement.StreamBlock
-import probability.gaussian_regression.Caps
-import probability.gaussian_regression.Execution
+import Probability.GaussianReplacement.StreamBlock
+import Probability.GaussianRegression.Caps
+import Probability.GaussianRegression.Execution
 
 namespace OAI
 

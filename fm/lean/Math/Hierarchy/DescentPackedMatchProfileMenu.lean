@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedMatchProfilePass
+import Hierarchy.DescentPackedMatchProfilePass
 
 namespace OAI
 /-! # The fixed shift, count, and dense-window ROM and their physical invoice -/

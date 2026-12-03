@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.Basic
-import analysis.laughlin_gap.TensorSpin
+import Analysis.LaughlinGap.Basic
+import Analysis.LaughlinGap.TensorSpin
 
 namespace OAI
 

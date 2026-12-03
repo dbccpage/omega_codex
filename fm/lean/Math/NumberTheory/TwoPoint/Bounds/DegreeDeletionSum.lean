@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.DegreeCostResidue
+import NumberTheory.TwoPoint.Bounds.DegreeCostResidue
 
 namespace OAI
 

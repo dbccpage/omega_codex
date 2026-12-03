@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.LocalCompletionOutput
-import computability.perfect_completeness.machines.LocalCompletionMachineLemmas
+import Computability.PerfectCompleteness.Construction.LocalCompletionOutput
+import Computability.PerfectCompleteness.Machines.LocalCompletionMachineLemmas
 
 namespace OAI
 

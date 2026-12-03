@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ShiftTraceComparison
-import number_theory.two_point.bounds.ShiftedIntegerPaths
-import number_theory.two_point.bounds.FiniteAverages
+import NumberTheory.TwoPoint.Bounds.ShiftTraceComparison
+import NumberTheory.TwoPoint.Bounds.ShiftedIntegerPaths
+import NumberTheory.TwoPoint.Bounds.FiniteAverages
 
 namespace OAI
 

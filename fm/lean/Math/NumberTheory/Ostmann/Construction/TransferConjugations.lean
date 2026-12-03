@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.RecursiveLeafExpansion
-import number_theory.ostmann.characters.QuartetIndexCoordinates
+import NumberTheory.Ostmann.Arithmetic.RecursiveLeafExpansion
+import NumberTheory.Ostmann.Characters.QuartetIndexCoordinates
 
 namespace OAI
 

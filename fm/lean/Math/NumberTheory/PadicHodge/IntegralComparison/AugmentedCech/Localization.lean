@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite.ProductLocalization
-import number_theory.padic_hodge.integral_comparison.cochain.LocalizedFixedClass
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Finite.ProductLocalization
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.LocalizedFixedClass
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechCoordinates
 
 /-! # Localization -/
 

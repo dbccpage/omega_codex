@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.RelativeCubeClasses
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.SchemeProducts
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeCubeClasses
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.SchemeProducts
 
 /-! # Cube Products -/
 

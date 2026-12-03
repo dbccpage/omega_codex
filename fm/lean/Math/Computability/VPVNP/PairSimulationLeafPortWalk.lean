@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafPortLoad
+import Computability.VPVNP.PairSimulationLeafPortLoad
 
 /-!
 # Filling the validator's fixed scalar-port list in a single private call

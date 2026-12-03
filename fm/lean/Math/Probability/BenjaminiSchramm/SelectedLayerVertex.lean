@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.LayerFreshSelection
-import probability.benjamini_schramm.SlabHit
+import Probability.BenjaminiSchramm.LayerFreshSelection
+import Probability.BenjaminiSchramm.SlabHit
 
 namespace OAI
 

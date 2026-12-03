@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.NormalAxisFactor
+import Geometry.SurfaceImmersion.Geometry.NormalAxisFactor
 
 namespace OAI
 

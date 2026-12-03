@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.ProductWeightVariation
+import NumberTheory.Ostmann.Characters.ProductWeightVariation
 
 namespace OAI
 

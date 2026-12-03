@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.TensorUnitPure
+import AlgebraicGeometry.Seshadri.Sheaves.TensorUnitPure
 
 namespace OAI
 

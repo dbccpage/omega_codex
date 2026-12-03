@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedKernelCanonicalResidueComparison
+import Combinatorics.Progressions.Lattices.AllocatedKernelCanonicalResidueComparison
 
 namespace OAI
 

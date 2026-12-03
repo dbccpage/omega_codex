@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.VanDerCorput
+import NumberTheory.EgyptianFractions.VanDerCorput
 
 namespace OAI
 noncomputable section

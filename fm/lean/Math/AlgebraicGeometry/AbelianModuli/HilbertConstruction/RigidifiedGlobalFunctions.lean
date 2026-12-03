@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RigidifiedLineBundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.BundlePullbackNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RigidifiedLineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BundlePullbackNormalization
 
 /-! # Rigidified Global Functions -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.CoverComplexProjectivity
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ModelsReducedFine
-import representation_theory.theta.geometric.finite.ProjectivePresentation
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.CoverComplexProjectivity
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ModelsReducedFine
+import RepresentationTheory.Theta.Geometric.Finite.ProjectivePresentation
 
 /-! # Models Reduced Fine Projectivity -/
 

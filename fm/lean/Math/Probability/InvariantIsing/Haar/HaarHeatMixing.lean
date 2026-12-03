@@ -1,6 +1,6 @@
-import probability.invariant_ising.haar.HaarHeatOscillation
-import probability.invariant_ising.haar.HaarHeatMean
-import probability.invariant_ising.haar.HaarHeatOrder
+import Probability.InvariantIsing.Haar.HaarHeatOscillation
+import Probability.InvariantIsing.Haar.HaarHeatMean
+import Probability.InvariantIsing.Haar.HaarHeatOrder
 
 namespace OAI
 

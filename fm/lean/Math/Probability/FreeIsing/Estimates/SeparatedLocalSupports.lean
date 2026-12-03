@@ -1,5 +1,5 @@
-import probability.free_ising.trees.Escape
-import probability.free_ising.trees.Parents
+import Probability.FreeIsing.Trees.Escape
+import Probability.FreeIsing.Trees.Parents
 
 namespace OAI
 

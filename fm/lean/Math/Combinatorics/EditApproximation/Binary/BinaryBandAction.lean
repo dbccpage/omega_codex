@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryActionSelection
-import combinatorics.edit_approximation.binary.BinaryActualBandOptimizer
+import Combinatorics.EditApproximation.Binary.BinaryActionSelection
+import Combinatorics.EditApproximation.Binary.BinaryActualBandOptimizer
 
 namespace OAI
 

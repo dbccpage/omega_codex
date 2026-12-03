@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BitQuerySpace
-import combinatorics.edit_approximation.binary.BitQueryKeys
+import Combinatorics.EditApproximation.Binary.BitQuerySpace
+import Combinatorics.EditApproximation.Binary.BitQueryKeys
 
 namespace OAI
 

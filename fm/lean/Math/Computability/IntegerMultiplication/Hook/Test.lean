@@ -1,4 +1,4 @@
-import computability.integer_multiplication.hook.Frequency
+import Computability.IntegerMultiplication.Hook.Frequency
 
 namespace OAI
 namespace Computability

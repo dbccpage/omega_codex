@@ -1,6 +1,6 @@
-import hierarchy.DescentResetOriginRank
-import hierarchy.DescentPaidResetRecorded
-import hierarchy.DescentRecordedResetTokens
+import Hierarchy.DescentResetOriginRank
+import Hierarchy.DescentPaidResetRecorded
+import Hierarchy.DescentRecordedResetTokens
 
 namespace OAI
 set_option quotPrecheck false

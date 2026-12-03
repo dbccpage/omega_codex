@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedFrozenOriginalDirectoryTransport
-import computability.border_vnp.DiagonalCalendarOriginalGeometry
-import computability.border_vnp.DiagonalCalendarNormalizedIssuedDirectory
-import computability.border_vnp.DiagonalSparsePlacementEvidence
+import Computability.BorderVNP.PackedFrozenOriginalDirectoryTransport
+import Computability.BorderVNP.DiagonalCalendarOriginalGeometry
+import Computability.BorderVNP.DiagonalCalendarNormalizedIssuedDirectory
+import Computability.BorderVNP.DiagonalSparsePlacementEvidence
 
 /-! # Evidence carried by the original calendar directory -/
 

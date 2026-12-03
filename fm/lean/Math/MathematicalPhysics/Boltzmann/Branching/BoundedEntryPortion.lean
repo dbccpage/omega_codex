@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.PhaseSliceLocalization
-import mathematical_physics.boltzmann.branching.SeedEscapeMeasure
-import mathematical_physics.boltzmann.collision.CollisionWaitingCone
-import mathematical_physics.boltzmann.compactness.PhysicalGlobalRenormalized
+import MathematicalPhysics.Boltzmann.Branching.PhaseSliceLocalization
+import MathematicalPhysics.Boltzmann.Branching.SeedEscapeMeasure
+import MathematicalPhysics.Boltzmann.Collision.CollisionWaitingCone
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalGlobalRenormalized
 
 namespace OAI
 

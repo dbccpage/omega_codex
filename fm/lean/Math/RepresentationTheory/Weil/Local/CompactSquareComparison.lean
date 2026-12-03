@@ -1,5 +1,5 @@
-import representation_theory.weil.local.SquareComparison
-import representation_theory.weil.local.NormSquareKernels
+import RepresentationTheory.Weil.Local.SquareComparison
+import RepresentationTheory.Weil.Local.NormSquareKernels
 
 /-! # Compact Square Comparison -/
 

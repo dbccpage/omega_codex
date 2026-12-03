@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.RadialGradientBridge
-import geometry.taming_compatibility.differential_forms.RadialScalarNear
-import geometry.taming_compatibility.differential_forms.RadialScalarOff
+import Geometry.TamingCompatibility.DifferentialForms.RadialGradientBridge
+import Geometry.TamingCompatibility.DifferentialForms.RadialScalarNear
+import Geometry.TamingCompatibility.DifferentialForms.RadialScalarOff
 
 namespace OAI
 

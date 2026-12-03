@@ -1,5 +1,5 @@
-import linear_algebra.symplectic.BigCell
-import representation_theory.hecke.radial_dilation.QuadraticCommutator
+import LinearAlgebra.Symplectic.BigCell
+import RepresentationTheory.Hecke.RadialDilation.QuadraticCommutator
 
 /-! # Matrix Pivot -/
 

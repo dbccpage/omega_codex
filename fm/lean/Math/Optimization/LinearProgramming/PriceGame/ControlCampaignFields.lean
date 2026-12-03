@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlAssemblyWire
-import optimization.linear_programming.price_game.ControlWireCampaign
-import optimization.linear_programming.oracle_spec.Arithmetic
+import Optimization.LinearProgramming.PriceGame.ControlAssemblyWire
+import Optimization.LinearProgramming.PriceGame.ControlWireCampaign
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
 
 /-! # Bit-stack field access and control tests for the campaign cursor -/
 namespace OAI

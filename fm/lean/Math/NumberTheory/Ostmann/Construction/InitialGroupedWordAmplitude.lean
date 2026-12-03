@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialWordBinIdentification
-import number_theory.ostmann.construction.InitialWordExpectation
+import NumberTheory.Ostmann.Construction.InitialWordBinIdentification
+import NumberTheory.Ostmann.Construction.InitialWordExpectation
 
 namespace OAI
 

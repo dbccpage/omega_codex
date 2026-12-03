@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.SmoothRectangleResidues
-import number_theory.ostmann.zero_density.CharacterContourZeros
-import number_theory.ostmann.zero_density.SmoothOriginResidue
+import NumberTheory.Ostmann.ZeroDensity.SmoothRectangleResidues
+import NumberTheory.Ostmann.ZeroDensity.CharacterContourZeros
+import NumberTheory.Ostmann.ZeroDensity.SmoothOriginResidue
 
 namespace OAI
 

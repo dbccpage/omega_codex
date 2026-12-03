@@ -1,5 +1,5 @@
-import computability.vpvnp.MacaulayEntryExecution
-import computability.vpvnp.MacaulayBaseAdvice
+import Computability.VPVNP.MacaulayEntryExecution
+import Computability.VPVNP.MacaulayBaseAdvice
 
 /-! # Native read of an appended powered-monomial matrix row
 

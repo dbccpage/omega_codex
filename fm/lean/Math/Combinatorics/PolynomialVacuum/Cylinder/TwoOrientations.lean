@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.CycleRigidity
+import Combinatorics.PolynomialVacuum.Cylinder.CycleRigidity
 
 namespace OAI
 

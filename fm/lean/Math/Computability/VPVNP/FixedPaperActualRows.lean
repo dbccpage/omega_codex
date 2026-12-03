@@ -1,7 +1,7 @@
-import computability.vpvnp.FixedPaperTerminalBounds
-import computability.vpvnp.LiveVirtualPairQuietFrame
-import computability.vpvnp.PairVertexPaperRatedSelection
-import computability.vpvnp.PairVirtualPaperRoleBoundary
+import Computability.VPVNP.FixedPaperTerminalBounds
+import Computability.VPVNP.LiveVirtualPairQuietFrame
+import Computability.VPVNP.PairVertexPaperRatedSelection
+import Computability.VPVNP.PairVirtualPaperRoleBoundary
 
 /-! # The chosen physical terminal rows of each nominated pair
 

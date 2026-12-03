@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireDebitShape
-import hierarchy.TaggedWireStripLoads
+import Hierarchy.TaggedWireDebitShape
+import Hierarchy.TaggedWireStripLoads
 
 namespace OAI
 /-! # A complete ordinary-sum repair on the genuine histogram branch domain -/

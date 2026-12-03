@@ -1,7 +1,7 @@
-import computability.vpvnp.PermanentInterior
-import computability.vpvnp.PermanentExterior
-import computability.vpvnp.PermanentLabels
-import computability.vpvnp.ExactOneWeights
+import Computability.VPVNP.PermanentInterior
+import Computability.VPVNP.PermanentExterior
+import Computability.VPVNP.PermanentLabels
+import Computability.VPVNP.ExactOneWeights
 
 /-!
 # Weighted exact-one assignments as a projection of the permanent

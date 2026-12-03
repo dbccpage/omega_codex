@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionFiniteDistortion
-import analysis.riesz_rectifiability.surfaces.LipschitzChartLift
+import Analysis.RieszRectifiability.Restart.ActiveRegionFiniteDistortion
+import Analysis.RieszRectifiability.Surfaces.LipschitzChartLift
 
 namespace OAI
 

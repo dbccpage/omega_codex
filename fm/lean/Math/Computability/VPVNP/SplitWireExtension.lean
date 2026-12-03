@@ -1,7 +1,7 @@
-import computability.vpvnp.SplitWires
-import computability.vpvnp.TensorExtensionMatching
-import computability.vpvnp.TensorFlatteningPoint
-import computability.vpvnp.WireGeodesic
+import Computability.VPVNP.SplitWires
+import Computability.VPVNP.TensorExtensionMatching
+import Computability.VPVNP.TensorFlatteningPoint
+import Computability.VPVNP.WireGeodesic
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-!

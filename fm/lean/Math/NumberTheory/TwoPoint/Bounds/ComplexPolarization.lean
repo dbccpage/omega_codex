@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.MatrixAction
+import NumberTheory.TwoPoint.Bounds.MatrixAction
 
 namespace OAI
 

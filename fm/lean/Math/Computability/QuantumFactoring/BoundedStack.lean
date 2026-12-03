@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.WordBlocks
+import Computability.QuantumFactoring.WordBlocks
 
 namespace OAI
 

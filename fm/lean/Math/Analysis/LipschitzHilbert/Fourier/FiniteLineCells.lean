@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.FiniteLineGrid
+import Analysis.LipschitzHilbert.Trees.FiniteLineGrid
 
 namespace OAI
 

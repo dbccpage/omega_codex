@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.rational.ConstructionDefinitions
-import geometry.cylinder_covering.rational.Realization
-import geometry.cylinder_covering.rational.Asymptotic
-import geometry.cylinder_covering.rational.Gap
+import Geometry.CylinderCovering.Rational.ConstructionDefinitions
+import Geometry.CylinderCovering.Rational.Realization
+import Geometry.CylinderCovering.Rational.Asymptotic
+import Geometry.CylinderCovering.Rational.Gap
 
 namespace OAI
 

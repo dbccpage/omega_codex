@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveProgramPairAuxiliary
-import computability.vpvnp.LiveProgramPairDeterministic
-import computability.vpvnp.LiveAuxiliaryGuardedCopy
+import Computability.VPVNP.LiveProgramPairAuxiliary
+import Computability.VPVNP.LiveProgramPairDeterministic
+import Computability.VPVNP.LiveAuxiliaryGuardedCopy
 
 /-! # Initializing the seven sparse auxiliary header descriptors in the linked group -/
 

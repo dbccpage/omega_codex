@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.DirectLargeAngularSharp
+import Analysis.VlasovMaxwell.Retarded.DirectLargeAngularSharp
 
 namespace OAI
 

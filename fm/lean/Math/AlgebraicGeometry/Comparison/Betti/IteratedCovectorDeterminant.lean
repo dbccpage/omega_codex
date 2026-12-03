@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.AlternatingCovectors
+import AlgebraicGeometry.Comparison.Betti.AlternatingCovectors
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-! # Iterated Covector Determinant -/

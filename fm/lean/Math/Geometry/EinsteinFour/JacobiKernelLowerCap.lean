@@ -1,5 +1,5 @@
-import geometry.einstein_four.PositiveDeterminantOrder
-import geometry.einstein_four.JacobiCurvatureCap
+import Geometry.EinsteinFour.PositiveDeterminantOrder
+import Geometry.EinsteinFour.JacobiCurvatureCap
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralBranchCone
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralBranchCone
 
 namespace OAI
 

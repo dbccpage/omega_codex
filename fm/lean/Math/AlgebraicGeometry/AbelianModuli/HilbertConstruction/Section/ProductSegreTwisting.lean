@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProductSegreMorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.AbsoluteTwistingBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SegreOver
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProductSegreMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.AbsoluteTwistingBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SegreOver
 
 /-! # Product Segre Twisting -/
 

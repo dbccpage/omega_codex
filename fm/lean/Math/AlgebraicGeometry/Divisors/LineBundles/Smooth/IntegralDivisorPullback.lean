@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.smooth.IntegralAffineSourceCharts
-import algebraic_geometry.divisors.line_bundles.smooth.AffineSchemeDivisor
-import algebraic_geometry.divisors.line_bundles.open.ImmersionNoetherian
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.IntegralAffineSourceCharts
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.AffineSchemeDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Open.ImmersionNoetherian
 
 /-! # Integral Divisor Pullback -/
 

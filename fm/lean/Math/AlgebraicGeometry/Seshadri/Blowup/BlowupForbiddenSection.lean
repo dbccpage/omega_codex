@@ -1,11 +1,11 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.BivariateSurfaceEuler
-import algebraic_geometry.seshadri.blowup.BlowupSectionDescent
-import algebraic_geometry.seshadri.blowup.BlowupLineDescent
-import algebraic_geometry.seshadri.local_algebra.PointIdealMembership
-import algebraic_geometry.seshadri.local_algebra.IdealContractionMembership
-import algebraic_geometry.seshadri.intersection.IdealProductDegree
-import algebraic_geometry.seshadri.divisors.SectionCurveBound
+import AlgebraicGeometry.Seshadri.Intersection.BivariateSurfaceEuler
+import AlgebraicGeometry.Seshadri.Blowup.BlowupSectionDescent
+import AlgebraicGeometry.Seshadri.Blowup.BlowupLineDescent
+import AlgebraicGeometry.Seshadri.LocalAlgebra.PointIdealMembership
+import AlgebraicGeometry.Seshadri.LocalAlgebra.IdealContractionMembership
+import AlgebraicGeometry.Seshadri.Intersection.IdealProductDegree
+import AlgebraicGeometry.Seshadri.Divisors.SectionCurveBound
 
 namespace OAI
 

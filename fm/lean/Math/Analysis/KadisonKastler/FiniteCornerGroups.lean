@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CornerUnitaryExtension
-import analysis.kadison_kastler.SignedPermutation
+import Analysis.KadisonKastler.CornerUnitaryExtension
+import Analysis.KadisonKastler.SignedPermutation
 
 namespace OAI
 

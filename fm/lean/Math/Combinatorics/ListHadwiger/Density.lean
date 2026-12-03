@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.DistrictPaths
+import Combinatorics.ListHadwiger.DistrictPaths
 
 namespace OAI
 

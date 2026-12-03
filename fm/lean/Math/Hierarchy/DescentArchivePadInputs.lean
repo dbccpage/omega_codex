@@ -1,6 +1,6 @@
-import hierarchy.DescentDatePortArchiveRead
-import hierarchy.DescentResetPriorFieldCases
-import hierarchy.DescentPriorResetArchive
+import Hierarchy.DescentDatePortArchiveRead
+import Hierarchy.DescentResetPriorFieldCases
+import Hierarchy.DescentPriorResetArchive
 
 namespace OAI
 /-! # Positive reset intake from the preceding stored archive -/

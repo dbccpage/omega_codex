@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.LevelSeparation
-import combinatorics.uniform_k_server.LevelHeavy
-import combinatorics.uniform_k_server.PartitionLevel
+import Combinatorics.UniformKServer.LevelSeparation
+import Combinatorics.UniformKServer.LevelHeavy
+import Combinatorics.UniformKServer.PartitionLevel
 
 namespace OAI
 

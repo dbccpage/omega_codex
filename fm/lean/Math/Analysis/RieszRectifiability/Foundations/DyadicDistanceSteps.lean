@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.DyadicFitCalibration
-import analysis.riesz_rectifiability.foundations.UniformDistanceTransfer
+import Analysis.RieszRectifiability.Foundations.DyadicFitCalibration
+import Analysis.RieszRectifiability.Foundations.UniformDistanceTransfer
 
 namespace OAI
 

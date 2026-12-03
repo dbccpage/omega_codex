@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.Basic
+import Combinatorics.IndependentSets.Repetition.Basic
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.dictionary.InverseRawRadial
-import number_theory.dirichlet_l.dictionary.InverseRawFiberSource
-import number_theory.dirichlet_l.descent.Basic
+import NumberTheory.DirichletL.Dictionary.InverseRawRadial
+import NumberTheory.DirichletL.Dictionary.InverseRawFiberSource
+import NumberTheory.DirichletL.Descent.Basic
 
 namespace OAI
 

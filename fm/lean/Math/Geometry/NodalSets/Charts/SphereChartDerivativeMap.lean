@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereL2LocalPullback
-import geometry.nodal_sets.elliptic.RealCompactL2
-import geometry.nodal_sets.elliptic.RealTransportDerivatives
+import Geometry.NodalSets.Charts.SphereL2LocalPullback
+import Geometry.NodalSets.Elliptic.RealCompactL2
+import Geometry.NodalSets.Elliptic.RealTransportDerivatives
 
 namespace OAI
 

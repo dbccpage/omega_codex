@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.FactorExtraction
+import AlgebraicGeometry.Resolution.Blowups.Boundary.FactorExtraction
 import Mathlib.RingTheory.Derivation.Basic
 
 /-! # Factor Uniqueness -/

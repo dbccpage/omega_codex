@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementPlainInitialMixed
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementPlainInitialPrime
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementPlainInitialMixed
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementPlainInitialPrime
 
 namespace OAI
 

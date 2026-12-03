@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.UnitParameters
-import algebraic_geometry.abelian_scheme.isogeny_quotient.UnitLawPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.UnitParameters
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UnitLawPullback
 
 /-! # Left Unit Laws -/
 

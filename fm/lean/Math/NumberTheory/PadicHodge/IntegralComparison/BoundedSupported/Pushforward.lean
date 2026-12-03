@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.supported.OrderedCechPushforward
-import number_theory.padic_hodge.integral_comparison.bounded_supported.CechGlobal
+import NumberTheory.PadicHodge.IntegralComparison.Supported.OrderedCechPushforward
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.CechGlobal
 
 /-! # Pushforward -/
 

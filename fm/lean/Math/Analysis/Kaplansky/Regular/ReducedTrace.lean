@@ -1,5 +1,5 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.quotient.MatrixKernel
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Quotient.MatrixKernel
 
 namespace OAI
 

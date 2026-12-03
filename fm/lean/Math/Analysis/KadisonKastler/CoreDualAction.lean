@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularLocalizationReconstruction
+import Analysis.KadisonKastler.RegularLocalizationReconstruction
 
 namespace OAI
 

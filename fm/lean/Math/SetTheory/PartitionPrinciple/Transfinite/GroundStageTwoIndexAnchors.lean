@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundNiceRefinementVisibility
+import SetTheory.PartitionPrinciple.Geometry.GroundNiceRefinementVisibility
 
 namespace OAI
 

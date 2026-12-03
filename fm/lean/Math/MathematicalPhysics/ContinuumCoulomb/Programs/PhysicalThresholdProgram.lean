@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.PhysicalThreshold
+import MathematicalPhysics.ContinuumCoulomb.Reduction.PhysicalThreshold
 
 namespace OAI
 

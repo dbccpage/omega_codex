@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationSweepGeometry
-import computability.near_square_root.SynchronizedPermutationSweepRow
+import Computability.NearSquareRoot.SynchronizedPermutationSweepGeometry
+import Computability.NearSquareRoot.SynchronizedPermutationSweepRow
 
 /-! # Numerical geometry and switch tables of an actual directed Fourier pass -/
 

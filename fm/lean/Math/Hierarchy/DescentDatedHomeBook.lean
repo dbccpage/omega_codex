@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetDate
-import hierarchy.DescentRetainedPhysicalTarget
+import Hierarchy.DescentPhysicalResetDate
+import Hierarchy.DescentRetainedPhysicalTarget
 
 namespace OAI
 /-! # The numerical prior-home key used by the physical reset role mover -/

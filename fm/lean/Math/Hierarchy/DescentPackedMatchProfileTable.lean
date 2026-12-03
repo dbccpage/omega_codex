@@ -1,5 +1,5 @@
-import hierarchy.DescentMatchLaneNumbers
-import hierarchy.DescentPackedMatchChunk
+import Hierarchy.DescentMatchLaneNumbers
+import Hierarchy.DescentPackedMatchChunk
 
 namespace OAI
 /-! # One shared profile window indexed by the topology and two dense advice words -/

@@ -1,4 +1,4 @@
-import probability.sat_variance.ReplacementSharpness
+import Probability.SATVariance.ReplacementSharpness
 
 namespace OAI
 

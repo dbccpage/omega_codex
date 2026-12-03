@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.TransitionWords
+import Computability.QuantumFactoring.TransitionWords
 
 namespace OAI
 

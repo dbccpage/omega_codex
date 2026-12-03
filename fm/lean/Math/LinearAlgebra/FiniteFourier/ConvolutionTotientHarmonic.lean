@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.TotientWeightedKernel
-import number_theory.joint_dickman.amplification.GcdReciprocalMean
+import NumberTheory.JointDickman.Arithmetic.TotientWeightedKernel
+import NumberTheory.JointDickman.Amplification.GcdReciprocalMean
 
 /-! # The harmonic sum of reciprocal totients
 

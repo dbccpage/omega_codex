@@ -1,4 +1,4 @@
-import analysis.henon_emden.Polar
+import Analysis.HenonEmden.Polar
 
 namespace OAI
 

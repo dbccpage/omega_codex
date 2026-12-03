@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.AmbientCurveDegree
-import algebraic_geometry.seshadri.divisors.IdealSectionLifting
+import AlgebraicGeometry.Seshadri.Intersection.AmbientCurveDegree
+import AlgebraicGeometry.Seshadri.Divisors.IdealSectionLifting
 
 namespace OAI
 

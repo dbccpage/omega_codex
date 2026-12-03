@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ParametricAffineArea
-import analysis.affine_bernstein.FlatTubeArea
+import Analysis.AffineBernstein.ParametricAffineArea
+import Analysis.AffineBernstein.FlatTubeArea
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.NaturalMarkLeft
+import Combinatorics.PolynomialVacuum.Algebra.NaturalMarkLeft
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.free_ising.spins.ObservationLaw
-import probability.free_ising.spins.PosteriorCertification
-import probability.free_ising.spins.PosteriorFusion
+import Probability.FreeIsing.Spins.ObservationLaw
+import Probability.FreeIsing.Spins.PosteriorCertification
+import Probability.FreeIsing.Spins.PosteriorFusion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.PrincipalChart
-import algebraic_geometry.divisors.line_bundles.projective.ModuleLocalBasis
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.PrincipalChart
+import AlgebraicGeometry.Divisors.LineBundles.Projective.ModuleLocalBasis
 import Mathlib.AlgebraicGeometry.AffineSpace
 
 /-! # Affine Scheme Iso -/

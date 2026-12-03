@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.TargetBaseChangeIsomorphism
-import algebraic_geometry.hilbert_scheme.presentations.finite.LocalClosedFiberIsomorphism
-import algebraic_geometry.hilbert_scheme.presentations.local.TargetFlatProjection
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.TargetBaseChangeIsomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.LocalClosedFiberIsomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.TargetFlatProjection
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.AlgebraicGeometry.ResidueField
 

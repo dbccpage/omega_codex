@@ -1,4 +1,4 @@
-import analysis.group_determinants.IntegralTransfer
+import Analysis.GroupDeterminants.IntegralTransfer
 
 namespace OAI
 

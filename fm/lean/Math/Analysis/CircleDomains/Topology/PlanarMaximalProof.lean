@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.NonnegativeMaximalL2
+import Analysis.CircleDomains.Sobolev.NonnegativeMaximalL2
 
 namespace OAI
 

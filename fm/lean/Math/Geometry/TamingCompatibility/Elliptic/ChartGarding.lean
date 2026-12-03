@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.ChartMetricBounds
-import geometry.taming_compatibility.charts.ChartScalarBound
+import Geometry.TamingCompatibility.Charts.ChartMetricBounds
+import Geometry.TamingCompatibility.Charts.ChartScalarBound
 
 namespace OAI
 

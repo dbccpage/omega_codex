@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HermitianLinearExtension
-import analysis.kadison_kastler.BoundaryFiniteIsomorphism
+import Analysis.KadisonKastler.HermitianLinearExtension
+import Analysis.KadisonKastler.BoundaryFiniteIsomorphism
 
 namespace OAI
 

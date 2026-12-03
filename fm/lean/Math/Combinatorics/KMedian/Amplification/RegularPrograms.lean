@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.expanders.CloudPrograms
-import combinatorics.k_median.machines.BlendCompiler
-import combinatorics.k_median.machines.RawSquare
-import combinatorics.k_median.pcp.GlobalRegularization
+import Combinatorics.KMedian.Expanders.CloudPrograms
+import Combinatorics.KMedian.Machines.BlendCompiler
+import Combinatorics.KMedian.Machines.RawSquare
+import Combinatorics.KMedian.PCP.GlobalRegularization
 
 namespace OAI
 

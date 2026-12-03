@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.BulkEnergyDeviation
-import probability.perceptron.variational.ParameterResampling
+import Probability.Perceptron.Cavity.BulkEnergyDeviation
+import Probability.Perceptron.Variational.ParameterResampling
 
 namespace OAI
 

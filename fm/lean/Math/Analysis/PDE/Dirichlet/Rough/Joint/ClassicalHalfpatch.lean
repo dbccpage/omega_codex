@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.joint.ChartClassicalJets
-import analysis.pde.dirichlet.rough.joint.MooreHalfpatch
+import Analysis.PDE.Dirichlet.Rough.Joint.ChartClassicalJets
+import Analysis.PDE.Dirichlet.Rough.Joint.MooreHalfpatch
 
 noncomputable section
 open Set Filter

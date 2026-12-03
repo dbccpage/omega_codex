@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.FourthIterateEntropy
-import number_theory.duke_prime_degree.entropy.RegularEntropyTests
+import NumberTheory.DukePrimeDegree.Entropy.FourthIterateEntropy
+import NumberTheory.DukePrimeDegree.Entropy.RegularEntropyTests
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.ProjectionAngularGeometry
-import measure_theory.falconer.estimates.ParallelExceptional
+import MeasureTheory.Falconer.Angular.ProjectionAngularGeometry
+import MeasureTheory.Falconer.Estimates.ParallelExceptional
 
 namespace OAI
 

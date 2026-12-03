@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalHeaderDraft
+import Hierarchy.DescentTerminalHeaderDraft
 
 namespace OAI
 /-! # Fitting the paid-row scanner from its actual prior socket pages and allocated row-plan bands -/

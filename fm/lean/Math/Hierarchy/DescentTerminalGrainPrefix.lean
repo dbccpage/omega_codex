@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalPointerDigits
-import hierarchy.DescentTerminalPortChart
-import hierarchy.DescentSharedCableSiblings
-import hierarchy.DescentTerminalGraphPurchase
+import Hierarchy.DescentTerminalPointerDigits
+import Hierarchy.DescentTerminalPortChart
+import Hierarchy.DescentSharedCableSiblings
+import Hierarchy.DescentTerminalGraphPurchase
 
 namespace OAI
 /-! # Counting the true p-word starts in the final signed cable shelf -/

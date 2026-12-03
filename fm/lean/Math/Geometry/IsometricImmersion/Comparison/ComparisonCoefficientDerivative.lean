@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.comparison.ComparisonCoefficientSmooth
-import geometry.isometric_immersion.darboux.QLowActualBounds
+import Geometry.IsometricImmersion.Comparison.ComparisonCoefficientSmooth
+import Geometry.IsometricImmersion.Darboux.QLowActualBounds
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

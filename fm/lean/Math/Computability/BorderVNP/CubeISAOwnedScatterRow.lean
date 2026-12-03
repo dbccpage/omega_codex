@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedPacketRowModel
+import Computability.BorderVNP.CubeISAOwnedPacketRowModel
 
 /-! # Native selected-packet scatter across a whole strict symbol row -/
 

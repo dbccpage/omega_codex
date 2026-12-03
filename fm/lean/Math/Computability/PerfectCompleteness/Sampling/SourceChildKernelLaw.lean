@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.SourceChildKernelLemmas
-import computability.perfect_completeness.sampling.RationalFiniteLawLemmas
+import Computability.PerfectCompleteness.Construction.SourceChildKernelLemmas
+import Computability.PerfectCompleteness.Sampling.RationalFiniteLawLemmas
 
 namespace OAI
 

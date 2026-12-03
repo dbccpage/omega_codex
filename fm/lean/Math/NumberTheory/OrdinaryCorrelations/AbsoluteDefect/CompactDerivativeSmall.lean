@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.OneOrZero
-import number_theory.ordinary_correlations.absolute_defect.CompleteIsComplete
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.OneOrZero
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CompleteIsComplete
 
 namespace OAI
 

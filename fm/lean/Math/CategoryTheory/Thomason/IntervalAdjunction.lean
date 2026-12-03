@@ -1,5 +1,5 @@
-import category_theory.thomason.Representation
-import category_theory.thomason.gray.ConstructedRightGray
+import CategoryTheory.Thomason.Representation
+import CategoryTheory.Thomason.Gray.ConstructedRightGray
 
 namespace OAI
 

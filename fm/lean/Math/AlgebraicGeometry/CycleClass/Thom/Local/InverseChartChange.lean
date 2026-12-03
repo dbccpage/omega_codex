@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.open.EmbeddingComplexChart
+import AlgebraicGeometry.CycleClass.Thom.Open.EmbeddingComplexChart
 
 /-! # Inverse Chart Change -/
 

@@ -1,4 +1,4 @@
-import probability.sle.geometry.PolarLaplacianFlux
+import Probability.SLE.Geometry.PolarLaplacianFlux
 
 namespace OAI
 

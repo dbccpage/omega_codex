@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.recovery.ExactRecovery
-import linear_algebra.matrix_multiplication.recovery.OrbitCounting
+import LinearAlgebra.MatrixMultiplication.Recovery.ExactRecovery
+import LinearAlgebra.MatrixMultiplication.Recovery.OrbitCounting
 import Mathlib.Algebra.Order.Floor.Semiring
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity

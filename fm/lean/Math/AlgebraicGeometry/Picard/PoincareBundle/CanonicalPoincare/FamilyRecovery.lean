@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.FamilyIso
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.Uniqueness
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.FamilyIso
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.Uniqueness
 
 /-! # Family Recovery -/
 

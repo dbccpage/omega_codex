@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.PermutationObserved
+import Analysis.HardSphere.Conditioning.PermutationObserved
 
 namespace OAI
 

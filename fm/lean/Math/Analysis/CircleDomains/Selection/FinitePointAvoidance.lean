@@ -1,7 +1,7 @@
-import analysis.circle_domains.probability.PointHitOccupation
-import analysis.circle_domains.topology.QuotientInteriorBalls
-import analysis.circle_domains.sobolev.SphericalBallArea
-import analysis.circle_domains.probability.LocalMassVanishing
+import Analysis.CircleDomains.Probability.PointHitOccupation
+import Analysis.CircleDomains.Topology.QuotientInteriorBalls
+import Analysis.CircleDomains.Sobolev.SphericalBallArea
+import Analysis.CircleDomains.Probability.LocalMassVanishing
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

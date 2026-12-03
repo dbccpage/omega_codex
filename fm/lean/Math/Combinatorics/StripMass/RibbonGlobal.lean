@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.BridgeUnfold
-import combinatorics.strip_mass.RibbonWalk
+import Combinatorics.StripMass.BridgeUnfold
+import Combinatorics.StripMass.RibbonWalk
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.TensorUnitary
-import representation_theory.weil.unitary_splitting.GaussianFormula
-import representation_theory.weil.unitary_splitting.GenericDeterminantCharacter
+import RepresentationTheory.Weil.UnitarySplitting.TensorUnitary
+import RepresentationTheory.Weil.UnitarySplitting.GaussianFormula
+import RepresentationTheory.Weil.UnitarySplitting.GenericDeterminantCharacter
 
 /-! # Weighted Tensor Gaussian -/
 

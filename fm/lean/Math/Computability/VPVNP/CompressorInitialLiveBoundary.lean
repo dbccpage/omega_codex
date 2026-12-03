@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorInitialPhysicalBoundary
-import computability.vpvnp.CompressorInitialClocks
+import Computability.VPVNP.CompressorInitialPhysicalBoundary
+import Computability.VPVNP.CompressorInitialClocks
 
 /-! # The complete live startup and initial descriptor boundary
 

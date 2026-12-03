@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.deformation.FunctionField
-import algebraic_geometry.divisors.line_bundles.RationalBoundary
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.FunctionField
+import AlgebraicGeometry.Divisors.LineBundles.RationalBoundary
 
 /-! # Rational Pullback -/
 

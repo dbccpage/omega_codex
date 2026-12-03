@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.SiteResponseConcentration
+import NumberTheory.JointDickman.Probability.SiteResponseConcentration
 
 namespace OAI
 

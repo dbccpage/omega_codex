@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorPhysicalWidthRow
-import three_flat.diagonal.CompressorStageDimensions
+import ThreeFlat.Diagonal.CompressorPhysicalWidthRow
+import ThreeFlat.Diagonal.CompressorStageDimensions
 
 namespace OAI
 /-! # Physical old-image and issued-width reads from the shared chronological header -/

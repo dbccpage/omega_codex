@@ -1,4 +1,4 @@
-import analysis.daugavet.ProductSeparation
+import Analysis.Daugavet.ProductSeparation
 
 namespace OAI
 

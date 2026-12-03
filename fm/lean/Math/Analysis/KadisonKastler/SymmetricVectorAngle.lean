@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.AngledProjectionWitness
+import Analysis.KadisonKastler.AngledProjectionWitness
 
 namespace OAI
 

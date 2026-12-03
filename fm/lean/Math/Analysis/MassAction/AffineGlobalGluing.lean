@@ -1,7 +1,7 @@
-import analysis.mass_action.FixedMinimum
-import analysis.mass_action.AffineGluing
-import analysis.mass_action.PowerAsymptotics
-import analysis.mass_action.IntervalGluing
+import Analysis.MassAction.FixedMinimum
+import Analysis.MassAction.AffineGluing
+import Analysis.MassAction.PowerAsymptotics
+import Analysis.MassAction.IntervalGluing
 
 namespace OAI
 

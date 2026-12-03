@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.BinarySmallRelativeComparison
-import algebraic_geometry.hodge_conjecture.degree_two.SupportCup
-import algebraic_geometry.cycle_class.geometric.RelativeCup
-import algebraic_topology.products.CupCohomology
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.BinarySmallRelativeComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportCup
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCup
+import AlgebraicTopology.Products.CupCohomology
 
 /-! # Support Cup Cochain -/
 

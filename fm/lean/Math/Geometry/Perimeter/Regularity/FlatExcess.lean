@@ -1,6 +1,6 @@
-import geometry.perimeter.regularity.TendstoLintegralNormOfL2
-import geometry.perimeter.regularity.ExistsMinimizingDensityLimit
-import geometry.perimeter.regularity.LinearSchauder
+import Geometry.Perimeter.Regularity.TendstoLintegralNormOfL2
+import Geometry.Perimeter.Regularity.ExistsMinimizingDensityLimit
+import Geometry.Perimeter.Regularity.LinearSchauder
 
 namespace OAI
 

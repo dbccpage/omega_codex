@@ -1,5 +1,5 @@
-import hierarchy.Catalyst
-import three_flat.bit_network.CopyGraph
+import Hierarchy.Catalyst
+import ThreeFlat.BitNetwork.CopyGraph
 
 namespace OAI
 /-! # The original vertices in a seed network -/

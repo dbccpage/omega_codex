@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.DifferenceBounds
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DifferenceBounds
 
 /-! # Difference Product -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.CanonicalGlobalCoefficientBound
+import AlgebraicGeometry.Resolution.Blowups.CanonicalGlobalCoefficientBound
 
 /-! # Bound Transport -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.EndpointTransform
+import MeasureTheory.Falconer.Fourier.EndpointTransform
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

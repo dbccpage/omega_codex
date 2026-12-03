@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big.AffineComparison
-import algebraic_geometry.crystalline.cohomology.finite.WittFrames
+import AlgebraicGeometry.Crystalline.Cohomology.Big.AffineComparison
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.WittFrames
 
 /-! # Big Affine -/
 

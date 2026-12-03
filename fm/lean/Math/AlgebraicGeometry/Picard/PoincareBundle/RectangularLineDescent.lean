@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.RectangularTransport
-import algebraic_geometry.picard.poincare_bundle.UnderlyingDescent
-import algebraic_geometry.picard.poincare_bundle.ordinary.GlobalLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.RectangularTransport
+import AlgebraicGeometry.Picard.PoincareBundle.UnderlyingDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.GlobalLineDescent
 
 /-! # Rectangular Line Descent -/
 

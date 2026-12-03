@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.SprayProjection
-import analysis.biholder_transport.coordinates.JointNormalChart
-import analysis.biholder_transport.regularity.SmallAffineTimeTube
+import Analysis.BiholderTransport.Geodesics.SprayProjection
+import Analysis.BiholderTransport.Coordinates.JointNormalChart
+import Analysis.BiholderTransport.Regularity.SmallAffineTimeTube
 
 namespace OAI
 

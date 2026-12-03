@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.LiftedCompressionFunctions
+import SetTheory.PartitionPrinciple.Geometry.LiftedCompressionFunctions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.ConstructedSupportCells
+import Analysis.RieszRectifiability.Nets.ConstructedSupportCells
 
 namespace OAI
 

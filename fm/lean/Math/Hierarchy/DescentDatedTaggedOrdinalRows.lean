@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedOrdinalVolumes
-import hierarchy.DescentResetRatedOrdinalKind
-import hierarchy.DescentScheduledSerialVolume
-import hierarchy.DescentPublicSerialVolume
-import hierarchy.DescentDatedRotorSerialVolume
+import Hierarchy.DescentDatedOrdinalVolumes
+import Hierarchy.DescentResetRatedOrdinalKind
+import Hierarchy.DescentScheduledSerialVolume
+import Hierarchy.DescentPublicSerialVolume
+import Hierarchy.DescentDatedRotorSerialVolume
 
 namespace OAI
 /-! The entire physical reset operand and its bounded tag share one issued snapshot. -/

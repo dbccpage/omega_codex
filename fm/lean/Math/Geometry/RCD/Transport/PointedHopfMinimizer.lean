@@ -1,4 +1,4 @@
-import geometry.rcd.metric.EuclideanApproximateMinimizer
+import Geometry.RCD.Metric.EuclideanApproximateMinimizer
 
 namespace OAI
 

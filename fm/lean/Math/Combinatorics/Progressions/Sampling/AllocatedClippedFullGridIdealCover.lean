@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedIdealPhysicalCover
-import combinatorics.progressions.sampling.AllocatedClippedFullGridGlobal
+import Combinatorics.Progressions.Estimates.AllocatedIdealPhysicalCover
+import Combinatorics.Progressions.Sampling.AllocatedClippedFullGridGlobal
 
 namespace OAI
 

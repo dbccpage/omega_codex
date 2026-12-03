@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialEnergy
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Analysis.InnerProductSpace.Dual

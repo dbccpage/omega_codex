@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.proper.CoherentCohomology
-import algebraic_geometry.sheaf_cohomology.projective.BaseZeroSections
-import algebraic_geometry.sheaf_cohomology.projective.BaseGlobalRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Proper.CoherentCohomology
+import AlgebraicGeometry.SheafCohomology.Projective.BaseZeroSections
+import AlgebraicGeometry.SheafCohomology.Projective.BaseGlobalRestriction
 
 /-! # Global Sections -/
 

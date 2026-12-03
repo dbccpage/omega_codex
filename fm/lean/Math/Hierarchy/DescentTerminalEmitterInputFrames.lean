@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalEmitterFrames
+import Hierarchy.DescentTerminalEmitterFrames
 
 namespace OAI
 /-! # Earlier memory retained by the terminal emitter -/

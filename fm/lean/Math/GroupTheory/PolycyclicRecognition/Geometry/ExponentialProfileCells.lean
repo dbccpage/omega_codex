@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialGoodCells
-import group_theory.polycyclic_recognition.analysis.SequenceCellProfiles
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialGoodCells
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceCellProfiles
 
 namespace OAI
 

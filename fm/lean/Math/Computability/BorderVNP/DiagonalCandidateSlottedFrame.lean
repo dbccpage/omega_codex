@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCandidateSlottedEntry
-import computability.border_vnp.DiagonalNativeBootPinStart
+import Computability.BorderVNP.DiagonalCandidateSlottedEntry
+import Computability.BorderVNP.DiagonalNativeBootPinStart
 
 /-! # The actual public frame of a registered placement and writer -/
 

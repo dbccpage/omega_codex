@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.FusionOrbitMultiplicity
-import topology.artin_groups.realizations.FusionWeightedHom
-import topology.artin_groups.complexes.ColorBoundary
+import Topology.ArtinGroups.Harmonic.FusionOrbitMultiplicity
+import Topology.ArtinGroups.Realizations.FusionWeightedHom
+import Topology.ArtinGroups.Complexes.ColorBoundary
 
 namespace OAI
 

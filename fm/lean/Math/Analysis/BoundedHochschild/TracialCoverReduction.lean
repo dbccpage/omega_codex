@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.CentralProjectionPartitions
-import analysis.bounded_hochschild.CornerEquivalences
-import analysis.bounded_hochschild.FiniteCentralDecomposition
+import Analysis.BoundedHochschild.CentralProjectionPartitions
+import Analysis.BoundedHochschild.CornerEquivalences
+import Analysis.BoundedHochschild.FiniteCentralDecomposition
 
 namespace OAI
 

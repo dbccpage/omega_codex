@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CyclicQuotientDimension
-import group_theory.polycyclic_recognition.algebra.IntegerQuotientStructure
-import group_theory.polycyclic_recognition.analysis.GroupDimensionTransport
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicQuotientDimension
+import GroupTheory.PolycyclicRecognition.Algebra.IntegerQuotientStructure
+import GroupTheory.PolycyclicRecognition.Analysis.GroupDimensionTransport
 import Mathlib.Algebra.Group.Subgroup.Pointwise
 import Mathlib.GroupTheory.Solvable
 

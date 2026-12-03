@@ -1,5 +1,5 @@
-import analysis.pureness.operators.WeightedMatrixColumn
-import analysis.pureness.quasitrace.PositiveQuasitrace
+import Analysis.Pureness.Operators.WeightedMatrixColumn
+import Analysis.Pureness.Quasitrace.PositiveQuasitrace
 
 namespace OAI
 noncomputable section

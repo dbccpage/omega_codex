@@ -1,4 +1,4 @@
-import topology.coarse_assembly.CongruenceSpectral
+import Topology.CoarseAssembly.CongruenceSpectral
 
 namespace OAI
 

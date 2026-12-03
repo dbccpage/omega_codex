@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.InfiniteComponentCavity
+import Probability.FreeIsing.Estimates.InfiniteComponentCavity
 
 namespace OAI
 

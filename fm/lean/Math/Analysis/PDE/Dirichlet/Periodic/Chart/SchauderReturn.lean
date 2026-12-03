@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.periodic.chart.SchauderReturnBounds
+import Analysis.PDE.Dirichlet.Periodic.Chart.SchauderReturnBounds
 
 open Set Metric
 open scoped Topology

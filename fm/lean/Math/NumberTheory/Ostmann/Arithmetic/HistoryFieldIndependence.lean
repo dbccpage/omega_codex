@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryFieldLinearity
-import number_theory.ostmann.arithmetic.HistoryOccurrenceRows
+import NumberTheory.Ostmann.Arithmetic.HistoryFieldLinearity
+import NumberTheory.Ostmann.Arithmetic.HistoryOccurrenceRows
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorWordEncoding
-import three_flat.diagonal.PhysicalRecordFamily
-import three_flat.diagonal.PhysicalRunRootNumber
+import ThreeFlat.Diagonal.CompressorWordEncoding
+import ThreeFlat.Diagonal.PhysicalRecordFamily
+import ThreeFlat.Diagonal.PhysicalRunRootNumber
 
 namespace OAI
 /-! # Terminal wire widths and physical factor numbers of the selected history -/

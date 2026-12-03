@@ -1,8 +1,8 @@
-import geometry.nodal_sets.elliptic.CorrugationFastLower
-import geometry.nodal_sets.elliptic.CorrugationLowOldMargin
-import geometry.nodal_sets.elliptic.CorrugationLowRadial
-import geometry.nodal_sets.elliptic.CorrugationRadialLoss
-import geometry.nodal_sets.elliptic.CorrugationUnitRegimeErrors
+import Geometry.NodalSets.Elliptic.CorrugationFastLower
+import Geometry.NodalSets.Elliptic.CorrugationLowOldMargin
+import Geometry.NodalSets.Elliptic.CorrugationLowRadial
+import Geometry.NodalSets.Elliptic.CorrugationRadialLoss
+import Geometry.NodalSets.Elliptic.CorrugationUnitRegimeErrors
 
 namespace OAI
 

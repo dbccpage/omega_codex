@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.ParityTrace
+import InformationTheory.QuantumCircuit.ParityTrace
 
 namespace OAI
 

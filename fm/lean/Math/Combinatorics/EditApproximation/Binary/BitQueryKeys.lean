@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BitQuery
-import combinatorics.edit_approximation.binary.BinaryDistanceWork
-import combinatorics.edit_approximation.probability.FiniteQueryRestriction
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BitQuery
+import Combinatorics.EditApproximation.Binary.BinaryDistanceWork
+import Combinatorics.EditApproximation.Probability.FiniteQueryRestriction
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

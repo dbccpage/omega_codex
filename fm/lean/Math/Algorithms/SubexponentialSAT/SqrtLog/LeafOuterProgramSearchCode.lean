@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafOuterProgramBase
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramLocalProgram
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramGraphProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterProgramBase
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramLocalProgram
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramGraphProgram
 
 namespace OAI.Algorithms
 

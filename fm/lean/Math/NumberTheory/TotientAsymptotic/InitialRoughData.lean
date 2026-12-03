@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.InitialRoughEncoding
+import NumberTheory.TotientAsymptotic.InitialRoughEncoding
 
 namespace OAI
 

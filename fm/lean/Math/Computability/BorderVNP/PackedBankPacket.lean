@@ -1,5 +1,5 @@
-import computability.border_vnp.CellDirectoryWire
-import computability.border_vnp.PackedWordCircuit
+import Computability.BorderVNP.CellDirectoryWire
+import Computability.BorderVNP.PackedWordCircuit
 
 /-! # Public word programs for sparse record packets
 

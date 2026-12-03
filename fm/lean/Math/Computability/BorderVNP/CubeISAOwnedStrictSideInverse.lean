@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAOwnedStrictSide
-import computability.border_vnp.CubeISAOwnedPacketRowInverse
-import computability.border_vnp.CubeScatterCrossKeys
+import Computability.BorderVNP.CubeISAOwnedStrictSide
+import Computability.BorderVNP.CubeISAOwnedPacketRowInverse
+import Computability.BorderVNP.CubeScatterCrossKeys
 
 /-! # Inverting a full native strict side into its physical bits
 

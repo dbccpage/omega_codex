@@ -1,5 +1,5 @@
-import hierarchy.DescentFundedStageReturn
-import hierarchy.DescentFundedByBasis
+import Hierarchy.DescentFundedStageReturn
+import Hierarchy.DescentFundedByBasis
 
 namespace OAI
 /-! # One funded reset execution from the preceding stage venue -/

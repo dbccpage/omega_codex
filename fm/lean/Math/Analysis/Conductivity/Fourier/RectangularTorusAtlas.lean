@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sources.NestedGeometry
+import Analysis.Conductivity.Sources.NestedGeometry
 
 namespace OAI
 

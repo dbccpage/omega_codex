@@ -1,4 +1,4 @@
-import analysis.mahler.StripLevelGeometry
+import Analysis.Mahler.StripLevelGeometry
 import Mathlib.Topology.Order.MonotoneConvergence
 
 namespace OAI

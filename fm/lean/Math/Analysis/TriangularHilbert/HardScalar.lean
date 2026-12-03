@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.HardPairing
+import Analysis.TriangularHilbert.HardPairing
 
 namespace OAI
 

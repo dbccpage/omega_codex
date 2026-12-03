@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.PoweringCounting
-import computability.vertex_cover.pcp.PoweringSoundness
+import Computability.VertexCover.PCP.PoweringCounting
+import Computability.VertexCover.PCP.PoweringSoundness
 
 namespace OAI
 

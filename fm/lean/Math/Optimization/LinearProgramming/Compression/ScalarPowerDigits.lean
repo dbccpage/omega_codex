@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.PowerTapeEncoder
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.Compression.PowerTapeEncoder
+import Optimization.LinearProgramming.RAM.Array
 
 /-! A fixed RAM transducer scans a scalar digit page backwards and appends its
 most-significant-first power tokens to an address page. -/

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.affine.PrincipalRefinement
-import algebraic_geometry.crystalline.cohomology.mixed_cech.Presheaf
+import NumberTheory.PadicHodge.GeometricComparison.Affine.PrincipalRefinement
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.Presheaf
 import Mathlib.CategoryTheory.Sites.EpiMono
 
 /-! # Sheaf Local Lifts -/

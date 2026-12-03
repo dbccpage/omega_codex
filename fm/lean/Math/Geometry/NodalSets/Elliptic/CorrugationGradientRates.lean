@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CorrugationNormalizedGradient
+import Geometry.NodalSets.Elliptic.CorrugationNormalizedGradient
 
 namespace OAI
 

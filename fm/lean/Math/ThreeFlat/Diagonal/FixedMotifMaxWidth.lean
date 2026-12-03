@@ -1,6 +1,6 @@
-import three_flat.diagonal.MotifIntegerChoice
-import three_flat.diagonal.MotifHistogram
-import three_flat.diagonal.FixedMotifTile
+import ThreeFlat.Diagonal.MotifIntegerChoice
+import ThreeFlat.Diagonal.MotifHistogram
+import ThreeFlat.Diagonal.FixedMotifTile
 
 namespace OAI
 /-! # Uniform coordinate width for a fixed finite motif table -/

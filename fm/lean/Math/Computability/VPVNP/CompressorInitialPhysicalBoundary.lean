@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorInitialBoundary
-import computability.vpvnp.CompressorInitialTransferred
+import Computability.VPVNP.CompressorInitialBoundary
+import Computability.VPVNP.CompressorInitialTransferred
 
 /-! # The physical memory entering the selected descriptor timeline
 

@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryRefreshElectedScale
+import ThreeFlat.RAM.HistoryRefreshElectedScale
 
 namespace OAI
 /-! # Native jobs of the elected refresh batches -/

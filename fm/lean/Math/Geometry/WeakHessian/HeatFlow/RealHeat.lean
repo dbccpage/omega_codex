@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.ReLp
-import geometry.weak_hessian.heat_flow.HeatSymbol
+import Geometry.WeakHessian.LocalBounds.ReLp
+import Geometry.WeakHessian.HeatFlow.HeatSymbol
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.RootedMap
-import linear_algebra.spectral_books.port_graph.ReplacementAssembly
+import LinearAlgebra.SpectralBooks.PortGraph.RootedMap
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementAssembly
 
 /-! # Canonical records of bounded, numbered old patches
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundSemanticFairPreparationLimits
-import set_theory.partition_principle.forcing.GroundStageTwoNamePositionSupports
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticFairPreparationLimits
+import SetTheory.PartitionPrinciple.Forcing.GroundStageTwoNamePositionSupports
 
 namespace OAI
 

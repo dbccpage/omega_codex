@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.ExactSequence
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.ExactSequence
 
 /-! # First Shift -/
 

@@ -1,7 +1,7 @@
-import algebraic_topology.de_rham.comparison.CubicalDegenerateIntegration
-import algebraic_topology.de_rham.comparison.StokesF
-import analysis.differential_forms.manifold.Vectors
-import algebraic_topology.de_rham.comparison.DuffyCoordinates
+import AlgebraicTopology.DeRham.Comparison.CubicalDegenerateIntegration
+import AlgebraicTopology.DeRham.Comparison.StokesF
+import Analysis.DifferentialForms.Manifold.Vectors
+import AlgebraicTopology.DeRham.Comparison.DuffyCoordinates
 import Mathlib.Analysis.Calculus.FDeriv.Pi
 
 /-! # Duffy Degenerate Faces -/

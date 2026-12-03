@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.NSpinTensorHaarFluctuation
-import probability.invariant_ising.arrays.TensorPerturbationComparison
+import Probability.InvariantIsing.Arrays.NSpinTensorHaarFluctuation
+import Probability.InvariantIsing.Arrays.TensorPerturbationComparison
 
 namespace OAI
 

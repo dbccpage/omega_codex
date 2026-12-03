@@ -1,8 +1,8 @@
-import hierarchy.DescentChosenOutputPitches
-import hierarchy.DescentScheduledPitchModes
-import hierarchy.DescentIssuedPrefixPitch
-import hierarchy.DescentNamedAllRegisterMoves
-import hierarchy.DescentRegisteredGeometry
+import Hierarchy.DescentChosenOutputPitches
+import Hierarchy.DescentScheduledPitchModes
+import Hierarchy.DescentIssuedPrefixPitch
+import Hierarchy.DescentNamedAllRegisterMoves
+import Hierarchy.DescentRegisteredGeometry
 
 namespace OAI
 /-! # Physical public rates for every output word along the named calendar -/

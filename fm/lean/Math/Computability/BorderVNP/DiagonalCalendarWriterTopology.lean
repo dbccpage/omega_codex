@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarPacketNumerals
-import computability.border_vnp.PackedFrozenEnrichedPacketGeometry
+import Computability.BorderVNP.DiagonalCalendarPacketNumerals
+import Computability.BorderVNP.PackedFrozenEnrichedPacketGeometry
 
 /-! # Network representation and wire-size bounds for a returned signed history -/
 

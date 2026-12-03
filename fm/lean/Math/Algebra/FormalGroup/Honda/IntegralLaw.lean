@@ -1,4 +1,4 @@
-import algebra.formal_group.honda.Logarithm
+import Algebra.FormalGroup.Honda.Logarithm
 
 namespace OAI
 

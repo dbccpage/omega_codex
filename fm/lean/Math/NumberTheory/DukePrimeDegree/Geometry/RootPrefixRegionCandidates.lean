@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.NormalizedIntersections
-import number_theory.duke_prime_degree.entropy.RootPrefixLocalConditionals
+import NumberTheory.DukePrimeDegree.Geometry.NormalizedIntersections
+import NumberTheory.DukePrimeDegree.Entropy.RootPrefixLocalConditionals
 
 namespace OAI
 

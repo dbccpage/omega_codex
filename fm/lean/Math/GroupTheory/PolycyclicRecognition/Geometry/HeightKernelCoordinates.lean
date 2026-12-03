@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.HeightKernelModel
-import group_theory.polycyclic_recognition.analysis.KernelHaarTransport
-import group_theory.polycyclic_recognition.geometry.CanonicalExponentialMeasure
+import GroupTheory.PolycyclicRecognition.Geometry.HeightKernelModel
+import GroupTheory.PolycyclicRecognition.Analysis.KernelHaarTransport
+import GroupTheory.PolycyclicRecognition.Geometry.CanonicalExponentialMeasure
 
 namespace OAI
 

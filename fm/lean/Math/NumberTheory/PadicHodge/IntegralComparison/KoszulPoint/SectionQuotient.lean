@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.koszul_point.Ideal
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.Ideal
 
 /-! # Section Quotient -/
 

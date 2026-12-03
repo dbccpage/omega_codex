@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedFiniteScheduleLocalProductiveSource
+import Combinatorics.Progressions.Estimates.PreparedFiniteScheduleLocalProductiveSource
 
 namespace OAI
 

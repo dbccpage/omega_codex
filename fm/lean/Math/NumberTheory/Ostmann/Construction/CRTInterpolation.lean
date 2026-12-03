@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.ostmann.supply.CRTPrimitiveEnergy
+import NumberTheory.Ostmann.Supply.CRTPrimitiveEnergy
 
 namespace OAI
 

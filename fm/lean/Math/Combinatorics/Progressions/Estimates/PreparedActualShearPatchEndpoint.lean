@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.ActualFixedSpatialNumericalPatchEndpoint
-import combinatorics.progressions.linear.PreparedDeterminingMatrixColumns
-import combinatorics.progressions.polynomial.PolynomialPatchTaggedBufferedScore
+import Combinatorics.Progressions.Geometry.ActualFixedSpatialNumericalPatchEndpoint
+import Combinatorics.Progressions.Linear.PreparedDeterminingMatrixColumns
+import Combinatorics.Progressions.Polynomial.PolynomialPatchTaggedBufferedScore
 
 namespace OAI
 

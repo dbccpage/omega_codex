@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumExchangeLanes
-import mathematical_physics.continuum_coulomb.quantum.QuantumPatchSeparation
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumExchangeLanes
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPatchSeparation
 
 namespace OAI
 

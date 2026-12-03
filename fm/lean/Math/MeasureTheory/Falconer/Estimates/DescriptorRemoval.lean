@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.DescriptorProduct
+import MeasureTheory.Falconer.Measures.DescriptorProduct
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideCountedCode
-import hierarchy.ProbeFixedWideFundedTail
-import hierarchy.ProbeFixedWidePrefixTariff
+import Hierarchy.ProbeFixedWideCountedCode
+import Hierarchy.ProbeFixedWideFundedTail
+import Hierarchy.ProbeFixedWidePrefixTariff
 
 namespace OAI
 /-! # Authentic signed native paid controller after a compact subdivision boot -/

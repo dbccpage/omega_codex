@@ -1,4 +1,4 @@
-import analysis.henon_emden.ProductBounds
+import Analysis.HenonEmden.ProductBounds
 
 namespace OAI
 

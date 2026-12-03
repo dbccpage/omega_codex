@@ -1,4 +1,4 @@
-import geometry.zonotope.Euclidean
+import Geometry.Zonotope.Euclidean
 
 namespace OAI
 

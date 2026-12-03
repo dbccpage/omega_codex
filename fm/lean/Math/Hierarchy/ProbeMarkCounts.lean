@@ -1,5 +1,5 @@
-import hierarchy.ProbeDensity
-import hierarchy.ProbeScore
+import Hierarchy.ProbeDensity
+import Hierarchy.ProbeScore
 
 namespace OAI
 /-! # The exact fraction of marked physical tiles, summed over disjoint signed strata -/

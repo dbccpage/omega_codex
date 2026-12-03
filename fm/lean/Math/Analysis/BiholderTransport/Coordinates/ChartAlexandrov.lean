@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.volume.Measurable
-import analysis.biholder_transport.convexity.TransformSemiconvex
+import Analysis.BiholderTransport.Volume.Measurable
+import Analysis.BiholderTransport.Convexity.TransformSemiconvex
 
 namespace OAI
 

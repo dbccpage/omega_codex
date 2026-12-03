@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.FinalAssemblyFixedHigh
+import NumberTheory.DirichletL.Detector.FinalAssemblyFixedHigh
 
 namespace OAI
 

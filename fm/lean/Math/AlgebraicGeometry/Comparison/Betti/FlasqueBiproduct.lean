@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.FlasqueLowDegree
-import algebraic_topology.cohomology.singular.OpenSheafComparison
-import algebraic_geometry.comparison.betti.complex.SheafForget
+import AlgebraicGeometry.CycleClass.Geometric.FlasqueLowDegree
+import AlgebraicTopology.Cohomology.Singular.OpenSheafComparison
+import AlgebraicGeometry.Comparison.Betti.Complex.SheafForget
 
 /-! # Flasque Biproduct -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometryFixed
-import computability.border_vnp.CellPacketGeometryFixedReferences
-import computability.border_vnp.CellPacketGeometryLiveFrame
+import Computability.BorderVNP.CellPacketGeometryFixed
+import Computability.BorderVNP.CellPacketGeometryFixedReferences
+import Computability.BorderVNP.CellPacketGeometryLiveFrame
 
 /-! # One fixed native geometry table for all branches of the sparse initializer -/
 

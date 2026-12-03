@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.UniformCohenPrefix
-import computability.degree_rigidity.constructibility.RelativeCohenJump
+import Computability.DegreeRigidity.Effective.UniformCohenPrefix
+import Computability.DegreeRigidity.Constructibility.RelativeCohenJump
 
 namespace OAI
 

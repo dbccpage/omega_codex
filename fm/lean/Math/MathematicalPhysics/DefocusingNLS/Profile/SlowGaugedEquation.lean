@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.SlowGauge
-import mathematical_physics.defocusing_nls.profile.SlowJetUniqueness
+import MathematicalPhysics.DefocusingNLS.Profile.SlowGauge
+import MathematicalPhysics.DefocusingNLS.Profile.SlowJetUniqueness
 
 namespace OAI
 

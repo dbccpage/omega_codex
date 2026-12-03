@@ -1,6 +1,6 @@
-import geometry.rcd.heat.PairedHeatActionLimits
-import geometry.rcd.heat.ScalingBoundaryLimit
-import geometry.rcd.heat.CompactHeatInterpolation
+import Geometry.RCD.Heat.PairedHeatActionLimits
+import Geometry.RCD.Heat.ScalingBoundaryLimit
+import Geometry.RCD.Heat.CompactHeatInterpolation
 
 namespace OAI
 

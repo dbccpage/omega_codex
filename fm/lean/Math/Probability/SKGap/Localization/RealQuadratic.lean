@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.Quadratic
-import probability.sk_gap.matrix.LiftMatrix
+import Probability.SKGap.Localization.Quadratic
+import Probability.SKGap.Matrix.LiftMatrix
 
 namespace OAI
 

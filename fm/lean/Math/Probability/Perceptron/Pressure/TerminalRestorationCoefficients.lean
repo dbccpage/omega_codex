@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.pressure.IndexedTerminalRoots
-import probability.perceptron.variational.TiltedPathDiagonal
+import Probability.Perceptron.Pressure.IndexedTerminalRoots
+import Probability.Perceptron.Variational.TiltedPathDiagonal
 
 namespace OAI
 

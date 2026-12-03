@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarCoefficientClosure
+import MeasureTheory.Falconer.Estimates.ScalarCoefficientClosure
 
 namespace OAI
 

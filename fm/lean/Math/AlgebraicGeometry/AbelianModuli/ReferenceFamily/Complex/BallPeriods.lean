@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.smooth.BallPeriods
-import algebraic_geometry.abelian_moduli.reference_family.complex.FiberBallPoint
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.BallPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.FiberBallPoint
 
 /-! # Ball Periods -/
 

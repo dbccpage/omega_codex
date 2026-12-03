@@ -1,5 +1,5 @@
-import representation_theory.row_column.OverlapBound
-import probability.cube_shuffle.FourierBound
+import RepresentationTheory.RowColumn.OverlapBound
+import Probability.CubeShuffle.FourierBound
 
 namespace OAI
 

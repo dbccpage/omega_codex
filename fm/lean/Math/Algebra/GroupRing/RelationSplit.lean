@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.RelationArea
+import Algebra.GroupRing.RelationArea
 
 namespace OAI
 

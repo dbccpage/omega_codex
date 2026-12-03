@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.OneSidedDecayBudget
-import number_theory.ostmann.construction.DyadicSupportedHistory
+import NumberTheory.Ostmann.Construction.OneSidedDecayBudget
+import NumberTheory.Ostmann.Construction.DyadicSupportedHistory
 
 namespace OAI
 

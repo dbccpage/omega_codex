@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.AngularFarStationaryScale
-import measure_theory.falconer.recursion.MinimalDescriptorLength
-import measure_theory.falconer.estimates.PositiveDistanceWeight
+import MeasureTheory.Falconer.Angular.AngularFarStationaryScale
+import MeasureTheory.Falconer.Recursion.MinimalDescriptorLength
+import MeasureTheory.Falconer.Estimates.PositiveDistanceWeight
 
 namespace OAI
 

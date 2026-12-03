@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.Contour
-import combinatorics.polynomial_vacuum.cylinder.Support
+import Combinatorics.PolynomialVacuum.Cylinder.Contour
+import Combinatorics.PolynomialVacuum.Cylinder.Support
 
 namespace OAI
 

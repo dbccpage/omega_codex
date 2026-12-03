@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.InfinitesimalTranslation
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ProductProjections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.InfinitesimalTranslation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ProductProjections
 
 /-! # Coefficient Product Chart -/
 

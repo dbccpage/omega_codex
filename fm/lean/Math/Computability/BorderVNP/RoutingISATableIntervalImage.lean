@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATableBounds
+import Computability.BorderVNP.RoutingISATableBounds
 
 /-! # The accumulating unordered width and ordinal arrays
 

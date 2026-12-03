@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.KillSite
-import combinatorics.polynomial_vacuum.algebra.SpectatorDegree
+import Combinatorics.PolynomialVacuum.Algebra.KillSite
+import Combinatorics.PolynomialVacuum.Algebra.SpectatorDegree
 
 namespace OAI
 

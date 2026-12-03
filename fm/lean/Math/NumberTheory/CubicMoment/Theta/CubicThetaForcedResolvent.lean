@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaForcingL2
-import number_theory.cubic_moment.theta.CubicThetaContinuedWeakEquation
-import number_theory.cubic_moment.theta.CubicThetaGlobalAutomorphicRange
-import number_theory.cubic_moment.theta.CubicThetaMeromorphicApply
+import NumberTheory.CubicMoment.Theta.CubicThetaForcingL2
+import NumberTheory.CubicMoment.Theta.CubicThetaContinuedWeakEquation
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalAutomorphicRange
+import NumberTheory.CubicMoment.Theta.CubicThetaMeromorphicApply
 
 namespace OAI
 

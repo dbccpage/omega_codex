@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubeLattice
+import NumberTheory.CubicMoment.Estimates.CubeLattice
 
 namespace OAI
 

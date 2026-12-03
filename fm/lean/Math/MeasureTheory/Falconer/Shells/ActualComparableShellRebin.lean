@@ -1,7 +1,7 @@
-import measure_theory.falconer.estimates.ComparableComplexRebin
-import measure_theory.falconer.angular.ActualStationaryProductKernel
-import measure_theory.falconer.angular.ActualFourStationarySupport
-import measure_theory.falconer.angular.AngularComparableCarrier
+import MeasureTheory.Falconer.Estimates.ComparableComplexRebin
+import MeasureTheory.Falconer.Angular.ActualStationaryProductKernel
+import MeasureTheory.Falconer.Angular.ActualFourStationarySupport
+import MeasureTheory.Falconer.Angular.AngularComparableCarrier
 
 namespace OAI
 

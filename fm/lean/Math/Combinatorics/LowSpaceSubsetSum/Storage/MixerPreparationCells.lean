@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.MixerCountCells
-import combinatorics.low_space_subset_sum.representation.RepresentationMixerPreparation
+import Combinatorics.LowSpaceSubsetSum.Storage.MixerCountCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationMixerPreparation
 
 namespace OAI
 

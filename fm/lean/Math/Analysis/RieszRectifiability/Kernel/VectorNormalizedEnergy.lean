@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.RieszPairingIdentification
-import analysis.riesz_rectifiability.kernel.NormalizedEnergy
+import Analysis.RieszRectifiability.Kernel.RieszPairingIdentification
+import Analysis.RieszRectifiability.Kernel.NormalizedEnergy
 
 namespace OAI
 

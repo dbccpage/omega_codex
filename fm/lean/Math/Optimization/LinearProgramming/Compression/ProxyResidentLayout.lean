@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.SignWireResidentHigh
+import Optimization.LinearProgramming.Compression.SignWireResidentHigh
 
 /-! Normalize unused caller address words, then recognize the physically scattered resident cache. -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.ParabolicComparison
-import mathematical_physics.navier_stokes.velocity_detection.SpatialCalculusPartialDSub
+import MathematicalPhysics.NavierStokes.VelocityDetection.ParabolicComparison
+import MathematicalPhysics.NavierStokes.VelocityDetection.SpatialCalculusPartialDSub
 
 namespace OAI
 

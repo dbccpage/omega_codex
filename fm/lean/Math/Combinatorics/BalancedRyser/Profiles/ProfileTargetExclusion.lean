@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.profiles.ProfileHypergeometric
+import Combinatorics.BalancedRyser.Profiles.ProfileHypergeometric
 
 namespace OAI
 

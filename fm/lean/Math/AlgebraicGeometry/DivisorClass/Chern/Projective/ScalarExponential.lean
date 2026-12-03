@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.BasePartition
-import algebraic_geometry.divisor_class.chern.SmoothScalarExterior
+import AlgebraicGeometry.DivisorClass.Chern.Projective.BasePartition
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarExterior
 
 /-! # Scalar Exponential -/
 

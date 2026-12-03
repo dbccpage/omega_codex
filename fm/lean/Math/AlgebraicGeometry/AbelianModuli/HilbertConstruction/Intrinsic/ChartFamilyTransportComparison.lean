@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.chart.FamilyPullbackFactorization
-import algebraic_geometry.abelian_moduli.hilbert_construction.IsoTransportConjugation
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.FamilyPullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chart.FamilyPullbackFactorization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IsoTransportConjugation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.FamilyPullbackComposition
 
 /-! # Chart Family Transport Comparison -/
 

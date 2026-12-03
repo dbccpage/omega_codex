@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.BaseTangentObstruction
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.Closed
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.BaseTangentObstruction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.Closed
 
 /-! # Primitives -/
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.net.NetworkBasic
+import Computability.IntegerMultiplication.Net.NetworkBasic
 
 /-! Execute one list of plane sequences simultaneously on a reindexed collection
 of roles. Idle labels passed through on each lifted hop. -/

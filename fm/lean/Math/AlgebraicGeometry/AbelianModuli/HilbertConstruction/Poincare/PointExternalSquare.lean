@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PointBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.ExternalTensorBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PointBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.ExternalTensorBundle
 
 /-! # Point External Square -/
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.hausdorff.SeedWindowNodalLower
+import Geometry.NodalSets.Hausdorff.SeedWindowNodalLower
 
 namespace OAI
 

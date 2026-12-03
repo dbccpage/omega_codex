@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFreeTestBounds
-import mathematical_physics.defocusing_nls.linear.HomogeneousGeneratorCoordinates
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFreeTestBounds
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGeneratorCoordinates
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Analysis.Calculus.TangentCone.Real
 

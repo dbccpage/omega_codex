@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.HalfspacePolynomialCoefficients
-import combinatorics.chromatic.walls.PureCutGroup
-import combinatorics.chromatic.quantum_torus.NearCutMutation
+import Combinatorics.Chromatic.GradedAlgebra.HalfspacePolynomialCoefficients
+import Combinatorics.Chromatic.Walls.PureCutGroup
+import Combinatorics.Chromatic.QuantumTorus.NearCutMutation
 
 namespace OAI
 

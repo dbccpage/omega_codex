@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.ResetReverse
+import Dynamics.ConditionalShuffle.ResetReverse
 
 namespace OAI
 

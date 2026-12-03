@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.VisualAmalgam
-import topology.artin_groups.parabolic_intersections.AmalgamAcyclic
+import Topology.ArtinGroups.ParabolicIntersections.VisualAmalgam
+import Topology.ArtinGroups.ParabolicIntersections.AmalgamAcyclic
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.PicardSheaf
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IsotropicPicardCompositeSurjective
-import algebraic_geometry.picard.poincare_bundle.PositiveMultiple
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.PicardSheaf
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IsotropicPicardCompositeSurjective
+import AlgebraicGeometry.Picard.PoincareBundle.PositiveMultiple
 
 /-! # Picard Composite Surjective -/
 

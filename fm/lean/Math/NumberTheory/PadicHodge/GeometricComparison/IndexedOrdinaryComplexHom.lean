@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.IndexedOrdinaryCech
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ReindexProduct
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.GeometricComparison.IndexedOrdinaryCech
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ReindexProduct
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Indexed Ordinary Complex Hom -/
 

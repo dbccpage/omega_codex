@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedCubeError
-import number_theory.cubic_moment.decomposition.StoppedCubeScale
-import number_theory.cubic_moment.decomposition.StoppedModelOverlap
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeError
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeScale
+import NumberTheory.CubicMoment.Decomposition.StoppedModelOverlap
 
 namespace OAI
 

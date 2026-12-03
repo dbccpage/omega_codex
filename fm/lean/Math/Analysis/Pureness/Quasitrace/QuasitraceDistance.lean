@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.QuasitraceMetricSize
-import analysis.pureness.quasitrace.QuasitraceNormalization
+import Analysis.Pureness.Quasitrace.QuasitraceMetricSize
+import Analysis.Pureness.Quasitrace.QuasitraceNormalization
 import Mathlib.Topology.MetricSpace.Completion
 
 namespace OAI

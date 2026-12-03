@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.BandIncidence
+import AlgebraicGeometry.CharacterVarieties.Foundation.BandIncidence
 
 namespace OAI
 

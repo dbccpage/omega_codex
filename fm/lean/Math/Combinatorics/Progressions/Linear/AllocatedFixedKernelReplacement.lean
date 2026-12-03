@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AllocatedIntegerKernelComparison
-import combinatorics.progressions.linear.KernelCoefficientLogBudget
+import Combinatorics.Progressions.Lattices.AllocatedIntegerKernelComparison
+import Combinatorics.Progressions.Linear.KernelCoefficientLogBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.transport.TestPlanTemporalDifference
-import geometry.rcd.transport.TestPlanIntervalFlux
+import Geometry.RCD.Transport.TestPlanTemporalDifference
+import Geometry.RCD.Transport.TestPlanIntervalFlux
 
 namespace OAI
 

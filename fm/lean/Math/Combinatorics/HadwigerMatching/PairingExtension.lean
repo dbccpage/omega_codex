@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_matching.Definitions
-import combinatorics.hadwiger_matching.FinitePairing
+import Combinatorics.HadwigerMatching.Definitions
+import Combinatorics.HadwigerMatching.FinitePairing
 
 namespace OAI
 

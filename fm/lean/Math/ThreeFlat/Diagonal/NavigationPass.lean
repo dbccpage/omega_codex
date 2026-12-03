@@ -1,12 +1,12 @@
-import three_flat.diagonal.PhysicalStageProgram
-import three_flat.diagonal.ShrinkStageNav
-import three_flat.diagonal.ShrinkTableOrdinal
-import three_flat.diagonal.CompressorNodeRecipe
-import three_flat.diagonal.RefreshKernelRecords
-import three_flat.diagonal.RefreshNodeOwners
-import three_flat.diagonal.HistogramAdmission
-import three_flat.ram.TickStageSpec
-import three_flat.ram.NextStage
+import ThreeFlat.Diagonal.PhysicalStageProgram
+import ThreeFlat.Diagonal.ShrinkStageNav
+import ThreeFlat.Diagonal.ShrinkTableOrdinal
+import ThreeFlat.Diagonal.CompressorNodeRecipe
+import ThreeFlat.Diagonal.RefreshKernelRecords
+import ThreeFlat.Diagonal.RefreshNodeOwners
+import ThreeFlat.Diagonal.HistogramAdmission
+import ThreeFlat.RAM.TickStageSpec
+import ThreeFlat.RAM.NextStage
 
 namespace OAI
 /-! # The actual trivalent compressor's fixed shrink and refresh native procedures -/

@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.intervals.Basic
+import Geometry.Convex.GeneralMahler.Intervals.Basic
 
 namespace OAI
 /-! Interval square root and exponential. -/

@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.ampleness.AdmissibleCurveModelDegrees
+import NumberTheory.PiExponent.Ampleness.AdmissibleCurveModelDegrees
 
 namespace OAI
 

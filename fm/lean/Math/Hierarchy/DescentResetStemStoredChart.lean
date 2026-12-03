@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemPriorHub
-import hierarchy.DescentResetStemPaddedParent
-import hierarchy.DescentResetParentDirectoryRead
+import Hierarchy.DescentResetStemPriorHub
+import Hierarchy.DescentResetStemPaddedParent
+import Hierarchy.DescentResetParentDirectoryRead
 
 namespace OAI
 /-! # Raw evidence, compact inverse, native predecessor and previous hub on the same tape -/

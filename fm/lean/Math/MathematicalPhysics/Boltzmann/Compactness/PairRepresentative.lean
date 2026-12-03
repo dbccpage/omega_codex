@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.RawPairCompactness
-import mathematical_physics.boltzmann.collision.VelocityPolynomialBounds
+import MathematicalPhysics.Boltzmann.Branching.RawPairCompactness
+import MathematicalPhysics.Boltzmann.Collision.VelocityPolynomialBounds
 import Mathlib.Topology.UrysohnsLemma
 
 namespace OAI

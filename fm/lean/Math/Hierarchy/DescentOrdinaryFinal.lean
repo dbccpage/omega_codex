@@ -1,8 +1,8 @@
-import hierarchy.DescentOrdinaryFinalLaw
-import hierarchy.DescentPreviousOperandLayout
-import hierarchy.DescentOperandInputCast
-import hierarchy.DescentOperandFamilyBook
-import hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentOrdinaryFinalLaw
+import Hierarchy.DescentPreviousOperandLayout
+import Hierarchy.DescentOperandInputCast
+import Hierarchy.DescentOperandFamilyBook
+import Hierarchy.DescentPackedColumnBatch
 
 namespace OAI
 /-! # Native ordinary-date publication of seven persistent operand pages -/

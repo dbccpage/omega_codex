@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterPaddingBanksFold
+import Computability.BorderVNP.CubeScatterPaddingBanksFold
 
 /-! # Survival of the literal frame and metadata outside both scatter banks -/
 

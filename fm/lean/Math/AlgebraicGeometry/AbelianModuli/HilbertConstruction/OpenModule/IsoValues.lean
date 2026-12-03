@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_module.MapValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenModule.MapValues
 
 /-! # Iso Values -/
 

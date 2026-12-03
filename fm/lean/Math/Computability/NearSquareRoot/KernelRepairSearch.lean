@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelCyclotomicCode
-import computability.near_square_root.KernelRepair
+import Computability.NearSquareRoot.KernelCyclotomicCode
+import Computability.NearSquareRoot.KernelRepair
 import Mathlib.LinearAlgebra.Pi
 
 /-! # Finite exact search for the binary Hermite correction table

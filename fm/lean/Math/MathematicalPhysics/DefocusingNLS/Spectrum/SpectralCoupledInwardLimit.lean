@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCoupledInwardDecay
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCoupledInwardDecay
 import Mathlib.Analysis.SpecialFunctions.Exp
 
 namespace OAI

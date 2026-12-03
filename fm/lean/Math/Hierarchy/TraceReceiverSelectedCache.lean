@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverRootElectionCost
-import hierarchy.TraceReceiverRunRooms
-import hierarchy.HistorySelectedReached
+import Hierarchy.TraceReceiverRootElectionCost
+import Hierarchy.TraceReceiverRunRooms
+import Hierarchy.HistorySelectedReached
 
 namespace OAI
 /-! # Native chronological publication of all actually elected compiled caches -/

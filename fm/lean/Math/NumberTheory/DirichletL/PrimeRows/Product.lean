@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.Ramified
+import NumberTheory.DirichletL.PrimeRows.Ramified
 
 namespace OAI
 

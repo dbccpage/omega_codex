@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.CorrectedDisplay
-import computability.multitape_weak_eth.MaskEntropy
-import linear_algebra.matrix_multiplication.duality.EntropyHelpers
+import Computability.MultitapeWeakETH.CorrectedDisplay
+import Computability.MultitapeWeakETH.MaskEntropy
+import LinearAlgebra.MatrixMultiplication.Duality.EntropyHelpers
 
 /-! # Entropy of the four physical masks on each block processor -/
 

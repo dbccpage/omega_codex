@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRouteLeaf
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridNeighborsFour
-import mathematical_physics.continuum_coulomb.quantum.QuantumManhattanSupport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRouteLeaf
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridNeighborsFour
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumManhattanSupport
 
 namespace OAI
 

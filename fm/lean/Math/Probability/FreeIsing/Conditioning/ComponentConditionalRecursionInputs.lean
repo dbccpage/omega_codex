@@ -1,7 +1,7 @@
-import probability.free_ising.conditioning.NoisyBranchConditionalLaw
-import probability.free_ising.estimates.IndependentOwnFamily
-import probability.free_ising.posterior.ComponentObservationIndependence
-import probability.free_ising.trees.BranchFlipGeometry
+import Probability.FreeIsing.Conditioning.NoisyBranchConditionalLaw
+import Probability.FreeIsing.Estimates.IndependentOwnFamily
+import Probability.FreeIsing.Posterior.ComponentObservationIndependence
+import Probability.FreeIsing.Trees.BranchFlipGeometry
 
 namespace OAI
 

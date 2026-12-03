@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageCompactWindow
-import hierarchy.ProbeStageRawInput
+import Hierarchy.ProbeStageCompactWindow
+import Hierarchy.ProbeStageRawInput
 
 namespace OAI
 /-! # The eight staging cells are zero at every subdivision level -/

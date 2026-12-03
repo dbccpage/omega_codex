@@ -1,5 +1,5 @@
-import representation_theory.vertex_algebra.BoundedIntertwinerRepresentation
-import representation_theory.vertex_algebra.BoundedWOTDensity
+import RepresentationTheory.VertexAlgebra.BoundedIntertwinerRepresentation
+import RepresentationTheory.VertexAlgebra.BoundedWOTDensity
 
 namespace OAI
 

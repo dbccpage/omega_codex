@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.RowGather
-import optimization.linear_programming.recovery.RowIndex
-import optimization.linear_programming.elimination.UniformRowBasis
+import Optimization.LinearProgramming.Recovery.RowGather
+import Optimization.LinearProgramming.Recovery.RowIndex
+import Optimization.LinearProgramming.Elimination.UniformRowBasis
 
 /-! The independent-row mask produced by the uniform row-rank RAM is compacted and
 gathered into a true row-major basis matrix. The physical count can be used as the

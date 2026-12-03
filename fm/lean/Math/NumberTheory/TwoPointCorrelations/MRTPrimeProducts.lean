@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTMeanSquare
+import NumberTheory.TwoPointCorrelations.MRTMeanSquare
 import Mathlib.Data.Nat.Factors
 import Mathlib.Data.Fin.Tuple.Sort
 import Mathlib.Data.Fintype.Perm

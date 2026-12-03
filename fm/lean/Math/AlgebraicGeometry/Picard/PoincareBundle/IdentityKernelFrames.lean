@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.neutral.FiberProducts
-import algebraic_geometry.picard.poincare_bundle.TransverseNeutralPullback
-import algebraic_geometry.picard.poincare_bundle.kernel.FramesTransverseTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Neutral.FiberProducts
+import AlgebraicGeometry.Picard.PoincareBundle.TransverseNeutralPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.FramesTransverseTransport
 
 /-! # Identity Kernel Frames -/
 

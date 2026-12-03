@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGaussianAffine
-import probability.invariant_ising.arrays.NSpinFactorization
+import Probability.InvariantIsing.Cavity.CavityGaussianAffine
+import Probability.InvariantIsing.Arrays.NSpinFactorization
 
 namespace OAI
 

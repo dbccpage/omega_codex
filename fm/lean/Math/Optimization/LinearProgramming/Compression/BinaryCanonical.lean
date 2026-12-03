@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.BinarySerialization
-import optimization.linear_programming.compression.BinaryReducedScalars
+import Optimization.LinearProgramming.Compression.BinarySerialization
+import Optimization.LinearProgramming.Compression.BinaryReducedScalars
 
 namespace OAI
 namespace Optimization

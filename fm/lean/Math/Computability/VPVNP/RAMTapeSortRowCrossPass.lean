@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSortRowCompare
+import Computability.VPVNP.RAMTapeSortRowCompare
 
 /-!
 # Two physical record comparisons for a cross-site row

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.abelian.CechClasses
-import algebraic_geometry.comparison.betti.cech.PushforwardCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.CechClasses
+import AlgebraicGeometry.Comparison.Betti.Cech.PushforwardCoordinates
 
 /-! # Literal Cech Pullback -/
 

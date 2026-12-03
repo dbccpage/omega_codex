@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RecoveryRows
-import analysis.kadison_kastler.RandomizedRows
+import Analysis.KadisonKastler.RecoveryRows
+import Analysis.KadisonKastler.RandomizedRows
 import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 
 namespace OAI

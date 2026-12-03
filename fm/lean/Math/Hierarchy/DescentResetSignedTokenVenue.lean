@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSignedTokenInputs
-import hierarchy.DescentDatedStageVenue
+import Hierarchy.DescentResetSignedTokenInputs
+import Hierarchy.DescentDatedStageVenue
 
 namespace OAI
 /-! # Physical signed reset intake at a reached date -/

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealL2Convolution
-import geometry.nodal_sets.elliptic.RealMollifierSupport
+import Geometry.NodalSets.Elliptic.RealL2Convolution
+import Geometry.NodalSets.Elliptic.RealMollifierSupport
 
 namespace OAI
 

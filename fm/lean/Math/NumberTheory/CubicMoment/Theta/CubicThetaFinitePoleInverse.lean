@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaExceptionalAlgebra
-import number_theory.cubic_moment.theta.CubicThetaLocalEnergyResolvent
+import NumberTheory.CubicMoment.Theta.CubicThetaExceptionalAlgebra
+import NumberTheory.CubicMoment.Theta.CubicThetaLocalEnergyResolvent
 
 namespace OAI
 

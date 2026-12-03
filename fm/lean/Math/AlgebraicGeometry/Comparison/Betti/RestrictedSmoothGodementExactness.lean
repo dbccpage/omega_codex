@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.RestrictedSmoothSheaf
-import algebraic_geometry.comparison.betti.godement.LocallyFinitePatch
-import algebraic_geometry.comparison.betti.sheaf.ExactLocalLift
+import AlgebraicGeometry.Comparison.Betti.RestrictedSmoothSheaf
+import AlgebraicGeometry.Comparison.Betti.Godement.LocallyFinitePatch
+import AlgebraicGeometry.Comparison.Betti.Sheaf.ExactLocalLift
 
 /-! # Restricted Smooth Godement Exactness -/
 

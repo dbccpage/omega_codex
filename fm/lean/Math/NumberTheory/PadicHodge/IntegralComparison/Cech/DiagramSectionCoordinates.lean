@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cech.ComplexDiagramNaturality
-import number_theory.padic_hodge.geometric_comparison.cech_cone.CoefficientTransformation
-import number_theory.padic_hodge.integral_comparison.presheaf.TotalCup
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ComplexDiagramNaturality
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.CoefficientTransformation
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.TotalCup
 
 /-! # Diagram Section Coordinates -/
 

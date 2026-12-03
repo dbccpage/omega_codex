@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.machines.Machine2
-import combinatorics.independent_sets.machines.RawInitialMachineCleanup
-import combinatorics.independent_sets.machines.RawInitialMachineFinish
+import Combinatorics.IndependentSets.Machines.Machine2
+import Combinatorics.IndependentSets.Machines.RawInitialMachineCleanup
+import Combinatorics.IndependentSets.Machines.RawInitialMachineFinish
 
 namespace OAI
 

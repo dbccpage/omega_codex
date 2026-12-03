@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SinglePrimeSupport
-import number_theory.cubic_moment.estimates.HeightBilinearScale
-import number_theory.cubic_moment.estimates.SemiprimeSmoothWeights
+import NumberTheory.CubicMoment.Estimates.SinglePrimeSupport
+import NumberTheory.CubicMoment.Estimates.HeightBilinearScale
+import NumberTheory.CubicMoment.Estimates.SemiprimeSmoothWeights
 
 namespace OAI
 

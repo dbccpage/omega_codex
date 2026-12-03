@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.MellinConjugation
-import number_theory.cubic_moment.estimates.HeightMassPartition
+import NumberTheory.CubicMoment.Estimates.MellinConjugation
+import NumberTheory.CubicMoment.Estimates.HeightMassPartition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.TerminalThird
+import Probability.ParisiFinite.TerminalThird
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCanonicalParameterLogJets
-import mathematical_physics.defocusing_nls.spectrum.SpectralParameterShear
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCanonicalParameterLogJets
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralParameterShear
 
 namespace OAI
 

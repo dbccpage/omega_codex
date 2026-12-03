@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.ConedMap
+import Algebra.GroupRing.ConedMap
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalSignedStep
-import combinatorics.k_median.process.RoundingListOperations
+import Combinatorics.KMedian.Rounding.RationalSignedStep
+import Combinatorics.KMedian.Process.RoundingListOperations
 
 namespace OAI
 

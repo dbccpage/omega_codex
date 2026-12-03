@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.Chain
-import probability.sk_fluctuations.CompContDiff
+import Probability.SKFluctuations.Chain
+import Probability.SKFluctuations.CompContDiff
 
 namespace OAI
 

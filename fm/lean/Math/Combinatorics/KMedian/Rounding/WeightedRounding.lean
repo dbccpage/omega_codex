@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.geometry.GraphLaw
-import combinatorics.k_median.probability.BernoulliBatches
-import combinatorics.k_median.probability.FiniteKernels
+import Combinatorics.KMedian.Geometry.GraphLaw
+import Combinatorics.KMedian.Probability.BernoulliBatches
+import Combinatorics.KMedian.Probability.FiniteKernels
 
 namespace OAI
 

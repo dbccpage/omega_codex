@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.BoundedTransformCompact
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.BoundedTransformCompact
 
 namespace OAI
 

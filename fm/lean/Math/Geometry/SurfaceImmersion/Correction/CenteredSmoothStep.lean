@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.RegularCurveGerms
+import Geometry.SurfaceImmersion.Geometry.RegularCurveGerms
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 
 namespace OAI

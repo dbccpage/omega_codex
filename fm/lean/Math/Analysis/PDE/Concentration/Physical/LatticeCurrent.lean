@@ -1,6 +1,6 @@
-import analysis.pde.concentration.CurrentPeriodicity
-import analysis.pde.concentration.physical.Flux
-import analysis.pde.concentration.physical.Time
+import Analysis.PDE.Concentration.CurrentPeriodicity
+import Analysis.PDE.Concentration.Physical.Flux
+import Analysis.PDE.Concentration.Physical.Time
 
 noncomputable section
 open scoped ContDiff

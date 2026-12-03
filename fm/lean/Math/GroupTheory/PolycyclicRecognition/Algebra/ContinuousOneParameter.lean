@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AlgebraOneParameter
-import group_theory.polycyclic_recognition.geometry.SmoothAutonomousCurve
+import GroupTheory.PolycyclicRecognition.Algebra.AlgebraOneParameter
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothAutonomousCurve
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Analysis.Normed.Ring.Units

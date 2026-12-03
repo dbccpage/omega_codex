@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.HistoryGiantSources
-import number_theory.ostmann.arithmetic.SampledHistoryRate
-import number_theory.ostmann.arithmetic.SingleFrequencyModulus
+import NumberTheory.Ostmann.Construction.HistoryGiantSources
+import NumberTheory.Ostmann.Arithmetic.SampledHistoryRate
+import NumberTheory.Ostmann.Arithmetic.SingleFrequencyModulus
 
 namespace OAI
 

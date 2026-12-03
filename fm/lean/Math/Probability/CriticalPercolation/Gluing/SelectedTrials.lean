@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.product_measure.TrialProbability
-import probability.critical_percolation.gluing.SelectedFresh
+import Probability.CriticalPercolation.ProductMeasure.TrialProbability
+import Probability.CriticalPercolation.Gluing.SelectedFresh
 
 namespace OAI
 

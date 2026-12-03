@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.DivisorRows
+import NumberTheory.DirichletL.Moments.DivisorRows
 
 namespace OAI
 

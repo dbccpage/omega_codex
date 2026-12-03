@@ -1,4 +1,4 @@
-import probability.directional_walk.Escape
+import Probability.DirectionalWalk.Escape
 
 namespace OAI
 

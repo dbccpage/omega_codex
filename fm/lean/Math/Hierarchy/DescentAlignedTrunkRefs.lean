@@ -1,8 +1,8 @@
-import hierarchy.DescentAlignedOrderedWords
-import hierarchy.DescentTrunkBitRefs
-import hierarchy.DescentBitDescription
-import hierarchy.DescentBitHistory
-import hierarchy.DescentOrderedResetTrunks
+import Hierarchy.DescentAlignedOrderedWords
+import Hierarchy.DescentTrunkBitRefs
+import Hierarchy.DescentBitDescription
+import Hierarchy.DescentBitHistory
+import Hierarchy.DescentOrderedResetTrunks
 
 namespace OAI
 /-! # Aligned whole-word references of the actual chronological reset trunks -/

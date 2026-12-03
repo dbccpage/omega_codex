@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.SpectralMatrixSpan
-import number_theory.arithmetic_groups.lattices.DiagonalConjugatorNormalization
+import NumberTheory.Quaternion.Arithmetic.SpectralMatrixSpan
+import NumberTheory.ArithmeticGroups.Lattices.DiagonalConjugatorNormalization
 
 /-! # Integral Semisimple Directions -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineUnaryAffine
+import Combinatorics.IndependentSets.Machines.MachineUnaryAffine
 
 namespace OAI
 

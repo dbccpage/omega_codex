@@ -1,5 +1,5 @@
-import probability.switch_chain.FixedBlockPartitions
-import probability.switch_chain.PermutationGenerator
+import Probability.SwitchChain.FixedBlockPartitions
+import Probability.SwitchChain.PermutationGenerator
 
 namespace OAI
 

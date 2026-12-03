@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMOuterNative
+import Computability.NearSquareRoot.InterchangeROMOuterNative
 
 /-! # The mixed ledger of the selected native outer stage -/
 

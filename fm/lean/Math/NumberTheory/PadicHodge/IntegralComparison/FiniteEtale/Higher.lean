@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.geometric.PointCoproduct
-import number_theory.padic_hodge.integral_comparison.affine.GeometricFiber
-import number_theory.padic_hodge.integral_comparison.finite_etale.WittSplitting
-import number_theory.padic_hodge.integral_comparison.smooth_proper.EtaleDegreeZero
+import NumberTheory.PadicHodge.IntegralComparison.Geometric.PointCoproduct
+import NumberTheory.PadicHodge.IntegralComparison.Affine.GeometricFiber
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.WittSplitting
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.EtaleDegreeZero
 
 /-! # Higher -/
 

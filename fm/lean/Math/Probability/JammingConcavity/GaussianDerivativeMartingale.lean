@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.RowBoundedTerminal
+import Probability.JammingConcavity.RowBoundedTerminal
 
 namespace OAI
 

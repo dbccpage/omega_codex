@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.PositiveConvolutionOscillation
-import analysis.lipschitz_hilbert.estimates.DyadicLongScales
+import Analysis.LipschitzHilbert.Fourier.PositiveConvolutionOscillation
+import Analysis.LipschitzHilbert.Estimates.DyadicLongScales
 
 namespace OAI
 

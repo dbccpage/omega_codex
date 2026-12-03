@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateConstituentNormFixedBasic
+import NumberTheory.Ostmann.Characters.TemplateConstituentNormFixedBasic
 
 namespace OAI
 

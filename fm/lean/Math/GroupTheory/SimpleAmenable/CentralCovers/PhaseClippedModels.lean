@@ -1,9 +1,9 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.ExteriorClippedModels
-import group_theory.simple_amenable.central_covers.FarClippedModels
-import group_theory.simple_amenable.central_covers.FormalLaws
-import group_theory.simple_amenable.polygon_geometry.ClippedGerms
-import group_theory.simple_amenable.polygon_geometry.ExteriorPhaseGeometry
+import GroupTheory.SimpleAmenable.CentralCovers.ExteriorClippedModels
+import GroupTheory.SimpleAmenable.CentralCovers.FarClippedModels
+import GroupTheory.SimpleAmenable.CentralCovers.FormalLaws
+import GroupTheory.SimpleAmenable.PolygonGeometry.ClippedGerms
+import GroupTheory.SimpleAmenable.PolygonGeometry.ExteriorPhaseGeometry
 
 namespace OAI
 

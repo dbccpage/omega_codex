@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.WeightedGram
+import Analysis.TriangularHilbert.WeightedGram
 
 namespace OAI
 

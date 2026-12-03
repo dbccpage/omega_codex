@@ -1,4 +1,4 @@
-import computability.integer_multiplication.port.Lag
+import Computability.IntegerMultiplication.Port.Lag
 
 /-!
 # Physical positions for a shared rectangle layout

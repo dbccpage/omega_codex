@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.support.TangentHullCompact
-import geometry.weak_mtw.support.ActiveCollisionExclusion
+import Geometry.WeakMTW.Support.TangentHullCompact
+import Geometry.WeakMTW.Support.ActiveCollisionExclusion
 
 namespace OAI
 

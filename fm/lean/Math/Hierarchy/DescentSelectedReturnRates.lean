@@ -1,5 +1,5 @@
-import hierarchy.DescentReturnRateNumbers
-import hierarchy.DescentOrdinaryPeerWordTariff
+import Hierarchy.DescentReturnRateNumbers
+import Hierarchy.DescentOrdinaryPeerWordTariff
 
 namespace OAI
 /-! # The uniform prefix rate for the actual bounded hub expression -/

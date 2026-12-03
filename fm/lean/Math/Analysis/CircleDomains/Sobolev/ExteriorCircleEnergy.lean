@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ExteriorDerivativeMean
+import Analysis.CircleDomains.Sobolev.ExteriorDerivativeMean
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.StoppingScaleIntervals
+import Analysis.LipschitzHilbert.Estimates.StoppingScaleIntervals
 
 namespace OAI
 

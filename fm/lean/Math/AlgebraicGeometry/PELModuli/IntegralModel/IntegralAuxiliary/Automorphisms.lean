@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_added.Classification
-import algebraic_geometry.pel_moduli.integral_model.integral_added.Relabel
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.Classification
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.Relabel
 
 /-! # Automorphisms -/
 

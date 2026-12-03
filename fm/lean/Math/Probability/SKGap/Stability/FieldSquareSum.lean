@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.LinearObservable
+import Probability.SKGap.Localization.LinearObservable
 
 namespace OAI
 

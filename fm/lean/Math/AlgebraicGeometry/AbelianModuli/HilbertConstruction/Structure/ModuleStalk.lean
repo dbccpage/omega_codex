@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.StalkExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ModuleScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.StalkExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ModuleScalars
 import Mathlib.Algebra.Category.Ring.FilteredColimits
 
 /-! # Module Stalk -/

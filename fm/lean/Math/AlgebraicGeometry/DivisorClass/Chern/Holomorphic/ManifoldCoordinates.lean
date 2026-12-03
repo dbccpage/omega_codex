@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.OpenExtension
-import analysis.differential_forms.manifold.LocallyConstant
-import analysis.differential_forms.manifold.ComplexCharts
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.OpenExtension
+import Analysis.DifferentialForms.Manifold.LocallyConstant
+import Analysis.DifferentialForms.Manifold.ComplexCharts
 
 /-! # Manifold Coordinates -/
 

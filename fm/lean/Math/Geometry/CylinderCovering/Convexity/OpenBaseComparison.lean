@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.convexity.OpenBaseApproximationDefinitions
+import Geometry.CylinderCovering.Convexity.OpenBaseApproximationDefinitions
 
 namespace OAI
 

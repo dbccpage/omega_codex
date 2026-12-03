@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockHeadStability
-import computability.vpvnp.CompressorShrinkScoreOperands
+import Computability.VPVNP.CompressorBlockHeadStability
+import Computability.VPVNP.CompressorShrinkScoreOperands
 
 /-!
 # The shrinking layout bit lies beyond the published heads

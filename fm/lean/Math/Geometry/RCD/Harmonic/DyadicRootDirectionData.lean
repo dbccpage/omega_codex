@@ -1,5 +1,5 @@
-import geometry.rcd.metric.RescaledRootBounds
-import geometry.rcd.sobolev.CenteredHarmonicEnergy
+import Geometry.RCD.Metric.RescaledRootBounds
+import Geometry.RCD.Sobolev.CenteredHarmonicEnergy
 
 namespace OAI
 

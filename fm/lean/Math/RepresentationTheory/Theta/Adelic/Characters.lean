@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.GlobalNormCharacter
-import representation_theory.theta.adelic.IdeleCharacterExtension
-import representation_theory.theta.adelic.Data
+import RepresentationTheory.Theta.Adelic.GlobalNormCharacter
+import RepresentationTheory.Theta.Adelic.IdeleCharacterExtension
+import RepresentationTheory.Theta.Adelic.Data
 
 /-! # Characters -/
 

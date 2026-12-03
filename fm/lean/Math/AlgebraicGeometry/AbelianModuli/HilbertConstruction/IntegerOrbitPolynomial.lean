@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.EventualGrid
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.EulerShifts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.EventualGrid
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.EulerShifts
 
 /-! # Integer Orbit Polynomial -/
 

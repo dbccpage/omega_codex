@@ -1,7 +1,7 @@
-import computability.unique_games.games.FactorizationLemmas
-import computability.unique_games.games.FinishBoundsLemmas
-import computability.unique_games.games.MaskedVariation
-import computability.unique_games.games.SelectedInformationLemmas
+import Computability.UniqueGames.Games.FactorizationLemmas
+import Computability.UniqueGames.Games.FinishBoundsLemmas
+import Computability.UniqueGames.Games.MaskedVariation
+import Computability.UniqueGames.Games.SelectedInformationLemmas
 
 namespace OAI
 

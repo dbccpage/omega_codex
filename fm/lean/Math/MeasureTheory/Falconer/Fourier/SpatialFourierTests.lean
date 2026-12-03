@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SpatialPlancherel
-import measure_theory.falconer.shells.ShellFrequencyTests
+import MeasureTheory.Falconer.Estimates.SpatialPlancherel
+import MeasureTheory.Falconer.Shells.ShellFrequencyTests
 
 namespace OAI
 

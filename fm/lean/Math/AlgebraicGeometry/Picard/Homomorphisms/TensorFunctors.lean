@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.TensorPullback
-import algebraic_geometry.picard.homomorphisms.InternalHomMaps
+import AlgebraicGeometry.Picard.Homomorphisms.TensorPullback
+import AlgebraicGeometry.Picard.Homomorphisms.InternalHomMaps
 
 /-! # Tensor Functors -/
 

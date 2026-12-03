@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNativeCacheRun
-import computability.vpvnp.LiveProgram
+import Computability.VPVNP.PairNativeCacheRun
+import Computability.VPVNP.LiveProgram
 
 /-! # The native cache initializes the prescribed auxiliary leaf sources -/
 

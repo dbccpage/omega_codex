@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.SchwartzArithmeticFeatures
-import number_theory.joint_dickman.probability.UniformTensorApproximation
-import number_theory.joint_dickman.arithmetic.PrimeKernelMeanBound
+import NumberTheory.JointDickman.Amplification.SchwartzArithmeticFeatures
+import NumberTheory.JointDickman.Probability.UniformTensorApproximation
+import NumberTheory.JointDickman.Arithmetic.PrimeKernelMeanBound
 
 namespace OAI
 

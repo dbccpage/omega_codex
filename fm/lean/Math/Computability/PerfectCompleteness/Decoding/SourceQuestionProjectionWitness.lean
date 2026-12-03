@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.SourceQuestionUnmarkedRange
-import computability.perfect_completeness.foundations.SourceProjectedTag
+import Computability.PerfectCompleteness.Construction.SourceQuestionUnmarkedRange
+import Computability.PerfectCompleteness.Foundations.SourceProjectedTag
 
 namespace OAI
 

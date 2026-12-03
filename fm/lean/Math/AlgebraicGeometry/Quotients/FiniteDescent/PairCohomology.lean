@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.HomologyInjective
+import AlgebraicGeometry.Quotients.FiniteDescent.HomologyInjective
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 import Mathlib.LinearAlgebra.Basis.Prod

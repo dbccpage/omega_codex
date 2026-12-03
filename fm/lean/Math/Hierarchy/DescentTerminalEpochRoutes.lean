@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalEpochOrders
-import hierarchy.DescentTerminalEpochCapacity
-import hierarchy.DescentTerminalPartialRoute
+import Hierarchy.DescentTerminalEpochOrders
+import Hierarchy.DescentTerminalEpochCapacity
+import Hierarchy.DescentTerminalPartialRoute
 
 namespace OAI
 /-! # Every raw selector prefix follows the actual reached group cardinalities -/

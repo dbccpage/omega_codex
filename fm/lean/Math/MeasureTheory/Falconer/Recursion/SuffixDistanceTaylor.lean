@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.NormAffineRemainder
-import measure_theory.falconer.recursion.SuffixDirectionGeometry
+import MeasureTheory.Falconer.Measures.NormAffineRemainder
+import MeasureTheory.Falconer.Recursion.SuffixDirectionGeometry
 
 namespace OAI
 

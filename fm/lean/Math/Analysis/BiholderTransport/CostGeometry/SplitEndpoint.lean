@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MetricDefinitions
-import analysis.biholder_transport.cost_geometry.SplitStationary
+import Analysis.BiholderTransport.Regularity.MetricDefinitions
+import Analysis.BiholderTransport.CostGeometry.SplitStationary
 
 namespace OAI
 

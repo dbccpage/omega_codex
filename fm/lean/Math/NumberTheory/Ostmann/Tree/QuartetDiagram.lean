@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.QuartetHeld
-import number_theory.ostmann.tree.QuartetPairValues
+import NumberTheory.Ostmann.Tree.QuartetHeld
+import NumberTheory.Ostmann.Tree.QuartetPairValues
 
 namespace OAI
 

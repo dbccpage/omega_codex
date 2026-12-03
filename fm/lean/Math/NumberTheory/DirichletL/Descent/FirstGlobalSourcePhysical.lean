@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstGlobalSourceSupport
-import number_theory.dirichlet_l.descent.FirstGlobalSourceIndex
+import NumberTheory.DirichletL.Descent.FirstGlobalSourceSupport
+import NumberTheory.DirichletL.Descent.FirstGlobalSourceIndex
 
 namespace OAI
 

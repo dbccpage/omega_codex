@@ -1,5 +1,5 @@
-import combinatorics.edit_distance.BinaryCode
-import combinatorics.edit_distance.RowSeparation
+import Combinatorics.EditDistance.BinaryCode
+import Combinatorics.EditDistance.RowSeparation
 
 namespace OAI
 

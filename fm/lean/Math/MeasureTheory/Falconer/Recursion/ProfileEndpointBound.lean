@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.ParentRefinedEndpointSelection
-import measure_theory.falconer.incidence.ParentQuarterIncidence
-import measure_theory.falconer.incidence.IncidenceProductChain
+import MeasureTheory.Falconer.Estimates.ParentRefinedEndpointSelection
+import MeasureTheory.Falconer.Incidence.ParentQuarterIncidence
+import MeasureTheory.Falconer.Incidence.IncidenceProductChain
 
 namespace OAI
 

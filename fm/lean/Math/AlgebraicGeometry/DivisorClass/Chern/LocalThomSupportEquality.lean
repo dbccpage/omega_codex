@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.ThomSupportEquality
-import algebraic_geometry.hodge_conjecture.degree_two.LocalSupportCup
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.ThomSupportEquality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalSupportCup
 
 /-! # Local Thom Support Equality -/
 

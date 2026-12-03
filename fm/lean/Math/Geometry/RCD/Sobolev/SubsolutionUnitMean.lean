@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.SubsolutionSmallNorm
+import Geometry.RCD.Sobolev.SubsolutionSmallNorm
 
 namespace OAI
 

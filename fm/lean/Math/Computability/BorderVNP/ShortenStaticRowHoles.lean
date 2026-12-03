@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenStaticRowsOccupancy
+import Computability.BorderVNP.ShortenStaticRowsOccupancy
 
 /-! # Reading unused positions in the three old-band rectangles
 

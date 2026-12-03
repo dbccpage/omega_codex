@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ClosedPointIrreducibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.PointTranslations
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.Support
-import algebraic_geometry.abelian_moduli.hilbert_construction.ClosedRationalPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ClosedPointIrreducibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.PointTranslations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.Support
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedRationalPoints
 
 /-! # Closed Integrality -/
 

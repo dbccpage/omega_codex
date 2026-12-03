@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SectionLocalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.PowerFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.RingLocalizationScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SectionLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.PowerFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.RingLocalizationScalars
 
 /-! # Power Frame Values -/
 

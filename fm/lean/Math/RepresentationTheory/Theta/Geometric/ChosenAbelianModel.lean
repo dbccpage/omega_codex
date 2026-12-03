@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ChosenProjective
-import representation_theory.theta.geometric.torus.AbelianModel
+import RepresentationTheory.Theta.Geometric.ChosenProjective
+import RepresentationTheory.Theta.Geometric.Torus.AbelianModel
 
 /-! # Chosen Abelian Model -/
 

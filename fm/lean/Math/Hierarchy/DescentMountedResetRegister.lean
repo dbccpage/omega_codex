@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRegisterBank
-import hierarchy.DescentMountedExteriorInputs
+import Hierarchy.DescentResetRegisterBank
+import Hierarchy.DescentMountedExteriorInputs
 
 namespace OAI
 /-! # The physical reset node book after count capture and role-table installation -/

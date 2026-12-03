@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.FramedDescentComparison
+import AlgebraicGeometry.Picard.Homomorphisms.FramedDescentComparison
 
 /-! # Framed Descent Morphisms -/
 

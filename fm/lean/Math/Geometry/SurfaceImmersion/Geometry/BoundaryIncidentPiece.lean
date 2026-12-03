@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.CompactCurvePieces
+import Geometry.SurfaceImmersion.Geometry.CompactCurvePieces
 
 namespace OAI
 

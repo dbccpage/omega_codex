@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicAnnularTesting
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialLaplacianGreen
-import mathematical_physics.defocusing_nls.linear.HomogeneousAngularProjection
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicAnnularTesting
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialLaplacianGreen
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousAngularProjection
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 
 namespace OAI

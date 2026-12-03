@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceStrongDyadicMaximal
-import analysis.lipschitz_hilbert.trees.SourceMonotoneMaximal
+import Analysis.LipschitzHilbert.Trees.SourceStrongDyadicMaximal
+import Analysis.LipschitzHilbert.Trees.SourceMonotoneMaximal
 
 namespace OAI
 

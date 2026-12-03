@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.PartialIncidence
-import combinatorics.balanced_ryser.probability.GeneratorEnumeration
+import Combinatorics.BalancedRyser.Incidence.PartialIncidence
+import Combinatorics.BalancedRyser.Probability.GeneratorEnumeration
 
 namespace OAI
 

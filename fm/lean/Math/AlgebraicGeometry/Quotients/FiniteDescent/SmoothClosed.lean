@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.SmoothLocal
+import AlgebraicGeometry.Quotients.FiniteDescent.SmoothLocal
 import Mathlib.RingTheory.Jacobson.Ring
 import Mathlib.FieldTheory.IsAlgClosed.Basic
 import Mathlib.GroupTheory.MonoidLocalization.UniqueFactorization

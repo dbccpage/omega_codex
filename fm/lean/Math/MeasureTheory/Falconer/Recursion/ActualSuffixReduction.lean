@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.SuffixBinAssembly
-import measure_theory.falconer.recursion.SuffixNormalization
+import MeasureTheory.Falconer.Recursion.SuffixBinAssembly
+import MeasureTheory.Falconer.Recursion.SuffixNormalization
 
 namespace OAI
 

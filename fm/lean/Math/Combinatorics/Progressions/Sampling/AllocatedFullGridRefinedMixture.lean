@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedRefinedCoverError
-import combinatorics.progressions.lattices.AllocatedFullGridResidueWitness
+import Combinatorics.Progressions.Estimates.AllocatedRefinedCoverError
+import Combinatorics.Progressions.Lattices.AllocatedFullGridResidueWitness
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Normed.Module.FiniteDimension
-import analysis.factor_generation.ProjectionComparison
-import analysis.factor_generation.SpectralApproximation
+import Analysis.FactorGeneration.ProjectionComparison
+import Analysis.FactorGeneration.SpectralApproximation
 
 namespace OAI
 

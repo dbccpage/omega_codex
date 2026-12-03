@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkSliceArrays
-import computability.vpvnp.CompressorRecordsShrinkRAM
+import Computability.VPVNP.CompressorShrinkSliceArrays
+import Computability.VPVNP.CompressorRecordsShrinkRAM
 
 /-!
 # Native equal-piece widths and prefix offsets for all AB bundles

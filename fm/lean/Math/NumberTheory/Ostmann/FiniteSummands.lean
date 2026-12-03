@@ -1,5 +1,5 @@
-import number_theory.ostmann.Basic
-import number_theory.ostmann.FiniteFactor
+import NumberTheory.Ostmann.Basic
+import NumberTheory.Ostmann.FiniteFactor
 
 namespace OAI
 

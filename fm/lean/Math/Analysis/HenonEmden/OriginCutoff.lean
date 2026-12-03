@@ -1,4 +1,4 @@
-import analysis.henon_emden.WeightedVirial
+import Analysis.HenonEmden.WeightedVirial
 
 namespace OAI
 

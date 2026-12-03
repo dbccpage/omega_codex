@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.RankChartsOverBase
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.RankChartsOverBase
 
 /-! # Rank Chart Pullbacks -/
 

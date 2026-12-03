@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.CenteredCircleLift
+import Analysis.HardSphere.Geometry.CenteredCircleLift
 
 namespace OAI
 

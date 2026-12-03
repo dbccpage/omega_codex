@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedWirePaidChronology
+import Hierarchy.ProbeFixedWirePaidChronology
 
 namespace OAI
 /-! # Cross-run agreement of paid snapshots with a shared chronological past -/

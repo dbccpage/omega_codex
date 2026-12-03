@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPublishedBroadcastChecks
-import computability.border_vnp.DiagonalBootedPinLibrary
+import Computability.BorderVNP.DiagonalPublishedBroadcastChecks
+import Computability.BorderVNP.DiagonalBootedPinLibrary
 
 /-! # Broadcast validation on the installed native program -/
 

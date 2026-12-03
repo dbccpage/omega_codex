@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized.PELProduct
-import algebraic_geometry.abelian_moduli.reference_family.polarized.DualObstructionCriterion
-import algebraic_geometry.abelian_moduli.reference_family.pel.Classifying
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.PELProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.DualObstructionCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.Classifying
 
 /-! # Dual Obstruction Criterion -/
 

@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.ConsistentLayers
-import probability.benjamini_schramm.SlabLastMaximum
+import Probability.BenjaminiSchramm.ConsistentLayers
+import Probability.BenjaminiSchramm.SlabLastMaximum
 
 namespace OAI
 

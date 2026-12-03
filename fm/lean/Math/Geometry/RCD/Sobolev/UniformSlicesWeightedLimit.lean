@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.UniformSlicesSpacetimeL2GoodSet
+import Geometry.RCD.Sobolev.UniformSlicesSpacetimeL2GoodSet
 
 namespace OAI
 

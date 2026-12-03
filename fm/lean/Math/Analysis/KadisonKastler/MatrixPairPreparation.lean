@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FiniteStageEmbedding
-import analysis.kadison_kastler.ExpectedModularRows
-import analysis.kadison_kastler.MatrixNearCommutant
+import Analysis.KadisonKastler.FiniteStageEmbedding
+import Analysis.KadisonKastler.ExpectedModularRows
+import Analysis.KadisonKastler.MatrixNearCommutant
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.UniformizerSmooth
-import algebraic_geometry.hodge_conjecture.degree_two.DivisorEquations
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.UniformizerSmooth
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.DivisorEquations
 
 /-! # Divisor Smooth -/
 

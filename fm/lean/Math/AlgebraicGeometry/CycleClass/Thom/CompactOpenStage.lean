@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.CompactStageRestriction
-import algebraic_geometry.cycle_class.thom.SourceCompactPushforward
-import algebraic_geometry.hodge_conjecture.degree_two.OpenCompactStageDescent
+import AlgebraicGeometry.CycleClass.Thom.CompactStageRestriction
+import AlgebraicGeometry.CycleClass.Thom.SourceCompactPushforward
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenCompactStageDescent
 
 /-! # Compact Open Stage -/
 

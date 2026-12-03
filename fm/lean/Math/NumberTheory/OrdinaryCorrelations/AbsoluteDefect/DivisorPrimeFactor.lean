@@ -1,10 +1,10 @@
-import number_theory.ordinary_correlations.high_trace.BetaZ
-import number_theory.ordinary_correlations.high_trace.ClosedLine
-import number_theory.ordinary_correlations.high_trace.PrimeSystem
-import number_theory.ordinary_correlations.high_trace.VertexWeight
-import number_theory.ordinary_correlations.high_trace.KappaPos
-import number_theory.ordinary_correlations.high_trace.CardTreeVerticesLe
-import number_theory.ordinary_correlations.high_trace.LabelPrimeSet
+import NumberTheory.OrdinaryCorrelations.HighTrace.BetaZ
+import NumberTheory.OrdinaryCorrelations.HighTrace.ClosedLine
+import NumberTheory.OrdinaryCorrelations.HighTrace.PrimeSystem
+import NumberTheory.OrdinaryCorrelations.HighTrace.VertexWeight
+import NumberTheory.OrdinaryCorrelations.HighTrace.KappaPos
+import NumberTheory.OrdinaryCorrelations.HighTrace.CardTreeVerticesLe
+import NumberTheory.OrdinaryCorrelations.HighTrace.LabelPrimeSet
 
 namespace OAI
 

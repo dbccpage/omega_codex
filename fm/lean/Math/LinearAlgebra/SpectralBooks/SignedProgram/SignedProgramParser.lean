@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.signed_program.SignedProgramParserCircuit
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramParserCircuit
 
 /-! # Parsimonious Boolean decoder for the signed universal witness
 

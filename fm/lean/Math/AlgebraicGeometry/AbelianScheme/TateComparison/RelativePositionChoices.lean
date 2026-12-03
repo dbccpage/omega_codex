@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.RelativePositionTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BlockHeckeChoices
+import AlgebraicGeometry.AbelianScheme.TateComparison.RelativePositionTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BlockHeckeChoices
 
 /-! # Relative Position Choices -/
 

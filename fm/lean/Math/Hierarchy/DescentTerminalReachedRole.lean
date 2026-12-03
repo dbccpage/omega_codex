@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalRoleChannel
-import hierarchy.DescentTerminalRoleOrigins
+import Hierarchy.DescentTerminalRoleChannel
+import Hierarchy.DescentTerminalRoleOrigins
 
-import hierarchy.DescentTerminalRoleSector
+import Hierarchy.DescentTerminalRoleSector
 
 namespace OAI
 

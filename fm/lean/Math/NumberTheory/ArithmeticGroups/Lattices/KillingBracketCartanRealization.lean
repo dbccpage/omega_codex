@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.bracket.CartanDecomposition
-import number_theory.arithmetic_groups.lattices.MinkowskiSelfAdjointRealization
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.CartanDecomposition
+import NumberTheory.ArithmeticGroups.Lattices.MinkowskiSelfAdjointRealization
 
 /-! # Killing Bracket Cartan Realization -/
 

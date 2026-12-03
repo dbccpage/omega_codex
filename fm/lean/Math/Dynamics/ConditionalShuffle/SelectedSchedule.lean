@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.ScheduledRate
+import Dynamics.ConditionalShuffle.ScheduledRate
 
 namespace OAI
 

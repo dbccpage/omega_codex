@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.radial.SweepDefinitions
+import Geometry.CylinderCovering.Radial.SweepDefinitions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.Identity
+import Topology.ArtinGroups.Complexes.Identity
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import algebraic_geometry.picard.poincare_bundle.CubicalInducingProducts
-import algebraic_geometry.picard.poincare_bundle.InducingNormalization
-import algebraic_geometry.picard.poincare_bundle.AbelianGeometricIntegrality
-import algebraic_geometry.picard.poincare_bundle.RepresentedFamilyIsomorphism
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.PoincareMultiplications
-import algebraic_geometry.picard.poincare_bundle.PositiveFormulaIsomorphism
+import AlgebraicGeometry.Picard.PoincareBundle.CubicalInducingProducts
+import AlgebraicGeometry.Picard.PoincareBundle.InducingNormalization
+import AlgebraicGeometry.Picard.PoincareBundle.AbelianGeometricIntegrality
+import AlgebraicGeometry.Picard.PoincareBundle.RepresentedFamilyIsomorphism
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.PoincareMultiplications
+import AlgebraicGeometry.Picard.PoincareBundle.PositiveFormulaIsomorphism
 
 /-! # Inducing Map -/
 

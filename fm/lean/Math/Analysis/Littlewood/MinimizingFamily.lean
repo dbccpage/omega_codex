@@ -1,4 +1,4 @@
-import analysis.littlewood.FlatnessModel
+import Analysis.Littlewood.FlatnessModel
 import Mathlib.Analysis.Fourier.AddCircle
 import Mathlib.Data.Finset.Max
 import Mathlib.Tactic.NormNum

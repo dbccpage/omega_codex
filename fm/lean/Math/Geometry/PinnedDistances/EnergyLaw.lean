@@ -1,4 +1,4 @@
-import geometry.pinned_distances.MobiusObstruction
+import Geometry.PinnedDistances.MobiusObstruction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.signed_machine.SignedTableauExecution
-import linear_algebra.spectral_books.signed_program.SignedProgramTable
+import LinearAlgebra.SpectralBooks.SignedMachine.SignedTableauExecution
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramTable
 
 /-! # Finite rows of the signed computation tableau
 

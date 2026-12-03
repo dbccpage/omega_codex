@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.PrimeAgreementPolynomial
-import number_theory.joint_dickman.amplification.HalaszMeanLimit
-import number_theory.joint_dickman.counting.NearCofactorWindow
+import NumberTheory.JointDickman.Arithmetic.PrimeAgreementPolynomial
+import NumberTheory.JointDickman.Amplification.HalaszMeanLimit
+import NumberTheory.JointDickman.Counting.NearCofactorWindow
 
 namespace OAI
 

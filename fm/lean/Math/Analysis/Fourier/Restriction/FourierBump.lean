@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.WeightDilation
-import analysis.fourier.restriction.Modulation
+import Analysis.Fourier.Restriction.WeightDilation
+import Analysis.Fourier.Restriction.Modulation
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.fredholm.FrameFredholm
+import Geometry.BallPacking.Fredholm.FrameFredholm
 
 namespace OAI
 

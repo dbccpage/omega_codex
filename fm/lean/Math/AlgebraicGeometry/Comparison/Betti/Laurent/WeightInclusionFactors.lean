@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.LaurentOrderedFactors
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechWeightComponents
+import AlgebraicGeometry.Comparison.Betti.Projective.LaurentOrderedFactors
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechWeightComponents
 
 /-! # Weight Inclusion Factors -/
 

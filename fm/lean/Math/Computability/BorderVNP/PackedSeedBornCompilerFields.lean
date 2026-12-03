@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedCompilerFields
-import computability.border_vnp.PackedRoutedBirthCompilerRows
-import computability.border_vnp.PackedGridSeedTape
+import Computability.BorderVNP.PackedCompilerFields
+import Computability.BorderVNP.PackedRoutedBirthCompilerRows
+import Computability.BorderVNP.PackedGridSeedTape
 
 /-! # Compiler fields of the physical prewired batch at the initial history
 

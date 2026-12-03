@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.cannon.boundary.ExpansionGlobalUpper
-import geometry.cannon.plane_topology.Lift
-import geometry.cannon.plane_topology.IntersectionCountEmbedding
-import geometry.cannon.plane_topology.FiniteSupport
-import geometry.cannon.conformal.SpherePuncturedChart
+import Geometry.Cannon.Boundary.ExpansionGlobalUpper
+import Geometry.Cannon.PlaneTopology.Lift
+import Geometry.Cannon.PlaneTopology.IntersectionCountEmbedding
+import Geometry.Cannon.PlaneTopology.FiniteSupport
+import Geometry.Cannon.Conformal.SpherePuncturedChart
 
 namespace OAI
 

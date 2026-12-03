@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixHeatLimit
+import Analysis.FreeEntropy.MatrixHeatLimit
 
 namespace OAI
 

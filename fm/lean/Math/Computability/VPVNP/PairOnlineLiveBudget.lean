@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorOnlineBudget
-import computability.vpvnp.CursorBranchCommunication
-import computability.vpvnp.PairLinkSlack
+import Computability.VPVNP.CompressorOnlineBudget
+import Computability.VPVNP.CursorBranchCommunication
+import Computability.VPVNP.PairLinkSlack
 
 /-!
 # Live caps of the online descriptor program

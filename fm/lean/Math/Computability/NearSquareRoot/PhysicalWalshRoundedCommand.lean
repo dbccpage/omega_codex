@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshAgendaCommand
-import computability.near_square_root.PhysicalWalshPieceExecution
+import Computability.NearSquareRoot.PhysicalWalshAgendaCommand
+import Computability.NearSquareRoot.PhysicalWalshPieceExecution
 
 /-! # Named rounded piece sweep on the physical input trajectory -/
 

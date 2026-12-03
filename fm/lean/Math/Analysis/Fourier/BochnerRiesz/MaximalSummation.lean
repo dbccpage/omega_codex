@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.AnnularLittlewoodPaley
+import Analysis.Fourier.BochnerRiesz.AnnularLittlewoodPaley
 
 open _root_.MeasureTheory
 open scoped ENNReal

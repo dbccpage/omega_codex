@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedNodeMetadataChart
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentDatedNodeMetadataChart
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! # The two initial node pages from the public singleton-node seed chart -/

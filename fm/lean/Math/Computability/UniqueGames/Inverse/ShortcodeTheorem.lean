@@ -1,5 +1,5 @@
-import computability.unique_games.inverse.KMSAnalyticHybridEnergyLemmas
-import computability.unique_games.inverse.ShortcodeFromGrassmannLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticHybridEnergyLemmas
+import Computability.UniqueGames.Inverse.ShortcodeFromGrassmannLemmas
 
 namespace OAI
 

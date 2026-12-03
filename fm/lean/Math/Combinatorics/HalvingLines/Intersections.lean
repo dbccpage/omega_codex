@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Curves
+import Combinatorics.HalvingLines.Curves
 
 namespace OAI
 

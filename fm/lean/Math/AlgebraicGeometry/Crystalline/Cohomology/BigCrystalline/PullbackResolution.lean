@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.PullbackCoordinates
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameResolution
-import algebraic_geometry.crystalline.cohomology.koszul.FunctorMap
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.PullbackCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameResolution
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.FunctorMap
 
 /-! # Pullback Resolution -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CompactProductNormalization
-import algebraic_topology.duality.poincare.ComplexManifoldTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactProductNormalization
+import AlgebraicTopology.Duality.Poincare.ComplexManifoldTrace
 
 /-! # Compact Product Trace -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization_divisor.Analytic
-import algebraic_geometry.cycle_class.thom.proper_image.Open
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.Analytic
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.Open
 
 /-! # Boundary -/
 

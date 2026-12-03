@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryAssociativeTensorModules
+import Algebra.Finitistic.Ordinary.OrdinaryAssociativeTensorModules
 import Mathlib.Tactic.Abel
 
 namespace OAI

@@ -1,10 +1,10 @@
-import hierarchy.GridNativeImageLayout
-import hierarchy.GridRegisteredRunData
-import hierarchy.GridStructuralHeader
-import hierarchy.TraceReceiverAge
-import hierarchy.TraceReceiverMaskBanks
-import three_flat.diagonal.TraceBucketImage
-import three_flat.ram.TraceRawLookup
+import Hierarchy.GridNativeImageLayout
+import Hierarchy.GridRegisteredRunData
+import Hierarchy.GridStructuralHeader
+import Hierarchy.TraceReceiverAge
+import Hierarchy.TraceReceiverMaskBanks
+import ThreeFlat.Diagonal.TraceBucketImage
+import ThreeFlat.RAM.TraceRawLookup
 
 namespace OAI
 /-! # Fixed addresses and table operands of a receiver leaf -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.LocalHolomorphicRetract
-import algebraic_geometry.comparison.betti.affine.ChartGermMap
-import algebraic_geometry.complex_points.analytic.SmoothClosedImmersion
+import AlgebraicGeometry.Comparison.Betti.LocalHolomorphicRetract
+import AlgebraicGeometry.Comparison.Betti.Affine.ChartGermMap
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothClosedImmersion
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Closed Germ Quotient -/

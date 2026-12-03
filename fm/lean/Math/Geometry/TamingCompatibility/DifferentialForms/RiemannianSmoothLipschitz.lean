@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.Model
-import geometry.taming_compatibility.functional.ContinuousBundleNorm
+import Geometry.TamingCompatibility.Model
+import Geometry.TamingCompatibility.Functional.ContinuousBundleNorm
 
 namespace OAI
 

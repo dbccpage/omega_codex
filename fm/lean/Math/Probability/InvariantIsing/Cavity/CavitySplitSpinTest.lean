@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySplitTestContinuity
-import probability.invariant_ising.cavity.CavityFullTail
+import Probability.InvariantIsing.Cavity.CavitySplitTestContinuity
+import Probability.InvariantIsing.Cavity.CavityFullTail
 
 namespace OAI
 

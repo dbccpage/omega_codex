@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFrozenReportOwnerWords
-import computability.border_vnp.DiagonalPublishedCandidateFragment
+import Computability.BorderVNP.DiagonalFrozenReportOwnerWords
+import Computability.BorderVNP.DiagonalPublishedCandidateFragment
 
 /-! # The owner words on a single opened candidate publication -/
 

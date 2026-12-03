@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.euler.Moments
-import geometry.cat0_fillings.euler.OppositePointwise
+import Geometry.CAT0Fillings.Euler.Moments
+import Geometry.CAT0Fillings.Euler.OppositePointwise
 
 namespace OAI
 

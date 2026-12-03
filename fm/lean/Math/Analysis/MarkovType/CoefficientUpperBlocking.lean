@@ -1,4 +1,4 @@
-import analysis.markov_type.CoefficientSequenceOps
+import Analysis.MarkovType.CoefficientSequenceOps
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Data.Nat.Find

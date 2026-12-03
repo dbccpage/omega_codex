@@ -2,10 +2,10 @@ import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
 import Mathlib.MeasureTheory.Integral.Pi
 import Mathlib.MeasureTheory.Measure.OpenPos
 import Mathlib.Probability.ProbabilityMassFunction.Constructions
-import combinatorics.progressions.estimates.BoundedProductDifference
-import combinatorics.progressions.estimates.FiniteReciprocalTenthTail
-import combinatorics.progressions.estimates.NormalizedSampledHistogram
-import combinatorics.progressions.probability.BinaryDensity
+import Combinatorics.Progressions.Estimates.BoundedProductDifference
+import Combinatorics.Progressions.Estimates.FiniteReciprocalTenthTail
+import Combinatorics.Progressions.Estimates.NormalizedSampledHistogram
+import Combinatorics.Progressions.Probability.BinaryDensity
 
 namespace OAI
 

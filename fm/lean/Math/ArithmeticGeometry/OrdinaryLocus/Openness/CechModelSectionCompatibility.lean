@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.CechSectionBaseChange
-import arithmetic_geometry.ordinary_locus.openness.CochainBaseChangeCycles
+import ArithmeticGeometry.OrdinaryLocus.Openness.CechSectionBaseChange
+import ArithmeticGeometry.OrdinaryLocus.Openness.CochainBaseChangeCycles
 
 /-! # Cech Model Section Compatibility -/
 

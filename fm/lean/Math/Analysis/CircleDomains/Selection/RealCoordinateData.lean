@@ -1,7 +1,7 @@
-import analysis.circle_domains.transfer.CountableRealTransfer
-import analysis.circle_domains.selection.RealCoordinateSubfamily
-import analysis.circle_domains.transfer.TransportedRealCoordinates
-import analysis.circle_domains.uniformization.BandLimits
+import Analysis.CircleDomains.Transfer.CountableRealTransfer
+import Analysis.CircleDomains.Selection.RealCoordinateSubfamily
+import Analysis.CircleDomains.Transfer.TransportedRealCoordinates
+import Analysis.CircleDomains.Uniformization.BandLimits
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_fluctuations.ResidualUniformCurvature
-import probability.sk_fluctuations.ScalarGapFourth
-import probability.sk_fluctuations.VariableMassClock
+import Probability.SKFluctuations.ResidualUniformCurvature
+import Probability.SKFluctuations.ScalarGapFourth
+import Probability.SKFluctuations.VariableMassClock
 
 namespace OAI
 

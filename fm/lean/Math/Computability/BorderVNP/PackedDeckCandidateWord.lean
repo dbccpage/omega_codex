@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedDeckScoreSum
+import Computability.BorderVNP.PackedDeckScoreSum
 
 /-! # Fixed-width natural score expressions with shared binary multiplication
 

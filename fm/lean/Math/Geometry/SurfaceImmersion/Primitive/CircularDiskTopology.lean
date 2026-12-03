@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CircularBoundaryParam
+import Geometry.SurfaceImmersion.Primitive.CircularBoundaryParam
 import Mathlib.Topology.OpenPartialHomeomorph.IsImage
 import Mathlib.Analysis.Normed.Module.RCLike.Real
 

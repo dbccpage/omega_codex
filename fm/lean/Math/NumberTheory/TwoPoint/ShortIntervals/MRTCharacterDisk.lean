@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCharacterCenterBounds
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterCenterBounds
 import StrongPNT.Erdos970.PNT2_LogDerivative
 
 namespace OAI

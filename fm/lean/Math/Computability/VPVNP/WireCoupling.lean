@@ -1,6 +1,6 @@
-import computability.vpvnp.CouplingAmplification
-import computability.vpvnp.RealizedTransport
-import computability.vpvnp.TwoMarkedSplitBounds
+import Computability.VPVNP.CouplingAmplification
+import Computability.VPVNP.RealizedTransport
+import Computability.VPVNP.TwoMarkedSplitBounds
 
 /-!
 # Coupling the endpoint choices of two spectral wire intervals

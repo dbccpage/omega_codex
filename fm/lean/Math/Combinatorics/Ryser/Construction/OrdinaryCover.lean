@@ -1,5 +1,5 @@
-import combinatorics.ryser.construction.LabelAction
-import combinatorics.ryser.construction.CoverPencil
+import Combinatorics.Ryser.Construction.LabelAction
+import Combinatorics.Ryser.Construction.CoverPencil
 import Mathlib.Data.Finset.Sum
 
 namespace OAI

@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.HermitianShell
-import geometry.taming_compatibility.functional.QuadraticShellLimit
-import geometry.taming_compatibility.hodge.HodgeGeometricDistance
-import geometry.taming_compatibility.differential_forms.GeometricVolumeBall
-import geometry.taming_compatibility.differential_forms.FourthMomentKernel
+import Geometry.TamingCompatibility.DifferentialForms.HermitianShell
+import Geometry.TamingCompatibility.Functional.QuadraticShellLimit
+import Geometry.TamingCompatibility.Hodge.HodgeGeometricDistance
+import Geometry.TamingCompatibility.DifferentialForms.GeometricVolumeBall
+import Geometry.TamingCompatibility.DifferentialForms.FourthMomentKernel
 
 namespace OAI
 

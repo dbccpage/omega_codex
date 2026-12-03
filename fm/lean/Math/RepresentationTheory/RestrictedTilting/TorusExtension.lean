@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.TorusRelations
+import RepresentationTheory.RestrictedTilting.TorusRelations
 
 namespace OAI
 

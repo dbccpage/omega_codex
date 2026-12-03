@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.MachineExpanderTableProgram
+import Computability.MaxCut.Machines.MachineExpanderTableProgram
 
 namespace OAI
 

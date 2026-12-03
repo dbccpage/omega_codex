@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.ListChainsShiftOrigin
+import GroupTheory.FiniteType.ListChainsShiftOrigin
 
 namespace OAI
 

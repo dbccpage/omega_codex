@@ -1,4 +1,4 @@
-import analysis.normed.operator.closed_subspace.Smooth
+import Analysis.Normed.Operator.ClosedSubspace.Smooth
 
 open Set Filter
 open scoped Topology ContDiff

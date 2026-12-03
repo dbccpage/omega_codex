@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.fourier.FourierMatchingFamilyCorrection
+import Analysis.Conductivity.Fourier.FourierMatchingFamilyCorrection
 
 namespace OAI
 

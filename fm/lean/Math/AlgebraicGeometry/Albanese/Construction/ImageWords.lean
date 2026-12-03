@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.construction.Smooth
-import algebraic_geometry.foundations.scheme.SupportDimensionDrop
+import AlgebraicGeometry.Albanese.Construction.Smooth
+import AlgebraicGeometry.Foundations.Scheme.SupportDimensionDrop
 
 /-! # Image Words -/
 

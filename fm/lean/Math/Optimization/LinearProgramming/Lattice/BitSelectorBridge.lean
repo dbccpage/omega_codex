@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitSelectorPost
-import optimization.linear_programming.lattice.ShortSelector
+import Optimization.LinearProgramming.Lattice.BitSelectorPost
+import Optimization.LinearProgramming.Lattice.ShortSelector
 
 /-! Composition of the native integer row-reduction ABI with the exact graph setup and decoder. -/
 namespace OAI

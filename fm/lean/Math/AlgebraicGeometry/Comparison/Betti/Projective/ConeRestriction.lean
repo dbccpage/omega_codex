@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.AnalyticConeCoordinates
-import algebraic_geometry.comparison.betti.HomogeneousSectorSingle
+import AlgebraicGeometry.Comparison.Betti.Projective.AnalyticConeCoordinates
+import AlgebraicGeometry.Comparison.Betti.HomogeneousSectorSingle
 
 /-! # Cone Restriction -/
 

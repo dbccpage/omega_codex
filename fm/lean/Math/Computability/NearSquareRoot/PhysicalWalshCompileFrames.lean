@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshCompileLane
-import computability.near_square_root.PhysicalWalshCompileFrameCode
-import computability.near_square_root.PhysicalWalshCompileFrameValues
+import Computability.NearSquareRoot.PhysicalWalshCompileLane
+import Computability.NearSquareRoot.PhysicalWalshCompileFrameCode
+import Computability.NearSquareRoot.PhysicalWalshCompileFrameValues
 
 /-! # Effective commands for opening and closing each rectangular node bank -/
 

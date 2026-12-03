@@ -1,6 +1,6 @@
-import analysis.ancient_flat.weighted.WeightedHolder
-import analysis.ancient_flat.regularity.FrozenHolder
-import analysis.ancient_flat.regularity.GammaBoundedJets
+import Analysis.AncientFlat.Weighted.WeightedHolder
+import Analysis.AncientFlat.Regularity.FrozenHolder
+import Analysis.AncientFlat.Regularity.GammaBoundedJets
 
 namespace OAI
 noncomputable section

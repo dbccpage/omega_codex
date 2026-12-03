@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularErrorFamily
+import Analysis.LipschitzHilbert.Phase.AngularErrorFamily
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.PreparedModularCanonicalDetectorFullBoxConsumer
-import combinatorics.progressions.geometry.PreparedModularCanonicalDetectorGeometricBoundsGeneral
+import Combinatorics.Progressions.Geometry.PreparedModularCanonicalDetectorFullBoxConsumer
+import Combinatorics.Progressions.Geometry.PreparedModularCanonicalDetectorGeometricBoundsGeneral
 
 namespace OAI
 

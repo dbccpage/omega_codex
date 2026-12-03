@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalShrinkOutputData
+import ThreeFlat.Diagonal.PhysicalShrinkOutputData
 
 namespace OAI
 /-! # Publishing the binary successor, stage header and graph records -/

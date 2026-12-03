@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth.ClosedSections
-import number_theory.padic_hodge.integral_comparison.projective.SpaceSmooth
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ClosedSections
+import NumberTheory.PadicHodge.IntegralComparison.Projective.SpaceSmooth
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Closed Neighborhood -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.cech.AcyclicShortExact
+import AlgebraicGeometry.Comparison.Betti.Cech.AcyclicShortExact
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 
 /-! # Acyclic Finite Sums -/

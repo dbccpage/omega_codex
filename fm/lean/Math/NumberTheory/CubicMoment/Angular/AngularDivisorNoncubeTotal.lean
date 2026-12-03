@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.DivisorNoncubeTotal
-import number_theory.cubic_moment.angular.AngularDivisorNoncubeDyadic
-import number_theory.cubic_moment.angular.AngularDivisorHighSaving
+import NumberTheory.CubicMoment.Estimates.DivisorNoncubeTotal
+import NumberTheory.CubicMoment.Angular.AngularDivisorNoncubeDyadic
+import NumberTheory.CubicMoment.Angular.AngularDivisorHighSaving
 
 namespace OAI
 

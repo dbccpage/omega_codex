@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.EliminationFirstRootSlice
-import number_theory.duke_prime_degree.entropy.RootFactorConditionalProduct
+import NumberTheory.DukePrimeDegree.Geometry.EliminationFirstRootSlice
+import NumberTheory.DukePrimeDegree.Entropy.RootFactorConditionalProduct
 
 namespace OAI
 

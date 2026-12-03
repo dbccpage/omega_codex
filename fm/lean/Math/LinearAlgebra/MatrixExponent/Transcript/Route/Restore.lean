@@ -1,14 +1,14 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
-import linear_algebra.matrix_exponent.transcript.route.Choices
-import linear_algebra.matrix_exponent.transcript.Seats
+import LinearAlgebra.MatrixExponent.Transcript.Route.Choices
+import LinearAlgebra.MatrixExponent.Transcript.Seats
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Logic.Relation
-import linear_algebra.matrix_exponent.diagram.Basic
+import LinearAlgebra.MatrixExponent.Diagram.Basic
 import Mathlib.Data.List.OfFn
 import Mathlib.Logic.Equiv.Fin.Basic
-import linear_algebra.matrix_exponent.diagram.Replacement
-import linear_algebra.matrix_exponent.packing.Frame
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
+import LinearAlgebra.MatrixExponent.Packing.Frame
 
 section
 /-!

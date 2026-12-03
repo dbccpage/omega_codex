@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.ArvesonAnnihilator
-import analysis.commutator.WOTCompact
+import Analysis.Commutator.ArvesonAnnihilator
+import Analysis.Commutator.WOTCompact
 
 namespace OAI
 

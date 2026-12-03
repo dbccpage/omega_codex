@@ -1,4 +1,4 @@
-import dynamics.standard_map.EndpointMatching
+import Dynamics.StandardMap.EndpointMatching
 
 namespace OAI
 

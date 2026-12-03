@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.UnitCyclicBounds
+import NumberTheory.Jacobsthal.Estimates.UnitCyclicBounds
 
 namespace OAI
 

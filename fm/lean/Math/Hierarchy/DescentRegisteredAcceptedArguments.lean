@@ -1,9 +1,9 @@
-import hierarchy.ProofField
-import hierarchy.DescentOrdinarySignedPriorPages
-import hierarchy.DescentOrdinarySignedArchiveRead
-import hierarchy.DescentNamedPositiveVenueRooms
-import hierarchy.DescentRegisteredAcceptedDonor
-import hierarchy.DescentNamedCutBoardArguments
+import Hierarchy.ProofField
+import Hierarchy.DescentOrdinarySignedPriorPages
+import Hierarchy.DescentOrdinarySignedArchiveRead
+import Hierarchy.DescentNamedPositiveVenueRooms
+import Hierarchy.DescentRegisteredAcceptedDonor
+import Hierarchy.DescentNamedCutBoardArguments
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.SeedNamed

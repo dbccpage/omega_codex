@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.GeneratorPushForwardLinear
-import analysis.symmetric_domains.OneParameterFderivDeriv
+import Analysis.SymmetricDomains.GeneratorPushForwardLinear
+import Analysis.SymmetricDomains.OneParameterFderivDeriv
 
 namespace OAI
 

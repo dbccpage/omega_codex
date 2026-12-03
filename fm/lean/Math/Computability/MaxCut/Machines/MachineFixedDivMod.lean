@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.machines.CompareLoop
-import computability.max_cut.machines.MachineCloudPrefix
-import computability.max_cut.pcp.ExpanderRowControl
+import Computability.MaxCut.Machines.CompareLoop
+import Computability.MaxCut.Machines.MachineCloudPrefix
+import Computability.MaxCut.PCP.ExpanderRowControl
 
 namespace OAI
 

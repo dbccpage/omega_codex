@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SharpHeightPartition
-import number_theory.cubic_moment.estimates.MellinWeightBounds
+import NumberTheory.CubicMoment.Estimates.SharpHeightPartition
+import NumberTheory.CubicMoment.Estimates.MellinWeightBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenNamedEmit
-import computability.border_vnp.PackedInheritedWorkNamedKernel
+import Computability.BorderVNP.PackedFrozenNamedEmit
+import Computability.BorderVNP.PackedInheritedWorkNamedKernel
 
 /-! # Installing the actual native geometry and work pass into the full named tape node -/
 

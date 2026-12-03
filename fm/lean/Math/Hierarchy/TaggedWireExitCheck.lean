@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireChordTurns
-import hierarchy.TaggedWireReportMatrix
+import Hierarchy.TaggedWireChordTurns
+import Hierarchy.TaggedWireReportMatrix
 
 namespace OAI
 /-! # Reading the paid terminal report into the physical equality gates -/

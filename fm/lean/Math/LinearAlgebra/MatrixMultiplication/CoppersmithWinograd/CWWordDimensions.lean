@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWStrands
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWStrands
 import Mathlib.Algebra.Polynomial.Coeff
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.SetTheory.Cardinal.Finite

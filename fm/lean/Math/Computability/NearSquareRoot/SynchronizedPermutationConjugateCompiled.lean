@@ -1,7 +1,7 @@
-import computability.near_square_root.SynchronizedPermutationConjugateCommand
-import computability.near_square_root.SynchronizedPermutationNativeCompiled
-import computability.near_square_root.SynchronizedPermutationSweepPlace
-import computability.near_square_root.CRTPositionRouterTotal
+import Computability.NearSquareRoot.SynchronizedPermutationConjugateCommand
+import Computability.NearSquareRoot.SynchronizedPermutationNativeCompiled
+import Computability.NearSquareRoot.SynchronizedPermutationSweepPlace
+import Computability.NearSquareRoot.CRTPositionRouterTotal
 
 /-! # A single arithmetic batch command with both total and fast executions -/
 

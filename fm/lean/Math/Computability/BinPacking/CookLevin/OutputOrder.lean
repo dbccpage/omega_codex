@@ -1,8 +1,8 @@
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.List.OfFn
 import Mathlib.Data.Nat.Basic
-import computability.bin_packing.cook_levin.CircuitEncodingBridge
-import computability.bin_packing.cook_levin.MachineCircuit
+import Computability.BinPacking.CookLevin.CircuitEncodingBridge
+import Computability.BinPacking.CookLevin.MachineCircuit
 
 namespace OAI
 

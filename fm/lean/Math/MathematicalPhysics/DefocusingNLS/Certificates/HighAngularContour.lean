@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.HighAngularArc
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularArc
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv

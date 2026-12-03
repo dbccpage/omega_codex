@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.CompletedCutAction
-import combinatorics.chromatic.quantum_torus.PureCutTelescoping
+import Combinatorics.Chromatic.Walls.CompletedCutAction
+import Combinatorics.Chromatic.QuantumTorus.PureCutTelescoping
 
 namespace OAI
 

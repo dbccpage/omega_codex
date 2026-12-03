@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.MultiaffinePolynomialBias
+import Combinatorics.Progressions.Polynomial.MultiaffinePolynomialBias
 
 namespace OAI
 

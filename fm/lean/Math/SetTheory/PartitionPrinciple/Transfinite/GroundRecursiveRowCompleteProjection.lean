@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundRecursiveRowNameActions
-import set_theory.partition_principle.forcing.RecursiveRefinementUnionConditions
+import SetTheory.PartitionPrinciple.Forcing.GroundRecursiveRowNameActions
+import SetTheory.PartitionPrinciple.Forcing.RecursiveRefinementUnionConditions
 
 namespace OAI
 

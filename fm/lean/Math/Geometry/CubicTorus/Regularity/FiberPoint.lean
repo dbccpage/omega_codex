@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.GradientCalibration
+import Geometry.CubicTorus.Regularity.GradientCalibration
 
 namespace OAI
 

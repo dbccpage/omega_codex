@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ConjugationOrbit
+import NumberTheory.DukePrimeDegree.Dynamics.ConjugationOrbit
 
 namespace OAI
 

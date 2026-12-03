@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.ImageHomogeneity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.ImageAxes
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.ImageOrigin
-import algebraic_geometry.picard.homomorphisms.UnbundledDualData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.ImageHomogeneity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.ImageAxes
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.ImageOrigin
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualData
 
 /-! # Dual Data -/
 

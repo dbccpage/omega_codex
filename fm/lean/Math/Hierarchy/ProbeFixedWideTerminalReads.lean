@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideTerminalFits
-import hierarchy.ProtocolRAMTurnAuthenticatedChart
+import Hierarchy.ProbeFixedWideTerminalFits
+import Hierarchy.ProtocolRAMTurnAuthenticatedChart
 
 namespace OAI
 /-! # What the fitted fixed chronological program reads from its role and rank memory -/

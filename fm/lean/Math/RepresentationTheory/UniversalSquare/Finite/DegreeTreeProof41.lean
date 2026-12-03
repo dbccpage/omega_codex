@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.finite.DegreeTreeData41
-import representation_theory.universal_square.semigroup.SemigroupNodes57
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Finite.DegreeTreeData41
+import RepresentationTheory.UniversalSquare.Semigroup.SemigroupNodes57
 
 namespace OAI
 

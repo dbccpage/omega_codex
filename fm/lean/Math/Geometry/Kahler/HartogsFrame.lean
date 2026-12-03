@@ -1,4 +1,4 @@
-import geometry.kahler.HartogsErrorBounds
+import Geometry.Kahler.HartogsErrorBounds
 
 namespace OAI
 

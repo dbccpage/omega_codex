@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic.TranslatedRestrictions
-import representation_theory.theta.geometric.LocallyConstantFiberMap
+import RepresentationTheory.Theta.Geometric.Intrinsic.TranslatedRestrictions
+import RepresentationTheory.Theta.Geometric.LocallyConstantFiberMap
 
 /-! # Locally Translated Iso Naturality -/
 

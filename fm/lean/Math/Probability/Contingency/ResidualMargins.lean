@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.RepairVariance
+import Probability.Contingency.RepairVariance
 
 namespace OAI
 

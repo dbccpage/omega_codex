@@ -1,6 +1,6 @@
-import computability.vpvnp.PairRefreshTraversalValue
-import computability.vpvnp.PairSelectedKernelReaders
-import computability.vpvnp.PairTypedVertexJobs
+import Computability.VPVNP.PairRefreshTraversalValue
+import Computability.VPVNP.PairSelectedKernelReaders
+import Computability.VPVNP.PairTypedVertexJobs
 
 /-!
 # Bits consumed by the selected refresh origin reader

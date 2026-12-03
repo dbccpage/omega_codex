@@ -1,4 +1,4 @@
-import geometry.nikodym.chart.Geometry
+import Geometry.Nikodym.Chart.Geometry
 
 noncomputable section
 open Set Metric

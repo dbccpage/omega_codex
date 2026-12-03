@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWCompleteStatistics
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWStageCShapeProducts
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWCompleteStatistics
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWStageCShapeProducts
 
 namespace OAI
 

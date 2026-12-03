@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryDonorPathRAM
+import Hierarchy.DescentOrdinaryDonorPathRAM
 
 namespace OAI
 /-! # Both published endpoint paths on each genuine old first-grain donor -/

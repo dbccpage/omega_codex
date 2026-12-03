@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkTransport
-import computability.border_vnp.PackedInheritedWorkPorts
+import Computability.BorderVNP.PackedInheritedWorkTransport
+import Computability.BorderVNP.PackedInheritedWorkPorts
 
 /-! # Private bank budget and static port headers at the second dense save -/
 

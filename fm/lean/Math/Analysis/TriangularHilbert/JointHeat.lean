@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.StarJump
+import Analysis.TriangularHilbert.StarJump
 
 namespace OAI
 

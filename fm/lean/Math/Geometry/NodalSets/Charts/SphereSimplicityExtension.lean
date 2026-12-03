@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.IntrinsicCoefficientIncrementBounds
-import geometry.nodal_sets.elliptic.SimplicityRoundCoordinatePerturbation
+import Geometry.NodalSets.Coefficients.IntrinsicCoefficientIncrementBounds
+import Geometry.NodalSets.Elliptic.SimplicityRoundCoordinatePerturbation
 
 namespace OAI
 

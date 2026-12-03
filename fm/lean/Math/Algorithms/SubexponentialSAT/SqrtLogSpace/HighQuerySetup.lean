@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryProgram
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryStart
-import algorithms.subexponential_sat.sqrt_log_space.HighFrontendShadow
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryStart
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighFrontendShadow
 
 /-! Concrete preparation and fresh high-counter initialization for the fixed
 marked and accepted queries. The witness below is produced by the actual

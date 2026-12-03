@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSiteTagRead
-import computability.border_vnp.PackedInheritedProfileValue
+import Computability.BorderVNP.DiagonalSiteTagRead
+import Computability.BorderVNP.PackedInheritedProfileValue
 
 /-! # Local tagged observation fiber for a profile selector or terminal -/
 

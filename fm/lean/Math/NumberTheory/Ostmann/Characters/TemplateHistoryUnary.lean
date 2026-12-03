@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateHistoryUnaryRegular
-import number_theory.ostmann.characters.TemplateHistoryUnaryTransfer
+import NumberTheory.Ostmann.Characters.TemplateHistoryUnaryRegular
+import NumberTheory.Ostmann.Characters.TemplateHistoryUnaryTransfer
 
 namespace OAI
 

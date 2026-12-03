@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.UniformTwoNorm
+import Analysis.Pureness.Comparison.UniformTwoNorm
 import Mathlib.Analysis.CStarAlgebra.lpSpace
 import Mathlib.RingTheory.TwoSidedIdeal.Basic
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateMixedExternal
-import combinatorics.balanced_ryser.candidates.ExternalWitnessModel
+import Combinatorics.BalancedRyser.Candidates.CandidateMixedExternal
+import Combinatorics.BalancedRyser.Candidates.ExternalWitnessModel
 
 namespace OAI
 

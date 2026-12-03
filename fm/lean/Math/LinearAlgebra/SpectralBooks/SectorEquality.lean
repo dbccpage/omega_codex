@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Rigidity
-import linear_algebra.spectral_books.SectorTriangleMetric
+import LinearAlgebra.SpectralBooks.Rigidity
+import LinearAlgebra.SpectralBooks.SectorTriangleMetric
 
 /-! # The equality case of the squared midpoint inequality -/
 

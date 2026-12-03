@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamTapeHandoffLink
-import computability.vpvnp.RAMTapePublicExprArithmetic
+import Computability.BorderVNP.TeamTapeHandoffLink
+import Computability.VPVNP.RAMTapePublicExprArithmetic
 
 /-!
 # Restoring the program counter from a checked successor frame

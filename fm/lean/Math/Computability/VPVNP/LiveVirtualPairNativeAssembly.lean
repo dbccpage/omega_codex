@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveVirtualPairSourceAssembly
-import computability.vpvnp.LiveVirtualPairCanonicalScan
+import Computability.VPVNP.LiveVirtualPairSourceAssembly
+import Computability.VPVNP.LiveVirtualPairCanonicalScan
 
 /-!
 # Instantiating the native source certificate for the chosen finite model

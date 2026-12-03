@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PulledBackFrameTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PulledBackFrameTransitions
 
 /-! # Pullback On Inverse Images -/
 

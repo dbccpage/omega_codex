@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalSignedReportEntry
-import computability.border_vnp.DiagonalSignedFrozenReportRows
-import computability.border_vnp.DiagonalCanonicalReportDirectory
-import computability.border_vnp.RoutingISASignedPhysicalRoomReportRows
-import computability.border_vnp.DiagonalFrozenReportSupplyStride
+import Computability.BorderVNP.DiagonalSignedReportEntry
+import Computability.BorderVNP.DiagonalSignedFrozenReportRows
+import Computability.BorderVNP.DiagonalCanonicalReportDirectory
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomReportRows
+import Computability.BorderVNP.DiagonalFrozenReportSupplyStride
 
 /-! # Allocating a returning team's own original report directory -/
 

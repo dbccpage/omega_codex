@@ -1,4 +1,4 @@
-import analysis.modular_recovery.SpectralCalculus
+import Analysis.ModularRecovery.SpectralCalculus
 
 namespace OAI
 

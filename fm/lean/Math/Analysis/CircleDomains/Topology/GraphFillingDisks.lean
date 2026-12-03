@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.GraphGridCompatibility
+import Analysis.CircleDomains.Transfer.GraphGridCompatibility
 
 namespace OAI
 

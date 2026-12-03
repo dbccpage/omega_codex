@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.DeRhamScalarCoverInvariance
-import number_theory.padic_hodge.geometric_comparison.finite.AffineMapRefinement
+import NumberTheory.PadicHodge.GeometricComparison.DeRhamScalarCoverInvariance
+import NumberTheory.PadicHodge.GeometricComparison.Finite.AffineMapRefinement
 
 /-! # Scalar Chosen Cover Naturality -/
 

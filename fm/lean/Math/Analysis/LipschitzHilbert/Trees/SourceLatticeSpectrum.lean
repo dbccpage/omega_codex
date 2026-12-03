@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceLatticePacket
-import analysis.lipschitz_hilbert.packets.PhysicalPacketSpectrum
+import Analysis.LipschitzHilbert.Packets.SourceLatticePacket
+import Analysis.LipschitzHilbert.Packets.PhysicalPacketSpectrum
 
 namespace OAI
 

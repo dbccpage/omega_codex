@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExternalFragmentStream
-import computability.border_vnp.CubeHostScatterSetup
-import computability.border_vnp.FragmentBucketLoop
+import Computability.BorderVNP.DiagonalExternalFragmentStream
+import Computability.BorderVNP.CubeHostScatterSetup
+import Computability.BorderVNP.FragmentBucketLoop
 
 /-! # Native emission of the sparse external argument directory
 

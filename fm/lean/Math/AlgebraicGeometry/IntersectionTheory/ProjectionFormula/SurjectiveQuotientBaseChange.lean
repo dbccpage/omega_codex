@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.flat.Extension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.Extension
 import Mathlib.RingTheory.TensorProduct.Quotient
 
 /-! # Surjective Quotient Base Change -/

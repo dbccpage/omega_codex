@@ -5,8 +5,8 @@ This file has been modified.
 -/
 import Mathlib.Algebra.Homology.DerivedCategory.KInjective
 import Mathlib.Algebra.Homology.HomotopyCategory.HomComplexShift
-import algebra.homology.HomComplexPrecomp
-import algebra.homology.Notation
+import Algebra.Homology.HomComplexPrecomp
+import Algebra.Homology.Notation
 
 /-! # Derived Category Injective Hom -/
 

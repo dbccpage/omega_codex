@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.RadixButterfly
-import linear_algebra.finite_fourier.ToeplitzAdditiveWord
-import linear_algebra.finite_fourier.AtTwoFourierInverse
+import LinearAlgebra.FiniteFourier.RadixButterfly
+import LinearAlgebra.FiniteFourier.ToeplitzAdditiveWord
+import LinearAlgebra.FiniteFourier.AtTwoFourierInverse
 
 /-! # Rectangular Toeplitz additions over the protected rings
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ModularDesignatedCoefficientMarkov
-import combinatorics.progressions.estimates.ModularVectorCoefficientDecomposition
+import Combinatorics.Progressions.Estimates.ModularDesignatedCoefficientMarkov
+import Combinatorics.Progressions.Estimates.ModularVectorCoefficientDecomposition
 
 namespace OAI
 

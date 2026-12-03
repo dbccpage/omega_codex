@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.HalaszUnitPrimeWindows
+import NumberTheory.TwoPointCorrelations.HalaszUnitPrimeWindows
 import Mathlib.Analysis.PSeries
 
 namespace OAI

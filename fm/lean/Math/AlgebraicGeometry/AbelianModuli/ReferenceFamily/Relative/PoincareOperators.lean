@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.relative.PoincareClassAdditivity
-import algebraic_geometry.pel_moduli.integral_model.relative.PicardFunctions
-import algebraic_geometry.picard.homomorphisms.PoincareDetection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.PoincareClassAdditivity
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.PicardFunctions
+import AlgebraicGeometry.Picard.Homomorphisms.PoincareDetection
 
 /-! # Poincare Operators -/
 

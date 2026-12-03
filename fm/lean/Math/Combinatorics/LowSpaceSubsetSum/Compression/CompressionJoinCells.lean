@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.storage.ScalarJoinCells
-import combinatorics.low_space_subset_sum.compression.CompressionReaderCells
-import combinatorics.low_space_subset_sum.compression.CompressionCallbackCells
-import combinatorics.low_space_subset_sum.compression.BudgetedCompressionJoin
+import Combinatorics.LowSpaceSubsetSum.Storage.ScalarJoinCells
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionReaderCells
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionCallbackCells
+import Combinatorics.LowSpaceSubsetSum.Compression.BudgetedCompressionJoin
 
 namespace OAI
 

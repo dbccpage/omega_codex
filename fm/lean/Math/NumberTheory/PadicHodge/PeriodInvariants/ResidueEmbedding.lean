@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.period_invariants.CrystallineScalars
-import number_theory.padic_hodge.period_invariants.IntegralGeometry
-import number_theory.padic_hodge.period_invariants.ComplexResidueP
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineScalars
+import NumberTheory.PadicHodge.PeriodInvariants.IntegralGeometry
+import NumberTheory.PadicHodge.PeriodInvariants.ComplexResidueP
 
 /-! # Residue Embedding -/
 

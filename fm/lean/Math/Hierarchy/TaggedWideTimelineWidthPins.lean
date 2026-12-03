@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideDatedRange
-import hierarchy.TaggedWideTimeGuard
-import hierarchy.TaggedWideDatedPages
-import hierarchy.TaggedWideCalendarFrame
-import hierarchy.TaggedWideSwitchTariff
+import Hierarchy.TaggedWideDatedRange
+import Hierarchy.TaggedWideTimeGuard
+import Hierarchy.TaggedWideDatedPages
+import Hierarchy.TaggedWideCalendarFrame
+import Hierarchy.TaggedWideSwitchTariff
 
 namespace OAI
 /-! # Fixed observed bit positions of the chronological role-width bank -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalEpochDecoder
-import hierarchy.DescentChronologicalCapacity
-import hierarchy.DescentWholeEpochs
+import Hierarchy.DescentTerminalEpochDecoder
+import Hierarchy.DescentChronologicalCapacity
+import Hierarchy.DescentWholeEpochs
 
 namespace OAI
 /-! # Uniform paid envelope of every fixed selector shelf of the actual complete run -/

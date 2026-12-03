@@ -1,4 +1,4 @@
-import analysis.nodal_length.Cutoffs
+import Analysis.NodalLength.Cutoffs
 
 namespace OAI
 

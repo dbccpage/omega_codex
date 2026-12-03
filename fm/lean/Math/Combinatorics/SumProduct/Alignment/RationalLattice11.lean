@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sum_product.alignment.RationalTriangular01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.RationalTriangular01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

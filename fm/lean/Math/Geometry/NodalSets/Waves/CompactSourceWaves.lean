@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.AdmissibleChartPatch
-import geometry.nodal_sets.charts.CompactFrameCover
-import geometry.nodal_sets.elliptic.UniformTripleBounds
-import geometry.nodal_sets.waves.TripleSourceWaves
+import Geometry.NodalSets.Charts.AdmissibleChartPatch
+import Geometry.NodalSets.Charts.CompactFrameCover
+import Geometry.NodalSets.Elliptic.UniformTripleBounds
+import Geometry.NodalSets.Waves.TripleSourceWaves
 
 namespace OAI
 

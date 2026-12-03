@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.AnalyticSupport
-import geometry.prescribed_ricci.CalabiTensorBounds
-import geometry.prescribed_ricci.CalabiTrace
-import geometry.prescribed_ricci.HermitianCoercivity
+import Geometry.PrescribedPotential.AnalyticSupport
+import Geometry.PrescribedRicci.CalabiTensorBounds
+import Geometry.PrescribedRicci.CalabiTrace
+import Geometry.PrescribedRicci.HermitianCoercivity
 
 namespace OAI
 

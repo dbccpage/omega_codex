@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryBornDigits
-import hierarchy.DescentCompactedOperandHeaders
+import Hierarchy.DescentOrdinaryBornDigits
+import Hierarchy.DescentCompactedOperandHeaders
 
 namespace OAI
 /-! # The temporary four header columns of each newly emitted ordinary operand -/

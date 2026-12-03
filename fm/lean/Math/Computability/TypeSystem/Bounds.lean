@@ -1,4 +1,4 @@
-import computability.type_system.Evaluation
+import Computability.TypeSystem.Evaluation
 
 namespace OAI
 

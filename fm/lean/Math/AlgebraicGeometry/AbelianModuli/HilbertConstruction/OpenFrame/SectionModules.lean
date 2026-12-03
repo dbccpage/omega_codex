@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.Transitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.OpenFunctionScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.Transitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.OpenFunctionScalars
 
 /-! # Section Modules -/
 

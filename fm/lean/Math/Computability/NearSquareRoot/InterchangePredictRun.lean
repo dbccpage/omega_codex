@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeRepairSchedule
-import computability.near_square_root.InterchangeStageTape
+import Computability.NearSquareRoot.InterchangeRepairSchedule
+import Computability.NearSquareRoot.InterchangeStageTape
 
 /-!
 # Charged execution of the full packed predictor

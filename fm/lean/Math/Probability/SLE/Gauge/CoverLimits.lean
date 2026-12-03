@@ -1,4 +1,4 @@
-import probability.sle.MainReduction
+import Probability.SLE.MainReduction
 
 namespace OAI
 

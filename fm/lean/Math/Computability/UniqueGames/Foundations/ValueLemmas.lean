@@ -1,6 +1,6 @@
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Fintype.BigOperators
-import computability.unique_games.foundations.FiniteTrialsLemmas
+import Computability.UniqueGames.Foundations.FiniteTrialsLemmas
 
 namespace OAI
 

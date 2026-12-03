@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.CubicalGeometry
+import CategoryTheory.Thomason.CubicalGeometry
 
 namespace OAI
 

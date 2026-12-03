@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.NearPrefixOccurrence
+import NumberTheory.Jacobsthal.Paths.NearPrefixOccurrence
 
 namespace OAI
 

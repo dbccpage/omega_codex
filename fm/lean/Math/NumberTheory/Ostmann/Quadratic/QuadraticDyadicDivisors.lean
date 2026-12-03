@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Log
-import number_theory.ostmann.quadratic.QuadraticDivisorRange
+import NumberTheory.Ostmann.Quadratic.QuadraticDivisorRange
 
 namespace OAI
 

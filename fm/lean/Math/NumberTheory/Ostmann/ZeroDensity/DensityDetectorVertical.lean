@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityMollifierBound
-import number_theory.ostmann.zero_density.DensityDetectorKernelLeft
+import NumberTheory.Ostmann.ZeroDensity.DensityMollifierBound
+import NumberTheory.Ostmann.ZeroDensity.DensityDetectorKernelLeft
 
 namespace OAI
 

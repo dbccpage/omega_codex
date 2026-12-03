@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.projective.SectionEvaluation
-import representation_theory.theta.geometric.AutomorphicFamilies
+import RepresentationTheory.Theta.Geometric.Projective.SectionEvaluation
+import RepresentationTheory.Theta.Geometric.AutomorphicFamilies
 
 /-! # Frame Coordinates -/
 

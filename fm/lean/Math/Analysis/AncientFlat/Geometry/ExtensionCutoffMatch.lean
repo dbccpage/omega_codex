@@ -1,5 +1,5 @@
-import analysis.ancient_flat.geometry.ExtensionCutoff
-import analysis.ancient_flat.geometry.ExtensionGeometry
+import Analysis.AncientFlat.Geometry.ExtensionCutoff
+import Analysis.AncientFlat.Geometry.ExtensionGeometry
 
 namespace OAI
 noncomputable section

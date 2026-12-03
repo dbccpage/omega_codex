@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Types
+import Combinatorics.Sidorenko.Types
 
 namespace OAI
 

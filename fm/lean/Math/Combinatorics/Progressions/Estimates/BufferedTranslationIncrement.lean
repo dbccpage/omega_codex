@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.TranslationPhasePointBounds
-import combinatorics.progressions.polynomial.TwistedBufferedTranslationPhase
+import Combinatorics.Progressions.Polynomial.TranslationPhasePointBounds
+import Combinatorics.Progressions.Polynomial.TwistedBufferedTranslationPhase
 
 namespace OAI
 

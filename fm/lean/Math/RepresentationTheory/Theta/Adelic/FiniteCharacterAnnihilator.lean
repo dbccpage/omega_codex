@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.GlobalCharacterNontrivial
+import RepresentationTheory.Theta.Adelic.GlobalCharacterNontrivial
 
 /-! # Finite Character Annihilator -/
 

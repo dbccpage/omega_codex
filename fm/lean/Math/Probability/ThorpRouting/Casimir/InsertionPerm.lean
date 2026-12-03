@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.casimir.ZeroExtend
+import Probability.ThorpRouting.Casimir.ZeroExtend
 
 namespace OAI
 

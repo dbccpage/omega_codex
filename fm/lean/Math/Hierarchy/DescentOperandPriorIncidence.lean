@@ -1,7 +1,7 @@
-import hierarchy.DescentRetainedOriginFacts
-import hierarchy.DescentDatedOriginCodes
-import hierarchy.DescentTerminalSignedGrainWord
-import hierarchy.DescentIssuedFallbackPanel
+import Hierarchy.DescentRetainedOriginFacts
+import Hierarchy.DescentDatedOriginCodes
+import Hierarchy.DescentTerminalSignedGrainWord
+import Hierarchy.DescentIssuedFallbackPanel
 
 namespace OAI
 /-! # Recovering the signed old port of a retained cable operand from the packed census -/

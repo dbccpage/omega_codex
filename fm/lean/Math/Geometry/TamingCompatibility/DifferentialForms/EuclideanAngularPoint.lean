@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.EuclideanCoordinateLine
-import geometry.taming_compatibility.hodge.HodgePatchContinuity
+import Geometry.TamingCompatibility.Charts.EuclideanCoordinateLine
+import Geometry.TamingCompatibility.Hodge.HodgePatchContinuity
 
 namespace OAI
 

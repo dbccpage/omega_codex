@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.BadWordRelations
-import number_theory.two_point.bounds.IndependentSampling
-import number_theory.two_point.bounds.PrimeSlotClasses
+import NumberTheory.TwoPoint.Bounds.BadWordRelations
+import NumberTheory.TwoPoint.Bounds.IndependentSampling
+import NumberTheory.TwoPoint.Bounds.PrimeSlotClasses
 
 namespace OAI
 

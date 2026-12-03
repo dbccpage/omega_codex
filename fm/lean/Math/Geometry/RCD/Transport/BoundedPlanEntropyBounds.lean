@@ -1,5 +1,5 @@
-import geometry.rcd.transport.BoundedPlanEntropyChord
-import geometry.rcd.transport.BoltzmannSupportBounds
+import Geometry.RCD.Transport.BoundedPlanEntropyChord
+import Geometry.RCD.Transport.BoltzmannSupportBounds
 
 namespace OAI
 

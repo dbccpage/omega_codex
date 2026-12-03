@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.RationalStarExtension
+import Analysis.Commutator.RationalStarExtension
 
 namespace OAI
 

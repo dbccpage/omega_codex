@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRoleBirthWords
-import hierarchy.DescentSliceFields
-import hierarchy.DescentPackedSeedLegs
+import Hierarchy.DescentTerminalRoleBirthWords
+import Hierarchy.DescentSliceFields
+import Hierarchy.DescentPackedSeedLegs
 
 namespace OAI
 /-! # Primitive seed panel from the original vertex header and fixed aligned stack width -/

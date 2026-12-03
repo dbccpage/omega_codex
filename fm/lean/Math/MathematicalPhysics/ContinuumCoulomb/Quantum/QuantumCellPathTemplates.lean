@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPatchPoints
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortPairing
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPatchPoints
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortPairing
 
 namespace OAI
 

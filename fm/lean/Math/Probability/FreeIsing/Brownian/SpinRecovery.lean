@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.NoiseSlope
-import probability.free_ising.spins.Recovery
+import Probability.FreeIsing.Gaussian.NoiseSlope
+import Probability.FreeIsing.Spins.Recovery
 
 namespace OAI
 

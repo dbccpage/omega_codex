@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.integral.Neighborhood
-import algebraic_geometry.resolution.blowups.etale.RefinementHelpers
+import AlgebraicGeometry.Resolution.Blowups.Integral.Neighborhood
+import AlgebraicGeometry.Resolution.Blowups.Etale.RefinementHelpers
 import Mathlib.RingTheory.Unramified.LocalStructure
 
 /-! # Integral Open Cover -/

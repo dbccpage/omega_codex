@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.ImmersionMetric
-import geometry.nodal_sets.charts.SphereChartVolume
+import Geometry.NodalSets.Charts.ImmersionMetric
+import Geometry.NodalSets.Charts.SphereChartVolume
 
 namespace OAI
 

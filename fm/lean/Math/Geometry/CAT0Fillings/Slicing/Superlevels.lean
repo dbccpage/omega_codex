@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.slicing.GeneralCoarea
-import geometry.cat0_fillings.slicing.WeakRestriction
+import Geometry.CAT0Fillings.Slicing.GeneralCoarea
+import Geometry.CAT0Fillings.Slicing.WeakRestriction
 
 namespace OAI
 

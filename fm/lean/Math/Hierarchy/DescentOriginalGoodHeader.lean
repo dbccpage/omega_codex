@@ -1,7 +1,7 @@
-import hierarchy.DescentOriginalRotorHeader
-import hierarchy.DescentOriginalSocketHeader
-import hierarchy.DescentClosedGoodArgumentCoverage
-import hierarchy.DescentGoodPublicArgumentKey
+import Hierarchy.DescentOriginalRotorHeader
+import Hierarchy.DescentOriginalSocketHeader
+import Hierarchy.DescentClosedGoodArgumentCoverage
+import Hierarchy.DescentGoodPublicArgumentKey
 
 namespace OAI
 /-! # Four registered coordinates of every occupied mounted rotor operand -/

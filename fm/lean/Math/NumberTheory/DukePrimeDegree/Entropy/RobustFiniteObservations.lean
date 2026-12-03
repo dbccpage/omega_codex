@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.LeafLusin
-import number_theory.duke_prime_degree.geometry.QuotientLogTopology
+import NumberTheory.DukePrimeDegree.Geometry.LeafLusin
+import NumberTheory.DukePrimeDegree.Geometry.QuotientLogTopology
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

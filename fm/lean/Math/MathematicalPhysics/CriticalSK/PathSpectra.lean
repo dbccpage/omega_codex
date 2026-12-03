@@ -1,5 +1,5 @@
-import mathematical_physics.critical_sk.MinMax
-import mathematical_physics.critical_sk.PathEnergy
+import MathematicalPhysics.CriticalSK.MinMax
+import MathematicalPhysics.CriticalSK.PathEnergy
 
 namespace OAI
 

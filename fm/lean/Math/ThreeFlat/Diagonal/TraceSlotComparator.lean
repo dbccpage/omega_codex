@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceWordOrder
-import three_flat.diagonal.TraceSlotOrder
+import ThreeFlat.Diagonal.TraceWordOrder
+import ThreeFlat.Diagonal.TraceSlotOrder
 
 namespace OAI
 /-! # Gate verification of a bitonic comparator on two transcript records -/

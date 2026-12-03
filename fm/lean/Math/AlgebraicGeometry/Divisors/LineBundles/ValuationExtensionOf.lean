@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.ValuativeCenterPoint
+import AlgebraicGeometry.Divisors.LineBundles.ValuativeCenterPoint
 import Mathlib.AlgebraicGeometry.Birational.RationalMap
 
 /-! # Valuation Extension Of -/

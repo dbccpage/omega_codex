@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.geometry.RationalUnitInput
-import combinatorics.k_median.geometry.RationalSplitEnumeration
+import Combinatorics.KMedian.Geometry.RationalUnitInput
+import Combinatorics.KMedian.Geometry.RationalSplitEnumeration
 
 namespace OAI
 

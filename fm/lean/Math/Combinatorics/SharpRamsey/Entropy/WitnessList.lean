@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.NewEvents
+import Combinatorics.SharpRamsey.Entropy.NewEvents
 
 namespace OAI
 

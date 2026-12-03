@@ -1,9 +1,9 @@
-import number_theory.dirichlet_l.PrincipalSlotEstimate
-import number_theory.dirichlet_l.PrincipalMellinResidues
-import number_theory.dirichlet_l.hecke.SignalBounds
-import number_theory.dirichlet_l.detector.SourceExclusions
-import number_theory.dirichlet_l.detector.CompensationActual
-import number_theory.dirichlet_l.detector.Basic
+import NumberTheory.DirichletL.PrincipalSlotEstimate
+import NumberTheory.DirichletL.PrincipalMellinResidues
+import NumberTheory.DirichletL.Hecke.SignalBounds
+import NumberTheory.DirichletL.Detector.SourceExclusions
+import NumberTheory.DirichletL.Detector.CompensationActual
+import NumberTheory.DirichletL.Detector.Basic
 
 namespace OAI
 

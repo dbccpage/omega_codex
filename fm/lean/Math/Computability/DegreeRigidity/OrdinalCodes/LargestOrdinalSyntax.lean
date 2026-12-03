@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.LevelOrdinalHeight
+import Computability.DegreeRigidity.OrdinalCodes.LevelOrdinalHeight
 
 namespace OAI
 

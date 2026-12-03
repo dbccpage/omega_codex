@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.PositiveSupportComponent
-import topology.artin_groups.harmonic.PositiveComponent
+import Topology.ArtinGroups.Harmonic.PositiveSupportComponent
+import Topology.ArtinGroups.Harmonic.PositiveComponent
 
 namespace OAI
 

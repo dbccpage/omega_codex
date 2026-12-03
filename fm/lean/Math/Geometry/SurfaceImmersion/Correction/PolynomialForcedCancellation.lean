@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.CoordinateLinearizedResidual
+import Geometry.SurfaceImmersion.Correction.CoordinateLinearizedResidual
 
 namespace OAI
 

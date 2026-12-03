@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.InnerNativeSemantics
-import optimization.linear_programming.compression.InnerMachine
-import optimization.linear_programming.compression.InnerCostEnvelope
-import optimization.linear_programming.compression.InnerParameterSize
+import Optimization.LinearProgramming.Compression.InnerNativeSemantics
+import Optimization.LinearProgramming.Compression.InnerMachine
+import Optimization.LinearProgramming.Compression.InnerCostEnvelope
+import Optimization.LinearProgramming.Compression.InnerParameterSize
 
 /-! A fixed polynomial clock for the complete finite service, independent of matrix data
 and of the sizes of the original rational minors. -/

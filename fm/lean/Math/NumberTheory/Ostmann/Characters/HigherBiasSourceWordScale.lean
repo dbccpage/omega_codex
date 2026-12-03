@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HigherBiasSourceScale
-import number_theory.ostmann.characters.HigherBiasSourceWordBins
-import number_theory.ostmann.characters.InitialCharacterStatisticScaleBasic
+import NumberTheory.Ostmann.Characters.HigherBiasSourceScale
+import NumberTheory.Ostmann.Characters.HigherBiasSourceWordBins
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticScaleBasic
 
 namespace OAI
 

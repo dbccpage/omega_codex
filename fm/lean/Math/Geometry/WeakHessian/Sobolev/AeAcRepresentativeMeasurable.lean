@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.transport.AeActionData
-import geometry.weak_hessian.transport.ActionDistPrimitiveValues
-import geometry.weak_hessian.transport.MeasurableVariableIntervalAction
+import Geometry.WeakHessian.Transport.AeActionData
+import Geometry.WeakHessian.Transport.ActionDistPrimitiveValues
+import Geometry.WeakHessian.Transport.MeasurableVariableIntervalAction
 
 namespace OAI
 

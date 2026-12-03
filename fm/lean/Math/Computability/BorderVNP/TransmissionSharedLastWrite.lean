@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionLastWriteLayout
-import computability.border_vnp.TransmissionScheduled
-import computability.border_vnp.CubeSharedRowsLoad
+import Computability.BorderVNP.TransmissionLastWriteLayout
+import Computability.BorderVNP.TransmissionScheduled
+import Computability.BorderVNP.CubeSharedRowsLoad
 
 /-! # Last writes to the two ordered banks of each shared symbol pair -/
 

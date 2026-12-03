@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSignedScheduleWords
-import computability.border_vnp.DiagonalSignedRawWriterInput
-import computability.border_vnp.DiagonalSignedWriterReceipt
-import computability.border_vnp.DiagonalBootedProfilePublication
+import Computability.BorderVNP.DiagonalSignedScheduleWords
+import Computability.BorderVNP.DiagonalSignedRawWriterInput
+import Computability.BorderVNP.DiagonalSignedWriterReceipt
+import Computability.BorderVNP.DiagonalBootedProfilePublication
 
 /-! # The public pin, actual raw declaration guards and the paid signed writer -/
 

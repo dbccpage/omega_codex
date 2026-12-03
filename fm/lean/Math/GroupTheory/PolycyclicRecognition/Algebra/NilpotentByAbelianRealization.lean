@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.LatticeRealizationFiniteIndex
-import group_theory.polycyclic_recognition.algebra.TorsionFreeAbelianRank
-import group_theory.polycyclic_recognition.algebra.NilpotentByAbelianReduction
+import GroupTheory.PolycyclicRecognition.Lattices.LatticeRealizationFiniteIndex
+import GroupTheory.PolycyclicRecognition.Algebra.TorsionFreeAbelianRank
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentByAbelianReduction
 
 namespace OAI
 

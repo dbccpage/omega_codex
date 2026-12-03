@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.PrimeStabilityTree
+import Combinatorics.Progressions.Lattices.PrimeStabilityTree
 
 namespace OAI
 

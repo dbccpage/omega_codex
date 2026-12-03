@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialTranslationSeries
+import Combinatorics.Progressions.Polynomial.PolynomialTranslationSeries
 
 namespace OAI
 

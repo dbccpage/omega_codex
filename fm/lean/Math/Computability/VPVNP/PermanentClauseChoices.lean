@@ -1,4 +1,4 @@
-import computability.vpvnp.ExactOneOccurrences
+import Computability.VPVNP.ExactOneOccurrences
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 
 /-!

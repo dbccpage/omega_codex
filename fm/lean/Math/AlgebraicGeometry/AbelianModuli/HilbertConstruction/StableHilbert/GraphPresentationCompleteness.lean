@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PresentationCompleteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.EmbeddingNumerics
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.NormalizedGraphPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.NormalizedClassCompleteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PresentationCompleteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.EmbeddingNumerics
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.NormalizedGraphPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.NormalizedClassCompleteness
 
 /-! # Graph Presentation Completeness -/
 

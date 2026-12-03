@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedPaddedOrigin
-import hierarchy.DescentOrdinaryPalettePosted
+import Hierarchy.DescentReachedPaddedOrigin
+import Hierarchy.DescentOrdinaryPalettePosted
 
 namespace OAI
 /-! The actual node-origin stamp decomposes into its old rack, block and node or first-grain birth. -/

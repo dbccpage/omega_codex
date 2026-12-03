@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedRootRows
-import hierarchy.DescentSeedHistory
-import hierarchy.DescentSeedOriginalRoleData
+import Hierarchy.DescentSeedRootRows
+import Hierarchy.DescentSeedHistory
+import Hierarchy.DescentSeedOriginalRoleData
 
 namespace OAI
 /-! # The original seed census role and its startup row interpretation -/

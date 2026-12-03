@@ -1,8 +1,8 @@
 import Mathlib
-import representation_theory.tensor_squares.Triangular
-import representation_theory.tensor_squares.Candidate
-import representation_theory.tensor_squares.Transpose
-import representation_theory.saxl.Model
+import RepresentationTheory.TensorSquares.Triangular
+import RepresentationTheory.TensorSquares.Candidate
+import RepresentationTheory.TensorSquares.Transpose
+import RepresentationTheory.Saxl.Model
 
 namespace OAI
 

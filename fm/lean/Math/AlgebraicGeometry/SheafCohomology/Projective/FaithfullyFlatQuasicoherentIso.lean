@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.FaithfulPullback
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
+import AlgebraicGeometry.Picard.PoincareBundle.FaithfulPullback
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
 
 /-! # Faithfully Flat Quasicoherent Iso -/
 

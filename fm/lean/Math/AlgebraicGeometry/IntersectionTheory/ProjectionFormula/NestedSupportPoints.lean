@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.NestedSupport
-import algebraic_geometry.intersection_theory.projection_formula.SurfaceCurvePrime
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NestedSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SurfaceCurvePrime
 
 /-! # Nested Support Points -/
 

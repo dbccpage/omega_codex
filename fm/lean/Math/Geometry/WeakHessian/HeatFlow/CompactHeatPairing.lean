@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.transport.LipschitzTransport
-import geometry.weak_hessian.local_bounds.BoundedCost
-import geometry.weak_hessian.transport.CompactContraction
-import geometry.weak_hessian.heat_flow.HeatProbability
+import Geometry.WeakHessian.Transport.LipschitzTransport
+import Geometry.WeakHessian.LocalBounds.BoundedCost
+import Geometry.WeakHessian.Transport.CompactContraction
+import Geometry.WeakHessian.HeatFlow.HeatProbability
 
 namespace OAI
 

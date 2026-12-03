@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientDualPointComposition
-import algebraic_geometry.picard.poincare_bundle.product.Covers
-import algebraic_geometry.picard.poincare_bundle.product.Noetherian
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientDualPointComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Covers
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Noetherian
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
 
 /-! # Quotient Dual Cover -/
 

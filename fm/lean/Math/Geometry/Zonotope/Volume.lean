@@ -1,4 +1,4 @@
-import geometry.zonotope.Shear
+import Geometry.Zonotope.Shear
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 namespace OAI

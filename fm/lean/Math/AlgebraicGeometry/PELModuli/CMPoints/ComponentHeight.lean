@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.ComponentHeightBound
-import algebraic_geometry.pel_moduli.cm_points.IntegralComponents
-import algebraic_geometry.pel_moduli.cm_points.Multiplication
+import AlgebraicGeometry.PELModuli.CMPoints.ComponentHeightBound
+import AlgebraicGeometry.PELModuli.CMPoints.IntegralComponents
+import AlgebraicGeometry.PELModuli.CMPoints.Multiplication
 
 /-! # Component Height -/
 

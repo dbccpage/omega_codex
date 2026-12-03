@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPaidOriginalEndpoints
-import hierarchy.ProtocolRAMPaidTurnCoordinates
-import hierarchy.ProtocolRAMTurnCanonicalGeometry
+import Hierarchy.ProtocolRAMPaidOriginalEndpoints
+import Hierarchy.ProtocolRAMPaidTurnCoordinates
+import Hierarchy.ProtocolRAMTurnCanonicalGeometry
 
 namespace OAI
 /-! # Authenticating the orientation and installed site of a live terminal turn -/

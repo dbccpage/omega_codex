@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.DiskArcIndexLocal
-import analysis.circle_domains.topology.CircleQuantileArcs
+import Analysis.CircleDomains.Topology.DiskArcIndexLocal
+import Analysis.CircleDomains.Topology.CircleQuantileArcs
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 

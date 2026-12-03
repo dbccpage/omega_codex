@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.LocalizedMetricDefect
-import geometry.surface_immersion.atlas.SupportedChartPullback
+import Geometry.SurfaceImmersion.Geometry.LocalizedMetricDefect
+import Geometry.SurfaceImmersion.Atlas.SupportedChartPullback
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import representation_theory.theta.adelic.UnramifiedNormCharacter
-import representation_theory.theta.adelic.UnramifiedAnnihilator
-import representation_theory.theta.adelic.IntegralTopology
-import representation_theory.weil.adelic_splitting.LocalKernel
-import representation_theory.theta.adelic.UnramifiedGaussian
-import representation_theory.weil.adelic_splitting.CorrectedGeneratorKernels
+import RepresentationTheory.Theta.Adelic.UnramifiedNormCharacter
+import RepresentationTheory.Theta.Adelic.UnramifiedAnnihilator
+import RepresentationTheory.Theta.Adelic.IntegralTopology
+import RepresentationTheory.Weil.AdelicSplitting.LocalKernel
+import RepresentationTheory.Theta.Adelic.UnramifiedGaussian
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedGeneratorKernels
 
 /-! # Norm Character Unramified -/
 

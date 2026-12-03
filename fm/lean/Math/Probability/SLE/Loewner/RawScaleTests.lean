@@ -1,5 +1,5 @@
-import probability.sle.mass.RandomDilationMass
-import probability.sle.mass.CanonicalMassScaling
+import Probability.SLE.Mass.RandomDilationMass
+import Probability.SLE.Mass.CanonicalMassScaling
 
 namespace OAI
 

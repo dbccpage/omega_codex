@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeWord
+import Computability.VPVNP.RAMTapeWord
 
 /-!
 # Low and high parts of a little-endian word

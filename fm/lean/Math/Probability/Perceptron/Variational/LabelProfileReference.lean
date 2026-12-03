@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.interpolation.CompactArrayMap
-import probability.perceptron.variational.LabelValue
-import probability.perceptron.variational.LabelReference
+import Probability.Perceptron.Interpolation.CompactArrayMap
+import Probability.Perceptron.Variational.LabelValue
+import Probability.Perceptron.Variational.LabelReference
 
 namespace OAI
 

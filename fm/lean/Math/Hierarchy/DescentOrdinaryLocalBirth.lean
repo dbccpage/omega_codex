@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryNodeOrder
-import hierarchy.DescentOrdinaryDonorHalo
-import hierarchy.DescentSharedCableNames
-import hierarchy.DescentPhysicalOrder
+import Hierarchy.DescentOrdinaryNodeOrder
+import Hierarchy.DescentOrdinaryDonorHalo
+import Hierarchy.DescentSharedCableNames
+import Hierarchy.DescentPhysicalOrder
 
 namespace OAI
 /-! # Refreshing the local atom order from bounded donor and party fields -/

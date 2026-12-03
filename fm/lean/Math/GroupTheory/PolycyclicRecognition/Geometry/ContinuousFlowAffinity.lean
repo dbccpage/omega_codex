@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.FlowLineAffinity
+import GroupTheory.PolycyclicRecognition.Geometry.FlowLineAffinity
 import Mathlib.MeasureTheory.Measure.OpenPos
 import Mathlib.Topology.Separation.Connected
 

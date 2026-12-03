@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ReversedResidualBounds
-import analysis.circle_domains.modulus.PhysicalLengthCharacterization
+import Analysis.CircleDomains.Selection.ReversedResidualBounds
+import Analysis.CircleDomains.Modulus.PhysicalLengthCharacterization
 
 namespace OAI
 

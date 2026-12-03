@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.ConvexQuadraticPhase
-import geometry.surface_immersion.atlas.PhaseBasisPerturbation
+import Geometry.SurfaceImmersion.Atlas.ConvexQuadraticPhase
+import Geometry.SurfaceImmersion.Atlas.PhaseBasisPerturbation
 
 namespace OAI
 

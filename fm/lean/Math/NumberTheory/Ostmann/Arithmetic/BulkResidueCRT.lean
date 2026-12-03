@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PageRegularAverage
-import number_theory.ostmann.construction.SpectatorBulkComparison
+import NumberTheory.Ostmann.ZeroDensity.PageRegularAverage
+import NumberTheory.Ostmann.Construction.SpectatorBulkComparison
 
 namespace OAI
 

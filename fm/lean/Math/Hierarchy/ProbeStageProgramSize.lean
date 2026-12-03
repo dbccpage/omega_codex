@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageProgram
+import Hierarchy.ProbeStageProgram
 
 namespace OAI
 /-! # Linear instruction, register, and public-word counts of the native subdivision -/

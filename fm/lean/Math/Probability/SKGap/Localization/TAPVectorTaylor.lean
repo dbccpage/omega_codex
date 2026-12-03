@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.TAPScalarTaylor
-import probability.sk_gap.entropy.WeightedMomentComparison
+import Probability.SKGap.Localization.TAPScalarTaylor
+import Probability.SKGap.Entropy.WeightedMomentComparison
 
 namespace OAI
 

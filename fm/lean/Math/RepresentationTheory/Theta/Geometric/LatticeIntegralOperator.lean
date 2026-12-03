@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.PolynomialIntertwining
+import RepresentationTheory.Theta.Geometric.PolynomialIntertwining
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 
 /-! # Lattice Integral Operator -/

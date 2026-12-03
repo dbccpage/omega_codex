@@ -1,5 +1,5 @@
-import probability.diluted_spin.CompoundRate
-import probability.diluted_spin.RandomInsertion
+import Probability.DilutedSpin.CompoundRate
+import Probability.DilutedSpin.RandomInsertion
 
 namespace OAI
 

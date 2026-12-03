@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryTensor
-import computability.border_vnp.PackedHistoryEpoch
+import Computability.BorderVNP.PackedHistoryTensor
+import Computability.BorderVNP.PackedHistoryEpoch
 
 /-! # Repeated public epochs with the exact Proposition 7.2 history index -/
 

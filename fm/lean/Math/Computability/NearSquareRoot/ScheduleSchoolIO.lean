@@ -1,4 +1,4 @@
-import computability.integer_multiplication.Interface
+import Computability.IntegerMultiplication.Interface
 import Batteries.Tactic.OpenPrivate
 
 /-!

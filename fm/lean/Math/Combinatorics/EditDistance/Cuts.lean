@@ -1,4 +1,4 @@
-import combinatorics.edit_distance.Model
+import Combinatorics.EditDistance.Model
 
 namespace OAI
 

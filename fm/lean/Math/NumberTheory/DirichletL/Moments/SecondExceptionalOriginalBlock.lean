@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondExceptionalCanonicalPair
-import number_theory.dirichlet_l.moments.SecondExceptionalKernel
-import number_theory.dirichlet_l.moments.SecondDivisorSupport
+import NumberTheory.DirichletL.Moments.SecondExceptionalCanonicalPair
+import NumberTheory.DirichletL.Moments.SecondExceptionalKernel
+import NumberTheory.DirichletL.Moments.SecondDivisorSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.RoughDivergence
-import algebraic_geometry.divisor_class.chern.CovectorTensorAlgebra
+import AlgebraicGeometry.DivisorClass.Chern.Line.RoughDivergence
+import AlgebraicGeometry.DivisorClass.Chern.CovectorTensorAlgebra
 
 /-! # Energy Expansion -/
 

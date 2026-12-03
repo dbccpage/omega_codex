@@ -3,7 +3,7 @@ import Mathlib.NumberTheory.AbelSummation
 import Mathlib.NumberTheory.Chebyshev
 import PrimeNumberTheoremAnd.Erdos970.MertensClassical
 import StrongPNT.Erdos970.PNT5_Strong
-import number_theory.jacobsthal.primes.PrimeBinCounting
+import NumberTheory.Jacobsthal.Primes.PrimeBinCounting
 
 namespace OAI
 

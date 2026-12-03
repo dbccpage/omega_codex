@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.affine.OpenDimension
+import AlgebraicGeometry.Resolution.Blowups.Affine.OpenDimension
 import Mathlib.RingTheory.Unramified.LocalStructure
 
 /-! # Dimension -/

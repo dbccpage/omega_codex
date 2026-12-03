@@ -1,4 +1,4 @@
-import geometry.einstein_four.SphericalSecondMoment
+import Geometry.EinsteinFour.SphericalSecondMoment
 
 namespace OAI
 

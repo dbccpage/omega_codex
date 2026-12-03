@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.calculus.ParameterCalculus
+import Probability.SKBarriers.Calculus.ParameterCalculus
 
 namespace OAI
 

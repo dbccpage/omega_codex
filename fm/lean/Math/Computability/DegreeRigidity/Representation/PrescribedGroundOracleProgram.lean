@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.PrescribedColumnPrefixProgram
-import computability.degree_rigidity.cohen_forcing.CohenGroundProgram
+import Computability.DegreeRigidity.Representation.PrescribedColumnPrefixProgram
+import Computability.DegreeRigidity.CohenForcing.CohenGroundProgram
 
 namespace OAI
 

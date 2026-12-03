@@ -1,4 +1,4 @@
-import analysis.pureness.projections.FiniteSpectralIntegral
+import Analysis.Pureness.Projections.FiniteSpectralIntegral
 
 namespace OAI
 noncomputable section

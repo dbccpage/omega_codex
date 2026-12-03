@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.AllocatedNormalizedScalePolynomial
+import Combinatorics.Progressions.Polynomial.AllocatedNormalizedScalePolynomial
 
 namespace OAI
 

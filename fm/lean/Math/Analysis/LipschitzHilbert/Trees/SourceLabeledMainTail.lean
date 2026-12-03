@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledMaskedSlots
+import Analysis.LipschitzHilbert.Trees.SourceLabeledMaskedSlots
 
 namespace OAI
 

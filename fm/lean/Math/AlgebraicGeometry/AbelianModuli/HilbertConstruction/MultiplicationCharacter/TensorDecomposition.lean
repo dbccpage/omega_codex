@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ProjectionFormula
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication_character.LineBundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.FunctorFiniteBiproducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ProjectionFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MultiplicationCharacter.LineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.FunctorFiniteBiproducts
 
 /-! # Tensor Decomposition -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.NormalizedPairing
-import geometry.rcd.harmonic.LocalRadialDerivative
+import Geometry.RCD.Coordinates.NormalizedPairing
+import Geometry.RCD.Harmonic.LocalRadialDerivative
 import Mathlib.Topology.ContinuousMap.BoundedCompactlySupported
 
 namespace OAI

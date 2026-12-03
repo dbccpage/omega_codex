@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic
-import combinatorics.progressions.polynomial.PolynomialPatchProductBudget
+import Combinatorics.Progressions.Polynomial.PolynomialPatchProductBudget
 
 namespace OAI
 

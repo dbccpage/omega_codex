@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.topology.RealModelExhaustion
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Topology.RealModelExhaustion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.BookDilation
-import linear_algebra.spectral_books.FacetCube
+import LinearAlgebra.SpectralBooks.BookDilation
+import LinearAlgebra.SpectralBooks.FacetCube
 
 /-!
 # The bounded book in a doubled cube

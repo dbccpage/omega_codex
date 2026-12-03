@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FinePELProjectiveCover
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.UniversalFunctions
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.FaithfullyFlatDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FinePELProjectiveCover
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.UniversalFunctions
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.FaithfullyFlatDescent
 
 /-! # Fine PEL Universal Functions -/
 

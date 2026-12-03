@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.SphereCutoffsAffine
-import dynamics.entropy_counterexample.SphereCharts
+import Dynamics.EntropyCounterexample.SphereCutoffsAffine
+import Dynamics.EntropyCounterexample.SphereCharts
 
 namespace OAI
 

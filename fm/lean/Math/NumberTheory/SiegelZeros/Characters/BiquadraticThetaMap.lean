@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.determinants.IntegralDeterminantTransport
-import number_theory.siegel_zeros.selection.JetRowAutCongr
+import NumberTheory.SiegelZeros.Determinants.IntegralDeterminantTransport
+import NumberTheory.SiegelZeros.Selection.JetRowAutCongr
 
 namespace OAI
 

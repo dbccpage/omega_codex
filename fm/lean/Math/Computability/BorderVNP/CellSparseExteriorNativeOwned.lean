@@ -1,5 +1,5 @@
-import computability.border_vnp.CellSparseExteriorNativeBatchArena
-import computability.border_vnp.FragmentRowsBucketProgram
+import Computability.BorderVNP.CellSparseExteriorNativeBatchArena
+import Computability.BorderVNP.FragmentRowsBucketProgram
 
 /-! # Initial native exterior task of a genuinely owned signed cell -/
 

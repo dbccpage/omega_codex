@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.AmpleChernPositive
-import algebraic_geometry.abelian_moduli.reference_family.PositiveFormAverage
-import algebraic_geometry.abelian_variety.PureAverage
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AmpleChernPositive
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PositiveFormAverage
+import AlgebraicGeometry.AbelianVariety.PureAverage
 
 /-! # Ample Chern Invariant -/
 

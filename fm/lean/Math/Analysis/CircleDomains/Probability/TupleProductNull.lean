@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.NullLevelTuples
+import Analysis.CircleDomains.Probability.NullLevelTuples
 
 namespace OAI
 

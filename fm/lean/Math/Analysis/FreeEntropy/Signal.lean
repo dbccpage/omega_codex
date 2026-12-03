@@ -1,4 +1,4 @@
-import analysis.free_entropy.WordLinearLaw
+import Analysis.FreeEntropy.WordLinearLaw
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConditionalStar
-import geometry.hyperbolic_groups.LeafFiber
-import geometry.hyperbolic_groups.FiberLaw
+import Geometry.HyperbolicGroups.ConditionalStar
+import Geometry.HyperbolicGroups.LeafFiber
+import Geometry.HyperbolicGroups.FiberLaw
 
 namespace OAI
 

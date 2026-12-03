@@ -1,5 +1,5 @@
-import geometry.ruled_covering.Model
-import geometry.cylinder_covering.singular.CutoffDefinitions
+import Geometry.RuledCovering.Model
+import Geometry.CylinderCovering.Singular.CutoffDefinitions
 
 namespace OAI
 

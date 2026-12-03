@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CoordinateHomLinear
-import group_theory.polycyclic_recognition.algebra.PolynomialGroupLaws
-import group_theory.polycyclic_recognition.algebra.DistortedHomomorphisms
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateHomLinear
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialGroupLaws
+import GroupTheory.PolycyclicRecognition.Algebra.DistortedHomomorphisms
 
 namespace OAI
 

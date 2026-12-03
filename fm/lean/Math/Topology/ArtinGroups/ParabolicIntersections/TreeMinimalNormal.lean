@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.TreeMinimalPair
+import Topology.ArtinGroups.ParabolicIntersections.TreeMinimalPair
 
 namespace OAI
 

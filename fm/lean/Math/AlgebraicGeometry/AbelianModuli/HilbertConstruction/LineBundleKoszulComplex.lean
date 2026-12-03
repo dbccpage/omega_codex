@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.KoszulTermIsomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.SectionKoszulCoherent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.KoszulTermIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.SectionKoszulCoherent
 
 /-! # Line Bundle Koszul Complex -/
 

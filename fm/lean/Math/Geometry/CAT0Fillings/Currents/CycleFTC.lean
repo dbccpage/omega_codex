@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.currents.BorelAction
-import geometry.cat0_fillings.currents.CycleDerivative
-import geometry.cat0_fillings.prism.TimeCoordinate
-import geometry.cat0_fillings.calculus.LipschitzFTC
+import Geometry.CAT0Fillings.Currents.BorelAction
+import Geometry.CAT0Fillings.Currents.CycleDerivative
+import Geometry.CAT0Fillings.Prism.TimeCoordinate
+import Geometry.CAT0Fillings.Calculus.LipschitzFTC
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRelativeThreshold
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentRelativeThreshold
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # Four short thresholds determine the relative rank of a shape -/

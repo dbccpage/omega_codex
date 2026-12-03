@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PadicDiagonalCechComparison
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalTransportAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PadicDiagonalCechComparison
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalTransportAugmentation
 
 /-! # Cech Sheaf Augmentation Coordinates -/
 

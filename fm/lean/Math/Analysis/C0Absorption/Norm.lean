@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Molecules
+import Analysis.C0Absorption.Molecules
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeRouteCompleteSchedule
+import Computability.BorderVNP.CubeRouteCompleteSchedule
 
 /-! # Pinned execution and rejection of the eleven-stage public schedule -/
 

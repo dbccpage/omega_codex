@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaFrequencyContinuation
+import NumberTheory.CubicMoment.Theta.CubicThetaFrequencyContinuation
 import Mathlib.Analysis.Meromorphic.Order
 
 namespace OAI

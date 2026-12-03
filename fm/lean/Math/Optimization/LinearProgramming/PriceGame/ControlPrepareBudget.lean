@@ -1,5 +1,5 @@
-import computability.quantum_factoring.BitStackUnary
-import optimization.linear_programming.price_game.MomentConstants
+import Computability.QuantumFactoring.BitStackUnary
+import Optimization.LinearProgramming.PriceGame.MomentConstants
 
 /-! A polynomial unary clock for applying a run-time count of binary score doublings. -/
 set_option exponentiation.threshold 2048

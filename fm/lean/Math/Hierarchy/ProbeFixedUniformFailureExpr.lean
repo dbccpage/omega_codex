@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedRowPages
-import hierarchy.ProtocolRAMBoughtCatalogueCost
+import Hierarchy.ProbeFixedRowPages
+import Hierarchy.ProtocolRAMBoughtCatalogueCost
 
 namespace OAI
 /-! # Uniform instruction work of the two installed failure scans -/

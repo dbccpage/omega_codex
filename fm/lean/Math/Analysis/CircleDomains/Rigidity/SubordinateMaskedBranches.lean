@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MaskBranchCollars
-import analysis.circle_domains.topology.GraphBoundaryBranches
+import Analysis.CircleDomains.Rigidity.MaskBranchCollars
+import Analysis.CircleDomains.Topology.GraphBoundaryBranches
 
 namespace OAI
 

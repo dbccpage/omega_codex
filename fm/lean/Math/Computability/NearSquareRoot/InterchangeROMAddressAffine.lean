@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeSpectralMask
-import computability.integer_multiplication.carry.Small
+import Computability.NearSquareRoot.InterchangeSpectralMask
+import Computability.IntegerMultiplication.Carry.Small
 
 /-! # Generating compact binary addresses for the affine router
 

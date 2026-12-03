@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryComplexTensorMaps
+import Algebra.Finitistic.Ordinary.OrdinaryComplexTensorMaps
 
 namespace OAI
 noncomputable section

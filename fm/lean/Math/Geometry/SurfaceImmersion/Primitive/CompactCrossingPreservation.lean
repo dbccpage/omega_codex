@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.TwoMechanismCrossing
+import Geometry.SurfaceImmersion.Primitive.TwoMechanismCrossing
 
 namespace OAI
 

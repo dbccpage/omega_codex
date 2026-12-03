@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.ExplicitMaps
+import Analysis.Quantum.PPTSquare.ExplicitMaps
 
 namespace OAI
 

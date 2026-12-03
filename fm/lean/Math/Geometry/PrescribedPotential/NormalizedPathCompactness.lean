@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.RealSmoothCompactness
-import geometry.prescribed_potential.RealSobolev
-import geometry.prescribed_potential.SmoothPathLimit
-import geometry.prescribed_potential.VolumeNormalization
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.RealSmoothCompactness
+import Geometry.PrescribedPotential.RealSobolev
+import Geometry.PrescribedPotential.SmoothPathLimit
+import Geometry.PrescribedPotential.VolumeNormalization
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HarmonicRadialNonvanishing
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularRank
-import mathematical_physics.defocusing_nls.spectrum.SpectralRobinPlane
+import MathematicalPhysics.DefocusingNLS.Linear.HarmonicRadialNonvanishing
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularRank
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRobinPlane
 
 namespace OAI
 

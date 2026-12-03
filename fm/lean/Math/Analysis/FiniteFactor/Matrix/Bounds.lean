@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.FiniteVectors
+import Analysis.FiniteFactor.CrossedProduct.FiniteVectors
 import Mathlib.Topology.Instances.Complex
 
 namespace OAI

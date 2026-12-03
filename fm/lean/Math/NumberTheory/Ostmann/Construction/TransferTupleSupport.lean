@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.TransferAdditiveProduct
+import NumberTheory.Ostmann.Construction.TransferAdditiveProduct
 
 namespace OAI
 

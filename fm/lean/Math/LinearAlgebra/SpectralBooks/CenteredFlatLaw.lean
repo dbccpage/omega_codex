@@ -1,9 +1,9 @@
-import linear_algebra.spectral_books.EuclideanPrice
-import linear_algebra.spectral_books.FlatPatch
-import linear_algebra.spectral_books.MinkowskiDensity
-import linear_algebra.spectral_books.PatchContinuity
-import linear_algebra.spectral_books.PatchHull
-import linear_algebra.spectral_books.TangentProperties
+import LinearAlgebra.SpectralBooks.EuclideanPrice
+import LinearAlgebra.SpectralBooks.FlatPatch
+import LinearAlgebra.SpectralBooks.MinkowskiDensity
+import LinearAlgebra.SpectralBooks.PatchContinuity
+import LinearAlgebra.SpectralBooks.PatchHull
+import LinearAlgebra.SpectralBooks.TangentProperties
 
 /-! # Diagonal prices in a convex Euclidean patch
 

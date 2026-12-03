@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.CohomologyCup
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.CohomologyCup
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 
 /-! # Restrict Scalars Presheaf Cup -/

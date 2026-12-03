@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundRowTermSetNames
-import set_theory.partition_principle.forcing.GroundStageOneNameLiftFamilies
+import SetTheory.PartitionPrinciple.Forcing.GroundRowTermSetNames
+import SetTheory.PartitionPrinciple.Forcing.GroundStageOneNameLiftFamilies
 
 namespace OAI
 

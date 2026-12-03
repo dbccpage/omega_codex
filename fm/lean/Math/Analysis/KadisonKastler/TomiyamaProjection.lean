@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TomiyamaPositive
-import analysis.kadison_kastler.TomiyamaCornerGeometry
+import Analysis.KadisonKastler.TomiyamaPositive
+import Analysis.KadisonKastler.TomiyamaCornerGeometry
 import Mathlib.Analysis.CStarAlgebra.Hom
 
 namespace OAI

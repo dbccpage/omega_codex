@@ -1,5 +1,5 @@
-import combinatorics.clique_free.Projection
-import combinatorics.clique_free.FiniteCoupling
+import Combinatorics.CliqueFree.Projection
+import Combinatorics.CliqueFree.FiniteCoupling
 
 namespace OAI
 

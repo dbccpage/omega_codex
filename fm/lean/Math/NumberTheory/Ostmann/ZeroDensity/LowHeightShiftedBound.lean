@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.RealCharacterTrigonometric
+import NumberTheory.Ostmann.ZeroDensity.RealCharacterTrigonometric
 
 namespace OAI
 

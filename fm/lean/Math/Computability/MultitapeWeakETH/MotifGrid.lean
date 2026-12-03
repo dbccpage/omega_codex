@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.MotifAdmission
+import Computability.MultitapeWeakETH.MotifAdmission
 
 /-! # Choosing the same finite demand-grid point as the VP/VNP kernel -/
 

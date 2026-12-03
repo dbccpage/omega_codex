@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.CoupledLoop
-import combinatorics.k_median_recovery.machines.SensitiveMachine
-import combinatorics.k_median_recovery.machines.CoupledPrimitives
+import Combinatorics.KMedianRecovery.Machines.CoupledLoop
+import Combinatorics.KMedianRecovery.Machines.SensitiveMachine
+import Combinatorics.KMedianRecovery.Machines.CoupledPrimitives
 
 namespace OAI
 

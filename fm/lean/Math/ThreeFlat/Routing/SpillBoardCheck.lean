@@ -1,5 +1,5 @@
-import three_flat.routing.SpillBankBoard
-import three_flat.routing.SpillControl
+import ThreeFlat.Routing.SpillBankBoard
+import ThreeFlat.Routing.SpillControl
 
 namespace OAI
 /-! # Verifying reports on the public board of a two-pass bank -/

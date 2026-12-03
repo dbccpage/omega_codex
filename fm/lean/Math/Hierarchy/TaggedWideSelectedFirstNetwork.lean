@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarEndpointFields
-import hierarchy.TaggedWireFundedRowSchedule
+import Hierarchy.TaggedWideCalendarEndpointFields
+import Hierarchy.TaggedWireFundedRowSchedule
 
 namespace OAI
 /-! # The original first-state equality at the selected chronological rank -/

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedCanonicalNormalizer
+import Combinatorics.Progressions.Estimates.AllocatedCanonicalNormalizer
 
 namespace OAI
 

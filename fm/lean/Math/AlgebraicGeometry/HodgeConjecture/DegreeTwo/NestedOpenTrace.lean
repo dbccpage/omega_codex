@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NestedOpenPointClass
-import algebraic_geometry.hodge_conjecture.degree_two.OpenExtensionComposition
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NestedOpenPointClass
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenExtensionComposition
 
 /-! # Nested Open Trace -/
 

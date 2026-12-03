@@ -1,4 +1,4 @@
-import geometry.rcd.metric.FiniteMeasureClosedBound
+import Geometry.RCD.Metric.FiniteMeasureClosedBound
 
 namespace OAI
 

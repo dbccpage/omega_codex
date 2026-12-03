@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPermutationDirectoryOffsets
+import Computability.NearSquareRoot.SynchronizedPermutationDirectoryOffsets
 
 /-! # Physical target and control ports emitted for an active batch -/
 

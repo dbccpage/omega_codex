@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.FlightUniqueness
+import Dynamics.TriangleBilliards.FlightUniqueness
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.incidence.Affine
-import combinatorics.balanced_ryser.incidence.StabilityPolynomial2
-import combinatorics.balanced_ryser.profiles.FiniteGridVanishing
+import Combinatorics.BalancedRyser.Incidence.Affine
+import Combinatorics.BalancedRyser.Incidence.StabilityPolynomial2
+import Combinatorics.BalancedRyser.Profiles.FiniteGridVanishing
 
 namespace OAI
 

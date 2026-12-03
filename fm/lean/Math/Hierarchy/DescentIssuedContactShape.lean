@@ -1,4 +1,4 @@
-import hierarchy.DescentContactShapeRead
+import Hierarchy.DescentContactShapeRead
 
 namespace OAI
 /-! # Emit a real public-contact socket and root in a bounded preceding shape column -/

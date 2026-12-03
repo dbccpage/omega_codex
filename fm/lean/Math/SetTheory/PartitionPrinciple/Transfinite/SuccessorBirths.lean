@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.LimitAction
+import SetTheory.PartitionPrinciple.Forcing.LimitAction
 
 namespace OAI
 

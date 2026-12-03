@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.complex.Transpose
-import algebraic_geometry.comparison.betti.smooth.HypercohomologyMap
-import analysis.differential_forms.manifold.DeRhamResolution
+import AlgebraicGeometry.Comparison.Betti.Complex.Transpose
+import AlgebraicGeometry.Comparison.Betti.Smooth.HypercohomologyMap
+import Analysis.DifferentialForms.Manifold.DeRhamResolution
 
 /-! # De -/
 

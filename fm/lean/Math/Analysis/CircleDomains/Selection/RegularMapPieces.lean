@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.InverseOnDifferentiation
+import Analysis.CircleDomains.Sobolev.InverseOnDifferentiation
 import Mathlib.MeasureTheory.Function.Jacobian
 
 namespace OAI

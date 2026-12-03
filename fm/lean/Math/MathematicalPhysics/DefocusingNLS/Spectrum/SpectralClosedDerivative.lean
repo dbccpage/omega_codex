@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialDerivativeUpgrade
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialDerivativeUpgrade
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.VerticalCommutatorEnergy
-import analysis.lipschitz_hilbert.fourier.VerticalBernstein
+import Analysis.LipschitzHilbert.Fourier.VerticalCommutatorEnergy
+import Analysis.LipschitzHilbert.Fourier.VerticalBernstein
 
 namespace OAI
 

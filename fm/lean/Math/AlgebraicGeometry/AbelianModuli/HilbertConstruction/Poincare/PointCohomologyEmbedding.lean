@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PointExternalSquare
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.CohomologyRetraction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PointExternalSquare
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.CohomologyRetraction
 
 /-! # Point Cohomology Embedding -/
 

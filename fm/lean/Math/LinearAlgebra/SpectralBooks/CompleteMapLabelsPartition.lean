@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsCore
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsCore
 
 /-! # Reading the canonical partition from the vertex labels
 

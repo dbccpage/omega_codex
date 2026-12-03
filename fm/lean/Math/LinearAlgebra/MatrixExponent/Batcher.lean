@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.BitonicSort
-import linear_algebra.matrix_exponent.FunctionNetwork
+import LinearAlgebra.MatrixExponent.BitonicSort
+import LinearAlgebra.MatrixExponent.FunctionNetwork
 import Mathlib.Tactic.Ring
 
 /-!

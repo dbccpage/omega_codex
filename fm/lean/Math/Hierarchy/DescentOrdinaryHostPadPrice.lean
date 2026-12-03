@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryHostPad
-import hierarchy.DescentPackedColumnHardware
-import hierarchy.DescentTerminalPrimitiveSpace
+import Hierarchy.DescentOrdinaryHostPad
+import Hierarchy.DescentPackedColumnHardware
+import Hierarchy.DescentTerminalPrimitiveSpace
 
 namespace OAI
 /-! Instruction names, RAM ticks and the extent of a zero-padded or truncated host rectangle. -/

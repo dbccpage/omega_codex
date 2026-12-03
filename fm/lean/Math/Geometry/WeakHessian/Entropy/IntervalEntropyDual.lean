@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.PlanHeatEntropy
+import Geometry.WeakHessian.HeatFlow.PlanHeatEntropy
 
 namespace OAI
 

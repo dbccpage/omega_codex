@@ -1,5 +1,5 @@
-import linear_algebra.circulant_hadamard.CyclicEvaluation
-import linear_algebra.circulant_hadamard.CyclicPolynomial
+import LinearAlgebra.CirculantHadamard.CyclicEvaluation
+import LinearAlgebra.CirculantHadamard.CyclicPolynomial
 
 namespace OAI
 

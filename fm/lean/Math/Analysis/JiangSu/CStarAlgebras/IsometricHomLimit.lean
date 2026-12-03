@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.nonunital.Regularization
-import analysis.jiang_su.c_star_algebras.FourEdgeGroupSurgery
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Nonunital.Regularization
+import Analysis.JiangSu.CStarAlgebras.FourEdgeGroupSurgery
 
 namespace OAI
 

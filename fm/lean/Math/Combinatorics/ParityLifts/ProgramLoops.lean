@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.TreePrograms
+import Combinatorics.ParityLifts.TreePrograms
 
 namespace OAI
 

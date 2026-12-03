@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.FiniteRootMesh
-import number_theory.ostmann.arithmetic.OpenCellPrimeComparison
-import number_theory.ostmann.zero_density.RootFreeSmoothWeight
+import NumberTheory.Ostmann.Arithmetic.FiniteRootMesh
+import NumberTheory.Ostmann.Arithmetic.OpenCellPrimeComparison
+import NumberTheory.Ostmann.ZeroDensity.RootFreeSmoothWeight
 
 namespace OAI
 

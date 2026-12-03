@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.bounds.SamplingParameter
-import combinatorics.ramsey_five.Model
+import Combinatorics.SharpRamsey.Bounds.SamplingParameter
+import Combinatorics.RamseyFive.Model
 
 namespace OAI
 

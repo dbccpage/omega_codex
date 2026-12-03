@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.StalkPrimeSupportOrder
-import algebraic_geometry.divisors.line_bundles.point.SupportDivisorRestriction
-import algebraic_geometry.divisors.line_bundles.geometric.ResidueNaturality
-import algebraic_geometry.divisors.line_bundles.StalkNormalReciprocity
+import AlgebraicGeometry.Divisors.LineBundles.StalkPrimeSupportOrder
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportDivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.ResidueNaturality
+import AlgebraicGeometry.Divisors.LineBundles.StalkNormalReciprocity
 
 /-! # Stalk Support Divisor -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProperAnalyticImage
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProperAnalyticImage
 
 /-! # Fiber Cardinality -/
 

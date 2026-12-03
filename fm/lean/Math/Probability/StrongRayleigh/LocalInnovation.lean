@@ -1,6 +1,6 @@
-import probability.strong_rayleigh.ConditionalTaylor
-import probability.strong_rayleigh.InnovationErrorScale
-import probability.strong_rayleigh.GaussianPerturbation
+import Probability.StrongRayleigh.ConditionalTaylor
+import Probability.StrongRayleigh.InnovationErrorScale
+import Probability.StrongRayleigh.GaussianPerturbation
 
 namespace OAI
 

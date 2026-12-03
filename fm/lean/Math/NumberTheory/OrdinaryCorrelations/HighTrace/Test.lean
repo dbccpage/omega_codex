@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.IntegerResidues
-import number_theory.ordinary_correlations.high_trace.PrivateFamily
-import number_theory.ordinary_correlations.high_trace.CoefficientZeroOfNotSupport
-import number_theory.ordinary_correlations.high_trace.PrefixCoefficientNondvd
+import NumberTheory.OrdinaryCorrelations.HighTrace.IntegerResidues
+import NumberTheory.OrdinaryCorrelations.HighTrace.PrivateFamily
+import NumberTheory.OrdinaryCorrelations.HighTrace.CoefficientZeroOfNotSupport
+import NumberTheory.OrdinaryCorrelations.HighTrace.PrefixCoefficientNondvd
 
 namespace OAI
 

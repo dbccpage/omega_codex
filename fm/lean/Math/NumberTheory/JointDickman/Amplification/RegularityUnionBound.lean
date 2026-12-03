@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.MarkovRemainders
+import NumberTheory.JointDickman.Amplification.MarkovRemainders
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.IntrinsicOpenImmersionDifferentiable
-import algebraic_geometry.divisor_class.chern.open.ImmersionPurity
+import AlgebraicGeometry.ComplexMultiplication.IntrinsicOpenImmersionDifferentiable
+import AlgebraicGeometry.DivisorClass.Chern.Open.ImmersionPurity
 
 /-! # Open Chart Restriction -/
 

@@ -1,6 +1,6 @@
-import probability.gamma_passage.EndpointEntrance
-import probability.gamma_passage.EndpointExit
-import probability.gamma_passage.EndpointBounds
+import Probability.GammaPassage.EndpointEntrance
+import Probability.GammaPassage.EndpointExit
+import Probability.GammaPassage.EndpointBounds
 
 namespace OAI
 

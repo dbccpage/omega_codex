@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.information.Kernels
+import Computability.VertexCover.Information.Kernels
 
 namespace OAI
 

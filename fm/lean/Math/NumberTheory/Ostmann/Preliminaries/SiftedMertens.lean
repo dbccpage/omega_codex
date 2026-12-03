@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.SiftedEuler
-import number_theory.ostmann.reuse.Mertens
+import NumberTheory.Ostmann.Preliminaries.SiftedEuler
+import NumberTheory.Ostmann.Reuse.Mertens
 
 namespace OAI
 

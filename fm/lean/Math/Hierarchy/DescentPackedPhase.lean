@@ -1,9 +1,9 @@
-import hierarchy.DescentColonyDynamicSplit
-import hierarchy.DescentCensusLaneNumbers
-import hierarchy.DescentPackedAllSeeds
-import hierarchy.DescentPackedColonyWinner
-import hierarchy.DescentPackedWinnerRAM
-import hierarchy.DescentPackedStageChoices
+import Hierarchy.DescentColonyDynamicSplit
+import Hierarchy.DescentCensusLaneNumbers
+import Hierarchy.DescentPackedAllSeeds
+import Hierarchy.DescentPackedColonyWinner
+import Hierarchy.DescentPackedWinnerRAM
+import Hierarchy.DescentPackedStageChoices
 
 namespace OAI
 /-! # One finite native ordinary-stage chooser, including both first minima -/

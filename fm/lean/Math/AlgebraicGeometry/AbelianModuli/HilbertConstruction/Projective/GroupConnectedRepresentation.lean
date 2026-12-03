@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.GroupConnectedParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.GroupConnectedParameters
 
 /-! # Group Connected Representation -/
 

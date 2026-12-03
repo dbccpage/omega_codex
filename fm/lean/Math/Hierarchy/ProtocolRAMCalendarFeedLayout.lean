@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMNativeLiveFormats
-import hierarchy.ProtocolRAMCalendarFeedRead
-import hierarchy.ProtocolRAMCalendarSliceROM
-import hierarchy.ProtocolRAMCalendarPriced
-import hierarchy.ProtocolRAMCalendarPrevious
+import Hierarchy.ProtocolRAMNativeLiveFormats
+import Hierarchy.ProtocolRAMCalendarFeedRead
+import Hierarchy.ProtocolRAMCalendarSliceROM
+import Hierarchy.ProtocolRAMCalendarPriced
+import Hierarchy.ProtocolRAMCalendarPrevious
 
 namespace OAI
 /-! # Placing the feed ROM and both boundary inventory banks on the public calendar -/

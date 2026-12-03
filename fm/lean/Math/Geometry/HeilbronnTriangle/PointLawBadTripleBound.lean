@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.IntegerPointLawTriples
-import geometry.heilbronn_triangle.AveragedBadTripleBound
+import Geometry.HeilbronnTriangle.IntegerPointLawTriples
+import Geometry.HeilbronnTriangle.AveragedBadTripleBound
 
 namespace OAI
 

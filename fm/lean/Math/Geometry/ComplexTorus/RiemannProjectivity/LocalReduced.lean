@@ -1,7 +1,7 @@
-import geometry.complex_torus.riemann_projectivity.BoundedPolynomial
-import geometry.complex_torus.riemann_projectivity.RootContinuityAt
-import geometry.complex_torus.riemann_projectivity.MonicRoot
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.SquarefreeFamilies
+import Geometry.ComplexTorus.RiemannProjectivity.BoundedPolynomial
+import Geometry.ComplexTorus.RiemannProjectivity.RootContinuityAt
+import Geometry.ComplexTorus.RiemannProjectivity.MonicRoot
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.SquarefreeFamilies
 
 /-! # Local Reduced -/
 

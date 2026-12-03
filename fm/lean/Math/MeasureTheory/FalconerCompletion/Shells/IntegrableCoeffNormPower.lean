@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.measures.WeightedIntegralSquare
+import MeasureTheory.FalconerCompletion.Measures.WeightedIntegralSquare
 
 namespace OAI
 

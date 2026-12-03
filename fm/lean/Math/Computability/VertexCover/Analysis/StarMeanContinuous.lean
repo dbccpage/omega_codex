@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.reduction.SeparatorStarOscillation
-import computability.vertex_cover.analysis.SeparatorRoundingErrorAe
+import Computability.VertexCover.Reduction.SeparatorStarOscillation
+import Computability.VertexCover.Analysis.SeparatorRoundingErrorAe
 
 namespace OAI
 

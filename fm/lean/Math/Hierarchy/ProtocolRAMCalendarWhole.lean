@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMNativeReserveSink
-import hierarchy.ProtocolRAMReserveReconciliation
-import hierarchy.ProtocolRAMCalendarBootLayout
-import hierarchy.ProtocolRAMCalendarInstalled
-import hierarchy.ProtocolRAMCalendarDepletedSink
+import Hierarchy.ProtocolRAMNativeReserveSink
+import Hierarchy.ProtocolRAMReserveReconciliation
+import Hierarchy.ProtocolRAMCalendarBootLayout
+import Hierarchy.ProtocolRAMCalendarInstalled
+import Hierarchy.ProtocolRAMCalendarDepletedSink
 
 namespace OAI
 /-! # The installed calendar and terminal reporter from a single finite private header -/

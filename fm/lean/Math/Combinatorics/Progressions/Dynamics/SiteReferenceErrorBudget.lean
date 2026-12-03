@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedSiteEnvelopeGain
+import Combinatorics.Progressions.Estimates.AllocatedSiteEnvelopeGain
 
 namespace OAI
 

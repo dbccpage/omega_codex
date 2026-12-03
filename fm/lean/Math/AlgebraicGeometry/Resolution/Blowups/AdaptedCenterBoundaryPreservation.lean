@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.boundary.CenterCoordinateCompletion
-import algebraic_geometry.resolution.blowups.coordinate.CenterBoundaryPreservation
-import algebraic_geometry.resolution.blowups.boundary.OpenChartComposition
-import algebraic_geometry.resolution.blowups.blowup.ChartOpenBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CenterCoordinateCompletion
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.CenterBoundaryPreservation
+import AlgebraicGeometry.Resolution.Blowups.Boundary.OpenChartComposition
+import AlgebraicGeometry.Resolution.Blowups.Blowup.ChartOpenBaseChange
 
 /-! # Adapted Center Boundary Preservation -/
 

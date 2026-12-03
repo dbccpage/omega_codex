@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularDirichletCore
-import geometry.rcd.metric.IntegralSquareProduct
-import geometry.rcd.sobolev.HessianActionLocality
+import Geometry.RCD.Coordinates.RegularDirichletCore
+import Geometry.RCD.Metric.IntegralSquareProduct
+import Geometry.RCD.Sobolev.HessianActionLocality
 
 namespace OAI
 

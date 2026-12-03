@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceVolumeArithmetic
+import ThreeFlat.Diagonal.TraceVolumeArithmetic
 
 namespace OAI
 /-! # The four replaceable strings and advice fit the diagonal tick input -/

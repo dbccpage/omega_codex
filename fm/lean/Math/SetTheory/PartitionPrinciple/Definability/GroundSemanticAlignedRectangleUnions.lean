@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundSemanticAlignedCopyUnions
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticAlignedCopyUnions
 
 namespace OAI
 

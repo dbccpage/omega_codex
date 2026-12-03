@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.PointFrobenius
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FrobeniusPointAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PointEvaluation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.PointFrobenius
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FrobeniusPointAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PointEvaluation
 
 /-! # Special Ordinary Frobenius -/
 

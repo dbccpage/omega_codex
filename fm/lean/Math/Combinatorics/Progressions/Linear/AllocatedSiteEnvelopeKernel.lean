@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedActualProfileControl
-import combinatorics.progressions.estimates.AllocatedSiteEnvelopeGain
+import Combinatorics.Progressions.Estimates.AllocatedActualProfileControl
+import Combinatorics.Progressions.Estimates.AllocatedSiteEnvelopeGain
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.FinitePointMass
-import number_theory.joint_dickman.probability.CandidateThirdSiteProbability
+import NumberTheory.JointDickman.Amplification.FinitePointMass
+import NumberTheory.JointDickman.Probability.CandidateThirdSiteProbability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.GridInstalledEvaluatorSetup
+import Hierarchy.GridInstalledEvaluatorSetup
 
 namespace OAI
 /-! # A self-installed evaluator with its authentic RAM clock and input image -/

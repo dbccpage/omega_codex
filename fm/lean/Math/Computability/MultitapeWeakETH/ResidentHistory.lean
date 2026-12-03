@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.HistoryChildBank
+import Computability.MultitapeWeakETH.HistoryChildBank
 
 /-! # A retained branch of the sparse formula's native descriptor computation -/
 

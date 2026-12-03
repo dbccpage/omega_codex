@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CoveredCoercivity
-import geometry.rcd.metric.DyadicVolumeLower
+import Geometry.RCD.Sobolev.CoveredCoercivity
+import Geometry.RCD.Metric.DyadicVolumeLower
 
 namespace OAI
 

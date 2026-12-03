@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityRandomPriorCutoff
-import probability.invariant_ising.magnetic.RestrictedPhysicalCutoff
+import Probability.InvariantIsing.Cavity.CavityRandomPriorCutoff
+import Probability.InvariantIsing.Magnetic.RestrictedPhysicalCutoff
 
 namespace OAI
 

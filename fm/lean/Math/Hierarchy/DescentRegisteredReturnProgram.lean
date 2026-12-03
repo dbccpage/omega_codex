@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryFundedProgram
-import hierarchy.DescentRegisteredOrdinaryBooks
+import Hierarchy.DescentOrdinaryFundedProgram
+import Hierarchy.DescentRegisteredOrdinaryBooks
 
 namespace OAI
 /-! # The two returned portions of a named ordinary date from its registered allocator -/

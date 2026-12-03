@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.polarized.AutomorphismRestriction
-import algebraic_geometry.abelian_moduli.reference_family.AddedLevelRelabeling
+import AlgebraicGeometry.PELModuli.IntegralModel.Polarized.AutomorphismRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AddedLevelRelabeling
 
 /-! # Added Level Restriction -/
 

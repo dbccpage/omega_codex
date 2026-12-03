@@ -1,5 +1,5 @@
-import combinatorics.crossing.RadialExterior
-import combinatorics.crossing.ChordTransversality
+import Combinatorics.Crossing.RadialExterior
+import Combinatorics.Crossing.ChordTransversality
 
 namespace OAI
 

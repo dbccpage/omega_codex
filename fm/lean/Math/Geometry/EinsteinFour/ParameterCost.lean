@@ -1,5 +1,5 @@
-import geometry.einstein_four.ProjectionCost
-import geometry.einstein_four.BianchiHessian
+import Geometry.EinsteinFour.ProjectionCost
+import Geometry.EinsteinFour.BianchiHessian
 
 namespace OAI
 

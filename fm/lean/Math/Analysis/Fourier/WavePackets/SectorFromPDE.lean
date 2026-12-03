@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.SectorScale
-import analysis.pde.concentration.SectorNormBound
+import Analysis.Fourier.WavePackets.SectorScale
+import Analysis.PDE.Concentration.SectorNormBound
 
 open OAI.Analysis.Fourier.Wave
 

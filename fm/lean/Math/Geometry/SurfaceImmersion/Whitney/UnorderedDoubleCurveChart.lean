@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.SurfaceDoublePairChart
-import geometry.surface_immersion.whitney.DoubleCurveMembership
-import geometry.surface_immersion.atlas.UnorderedPairChart
+import Geometry.SurfaceImmersion.Whitney.SurfaceDoublePairChart
+import Geometry.SurfaceImmersion.Whitney.DoubleCurveMembership
+import Geometry.SurfaceImmersion.Atlas.UnorderedPairChart
 
 namespace OAI
 

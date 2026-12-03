@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.DistanceSupportedGraph
-import measure_theory.falconer.measures.ProductMatrixSchur
+import MeasureTheory.Falconer.Graphs.DistanceSupportedGraph
+import MeasureTheory.Falconer.Measures.ProductMatrixSchur
 
 namespace OAI
 

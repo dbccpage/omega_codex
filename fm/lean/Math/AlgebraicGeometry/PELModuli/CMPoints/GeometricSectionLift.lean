@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.OrdinaryFiberCount
-import arithmetic_geometry.ordinary_locus.openness.PointDistinct
+import AlgebraicGeometry.PELModuli.CMPoints.OrdinaryFiberCount
+import ArithmeticGeometry.OrdinaryLocus.Openness.PointDistinct
 
 /-! # Geometric Section Lift -/
 

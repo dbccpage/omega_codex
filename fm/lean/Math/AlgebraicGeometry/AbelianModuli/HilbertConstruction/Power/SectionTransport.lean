@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.PowerCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.FrameTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.PowerCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.FrameTransport
 
 /-! # Section Transport -/
 

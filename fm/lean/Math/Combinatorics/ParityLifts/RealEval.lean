@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.BoolFold
+import Combinatorics.ParityLifts.BoolFold
 
 namespace OAI
 

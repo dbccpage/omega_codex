@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.GoodProjectionCut
+import Analysis.KadisonKastler.GoodProjectionCut
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 namespace OAI

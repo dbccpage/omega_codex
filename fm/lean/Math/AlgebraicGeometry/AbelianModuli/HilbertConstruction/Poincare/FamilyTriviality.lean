@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PointFaithfulness
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.AtIdentity
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.TestFamilyPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PointFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.AtIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.TestFamilyPullback
 
 /-! # Family Triviality -/
 

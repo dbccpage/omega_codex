@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralAngularSource
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularParameterEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralAngularSource
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularParameterEquation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.TraceEstimates
+import Analysis.TracialSplitting.TraceEstimates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.Incidence
+import RingTheory.BassTrace.Incidence
 
 namespace OAI
 

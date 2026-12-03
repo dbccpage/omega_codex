@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.SpectralRationalSpan
+import NumberTheory.Quaternion.Arithmetic.SpectralRationalSpan
 
 /-! # Integer Spectral Span -/
 

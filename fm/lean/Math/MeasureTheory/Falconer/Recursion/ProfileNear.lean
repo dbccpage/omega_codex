@@ -1,7 +1,7 @@
-import measure_theory.falconer.estimates.RegularizedCellCounts
-import measure_theory.falconer.graphs.NearGraph
-import measure_theory.falconer.graphs.GraphNormalization
-import measure_theory.falconer.angular.AngularTerminal
+import MeasureTheory.Falconer.Estimates.RegularizedCellCounts
+import MeasureTheory.Falconer.Graphs.NearGraph
+import MeasureTheory.Falconer.Graphs.GraphNormalization
+import MeasureTheory.Falconer.Angular.AngularTerminal
 
 namespace OAI
 

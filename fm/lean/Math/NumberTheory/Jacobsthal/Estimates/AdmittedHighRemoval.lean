@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.analysis.ContinuousHighRemoval
-import number_theory.jacobsthal.paths.FlaggedHarmonicPaths
+import NumberTheory.Jacobsthal.Analysis.ContinuousHighRemoval
+import NumberTheory.Jacobsthal.Paths.FlaggedHarmonicPaths
 
 namespace OAI
 

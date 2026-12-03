@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketEncodeDigit
-import computability.border_vnp.PackedDirectoryWriter
+import Computability.BorderVNP.CellPacketEncodeDigit
+import Computability.BorderVNP.PackedDirectoryWriter
 
 /-! # Native copies of bit slices into the private-call packet
 

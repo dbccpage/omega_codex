@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideNamedWidths
-import hierarchy.ProbeFixedWideNeighborCapacity
+import Hierarchy.TaggedWideNamedWidths
+import Hierarchy.ProbeFixedWideNeighborCapacity
 
 namespace OAI
 /-! Width of a whole neighbor word in the numbered dated chart. -/

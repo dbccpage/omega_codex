@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.ProductScales
+import Analysis.IrrationalRotation.Model.ProductScales
 
 namespace OAI
 

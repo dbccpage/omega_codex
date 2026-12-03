@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.CoulombCoercivity
+import Analysis.CoulombIonization.FormDomain.CoulombCoercivity
 
 namespace OAI
 

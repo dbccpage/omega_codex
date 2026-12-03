@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.Funext
-import combinatorics.progressions.estimates.TranslationMajorCorrelationIdentity
-import combinatorics.progressions.polynomial.TranslationLogCoordinatePolynomials
+import Combinatorics.Progressions.Estimates.TranslationMajorCorrelationIdentity
+import Combinatorics.Progressions.Polynomial.TranslationLogCoordinatePolynomials
 
 namespace OAI
 

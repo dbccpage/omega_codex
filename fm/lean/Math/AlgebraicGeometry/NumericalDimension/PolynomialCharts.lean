@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.CurveProjection
+import AlgebraicGeometry.NumericalDimension.CurveProjection
 
 namespace OAI
 

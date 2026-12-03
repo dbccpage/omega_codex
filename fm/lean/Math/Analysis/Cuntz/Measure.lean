@@ -1,5 +1,5 @@
-import analysis.cuntz.Commutative
-import analysis.cuntz.Spectral
+import Analysis.Cuntz.Commutative
+import Analysis.Cuntz.Spectral
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.Integral.Layercake

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.spectrum.InverseFrequencyWeightedZero
-import geometry.smooth_yau.sphere_metric.ExistsThreeScalarProducer
+import Geometry.SmoothYau.Spectrum.InverseFrequencyWeightedZero
+import Geometry.SmoothYau.SphereMetric.ExistsThreeScalarProducer
 
 namespace OAI
 

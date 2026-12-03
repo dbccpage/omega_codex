@@ -1,4 +1,4 @@
-import analysis.steinitz.Adaptive
+import Analysis.Steinitz.Adaptive
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.ExistingAnalytic
-import analysis.rcd_heat.VariableRadialSecant
+import Analysis.RCDHeat.ExistingAnalytic
+import Analysis.RCDHeat.VariableRadialSecant
 
 namespace OAI
 

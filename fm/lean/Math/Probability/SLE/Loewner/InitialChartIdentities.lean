@@ -1,4 +1,4 @@
-import probability.sle.loewner.InitialForwardChart
+import Probability.SLE.Loewner.InitialForwardChart
 
 namespace OAI
 

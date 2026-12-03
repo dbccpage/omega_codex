@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TreeCoordinates
-import number_theory.ostmann.zero_density.PairDensity
+import NumberTheory.Ostmann.Characters.TreeCoordinates
+import NumberTheory.Ostmann.ZeroDensity.PairDensity
 
 namespace OAI
 

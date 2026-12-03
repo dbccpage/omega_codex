@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRowPlan
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentTerminalRowPlan
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Fixed native syntax of the entire row allocator -/

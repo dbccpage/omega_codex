@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaProjectedDirichlet
-import number_theory.cubic_moment.theta.CubicThetaAngularGammaEquation
+import NumberTheory.CubicMoment.Theta.CubicThetaProjectedDirichlet
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularGammaEquation
 
 namespace OAI
 

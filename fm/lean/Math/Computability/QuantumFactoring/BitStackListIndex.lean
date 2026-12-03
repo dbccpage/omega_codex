@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.BitStackListFold
-import computability.quantum_factoring.BitStackDivision
+import Computability.QuantumFactoring.BitStackListFold
+import Computability.QuantumFactoring.BitStackDivision
 
 namespace OAI
 

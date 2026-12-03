@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Scatter
+import Geometry.Convex.GeneralMahler.Scatter
 
 namespace OAI
 /-! Two projection maps implementing Scatter. -/

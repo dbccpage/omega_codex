@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ActualLiftRing
-import algorithms.subexponential_sat.ModularArithmetic
-import algorithms.subexponential_sat.StackEncoding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ActualLiftRing
+import Algorithms.SubexponentialSAT.ModularArithmetic
+import Algorithms.SubexponentialSAT.StackEncoding
 
 namespace OAI.Algorithms
 

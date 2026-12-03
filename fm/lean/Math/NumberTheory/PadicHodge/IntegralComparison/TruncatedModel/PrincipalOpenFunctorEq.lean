@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalOpensIso
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalIn
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalOpensIso
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalIn
 
 /-! # Principal Open Functor Eq -/
 

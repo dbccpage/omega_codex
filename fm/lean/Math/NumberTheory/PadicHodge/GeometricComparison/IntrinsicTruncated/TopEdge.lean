@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.Projectivity
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.Bounds
-import number_theory.padic_hodge.integral_comparison.small.IntrinsicDeRhamTotal
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.TopEdge
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.Projectivity
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.Bounds
+import NumberTheory.PadicHodge.IntegralComparison.Small.IntrinsicDeRhamTotal
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.TopEdge
 
 /-! # Top Edge -/
 

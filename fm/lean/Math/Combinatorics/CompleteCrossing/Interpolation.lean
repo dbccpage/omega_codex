@@ -1,5 +1,5 @@
-import combinatorics.complete_crossing.AlgebraDefs
-import combinatorics.crossing.TwoTriangleUnisolvence
+import Combinatorics.CompleteCrossing.AlgebraDefs
+import Combinatorics.Crossing.TwoTriangleUnisolvence
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.MvPolynomial.CommRing

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.ProjectiveTorusData
+import AlgebraicGeometry.HodgeConjecture.CMVariety.ProjectiveTorusData
 import Mathlib.Topology.Covering.Quotient
 import Mathlib.Geometry.Manifold.IsManifold.Basic
 import Mathlib.Geometry.Manifold.ContMDiff.Basic

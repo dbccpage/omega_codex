@@ -1,6 +1,6 @@
-import probability.invariant_ising.gaussian.GaussianTiltIncrement
-import probability.invariant_ising.fields.FieldScalarDerivative
-import probability.invariant_ising.fields.FieldSpinSampling
+import Probability.InvariantIsing.Gaussian.GaussianTiltIncrement
+import Probability.InvariantIsing.Fields.FieldScalarDerivative
+import Probability.InvariantIsing.Fields.FieldSpinSampling
 
 namespace OAI
 

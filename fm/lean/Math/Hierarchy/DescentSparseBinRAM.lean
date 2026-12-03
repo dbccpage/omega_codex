@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalOrder
-import hierarchy.DescentGLScoreRAM
-import hierarchy.ProtocolRAMGeneratedWriteCheap
+import Hierarchy.DescentPhysicalOrder
+import Hierarchy.DescentGLScoreRAM
+import Hierarchy.ProtocolRAMGeneratedWriteCheap
 
 namespace OAI
 /-! # Stable native sorting within one bounded destination aperture

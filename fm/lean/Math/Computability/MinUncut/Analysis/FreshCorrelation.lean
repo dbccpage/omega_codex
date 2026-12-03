@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.ExpectResampleRow
-import computability.min_uncut.analysis.LowGradient
+import Computability.MinUncut.Estimates.ExpectResampleRow
+import Computability.MinUncut.Analysis.LowGradient
 
 namespace OAI
 

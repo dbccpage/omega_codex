@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrincipalIdealTheta
+import NumberTheory.CubicMoment.Estimates.PrincipalIdealTheta
 
 namespace OAI
 

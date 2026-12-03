@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.NilpotentTaylor
-import algebraic_geometry.resolution.blowups.coordinate.Regularity
+import AlgebraicGeometry.Resolution.Blowups.NilpotentTaylor
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.Regularity
 import Mathlib.RingTheory.Derivation.MapCoeffs
 
 /-! # Truncated Taylor -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.biextension.FramePairing
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.FramePairing
 
 /-! # Intersection Frames -/
 

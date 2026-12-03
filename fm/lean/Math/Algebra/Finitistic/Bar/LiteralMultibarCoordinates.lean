@@ -1,6 +1,6 @@
-import algebra.finitistic.bar.PatternTensorCoherence
-import algebra.finitistic.bar.MultibarFlattenDerived
-import algebra.finitistic.bar.RecursiveBlockIndex
+import Algebra.Finitistic.Bar.PatternTensorCoherence
+import Algebra.Finitistic.Bar.MultibarFlattenDerived
+import Algebra.Finitistic.Bar.RecursiveBlockIndex
 
 namespace OAI
 open CategoryTheory TensorProduct

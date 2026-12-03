@@ -1,4 +1,4 @@
-import analysis.rotation_weights.MeasurableWeight
+import Analysis.RotationWeights.MeasurableWeight
 
 namespace OAI
 

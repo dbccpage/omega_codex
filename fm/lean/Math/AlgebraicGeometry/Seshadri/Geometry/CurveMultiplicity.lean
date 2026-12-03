@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.local_algebra.ClosedStalk
-import algebraic_geometry.seshadri.configurations.AffinePointParameters
+import AlgebraicGeometry.Seshadri.LocalAlgebra.ClosedStalk
+import AlgebraicGeometry.Seshadri.Configurations.AffinePointParameters
 
 namespace OAI
 

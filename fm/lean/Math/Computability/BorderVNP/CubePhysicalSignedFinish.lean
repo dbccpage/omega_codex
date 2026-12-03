@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallySignedFinish
-import computability.border_vnp.CubePhysicalAlignedTally
-import computability.border_vnp.CubePhysicalReportLedger
+import Computability.BorderVNP.DiagonalTallySignedFinish
+import Computability.BorderVNP.CubePhysicalAlignedTally
+import Computability.BorderVNP.CubePhysicalReportLedger
 
 /-! # Physical path exponents and scalar multiplicities in the linked signed evaluator -/
 

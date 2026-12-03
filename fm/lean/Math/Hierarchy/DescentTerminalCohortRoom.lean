@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalCohortRate
-import hierarchy.DescentTerminalIssuedScale
-import hierarchy.DescentTerminalMaskAllocation
+import Hierarchy.DescentTerminalCohortRate
+import Hierarchy.DescentTerminalIssuedScale
+import Hierarchy.DescentTerminalMaskAllocation
 
 namespace OAI
 /-! # The padded terminal instruction tables at the actual calendar width -/

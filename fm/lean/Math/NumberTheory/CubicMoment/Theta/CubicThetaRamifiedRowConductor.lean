@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRowFiniteFourier
-import number_theory.cubic_moment.theta.CubicThetaFiniteConductor
-import number_theory.cubic_moment.estimates.CubicSupplementaryPeriodicityProof
+import NumberTheory.CubicMoment.Theta.CubicThetaRowFiniteFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteConductor
+import NumberTheory.CubicMoment.Estimates.CubicSupplementaryPeriodicityProof
 
 namespace OAI
 

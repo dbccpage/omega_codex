@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.DiscreteSecondDerivative
-import number_theory.egyptian_fractions.SecondDifference
-import number_theory.egyptian_fractions.PhaseExtension
+import NumberTheory.EgyptianFractions.DiscreteSecondDerivative
+import NumberTheory.EgyptianFractions.SecondDifference
+import NumberTheory.EgyptianFractions.PhaseExtension
 
 namespace OAI
 open scoped BigOperators

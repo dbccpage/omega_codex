@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.CircularBoundaryParam
-import geometry.surface_immersion.atlas.AtlasJetCoordinateRelation
+import Geometry.SurfaceImmersion.Primitive.CircularBoundaryParam
+import Geometry.SurfaceImmersion.Atlas.AtlasJetCoordinateRelation
 
 namespace OAI
 

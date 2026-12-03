@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.relative.Global
-import algebraic_geometry.divisor_class.chern.relative.CechIs
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologySections
+import AlgebraicGeometry.DivisorClass.Chern.Relative.Global
+import AlgebraicGeometry.DivisorClass.Chern.Relative.CechIs
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologySections
 
 /-! # Chern Restriction -/
 

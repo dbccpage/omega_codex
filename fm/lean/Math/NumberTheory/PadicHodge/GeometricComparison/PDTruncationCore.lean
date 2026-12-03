@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.PDTruncationFunctor
+import NumberTheory.PadicHodge.GeometricComparison.PDTruncationFunctor
 
 /-! # PD Truncation Core -/
 

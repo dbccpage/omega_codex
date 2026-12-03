@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedGridRoutedFactors
+import Computability.BorderVNP.PackedGridRoutedFactors
 
 /-! # Trivalence and the size of the physical fine tables after routing -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleTerminalError
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBSingleBranch
-import mathematical_physics.defocusing_nls.spectrum.SpectralOscillatoryMismatch
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleTerminalError
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBSingleBranch
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralOscillatoryMismatch
 
 namespace OAI
 

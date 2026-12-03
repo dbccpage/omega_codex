@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.LCTable
+import Combinatorics.IndependentSets.PCP.LCTable
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SimpleArcToll
-import analysis.circle_domains.sobolev.ExtendedWeightedCoarea
+import Analysis.CircleDomains.Topology.SimpleArcToll
+import Analysis.CircleDomains.Sobolev.ExtendedWeightedCoarea
 
 namespace OAI
 

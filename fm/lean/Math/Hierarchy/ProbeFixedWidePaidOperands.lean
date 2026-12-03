@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedPriceLabelFits
-import hierarchy.ProbeFixedWideGeometry
-import hierarchy.ProtocolRAMStripForestHeaderFits
-import hierarchy.ProbeFixedForestHeaderBound
+import Hierarchy.ProbeFixedPriceLabelFits
+import Hierarchy.ProbeFixedWideGeometry
+import Hierarchy.ProtocolRAMStripForestHeaderFits
+import Hierarchy.ProbeFixedForestHeaderBound
 
 namespace OAI
 /-! # The complete paid-width program fits in the original fixed arena -/

@@ -1,7 +1,7 @@
-import geometry.periodic_tiling.SeparatedCenters
-import geometry.periodic_tiling.CenterFiniteness
-import geometry.periodic_tiling.AuxiliaryCubes
-import geometry.periodic_tiling.PeriodicVolume
+import Geometry.PeriodicTiling.SeparatedCenters
+import Geometry.PeriodicTiling.CenterFiniteness
+import Geometry.PeriodicTiling.AuxiliaryCubes
+import Geometry.PeriodicTiling.PeriodicVolume
 import Mathlib.Topology.Order.IntermediateValue
 import Mathlib.Tactic.Abel
 

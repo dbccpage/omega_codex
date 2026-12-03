@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.SurrogateStatusLaws
+import Combinatorics.HadwigerCounterexample.SurrogateStatusLaws
 
 namespace OAI
 

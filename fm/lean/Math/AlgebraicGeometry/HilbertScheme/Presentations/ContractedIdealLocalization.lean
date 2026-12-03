@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ContractedHomogeneousQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.ContractedHomogeneousQuotient
 import Mathlib.RingTheory.MvPolynomial.Localization
 import Mathlib.RingTheory.Localization.Ideal
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.AmplePullbackFinite
-import algebraic_geometry.pel_moduli.integral_model.relative.FiniteSectionAmpleness
-import algebraic_geometry.pel_moduli.integral_model.relative.FiniteLocus
-import algebraic_geometry.pel_moduli.integral_model.projective.HyperplanePowers
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.AmplePullbackFinite
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.FiniteSectionAmpleness
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.FiniteLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.HyperplanePowers
 
 /-! # Generated Fiber Ample Neighborhood -/
 

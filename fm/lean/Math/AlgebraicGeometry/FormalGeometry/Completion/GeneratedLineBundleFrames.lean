@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.GlobalSectionGeneration
-import algebraic_geometry.quotients.finite_descent.LineTrivializationOf
-import algebraic_geometry.quotients.finite_descent.FieldPoint
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalSectionGeneration
+import AlgebraicGeometry.Quotients.FiniteDescent.LineTrivializationOf
+import AlgebraicGeometry.Quotients.FiniteDescent.FieldPoint
 
 /-! # Generated Line Bundle Frames -/
 

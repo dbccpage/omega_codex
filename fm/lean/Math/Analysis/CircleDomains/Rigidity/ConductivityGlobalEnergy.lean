@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.ConductivityLocalEnergy
+import Analysis.CircleDomains.Rigidity.ConductivityLocalEnergy
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 
 namespace OAI

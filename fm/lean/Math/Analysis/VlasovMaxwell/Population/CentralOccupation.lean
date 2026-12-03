@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.SharedOccupation
+import Analysis.VlasovMaxwell.Population.SharedOccupation
 
 namespace OAI
 

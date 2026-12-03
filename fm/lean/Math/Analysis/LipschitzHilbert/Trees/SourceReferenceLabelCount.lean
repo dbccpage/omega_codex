@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceReferenceMainRestriction
-import analysis.lipschitz_hilbert.trees.SourceSlopeLabels
+import Analysis.LipschitzHilbert.Trees.SourceReferenceMainRestriction
+import Analysis.LipschitzHilbert.Trees.SourceSlopeLabels
 
 namespace OAI
 

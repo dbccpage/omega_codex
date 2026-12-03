@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.SmallMajorArcRescaling
+import NumberTheory.JointDickman.Amplification.SmallMajorArcRescaling
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.BoundaryBumping
+import Analysis.CircleDomains.Topology.BoundaryBumping
 import Mathlib.Topology.Connected.LocallyConnected
 import Mathlib.Topology.MetricSpace.Bounded
 import Mathlib.Topology.MetricSpace.Isometry

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LogSumExpIntegrable
+import Geometry.RCD.Sobolev.LogSumExpIntegrable
 
 namespace OAI
 

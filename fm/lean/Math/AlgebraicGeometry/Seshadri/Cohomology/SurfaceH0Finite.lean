@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.PlaneH0Finite
-import algebraic_geometry.seshadri.geometry.SurfaceDenseProjection
+import AlgebraicGeometry.Seshadri.Cohomology.PlaneH0Finite
+import AlgebraicGeometry.Seshadri.Geometry.SurfaceDenseProjection
 
 namespace OAI
 

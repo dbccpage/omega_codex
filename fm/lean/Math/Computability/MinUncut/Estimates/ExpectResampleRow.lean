@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.analysis.GaussianSliceContinuous
-import computability.min_uncut.estimates.EraseAway
-import computability.min_uncut.analysis.OddMaxTranslate
+import Computability.MinUncut.Analysis.GaussianSliceContinuous
+import Computability.MinUncut.Estimates.EraseAway
+import Computability.MinUncut.Analysis.OddMaxTranslate
 
 namespace OAI
 

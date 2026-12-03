@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.FiniteIsingCompensatedSquare
-import probability.free_ising.gibbs.CovarianceCompensator
-import probability.free_ising.gibbs.SpinMeanL2Limit
-import probability.free_ising.stochastic.GrowingFiltrationMartingale
+import Probability.FreeIsing.Estimates.FiniteIsingCompensatedSquare
+import Probability.FreeIsing.Gibbs.CovarianceCompensator
+import Probability.FreeIsing.Gibbs.SpinMeanL2Limit
+import Probability.FreeIsing.Stochastic.GrowingFiltrationMartingale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.beams.NeighborhoodDefinitions
-import geometry.cylinder_covering.beams.Algebra
+import Geometry.CylinderCovering.Beams.NeighborhoodDefinitions
+import Geometry.CylinderCovering.Beams.Algebra
 
 namespace OAI
 

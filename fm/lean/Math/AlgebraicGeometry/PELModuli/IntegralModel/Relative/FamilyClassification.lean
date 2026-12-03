@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.GlobalRelativeAction
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.Transport
+import AlgebraicGeometry.PELModuli.IntegralModel.GlobalRelativeAction
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.Transport
 
 /-! # Family Classification -/
 

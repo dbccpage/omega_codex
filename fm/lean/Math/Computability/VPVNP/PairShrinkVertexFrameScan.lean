@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkCallFrameStores
-import computability.vpvnp.PairSimulationResidentMapLoopExact
+import Computability.VPVNP.PairShrinkCallFrameStores
+import Computability.VPVNP.PairSimulationResidentMapLoopExact
 
 /-!
 # Retaining the vertex geometry through the resident map scan

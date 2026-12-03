@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireFundedBoundaryData
-import hierarchy.TaggedWideBranchRoleHeight
-import hierarchy.TaggedWideNumberedDate
+import Hierarchy.TaggedWireFundedBoundaryData
+import Hierarchy.TaggedWideBranchRoleHeight
+import Hierarchy.TaggedWideNumberedDate
 
 namespace OAI
 /-! # Incoming chronological row widths of a selected signed packet -/

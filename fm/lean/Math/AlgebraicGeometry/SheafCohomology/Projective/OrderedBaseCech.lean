@@ -5,7 +5,7 @@ Authors: Chris Birkbeck
 This file has been modified.
 -/
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechProducts
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechProducts
 
 /-! # Ordered Base Cech -/
 

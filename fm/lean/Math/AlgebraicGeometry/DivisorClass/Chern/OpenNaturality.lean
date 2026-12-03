@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.open.AnalyticGauge
-import algebraic_geometry.divisor_class.chern.Iso
-import algebraic_geometry.hodge_conjecture.degree_two.LogarithmicRestriction
+import AlgebraicGeometry.DivisorClass.Chern.Open.AnalyticGauge
+import AlgebraicGeometry.DivisorClass.Chern.Iso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LogarithmicRestriction
 
 /-! # Open Naturality -/
 

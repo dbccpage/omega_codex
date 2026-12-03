@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.LatticeCoordinates
+import Geometry.HeilbronnTriangle.LatticeCoordinates
 
 namespace OAI
 

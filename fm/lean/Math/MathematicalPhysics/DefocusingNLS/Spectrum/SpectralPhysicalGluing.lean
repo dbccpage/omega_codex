@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchingIntersection
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchingIntersection
 
 namespace OAI
 

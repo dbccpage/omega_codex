@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.SignedMachine
+import LinearAlgebra.SpectralBooks.SignedMachine
 
 /-!
 # Counting work-symbol tests in the machine interpreter

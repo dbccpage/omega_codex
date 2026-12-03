@@ -1,11 +1,11 @@
-import category_theory.thomason.chains.NerveFaceChains
-import category_theory.thomason.simplicial.AcyclicKanSimplexLifting
-import category_theory.thomason.simplicial.BarycentricSortedCoordinates
-import category_theory.thomason.simplicial.FaceSimplexLift
-import category_theory.thomason.simplicial.InfiniteExtensionKan
-import category_theory.thomason.simplicial.KanFinitePosetExtension
-import category_theory.thomason.simplicial.LastVertexWeakEquivalence
-import category_theory.thomason.simplicial.SubcomplexFaceLifting
+import CategoryTheory.Thomason.Chains.NerveFaceChains
+import CategoryTheory.Thomason.Simplicial.AcyclicKanSimplexLifting
+import CategoryTheory.Thomason.Simplicial.BarycentricSortedCoordinates
+import CategoryTheory.Thomason.Simplicial.FaceSimplexLift
+import CategoryTheory.Thomason.Simplicial.InfiniteExtensionKan
+import CategoryTheory.Thomason.Simplicial.KanFinitePosetExtension
+import CategoryTheory.Thomason.Simplicial.LastVertexWeakEquivalence
+import CategoryTheory.Thomason.Simplicial.SubcomplexFaceLifting
 import Mathlib.CategoryTheory.Limits.Preserves.Basic
 import Mathlib.CategoryTheory.MorphismProperty.Limits
 

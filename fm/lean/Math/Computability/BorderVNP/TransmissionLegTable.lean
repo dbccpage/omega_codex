@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionLegRoom
-import computability.border_vnp.RoutingISARelayLoops
-import computability.border_vnp.RoutingISATableOrdinalEquiv
+import Computability.BorderVNP.TransmissionLegRoom
+import Computability.BorderVNP.RoutingISARelayLoops
+import Computability.BorderVNP.RoutingISATableOrdinalEquiv
 
 /-! # Physical address safety from the actual transmission tables
 

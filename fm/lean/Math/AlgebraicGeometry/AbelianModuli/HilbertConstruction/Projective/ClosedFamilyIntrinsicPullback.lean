@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.BaseChangeIsoProjections
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.PullbackRecoveryIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.FamilyBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.BaseChangeIsoProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.PullbackRecoveryIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.FamilyBaseChange
 
 /-! # Closed Family Intrinsic Pullback -/
 

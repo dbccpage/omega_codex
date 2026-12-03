@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.CanonicalAnnularPower
+import NumberTheory.DirichletL.Energy.CanonicalAnnularPower
 
 namespace OAI
 

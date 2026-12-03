@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CubeTranslation
-import combinatorics.progressions.estimates.ScalarCubeRootTranslation
-import combinatorics.progressions.linear.WindowGoodKernelBound
+import Combinatorics.Progressions.Estimates.CubeTranslation
+import Combinatorics.Progressions.Estimates.ScalarCubeRootTranslation
+import Combinatorics.Progressions.Linear.WindowGoodKernelBound
 
 namespace OAI
 

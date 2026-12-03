@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.NormalExtensionColumnHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalExtensionColumnHomology
 
 namespace OAI
 

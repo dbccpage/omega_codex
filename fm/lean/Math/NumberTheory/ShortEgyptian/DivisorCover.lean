@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.PrimeSplitting
+import NumberTheory.ShortEgyptian.PrimeSplitting
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.CanonicalPairVisitCompletion
+import NumberTheory.Jacobsthal.Paths.CanonicalPairVisitCompletion
 
 namespace OAI
 

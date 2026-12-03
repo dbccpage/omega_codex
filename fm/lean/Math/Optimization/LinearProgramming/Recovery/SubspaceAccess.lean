@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.SubspaceKernel
-import optimization.linear_programming.ram.CallableScopedAccess
+import Optimization.LinearProgramming.Recovery.SubspaceKernel
+import Optimization.LinearProgramming.RAM.CallableScopedAccess
 
 /-! The public finite-window proof uses only fixed data-address operands here.
 The price kernel is an invoked finite ROM, with the same operands at every call site. -/

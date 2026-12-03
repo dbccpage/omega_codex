@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.OrdinaryFiberCount
+import AlgebraicGeometry.PELModuli.CMPoints.OrdinaryFiberCount
 
 /-! # Reduction Ordinary Is -/
 

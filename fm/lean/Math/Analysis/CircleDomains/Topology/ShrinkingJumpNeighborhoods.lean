@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.ShrinkingJumpTolls
+import Analysis.CircleDomains.Selection.ShrinkingJumpTolls
 import Mathlib.Topology.MetricSpace.Thickening
 
 namespace OAI

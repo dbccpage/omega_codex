@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.FoldedNetwork
-import computability.multitape_weak_eth.TablePipeline
+import Computability.MultitapeWeakETH.FoldedNetwork
+import Computability.MultitapeWeakETH.TablePipeline
 
 /-! # Determinism of the folded network's auxiliary processor wires -/
 

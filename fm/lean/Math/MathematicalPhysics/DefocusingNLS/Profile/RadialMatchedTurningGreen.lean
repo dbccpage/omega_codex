@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCoupledGreenFull
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningPairWeight
-import mathematical_physics.defocusing_nls.spectrum.SpectralShellForcingContinuity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCoupledGreenFull
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningPairWeight
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralShellForcingContinuity
 
 namespace OAI
 

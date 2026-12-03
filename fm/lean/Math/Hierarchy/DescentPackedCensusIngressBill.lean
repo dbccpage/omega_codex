@@ -1,6 +1,6 @@
-import hierarchy.DescentMatcherRatePolynomials
-import hierarchy.DescentPackedCensusIngress
-import hierarchy.DescentPackedOrdinaryBill
+import Hierarchy.DescentMatcherRatePolynomials
+import Hierarchy.DescentPackedCensusIngress
+import Hierarchy.DescentPackedOrdinaryBill
 
 namespace OAI
 /-! # Bit price of the physical old-row census issued before the chooser -/

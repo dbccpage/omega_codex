@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.GenericMoment
-import geometry.hyperbolic_groups.Pinned
-import geometry.hyperbolic_groups.LeafMargin
+import Geometry.HyperbolicGroups.GenericMoment
+import Geometry.HyperbolicGroups.Pinned
+import Geometry.HyperbolicGroups.LeafMargin
 
 namespace OAI
 

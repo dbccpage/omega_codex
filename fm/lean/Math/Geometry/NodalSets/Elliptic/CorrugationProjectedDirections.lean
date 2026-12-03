@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.CorrugationNonvanishing
-import geometry.nodal_sets.elliptic.CorrugationNormalizedGradient
-import geometry.nodal_sets.spectral.MetricProjectionStability
+import Geometry.NodalSets.Elliptic.CorrugationNonvanishing
+import Geometry.NodalSets.Elliptic.CorrugationNormalizedGradient
+import Geometry.NodalSets.Spectral.MetricProjectionStability
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittFrameCohomology
-import number_theory.padic_hodge.integral_comparison.bounded_frame.CechPresheafCohomology
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittFrameCohomology
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.CechPresheafCohomology
 
 /-! # Witt Cech Cohomology -/
 

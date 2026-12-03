@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.TupleSlice
-import number_theory.two_point.bounds.MertensScale
-import number_theory.two_point.bounds.RoughSieveProbability
+import NumberTheory.TwoPoint.Walks.TupleSlice
+import NumberTheory.TwoPoint.Bounds.MertensScale
+import NumberTheory.TwoPoint.Bounds.RoughSieveProbability
 
 namespace OAI
 

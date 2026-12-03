@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.analytification.ModuleStalk
-import algebraic_geometry.comparison.betti.module.StalkExact
+import AlgebraicGeometry.Comparison.Betti.Analytification.ModuleStalk
+import AlgebraicGeometry.Comparison.Betti.Module.StalkExact
 import Mathlib.Algebra.Category.ModuleCat.Descent
 
 /-! # Module Exact -/

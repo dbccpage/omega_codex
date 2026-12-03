@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.GlueTrees
+import Combinatorics.ParityLifts.GlueTrees
 
 namespace OAI
 

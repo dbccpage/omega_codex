@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.Lifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.Lifts
 
 /-! # Immersion Lift Fibers -/
 

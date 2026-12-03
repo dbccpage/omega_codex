@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.TruncatedCoulomb
-import analysis.coulomb_ionization.radial_bounds.CoulombBallIntegral
+import Analysis.CoulombIonization.Variational.TruncatedCoulomb
+import Analysis.CoulombIonization.RadialBounds.CoulombBallIntegral
 
 namespace OAI
 

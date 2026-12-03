@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.GaussianOperatorContinuity
-import analysis.kadison_kastler.GaussianStateCovariance
+import Analysis.KadisonKastler.GaussianOperatorContinuity
+import Analysis.KadisonKastler.GaussianStateCovariance
 
 namespace OAI
 

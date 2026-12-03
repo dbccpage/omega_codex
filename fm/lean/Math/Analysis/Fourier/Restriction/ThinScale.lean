@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.ThinNorm
+import Analysis.Fourier.Restriction.ThinNorm
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RefilteredReconstructionDiagram
+import Combinatorics.Progressions.Estimates.RefilteredReconstructionDiagram
 
 namespace OAI
 

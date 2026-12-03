@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.AveragePrecomposeEmbedding
+import Combinatorics.KMedianRecovery.Recovery.AveragePrecomposeEmbedding
 
 namespace OAI
 

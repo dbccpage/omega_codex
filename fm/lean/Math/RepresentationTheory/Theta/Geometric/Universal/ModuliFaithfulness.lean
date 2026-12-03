@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.complex.PELClassification
-import algebraic_geometry.abelian_scheme.tate_comparison.PELCoherence
+import RepresentationTheory.Theta.Geometric.Complex.PELClassification
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELCoherence
 
 /-! # Moduli Faithfulness -/
 

@@ -1,5 +1,5 @@
-import probability.free_ising.energy.ResponseSourceInvariance
-import probability.free_ising.trees.CoordinateResponse
+import Probability.FreeIsing.Energy.ResponseSourceInvariance
+import Probability.FreeIsing.Trees.CoordinateResponse
 
 namespace OAI
 

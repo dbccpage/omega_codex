@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.AtlasJetReadBounds
-import geometry.surface_immersion.correction.AtlasPolynomialMetric
-import geometry.surface_immersion.geometry.LowJetSegment
+import Geometry.SurfaceImmersion.Atlas.AtlasJetReadBounds
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialMetric
+import Geometry.SurfaceImmersion.Geometry.LowJetSegment
 
 namespace OAI
 

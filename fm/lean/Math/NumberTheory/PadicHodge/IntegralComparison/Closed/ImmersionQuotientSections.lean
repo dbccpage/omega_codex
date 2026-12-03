@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine.ChartSections
-import number_theory.padic_hodge.integral_comparison.projective_resolution.DualPurity
-import arithmetic_geometry.ordinary_locus.openness.ClosedImmersionModuleEpi
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ChartSections
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveResolution.DualPurity
+import ArithmeticGeometry.OrdinaryLocus.Openness.ClosedImmersionModuleEpi
 
 /-! # Immersion Quotient Sections -/
 

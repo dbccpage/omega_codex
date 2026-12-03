@@ -1,4 +1,4 @@
-import computability.finite_compiler.Paths
+import Computability.FiniteCompiler.Paths
 
 namespace OAI
 

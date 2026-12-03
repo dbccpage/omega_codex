@@ -1,6 +1,6 @@
-import computability.degree_rigidity.effective.UniformDegreeUniverseName
-import computability.degree_rigidity.constructibility.UniformProductName
-import computability.degree_rigidity.set_models.ModelDegreeOrder
+import Computability.DegreeRigidity.Effective.UniformDegreeUniverseName
+import Computability.DegreeRigidity.Constructibility.UniformProductName
+import Computability.DegreeRigidity.SetModels.ModelDegreeOrder
 
 namespace OAI
 

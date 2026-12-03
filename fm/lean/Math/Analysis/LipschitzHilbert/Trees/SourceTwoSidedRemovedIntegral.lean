@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceDeletionTreeEstimate
+import Analysis.LipschitzHilbert.Trees.SourceDeletionTreeEstimate
 
 namespace OAI
 

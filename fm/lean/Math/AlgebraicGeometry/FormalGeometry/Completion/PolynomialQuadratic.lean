@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.NonnegativeQuadraticMk
-import algebraic_geometry.formal_geometry.completion.PolynomialDifference
+import AlgebraicGeometry.FormalGeometry.Completion.NonnegativeQuadraticMk
+import AlgebraicGeometry.FormalGeometry.Completion.PolynomialDifference
 
 /-! # Polynomial Quadratic -/
 

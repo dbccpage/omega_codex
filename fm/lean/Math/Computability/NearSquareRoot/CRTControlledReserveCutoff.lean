@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledReserveBranch
-import computability.near_square_root.CRTControlledReserveSmallRun
-import computability.near_square_root.CRTPositionClock
+import Computability.NearSquareRoot.CRTControlledReserveBranch
+import Computability.NearSquareRoot.CRTControlledReserveSmallRun
+import Computability.NearSquareRoot.CRTPositionClock
 
 /-! # A single position-routing command across the finite width cutoff -/
 

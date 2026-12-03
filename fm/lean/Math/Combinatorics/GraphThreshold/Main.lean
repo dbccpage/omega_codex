@@ -1,8 +1,8 @@
-import combinatorics.graph_threshold.ThresholdBounds
-import combinatorics.graph_threshold.GraphCopies
-import combinatorics.graph_threshold.GraphHierarchy
-import combinatorics.graph_threshold.BernoulliMonotonicity
-import combinatorics.graph_threshold.TreeCovering
+import Combinatorics.GraphThreshold.ThresholdBounds
+import Combinatorics.GraphThreshold.GraphCopies
+import Combinatorics.GraphThreshold.GraphHierarchy
+import Combinatorics.GraphThreshold.BernoulliMonotonicity
+import Combinatorics.GraphThreshold.TreeCovering
 
 namespace OAI
 

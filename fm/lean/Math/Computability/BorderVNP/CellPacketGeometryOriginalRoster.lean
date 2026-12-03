@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryOriginalSlots
-import computability.border_vnp.CellPacketGeometryHistoryAnchors
+import Computability.BorderVNP.CellPacketGeometryOriginalSlots
+import Computability.BorderVNP.CellPacketGeometryHistoryAnchors
 
 /-! # One original opaque source entry at each genuine retained site host -/
 

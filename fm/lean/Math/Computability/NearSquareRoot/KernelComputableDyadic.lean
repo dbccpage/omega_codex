@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorBounds
+import Computability.NearSquareRoot.ScheduleGeneratorBounds
 
 /-! # Primitive recursive dyadic arithmetic for template validation
 

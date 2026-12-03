@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroSections
 import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-! # Line Bundle Section Dimension -/

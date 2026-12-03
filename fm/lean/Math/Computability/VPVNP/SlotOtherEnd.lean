@@ -1,4 +1,4 @@
-import computability.vpvnp.SlotBundleCount
+import Computability.VPVNP.SlotBundleCount
 
 /-!
 # Placements of the D endpoint

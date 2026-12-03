@@ -1,5 +1,5 @@
-import computability.border_vnp.DecisionComponents
-import computability.border_vnp.GeneratorGeneric
+import Computability.BorderVNP.DecisionComponents
+import Computability.BorderVNP.GeneratorGeneric
 
 /-! # Separating a component before an affine slice
 

@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gram.GlobalRecurrence
-import number_theory.cubic_gram.CubeEstimates
+import NumberTheory.CubicGram.GlobalRecurrence
+import NumberTheory.CubicGram.CubeEstimates
 
 namespace OAI
 

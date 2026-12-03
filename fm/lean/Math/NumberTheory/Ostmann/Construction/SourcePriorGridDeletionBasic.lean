@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.FiniteTransfer
-import number_theory.ostmann.construction.LogCellReindex
-import number_theory.ostmann.construction.SourcePriors
+import NumberTheory.Ostmann.Construction.FiniteTransfer
+import NumberTheory.Ostmann.Construction.LogCellReindex
+import NumberTheory.Ostmann.Construction.SourcePriors
 
 namespace OAI
 

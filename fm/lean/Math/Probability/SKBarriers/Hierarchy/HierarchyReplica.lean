@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyProbability
-import probability.sk_barriers.hierarchy.AverageMeanVariance
-import probability.sk_barriers.replicas.ReplicaVarianceSplit
+import Probability.SKBarriers.Hierarchy.HierarchyProbability
+import Probability.SKBarriers.Hierarchy.AverageMeanVariance
+import Probability.SKBarriers.Replicas.ReplicaVarianceSplit
 
 namespace OAI
 

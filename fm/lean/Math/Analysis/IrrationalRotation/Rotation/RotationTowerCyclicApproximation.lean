@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.rotation.RotationTowerAlgebras
-import analysis.irrational_rotation.analysis.TowerCyclicShift
-import analysis.irrational_rotation.operators.TowerTraceBounds
-import analysis.irrational_rotation.rotation.RotationTowerApproximation
+import Analysis.IrrationalRotation.Rotation.RotationTowerAlgebras
+import Analysis.IrrationalRotation.Analysis.TowerCyclicShift
+import Analysis.IrrationalRotation.Operators.TowerTraceBounds
+import Analysis.IrrationalRotation.Rotation.RotationTowerApproximation
 
 namespace OAI
 

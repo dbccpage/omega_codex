@@ -1,5 +1,5 @@
-import analysis.pureness.states.FiniteStateComparison
-import analysis.pureness.states.FiniteStateRegularization
+import Analysis.Pureness.States.FiniteStateComparison
+import Analysis.Pureness.States.FiniteStateRegularization
 
 namespace OAI
 noncomputable section

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.TranslationRigidity
-import algebraic_geometry.abelian_moduli.reference_family.reference.IsogenyKernel
-import representation_theory.theta.geometric.PointDifferenceHomomorphism
-import representation_theory.theta.geometric.cubical.ClassPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.TranslationRigidity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.IsogenyKernel
+import RepresentationTheory.Theta.Geometric.PointDifferenceHomomorphism
+import RepresentationTheory.Theta.Geometric.Cubical.ClassPullback
 
 /-! # Point Difference -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech.DiagramAugmentationGradedProduct
-import number_theory.padic_hodge.integral_comparison.ExhaustiveSectionNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Cech.DiagramAugmentationGradedProduct
+import NumberTheory.PadicHodge.IntegralComparison.ExhaustiveSectionNaturality
 
 /-! # Section Cech Edge -/
 

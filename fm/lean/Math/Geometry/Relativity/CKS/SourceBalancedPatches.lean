@@ -1,5 +1,5 @@
-import geometry.relativity.cks.SchwarzschildPosition
-import geometry.relativity.cks.SurfaceVolume
+import Geometry.Relativity.CKS.SchwarzschildPosition
+import Geometry.Relativity.CKS.SurfaceVolume
 
 namespace OAI
 

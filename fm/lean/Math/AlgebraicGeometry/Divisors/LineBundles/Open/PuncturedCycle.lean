@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.DeformationPunctured
-import algebraic_geometry.divisors.line_bundles.punctured.DivisorPullback
+import AlgebraicGeometry.Divisors.LineBundles.Open.DeformationPunctured
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.DivisorPullback
 
 /-! # Punctured Cycle -/
 

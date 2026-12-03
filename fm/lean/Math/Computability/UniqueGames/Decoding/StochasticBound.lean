@@ -1,5 +1,5 @@
-import computability.unique_games.decoding.NativeExperiment
-import computability.unique_games.foundations.ValueLemmas
+import Computability.UniqueGames.Decoding.NativeExperiment
+import Computability.UniqueGames.Foundations.ValueLemmas
 
 namespace OAI
 

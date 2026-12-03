@@ -1,8 +1,8 @@
-import measure_theory.falconer.estimates.InverseClassExpansion
-import measure_theory.falconer.fourier.JetStateOperations
-import measure_theory.falconer.fourier.JetStateEnvelope
-import measure_theory.falconer.estimates.SpatialEndpointFamily
-import measure_theory.falconer.shells.FiniteSpatialShell
+import MeasureTheory.Falconer.Estimates.InverseClassExpansion
+import MeasureTheory.Falconer.Fourier.JetStateOperations
+import MeasureTheory.Falconer.Fourier.JetStateEnvelope
+import MeasureTheory.Falconer.Estimates.SpatialEndpointFamily
+import MeasureTheory.Falconer.Shells.FiniteSpatialShell
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.SlowSpatialDifferentiability
-import mathematical_physics.defocusing_nls.profile.SlowEulerDifferentialEquation
+import MathematicalPhysics.DefocusingNLS.Profile.SlowSpatialDifferentiability
+import MathematicalPhysics.DefocusingNLS.Profile.SlowEulerDifferentialEquation
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.Convex.Topology

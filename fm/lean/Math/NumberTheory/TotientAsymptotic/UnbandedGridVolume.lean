@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.UnbandedCubeCost
-import number_theory.totient_asymptotic.EnlargementTail
-import number_theory.totient_asymptotic.MassMajorant
+import NumberTheory.TotientAsymptotic.UnbandedCubeCost
+import NumberTheory.TotientAsymptotic.EnlargementTail
+import NumberTheory.TotientAsymptotic.MassMajorant
 
 namespace OAI
 

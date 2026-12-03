@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveHeaderProgram
-import computability.vpvnp.LiveStageSegments
-import computability.vpvnp.LiveHeaderBoundedRun
+import Computability.VPVNP.LiveHeaderProgram
+import Computability.VPVNP.LiveStageSegments
+import Computability.VPVNP.LiveHeaderBoundedRun
 
 /-!
 # Composing native live-header stages on shared external memory

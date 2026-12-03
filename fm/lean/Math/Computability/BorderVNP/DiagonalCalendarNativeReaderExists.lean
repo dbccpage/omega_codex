@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarFrozenRun
-import computability.border_vnp.DiagonalCalendarIssuedRealization
+import Computability.BorderVNP.DiagonalCalendarFrozenRun
+import Computability.BorderVNP.DiagonalCalendarIssuedRealization
 
 /-! # A realization for each charged reader on the actual calendar -/
 

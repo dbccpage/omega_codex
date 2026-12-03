@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.LocalStalkQuasiIso
-import algebraic_geometry.hodge_conjecture.degree_two.SingularSheafPullback
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairSourceRetraction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalStalkQuasiIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SingularSheafPullback
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairSourceRetraction
 
 /-! # Normal Source Sheaf Comparison -/
 

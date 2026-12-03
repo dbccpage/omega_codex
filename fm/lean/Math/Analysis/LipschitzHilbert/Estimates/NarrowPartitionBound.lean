@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.NarrowPartitionReconstruction
-import analysis.lipschitz_hilbert.fourier.ProductPVLinear
+import Analysis.LipschitzHilbert.Estimates.NarrowPartitionReconstruction
+import Analysis.LipschitzHilbert.Fourier.ProductPVLinear
 
 namespace OAI
 

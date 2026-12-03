@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ConstituentFinalComplexity
+import NumberTheory.Ostmann.Construction.ConstituentFinalComplexity
 
 namespace OAI
 

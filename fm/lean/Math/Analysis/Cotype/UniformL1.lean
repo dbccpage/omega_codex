@@ -1,4 +1,4 @@
-import analysis.cotype.VectorWalsh
+import Analysis.Cotype.VectorWalsh
 import Mathlib.Data.Fintype.EquivFin
 
 namespace OAI

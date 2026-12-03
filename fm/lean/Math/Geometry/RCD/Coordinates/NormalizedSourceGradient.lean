@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.BalancedSourceGradient
+import Geometry.RCD.Sobolev.BalancedSourceGradient
 
 namespace OAI
 

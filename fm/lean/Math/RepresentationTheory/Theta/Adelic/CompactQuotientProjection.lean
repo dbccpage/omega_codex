@@ -1,4 +1,4 @@
-import geometry.complex_ball.QuotientCompact
+import Geometry.ComplexBall.QuotientCompact
 
 /-! # Compact Quotient Projection -/
 

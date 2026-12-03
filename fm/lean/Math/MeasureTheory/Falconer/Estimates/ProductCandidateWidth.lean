@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ParallelCandidateCount
+import MeasureTheory.Falconer.Estimates.ParallelCandidateCount
 
 namespace OAI
 

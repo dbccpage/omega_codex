@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.cycle.VectorPresentationTarget
-import algebraic_geometry.cycle_class.thom.finite.VectorStep
-import algebraic_geometry.cycle_class.thom.finite.SectionStepIsolation
+import AlgebraicGeometry.CycleClass.Thom.Cycle.VectorPresentationTarget
+import AlgebraicGeometry.CycleClass.Thom.Finite.VectorStep
+import AlgebraicGeometry.CycleClass.Thom.Finite.SectionStepIsolation
 
 /-! # Vector Recursion -/
 

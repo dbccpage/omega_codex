@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PoissonHarmonicCompactnessInput
-import geometry.rcd.sobolev.EulerOrthogonality
+import Geometry.RCD.Sobolev.PoissonHarmonicCompactnessInput
+import Geometry.RCD.Sobolev.EulerOrthogonality
 
 namespace OAI
 

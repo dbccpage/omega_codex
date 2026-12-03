@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.stability.MovingPerturbationFiniteExpansion
-import combinatorics.triangle_removal.asymptotics.ActiveL2Map
+import Combinatorics.TriangleRemoval.Stability.MovingPerturbationFiniteExpansion
+import Combinatorics.TriangleRemoval.Asymptotics.ActiveL2Map
 
 namespace OAI
 

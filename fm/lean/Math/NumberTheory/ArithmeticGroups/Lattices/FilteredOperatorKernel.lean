@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.UnipotentFilteredUnits
-import number_theory.arithmetic_groups.lattices.weight.ProjectionKernel
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentFilteredUnits
+import NumberTheory.ArithmeticGroups.Lattices.Weight.ProjectionKernel
 
 /-! # Filtered Operator Kernel -/
 

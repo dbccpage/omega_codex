@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.DirectIntegralUnitary
-import analysis.kadison_kastler.MeasurableImplementers
+import Analysis.KadisonKastler.DirectIntegralUnitary
+import Analysis.KadisonKastler.MeasurableImplementers
 
 namespace OAI
 

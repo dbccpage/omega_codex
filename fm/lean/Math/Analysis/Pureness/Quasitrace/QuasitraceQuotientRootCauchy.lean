@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.QuasitraceQuotientMetricOperations
-import analysis.pureness.quasitrace.QuasitraceQuotientBoundedLimits
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientMetricOperations
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientBoundedLimits
 import Mathlib.Topology.Order.MonotoneConvergence
 
 namespace OAI

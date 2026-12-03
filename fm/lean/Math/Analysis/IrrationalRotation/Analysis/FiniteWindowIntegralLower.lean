@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.LaurentNoncancellation
-import analysis.irrational_rotation.analysis.FiniteConvolutionMeasurability
+import Analysis.IrrationalRotation.Analysis.LaurentNoncancellation
+import Analysis.IrrationalRotation.Analysis.FiniteConvolutionMeasurability
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.TotientLogBound
+import NumberTheory.JointDickman.Arithmetic.TotientLogBound
 import Mathlib.NumberTheory.Harmonic.Bounds
 
 namespace OAI

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RegularWeightedIntegral
-import analysis.kadison_kastler.RegularCommutantPackets
-import analysis.kadison_kastler.RegularCoreDensePeriods
+import Analysis.KadisonKastler.RegularWeightedIntegral
+import Analysis.KadisonKastler.RegularCommutantPackets
+import Analysis.KadisonKastler.RegularCoreDensePeriods
 
 namespace OAI
 

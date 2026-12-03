@@ -1,6 +1,6 @@
-import hierarchy.GridReceiverSpendingSums
-import hierarchy.TraceReceiverTerminalExecution
-import hierarchy.TraceReceiverFullRate
+import Hierarchy.GridReceiverSpendingSums
+import Hierarchy.TraceReceiverTerminalExecution
+import Hierarchy.TraceReceiverFullRate
 
 namespace OAI
 /-! # Exact cost accounting for the native terminal writer and its gather -/

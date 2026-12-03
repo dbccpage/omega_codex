@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective_finite.CoefficientPointFraction
-import number_theory.padic_hodge.integral_comparison.koszul.RefinedCoefficientResidueClass
-import number_theory.padic_hodge.integral_comparison.principal.CoefficientResidueData
-import number_theory.padic_hodge.integral_comparison.projective_point.ResidueClass
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.CoefficientPointFraction
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.RefinedCoefficientResidueClass
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CoefficientResidueData
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ResidueClass
 
 /-! # Coefficient Residue Class -/
 

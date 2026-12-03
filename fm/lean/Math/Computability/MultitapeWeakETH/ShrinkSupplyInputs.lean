@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.ShrinkSiteArguments
-import computability.multitape_weak_eth.SupplyCoordinates
+import Computability.MultitapeWeakETH.ShrinkSiteArguments
+import Computability.MultitapeWeakETH.SupplyCoordinates
 
 /-! # All incident supply bits of a selected shrinking map on tape -/
 

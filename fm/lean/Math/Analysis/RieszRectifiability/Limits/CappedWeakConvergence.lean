@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.SignedKernelConvergence
-import analysis.riesz_rectifiability.limits.CappedEnergyContinuity
+import Analysis.RieszRectifiability.Limits.SignedKernelConvergence
+import Analysis.RieszRectifiability.Limits.CappedEnergyContinuity
 
 namespace OAI
 

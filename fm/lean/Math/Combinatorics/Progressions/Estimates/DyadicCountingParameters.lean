@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.PivotNativeIteration
+import Combinatorics.Progressions.Dynamics.PivotNativeIteration
 
 namespace OAI
 

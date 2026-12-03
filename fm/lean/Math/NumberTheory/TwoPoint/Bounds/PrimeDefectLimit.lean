@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PrimeModulusDefect
+import NumberTheory.TwoPoint.Bounds.PrimeModulusDefect
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

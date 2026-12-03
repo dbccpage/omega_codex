@@ -1,4 +1,4 @@
-import analysis.calculus.quaternion.IndexedCofactor
+import Analysis.Calculus.Quaternion.IndexedCofactor
 
 /-! Homogeneity and dimension-dependent polynomial bounds for the Moore cofactor. -/
 

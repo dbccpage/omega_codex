@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.graded.AwayIs
-import algebraic_geometry.divisors.line_bundles.graded.AwayPrincipalDenominator
+import AlgebraicGeometry.Divisors.LineBundles.Graded.AwayIs
+import AlgebraicGeometry.Divisors.LineBundles.Graded.AwayPrincipalDenominator
 import Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion
 
 /-! # Principal Localization -/

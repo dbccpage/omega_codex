@@ -1,9 +1,9 @@
-import algebraic_geometry.resolution.blowups.global.UniformAtlasOpenGluing
-import algebraic_geometry.resolution.blowups.control_prefix.LengthHead
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonFactorizationTo
-import algebraic_geometry.resolution.blowups.global_blowup.OpenComparison
-import algebraic_geometry.resolution.blowups.boundary.IncidenceTrace
-import algebraic_geometry.resolution.blowups.StopPrefixComparisonTrace
+import AlgebraicGeometry.Resolution.Blowups.Global.UniformAtlasOpenGluing
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.LengthHead
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonFactorizationTo
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.OpenComparison
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IncidenceTrace
+import AlgebraicGeometry.Resolution.Blowups.StopPrefixComparisonTrace
 
 /-! # Trace Open Cover Descent -/
 

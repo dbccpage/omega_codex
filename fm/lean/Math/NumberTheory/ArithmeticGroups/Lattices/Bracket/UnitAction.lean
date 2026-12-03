@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.VolumePreservingOperatorUnits
-import number_theory.arithmetic_groups.lattices.ContinuousFrameOperator
+import NumberTheory.ArithmeticGroups.Lattices.VolumePreservingOperatorUnits
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousFrameOperator
 
 /-! # Unit Action -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeDPCount
-import combinatorics.matching_count.algorithm.TreeScalingCorrect
+import Combinatorics.MatchingCount.Sampling.TreeDPCount
+import Combinatorics.MatchingCount.Algorithm.TreeScalingCorrect
 
 namespace OAI
 

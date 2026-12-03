@@ -1,4 +1,4 @@
-import algebra.formula_hitting.Generator
+import Algebra.FormulaHitting.Generator
 import Mathlib.Data.Nat.Log
 
 namespace OAI

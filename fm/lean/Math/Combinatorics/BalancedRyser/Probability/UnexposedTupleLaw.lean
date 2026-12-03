@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.GlobalPartialAlignment
+import Combinatorics.BalancedRyser.Local.GlobalPartialAlignment
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialPolarDerivative
-import mathematical_physics.defocusing_nls.profile.RadialFreeInitialField
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolarDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeInitialField
 
 namespace OAI
 

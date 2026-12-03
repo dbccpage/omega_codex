@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.TotalProjection
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.TotalProjection
 
 /-! # Total Projection Quasi Iso -/
 

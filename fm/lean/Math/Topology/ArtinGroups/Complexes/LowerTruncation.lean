@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.UpperBound
-import topology.artin_groups.complexes.DownClosed
-import topology.artin_groups.complexes.LowMatrix
+import Topology.ArtinGroups.Complexes.UpperBound
+import Topology.ArtinGroups.Complexes.DownClosed
+import Topology.ArtinGroups.Complexes.LowMatrix
 
 namespace OAI
 

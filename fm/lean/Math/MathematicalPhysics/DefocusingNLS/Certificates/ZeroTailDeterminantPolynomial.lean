@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.ZeroTailConjugation
+import MathematicalPhysics.DefocusingNLS.Certificates.ZeroTailConjugation
 
 namespace OAI
 

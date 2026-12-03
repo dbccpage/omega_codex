@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMBoundary
-import computability.vpvnp.RAMValidatorBoundaryWord
+import Computability.VPVNP.RAMBoundary
+import Computability.VPVNP.RAMValidatorBoundaryWord
 
 /-!
 # A single pass over the local sorted RAM block

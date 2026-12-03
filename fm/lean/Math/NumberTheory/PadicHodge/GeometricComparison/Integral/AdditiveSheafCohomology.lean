@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral.ConstantCoefficientExtension
-import algebraic_geometry.sheaf_cohomology.ExtNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Integral.ConstantCoefficientExtension
+import AlgebraicGeometry.SheafCohomology.ExtNaturality
 
 /-! # Additive Sheaf Cohomology -/
 

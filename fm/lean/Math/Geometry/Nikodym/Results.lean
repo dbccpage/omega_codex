@@ -1,5 +1,5 @@
-import geometry.nikodym.ManifoldDimension
-import geometry.nikodym.abstract.Sectional
+import Geometry.Nikodym.ManifoldDimension
+import Geometry.Nikodym.Abstract.Sectional
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MinimalFamilyQuantity
-import analysis.kadison_kastler.CyclicFactorContinuity
+import Analysis.KadisonKastler.MinimalFamilyQuantity
+import Analysis.KadisonKastler.CyclicFactorContinuity
 
 namespace OAI
 

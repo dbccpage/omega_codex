@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ProjectionStratumFields
-import analysis.kadison_kastler.MeasurableFiberRepresentations
+import Analysis.KadisonKastler.ProjectionStratumFields
+import Analysis.KadisonKastler.MeasurableFiberRepresentations
 
 namespace OAI
 

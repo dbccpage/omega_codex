@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.UnitGraphCapacity
-import analysis.circle_domains.selection.ScaledGraphCover
-import analysis.circle_domains.sobolev.RescaledBandEnergy
+import Analysis.CircleDomains.Modulus.UnitGraphCapacity
+import Analysis.CircleDomains.Selection.ScaledGraphCover
+import Analysis.CircleDomains.Sobolev.RescaledBandEnergy
 
 namespace OAI
 

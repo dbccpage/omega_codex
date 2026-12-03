@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.PathLimits
+import Combinatorics.HalvingLines.PathLimits
 
 namespace OAI
 

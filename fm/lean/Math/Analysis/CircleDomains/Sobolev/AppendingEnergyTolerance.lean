@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.AppendingPairData
-import analysis.circle_domains.sobolev.SavedBarrierEnergySlack
+import Analysis.CircleDomains.Selection.AppendingPairData
+import Analysis.CircleDomains.Sobolev.SavedBarrierEnergySlack
 
 namespace OAI
 

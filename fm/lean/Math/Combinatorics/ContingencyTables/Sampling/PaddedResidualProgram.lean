@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.SmallMarginTestProgram
-import combinatorics.contingency_tables.sampling.FirstPaperPreparedProposal
+import Combinatorics.ContingencyTables.Sampling.SmallMarginTestProgram
+import Combinatorics.ContingencyTables.Sampling.FirstPaperPreparedProposal
 
 namespace OAI
 

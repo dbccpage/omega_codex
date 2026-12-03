@@ -1,4 +1,4 @@
-import number_theory.prime_packets.ZetaDerivatives
+import NumberTheory.PrimePackets.ZetaDerivatives
 
 namespace OAI
 

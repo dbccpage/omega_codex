@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.VoxelMeasure
-import geometry.periodic_tiling.ClosedCoverChains
+import Geometry.PeriodicTiling.VoxelMeasure
+import Geometry.PeriodicTiling.ClosedCoverChains
 import Mathlib.Analysis.Normed.Group.Bounded
 import Mathlib.MeasureTheory.Measure.AEDisjoint
 import Mathlib.Tactic.Linarith

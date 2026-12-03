@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.CyclePairTrace3
-import analysis.commutator.EndpointGNS
-import analysis.commutator.FinitePairings3
-import analysis.commutator.HermitianAlphabet
-import analysis.commutator.HermitianAlphabet2
+import Analysis.Commutator.CyclePairTrace3
+import Analysis.Commutator.EndpointGNS
+import Analysis.Commutator.FinitePairings3
+import Analysis.Commutator.HermitianAlphabet
+import Analysis.Commutator.HermitianAlphabet2
 
 namespace OAI
 

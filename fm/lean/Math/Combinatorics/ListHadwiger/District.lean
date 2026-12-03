@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.Incidence
+import Combinatorics.ListHadwiger.Incidence
 
 namespace OAI
 

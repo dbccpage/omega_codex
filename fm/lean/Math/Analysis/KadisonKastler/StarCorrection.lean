@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.Transport
+import Analysis.KadisonKastler.Transport
 import Mathlib.Algebra.Star.StarAlgHom
 
 namespace OAI

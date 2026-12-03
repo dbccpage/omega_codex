@@ -1,5 +1,5 @@
-import probability.invariant_ising.core.FiniteAlphabetPressure
-import probability.invariant_ising.spectral.SpectralLabelCounts
+import Probability.InvariantIsing.Core.FiniteAlphabetPressure
+import Probability.InvariantIsing.Spectral.SpectralLabelCounts
 
 namespace OAI
 

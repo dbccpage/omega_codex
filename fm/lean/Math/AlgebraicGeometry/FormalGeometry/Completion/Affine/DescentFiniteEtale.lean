@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.affine.DescentData
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientAlgebraProperties
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.DescentData
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientAlgebraProperties
 
 /-! # Descent Finite Etale -/
 

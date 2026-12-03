@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticHeight
-import number_theory.cubic_moment.angular.AngularAlgebra
-import number_theory.cubic_gram.PeriodicPoisson
+import NumberTheory.CubicMoment.Transform.MetaplecticHeight
+import NumberTheory.CubicMoment.Angular.AngularAlgebra
+import NumberTheory.CubicGram.PeriodicPoisson
 
 namespace OAI
 

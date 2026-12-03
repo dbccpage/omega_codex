@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealCubeL2Control
-import geometry.nodal_sets.elliptic.RealFiniteJetSquare
+import Geometry.NodalSets.Elliptic.RealCubeL2Control
+import Geometry.NodalSets.Elliptic.RealFiniteJetSquare
 
 namespace OAI
 

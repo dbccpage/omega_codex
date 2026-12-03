@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.CompactCoefficientBootstrap
-import geometry.prescribed_potential.EncodedMetricEquation
-import geometry.prescribed_potential.MatrixCoefficientSmooth
-import geometry.prescribed_potential.MatrixRealFrames
+import Geometry.PrescribedPotential.CompactCoefficientBootstrap
+import Geometry.PrescribedPotential.EncodedMetricEquation
+import Geometry.PrescribedPotential.MatrixCoefficientSmooth
+import Geometry.PrescribedPotential.MatrixRealFrames
 
 namespace OAI
 

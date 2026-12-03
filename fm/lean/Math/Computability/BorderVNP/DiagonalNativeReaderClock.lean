@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeChosenEntry
-import computability.border_vnp.DiagonalNativeSignedWindow
+import Computability.BorderVNP.DiagonalNativeChosenEntry
+import Computability.BorderVNP.DiagonalNativeSignedWindow
 
 /-! # The true lead-reader clock on the selected Fourier chart -/
 

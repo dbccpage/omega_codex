@@ -1,4 +1,4 @@
-import analysis.group_determinants.RegularOperators
+import Analysis.GroupDeterminants.RegularOperators
 
 namespace OAI
 

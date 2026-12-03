@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.completion.ProductLaws
-import linear_algebra.matrix_multiplication.tensor.UniformCoordinate
+import LinearAlgebra.MatrixMultiplication.Completion.ProductLaws
+import LinearAlgebra.MatrixMultiplication.Tensor.UniformCoordinate
 
 namespace OAI
 

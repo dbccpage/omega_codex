@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PerfectRows
-import number_theory.two_point.bounds.DesignationWeights
+import NumberTheory.TwoPoint.Bounds.PerfectRows
+import NumberTheory.TwoPoint.Bounds.DesignationWeights
 
 namespace OAI
 

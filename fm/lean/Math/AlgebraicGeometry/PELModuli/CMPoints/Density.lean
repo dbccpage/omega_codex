@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.Models
-import arithmetic_geometry.models.spreading_out.SmoothComponents
+import AlgebraicGeometry.PELModuli.CMPoints.Models
+import ArithmeticGeometry.Models.SpreadingOut.SmoothComponents
 
 /-! # Density -/
 

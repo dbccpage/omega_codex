@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.CodeComputability
+import Computability.MinUncut.Estimates.CodeComputability
 
 namespace OAI
 

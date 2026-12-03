@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LowerPrimeCutoff
-import number_theory.totient_asymptotic.MassUpper
+import NumberTheory.TotientAsymptotic.LowerPrimeCutoff
+import NumberTheory.TotientAsymptotic.MassUpper
 
 namespace OAI
 

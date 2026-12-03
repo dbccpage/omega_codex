@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGroupCovariance
-import probability.invariant_ising.cavity.CavitySpectralGaussianTest
+import Probability.InvariantIsing.Cavity.CavityGroupCovariance
+import Probability.InvariantIsing.Cavity.CavitySpectralGaussianTest
 
 namespace OAI
 

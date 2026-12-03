@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarRootProfile
-import hierarchy.DescentPhysicalCalendarPeerKeys
-import hierarchy.DescentRecordedRootHeader
+import Hierarchy.DescentCalendarRootProfile
+import Hierarchy.DescentPhysicalCalendarPeerKeys
+import Hierarchy.DescentRecordedRootHeader
 
 namespace OAI
 /-! # The calendar's three original reset neighbors from the attained prior arrays -/

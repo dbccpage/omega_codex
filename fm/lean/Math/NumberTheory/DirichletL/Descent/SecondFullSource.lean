@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondParentRadial
-import number_theory.dirichlet_l.descent.SecondCenterSector
+import NumberTheory.DirichletL.Descent.SecondParentRadial
+import NumberTheory.DirichletL.Descent.SecondCenterSector
 
 namespace OAI
 

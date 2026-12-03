@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.Pullback
-import probability.free_ising.estimates.LatentProductIndependence
-import probability.free_ising.spins.Moments
+import Probability.FreeIsing.Conditioning.Pullback
+import Probability.FreeIsing.Estimates.LatentProductIndependence
+import Probability.FreeIsing.Spins.Moments
 
 namespace OAI
 

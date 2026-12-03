@@ -1,15 +1,15 @@
-import linear_algebra.matrix_exponent.rectangle.speedup.Dense
-import linear_algebra.matrix_exponent.rectangle.folding.Transfer
-import linear_algebra.matrix_exponent.rectangle.interior.Fill
+import LinearAlgebra.MatrixExponent.Rectangle.Speedup.Dense
+import LinearAlgebra.MatrixExponent.Rectangle.Folding.Transfer
+import LinearAlgebra.MatrixExponent.Rectangle.Interior.Fill
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.Tactic.NormNum.Prime
-import linear_algebra.matrix_exponent.rectangle.border.Price
-import linear_algebra.matrix_exponent.rectangle.Bounds
-import linear_algebra.matrix_exponent.rectangle.sums.Model
-import linear_algebra.matrix_exponent.rectangle.Dual
-import linear_algebra.matrix_exponent.rectangle.speedup.Strict
-import linear_algebra.tensor_spectrum.TagWords
-import linear_algebra.tensor_spectrum.TagGrowth
+import LinearAlgebra.MatrixExponent.Rectangle.Border.Price
+import LinearAlgebra.MatrixExponent.Rectangle.Bounds
+import LinearAlgebra.MatrixExponent.Rectangle.Sums.Model
+import LinearAlgebra.MatrixExponent.Rectangle.Dual
+import LinearAlgebra.MatrixExponent.Rectangle.Speedup.Strict
+import LinearAlgebra.TensorSpectrum.TagWords
+import LinearAlgebra.TensorSpectrum.TagGrowth
 import Mathlib.Analysis.Convex.StdSimplex
 
 universe u

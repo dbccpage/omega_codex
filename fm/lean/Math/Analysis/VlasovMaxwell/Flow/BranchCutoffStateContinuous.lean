@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.CutoffState
+import Analysis.VlasovMaxwell.Geometry.CutoffState
 
 namespace OAI
 

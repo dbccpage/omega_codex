@@ -1,4 +1,4 @@
-import probability.entangled_games.RelativeEntropy
+import Probability.EntangledGames.RelativeEntropy
 
 namespace OAI
 

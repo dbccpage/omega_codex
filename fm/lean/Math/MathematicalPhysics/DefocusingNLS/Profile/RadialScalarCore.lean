@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialCoreBarrier
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCoreBarrier
 
 namespace OAI
 

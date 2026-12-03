@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.GradientSquare
-import geometry.weak_hessian.sobolev.SobolevBochner
-import geometry.weak_hessian.local_bounds.CoreAlgebra
+import Geometry.WeakHessian.Sobolev.GradientSquare
+import Geometry.WeakHessian.Sobolev.SobolevBochner
+import Geometry.WeakHessian.LocalBounds.CoreAlgebra
 
 namespace OAI
 

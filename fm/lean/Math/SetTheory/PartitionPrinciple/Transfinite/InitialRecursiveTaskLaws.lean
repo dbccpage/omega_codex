@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.InitialRepresentativeAgreement
+import SetTheory.PartitionPrinciple.Geometry.InitialRepresentativeAgreement
 
 namespace OAI
 

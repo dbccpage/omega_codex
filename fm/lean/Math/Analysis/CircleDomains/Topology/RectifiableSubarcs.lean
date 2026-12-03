@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.ReversedArclength
-import analysis.circle_domains.selection.LastEntryCuts
-import analysis.circle_domains.modulus.SmallWeightedArcs
+import Analysis.CircleDomains.Modulus.ReversedArclength
+import Analysis.CircleDomains.Selection.LastEntryCuts
+import Analysis.CircleDomains.Modulus.SmallWeightedArcs
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.finite_laws.LinearEvenMoment
-import probability.binary_sweep.sparse_bounds.ConditionalCentered
+import Probability.BinarySweep.FiniteLaws.LinearEvenMoment
+import Probability.BinarySweep.SparseBounds.ConditionalCentered
 
 namespace OAI
 

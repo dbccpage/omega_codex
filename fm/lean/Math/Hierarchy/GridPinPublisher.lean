@@ -1,9 +1,9 @@
-import three_flat.ram.PhysicalExactRun
-import hierarchy.GridPinPublisherLayout
-import hierarchy.GridPinNativeScatter
-import hierarchy.GridPinNativePrefix
-import hierarchy.GridPinHeaderImage
-import hierarchy.GridPinPublishedBanks
+import ThreeFlat.RAM.PhysicalExactRun
+import Hierarchy.GridPinPublisherLayout
+import Hierarchy.GridPinNativeScatter
+import Hierarchy.GridPinNativePrefix
+import Hierarchy.GridPinHeaderImage
+import Hierarchy.GridPinPublishedBanks
 
 namespace OAI
 /-! # Native publication of the evaluator's literal and endpoint banks -/

@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.TemplateArithmetic
-import computability.vpvnp.Diagonal
+import Computability.MultitapeWeakETH.TemplateArithmetic
+import Computability.VPVNP.Diagonal
 
 /-! # Common-denominator accumulation of variable-degree template monomials -/
 

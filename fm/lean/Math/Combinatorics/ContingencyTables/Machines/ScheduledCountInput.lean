@@ -1,8 +1,8 @@
-import combinatorics.contingency_tables.sampling.OriginalOuterVector
-import combinatorics.contingency_tables.sampling.UnitOuterVector
-import combinatorics.contingency_tables.sampling.AllSamplingProgram
-import combinatorics.contingency_tables.sampling.ProfileScheduleSemantics
-import combinatorics.contingency_tables.transport.UnaryMarkers
+import Combinatorics.ContingencyTables.Sampling.OriginalOuterVector
+import Combinatorics.ContingencyTables.Sampling.UnitOuterVector
+import Combinatorics.ContingencyTables.Sampling.AllSamplingProgram
+import Combinatorics.ContingencyTables.Sampling.ProfileScheduleSemantics
+import Combinatorics.ContingencyTables.Transport.UnaryMarkers
 
 namespace OAI
 

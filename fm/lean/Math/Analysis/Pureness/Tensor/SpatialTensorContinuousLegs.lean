@@ -1,4 +1,4 @@
-import analysis.pureness.completion.CompletedSpatialTensorMap
+import Analysis.Pureness.Completion.CompletedSpatialTensorMap
 
 namespace OAI
 noncomputable section

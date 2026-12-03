@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.SiteRows
-import computability.multitape_weak_eth.FormulaSwitchProgram
+import Computability.MultitapeWeakETH.SiteRows
+import Computability.MultitapeWeakETH.FormulaSwitchProgram
 
 /-! # Checking exactly the unused source bits of a packed formula lane -/
 

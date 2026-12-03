@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalEmitterInputFrames
-import hierarchy.DescentTerminalEpochAdmission
+import Hierarchy.DescentTerminalEmitterInputFrames
+import Hierarchy.DescentTerminalEpochAdmission
 
 namespace OAI
 /-! # Reading both authentic admission words after the complete terminal issuer -/

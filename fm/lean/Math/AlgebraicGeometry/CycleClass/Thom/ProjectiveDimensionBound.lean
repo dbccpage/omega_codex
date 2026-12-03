@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.intersection.Dimension
-import algebraic_geometry.foundations.scheme.ProjectiveChart
-import algebraic_geometry.foundations.scheme.ClosedImmersionDimension
+import AlgebraicGeometry.CycleClass.Thom.Intersection.Dimension
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveChart
+import AlgebraicGeometry.Foundations.Scheme.ClosedImmersionDimension
 import Mathlib.RingTheory.Smooth.StandardSmoothOfFree
 import Mathlib.RingTheory.Kaehler.Polynomial
 

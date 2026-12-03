@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.App
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.App
 
 /-! # Torsor Sheaf -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.InvariantMorphismExt
-import algebraic_geometry.picard.poincare_bundle.geometric.CechInvariant
+import AlgebraicGeometry.Picard.PoincareBundle.InvariantMorphismExt
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CechInvariant
 
 /-! # Invariant Morphism Ext -/
 

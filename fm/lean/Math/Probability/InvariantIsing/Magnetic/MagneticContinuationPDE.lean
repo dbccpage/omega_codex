@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticContinuationGenerator
-import probability.invariant_ising.fields.FieldRealVariance
+import Probability.InvariantIsing.Magnetic.MagneticContinuationGenerator
+import Probability.InvariantIsing.Fields.FieldRealVariance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.DeterminantOrder
+import Geometry.PrescribedPotential.DeterminantOrder
 
 namespace OAI
 

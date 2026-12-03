@@ -1,5 +1,5 @@
-import analysis.operator_algebra.UnitaryMeanRange
-import analysis.nuclearity.NuclearCommutantExpectation
+import Analysis.OperatorAlgebra.UnitaryMeanRange
+import Analysis.Nuclearity.NuclearCommutantExpectation
 
 namespace OAI
 

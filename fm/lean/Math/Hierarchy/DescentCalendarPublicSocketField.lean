@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarProducedOperand
-import hierarchy.DescentObservedRotorFaces
-import hierarchy.DescentContactCandidateShelf
+import Hierarchy.DescentCalendarProducedOperand
+import Hierarchy.DescentObservedRotorFaces
+import Hierarchy.DescentContactCandidateShelf
 
 namespace OAI
 /-! The marked contact and single-unit old stem issued by a public aperture resolve

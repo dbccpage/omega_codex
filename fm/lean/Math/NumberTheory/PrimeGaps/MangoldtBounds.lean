@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.OrthantIntegrals
+import NumberTheory.PrimeGaps.OrthantIntegrals
 
 namespace OAI
 

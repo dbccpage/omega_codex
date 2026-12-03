@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedRoleQuotes
-import hierarchy.ProbeFixedStripFunds
-import hierarchy.ProbeNativePacketBuild
+import Hierarchy.ProbeFixedRoleQuotes
+import Hierarchy.ProbeFixedStripFunds
+import Hierarchy.ProbeNativePacketBuild
 
 namespace OAI
 /-! # Reading the quoted price of every role of the actual native packet -/

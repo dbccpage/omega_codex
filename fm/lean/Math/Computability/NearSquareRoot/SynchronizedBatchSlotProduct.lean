@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedBatchDecode
+import Computability.NearSquareRoot.SynchronizedBatchDecode
 
 /-! # The executable slot stream on a padded block
 

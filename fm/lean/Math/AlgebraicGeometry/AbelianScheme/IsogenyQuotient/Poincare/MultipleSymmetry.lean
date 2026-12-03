@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.DiagonalLineSymmetry
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PolarizationPoincareComparison
-import algebraic_geometry.pel_moduli.integral_model.PoincareClass
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.DiagonalLineSymmetry
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PolarizationPoincareComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.PoincareClass
 
 /-! # Multiple Symmetry -/
 

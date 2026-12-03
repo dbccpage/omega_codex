@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.global_function.CrystallinePolynomial
-import number_theory.padic_hodge.integral_comparison.global_function.CrystallineBasis
-import number_theory.padic_hodge.integral_comparison.global_function.EtaleDegreeZero
-import number_theory.padic_hodge.integral_comparison.finite_etale.Polynomial
+import NumberTheory.PadicHodge.IntegralComparison.GlobalFunction.CrystallinePolynomial
+import NumberTheory.PadicHodge.IntegralComparison.GlobalFunction.CrystallineBasis
+import NumberTheory.PadicHodge.IntegralComparison.GlobalFunction.EtaleDegreeZero
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.Polynomial
 
 /-! # Nonempty Degree Zero -/
 

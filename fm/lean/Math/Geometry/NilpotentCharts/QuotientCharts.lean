@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.nilpotent_charts.CentralAxes
-import geometry.nilpotent_charts.QuotientLie
-import geometry.nilpotent_charts.QuotientTopology
-import geometry.nilpotent_charts.SmoothCalculus
+import Geometry.NilpotentCharts.CentralAxes
+import Geometry.NilpotentCharts.QuotientLie
+import Geometry.NilpotentCharts.QuotientTopology
+import Geometry.NilpotentCharts.SmoothCalculus
 
 namespace OAI
 

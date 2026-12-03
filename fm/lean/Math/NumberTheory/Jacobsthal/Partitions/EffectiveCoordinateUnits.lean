@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.ActualEffectiveWitness
+import NumberTheory.Jacobsthal.Paths.ActualEffectiveWitness
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.L1FrequencyMultiplier
+import Analysis.LipschitzHilbert.Fourier.L1FrequencyMultiplier
 
 namespace OAI
 

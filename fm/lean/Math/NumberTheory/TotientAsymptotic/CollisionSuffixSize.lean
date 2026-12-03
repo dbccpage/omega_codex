@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordCollisionCutoffs
-import number_theory.totient_asymptotic.SuffixSize
+import NumberTheory.TotientAsymptotic.FordCollisionCutoffs
+import NumberTheory.TotientAsymptotic.SuffixSize
 
 namespace OAI
 

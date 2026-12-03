@@ -1,13 +1,13 @@
-import computability.border_vnp.DiagonalLocatedSignedGrid
-import computability.border_vnp.DiagonalSignedDictionaryRoom
-import computability.border_vnp.DiagonalFrozenPrivateFunding
-import computability.border_vnp.DiagonalFrozenReportScannerRoom
-import computability.border_vnp.DiagonalSignedBundleSortRoom
-import computability.border_vnp.DiagonalLocatedFrozenRouting
-import computability.border_vnp.DiagonalLocatedTableFront
-import computability.border_vnp.DiagonalLocatedTableArgument
-import computability.border_vnp.DiagonalCalendarPostRate
-import computability.border_vnp.DiagonalCalendarFrontRates
+import Computability.BorderVNP.DiagonalLocatedSignedGrid
+import Computability.BorderVNP.DiagonalSignedDictionaryRoom
+import Computability.BorderVNP.DiagonalFrozenPrivateFunding
+import Computability.BorderVNP.DiagonalFrozenReportScannerRoom
+import Computability.BorderVNP.DiagonalSignedBundleSortRoom
+import Computability.BorderVNP.DiagonalLocatedFrozenRouting
+import Computability.BorderVNP.DiagonalLocatedTableFront
+import Computability.BorderVNP.DiagonalLocatedTableArgument
+import Computability.BorderVNP.DiagonalCalendarPostRate
+import Computability.BorderVNP.DiagonalCalendarFrontRates
 
 /-! # A common length threshold for the signed processor's public and private runs -/
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationShrinkGatherRoute
-import computability.vpvnp.PairSimulationShrinkRowAction
-import computability.vpvnp.PairSimulationShrinkGatherRegisters
+import Computability.VPVNP.PairSimulationShrinkGatherRoute
+import Computability.VPVNP.PairSimulationShrinkRowAction
+import Computability.VPVNP.PairSimulationShrinkGatherRegisters
 
 /-!
 # One complete resident shrinking-map occurrence

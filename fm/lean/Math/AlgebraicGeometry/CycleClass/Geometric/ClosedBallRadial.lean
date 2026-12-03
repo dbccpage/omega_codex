@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.NormalSphere
+import AlgebraicGeometry.CycleClass.Geometric.NormalSphere
 import Mathlib.Analysis.Convex.Basic
 
 /-! # Closed Ball Radial -/

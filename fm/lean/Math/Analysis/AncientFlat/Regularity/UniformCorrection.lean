@@ -1,4 +1,4 @@
-import analysis.ancient_flat.regularity.ActualBoundedJets
+import Analysis.AncientFlat.Regularity.ActualBoundedJets
 
 namespace OAI
 noncomputable section

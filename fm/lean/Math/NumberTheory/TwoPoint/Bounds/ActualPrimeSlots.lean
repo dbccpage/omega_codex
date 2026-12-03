@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PrimeSlotCode
+import NumberTheory.TwoPoint.Bounds.PrimeSlotCode
 import Mathlib.Algebra.BigOperators.Associated
 
 namespace OAI

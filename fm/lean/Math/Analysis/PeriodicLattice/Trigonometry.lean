@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.ElementaryFunctions
+import Analysis.PeriodicLattice.ElementaryFunctions
 
 namespace OAI
 

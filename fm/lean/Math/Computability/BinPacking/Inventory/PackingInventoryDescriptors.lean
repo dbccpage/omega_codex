@@ -1,4 +1,4 @@
-import computability.bin_packing.machines.GraphPackingOutput
+import Computability.BinPacking.Machines.GraphPackingOutput
 
 namespace OAI
 

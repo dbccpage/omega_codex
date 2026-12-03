@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.lie.CharacteristicGap
-import number_theory.arithmetic_groups.lattices.ExponentialNormal
+import NumberTheory.ArithmeticGroups.Lattices.Lie.CharacteristicGap
+import NumberTheory.ArithmeticGroups.Lattices.ExponentialNormal
 import Mathlib.RingTheory.Localization.Integer
 
 /-! # Lie -/

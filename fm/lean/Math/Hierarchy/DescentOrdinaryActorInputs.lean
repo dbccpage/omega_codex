@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryCandidateAtoms
-import hierarchy.DescentPackedActorMask
+import Hierarchy.DescentOrdinaryCandidateAtoms
+import Hierarchy.DescentPackedActorMask
 
 namespace OAI
 /-! # Old scalar counts and receiving venue addresses in a packed actor panel -/

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeightIntegrationByParts
-import number_theory.cubic_moment.estimates.FarInverseSquare
+import NumberTheory.CubicMoment.Estimates.HeightIntegrationByParts
+import NumberTheory.CubicMoment.Estimates.FarInverseSquare
 import Mathlib.Analysis.Fourier.Inversion
 
 namespace OAI

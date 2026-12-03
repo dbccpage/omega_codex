@@ -1,6 +1,6 @@
-import computability.vpvnp.ShrinkStateWitness
-import computability.vpvnp.ShrinkProcedure
-import computability.vpvnp.CompressionMonomialHistory
+import Computability.VPVNP.ShrinkStateWitness
+import Computability.VPVNP.ShrinkProcedure
+import Computability.VPVNP.CompressionMonomialHistory
 
 /-!
 # The scheduled shrinking procedure in the common parameter alphabet

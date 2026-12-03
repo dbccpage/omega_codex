@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.HalfspaceDifferential
+import Analysis.BernoulliCone.HalfspaceDifferential
 
 namespace OAI
 

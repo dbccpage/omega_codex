@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorPublicRoute
-import computability.near_square_root.CommonAlphabetPublicNumbering
+import Computability.NearSquareRoot.ScheduleGeneratorPublicRoute
+import Computability.NearSquareRoot.CommonAlphabetPublicNumbering
 
 /-! # Effective rows of the output-head alignment wrapper -/
 

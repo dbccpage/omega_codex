@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.CyclicAbelianExpectation
-import analysis.kadison_kastler.FaithfulCyclicConstruction
-import analysis.kadison_kastler.PublishedCenterInjectivity
-import analysis.kadison_kastler.InjectivityTransport
+import Analysis.KadisonKastler.CyclicAbelianExpectation
+import Analysis.KadisonKastler.FaithfulCyclicConstruction
+import Analysis.KadisonKastler.PublishedCenterInjectivity
+import Analysis.KadisonKastler.InjectivityTransport
 
 namespace OAI
 

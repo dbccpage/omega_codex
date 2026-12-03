@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBSqrtApproximation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBSqrtApproximation
 
 namespace OAI
 

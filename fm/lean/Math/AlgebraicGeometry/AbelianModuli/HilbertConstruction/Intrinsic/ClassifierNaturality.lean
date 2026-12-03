@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.Classification
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.FamilyPullbackPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ParameterMapNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.Classification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.FamilyPullbackPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ParameterMapNaturality
 
 /-! # Classifier Naturality -/
 

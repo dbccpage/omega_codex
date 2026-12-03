@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.Companion
+import NumberTheory.TotientAsymptotic.Companion
 
 namespace OAI
 

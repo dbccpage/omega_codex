@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.PolyAt
-import computability.quantum_factoring.BitStackBoundedUnary
-import computability.quantum_factoring.EmissionLists
+import Computability.QuantumFactoring.PolyAt
+import Computability.QuantumFactoring.BitStackBoundedUnary
+import Computability.QuantumFactoring.EmissionLists
 
 namespace OAI
 

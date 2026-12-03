@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.SieveProducts
+import NumberTheory.TwoPointCorrelations.SieveProducts
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 namespace OAI

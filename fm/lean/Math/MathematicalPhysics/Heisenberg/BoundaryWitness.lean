@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.TwoEndedReturns
+import MathematicalPhysics.Heisenberg.TwoEndedReturns
 
 namespace OAI
 

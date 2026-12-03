@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNodeArguments
-import computability.vpvnp.CompressorRecordsPhaseRecipe
+import Computability.VPVNP.PairNodeArguments
+import Computability.VPVNP.CompressorRecordsPhaseRecipe
 import Mathlib.Algebra.BigOperators.Fin
 
 /-!

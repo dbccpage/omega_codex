@@ -1,5 +1,5 @@
-import linear_algebra.moore.Derivative
-import linear_algebra.moore.Normalize
+import LinearAlgebra.Moore.Derivative
+import LinearAlgebra.Moore.Normalize
 
 /-! Infinitesimal congruence and inverse linearization of the Moore determinant. -/
 

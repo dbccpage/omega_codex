@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cannon.energy.MeshEnergy
-import geometry.cannon.scalar_limits.OscillationPairwise
-import geometry.cannon.energy.Extend
-import geometry.cannon.flows.OscillationMonoRange
+import Geometry.Cannon.Energy.MeshEnergy
+import Geometry.Cannon.ScalarLimits.OscillationPairwise
+import Geometry.Cannon.Energy.Extend
+import Geometry.Cannon.Flows.OscillationMonoRange
 
 namespace OAI
 

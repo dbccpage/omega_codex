@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.AscendingBranchingLemmas
-import computability.perfect_completeness.reduction.FixedRows
+import Computability.PerfectCompleteness.Construction.AscendingBranchingLemmas
+import Computability.PerfectCompleteness.Reduction.FixedRows
 
 namespace OAI
 

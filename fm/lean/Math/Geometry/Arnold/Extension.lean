@@ -1,4 +1,4 @@
-import geometry.arnold.Coordinates
+import Geometry.Arnold.Coordinates
 
 namespace OAI
 

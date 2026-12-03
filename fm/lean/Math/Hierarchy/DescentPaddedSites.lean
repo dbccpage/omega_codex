@@ -1,5 +1,5 @@
-import hierarchy.DescentColonyScanLeaves
-import hierarchy.DescentScanMinimum
+import Hierarchy.DescentColonyScanLeaves
+import Hierarchy.DescentScanMinimum
 
 namespace OAI
 /-! # Exact cost of padding the public host directory in a multiplier search -/

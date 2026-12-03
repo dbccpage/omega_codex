@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeClassicalFlux
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeCoordinateEnergy
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialGaugeEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeClassicalFlux
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeCoordinateEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialGaugeEnergy
 
 namespace OAI
 

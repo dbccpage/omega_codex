@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.QuadraticIntegralCoefficients
+import RepresentationTheory.Theta.Adelic.QuadraticIntegralCoefficients
 
 /-! # Quadratic Order Lift -/
 

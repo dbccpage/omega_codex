@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CandidateRootGeometry
-import number_theory.joint_dickman.amplification.IndependentRootMean
+import NumberTheory.JointDickman.Amplification.CandidateRootGeometry
+import NumberTheory.JointDickman.Amplification.IndependentRootMean
 
 namespace OAI
 

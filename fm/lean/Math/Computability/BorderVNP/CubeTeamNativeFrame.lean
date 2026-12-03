@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamNativeLayout
-import computability.border_vnp.RoutingISATableClear
+import Computability.BorderVNP.CubeTeamNativeLayout
+import Computability.BorderVNP.RoutingISATableClear
 
 /-! # Native frame loading and team-total initialization -/
 

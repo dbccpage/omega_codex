@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineClone100Headers
-import computability.unique_games.machines.MachineClone100Loop
-import computability.unique_games.machines.MachineClone100TableLemmas
+import Computability.UniqueGames.Machines.MachineClone100Headers
+import Computability.UniqueGames.Machines.MachineClone100Loop
+import Computability.UniqueGames.Machines.MachineClone100TableLemmas
 
 namespace OAI
 

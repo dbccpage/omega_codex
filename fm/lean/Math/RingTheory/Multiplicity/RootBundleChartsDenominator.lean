@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.PrimitiveChartFaithfullyFlat
+import RingTheory.Multiplicity.PrimitiveChartFaithfullyFlat
 
 namespace OAI
 

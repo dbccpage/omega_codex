@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalPinRoute
+import ThreeFlat.RAM.PhysicalPinRoute
 
 namespace OAI
 namespace ThreeFlat.RAM.PhysicalPinsExpr.Shape

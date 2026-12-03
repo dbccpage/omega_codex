@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.NonprincipalBinShort
-import number_theory.joint_dickman.counting.BinPrincipalShort
+import NumberTheory.JointDickman.Counting.NonprincipalBinShort
+import NumberTheory.JointDickman.Counting.BinPrincipalShort
 
 namespace OAI
 

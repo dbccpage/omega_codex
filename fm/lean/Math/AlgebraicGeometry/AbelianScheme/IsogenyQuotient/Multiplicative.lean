@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterGroupSheaf
-import algebraic_geometry.abelian_scheme.torsion_quotient.Etale
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Groups
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterGroupSheaf
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Etale
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Groups
 import Mathlib.Algebra.Polynomial.Laurent
 import Mathlib.Algebra.Group.Equiv.TypeTags
 import Mathlib.RingTheory.Smooth.Basic

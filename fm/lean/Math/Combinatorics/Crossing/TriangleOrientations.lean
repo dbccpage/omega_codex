@@ -1,4 +1,4 @@
-import combinatorics.crossing.TriangleTransversality
+import Combinatorics.Crossing.TriangleTransversality
 
 namespace OAI
 

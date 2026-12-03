@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.partial_permutation.MatrixCoefficients
-import representation_theory.partial_permutation.HilbertSchmidt
+import RepresentationTheory.PartialPermutation.MatrixCoefficients
+import RepresentationTheory.PartialPermutation.HilbertSchmidt
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.circle_domains.uniformization.AnalyticCapRounding
-import analysis.circle_domains.topology.DisjointSupportedHomeomorphs
-import analysis.circle_domains.topology.DisjointClosedNeighborhoods
-import analysis.circle_domains.uniformization.JordanCircularizationSequence
+import Analysis.CircleDomains.Uniformization.AnalyticCapRounding
+import Analysis.CircleDomains.Topology.DisjointSupportedHomeomorphs
+import Analysis.CircleDomains.Topology.DisjointClosedNeighborhoods
+import Analysis.CircleDomains.Uniformization.JordanCircularizationSequence
 
 namespace OAI
 

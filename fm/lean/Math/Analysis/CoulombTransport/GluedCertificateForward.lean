@@ -1,4 +1,4 @@
-import analysis.coulomb_transport.GluedCertificate
+import Analysis.CoulombTransport.GluedCertificate
 
 namespace OAI
 

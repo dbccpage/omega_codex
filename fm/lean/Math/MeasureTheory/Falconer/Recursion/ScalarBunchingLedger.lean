@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarBunchingSuffix
+import MeasureTheory.Falconer.Estimates.ScalarBunchingSuffix
 
 namespace OAI
 

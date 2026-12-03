@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GordonBounds
+import Probability.InvariantIsing.Gaussian.GordonBounds
 
 namespace OAI
 

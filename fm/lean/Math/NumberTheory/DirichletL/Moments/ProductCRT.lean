@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.HeterogeneousCRT
+import NumberTheory.DirichletL.Moments.HeterogeneousCRT
 
 namespace OAI
 

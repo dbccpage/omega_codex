@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentSeedSignedBroadcast
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentSeedSignedBroadcast
 
 namespace OAI
 /-! # Shared literal broadcasting tables for the packed reset headers -/

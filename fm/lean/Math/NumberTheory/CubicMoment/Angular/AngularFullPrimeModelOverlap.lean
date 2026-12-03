@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularHeightCoefficient
-import number_theory.cubic_moment.estimates.OverlapScale
-import number_theory.cubic_moment.estimates.DispersionModelEnergy
+import NumberTheory.CubicMoment.Angular.AngularHeightCoefficient
+import NumberTheory.CubicMoment.Estimates.OverlapScale
+import NumberTheory.CubicMoment.Estimates.DispersionModelEnergy
 
 namespace OAI
 

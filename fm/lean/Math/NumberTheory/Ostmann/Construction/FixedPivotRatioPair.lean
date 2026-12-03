@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.FixedPivotFullPair
-import number_theory.ostmann.construction.OriginalProductRange
-import number_theory.ostmann.preliminaries.FiniteLayercake
+import NumberTheory.Ostmann.Construction.FixedPivotFullPair
+import NumberTheory.Ostmann.Construction.OriginalProductRange
+import NumberTheory.Ostmann.Preliminaries.FiniteLayercake
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOperandPageTariff
-import hierarchy.DescentDatedOperandOriginalHeads
-import hierarchy.DescentMaterialIssuedDigit
-import hierarchy.DescentNativePhaseInvoice
+import Hierarchy.DescentDatedOperandPageTariff
+import Hierarchy.DescentDatedOperandOriginalHeads
+import Hierarchy.DescentMaterialIssuedDigit
+import Hierarchy.DescentNativePhaseInvoice
 
 namespace OAI
 /-! # Direct price of the raw immutable operand-page scans on the original material panel -/

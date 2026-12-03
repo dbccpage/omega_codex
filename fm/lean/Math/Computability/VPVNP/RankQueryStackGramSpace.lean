@@ -1,7 +1,7 @@
-import computability.vpvnp.RankQueryStackGramEngine
-import computability.vpvnp.RankQueryStackGramInitialization
-import computability.vpvnp.RankQueryStackEngineSpace
-import computability.vpvnp.RankQueryGramReadSpace
+import Computability.VPVNP.RankQueryStackGramEngine
+import Computability.VPVNP.RankQueryStackGramInitialization
+import Computability.VPVNP.RankQueryStackEngineSpace
+import Computability.VPVNP.RankQueryGramReadSpace
 
 /-! # Space for a matrix-entry callback on the complete Schur register bank -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedStackRAMNodeTable
+import Computability.VPVNP.PrimedStackRAMNodeTable
 
 /-!
 # Native execution of the complete preorder-node table

@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.ActualEnclosedCircleSlice
-import analysis.circle_domains.rigidity.IntegrableAxialRestriction
-import analysis.circle_domains.rigidity.EnclosedFluxIntegration
+import Analysis.CircleDomains.Rigidity.ActualEnclosedCircleSlice
+import Analysis.CircleDomains.Rigidity.IntegrableAxialRestriction
+import Analysis.CircleDomains.Rigidity.EnclosedFluxIntegration
 
 namespace OAI
 

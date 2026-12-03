@@ -1,4 +1,4 @@
-import probability.spanning_forest.GraphFreeKernel
+import Probability.SpanningForest.GraphFreeKernel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.FinitePiLaw
+import Combinatorics.RamseyFive.Entropy.FinitePiLaw
 
 namespace OAI
 

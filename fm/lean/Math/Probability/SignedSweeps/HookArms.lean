@@ -1,4 +1,4 @@
-import probability.signed_sweeps.BetaNumbers
+import Probability.SignedSweeps.BetaNumbers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ServiceState
-import optimization.linear_programming.compression.ServiceTableInsert
+import Optimization.LinearProgramming.Compression.ServiceState
+import Optimization.LinearProgramming.Compression.ServiceTableInsert
 
 /-! The persistent minor service after insertion of the staged generator at a restart. -/
 namespace OAI

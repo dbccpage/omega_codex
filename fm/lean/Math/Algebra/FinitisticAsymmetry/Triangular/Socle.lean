@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finitistic_asymmetry.triangular.Algebra
+import Algebra.FinitisticAsymmetry.Triangular.Algebra
 
 namespace OAI
 

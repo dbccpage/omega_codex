@@ -1,5 +1,5 @@
-import number_theory.two_point.Basic
-import number_theory.two_point.PretentiousDistance
+import NumberTheory.TwoPoint.Basic
+import NumberTheory.TwoPoint.PretentiousDistance
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
 

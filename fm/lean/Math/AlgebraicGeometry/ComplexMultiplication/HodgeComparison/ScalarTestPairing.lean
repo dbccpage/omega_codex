@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicTestDifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicTestDifferential
 
 /-! # Scalar Test Pairing -/
 

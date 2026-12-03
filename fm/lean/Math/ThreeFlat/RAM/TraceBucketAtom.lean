@@ -1,7 +1,7 @@
-import three_flat.ram.TraceBucketLayout
-import three_flat.ram.TraceBucketFields
-import three_flat.ram.TraceOwnerNative
-import three_flat.diagonal.TraceBucketRelayExpr
+import ThreeFlat.RAM.TraceBucketLayout
+import ThreeFlat.RAM.TraceBucketFields
+import ThreeFlat.RAM.TraceOwnerNative
+import ThreeFlat.Diagonal.TraceBucketRelayExpr
 
 namespace OAI
 /-! # The fixed native emitter for one physical four-word initial atom -/

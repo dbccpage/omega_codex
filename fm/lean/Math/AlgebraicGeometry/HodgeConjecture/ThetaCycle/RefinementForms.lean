@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicRefinement
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoverPullback
-import algebraic_geometry.hodge_conjecture.theta_cycle.Betti
-import algebraic_topology.de_rham.comparison.ProjectiveNaturality
-import algebraic_topology.kunneth.ProjectiveCupPurity
-import algebraic_geometry.complex_multiplication.hodge_comparison.Conjugation
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicRefinement
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoverPullback
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Betti
+import AlgebraicTopology.DeRham.Comparison.ProjectiveNaturality
+import AlgebraicTopology.Kunneth.ProjectiveCupPurity
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Conjugation
 
 /-! # Refinement Forms -/
 

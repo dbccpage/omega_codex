@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.RelativeDiagram
-import topology.artin_groups.parabolic_intersections.PointedFamily
+import Topology.ArtinGroups.ParabolicIntersections.RelativeDiagram
+import Topology.ArtinGroups.ParabolicIntersections.PointedFamily
 
 namespace OAI
 

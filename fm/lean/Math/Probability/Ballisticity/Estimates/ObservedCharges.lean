@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.ObservedDrift
+import Probability.Ballisticity.Estimates.ObservedDrift
 
 namespace OAI
 

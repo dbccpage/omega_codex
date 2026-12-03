@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.LocalCloseLabelsMeasurable
-import analysis.hard_sphere.allocation.FinsetSeparatedNet
+import Analysis.HardSphere.Geometry.LocalCloseLabelsMeasurable
+import Analysis.HardSphere.Allocation.FinsetSeparatedNet
 
 namespace OAI
 

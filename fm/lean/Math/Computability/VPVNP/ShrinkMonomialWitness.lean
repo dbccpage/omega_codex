@@ -1,6 +1,6 @@
-import computability.vpvnp.ShrinkStep
-import computability.vpvnp.ShrinkFieldBounds
-import computability.vpvnp.MotifEntryWitness
+import Computability.VPVNP.ShrinkStep
+import Computability.VPVNP.ShrinkFieldBounds
+import Computability.VPVNP.MotifEntryWitness
 
 /-!
 # Monomial witnesses of the shrinking kernels

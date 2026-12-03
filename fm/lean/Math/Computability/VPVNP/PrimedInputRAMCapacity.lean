@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedInputRAMHeaders
-import computability.vpvnp.PrimedBudget
-import computability.vpvnp.PairedChain
+import Computability.VPVNP.PrimedInputRAMHeaders
+import Computability.VPVNP.PrimedBudget
+import Computability.VPVNP.PairedChain
 
 /-!
 # Allocating the pair counter's headers and two rectangles

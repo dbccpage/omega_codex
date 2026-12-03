@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.RepresentedCornerBound
+import Analysis.Commutator.RepresentedCornerBound
 
 namespace OAI
 

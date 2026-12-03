@@ -1,9 +1,9 @@
-import arithmetic_geometry.ordinary_locus.openness.FiberwiseFlatness
-import algebraic_geometry.abelian_scheme.cartier_duality.GenericFlat
-import arithmetic_geometry.ordinary_locus.openness.FiniteEndomorphism
-import arithmetic_geometry.ordinary_locus.openness.SmoothReduced
-import algebraic_geometry.quotients.finite_descent.GroupIrreducibleOf
-import algebraic_geometry.picard.homomorphisms.FinitePresentation
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiberwiseFlatness
+import AlgebraicGeometry.AbelianScheme.CartierDuality.GenericFlat
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiniteEndomorphism
+import ArithmeticGeometry.OrdinaryLocus.Openness.SmoothReduced
+import AlgebraicGeometry.Quotients.FiniteDescent.GroupIrreducibleOf
+import AlgebraicGeometry.Picard.Homomorphisms.FinitePresentation
 import Mathlib.AlgebraicGeometry.Group.Smooth
 
 /-! # Multiplication Flat -/

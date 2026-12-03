@@ -1,13 +1,13 @@
-import mathematical_physics.boltzmann.branching.HalfGaussianMoment
-import mathematical_physics.boltzmann.branching.HotCanonicalFamily
-import mathematical_physics.boltzmann.branching.HotPhysicalSource
-import mathematical_physics.boltzmann.branching.WeightedHotRegularity
-import mathematical_physics.boltzmann.branching.WeightedJetSolutions
-import mathematical_physics.boltzmann.branching.WeightedJetStability
-import mathematical_physics.boltzmann.branching.WeightedNetLoss
-import mathematical_physics.boltzmann.jets.AnnularEnvelopes
-import mathematical_physics.boltzmann.jets.JetCoreMomentBound
-import mathematical_physics.boltzmann.jets.JetPeriodicDatum
+import MathematicalPhysics.Boltzmann.Branching.HalfGaussianMoment
+import MathematicalPhysics.Boltzmann.Branching.HotCanonicalFamily
+import MathematicalPhysics.Boltzmann.Branching.HotPhysicalSource
+import MathematicalPhysics.Boltzmann.Branching.WeightedHotRegularity
+import MathematicalPhysics.Boltzmann.Branching.WeightedJetSolutions
+import MathematicalPhysics.Boltzmann.Branching.WeightedJetStability
+import MathematicalPhysics.Boltzmann.Branching.WeightedNetLoss
+import MathematicalPhysics.Boltzmann.Jets.AnnularEnvelopes
+import MathematicalPhysics.Boltzmann.Jets.JetCoreMomentBound
+import MathematicalPhysics.Boltzmann.Jets.JetPeriodicDatum
 
 namespace OAI
 

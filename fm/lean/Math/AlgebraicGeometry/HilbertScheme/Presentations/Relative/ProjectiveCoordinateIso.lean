@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.ProjectiveRenaming
-import algebraic_geometry.hilbert_scheme.presentations.relative.GrassmannianProjectivity
-import algebraic_geometry.hilbert_scheme.presentations.Has
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.ProjectiveRenaming
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.GrassmannianProjectivity
+import AlgebraicGeometry.HilbertScheme.Presentations.Has
 
 /-! # Projective Coordinate Iso -/
 

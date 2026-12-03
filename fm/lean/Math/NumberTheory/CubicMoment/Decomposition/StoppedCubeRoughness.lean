@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedRoughRows
-import number_theory.cubic_moment.estimates.PrimeExclusionLog
+import NumberTheory.CubicMoment.Decomposition.StoppedRoughRows
+import NumberTheory.CubicMoment.Estimates.PrimeExclusionLog
 
 namespace OAI
 

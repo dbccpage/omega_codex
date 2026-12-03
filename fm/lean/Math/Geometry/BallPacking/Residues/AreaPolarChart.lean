@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.surfaces.QuadricInfinityDiffeomorph
+import Geometry.BallPacking.Surfaces.QuadricInfinityDiffeomorph
 
 namespace OAI
 

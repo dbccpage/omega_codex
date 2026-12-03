@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.RAM.PhysicalPinsNat
 import Mathlib.Data.Fin.VecNotation
 
 namespace OAI

@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryStackEngineSpec
-import computability.vpvnp.SliceArithmeticMultiplyCall
+import Computability.VPVNP.RankQueryStackEngineSpec
+import Computability.VPVNP.SliceArithmeticMultiplyCall
 
 /-! # Reading a weighted Gram coefficient on the determinant machine
 

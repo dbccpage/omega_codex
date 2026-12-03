@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.MeasuredFilterCells
-import combinatorics.low_space_subset_sum.storage.StoredPartitionBlocks
+import Combinatorics.LowSpaceSubsetSum.Storage.MeasuredFilterCells
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredPartitionBlocks
 
 namespace OAI
 

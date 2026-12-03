@@ -1,4 +1,4 @@
-import analysis.pureness.group_algebra.WordRadialFeature
+import Analysis.Pureness.GroupAlgebra.WordRadialFeature
 
 namespace OAI
 noncomputable section

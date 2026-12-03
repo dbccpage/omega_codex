@@ -1,8 +1,8 @@
 import Mathlib.Tactic.FinCases
-import computability.unique_games.machines.MachineCanonicalOutputLemmas
-import computability.unique_games.machines.MachinePortReindex
-import computability.unique_games.machines.MachineRegularOriginalRow
-import computability.unique_games.pcp.PreprocessingLazyWords
+import Computability.UniqueGames.Machines.MachineCanonicalOutputLemmas
+import Computability.UniqueGames.Machines.MachinePortReindex
+import Computability.UniqueGames.Machines.MachineRegularOriginalRow
+import Computability.UniqueGames.PCP.PreprocessingLazyWords
 
 namespace OAI
 

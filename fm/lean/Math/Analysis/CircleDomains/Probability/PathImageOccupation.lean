@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.PathHausdorffLength
-import analysis.circle_domains.probability.DyadicMeasurePartition
-import analysis.circle_domains.probability.PathOccupation
+import Analysis.CircleDomains.Modulus.PathHausdorffLength
+import Analysis.CircleDomains.Probability.DyadicMeasurePartition
+import Analysis.CircleDomains.Probability.PathOccupation
 import Mathlib.MeasureTheory.Measure.Regular
 
 namespace OAI

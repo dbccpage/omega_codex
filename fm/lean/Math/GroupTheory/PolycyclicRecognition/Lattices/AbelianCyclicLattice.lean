@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.FreeAbelianCyclicLattice
-import group_theory.polycyclic_recognition.algebra.CyclicKernelSplitting
-import group_theory.polycyclic_recognition.algebra.PolycyclicTorsionFree
+import GroupTheory.PolycyclicRecognition.Lattices.FreeAbelianCyclicLattice
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicKernelSplitting
+import GroupTheory.PolycyclicRecognition.Algebra.PolycyclicTorsionFree
 
 namespace OAI
 

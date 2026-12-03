@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.proper.SectionFunctions
-import algebraic_geometry.formal_geometry.completion.SectionRestriction
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.SectionFunctions
+import AlgebraicGeometry.FormalGeometry.Completion.SectionRestriction
 
 /-! # Integral Section Iso -/
 

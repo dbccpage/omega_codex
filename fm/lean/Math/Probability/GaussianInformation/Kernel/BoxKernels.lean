@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.Mixtures
+import Probability.GaussianInformation.Kernel.Mixtures
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

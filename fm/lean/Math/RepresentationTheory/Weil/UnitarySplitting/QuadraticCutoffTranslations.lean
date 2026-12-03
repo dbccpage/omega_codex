@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.ProperQuadratic
-import representation_theory.weil.unitary_splitting.CharacterCutoffs
+import RepresentationTheory.Weil.UnitarySplitting.ProperQuadratic
+import RepresentationTheory.Weil.UnitarySplitting.CharacterCutoffs
 
 /-! # Quadratic Cutoff Translations -/
 

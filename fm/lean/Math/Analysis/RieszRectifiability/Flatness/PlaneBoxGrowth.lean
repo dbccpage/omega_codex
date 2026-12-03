@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.KernelBasic
-import analysis.riesz_rectifiability.projections.ProjectionCells
-import analysis.riesz_rectifiability.flatness.AffinePlaneCoordinates
+import Analysis.RieszRectifiability.Kernel.KernelBasic
+import Analysis.RieszRectifiability.Projections.ProjectionCells
+import Analysis.RieszRectifiability.Flatness.AffinePlaneCoordinates
 
 namespace OAI
 

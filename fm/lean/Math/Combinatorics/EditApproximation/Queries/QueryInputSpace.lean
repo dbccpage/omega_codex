@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryOrderedSpace
-import combinatorics.edit_approximation.binary.BinaryGridSpace
-import combinatorics.edit_approximation.queries.QueryActionInputs
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryOrderedSpace
+import Combinatorics.EditApproximation.Binary.BinaryGridSpace
+import Combinatorics.EditApproximation.Queries.QueryActionInputs
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

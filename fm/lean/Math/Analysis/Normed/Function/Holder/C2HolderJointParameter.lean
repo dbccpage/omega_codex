@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.C2HolderJoint
+import Analysis.Normed.Function.Holder.C2HolderJoint
 
 /-! Every finite parameter derivative of a smooth stored-jet family retains joint C²
 regularity in the parameter and physical variables. -/

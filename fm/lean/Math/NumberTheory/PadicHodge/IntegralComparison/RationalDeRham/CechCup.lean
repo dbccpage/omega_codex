@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cech.BilinearPairing
-import number_theory.padic_hodge.integral_comparison.rational_de_rham.WedgeNaturality
-import algebraic_geometry.crystalline.cohomology.cech.Descent
+import NumberTheory.PadicHodge.IntegralComparison.Cech.BilinearPairing
+import NumberTheory.PadicHodge.IntegralComparison.RationalDeRham.WedgeNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.Descent
 
 /-! # Cech Cup -/
 

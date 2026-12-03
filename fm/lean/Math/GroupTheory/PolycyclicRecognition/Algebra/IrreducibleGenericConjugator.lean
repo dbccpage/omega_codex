@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.LinearOrbitSpan
-import group_theory.polycyclic_recognition.algebra.PolynomialMatrixGenericPosition
-import group_theory.polycyclic_recognition.algebra.SeparateIrreducibleComponent
+import GroupTheory.PolycyclicRecognition.Algebra.LinearOrbitSpan
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialMatrixGenericPosition
+import GroupTheory.PolycyclicRecognition.Algebra.SeparateIrreducibleComponent
 
 namespace OAI
 

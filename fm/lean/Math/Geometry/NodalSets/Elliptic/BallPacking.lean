@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
-import geometry.nodal_sets.charts.BallGeometry
-import geometry.nodal_sets.elliptic.FiniteBallPacking
+import Geometry.NodalSets.Charts.BallGeometry
+import Geometry.NodalSets.Elliptic.FiniteBallPacking
 
 namespace OAI
 

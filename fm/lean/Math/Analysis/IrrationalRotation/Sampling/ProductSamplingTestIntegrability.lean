@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.ProductSamplingWeightTests
+import Analysis.IrrationalRotation.Sampling.ProductSamplingWeightTests
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

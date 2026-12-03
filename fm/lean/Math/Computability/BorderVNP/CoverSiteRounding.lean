@@ -1,7 +1,7 @@
-import computability.border_vnp.CoverLorentzSurface
-import computability.border_vnp.CoverRelativePlacement
-import computability.border_vnp.CoverDeckTower
-import computability.border_vnp.ShortenEpochDirichlet
+import Computability.BorderVNP.CoverLorentzSurface
+import Computability.BorderVNP.CoverRelativePlacement
+import Computability.BorderVNP.CoverDeckTower
+import Computability.BorderVNP.ShortenEpochDirichlet
 
 /-!
 # Rounding endpoints to sites of the congruence quotient

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.blowup.SubcenterMap
-import algebraic_geometry.resolution.blowups.HypersurfaceBlowupChart
+import AlgebraicGeometry.Resolution.Blowups.Blowup.SubcenterMap
+import AlgebraicGeometry.Resolution.Blowups.HypersurfaceBlowupChart
 
 /-! # Blowup Fiber -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.DualAdjointFiltration
+import Combinatorics.Progressions.Linear.DualAdjointFiltration
 
 namespace OAI
 

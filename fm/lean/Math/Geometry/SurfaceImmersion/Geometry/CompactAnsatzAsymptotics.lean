@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.CompactPeriodicAnsatzBounds
-import geometry.surface_immersion.primitive.PeriodicFiniteAnsatz
+import Geometry.SurfaceImmersion.Primitive.CompactPeriodicAnsatzBounds
+import Geometry.SurfaceImmersion.Primitive.PeriodicFiniteAnsatz
 
 namespace OAI
 

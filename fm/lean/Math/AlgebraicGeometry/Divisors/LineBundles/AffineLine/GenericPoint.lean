@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.Space
-import algebraic_geometry.divisors.line_bundles.integral.FiberOpen
-import algebraic_geometry.divisors.line_bundles.integral.FiberFieldNaturality
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.Space
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberOpen
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberFieldNaturality
 
 /-! # Generic Point -/
 

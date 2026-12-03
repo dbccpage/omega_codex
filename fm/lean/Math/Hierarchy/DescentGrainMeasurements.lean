@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetAmounts
-import hierarchy.DescentWholeGrain
+import Hierarchy.DescentPhysicalResetAmounts
+import Hierarchy.DescentWholeGrain
 
 namespace OAI
 /-! # Read the same old physical measurement in raw and bundled coordinates -/

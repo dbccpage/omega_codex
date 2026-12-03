@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.FiniteDisjointIntegral
+import Geometry.RCD.Sobolev.FiniteDisjointIntegral
 import Mathlib.MeasureTheory.Measure.Real
 import Mathlib.MeasureTheory.Measure.Regular
 

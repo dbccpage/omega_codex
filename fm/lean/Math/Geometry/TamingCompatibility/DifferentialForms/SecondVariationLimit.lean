@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.UnitTransversePairProduct
-import geometry.taming_compatibility.differential_forms.SecondVariationIntegral
+import Geometry.TamingCompatibility.DifferentialForms.UnitTransversePairProduct
+import Geometry.TamingCompatibility.DifferentialForms.SecondVariationIntegral
 
 namespace OAI
 

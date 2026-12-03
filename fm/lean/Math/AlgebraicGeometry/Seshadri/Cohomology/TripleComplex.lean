@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.TripleFree
+import AlgebraicGeometry.Seshadri.Cohomology.TripleFree
 
 namespace OAI
 

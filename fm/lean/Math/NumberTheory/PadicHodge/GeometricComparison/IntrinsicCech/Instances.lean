@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Functor
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Coproducts
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Functor
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Coproducts
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 import Mathlib.CategoryTheory.Sites.Limits
 

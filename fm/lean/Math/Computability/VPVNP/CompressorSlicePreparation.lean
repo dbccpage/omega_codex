@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSlicePrefix
-import computability.vpvnp.PrimedScheduleRAM
+import Computability.VPVNP.CompressorSlicePrefix
+import Computability.VPVNP.PrimedScheduleRAM
 
 /-!
 # Preparing the interval-scan workspace

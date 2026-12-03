@@ -1,5 +1,5 @@
-import combinatorics.crossing.PolygonalArcInjective
-import combinatorics.crossing.CompactCorridors
+import Combinatorics.Crossing.PolygonalArcInjective
+import Combinatorics.Crossing.CompactCorridors
 
 namespace OAI
 

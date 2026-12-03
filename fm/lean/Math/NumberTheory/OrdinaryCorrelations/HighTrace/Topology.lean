@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.TreeDestinationInjective
+import NumberTheory.OrdinaryCorrelations.HighTrace.TreeDestinationInjective
 
 namespace OAI
 

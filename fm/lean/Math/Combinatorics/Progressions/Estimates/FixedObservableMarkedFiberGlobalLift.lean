@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.TopInvariantReconstructionBudget
-import combinatorics.progressions.nilpotent.TopInvariantNiltestBudget
+import Combinatorics.Progressions.Dynamics.TopInvariantReconstructionBudget
+import Combinatorics.Progressions.Nilpotent.TopInvariantNiltestBudget
 
 namespace OAI
 

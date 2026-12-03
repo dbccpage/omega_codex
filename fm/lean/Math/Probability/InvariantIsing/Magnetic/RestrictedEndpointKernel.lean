@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.RestrictedPairSpinKernel
+import Probability.InvariantIsing.Magnetic.RestrictedPairSpinKernel
 import Mathlib.Probability.Kernel.Composition.KernelLemmas
 
 namespace OAI

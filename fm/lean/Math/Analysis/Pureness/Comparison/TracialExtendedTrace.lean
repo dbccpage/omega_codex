@@ -1,5 +1,5 @@
-import analysis.pureness.comparison.RootRankIdentification
-import analysis.pureness.stabilization.MatrixStageTrace
+import Analysis.Pureness.Comparison.RootRankIdentification
+import Analysis.Pureness.Stabilization.MatrixStageTrace
 
 namespace OAI
 noncomputable section

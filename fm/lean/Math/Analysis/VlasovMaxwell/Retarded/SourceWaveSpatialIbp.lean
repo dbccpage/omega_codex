@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.SphericalFluxNorm
+import Analysis.VlasovMaxwell.Population.SphericalFluxNorm
 
 namespace OAI
 

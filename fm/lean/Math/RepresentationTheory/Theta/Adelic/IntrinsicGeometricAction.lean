@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.TensorGeometricAction
-import representation_theory.theta.adelic.GeometricGroup
-import representation_theory.theta.adelic.ComplexPhaseCoordinates
+import RepresentationTheory.Theta.Adelic.TensorGeometricAction
+import RepresentationTheory.Theta.Adelic.GeometricGroup
+import RepresentationTheory.Theta.Adelic.ComplexPhaseCoordinates
 
 /-! # Intrinsic Geometric Action -/
 

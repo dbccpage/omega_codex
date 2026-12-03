@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.MixedKoszulFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.KoszulGermSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.ModuleStalk
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar_koszul.CoefficientCokernel
-import algebraic_geometry.abelian_moduli.hilbert_construction.MixedKoszulCokernelEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.MixedKoszulFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.KoszulGermSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.ModuleStalk
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ScalarKoszul.CoefficientCokernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MixedKoszulCokernelEuler
 
 /-! # Mixed Koszul Cokernel Stalk -/
 

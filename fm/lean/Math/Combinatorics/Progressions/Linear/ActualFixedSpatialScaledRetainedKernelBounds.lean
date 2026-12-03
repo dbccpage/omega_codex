@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.ActualFixedSpatialRetainedPatchEndpoint
+import Combinatorics.Progressions.Geometry.ActualFixedSpatialRetainedPatchEndpoint
 
 namespace OAI
 

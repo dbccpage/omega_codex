@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalHessian
+import Geometry.PrescribedPotential.GlobalHessian
 
 namespace OAI
 

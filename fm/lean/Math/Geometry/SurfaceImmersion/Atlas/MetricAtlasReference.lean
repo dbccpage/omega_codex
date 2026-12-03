@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.TensorPlaneCoordinates
-import geometry.surface_immersion.atlas.TensorPhaseDifferential
-import geometry.surface_immersion.atlas.AtlasSupportedWeights
+import Geometry.SurfaceImmersion.Atlas.TensorPlaneCoordinates
+import Geometry.SurfaceImmersion.Atlas.TensorPhaseDifferential
+import Geometry.SurfaceImmersion.Atlas.AtlasSupportedWeights
 
 namespace OAI
 

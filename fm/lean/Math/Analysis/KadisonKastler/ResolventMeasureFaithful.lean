@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ResolventCyclicMultipliers
+import Analysis.KadisonKastler.ResolventCyclicMultipliers
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 
 namespace OAI

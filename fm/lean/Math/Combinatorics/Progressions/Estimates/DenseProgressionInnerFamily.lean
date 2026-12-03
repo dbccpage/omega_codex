@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.FiniteInnerProgressionFamily
-import combinatorics.progressions.fourier.UniformSpectrumSize
-import combinatorics.progressions.lattices.AffineWindowGoodKernelBound
+import Combinatorics.Progressions.Estimates.FiniteInnerProgressionFamily
+import Combinatorics.Progressions.Fourier.UniformSpectrumSize
+import Combinatorics.Progressions.Lattices.AffineWindowGoodKernelBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.nuclearity.UnitalMinimalTensor
-import analysis.nuclearity.FactorTensorInjection
-import analysis.pure_infiniteness.InnerHomCompression
+import Analysis.Nuclearity.UnitalMinimalTensor
+import Analysis.Nuclearity.FactorTensorInjection
+import Analysis.PureInfiniteness.InnerHomCompression
 
 namespace OAI
 

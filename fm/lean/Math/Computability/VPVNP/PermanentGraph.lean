@@ -1,5 +1,5 @@
-import computability.vpvnp.PermanentEquality
-import computability.vpvnp.PermanentRings
+import Computability.VPVNP.PermanentEquality
+import Computability.VPVNP.PermanentRings
 import Mathlib.Algebra.MvPolynomial.Equiv
 
 /-!

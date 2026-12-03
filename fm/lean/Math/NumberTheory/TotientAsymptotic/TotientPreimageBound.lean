@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.TotientRatioLogLog
+import NumberTheory.TotientAsymptotic.TotientRatioLogLog
 
 namespace OAI
 

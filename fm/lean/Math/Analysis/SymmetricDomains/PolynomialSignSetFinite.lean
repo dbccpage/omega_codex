@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.PolynomialEmptyInterior
+import Analysis.SymmetricDomains.PolynomialEmptyInterior
 
 namespace OAI
 

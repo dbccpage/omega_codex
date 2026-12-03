@@ -1,4 +1,4 @@
-import combinatorics.matrix_removal.GuardedFrame
+import Combinatorics.MatrixRemoval.GuardedFrame
 
 namespace OAI
 

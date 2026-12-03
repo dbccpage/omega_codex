@@ -1,4 +1,4 @@
-import measure_theory.self_similar.NoOverlaps
+import MeasureTheory.SelfSimilar.NoOverlaps
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FactorialMajorant
-import geometry.rcd.coordinates.InverseDerivative
+import Geometry.RCD.Coordinates.FactorialMajorant
+import Geometry.RCD.Coordinates.InverseDerivative
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 
 namespace OAI

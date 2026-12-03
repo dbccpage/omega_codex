@@ -1,4 +1,4 @@
-import analysis.pureness.completion.CStarNormCompletion
+import Analysis.Pureness.Completion.CStarNormCompletion
 
 namespace OAI
 noncomputable section

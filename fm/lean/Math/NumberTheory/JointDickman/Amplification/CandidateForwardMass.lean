@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.CandidateConditionalMean
-import number_theory.joint_dickman.probability.CandidateKernelMass
-import number_theory.joint_dickman.counting.ForwardLagSum
+import NumberTheory.JointDickman.Amplification.CandidateConditionalMean
+import NumberTheory.JointDickman.Probability.CandidateKernelMass
+import NumberTheory.JointDickman.Counting.ForwardLagSum
 
 namespace OAI
 

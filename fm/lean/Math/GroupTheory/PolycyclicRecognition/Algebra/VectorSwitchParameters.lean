@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SwitchParameterPullback
+import GroupTheory.PolycyclicRecognition.Algebra.SwitchParameterPullback
 import Mathlib.MeasureTheory.Constructions.Pi
 
 namespace OAI

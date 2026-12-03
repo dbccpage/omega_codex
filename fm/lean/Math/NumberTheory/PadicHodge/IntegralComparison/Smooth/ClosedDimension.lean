@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.smooth.ClosedCodimension
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ClosedCodimension
 
 /-! # Closed Dimension -/
 

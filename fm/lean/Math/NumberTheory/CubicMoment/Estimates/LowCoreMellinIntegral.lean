@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.LowCoreArithmeticTail
-import number_theory.cubic_moment.estimates.ArithmeticMellinMoments
-import number_theory.cubic_moment.estimates.MellinMassIntegration
-import number_theory.cubic_moment.estimates.LowNoncubeMass
+import NumberTheory.CubicMoment.Estimates.LowCoreArithmeticTail
+import NumberTheory.CubicMoment.Estimates.ArithmeticMellinMoments
+import NumberTheory.CubicMoment.Estimates.MellinMassIntegration
+import NumberTheory.CubicMoment.Estimates.LowNoncubeMass
 
 namespace OAI
 

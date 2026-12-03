@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchVerifierLeavesSort
-import computability.border_vnp.ParseBatchVerifierLeavesEncoding
+import Computability.BorderVNP.ParseBatchVerifierLeavesSort
+import Computability.BorderVNP.ParseBatchVerifierLeavesEncoding
 
 /-!
 # Circuit for the leaf check in Lemma 2.3

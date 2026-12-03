@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.ConstructionModel
-import combinatorics.progression_coloring.OuterBalanced
+import Combinatorics.ProgressionColoring.ConstructionModel
+import Combinatorics.ProgressionColoring.OuterBalanced
 
 namespace OAI
 

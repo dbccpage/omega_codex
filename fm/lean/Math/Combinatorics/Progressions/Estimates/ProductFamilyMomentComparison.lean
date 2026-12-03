@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.ProductANOVAEnergyOrder
+import Combinatorics.Progressions.Linear.ProductANOVAEnergyOrder
 
 namespace OAI
 

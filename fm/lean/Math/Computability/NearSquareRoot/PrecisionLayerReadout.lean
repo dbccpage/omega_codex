@@ -1,5 +1,5 @@
-import computability.near_square_root.ProductRecovery
-import computability.near_square_root.PrecisionMaskedCarry
+import Computability.NearSquareRoot.ProductRecovery
+import Computability.NearSquareRoot.PrecisionMaskedCarry
 
 /-! # Physical output of the scaled adjoint transform
 

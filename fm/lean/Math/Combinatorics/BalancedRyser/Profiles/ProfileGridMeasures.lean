@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.profiles.ProfileParameterGrids
+import Combinatorics.BalancedRyser.Profiles.ProfileParameterGrids
 
 namespace OAI
 

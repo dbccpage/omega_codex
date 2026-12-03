@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.mixed_boundary.CenterCharts
-import algebraic_geometry.resolution.blowups.boundary.PartialLabels
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.CenterCharts
+import AlgebraicGeometry.Resolution.Blowups.Boundary.PartialLabels
 
 /-! # Center Partial Labels -/
 

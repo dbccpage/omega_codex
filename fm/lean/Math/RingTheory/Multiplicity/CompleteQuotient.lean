@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.ResidueExtension
+import RingTheory.Multiplicity.ResidueExtension
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.single_fold.FiniteGeneration
+import NumberTheory.SingleFold.FiniteGeneration
 
 namespace OAI
 

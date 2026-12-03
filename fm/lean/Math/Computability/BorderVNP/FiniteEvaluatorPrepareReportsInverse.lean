@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorPrepareReportsMemory
-import computability.border_vnp.FiniteDiagonalCellTraceCopied
+import Computability.BorderVNP.FiniteEvaluatorPrepareReportsMemory
+import Computability.BorderVNP.FiniteDiagonalCellTraceCopied
 
 /-! # Recovering every actual finite report-preparation branch
 

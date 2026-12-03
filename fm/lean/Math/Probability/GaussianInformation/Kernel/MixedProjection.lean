@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.ProjectionMoments
+import Probability.GaussianInformation.Kernel.ProjectionMoments
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

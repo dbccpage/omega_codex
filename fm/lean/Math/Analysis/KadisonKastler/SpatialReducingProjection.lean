@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.CountableOperatorEntries
-import analysis.kadison_kastler.SpatialSlice
-import analysis.kadison_kastler.SpatialIsometry
-import analysis.kadison_kastler.FaithfulCyclicConstruction
+import Analysis.KadisonKastler.CountableOperatorEntries
+import Analysis.KadisonKastler.SpatialSlice
+import Analysis.KadisonKastler.SpatialIsometry
+import Analysis.KadisonKastler.FaithfulCyclicConstruction
 
 namespace OAI
 

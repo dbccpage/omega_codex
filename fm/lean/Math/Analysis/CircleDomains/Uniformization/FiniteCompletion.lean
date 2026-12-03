@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PhysicalTerminals
-import analysis.circle_domains.selection.FinitePatching
+import Analysis.CircleDomains.Selection.PhysicalTerminals
+import Analysis.CircleDomains.Selection.FinitePatching
 
 namespace OAI
 

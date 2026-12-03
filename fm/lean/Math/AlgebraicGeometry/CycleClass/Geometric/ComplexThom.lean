@@ -1,12 +1,12 @@
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologySections
-import algebraic_geometry.cycle_class.geometric.GlobalSupportPurity
-import algebraic_geometry.cycle_class.geometric.FlasqueSectionComparison
-import algebraic_geometry.cycle_class.geometric.ComplexNormalAtlas
-import algebraic_geometry.cycle_class.geometric.NormalGermCompatibility
-import algebraic_geometry.cycle_class.geometric.ImmersionNormalRecenter
-import algebraic_geometry.complex_points.analytic.NormalCoordinatesDifferentiable
-import algebraic_geometry.cycle_class.geometric.NormalRestriction
-import algebraic_geometry.cycle_class.geometric.SupportedGerms
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologySections
+import AlgebraicGeometry.CycleClass.Geometric.GlobalSupportPurity
+import AlgebraicGeometry.CycleClass.Geometric.FlasqueSectionComparison
+import AlgebraicGeometry.CycleClass.Geometric.ComplexNormalAtlas
+import AlgebraicGeometry.CycleClass.Geometric.NormalGermCompatibility
+import AlgebraicGeometry.CycleClass.Geometric.ImmersionNormalRecenter
+import AlgebraicGeometry.ComplexPoints.Analytic.NormalCoordinatesDifferentiable
+import AlgebraicGeometry.CycleClass.Geometric.NormalRestriction
+import AlgebraicGeometry.CycleClass.Geometric.SupportedGerms
 
 /-! # Complex Thom -/
 

@@ -1,5 +1,5 @@
-import combinatorics.matching_count.complexity.TreeFractionCosts
-import combinatorics.contingency_tables.transport.FiniteIndependentAverages
+import Combinatorics.MatchingCount.Complexity.TreeFractionCosts
+import Combinatorics.ContingencyTables.Transport.FiniteIndependentAverages
 
 namespace OAI
 

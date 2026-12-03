@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.AbelianFiniteCoefficient
-import number_theory.padic_hodge.integral_comparison.integral.Finiteness
-import number_theory.padic_hodge.geometric_comparison.rational.ScalarExtension
-import number_theory.padic_hodge.geometric_comparison.Completion
-import algebraic_geometry.formal_geometry.completion.geometric.Frobenius
+import NumberTheory.PadicHodge.IntegralComparison.AbelianFiniteCoefficient
+import NumberTheory.PadicHodge.IntegralComparison.Integral.Finiteness
+import NumberTheory.PadicHodge.GeometricComparison.Rational.ScalarExtension
+import NumberTheory.PadicHodge.GeometricComparison.Completion
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.Frobenius
 
 /-! # Abelian Rational Finiteness -/
 

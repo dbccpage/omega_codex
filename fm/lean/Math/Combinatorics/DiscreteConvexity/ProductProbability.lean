@@ -1,4 +1,4 @@
-import combinatorics.discrete_convexity.FiniteProbability
+import Combinatorics.DiscreteConvexity.FiniteProbability
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 

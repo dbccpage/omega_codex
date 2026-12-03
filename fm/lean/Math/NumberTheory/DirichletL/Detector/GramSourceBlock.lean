@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.GramPhysicalScale
-import number_theory.dirichlet_l.detector.GramShell
-import number_theory.dirichlet_l.detector.GramJointProfile
+import NumberTheory.DirichletL.Detector.GramPhysicalScale
+import NumberTheory.DirichletL.Detector.GramShell
+import NumberTheory.DirichletL.Detector.GramJointProfile
 
 namespace OAI
 

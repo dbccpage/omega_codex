@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairLocalDualProjection
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairLocalDual
-import algebraic_geometry.pel_moduli.integral_model.DualTransportPoincareProjection
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.ScalarIso
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairLocalDualProjection
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairLocalDual
+import AlgebraicGeometry.PELModuli.IntegralModel.DualTransportPoincareProjection
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.ScalarIso
 
 /-! # Pair Local Dual Poincare -/
 

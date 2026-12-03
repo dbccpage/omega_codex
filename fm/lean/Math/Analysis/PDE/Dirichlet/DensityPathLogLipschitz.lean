@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.DensityPath
+import Analysis.PDE.Dirichlet.DensityPath
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 
 open Set Filter

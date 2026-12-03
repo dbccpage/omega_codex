@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateIntegerPriorSource
-import number_theory.ostmann.characters.TemplateOneSidedPhasePriorJoinEdge
-import number_theory.ostmann.characters.TemplateOneSidedSourceScalesBands
+import NumberTheory.Ostmann.Characters.DiagonalEstimateIntegerPriorSource
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePriorJoinEdge
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSourceScalesBands
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryGuardSpace
-import combinatorics.edit_approximation.binary.BinaryBandReads
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryGuardSpace
+import Combinatorics.EditApproximation.Binary.BinaryBandReads
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

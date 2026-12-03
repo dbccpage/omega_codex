@@ -1,5 +1,5 @@
-import computability.border_vnp.ModelHomogenizeGate
-import computability.vpvnp.CircuitSize
+import Computability.BorderVNP.ModelHomogenizeGate
+import Computability.VPVNP.CircuitSize
 
 /-! # Homogenization of shared arithmetic circuits
 

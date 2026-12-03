@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationShrinkGatherImage
+import Computability.VPVNP.PairSimulationShrinkGatherImage
 
 /-!
 # Register separation in the hosted shrinking map segment

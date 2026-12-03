@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.RegionEdges
-import geometry.cannon.plane_topology.VertexLines
+import Geometry.Cannon.PlaneTopology.RegionEdges
+import Geometry.Cannon.PlaneTopology.VertexLines
 
 namespace OAI
 

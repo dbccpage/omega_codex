@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.ActualChildState
+import NumberTheory.DirichletL.Descent.ActualChildState
 
 namespace OAI
 

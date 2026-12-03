@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.ShrinkABTape
-import computability.vpvnp.PairShrinkRoleMapLabels
+import Computability.MultitapeWeakETH.ShrinkABTape
+import Computability.VPVNP.PairShrinkRoleMapLabels
 
 /-! # The four demand endpoints of the selected six-party input -/
 

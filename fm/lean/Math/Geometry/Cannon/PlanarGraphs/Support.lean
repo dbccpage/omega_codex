@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.plane_topology.RegionEdges
-import geometry.cannon.plane_topology.VertexLines
-import geometry.cannon.plane_topology.OtherComponentDeleteArc
+import Geometry.Cannon.PlaneTopology.RegionEdges
+import Geometry.Cannon.PlaneTopology.VertexLines
+import Geometry.Cannon.PlaneTopology.OtherComponentDeleteArc
 
 namespace OAI
 

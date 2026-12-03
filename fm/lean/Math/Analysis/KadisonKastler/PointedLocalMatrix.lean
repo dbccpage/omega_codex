@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PointedMatrixProduct
+import Analysis.KadisonKastler.PointedMatrixProduct
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 

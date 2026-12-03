@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.UniversalIdeal
-import algebraic_geometry.hilbert_scheme.presentations.FieldPointOpenLift
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.UniversalIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.FieldPointOpenLift
 
 /-! # Universal Polynomial -/
 

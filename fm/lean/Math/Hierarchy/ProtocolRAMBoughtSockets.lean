@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMStripColumnInputs
-import hierarchy.ProbePurchasedOccurrence
-import hierarchy.ProbeReportPlacement
-import hierarchy.ProtocolRAMReportGroupROM
+import Hierarchy.ProtocolRAMStripColumnInputs
+import Hierarchy.ProbePurchasedOccurrence
+import Hierarchy.ProbeReportPlacement
+import Hierarchy.ProtocolRAMReportGroupROM
 
 namespace OAI
 /-! # Source and target socket words for the actual purchased chains -/

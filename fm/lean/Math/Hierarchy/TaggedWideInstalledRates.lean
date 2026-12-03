@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideInstalledLayout
-import hierarchy.ProbeFixedWideResource
-import hierarchy.ProbeFixedWideCountedPrefix
-import hierarchy.ProbeFixedWideTerminalText
-import hierarchy.TaggedWideWidthRoom
+import Hierarchy.TaggedWideInstalledLayout
+import Hierarchy.ProbeFixedWideResource
+import Hierarchy.ProbeFixedWideCountedPrefix
+import Hierarchy.ProbeFixedWideTerminalText
+import Hierarchy.TaggedWideWidthRoom
 
 namespace OAI
 /-! # Uniform native costs of both counted controllers in the concrete parent placement -/

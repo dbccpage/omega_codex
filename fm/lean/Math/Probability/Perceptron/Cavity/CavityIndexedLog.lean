@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.pressure.IndexedGibbsPartition
+import Probability.Perceptron.Pressure.IndexedGibbsPartition
 
 namespace OAI
 

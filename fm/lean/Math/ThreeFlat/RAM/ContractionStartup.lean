@@ -1,4 +1,4 @@
-import three_flat.ram.ContractionGuess
+import ThreeFlat.RAM.ContractionGuess
 
 namespace OAI
 /-! # Starting the contraction kernel with occupied registers

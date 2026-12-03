@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundMainSuccessorSeparation
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainSuccessorSeparation
 
 namespace OAI
 

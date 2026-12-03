@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionPhaseNormalization
+import Computability.NearSquareRoot.PrecisionPhaseNormalization
 
 /-! # Computing the Walsh-rotated dilation pair
 

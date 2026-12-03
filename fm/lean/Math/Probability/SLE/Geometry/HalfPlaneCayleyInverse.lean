@@ -1,5 +1,5 @@
-import probability.sle.geometry.HalfPlaneCayleyCompactification
-import probability.sle.DiskHalfPlane
+import Probability.SLE.Geometry.HalfPlaneCayleyCompactification
+import Probability.SLE.DiskHalfPlane
 
 namespace OAI
 

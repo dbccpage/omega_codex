@@ -1,4 +1,4 @@
-import three_flat.diagonal.NavigationDirectory
+import ThreeFlat.Diagonal.NavigationDirectory
 
 namespace OAI
 /-! # Local child-kernel and half-edge count bounds of a physical stage -/

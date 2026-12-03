@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorPrepareReportsReady
-import computability.border_vnp.CellTeamPreparedPaths
+import Computability.BorderVNP.FiniteEvaluatorPrepareReportsReady
+import Computability.BorderVNP.CellTeamPreparedPaths
 
 /-! # Physical sources of finite cell packets after report guessing and task placement
 

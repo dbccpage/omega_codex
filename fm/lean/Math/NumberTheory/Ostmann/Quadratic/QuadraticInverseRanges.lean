@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticInverseBudget
+import NumberTheory.Ostmann.Quadratic.QuadraticInverseBudget
 
 namespace OAI
 

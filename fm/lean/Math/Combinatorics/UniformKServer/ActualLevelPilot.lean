@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.PartitionLevel
-import combinatorics.uniform_k_server.TierShortSchedule
+import Combinatorics.UniformKServer.PartitionLevel
+import Combinatorics.UniformKServer.TierShortSchedule
 
 namespace OAI
 

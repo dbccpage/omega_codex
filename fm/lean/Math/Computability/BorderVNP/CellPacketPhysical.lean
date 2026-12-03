@@ -1,5 +1,5 @@
-import computability.border_vnp.CellDirectoryPhysical
-import computability.border_vnp.CellPacketInputSize
+import Computability.BorderVNP.CellDirectoryPhysical
+import Computability.BorderVNP.CellPacketInputSize
 
 /-! # The private tape clock with the original cell packet and boundary bits -/
 

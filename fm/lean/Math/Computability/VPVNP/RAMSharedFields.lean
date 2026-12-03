@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMLayout
+import Computability.VPVNP.RAMLayout
 import Mathlib.Data.Fintype.Pi
 
 /-!

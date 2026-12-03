@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.matrices.MatrixEntryCLM
-import probability.sk_ratio.matrices.GaussianProductIntegral
-import probability.sk_ratio.matrices.IntegralProductDeviation
+import Probability.SKRatio.Matrices.MatrixEntryCLM
+import Probability.SKRatio.Matrices.GaussianProductIntegral
+import Probability.SKRatio.Matrices.IntegralProductDeviation
 
 namespace OAI
 

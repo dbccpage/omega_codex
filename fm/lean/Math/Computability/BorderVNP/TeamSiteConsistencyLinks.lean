@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamContractionWireChecks
+import Computability.BorderVNP.TeamContractionWireChecks
 
 /-! # Individual accepted assignments of physical sorter and handoff links
 

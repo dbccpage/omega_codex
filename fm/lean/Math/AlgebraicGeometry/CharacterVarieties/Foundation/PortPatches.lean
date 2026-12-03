@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.BoundaryCycles
+import AlgebraicGeometry.CharacterVarieties.Foundation.BoundaryCycles
 
 namespace OAI
 

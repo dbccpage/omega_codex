@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundPackedRefinementFormulaData
-import set_theory.partition_principle.forcing.GroundRawNiceNameGraphs
-import set_theory.partition_principle.forcing.GroundRawRowAssignmentActions
+import SetTheory.PartitionPrinciple.Definability.GroundPackedRefinementFormulaData
+import SetTheory.PartitionPrinciple.Forcing.GroundRawNiceNameGraphs
+import SetTheory.PartitionPrinciple.Forcing.GroundRawRowAssignmentActions
 
 namespace OAI
 

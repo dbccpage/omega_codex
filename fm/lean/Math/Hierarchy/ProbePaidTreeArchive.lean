@@ -1,6 +1,6 @@
-import hierarchy.ProbePaidStripTree
-import hierarchy.ProtocolRAMCalendarPaidReporter
-import hierarchy.ProtocolRAMCommittedTape
+import Hierarchy.ProbePaidStripTree
+import Hierarchy.ProtocolRAMCalendarPaidReporter
+import Hierarchy.ProtocolRAMCommittedTape
 
 namespace OAI
 /-! # A nonzero permanent broadcast cell comes from an actual committed ball -/

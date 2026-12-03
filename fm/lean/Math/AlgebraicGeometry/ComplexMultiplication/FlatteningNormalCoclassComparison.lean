@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.CenteredFlatteningNormalPair
-import algebraic_geometry.complex_multiplication.NormalCoclassComparison
-import algebraic_topology.duality.poincare.ImmersionLocalPurity
+import AlgebraicGeometry.ComplexMultiplication.CenteredFlatteningNormalPair
+import AlgebraicGeometry.ComplexMultiplication.NormalCoclassComparison
+import AlgebraicTopology.Duality.Poincare.ImmersionLocalPurity
 
 /-! # Flattening Normal Coclass Comparison -/
 

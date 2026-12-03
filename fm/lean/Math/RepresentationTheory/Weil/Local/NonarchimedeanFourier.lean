@@ -1,4 +1,4 @@
-import representation_theory.weil.local.NonarchimedeanInversion
+import RepresentationTheory.Weil.Local.NonarchimedeanInversion
 
 /-! # Nonarchimedean Fourier -/
 

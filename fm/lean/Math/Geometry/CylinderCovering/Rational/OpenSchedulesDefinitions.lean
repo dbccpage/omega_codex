@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.rational.ConstructionDefinitions
-import geometry.cylinder_covering.convexity.OpenParallelogramDefinitions
+import Geometry.CylinderCovering.Rational.ConstructionDefinitions
+import Geometry.CylinderCovering.Convexity.OpenParallelogramDefinitions
 
 namespace OAI
 

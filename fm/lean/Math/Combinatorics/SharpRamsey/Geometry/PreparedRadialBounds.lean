@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.RadialExceptions
+import Combinatorics.SharpRamsey.Geometry.RadialExceptions
 
 namespace OAI
 

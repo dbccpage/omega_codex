@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.convexity.IsometricCylinderEmbeddingDefinitions
-import geometry.cylinder_covering.convexity.CylinderSimilarity
+import Geometry.CylinderCovering.Convexity.IsometricCylinderEmbeddingDefinitions
+import Geometry.CylinderCovering.Convexity.CylinderSimilarity
 
 namespace OAI
 

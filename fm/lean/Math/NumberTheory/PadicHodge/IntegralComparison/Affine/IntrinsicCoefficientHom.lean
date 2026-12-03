@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.CoefficientPurity
-import number_theory.padic_hodge.integral_comparison.affine.CoefficientRestriction
-import number_theory.padic_hodge.integral_comparison.affine.HomSectionsEquiv
-import number_theory.padic_hodge.integral_comparison.SurjectiveScalarHom
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.CoefficientPurity
+import NumberTheory.PadicHodge.IntegralComparison.Affine.CoefficientRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Affine.HomSectionsEquiv
+import NumberTheory.PadicHodge.IntegralComparison.SurjectiveScalarHom
 
 /-! # Intrinsic Coefficient Hom -/
 

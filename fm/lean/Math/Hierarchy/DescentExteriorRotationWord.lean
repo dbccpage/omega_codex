@@ -1,8 +1,8 @@
-import hierarchy.DescentExteriorSelectedMatrix
-import hierarchy.DescentColonyMultipliers
-import hierarchy.DescentMultiplierSeeds
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.DescentDatedImage
+import Hierarchy.DescentExteriorSelectedMatrix
+import Hierarchy.DescentColonyMultipliers
+import Hierarchy.DescentMultiplierSeeds
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentDatedImage
 
 namespace OAI
 /-! # Recording the literal chosen ordinary multiplier or reset row basis at a date -/

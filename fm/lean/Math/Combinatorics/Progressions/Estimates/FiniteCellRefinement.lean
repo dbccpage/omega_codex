@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.LocalWeightCaps
+import Combinatorics.Progressions.Estimates.LocalWeightCaps
 
 namespace OAI
 

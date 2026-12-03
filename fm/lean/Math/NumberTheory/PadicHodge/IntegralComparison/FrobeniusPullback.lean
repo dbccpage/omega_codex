@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.PullbackPowers
-import number_theory.padic_hodge.integral_comparison.global.CrystallineFrobenius
-import number_theory.padic_hodge.integral_comparison.frobenius.Iteration
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.PullbackPowers
+import NumberTheory.PadicHodge.IntegralComparison.Global.CrystallineFrobenius
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.Iteration
 
 /-! # Frobenius Pullback -/
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlCampaignMarked
-import optimization.linear_programming.price_game.ControlReplaySource
+import Optimization.LinearProgramming.PriceGame.ControlCampaignMarked
+import Optimization.LinearProgramming.PriceGame.ControlReplaySource
 
 namespace OAI
 namespace Optimization

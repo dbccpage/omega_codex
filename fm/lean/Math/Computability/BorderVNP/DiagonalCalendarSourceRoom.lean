@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarDeployment
+import Computability.BorderVNP.DiagonalCalendarDeployment
 
 /-! # The complete timed source rectangle of the selected signed table and reader -/
 

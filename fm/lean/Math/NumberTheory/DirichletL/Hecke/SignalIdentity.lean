@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.Signal
-import number_theory.dirichlet_l.hecke.Origin
+import NumberTheory.DirichletL.Hecke.Signal
+import NumberTheory.DirichletL.Hecke.Origin
 import Mathlib.Analysis.Analytic.IsolatedZeros
 
 namespace OAI

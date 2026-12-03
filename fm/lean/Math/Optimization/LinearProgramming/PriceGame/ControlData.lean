@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.VertexEncoding
-import optimization.linear_programming.price_game.Schedule
+import Optimization.LinearProgramming.PriceGame.VertexEncoding
+import Optimization.LinearProgramming.PriceGame.Schedule
 import Mathlib.Data.List.OfFn
 
 /-! First-order public data for a suspended price-game computation. Saved arrays

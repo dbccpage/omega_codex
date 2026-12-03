@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_overgroups.FiniteNames
-import group_theory.simple_overgroups.PolynomialBounds
-import group_theory.simple_overgroups.PolynomialNames
-import group_theory.simple_overgroups.TruncatedMatrix
+import GroupTheory.SimpleOvergroups.FiniteNames
+import GroupTheory.SimpleOvergroups.PolynomialBounds
+import GroupTheory.SimpleOvergroups.PolynomialNames
+import GroupTheory.SimpleOvergroups.TruncatedMatrix
 
 namespace OAI
 

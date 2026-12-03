@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveProgramPrefixCopyRun
-import computability.vpvnp.LiveProgramSkeletonRun
-import computability.vpvnp.LiveProgramScatterRun
-import computability.vpvnp.LiveProgramAdviceInputLayout
+import Computability.VPVNP.LiveProgramPrefixCopyRun
+import Computability.VPVNP.LiveProgramSkeletonRun
+import Computability.VPVNP.LiveProgramScatterRun
+import Computability.VPVNP.LiveProgramAdviceInputLayout
 
 /-!
 # The linked midpoint prefix copy, skeleton generation and exponent scatter

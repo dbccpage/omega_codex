@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialSmoothCompact
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialSmoothCompact
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

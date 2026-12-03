@@ -1,4 +1,4 @@
-import analysis.mahler.Hessian
+import Analysis.Mahler.Hessian
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Analysis.Matrix.PosDef
 

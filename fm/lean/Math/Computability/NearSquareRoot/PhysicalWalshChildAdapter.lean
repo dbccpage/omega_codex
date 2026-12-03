@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshNodeHeader
-import computability.integer_multiplication.code.Iter
+import Computability.NearSquareRoot.PhysicalWalshNodeHeader
+import Computability.IntegerMultiplication.Code.Iter
 
 /-! # Parking the parent descriptor across a recursive Walsh call
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.DualUnitClass
-import algebraic_geometry.abelian_moduli.reference_family.cech.ClassCoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.DualUnitClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.ClassCoefficientNaturality
 
 /-! # Dual Class Scalars -/
 

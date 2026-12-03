@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.ReorderedSolutions
+import AlgebraicGeometry.CharacterVarieties.Foundation.ReorderedSolutions
 
 namespace OAI
 

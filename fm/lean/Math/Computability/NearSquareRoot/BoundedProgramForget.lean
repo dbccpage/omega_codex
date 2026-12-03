@@ -1,5 +1,5 @@
-import computability.near_square_root.BoundedProgram
-import computability.integer_multiplication.prog.Compile
+import Computability.NearSquareRoot.BoundedProgram
+import Computability.IntegerMultiplication.Prog.Compile
 
 /-!
 # Recovering an ordinary P192 task from a space-bounded task

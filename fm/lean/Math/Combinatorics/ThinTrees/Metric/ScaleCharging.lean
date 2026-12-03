@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.metric.BagExtraction
+import Combinatorics.ThinTrees.Metric.BagExtraction
 
 namespace OAI
 

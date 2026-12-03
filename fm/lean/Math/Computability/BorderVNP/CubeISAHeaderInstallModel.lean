@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISATableSetup
-import computability.border_vnp.RoutingISAAddressProof
+import Computability.BorderVNP.RoutingISATableSetup
+import Computability.BorderVNP.RoutingISAAddressProof
 import Mathlib.Data.Nat.Choose.Basic
 import Mathlib.Data.Nat.Log
 

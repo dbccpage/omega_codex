@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalResidueRAMStage
+import Computability.BorderVNP.DiagonalResidueRAMStage
 
 /-! # Physical operands for unpacking a team's geometry circuit
 

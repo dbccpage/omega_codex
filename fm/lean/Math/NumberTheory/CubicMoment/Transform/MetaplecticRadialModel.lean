@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticSquarefreeRadial
-import number_theory.cubic_moment.angular.AngularLatticeModel
-import number_theory.cubic_moment.transform.MetaplecticShortLogInverse
+import NumberTheory.CubicMoment.Transform.MetaplecticSquarefreeRadial
+import NumberTheory.CubicMoment.Angular.AngularLatticeModel
+import NumberTheory.CubicMoment.Transform.MetaplecticShortLogInverse
 
 namespace OAI
 

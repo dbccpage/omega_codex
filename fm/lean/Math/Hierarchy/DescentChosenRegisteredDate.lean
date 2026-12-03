@@ -1,7 +1,7 @@
-import hierarchy.DescentPaidRegisteredInput
-import hierarchy.DescentNamedFundedBaseWidth
-import hierarchy.DescentChosenGrainRoom
-import hierarchy.DescentDatePortArchivePitchRoom
+import Hierarchy.DescentPaidRegisteredInput
+import Hierarchy.DescentNamedFundedBaseWidth
+import Hierarchy.DescentChosenGrainRoom
+import Hierarchy.DescentDatePortArchivePitchRoom
 
 namespace OAI
 /-! # Registered date bills at the selected public socket width -/

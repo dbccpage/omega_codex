@@ -1,4 +1,4 @@
-import probability.free_ising.martingales.PredictableL2Completion
+import Probability.FreeIsing.Martingales.PredictableL2Completion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenStaticRowCircuit
-import computability.border_vnp.ShortenStaticRowHoles
+import Computability.BorderVNP.ShortenStaticRowCircuit
+import Computability.BorderVNP.ShortenStaticRowHoles
 
 /-! # Coupling the Boolean row serializer to the sewn network
 

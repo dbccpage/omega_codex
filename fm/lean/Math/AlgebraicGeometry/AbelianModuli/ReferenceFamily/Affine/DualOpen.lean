@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.Lifts
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.AffineDualPoints
-import algebraic_geometry.foundations.scheme.AffineComplexPoints
-import algebraic_geometry.complex_points.analytic.AffineOpenDifferential
-import algebraic_geometry.complex_points.analytic.AffineOverlap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.Lifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.AffineDualPoints
+import AlgebraicGeometry.Foundations.Scheme.AffineComplexPoints
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineOpenDifferential
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineOverlap
 
 /-! # Dual Open -/
 

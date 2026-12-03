@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PeriodPolarization
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ComplexPeriods
-import arithmetic_geometry.descent.cm_variety.Canonical
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PeriodPolarization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ComplexPeriods
+import ArithmeticGeometry.Descent.CMVariety.Canonical
 
 /-! # Intrinsic Period Pairing -/
 

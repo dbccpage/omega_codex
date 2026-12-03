@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.NormalizedPoints
-import number_theory.padic_hodge.geometric_comparison.intrinsic.NormalizedPointCriterion
-import number_theory.padic_hodge.geometric_comparison.intrinsic.BalancedTopNonvanishing
-import number_theory.padic_hodge.geometric_comparison.ZeroDimensional
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.NormalizedPoints
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.NormalizedPointCriterion
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.BalancedTopNonvanishing
+import NumberTheory.PadicHodge.GeometricComparison.ZeroDimensional
 
 /-! # Target -/
 

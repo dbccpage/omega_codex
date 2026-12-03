@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.FiniteCircleLinePayment
+import Analysis.CircleDomains.Modulus.FiniteCircleLinePayment
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.StartupClock
-import mathematical_physics.navier_stokes.forced_computation.programs.ResidualScaling
-import mathematical_physics.navier_stokes.shear_flows.ClassicalUniqueness
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.StartupClock
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ResidualScaling
+import MathematicalPhysics.NavierStokes.ShearFlows.ClassicalUniqueness
 
 namespace OAI
 

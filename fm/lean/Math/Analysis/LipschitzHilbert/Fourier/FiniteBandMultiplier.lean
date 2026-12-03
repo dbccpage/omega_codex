@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.PlanarSchwartzInversion
+import Analysis.LipschitzHilbert.Fourier.PlanarSchwartzInversion
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 
 namespace OAI

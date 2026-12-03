@@ -1,7 +1,7 @@
-import hierarchy.GridChosenReceiverSpending
-import hierarchy.TraceReceiverMapExecution
-import hierarchy.TraceReceiverRegisteredTree
-import hierarchy.GridReceiverTerminalSpending
+import Hierarchy.GridChosenReceiverSpending
+import Hierarchy.TraceReceiverMapExecution
+import Hierarchy.TraceReceiverRegisteredTree
+import Hierarchy.GridReceiverTerminalSpending
 
 namespace OAI
 /-! # Uniform bound on the terminal writer from its actual task and cache words -/

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaMetricPairing
+import NumberTheory.CubicMoment.Theta.CubicThetaMetricPairing
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 import Mathlib.Analysis.InnerProductSpace.NormDet
 

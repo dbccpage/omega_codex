@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.slicing.RectifiableCoarea
+import Geometry.CAT0Fillings.Slicing.RectifiableCoarea
 
 namespace OAI
 

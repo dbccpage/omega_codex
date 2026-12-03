@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldRefinePaths
+import Probability.InvariantIsing.Fields.FieldRefinePaths
 import Mathlib.Data.List.Sort
 
 namespace OAI

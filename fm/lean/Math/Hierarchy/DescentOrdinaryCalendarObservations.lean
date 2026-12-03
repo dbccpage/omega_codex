@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryHistoryObservations
-import hierarchy.DescentActualDonorBounds
+import Hierarchy.DescentOrdinaryHistoryObservations
+import Hierarchy.DescentActualDonorBounds
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology.PhysicalOrdinary

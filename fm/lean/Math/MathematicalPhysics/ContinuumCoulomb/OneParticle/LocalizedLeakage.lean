@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedCoulombRadial
-import mathematical_physics.continuum_coulomb.one_particle.PlanarModeDecay
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedCoulombRadial
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarModeDecay
 
 namespace OAI
 

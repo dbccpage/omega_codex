@@ -1,6 +1,6 @@
-import probability.spanning_forest.CodedTransferBridge
-import probability.spanning_forest.USTInclusionCount
-import probability.spanning_forest.FiniteKernelSupport
+import Probability.SpanningForest.CodedTransferBridge
+import Probability.SpanningForest.USTInclusionCount
+import Probability.SpanningForest.FiniteKernelSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.nuclearity.NuclearCommutantExpectation
+import Analysis.Nuclearity.NuclearCommutantExpectation
 
 namespace OAI
 

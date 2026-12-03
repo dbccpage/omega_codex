@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_tower.FunctorNaturality
-import number_theory.padic_hodge.integral_comparison.trace.PureUnitNaturality
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveTower.FunctorNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Trace.PureUnitNaturality
 
 /-! # Unit Trace -/
 

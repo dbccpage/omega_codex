@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalLeafHeap
-import hierarchy.DescentTerminalPositionDecoded
+import Hierarchy.DescentTerminalLeafHeap
+import Hierarchy.DescentTerminalPositionDecoded
 
 namespace OAI
 /-! # One paid issue for each complete booked row, including gaps and the nullary row -/

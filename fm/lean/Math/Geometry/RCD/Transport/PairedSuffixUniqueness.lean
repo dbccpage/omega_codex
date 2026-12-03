@@ -1,5 +1,5 @@
-import geometry.rcd.transport.PairedPathUniqueness
-import geometry.rcd.transport.PathReversal
+import Geometry.RCD.Transport.PairedPathUniqueness
+import Geometry.RCD.Transport.PathReversal
 
 namespace OAI
 

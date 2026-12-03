@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.ConditionalFamilyLaws
+import GroupTheory.SimpleAmenable.CentralCovers.ConditionalFamilyLaws
 
 namespace OAI
 

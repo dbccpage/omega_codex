@@ -1,6 +1,6 @@
-import representation_theory.weil.local.RealFieldAnalytic
-import representation_theory.weil.local.ComplexFieldAnalytic
-import representation_theory.weil.local.GaussianNonarchimedean
+import RepresentationTheory.Weil.Local.RealFieldAnalytic
+import RepresentationTheory.Weil.Local.ComplexFieldAnalytic
+import RepresentationTheory.Weil.Local.GaussianNonarchimedean
 import Mathlib.Analysis.Normed.Field.Ultra
 
 /-! # Analytic -/

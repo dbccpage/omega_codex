@@ -1,5 +1,5 @@
-import probability.sle.loewner.HalfPlaneExitWeights
-import probability.sle.geometry.HarmonicExitProbability
+import Probability.SLE.Loewner.HalfPlaneExitWeights
+import Probability.SLE.Geometry.HarmonicExitProbability
 
 namespace OAI
 

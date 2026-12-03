@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialArithmetic
-import number_theory.dirichlet_l.descent.TripleMass
-import number_theory.dirichlet_l.descent.Basic
+import NumberTheory.DirichletL.Inversion.InitialArithmetic
+import NumberTheory.DirichletL.Descent.TripleMass
+import NumberTheory.DirichletL.Descent.Basic
 
 namespace OAI
 

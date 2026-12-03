@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.ProjectiveO1LocalIdentity
-import number_theory.pi_exponent.geometry.ProjectiveSectionsPullback
+import NumberTheory.PiExponent.Geometry.ProjectiveO1LocalIdentity
+import NumberTheory.PiExponent.Geometry.ProjectiveSectionsPullback
 
 namespace OAI
 

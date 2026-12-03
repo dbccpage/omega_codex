@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.PolynomialExpressions
+import Computability.QuantumFactoring.PolynomialExpressions
 
 namespace OAI
 

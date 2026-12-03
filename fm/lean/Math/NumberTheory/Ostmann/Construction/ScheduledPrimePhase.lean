@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.CopyScheduleUnary
-import number_theory.ostmann.construction.DirectedPhaseReindex
-import number_theory.ostmann.construction.CopiedDirectedPhase
+import NumberTheory.Ostmann.Construction.CopyScheduleUnary
+import NumberTheory.Ostmann.Construction.DirectedPhaseReindex
+import NumberTheory.Ostmann.Construction.CopiedDirectedPhase
 
 namespace OAI
 

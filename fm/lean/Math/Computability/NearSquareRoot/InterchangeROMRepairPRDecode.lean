@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepair
-import computability.near_square_root.InterchangeROMRepairPRMatrix
+import Computability.NearSquareRoot.InterchangeROMRepair
+import Computability.NearSquareRoot.InterchangeROMRepairPRMatrix
 
 /-! # Row-major ground repair tables and little-endian sign masks -/
 

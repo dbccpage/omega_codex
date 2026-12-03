@@ -1,9 +1,9 @@
-import algebraic_geometry.picard.poincare_bundle.intrinsic.DescentIso
-import algebraic_geometry.picard.poincare_bundle.intrinsic.PullbackLineDescent
-import algebraic_geometry.picard.poincare_bundle.intrinsic.CanonicalCompatibility
-import algebraic_geometry.picard.poincare_bundle.ordinary.DescentIso
-import algebraic_geometry.picard.poincare_bundle.ordinary.KernelPairCompatibility
-import algebraic_geometry.picard.poincare_bundle.recovered.SquareDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.DescentIso
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.PullbackLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.CanonicalCompatibility
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.DescentIso
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.KernelPairCompatibility
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.SquareDescent
 
 /-! # Line Recovery -/
 

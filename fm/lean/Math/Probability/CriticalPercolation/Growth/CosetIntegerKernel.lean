@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.growth.CosetTransfer
-import probability.critical_percolation.growth.CosetNormalClosure
+import Probability.CriticalPercolation.Growth.CosetTransfer
+import Probability.CriticalPercolation.Growth.CosetNormalClosure
 
 namespace OAI
 

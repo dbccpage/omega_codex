@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszGroupedEstimate
-import number_theory.two_point.halasz.HalaszBandSummation
+import NumberTheory.TwoPoint.Halasz.HalaszGroupedEstimate
+import NumberTheory.TwoPoint.Halasz.HalaszBandSummation
 
 namespace OAI
 

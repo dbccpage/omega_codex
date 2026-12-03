@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrescribedModelRecoveryMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.FactoredRecoveryNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.FactoredRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.DiagramComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrescribedModelRecoveryMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FactoredRecoveryNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.FactoredRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.DiagramComparison
 
 /-! # Prescribed Recovery Embedding -/
 

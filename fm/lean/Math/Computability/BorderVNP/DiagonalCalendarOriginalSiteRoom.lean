@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarOriginalPrograms
-import computability.border_vnp.DiagonalLocatedSignedSourceBounds
-import computability.border_vnp.PackedFrozenSignedOperandBounds
-import computability.border_vnp.DiagonalFrozenReportSiteRoom
+import Computability.BorderVNP.DiagonalCalendarOriginalPrograms
+import Computability.BorderVNP.DiagonalLocatedSignedSourceBounds
+import Computability.BorderVNP.PackedFrozenSignedOperandBounds
+import Computability.BorderVNP.DiagonalFrozenReportSiteRoom
 
 /-! # Native storage bounds of the actual original report at its final physical base -/
 

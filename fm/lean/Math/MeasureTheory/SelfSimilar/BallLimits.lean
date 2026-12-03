@@ -1,4 +1,4 @@
-import measure_theory.self_similar.Clipping
+import MeasureTheory.SelfSimilar.Clipping
 
 namespace OAI
 

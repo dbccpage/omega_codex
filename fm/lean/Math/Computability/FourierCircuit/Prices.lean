@@ -1,4 +1,4 @@
-import computability.fourier_circuit.Shears
+import Computability.FourierCircuit.Shears
 
 namespace OAI
 

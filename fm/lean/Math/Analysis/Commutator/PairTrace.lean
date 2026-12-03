@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.Pairings
+import Analysis.Commutator.Pairings
 
 namespace OAI
 

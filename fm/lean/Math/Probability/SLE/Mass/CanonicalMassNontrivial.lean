@@ -1,6 +1,6 @@
-import probability.sle.mass.CanonicalMassConstruction
-import probability.sle.mass.RadonTerminalUniqueness
-import probability.sle.geometry.RestartInitialGreenIntegral
+import Probability.SLE.Mass.CanonicalMassConstruction
+import Probability.SLE.Mass.RadonTerminalUniqueness
+import Probability.SLE.Geometry.RestartInitialGreenIntegral
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavitySpinFullLaw
-import probability.invariant_ising.cavity.CavityFullGibbs
-import probability.invariant_ising.cavity.CavityRootInnovationLaw
+import Probability.InvariantIsing.Cavity.CavitySpinFullLaw
+import Probability.InvariantIsing.Cavity.CavityFullGibbs
+import Probability.InvariantIsing.Cavity.CavityRootInnovationLaw
 
 namespace OAI
 

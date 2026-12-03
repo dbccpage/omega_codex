@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.Mass
+import Optimization.LinearProgramming.Compression.Mass
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-! The integer polynomial belonging to a minor, before its matrix entries are evaluated. -/

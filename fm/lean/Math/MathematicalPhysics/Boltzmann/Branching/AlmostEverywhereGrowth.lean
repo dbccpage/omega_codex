@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.GrowthContradiction
+import MathematicalPhysics.Boltzmann.Branching.GrowthContradiction
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 namespace OAI

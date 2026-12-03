@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.sharpness.FocusingLower
-import analysis.fourier.wave_packets.half.wave.NormalizedKernel
-import analysis.fourier.bochner_riesz.TimeReversal
+import Analysis.Fourier.LocalSmoothing.Sharpness.FocusingLower
+import Analysis.Fourier.WavePackets.Half.Wave.NormalizedKernel
+import Analysis.Fourier.BochnerRiesz.TimeReversal
 
 open OAI.Analysis.Fourier.Wave
 

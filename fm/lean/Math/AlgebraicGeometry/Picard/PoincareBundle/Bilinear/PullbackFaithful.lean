@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.line.PullbackFaithful
-import algebraic_geometry.picard.poincare_bundle.bilinear.BilinearPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Line.PullbackFaithful
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.BilinearPullback
 
 /-! # Pullback Faithful -/
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.IsogenyQuotient
-import algebraic_geometry.pel_moduli.integral_model.group.KernelBaseChange
-import algebraic_geometry.pel_moduli.integral_model.group.BaseChangeComparisons
-import algebraic_geometry.pel_moduli.integral_model.QuotientUniqueness
-import algebraic_geometry.pel_moduli.integral_model.KernelComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.IsogenyQuotient
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.KernelBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.BaseChangeComparisons
+import AlgebraicGeometry.PELModuli.IntegralModel.QuotientUniqueness
+import AlgebraicGeometry.PELModuli.IntegralModel.KernelComparison
 
 /-! # Isogeny Quotient Comparison -/
 

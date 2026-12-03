@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenCompiledSampleChoice
-import computability.border_vnp.CoverDeckPackWidth
-import computability.border_vnp.ShortenPublicPopulationCandidatePhysicalTables
+import Computability.BorderVNP.ShortenCompiledSampleChoice
+import Computability.BorderVNP.CoverDeckPackWidth
+import Computability.BorderVNP.ShortenPublicPopulationCandidatePhysicalTables
 
 /-! # Calibrated-width candidate tables from classified physical cable records -/
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.ComparisonTree
-import combinatorics.edit_approximation.refinement.PhysicalWarmup
+import Combinatorics.EditApproximation.Geometry.ComparisonTree
+import Combinatorics.EditApproximation.Refinement.PhysicalWarmup
 
 namespace OAI
 

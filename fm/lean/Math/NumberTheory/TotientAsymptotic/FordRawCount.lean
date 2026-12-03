@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordStateIteration
-import number_theory.totient_asymptotic.FordTerminalMass
+import NumberTheory.TotientAsymptotic.FordStateIteration
+import NumberTheory.TotientAsymptotic.FordTerminalMass
 
 namespace OAI
 

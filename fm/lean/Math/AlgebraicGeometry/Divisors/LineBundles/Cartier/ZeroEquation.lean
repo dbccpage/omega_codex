@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.principal.CartierFiber
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierFiber
 
 /-! # Zero Equation -/
 

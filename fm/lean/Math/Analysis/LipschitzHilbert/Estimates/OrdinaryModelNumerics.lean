@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataModelConfig
+import Analysis.LipschitzHilbert.Packets.PacketDataModelConfig
 import Mathlib.Algebra.Order.Archimedean.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshFormulaWork
-import three_flat.ram.NavigationNodeRowProgram
+import ThreeFlat.Diagonal.RefreshFormulaWork
+import ThreeFlat.RAM.NavigationNodeRowProgram
 
 namespace OAI
 /-! # The size of the physical charge calculation is independent of bank addresses -/

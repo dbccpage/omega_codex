@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelBinaryQuerySigns
-import computability.near_square_root.KernelPassFactors
+import Computability.NearSquareRoot.KernelBinaryQuerySigns
+import Computability.NearSquareRoot.KernelPassFactors
 
 /-! # Binary query products on packed column pairs -/
 

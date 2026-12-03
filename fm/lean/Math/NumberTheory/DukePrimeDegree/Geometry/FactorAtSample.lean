@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.PrefixPointConditionals
-import number_theory.duke_prime_degree.geometry.SampledFactorIdentification
+import NumberTheory.DukePrimeDegree.Entropy.PrefixPointConditionals
+import NumberTheory.DukePrimeDegree.Geometry.SampledFactorIdentification
 
 namespace OAI
 

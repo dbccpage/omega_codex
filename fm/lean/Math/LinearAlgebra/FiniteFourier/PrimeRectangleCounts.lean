@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeRectangleCharged
+import LinearAlgebra.FiniteFourier.PrimeRectangleCharged
 import Mathlib.Data.Fintype.Powerset
 
 /-! # Cardinality and incidence bounds for charged rectangles -/

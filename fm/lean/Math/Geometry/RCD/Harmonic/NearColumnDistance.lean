@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.NearColumnNorm
+import Geometry.RCD.Harmonic.NearColumnNorm
 import Mathlib.Topology.MetricSpace.Lipschitz
 
 namespace OAI

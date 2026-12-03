@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.geometry.ControlledCorrectionBoxes
-import analysis.conductivity.geometry.UniformPhysicalBoxCorrection
+import Analysis.Conductivity.Geometry.ControlledCorrectionBoxes
+import Analysis.Conductivity.Geometry.UniformPhysicalBoxCorrection
 
 namespace OAI
 

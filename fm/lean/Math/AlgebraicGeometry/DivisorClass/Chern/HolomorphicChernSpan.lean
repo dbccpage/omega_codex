@@ -1,8 +1,8 @@
-import algebraic_geometry.divisor_class.chern.GloballyGenerated
-import algebraic_geometry.divisor_class.chern.positive.TwistGlobalGeneration
-import algebraic_geometry.divisor_class.chern.holomorphic.Additive
-import algebraic_geometry.divisor_class.chern.rational.SpanDivision
-import algebraic_geometry.divisor_class.chern.ReferenceHodgeHolomorphicBundles
+import AlgebraicGeometry.DivisorClass.Chern.GloballyGenerated
+import AlgebraicGeometry.DivisorClass.Chern.Positive.TwistGlobalGeneration
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Additive
+import AlgebraicGeometry.DivisorClass.Chern.Rational.SpanDivision
+import AlgebraicGeometry.DivisorClass.Chern.ReferenceHodgeHolomorphicBundles
 
 /-! # Holomorphic Chern Span -/
 

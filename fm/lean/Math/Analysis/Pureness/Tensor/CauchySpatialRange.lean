@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.CauchySpatialEvaluation
-import analysis.pureness.quasitrace.QuasitraceProportionalMetric
+import Analysis.Pureness.Tensor.CauchySpatialEvaluation
+import Analysis.Pureness.Quasitrace.QuasitraceProportionalMetric
 
 namespace OAI
 noncomputable section

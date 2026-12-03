@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SubcubeBase
-import analysis.hard_sphere.geometry.RadiusLaw
+import Analysis.HardSphere.Geometry.SubcubeBase
+import Analysis.HardSphere.Geometry.RadiusLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalPhysicalSurvival
-import combinatorics.k_median.sparse.SparseBoundedSurvival
+import Combinatorics.KMedian.Rounding.RationalPhysicalSurvival
+import Combinatorics.KMedian.Sparse.SparseBoundedSurvival
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentScalarVenueHeaders
+import Hierarchy.DescentScalarVenueHeaders
 
 namespace OAI
 /-! # Numeric safety of the scalar venue directory on an arbitrary input tape -/

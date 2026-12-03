@@ -1,4 +1,4 @@
-import linear_algebra.circulant_hadamard.Basic
+import LinearAlgebra.CirculantHadamard.Basic
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic.NormNum
 

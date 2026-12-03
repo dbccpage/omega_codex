@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.OverOpenCoverGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.OverOpenCoverGluing
 
 /-! # Indexed Over Iso Gluing -/
 

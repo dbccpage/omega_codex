@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.ContinuousComparison
+import Analysis.PDE.Dirichlet.ContinuousComparison
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

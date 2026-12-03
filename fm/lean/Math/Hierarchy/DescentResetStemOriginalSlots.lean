@@ -1,8 +1,8 @@
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentResetStemHostRender
-import hierarchy.DescentOperandPairBook
-import hierarchy.DescentResetOriginalSlots
-import hierarchy.DescentResetStemIssuedWindows
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentResetStemHostRender
+import Hierarchy.DescentOperandPairBook
+import Hierarchy.DescentResetOriginalSlots
+import Hierarchy.DescentResetStemIssuedWindows
 
 namespace OAI
 /-! # Issuing every real stem word at its final rectangular original-parent address -/

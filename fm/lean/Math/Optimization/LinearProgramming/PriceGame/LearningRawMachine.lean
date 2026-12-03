@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.LearningGroupingIndex
-import optimization.linear_programming.price_game.LearningPackedTestMachine
+import Optimization.LinearProgramming.PriceGame.LearningGroupingIndex
+import Optimization.LinearProgramming.PriceGame.LearningPackedTestMachine
 
 /-! # Expanding compact expert assignments on the actual tape
 

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.coordinates.AffinePullback
+import Geometry.IsometricImmersion.Coordinates.AffinePullback
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Ring
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.Total
-import number_theory.padic_hodge.geometric_comparison.finite.CechCoefficientChange
-import algebraic_geometry.crystalline.cohomology.finite.TotalComparison
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.Total
+import NumberTheory.PadicHodge.GeometricComparison.Finite.CechCoefficientChange
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TotalComparison
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 /-! # Total Coefficient -/

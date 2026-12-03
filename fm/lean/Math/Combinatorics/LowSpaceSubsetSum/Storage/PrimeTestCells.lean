@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.counting.SamplerAttempts
+import Combinatorics.LowSpaceSubsetSum.Counting.SamplerAttempts
 
 namespace OAI
 

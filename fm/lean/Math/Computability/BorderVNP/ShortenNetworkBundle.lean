@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingProfiles
-import computability.border_vnp.ShortenNetworkHistory
+import Computability.BorderVNP.CrossingProfiles
+import Computability.BorderVNP.ShortenNetworkHistory
 
 /-!
 # Inserting a paid crossing at a matched group of cable intervals

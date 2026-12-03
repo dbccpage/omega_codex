@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedWalshWeights
+import Hierarchy.DescentPackedWalshWeights
 
 namespace OAI
 /-! # Publishing an accumulated spectrum in the original difference enumeration -/

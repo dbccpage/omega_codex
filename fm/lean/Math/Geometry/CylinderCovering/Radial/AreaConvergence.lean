@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.radial.SweepDefinitions
-import geometry.cylinder_covering.radial.Riemann
+import Geometry.CylinderCovering.Radial.SweepDefinitions
+import Geometry.CylinderCovering.Radial.Riemann
 
 namespace OAI
 

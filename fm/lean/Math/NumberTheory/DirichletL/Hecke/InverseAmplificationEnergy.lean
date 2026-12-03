@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.InverseAmplificationMask
+import NumberTheory.DirichletL.Hecke.InverseAmplificationMask
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.strong_rayleigh.StandardBorelProjective
+import Probability.StrongRayleigh.StandardBorelProjective
 
 namespace OAI
 

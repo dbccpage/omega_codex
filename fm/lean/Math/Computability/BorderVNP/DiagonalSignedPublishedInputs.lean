@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRoutePublishedPointers
-import computability.border_vnp.CubeRouteChosenPins
-import computability.border_vnp.PackedRoutingDemandHeader
+import Computability.BorderVNP.CubeRoutePublishedPointers
+import Computability.BorderVNP.CubeRouteChosenPins
+import Computability.BorderVNP.PackedRoutingDemandHeader
 
 /-! # All scheduler input banks on a physically published signed profile -/
 

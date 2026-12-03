@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.KernelOpenAllTests
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.FiniteProjectiveExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.linear.KernelExactCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.KernelOpenAllTests
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.FiniteProjectiveExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Linear.KernelExactCriterion
 
 /-! # Kernel Open Affine Completeness -/
 

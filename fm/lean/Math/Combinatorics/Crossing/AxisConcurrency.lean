@@ -1,5 +1,5 @@
-import combinatorics.crossing.AxisSegments
-import combinatorics.crossing.GenericPolynomialBox
+import Combinatorics.Crossing.AxisSegments
+import Combinatorics.Crossing.GenericPolynomialBox
 
 namespace OAI
 

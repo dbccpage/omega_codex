@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingNodeUnits
-import number_theory.ostmann.construction.ModularAdaptiveSupport
+import NumberTheory.Ostmann.Arithmetic.MovingNodeUnits
+import NumberTheory.Ostmann.Construction.ModularAdaptiveSupport
 
 namespace OAI
 

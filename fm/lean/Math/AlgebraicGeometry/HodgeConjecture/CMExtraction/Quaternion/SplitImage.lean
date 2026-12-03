@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.PointOne
-import representation_theory.theta.adelic.SpecialUnitary
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.PointOne
+import RepresentationTheory.Theta.Adelic.SpecialUnitary
 
 /-! # Split Image -/
 

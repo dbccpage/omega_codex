@@ -1,10 +1,10 @@
-import hierarchy.DescentDatedSelectedCableKey
-import hierarchy.DescentDatedReturnedOldCable
-import hierarchy.DescentReachedCableOutcome
-import hierarchy.DescentRegisteredOldCableOrigin
-import hierarchy.DescentReachedBornCable
-import hierarchy.DescentRegisteredOldCableDigits
-import hierarchy.DescentReachedPhysicalBornHeader
+import Hierarchy.DescentDatedSelectedCableKey
+import Hierarchy.DescentDatedReturnedOldCable
+import Hierarchy.DescentReachedCableOutcome
+import Hierarchy.DescentRegisteredOldCableOrigin
+import Hierarchy.DescentReachedBornCable
+import Hierarchy.DescentRegisteredOldCableDigits
+import Hierarchy.DescentReachedPhysicalBornHeader
 
 namespace OAI
 namespace Hierarchy.DescentOrdinaryBorn

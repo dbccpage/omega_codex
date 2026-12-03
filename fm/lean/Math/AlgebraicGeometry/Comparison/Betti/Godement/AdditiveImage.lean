@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.godement.Cech
-import algebraic_geometry.comparison.betti.godement.ImageBicomplex
-import algebraic_geometry.comparison.betti.cech.Column
+import AlgebraicGeometry.Comparison.Betti.Godement.Cech
+import AlgebraicGeometry.Comparison.Betti.Godement.ImageBicomplex
+import AlgebraicGeometry.Comparison.Betti.Cech.Column
 
 /-! # Additive Image -/
 

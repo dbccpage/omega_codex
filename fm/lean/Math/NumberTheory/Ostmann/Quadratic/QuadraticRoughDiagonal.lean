@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticFirstMomentTransform
+import NumberTheory.Ostmann.Quadratic.QuadraticFirstMomentTransform
 
 namespace OAI
 

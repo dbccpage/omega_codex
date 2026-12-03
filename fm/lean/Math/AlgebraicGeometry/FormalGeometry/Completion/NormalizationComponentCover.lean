@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.ClopenNormalization
-import algebraic_geometry.formal_geometry.completion.proper.FiberComponents
+import AlgebraicGeometry.FormalGeometry.Completion.ClopenNormalization
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.FiberComponents
 
 /-! # Normalization Component Cover -/
 

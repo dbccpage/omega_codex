@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeShootingData
-import mathematical_physics.defocusing_nls.profile.RadialCoupledLargePower
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeShootingData
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCoupledLargePower
 
 namespace OAI
 

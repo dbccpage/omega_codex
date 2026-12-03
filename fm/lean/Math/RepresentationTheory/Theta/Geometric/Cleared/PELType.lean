@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference.GenericFrameData
-import representation_theory.theta.geometric.cleared.GenericIsogeny
-import representation_theory.theta.geometric.complex.TateBase
+import RepresentationTheory.Theta.Geometric.Reference.GenericFrameData
+import RepresentationTheory.Theta.Geometric.Cleared.GenericIsogeny
+import RepresentationTheory.Theta.Geometric.Complex.TateBase
 
 /-! # PEL Type -/
 

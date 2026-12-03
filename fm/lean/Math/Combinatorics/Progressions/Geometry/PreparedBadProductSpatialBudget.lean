@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.AllocatedMaskedCoefficientFourier
+import Combinatorics.Progressions.Fourier.AllocatedMaskedCoefficientFourier
 
 namespace OAI
 

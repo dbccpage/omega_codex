@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticHeatMean
-import probability.invariant_ising.magnetic.MagneticScalarContinuation
-import probability.invariant_ising.magnetic.MagneticCoerciveRoot
+import Probability.InvariantIsing.Magnetic.MagneticHeatMean
+import Probability.InvariantIsing.Magnetic.MagneticScalarContinuation
+import Probability.InvariantIsing.Magnetic.MagneticCoerciveRoot
 
 namespace OAI
 

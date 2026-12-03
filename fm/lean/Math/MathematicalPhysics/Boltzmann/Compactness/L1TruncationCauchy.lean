@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.compactness.UniformIntegrableGainTail
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrableGainTail
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
 
 namespace OAI
 

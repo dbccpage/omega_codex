@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.orbitals.Joint
-import analysis.hard_sphere.geometry.CoeScalar
+import Analysis.HardSphere.Orbitals.Joint
+import Analysis.HardSphere.Geometry.CoeScalar
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATypedTaskMemory
+import Computability.BorderVNP.RoutingISATypedTaskMemory
 
 /-! # Native cell headers for the weighted sidecar scan and supplemental descriptor writer
 

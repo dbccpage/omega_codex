@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MapCoverEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MapCoverEquality
 import Mathlib.AlgebraicGeometry.Properties
 
 /-! # Reduced Section Nonvanishing -/

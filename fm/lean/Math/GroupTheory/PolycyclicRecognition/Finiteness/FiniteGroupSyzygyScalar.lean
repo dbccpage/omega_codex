@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteGroupRelativeInjective
-import group_theory.polycyclic_recognition.algebra.NormalizedIdentityClass
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteGroupRelativeInjective
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedIdentityClass
 import Mathlib.Algebra.Category.ModuleCat.Projective
 
 namespace OAI

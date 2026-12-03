@@ -1,5 +1,5 @@
-import computability.integer_multiplication.hook.Gloss
-import computability.integer_multiplication.ask.Broadcast
+import Computability.IntegerMultiplication.Hook.Gloss
+import Computability.IntegerMultiplication.Ask.Broadcast
 
 namespace OAI
 namespace Computability

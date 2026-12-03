@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.ReducedFamiliesOn
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.WeierstrassPreparation
+import Geometry.ComplexTorus.RiemannProjectivity.ReducedFamiliesOn
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.WeierstrassPreparation
 
 /-! # Polynomial Simple -/
 

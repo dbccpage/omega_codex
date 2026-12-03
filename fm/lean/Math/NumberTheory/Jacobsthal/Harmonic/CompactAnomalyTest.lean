@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.ReferenceSourceDecomposition
+import NumberTheory.Jacobsthal.Estimates.ReferenceSourceDecomposition
 
 namespace OAI
 

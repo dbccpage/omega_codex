@@ -1,7 +1,7 @@
-import geometry.nodal_sets.elliptic.SignMass
-import geometry.nodal_sets.hausdorff.FiniteNodalCylinder
-import geometry.nodal_sets.hausdorff.LatticeCoordinateNodalCertificate
-import geometry.nodal_sets.waves.FixedDomainLatticeSuccessfulPacking
+import Geometry.NodalSets.Elliptic.SignMass
+import Geometry.NodalSets.Hausdorff.FiniteNodalCylinder
+import Geometry.NodalSets.Hausdorff.LatticeCoordinateNodalCertificate
+import Geometry.NodalSets.Waves.FixedDomainLatticeSuccessfulPacking
 
 namespace OAI
 

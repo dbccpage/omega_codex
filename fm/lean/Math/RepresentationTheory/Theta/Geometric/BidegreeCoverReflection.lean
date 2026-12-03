@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.complex.CovectorPurity
-import algebraic_geometry.complex_points.analytic.IntrinsicDerivativeScalars
+import RepresentationTheory.Theta.Geometric.Complex.CovectorPurity
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicDerivativeScalars
 
 /-! # Bidegree Cover Reflection -/
 

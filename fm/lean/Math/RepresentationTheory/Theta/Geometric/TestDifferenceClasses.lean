@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.DifferencePicardClasses
-import representation_theory.theta.geometric.cubical.ClassPullback
+import RepresentationTheory.Theta.Geometric.DifferencePicardClasses
+import RepresentationTheory.Theta.Geometric.Cubical.ClassPullback
 
 /-! # Test Difference Classes -/
 

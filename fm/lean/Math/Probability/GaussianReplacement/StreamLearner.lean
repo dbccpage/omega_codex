@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.StreamTransfer
+import Probability.GaussianReplacement.StreamTransfer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSourceTicketObserved
-import hierarchy.DescentClosedRosterCoverage
+import Hierarchy.DescentResetSourceTicketObserved
+import Hierarchy.DescentClosedRosterCoverage
 
 namespace OAI
 /-! # The genuine five-family raw directory supplies the source-prefix scan -/

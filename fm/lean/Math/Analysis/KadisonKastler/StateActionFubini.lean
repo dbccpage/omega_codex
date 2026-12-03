@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StateActionAverages
+import Analysis.KadisonKastler.StateActionAverages
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

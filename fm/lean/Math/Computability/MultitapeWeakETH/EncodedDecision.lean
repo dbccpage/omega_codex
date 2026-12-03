@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.ProgramDecision
-import computability.integer_multiplication.Interface
-import computability.integer_multiplication.code.CodePolyBasic
+import Computability.MultitapeWeakETH.ProgramDecision
+import Computability.IntegerMultiplication.Interface
+import Computability.IntegerMultiplication.Code.CodePolyBasic
 
 /-! # From a charged decision on encoded words to the deterministic Weak ETH machine -/
 

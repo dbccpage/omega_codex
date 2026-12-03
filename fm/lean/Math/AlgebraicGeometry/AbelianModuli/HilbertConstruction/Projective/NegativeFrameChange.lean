@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.NegativeFrameRestrictions
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PowerFrameChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.NegativeFrameRestrictions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PowerFrameChange
 
 /-! # Negative Frame Change -/
 

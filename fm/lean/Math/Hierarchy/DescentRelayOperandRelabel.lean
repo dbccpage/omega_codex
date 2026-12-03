@@ -1,4 +1,4 @@
-import hierarchy.DescentOriginalPublicOperandBoard
+import Hierarchy.DescentOriginalPublicOperandBoard
 
 namespace OAI
 /-! # Reading the original header, chronological donor and fallback packet after reindexing -/

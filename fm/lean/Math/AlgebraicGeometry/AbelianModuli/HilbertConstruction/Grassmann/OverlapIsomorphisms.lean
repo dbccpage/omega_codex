@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.OverlapEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.OverlapEquivalence
 
 /-! # Overlap Isomorphisms -/
 

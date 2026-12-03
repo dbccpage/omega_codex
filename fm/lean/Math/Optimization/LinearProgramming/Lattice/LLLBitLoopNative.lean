@@ -1,8 +1,8 @@
-import optimization.linear_programming.lattice.LLLBitLoop
-import optimization.linear_programming.lattice.LLLBitSweepNative
-import optimization.linear_programming.lattice.LLLBitTime
-import optimization.linear_programming.lattice.BitGramRead
-import optimization.linear_programming.lattice.BitArithmeticBridge
+import Optimization.LinearProgramming.Lattice.LLLBitLoop
+import Optimization.LinearProgramming.Lattice.LLLBitSweepNative
+import Optimization.LinearProgramming.Lattice.LLLBitTime
+import Optimization.LinearProgramming.Lattice.BitGramRead
+import Optimization.LinearProgramming.Lattice.BitArithmeticBridge
 
 /-! Simulation of the signed row-major bit-stack loop by the native LLL trajectory. -/
 

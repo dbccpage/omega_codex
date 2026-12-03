@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.HomeomorphSections
-import algebraic_geometry.comparison.betti.complex.SheafCohomology
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.HomeomorphSections
+import AlgebraicGeometry.Comparison.Betti.Complex.SheafCohomology
 
 /-! # Homeomorph Cohomology -/
 

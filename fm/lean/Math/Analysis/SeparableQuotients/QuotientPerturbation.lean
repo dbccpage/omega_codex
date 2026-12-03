@@ -1,4 +1,4 @@
-import analysis.separable_quotients.Model
+import Analysis.SeparableQuotients.Model
 
 namespace OAI
 

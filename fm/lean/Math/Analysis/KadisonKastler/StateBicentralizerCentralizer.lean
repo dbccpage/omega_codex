@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StateBicentralizerVonNeumann
-import analysis.kadison_kastler.ProductStateCentralizer
+import Analysis.KadisonKastler.StateBicentralizerVonNeumann
+import Analysis.KadisonKastler.ProductStateCentralizer
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.surface.CenterPointedFrame
-import algebraic_geometry.resolution.blowups.smooth.QuotientPairBlowup
-import algebraic_geometry.resolution.blowups.surface.TangentCenter
+import AlgebraicGeometry.Resolution.Blowups.Surface.CenterPointedFrame
+import AlgebraicGeometry.Resolution.Blowups.Smooth.QuotientPairBlowup
+import AlgebraicGeometry.Resolution.Blowups.Surface.TangentCenter
 
 /-! # Center Blowup Smooth -/
 

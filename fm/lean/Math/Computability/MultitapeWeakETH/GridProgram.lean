@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.AddressProgram
-import computability.multitape_weak_eth.VolumeGrid
-import computability.near_square_root.CRTTablePadded
+import Computability.MultitapeWeakETH.AddressProgram
+import Computability.MultitapeWeakETH.VolumeGrid
+import Computability.NearSquareRoot.CRTTablePadded
 
 /-! # Preparing the full Beneš table from the volume and the formula -/
 

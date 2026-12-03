@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.PacketDataSizeSelectionOrder
-import analysis.lipschitz_hilbert.geometry.PacketDataSizeSelectionEnergy
+import Analysis.LipschitzHilbert.Geometry.PacketDataSizeSelectionOrder
+import Analysis.LipschitzHilbert.Geometry.PacketDataSizeSelectionEnergy
 
 namespace OAI
 

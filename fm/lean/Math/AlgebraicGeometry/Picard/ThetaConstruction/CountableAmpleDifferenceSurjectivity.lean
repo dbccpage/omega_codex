@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.theta_construction.ReferenceComplexAmpleDifference
-import algebraic_geometry.picard.theta_construction.FieldLineRealizationReflection
-import algebraic_geometry.picard.theta_construction.FieldHomogeneityBaseChange
-import algebraic_geometry.abelian_scheme.tate_comparison.CountableComplexEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.AffinePullback
+import AlgebraicGeometry.Picard.ThetaConstruction.ReferenceComplexAmpleDifference
+import AlgebraicGeometry.Picard.ThetaConstruction.FieldLineRealizationReflection
+import AlgebraicGeometry.Picard.ThetaConstruction.FieldHomogeneityBaseChange
+import AlgebraicGeometry.AbelianScheme.TateComparison.CountableComplexEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.AffinePullback
 
 /-! # Countable Ample Difference Surjectivity -/
 

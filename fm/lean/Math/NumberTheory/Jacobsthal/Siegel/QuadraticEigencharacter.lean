@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.SqrtTwoField
+import NumberTheory.Jacobsthal.Siegel.SqrtTwoField
 
 namespace OAI
 

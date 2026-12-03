@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.JetAxisCoordinates
+import Combinatorics.Progressions.Geometry.JetAxisCoordinates
 
 namespace OAI
 

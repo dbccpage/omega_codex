@@ -1,5 +1,5 @@
-import combinatorics.crossing.CurveDiskIsolation
-import combinatorics.crossing.DrawingMarks
+import Combinatorics.Crossing.CurveDiskIsolation
+import Combinatorics.Crossing.DrawingMarks
 
 namespace OAI
 

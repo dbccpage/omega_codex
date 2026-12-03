@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.IntegralIdempotents
+import AlgebraicGeometry.FormalGeometry.Completion.IntegralIdempotents
 import Mathlib.RingTheory.Artinian.Ring
 
 /-! # Local Integral Closure Domain -/

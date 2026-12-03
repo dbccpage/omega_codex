@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchPrewireValue
-import computability.border_vnp.PackedGridInitial
+import Computability.BorderVNP.ParseBatchPrewireValue
+import Computability.BorderVNP.PackedGridInitial
 
 /-! # Physical equality fanout and zero clamps for an arbitrary input bit network
 

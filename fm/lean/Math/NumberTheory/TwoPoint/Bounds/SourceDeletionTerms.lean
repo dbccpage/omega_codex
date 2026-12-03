@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.DeletionRowSplit
-import number_theory.two_point.bounds.VariableWindowComparison
-import number_theory.two_point.walks.ProhibitedRowComparison
+import NumberTheory.TwoPoint.Bounds.DeletionRowSplit
+import NumberTheory.TwoPoint.Bounds.VariableWindowComparison
+import NumberTheory.TwoPoint.Walks.ProhibitedRowComparison
 
 namespace OAI
 

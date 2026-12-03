@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.NegativeTwistResidueNaturality
-import number_theory.padic_hodge.integral_comparison.TopCechRightExact
-import number_theory.padic_hodge.integral_comparison.trace.DualityDescent
+import NumberTheory.PadicHodge.IntegralComparison.NegativeTwistResidueNaturality
+import NumberTheory.PadicHodge.IntegralComparison.TopCechRightExact
+import NumberTheory.PadicHodge.IntegralComparison.Trace.DualityDescent
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Top Trace Pairing -/

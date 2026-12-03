@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.ResolutionZero
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ResolutionZero
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughInjectives
 
 /-! # Injective Section Cohomology -/

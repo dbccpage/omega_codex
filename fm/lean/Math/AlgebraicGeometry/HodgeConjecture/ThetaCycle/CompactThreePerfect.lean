@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CompactThreePlanes
-import algebraic_geometry.hodge_conjecture.theta_cycle.CompactPlaneElimination
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CompactThreePlanes
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CompactPlaneElimination
 
 /-! # Compact Three Perfect -/
 

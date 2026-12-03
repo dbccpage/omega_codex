@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldScalarOverlap
-import probability.invariant_ising.fields.FieldCovarianceScaling
+import Probability.InvariantIsing.Fields.FieldScalarOverlap
+import Probability.InvariantIsing.Fields.FieldCovarianceScaling
 
 namespace OAI
 

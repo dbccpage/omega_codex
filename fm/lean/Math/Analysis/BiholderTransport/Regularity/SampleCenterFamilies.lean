@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.convexity.ActualCenterSemibound
-import analysis.biholder_transport.convexity.JensenPackage
+import Analysis.BiholderTransport.Convexity.ActualCenterSemibound
+import Analysis.BiholderTransport.Convexity.JensenPackage
 
 namespace OAI
 

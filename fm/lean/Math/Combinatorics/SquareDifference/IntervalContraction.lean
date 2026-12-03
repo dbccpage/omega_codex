@@ -1,4 +1,4 @@
-import combinatorics.square_difference.OrderedRates
+import Combinatorics.SquareDifference.OrderedRates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationBlockDefs
-import number_theory.ostmann.arithmetic.PairedFrequencyActualBudgetTotal
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationBlockDefs
+import NumberTheory.Ostmann.Arithmetic.PairedFrequencyActualBudgetTotal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.RightJacobiNonsquare
-import number_theory.ostmann.quadratic_center.RightJacobiPeriodSum
+import NumberTheory.Ostmann.QuadraticCenter.RightJacobiNonsquare
+import NumberTheory.Ostmann.QuadraticCenter.RightJacobiPeriodSum
 
 namespace OAI
 

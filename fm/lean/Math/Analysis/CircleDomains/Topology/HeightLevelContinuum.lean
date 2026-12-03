@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.HomeomorphicLevelContinuum
-import analysis.circle_domains.topology.LimitLevelContinuum
+import Analysis.CircleDomains.Topology.HomeomorphicLevelContinuum
+import Analysis.CircleDomains.Topology.LimitLevelContinuum
 import Mathlib.Topology.UniformSpace.LocallyUniformConvergence
 
 namespace OAI

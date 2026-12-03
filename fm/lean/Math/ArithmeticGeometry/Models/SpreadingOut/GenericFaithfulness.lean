@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.SmoothComponents
+import ArithmeticGeometry.Models.SpreadingOut.SmoothComponents
 import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-! # Generic Faithfulness -/

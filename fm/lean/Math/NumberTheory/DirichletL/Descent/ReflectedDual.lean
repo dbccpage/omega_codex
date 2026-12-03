@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.ControlledMultiplier
+import NumberTheory.DirichletL.Descent.ControlledMultiplier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCursorBoundary
-import hierarchy.TaggedWireBranchReplay
+import Hierarchy.TaggedWideCursorBoundary
+import Hierarchy.TaggedWireBranchReplay
 
 namespace OAI
 /-! # Shared history pins for a chosen complete branch of the genuine prefix tree -/

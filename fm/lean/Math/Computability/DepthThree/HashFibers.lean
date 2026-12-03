@@ -1,4 +1,4 @@
-import computability.depth_three.HashTriangular
+import Computability.DepthThree.HashTriangular
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Logic.Equiv.Basic
 

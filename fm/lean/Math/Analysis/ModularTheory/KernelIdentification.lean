@@ -1,7 +1,7 @@
-import analysis.modular_theory.DualKernelPairing
-import analysis.modular_theory.FieldPairing
-import analysis.operator_algebra.KernelIntegralBounds
-import analysis.operator_algebra.GaussianKernelFubini
+import Analysis.ModularTheory.DualKernelPairing
+import Analysis.ModularTheory.FieldPairing
+import Analysis.OperatorAlgebra.KernelIntegralBounds
+import Analysis.OperatorAlgebra.GaussianKernelFubini
 
 namespace OAI
 

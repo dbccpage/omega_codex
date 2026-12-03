@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.LiftedSections
-import analysis.biholder_transport.coordinates.ChartGradientMap
-import analysis.biholder_transport.calculus.ShortSmoothFamily
+import Analysis.BiholderTransport.Regularity.LiftedSections
+import Analysis.BiholderTransport.Coordinates.ChartGradientMap
+import Analysis.BiholderTransport.Calculus.ShortSmoothFamily
 
 namespace OAI
 

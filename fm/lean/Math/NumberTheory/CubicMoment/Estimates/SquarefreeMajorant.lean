@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DispersionPoisson
-import number_theory.cubic_gram.LatticeCounts
+import NumberTheory.CubicMoment.Estimates.DispersionPoisson
+import NumberTheory.CubicGram.LatticeCounts
 
 namespace OAI
 

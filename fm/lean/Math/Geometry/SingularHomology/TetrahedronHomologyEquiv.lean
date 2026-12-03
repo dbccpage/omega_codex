@@ -1,4 +1,4 @@
-import geometry.singular_homology.TetrahedronHomologyRank
+import Geometry.SingularHomology.TetrahedronHomologyRank
 
 namespace OAI
 

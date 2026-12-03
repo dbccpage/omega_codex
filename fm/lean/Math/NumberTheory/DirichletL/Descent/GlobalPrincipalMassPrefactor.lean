@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.GlobalPrincipalMassSource
-import number_theory.dirichlet_l.descent.PhysicalExponents
+import NumberTheory.DirichletL.Descent.GlobalPrincipalMassSource
+import NumberTheory.DirichletL.Descent.PhysicalExponents
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensitySmoothedKernel
+import NumberTheory.Ostmann.ZeroDensity.DensitySmoothedKernel
 
 namespace OAI
 

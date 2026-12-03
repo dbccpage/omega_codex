@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.TensorCoefficientFibre
-import ring_theory.multiplicity.TorsionChartKernel
-import ring_theory.multiplicity.TorsionTensorLeft
+import RingTheory.Multiplicity.TensorCoefficientFibre
+import RingTheory.Multiplicity.TorsionChartKernel
+import RingTheory.Multiplicity.TorsionTensorLeft
 
 namespace OAI
 

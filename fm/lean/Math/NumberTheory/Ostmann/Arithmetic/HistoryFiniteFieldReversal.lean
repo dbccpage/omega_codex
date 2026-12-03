@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryTreeLeaves
+import NumberTheory.Ostmann.Arithmetic.HistoryTreeLeaves
 
 namespace OAI
 

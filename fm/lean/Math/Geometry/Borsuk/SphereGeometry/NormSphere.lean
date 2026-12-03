@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.simplicial.Supports
-import geometry.borsuk.simplicial.NullHomotopyLocalModels
+import Geometry.Borsuk.Simplicial.Supports
+import Geometry.Borsuk.Simplicial.NullHomotopyLocalModels
 
 namespace OAI
 

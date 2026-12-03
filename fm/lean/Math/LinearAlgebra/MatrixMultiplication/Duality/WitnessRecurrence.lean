@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.numerical.ComplexCertificatesDual
+import LinearAlgebra.MatrixMultiplication.Numerical.ComplexCertificatesDual
 
 namespace OAI
 

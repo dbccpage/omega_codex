@@ -1,4 +1,4 @@
-import hierarchy.DescentHostDirectory
+import Hierarchy.DescentHostDirectory
 
 namespace OAI
 /-! # The arithmetic address of every legal dyadic venue -/

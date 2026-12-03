@@ -1,5 +1,5 @@
-import combinatorics.ryser.geometry.ProjectiveJoins
-import combinatorics.ryser.line_cover.InjectionSampling
+import Combinatorics.Ryser.Geometry.ProjectiveJoins
+import Combinatorics.Ryser.LineCover.InjectionSampling
 import Mathlib.Data.Fin.Embedding
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.EndpointDyadicScale
+import MeasureTheory.Falconer.Estimates.EndpointDyadicScale
 
 namespace OAI
 

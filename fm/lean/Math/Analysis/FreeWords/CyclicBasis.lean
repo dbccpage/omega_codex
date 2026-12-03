@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.CyclicMatrix
-import analysis.free_words.ProjectionRound
+import Analysis.FreeWords.CyclicMatrix
+import Analysis.FreeWords.ProjectionRound
 
 namespace OAI
 

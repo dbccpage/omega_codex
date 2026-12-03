@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedWidePrivateHeader
+import Hierarchy.ProbeFixedWidePrivateHeader
 
 namespace OAI
 /-! # Independent input tag words for the original charged wide controller -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRouteInvoice
-import hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentTerminalRouteInvoice
+import Hierarchy.DescentNativeSocketScale
 
 namespace OAI
 /-! # Complete mixed-radix terminal book at the actual joint height -/

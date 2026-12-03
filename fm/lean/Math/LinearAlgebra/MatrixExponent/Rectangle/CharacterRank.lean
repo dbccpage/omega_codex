@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.rectangle.Support
-import linear_algebra.matrix_exponent.upper.character.DotsPower
-import linear_algebra.matrix_exponent.upper.tensor.FlatteningOrder
+import LinearAlgebra.MatrixExponent.Rectangle.Support
+import LinearAlgebra.MatrixExponent.Upper.Character.DotsPower
+import LinearAlgebra.MatrixExponent.Upper.Tensor.FlatteningOrder
 
 /-!
 # From the character estimate to rectangular algorithms

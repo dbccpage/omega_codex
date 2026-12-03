@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Refinement
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechZero
-import number_theory.padic_hodge.integral_comparison.cochain.TailQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Refinement
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechZero
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.TailQuasiIso
 
 /-! # Cech Refinement -/
 

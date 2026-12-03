@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.MixedPiolaIdentity
-import geometry.smooth_yau.smoothness.PiolaIdentity
+import Geometry.SmoothYau.Smoothness.MixedPiolaIdentity
+import Geometry.SmoothYau.Smoothness.PiolaIdentity
 
 namespace OAI
 

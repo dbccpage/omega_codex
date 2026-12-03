@@ -1,4 +1,4 @@
-import geometry.einstein_four.ChartMetricNondegeneracy
+import Geometry.EinsteinFour.ChartMetricNondegeneracy
 
 namespace OAI
 

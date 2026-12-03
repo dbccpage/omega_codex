@@ -1,5 +1,5 @@
-import hierarchy.DescentFundedClipChoice
-import hierarchy.DescentOrdinaryVenueIngressPrice
+import Hierarchy.DescentFundedClipChoice
+import Hierarchy.DescentOrdinaryVenueIngressPrice
 
 namespace OAI
 /-! # The ordinary ingress fee at the two live incoming packing widths -/

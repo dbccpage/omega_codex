@@ -1,5 +1,5 @@
-import hierarchy.DescentReturnedMetadataCells
-import hierarchy.DescentRegisteredOrdinaryHeaderWriter
+import Hierarchy.DescentReturnedMetadataCells
+import Hierarchy.DescentRegisteredOrdinaryHeaderWriter
 
 namespace OAI
 /-! # Both returned node rows and the arity digit on each genuine or vacant node -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.FilteredDivisorEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FilteredDivisorEuler
 
 /-! # Multiplicity Sum -/
 

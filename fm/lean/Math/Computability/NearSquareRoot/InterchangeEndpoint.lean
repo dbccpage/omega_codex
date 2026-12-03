@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeGram
+import Computability.NearSquareRoot.InterchangeGram
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.LinearAlgebra.Projection
 import Mathlib.Tactic.Abel

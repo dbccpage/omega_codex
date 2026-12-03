@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarInstability
-import probability.sk_barriers.spin_glass.FiniteScalarGap
+import Probability.SKBarriers.Scalar.ScalarInstability
+import Probability.SKBarriers.SpinGlass.FiniteScalarGap
 
 namespace OAI
 

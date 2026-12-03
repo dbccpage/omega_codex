@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.Spec
-import number_theory.ordinary_correlations.high_trace.GapTemplate
+import NumberTheory.OrdinaryCorrelations.HighTrace.Spec
+import NumberTheory.OrdinaryCorrelations.HighTrace.GapTemplate
 
 namespace OAI
 

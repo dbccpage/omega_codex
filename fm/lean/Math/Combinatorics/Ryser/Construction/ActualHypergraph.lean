@@ -1,8 +1,8 @@
-import combinatorics.ryser.construction.AmbientPoolExistence
-import combinatorics.ryser.construction.SelectedHypergraph
-import combinatorics.ryser.construction.PoolThinSelection
-import combinatorics.ryser.construction.DeterministicCover
-import combinatorics.ryser.hypergraph.Infinitude
+import Combinatorics.Ryser.Construction.AmbientPoolExistence
+import Combinatorics.Ryser.Construction.SelectedHypergraph
+import Combinatorics.Ryser.Construction.PoolThinSelection
+import Combinatorics.Ryser.Construction.DeterministicCover
+import Combinatorics.Ryser.Hypergraph.Infinitude
 
 namespace OAI
 

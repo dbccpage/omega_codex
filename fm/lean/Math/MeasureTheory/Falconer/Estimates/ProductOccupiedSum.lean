@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ProductMatrixReindex
-import measure_theory.falconer.estimates.ProductOccupiedIntegrand
+import MeasureTheory.Falconer.Estimates.ProductMatrixReindex
+import MeasureTheory.Falconer.Estimates.ProductOccupiedIntegrand
 
 namespace OAI
 

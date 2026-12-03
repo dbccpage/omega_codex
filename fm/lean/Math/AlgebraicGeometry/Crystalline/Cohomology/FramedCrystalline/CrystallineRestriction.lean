@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.framed_crystalline.Category
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Factorization
+import AlgebraicGeometry.Crystalline.Cohomology.FramedCrystalline.Category
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Factorization
 import Mathlib.CategoryTheory.Sites.CoverPreserving
 
 /-! # Crystalline Restriction -/

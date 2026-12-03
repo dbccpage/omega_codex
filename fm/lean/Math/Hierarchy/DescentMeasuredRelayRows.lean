@@ -1,5 +1,5 @@
-import hierarchy.DescentMeasuredOperandLeaf
-import hierarchy.DescentResetTrunkRelay
+import Hierarchy.DescentMeasuredOperandLeaf
+import Hierarchy.DescentResetTrunkRelay
 
 namespace OAI
 /-! # Received old signed slots of the public fallback relay -/

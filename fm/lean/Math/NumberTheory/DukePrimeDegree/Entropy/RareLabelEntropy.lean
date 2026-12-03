@@ -1,5 +1,5 @@
-import number_theory.prime_packets.RootSubgroups
-import number_theory.prime_packets.ConditionalOrbitEntropy
+import NumberTheory.PrimePackets.RootSubgroups
+import NumberTheory.PrimePackets.ConditionalOrbitEntropy
 
 namespace OAI
 

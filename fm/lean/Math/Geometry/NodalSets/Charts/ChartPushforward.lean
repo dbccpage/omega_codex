@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.CommonSmoothChart
-import geometry.nodal_sets.elliptic.SmoothJet
+import Geometry.NodalSets.Charts.CommonSmoothChart
+import Geometry.NodalSets.Elliptic.SmoothJet
 
 namespace OAI
 

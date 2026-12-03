@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ProjectionDirections
+import Geometry.SurfaceImmersion.Geometry.ProjectionDirections
 
 namespace OAI
 

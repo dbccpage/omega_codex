@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.QuadraticExpectation
+import Probability.LogConcave.Sampling.QuadraticExpectation
 
 namespace OAI
 

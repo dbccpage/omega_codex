@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.RegularTripleHessian
-import geometry.rcd.coordinates.LocalPoissonRegularExtension
-import geometry.rcd.coordinates.LocalConstantRepresentative
-import geometry.rcd.metric.LocalDensitySource
+import Geometry.RCD.Coordinates.RegularTripleHessian
+import Geometry.RCD.Coordinates.LocalPoissonRegularExtension
+import Geometry.RCD.Coordinates.LocalConstantRepresentative
+import Geometry.RCD.Metric.LocalDensitySource
 
 namespace OAI
 

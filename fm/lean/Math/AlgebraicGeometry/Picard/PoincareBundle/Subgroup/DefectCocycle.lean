@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.subgroup.DefectParameters
-import algebraic_geometry.picard.poincare_bundle.subgroup.DefectCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.Subgroup.DefectParameters
+import AlgebraicGeometry.Picard.PoincareBundle.Subgroup.DefectCoordinates
 
 /-! # Defect Cocycle -/
 

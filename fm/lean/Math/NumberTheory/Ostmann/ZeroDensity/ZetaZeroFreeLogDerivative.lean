@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.ZetaZeroFreeRegion
-import number_theory.ostmann.zero_density.ZetaLocalSeparation
+import NumberTheory.Ostmann.ZeroDensity.ZetaZeroFreeRegion
+import NumberTheory.Ostmann.ZeroDensity.ZetaLocalSeparation
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.comparison.betti.holomorphic.StructureMorphism
-import algebraic_geometry.comparison.betti.smooth.ExteriorFrames
-import algebraic_geometry.comparison.betti.module.PullbackLocalFrames
-import algebraic_geometry.comparison.betti.module.PullbackExistence
-import algebraic_geometry.comparison.betti.OpensInverseImageLimits
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.StructureMorphism
+import AlgebraicGeometry.Comparison.Betti.Smooth.ExteriorFrames
+import AlgebraicGeometry.Comparison.Betti.Module.PullbackLocalFrames
+import AlgebraicGeometry.Comparison.Betti.Module.PullbackExistence
+import AlgebraicGeometry.Comparison.Betti.OpensInverseImageLimits
 
 /-! # Analytification Open Frames -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedBinDecomposition
+import NumberTheory.CubicMoment.Decomposition.StoppedBinDecomposition
 
 namespace OAI
 

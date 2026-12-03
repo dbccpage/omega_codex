@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeGroupTailNumerical
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailNumerical
 
 namespace OAI
 

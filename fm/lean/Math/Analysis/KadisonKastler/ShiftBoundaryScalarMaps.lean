@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ShiftBoundarySpace
-import analysis.kadison_kastler.ScalarInvariantProjection
+import Analysis.KadisonKastler.ShiftBoundarySpace
+import Analysis.KadisonKastler.ScalarInvariantProjection
 
 namespace OAI
 

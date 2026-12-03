@@ -1,5 +1,5 @@
-import algebra.affine_cancellation.Clearing
-import algebra.affine_cancellation.DeterminantRigidity
+import Algebra.AffineCancellation.Clearing
+import Algebra.AffineCancellation.DeterminantRigidity
 
 namespace OAI
 

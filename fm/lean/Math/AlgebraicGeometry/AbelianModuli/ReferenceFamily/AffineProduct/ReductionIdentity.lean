@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine_product.Coordinates
-import algebraic_geometry.abelian_moduli.reference_family.dual.ReductionFixedMorphisms
-import algebraic_geometry.abelian_moduli.reference_family.FunctorFixedAutomorphisms
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorReductionEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AffineProduct.Coordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ReductionFixedMorphisms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FunctorFixedAutomorphisms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorReductionEquiv
 
 /-! # Reduction Identity -/
 

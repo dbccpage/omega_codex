@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.tensor.ExternalTensorBottomCubic
-import algebra.auslander_reiten.bar.TBarHomotopies
-import algebra.auslander_reiten.cones.TwoConeTail
+import Algebra.AuslanderReiten.Tensor.ExternalTensorBottomCubic
+import Algebra.AuslanderReiten.Bar.TBarHomotopies
+import Algebra.AuslanderReiten.Cones.TwoConeTail
 
 namespace OAI
 

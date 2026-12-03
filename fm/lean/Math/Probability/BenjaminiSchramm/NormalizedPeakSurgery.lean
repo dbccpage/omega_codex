@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.PeakSurgeryProbability
-import probability.benjamini_schramm.IntegerFrontierCrossing
+import Probability.BenjaminiSchramm.PeakSurgeryProbability
+import Probability.BenjaminiSchramm.IntegerFrontierCrossing
 
 namespace OAI
 

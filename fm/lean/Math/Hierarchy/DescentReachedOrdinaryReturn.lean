@@ -1,7 +1,7 @@
-import hierarchy.DescentResetActorPlanes
-import hierarchy.DescentReachedPaidRaster
-import hierarchy.DescentIssuedOrdinaryRaster
-import hierarchy.DescentVenueActorMask
+import Hierarchy.DescentResetActorPlanes
+import Hierarchy.DescentReachedPaidRaster
+import Hierarchy.DescentIssuedOrdinaryRaster
+import Hierarchy.DescentVenueActorMask
 
 namespace OAI
 /-! # Both original coalesced actor rows in the padded successor geography -/

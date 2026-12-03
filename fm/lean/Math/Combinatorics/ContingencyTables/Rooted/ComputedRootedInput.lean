@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.ComputedForestCode
-import combinatorics.contingency_tables.transport.ComputedCompanionInstance
-import combinatorics.contingency_tables.rooted.RootedDemandProgram
+import Combinatorics.ContingencyTables.Rooted.ComputedForestCode
+import Combinatorics.ContingencyTables.Transport.ComputedCompanionInstance
+import Combinatorics.ContingencyTables.Rooted.RootedDemandProgram
 
 namespace OAI
 

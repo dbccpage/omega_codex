@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.CountableUncoveredTestEnds
-import analysis.circle_domains.modulus.SelectedBarrierRange
+import Analysis.CircleDomains.Selection.CountableUncoveredTestEnds
+import Analysis.CircleDomains.Modulus.SelectedBarrierRange
 
 namespace OAI
 

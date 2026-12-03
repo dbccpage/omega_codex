@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.SpectralPacking
+import Combinatorics.ThinTrees.SpectralPacking
 
 namespace OAI
 

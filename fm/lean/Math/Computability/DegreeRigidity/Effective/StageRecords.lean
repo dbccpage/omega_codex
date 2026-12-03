@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.PriorityStage
+import Computability.DegreeRigidity.Effective.PriorityStage
 
 namespace OAI
 

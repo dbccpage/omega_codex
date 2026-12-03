@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.pcp.RawInitialMachineLoop
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.PCP.RawInitialMachineLoop
 
 namespace OAI
 

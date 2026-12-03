@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.signed_tensor.Overlap
-import analysis.matrix.Holder
-import representation_theory.young.Classification
+import RepresentationTheory.SignedTensor.Overlap
+import Analysis.Matrix.Holder
+import RepresentationTheory.Young.Classification
 
 namespace OAI
 

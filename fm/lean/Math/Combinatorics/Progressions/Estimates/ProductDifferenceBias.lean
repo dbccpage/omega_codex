@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.IntervalBoxDifference
+import Combinatorics.Progressions.Geometry.IntervalBoxDifference
 
 namespace OAI
 

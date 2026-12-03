@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.CutContinuationAveraging
-import computability.perfect_completeness.foundations.OriginalHiddenConditional
-import computability.perfect_completeness.sampling.NumberedUniformCut
+import Computability.PerfectCompleteness.Foundations.CutContinuationAveraging
+import Computability.PerfectCompleteness.Foundations.OriginalHiddenConditional
+import Computability.PerfectCompleteness.Sampling.NumberedUniformCut
 
 namespace OAI
 

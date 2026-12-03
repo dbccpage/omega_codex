@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCandidateAtReturnedSource
-import computability.border_vnp.DiagonalCandidateOriginalPrefixRun
-import computability.border_vnp.DiagonalBootLookupOwnedHeader
+import Computability.BorderVNP.DiagonalCandidateAtReturnedSource
+import Computability.BorderVNP.DiagonalCandidateOriginalPrefixRun
+import Computability.BorderVNP.DiagonalBootLookupOwnedHeader
 
 /-! # The original selected signed finish from the admitted frame and its native return -/
 

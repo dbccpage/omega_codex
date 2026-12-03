@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.Exponential
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Exponential
 
 /-! # Slit Log -/
 

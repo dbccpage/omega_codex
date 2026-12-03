@@ -1,5 +1,5 @@
-import hierarchy.ProbeFabricAddress
-import hierarchy.ProbePayloadPlacement
+import Hierarchy.ProbeFabricAddress
+import Hierarchy.ProbePayloadPlacement
 
 namespace OAI
 /-! # Public address injection from the flat permutation board to the fabric's recursive columns -/

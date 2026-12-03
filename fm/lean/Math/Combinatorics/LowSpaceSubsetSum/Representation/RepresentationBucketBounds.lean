@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationExtraPrime
-import combinatorics.low_space_subset_sum.compression.CompressionSurvival
-import combinatorics.low_space_subset_sum.counting.Buckets
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationExtraPrime
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionSurvival
+import Combinatorics.LowSpaceSubsetSum.Counting.Buckets
 
 namespace OAI
 

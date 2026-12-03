@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.HomogeneousFunctions
-import geometry.nearby_lagrangian.Radialization
+import Geometry.NearbyLagrangian.HomogeneousFunctions
+import Geometry.NearbyLagrangian.Radialization
 
 namespace OAI
 

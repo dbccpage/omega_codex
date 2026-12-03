@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialFilteredAlgebra
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialFilteredAlgebra
 import Mathlib.Algebra.Algebra.Operations
 import Mathlib.LinearAlgebra.TensorProduct.Submodule
 import Mathlib.LinearAlgebra.Basis.VectorSpace

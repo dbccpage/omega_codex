@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidePrefixNative
-import hierarchy.TaggedWideOverlapNative
+import Hierarchy.TaggedWidePrefixNative
+import Hierarchy.TaggedWideOverlapNative
 
 namespace OAI
 /-! # Native instruction bounds for each role prefix and both ends of a signed overlap -/

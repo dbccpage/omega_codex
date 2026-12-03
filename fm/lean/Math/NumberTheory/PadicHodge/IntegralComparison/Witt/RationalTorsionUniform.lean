@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.witt.RationalTorsion
-import number_theory.padic_hodge.geometric_comparison.finite.PowerTorsion
+import NumberTheory.PadicHodge.IntegralComparison.Witt.RationalTorsion
+import NumberTheory.PadicHodge.GeometricComparison.Finite.PowerTorsion
 
 /-! # Rational Torsion Uniform -/
 

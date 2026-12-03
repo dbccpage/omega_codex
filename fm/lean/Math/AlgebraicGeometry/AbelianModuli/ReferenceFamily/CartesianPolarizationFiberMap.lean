@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.CartesianFiberComparison
-import algebraic_geometry.abelian_moduli.reference_family.CartesianMixedProduct
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.FiberComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianFiberComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianMixedProduct
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.FiberComparison
 
 /-! # Cartesian Polarization Fiber Map -/
 

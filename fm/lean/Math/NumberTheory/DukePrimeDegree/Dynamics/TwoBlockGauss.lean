@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.TwoBlockGroups
+import NumberTheory.DukePrimeDegree.Dynamics.TwoBlockGroups
 
 namespace OAI
 

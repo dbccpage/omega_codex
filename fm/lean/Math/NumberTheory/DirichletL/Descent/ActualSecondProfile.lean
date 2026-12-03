@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondWholeKernel
-import number_theory.dirichlet_l.descent.SecondFiniteMeasure
+import NumberTheory.DirichletL.Descent.SecondWholeKernel
+import NumberTheory.DirichletL.Descent.SecondFiniteMeasure
 
 namespace OAI
 

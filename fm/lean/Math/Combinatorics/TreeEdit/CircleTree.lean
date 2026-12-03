@@ -1,6 +1,6 @@
-import combinatorics.tree_edit.FiniteProbability
-import combinatorics.tree_edit.CyclicWords
-import combinatorics.tree_edit.TreeArithmetic
+import Combinatorics.TreeEdit.FiniteProbability
+import Combinatorics.TreeEdit.CyclicWords
+import Combinatorics.TreeEdit.TreeArithmetic
 
 namespace OAI
 

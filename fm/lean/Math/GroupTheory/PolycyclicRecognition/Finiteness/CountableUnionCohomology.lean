@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.CochainExhaustion
-import group_theory.polycyclic_recognition.algebra.CompatiblePrimitives
-import group_theory.polycyclic_recognition.finiteness.FiniteDimensionCohomology
+import GroupTheory.PolycyclicRecognition.Finiteness.CochainExhaustion
+import GroupTheory.PolycyclicRecognition.Algebra.CompatiblePrimitives
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteDimensionCohomology
 
 namespace OAI
 

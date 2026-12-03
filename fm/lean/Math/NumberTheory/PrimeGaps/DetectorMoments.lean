@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.PairedDetectors
+import NumberTheory.PrimeGaps.PairedDetectors
 
 namespace OAI
 

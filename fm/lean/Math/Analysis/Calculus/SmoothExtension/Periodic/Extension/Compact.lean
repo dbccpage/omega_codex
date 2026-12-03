@@ -1,4 +1,4 @@
-import analysis.calculus.smooth_extension.periodic.extension.Local
+import Analysis.Calculus.SmoothExtension.Periodic.Extension.Local
 
 open Set Filter Metric
 open scoped Topology ContDiff Manifold

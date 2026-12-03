@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingProfilePhysicalPath
-import mathematical_physics.defocusing_nls.nonlinear.LocalUniformSubsequence
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfilePhysicalPath
+import MathematicalPhysics.DefocusingNLS.Nonlinear.LocalUniformSubsequence
 import Mathlib.Topology.MetricSpace.Equicontinuity
 
 namespace OAI

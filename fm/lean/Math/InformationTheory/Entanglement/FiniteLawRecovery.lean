@@ -1,5 +1,5 @@
-import information_theory.entanglement.MatrixMeasureChannel
-import information_theory.entanglement.InstrumentCovariance
+import InformationTheory.Entanglement.MatrixMeasureChannel
+import InformationTheory.Entanglement.InstrumentCovariance
 
 namespace OAI
 

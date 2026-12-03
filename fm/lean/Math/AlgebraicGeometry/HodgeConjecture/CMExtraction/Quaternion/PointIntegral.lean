@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.PointOne
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.PointOne
 
 /-! # Point Integral -/
 

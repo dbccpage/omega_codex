@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.AmbientNormalization
-import number_theory.padic_hodge.integral_comparison.affine_principal.LineFrame
+import NumberTheory.PadicHodge.IntegralComparison.Projective.AmbientNormalization
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.LineFrame
 
 /-! # Ambient Chart Restriction -/
 

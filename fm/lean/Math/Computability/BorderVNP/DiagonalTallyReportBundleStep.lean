@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyReportMemory
+import Computability.BorderVNP.DiagonalTallyReportMemory
 
 /-! # Consuming a real retained-site header and its delivered private payload -/
 

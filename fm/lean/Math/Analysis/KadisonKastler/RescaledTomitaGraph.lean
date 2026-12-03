@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PreparedPairState
-import analysis.factor_generation.Bicommutant
+import Analysis.KadisonKastler.PreparedPairState
+import Analysis.FactorGeneration.Bicommutant
 import Mathlib.Tactic.FinCases
 
 namespace OAI

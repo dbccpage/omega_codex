@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.SmoothDimensionCharts
+import AlgebraicGeometry.PELModuli.IntegralModel.SmoothDimensionCharts
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 

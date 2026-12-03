@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlTrialGuarded
-import optimization.linear_programming.price_game.ControlEncodingState
+import Optimization.LinearProgramming.PriceGame.ControlTrialGuarded
+import Optimization.LinearProgramming.PriceGame.ControlEncodingState
 
 /-! Prefix-sensitive numerical guards along a whole first-order traversal. -/
 namespace OAI

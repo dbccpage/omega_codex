@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.CotangentForms
-import geometry.nearby_lagrangian.Immersions
+import Geometry.NearbyLagrangian.CotangentForms
+import Geometry.NearbyLagrangian.Immersions
 
 namespace OAI
 

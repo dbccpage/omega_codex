@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealBallCubeContainmentLemmas
-import geometry.nodal_sets.elliptic.RealLocalWeakCutoff
+import Geometry.NodalSets.Elliptic.RealBallCubeContainmentLemmas
+import Geometry.NodalSets.Elliptic.RealLocalWeakCutoff
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.incidence.CenteredPlanarIncidence
-import measure_theory.falconer.incidence.CoarseSquashedPencils
-import measure_theory.falconer.incidence.OriginalPencilEqualization
+import MeasureTheory.Falconer.Incidence.CenteredPlanarIncidence
+import MeasureTheory.Falconer.Incidence.CoarseSquashedPencils
+import MeasureTheory.Falconer.Incidence.OriginalPencilEqualization
 
 namespace OAI
 

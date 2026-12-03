@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.machines.EnumerationPointBounds
-import combinatorics.contingency_tables.sampling.PaddedEnumerationBounds
-import combinatorics.contingency_tables.sampling.ProfileMatrixProgram
-import combinatorics.contingency_tables.sampling.UnitMatrixProgram
+import Combinatorics.ContingencyTables.Machines.EnumerationPointBounds
+import Combinatorics.ContingencyTables.Sampling.PaddedEnumerationBounds
+import Combinatorics.ContingencyTables.Sampling.ProfileMatrixProgram
+import Combinatorics.ContingencyTables.Sampling.UnitMatrixProgram
 
 namespace OAI
 

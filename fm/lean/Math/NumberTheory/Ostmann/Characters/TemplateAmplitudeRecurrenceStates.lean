@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateWeight
+import NumberTheory.Ostmann.Characters.TemplateWeight
 
 namespace OAI
 

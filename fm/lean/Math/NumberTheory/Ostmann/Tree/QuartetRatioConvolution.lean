@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.QuartetMobiusMellin
-import number_theory.ostmann.tree.TwoPairConvolution
+import NumberTheory.Ostmann.Tree.QuartetMobiusMellin
+import NumberTheory.Ostmann.Tree.TwoPairConvolution
 
 namespace OAI
 

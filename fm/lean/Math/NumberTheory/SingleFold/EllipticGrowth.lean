@@ -1,4 +1,4 @@
-import number_theory.single_fold.HeightGrowth
+import NumberTheory.SingleFold.HeightGrowth
 
 namespace OAI
 

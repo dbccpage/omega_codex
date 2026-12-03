@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TracialQuotientDiffuse
+import Analysis.KadisonKastler.TracialQuotientDiffuse
 
 namespace OAI
 

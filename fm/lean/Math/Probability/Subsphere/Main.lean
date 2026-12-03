@@ -1,9 +1,9 @@
 import Mathlib
-import probability.subsphere.estimates.Weighted
-import probability.subsphere.estimates.HalfPrecision
-import probability.subsphere.estimates.AffinePrecision
-import probability.subsphere.estimates.FixedPrecision
-import probability.subsphere.mixture.Domination
+import Probability.Subsphere.Estimates.Weighted
+import Probability.Subsphere.Estimates.HalfPrecision
+import Probability.Subsphere.Estimates.AffinePrecision
+import Probability.Subsphere.Estimates.FixedPrecision
+import Probability.Subsphere.Mixture.Domination
 
 namespace OAI
 

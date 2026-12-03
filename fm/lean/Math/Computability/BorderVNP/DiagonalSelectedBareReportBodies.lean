@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedIssuedReportBodies
-import computability.border_vnp.FragmentRowsSparseLaunch
-import computability.border_vnp.DiagonalSelectedSparseSeen
+import Computability.BorderVNP.DiagonalSignedIssuedReportBodies
+import Computability.BorderVNP.FragmentRowsSparseLaunch
+import Computability.BorderVNP.DiagonalSelectedSparseSeen
 
 /-! # Original signed source bodies before the residual argument program -/
 

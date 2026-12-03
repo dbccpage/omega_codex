@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.CausalConvolution
-import mathematical_physics.boltzmann.branching.EuclideanKineticMap
-import mathematical_physics.boltzmann.compactness.LocalizedGainSmoothingAE
-import mathematical_physics.boltzmann.compactness.MeasurableResolvent
+import MathematicalPhysics.Boltzmann.Branching.CausalConvolution
+import MathematicalPhysics.Boltzmann.Branching.EuclideanKineticMap
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedGainSmoothingAE
+import MathematicalPhysics.Boltzmann.Compactness.MeasurableResolvent
 
 namespace OAI
 

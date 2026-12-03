@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.GeometricCycleClass
-import algebraic_topology.de_rham.comparison.GeometricCycleTraceMeaning
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleClass
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleTraceMeaning
 
 /-! # Geometric Cycle Class Meaning -/
 

@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeSpectrumEquiv
-import linear_algebra.finite_fourier.PrimeQueryProduct
+import LinearAlgebra.FiniteFourier.PrimeSpectrumEquiv
+import LinearAlgebra.FiniteFourier.PrimeQueryProduct
 
 /-! # Ordinary matrices of diagonal Fourier multipliers on paired tuples
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.FinitePopularity
+import MeasureTheory.Falconer.Estimates.FinitePopularity
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 namespace OAI

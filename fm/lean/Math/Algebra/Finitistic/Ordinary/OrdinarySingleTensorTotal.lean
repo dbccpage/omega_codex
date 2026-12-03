@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinarySingleTensorTerms
+import Algebra.Finitistic.Ordinary.OrdinarySingleTensorTerms
 
 namespace OAI
 noncomputable section

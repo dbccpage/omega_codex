@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.QuadraticHyperplaneTangent
-import analysis.riesz_rectifiability.kernel.TranslatedRieszAnnuli
+import Analysis.RieszRectifiability.Flatness.QuadraticHyperplaneTangent
+import Analysis.RieszRectifiability.Kernel.TranslatedRieszAnnuli
 
 namespace OAI
 

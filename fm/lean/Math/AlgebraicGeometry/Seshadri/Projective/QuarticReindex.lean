@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.QuarticSubsystem
+import AlgebraicGeometry.Seshadri.Projective.QuarticSubsystem
 
 namespace OAI
 

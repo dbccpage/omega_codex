@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ClopenFiniteCoefficientDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.TypeParameterNoetherian
-import arithmetic_geometry.models.FoundationsPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClopenFiniteCoefficientDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.TypeParameterNoetherian
+import ArithmeticGeometry.Models.FoundationsPullback
 import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 

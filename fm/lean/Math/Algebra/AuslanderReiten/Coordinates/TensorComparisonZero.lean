@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.triangular.TriangularComparison
-import algebra.auslander_reiten.tensor.BalancedTensorLinear
-import algebra.auslander_reiten.hom_complex.FullHomMapLinear
+import Algebra.AuslanderReiten.Triangular.TriangularComparison
+import Algebra.AuslanderReiten.Tensor.BalancedTensorLinear
+import Algebra.AuslanderReiten.HomComplex.FullHomMapLinear
 
 namespace OAI
 

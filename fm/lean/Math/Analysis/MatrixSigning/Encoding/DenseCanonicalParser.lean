@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.DenseFieldCounter
-import analysis.matrix_signing.realization.DenseInputArrays
+import Analysis.MatrixSigning.Machines.DenseFieldCounter
+import Analysis.MatrixSigning.Realization.DenseInputArrays
 
 namespace OAI
 

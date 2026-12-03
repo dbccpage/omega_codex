@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.ActiveGraphLimit
-import analysis.biholder_transport.coordinates.ChartActiveLimit
+import Analysis.BiholderTransport.Regularity.ActiveGraphLimit
+import Analysis.BiholderTransport.Coordinates.ChartActiveLimit
 
 namespace OAI
 

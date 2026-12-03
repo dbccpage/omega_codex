@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchCurveGraphDimension
+import Computability.BorderVNP.BranchCurveGraphDimension
 import Mathlib.Tactic.Ring
 
 /-!

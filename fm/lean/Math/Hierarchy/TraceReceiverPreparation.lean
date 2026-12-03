@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverAmounts
-import three_flat.ram.PhysicalInputPhases
-import three_flat.ram.CountedProcedure
+import Hierarchy.TraceReceiverAmounts
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.RAM.CountedProcedure
 
 namespace OAI
 /-! # Native preparation of the selected terminal task and prefix arrays -/

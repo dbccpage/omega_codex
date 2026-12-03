@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveProjectionGlobalLipschitz
-import analysis.riesz_rectifiability.restart.ActiveRegionSurfaces
+import Analysis.RieszRectifiability.Restart.ActiveProjectionGlobalLipschitz
+import Analysis.RieszRectifiability.Restart.ActiveRegionSurfaces
 
 namespace OAI
 

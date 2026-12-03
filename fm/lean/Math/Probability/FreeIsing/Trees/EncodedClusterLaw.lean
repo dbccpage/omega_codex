@@ -1,7 +1,7 @@
-import probability.free_ising.trees.ClusterFactorAssembly
-import probability.free_ising.trees.ClusterFactorMap
-import probability.free_ising.trees.EdgeIIDLaw
-import probability.free_ising.trees.FiniteClusterSelectorLaw
+import Probability.FreeIsing.Trees.ClusterFactorAssembly
+import Probability.FreeIsing.Trees.ClusterFactorMap
+import Probability.FreeIsing.Trees.EdgeIIDLaw
+import Probability.FreeIsing.Trees.FiniteClusterSelectorLaw
 
 namespace OAI
 

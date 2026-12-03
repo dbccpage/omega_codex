@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.BatchCertificate
+import NumberTheory.GaussianMoat.BatchCertificate
 
 namespace OAI
 

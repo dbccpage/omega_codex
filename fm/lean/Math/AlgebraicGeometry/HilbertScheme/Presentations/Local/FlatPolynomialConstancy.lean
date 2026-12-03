@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.flat.ProjectiveCoordinatePieces
-import algebraic_geometry.hilbert_scheme.presentations.QuotientFreeBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Polynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ProjectiveCoordinatePieces
+import AlgebraicGeometry.HilbertScheme.Presentations.QuotientFreeBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Polynomial
 import Mathlib.RingTheory.Flat.LocallyFree
 
 /-! # Flat Polynomial Constancy -/

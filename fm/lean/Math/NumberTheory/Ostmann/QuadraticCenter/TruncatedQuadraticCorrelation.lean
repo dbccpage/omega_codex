@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.SchwartzDensityCorrelation
-import number_theory.ostmann.quadratic.QuadraticCorrelationExpansion
+import NumberTheory.Ostmann.ZeroDensity.SchwartzDensityCorrelation
+import NumberTheory.Ostmann.Quadratic.QuadraticCorrelationExpansion
 
 namespace OAI
 

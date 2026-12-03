@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPrimeProbabilityError
-import number_theory.ostmann.arithmetic.MovingPrimeIndexedProbability
-import number_theory.ostmann.arithmetic.MovingPatternSquareError
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeProbabilityError
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeIndexedProbability
+import NumberTheory.Ostmann.Arithmetic.MovingPatternSquareError
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMMemory
-import computability.vpvnp.RAMSortCorrect
-import computability.vpvnp.RAMSortPerm
+import Computability.VPVNP.RAMMemory
+import Computability.VPVNP.RAMSortCorrect
+import Computability.VPVNP.RAMSortPerm
 import Mathlib.Data.List.Perm.Basic
 
 /-!

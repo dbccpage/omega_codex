@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.SchwartzCutoffIdentity
+import AlgebraicGeometry.DivisorClass.Chern.SchwartzCutoffIdentity
 
 /-! # Real Flux Rearrangement -/
 

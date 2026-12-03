@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialQuotientSection
-import group_theory.polycyclic_recognition.algebra.ConeQuotientRestriction
-import group_theory.polycyclic_recognition.algebra.FactorBridgeComposition
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialQuotientSection
+import GroupTheory.PolycyclicRecognition.Algebra.ConeQuotientRestriction
+import GroupTheory.PolycyclicRecognition.Algebra.FactorBridgeComposition
 
 namespace OAI
 

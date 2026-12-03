@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.AtomSupportBounds
-import combinatorics.progressions.geometry.SupportCutoffSplit
+import Combinatorics.Progressions.Geometry.AtomSupportBounds
+import Combinatorics.Progressions.Geometry.SupportCutoffSplit
 
 namespace OAI
 

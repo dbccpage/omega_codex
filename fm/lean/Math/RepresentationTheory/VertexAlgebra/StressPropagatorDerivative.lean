@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.StressCutoffNormalized2
+import RepresentationTheory.VertexAlgebra.StressCutoffNormalized2
 
 namespace OAI
 

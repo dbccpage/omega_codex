@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.LechHomologyProp
-import ring_theory.multiplicity.TorsionThickening
+import RingTheory.Multiplicity.LechHomologyProp
+import RingTheory.Multiplicity.TorsionThickening
 
 namespace OAI
 

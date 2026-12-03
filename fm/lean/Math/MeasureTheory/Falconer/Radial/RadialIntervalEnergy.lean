@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.HalfDimensionalFourier
+import MeasureTheory.Falconer.Fourier.HalfDimensionalFourier
 
 namespace OAI
 

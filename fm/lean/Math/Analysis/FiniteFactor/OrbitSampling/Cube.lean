@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.LambdaRectangles
+import Analysis.FiniteFactor.OrbitSampling.LambdaRectangles
 
 namespace OAI
 

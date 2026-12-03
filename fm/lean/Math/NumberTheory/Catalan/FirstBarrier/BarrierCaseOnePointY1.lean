@@ -1,6 +1,6 @@
 import Mathlib.Tactic.Ring
-import number_theory.catalan.energy.BarrierLogRatConstants
-import number_theory.catalan.first_barrier.BarrierCaseOneBracketHeight
+import NumberTheory.Catalan.Energy.BarrierLogRatConstants
+import NumberTheory.Catalan.FirstBarrier.BarrierCaseOneBracketHeight
 
 namespace OAI
 

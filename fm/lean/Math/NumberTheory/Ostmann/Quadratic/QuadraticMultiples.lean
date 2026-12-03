@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticArrayMass
-import number_theory.ostmann.preliminaries.MoebiusSquareRemoval
+import NumberTheory.Ostmann.Quadratic.QuadraticArrayMass
+import NumberTheory.Ostmann.Preliminaries.MoebiusSquareRemoval
 
 namespace OAI
 

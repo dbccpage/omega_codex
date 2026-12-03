@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.GoodShiftCohomology
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GoodShiftCohomology
 import Mathlib.Algebra.Homology.SingleHomology
 
 /-! # Thom Good Shift Flasque -/

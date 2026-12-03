@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.Probability.ProbabilityMassFunction.Integrals
-import combinatorics.progressions.probability.AllocatedWholeDeckLaw
-import combinatorics.progressions.sampling.AllocatedFrozenGridLaw
+import Combinatorics.Progressions.Probability.AllocatedWholeDeckLaw
+import Combinatorics.Progressions.Sampling.AllocatedFrozenGridLaw
 
 namespace OAI
 

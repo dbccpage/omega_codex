@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SpectralClipping
-import analysis.kadison_kastler.ClippedDrift
+import Analysis.KadisonKastler.SpectralClipping
+import Analysis.KadisonKastler.ClippedDrift
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.LineBundleIsoFrames
-import algebraic_geometry.quotients.finite_descent.BinaryTensorId
-import algebraic_geometry.sheaf_cohomology.projective.TensorFrameSections
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleRightTensorMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineBundleIsoFrames
+import AlgebraicGeometry.Quotients.FiniteDescent.BinaryTensorId
+import AlgebraicGeometry.SheafCohomology.Projective.TensorFrameSections
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleRightTensorMap
 
 /-! # Iso Frame Tensor Formula -/
 

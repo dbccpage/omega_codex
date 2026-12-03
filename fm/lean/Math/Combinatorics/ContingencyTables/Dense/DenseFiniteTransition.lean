@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.dense.DenseAxisBits
-import combinatorics.contingency_tables.dense.DenseExponentBound
-import combinatorics.contingency_tables.dense.DenseRationalKernel
-import combinatorics.contingency_tables.transport.FiniteMetropolis
+import Combinatorics.ContingencyTables.Dense.DenseAxisBits
+import Combinatorics.ContingencyTables.Dense.DenseExponentBound
+import Combinatorics.ContingencyTables.Dense.DenseRationalKernel
+import Combinatorics.ContingencyTables.Transport.FiniteMetropolis
 
 namespace OAI
 

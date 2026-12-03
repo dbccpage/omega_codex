@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.VerticalDifferenceEnergy
-import analysis.lipschitz_hilbert.fourier.VerticalSamplingCommutator
-import analysis.lipschitz_hilbert.fourier.VerticalKernelMoment
+import Analysis.LipschitzHilbert.Fourier.VerticalDifferenceEnergy
+import Analysis.LipschitzHilbert.Fourier.VerticalSamplingCommutator
+import Analysis.LipschitzHilbert.Fourier.VerticalKernelMoment
 
 namespace OAI
 

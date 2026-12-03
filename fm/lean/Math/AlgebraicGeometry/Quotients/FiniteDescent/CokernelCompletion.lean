@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.FreeCokernel
+import AlgebraicGeometry.Quotients.FiniteDescent.FreeCokernel
 import Mathlib.RingTheory.Noetherian.Basic
 import Mathlib.RingTheory.LocalRing.Module
 

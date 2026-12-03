@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.analysis.AnalyticRowSeries
-import number_theory.pi_exponent.analysis.CollisionExponential
-import number_theory.pi_exponent.analysis.CollisionLimit
+import NumberTheory.PiExponent.Analysis.AnalyticRowSeries
+import NumberTheory.PiExponent.Analysis.CollisionExponential
+import NumberTheory.PiExponent.Analysis.CollisionLimit
 
 namespace OAI
 

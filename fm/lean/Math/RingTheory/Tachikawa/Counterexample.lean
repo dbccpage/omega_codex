@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.Cone
+import RingTheory.Tachikawa.Cone
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.CochainLimits
+import Analysis.BoundedHochschild.CochainLimits
 
 namespace OAI
 

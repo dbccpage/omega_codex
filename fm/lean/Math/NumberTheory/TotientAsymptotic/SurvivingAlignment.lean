@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SurvivingBands
-import number_theory.totient_asymptotic.ResidualAlignment
+import NumberTheory.TotientAsymptotic.SurvivingBands
+import NumberTheory.TotientAsymptotic.ResidualAlignment
 
 namespace OAI
 

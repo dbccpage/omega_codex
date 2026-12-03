@@ -1,5 +1,5 @@
-import information_theory.boolean_noise.SemigroupFlow
-import information_theory.soft_channel.Rearrangement
+import InformationTheory.BooleanNoise.SemigroupFlow
+import InformationTheory.SoftChannel.Rearrangement
 
 namespace OAI
 

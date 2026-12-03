@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeTemplateReindex
+import LinearAlgebra.FiniteFourier.PrimeTemplateReindex
 
 /-! # Preserved registers for a complete prime Fourier template -/
 

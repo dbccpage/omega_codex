@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_groups.CountRate
-import linear_algebra.matrix_multiplication.field_groups.PairEntropy
-import linear_algebra.matrix_multiplication.field_groups.ProjectedEntropy
+import LinearAlgebra.MatrixMultiplication.FieldGroups.CountRate
+import LinearAlgebra.MatrixMultiplication.FieldGroups.PairEntropy
+import LinearAlgebra.MatrixMultiplication.FieldGroups.ProjectedEntropy
 
 namespace OAI
 

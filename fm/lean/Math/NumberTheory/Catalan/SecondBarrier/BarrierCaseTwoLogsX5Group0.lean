@@ -1,6 +1,6 @@
-import number_theory.catalan.energy.BarrierLogRatConstants
-import number_theory.catalan.second_barrier.BarrierCaseTwoMaxReduction
-import number_theory.catalan.second_barrier.BarrierCaseTwoPointData
+import NumberTheory.Catalan.Energy.BarrierLogRatConstants
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoMaxReduction
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoPointData
 
 namespace OAI
 

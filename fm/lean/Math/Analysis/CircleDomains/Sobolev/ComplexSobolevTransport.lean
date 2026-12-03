@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.PhysicalPlaneCoordinates
-import analysis.kls.sobolev.Witnesses
+import Analysis.CircleDomains.Topology.PhysicalPlaneCoordinates
+import Analysis.KLS.Sobolev.Witnesses
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalAdmissibleRange
-import computability.border_vnp.PackedPotential
-import computability.border_vnp.TeamSiteTimedGeometry
-import computability.border_vnp.TransmissionJointGeometry
+import Computability.BorderVNP.DiagonalAdmissibleRange
+import Computability.BorderVNP.PackedPotential
+import Computability.BorderVNP.TeamSiteTimedGeometry
+import Computability.BorderVNP.TransmissionJointGeometry
 
 /-! # The executable processor table and the normalized shortening recurrence -/
 

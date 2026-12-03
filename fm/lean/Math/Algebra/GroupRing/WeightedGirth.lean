@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.RawDecomposition
+import Algebra.GroupRing.RawDecomposition
 
 namespace OAI
 

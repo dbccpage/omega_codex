@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.BranchTree
-import algorithms.subexponential_sat.Sparsify
-import algorithms.subexponential_sat.QuantitativeBranchTree
-import algorithms.subexponential_sat.Computation
-import algorithms.subexponential_sat.ExecSunflowerSearch
-import algorithms.subexponential_sat.ExecClauseCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.BranchTree
+import Algorithms.SubexponentialSAT.Sparsify
+import Algorithms.SubexponentialSAT.QuantitativeBranchTree
+import Algorithms.SubexponentialSAT.Computation
+import Algorithms.SubexponentialSAT.ExecSunflowerSearch
+import Algorithms.SubexponentialSAT.ExecClauseCost
 
 namespace OAI.Algorithms
 

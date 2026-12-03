@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.AlgebraCocycleNormalization
-import algebraic_geometry.picard.poincare_bundle.affine.CocycleUniversalMaps
+import AlgebraicGeometry.Picard.PoincareBundle.AlgebraCocycleNormalization
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.CocycleUniversalMaps
 
 /-! # Algebra Cocycle Associativity -/
 

@@ -1,4 +1,4 @@
-import group_theory.kervaire.Realization
+import GroupTheory.Kervaire.Realization
 
 namespace OAI
 

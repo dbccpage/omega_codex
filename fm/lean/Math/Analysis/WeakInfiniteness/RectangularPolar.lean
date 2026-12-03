@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.Hereditary
-import analysis.weak_infiniteness.RectangularCStar
+import Analysis.WeakInfiniteness.Hereditary
+import Analysis.WeakInfiniteness.RectangularCStar
 
 namespace OAI
 

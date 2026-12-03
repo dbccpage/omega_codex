@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.OrientedTimeTransition
+import Geometry.SurfaceImmersion.Geometry.OrientedTimeTransition
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRecordsShrinkInput
-import computability.vpvnp.CompressorLogAccess
-import computability.vpvnp.CompressorSlotFillFootprint
-import computability.vpvnp.CompressorSlotScanFootprint
+import Computability.VPVNP.CompressorRecordsShrinkInput
+import Computability.VPVNP.CompressorLogAccess
+import Computability.VPVNP.CompressorSlotFillFootprint
+import Computability.VPVNP.CompressorSlotScanFootprint
 
 /-! # Addresses accessed while preparing a shrinking state's bundle lists
 

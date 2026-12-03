@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.BasisDerivativeField
+import GroupTheory.PolycyclicRecognition.Geometry.BasisDerivativeField
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchFiberSlices
+import Computability.BorderVNP.BranchFiberSlices
 import Mathlib.RingTheory.Nullstellensatz
 
 /-! # Prime components of an isolated fiber

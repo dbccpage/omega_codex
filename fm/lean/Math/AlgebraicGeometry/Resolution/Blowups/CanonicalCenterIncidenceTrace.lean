@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.OrderedIncidenceTrace
-import algebraic_geometry.resolution.blowups.surface.IncidenceCenters
-import algebraic_geometry.resolution.blowups.component.IncidenceCenters
+import AlgebraicGeometry.Resolution.Blowups.OrderedIncidenceTrace
+import AlgebraicGeometry.Resolution.Blowups.Surface.IncidenceCenters
+import AlgebraicGeometry.Resolution.Blowups.Component.IncidenceCenters
 
 /-! # Canonical Center Incidence Trace -/
 

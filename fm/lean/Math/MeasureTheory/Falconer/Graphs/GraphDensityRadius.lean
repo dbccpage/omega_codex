@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphDensity
-import measure_theory.falconer.measures.ScalarDensityZoom
+import MeasureTheory.Falconer.Graphs.GraphDensity
+import MeasureTheory.Falconer.Measures.ScalarDensityZoom
 
 namespace OAI
 

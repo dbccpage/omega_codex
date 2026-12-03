@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealCompactL2MapLemmas
-import geometry.nodal_sets.elliptic.RealL2DifferenceLimit
+import Geometry.NodalSets.Elliptic.RealCompactL2MapLemmas
+import Geometry.NodalSets.Elliptic.RealL2DifferenceLimit
 
 namespace OAI
 

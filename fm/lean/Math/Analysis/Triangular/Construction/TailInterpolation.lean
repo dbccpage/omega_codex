@@ -1,5 +1,5 @@
-import analysis.triangular.construction.ActualTail
-import analysis.triangular.construction.TailCoordinates
+import Analysis.Triangular.Construction.ActualTail
+import Analysis.Triangular.Construction.TailCoordinates
 
 namespace OAI
 

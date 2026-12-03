@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.Stabilization
-import geometry.nearby_lagrangian.CotangentModel
+import Geometry.NearbyLagrangian.Stabilization
+import Geometry.NearbyLagrangian.CotangentModel
 
 namespace OAI
 

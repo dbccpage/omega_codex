@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.sheaf.Pairing
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PerfectBlocks
-import algebraic_geometry.cartier_duality.PolarizedTorsion
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Sheaf.Pairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PerfectBlocks
+import AlgebraicGeometry.CartierDuality.PolarizedTorsion
 
 /-! # Cartier Iso Pairing -/
 

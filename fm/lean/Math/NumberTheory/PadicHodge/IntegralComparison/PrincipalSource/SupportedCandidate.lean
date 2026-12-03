@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal_source.SupportedCoordinates
-import number_theory.padic_hodge.integral_comparison.principal.SupportedOpenRestrictionScalar
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.SupportedCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SupportedOpenRestrictionScalar
 
 /-! # Supported Candidate -/
 

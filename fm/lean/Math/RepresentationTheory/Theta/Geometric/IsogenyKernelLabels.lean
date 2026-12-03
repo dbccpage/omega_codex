@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.IsogenyKernelScheme
-import algebraic_geometry.abelian_moduli.reference_family.complex.ComplexLevel
+import RepresentationTheory.Theta.Geometric.IsogenyKernelScheme
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.ComplexLevel
 
 /-! # Isogeny Kernel Labels -/
 

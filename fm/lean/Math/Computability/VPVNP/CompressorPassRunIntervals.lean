@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorPassIntervalData
-import computability.vpvnp.CompressorScheduledTraceData
+import Computability.VPVNP.CompressorPassIntervalData
+import Computability.VPVNP.CompressorScheduledTraceData
 
 /-! # Joining the physical intervals of one shrinking or refresh pass
 

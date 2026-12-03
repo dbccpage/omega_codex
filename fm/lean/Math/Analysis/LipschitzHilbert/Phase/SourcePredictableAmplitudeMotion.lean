@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceAmplitudeMotion
-import analysis.lipschitz_hilbert.trees.SourceMovingWeights
-import analysis.lipschitz_hilbert.estimates.EndpointWeightBounds
+import Analysis.LipschitzHilbert.Trees.SourceAmplitudeMotion
+import Analysis.LipschitzHilbert.Trees.SourceMovingWeights
+import Analysis.LipschitzHilbert.Estimates.EndpointWeightBounds
 
 namespace OAI
 

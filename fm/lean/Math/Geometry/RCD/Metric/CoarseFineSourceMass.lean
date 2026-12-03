@@ -1,5 +1,5 @@
-import geometry.rcd.metric.CoarseFineImageHoleVolume
-import geometry.rcd.coordinates.LocalCoordinateImageMass
+import Geometry.RCD.Metric.CoarseFineImageHoleVolume
+import Geometry.RCD.Coordinates.LocalCoordinateImageMass
 
 namespace OAI
 

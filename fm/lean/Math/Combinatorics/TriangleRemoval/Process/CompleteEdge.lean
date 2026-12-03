@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.process.TerminalLaw
-import combinatorics.triangle_removal.spectral.MatrixInfinityAlgHom
-import combinatorics.triangle_removal.asymptotics.ActiveL2Map
+import Combinatorics.TriangleRemoval.Process.TerminalLaw
+import Combinatorics.TriangleRemoval.Spectral.MatrixInfinityAlgHom
+import Combinatorics.TriangleRemoval.Asymptotics.ActiveL2Map
 
 namespace OAI
 

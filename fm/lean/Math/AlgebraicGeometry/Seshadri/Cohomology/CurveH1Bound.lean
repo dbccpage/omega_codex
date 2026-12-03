@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.SurfaceTopGrowth
+import AlgebraicGeometry.Seshadri.Geometry.SurfaceTopGrowth
 
 namespace OAI
 

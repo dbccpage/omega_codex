@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.CoordinateRestriction
-import algebraic_geometry.divisors.line_bundles.FunctionFieldUnitGerm
-import algebraic_geometry.divisors.line_bundles.line_bundle.Divisor
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.CoordinateRestriction
+import AlgebraicGeometry.Divisors.LineBundles.FunctionFieldUnitGerm
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.Divisor
 
 /-! # Rational Coefficient -/
 

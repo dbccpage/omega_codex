@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.FreeExpectation
+import Analysis.KadisonSimilarity.FreeProduct.FreeExpectation
 import Mathlib.Data.List.Induction
 
 namespace OAI

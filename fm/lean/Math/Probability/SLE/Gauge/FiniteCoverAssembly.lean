@@ -1,5 +1,5 @@
-import probability.sle.gauge.DenseCoverCore
-import probability.sle.gauge.ExpectedCoverCharge
+import Probability.SLE.Gauge.DenseCoverCore
+import Probability.SLE.Gauge.ExpectedCoverCharge
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.Metric
+import Geometry.IsometricImmersion.Metric
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Tactic.FinCases
 

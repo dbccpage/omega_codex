@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FixedGeometric
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.MarkedLevel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FixedGeometric
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.MarkedLevel
 
 /-! # Principal Geometric Theta -/
 

@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.approximation.ResolventAverageBound
-import mathematical_physics.boltzmann.compactness.EntropyUniformIntegrability
-import mathematical_physics.boltzmann.compactness.MeasurableResolvent
-import mathematical_physics.boltzmann.compactness.PeriodicMomentEntropy
+import MathematicalPhysics.Boltzmann.Approximation.ResolventAverageBound
+import MathematicalPhysics.Boltzmann.Compactness.EntropyUniformIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.MeasurableResolvent
+import MathematicalPhysics.Boltzmann.Compactness.PeriodicMomentEntropy
 
 namespace OAI
 

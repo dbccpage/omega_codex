@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarSpill
-import hierarchy.TaggedWideSpillPosition
+import Hierarchy.TaggedWideCalendarSpill
+import Hierarchy.TaggedWideSpillPosition
 
 namespace OAI
 /-! # The original paid scatter seats and the positions of a dated commodity comparison -/

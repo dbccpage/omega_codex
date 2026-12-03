@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.LocalConfigurationPattern
+import Combinatorics.BalancedRyser.Local.LocalConfigurationPattern
 
 namespace OAI
 

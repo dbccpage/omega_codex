@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GlobalSeriesEvaluation
+import Combinatorics.Chromatic.Shuffle.GlobalSeriesEvaluation
 
 namespace OAI
 

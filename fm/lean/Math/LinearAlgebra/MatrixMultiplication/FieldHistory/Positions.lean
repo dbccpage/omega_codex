@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_history.Geometry
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Geometry
 
 namespace OAI
 

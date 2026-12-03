@@ -1,4 +1,4 @@
-import geometry.projection_volume.ProjectionJacobian
+import Geometry.ProjectionVolume.ProjectionJacobian
 
 namespace OAI
 

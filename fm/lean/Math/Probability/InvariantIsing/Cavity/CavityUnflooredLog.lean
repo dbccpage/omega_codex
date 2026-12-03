@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityLogFloor
+import Probability.InvariantIsing.Cavity.CavityLogFloor
 
 namespace OAI
 

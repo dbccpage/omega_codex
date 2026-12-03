@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.install.ControlWeight
-import linear_algebra.matrix_exponent.install.Products
-import linear_algebra.matrix_exponent.tagged.SortBack
-import linear_algebra.matrix_exponent.diagram.Wide
-import linear_algebra.matrix_exponent.coloring.Add
-import linear_algebra.matrix_exponent.diagonal.AlphabetCode
+import LinearAlgebra.MatrixExponent.Install.ControlWeight
+import LinearAlgebra.MatrixExponent.Install.Products
+import LinearAlgebra.MatrixExponent.Tagged.SortBack
+import LinearAlgebra.MatrixExponent.Diagram.Wide
+import LinearAlgebra.MatrixExponent.Coloring.Add
+import LinearAlgebra.MatrixExponent.Diagonal.AlphabetCode
 
 section
 /-! # Products of weights on disjoint sets of named bits -/

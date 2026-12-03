@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.StoredOrderedMixers
-import combinatorics.low_space_subset_sum.representation.RepresentationBackgroundSource
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredOrderedMixers
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationBackgroundSource
 
 namespace OAI
 

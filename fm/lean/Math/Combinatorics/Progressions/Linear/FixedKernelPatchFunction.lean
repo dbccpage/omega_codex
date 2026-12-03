@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.PolynomialShearObservableNet
-import combinatorics.progressions.probability.ObservedProductDensity
+import Combinatorics.Progressions.Polynomial.PolynomialShearObservableNet
+import Combinatorics.Progressions.Probability.ObservedProductDensity
 
 namespace OAI
 

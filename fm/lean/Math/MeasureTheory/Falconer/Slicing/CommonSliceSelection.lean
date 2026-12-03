@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.FiniteFamilyOverlap
-import measure_theory.falconer.geometry.ScalarBallCandidates
+import MeasureTheory.Falconer.Estimates.FiniteFamilyOverlap
+import MeasureTheory.Falconer.Geometry.ScalarBallCandidates
 
 namespace OAI
 

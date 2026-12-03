@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.open.ManifoldDolbeault
-import algebraic_geometry.divisor_class.chern.open.DolbeaultSquared
+import AlgebraicGeometry.DivisorClass.Chern.Open.ManifoldDolbeault
+import AlgebraicGeometry.DivisorClass.Chern.Open.DolbeaultSquared
 
 /-! # Dolbeault Charts -/
 

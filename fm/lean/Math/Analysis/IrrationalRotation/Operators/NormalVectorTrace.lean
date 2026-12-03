@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.NormalAffiliation
+import Analysis.IrrationalRotation.Model.NormalAffiliation
 
 namespace OAI
 

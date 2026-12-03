@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularTwistedPrimitive
-import number_theory.cubic_moment.estimates.MixedPrimitiveData
+import NumberTheory.CubicMoment.Angular.AngularTwistedPrimitive
+import NumberTheory.CubicMoment.Estimates.MixedPrimitiveData
 
 namespace OAI
 

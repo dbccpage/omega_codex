@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.walls.WallVanishingMomentCoefficients
-import analysis.conductivity.sobolev.WallParticularFinish
+import Analysis.Conductivity.Walls.WallVanishingMomentCoefficients
+import Analysis.Conductivity.Sobolev.WallParticularFinish
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Measure.OpenPos
-import geometry.nodal_sets.waves.EuclideanGaussianSmallBall
+import Geometry.NodalSets.Waves.EuclideanGaussianSmallBall
 
 namespace OAI
 

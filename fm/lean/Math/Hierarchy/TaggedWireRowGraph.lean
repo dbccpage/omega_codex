@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireRoutes
-import linear_algebra.spectral_books.chord_graph.BoundedPatchReplacementWiring
+import Hierarchy.TaggedWireRoutes
+import LinearAlgebra.SpectralBooks.ChordGraph.BoundedPatchReplacementWiring
 
 namespace OAI
 /-! # The ordered native endpoints of each physical edge row -/

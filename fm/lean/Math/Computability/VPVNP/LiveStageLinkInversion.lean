@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveStagePaths
+import Computability.VPVNP.LiveStagePaths
 
 /-! # Recovering an accepting source segment from an accepting linked run -/
 

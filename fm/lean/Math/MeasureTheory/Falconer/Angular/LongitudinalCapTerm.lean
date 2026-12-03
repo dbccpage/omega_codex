@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.RadialPairSwap
-import measure_theory.falconer.geometry.NonstationaryGeometry
+import MeasureTheory.Falconer.Radial.RadialPairSwap
+import MeasureTheory.Falconer.Geometry.NonstationaryGeometry
 
 namespace OAI
 

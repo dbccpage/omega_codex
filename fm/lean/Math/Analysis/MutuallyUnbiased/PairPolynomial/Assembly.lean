@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.pair_polynomial.Grid
+import Analysis.MutuallyUnbiased.PairPolynomial.Grid
 
 namespace OAI
 

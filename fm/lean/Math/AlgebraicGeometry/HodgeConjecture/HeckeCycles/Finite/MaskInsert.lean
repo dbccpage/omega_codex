@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PrimeQuadratic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.PlaceAt
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PrimeQuadratic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.PlaceAt
 
 /-! # Mask Insert -/
 

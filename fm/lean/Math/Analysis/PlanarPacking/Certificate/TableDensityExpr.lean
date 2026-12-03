@@ -1,14 +1,14 @@
-import analysis.planar_packing.certificate.Columns10
-import analysis.planar_packing.certificate.Columns20
-import analysis.planar_packing.certificate.Columns30
-import analysis.planar_packing.certificate.Columns40
-import analysis.planar_packing.certificate.Columns50
-import analysis.planar_packing.certificate.Columns60
-import analysis.planar_packing.certificate.Columns70
-import analysis.planar_packing.certificate.Columns80
-import analysis.planar_packing.certificate.Columns90
-import analysis.planar_packing.certificate.Columns100
-import analysis.planar_packing.TableDensityBase
+import Analysis.PlanarPacking.Certificate.Columns10
+import Analysis.PlanarPacking.Certificate.Columns20
+import Analysis.PlanarPacking.Certificate.Columns30
+import Analysis.PlanarPacking.Certificate.Columns40
+import Analysis.PlanarPacking.Certificate.Columns50
+import Analysis.PlanarPacking.Certificate.Columns60
+import Analysis.PlanarPacking.Certificate.Columns70
+import Analysis.PlanarPacking.Certificate.Columns80
+import Analysis.PlanarPacking.Certificate.Columns90
+import Analysis.PlanarPacking.Certificate.Columns100
+import Analysis.PlanarPacking.TableDensityBase
 
 namespace OAI
 

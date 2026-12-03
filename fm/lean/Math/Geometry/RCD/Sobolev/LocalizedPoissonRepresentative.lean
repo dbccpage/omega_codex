@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.sobolev.LocalizedPoissonAverages
-import geometry.rcd.sobolev.LocalAverageRepresentative
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Sobolev.LocalizedPoissonAverages
+import Geometry.RCD.Sobolev.LocalAverageRepresentative
 
 namespace OAI
 

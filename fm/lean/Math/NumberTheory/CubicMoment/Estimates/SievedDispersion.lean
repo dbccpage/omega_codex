@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DivisorDispersion
-import number_theory.cubic_moment.estimates.SieveMobius
+import NumberTheory.CubicMoment.Estimates.DivisorDispersion
+import NumberTheory.CubicMoment.Estimates.SieveMobius
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.linear.CoverExpansion
-import algebraic_geometry.hilbert_scheme.presentations.ReversedModuleCech
+import AlgebraicGeometry.HilbertScheme.Presentations.Linear.CoverExpansion
+import AlgebraicGeometry.HilbertScheme.Presentations.ReversedModuleCech
 
 /-! # Top Linear Cover Expansion -/
 

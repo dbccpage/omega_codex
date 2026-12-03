@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceBoundaryTotalError
-import analysis.lipschitz_hilbert.trees.SourceBoundaryEntropy
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryTotalError
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryEntropy
 
 namespace OAI
 

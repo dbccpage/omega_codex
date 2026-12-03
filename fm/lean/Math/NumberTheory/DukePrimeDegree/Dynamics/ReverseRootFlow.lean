@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.RootFlowGeneric
+import NumberTheory.DukePrimeDegree.Dynamics.RootFlowGeneric
 
 namespace OAI
 

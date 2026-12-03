@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.RCDPoissonEnergySubsolution
-import geometry.rcd.sobolev.SubsolutionUpperTailGap
+import Geometry.RCD.Sobolev.RCDPoissonEnergySubsolution
+import Geometry.RCD.Sobolev.SubsolutionUpperTailGap
 
 namespace OAI
 

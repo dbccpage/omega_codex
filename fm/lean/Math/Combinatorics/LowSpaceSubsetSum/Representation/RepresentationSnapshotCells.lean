@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.counting.ParentLiveState
+import Combinatorics.LowSpaceSubsetSum.Counting.ParentLiveState
 
 namespace OAI
 

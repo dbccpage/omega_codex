@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.CodedFilterImages
-import set_theory.partition_principle.definability.TaskRepresentativeCodes
+import SetTheory.PartitionPrinciple.Definability.CodedFilterImages
+import SetTheory.PartitionPrinciple.Definability.TaskRepresentativeCodes
 
 namespace OAI
 

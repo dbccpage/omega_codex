@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.etale.SectionKernel
-import number_theory.padic_hodge.integral_comparison.etale.ConormalRank
-import algebraic_geometry.resolution.blowups.etale.LocalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Etale.SectionKernel
+import NumberTheory.PadicHodge.IntegralComparison.Etale.ConormalRank
+import AlgebraicGeometry.Resolution.Blowups.Etale.LocalCoordinates
 
 /-! # Coordinate Section Kernel -/
 

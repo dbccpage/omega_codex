@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RealLaplaceUniqueness
+import Analysis.KadisonKastler.RealLaplaceUniqueness
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.StarModel
-import geometry.hyperbolic_groups.Pinned
+import Geometry.HyperbolicGroups.StarModel
+import Geometry.HyperbolicGroups.Pinned
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ColumnResponseMean
+import NumberTheory.JointDickman.Amplification.ColumnResponseMean
 
 namespace OAI
 

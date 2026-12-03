@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.ComplexRigidity
-import algebraic_geometry.abelian_moduli.reference_family.pure.AutomorphismDescent
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricFieldModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.ComplexRigidity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.AutomorphismDescent
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricFieldModel
 
 /-! # Geometric Rigidity -/
 

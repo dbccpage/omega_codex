@@ -1,9 +1,9 @@
-import hierarchy.DescentContactJointGeometry
-import hierarchy.DescentResetContactRightHalo
-import hierarchy.DescentContactPreROMRead
-import hierarchy.DescentContactMarkerShape
-import hierarchy.DescentContactCoordinateJoint
-import hierarchy.DescentResetPublicDonorRead
+import Hierarchy.DescentContactJointGeometry
+import Hierarchy.DescentResetContactRightHalo
+import Hierarchy.DescentContactPreROMRead
+import Hierarchy.DescentContactMarkerShape
+import Hierarchy.DescentContactCoordinateJoint
+import Hierarchy.DescentResetPublicDonorRead
 
 namespace OAI
 /-! # Authentic old signed representatives of both new endpoint coordinates -/

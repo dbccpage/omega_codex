@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.TriangleAPComparison
-import linear_algebra.spectral_books.TriangleWirePrice
+import LinearAlgebra.SpectralBooks.TriangleAPComparison
+import LinearAlgebra.SpectralBooks.TriangleWirePrice
 
 /-! # The triangle diagonal is bounded above by its semiperimeter
 

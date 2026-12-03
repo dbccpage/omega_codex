@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FixedPivotEnergyTransport
-import number_theory.ostmann.construction.ConstituentPriorAssembly
+import NumberTheory.Ostmann.Construction.FixedPivotEnergyTransport
+import NumberTheory.Ostmann.Construction.ConstituentPriorAssembly
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # The fixed short-key gate on a signed chip and the physical peer words -/

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.ground_state.CascadePassage
-import probability.sk_value.equations.StrictProfile
+import Probability.SKValue.GroundState.CascadePassage
+import Probability.SKValue.Equations.StrictProfile
 
 namespace OAI
 

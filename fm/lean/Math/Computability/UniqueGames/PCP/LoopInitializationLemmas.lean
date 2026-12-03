@@ -1,15 +1,15 @@
 import Mathlib.Tactic.Ring
-import computability.unique_games.machines.GraphCounterStartLemmas
-import computability.unique_games.machines.MachineFiniteAlphabet
-import computability.unique_games.machines.MachineLazyTableRuntime
-import computability.unique_games.machines.MachinePaddedOverlayRuntimeLemmas
-import computability.unique_games.machines.MachineRegularTableBoundsLemmas
-import computability.unique_games.machines.PoweringPolynomialBudgetLemmas
-import computability.unique_games.pcp.Body
-import computability.unique_games.pcp.DriverLemmas
-import computability.unique_games.pcp.Initialization
-import computability.unique_games.pcp.LoopState
-import computability.unique_games.pcp.RawInitialTablesLemmas
+import Computability.UniqueGames.Machines.GraphCounterStartLemmas
+import Computability.UniqueGames.Machines.MachineFiniteAlphabet
+import Computability.UniqueGames.Machines.MachineLazyTableRuntime
+import Computability.UniqueGames.Machines.MachinePaddedOverlayRuntimeLemmas
+import Computability.UniqueGames.Machines.MachineRegularTableBoundsLemmas
+import Computability.UniqueGames.Machines.PoweringPolynomialBudgetLemmas
+import Computability.UniqueGames.PCP.Body
+import Computability.UniqueGames.PCP.DriverLemmas
+import Computability.UniqueGames.PCP.Initialization
+import Computability.UniqueGames.PCP.LoopState
+import Computability.UniqueGames.PCP.RawInitialTablesLemmas
 
 namespace OAI
 

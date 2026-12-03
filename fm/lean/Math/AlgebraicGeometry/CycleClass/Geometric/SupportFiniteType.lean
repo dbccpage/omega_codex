@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.GenericPoint
-import algebraic_geometry.foundations.scheme.ClosedProjective
+import AlgebraicGeometry.CycleClass.Geometric.GenericPoint
+import AlgebraicGeometry.Foundations.Scheme.ClosedProjective
 
 /-! # Support Finite Type -/
 

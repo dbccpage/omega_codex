@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.search.BudgetedReplay
-import combinatorics.low_space_subset_sum.search.BudgetedReplayLoops
-import combinatorics.low_space_subset_sum.streams.CountedJoinOne
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedReplay
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedReplayLoops
+import Combinatorics.LowSpaceSubsetSum.Streams.CountedJoinOne
 
 namespace OAI
 

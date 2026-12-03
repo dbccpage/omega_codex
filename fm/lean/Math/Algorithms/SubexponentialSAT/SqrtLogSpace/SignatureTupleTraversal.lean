@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleProgram
-import algorithms.subexponential_sat.sqrt_log.MomentsBuckets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleProgram
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsBuckets
 import Mathlib.Algebra.BigOperators.Intervals
 
 /-!

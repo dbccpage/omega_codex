@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.AntisymmetricPairNiltest
+import Combinatorics.Progressions.Nilpotent.AntisymmetricPairNiltest
 
 namespace OAI
 

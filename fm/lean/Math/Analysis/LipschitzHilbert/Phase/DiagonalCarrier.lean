@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.PhaseMotion
-import analysis.lipschitz_hilbert.phase.DominantNormalization
+import Analysis.LipschitzHilbert.Phase.PhaseMotion
+import Analysis.LipschitzHilbert.Phase.DominantNormalization
 
 namespace OAI
 

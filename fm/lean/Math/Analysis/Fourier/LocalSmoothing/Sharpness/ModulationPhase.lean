@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.sharpness.AnnularWeights
-import analysis.fourier.restriction.Modulation
+import Analysis.Fourier.LocalSmoothing.Sharpness.AnnularWeights
+import Analysis.Fourier.Restriction.Modulation
 import Mathlib.Analysis.SpecificLimits.Basic
 
 open OAI.Analysis.Fourier.Wave

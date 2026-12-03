@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.SelectionSequence
-import computability.min_uncut.games.HintSimulation
+import Computability.MinUncut.PCP.SelectionSequence
+import Computability.MinUncut.Games.HintSimulation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedBankInheritedScalarCapacity
-import computability.border_vnp.PackedBankHeaderCapacity
-import computability.border_vnp.PackedBankLocationBounds
-import computability.border_vnp.PackedInheritedProfileState
+import Computability.BorderVNP.PackedBankInheritedScalarCapacity
+import Computability.BorderVNP.PackedBankHeaderCapacity
+import Computability.BorderVNP.PackedBankLocationBounds
+import Computability.BorderVNP.PackedInheritedProfileState
 
 /-! # Numerical bounds for the physical operands of fresh crossing sites
 

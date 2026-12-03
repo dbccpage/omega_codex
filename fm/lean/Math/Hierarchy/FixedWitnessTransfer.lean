@@ -1,6 +1,6 @@
-import hierarchy.DegreeBorderProjection
-import hierarchy.GraphMonomials
-import computability.vpvnp.PolynomialBounds
+import Hierarchy.DegreeBorderProjection
+import Hierarchy.GraphMonomials
+import Computability.VPVNP.PolynomialBounds
 
 namespace OAI
 /-! # Transfer from fixed graph exponents to growing graph families

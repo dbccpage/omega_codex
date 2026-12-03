@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.ListWordProgram
-import combinatorics.contingency_tables.transport.DyadicAcceptance
+import Combinatorics.ContingencyTables.Machines.ListWordProgram
+import Combinatorics.ContingencyTables.Transport.DyadicAcceptance
 
 namespace OAI
 

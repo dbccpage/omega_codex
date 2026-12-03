@@ -1,7 +1,7 @@
-import topology.artin_groups.parabolic_intersections.RelativeLowerContractible
-import topology.artin_groups.parabolic_intersections.RelativePoset
-import topology.artin_groups.parabolic_intersections.ConnectedMinima
-import topology.artin_groups.realizations.WeightColor
+import Topology.ArtinGroups.ParabolicIntersections.RelativeLowerContractible
+import Topology.ArtinGroups.ParabolicIntersections.RelativePoset
+import Topology.ArtinGroups.ParabolicIntersections.ConnectedMinima
+import Topology.ArtinGroups.Realizations.WeightColor
 
 namespace OAI
 

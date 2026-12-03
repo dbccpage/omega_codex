@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveHeaderIndexStages
-import computability.vpvnp.LiveHeaderAdvice
-import computability.vpvnp.LiveHeaderPrefix
+import Computability.VPVNP.LiveHeaderIndexStages
+import Computability.VPVNP.LiveHeaderAdvice
+import Computability.VPVNP.LiveHeaderPrefix
 
 /-! # The distributed advice scan in the native header table -/
 

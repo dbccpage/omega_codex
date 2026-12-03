@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.separation.ComplexAuxiliarySeparation
-import linear_algebra.matrix_multiplication.separation.ComplexStageHierarchyResources
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexAuxiliarySeparation
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexStageHierarchyResources
 
 namespace OAI
 

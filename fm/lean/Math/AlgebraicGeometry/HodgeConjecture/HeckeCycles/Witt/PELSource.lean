@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.LiftRecovery
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PELFamily
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Models
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ReductionSpecification
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotientFibers
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.LiftRecovery
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PELFamily
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Models
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ReductionSpecification
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotientFibers
 
 /-! # PEL Source -/
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.MixedQuartetCoordinates
-import number_theory.ostmann.characters.QuartetSamePairBound
-import number_theory.ostmann.characters.QuartetCrossBound
-import number_theory.ostmann.tree.UntouchedQuartetBound
+import NumberTheory.Ostmann.Characters.MixedQuartetCoordinates
+import NumberTheory.Ostmann.Characters.QuartetSamePairBound
+import NumberTheory.Ostmann.Characters.QuartetCrossBound
+import NumberTheory.Ostmann.Tree.UntouchedQuartetBound
 
 namespace OAI
 

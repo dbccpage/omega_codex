@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.SpaceOver
-import algebraic_geometry.divisors.line_bundles.open.ProductCycleSquare
-import algebraic_geometry.divisors.line_bundles.open.ImmersionNoetherian
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.SpaceOver
+import AlgebraicGeometry.Divisors.LineBundles.Open.ProductCycleSquare
+import AlgebraicGeometry.Divisors.LineBundles.Open.ImmersionNoetherian
 
 /-! # Product Chart -/
 

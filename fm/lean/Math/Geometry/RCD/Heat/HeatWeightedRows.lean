@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatWeightedEvaluation
-import geometry.rcd.heat.CanonicalKernelConstruction
+import Geometry.RCD.Heat.HeatWeightedEvaluation
+import Geometry.RCD.Heat.CanonicalKernelConstruction
 
 namespace OAI
 

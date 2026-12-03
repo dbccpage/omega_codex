@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.DerivationKaplansky
-import analysis.commutator.MainMatrix
-import analysis.commutator.MinimalCorner
-import analysis.commutator.ConcreteCornerVonNeumann
-import analysis.commutator.ReducingMatrix
+import Analysis.Commutator.DerivationKaplansky
+import Analysis.Commutator.MainMatrix
+import Analysis.Commutator.MinimalCorner
+import Analysis.Commutator.ConcreteCornerVonNeumann
+import Analysis.Commutator.ReducingMatrix
 
 namespace OAI
 

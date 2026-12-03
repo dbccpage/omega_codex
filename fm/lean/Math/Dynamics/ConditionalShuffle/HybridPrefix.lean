@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.HybridRaw
+import Dynamics.ConditionalShuffle.HybridRaw
 
 namespace OAI
 

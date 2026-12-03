@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.RowMajorPrefixFibres
-import combinatorics.contingency_tables.sampling.PhysicalContextVariance
+import Combinatorics.ContingencyTables.Transport.RowMajorPrefixFibres
+import Combinatorics.ContingencyTables.Sampling.PhysicalContextVariance
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.JointAffineBooleanSource
+import Combinatorics.Progressions.Lattices.JointAffineBooleanSource
 
 namespace OAI
 

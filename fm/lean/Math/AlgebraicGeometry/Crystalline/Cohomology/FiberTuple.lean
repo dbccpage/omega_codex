@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.NonemptyCechExtra
+import AlgebraicGeometry.Crystalline.Cohomology.NonemptyCechExtra
 
 /-! # Fiber Tuple -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BoundaryFiniteIsomorphism
-import analysis.kadison_kastler.SpatialProduct
+import Analysis.KadisonKastler.BoundaryFiniteIsomorphism
+import Analysis.KadisonKastler.SpatialProduct
 
 namespace OAI
 

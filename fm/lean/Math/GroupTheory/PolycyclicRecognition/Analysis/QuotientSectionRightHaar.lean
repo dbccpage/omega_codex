@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.QuotientSectionHaar
-import group_theory.polycyclic_recognition.analysis.HaarProduct
-import group_theory.polycyclic_recognition.analysis.SkewMeasureFiber
+import GroupTheory.PolycyclicRecognition.Analysis.QuotientSectionHaar
+import GroupTheory.PolycyclicRecognition.Analysis.HaarProduct
+import GroupTheory.PolycyclicRecognition.Analysis.SkewMeasureFiber
 
 namespace OAI
 

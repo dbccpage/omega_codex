@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.RowTail
-import number_theory.dirichlet_l.reflection.ShapeWeights
+import NumberTheory.DirichletL.Reflection.RowTail
+import NumberTheory.DirichletL.Reflection.ShapeWeights
 
 namespace OAI
 

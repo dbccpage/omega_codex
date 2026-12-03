@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.TileStarIncomingCodes
-import set_theory.partition_principle.models.ExternalCopyQuotient
+import SetTheory.PartitionPrinciple.Geometry.TileStarIncomingCodes
+import SetTheory.PartitionPrinciple.Models.ExternalCopyQuotient
 
 namespace OAI
 

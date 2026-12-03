@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.LocalResidue
-import computability.multitape_weak_eth.PrivateEnumeration
+import Computability.MultitapeWeakETH.LocalResidue
+import Computability.MultitapeWeakETH.PrivateEnumeration
 
 /-! # The complete tape evaluation of a sparse formula with an explicit candidate pool -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.MutatedPathIndependent
-import combinatorics.chromatic.quantum_torus.MutationConvexSigns
+import Combinatorics.Chromatic.Walls.MutatedPathIndependent
+import Combinatorics.Chromatic.QuantumTorus.MutationConvexSigns
 
 namespace OAI
 

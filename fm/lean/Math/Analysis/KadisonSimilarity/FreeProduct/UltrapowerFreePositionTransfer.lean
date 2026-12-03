@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.TracialIncludedCorners
-import analysis.kadison_similarity.free_product.TracialHomCompression
-import analysis.kadison_similarity.tracial.PopaConjugatePosition
+import Analysis.KadisonSimilarity.Tracial.TracialIncludedCorners
+import Analysis.KadisonSimilarity.FreeProduct.TracialHomCompression
+import Analysis.KadisonSimilarity.Tracial.PopaConjugatePosition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.DirectedLowerCentral
+import GroupTheory.PolycyclicRecognition.Algebra.DirectedLowerCentral
 import Mathlib.Algebra.Group.Subgroup.Pointwise
 
 namespace OAI

@@ -1,9 +1,9 @@
-import combinatorics.edit_approximation.refinement.PhysicalWarmupQuery
-import combinatorics.edit_approximation.geometry.GatheredLocalStep
-import combinatorics.edit_approximation.refinement.PhysicalInputEncoding
-import combinatorics.edit_approximation.geometry.OnlineEarlierDependence
-import combinatorics.edit_approximation.geometry.EarlierValueDependence
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalWarmupQuery
+import Combinatorics.EditApproximation.Geometry.GatheredLocalStep
+import Combinatorics.EditApproximation.Refinement.PhysicalInputEncoding
+import Combinatorics.EditApproximation.Geometry.OnlineEarlierDependence
+import Combinatorics.EditApproximation.Geometry.EarlierValueDependence
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

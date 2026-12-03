@@ -1,5 +1,5 @@
-import analysis.factor_generation.ProductWords
-import analysis.factor_generation.ResidualCompletion
+import Analysis.FactorGeneration.ProductWords
+import Analysis.FactorGeneration.ResidualCompletion
 
 namespace OAI
 

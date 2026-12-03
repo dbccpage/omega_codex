@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.OwnRealsConstruction
-import computability.degree_rigidity.constructibility.FiniteDefinitionTransfer
-import computability.degree_rigidity.ordinal_codes.LevelSubsetDefinition
+import Computability.DegreeRigidity.Representation.OwnRealsConstruction
+import Computability.DegreeRigidity.Constructibility.FiniteDefinitionTransfer
+import Computability.DegreeRigidity.OrdinalCodes.LevelSubsetDefinition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.OuterJoinConfiguration
-import analysis.coulomb_radii.field_analysis.SliceExpectation
+import Analysis.CoulombRadii.FieldAnalysis.OuterJoinConfiguration
+import Analysis.CoulombRadii.FieldAnalysis.SliceExpectation
 
 namespace OAI
 

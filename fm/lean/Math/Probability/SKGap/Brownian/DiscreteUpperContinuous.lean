@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.stability.FieldSquareSum
-import probability.sk_gap.localization.UpperClockTendstoTop
+import Probability.SKGap.Stability.FieldSquareSum
+import Probability.SKGap.Localization.UpperClockTendstoTop
 
 namespace OAI
 

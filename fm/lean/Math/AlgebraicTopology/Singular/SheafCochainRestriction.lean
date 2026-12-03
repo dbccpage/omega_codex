@@ -14,8 +14,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.singular.SheafCochainResolution
-import category_theory.concrete_category.Notation
+import AlgebraicTopology.Singular.SheafCochainResolution
+import CategoryTheory.ConcreteCategory.Notation
 
 /-! # Sheaf Cochain Restriction -/
 

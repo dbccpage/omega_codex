@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.StatesMass
-import optimization.linear_programming.price_game.MomentLocalCost
-import optimization.linear_programming.price_game.MomentScoreBound
+import Optimization.LinearProgramming.PriceGame.StatesMass
+import Optimization.LinearProgramming.PriceGame.MomentLocalCost
+import Optimization.LinearProgramming.PriceGame.MomentScoreBound
 import Mathlib.Data.Nat.Size
 
 /-! Concrete bounds for the trial tree and arithmetic in Sections 5 and 7. -/

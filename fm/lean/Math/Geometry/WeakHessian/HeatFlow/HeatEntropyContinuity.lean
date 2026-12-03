@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.HeatEVI
-import geometry.weak_hessian.entropy.EntropyStability
+import Geometry.WeakHessian.HeatFlow.HeatEVI
+import Geometry.WeakHessian.Entropy.EntropyStability
 
 namespace OAI
 

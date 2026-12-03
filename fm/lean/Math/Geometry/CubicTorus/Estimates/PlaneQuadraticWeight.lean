@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.SurfaceH1Translation
+import Geometry.CubicTorus.Regularity.SurfaceH1Translation
 
 namespace OAI
 

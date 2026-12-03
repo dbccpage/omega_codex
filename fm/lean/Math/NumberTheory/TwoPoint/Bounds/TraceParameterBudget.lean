@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.WitnessScaleParameters
+import NumberTheory.TwoPoint.Walks.WitnessScaleParameters
 
 namespace OAI
 

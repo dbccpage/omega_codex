@@ -1,6 +1,6 @@
-import analysis.fourier.restriction.BoundedPhases
-import analysis.fourier.restriction.PhaseStrong
-import analysis.fourier.restriction.LatticeBound
+import Analysis.Fourier.Restriction.BoundedPhases
+import Analysis.Fourier.Restriction.PhaseStrong
+import Analysis.Fourier.Restriction.LatticeBound
 
 open _root_.MeasureTheory
 open scoped ENNReal BigOperators

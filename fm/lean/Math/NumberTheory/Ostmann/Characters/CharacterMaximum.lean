@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.QuadraticClassification
+import NumberTheory.Ostmann.Characters.QuadraticClassification
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.CharacteristicTaylor
+import Probability.Ballisticity.Estimates.CharacteristicTaylor
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.surface_immersion.primitive.ConstructSupportedPrimitivePatch
-import geometry.surface_immersion.atlas.PhaseMetricRegion
-import geometry.surface_immersion.atlas.PhaseFrontierAvoidance
-import geometry.surface_immersion.primitive.CircularPhaseBoundaryCurve
+import Geometry.SurfaceImmersion.Primitive.ConstructSupportedPrimitivePatch
+import Geometry.SurfaceImmersion.Atlas.PhaseMetricRegion
+import Geometry.SurfaceImmersion.Atlas.PhaseFrontierAvoidance
+import Geometry.SurfaceImmersion.Primitive.CircularPhaseBoundaryCurve
 
 namespace OAI
 

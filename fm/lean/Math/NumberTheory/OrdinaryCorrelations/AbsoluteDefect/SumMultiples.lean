@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.WeightedPartialSumBound
-import number_theory.ordinary_correlations.absolute_defect.TentPhaseIntegral
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.WeightedPartialSumBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.TentPhaseIntegral
 
 namespace OAI
 

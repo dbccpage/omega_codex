@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSiteGraphInput
-import computability.vpvnp.RAMProcessorChoiceCount
+import Computability.VPVNP.RAMTapeSiteGraphInput
+import Computability.VPVNP.RAMProcessorChoiceCount
 
 /-! # Cardinal of the bounded choice strings on the parsed incident tape -/
 

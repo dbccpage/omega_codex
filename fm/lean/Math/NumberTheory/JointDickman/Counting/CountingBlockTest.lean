@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.CountingCandidateApproximation
-import number_theory.joint_dickman.counting.CountingSiteTestBound
-import number_theory.joint_dickman.counting.LagEnvelopeTests
+import NumberTheory.JointDickman.Counting.CountingCandidateApproximation
+import NumberTheory.JointDickman.Counting.CountingSiteTestBound
+import NumberTheory.JointDickman.Counting.LagEnvelopeTests
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.variation.OrderVariations
+import Probability.SKValue.Variation.OrderVariations
 
 namespace OAI
 

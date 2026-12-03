@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.Relations
-import computability.max_cut.machines.Lookup
+import Computability.MaxCut.Machines.Relations
+import Computability.MaxCut.Machines.Lookup
 
 namespace OAI
 

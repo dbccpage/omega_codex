@@ -1,5 +1,5 @@
-import representation_theory.restricted_tilting.GoodKernel
-import representation_theory.restricted_tilting.TensorWeights
+import RepresentationTheory.RestrictedTilting.GoodKernel
+import RepresentationTheory.RestrictedTilting.TensorWeights
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.HarmonicRankAffine
-import analysis.conductivity.fourier.TorusFourierAnalytic
+import Analysis.Conductivity.Variational.HarmonicRankAffine
+import Analysis.Conductivity.Fourier.TorusFourierAnalytic
 
 namespace OAI
 

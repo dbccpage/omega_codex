@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.assembly.SupportedPerturbations
-import geometry.isometric_immersion.curvature.MetricCurvatureJet
+import Geometry.IsometricImmersion.Assembly.SupportedPerturbations
+import Geometry.IsometricImmersion.Curvature.MetricCurvatureJet
 
 namespace OAI
 

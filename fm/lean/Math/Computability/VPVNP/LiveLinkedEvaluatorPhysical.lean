@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveLinkedEvaluatorTransport
-import computability.vpvnp.LiveLinkedEvaluatorCut
-import computability.vpvnp.LivePhysicalRoutes
-import computability.vpvnp.LiveHeaderOutputFrame
+import Computability.VPVNP.LiveLinkedEvaluatorTransport
+import Computability.VPVNP.LiveLinkedEvaluatorCut
+import Computability.VPVNP.LivePhysicalRoutes
+import Computability.VPVNP.LiveHeaderOutputFrame
 
 /-!
 # Evaluator inputs and outputs from the actual physical header

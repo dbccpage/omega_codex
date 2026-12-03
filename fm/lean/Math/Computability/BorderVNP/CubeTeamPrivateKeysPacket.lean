@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeTeamPrivateKeysView
+import Computability.BorderVNP.CubeTeamPrivateKeysView
 import Mathlib.Data.List.NodupEquivFin
 
 /-! # The private keys of an owned packet in native body order

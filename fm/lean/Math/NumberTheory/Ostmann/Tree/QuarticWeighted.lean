@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.QuarticCollision
+import NumberTheory.Ostmann.Tree.QuarticCollision
 
 namespace OAI
 

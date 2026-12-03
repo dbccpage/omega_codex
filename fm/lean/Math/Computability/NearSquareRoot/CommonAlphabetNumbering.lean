@@ -1,5 +1,5 @@
-import computability.near_square_root.CommonAlphabetMachine
-import computability.near_square_root.ScheduleProgramReindexRun
+import Computability.NearSquareRoot.CommonAlphabetMachine
+import Computability.NearSquareRoot.ScheduleProgramReindexRun
 import Mathlib.Algebra.BigOperators.Fin
 
 /-! # Effective numbering for the serialized control and its input rows -/

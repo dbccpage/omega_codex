@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.Basic
+import Probability.SKBarriers.SpinGlass.Basic
 
 namespace OAI
 

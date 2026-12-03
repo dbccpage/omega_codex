@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.PositiveSlice
+import Geometry.Borsuk.MatrixGeometry.PositiveSlice
 
 namespace OAI
 

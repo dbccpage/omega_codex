@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.estimates.IidListProcess
-import probability.ballisticity.estimates.GridOccupation
-import probability.ballisticity.estimates.SharedLimitPastIdentity
-import probability.ballisticity.estimates.TripleTestPerturbation
+import Probability.Ballisticity.Estimates.IidListProcess
+import Probability.Ballisticity.Estimates.GridOccupation
+import Probability.Ballisticity.Estimates.SharedLimitPastIdentity
+import Probability.Ballisticity.Estimates.TripleTestPerturbation
 
 namespace OAI
 

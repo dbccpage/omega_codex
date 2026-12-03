@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.DiagonalProfileSampling
-import group_theory.polycyclic_recognition.analysis.SequenceCellProfilePairs
+import GroupTheory.PolycyclicRecognition.Analysis.DiagonalProfileSampling
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceCellProfilePairs
 
 namespace OAI
 

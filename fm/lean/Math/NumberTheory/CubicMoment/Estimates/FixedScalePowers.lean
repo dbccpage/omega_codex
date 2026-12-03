@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.DilatedMomentPowers
+import NumberTheory.CubicMoment.Estimates.DilatedMomentPowers
 
 namespace OAI
 

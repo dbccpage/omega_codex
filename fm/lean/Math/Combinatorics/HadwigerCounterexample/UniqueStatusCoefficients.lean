@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.BinaryStatusComparison
+import Combinatorics.HadwigerCounterexample.BinaryStatusComparison
 
 namespace OAI
 

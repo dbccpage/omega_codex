@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RadialTransportWeight
+import Geometry.RCD.Transport.RadialTransportWeight
 
 namespace OAI
 

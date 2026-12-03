@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.UnitBoxAmplitude
+import Combinatorics.Progressions.Geometry.UnitBoxAmplitude
 
 namespace OAI
 

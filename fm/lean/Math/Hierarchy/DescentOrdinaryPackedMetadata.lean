@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedNodeMetadataOrdinary
-import hierarchy.DescentPackedNodeDigit
+import Hierarchy.DescentDatedNodeMetadataOrdinary
+import Hierarchy.DescentPackedNodeDigit
 
 namespace OAI
 /-! # Numeric metadata rows from the paid column and arbitrary normalized span digits -/

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalGradientLipschitz
-import geometry.rcd.sobolev.NestedBallCutoff
+import Geometry.RCD.Sobolev.LocalGradientLipschitz
+import Geometry.RCD.Sobolev.NestedBallCutoff
 
 namespace OAI
 

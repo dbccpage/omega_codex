@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.certificate.MixedTargetBasic
-import analysis.mutually_unbiased.gram_assembly.Coordinates
+import Analysis.MutuallyUnbiased.Certificate.MixedTargetBasic
+import Analysis.MutuallyUnbiased.GramAssembly.Coordinates
 
 namespace OAI
 

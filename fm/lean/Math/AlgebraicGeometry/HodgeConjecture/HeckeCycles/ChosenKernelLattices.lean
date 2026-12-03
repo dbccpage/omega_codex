@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FramedKernelDetection
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricLatticeTargets
+import AlgebraicGeometry.AbelianScheme.TateComparison.FramedKernelDetection
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricLatticeTargets
 
 /-! # Chosen Kernel Lattices -/
 

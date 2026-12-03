@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.LocalIsoRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.RepresentedIsoMonomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.LocalIsoRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RepresentedIsoMonomorphism
 
 /-! # Local Fine Iso Parameter -/
 

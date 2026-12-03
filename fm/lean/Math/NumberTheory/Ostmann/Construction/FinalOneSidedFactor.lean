@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FinalGraphIdentification
-import number_theory.ostmann.tree.TwoVertexReindex
+import NumberTheory.Ostmann.Construction.FinalGraphIdentification
+import NumberTheory.Ostmann.Tree.TwoVertexReindex
 
 namespace OAI
 

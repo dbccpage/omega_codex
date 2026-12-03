@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.site_tensor.Nodes
-import linear_algebra.spectral_books.site_tensor.OneIndexRelocation
-import linear_algebra.spectral_books.IndependentRelocation
-import linear_algebra.spectral_books.Coupling
+import LinearAlgebra.SpectralBooks.SiteTensor.Nodes
+import LinearAlgebra.SpectralBooks.SiteTensor.OneIndexRelocation
+import LinearAlgebra.SpectralBooks.IndependentRelocation
+import LinearAlgebra.SpectralBooks.Coupling
 
 /-! # Independent relocation at a wire split node
 

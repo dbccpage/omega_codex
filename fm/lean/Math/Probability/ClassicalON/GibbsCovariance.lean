@@ -1,4 +1,4 @@
-import probability.classical_on.ProductMoments
+import Probability.ClassicalON.ProductMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PolynomialCoefficientCost
-import linear_algebra.finite_fourier.RankCorrection
+import LinearAlgebra.FiniteFourier.PolynomialCoefficientCost
+import LinearAlgebra.FiniteFourier.RankCorrection
 
 /-! # Weighted coefficient estimate for a rational transfer matrix
 

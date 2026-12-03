@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.CurveLocalRings
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CurveLocalRings
 import Mathlib.RingTheory.LocalProperties.IntegrallyClosed
 
 /-! # Normal Curve Charts -/

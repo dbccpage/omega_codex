@@ -1,5 +1,5 @@
-import analysis.tracial_splitting.SpatialTensor
-import analysis.kadison_kastler.GeneratedAlgebraGap
+import Analysis.TracialSplitting.SpatialTensor
+import Analysis.KadisonKastler.GeneratedAlgebraGap
 
 namespace OAI
 

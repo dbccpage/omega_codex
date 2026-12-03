@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.LocalCurveRadicalCenter
-import algebraic_geometry.resolution.blowups.curve.CenterPointedFrame
-import algebraic_geometry.resolution.blowups.boundary_model.PrincipalEquations
+import AlgebraicGeometry.Resolution.Blowups.LocalCurveRadicalCenter
+import AlgebraicGeometry.Resolution.Blowups.Curve.CenterPointedFrame
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.PrincipalEquations
 
 /-! # Boundary Center Local Equality -/
 

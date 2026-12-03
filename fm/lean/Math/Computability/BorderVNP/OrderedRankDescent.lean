@@ -1,5 +1,5 @@
-import computability.border_vnp.OrderedIntervalMap
-import computability.border_vnp.ModelBaseChange
+import Computability.BorderVNP.OrderedIntervalMap
+import Computability.BorderVNP.ModelBaseChange
 
 /-!
 # Characteristic invariance of ordered border size

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SubgroupPreimage
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SubgroupPreimage
 
 /-! # Subgroup Preimage Geometry -/
 

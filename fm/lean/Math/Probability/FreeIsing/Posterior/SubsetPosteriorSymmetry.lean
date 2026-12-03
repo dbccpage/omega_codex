@@ -1,4 +1,4 @@
-import probability.free_ising.posterior.Symmetry
+import Probability.FreeIsing.Posterior.Symmetry
 
 namespace OAI
 

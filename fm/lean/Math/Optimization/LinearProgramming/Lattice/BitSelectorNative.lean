@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.BitSelectorBridge
-import optimization.linear_programming.lattice.LLLBitNative
-import optimization.linear_programming.oracle_spec.BitStackDeployment
+import Optimization.LinearProgramming.Lattice.BitSelectorBridge
+import Optimization.LinearProgramming.Lattice.LLLBitNative
+import Optimization.LinearProgramming.OracleSpec.BitStackDeployment
 
 /-! A single polynomial-time bit program for the native LLL simultaneous-approximation call. -/
 namespace OAI

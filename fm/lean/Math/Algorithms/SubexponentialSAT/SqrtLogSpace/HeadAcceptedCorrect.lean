@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.HeadAcceptedProgram
-import algorithms.subexponential_sat.sqrt_log_space.HeadAcceptedSpace
-import algorithms.subexponential_sat.sqrt_log_space.FactorAssignmentCorrect
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadAcceptedProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadAcceptedSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorAssignmentCorrect
 
 /-! The fixed accepted branch physically overlays the current assignment,
 computes its whole specialized factor product, and adds that same dictionary

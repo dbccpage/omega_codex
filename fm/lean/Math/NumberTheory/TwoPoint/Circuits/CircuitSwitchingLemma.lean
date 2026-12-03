@@ -1,6 +1,6 @@
-import number_theory.two_point.circuits.CircuitSwitchingMass
-import number_theory.two_point.circuits.CircuitTreeWalk
-import number_theory.two_point.circuits.CircuitGateApproximation
+import NumberTheory.TwoPoint.Circuits.CircuitSwitchingMass
+import NumberTheory.TwoPoint.Circuits.CircuitTreeWalk
+import NumberTheory.TwoPoint.Circuits.CircuitGateApproximation
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

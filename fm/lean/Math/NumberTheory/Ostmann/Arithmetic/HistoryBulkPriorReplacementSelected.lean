@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPriorReplacement
-import number_theory.ostmann.arithmetic.HistoryBulkReplacementGeometryBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPriorReplacement
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReplacementGeometryBasic
 
 namespace OAI
 

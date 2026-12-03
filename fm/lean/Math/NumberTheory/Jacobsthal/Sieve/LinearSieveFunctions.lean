@@ -1,5 +1,5 @@
 import Mathlib.Tactic
-import number_theory.jacobsthal.renewal.DickmanFiniteDecay
+import NumberTheory.Jacobsthal.Renewal.DickmanFiniteDecay
 
 namespace OAI
 

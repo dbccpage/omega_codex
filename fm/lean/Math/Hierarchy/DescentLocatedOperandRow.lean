@@ -1,4 +1,4 @@
-import hierarchy.DescentOriginalOperandLocation
+import Hierarchy.DescentOriginalOperandLocation
 
 namespace OAI
 /-! # Returning a native row observation at its original operand location -/

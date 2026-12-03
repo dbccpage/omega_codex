@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.middle.Prefix
+import Geometry.Convex.GeneralMahler.Middle.Prefix
 
 namespace OAI
 /-! Adaptive grid interpolation verification. -/

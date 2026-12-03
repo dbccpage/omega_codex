@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryNodeOrder
-import hierarchy.DescentTrunkBitHistory
+import Hierarchy.DescentOrdinaryNodeOrder
+import Hierarchy.DescentTrunkBitHistory
 
 namespace OAI
 /-! # Actual retained scalar rows, cable relay rows, and bank nodes across a reset -/

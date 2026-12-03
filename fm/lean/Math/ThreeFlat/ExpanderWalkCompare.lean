@@ -1,4 +1,4 @@
-import three_flat.ExpanderCloudEnergy
+import ThreeFlat.ExpanderCloudEnergy
 
 namespace OAI
 /-! # Comparison with the energy of a lazy barycentric step -/

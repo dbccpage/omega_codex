@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverDescriptorPlacementFrame
-import computability.border_vnp.CoverProductMetadataFrame
+import Computability.BorderVNP.CoverDescriptorPlacementFrame
+import Computability.BorderVNP.CoverProductMetadataFrame
 
 /-! # Exact tile and relative metadata of a moved pack row
 

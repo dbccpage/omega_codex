@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.CoherentHilbert
+import Analysis.CoulombIonization.FormDomain.CoherentHilbert
 
 namespace OAI
 

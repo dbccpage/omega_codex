@@ -1,5 +1,5 @@
-import hierarchy.DescentOccurrenceAllowance
-import hierarchy.DescentPrivateIssued
+import Hierarchy.DescentOccurrenceAllowance
+import Hierarchy.DescentPrivateIssued
 
 namespace OAI
 /-! # Width available to the scalar multiplicity counter on one real staged graph -/

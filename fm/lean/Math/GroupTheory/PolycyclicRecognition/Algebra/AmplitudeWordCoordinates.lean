@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.PolynomialEndpointCoordinates
+import GroupTheory.PolycyclicRecognition.Analysis.PolynomialEndpointCoordinates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.expanders.GraphProducts
-import combinatorics.k_median.machines.RawRotation
+import Combinatorics.KMedian.Expanders.GraphProducts
+import Combinatorics.KMedian.Machines.RawRotation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycles.functoriality.SupportMap
-import algebraic_geometry.cycles.functoriality.FunctionFields
+import AlgebraicGeometry.Cycles.Functoriality.SupportMap
+import AlgebraicGeometry.Cycles.Functoriality.FunctionFields
 
 /-! # Support Fields -/
 

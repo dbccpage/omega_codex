@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projection.RestrictionComposition
-import algebraic_geometry.intersection_theory.projection_formula.projection.ProjectionCoincidence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.RestrictionComposition
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.ProjectionCoincidence
 
 /-! # Defined Pair -/
 

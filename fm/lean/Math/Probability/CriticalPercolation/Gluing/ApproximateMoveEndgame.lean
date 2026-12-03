@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.CoordinateScheme
-import probability.critical_percolation.gluing.CorridorScaleChoice
-import probability.critical_percolation.gluing.CoordinateProspective
+import Probability.CriticalPercolation.GraphGeometry.CoordinateScheme
+import Probability.CriticalPercolation.Gluing.CorridorScaleChoice
+import Probability.CriticalPercolation.Gluing.CoordinateProspective
 
 namespace OAI
 

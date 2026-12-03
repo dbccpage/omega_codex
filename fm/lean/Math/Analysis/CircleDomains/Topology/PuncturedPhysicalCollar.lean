@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.PhysicalCollarCoordinates
+import Analysis.CircleDomains.Topology.PhysicalCollarCoordinates
 
 namespace OAI
 

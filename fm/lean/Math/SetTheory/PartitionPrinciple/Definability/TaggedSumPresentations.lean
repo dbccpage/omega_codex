@@ -1,4 +1,4 @@
-import set_theory.partition_principle.models.GroundSuccessorInjections
+import SetTheory.PartitionPrinciple.Models.GroundSuccessorInjections
 
 namespace OAI
 

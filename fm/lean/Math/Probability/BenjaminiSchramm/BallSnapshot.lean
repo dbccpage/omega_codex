@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.ThinSphereProbability
+import Probability.BenjaminiSchramm.ThinSphereProbability
 
 namespace OAI
 

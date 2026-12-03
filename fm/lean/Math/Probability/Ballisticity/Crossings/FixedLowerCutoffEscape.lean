@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.LayerPairTruthEventMono
-import probability.ballisticity.estimates.SharedWordCylinderLower
+import Probability.Ballisticity.Estimates.LayerPairTruthEventMono
+import Probability.Ballisticity.Estimates.SharedWordCylinderLower
 
 namespace OAI
 

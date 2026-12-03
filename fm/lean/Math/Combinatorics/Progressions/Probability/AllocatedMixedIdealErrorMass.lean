@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedCutoffCoveredEnvelope
-import combinatorics.progressions.estimates.AllocatedProductPrefactorMeasurable
-import combinatorics.progressions.estimates.FiniteWeightedErrorIntegral
+import Combinatorics.Progressions.Estimates.AllocatedCutoffCoveredEnvelope
+import Combinatorics.Progressions.Estimates.AllocatedProductPrefactorMeasurable
+import Combinatorics.Progressions.Estimates.FiniteWeightedErrorIntegral
 
 namespace OAI
 

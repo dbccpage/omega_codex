@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.MorphismOpenFrame
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.CoordinateProjectivePoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.CoordinatesOver
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.CoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.MorphismOpenFrame
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.CoordinateProjectivePoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.CoordinatesOver
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.CoefficientNaturality
 
 /-! # Scalar Coordinate Coverage -/
 

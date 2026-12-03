@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMOccurrenceBounds
-import hierarchy.ProbeFixedPrefixBatch
-import hierarchy.ProtocolRAMCalendarOccurrenceFormat
+import Hierarchy.ProtocolRAMOccurrenceBounds
+import Hierarchy.ProbeFixedPrefixBatch
+import Hierarchy.ProtocolRAMCalendarOccurrenceFormat
 
 namespace OAI
 /-! # Commit expression bounds for the installed physical occurrence directory -/

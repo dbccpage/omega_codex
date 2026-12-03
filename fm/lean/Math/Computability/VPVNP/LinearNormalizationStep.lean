@@ -1,5 +1,5 @@
-import computability.vpvnp.LinearNormalizationDirection
-import computability.vpvnp.LinearNormalizationRoot
+import Computability.VPVNP.LinearNormalizationDirection
+import Computability.VPVNP.LinearNormalizationRoot
 import Mathlib.RingTheory.IntegralClosure.Algebra.Basic
 
 /-!

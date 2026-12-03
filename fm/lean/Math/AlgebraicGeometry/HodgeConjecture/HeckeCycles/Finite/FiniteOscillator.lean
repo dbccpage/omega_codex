@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.FourierHeisenberg
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.Plancherel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.FourierHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.Plancherel
 
 /-! # Finite Oscillator -/
 

@@ -1,4 +1,4 @@
-import probability.lattice_passage.BoundedCost
+import Probability.LatticePassage.BoundedCost
 import Mathlib.Algebra.Order.BigOperators.Group.List
 import Mathlib.Data.Set.Finite.Lemmas
 

@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.FarDerivative
+import Analysis.PDE.Schauder.Calculus.Schauder.FarDerivative
 
 /-! The smooth far contribution is Lipschitz at the scale r^(α−1). -/
 

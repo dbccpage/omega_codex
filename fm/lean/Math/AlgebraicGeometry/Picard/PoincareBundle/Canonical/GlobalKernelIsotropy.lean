@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.SecondKernelFrameEvaluation
-import algebraic_geometry.picard.poincare_bundle.IntersectionObstructionValues
-import algebraic_geometry.picard.poincare_bundle.biextension.Compatibility
+import AlgebraicGeometry.Picard.PoincareBundle.SecondKernelFrameEvaluation
+import AlgebraicGeometry.Picard.PoincareBundle.IntersectionObstructionValues
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.Compatibility
 
 /-! # Global Kernel Isotropy -/
 

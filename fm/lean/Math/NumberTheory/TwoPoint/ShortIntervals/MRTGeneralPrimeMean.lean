@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTGeneralPrimeError
+import NumberTheory.TwoPoint.ShortIntervals.MRTGeneralPrimeError
 
 namespace OAI
 

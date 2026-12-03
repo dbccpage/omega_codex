@@ -1,5 +1,5 @@
-import analysis.separable_quotients.positive.SampledSuppression
-import analysis.separable_quotients.positive.MeasurableCodes
+import Analysis.SeparableQuotients.Positive.SampledSuppression
+import Analysis.SeparableQuotients.Positive.MeasurableCodes
 
 namespace OAI
 

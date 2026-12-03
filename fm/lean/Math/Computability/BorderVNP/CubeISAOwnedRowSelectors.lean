@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedScatterRow
-import computability.border_vnp.CubeISAOwnedScatterSingleRow
+import Computability.BorderVNP.CubeISAOwnedScatterRow
+import Computability.BorderVNP.CubeISAOwnedScatterSingleRow
 
 /-! # Reading packet selectors after the packet and singleton scatters
 

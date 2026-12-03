@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeExpose
-import computability.near_square_root.InterchangeCenterEntry
-import computability.near_square_root.InterchangeCenterSpace
-import computability.near_square_root.InterchangeFatRecursion
+import Computability.NearSquareRoot.InterchangeExpose
+import Computability.NearSquareRoot.InterchangeCenterEntry
+import Computability.NearSquareRoot.InterchangeCenterSpace
+import Computability.NearSquareRoot.InterchangeFatRecursion
 
 /-! # Time and physical space for one recursive interchange node
 

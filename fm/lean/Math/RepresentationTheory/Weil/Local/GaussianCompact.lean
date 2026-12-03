@@ -1,4 +1,4 @@
-import representation_theory.weil.local.QuadraticFourier
+import RepresentationTheory.Weil.Local.QuadraticFourier
 
 /-! # Gaussian Compact -/
 

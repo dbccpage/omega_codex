@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTerminalPorts
-import hierarchy.TaggedWireTimelineLast
+import Hierarchy.TaggedWireTerminalPorts
+import Hierarchy.TaggedWireTimelineLast
 
 namespace OAI
 /-! # An active terminal old-row bit is read from its final chronological slot -/

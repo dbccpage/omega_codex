@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelEffectiveFamily
-import computability.near_square_root.ScheduleRegisterLoom
-import computability.integer_multiplication.code.Slice
+import Computability.NearSquareRoot.KernelEffectiveFamily
+import Computability.NearSquareRoot.ScheduleRegisterLoom
+import Computability.IntegerMultiplication.Code.Slice
 
 /-! # Effective mapping over a runtime list
 

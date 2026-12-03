@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.CompactTransverseCorrection
-import geometry.surface_immersion.correction.FiniteSpecialPointCorrection
+import Geometry.SurfaceImmersion.Correction.CompactTransverseCorrection
+import Geometry.SurfaceImmersion.Correction.FiniteSpecialPointCorrection
 
 namespace OAI
 

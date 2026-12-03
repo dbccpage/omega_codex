@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BitControlSpace
+import Combinatorics.EditApproximation.Binary.BitControlSpace
 
 namespace OAI
 

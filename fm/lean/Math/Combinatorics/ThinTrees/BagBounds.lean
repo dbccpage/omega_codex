@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Assignment
+import Combinatorics.ThinTrees.Assignment
 
 namespace OAI
 

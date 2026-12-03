@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMBinarySpan
-import hierarchy.ProtocolRAMScan
-import three_flat.ram.WordSegment
+import Hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.ProtocolRAMScan
+import ThreeFlat.RAM.WordSegment
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Finset.Lattice.Fold
 

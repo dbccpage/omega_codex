@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.BitStackListIndex
-import computability.quantum_factoring.BitStackListLength
-import computability.quantum_factoring.NativeAIGModel
-import computability.quantum_factoring.BitStackAssociation
+import Computability.QuantumFactoring.BitStackListIndex
+import Computability.QuantumFactoring.BitStackListLength
+import Computability.QuantumFactoring.NativeAIGModel
+import Computability.QuantumFactoring.BitStackAssociation
 
 namespace OAI
 

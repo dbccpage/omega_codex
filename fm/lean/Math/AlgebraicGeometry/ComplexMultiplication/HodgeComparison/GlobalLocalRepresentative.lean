@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalInteriorSmooth
-import algebraic_geometry.complex_multiplication.hodge_comparison.Smooth
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalInteriorSmooth
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Smooth
 
 /-! # Global Local Representative -/
 

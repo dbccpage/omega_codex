@@ -1,4 +1,4 @@
-import analysis.pureness.traces.DimensionContentMeasure
+import Analysis.Pureness.Traces.DimensionContentMeasure
 import Mathlib.Topology.Instances.NNReal.Lemmas
 
 namespace OAI

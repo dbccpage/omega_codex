@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.PhiFrechet
-import probability.sk_gap.matrix.Trace
+import Probability.SKGap.Localization.PhiFrechet
+import Probability.SKGap.Matrix.Trace
 
 namespace OAI
 

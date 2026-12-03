@@ -1,4 +1,4 @@
-import probability.free_ising.trees.Regularity
+import Probability.FreeIsing.Trees.Regularity
 
 namespace OAI
 

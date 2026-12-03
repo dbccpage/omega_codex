@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.Words
+import AlgebraicGeometry.PELModuli.IntegralModel.Words
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 
 /-! # Generating Fiber Connectedness -/

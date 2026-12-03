@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.LocalizationSaturationMembership
-import algebraic_geometry.hilbert_scheme.presentations.GeneratedSaturationNeighborhood
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.FiniteEquationCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.LocalizationSaturationMembership
+import AlgebraicGeometry.HilbertScheme.Presentations.GeneratedSaturationNeighborhood
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.FiniteEquationCoordinates
 
 /-! # Localization Family Equality Neighborhood -/
 

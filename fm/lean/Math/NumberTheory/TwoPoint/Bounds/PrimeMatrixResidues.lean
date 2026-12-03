@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ResidueMatrixMoment
-import number_theory.two_point.walks.ClosedTraceEncoding
+import NumberTheory.TwoPoint.Bounds.ResidueMatrixMoment
+import NumberTheory.TwoPoint.Walks.ClosedTraceEncoding
 
 namespace OAI
 

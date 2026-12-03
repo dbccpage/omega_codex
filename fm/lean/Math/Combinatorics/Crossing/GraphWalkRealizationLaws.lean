@@ -1,5 +1,5 @@
-import combinatorics.crossing.DrawingWalkCutTraces
-import combinatorics.crossing.ExteriorSegmentGraph
+import Combinatorics.Crossing.DrawingWalkCutTraces
+import Combinatorics.Crossing.ExteriorSegmentGraph
 
 namespace OAI
 

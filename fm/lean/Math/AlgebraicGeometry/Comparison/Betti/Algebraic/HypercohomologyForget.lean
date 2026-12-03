@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ComplexHypercohomologyForget
-import algebraic_geometry.comparison.betti.algebraic.ComplexSupport
+import AlgebraicGeometry.Comparison.Betti.ComplexHypercohomologyForget
+import AlgebraicGeometry.Comparison.Betti.Algebraic.ComplexSupport
 
 /-! # Hypercohomology Forget -/
 

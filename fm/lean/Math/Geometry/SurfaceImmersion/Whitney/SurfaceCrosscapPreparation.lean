@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CenteredCrosscapPreparation
-import geometry.surface_immersion.atlas.ChartGermImmersion
+import Geometry.SurfaceImmersion.Whitney.CenteredCrosscapPreparation
+import Geometry.SurfaceImmersion.Atlas.ChartGermImmersion
 
 namespace OAI
 

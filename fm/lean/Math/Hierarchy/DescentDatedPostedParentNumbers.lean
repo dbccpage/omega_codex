@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedSampledParentNumbers
-import hierarchy.DescentDatedMatchedTicketValues
-import hierarchy.DescentDatedReturnedTicketDigits
+import Hierarchy.DescentDatedSampledParentNumbers
+import Hierarchy.DescentDatedMatchedTicketValues
+import Hierarchy.DescentDatedReturnedTicketDigits
 
 namespace OAI
 

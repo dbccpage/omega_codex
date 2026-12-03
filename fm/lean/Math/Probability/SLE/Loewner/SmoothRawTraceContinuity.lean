@@ -1,5 +1,5 @@
-import probability.sle.loewner.SmoothRawTrace
-import probability.sle.loewner.RawTipTimeContinuity
+import Probability.SLE.Loewner.SmoothRawTrace
+import Probability.SLE.Loewner.RawTipTimeContinuity
 
 namespace OAI
 

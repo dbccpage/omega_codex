@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryJoinController
+import ThreeFlat.RAM.HistoryJoinController
 
 namespace OAI
 /-! # Native materialization of seven-word ordered join headers

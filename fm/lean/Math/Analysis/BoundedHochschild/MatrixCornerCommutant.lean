@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.PartialIsoCornerEquivalence
-import analysis.bounded_hochschild.TracialDecomposition
+import Analysis.BoundedHochschild.PartialIsoCornerEquivalence
+import Analysis.BoundedHochschild.TracialDecomposition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.plane_coloring.GraphCuts
-import geometry.plane_coloring.HoleApproximation
+import Geometry.PlaneColoring.GraphCuts
+import Geometry.PlaneColoring.HoleApproximation
 
 namespace OAI
 

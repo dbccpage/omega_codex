@@ -1,5 +1,5 @@
-import analysis.theta.GaussianConvergenceGaussian
-import analysis.theta.Sparse
+import Analysis.Theta.GaussianConvergenceGaussian
+import Analysis.Theta.Sparse
 
 /-! # Gaussian Convergence -/
 

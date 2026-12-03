@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.TensorCongruence
+import AlgebraicGeometry.Picard.PoincareBundle.TensorCongruence
 
 /-! # Tensor Pullback -/
 

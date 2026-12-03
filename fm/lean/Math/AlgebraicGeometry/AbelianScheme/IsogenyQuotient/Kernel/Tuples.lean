@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.Product
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.Product
 
 /-! # Tuples -/
 

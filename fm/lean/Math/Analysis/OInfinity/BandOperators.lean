@@ -1,4 +1,4 @@
-import analysis.o_infinity.RohlinGluing
+import Analysis.OInfinity.RohlinGluing
 import Mathlib.Analysis.CStarAlgebra.GelfandDuality
 
 namespace OAI

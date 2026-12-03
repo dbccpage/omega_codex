@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.FiniteLengthPrimary
-import ring_theory.multiplicity.FiniteModuleTensor
-import ring_theory.multiplicity.TowerRestrictedLength
+import RingTheory.Multiplicity.FiniteLengthPrimary
+import RingTheory.Multiplicity.FiniteModuleTensor
+import RingTheory.Multiplicity.TowerRestrictedLength
 
 namespace OAI
 

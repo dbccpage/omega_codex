@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.affine_source.ChartsPullback
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChartsPullback
 
 /-! # Base Change Map -/
 

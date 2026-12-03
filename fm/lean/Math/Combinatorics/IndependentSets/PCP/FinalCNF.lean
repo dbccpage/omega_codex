@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.fourier.Gap
-import combinatorics.independent_sets.pcp.PCPIteration
+import Combinatorics.IndependentSets.Fourier.Gap
+import Combinatorics.IndependentSets.PCP.PCPIteration
 
 namespace OAI
 

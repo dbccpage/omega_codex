@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.BinaryNameSearch
-import computability.perfect_completeness.machines.FiniteBlockMachineLemmas
+import Computability.PerfectCompleteness.Machines.BinaryNameSearch
+import Computability.PerfectCompleteness.Machines.FiniteBlockMachineLemmas
 
 namespace OAI
 

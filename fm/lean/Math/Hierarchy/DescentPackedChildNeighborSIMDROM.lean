@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedChildNeighborSIMD
-import hierarchy.DescentPackedHostLookupROM
+import Hierarchy.DescentPackedChildNeighborSIMD
+import Hierarchy.DescentPackedHostLookupROM
 
 namespace OAI
 /-! # Short successor-neighbor reads from the prepared common host dictionary -/

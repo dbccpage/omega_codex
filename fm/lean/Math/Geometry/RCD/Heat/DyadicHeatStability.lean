@@ -1,5 +1,5 @@
-import geometry.rcd.heat.DyadicHeatFamily
-import geometry.rcd.heat.SlowHeatGrowth
+import Geometry.RCD.Heat.DyadicHeatFamily
+import Geometry.RCD.Heat.SlowHeatGrowth
 
 namespace OAI
 

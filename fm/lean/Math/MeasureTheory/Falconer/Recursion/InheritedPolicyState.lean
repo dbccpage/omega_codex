@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.PolicyDescriptors
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
 
 namespace OAI
 

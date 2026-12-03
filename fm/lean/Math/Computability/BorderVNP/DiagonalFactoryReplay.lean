@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalOuterReplay
-import computability.border_vnp.PackedSiteEpochs
+import Computability.BorderVNP.DiagonalOuterReplay
+import Computability.BorderVNP.PackedSiteEpochs
 
 /-! # Tagged replay on an arbitrary physical factory's own output indices -/
 

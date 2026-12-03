@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.PhaseTransverseDefiner
-import geometry.surface_immersion.geometry.FiniteCurveLocalDefiners
+import Geometry.SurfaceImmersion.Atlas.PhaseTransverseDefiner
+import Geometry.SurfaceImmersion.Geometry.FiniteCurveLocalDefiners
 
 namespace OAI
 

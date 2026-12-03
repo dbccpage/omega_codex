@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.HomogeneousChartEquations
-import algebraic_geometry.hilbert_scheme.presentations.saturation.ChartIdeals
-import algebraic_geometry.hilbert_scheme.presentations.affine.IntrinsicHomogeneousCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.HomogeneousChartEquations
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.ChartIdeals
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.IntrinsicHomogeneousCoordinates
 
 /-! # Projective Family Equations -/
 

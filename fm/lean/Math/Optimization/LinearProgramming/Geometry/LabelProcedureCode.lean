@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.LabelRAMCode
-import optimization.linear_programming.geometry.BorderBatchCode
+import Optimization.LinearProgramming.Geometry.LabelRAMCode
+import Optimization.LinearProgramming.Geometry.BorderBatchCode
 
 /-! The dimension-independent finite program shared by rational and real label calls. -/
 namespace OAI

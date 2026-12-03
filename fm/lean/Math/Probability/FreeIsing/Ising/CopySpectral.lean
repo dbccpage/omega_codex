@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CopyStationarity
-import probability.free_ising.posterior.ObservationLawSpectral
+import Probability.FreeIsing.Ising.CopyStationarity
+import Probability.FreeIsing.Posterior.ObservationLawSpectral
 
 namespace OAI
 

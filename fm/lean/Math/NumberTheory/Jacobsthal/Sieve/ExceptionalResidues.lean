@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.harmonic.PrimeFourierSieve
+import NumberTheory.Jacobsthal.Harmonic.PrimeFourierSieve
 
 namespace OAI
 

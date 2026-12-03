@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideTerminal
-import hierarchy.TaggedWireLiveRoleSides
-import hierarchy.TaggedWideCalendarTurnRank
-import hierarchy.TaggedWireChronologicalMatrix
+import Hierarchy.ProbeFixedWideTerminal
+import Hierarchy.TaggedWireLiveRoleSides
+import Hierarchy.TaggedWideCalendarTurnRank
+import Hierarchy.TaggedWireChronologicalMatrix
 
 namespace OAI
 /-! # Physical turn fields read from the funded rank and role banks -/

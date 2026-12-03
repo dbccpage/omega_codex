@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.fourth.Limit
+import Analysis.PDE.Dirichlet.Fourth.Limit
 
 noncomputable section
 open Set Module

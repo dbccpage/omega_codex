@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.base.SmallDeRhamCechUnit
-import number_theory.padic_hodge.geometric_comparison.OrdinarySection
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.Iso
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBicomplex
+import AlgebraicGeometry.Crystalline.Cohomology.Base.SmallDeRhamCechUnit
+import NumberTheory.PadicHodge.GeometricComparison.OrdinarySection
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.Iso
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBicomplex
 
 /-! # Ordinary Cech Total -/
 

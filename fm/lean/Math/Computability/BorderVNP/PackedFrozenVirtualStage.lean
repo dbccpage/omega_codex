@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenVirtualSource
-import computability.border_vnp.PackedBankInheritedDenseCharges
-import computability.border_vnp.PackedRoundSource
+import Computability.BorderVNP.PackedFrozenVirtualSource
+import Computability.BorderVNP.PackedBankInheritedDenseCharges
+import Computability.BorderVNP.PackedRoundSource
 
 /-! # Real normalized-stage record and public endpoint inputs for the virtual source
 

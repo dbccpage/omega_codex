@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaScalarRankinRadial
-import number_theory.cubic_moment.theta.CubicThetaFourierEnergyLowPole
+import NumberTheory.CubicMoment.Theta.CubicThetaScalarRankinRadial
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierEnergyLowPole
 
 namespace OAI
 

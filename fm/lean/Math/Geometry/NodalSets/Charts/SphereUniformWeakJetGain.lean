@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereFiniteWeakJetGain
-import geometry.nodal_sets.elliptic.RealFiniteWordBounds
+import Geometry.NodalSets.Charts.SphereFiniteWeakJetGain
+import Geometry.NodalSets.Elliptic.RealFiniteWordBounds
 
 namespace OAI
 

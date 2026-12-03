@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalFrozenPaddingControls
-import computability.border_vnp.DiagonalCandidateIntervalRows
-import computability.border_vnp.DiagonalSignedCandidateCubeWords
-import computability.border_vnp.DiagonalSignedPublishedHostPointers
-import computability.border_vnp.DiagonalPublishedHostCables
-import computability.border_vnp.DiagonalNativeOriginalDirectory
-import computability.border_vnp.PackedNativeDemandBundleHeader
+import Computability.BorderVNP.DiagonalFrozenPaddingControls
+import Computability.BorderVNP.DiagonalCandidateIntervalRows
+import Computability.BorderVNP.DiagonalSignedCandidateCubeWords
+import Computability.BorderVNP.DiagonalSignedPublishedHostPointers
+import Computability.BorderVNP.DiagonalPublishedHostCables
+import Computability.BorderVNP.DiagonalNativeOriginalDirectory
+import Computability.BorderVNP.PackedNativeDemandBundleHeader
 
 /-! # The control return equation on the actual signed candidate writers -/
 

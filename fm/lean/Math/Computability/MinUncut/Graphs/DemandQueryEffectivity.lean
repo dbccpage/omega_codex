@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.graphs.DemandExpressions
-import computability.min_uncut.estimates.UniformOutput
+import Computability.MinUncut.Graphs.DemandExpressions
+import Computability.MinUncut.Estimates.UniformOutput
 
 namespace OAI
 

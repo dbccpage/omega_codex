@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.BufferChildNode
+import Probability.Ballisticity.Estimates.BufferChildNode
 
 namespace OAI
 

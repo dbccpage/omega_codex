@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.HyperplaneTrace
-import measure_theory.falconer.radial.HyperplaneMixedEnergy
-import measure_theory.falconer.radial.EuclideanRadialDensity
+import MeasureTheory.Falconer.Radial.HyperplaneTrace
+import MeasureTheory.Falconer.Radial.HyperplaneMixedEnergy
+import MeasureTheory.Falconer.Radial.EuclideanRadialDensity
 
 namespace OAI
 

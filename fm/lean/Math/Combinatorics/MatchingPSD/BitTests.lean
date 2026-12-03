@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.SequentialTests
+import Combinatorics.MatchingPSD.SequentialTests
 
 namespace OAI
 

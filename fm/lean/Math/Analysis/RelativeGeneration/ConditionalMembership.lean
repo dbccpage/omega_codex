@@ -1,4 +1,4 @@
-import analysis.factor_generation.RelativeGeneration
+import Analysis.FactorGeneration.RelativeGeneration
 
 namespace OAI
 

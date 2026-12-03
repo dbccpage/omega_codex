@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.Widths
-import number_theory.dirichlet_l.descent.Basic
+import NumberTheory.DirichletL.Descent.Widths
+import NumberTheory.DirichletL.Descent.Basic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeBallPrices
-import hierarchy.ProbeBoxBound
+import Hierarchy.ProbeBallPrices
+import Hierarchy.ProbeBoxBound
 
 namespace OAI
 /-! # The same measured failure cutoff works for payload and post-purchase tests -/

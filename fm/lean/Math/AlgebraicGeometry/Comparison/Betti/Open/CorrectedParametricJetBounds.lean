@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.ParametricCauchyCorrections
-import algebraic_geometry.comparison.betti.open.MixedJetDifferential
+import AlgebraicGeometry.Comparison.Betti.Open.ParametricCauchyCorrections
+import AlgebraicGeometry.Comparison.Betti.Open.MixedJetDifferential
 
 /-! # Corrected Parametric Jet Bounds -/
 

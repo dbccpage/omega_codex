@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalAddCorrect
-import analysis.matrix_signing.arithmetic.ComplexScalarNodes
+import Analysis.MatrixSigning.Arithmetic.RationalAddCorrect
+import Analysis.MatrixSigning.Arithmetic.ComplexScalarNodes
 
 namespace OAI
 

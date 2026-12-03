@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteCap
-import algebraic_topology.products.CapBoundary
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteCap
+import AlgebraicTopology.Products.CapBoundary
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 
 /-! # Locally Finite Cap Homology -/
 

@@ -1,5 +1,5 @@
-import computability.integer_multiplication.code.Iter
-import computability.integer_multiplication.loom.Arrivals
+import Computability.IntegerMultiplication.Code.Iter
+import Computability.IntegerMultiplication.Loom.Arrivals
 
 namespace OAI
 namespace Computability

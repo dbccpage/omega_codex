@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.ConsecutiveBlockTransport
+import Probability.InvariantIsing.Cavity.ConsecutiveBlockTransport
 
 namespace OAI
 

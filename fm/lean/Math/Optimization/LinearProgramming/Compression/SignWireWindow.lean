@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.SignWireInvoke
-import optimization.linear_programming.ram.CallableLocalFrame
+import Optimization.LinearProgramming.Compression.SignWireInvoke
+import Optimization.LinearProgramming.RAM.CallableLocalFrame
 
 /-! A finite allocated numerical window coexists with a live outer VM. Its
 other even cells and its entire odd frame contain arbitrary caller data. -/

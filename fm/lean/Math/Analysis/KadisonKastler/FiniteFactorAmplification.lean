@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.AmplificationUnitaryBound
-import analysis.kadison_kastler.ControlledCommutator
-import analysis.kadison_kastler.UnitaryExtension
-import analysis.kadison_kastler.PairedRepresentations
+import Analysis.KadisonKastler.AmplificationUnitaryBound
+import Analysis.KadisonKastler.ControlledCommutator
+import Analysis.KadisonKastler.UnitaryExtension
+import Analysis.KadisonKastler.PairedRepresentations
 
 namespace OAI
 

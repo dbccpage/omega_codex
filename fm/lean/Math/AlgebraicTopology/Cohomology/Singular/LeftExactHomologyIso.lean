@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.LeftExactHomology
+import AlgebraicTopology.Cohomology.Singular.LeftExactHomology
 
 /-! # Left Exact Homology Iso -/
 

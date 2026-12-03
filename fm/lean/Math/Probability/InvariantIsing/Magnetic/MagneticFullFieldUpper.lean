@@ -1,11 +1,11 @@
-import probability.invariant_ising.magnetic.MagneticRoundedFieldUpper
-import probability.invariant_ising.magnetic.MagneticCoverDistance
-import probability.invariant_ising.fields.SpinCoverParameters
-import probability.invariant_ising.magnetic.MagneticGroupRounding
-import probability.invariant_ising.magnetic.MagneticFiniteTrial
-import probability.invariant_ising.core.FiniteVariationalBounds
-import probability.invariant_ising.fields.SpinGroupFieldPressure
-import probability.invariant_ising.magnetic.RestrictedPressureFluctuation
+import Probability.InvariantIsing.Magnetic.MagneticRoundedFieldUpper
+import Probability.InvariantIsing.Magnetic.MagneticCoverDistance
+import Probability.InvariantIsing.Fields.SpinCoverParameters
+import Probability.InvariantIsing.Magnetic.MagneticGroupRounding
+import Probability.InvariantIsing.Magnetic.MagneticFiniteTrial
+import Probability.InvariantIsing.Core.FiniteVariationalBounds
+import Probability.InvariantIsing.Fields.SpinGroupFieldPressure
+import Probability.InvariantIsing.Magnetic.RestrictedPressureFluctuation
 
 namespace OAI
 

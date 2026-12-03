@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.SpatialMass
+import Combinatorics.HalvingLines.SpatialMass
 
 namespace OAI
 

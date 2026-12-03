@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TripleTensorPullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TripleTensorPullbacks
 
 /-! # Triple Tensor Composition -/
 

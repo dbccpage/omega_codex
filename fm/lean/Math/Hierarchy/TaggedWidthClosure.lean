@@ -1,6 +1,6 @@
-import hierarchy.TaggedWidthInduction
-import hierarchy.TaggedExactFeasible
-import hierarchy.TaggedExact
+import Hierarchy.TaggedWidthInduction
+import Hierarchy.TaggedExactFeasible
+import Hierarchy.TaggedExact
 
 namespace OAI
 /-! # Finite exact seeds and closure of the exposed width recurrence -/

@@ -1,4 +1,4 @@
-import analysis.free_entropy.TwoNoiseFisher
+import Analysis.FreeEntropy.TwoNoiseFisher
 
 namespace OAI
 

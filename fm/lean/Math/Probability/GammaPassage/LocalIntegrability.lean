@@ -1,5 +1,5 @@
-import probability.gamma_passage.FiniteSumIntegrability
-import probability.gamma_passage.LocalRegularity
+import Probability.GammaPassage.FiniteSumIntegrability
+import Probability.GammaPassage.LocalRegularity
 
 namespace OAI
 

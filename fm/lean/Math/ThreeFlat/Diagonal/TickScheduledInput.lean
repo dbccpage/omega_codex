@@ -1,5 +1,5 @@
-import three_flat.diagonal.TickBucketScanValues
-import three_flat.diagonal.TickSlotForest
+import ThreeFlat.Diagonal.TickBucketScanValues
+import ThreeFlat.Diagonal.TickSlotForest
 
 namespace OAI
 /-! # Native tick arguments from the assigned forest and the actual bucket rows -/

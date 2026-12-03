@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.FrameComparison
-import algebraic_geometry.divisors.line_bundles.module.SectionIso
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.FrameComparison
+import AlgebraicGeometry.Divisors.LineBundles.Module.SectionIso
 
 /-! # Iso Frames -/
 

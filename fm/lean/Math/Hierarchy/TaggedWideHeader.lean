@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarBoot
-import three_flat.diagonal.TraceWordOrder
-import three_flat.diagonal.TraceBanks
+import Hierarchy.ProtocolRAMCalendarBoot
+import ThreeFlat.Diagonal.TraceWordOrder
+import ThreeFlat.Diagonal.TraceBanks
 
 namespace OAI
 /-! # Fixed input wires for the actual calendar's native header -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.cycles.functoriality.FiniteFundamental
-import algebraic_geometry.cycles.functoriality.LocalOrientation
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteRestrictionNaturality
-import algebraic_topology.duality.poincare.LocallyFiniteCoefficients
+import AlgebraicGeometry.Cycles.Functoriality.FiniteFundamental
+import AlgebraicGeometry.Cycles.Functoriality.LocalOrientation
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteRestrictionNaturality
+import AlgebraicTopology.Duality.Poincare.LocallyFiniteCoefficients
 
 /-! # Covering Fundamental -/
 

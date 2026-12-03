@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.ClassificationNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.IdealBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CoefficientFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.ClassificationNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.IdealBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CoefficientFunctoriality
 
 /-! # Affine Universal Data -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.RealizationStep
+import Probability.GaussianInformation.Dyadic.RealizationStep
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

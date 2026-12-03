@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.BoundaryEvent
-import analysis.finite_factor.coupling.CoordinateMass
+import Analysis.FiniteFactor.CrossedProduct.BoundaryEvent
+import Analysis.FiniteFactor.Coupling.CoordinateMass
 
 namespace OAI
 

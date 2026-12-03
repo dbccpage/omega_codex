@@ -1,11 +1,11 @@
-import computability.vpvnp.CompressorRefreshPlacementResults
-import computability.vpvnp.CompressorShrinkScheduledTail
-import computability.vpvnp.CompressorRefreshPlacementPacket
-import computability.vpvnp.CompressorSelectedDirectoryEmission
-import computability.vpvnp.CompressorBlockMetadataWindows
-import computability.vpvnp.CompressorBlockHeadSequence
-import computability.vpvnp.CompressorRefreshCoreHeader
-import computability.vpvnp.CompressorRefreshPlacementGeometry
+import Computability.VPVNP.CompressorRefreshPlacementResults
+import Computability.VPVNP.CompressorShrinkScheduledTail
+import Computability.VPVNP.CompressorRefreshPlacementPacket
+import Computability.VPVNP.CompressorSelectedDirectoryEmission
+import Computability.VPVNP.CompressorBlockMetadataWindows
+import Computability.VPVNP.CompressorBlockHeadSequence
+import Computability.VPVNP.CompressorRefreshCoreHeader
+import Computability.VPVNP.CompressorRefreshPlacementGeometry
 
 /-!
 # The directory and pointers emitted by the refresh

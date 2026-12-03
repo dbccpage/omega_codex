@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.PureZeroFormSheaf
-import representation_theory.theta.geometric.DolbeaultClosedSequence
+import RepresentationTheory.Theta.Geometric.PureZeroFormSheaf
+import RepresentationTheory.Theta.Geometric.DolbeaultClosedSequence
 
 /-! # Dolbeault Boundary -/
 

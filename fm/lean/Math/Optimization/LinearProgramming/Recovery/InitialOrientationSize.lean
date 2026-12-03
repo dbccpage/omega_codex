@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.InitialPairCost
-import optimization.linear_programming.normal_subspace.InputBits
+import Optimization.LinearProgramming.Recovery.InitialPairCost
+import Optimization.LinearProgramming.NormalSubspace.InputBits
 
 /-! All entries of the first complementary pair are charged to the original LP
 input. The subsequent marked call receives a single scalar-height polynomial. -/

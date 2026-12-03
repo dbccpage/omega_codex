@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingResidualStability
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingResidualStability
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.CountableTagAssembly
-import analysis.circle_domains.topology.EmbeddedPathTags
-import analysis.circle_domains.topology.AffineIntervalImages
+import Analysis.CircleDomains.Selection.CountableTagAssembly
+import Analysis.CircleDomains.Topology.EmbeddedPathTags
+import Analysis.CircleDomains.Topology.AffineIntervalImages
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.relativity.cks.CollarRawNull
-import geometry.relativity.cks.CollarNullNormalization
-import geometry.relativity.cks.CollarNullErrors
+import Geometry.Relativity.CKS.CollarRawNull
+import Geometry.Relativity.CKS.CollarNullNormalization
+import Geometry.Relativity.CKS.CollarNullErrors
 
 namespace OAI
 

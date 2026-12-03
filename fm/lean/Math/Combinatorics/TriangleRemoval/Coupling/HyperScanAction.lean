@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.coupling.ClockOrder
-import combinatorics.triangle_removal.process.LevelDeletes
+import Combinatorics.TriangleRemoval.Coupling.ClockOrder
+import Combinatorics.TriangleRemoval.Process.LevelDeletes
 
 namespace OAI
 

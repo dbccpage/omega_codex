@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.point.SupportResidue
-import algebraic_geometry.divisors.line_bundles.ResidueFieldSquare
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportResidue
+import AlgebraicGeometry.Divisors.LineBundles.ResidueFieldSquare
 
 /-! # Support Naturality -/
 

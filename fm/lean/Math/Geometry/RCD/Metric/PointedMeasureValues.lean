@@ -1,6 +1,6 @@
-import geometry.rcd.transport.PointedPlanSupport
-import geometry.rcd.sobolev.BoundedLocalRepresentative
-import geometry.rcd.sobolev.WeakMapUniformIntegrals
+import Geometry.RCD.Transport.PointedPlanSupport
+import Geometry.RCD.Sobolev.BoundedLocalRepresentative
+import Geometry.RCD.Sobolev.WeakMapUniformIntegrals
 
 namespace OAI
 

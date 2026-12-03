@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Constructions.Pi
-import combinatorics.progressions.estimates.SymmetricScalarSublevel
-import combinatorics.progressions.polynomial.PolynomialCoordinateSlice
+import Combinatorics.Progressions.Estimates.SymmetricScalarSublevel
+import Combinatorics.Progressions.Polynomial.PolynomialCoordinateSlice
 
 namespace OAI
 

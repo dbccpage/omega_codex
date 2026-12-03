@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousYSpace
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousYSpace
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

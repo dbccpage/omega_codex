@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.FixedPrincipalComparison
-import algebraic_geometry.hodge_conjecture.cm_extraction.HeckeSeed
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TateComparison
-import algebraic_geometry.hodge_conjecture.cm_extraction.TateComparison
-import algebraic_geometry.hodge_conjecture.UniformComparisonCanonical
+import AlgebraicGeometry.HodgeConjecture.FixedPrincipalComparison
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HeckeSeed
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TateComparison
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TateComparison
+import AlgebraicGeometry.HodgeConjecture.UniformComparisonCanonical
 
 /-! # Model Comparison Conclusion -/
 

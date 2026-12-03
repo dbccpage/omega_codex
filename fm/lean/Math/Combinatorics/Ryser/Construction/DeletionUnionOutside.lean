@@ -1,4 +1,4 @@
-import combinatorics.ryser.construction.DeletionUnionBasic
+import Combinatorics.Ryser.Construction.DeletionUnionBasic
 
 namespace OAI
 

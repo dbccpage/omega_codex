@@ -1,4 +1,4 @@
-import probability.radial_transition.Propagation
+import Probability.RadialTransition.Propagation
 
 namespace OAI
 

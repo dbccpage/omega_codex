@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.rectangle.verification.geometry.Jacobian
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Geometry.Jacobian
 import Mathlib.RingTheory.Localization.AsSubring
 import Mathlib.FieldTheory.IsAlgClosed.Basic
 import Mathlib.RingTheory.Ideal.GoingUp

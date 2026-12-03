@@ -1,4 +1,4 @@
-import analysis.pde.nonlinear.LocalHolder
+import Analysis.PDE.Nonlinear.LocalHolder
 
 /-! Hölder localization for a vector-valued field. -/
 

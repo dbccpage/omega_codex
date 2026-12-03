@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_psd.AdmissibleTables
-import combinatorics.matching_psd.MatchingConversion
-import combinatorics.matching_psd.MatchingIncidence
+import Combinatorics.MatchingPSD.AdmissibleTables
+import Combinatorics.MatchingPSD.MatchingConversion
+import Combinatorics.MatchingPSD.MatchingIncidence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.HodgeTruncationTerm
-import algebraic_geometry.comparison.betti.BrutalComplexMap
+import AlgebraicGeometry.Crystalline.Cohomology.HodgeTruncationTerm
+import AlgebraicGeometry.Comparison.Betti.BrutalComplexMap
 
 /-! # Brutal Mapped Isomorphism -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.NormDenominatorSeparation
-import number_theory.cubic_moment.estimates.CoprimeMellinIntegral
+import NumberTheory.CubicMoment.Estimates.NormDenominatorSeparation
+import NumberTheory.CubicMoment.Estimates.CoprimeMellinIntegral
 
 namespace OAI
 

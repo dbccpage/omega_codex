@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.FiniteActiveGrowth
-import analysis.biholder_transport.calculus.PartialDerivatives
-import analysis.biholder_transport.geodesics.BranchExtension
+import Analysis.BiholderTransport.Coordinates.FiniteActiveGrowth
+import Analysis.BiholderTransport.Calculus.PartialDerivatives
+import Analysis.BiholderTransport.Geodesics.BranchExtension
 
 namespace OAI
 

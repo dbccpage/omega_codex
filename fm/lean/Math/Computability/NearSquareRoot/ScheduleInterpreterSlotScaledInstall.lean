@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleInterpreterSlotScaledRuler
-import computability.near_square_root.ScheduleInterpreterSlotScaledBroadcast
+import Computability.NearSquareRoot.ScheduleInterpreterSlotScaledRuler
+import Computability.NearSquareRoot.ScheduleInterpreterSlotScaledBroadcast
 
 /-! # Installing an arbitrary fixed multiple of the input length as a fence -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.ComparisonReflection
-import number_theory.dirichlet_l.hecke.ModulusRefinement
+import NumberTheory.DirichletL.Moments.ComparisonReflection
+import NumberTheory.DirichletL.Hecke.ModulusRefinement
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.InitialTransversals
+import Combinatorics.ContingencyTables.Transport.InitialTransversals
 
 namespace OAI
 

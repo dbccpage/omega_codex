@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.PointedMapFieldFaithfulness
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.FaithfulPullbackParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.TypeParameterNoetherian
-import algebraic_geometry.abelian_moduli.hilbert_construction.SchemeUnramifiedFieldCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.PointedMapFieldFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.FaithfulPullbackParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.TypeParameterNoetherian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SchemeUnramifiedFieldCriterion
 
 /-! # Pointed Map Unramified -/
 

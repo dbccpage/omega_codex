@@ -1,4 +1,4 @@
-import geometry.nikodym.abstract.Chart
+import Geometry.Nikodym.Abstract.Chart
 
 noncomputable section
 open Set Bundle Manifold Filter

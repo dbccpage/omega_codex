@@ -1,6 +1,6 @@
-import representation_theory.weil.local.RadialAnnulusBound
-import representation_theory.weil.local.RadialMajorant
-import representation_theory.weil.local.PlanarPowerDamping
+import RepresentationTheory.Weil.Local.RadialAnnulusBound
+import RepresentationTheory.Weil.Local.RadialMajorant
+import RepresentationTheory.Weil.Local.PlanarPowerDamping
 
 /-! # Planar Integral -/
 

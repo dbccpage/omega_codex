@@ -1,6 +1,6 @@
-import computability.vpvnp.ShrinkConversion
-import computability.vpvnp.ShrinkPayload
-import computability.vpvnp.ShrinkRoles
+import Computability.VPVNP.ShrinkConversion
+import Computability.VPVNP.ShrinkPayload
+import Computability.VPVNP.ShrinkRoles
 
 /-!
 # Widths and local map descriptions in the shrinking step

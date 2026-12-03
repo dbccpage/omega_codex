@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.PrimeField
+import NumberTheory.Quaternion.Arithmetic.PrimeField
 
 /-! # Tangent Scalar Equivalence -/
 

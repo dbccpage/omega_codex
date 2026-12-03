@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.HeatFrameUniformEnergy
-import geometry.rcd.coordinates.FirstOrderRegularFamily
-import geometry.rcd.metric.RescaledBallVolume
+import Geometry.RCD.Coordinates.HeatFrameUniformEnergy
+import Geometry.RCD.Coordinates.FirstOrderRegularFamily
+import Geometry.RCD.Metric.RescaledBallVolume
 
 namespace OAI
 

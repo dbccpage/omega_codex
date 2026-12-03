@@ -1,5 +1,5 @@
-import computability.space_simulation.evaluation.Field
-import computability.space_simulation.register.Digits
+import Computability.SpaceSimulation.Evaluation.Field
+import Computability.SpaceSimulation.Register.Digits
 
 namespace OAI
 

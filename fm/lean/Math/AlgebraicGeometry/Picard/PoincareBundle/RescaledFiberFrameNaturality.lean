@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.RescaledLineFrames
-import algebraic_geometry.picard.poincare_bundle.FiberFrameRatios
+import AlgebraicGeometry.Picard.PoincareBundle.RescaledLineFrames
+import AlgebraicGeometry.Picard.PoincareBundle.FiberFrameRatios
 
 /-! # Rescaled Fiber Frame Naturality -/
 

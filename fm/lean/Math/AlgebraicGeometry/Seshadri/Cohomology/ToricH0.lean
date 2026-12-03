@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.CechH0
-import algebraic_geometry.seshadri.cohomology.KernelH1
-import algebraic_geometry.seshadri.cohomology.ToricVertexPresentation
+import AlgebraicGeometry.Seshadri.Cohomology.CechH0
+import AlgebraicGeometry.Seshadri.Cohomology.KernelH1
+import AlgebraicGeometry.Seshadri.Cohomology.ToricVertexPresentation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GaussianColumnResolventContinuity
-import probability.invariant_ising.spectral.PositiveResolventFluctuation
+import Probability.InvariantIsing.Gaussian.GaussianColumnResolventContinuity
+import Probability.InvariantIsing.Spectral.PositiveResolventFluctuation
 
 namespace OAI
 

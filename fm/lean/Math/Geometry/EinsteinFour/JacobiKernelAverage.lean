@@ -1,5 +1,5 @@
-import geometry.einstein_four.JacobiKernelTrace
-import geometry.einstein_four.JacobiTraceAverage
+import Geometry.EinsteinFour.JacobiKernelTrace
+import Geometry.EinsteinFour.JacobiTraceAverage
 
 namespace OAI
 

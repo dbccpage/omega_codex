@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedChildNeighborSIMDROM
+import Hierarchy.DescentPackedChildNeighborSIMDROM
 
 namespace OAI
 /-! # Read the actual peer query from an admitted parent at either live endpoint -/

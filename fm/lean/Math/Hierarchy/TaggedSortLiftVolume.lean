@@ -1,5 +1,5 @@
-import hierarchy.TaggedSortLiftStage
-import hierarchy.DescentSortLiftHeight
+import Hierarchy.TaggedSortLiftStage
+import Hierarchy.DescentSortLiftHeight
 import Mathlib.Tactic
 
 namespace OAI

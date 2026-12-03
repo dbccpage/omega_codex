@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.DifferentialRankTower
+import ArithmeticGeometry.OrdinaryLocus.Openness.DifferentialRankTower
 import Mathlib.RingTheory.Etale.Kaehler
 
 /-! # Inseparable Degree Bound -/

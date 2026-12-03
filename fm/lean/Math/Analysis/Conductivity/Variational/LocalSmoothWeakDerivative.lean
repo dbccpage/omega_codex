@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.conductivity.sobolev.SobolevDistribution
-import analysis.conductivity.variational.CentralEuclideanJets
-import analysis.conductivity.sobolev.LpExtension
-import analysis.conductivity.variational.SmoothNormalizedEndFamily
-import analysis.conductivity.variational.SmoothRepresentativeGluing
+import Analysis.Conductivity.Sobolev.SobolevDistribution
+import Analysis.Conductivity.Variational.CentralEuclideanJets
+import Analysis.Conductivity.Sobolev.LpExtension
+import Analysis.Conductivity.Variational.SmoothNormalizedEndFamily
+import Analysis.Conductivity.Variational.SmoothRepresentativeGluing
 
 namespace OAI
 

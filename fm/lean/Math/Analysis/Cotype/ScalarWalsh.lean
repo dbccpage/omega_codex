@@ -1,5 +1,5 @@
-import analysis.cotype.Moments
-import analysis.cotype.CoefficientBounds
+import Analysis.Cotype.Moments
+import Analysis.Cotype.CoefficientBounds
 
 namespace OAI
 

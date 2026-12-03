@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BoundedLocalRepresentative
-import geometry.rcd.coordinates.UniformProductConvergence
+import Geometry.RCD.Sobolev.BoundedLocalRepresentative
+import Geometry.RCD.Coordinates.UniformProductConvergence
 
 namespace OAI
 

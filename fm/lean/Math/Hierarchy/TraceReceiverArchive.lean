@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRunRootNumber
-import three_flat.diagonal.NavigationArchiveFields
+import ThreeFlat.Diagonal.PhysicalRunRootNumber
+import ThreeFlat.Diagonal.NavigationArchiveFields
 
 namespace OAI
 /-! # Following the native owner columns of the selected compression history

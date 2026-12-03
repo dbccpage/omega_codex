@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedUniformFailureExpr
-import hierarchy.ProbeFixedMarketRows
+import Hierarchy.ProbeFixedUniformFailureExpr
+import Hierarchy.ProbeFixedMarketRows
 
 namespace OAI
 /-! # Row counts and instruction work of the installed three-pass voting code -/

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.FactorController
-import computability.quantum_factoring.CRTLevels
+import Computability.QuantumFactoring.FactorController
+import Computability.QuantumFactoring.CRTLevels
 
 namespace OAI
 

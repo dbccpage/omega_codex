@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CountableBandNeighborhoods
-import analysis.circle_domains.topology.PathTags
+import Analysis.CircleDomains.Topology.CountableBandNeighborhoods
+import Analysis.CircleDomains.Topology.PathTags
 
 namespace OAI
 

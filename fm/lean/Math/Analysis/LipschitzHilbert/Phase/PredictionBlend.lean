@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Convex.SpecificFunctions.Basic
-import analysis.lipschitz_hilbert.phase.PredictionNormalization
+import Analysis.LipschitzHilbert.Phase.PredictionNormalization
 
 namespace OAI
 

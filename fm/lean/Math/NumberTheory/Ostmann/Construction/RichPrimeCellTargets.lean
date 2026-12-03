@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PrimeLogCellMeans
+import NumberTheory.Ostmann.Construction.PrimeLogCellMeans
 
 namespace OAI
 

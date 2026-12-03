@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.coarse.CoarseArrayRepresentation
+import Combinatorics.EditApproximation.Coarse.CoarseArrayRepresentation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTPrimeSparseGram
+import NumberTheory.TwoPoint.ShortIntervals.MRTPrimeSparseGram
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

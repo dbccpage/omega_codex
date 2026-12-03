@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.RetardedPhaseDomain
-import analysis.vlasov_maxwell.population.LabelOccupation
+import Analysis.VlasovMaxwell.Retarded.RetardedPhaseDomain
+import Analysis.VlasovMaxwell.Population.LabelOccupation
 
 namespace OAI
 

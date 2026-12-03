@@ -1,4 +1,4 @@
-import geometry.hyperbolic_groups.TangentCone
+import Geometry.HyperbolicGroups.TangentCone
 
 /-!
 # Simultaneous realization of tangent-cone distances by rescaled configurations

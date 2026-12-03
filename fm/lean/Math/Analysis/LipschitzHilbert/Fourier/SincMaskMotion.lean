@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.SlopeBoxMask
+import Analysis.LipschitzHilbert.Estimates.SlopeBoxMask
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

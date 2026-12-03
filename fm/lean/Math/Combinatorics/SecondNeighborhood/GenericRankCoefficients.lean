@@ -1,5 +1,5 @@
-import combinatorics.second_neighborhood.GenericRankFamily
-import combinatorics.second_neighborhood.KernelConflict
+import Combinatorics.SecondNeighborhood.GenericRankFamily
+import Combinatorics.SecondNeighborhood.KernelConflict
 
 namespace OAI
 

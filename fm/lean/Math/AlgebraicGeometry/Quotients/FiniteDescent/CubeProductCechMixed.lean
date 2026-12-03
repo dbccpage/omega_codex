@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CubeProductCechDifferentials
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductCechDifferentials
 
 /-! # Cube Product Cech Mixed -/
 

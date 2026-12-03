@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine.RefinementCoefficientEvaluation
-import number_theory.padic_hodge.integral_comparison.projective_refinement.AffineTerms
-import number_theory.padic_hodge.integral_comparison.projective_refinement.IntrinsicSquare
+import NumberTheory.PadicHodge.IntegralComparison.Affine.RefinementCoefficientEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.AffineTerms
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.IntrinsicSquare
 
 /-! # Affine Map -/
 

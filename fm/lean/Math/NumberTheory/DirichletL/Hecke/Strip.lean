@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.ThetaRegularity
+import NumberTheory.DirichletL.ThetaRegularity
 import Mathlib.Analysis.Complex.PhragmenLindelof
 
 namespace OAI

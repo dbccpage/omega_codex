@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralGreenIntegralBound
-import mathematical_physics.defocusing_nls.spectrum.SpectralCouplingEstimate
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGreenIntegralBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCouplingEstimate
 
 namespace OAI
 

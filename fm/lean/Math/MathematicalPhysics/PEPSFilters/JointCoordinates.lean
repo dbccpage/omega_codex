@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.peps_filters.Clipping
-import mathematical_physics.peps_filters.JointSpectrum
+import MathematicalPhysics.PEPSFilters.Clipping
+import MathematicalPhysics.PEPSFilters.JointSpectrum
 
 namespace OAI
 

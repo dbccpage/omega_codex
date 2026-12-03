@@ -1,6 +1,6 @@
-import probability.sat_computability.ActualFreeMoment
-import probability.sat_computability.ExchangeableBlocks
-import probability.sat_computability.DeletionMean
+import Probability.SATComputability.ActualFreeMoment
+import Probability.SATComputability.ExchangeableBlocks
+import Probability.SATComputability.DeletionMean
 
 namespace OAI
 

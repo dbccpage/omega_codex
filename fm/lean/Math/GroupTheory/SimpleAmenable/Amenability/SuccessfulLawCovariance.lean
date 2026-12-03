@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.amenability.FiniteCoarea
-import group_theory.simple_amenable.amenability.UniformShapeMatchings
+import GroupTheory.SimpleAmenable.Amenability.FiniteCoarea
+import GroupTheory.SimpleAmenable.Amenability.UniformShapeMatchings
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.RegularGiantMultiplier
+import NumberTheory.Ostmann.Construction.RegularGiantMultiplier
 
 namespace OAI
 

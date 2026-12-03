@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.Period
-import algebraic_geometry.complex_multiplication.cm.PeriodSpace
+import NumberTheory.ArithmeticGroups.Period
+import AlgebraicGeometry.ComplexMultiplication.CM.PeriodSpace
 
 /-! # Coordinates -/
 

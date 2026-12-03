@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.BarProjective
+import Algebra.AuslanderReiten.Bar.BarProjective
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.CategoryTheory.Abelian.Projective.Resolution

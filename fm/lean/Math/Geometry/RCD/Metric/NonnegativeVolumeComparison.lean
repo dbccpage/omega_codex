@@ -1,5 +1,5 @@
-import geometry.rcd.metric.LowerCurvatureVolume
-import geometry.rcd.metric.ComparisonModel
+import Geometry.RCD.Metric.LowerCurvatureVolume
+import Geometry.RCD.Metric.ComparisonModel
 
 namespace OAI
 

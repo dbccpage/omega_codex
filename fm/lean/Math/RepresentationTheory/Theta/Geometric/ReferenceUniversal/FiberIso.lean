@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.reference.ModuliPoints
-import representation_theory.theta.geometric.universal.ModuliFaithfulness
-import representation_theory.theta.geometric.universal.PELConditions
-import representation_theory.theta.geometric.PolarizedCanonicalForm
+import RepresentationTheory.Theta.Geometric.Reference.ModuliPoints
+import RepresentationTheory.Theta.Geometric.Universal.ModuliFaithfulness
+import RepresentationTheory.Theta.Geometric.Universal.PELConditions
+import RepresentationTheory.Theta.Geometric.PolarizedCanonicalForm
 
 /-! # Fiber Iso -/
 

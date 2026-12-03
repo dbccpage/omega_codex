@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationSamplingLoss
-import combinatorics.low_space_subset_sum.representation.RepresentationProgram
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationSamplingLoss
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationProgram
 
 namespace OAI
 

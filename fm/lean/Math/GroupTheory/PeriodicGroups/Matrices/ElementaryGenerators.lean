@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.steinberg.MatrixUnits
+import GroupTheory.PeriodicGroups.Steinberg.MatrixUnits
 
 namespace OAI
 

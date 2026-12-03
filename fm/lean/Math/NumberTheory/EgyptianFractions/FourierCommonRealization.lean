@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.LevelFailureMean
+import NumberTheory.EgyptianFractions.LevelFailureMean
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.growth.PermutationProduct
-import linear_algebra.matrix_multiplication.auxiliary_separation.character.Basic
-import linear_algebra.matrix_multiplication.auxiliary_separation.convolution.Basic
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Growth.PermutationProduct
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Character.Basic
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convolution.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

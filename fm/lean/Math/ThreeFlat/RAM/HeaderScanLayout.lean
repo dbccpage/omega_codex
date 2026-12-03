@@ -1,5 +1,5 @@
-import three_flat.ram.HeaderPipeline
-import three_flat.ram.SweepSegment
+import ThreeFlat.RAM.HeaderPipeline
+import ThreeFlat.RAM.SweepSegment
 
 namespace OAI
 /-! # Static scan lengths and exact returns for a collection of disjoint directory arrays -/

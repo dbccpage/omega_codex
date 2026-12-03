@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.SourceMetadataProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.SourceMetadataProgram
 
 namespace OAI
 

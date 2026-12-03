@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_functions.FiniteSpectralIntegralCommuting
-import analysis.jiang_su.dimension_functions.FiniteSpectralIntegralRootBounds
-import analysis.jiang_su.comparison.FiniteLscComparison
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionFunctions.FiniteSpectralIntegralCommuting
+import Analysis.JiangSu.DimensionFunctions.FiniteSpectralIntegralRootBounds
+import Analysis.JiangSu.Comparison.FiniteLscComparison
 
 namespace OAI
 

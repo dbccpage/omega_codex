@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalBookPublish
-import hierarchy.DescentTerminalBookRows
-import hierarchy.DescentTerminalSpanCursor
+import Hierarchy.DescentTerminalBookPublish
+import Hierarchy.DescentTerminalBookRows
+import Hierarchy.DescentTerminalSpanCursor
 
 namespace OAI
 /-! # The fixed physical prefix generating terminal allocation and every book row's owner -/

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.NonendpointAvailabilityGain
-import measure_theory.falconer.estimates.EndpointAvailabilityGain
+import MeasureTheory.Falconer.Estimates.NonendpointAvailabilityGain
+import MeasureTheory.Falconer.Estimates.EndpointAvailabilityGain
 
 namespace OAI
 

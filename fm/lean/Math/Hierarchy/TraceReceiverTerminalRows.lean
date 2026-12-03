@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistorySelectedChronology
-import three_flat.ram.HistorySelectedInterior
+import ThreeFlat.Diagonal.HistorySelectedChronology
+import ThreeFlat.RAM.HistorySelectedInterior
 
 namespace OAI
 /-! # Source records of the terminal root actually chosen from the S44 chronology -/

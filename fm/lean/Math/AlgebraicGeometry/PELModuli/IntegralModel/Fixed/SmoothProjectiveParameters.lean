@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.fixed.ProjectiveEmbeddingDescent
-import algebraic_geometry.pel_moduli.integral_model.coefficient.SmoothModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.ProjectiveEmbeddingDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.SmoothModels
 
 /-! # Smooth Projective Parameters -/
 

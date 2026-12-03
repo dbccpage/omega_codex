@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.HalaszHyperbola
+import NumberTheory.TwoPointCorrelations.HalaszHyperbola
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 
 namespace OAI

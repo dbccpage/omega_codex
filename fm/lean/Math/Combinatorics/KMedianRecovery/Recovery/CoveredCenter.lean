@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Virtual
-import combinatorics.k_median_recovery.recovery.Cluster
-import combinatorics.k_median_recovery.recovery.SingleRadiusRatio
+import Combinatorics.KMedianRecovery.Recovery.Virtual
+import Combinatorics.KMedianRecovery.Recovery.Cluster
+import Combinatorics.KMedianRecovery.Recovery.SingleRadiusRatio
 
 namespace OAI
 

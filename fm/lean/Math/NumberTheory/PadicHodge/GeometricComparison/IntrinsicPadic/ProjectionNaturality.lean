@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameFunctorMap
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralAlgebraFunctor
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameFunctorMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralAlgebraFunctor
 
 /-! # Projection Naturality -/
 

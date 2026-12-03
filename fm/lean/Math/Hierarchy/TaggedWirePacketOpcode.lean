@@ -1,7 +1,7 @@
-import hierarchy.TaggedWirePacketOperands
-import hierarchy.TaggedWirePacketCodes
-import hierarchy.TaggedWirePacketTurnRows
-import hierarchy.TaggedWirePacketScan
+import Hierarchy.TaggedWirePacketOperands
+import Hierarchy.TaggedWirePacketCodes
+import Hierarchy.TaggedWirePacketTurnRows
+import Hierarchy.TaggedWirePacketScan
 import Mathlib.Data.List.Forall2
 
 namespace OAI

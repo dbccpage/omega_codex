@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.caps.CapCutoffGeometry
-import geometry.isometric_immersion.caps.EllipticGradient
-import geometry.isometric_immersion.energy.DirectedEdgeDefect
+import Geometry.IsometricImmersion.Caps.CapCutoffGeometry
+import Geometry.IsometricImmersion.Caps.EllipticGradient
+import Geometry.IsometricImmersion.Energy.DirectedEdgeDefect
 
 namespace OAI
 

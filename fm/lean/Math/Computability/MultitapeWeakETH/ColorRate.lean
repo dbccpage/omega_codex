@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.ColorBudget
-import computability.multitape_weak_eth.TypeCoding
+import Computability.MultitapeWeakETH.ColorBudget
+import Computability.MultitapeWeakETH.TypeCoding
 
 /-! # Independent binary label rates for a source of prescribed type -/
 

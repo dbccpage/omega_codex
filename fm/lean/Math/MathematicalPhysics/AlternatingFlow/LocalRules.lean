@@ -1,5 +1,5 @@
-import mathematical_physics.alternating_flow.Detector
-import mathematical_physics.alternating_flow.MachineProfiles
+import MathematicalPhysics.AlternatingFlow.Detector
+import MathematicalPhysics.AlternatingFlow.MachineProfiles
 
 namespace OAI
 

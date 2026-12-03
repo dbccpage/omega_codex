@@ -1,6 +1,6 @@
 import Mathlib
-import probability.thorp_compatibility.Prediction
-import probability.thorp_compatibility.GridEntropy
+import Probability.ThorpCompatibility.Prediction
+import Probability.ThorpCompatibility.GridEntropy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.DoubleComplexSigns
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexSigns
 
 /-! # Double Complex Relative Boundary -/
 

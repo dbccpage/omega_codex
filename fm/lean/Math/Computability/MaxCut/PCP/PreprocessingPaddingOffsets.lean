@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.pcp.PreprocessingRegularTables
+import Computability.MaxCut.PCP.PreprocessingRegularTables
 
 namespace OAI
 

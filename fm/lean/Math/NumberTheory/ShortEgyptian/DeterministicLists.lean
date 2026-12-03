@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.RandomMoments
+import NumberTheory.ShortEgyptian.RandomMoments
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.nuclei.NuclearGridPotential
-import mathematical_physics.continuum_coulomb.many_body.WeightedPotentialBound
-import mathematical_physics.continuum_coulomb.nuclei.SlabRegularity
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearGridPotential
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.WeightedPotentialBound
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabRegularity
 
 namespace OAI
 

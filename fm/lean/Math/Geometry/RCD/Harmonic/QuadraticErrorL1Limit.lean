@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.WeightedDirectionalVanishing
+import Geometry.RCD.Harmonic.WeightedDirectionalVanishing
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.BallVolume
+import Probability.GaussianInformation.Dyadic.BallVolume
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

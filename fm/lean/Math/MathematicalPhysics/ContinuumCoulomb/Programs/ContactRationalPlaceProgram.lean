@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.programs.ContactCanonicalEdgeProgram
-import mathematical_physics.continuum_coulomb.programs.ContactRationalGadgetProgram
-import mathematical_physics.continuum_coulomb.one_particle.ContactRationalGlobal
+import MathematicalPhysics.ContinuumCoulomb.Programs.ContactCanonicalEdgeProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.ContactRationalGadgetProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactRationalGlobal
 
 namespace OAI
 

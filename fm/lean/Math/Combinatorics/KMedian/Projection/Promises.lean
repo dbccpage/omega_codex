@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.projection.Repeat
+import Combinatorics.KMedian.Projection.Repeat
 
 namespace OAI
 

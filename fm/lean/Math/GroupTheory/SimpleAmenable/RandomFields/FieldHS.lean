@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.random_fields.CovarianceLimit
-import group_theory.simple_amenable.random_fields.CompactSignalEnergy
-import group_theory.simple_amenable.random_fields.FiniteLawDistance
+import GroupTheory.SimpleAmenable.RandomFields.CovarianceLimit
+import GroupTheory.SimpleAmenable.RandomFields.CompactSignalEnergy
+import GroupTheory.SimpleAmenable.RandomFields.FiniteLawDistance
 
 namespace OAI
 

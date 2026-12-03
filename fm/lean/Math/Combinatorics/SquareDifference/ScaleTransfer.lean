@@ -1,4 +1,4 @@
-import combinatorics.square_difference.ResidueLift
+import Combinatorics.SquareDifference.ResidueLift
 
 namespace OAI
 

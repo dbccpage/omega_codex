@@ -1,6 +1,6 @@
-import geometry.projection_volume.FacetLinearImage
-import geometry.projection_volume.GeneralProduct
-import geometry.projection_volume.SimplexPolytope
+import Geometry.ProjectionVolume.FacetLinearImage
+import Geometry.ProjectionVolume.GeneralProduct
+import Geometry.ProjectionVolume.SimplexPolytope
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CellSparseExteriorNativeBucket
-import computability.border_vnp.RoutingISAFragmentArena
+import Computability.BorderVNP.CellSparseExteriorNativeBucket
+import Computability.BorderVNP.RoutingISAFragmentArena
 
 /-! # Numeric room and source preservation for real compressed cell windows -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family_group.AssociativityMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FamilyGroup.AssociativityMap
 
 /-! # Mapped Laws -/
 

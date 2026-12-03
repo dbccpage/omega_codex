@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.SelectorDelayFeasibility
+import Combinatorics.ExpectationThreshold.SelectorDelayFeasibility
 
 namespace OAI
 

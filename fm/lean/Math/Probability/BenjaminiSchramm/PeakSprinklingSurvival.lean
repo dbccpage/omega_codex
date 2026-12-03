@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.PeakSprinklingAverage
-import probability.benjamini_schramm.PeakCostBound
-import probability.benjamini_schramm.WeightedCostRetention
+import Probability.BenjaminiSchramm.PeakSprinklingAverage
+import Probability.BenjaminiSchramm.PeakCostBound
+import Probability.BenjaminiSchramm.WeightedCostRetention
 
 namespace OAI
 

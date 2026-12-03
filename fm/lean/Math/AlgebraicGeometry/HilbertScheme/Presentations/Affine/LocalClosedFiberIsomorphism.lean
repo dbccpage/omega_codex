@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.RelativeIsomorphismTensorCriterion
-import algebraic_geometry.hilbert_scheme.presentations.local.CoefficientFiberIsomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.RelativeIsomorphismTensorCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.CoefficientFiberIsomorphism
 
 /-! # Local Closed Fiber Isomorphism -/
 

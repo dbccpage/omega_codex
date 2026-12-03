@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.UniformOrderedCycleConvexity
-import geometry.surface_immersion.geometry.UniformCycleConvexity
+import Geometry.SurfaceImmersion.Geometry.UniformOrderedCycleConvexity
+import Geometry.SurfaceImmersion.Geometry.UniformCycleConvexity
 
 namespace OAI
 

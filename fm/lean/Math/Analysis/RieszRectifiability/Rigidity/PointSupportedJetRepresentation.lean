@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.PointSupportedFiniteJet
-import analysis.riesz_rectifiability.rigidity.SchwartzJetCoordinates
-import analysis.riesz_rectifiability.kernel.LinearCoordinateFactorization
+import Analysis.RieszRectifiability.Rigidity.PointSupportedFiniteJet
+import Analysis.RieszRectifiability.Rigidity.SchwartzJetCoordinates
+import Analysis.RieszRectifiability.Kernel.LinearCoordinateFactorization
 
 namespace OAI
 

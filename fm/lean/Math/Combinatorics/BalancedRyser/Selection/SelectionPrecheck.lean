@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.selection.SelectionBarriers
-import combinatorics.balanced_ryser.selection.SelectionProcess
+import Combinatorics.BalancedRyser.Selection.SelectionBarriers
+import Combinatorics.BalancedRyser.Selection.SelectionProcess
 
 namespace OAI
 

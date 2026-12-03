@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.big_polynomial.FrobeniusIdentification
-import algebraic_geometry.crystalline.cohomology.LiftedCoefficientOn
-import algebraic_geometry.crystalline.cohomology.semilinear.HomologyRestriction
-import algebraic_geometry.crystalline.cohomology.CoefficientTwistHomologyInverse
+import AlgebraicGeometry.Crystalline.Cohomology.BigPolynomial.FrobeniusIdentification
+import AlgebraicGeometry.Crystalline.Cohomology.LiftedCoefficientOn
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.HomologyRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.CoefficientTwistHomologyInverse
 
 /-! # Homology Frobenius -/
 

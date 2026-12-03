@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPaddedLabelProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPaddedLabelProgram
 
 namespace OAI
 

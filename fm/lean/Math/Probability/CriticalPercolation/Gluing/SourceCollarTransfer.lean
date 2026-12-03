@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.HitEvent
-import probability.critical_percolation.gluing.OpenTrialBound
-import probability.critical_percolation.gluing.InwardTrial
-import probability.critical_percolation.gluing.SourceLift
+import Probability.CriticalPercolation.GraphGeometry.HitEvent
+import Probability.CriticalPercolation.Gluing.OpenTrialBound
+import Probability.CriticalPercolation.Gluing.InwardTrial
+import Probability.CriticalPercolation.Gluing.SourceLift
 
 namespace OAI
 

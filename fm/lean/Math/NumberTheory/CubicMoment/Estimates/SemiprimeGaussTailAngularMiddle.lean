@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SemiprimeGaussTailAngularAlgebra
-import number_theory.cubic_moment.estimates.PrimeGroupTailEnvelope
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussTailAngularAlgebra
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailEnvelope
 
 namespace OAI
 

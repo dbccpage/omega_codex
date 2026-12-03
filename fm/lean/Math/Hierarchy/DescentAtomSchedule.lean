@@ -1,4 +1,4 @@
-import hierarchy.DescentRetainedPrefix
+import Hierarchy.DescentRetainedPrefix
 
 namespace OAI
 /-! # Fixed history price for a chronological branch, including its final group -/

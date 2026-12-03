@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.ScaledArrayLaw
+import Combinatorics.Progressions.Probability.ScaledArrayLaw
 
 namespace OAI
 

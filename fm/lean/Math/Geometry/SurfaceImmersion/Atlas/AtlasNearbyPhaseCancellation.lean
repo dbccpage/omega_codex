@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.UniformNearbyPhaseCancellation
-import geometry.surface_immersion.atlas.AtlasFiniteCancellation
+import Geometry.SurfaceImmersion.Atlas.UniformNearbyPhaseCancellation
+import Geometry.SurfaceImmersion.Atlas.AtlasFiniteCancellation
 
 namespace OAI
 

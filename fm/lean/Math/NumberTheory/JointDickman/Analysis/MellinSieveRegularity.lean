@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.MellinSieveProfile
-import number_theory.joint_dickman.analysis.MellinPrefixBound
+import NumberTheory.JointDickman.Analysis.MellinSieveProfile
+import NumberTheory.JointDickman.Analysis.MellinPrefixBound
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

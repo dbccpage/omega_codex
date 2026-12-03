@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicLifts
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameFunctor
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Operators
-import algebraic_geometry.crystalline.cohomology.divided.Translations
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicLifts
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Operators
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.Translations
 
 /-! # Intrinsic Coordinates -/
 

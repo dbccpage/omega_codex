@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCirclePolynomial
-import number_theory.cubic_moment.theta.CubicThetaImaginaryTaylor
+import NumberTheory.CubicMoment.Theta.CubicThetaCirclePolynomial
+import NumberTheory.CubicMoment.Theta.CubicThetaImaginaryTaylor
 
 namespace OAI
 

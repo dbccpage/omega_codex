@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeTupleCenteredCollection
-import number_theory.cubic_moment.estimates.TypeIProductFourier
+import NumberTheory.CubicMoment.Estimates.PrimeTupleCenteredCollection
+import NumberTheory.CubicMoment.Estimates.TypeIProductFourier
 
 namespace OAI
 

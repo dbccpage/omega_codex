@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.metric.ScaleCharging
-import combinatorics.thin_trees.metric.SpectralMetricBridge
+import Combinatorics.ThinTrees.Metric.ScaleCharging
+import Combinatorics.ThinTrees.Metric.SpectralMetricBridge
 
 namespace OAI
 

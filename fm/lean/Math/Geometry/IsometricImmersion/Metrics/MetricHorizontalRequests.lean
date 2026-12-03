@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.metrics.MetricQSpatialBundle
+import Geometry.IsometricImmersion.Metrics.MetricQSpatialBundle
 
 namespace OAI
 

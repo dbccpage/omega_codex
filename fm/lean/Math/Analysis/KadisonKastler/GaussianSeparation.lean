@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ComplexLocalLaplace
-import analysis.kadison_kastler.GaussianStateKernel
+import Analysis.KadisonKastler.ComplexLocalLaplace
+import Analysis.KadisonKastler.GaussianStateKernel
 
 namespace OAI
 

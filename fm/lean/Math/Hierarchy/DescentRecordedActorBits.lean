@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedStencilCell
-import hierarchy.DescentResetActorIssued
+import Hierarchy.DescentRecordedStencilCell
+import Hierarchy.DescentResetActorIssued
 
 namespace OAI
 /-! # Reset actors from the actual recorded estimator and its published stencil word -/

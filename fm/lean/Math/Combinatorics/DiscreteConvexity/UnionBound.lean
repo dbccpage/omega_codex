@@ -1,4 +1,4 @@
-import combinatorics.discrete_convexity.ProbabilisticExistence
+import Combinatorics.DiscreteConvexity.ProbabilisticExistence
 
 namespace OAI
 

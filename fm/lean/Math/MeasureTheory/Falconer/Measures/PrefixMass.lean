@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PrefixCounting
+import MeasureTheory.Falconer.Estimates.PrefixCounting
 import Mathlib.Tactic.FieldSimp
 
 namespace OAI

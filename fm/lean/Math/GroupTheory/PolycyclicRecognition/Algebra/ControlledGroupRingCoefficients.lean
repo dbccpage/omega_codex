@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.HomogeneousCochainCoordinates
+import GroupTheory.PolycyclicRecognition.Finiteness.HomogeneousCochainCoordinates
 
 namespace OAI
 

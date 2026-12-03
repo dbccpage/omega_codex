@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.SparseCodeProgram
-import algorithms.subexponential_sat.sqrt_log.CodeRowsProgramCost
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SparseCodeProgram
+import Algorithms.SubexponentialSAT.SqrtLog.CodeRowsProgramCost
 
 /-! Actual sparse-row serialization and its same-run source resource bound. -/
 

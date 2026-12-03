@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.GridExponentEnvelope
+import NumberTheory.TotientAsymptotic.GridExponentEnvelope
 
 namespace OAI
 

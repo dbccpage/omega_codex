@@ -1,5 +1,5 @@
-import computability.vpvnp.TallyConstants
-import computability.vpvnp.RAMLayout
+import Computability.VPVNP.TallyConstants
+import Computability.VPVNP.RAMLayout
 import Mathlib.Tactic.DeriveFintype
 
 /-! # Computing the incident-vector width on the validator's actual stacks

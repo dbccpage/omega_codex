@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.UnramifiedChartGermNormalization
-import algebraic_geometry.comparison.betti.UnramifiedGermFlatness
+import AlgebraicGeometry.Comparison.Betti.UnramifiedChartGermNormalization
+import AlgebraicGeometry.Comparison.Betti.UnramifiedGermFlatness
 import Mathlib.RingTheory.RingHom.StandardSmooth
 
 /-! # Chart Germ Flatness -/

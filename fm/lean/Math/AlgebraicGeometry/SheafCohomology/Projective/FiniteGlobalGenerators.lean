@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.EpiSectionFamily
-import algebraic_geometry.sheaf_cohomology.projective.LineBundleSectionCover
+import AlgebraicGeometry.SheafCohomology.Projective.EpiSectionFamily
+import AlgebraicGeometry.SheafCohomology.Projective.LineBundleSectionCover
 
 /-! # Finite Global Generators -/
 

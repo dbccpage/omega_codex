@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryKeyedOnline
-import combinatorics.edit_approximation.binary.BinaryCoordinateActionWork
-import combinatorics.edit_approximation.binary.BinaryLocalGridWork
+import Combinatorics.EditApproximation.Binary.BinaryKeyedOnline
+import Combinatorics.EditApproximation.Binary.BinaryCoordinateActionWork
+import Combinatorics.EditApproximation.Binary.BinaryLocalGridWork
 
 namespace OAI
 

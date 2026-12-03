@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.ComplexUpNatCoordinates
+import AlgebraicGeometry.SheafCohomology.Cech.ComplexUpNatCoordinates
 import Mathlib.Algebra.Category.ModuleCat.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Lemmas
 

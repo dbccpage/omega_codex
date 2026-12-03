@@ -1,6 +1,6 @@
-import hierarchy.DescentHaloRebaseMount
-import hierarchy.DescentHaloChartHeader
-import hierarchy.DescentHaloPackedReverseRank
+import Hierarchy.DescentHaloRebaseMount
+import Hierarchy.DescentHaloChartHeader
+import Hierarchy.DescentHaloPackedReverseRank
 
 namespace OAI
 /-! # Reading a variable forward path for each live group in one packed native batch -/

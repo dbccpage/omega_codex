@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.functional.SobolevSpace
-import geometry.taming_compatibility.differential_forms.Kernel
-import geometry.taming_compatibility.currents.LocalMeasure
+import Geometry.TamingCompatibility.Functional.SobolevSpace
+import Geometry.TamingCompatibility.DifferentialForms.Kernel
+import Geometry.TamingCompatibility.Currents.LocalMeasure
 
 namespace OAI
 

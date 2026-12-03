@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.StartedResidualStep
+import Probability.SKGap.Localization.StartedResidualStep
 
 namespace OAI
 

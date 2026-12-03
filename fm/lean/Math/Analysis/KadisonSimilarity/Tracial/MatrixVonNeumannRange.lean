@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.TracialSymmetryExtraction
-import analysis.kadison_similarity.representation.OrthogonalColumns
+import Analysis.KadisonSimilarity.FreeProduct.TracialSymmetryExtraction
+import Analysis.KadisonSimilarity.Representation.OrthogonalColumns
 
 namespace OAI
 

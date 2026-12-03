@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.backward.BackwardGradientSqJointBound
-import probability.sk_support.foundations.MeasurableSpatialDeriv
+import Probability.SKSupport.Backward.BackwardGradientSqJointBound
+import Probability.SKSupport.Foundations.MeasurableSpatialDeriv
 
 namespace OAI
 

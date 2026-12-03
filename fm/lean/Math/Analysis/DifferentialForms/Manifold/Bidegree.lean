@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.Basic
+import Analysis.DifferentialForms.Manifold.Basic
 import Mathlib.Analysis.Normed.Module.Alternating.Basic
 import Mathlib.Analysis.Normed.Operator.Mul
 import Mathlib.Analysis.Complex.Basic

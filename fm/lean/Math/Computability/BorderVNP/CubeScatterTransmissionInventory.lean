@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterArenaDelivered
-import computability.border_vnp.TransmissionPlacedBanks
+import Computability.BorderVNP.CubeScatterArenaDelivered
+import Computability.BorderVNP.TransmissionPlacedBanks
 
 /-! # Static scanner inputs survive the actual shared writer, scheduler, and transmission
 

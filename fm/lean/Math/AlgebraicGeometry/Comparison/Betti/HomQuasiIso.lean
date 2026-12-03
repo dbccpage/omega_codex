@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.IntegerAcyclicHomComplex
-import algebraic_geometry.comparison.betti.MappingConeQuasiIso
-import algebraic_geometry.comparison.betti.MappingConeExtAcyclic
+import AlgebraicGeometry.Comparison.Betti.IntegerAcyclicHomComplex
+import AlgebraicGeometry.Comparison.Betti.MappingConeQuasiIso
+import AlgebraicGeometry.Comparison.Betti.MappingConeExtAcyclic
 
 /-! # Hom Quasi Iso -/
 

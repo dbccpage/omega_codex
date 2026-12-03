@@ -1,5 +1,5 @@
-import three_flat.RawTickSocketOrder
-import three_flat.RawTickOrderedScan
+import ThreeFlat.RawTickSocketOrder
+import ThreeFlat.RawTickOrderedScan
 
 namespace OAI
 /-! # Correctness of the streamed predecessor and destination arrays -/

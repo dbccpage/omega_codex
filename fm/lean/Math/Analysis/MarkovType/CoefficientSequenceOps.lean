@@ -1,4 +1,4 @@
-import analysis.markov_type.CoefficientBasic
+import Analysis.MarkovType.CoefficientBasic
 import Mathlib.Order.Fin.Basic
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Data.Fintype.BigOperators

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.product.ParameterTensorIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.ParameterFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Product.ParameterTensorIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.ParameterFunctoriality
 
 /-! # Product Comparison Naturality -/
 

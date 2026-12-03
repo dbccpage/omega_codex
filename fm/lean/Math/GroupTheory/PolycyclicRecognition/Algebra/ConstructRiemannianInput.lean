@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.ConstructMinimizingLieMetric
-import group_theory.polycyclic_recognition.geometry.SmoothIntoRiemannian
-import group_theory.polycyclic_recognition.geometry.SmoothFromRiemannian
-import group_theory.polycyclic_recognition.geometry.RiemannianExponentialInputs
+import GroupTheory.PolycyclicRecognition.Geometry.ConstructMinimizingLieMetric
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothIntoRiemannian
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothFromRiemannian
+import GroupTheory.PolycyclicRecognition.Geometry.RiemannianExponentialInputs
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceUniformNetwork
-import three_flat.diagonal.TraceNetworkValue
-import three_flat.diagonal.TraceUniformChecks
-import three_flat.ram.ProgramValue
+import ThreeFlat.Diagonal.TraceUniformNetwork
+import ThreeFlat.Diagonal.TraceNetworkValue
+import ThreeFlat.Diagonal.TraceUniformChecks
+import ThreeFlat.RAM.ProgramValue
 
 namespace OAI
 /-! # The universal trace network computes weighted self-advised execution -/

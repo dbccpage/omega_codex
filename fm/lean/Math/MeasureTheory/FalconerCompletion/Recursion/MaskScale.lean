@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.ProfileChildCard
-import measure_theory.falconer_completion.recursion.NominalRadius
+import MeasureTheory.FalconerCompletion.Graphs.ProfileChildCard
+import MeasureTheory.FalconerCompletion.Recursion.NominalRadius
 
 namespace OAI
 

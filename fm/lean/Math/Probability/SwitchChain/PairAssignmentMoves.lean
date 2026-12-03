@@ -1,5 +1,5 @@
-import probability.switch_chain.PairFiberSliceComparison
-import probability.switch_chain.PairSwapInjectivity
+import Probability.SwitchChain.PairFiberSliceComparison
+import Probability.SwitchChain.PairSwapInjectivity
 
 namespace OAI
 

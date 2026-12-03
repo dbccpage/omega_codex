@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.PatchingWordFamilies
+import Analysis.FreeWords.PatchingWordFamilies
 
 namespace OAI
 

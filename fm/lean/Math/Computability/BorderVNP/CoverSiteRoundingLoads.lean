@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverSiteMotionNeighbors
-import computability.border_vnp.ShortenEpochConcentration
-import computability.border_vnp.ShortenEpochLocality
+import Computability.BorderVNP.CoverSiteMotionNeighbors
+import Computability.BorderVNP.ShortenEpochConcentration
+import Computability.BorderVNP.ShortenEpochLocality
 
 /-!
 # Concentration and retained records after rounding

@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.DensityPackedMoment
-import number_theory.ostmann.zero_density.DensityWeightedFourth
-import number_theory.ostmann.zero_density.DensityWeightedMollifier
+import NumberTheory.Ostmann.ZeroDensity.DensityPackedMoment
+import NumberTheory.Ostmann.ZeroDensity.DensityWeightedFourth
+import NumberTheory.Ostmann.ZeroDensity.DensityWeightedMollifier
 
 namespace OAI
 

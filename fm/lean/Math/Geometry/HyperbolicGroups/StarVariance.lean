@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.StarModelFurther
-import geometry.hyperbolic_groups.StarActual
-import geometry.hyperbolic_groups.ExtensionMargin
+import Geometry.HyperbolicGroups.StarModelFurther
+import Geometry.HyperbolicGroups.StarActual
+import Geometry.HyperbolicGroups.ExtensionMargin
 
 namespace OAI
 

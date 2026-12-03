@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.frame_cech.SectionIso
-import number_theory.padic_hodge.integral_comparison.ext.ZeroContravariantSections
-import number_theory.padic_hodge.integral_comparison.acyclic.ChainCohomology
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.SectionIso
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ZeroContravariantSections
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ChainCohomology
 
 /-! # Ext -/
 

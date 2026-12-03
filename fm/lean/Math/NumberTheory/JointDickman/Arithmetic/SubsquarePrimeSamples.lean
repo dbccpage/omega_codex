@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeMomentNormalized
+import NumberTheory.JointDickman.Arithmetic.PrimeMomentNormalized
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

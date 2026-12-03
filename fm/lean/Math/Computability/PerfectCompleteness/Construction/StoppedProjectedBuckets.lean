@@ -1,7 +1,7 @@
-import computability.perfect_completeness.construction.HierarchicalAdviceFromBuckets
-import computability.perfect_completeness.construction.StoppedProjectedBucketIndex
-import computability.perfect_completeness.foundations.StoppedPathHead
-import computability.perfect_completeness.sampling.StoppedUsefulPairLaw
+import Computability.PerfectCompleteness.Construction.HierarchicalAdviceFromBuckets
+import Computability.PerfectCompleteness.Construction.StoppedProjectedBucketIndex
+import Computability.PerfectCompleteness.Foundations.StoppedPathHead
+import Computability.PerfectCompleteness.Sampling.StoppedUsefulPairLaw
 
 namespace OAI
 

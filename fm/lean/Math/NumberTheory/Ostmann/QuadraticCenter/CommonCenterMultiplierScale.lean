@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.KernelCoefficientBudgetSize
-import number_theory.ostmann.quadratic_center.NumericCommonCenterHeight
+import NumberTheory.Ostmann.QuadraticCenter.KernelCoefficientBudgetSize
+import NumberTheory.Ostmann.QuadraticCenter.NumericCommonCenterHeight
 
 namespace OAI
 

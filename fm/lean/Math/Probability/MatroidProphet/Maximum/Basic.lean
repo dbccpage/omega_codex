@@ -1,5 +1,5 @@
-import probability.matroid_prophet.Rounding
-import probability.matroid_prophet.Candidates
+import Probability.MatroidProphet.Rounding
+import Probability.MatroidProphet.Candidates
 
 namespace OAI
 

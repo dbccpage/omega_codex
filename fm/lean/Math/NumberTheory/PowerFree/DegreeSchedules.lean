@@ -1,4 +1,4 @@
-import number_theory.power_free.PrimePools
+import NumberTheory.PowerFree.PrimePools
 
 namespace OAI
 

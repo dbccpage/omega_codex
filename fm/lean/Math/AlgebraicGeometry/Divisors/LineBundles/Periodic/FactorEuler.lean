@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.periodic.FactorKill
-import algebraic_geometry.divisors.line_bundles.periodic.FactorSequence
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.FactorKill
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.FactorSequence
 
 /-! # Factor Euler -/
 

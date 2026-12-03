@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.CouplingMarginalBounds
-import analysis.irrational_rotation.model.CouplingMixture
+import Analysis.IrrationalRotation.Model.CouplingMarginalBounds
+import Analysis.IrrationalRotation.Model.CouplingMixture
 
 namespace OAI
 

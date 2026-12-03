@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.PositiveHermitianCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.complex.HermitianMatrixForm
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PositiveHermitianCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.HermitianMatrixForm
 import Mathlib.LinearAlgebra.Projection
 
 /-! # Orthogonal Hermitian Coordinates -/

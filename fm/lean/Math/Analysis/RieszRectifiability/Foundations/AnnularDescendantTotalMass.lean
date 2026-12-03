@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.UniformAnnularCarleson
-import analysis.riesz_rectifiability.nets.LatticeOscillationTotalMass
+import Analysis.RieszRectifiability.Packing.UniformAnnularCarleson
+import Analysis.RieszRectifiability.Nets.LatticeOscillationTotalMass
 
 namespace OAI
 

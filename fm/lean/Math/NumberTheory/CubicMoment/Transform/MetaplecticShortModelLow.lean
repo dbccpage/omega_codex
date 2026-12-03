@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticSelectedOuter
-import number_theory.cubic_moment.transform.MetaplecticShortOuter
-import number_theory.cubic_moment.transform.MetaplecticCutoffPowers
+import NumberTheory.CubicMoment.Transform.MetaplecticSelectedOuter
+import NumberTheory.CubicMoment.Transform.MetaplecticShortOuter
+import NumberTheory.CubicMoment.Transform.MetaplecticCutoffPowers
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionExteriorSlots
+import Computability.BorderVNP.TransmissionExteriorSlots
 
 /-! # The two physical ends of each exterior field
 

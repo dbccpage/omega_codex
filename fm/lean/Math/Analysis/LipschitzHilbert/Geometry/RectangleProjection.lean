@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.StripProjection
-import analysis.lipschitz_hilbert.geometry.FiniteTransverseDirections
+import Analysis.LipschitzHilbert.Fourier.StripProjection
+import Analysis.LipschitzHilbert.Geometry.FiniteTransverseDirections
 
 namespace OAI
 

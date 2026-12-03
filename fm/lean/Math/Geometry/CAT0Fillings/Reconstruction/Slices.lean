@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.slicing.IntegralBoundary
+import Geometry.CAT0Fillings.Slicing.IntegralBoundary
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.ManifoldCompactExtension
-import geometry.nodal_sets.charts.SphereChartTransition
-import geometry.nodal_sets.elliptic.SeedPatchTopology
+import Geometry.NodalSets.Charts.ManifoldCompactExtension
+import Geometry.NodalSets.Charts.SphereChartTransition
+import Geometry.NodalSets.Elliptic.SeedPatchTopology
 
 namespace OAI
 

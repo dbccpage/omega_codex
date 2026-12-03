@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.WeightedCorner
+import Analysis.InterpolatedFactors.WeightedCorner
 
 namespace OAI
 

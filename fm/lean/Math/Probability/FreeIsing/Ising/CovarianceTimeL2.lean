@@ -1,4 +1,4 @@
-import probability.free_ising.ising.MixedFiltering
+import Probability.FreeIsing.Ising.MixedFiltering
 
 namespace OAI
 

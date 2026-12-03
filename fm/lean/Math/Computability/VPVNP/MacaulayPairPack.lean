@@ -1,4 +1,4 @@
-import computability.vpvnp.MacaulayOrdinalCall
+import Computability.VPVNP.MacaulayOrdinalCall
 
 /-! # Staging the residual packer with preserved caller inputs -/
 

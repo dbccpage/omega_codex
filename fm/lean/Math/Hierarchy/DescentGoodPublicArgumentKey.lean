@@ -1,5 +1,5 @@
-import hierarchy.DescentGoodOccupiedTap
-import hierarchy.DescentMountedTapOccupancy
+import Hierarchy.DescentGoodOccupiedTap
+import Hierarchy.DescentMountedTapOccupancy
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.ClosedReset.Window

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsBundlePass
-import computability.vpvnp.CompressorBundleRankedTable
-import computability.vpvnp.ShrinkStatePass
+import Computability.VPVNP.CompressorRecordsBundlePass
+import Computability.VPVNP.CompressorBundleRankedTable
+import Computability.VPVNP.ShrinkStatePass
 
 /-!
 # The first four native passes for a shrinking state

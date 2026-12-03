@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.FactorialClosure
+import AlgebraicGeometry.StableCoordinate.FactorialClosure
 import Mathlib.Algebra.Polynomial.AlgebraMap
 import Mathlib.Data.Nat.Choose.Cast
 

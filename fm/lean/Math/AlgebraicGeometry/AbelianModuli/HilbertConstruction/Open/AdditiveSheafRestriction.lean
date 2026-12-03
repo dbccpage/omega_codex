@@ -3,8 +3,8 @@ import Mathlib.Topology.Sheaves.Limits
 import Mathlib.Topology.Sheaves.Functors
 import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CohomologyCoverModule
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.CohomologyExact
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CohomologyCoverModule
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.CohomologyExact
 
 /-! # Additive Sheaf Restriction -/
 

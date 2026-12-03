@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.PartitionMovement
-import combinatorics.uniform_k_server.CurrentTesting
-import combinatorics.uniform_k_server.ActualAnchorDrift
+import Combinatorics.UniformKServer.PartitionMovement
+import Combinatorics.UniformKServer.CurrentTesting
+import Combinatorics.UniformKServer.ActualAnchorDrift
 
 namespace OAI
 

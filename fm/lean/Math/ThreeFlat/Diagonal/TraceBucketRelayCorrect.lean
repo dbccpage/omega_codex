@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceBucketRelayValue
-import three_flat.diagonal.TraceBucketJoin
-import three_flat.ram.HistoryCompiledRows
+import ThreeFlat.Diagonal.TraceBucketRelayValue
+import ThreeFlat.Diagonal.TraceBucketJoin
+import ThreeFlat.RAM.HistoryCompiledRows
 
 namespace OAI
 /-! # Mounting physical relay metadata in the complete first-layer atom -/

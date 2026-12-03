@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.dynamics.TVSignBridge
-import probability.sk_barriers.dynamics.KernelEvents
+import Probability.SKBarriers.Dynamics.TVSignBridge
+import Probability.SKBarriers.Dynamics.KernelEvents
 
 namespace OAI
 

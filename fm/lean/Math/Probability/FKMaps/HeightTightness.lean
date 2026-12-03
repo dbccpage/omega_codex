@@ -1,4 +1,4 @@
-import probability.fk_maps.HeightBounds
+import Probability.FKMaps.HeightBounds
 
 namespace OAI
 

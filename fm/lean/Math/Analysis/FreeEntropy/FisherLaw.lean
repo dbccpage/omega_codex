@@ -1,4 +1,4 @@
-import analysis.free_entropy.HeatTensor
+import Analysis.FreeEntropy.HeatTensor
 
 namespace OAI
 

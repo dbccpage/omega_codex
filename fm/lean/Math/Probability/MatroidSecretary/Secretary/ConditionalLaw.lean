@@ -1,4 +1,4 @@
-import probability.matroid_secretary.secretary.KernelModel
+import Probability.MatroidSecretary.Secretary.KernelModel
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.Linarith

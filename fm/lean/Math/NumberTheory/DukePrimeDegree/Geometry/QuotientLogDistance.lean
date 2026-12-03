@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.MatrixLogLength
-import number_theory.prime_packets.ZetaResidues
+import NumberTheory.DukePrimeDegree.Geometry.MatrixLogLength
+import NumberTheory.PrimePackets.ZetaResidues
 
 namespace OAI
 

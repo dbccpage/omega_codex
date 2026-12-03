@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.probability.AdaptiveMarginalLaw
+import Combinatorics.EditApproximation.Probability.AdaptiveMarginalLaw
 
 namespace OAI
 

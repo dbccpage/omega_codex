@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.TransitionDerivationLaws
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualLiftConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TransitionDerivationLaws
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualLiftConormal
 
 /-! # Transition Affine Lift -/
 

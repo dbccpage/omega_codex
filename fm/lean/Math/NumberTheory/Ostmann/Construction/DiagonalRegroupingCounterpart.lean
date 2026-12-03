@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryOccurrenceVariables
-import number_theory.ostmann.arithmetic.HistorySmoothWeightRootCounterpart
-import number_theory.ostmann.construction.DiagonalRegroupingMatching
-import number_theory.ostmann.construction.TemplateLabels
+import NumberTheory.Ostmann.Arithmetic.HistoryOccurrenceVariables
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightRootCounterpart
+import NumberTheory.Ostmann.Construction.DiagonalRegroupingMatching
+import NumberTheory.Ostmann.Construction.TemplateLabels
 
 namespace OAI
 

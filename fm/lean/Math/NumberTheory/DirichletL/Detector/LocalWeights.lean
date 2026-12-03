@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.PrimeConstants
-import number_theory.dirichlet_l.detector.PhasePowers
+import NumberTheory.DirichletL.Detector.PrimeConstants
+import NumberTheory.DirichletL.Detector.PhasePowers
 
 namespace OAI
 

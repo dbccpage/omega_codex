@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.DifferentialHullConnected
-import number_theory.arithmetic_groups.lattices.DifferentialHullNormal
-import number_theory.arithmetic_groups.lattices.finite.DifferentialHull
+import NumberTheory.Quaternion.Arithmetic.DifferentialHullConnected
+import NumberTheory.ArithmeticGroups.Lattices.DifferentialHullNormal
+import NumberTheory.ArithmeticGroups.Lattices.Finite.DifferentialHull
 
 /-! # Almost Simple Hull -/
 

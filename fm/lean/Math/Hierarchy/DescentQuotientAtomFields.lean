@@ -1,5 +1,5 @@
-import hierarchy.DescentSliceFields
-import hierarchy.DescentBundleQuotient
+import Hierarchy.DescentSliceFields
+import Hierarchy.DescentBundleQuotient
 
 namespace OAI
 /-! # Retained scalar tags and arities through rerouting and quotienting -/

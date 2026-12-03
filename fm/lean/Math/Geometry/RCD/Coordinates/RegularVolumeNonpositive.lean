@@ -1,5 +1,5 @@
-import geometry.rcd.metric.ImageMassErrorLimit
-import geometry.rcd.metric.ActualImageMassDensity
+import Geometry.RCD.Metric.ImageMassErrorLimit
+import Geometry.RCD.Metric.ActualImageMassDensity
 
 namespace OAI
 

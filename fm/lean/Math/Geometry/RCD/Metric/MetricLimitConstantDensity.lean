@@ -1,5 +1,5 @@
-import geometry.rcd.metric.MetricLimitLocalDensity
-import geometry.rcd.metric.LocalDensityGluing
+import Geometry.RCD.Metric.MetricLimitLocalDensity
+import Geometry.RCD.Metric.LocalDensityGluing
 
 namespace OAI
 

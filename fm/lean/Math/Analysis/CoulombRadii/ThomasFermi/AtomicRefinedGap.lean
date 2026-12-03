@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.SharpThinScreening
-import analysis.coulomb_radii.random_fields.PhysicalEnsembleGap
+import Analysis.CoulombRadii.Screening.SharpThinScreening
+import Analysis.CoulombRadii.RandomFields.PhysicalEnsembleGap
 
 namespace OAI
 

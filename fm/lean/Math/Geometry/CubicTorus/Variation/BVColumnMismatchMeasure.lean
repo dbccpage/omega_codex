@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.BVGraphRescaling
+import Geometry.CubicTorus.Estimates.BVGraphRescaling
 
 namespace OAI
 

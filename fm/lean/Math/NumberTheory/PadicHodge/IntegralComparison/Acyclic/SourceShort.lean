@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.SourceHomology
-import number_theory.padic_hodge.integral_comparison.acyclic.SourceShift
-import number_theory.padic_hodge.integral_comparison.acyclic.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.SourceHomology
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.SourceShift
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.Resolution
 
 /-! # Source Short -/
 

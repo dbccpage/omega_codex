@@ -1,5 +1,5 @@
 import Mathlib.Probability.ProbabilityMassFunction.Monad
-import combinatorics.progressions.probability.PMFPointMassMixture
+import Combinatorics.Progressions.Probability.PMFPointMassMixture
 
 namespace OAI
 

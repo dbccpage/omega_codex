@@ -1,8 +1,8 @@
-import number_theory.duke_prime_degree.entropy.FiniteFutureCodes
-import number_theory.duke_prime_degree.entropy.RootAdaptedObservations
-import number_theory.duke_prime_degree.geometry.UpperRootCoordinatesMeasure
-import number_theory.duke_prime_degree.geometry.UpperRootMeasureCovariance
-import number_theory.prime_packets.KernelSupport
+import NumberTheory.DukePrimeDegree.Entropy.FiniteFutureCodes
+import NumberTheory.DukePrimeDegree.Entropy.RootAdaptedObservations
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootCoordinatesMeasure
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootMeasureCovariance
+import NumberTheory.PrimePackets.KernelSupport
 
 namespace OAI
 

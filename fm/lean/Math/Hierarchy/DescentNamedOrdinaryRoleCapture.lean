@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedOrdinaryRoleInputs
-import hierarchy.DescentOrdinaryCapturedRoleStock
+import Hierarchy.DescentNamedOrdinaryRoleInputs
+import Hierarchy.DescentOrdinaryCapturedRoleStock
 
 namespace OAI
 /-! A single original ordinary date acquires the true stored role tuple after the counter,

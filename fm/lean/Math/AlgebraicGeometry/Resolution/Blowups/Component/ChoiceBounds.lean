@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.component.CenterChoice
-import algebraic_geometry.resolution.blowups.surface.TangentCenterChoice
+import AlgebraicGeometry.Resolution.Blowups.Component.CenterChoice
+import AlgebraicGeometry.Resolution.Blowups.Surface.TangentCenterChoice
 
 /-! # Choice Bounds -/
 

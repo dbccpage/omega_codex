@@ -1,5 +1,5 @@
-import geometry.rcd.transport.CompressedSegmentNullSet
-import geometry.rcd.transport.TransportLevelBound
+import Geometry.RCD.Transport.CompressedSegmentNullSet
+import Geometry.RCD.Transport.TransportLevelBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.pair_sources.Data
-import analysis.mutually_unbiased.pair_semantics.Boundary6
-import analysis.mutually_unbiased.pair_semantics.Boundary7
+import Analysis.MutuallyUnbiased.PairSources.Data
+import Analysis.MutuallyUnbiased.PairSemantics.Boundary6
+import Analysis.MutuallyUnbiased.PairSemantics.Boundary7
 
 namespace OAI
 

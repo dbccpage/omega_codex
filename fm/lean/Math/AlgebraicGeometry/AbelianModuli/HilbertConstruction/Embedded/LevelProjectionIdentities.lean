@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.LevelRecoveryTarget
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.LevelRecoveryTarget
 
 /-! # Level Projection Identities -/
 

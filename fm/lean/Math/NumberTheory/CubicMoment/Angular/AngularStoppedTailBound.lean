@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.angular.AngularStoppedTailTwist
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedTailCoefficient
-import number_theory.cubic_moment.angular.AngularTailDecompositionEnvelope
-import number_theory.cubic_moment.estimates.ScaleFirstTailDecompositionGeometry
-import number_theory.cubic_moment.decomposition.StoppedActualRange
+import NumberTheory.CubicMoment.Angular.AngularStoppedTailTwist
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedTailCoefficient
+import NumberTheory.CubicMoment.Angular.AngularTailDecompositionEnvelope
+import NumberTheory.CubicMoment.Estimates.ScaleFirstTailDecompositionGeometry
+import NumberTheory.CubicMoment.Decomposition.StoppedActualRange
 
 namespace OAI
 

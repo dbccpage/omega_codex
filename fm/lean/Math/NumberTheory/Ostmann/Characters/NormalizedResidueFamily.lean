@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.NormalizedResidueIndicator
+import NumberTheory.Ostmann.Characters.NormalizedResidueIndicator
 
 namespace OAI
 

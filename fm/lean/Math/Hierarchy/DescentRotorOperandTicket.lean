@@ -1,7 +1,7 @@
-import hierarchy.DescentResetLaneIssue
-import hierarchy.DescentResetLocalRoster
-import hierarchy.DescentPrivateLocalRoster
-import hierarchy.DescentIssuedRotorRoles
+import Hierarchy.DescentResetLaneIssue
+import Hierarchy.DescentResetLocalRoster
+import Hierarchy.DescentPrivateLocalRoster
+import Hierarchy.DescentIssuedRotorRoles
 
 namespace OAI
 /-! # A good rotor's argument cable in the receiver's bounded private candidate directory -/

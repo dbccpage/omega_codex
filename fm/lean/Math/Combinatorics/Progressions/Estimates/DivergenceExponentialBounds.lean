@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.ModeThresholdLogBudget
+import Combinatorics.Progressions.Dynamics.ModeThresholdLogBudget
 
 namespace OAI
 

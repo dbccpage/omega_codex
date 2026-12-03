@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.ConditionedRootTests
-import number_theory.joint_dickman.amplification.CandidateRootErrorCap
-import number_theory.joint_dickman.amplification.AveragedRootFluctuation
+import NumberTheory.JointDickman.Amplification.ConditionedRootTests
+import NumberTheory.JointDickman.Amplification.CandidateRootErrorCap
+import NumberTheory.JointDickman.Amplification.AveragedRootFluctuation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentBaseOverload
-import hierarchy.DescentDyadicMixing
+import Hierarchy.DescentBaseOverload
+import Hierarchy.DescentDyadicMixing
 
 namespace OAI
 /-! # The simultaneous exceptional-base budget over positions -/

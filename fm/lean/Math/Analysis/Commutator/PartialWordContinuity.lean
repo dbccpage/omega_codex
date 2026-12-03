@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.PartialWordPerturbation
-import analysis.commutator.TracialL2Continuity
+import Analysis.Commutator.PartialWordPerturbation
+import Analysis.Commutator.TracialL2Continuity
 
 namespace OAI
 

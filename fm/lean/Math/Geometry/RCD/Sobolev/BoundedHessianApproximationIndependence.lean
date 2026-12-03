@@ -1,6 +1,6 @@
-import geometry.rcd.heat.BoundedHeatDiagonalHessianDifference
-import geometry.rcd.sobolev.HessianL1LimitUniqueness
-import geometry.rcd.sobolev.WeightedGradientPairDifference
+import Geometry.RCD.Heat.BoundedHeatDiagonalHessianDifference
+import Geometry.RCD.Sobolev.HessianL1LimitUniqueness
+import Geometry.RCD.Sobolev.WeightedGradientPairDifference
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.GeneratedHolomorphicMorphisms
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RegularMapCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GeneratedHolomorphicMorphisms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RegularMapCoordinates
 
 /-! # Generated Holomorphic Morphism Values -/
 

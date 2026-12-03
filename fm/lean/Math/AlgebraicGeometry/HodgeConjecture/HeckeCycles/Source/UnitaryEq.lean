@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ComplexAction
-import representation_theory.theta.geometric.period.Ne
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ComplexAction
+import RepresentationTheory.Theta.Geometric.Period.Ne
 
 /-! # Unitary Eq -/
 

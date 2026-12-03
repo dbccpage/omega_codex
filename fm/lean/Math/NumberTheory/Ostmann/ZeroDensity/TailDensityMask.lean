@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.TailStability
-import number_theory.ostmann.preliminaries.SummandTails
+import NumberTheory.Ostmann.Preliminaries.TailStability
+import NumberTheory.Ostmann.Preliminaries.SummandTails
 
 namespace OAI
 

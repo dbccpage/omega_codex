@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlTrialSourceNode
+import Optimization.LinearProgramming.PriceGame.ControlTrialSourceNode
 
 /-! Local proof obligations for invariants of all reachable numeric packet fields. -/
 namespace OAI

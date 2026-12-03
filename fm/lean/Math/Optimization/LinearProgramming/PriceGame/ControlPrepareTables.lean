@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlPrepareBids
-import optimization.linear_programming.price_game.MarketInitializeMachine
-import optimization.linear_programming.price_game.ChargingColdRanges
-import optimization.linear_programming.price_game.ControlTrialStepWire
+import Optimization.LinearProgramming.PriceGame.ControlPrepareBids
+import Optimization.LinearProgramming.PriceGame.MarketInitializeMachine
+import Optimization.LinearProgramming.PriceGame.ChargingColdRanges
+import Optimization.LinearProgramming.PriceGame.ControlTrialStepWire
 
 /-! Bounded generation of the actual expert-by-option bid and acceptance tables. -/
 namespace OAI

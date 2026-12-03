@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityResidualNormalizer
+import Probability.InvariantIsing.Cavity.CavityResidualNormalizer
 
 namespace OAI
 

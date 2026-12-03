@@ -1,6 +1,6 @@
-import computability.vpvnp.Evaluator
-import computability.vpvnp.FiniteSlice
-import computability.vpvnp.MonomialBasis
+import Computability.VPVNP.Evaluator
+import Computability.VPVNP.FiniteSlice
+import Computability.VPVNP.MonomialBasis
 import Mathlib.FieldTheory.PrimitiveElement
 
 /-!

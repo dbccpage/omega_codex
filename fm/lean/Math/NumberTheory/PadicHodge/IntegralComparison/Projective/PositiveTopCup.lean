@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective.DeRhamTopCup
-import number_theory.padic_hodge.integral_comparison.GradedPositiveProduct
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.RationalProduct
-import number_theory.padic_hodge.integral_comparison.NonemptyCechNerve
+import NumberTheory.PadicHodge.IntegralComparison.Projective.DeRhamTopCup
+import NumberTheory.PadicHodge.IntegralComparison.GradedPositiveProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.RationalProduct
+import NumberTheory.PadicHodge.IntegralComparison.NonemptyCechNerve
 
 /-! # Positive Top Cup -/
 

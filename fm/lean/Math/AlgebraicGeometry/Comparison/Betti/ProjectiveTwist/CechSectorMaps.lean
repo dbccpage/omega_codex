@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.ConeRestriction
-import algebraic_geometry.comparison.betti.projective.CechSectionTransport
-import algebraic_geometry.comparison.betti.AdditiveCechCoverCongr
+import AlgebraicGeometry.Comparison.Betti.Projective.ConeRestriction
+import AlgebraicGeometry.Comparison.Betti.Projective.CechSectionTransport
+import AlgebraicGeometry.Comparison.Betti.AdditiveCechCoverCongr
 
 /-! # Cech Sector Maps -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarPluennecke
+import MeasureTheory.Falconer.Estimates.ScalarPluennecke
 
 namespace OAI
 

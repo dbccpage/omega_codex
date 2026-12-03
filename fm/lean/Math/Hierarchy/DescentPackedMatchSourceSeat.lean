@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchSourceChart
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentPackedMatchSourceChart
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # Physical packed selector seats, including the final chunk's unused lanes -/

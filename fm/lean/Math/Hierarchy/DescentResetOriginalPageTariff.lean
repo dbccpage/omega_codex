@@ -1,4 +1,4 @@
-import hierarchy.DescentResetOriginalDate
+import Hierarchy.DescentResetOriginalDate
 
 namespace OAI
 /-! # Cost of publishing the public or private original-number pages -/

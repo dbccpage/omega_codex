@@ -1,7 +1,7 @@
-import arithmetic_geometry.ordinary_locus.openness.GeometricCube
-import arithmetic_geometry.ordinary_locus.openness.OppositeTranslationNeighborhood
-import algebraic_geometry.quotients.finite_descent.SymmetricAffine
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.ProjectivePresentation
+import ArithmeticGeometry.OrdinaryLocus.Openness.GeometricCube
+import ArithmeticGeometry.OrdinaryLocus.Openness.OppositeTranslationNeighborhood
+import AlgebraicGeometry.Quotients.FiniteDescent.SymmetricAffine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.ProjectivePresentation
 
 /-! # Group Ample Bundle -/
 

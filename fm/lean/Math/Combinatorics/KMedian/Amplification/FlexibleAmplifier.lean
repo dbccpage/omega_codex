@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.amplification.Amplifier
-import combinatorics.k_median.amplification.FlexibleRegularization
-import combinatorics.k_median.amplification.PaddedPowered
+import Combinatorics.KMedian.Amplification.Amplifier
+import Combinatorics.KMedian.Amplification.FlexibleRegularization
+import Combinatorics.KMedian.Amplification.PaddedPowered
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorWidths
-import hierarchy.DescentPackedDonorEncoding
+import Hierarchy.DescentDonorWidths
+import Hierarchy.DescentPackedDonorEncoding
 
 namespace OAI
 /-! # The packed fields of a donor window -/

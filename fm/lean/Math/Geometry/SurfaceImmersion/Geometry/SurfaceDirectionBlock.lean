@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.NormalDefectJet
+import Geometry.SurfaceImmersion.Geometry.NormalDefectJet
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import computability.perfect_completeness.construction.TreeSourceSpaces
-import computability.perfect_completeness.foundations.CanonicalKeys
-import computability.perfect_completeness.reduction.SourceGame
+import Computability.PerfectCompleteness.Construction.TreeSourceSpaces
+import Computability.PerfectCompleteness.Foundations.CanonicalKeys
+import Computability.PerfectCompleteness.Reduction.SourceGame
 
 namespace OAI
 

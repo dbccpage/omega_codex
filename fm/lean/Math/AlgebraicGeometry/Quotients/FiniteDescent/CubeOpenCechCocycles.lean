@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.OpenCechDegreeZero
+import AlgebraicGeometry.Quotients.FiniteDescent.OpenCechDegreeZero
 
 /-! # Cube Open Cech Cocycles -/
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedSortedOperandProgram
-import hierarchy.DescentDatedSortedOperandAdapter
-import hierarchy.DescentDatedReadPipelineFee
-import hierarchy.DescentDatedSortedOperandRates
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentDatedSortedOperandProgram
+import Hierarchy.DescentDatedSortedOperandAdapter
+import Hierarchy.DescentDatedReadPipelineFee
+import Hierarchy.DescentDatedSortedOperandRates
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Cost of the broadcast and native lookup translating an ordinary W ordinal -/

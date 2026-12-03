@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSitePost
+import Computability.VPVNP.RAMTapeSitePost
 import Mathlib.Data.Nat.Choose.Bounds
 
 /-! # Physical clock for the complete local memory verification -/

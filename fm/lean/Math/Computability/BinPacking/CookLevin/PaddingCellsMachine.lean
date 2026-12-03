@@ -1,4 +1,4 @@
-import computability.bin_packing.cook_levin.ValidityMachine
+import Computability.BinPacking.CookLevin.ValidityMachine
 
 namespace OAI
 

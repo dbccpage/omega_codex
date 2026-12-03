@@ -1,4 +1,4 @@
-import analysis.pde.concentration.PatchVolume
+import Analysis.PDE.Concentration.PatchVolume
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

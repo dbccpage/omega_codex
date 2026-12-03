@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ResidueSliceNormalizedCell
+import Combinatorics.Progressions.Lattices.ResidueSliceNormalizedCell
 
 namespace OAI
 

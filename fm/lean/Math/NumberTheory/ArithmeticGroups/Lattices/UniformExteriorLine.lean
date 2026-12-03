@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.PolynomialBasisExtension
-import number_theory.arithmetic_groups.lattices.UniformPolynomialStabilizer
-import number_theory.arithmetic_groups.lattices.ExteriorLine
+import NumberTheory.ArithmeticGroups.Lattices.PolynomialBasisExtension
+import NumberTheory.ArithmeticGroups.Lattices.UniformPolynomialStabilizer
+import NumberTheory.ArithmeticGroups.Lattices.ExteriorLine
 
 /-! # Uniform Exterior Line -/
 

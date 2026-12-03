@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceDensityModel
-import analysis.lipschitz_hilbert.trees.SourceLatticeScaleEnergy
-import analysis.lipschitz_hilbert.packets.PacketVectorDerivative
+import Analysis.LipschitzHilbert.Trees.SourceDensityModel
+import Analysis.LipschitzHilbert.Trees.SourceLatticeScaleEnergy
+import Analysis.LipschitzHilbert.Packets.PacketVectorDerivative
 
 namespace OAI
 

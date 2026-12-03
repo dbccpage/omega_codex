@@ -1,4 +1,4 @@
-import geometry.harmonic_growth.PolynomialControl
+import Geometry.HarmonicGrowth.PolynomialControl
 
 namespace OAI
 

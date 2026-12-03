@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.DenseFieldClosure
-import analysis.commutator.FiniteVectorLpConvergence
+import Analysis.Commutator.DenseFieldClosure
+import Analysis.Commutator.FiniteVectorLpConvergence
 
 namespace OAI
 

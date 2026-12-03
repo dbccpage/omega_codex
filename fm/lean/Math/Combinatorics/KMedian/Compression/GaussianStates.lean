@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.compression.GaussianTabulated
-import combinatorics.k_median.compression.GaussianResidualHeight
+import Combinatorics.KMedian.Compression.GaussianTabulated
+import Combinatorics.KMedian.Compression.GaussianResidualHeight
 
 namespace OAI
 

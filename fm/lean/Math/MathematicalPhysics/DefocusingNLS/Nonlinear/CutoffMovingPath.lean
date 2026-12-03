@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffFamilyContinuity
-import mathematical_physics.defocusing_nls.linear.ExpandingPotentialContinuity
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffFamilyContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPotentialContinuity
 
 namespace OAI
 

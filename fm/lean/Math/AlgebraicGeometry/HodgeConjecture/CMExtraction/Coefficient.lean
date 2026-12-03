@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.CoefficientPurity
-import algebraic_geometry.hodge_conjecture.cm_extraction.ScalarTrace
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CoefficientPurity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ScalarTrace
 
 /-! # Coefficient -/
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedDilation
-import computability.near_square_root.SynchronizedWord
+import Computability.NearSquareRoot.SynchronizedDilation
+import Computability.NearSquareRoot.SynchronizedWord
 
 /-! # Lifting aligned pair layers to the first half of a borrowed block
 

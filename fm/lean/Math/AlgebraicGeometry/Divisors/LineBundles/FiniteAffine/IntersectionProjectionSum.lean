@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.IntersectionThomSum
-import algebraic_geometry.divisors.line_bundles.finite_affine.DivisorCommonProjection
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.IntersectionThomSum
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.DivisorCommonProjection
 
 /-! # Intersection Projection Sum -/
 

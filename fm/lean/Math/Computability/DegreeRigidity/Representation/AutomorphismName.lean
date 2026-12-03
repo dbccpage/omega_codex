@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.AutomorphismUnion
-import computability.degree_rigidity.cohen_forcing.CohenSymmetry
-import computability.degree_rigidity.representation.SourceEquationTail
+import Computability.DegreeRigidity.Representation.AutomorphismUnion
+import Computability.DegreeRigidity.CohenForcing.CohenSymmetry
+import Computability.DegreeRigidity.Representation.SourceEquationTail
 
 namespace OAI
 

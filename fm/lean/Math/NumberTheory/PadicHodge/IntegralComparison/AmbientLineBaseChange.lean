@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.LocalizedResidueRestriction
-import number_theory.padic_hodge.integral_comparison.LineFrameBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.LocalizedResidueRestriction
+import NumberTheory.PadicHodge.IntegralComparison.LineFrameBaseChange
 
 /-! # Ambient Line Base Change -/
 

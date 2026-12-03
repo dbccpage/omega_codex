@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.HilbertBiprodProjections
-import analysis.commutator.HilbertFiniteMaps
-import analysis.commutator.OrthogonalLinkSums
+import Analysis.Commutator.HilbertBiprodProjections
+import Analysis.Commutator.HilbertFiniteMaps
+import Analysis.Commutator.OrthogonalLinkSums
 
 namespace OAI
 

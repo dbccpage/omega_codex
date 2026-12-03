@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.surface_area.QuadricEndAnnuli
+import Geometry.BallPacking.SurfaceArea.QuadricEndAnnuli
 
 namespace OAI
 

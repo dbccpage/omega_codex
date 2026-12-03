@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CountableStrongMembership
+import Analysis.KadisonKastler.CountableStrongMembership
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 
 namespace OAI

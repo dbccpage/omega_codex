@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.QuotientProjection
-import number_theory.padic_hodge.integral_comparison.module.IdealQuotientProduct
-import number_theory.padic_hodge.integral_comparison.presheaf.CohomologyProduct
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.QuotientProjection
+import NumberTheory.PadicHodge.IntegralComparison.Module.IdealQuotientProduct
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CohomologyProduct
 
 /-! # Ideal Quotient Product -/
 

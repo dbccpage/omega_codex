@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.ConjugationDenominatorBudget
+import Combinatorics.Progressions.Dynamics.ConjugationDenominatorBudget
 
 namespace OAI
 

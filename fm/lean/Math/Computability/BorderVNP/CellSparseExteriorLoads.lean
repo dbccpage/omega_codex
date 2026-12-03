@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalExternalFragmentCables
-import computability.border_vnp.CellTeamLiveDelivery
-import computability.border_vnp.CellTeamGeometryCharge
-import computability.border_vnp.CellSparseExteriorBatchRun
-import computability.quantum_factoring.RawListRange
+import Computability.BorderVNP.DiagonalExternalFragmentCables
+import Computability.BorderVNP.CellTeamLiveDelivery
+import Computability.BorderVNP.CellTeamGeometryCharge
+import Computability.BorderVNP.CellSparseExteriorBatchRun
+import Computability.QuantumFactoring.RawListRange
 
 /-! # Actual per-team width of the native sparse cable and live-delivery stream -/
 

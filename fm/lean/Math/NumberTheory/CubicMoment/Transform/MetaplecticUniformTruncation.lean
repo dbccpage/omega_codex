@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticUniformTail
-import number_theory.cubic_moment.transform.MetaplecticTailTruncation
+import NumberTheory.CubicMoment.Transform.MetaplecticUniformTail
+import NumberTheory.CubicMoment.Transform.MetaplecticTailTruncation
 
 namespace OAI
 

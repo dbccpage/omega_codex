@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PublishedPrimitiveHecke
-import number_theory.cubic_moment.estimates.KummerPrimitiveConductor
+import NumberTheory.CubicMoment.Estimates.PublishedPrimitiveHecke
+import NumberTheory.CubicMoment.Estimates.KummerPrimitiveConductor
 
 namespace OAI
 

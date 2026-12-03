@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.LocalStoppedSplice
+import Probability.Ballisticity.Estimates.LocalStoppedSplice
 
 namespace OAI
 

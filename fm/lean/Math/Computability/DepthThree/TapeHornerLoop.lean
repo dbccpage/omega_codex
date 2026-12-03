@@ -1,4 +1,4 @@
-import computability.depth_three.TapeHornerBody
+import Computability.DepthThree.TapeHornerBody
 
 namespace OAI
 

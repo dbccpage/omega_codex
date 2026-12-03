@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.InverseChartGaussian
-import analysis.symmetric_domains.FiniteUnion
+import Analysis.SymmetricDomains.InverseChartGaussian
+import Analysis.SymmetricDomains.FiniteUnion
 
 namespace OAI
 

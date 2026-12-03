@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.graded.ModuleRestriction
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.FractionDegrees
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.ModuleRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.FractionDegrees
 import Mathlib.RingTheory.Localization.Module
 
 /-! # Free Coordinates -/

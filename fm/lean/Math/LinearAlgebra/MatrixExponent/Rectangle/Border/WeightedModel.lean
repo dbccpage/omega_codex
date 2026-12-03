@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.rectangle.border.Model
-import linear_algebra.matrix_exponent.spectral.Semiring
+import LinearAlgebra.MatrixExponent.Rectangle.Border.Model
+import LinearAlgebra.MatrixExponent.Spectral.Semiring
 
 
 /-! # The three tensor legs of a weighted product -/

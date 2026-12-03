@@ -1,9 +1,9 @@
-import three_flat.diagonal.CompressorBitIntervals
-import three_flat.diagonal.CompressorDemandRank
-import three_flat.diagonal.ShrinkDemandBitPath
-import three_flat.diagonal.ShrinkBitResident
-import three_flat.diagonal.ShrinkChildSend
-import three_flat.diagonal.ShrinkNativeChild
+import ThreeFlat.Diagonal.CompressorBitIntervals
+import ThreeFlat.Diagonal.CompressorDemandRank
+import ThreeFlat.Diagonal.ShrinkDemandBitPath
+import ThreeFlat.Diagonal.ShrinkBitResident
+import ThreeFlat.Diagonal.ShrinkChildSend
+import ThreeFlat.Diagonal.ShrinkNativeChild
 
 namespace OAI
 /-! # Native CD reads identify the exact original half and bit at the occupied party -/

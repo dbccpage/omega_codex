@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.OriginalRadialTail
-import number_theory.dirichlet_l.moments.NaturalRowSourceFamily
+import NumberTheory.DirichletL.Moments.OriginalRadialTail
+import NumberTheory.DirichletL.Moments.NaturalRowSourceFamily
 
 namespace OAI
 

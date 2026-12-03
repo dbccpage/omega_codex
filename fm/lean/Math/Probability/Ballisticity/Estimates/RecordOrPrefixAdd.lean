@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.geometry.RecordIndexPrefixHeight
+import Probability.Ballisticity.Geometry.RecordIndexPrefixHeight
 
 namespace OAI
 

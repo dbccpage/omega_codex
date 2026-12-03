@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.HomogeneousQuotientSymbolLiftBounds
-import combinatorics.progressions.nilpotent.RealFunctionalBCH
-import combinatorics.progressions.sampling.ScalarFunctionalCoefficientGrid
+import Combinatorics.Progressions.Estimates.HomogeneousQuotientSymbolLiftBounds
+import Combinatorics.Progressions.Nilpotent.RealFunctionalBCH
+import Combinatorics.Progressions.Sampling.ScalarFunctionalCoefficientGrid
 
 namespace OAI
 

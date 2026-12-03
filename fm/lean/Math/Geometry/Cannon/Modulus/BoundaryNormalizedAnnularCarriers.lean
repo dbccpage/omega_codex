@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.modulus.CarrierHomeomorph
-import geometry.cannon.boundary.ThreeMarksTwoMetrics
+import Geometry.Cannon.Modulus.CarrierHomeomorph
+import Geometry.Cannon.Boundary.ThreeMarksTwoMetrics
 
 namespace OAI
 

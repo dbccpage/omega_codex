@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ModelOneTensor
-import algebraic_geometry.quotients.finite_descent.CechBaseChangeFactors
-import algebraic_geometry.quotients.finite_descent.RestrictedPullback
+import AlgebraicGeometry.Quotients.FiniteDescent.ModelOneTensor
+import AlgebraicGeometry.Quotients.FiniteDescent.CechBaseChangeFactors
+import AlgebraicGeometry.Quotients.FiniteDescent.RestrictedPullback
 
 /-! # Model Tensor Coordinates -/
 

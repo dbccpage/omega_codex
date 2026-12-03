@@ -1,5 +1,5 @@
-import analysis.pureness.cuntz.MatrixTraceCorrespondence
-import analysis.pureness.stabilization.MatrixTrace
+import Analysis.Pureness.Cuntz.MatrixTraceCorrespondence
+import Analysis.Pureness.Stabilization.MatrixTrace
 import Mathlib.Analysis.CStarAlgebra.Hom
 
 namespace OAI

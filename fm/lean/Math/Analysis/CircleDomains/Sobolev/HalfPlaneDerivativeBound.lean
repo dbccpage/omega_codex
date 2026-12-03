@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.CayleyHolomorphic
+import Analysis.CircleDomains.Reflection.CayleyHolomorphic
 import Mathlib.Analysis.Complex.Schwarz
 
 namespace OAI

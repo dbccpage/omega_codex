@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.NodeProgress
-import computability.quantum_factoring.PhysicalMachineMass
+import Computability.QuantumFactoring.NodeProgress
+import Computability.QuantumFactoring.PhysicalMachineMass
 
 namespace OAI
 

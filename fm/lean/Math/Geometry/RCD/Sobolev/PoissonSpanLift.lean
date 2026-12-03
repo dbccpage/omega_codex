@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.PoissonSpanCoordinates
+import Geometry.RCD.Coordinates.PoissonSpanCoordinates
 
 namespace OAI
 

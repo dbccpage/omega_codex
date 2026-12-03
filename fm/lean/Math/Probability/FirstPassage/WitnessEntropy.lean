@@ -1,4 +1,4 @@
-import probability.first_passage.WitnessSelection
+import Probability.FirstPassage.WitnessSelection
 import Mathlib.Data.Finset.Card
 import Mathlib.Data.Finset.Union
 

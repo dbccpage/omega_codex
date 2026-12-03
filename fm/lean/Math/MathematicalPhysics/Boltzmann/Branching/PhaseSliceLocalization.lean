@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.CharacteristicPhysicalGain
-import mathematical_physics.boltzmann.compactness.LocalizedDampedBalance
-import mathematical_physics.boltzmann.branching.LateBoxAccessMeasure
+import MathematicalPhysics.Boltzmann.Branching.CharacteristicPhysicalGain
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedDampedBalance
+import MathematicalPhysics.Boltzmann.Branching.LateBoxAccessMeasure
 
 namespace OAI
 

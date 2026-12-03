@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.IntrinsicBaseProjection
-import algebraic_geometry.comparison.betti.projective.LaurentOrderedFactors
+import AlgebraicGeometry.Comparison.Betti.Projective.IntrinsicBaseProjection
+import AlgebraicGeometry.Comparison.Betti.Projective.LaurentOrderedFactors
 
 /-! # Laurent Source Factors -/
 

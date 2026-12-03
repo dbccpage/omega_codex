@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.stationary.ArrayWindowMarks
-import probability.ballisticity.stationary.ArrayPermutation
-import probability.ballisticity.walk.StationaryGrowth
-import probability.ballisticity.stationary.ArrayMarkTests
+import Probability.Ballisticity.Stationary.ArrayWindowMarks
+import Probability.Ballisticity.Stationary.ArrayPermutation
+import Probability.Ballisticity.Walk.StationaryGrowth
+import Probability.Ballisticity.Stationary.ArrayMarkTests
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedTypeIIIProjection
-import analysis.kadison_kastler.Amenable
+import Analysis.KadisonKastler.PublishedTypeIIIProjection
+import Analysis.KadisonKastler.Amenable
 
 namespace OAI
 

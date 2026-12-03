@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNativeCellRoster
-import computability.border_vnp.CellSparseExteriorSupplementalCost
-import computability.border_vnp.PackedFinalCellClock
-import computability.border_vnp.CoverAddressCoding
+import Computability.BorderVNP.DiagonalNativeCellRoster
+import Computability.BorderVNP.CellSparseExteriorSupplementalCost
+import Computability.BorderVNP.PackedFinalCellClock
+import Computability.BorderVNP.CoverAddressCoding
 
 /-! # Private sparse packet sources at the genuine owned global cell -/
 

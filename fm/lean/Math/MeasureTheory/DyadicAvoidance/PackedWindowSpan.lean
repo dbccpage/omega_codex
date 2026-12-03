@@ -1,4 +1,4 @@
-import measure_theory.dyadic_avoidance.WindowRecursion
+import MeasureTheory.DyadicAvoidance.WindowRecursion
 
 namespace OAI
 

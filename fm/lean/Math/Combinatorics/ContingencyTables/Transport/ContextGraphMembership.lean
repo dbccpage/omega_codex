@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.SmallGraphProfiles
-import combinatorics.contingency_tables.transport.ContextChildVariance
+import Combinatorics.ContingencyTables.Sampling.SmallGraphProfiles
+import Combinatorics.ContingencyTables.Transport.ContextChildVariance
 
 namespace OAI
 

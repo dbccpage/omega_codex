@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.FaceSplice
-import geometry.hyperbolic_groups.BoundarySplice
-import geometry.hyperbolic_groups.WordPicture
-import geometry.hyperbolic_groups.PictureSum
+import Geometry.HyperbolicGroups.FaceSplice
+import Geometry.HyperbolicGroups.BoundarySplice
+import Geometry.HyperbolicGroups.WordPicture
+import Geometry.HyperbolicGroups.PictureSum
 
 namespace OAI
 

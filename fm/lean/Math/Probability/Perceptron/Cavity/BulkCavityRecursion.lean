@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.CavityFullEvaluation
-import probability.perceptron.cascade.BulkRPCCoupling
+import Probability.Perceptron.Cavity.CavityFullEvaluation
+import Probability.Perceptron.Cascade.BulkRPCCoupling
 
 namespace OAI
 

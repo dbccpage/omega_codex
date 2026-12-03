@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalFullAddress
-import hierarchy.DescentExteriorLateReel
-import hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentTerminalFullAddress
+import Hierarchy.DescentExteriorLateReel
+import Hierarchy.DescentCalendarNumbers
 
 namespace OAI
 /-! # The actual final host directory already reserves the late matrix accumulator -/

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialCoordinateEvaluation
-import group_theory.polycyclic_recognition.geometry.NilpotentExponential
-import group_theory.polycyclic_recognition.geometry.FiniteExponentialLogarithm
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialCoordinateEvaluation
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentExponential
+import GroupTheory.PolycyclicRecognition.Geometry.FiniteExponentialLogarithm
 
 namespace OAI
 

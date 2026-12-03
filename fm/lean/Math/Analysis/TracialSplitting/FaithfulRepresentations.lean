@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.SpatialTensor
+import Analysis.TracialSplitting.SpatialTensor
 
 namespace OAI
 

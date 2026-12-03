@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedRetainedHeaderFrame
-import hierarchy.DescentDatedTicketPreparationTotal
-import hierarchy.DescentRegisteredArgumentGatherRoom
-import hierarchy.DescentOrdinaryPreparedLimit
+import Hierarchy.DescentDatedRetainedHeaderFrame
+import Hierarchy.DescentDatedTicketPreparationTotal
+import Hierarchy.DescentRegisteredArgumentGatherRoom
+import Hierarchy.DescentOrdinaryPreparedLimit
 
 namespace OAI
 /-! # The registered ticket admission covers every original retained header bank -/

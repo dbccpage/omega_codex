@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.CommonInput
-import analysis.fourier.square_function.CombiningScales
+import Analysis.Fourier.SquareFunction.CommonInput
+import Analysis.Fourier.SquareFunction.CombiningScales
 
 open OAI.Analysis.Fourier.Wave
 

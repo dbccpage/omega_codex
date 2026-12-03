@@ -1,6 +1,6 @@
-import analysis.fourier.cone.Measure
-import analysis.fourier.square_function.FourierL2
-import analysis.fourier.restriction.Interpolation
+import Analysis.Fourier.Cone.Measure
+import Analysis.Fourier.SquareFunction.FourierL2
+import Analysis.Fourier.Restriction.Interpolation
 
 open _root_.MeasureTheory FourierTransform Set
 open scoped ENNReal

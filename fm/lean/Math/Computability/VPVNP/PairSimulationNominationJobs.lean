@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationNominationAssembly
-import computability.vpvnp.PairSimulationTraceJobs
+import Computability.VPVNP.PairSimulationNominationAssembly
+import Computability.VPVNP.PairSimulationTraceJobs
 
 /-!
 # One selected job family for every native nomination trace

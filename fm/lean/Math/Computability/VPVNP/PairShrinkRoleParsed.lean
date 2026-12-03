@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkRoleBind
+import Computability.VPVNP.PairShrinkRoleBind
 
 /-! # Retaining the actual argument of a successful native parse -/
 

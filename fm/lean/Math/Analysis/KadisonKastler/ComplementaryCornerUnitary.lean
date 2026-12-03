@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TwoCornerStateNorm
-import analysis.factor_generation.PartialIsometries
+import Analysis.KadisonKastler.TwoCornerStateNorm
+import Analysis.FactorGeneration.PartialIsometries
 
 namespace OAI
 

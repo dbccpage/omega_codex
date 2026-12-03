@@ -1,4 +1,4 @@
-import information_theory.entanglement.TraceContractivity
+import InformationTheory.Entanglement.TraceContractivity
 
 namespace OAI
 

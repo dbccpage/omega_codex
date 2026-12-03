@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldGaussianRecursionOrder
-import probability.invariant_ising.fields.FieldMajorantFold
+import Probability.InvariantIsing.Fields.FieldGaussianRecursionOrder
+import Probability.InvariantIsing.Fields.FieldMajorantFold
 
 namespace OAI
 

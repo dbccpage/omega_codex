@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.IncidenceBucketBudget
-import measure_theory.falconer.estimates.DyadicPolynomialBudget
+import MeasureTheory.Falconer.Incidence.IncidenceBucketBudget
+import MeasureTheory.Falconer.Estimates.DyadicPolynomialBudget
 
 namespace OAI
 

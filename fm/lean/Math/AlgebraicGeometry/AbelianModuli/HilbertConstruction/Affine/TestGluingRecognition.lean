@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.TestGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.TestGluing
 
 /-! # Test Gluing Recognition -/
 

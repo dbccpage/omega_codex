@@ -1,4 +1,4 @@
-import analysis.pureness.cuntz.FiniteCuntzStates
+import Analysis.Pureness.Cuntz.FiniteCuntzStates
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import computability.vpvnp.ChainAssignments
+import Computability.VPVNP.ChainAssignments
 
 /-!
 # The two live modes in the physical chain contraction

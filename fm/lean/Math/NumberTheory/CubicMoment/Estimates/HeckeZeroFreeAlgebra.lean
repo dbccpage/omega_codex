@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrincipalZetaLogDerivative
+import NumberTheory.CubicMoment.Estimates.PrincipalZetaLogDerivative
 
 namespace OAI
 

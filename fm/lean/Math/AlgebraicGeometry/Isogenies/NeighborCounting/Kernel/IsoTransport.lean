@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.SubgroupIsoTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingIsoAnnihilator
+import AlgebraicGeometry.Isogenies.NeighborCounting.SubgroupIsoTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingIsoAnnihilator
 
 /-! # Iso Transport -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedStableOffsets
-import computability.border_vnp.PackedDenseNames
+import Computability.BorderVNP.PackedStableOffsets
+import Computability.BorderVNP.PackedDenseNames
 
 /-! # The stable scatter circuit returns the allocator's actual cable offset -/
 

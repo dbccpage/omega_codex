@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.ZeroVariableHistory
+import NumberTheory.Ostmann.ZeroDensity.ZeroVariableHistory
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.exterior.KoszulCone
-import number_theory.padic_hodge.integral_comparison.koszul.GeneratorMatrix
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.KoszulCone
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.GeneratorMatrix
 import Mathlib.Data.List.OfFn
 
 /-! # Koszul Cone -/

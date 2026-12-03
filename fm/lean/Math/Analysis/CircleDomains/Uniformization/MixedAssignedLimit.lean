@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.MixedMarkedModels
-import analysis.circle_domains.uniformization.AssignedParameterLimits
+import Analysis.CircleDomains.Transfer.MixedMarkedModels
+import Analysis.CircleDomains.Uniformization.AssignedParameterLimits
 
 namespace OAI
 

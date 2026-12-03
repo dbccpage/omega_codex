@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.SurfaceSquare
+import AlgebraicGeometry.NumericalDimension.SurfaceSquare
 
 namespace OAI
 

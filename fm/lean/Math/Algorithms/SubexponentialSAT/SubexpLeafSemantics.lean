@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpLeafData
-import algorithms.subexponential_sat.SubexpH0Finalize
-import algorithms.subexponential_sat.SubexpEmptyClauseGuard
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpLeafData
+import Algorithms.SubexponentialSAT.SubexpH0Finalize
+import Algorithms.SubexponentialSAT.SubexpEmptyClauseGuard
 
 namespace OAI.Algorithms
 

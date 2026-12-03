@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedColonyStep
-import hierarchy.DescentPackedAffineContribution
+import Hierarchy.DescentPackedColonyStep
+import Hierarchy.DescentPackedAffineContribution
 
 namespace OAI
 /-! # The actual packed outgoing amounts and winning split cache feed one affine scan -/

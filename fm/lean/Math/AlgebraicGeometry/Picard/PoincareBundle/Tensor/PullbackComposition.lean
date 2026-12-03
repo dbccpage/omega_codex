@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.BilinearComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.BilinearComposition
 
 /-! # Pullback Composition -/
 

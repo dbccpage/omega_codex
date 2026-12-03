@@ -3,8 +3,8 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebraic_geometry.closed_immersion.SourceOpen
-import category_theory.concrete_category.Notation
+import AlgebraicGeometry.ClosedImmersion.SourceOpen
+import CategoryTheory.ConcreteCategory.Notation
 
 /-! # Source Open Is -/
 

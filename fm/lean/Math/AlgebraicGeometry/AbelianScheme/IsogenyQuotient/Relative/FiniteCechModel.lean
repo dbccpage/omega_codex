@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.CechFlat
-import algebraic_geometry.pel_moduli.integral_model.proper.FlatCech
-import algebraic_geometry.quotients.finite_descent.RestrictedHomology
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.CechFlat
+import AlgebraicGeometry.PELModuli.IntegralModel.Proper.FlatCech
+import AlgebraicGeometry.Quotients.FiniteDescent.RestrictedHomology
 import Mathlib.RingTheory.RingHom.Finite
 
 /-! # Finite Cech Model -/

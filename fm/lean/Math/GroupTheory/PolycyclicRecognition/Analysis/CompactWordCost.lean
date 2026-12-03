@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.WeightedWordBound
+import GroupTheory.PolycyclicRecognition.Geometry.WeightedWordBound
 import Mathlib.Geometry.Group.WordMetric
 import Mathlib.Topology.MetricSpace.IsometricSMul
 

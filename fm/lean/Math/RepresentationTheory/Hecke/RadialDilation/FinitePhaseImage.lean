@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FiniteSchur
-import representation_theory.hecke.radial_dilation.EighthPhaseSubgroup
+import RepresentationTheory.Hecke.RadialDilation.FiniteSchur
+import RepresentationTheory.Hecke.RadialDilation.EighthPhaseSubgroup
 
 /-! # Finite Phase Image -/
 

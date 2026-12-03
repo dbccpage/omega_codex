@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.encoding.ThreeBitTest
+import Computability.MaxCut.Encoding.ThreeBitTest
 
 namespace OAI
 

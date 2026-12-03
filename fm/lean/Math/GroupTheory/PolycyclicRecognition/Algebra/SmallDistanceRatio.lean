@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.WordChartSmallProducts
+import GroupTheory.PolycyclicRecognition.Analysis.WordChartSmallProducts
 
 namespace OAI
 

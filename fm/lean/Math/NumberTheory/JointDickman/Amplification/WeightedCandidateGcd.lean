@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.WeightedCandidateProduct
-import number_theory.joint_dickman.amplification.SignedProductGcd
+import NumberTheory.JointDickman.Amplification.WeightedCandidateProduct
+import NumberTheory.JointDickman.Amplification.SignedProductGcd
 
 namespace OAI
 

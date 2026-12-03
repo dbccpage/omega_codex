@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.ext.ExtBridge
-import algebra.auslander_reiten.complete.CompleteComparison
-import algebra.auslander_reiten.stable.StableHom
+import Algebra.AuslanderReiten.Ext.ExtBridge
+import Algebra.AuslanderReiten.Complete.CompleteComparison
+import Algebra.AuslanderReiten.Stable.StableHom
 
 namespace OAI
 

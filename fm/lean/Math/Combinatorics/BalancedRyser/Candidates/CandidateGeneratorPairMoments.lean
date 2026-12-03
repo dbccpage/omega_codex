@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.candidates.CandidateGeneratorPairModel
-import combinatorics.balanced_ryser.incidence.CandidateIncidenceMean
-import combinatorics.balanced_ryser.probability.PatternIntegrability
+import Combinatorics.BalancedRyser.Candidates.CandidateGeneratorPairModel
+import Combinatorics.BalancedRyser.Incidence.CandidateIncidenceMean
+import Combinatorics.BalancedRyser.Probability.PatternIntegrability
 
 namespace OAI
 

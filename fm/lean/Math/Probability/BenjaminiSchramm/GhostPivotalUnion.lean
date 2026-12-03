@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.GhostPivotalGeometry
+import Probability.BenjaminiSchramm.GhostPivotalGeometry
 
 namespace OAI
 

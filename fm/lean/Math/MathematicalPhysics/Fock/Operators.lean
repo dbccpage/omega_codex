@@ -1,5 +1,5 @@
-import information_theory.photon_number.Basic
-import analysis.quantum_trace.Basic
+import InformationTheory.PhotonNumber.Basic
+import Analysis.QuantumTrace.Basic
 
 namespace OAI
 

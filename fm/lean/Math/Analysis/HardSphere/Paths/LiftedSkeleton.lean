@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SimplePath
-import analysis.hard_sphere.paths.SkeletonHitConstant
+import Analysis.HardSphere.Geometry.SimplePath
+import Analysis.HardSphere.Paths.SkeletonHitConstant
 
 namespace OAI
 

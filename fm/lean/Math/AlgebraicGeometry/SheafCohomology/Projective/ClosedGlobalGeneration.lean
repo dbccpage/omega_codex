@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.GlobalGeneration
-import algebraic_geometry.sheaf_cohomology.projective.ClosedModulePushforwardFaithful
-import algebraic_geometry.sheaf_cohomology.projective.PullbackTensorMonoidal
+import AlgebraicGeometry.SheafCohomology.Projective.GlobalGeneration
+import AlgebraicGeometry.SheafCohomology.Projective.ClosedModulePushforwardFaithful
+import AlgebraicGeometry.SheafCohomology.Projective.PullbackTensorMonoidal
 
 /-! # Closed Global Generation -/
 

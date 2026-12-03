@@ -1,4 +1,4 @@
-import combinatorics.graph_threshold.FiniteProbability
+import Combinatorics.GraphThreshold.FiniteProbability
 import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 import Mathlib.Tactic.FieldSimp
 

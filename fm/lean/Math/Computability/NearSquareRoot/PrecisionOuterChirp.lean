@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionChirpRoots
-import computability.near_square_root.PrecisionPhaseTable
-import computability.near_square_root.SynchronizedPaddedChirp
+import Computability.NearSquareRoot.PrecisionChirpRoots
+import Computability.NearSquareRoot.PrecisionPhaseTable
+import Computability.NearSquareRoot.SynchronizedPaddedChirp
 
 /-! # Polynomial-time setup for the three outer chirp diagonals
 

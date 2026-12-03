@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CoreTraceReflectedPackets
-import analysis.kadison_kastler.RegularCoreConjugation
-import analysis.kadison_kastler.RegularActionPackets
+import Analysis.KadisonKastler.CoreTraceReflectedPackets
+import Analysis.KadisonKastler.RegularCoreConjugation
+import Analysis.KadisonKastler.RegularActionPackets
 
 namespace OAI
 

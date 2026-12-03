@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.BoundaryFlux
+import Combinatorics.HoneycombCorridor.BoundaryFlux
 
 namespace OAI
 

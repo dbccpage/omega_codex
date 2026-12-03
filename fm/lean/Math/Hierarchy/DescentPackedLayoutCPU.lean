@@ -1,7 +1,7 @@
-import hierarchy.DescentEdgeTapePrefix
-import hierarchy.DescentBestLayoutPlan
-import hierarchy.DescentPackedScore
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentEdgeTapePrefix
+import Hierarchy.DescentBestLayoutPlan
+import Hierarchy.DescentPackedScore
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # A single common packed layout comparison before the venue update -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.SchwartzJetCoordinates
-import analysis.riesz_rectifiability.rigidity.FourierJetMoments
+import Analysis.RieszRectifiability.Rigidity.SchwartzJetCoordinates
+import Analysis.RieszRectifiability.Rigidity.FourierJetMoments
 
 namespace OAI
 

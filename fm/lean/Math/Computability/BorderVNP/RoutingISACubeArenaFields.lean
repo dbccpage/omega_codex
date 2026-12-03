@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISACubeArena
-import computability.border_vnp.TransmissionJointPacket
+import Computability.BorderVNP.RoutingISACubeArena
+import Computability.BorderVNP.TransmissionJointPacket
 
 /-! # Length-only literal fields for the joint cube, routing and lookup allocation -/
 

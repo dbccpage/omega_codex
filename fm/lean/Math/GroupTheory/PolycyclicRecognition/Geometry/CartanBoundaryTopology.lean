@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanBoundaryContinuity
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoundaryContinuity
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentPriorPackedPrimitivePage
-import hierarchy.DescentScheduledVenueOld
-import hierarchy.DescentPostedResetCheckpoints
-import hierarchy.DescentDatedInheritedRegister
+import Hierarchy.DescentPriorPackedPrimitivePage
+import Hierarchy.DescentScheduledVenueOld
+import Hierarchy.DescentPostedResetCheckpoints
+import Hierarchy.DescentDatedInheritedRegister
 
 namespace OAI
 /-! # The inherited primitive words in the actual scheduled reset input -/

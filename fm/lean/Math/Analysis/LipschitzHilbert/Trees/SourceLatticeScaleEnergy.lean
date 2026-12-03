@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.PlanarFixedScaleEnergy
-import analysis.lipschitz_hilbert.trees.SourceLatticeSpectrum
+import Analysis.LipschitzHilbert.Estimates.PlanarFixedScaleEnergy
+import Analysis.LipschitzHilbert.Trees.SourceLatticeSpectrum
 
 namespace OAI
 

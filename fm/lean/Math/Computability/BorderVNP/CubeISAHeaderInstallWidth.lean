@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISATableState
-import computability.border_vnp.RoutingISARegisterFrame
-import computability.border_vnp.RoutingISABlockAppend
-import computability.border_vnp.RoutingISAOrdinaryCost
+import Computability.BorderVNP.RoutingISATableState
+import Computability.BorderVNP.RoutingISARegisterFrame
+import Computability.BorderVNP.RoutingISABlockAppend
+import Computability.BorderVNP.RoutingISAOrdinaryCost
 import Mathlib.Data.Nat.Log
 
 /-! # Native binary widths for the cube declaration header

@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFiveUnsmoothingScale
+import NumberTheory.TwoPointCorrelations.ModFiveUnsmoothingScale
 
 namespace OAI
 

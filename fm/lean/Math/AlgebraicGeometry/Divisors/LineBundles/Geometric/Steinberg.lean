@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.DVRResidueRegularSteinberg
-import algebraic_geometry.divisors.line_bundles.principal.DivisorSign
-import algebraic_geometry.divisors.line_bundles.ResidueBoundaryAddition
+import AlgebraicGeometry.Divisors.LineBundles.DVRResidueRegularSteinberg
+import AlgebraicGeometry.Divisors.LineBundles.Principal.DivisorSign
+import AlgebraicGeometry.Divisors.LineBundles.ResidueBoundaryAddition
 
 /-! # Steinberg -/
 

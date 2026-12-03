@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.LiftedTermLimit
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.SectionDifferential
-import algebraic_geometry.crystalline.cohomology.CoefficientSheafNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.LiftedTermLimit
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.SectionDifferential
+import AlgebraicGeometry.Crystalline.Cohomology.CoefficientSheafNaturality
 
 /-! # Lifted Section Differential -/
 

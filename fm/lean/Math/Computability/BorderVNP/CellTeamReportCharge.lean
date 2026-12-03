@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalTallyReportBundleLoop
-import computability.border_vnp.CellTeamExteriorCharge
-import computability.border_vnp.CellPacketSupplementalCost
-import computability.border_vnp.DiagonalPowerWords
+import Computability.BorderVNP.DiagonalTallyReportBundleLoop
+import Computability.BorderVNP.CellTeamExteriorCharge
+import Computability.BorderVNP.CellPacketSupplementalCost
+import Computability.BorderVNP.DiagonalPowerWords
 
 /-! # The sizes of the true supplemental cell reports in Section 11
 

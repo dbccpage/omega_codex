@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.path_selection.ContourPolynomials
-import analysis.path_selection.FunctionSeries
+import Analysis.PathSelection.ContourPolynomials
+import Analysis.PathSelection.FunctionSeries
 
 namespace OAI
 

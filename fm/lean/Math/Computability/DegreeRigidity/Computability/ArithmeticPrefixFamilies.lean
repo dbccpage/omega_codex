@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.ArithmeticGenericTruth
+import Computability.DegreeRigidity.Computability.ArithmeticGenericTruth
 
 namespace OAI
 

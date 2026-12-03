@@ -1,4 +1,4 @@
-import analysis.cotype.CompactDomain
+import Analysis.Cotype.CompactDomain
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.HomogeneousLocalizationAutomorphism
-import algebraic_geometry.intersection_theory.projection_formula.projective.LinearChart
-import algebraic_geometry.intersection_theory.projection_formula.projective.Dimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HomogeneousLocalizationAutomorphism
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.LinearChart
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.Dimension
 
 /-! # Split Projective Map -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.amplification.PoweringMean
-import combinatorics.k_median.amplification.PoweringMoment
-import combinatorics.k_median.pcp.AlphabetReduction
+import Combinatorics.KMedian.Amplification.PoweringMean
+import Combinatorics.KMedian.Amplification.PoweringMoment
+import Combinatorics.KMedian.PCP.AlphabetReduction
 
 namespace OAI
 

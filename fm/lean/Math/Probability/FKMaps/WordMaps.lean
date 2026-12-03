@@ -1,5 +1,5 @@
-import probability.fk_maps.MapEncoding
-import probability.fk_maps.WordLaw
+import Probability.FKMaps.MapEncoding
+import Probability.FKMaps.WordLaw
 
 namespace OAI
 

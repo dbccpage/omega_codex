@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.CircleTailAttenuation
-import analysis.irrational_rotation.couplings.CircleCouplingTagSupport
-import analysis.irrational_rotation.couplings.ConditionalAvoidance
-import analysis.irrational_rotation.analysis.ParameterTailAttenuation
+import Analysis.IrrationalRotation.Model.CircleTailAttenuation
+import Analysis.IrrationalRotation.Couplings.CircleCouplingTagSupport
+import Analysis.IrrationalRotation.Couplings.ConditionalAvoidance
+import Analysis.IrrationalRotation.Analysis.ParameterTailAttenuation
 
 namespace OAI
 

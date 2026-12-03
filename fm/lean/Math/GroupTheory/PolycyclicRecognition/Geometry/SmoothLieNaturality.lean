@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.SmoothLieRegularity
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothLieRegularity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.jet_estimates.CrossMoment
+import Probability.LogConcave.JetEstimates.CrossMoment
 
 namespace OAI
 

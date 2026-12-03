@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projection.FiniteProjective
-import algebraic_geometry.intersection_theory.projection_formula.PairLinearConstraints
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.FiniteProjective
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PairLinearConstraints
 
 /-! # Partial Linear -/
 

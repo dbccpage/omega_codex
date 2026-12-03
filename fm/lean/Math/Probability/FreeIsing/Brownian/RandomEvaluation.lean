@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.ContinuousIntegral
-import probability.free_ising.martingales.RandomEvaluation
+import Probability.FreeIsing.Brownian.ContinuousIntegral
+import Probability.FreeIsing.Martingales.RandomEvaluation
 
 namespace OAI
 

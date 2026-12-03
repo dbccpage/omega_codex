@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedOrdinaryPorts
-import hierarchy.DescentRegisteredProfileMenu
-import hierarchy.DescentScheduledResetAtPorts
-import hierarchy.DescentDatedSavedRotation
+import Hierarchy.DescentNamedOrdinaryPorts
+import Hierarchy.DescentRegisteredProfileMenu
+import Hierarchy.DescentScheduledResetAtPorts
+import Hierarchy.DescentDatedSavedRotation
 
 namespace OAI
 /-! # Public addresses of the observed ballot count and saved rotation -/

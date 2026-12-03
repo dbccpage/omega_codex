@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedSeedPositionTaggedCore
-import hierarchy.DescentNamedPrivateArchive
-import hierarchy.DescentNormalizedSeedEntry
-import hierarchy.DescentArchivePadInputs
+import Hierarchy.DescentNamedSeedPositionTaggedCore
+import Hierarchy.DescentNamedPrivateArchive
+import Hierarchy.DescentNormalizedSeedEntry
+import Hierarchy.DescentArchivePadInputs
 
 namespace OAI
 /-! The initialized seed archive in the original uniform word and address price. -/

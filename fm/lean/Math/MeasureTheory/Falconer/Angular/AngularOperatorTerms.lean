@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.OrderedLeibniz
-import measure_theory.falconer.angular.InverseStationaryOperators
+import MeasureTheory.Falconer.Estimates.OrderedLeibniz
+import MeasureTheory.Falconer.Angular.InverseStationaryOperators
 import Mathlib.Algebra.BigOperators.Ring.List
 
 namespace OAI

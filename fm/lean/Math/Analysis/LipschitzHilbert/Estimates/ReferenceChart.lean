@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.WitnessInterval
-import analysis.lipschitz_hilbert.estimates.SlicedIntegral
+import Analysis.LipschitzHilbert.Estimates.WitnessInterval
+import Analysis.LipschitzHilbert.Estimates.SlicedIntegral
 
 namespace OAI
 

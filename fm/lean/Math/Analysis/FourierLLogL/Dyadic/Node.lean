@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.dyadic.Circle
+import Analysis.FourierLLogL.Dyadic.Circle
 
 /-! # Finite dyadic blocks and probabilities -/
 open Function Set Filter

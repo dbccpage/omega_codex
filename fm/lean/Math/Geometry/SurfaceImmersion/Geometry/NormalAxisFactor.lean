@@ -1,7 +1,7 @@
-import geometry.surface_immersion.geometry.TwoZeroAxisFactor
-import geometry.surface_immersion.geometry.PlaneComplexFrame
-import geometry.surface_immersion.whitney.NondegenerateCrosscapDefect
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Geometry.TwoZeroAxisFactor
+import Geometry.SurfaceImmersion.Geometry.PlaneComplexFrame
+import Geometry.SurfaceImmersion.Whitney.NondegenerateCrosscapDefect
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
 
 namespace OAI
 

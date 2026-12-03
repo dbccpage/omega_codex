@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatFisherRiccati
-import geometry.rcd.coordinates.RegularizedFisherContinuity
-import geometry.rcd.heat.LiYauFisherBound
+import Geometry.RCD.Heat.HeatFisherRiccati
+import Geometry.RCD.Coordinates.RegularizedFisherContinuity
+import Geometry.RCD.Heat.LiYauFisherBound
 
 namespace OAI
 

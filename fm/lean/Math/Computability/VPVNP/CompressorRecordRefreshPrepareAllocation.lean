@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordRefreshAllocation
+import Computability.VPVNP.CompressorRecordRefreshAllocation
 
 /-!
 # Preparing a refresh in its packed allocation

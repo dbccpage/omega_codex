@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorCubeBanks
-import computability.border_vnp.FiniteDiagonalOwnedCellProduct
-import computability.border_vnp.CubeScatterPaddingBanksFrame
-import computability.border_vnp.CubeScatterPaddingTail
+import Computability.BorderVNP.FiniteEvaluatorCubeBanks
+import Computability.BorderVNP.FiniteDiagonalOwnedCellProduct
+import Computability.BorderVNP.CubeScatterPaddingBanksFrame
+import Computability.BorderVNP.CubeScatterPaddingTail
 
 /-! # The native padding guard and the actual finite-field term
 

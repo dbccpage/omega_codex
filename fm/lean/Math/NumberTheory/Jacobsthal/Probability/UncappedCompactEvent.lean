@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.CompactSelectedPartition
+import NumberTheory.Jacobsthal.Partitions.CompactSelectedPartition
 
 namespace OAI
 

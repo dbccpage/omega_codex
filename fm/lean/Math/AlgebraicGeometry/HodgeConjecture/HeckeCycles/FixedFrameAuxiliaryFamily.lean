@@ -1,10 +1,10 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ScalarBounds
-import representation_theory.hecke.radial_dilation.ConcreteFinite
-import representation_theory.hecke.radial_dilation.RationalCoordinates
-import representation_theory.hecke.radial_dilation.PairingTransport
-import algebraic_geometry.hodge_conjecture.cm_extraction.LocalUnitaryPhase
-import algebraic_geometry.hodge_conjecture.cm_extraction.AuxiliaryCoordinate
-import representation_theory.theta.geometric.Data
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ScalarBounds
+import RepresentationTheory.Hecke.RadialDilation.ConcreteFinite
+import RepresentationTheory.Hecke.RadialDilation.RationalCoordinates
+import RepresentationTheory.Hecke.RadialDilation.PairingTransport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LocalUnitaryPhase
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AuxiliaryCoordinate
+import RepresentationTheory.Theta.Geometric.Data
 
 /-! # Fixed Frame Auxiliary Family -/
 

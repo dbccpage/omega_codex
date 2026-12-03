@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.parabolic.GradientStability
-import probability.sk_support.diffusion.MixedPathStability
-import probability.sk_support.regularity.MixedIdentity
+import Probability.SKSupport.Parabolic.GradientStability
+import Probability.SKSupport.Diffusion.MixedPathStability
+import Probability.SKSupport.Regularity.MixedIdentity
 
 namespace OAI
 

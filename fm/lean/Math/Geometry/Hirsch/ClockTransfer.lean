@@ -1,4 +1,4 @@
-import geometry.hirsch.ResourceTransfer
+import Geometry.Hirsch.ResourceTransfer
 
 noncomputable section
 

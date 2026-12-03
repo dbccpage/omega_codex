@@ -1,5 +1,5 @@
-import geometry.singular_homology.SimplexCoordinates
-import geometry.singular_homology.AffineSimplexGeometry
+import Geometry.SingularHomology.SimplexCoordinates
+import Geometry.SingularHomology.AffineSimplexGeometry
 import Mathlib.AlgebraicTopology.TopologicalSimplex
 
 namespace OAI

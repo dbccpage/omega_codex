@@ -1,7 +1,7 @@
 import Mathlib.Data.Int.ModEq
 import Mathlib.Tactic.Linarith
-import number_theory.ostmann.preliminaries.PrimeDivisors
-import number_theory.ostmann.quadratic.CommonCenter
+import NumberTheory.Ostmann.Preliminaries.PrimeDivisors
+import NumberTheory.Ostmann.Quadratic.CommonCenter
 
 namespace OAI
 

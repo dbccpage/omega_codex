@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AffineMeshRetention
+import Combinatorics.Progressions.Lattices.AffineMeshRetention
 
 namespace OAI
 

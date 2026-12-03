@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.MovingCircleReflection
+import Analysis.CircleDomains.Reflection.MovingCircleReflection
 
 namespace OAI
 

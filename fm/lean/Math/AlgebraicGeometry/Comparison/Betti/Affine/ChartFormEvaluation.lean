@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.affine.ChartHolomorphicFunctions
-import algebraic_geometry.comparison.betti.holomorphic.Factorization
+import AlgebraicGeometry.Comparison.Betti.Affine.ChartHolomorphicFunctions
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.Factorization
 
 /-! # Chart Form Evaluation -/
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedComplement
+import Computability.NearSquareRoot.SynchronizedComplement
 import Mathlib.Data.Matrix.ColumnRowPartitioned
 import Mathlib.LinearAlgebra.Matrix.ConjTranspose
 import Mathlib.Analysis.Complex.Basic

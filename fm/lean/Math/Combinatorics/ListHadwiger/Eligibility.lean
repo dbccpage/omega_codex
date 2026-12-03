@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.ColorBins
+import Combinatorics.ListHadwiger.ColorBins
 
 namespace OAI
 

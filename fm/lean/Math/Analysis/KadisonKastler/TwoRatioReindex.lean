@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TwoRatioParameters
+import Analysis.KadisonKastler.TwoRatioParameters
 import Mathlib.Logic.Equiv.Nat
 import Mathlib.Logic.Equiv.Sum
 

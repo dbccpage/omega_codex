@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.SeedCoordinateField
-import geometry.nodal_sets.waves.LatticeFieldBounds
+import Geometry.NodalSets.Elliptic.SeedCoordinateField
+import Geometry.NodalSets.Waves.LatticeFieldBounds
 
 namespace OAI
 

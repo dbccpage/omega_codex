@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.graph.ProjectionComponents
-import algebraic_geometry.divisors.line_bundles.smooth.ClopenPrincipalRelations
-import algebraic_geometry.divisors.line_bundles.Chow
-import algebraic_geometry.divisors.line_bundles.geometric.MapCharacterization
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ProjectionComponents
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.ClopenPrincipalRelations
+import AlgebraicGeometry.Divisors.LineBundles.Chow
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.MapCharacterization
 
 /-! # Projection Chow Family -/
 

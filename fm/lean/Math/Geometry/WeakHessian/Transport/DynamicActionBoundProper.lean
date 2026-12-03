@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.weak_hessian.entropy.LinearDensity
-import geometry.weak_hessian.transport.BoundedHopfLpDual
-import geometry.weak_hessian.local_bounds.SuperpositionProper
-import geometry.weak_hessian.local_bounds.Young
-import geometry.weak_hessian.transport.LiftBoundedCoupling
+import Geometry.WeakHessian.Entropy.LinearDensity
+import Geometry.WeakHessian.Transport.BoundedHopfLpDual
+import Geometry.WeakHessian.LocalBounds.SuperpositionProper
+import Geometry.WeakHessian.LocalBounds.Young
+import Geometry.WeakHessian.Transport.LiftBoundedCoupling
 
 namespace OAI
 

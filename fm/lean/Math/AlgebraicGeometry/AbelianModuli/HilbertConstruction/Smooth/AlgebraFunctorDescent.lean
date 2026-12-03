@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AlgebraFunctorRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AffineDiagramDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AlgebraFunctorRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AffineDiagramDescent
 import Mathlib.Basic.Finite.Sigma
 
 /-! # Algebra Functor Descent -/

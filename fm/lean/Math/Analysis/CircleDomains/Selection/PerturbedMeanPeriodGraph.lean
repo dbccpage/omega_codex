@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.MeanBranchAtlas
-import analysis.circle_domains.selection.MeanBranchTransitions
-import analysis.circle_domains.selection.PeriodDomainValues
+import Analysis.CircleDomains.Selection.MeanBranchAtlas
+import Analysis.CircleDomains.Selection.MeanBranchTransitions
+import Analysis.CircleDomains.Selection.PeriodDomainValues
 
 namespace OAI
 

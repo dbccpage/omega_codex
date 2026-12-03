@@ -1,4 +1,4 @@
-import three_flat.ExpanderParameterRatio
+import ThreeFlat.ExpanderParameterRatio
 import Mathlib.Algebra.Divisibility.Basic
 import Mathlib.Tactic
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ZeroDimensionalCanonicalCenter
-import algebraic_geometry.resolution.blowups.relative.CoefficientFamilyInterval
+import AlgebraicGeometry.Resolution.Blowups.ZeroDimensionalCanonicalCenter
+import AlgebraicGeometry.Resolution.Blowups.Relative.CoefficientFamilyInterval
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Zero Dimensional Hypersurface Center -/

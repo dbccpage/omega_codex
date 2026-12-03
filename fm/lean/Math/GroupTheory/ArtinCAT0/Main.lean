@@ -1,4 +1,4 @@
-import group_theory.artin_cat0.Embeddings
+import GroupTheory.ArtinCAT0.Embeddings
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.AntiFormSheafRetraction
-import algebraic_geometry.comparison.betti.SigmaCompactSmoothAcyclicity
-import algebraic_geometry.comparison.betti.ExtRetraction
+import AlgebraicGeometry.Comparison.Betti.AntiFormSheafRetraction
+import AlgebraicGeometry.Comparison.Betti.SigmaCompactSmoothAcyclicity
+import AlgebraicGeometry.Comparison.Betti.ExtRetraction
 
 /-! # Sigma Compact Anti Acyclicity -/
 

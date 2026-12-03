@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PowerFrameValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PowerFrameValues
 
 /-! # Power Frame Change -/
 

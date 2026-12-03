@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMProcessorBank
-import computability.vpvnp.RAMProcessorProbeFields
+import Computability.VPVNP.RAMProcessorBank
+import Computability.VPVNP.RAMProcessorProbeFields
 import Mathlib.Tactic.FinCases
 
 /-!

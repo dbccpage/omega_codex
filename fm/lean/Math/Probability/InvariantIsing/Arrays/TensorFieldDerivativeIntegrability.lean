@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorFieldDerivative
-import probability.invariant_ising.arrays.TensorGaussianMean
+import Probability.InvariantIsing.Arrays.TensorFieldDerivative
+import Probability.InvariantIsing.Arrays.TensorGaussianMean
 
 namespace OAI
 

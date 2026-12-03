@@ -1,6 +1,6 @@
-import analysis.mahler.AngularFibers
-import analysis.mahler.AngularIntegrals
-import analysis.mahler.PrimitiveBound
+import Analysis.Mahler.AngularFibers
+import Analysis.Mahler.AngularIntegrals
+import Analysis.Mahler.PrimitiveBound
 
 namespace OAI
 

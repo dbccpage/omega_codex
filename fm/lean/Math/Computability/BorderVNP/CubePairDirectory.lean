@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePairDirectoryFrame
-import computability.border_vnp.CubePairDirectoryPass
+import Computability.BorderVNP.CubePairDirectoryFrame
+import Computability.BorderVNP.CubePairDirectoryPass
 
 /-! # Native frame-to-directory computation for ordered label pairs -/
 

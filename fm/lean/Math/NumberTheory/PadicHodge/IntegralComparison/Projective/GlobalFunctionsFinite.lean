@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.CoherentFiniteness
-import number_theory.padic_hodge.integral_comparison.affine_open.SectionBase
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleFinitePresentation
+import NumberTheory.PadicHodge.IntegralComparison.Projective.CoherentFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.SectionBase
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleFinitePresentation
 
 /-! # Global Functions Finite -/
 

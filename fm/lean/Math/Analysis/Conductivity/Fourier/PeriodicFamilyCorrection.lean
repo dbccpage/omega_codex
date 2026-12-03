@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.PureModeFamilyLocalCorrection
-import analysis.conductivity.fourier.AngularLocalizedMoments
+import Analysis.Conductivity.Fourier.PureModeFamilyLocalCorrection
+import Analysis.Conductivity.Fourier.AngularLocalizedMoments
 
 namespace OAI
 

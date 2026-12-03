@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FiniteAlgebraicConstants
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteAlgebraicConstants
 
 namespace OAI
 

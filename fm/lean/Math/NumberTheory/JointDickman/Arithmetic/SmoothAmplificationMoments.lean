@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.ArithmeticFirstMoment
-import number_theory.joint_dickman.arithmetic.AmplificationSmoothCutoff
+import NumberTheory.JointDickman.Probability.ArithmeticFirstMoment
+import NumberTheory.JointDickman.Arithmetic.AmplificationSmoothCutoff
 
 namespace OAI
 

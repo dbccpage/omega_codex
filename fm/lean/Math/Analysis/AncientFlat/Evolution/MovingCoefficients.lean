@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.MovingBounds
-import analysis.ancient_flat.kernel.SymbolJets
+import Analysis.AncientFlat.Evolution.MovingBounds
+import Analysis.AncientFlat.Kernel.SymbolJets
 
 namespace OAI
 noncomputable section

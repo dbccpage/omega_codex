@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.modules.TInductionTriangle
+import Algebra.AuslanderReiten.Modules.TInductionTriangle
 import Mathlib.Algebra.Category.ModuleCat.Algebra
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 

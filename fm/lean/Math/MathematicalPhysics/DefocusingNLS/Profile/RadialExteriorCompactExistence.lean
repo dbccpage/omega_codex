@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorCanonicalLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorCanonicalLimit
 import Mathlib.Analysis.SpecificLimits.Basic
-import mathematical_physics.defocusing_nls.profile.RadialCompactSubsequence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCompactSubsequence
 
 namespace OAI
 

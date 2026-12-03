@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundRenamedNameFamilyBounds
-import set_theory.partition_principle.forcing.RefinementCoarseImageNames
+import SetTheory.PartitionPrinciple.Forcing.GroundRenamedNameFamilyBounds
+import SetTheory.PartitionPrinciple.Forcing.RefinementCoarseImageNames
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PolynomialGiantRows
+import NumberTheory.Ostmann.Characters.PolynomialGiantRows
 
 namespace OAI
 

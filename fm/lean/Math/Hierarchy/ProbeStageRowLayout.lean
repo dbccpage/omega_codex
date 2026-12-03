@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageRowNative
-import hierarchy.ProbeStageAdviceSize
+import Hierarchy.ProbeStageRowNative
+import Hierarchy.ProbeStageAdviceSize
 
 namespace OAI
 /-! # Advice layout and address space for a native subdivision pass -/

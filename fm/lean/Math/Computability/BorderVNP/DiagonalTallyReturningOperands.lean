@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyReturningRange
-import computability.border_vnp.DiagonalNativeTallyClock
+import Computability.BorderVNP.DiagonalTallyReturningRange
+import Computability.BorderVNP.DiagonalNativeTallyClock
 
 /-! # Extracting the local sum bound from the aligned tally evaluator -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimitiveConductor
-import number_theory.cubic_moment.estimates.PrimeToThreeIdeals
+import NumberTheory.CubicMoment.Estimates.PrimitiveConductor
+import NumberTheory.CubicMoment.Estimates.PrimeToThreeIdeals
 import Mathlib.NumberTheory.MulChar.Lemmas
 
 namespace OAI

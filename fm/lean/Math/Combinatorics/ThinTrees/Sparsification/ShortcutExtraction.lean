@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.Loop
-import combinatorics.thin_trees.signing.Realization
+import Combinatorics.ThinTrees.Continuation.Loop
+import Combinatorics.ThinTrees.Signing.Realization
 
 namespace OAI
 

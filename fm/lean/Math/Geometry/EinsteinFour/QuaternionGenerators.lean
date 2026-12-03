@@ -1,4 +1,4 @@
-import geometry.einstein_four.QuaternionLifts
+import Geometry.EinsteinFour.QuaternionLifts
 
 namespace OAI
 

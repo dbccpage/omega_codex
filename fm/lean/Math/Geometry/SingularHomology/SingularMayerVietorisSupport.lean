@@ -1,5 +1,5 @@
-import geometry.singular_homology.SingularSupportedFilling
-import geometry.singular_homology.SingularAugmentation
-import geometry.singular_homology.SingularCoverNaturality
-import geometry.singular_homology.SingularCoverNaturalityExtended
-import geometry.singular_homology.SmallCoverMayerVietoris
+import Geometry.SingularHomology.SingularSupportedFilling
+import Geometry.SingularHomology.SingularAugmentation
+import Geometry.SingularHomology.SingularCoverNaturality
+import Geometry.SingularHomology.SingularCoverNaturalityExtended
+import Geometry.SingularHomology.SmallCoverMayerVietoris

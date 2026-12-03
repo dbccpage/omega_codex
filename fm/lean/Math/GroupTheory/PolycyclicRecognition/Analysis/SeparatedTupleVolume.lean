@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.TupleLiftProjection
-import group_theory.polycyclic_recognition.analysis.FactorProductPacking
+import GroupTheory.PolycyclicRecognition.Algebra.TupleLiftProjection
+import GroupTheory.PolycyclicRecognition.Analysis.FactorProductPacking
 
 namespace OAI
 

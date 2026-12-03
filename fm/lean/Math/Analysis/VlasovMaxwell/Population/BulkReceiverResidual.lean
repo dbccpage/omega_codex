@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.UpperTimeCut
-import analysis.vlasov_maxwell.continuation.PrefixMomentumForce
-import analysis.vlasov_maxwell.population.BulkTestWeight
-import analysis.vlasov_maxwell.population.UnselectedCover
+import Analysis.VlasovMaxwell.Geometry.UpperTimeCut
+import Analysis.VlasovMaxwell.Continuation.PrefixMomentumForce
+import Analysis.VlasovMaxwell.Population.BulkTestWeight
+import Analysis.VlasovMaxwell.Population.UnselectedCover
 
 namespace OAI
 

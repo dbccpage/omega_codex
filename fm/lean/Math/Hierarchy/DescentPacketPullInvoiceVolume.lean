@@ -1,6 +1,6 @@
-import hierarchy.DescentPacketFactorShape
-import hierarchy.DescentResetOperandBookInvoice
-import hierarchy.DescentPlacedInvoiceVolume
+import Hierarchy.DescentPacketFactorShape
+import Hierarchy.DescentResetOperandBookInvoice
+import Hierarchy.DescentPlacedInvoiceVolume
 
 namespace OAI
 /-! # Cost of pulling one lane of operand packets from the root directory -/

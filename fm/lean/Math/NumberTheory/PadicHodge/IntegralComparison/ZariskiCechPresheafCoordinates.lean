@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.large_zariski.CechFunctorCoordinates
-import number_theory.padic_hodge.integral_comparison.ZariskiCechSections
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.Total
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.CechFunctorCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ZariskiCechSections
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.Total
 
 /-! # Zariski Cech Presheaf Coordinates -/
 

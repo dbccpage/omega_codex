@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryIncidenceCommand
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblyStoredLow
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblyLowBounds
-import algorithms.subexponential_sat.SubexpSetupStorage
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryIncidenceCommand
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblyStoredLow
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblyLowBounds
+import Algorithms.SubexponentialSAT.SubexpSetupStorage
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.QueryProducerSpace
 

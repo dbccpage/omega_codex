@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.sphere.general.Weight
-import linear_algebra.matrix_exponent.sphere.proof.ControllerSize
-import linear_algebra.matrix_exponent.sphere.copy.Overlay
-import linear_algebra.matrix_exponent.sphere.price.Allowance
-import linear_algebra.matrix_exponent.sphere.general.Scales
-import linear_algebra.matrix_exponent.sphere.surface.Cardinality
-import linear_algebra.matrix_exponent.sphere.verifier.Caps
-import linear_algebra.matrix_exponent.sphere.general.Ballot
+import LinearAlgebra.MatrixExponent.Sphere.General.Weight
+import LinearAlgebra.MatrixExponent.Sphere.Proof.ControllerSize
+import LinearAlgebra.MatrixExponent.Sphere.Copy.Overlay
+import LinearAlgebra.MatrixExponent.Sphere.Price.Allowance
+import LinearAlgebra.MatrixExponent.Sphere.General.Scales
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Cardinality
+import LinearAlgebra.MatrixExponent.Sphere.Verifier.Caps
+import LinearAlgebra.MatrixExponent.Sphere.General.Ballot
 
 /-!
 # Uniform bounds for an ordered input over a polynomial-size field

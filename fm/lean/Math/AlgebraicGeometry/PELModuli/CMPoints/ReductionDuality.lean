@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.Models
-import algebraic_geometry.pel_moduli.cm_points.CartierDualityBlockPolarization
-import algebraic_geometry.abelian_moduli.reference_family.RosatiBaseChange
+import AlgebraicGeometry.PELModuli.CMPoints.Models
+import AlgebraicGeometry.PELModuli.CMPoints.CartierDualityBlockPolarization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RosatiBaseChange
 
 /-! # Reduction Duality -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cartier_sections.EulerOperators
+import AlgebraicGeometry.CartierSections.EulerOperators
 import Mathlib.Data.Finsupp.PWO
 import Mathlib.RingTheory.Ideal.BigOperators
 

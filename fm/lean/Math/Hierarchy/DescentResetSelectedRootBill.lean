@@ -1,10 +1,10 @@
-import hierarchy.DescentResetSelectedPrimeBill
-import hierarchy.DescentResetSelectedIngressBill
-import hierarchy.DescentResetSelectedStencilPrice
-import hierarchy.DescentResetAtlasControlScale
-import hierarchy.DescentResetRootHeaderScale
-import hierarchy.DescentResetIncurredRoots
-import hierarchy.DescentResetRootUnitScale
+import Hierarchy.DescentResetSelectedPrimeBill
+import Hierarchy.DescentResetSelectedIngressBill
+import Hierarchy.DescentResetSelectedStencilPrice
+import Hierarchy.DescentResetAtlasControlScale
+import Hierarchy.DescentResetRootHeaderScale
+import Hierarchy.DescentResetIncurredRoots
+import Hierarchy.DescentResetRootUnitScale
 
 namespace OAI
 /-! The incoming selected reset through the published root dictionary, including

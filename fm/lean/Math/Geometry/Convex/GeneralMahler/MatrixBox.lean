@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.Spectral
-import geometry.convex.general_mahler.Bias
+import Geometry.Convex.GeneralMahler.Spectral
+import Geometry.Convex.GeneralMahler.Bias
 
 namespace OAI
 /-! Spectral boxes and clipping; normalization preparation. -/

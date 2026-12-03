@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.homology.TriangleConnectingProduct
-import algebra.auslander_reiten.coordinates.ShiftedBoundaryComponents
+import Algebra.AuslanderReiten.Homology.TriangleConnectingProduct
+import Algebra.AuslanderReiten.Coordinates.ShiftedBoundaryComponents
 
 namespace OAI
 

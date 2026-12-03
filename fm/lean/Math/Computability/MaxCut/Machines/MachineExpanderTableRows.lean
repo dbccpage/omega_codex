@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.MachineExpanderRowFrames
-import computability.max_cut.pcp.ExpanderTableEnumeration
+import Computability.MaxCut.Machines.MachineExpanderRowFrames
+import Computability.MaxCut.PCP.ExpanderTableEnumeration
 
 namespace OAI
 

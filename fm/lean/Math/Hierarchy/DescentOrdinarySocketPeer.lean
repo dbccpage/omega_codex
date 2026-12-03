@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedChildPeerQuery
-import hierarchy.DescentParentFilterFused
+import Hierarchy.DescentPackedChildPeerQuery
+import Hierarchy.DescentParentFilterFused
 
 namespace OAI
 /-! # The shared unary peer-key instruction for a measured parent operand -/

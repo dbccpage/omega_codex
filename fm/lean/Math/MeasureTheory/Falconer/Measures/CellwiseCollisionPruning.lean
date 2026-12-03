@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.CellwisePairDeletion
-import measure_theory.falconer.radial.RadialCollisionMass
+import MeasureTheory.Falconer.Estimates.CellwisePairDeletion
+import MeasureTheory.Falconer.Radial.RadialCollisionMass
 
 namespace OAI
 

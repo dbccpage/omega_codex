@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.PointedFamily
-import topology.artin_groups.harmonic.UnfoldedInclusion
+import Topology.ArtinGroups.ParabolicIntersections.PointedFamily
+import Topology.ArtinGroups.Harmonic.UnfoldedInclusion
 
 namespace OAI
 

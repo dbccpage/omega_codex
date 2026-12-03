@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.ScheduledCountingExposure
-import combinatorics.balanced_ryser.profiles.ProfileScheduledMarks
+import Combinatorics.BalancedRyser.Probability.ScheduledCountingExposure
+import Combinatorics.BalancedRyser.Profiles.ProfileScheduledMarks
 
 namespace OAI
 

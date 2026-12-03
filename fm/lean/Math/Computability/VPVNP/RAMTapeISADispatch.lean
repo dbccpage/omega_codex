@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeISAPrepare
+import Computability.VPVNP.RAMTapeISAPrepare
 import Mathlib.Data.Fintype.Sigma
 
 /-!

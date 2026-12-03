@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.finite.SupportHomologySpanning
-import algebraic_geometry.cycle_class.thom.CompactPointIntegration
+import AlgebraicGeometry.CycleClass.Thom.Finite.SupportHomologySpanning
+import AlgebraicGeometry.CycleClass.Thom.CompactPointIntegration
 
 /-! # Point Cohomology -/
 

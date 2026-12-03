@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.PatternCount
-import algebra.group_ring.WordEstimate
+import Algebra.GroupRing.PatternCount
+import Algebra.GroupRing.WordEstimate
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.NestedRealConditionals
+import NumberTheory.DukePrimeDegree.Entropy.NestedRealConditionals
 
 namespace OAI
 

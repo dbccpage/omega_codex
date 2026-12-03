@@ -1,6 +1,6 @@
-import combinatorics.crossing.DiskPassage
-import combinatorics.crossing.ParameterNeighborhoods
-import combinatorics.crossing.PathSubarc
+import Combinatorics.Crossing.DiskPassage
+import Combinatorics.Crossing.ParameterNeighborhoods
+import Combinatorics.Crossing.PathSubarc
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicativeAnnihilator
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SupportedBlockChoices
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ChoiceKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Construction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicativeAnnihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SupportedBlockChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ChoiceKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Construction
 
 /-! # Multiplicative Choice Kernel -/
 

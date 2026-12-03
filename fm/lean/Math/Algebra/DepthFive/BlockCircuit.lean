@@ -1,5 +1,5 @@
-import algebra.depth_five.IndexedCircuit
-import algebra.depth_five.UpperBlockData
+import Algebra.DepthFive.IndexedCircuit
+import Algebra.DepthFive.UpperBlockData
 
 namespace OAI
 

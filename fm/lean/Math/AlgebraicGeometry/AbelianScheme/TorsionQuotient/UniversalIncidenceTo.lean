@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.MarkingRangesIff
-import algebraic_geometry.abelian_scheme.torsion_quotient.FiniteEtaleIff
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.MarkingRangesIff
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.FiniteEtaleIff
 
 /-! # Universal Incidence To -/
 

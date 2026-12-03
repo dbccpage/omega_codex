@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.supported.SourceIso
+import AlgebraicGeometry.CycleClass.Thom.Supported.SourceIso
 
 /-! # Global Supported Source -/
 

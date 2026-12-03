@@ -1,4 +1,4 @@
-import model_theory.choiceless.Forms
+import ModelTheory.Choiceless.Forms
 
 namespace OAI
 

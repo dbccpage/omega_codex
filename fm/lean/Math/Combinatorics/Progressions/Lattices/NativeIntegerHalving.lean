@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SymmetricSquarefreeMonotonicity
-import combinatorics.progressions.geometry.NativeEquivalenceCoordinateMaps
+import Combinatorics.Progressions.Estimates.SymmetricSquarefreeMonotonicity
+import Combinatorics.Progressions.Geometry.NativeEquivalenceCoordinateMaps
 
 namespace OAI
 

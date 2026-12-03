@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.GradientBudget
+import Combinatorics.SparsestCut.GradientBudget
 
 namespace OAI
 

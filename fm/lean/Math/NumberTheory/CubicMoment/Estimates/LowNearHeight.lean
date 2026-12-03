@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.LowLogCellBilinear
-import number_theory.cubic_moment.estimates.LowHeightSquareRoot
-import number_theory.cubic_moment.estimates.LowCellMass
-import number_theory.cubic_moment.estimates.LogCellNearHeight
+import NumberTheory.CubicMoment.Estimates.LowLogCellBilinear
+import NumberTheory.CubicMoment.Estimates.LowHeightSquareRoot
+import NumberTheory.CubicMoment.Estimates.LowCellMass
+import NumberTheory.CubicMoment.Estimates.LogCellNearHeight
 
 namespace OAI
 

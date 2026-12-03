@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.NSpinComparison
+import Probability.InvariantIsing.Arrays.NSpinComparison
 
 namespace OAI
 

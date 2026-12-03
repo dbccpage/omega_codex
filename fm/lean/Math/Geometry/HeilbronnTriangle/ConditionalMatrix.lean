@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.ConditionalDigits
-import geometry.heilbronn_triangle.RankOneMinors
-import geometry.heilbronn_triangle.DigitUnits
+import Geometry.HeilbronnTriangle.ConditionalDigits
+import Geometry.HeilbronnTriangle.RankOneMinors
+import Geometry.HeilbronnTriangle.DigitUnits
 
 namespace OAI
 

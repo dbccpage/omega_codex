@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.InitialConeGrid
+import Combinatorics.EditApproximation.Geometry.InitialConeGrid
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.RealFastCoefficientCoordinates
+import Combinatorics.Progressions.Geometry.RealFastCoefficientCoordinates
 
 namespace OAI
 

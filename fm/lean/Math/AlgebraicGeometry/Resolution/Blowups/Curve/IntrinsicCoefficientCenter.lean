@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.curve.CoefficientPermissibility
-import algebraic_geometry.resolution.blowups.affine.CurveFixedControlStep
+import AlgebraicGeometry.Resolution.Blowups.Curve.CoefficientPermissibility
+import AlgebraicGeometry.Resolution.Blowups.Affine.CurveFixedControlStep
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Intrinsic Coefficient Center -/

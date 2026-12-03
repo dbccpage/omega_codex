@@ -1,4 +1,4 @@
-import geometry.nikodym.DirectionChartIntegral
+import Geometry.Nikodym.DirectionChartIntegral
 
 open OAI.Analysis.Fourier.Wave
 

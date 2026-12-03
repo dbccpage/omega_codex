@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszModeratePhase
+import NumberTheory.TwoPoint.Halasz.HalaszModeratePhase
 
 namespace OAI
 

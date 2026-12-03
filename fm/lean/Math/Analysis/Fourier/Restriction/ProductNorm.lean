@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.AnnularIntegral
-import analysis.fourier.bochner_riesz.MaximalSummation
+import Analysis.Fourier.Restriction.AnnularIntegral
+import Analysis.Fourier.BochnerRiesz.MaximalSummation
 
 open OAI.Analysis.Fourier.Wave
 

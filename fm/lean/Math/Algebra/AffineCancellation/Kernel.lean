@@ -1,4 +1,4 @@
-import algebra.affine_cancellation.OrbitRigidity
+import Algebra.AffineCancellation.OrbitRigidity
 
 namespace OAI
 

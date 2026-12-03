@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.polynomial.EnvelopeForms
-import algebraic_geometry.crystalline.cohomology.pd.MapChainRule
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.EnvelopeForms
+import AlgebraicGeometry.Crystalline.Cohomology.PD.MapChainRule
 
 /-! # Envelope Derivative Naturality -/
 

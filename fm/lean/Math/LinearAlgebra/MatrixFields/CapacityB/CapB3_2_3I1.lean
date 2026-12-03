@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.certificates.SupportedContraction
+import LinearAlgebra.MatrixFields.Certificates.SupportedContraction
 
 namespace OAI
 

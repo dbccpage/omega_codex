@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.NilpotentTaylorMap
-import algebraic_geometry.resolution.blowups.relative.DifferentialEquiv
+import AlgebraicGeometry.Resolution.Blowups.NilpotentTaylorMap
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialEquiv
 
 /-! # Taylor Homogenization -/
 

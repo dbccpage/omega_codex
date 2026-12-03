@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.RegularPathCoverGerms
+import Geometry.SurfaceImmersion.Whitney.RegularPathCoverGerms
 
 namespace OAI
 

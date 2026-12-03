@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.CoherentPhaseBasis
-import analysis.coulomb_ionization.variational.SpinFinite
+import Analysis.CoulombIonization.ThomasFermi.CoherentPhaseBasis
+import Analysis.CoulombIonization.Variational.SpinFinite
 
 namespace OAI
 

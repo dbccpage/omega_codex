@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.CanonicalShortAttachment
-import number_theory.dirichlet_l.inversion.ReflectedShortNormalizedUniformDegree
+import NumberTheory.DirichletL.Inversion.CanonicalShortAttachment
+import NumberTheory.DirichletL.Inversion.ReflectedShortNormalizedUniformDegree
 
 namespace OAI
 

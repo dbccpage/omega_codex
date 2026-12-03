@@ -1,5 +1,5 @@
-import category_theory.thomason.simplicial.SingularAcyclicFibers
-import category_theory.thomason.simplicial.SingularPathSpaceAdjunction
+import CategoryTheory.Thomason.Simplicial.SingularAcyclicFibers
+import CategoryTheory.Thomason.Simplicial.SingularPathSpaceAdjunction
 
 namespace OAI
 

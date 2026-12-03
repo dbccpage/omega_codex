@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireNamedPlaces
-import hierarchy.TaggedWideSparseParallelPrefix
+import Hierarchy.TaggedWireNamedPlaces
+import Hierarchy.TaggedWideSparseParallelPrefix
 
 namespace OAI
 /-! # Equality of chronological and dense named bit placements on live parallel rows -/

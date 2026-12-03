@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.ground_state.CrossExpectation
+import Probability.SKValue.GroundState.CrossExpectation
 
 namespace OAI
 

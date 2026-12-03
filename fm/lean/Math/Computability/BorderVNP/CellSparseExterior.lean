@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketEncode
-import computability.border_vnp.RoutingISACompactWrite
+import Computability.BorderVNP.CellPacketEncode
+import Computability.BorderVNP.RoutingISACompactWrite
 
 /-! # Sparse external inputs for a private call on the dense sewn cell layout
 

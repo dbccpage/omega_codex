@@ -1,7 +1,7 @@
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Finset.Powerset
-import combinatorics.balanced_ryser.local.Local
-import combinatorics.balanced_ryser.local.LowReuseOrder
+import Combinatorics.BalancedRyser.Local.Local
+import Combinatorics.BalancedRyser.Local.LowReuseOrder
 
 namespace OAI
 

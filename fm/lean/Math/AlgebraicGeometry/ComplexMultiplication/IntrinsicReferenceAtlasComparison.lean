@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.AnalyticIntrinsicAtlasRegular
-import algebraic_geometry.complex_multiplication.ManifoldScalarRestriction
-import algebraic_geometry.complex_multiplication.PointBettiBridge
-import algebraic_topology.de_rham.comparison.SmoothSimplexDiffeomorph
+import AlgebraicGeometry.ComplexMultiplication.AnalyticIntrinsicAtlasRegular
+import AlgebraicGeometry.ComplexMultiplication.ManifoldScalarRestriction
+import AlgebraicGeometry.ComplexMultiplication.PointBettiBridge
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexDiffeomorph
 
 /-! # Intrinsic Reference Atlas Comparison -/
 

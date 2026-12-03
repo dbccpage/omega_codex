@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.TestLinear
+import Geometry.WeakHessian.LocalBounds.TestLinear
 
 namespace OAI
 

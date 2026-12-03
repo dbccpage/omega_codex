@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.Kinetic
-import mathematical_physics.bfss.PotentialSquares
+import MathematicalPhysics.BFSS.Kinetic
+import MathematicalPhysics.BFSS.PotentialSquares
 
 namespace OAI
 

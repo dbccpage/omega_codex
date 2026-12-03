@@ -1,5 +1,5 @@
-import geometry.complex_ball.CotangentBundle
-import representation_theory.theta.DerivativeFactorization
+import Geometry.ComplexBall.CotangentBundle
+import RepresentationTheory.Theta.DerivativeFactorization
 
 /-! # Intrinsic Prerequisites -/
 

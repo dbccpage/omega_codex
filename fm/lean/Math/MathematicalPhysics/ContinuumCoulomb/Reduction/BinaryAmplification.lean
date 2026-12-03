@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.ComputableAmplification
+import MathematicalPhysics.ContinuumCoulomb.Reduction.ComputableAmplification
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Data.Nat.Size
 import Mathlib.Algebra.Order.Round

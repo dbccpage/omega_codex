@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalEmitterParity
-import hierarchy.DescentTerminalEmitterPrice
+import Hierarchy.DescentTerminalEmitterParity
+import Hierarchy.DescentTerminalEmitterPrice
 
 namespace OAI
 /-! # The actual fixed allocated emitter and its one worst-case tariff -/

@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitTailDomain
-import probability.sle.loewner.RawForwardInfinity
+import Probability.SLE.Loewner.SlitTailDomain
+import Probability.SLE.Loewner.RawForwardInfinity
 
 namespace OAI
 

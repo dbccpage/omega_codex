@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.BoundedFrameIso
-import number_theory.padic_hodge.integral_comparison.small.PDIntrinsicCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.BoundedFrameIso
+import NumberTheory.PadicHodge.IntegralComparison.Small.PDIntrinsicCoordinates
 
 /-! # PD Frame Naturality -/
 

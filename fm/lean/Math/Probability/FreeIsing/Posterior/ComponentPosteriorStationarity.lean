@@ -1,7 +1,7 @@
-import probability.free_ising.conditioning.ComponentInformation
-import probability.free_ising.estimates.ColorAutomorphisms
-import probability.free_ising.posterior.SelectedPosteriorStationarity
-import probability.free_ising.trees.Transitivity
+import Probability.FreeIsing.Conditioning.ComponentInformation
+import Probability.FreeIsing.Estimates.ColorAutomorphisms
+import Probability.FreeIsing.Posterior.SelectedPosteriorStationarity
+import Probability.FreeIsing.Trees.Transitivity
 
 namespace OAI
 

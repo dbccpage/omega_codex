@@ -1,5 +1,5 @@
-import hierarchy.DescentColonyScan
-import hierarchy.ProtocolRAMRowChoice
+import Hierarchy.DescentColonyScan
+import Hierarchy.ProtocolRAMRowChoice
 
 namespace OAI
 /-! # A physical RAM pass for a site row of propagated colony splits

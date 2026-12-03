@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.ThreeSeams
+import Combinatorics.PolynomialVacuum.Cylinder.ThreeSeams
 
 namespace OAI
 

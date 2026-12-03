@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.L2AdditiveMajorant
+import Analysis.CircleDomains.Sobolev.L2AdditiveMajorant
 
 namespace OAI
 

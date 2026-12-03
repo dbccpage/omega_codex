@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarIssuedSourceSlots
-import computability.border_vnp.DiagonalCalendarNormalizedIssuedDirectory
+import Computability.BorderVNP.DiagonalCalendarIssuedSourceSlots
+import Computability.BorderVNP.DiagonalCalendarNormalizedIssuedDirectory
 
 /-! # Original-row geometry in the physical published pointer table -/
 

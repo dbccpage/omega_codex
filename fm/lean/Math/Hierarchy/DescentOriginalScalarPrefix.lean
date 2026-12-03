@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalOriginalZeroHalo
-import hierarchy.DescentNamedOriginalScalarFit
+import Hierarchy.DescentPhysicalOriginalZeroHalo
+import Hierarchy.DescentNamedOriginalScalarFit
 
 namespace OAI
 /-! # Original scalar words after the dated donor tables have executed -/

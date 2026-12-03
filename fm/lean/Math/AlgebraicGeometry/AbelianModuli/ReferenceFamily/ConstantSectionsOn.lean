@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.GroupMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.GroupMaps
 
 /-! # Constant Sections On -/
 

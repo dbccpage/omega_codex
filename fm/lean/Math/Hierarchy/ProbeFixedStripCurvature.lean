@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedTapeQuotes
+import Hierarchy.ProbeFixedTapeQuotes
 
 namespace OAI
 /-! # The native selected row tape has degree one and its actual column rate -/

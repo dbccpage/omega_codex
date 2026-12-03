@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SupportAmbientNormalPair
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.NormalRestriction
-import algebraic_geometry.cycle_class.thom.open.NormalNeighborhoodInverse
-import algebraic_geometry.cycle_class.thom.ThomOpenRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportAmbientNormalPair
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.NormalRestriction
+import AlgebraicGeometry.CycleClass.Thom.Open.NormalNeighborhoodInverse
+import AlgebraicGeometry.CycleClass.Thom.ThomOpenRestriction
 
 /-! # Ambient Normal Restriction -/
 

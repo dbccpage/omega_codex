@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.UnitaryEnergyProjection
-import group_theory.polycyclic_recognition.analysis.ApproximateHarmonicLimit
+import GroupTheory.PolycyclicRecognition.Algebra.UnitaryEnergyProjection
+import GroupTheory.PolycyclicRecognition.Analysis.ApproximateHarmonicLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedMaterialSockets
-import hierarchy.DescentOrdinaryMaterialRaw
+import Hierarchy.DescentDatedMaterialSockets
+import Hierarchy.DescentOrdinaryMaterialRaw
 
 namespace OAI
 /-! The causal previous packed depot and prior rotor determine the whole incoming signed-parent record. -/

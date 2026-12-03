@@ -1,5 +1,5 @@
-import analysis.mahler.HomogeneousTransgression
-import analysis.mahler.HomogeneousTransgressionFTC
+import Analysis.Mahler.HomogeneousTransgression
+import Analysis.Mahler.HomogeneousTransgressionFTC
 
 namespace OAI
 

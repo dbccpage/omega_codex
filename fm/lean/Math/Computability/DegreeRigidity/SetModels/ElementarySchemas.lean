@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.ElementaryAxioms
+import Computability.DegreeRigidity.SetModels.ElementaryAxioms
 
 namespace OAI
 

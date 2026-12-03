@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.MinorBatchBounds
-import optimization.linear_programming.compression.MinorDetFrame
+import Optimization.LinearProgramming.Compression.MinorBatchBounds
+import Optimization.LinearProgramming.Compression.MinorDetFrame
 
 /-! Repeated exact minor requests through one fixed scalar/address RAM program. -/
 

@@ -1,4 +1,4 @@
-import analysis.numerical_range.Model
+import Analysis.NumericalRange.Model
 
 namespace OAI
 

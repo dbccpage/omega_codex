@@ -1,5 +1,5 @@
-import analysis.operator_algebra.FiniteHilbertCompression
-import analysis.o_infinity.FiniteWords
+import Analysis.OperatorAlgebra.FiniteHilbertCompression
+import Analysis.OInfinity.FiniteWords
 
 namespace OAI
 

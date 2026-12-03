@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.GeneratedCompression
-import analysis.kadison_similarity.tracial.TracialSubalgebraTransfer
+import Analysis.KadisonSimilarity.FreeProduct.GeneratedCompression
+import Analysis.KadisonSimilarity.Tracial.TracialSubalgebraTransfer
 
 namespace OAI
 

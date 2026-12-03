@@ -1,5 +1,5 @@
 import Mathlib.Probability.Kernel.WithDensity
-import number_theory.jacobsthal.partitions.BeginningWindowTransport
+import NumberTheory.Jacobsthal.Partitions.BeginningWindowTransport
 
 namespace OAI
 

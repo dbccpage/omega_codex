@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.BudgetNormalize
-import probability.ballisticity.estimates.SingleThreat
+import Probability.Ballisticity.Estimates.BudgetNormalize
+import Probability.Ballisticity.Estimates.SingleThreat
 
 namespace OAI
 

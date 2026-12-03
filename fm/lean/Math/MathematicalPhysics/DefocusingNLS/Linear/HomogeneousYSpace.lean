@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFourierMeasure
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFourierMeasure
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

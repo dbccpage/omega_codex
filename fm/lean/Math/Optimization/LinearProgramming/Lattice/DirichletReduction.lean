@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.DirichletGraph
-import optimization.linear_programming.lattice.LLL
+import Optimization.LinearProgramming.Lattice.DirichletGraph
+import Optimization.LinearProgramming.Lattice.LLL
 
 /-! From the short-prefix property of a reduced basis to the simultaneous approximation
 used by sign-preserving rounding in Appendix A. -/

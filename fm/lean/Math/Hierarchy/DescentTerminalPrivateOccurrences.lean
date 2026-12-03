@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRecordPadding
-import hierarchy.DescentRestrictedPrivateCount
+import Hierarchy.DescentTerminalRecordPadding
+import Hierarchy.DescentRestrictedPrivateCount
 
 namespace OAI
 /-! # Distinct positive private words in the complete clipped native primitive record -/

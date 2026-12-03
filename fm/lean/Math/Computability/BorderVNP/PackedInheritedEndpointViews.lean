@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedLayerCircuit
+import Computability.BorderVNP.PackedInheritedLayerCircuit
 
 /-! # Site-incidence scans before persistent work widths are known
 

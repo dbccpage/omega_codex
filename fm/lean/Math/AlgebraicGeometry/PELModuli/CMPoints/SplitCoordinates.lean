@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.CoordinateSeparation
-import algebraic_geometry.pel_moduli.cm_points.Interpolation
-import algebraic_geometry.pel_moduli.cm_points.Arithmetic
+import AlgebraicGeometry.PELModuli.CMPoints.CoordinateSeparation
+import AlgebraicGeometry.PELModuli.CMPoints.Interpolation
+import AlgebraicGeometry.PELModuli.CMPoints.Arithmetic
 
 /-! # Split Coordinates -/
 

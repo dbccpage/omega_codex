@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.expanders.Cayley
-import combinatorics.k_median.expanders.Rademacher
+import Combinatorics.KMedian.Expanders.Cayley
+import Combinatorics.KMedian.Expanders.Rademacher
 
 namespace OAI
 

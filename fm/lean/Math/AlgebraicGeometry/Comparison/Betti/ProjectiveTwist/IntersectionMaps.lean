@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective_twist.SuboverlapTransitions
-import algebraic_geometry.comparison.betti.projective.IntersectionInclusions
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.SuboverlapTransitions
+import AlgebraicGeometry.Comparison.Betti.Projective.IntersectionInclusions
 
 /-! # Intersection Maps -/
 

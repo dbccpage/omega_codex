@@ -1,7 +1,7 @@
-import representation_theory.theta.kernel.IntrinsicLocalActionParameter
-import representation_theory.theta.kernel.IntrinsicLocalJacobiPhase
-import representation_theory.theta.kernel.IntrinsicMomentumCoordinates
-import representation_theory.theta.kernel.IntrinsicJacobiBlockAction
+import RepresentationTheory.Theta.Kernel.IntrinsicLocalActionParameter
+import RepresentationTheory.Theta.Kernel.IntrinsicLocalJacobiPhase
+import RepresentationTheory.Theta.Kernel.IntrinsicMomentumCoordinates
+import RepresentationTheory.Theta.Kernel.IntrinsicJacobiBlockAction
 
 /-! # Intrinsic Cotangent Action -/
 

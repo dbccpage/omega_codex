@@ -1,4 +1,4 @@
-import geometry.nodal_sets.spectral.FiniteEigenframeMinMax
+import Geometry.NodalSets.Spectral.FiniteEigenframeMinMax
 
 namespace OAI
 

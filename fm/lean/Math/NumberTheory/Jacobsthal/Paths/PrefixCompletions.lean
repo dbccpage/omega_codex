@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.FirstOmissionAntichain
+import NumberTheory.Jacobsthal.Estimates.FirstOmissionAntichain
 
 namespace OAI
 

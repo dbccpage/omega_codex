@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Measure.Prod
-import combinatorics.progressions.estimates.LinearLiftSheetCompatibility
-import combinatorics.progressions.estimates.NormalizedSmallLiftHaar
-import combinatorics.progressions.probability.OrthonormalMixedLaw
+import Combinatorics.Progressions.Estimates.LinearLiftSheetCompatibility
+import Combinatorics.Progressions.Estimates.NormalizedSmallLiftHaar
+import Combinatorics.Progressions.Probability.OrthonormalMixedLaw
 
 namespace OAI
 

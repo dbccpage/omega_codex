@@ -1,7 +1,7 @@
-import representation_theory.weil.unitary_splitting.RealCayleySchwartz
-import representation_theory.weil.unitary_splitting.RealWeakSynthesis
-import representation_theory.weil.unitary_splitting.RealMoyalIdentity
-import representation_theory.weil.unitary_splitting.WeakGaussianLinearity
+import RepresentationTheory.Weil.UnitarySplitting.RealCayleySchwartz
+import RepresentationTheory.Weil.UnitarySplitting.RealWeakSynthesis
+import RepresentationTheory.Weil.UnitarySplitting.RealMoyalIdentity
+import RepresentationTheory.Weil.UnitarySplitting.WeakGaussianLinearity
 
 /-! # Real Cayley -/
 

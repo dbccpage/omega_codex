@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.Fine
-import algebraic_geometry.pel_moduli.integral_model.integral.FrameFactorization
-import algebraic_geometry.abelian_moduli.reference_family.pure.RelativeLevelIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.Fine
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.FrameFactorization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.RelativeLevelIso
 
 /-! # Pure Added Level -/
 

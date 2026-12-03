@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.coarse.CoarsePadding
-import combinatorics.edit_approximation.coarse.CoarseProbability
-import combinatorics.edit_approximation.probability.ExactSampling
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Coarse.CoarsePadding
+import Combinatorics.EditApproximation.Coarse.CoarseProbability
+import Combinatorics.EditApproximation.Probability.ExactSampling
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CoordinateSchemeSubmersion
-import group_theory.polycyclic_recognition.analysis.CompactInverseSections
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateSchemeSubmersion
+import GroupTheory.PolycyclicRecognition.Analysis.CompactInverseSections
 
 namespace OAI
 

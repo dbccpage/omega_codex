@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.prime.FormFrobeniusMonomials
-import algebraic_geometry.crystalline.cohomology.DeRhamSymbol
-import algebraic_geometry.crystalline.cohomology.OrdinaryPolynomialSymbols
-import number_theory.padic_hodge.integral_comparison.OrdinaryDeRhamFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.Prime.FormFrobeniusMonomials
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamSymbol
+import AlgebraicGeometry.Crystalline.Cohomology.OrdinaryPolynomialSymbols
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryDeRhamFunctor
 
 /-! # Polynomial Frobenius Map -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPhysicalGeometryStripe
+import Computability.BorderVNP.DiagonalPhysicalGeometryStripe
 
 /-! # Paying for the true sparse terminal emitter on the augmented geometry history -/
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.ReferenceAmplitudeMargin
-import geometry.surface_immersion.primitive.PrimitiveCoordinateTolerance
-import geometry.surface_immersion.geometry.ReferencePerturbationStability
+import Geometry.SurfaceImmersion.Geometry.ReferenceAmplitudeMargin
+import Geometry.SurfaceImmersion.Primitive.PrimitiveCoordinateTolerance
+import Geometry.SurfaceImmersion.Geometry.ReferencePerturbationStability
 
 namespace OAI
 

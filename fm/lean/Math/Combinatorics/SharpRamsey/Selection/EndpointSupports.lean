@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.reciprocal.LevelLosses
-import combinatorics.sharp_ramsey.selection.SupportIncidence
+import Combinatorics.SharpRamsey.Reciprocal.LevelLosses
+import Combinatorics.SharpRamsey.Selection.SupportIncidence
 
 namespace OAI
 

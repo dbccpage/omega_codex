@@ -1,5 +1,5 @@
-import analysis.factor_generation.HilbertProjections
-import analysis.factor_generation.MatrixSequence
+import Analysis.FactorGeneration.HilbertProjections
+import Analysis.FactorGeneration.MatrixSequence
 
 namespace OAI
 

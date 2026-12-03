@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.EventualPolynomialIdentity
+import ArithmeticGeometry.OrdinaryLocus.Openness.EventualPolynomialIdentity
 import Mathlib.Analysis.Polynomial.Basic
 import Mathlib.Analysis.Normed.Group.Rat
 

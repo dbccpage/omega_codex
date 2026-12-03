@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.DiagonalLineClass
-import algebraic_geometry.pel_moduli.integral_model.AmpleTensor
+import AlgebraicGeometry.Picard.PoincareBundle.DiagonalLineClass
+import AlgebraicGeometry.PELModuli.IntegralModel.AmpleTensor
 
 /-! # Diagonal Line Ampleness -/
 

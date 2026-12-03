@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.RefinedPullback
-import algebraic_geometry.abelian_moduli.reference_family.regular.CupPullback
-import algebraic_geometry.abelian_moduli.reference_family.regular.CupRefinement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.RefinedPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CupPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CupRefinement
 
 /-! # Cup Refined Pullback -/
 

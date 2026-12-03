@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.graph_normal.ChowJointDetection
-import algebraic_geometry.divisors.line_bundles.Chow
-import algebraic_geometry.divisors.line_bundles.principal.PointChowAllGrades
-import algebraic_geometry.divisors.line_bundles.projective_chow.DimensionDetection
-import algebraic_geometry.divisors.line_bundles.geometric.MapCharacterization
+import AlgebraicGeometry.Divisors.LineBundles.GraphNormal.ChowJointDetection
+import AlgebraicGeometry.Divisors.LineBundles.Chow
+import AlgebraicGeometry.Divisors.LineBundles.Principal.PointChowAllGrades
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.DimensionDetection
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.MapCharacterization
 
 /-! # Chow Family -/
 

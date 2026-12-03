@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.Local
-import algebraic_geometry.abelian_moduli.reference_family.ModuleSectionIsomorphisms
-import algebraic_geometry.sheaf_cohomology.projective.OverGenerator
-import representation_theory.theta.geometric.FramedUnitGluing
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FrameCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.Local
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ModuleSectionIsomorphisms
+import AlgebraicGeometry.SheafCohomology.Projective.OverGenerator
+import RepresentationTheory.Theta.Geometric.FramedUnitGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FrameCoordinates
 
 /-! # Cech Frame -/
 

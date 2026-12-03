@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SeedIndependentKernel
+import Probability.InvariantIsing.Fields.SeedIndependentKernel
 
 namespace OAI
 

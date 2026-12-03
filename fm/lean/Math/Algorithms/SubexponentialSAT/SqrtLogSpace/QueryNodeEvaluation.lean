@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryStreamProgram
-import algorithms.subexponential_sat.sqrt_log_space.QueryNodeReadout
-import algorithms.subexponential_sat.sqrt_log_space.QueryReadyConstruction
-import algorithms.subexponential_sat.sqrt_log_space.QueryPairEvaluation
-import algorithms.subexponential_sat.sqrt_log_space.QuerySourceSnapshot
-import algorithms.subexponential_sat.sqrt_log_space.QueryHeadSourceFacts
-import algorithms.subexponential_sat.sqrt_log_space.QueryAddressedTarget
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryStreamProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryNodeReadout
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryReadyConstruction
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryPairEvaluation
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QuerySourceSnapshot
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryHeadSourceFacts
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryAddressedTarget
 
 /-! Concrete initialization of a node evaluation. The paid node read, layout
 load, native cache bootstrap and pair setup are the fixed commands used by the

@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.ConstructedIntrinsicNeighbors
-import algebraic_geometry.isogenies.neighbor_counting.ConstructedActiveEvaluation
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.KernelLabels
+import AlgebraicGeometry.Isogenies.NeighborCounting.ConstructedIntrinsicNeighbors
+import AlgebraicGeometry.Isogenies.NeighborCounting.ConstructedActiveEvaluation
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.KernelLabels
 
 /-! # Intrinsic Neighbors -/
 

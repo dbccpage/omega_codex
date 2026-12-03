@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.gaussian.ExponentialEvents
+import Probability.SKRatio.Gaussian.ExponentialEvents
 
 namespace OAI
 

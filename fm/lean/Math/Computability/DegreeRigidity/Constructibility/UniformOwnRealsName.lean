@@ -1,6 +1,6 @@
-import computability.degree_rigidity.constructibility.UniformPowerName
-import computability.degree_rigidity.representation.GroundInclusion
-import computability.degree_rigidity.constructibility.RelativeConstruction
+import Computability.DegreeRigidity.Constructibility.UniformPowerName
+import Computability.DegreeRigidity.Representation.GroundInclusion
+import Computability.DegreeRigidity.Constructibility.RelativeConstruction
 
 namespace OAI
 

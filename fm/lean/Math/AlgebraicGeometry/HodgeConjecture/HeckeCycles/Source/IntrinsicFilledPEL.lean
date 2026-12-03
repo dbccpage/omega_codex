@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.FilledBlocks
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.FilledRationalCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.GaloisDiscrete
-import algebraic_geometry.hodge_conjecture.cm_extraction.SplitVectorEvaluation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.FilledBlocks
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.FilledRationalCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.GaloisDiscrete
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SplitVectorEvaluation
 
 /-! # Intrinsic Filled PEL -/
 

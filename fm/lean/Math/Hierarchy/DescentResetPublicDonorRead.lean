@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPublicParentPosted
-import hierarchy.DescentReachedContactDonor
+import Hierarchy.DescentResetPublicParentPosted
+import Hierarchy.DescentReachedContactDonor
 
 namespace OAI
 /-! # True donor selected by a constant public socket on either side -/

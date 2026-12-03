@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AnchoredCoefficientResidueAmbient
+import Combinatorics.Progressions.Lattices.AnchoredCoefficientResidueAmbient
 
 namespace OAI
 

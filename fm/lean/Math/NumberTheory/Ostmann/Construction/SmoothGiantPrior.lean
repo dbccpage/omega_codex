@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPrimeRowTransfer
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeRowTransfer
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentPreviousPrimitiveCensus
+import Hierarchy.DescentPreviousPrimitiveCensus
 
 namespace OAI
 /-! # The retained decoder and the preceding stage use the same old primitive address -/

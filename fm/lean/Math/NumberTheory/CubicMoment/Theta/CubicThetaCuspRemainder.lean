@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaHeatPowerSum
-import number_theory.cubic_moment.theta.CubicThetaFrequencyHolomorphic
-import number_theory.cubic_moment.theta.CubicThetaFourierNonzero
+import NumberTheory.CubicMoment.Theta.CubicThetaHeatPowerSum
+import NumberTheory.CubicMoment.Theta.CubicThetaFrequencyHolomorphic
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierNonzero
 
 namespace OAI
 

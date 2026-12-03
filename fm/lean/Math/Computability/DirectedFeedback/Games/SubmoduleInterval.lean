@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.A5Scalar
+import Computability.DirectedFeedback.Games.A5Scalar
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CompactScalarCircleModelData
-import analysis.circle_domains.uniformization.ScalarModelCoefficients
+import Analysis.CircleDomains.Topology.CompactScalarCircleModelData
+import Analysis.CircleDomains.Uniformization.ScalarModelCoefficients
 
 namespace OAI
 

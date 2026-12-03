@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionChoiceMemory
+import Computability.BorderVNP.TransmissionChoiceMemory
 
 /-! # Decoding finite words into locally shared transmission bits -/
 

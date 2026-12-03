@@ -1,4 +1,4 @@
-import probability.radial_transition.MeasurableFock
+import Probability.RadialTransition.MeasurableFock
 
 namespace OAI
 

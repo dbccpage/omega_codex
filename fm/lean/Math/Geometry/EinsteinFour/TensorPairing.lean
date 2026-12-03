@@ -1,4 +1,4 @@
-import geometry.einstein_four.TraceAdjoint
+import Geometry.EinsteinFour.TraceAdjoint
 
 namespace OAI
 

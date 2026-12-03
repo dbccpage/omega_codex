@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.DyadicRootLinearLimit
-import geometry.rcd.sobolev.EverySubsequenceEventual
+import Geometry.RCD.Harmonic.DyadicRootLinearLimit
+import Geometry.RCD.Sobolev.EverySubsequenceEventual
 
 namespace OAI
 

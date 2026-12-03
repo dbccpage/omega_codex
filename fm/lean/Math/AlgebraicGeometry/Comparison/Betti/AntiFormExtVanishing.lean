@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.AntiFormSheafRetraction
-import algebraic_geometry.comparison.betti.smooth.FormExtVanishing
-import algebraic_geometry.comparison.betti.ExtRetraction
+import AlgebraicGeometry.Comparison.Betti.AntiFormSheafRetraction
+import AlgebraicGeometry.Comparison.Betti.Smooth.FormExtVanishing
+import AlgebraicGeometry.Comparison.Betti.ExtRetraction
 
 /-! # Anti Form Ext Vanishing -/
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.AbelianDescent
-import arithmetic_geometry.descent.cm_variety.IntrinsicHodgeMaps
+import ArithmeticGeometry.Descent.CMVariety.AbelianDescent
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicHodgeMaps
 
 /-! # Algebraic Enhancement -/
 

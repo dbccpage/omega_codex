@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryMarkShape
-import hierarchy.DescentResetStemProjectRate
+import Hierarchy.DescentOrdinaryMarkShape
+import Hierarchy.DescentResetStemProjectRate
 
 namespace OAI
 namespace Hierarchy.DescentOrdinaryMarkProject.Shape

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSourceRosterIssuer
+import Computability.BorderVNP.DiagonalSourceRosterIssuer
 
 /-! # The routed input of the decoder with its original roster -/
 

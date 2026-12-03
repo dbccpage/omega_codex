@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ProfileComparison
+import Analysis.LienardCycles.ProfileComparison
 
 namespace OAI
 

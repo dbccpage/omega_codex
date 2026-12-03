@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.integral_fillings.charts.Control
+import Geometry.IntegralFillings.Charts.Control
 
 namespace OAI
 

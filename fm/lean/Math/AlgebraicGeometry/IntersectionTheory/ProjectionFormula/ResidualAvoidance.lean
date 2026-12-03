@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.SeparatingFinite
-import algebraic_geometry.intersection_theory.projection_formula.ResidualGraph
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SeparatingFinite
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ResidualGraph
 
 /-! # Residual Avoidance -/
 

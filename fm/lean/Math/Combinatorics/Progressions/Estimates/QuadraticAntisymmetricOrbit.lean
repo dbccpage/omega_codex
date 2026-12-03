@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AntisymmetricBoxStepDrop
+import Combinatorics.Progressions.Geometry.AntisymmetricBoxStepDrop
 
 namespace OAI
 

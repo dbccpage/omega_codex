@@ -1,6 +1,6 @@
-import probability.diluted_spin.CompoundPhysicalMean
-import probability.diluted_spin.RootProductLaw
-import probability.diluted_spin.SpinMarginal
+import Probability.DilutedSpin.CompoundPhysicalMean
+import Probability.DilutedSpin.RootProductLaw
+import Probability.DilutedSpin.SpinMarginal
 
 namespace OAI
 

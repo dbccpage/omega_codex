@@ -1,5 +1,5 @@
-import algebra.formula_hitting.Wronskian
-import algebra.formula_hitting.NumeratorRows
+import Algebra.FormulaHitting.Wronskian
+import Algebra.FormulaHitting.NumeratorRows
 
 namespace OAI
 

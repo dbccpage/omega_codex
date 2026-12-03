@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.ProjectionStrong
-import analysis.commutator.SpectralThresholdBounds
+import Analysis.Commutator.ProjectionStrong
+import Analysis.Commutator.SpectralThresholdBounds
 
 namespace OAI
 

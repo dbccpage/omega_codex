@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.GaussianSmallScale
+import Probability.SKFluctuations.GaussianSmallScale
 
 namespace OAI
 

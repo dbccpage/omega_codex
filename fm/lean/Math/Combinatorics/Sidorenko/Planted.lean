@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.OrbitBounds
+import Combinatorics.Sidorenko.OrbitBounds
 
 namespace OAI
 

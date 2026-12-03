@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.BooleanStepRing
-import group_theory.polycyclic_recognition.finiteness.SubsingletonGroupProjective
+import GroupTheory.PolycyclicRecognition.Algebra.BooleanStepRing
+import GroupTheory.PolycyclicRecognition.Finiteness.SubsingletonGroupProjective
 
 namespace OAI
 

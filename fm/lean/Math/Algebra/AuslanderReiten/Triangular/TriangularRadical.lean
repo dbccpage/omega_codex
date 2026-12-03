@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.triangular.Triangular
-import algebra.auslander_reiten.algebras.Radical
+import Algebra.AuslanderReiten.Triangular.Triangular
+import Algebra.AuslanderReiten.Algebras.Radical
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 namespace OAI

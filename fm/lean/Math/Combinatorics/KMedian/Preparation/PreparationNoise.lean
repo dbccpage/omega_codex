@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.probability.FiniteJoint
-import combinatorics.k_median.preparation.PreparationMoments
-import combinatorics.k_median.preparation.AssignmentRepair
+import Combinatorics.KMedian.Probability.FiniteJoint
+import Combinatorics.KMedian.Preparation.PreparationMoments
+import Combinatorics.KMedian.Preparation.AssignmentRepair
 
 namespace OAI
 

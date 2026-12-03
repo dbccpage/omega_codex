@@ -1,8 +1,8 @@
-import hierarchy.DescentPackedSplitContribution
-import hierarchy.DescentGroupedAffineScore
-import hierarchy.DescentWinningRows
-import hierarchy.DescentColonyScorePermutation
-import hierarchy.DescentColonyMultipliers
+import Hierarchy.DescentPackedSplitContribution
+import Hierarchy.DescentGroupedAffineScore
+import Hierarchy.DescentWinningRows
+import Hierarchy.DescentColonyScorePermutation
+import Hierarchy.DescentColonyMultipliers
 
 namespace OAI
 /-! # Affine imbalance of a physical packed site record

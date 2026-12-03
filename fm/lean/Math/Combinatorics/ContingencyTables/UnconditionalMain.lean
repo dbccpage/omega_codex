@@ -1,9 +1,9 @@
-import combinatorics.contingency_tables.sampling.AllSamplingMachine
-import combinatorics.contingency_tables.sampling.ExactSamplingMachine
-import combinatorics.contingency_tables.counting.CountingMainMachine
-import combinatorics.contingency_tables.dense.FiniteBoxPrekopa
-import combinatorics.contingency_tables.dense.FiniteCheegerProof
-import combinatorics.contingency_tables.transport.EdmondsKarpBound
+import Combinatorics.ContingencyTables.Sampling.AllSamplingMachine
+import Combinatorics.ContingencyTables.Sampling.ExactSamplingMachine
+import Combinatorics.ContingencyTables.Counting.CountingMainMachine
+import Combinatorics.ContingencyTables.Dense.FiniteBoxPrekopa
+import Combinatorics.ContingencyTables.Dense.FiniteCheegerProof
+import Combinatorics.ContingencyTables.Transport.EdmondsKarpBound
 
 namespace OAI
 

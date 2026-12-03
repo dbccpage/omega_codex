@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.FilledLocal
-import algebraic_geometry.hodge_conjecture.hecke_cycles.QuadraticScalarSupport
-import algebraic_geometry.hodge_conjecture.hecke_cycles.LinearMatrixSupport
-import algebraic_geometry.hodge_conjecture.cm_extraction.RationalPrimeSupport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.FilledLocal
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.QuadraticScalarSupport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.LinearMatrixSupport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RationalPrimeSupport
 
 /-! # Filled Support -/
 

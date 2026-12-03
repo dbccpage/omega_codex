@@ -1,4 +1,4 @@
-import computability.integer_multiplication.thin.Mirror
+import Computability.IntegerMultiplication.Thin.Mirror
 
 namespace OAI
 namespace Computability

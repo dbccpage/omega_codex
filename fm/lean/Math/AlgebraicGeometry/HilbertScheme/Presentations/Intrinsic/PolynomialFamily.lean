@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.PolynomialAmbient
-import algebraic_geometry.hilbert_scheme.presentations.closed.ImmersionFamily
-import algebraic_geometry.hilbert_scheme.presentations.bounded.RelativeProjectiveFlatness
-import algebraic_geometry.hilbert_scheme.presentations.relative.PolynomialFinitePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.PolynomialAmbient
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.ImmersionFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.Bounded.RelativeProjectiveFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.PolynomialFinitePresentation
 
 /-! # Polynomial Family -/
 

@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.assembly.history.Prefix
-import linear_algebra.matrix_exponent.packing.TetherHost
-import linear_algebra.matrix_exponent.spectral.Path
-import linear_algebra.matrix_exponent.assembly.reset.Repost
-import linear_algebra.matrix_exponent.assembly.history.Dense
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.batch_descent.trail.Hop
+import LinearAlgebra.MatrixExponent.Assembly.History.Prefix
+import LinearAlgebra.MatrixExponent.Packing.TetherHost
+import LinearAlgebra.MatrixExponent.Spectral.Path
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Repost
+import LinearAlgebra.MatrixExponent.Assembly.History.Dense
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Hop
 
 section
 /-! # The local product at a rotor and its gathering trees -/

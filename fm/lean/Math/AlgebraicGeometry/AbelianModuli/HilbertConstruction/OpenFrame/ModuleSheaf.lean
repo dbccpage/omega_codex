@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.ModulePresheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.TupleSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.SectionLocality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.ModulePresheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.TupleSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.SectionLocality
 
 /-! # Module Sheaf -/
 

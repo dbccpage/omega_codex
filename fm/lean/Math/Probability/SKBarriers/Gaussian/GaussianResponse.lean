@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.GrowthOperations
+import Probability.SKBarriers.Scalar.GrowthOperations
 
 namespace OAI
 

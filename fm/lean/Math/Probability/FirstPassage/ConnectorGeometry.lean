@@ -1,7 +1,7 @@
-import probability.first_passage.CrossingTrialGeometry
-import probability.first_passage.TiltedRegions
-import probability.first_passage.ConnectorEvents
-import probability.first_passage.SupportContactEstimate
+import Probability.FirstPassage.CrossingTrialGeometry
+import Probability.FirstPassage.TiltedRegions
+import Probability.FirstPassage.ConnectorEvents
+import Probability.FirstPassage.SupportContactEstimate
 
 namespace OAI
 

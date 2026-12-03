@@ -1,4 +1,4 @@
-import category_theory.globular.Spines
+import CategoryTheory.Globular.Spines
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaAutomorphicSections
+import NumberTheory.CubicMoment.Theta.CubicThetaAutomorphicSections
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

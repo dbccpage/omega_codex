@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.smooth_yau.estimates.FiniteSumTsupportSubset
-import geometry.smooth_yau.estimates.QuarticReparameterization
-import geometry.smooth_yau.limits.CompactActualWaveNoncancellation
-import geometry.smooth_yau.limits.CompactActualWavesSubregionsSupported
+import Geometry.SmoothYau.Estimates.FiniteSumTsupportSubset
+import Geometry.SmoothYau.Estimates.QuarticReparameterization
+import Geometry.SmoothYau.Limits.CompactActualWaveNoncancellation
+import Geometry.SmoothYau.Limits.CompactActualWavesSubregionsSupported
 
 namespace OAI
 

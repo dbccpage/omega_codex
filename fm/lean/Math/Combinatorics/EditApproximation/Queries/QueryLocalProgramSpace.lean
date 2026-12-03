@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryRefinementSpace
-import combinatorics.edit_approximation.queries.QueryLocalProgram
+import Combinatorics.EditApproximation.Queries.QueryRefinementSpace
+import Combinatorics.EditApproximation.Queries.QueryLocalProgram
 
 namespace OAI
 

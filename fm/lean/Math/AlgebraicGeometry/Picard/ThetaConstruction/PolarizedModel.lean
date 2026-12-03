@@ -1,9 +1,9 @@
-import algebraic_geometry.picard.theta_construction.PolarizationFactor
-import algebraic_geometry.hodge_conjecture.degree_two.Transport
-import representation_theory.theta.geometric.ConsecutiveEmbeddings
-import representation_theory.theta.geometric.PowerAlgebraization
-import representation_theory.theta.geometric.CanonicalPowerIso
-import representation_theory.theta.geometric.QuotientAmpleness
+import AlgebraicGeometry.Picard.ThetaConstruction.PolarizationFactor
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Transport
+import RepresentationTheory.Theta.Geometric.ConsecutiveEmbeddings
+import RepresentationTheory.Theta.Geometric.PowerAlgebraization
+import RepresentationTheory.Theta.Geometric.CanonicalPowerIso
+import RepresentationTheory.Theta.Geometric.QuotientAmpleness
 
 /-! # Polarized Model -/
 

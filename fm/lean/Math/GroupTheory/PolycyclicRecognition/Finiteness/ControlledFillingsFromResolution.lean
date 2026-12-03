@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ControlledEquivariantMaps
-import group_theory.polycyclic_recognition.algebra.ControlledCycleFillings
-import group_theory.polycyclic_recognition.algebra.RepCofiber
+import GroupTheory.PolycyclicRecognition.Algebra.ControlledEquivariantMaps
+import GroupTheory.PolycyclicRecognition.Algebra.ControlledCycleFillings
+import GroupTheory.PolycyclicRecognition.Algebra.RepCofiber
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.ThreeBoxWeights
-import combinatorics.strip_mass.RootOfUnityPowers
+import Combinatorics.StripMass.ThreeBoxWeights
+import Combinatorics.StripMass.RootOfUnityPowers
 
 namespace OAI
 

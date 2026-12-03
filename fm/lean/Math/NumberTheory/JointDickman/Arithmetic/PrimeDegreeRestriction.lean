@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.GeneratingDegreeExpansion
+import NumberTheory.JointDickman.Amplification.GeneratingDegreeExpansion
 
 namespace OAI
 

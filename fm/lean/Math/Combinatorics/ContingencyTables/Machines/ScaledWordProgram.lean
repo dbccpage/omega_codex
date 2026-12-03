@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.ListWordProgram
-import combinatorics.contingency_tables.transport.FiniteScaledDraw
+import Combinatorics.ContingencyTables.Machines.ListWordProgram
+import Combinatorics.ContingencyTables.Transport.FiniteScaledDraw
 
 namespace OAI
 

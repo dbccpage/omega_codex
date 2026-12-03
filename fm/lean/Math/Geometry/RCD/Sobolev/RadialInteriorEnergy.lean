@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CorrectionInteriorEnergy
+import Geometry.RCD.Sobolev.CorrectionInteriorEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.CycleStratumRealization
-import algebraic_geometry.complex_points.analytic.SchemeImmersionPointTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.CycleStratumRealization
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeImmersionPointTopology
 import Mathlib.Topology.Compactness.SigmaCompact
 
 /-! # Stratum Separation -/

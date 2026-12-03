@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.UpperMatrixPermutationFactors
-import number_theory.arithmetic_groups.lattices.PermutedChamberApproximation
-import number_theory.arithmetic_groups.lattices.SignedPermutationMatrices
+import NumberTheory.ArithmeticGroups.Lattices.UpperMatrixPermutationFactors
+import NumberTheory.ArithmeticGroups.Lattices.PermutedChamberApproximation
+import NumberTheory.ArithmeticGroups.Lattices.SignedPermutationMatrices
 
 /-! # Permutation Factor Centralizer -/
 

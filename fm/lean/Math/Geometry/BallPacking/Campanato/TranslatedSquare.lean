@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.campanato.MeasureEnergy
+import Geometry.BallPacking.Campanato.MeasureEnergy
 
 namespace OAI
 

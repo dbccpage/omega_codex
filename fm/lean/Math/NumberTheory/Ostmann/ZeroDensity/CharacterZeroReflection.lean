@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterFunctionalEquation
+import NumberTheory.Ostmann.Characters.CharacterFunctionalEquation
 
 namespace OAI
 

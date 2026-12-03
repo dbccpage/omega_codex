@@ -1,6 +1,6 @@
-import hierarchy.DescentResetFieldReceipt
-import hierarchy.DescentResetWindowRankInput
-import hierarchy.DescentResetWindowRanksRAM
+import Hierarchy.DescentResetFieldReceipt
+import Hierarchy.DescentResetWindowRankInput
+import Hierarchy.DescentResetWindowRanksRAM
 
 namespace OAI
 /-! # The local streaming prefix uses only the physical header and returned original-source ticket -/

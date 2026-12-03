@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ConditionalAdditionProduct
+import NumberTheory.JointDickman.Amplification.ConditionalAdditionProduct
 
 namespace OAI
 

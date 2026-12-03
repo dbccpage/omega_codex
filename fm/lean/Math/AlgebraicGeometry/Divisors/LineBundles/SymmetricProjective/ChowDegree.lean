@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.cartier.CurveChowDegree
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Degree
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.CurveChowDegree
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Degree
 
 /-! # Chow Degree -/
 

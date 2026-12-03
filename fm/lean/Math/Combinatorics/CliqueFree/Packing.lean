@@ -1,4 +1,4 @@
-import combinatorics.clique_free.MultiplierLaw
+import Combinatorics.CliqueFree.MultiplierLaw
 
 namespace OAI
 

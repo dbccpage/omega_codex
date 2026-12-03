@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarPoissonKernelAdjoint
+import Geometry.EinsteinFour.ScalarPoissonKernelAdjoint
 
 namespace OAI
 

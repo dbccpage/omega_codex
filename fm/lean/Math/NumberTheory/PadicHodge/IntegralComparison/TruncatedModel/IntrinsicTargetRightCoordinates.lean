@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.IntrinsicTargetCommonCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismTargetReferenceData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IntrinsicTargetCommonCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismTargetReferenceData
 
 /-! # Intrinsic Target Right Coordinates -/
 

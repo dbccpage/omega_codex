@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.UniformGraphs
+import Combinatorics.ParityLifts.UniformGraphs
 
 namespace OAI
 

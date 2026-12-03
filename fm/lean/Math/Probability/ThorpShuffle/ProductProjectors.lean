@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.JointProjectors
+import Probability.ThorpShuffle.JointProjectors
 
 namespace OAI
 

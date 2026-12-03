@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarRoutedAt
+import Computability.BorderVNP.DiagonalCalendarRoutedAt
 
 /-! # Retaining the returned sites of a selected routing frame -/
 

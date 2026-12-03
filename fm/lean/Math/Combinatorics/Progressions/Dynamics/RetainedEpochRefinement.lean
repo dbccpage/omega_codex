@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.RetainedAffineResidueEpoch
+import Combinatorics.Progressions.Lattices.RetainedAffineResidueEpoch
 
 namespace OAI
 

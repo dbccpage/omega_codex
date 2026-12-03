@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.CountableConditioningChain
+import NumberTheory.DukePrimeDegree.Entropy.CountableConditioningChain
 
 namespace OAI
 

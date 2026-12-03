@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetBooks
-import hierarchy.DescentRankPortPrefixRoom
-import hierarchy.DescentResetCandidatePair
+import Hierarchy.DescentPhysicalResetBooks
+import Hierarchy.DescentRankPortPrefixRoom
+import Hierarchy.DescentResetCandidatePair
 
 namespace OAI
 /-! # Feed the attained candidate and original-number sheets to the ranked reset return -/

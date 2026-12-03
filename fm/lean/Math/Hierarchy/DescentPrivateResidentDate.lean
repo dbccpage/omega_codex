@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateDepotPhase
-import hierarchy.DescentOrdinaryDonorInputs
+import Hierarchy.DescentPrivateDepotPhase
+import Hierarchy.DescentOrdinaryDonorInputs
 
 namespace OAI
 /-! # Source the stage meter directly from the prior physical field banks -/

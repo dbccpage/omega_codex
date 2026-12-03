@@ -1,5 +1,5 @@
-import geometry.nikodym.NormalChart
-import geometry.nikodym.jacobi.RadialChart
+import Geometry.Nikodym.NormalChart
+import Geometry.Nikodym.Jacobi.RadialChart
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.LocalGeodesicFlow

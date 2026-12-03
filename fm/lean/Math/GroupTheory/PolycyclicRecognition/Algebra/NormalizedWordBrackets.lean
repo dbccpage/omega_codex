@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.WordBasisCoordinates
-import group_theory.polycyclic_recognition.algebra.WordExponents
+import GroupTheory.PolycyclicRecognition.Algebra.WordBasisCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.WordExponents
 import Mathlib.LinearAlgebra.Basis.SMul
 
 namespace OAI

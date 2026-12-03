@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PermutationDiagramComparisonProducts
-import number_theory.ostmann.tree.TreeComparison
+import NumberTheory.Ostmann.Arithmetic.PermutationDiagramComparisonProducts
+import NumberTheory.Ostmann.Tree.TreeComparison
 
 namespace OAI
 

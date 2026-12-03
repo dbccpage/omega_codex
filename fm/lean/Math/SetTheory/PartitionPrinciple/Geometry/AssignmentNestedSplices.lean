@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.NatUnionCodes
+import SetTheory.PartitionPrinciple.Definability.NatUnionCodes
 
 namespace OAI
 

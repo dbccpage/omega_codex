@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialVectorExistence
-import analysis.kadison_kastler.CornerFactorStructure
+import Analysis.KadisonKastler.TracialVectorExistence
+import Analysis.KadisonKastler.CornerFactorStructure
 
 namespace OAI
 

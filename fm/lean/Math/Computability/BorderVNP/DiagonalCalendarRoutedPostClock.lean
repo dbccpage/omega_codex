@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarIssuedPost
-import computability.border_vnp.DiagonalCalendarIssuingRoutes
-import computability.border_vnp.DiagonalCalendarPostClockAtSource
-import computability.border_vnp.DiagonalIssuedHeaderAssertions
+import Computability.BorderVNP.DiagonalCalendarIssuedPost
+import Computability.BorderVNP.DiagonalCalendarIssuingRoutes
+import Computability.BorderVNP.DiagonalCalendarPostClockAtSource
+import Computability.BorderVNP.DiagonalIssuedHeaderAssertions
 
 /-! # Clock readback on the issued calendar fields -/
 

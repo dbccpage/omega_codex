@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.conormal.ProjectiveGluing
-import algebraic_geometry.divisors.line_bundles.conormal.DiagramGluing
-import algebraic_geometry.divisors.line_bundles.symmetric.CompactificationNaturality
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.ProjectiveGluing
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.DiagramGluing
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.CompactificationNaturality
 
 /-! # Compactification Diagram -/
 

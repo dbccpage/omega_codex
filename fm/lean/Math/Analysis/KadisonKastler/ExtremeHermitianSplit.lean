@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.HermitianAnnihilatorBall
+import Analysis.KadisonKastler.HermitianAnnihilatorBall
 
 namespace OAI
 

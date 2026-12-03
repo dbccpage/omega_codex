@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteRoot
-import probability.invariant_ising.cavity.CavityProjectedInnovation
+import Probability.InvariantIsing.Cavity.CavityFiniteRoot
+import Probability.InvariantIsing.Cavity.CavityProjectedInnovation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.trees.SourceMassStopping
-import analysis.lipschitz_hilbert.trees.SourceReverseBlocks
-import analysis.lipschitz_hilbert.trees.SourceShiftedScales
-import analysis.lipschitz_hilbert.phase.SourcePredictableLength
+import Analysis.LipschitzHilbert.Trees.SourceMassStopping
+import Analysis.LipschitzHilbert.Trees.SourceReverseBlocks
+import Analysis.LipschitzHilbert.Trees.SourceShiftedScales
+import Analysis.LipschitzHilbert.Phase.SourcePredictableLength
 
 namespace OAI
 

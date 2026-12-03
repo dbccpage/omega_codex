@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.RelativePatchRecoveredEndpoint
-import combinatorics.progressions.sampling.ActualFixedSpatialBufferedScore
-import combinatorics.progressions.sampling.NativeMarkedFreezingSliceScore
+import Combinatorics.Progressions.Estimates.RelativePatchRecoveredEndpoint
+import Combinatorics.Progressions.Sampling.ActualFixedSpatialBufferedScore
+import Combinatorics.Progressions.Sampling.NativeMarkedFreezingSliceScore
 
 namespace OAI
 

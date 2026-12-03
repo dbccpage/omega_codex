@@ -1,5 +1,5 @@
-import hierarchy.DescentResetReceivedContactScale
-import hierarchy.DescentContactFieldPolynomial
+import Hierarchy.DescentResetReceivedContactScale
+import Hierarchy.DescentContactFieldPolynomial
 
 namespace OAI
 /-! # Local calendar parameters for the two real contact scans -/

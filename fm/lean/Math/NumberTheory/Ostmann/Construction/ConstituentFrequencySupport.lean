@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentTransferWeight
-import number_theory.ostmann.construction.FullWeightFrequencies
-import number_theory.ostmann.construction.TransferCopiedSupport
+import NumberTheory.Ostmann.Construction.ConstituentTransferWeight
+import NumberTheory.Ostmann.Construction.FullWeightFrequencies
+import NumberTheory.Ostmann.Construction.TransferCopiedSupport
 
 namespace OAI
 

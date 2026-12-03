@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Real.Sqrt
-import computability.perfect_completeness.foundations.RecursiveSpaceEquivLemmas
-import computability.unique_games.foundations.MixtureLemmas
-import computability.unique_games.foundations.ValueLemmas
+import Computability.PerfectCompleteness.Foundations.RecursiveSpaceEquivLemmas
+import Computability.UniqueGames.Foundations.MixtureLemmas
+import Computability.UniqueGames.Foundations.ValueLemmas
 
 namespace OAI
 

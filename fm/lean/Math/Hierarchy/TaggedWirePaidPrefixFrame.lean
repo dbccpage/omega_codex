@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireReadBanks
-import hierarchy.ProtocolRAMCalendarPrefixWidths
+import Hierarchy.TaggedWireReadBanks
+import Hierarchy.ProtocolRAMCalendarPrefixWidths
 
 namespace OAI
 /-! # Positive original paid rows retain their earlier native operand values -/

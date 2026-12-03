@@ -1,4 +1,4 @@
-import geometry.rcd.transport.QuadraticMidpointError
+import Geometry.RCD.Transport.QuadraticMidpointError
 
 namespace OAI
 

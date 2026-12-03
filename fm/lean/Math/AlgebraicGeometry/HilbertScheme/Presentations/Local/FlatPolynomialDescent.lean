@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.local.FlatPolynomialConstancy
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.IdealTower
-import algebraic_geometry.hilbert_scheme.presentations.projective.SaturationBaseChangeEquality
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.FlatPolynomialConstancy
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.IdealTower
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.SaturationBaseChangeEquality
 
 /-! # Flat Polynomial Descent -/
 

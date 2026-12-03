@@ -1,7 +1,7 @@
-import geometry.rcd.metric.ExpandingPointedCompactness
-import geometry.rcd.metric.EventualPointedCompatibility
-import geometry.rcd.sobolev.ExhaustingLipschitzLimits
-import geometry.rcd.metric.ApproximationRestriction
+import Geometry.RCD.Metric.ExpandingPointedCompactness
+import Geometry.RCD.Metric.EventualPointedCompatibility
+import Geometry.RCD.Sobolev.ExhaustingLipschitzLimits
+import Geometry.RCD.Metric.ApproximationRestriction
 
 namespace OAI
 

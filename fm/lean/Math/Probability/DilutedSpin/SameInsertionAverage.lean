@@ -1,5 +1,5 @@
-import probability.diluted_spin.MixedPatterns
-import probability.diluted_spin.RootCoefficients
+import Probability.DilutedSpin.MixedPatterns
+import Probability.DilutedSpin.RootCoefficients
 
 namespace OAI
 

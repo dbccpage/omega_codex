@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumUnarySoundness
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumUnarySoundness
 
 namespace OAI
 

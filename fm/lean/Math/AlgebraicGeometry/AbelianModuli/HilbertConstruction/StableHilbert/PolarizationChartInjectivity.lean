@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PolarizationCoordinateOrbits
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PolarizationGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LiftRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PolarizationCoordinateOrbits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PolarizationGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LiftRecovery
 
 /-! # Polarization Chart Injectivity -/
 

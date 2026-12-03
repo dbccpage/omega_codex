@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.AdditiveEnclosure
+import NumberTheory.TotientAsymptotic.AdditiveEnclosure
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Tactic.DeriveFintype
 import Mathlib.Tactic.Linarith
-import computability.bin_packing.computation.MachineExpanderRowDivision
-import computability.bin_packing.cook_levin.OutputOrder
+import Computability.BinPacking.Computation.MachineExpanderRowDivision
+import Computability.BinPacking.CookLevin.OutputOrder
 
 namespace OAI
 

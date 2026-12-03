@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedEpochRoom
-import hierarchy.DescentSeedTokenAlphabet
-import hierarchy.DescentPrimitivePalettePrintedBits
+import Hierarchy.DescentSeedEpochRoom
+import Hierarchy.DescentSeedTokenAlphabet
+import Hierarchy.DescentPrimitivePalettePrintedBits
 
 namespace OAI
 /-! # Uniform short digit widths of the two genuine original primitive alphabets -/

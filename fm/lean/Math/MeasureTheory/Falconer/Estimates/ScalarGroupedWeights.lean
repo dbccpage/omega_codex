@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarGroupOverlap
-import measure_theory.falconer.estimates.ScalarClusterWeights
+import MeasureTheory.Falconer.Estimates.ScalarGroupOverlap
+import MeasureTheory.Falconer.Estimates.ScalarClusterWeights
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.free_ising.gibbs.Weights
+import Probability.FreeIsing.Gibbs.Weights
 
 namespace OAI
 

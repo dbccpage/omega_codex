@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.ImagePhaseUnion
+import Combinatorics.KMedianRecovery.Recovery.ImagePhaseUnion
 
 namespace OAI
 

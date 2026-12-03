@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.RegularHypersurfaceNormal
-import algebraic_geometry.resolution.blowups.smooth.CenterNormalFrame
-import algebraic_geometry.resolution.blowups.smooth.TransformedCoordinateHypersurface
+import AlgebraicGeometry.Resolution.Blowups.Smooth.RegularHypersurfaceNormal
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterNormalFrame
+import AlgebraicGeometry.Resolution.Blowups.Smooth.TransformedCoordinateHypersurface
 
 /-! # Hypersurface Normal Frames -/
 

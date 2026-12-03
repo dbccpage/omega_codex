@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLatticeScaleEnergy
-import analysis.lipschitz_hilbert.estimates.PlanarColoredVectorEnergy
+import Analysis.LipschitzHilbert.Trees.SourceLatticeScaleEnergy
+import Analysis.LipschitzHilbert.Estimates.PlanarColoredVectorEnergy
 
 namespace OAI
 

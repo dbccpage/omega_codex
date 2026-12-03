@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteTeamContraction
-import computability.border_vnp.FiniteTeamReplay
+import Computability.BorderVNP.FiniteTeamContraction
+import Computability.BorderVNP.FiniteTeamReplay
 
 /-! # Exact field sums over physical team replay leaves
 

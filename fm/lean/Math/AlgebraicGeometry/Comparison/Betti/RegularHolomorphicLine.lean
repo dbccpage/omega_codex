@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.HolomorphicIdentity
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.HolomorphicIdentity
 
 /-! # Regular Holomorphic Line -/
 

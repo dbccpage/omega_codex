@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.ArithmeticComplexDiagrams
+import AlgebraicGeometry.PELModuli.CMPoints.ArithmeticComplexDiagrams
 
 /-! # Complex Diagram Spreading -/
 

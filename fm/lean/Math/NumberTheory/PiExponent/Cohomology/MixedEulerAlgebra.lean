@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.LinePowerLaws
-import number_theory.pi_exponent.cohomology.EulerTwistTransport
-import number_theory.pi_exponent.geometry.LineBundleProduct
+import NumberTheory.PiExponent.Approximation.LinePowerLaws
+import NumberTheory.PiExponent.Cohomology.EulerTwistTransport
+import NumberTheory.PiExponent.Geometry.LineBundleProduct
 
 namespace OAI
 

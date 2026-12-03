@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ParentConeSource
-import measure_theory.falconer.angular.SmoothRotatedCone
+import MeasureTheory.Falconer.Recursion.ParentConeSource
+import MeasureTheory.Falconer.Angular.SmoothRotatedCone
 
 namespace OAI
 

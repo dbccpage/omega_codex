@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.SprayDistanceBound
-import analysis.biholder_transport.calculus.LocalCostGradient
-import analysis.biholder_transport.convexity.Fermat
+import Analysis.BiholderTransport.Geodesics.SprayDistanceBound
+import Analysis.BiholderTransport.Calculus.LocalCostGradient
+import Analysis.BiholderTransport.Convexity.Fermat
 
 namespace OAI
 

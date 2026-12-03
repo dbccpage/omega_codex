@@ -1,8 +1,8 @@
-import optimization.linear_programming.geometry.LabelResult
-import optimization.linear_programming.geometry.ExecutedPrefix
-import optimization.linear_programming.geometry.NamedRequests
-import optimization.linear_programming.geometry.WirePredicates
-import optimization.linear_programming.geometry.MinorQuery
+import Optimization.LinearProgramming.Geometry.LabelResult
+import Optimization.LinearProgramming.Geometry.ExecutedPrefix
+import Optimization.LinearProgramming.Geometry.NamedRequests
+import Optimization.LinearProgramming.Geometry.WirePredicates
+import Optimization.LinearProgramming.Geometry.MinorQuery
 
 /-! Canonical public nonzero-minor indices and the observed scalar packets provide
 a matrix-independent account of agreement between assignments and a geometric query. -/

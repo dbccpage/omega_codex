@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.SingularSeriesTruncation
-import number_theory.joint_dickman.probability.HistogramScaleDecay
+import NumberTheory.JointDickman.Amplification.SingularSeriesTruncation
+import NumberTheory.JointDickman.Probability.HistogramScaleDecay
 
 namespace OAI
 

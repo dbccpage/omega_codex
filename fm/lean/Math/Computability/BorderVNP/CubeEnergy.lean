@@ -1,4 +1,4 @@
-import computability.vpvnp.GrassmannGeometry
+import Computability.VPVNP.GrassmannGeometry
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Algebra.CharP.Two
 import Mathlib.Algebra.BigOperators.Pi

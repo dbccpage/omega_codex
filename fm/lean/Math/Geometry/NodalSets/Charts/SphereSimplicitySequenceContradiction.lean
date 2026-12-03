@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereAffineNormalizedLimit
-import geometry.nodal_sets.charts.SphereEnergyFormLimit
-import geometry.nodal_sets.charts.SphereWeightedNormalization
+import Geometry.NodalSets.Charts.SphereAffineNormalizedLimit
+import Geometry.NodalSets.Charts.SphereEnergyFormLimit
+import Geometry.NodalSets.Charts.SphereWeightedNormalization
 
 namespace OAI
 

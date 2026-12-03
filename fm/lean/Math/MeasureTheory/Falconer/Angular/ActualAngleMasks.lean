@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngleCoordinateTests
-import measure_theory.falconer.angular.AngleMaskDerivatives
+import MeasureTheory.Falconer.Angular.AngleCoordinateTests
+import MeasureTheory.Falconer.Angular.AngleMaskDerivatives
 
 namespace OAI
 

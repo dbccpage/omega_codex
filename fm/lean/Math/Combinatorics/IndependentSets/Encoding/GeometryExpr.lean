@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.LCTable
-import combinatorics.independent_sets.geometry.GeometryNaming
+import Combinatorics.IndependentSets.PCP.LCTable
+import Combinatorics.IndependentSets.Geometry.GeometryNaming
 
 namespace OAI
 

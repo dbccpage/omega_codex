@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkRoleChild
-import computability.vpvnp.PairShrinkRoleHidden
-import computability.vpvnp.PairSimulationResidentMapLoopExact
+import Computability.VPVNP.PairShrinkRoleChild
+import Computability.VPVNP.PairShrinkRoleHidden
+import Computability.VPVNP.PairSimulationResidentMapLoopExact
 
 /-!
 # Joining the child, hidden and resident-map stages of a shrinking visit

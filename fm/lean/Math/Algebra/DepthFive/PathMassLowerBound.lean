@@ -1,5 +1,5 @@
-import algebra.depth_five.CompositionAntidiag
-import algebra.depth_five.PathOccupationGroups
+import Algebra.DepthFive.CompositionAntidiag
+import Algebra.DepthFive.PathOccupationGroups
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.steinitz.PathLaws
+import Analysis.Steinitz.PathLaws
 
 namespace OAI
 

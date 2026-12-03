@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.PhysicalCommonCutSwap
+import Probability.SKFluctuations.PhysicalCommonCutSwap
 
 namespace OAI
 

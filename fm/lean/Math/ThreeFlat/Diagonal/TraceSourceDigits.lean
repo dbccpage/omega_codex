@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceSharedOrdinal
+import ThreeFlat.Diagonal.TraceSharedOrdinal
 import Mathlib.Data.Nat.Choose.Bounds
 import Mathlib.Tactic.Ring
 

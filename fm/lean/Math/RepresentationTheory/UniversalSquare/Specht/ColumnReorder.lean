@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.band.OddPath
-import representation_theory.universal_square.contraction.SquareDetection
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Band.OddPath
+import RepresentationTheory.UniversalSquare.Contraction.SquareDetection
 
 namespace OAI
 

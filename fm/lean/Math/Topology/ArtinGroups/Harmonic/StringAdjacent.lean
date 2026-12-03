@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.QuantumNumber
-import topology.artin_groups.functors.WordOrbitSocleAdjacency
-import topology.artin_groups.functors.WordOrbitCountAdjacency
+import Topology.ArtinGroups.Harmonic.QuantumNumber
+import Topology.ArtinGroups.Functors.WordOrbitSocleAdjacency
+import Topology.ArtinGroups.Functors.WordOrbitCountAdjacency
 
 namespace OAI
 

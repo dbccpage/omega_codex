@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.SpecScalarTransport
+import AlgebraicGeometry.Foundations.Scheme.SpecScalarTransport
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 
 /-! # Affine Section Finite Type -/

@@ -1,6 +1,6 @@
-import combinatorics.discrete_convexity.CoveringRegularization
-import combinatorics.discrete_convexity.CoveringSampledFamilies
-import combinatorics.discrete_convexity.Bernoulli
+import Combinatorics.DiscreteConvexity.CoveringRegularization
+import Combinatorics.DiscreteConvexity.CoveringSampledFamilies
+import Combinatorics.DiscreteConvexity.Bernoulli
 
 namespace OAI
 

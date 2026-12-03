@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.HeightFactorization
-import group_theory.polycyclic_recognition.geometry.TriangularHeight
-import group_theory.polycyclic_recognition.geometry.NilpotentExponential
+import GroupTheory.PolycyclicRecognition.Geometry.HeightFactorization
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularHeight
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentExponential
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 namespace OAI

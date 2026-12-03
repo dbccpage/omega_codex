@@ -1,9 +1,9 @@
-import category_theory.thomason.gray.GrayMappingInterchangeEvaluation
-import category_theory.thomason.gray.TripleGlobeAtoms
-import category_theory.thomason.gray.TripleGlobeRetractions
-import category_theory.thomason.simplicial.ExhaustionWeakEquivalence
-import category_theory.thomason.simplicial.SkeletalWeakEquivalences
-import category_theory.thomason.transfer.StrictPushoutGeneration
+import CategoryTheory.Thomason.Gray.GrayMappingInterchangeEvaluation
+import CategoryTheory.Thomason.Gray.TripleGlobeAtoms
+import CategoryTheory.Thomason.Gray.TripleGlobeRetractions
+import CategoryTheory.Thomason.Simplicial.ExhaustionWeakEquivalence
+import CategoryTheory.Thomason.Simplicial.SkeletalWeakEquivalences
+import CategoryTheory.Thomason.Transfer.StrictPushoutGeneration
 import Mathlib.Algebra.Order.Floor.Semiring
 import Mathlib.Topology.MetricSpace.Bounded
 

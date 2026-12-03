@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cech.PresheafMapQuasiIso
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ZariskiSectionQuasiIso
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionBifunctor
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresheafMapQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ZariskiSectionQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionBifunctor
 
 /-! # Cech Injective Quasi Iso -/
 

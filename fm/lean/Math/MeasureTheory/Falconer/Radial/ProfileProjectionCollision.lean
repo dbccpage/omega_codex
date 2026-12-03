@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.ProjectionCollisionCount
-import measure_theory.falconer.estimates.ActualRegularizedClasses
-import measure_theory.falconer.recursion.DescriptorMasks
+import MeasureTheory.Falconer.Radial.ProjectionCollisionCount
+import MeasureTheory.Falconer.Estimates.ActualRegularizedClasses
+import MeasureTheory.Falconer.Recursion.DescriptorMasks
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.localized.TensorComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.BundleSectionBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Localized.TensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.BundleSectionBaseChange
 import Mathlib.RingTheory.Flat.Localization
 
 /-! # Line Bundle Localization -/

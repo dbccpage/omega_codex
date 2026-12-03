@@ -1,8 +1,8 @@
-import algebraic_topology.cohomology.singular.SmallCochainCechComparison
-import algebraic_topology.cohomology.singular.SmallCochainComparison
-import algebraic_topology.de_rham.comparison.SmoothCechDoubleComplex
-import algebraic_topology.de_rham.comparison.CechDoubleComplexFunctor
-import algebraic_topology.de_rham.comparison.DoubleComplexAugmentation
+import AlgebraicTopology.Cohomology.Singular.SmallCochainCechComparison
+import AlgebraicTopology.Cohomology.Singular.SmallCochainComparison
+import AlgebraicTopology.DeRham.Comparison.SmoothCechDoubleComplex
+import AlgebraicTopology.DeRham.Comparison.CechDoubleComplexFunctor
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexAugmentation
 
 /-! # Cech Double Complex -/
 

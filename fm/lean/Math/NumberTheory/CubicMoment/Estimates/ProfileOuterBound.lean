@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PoissonProfileBudget
-import number_theory.cubic_moment.estimates.OuterPoissonAnnulus
-import number_theory.cubic_moment.estimates.NonzeroOuterBound
+import NumberTheory.CubicMoment.Estimates.PoissonProfileBudget
+import NumberTheory.CubicMoment.Estimates.OuterPoissonAnnulus
+import NumberTheory.CubicMoment.Estimates.NonzeroOuterBound
 
 namespace OAI
 noncomputable section

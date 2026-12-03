@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.CandidateThirdSiteProbability
+import NumberTheory.JointDickman.Probability.CandidateThirdSiteProbability
 
 namespace OAI
 

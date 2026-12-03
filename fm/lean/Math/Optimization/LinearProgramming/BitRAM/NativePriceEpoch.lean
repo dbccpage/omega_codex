@@ -1,7 +1,7 @@
-import optimization.linear_programming.bit_ram.NativePriceFields
-import optimization.linear_programming.bit_ram.AddressHorner
-import optimization.linear_programming.compression.MetadataFinish
-import optimization.linear_programming.bit_ram.NativeInstall
+import Optimization.LinearProgramming.BitRAM.NativePriceFields
+import Optimization.LinearProgramming.BitRAM.AddressHorner
+import Optimization.LinearProgramming.Compression.MetadataFinish
+import Optimization.LinearProgramming.BitRAM.NativeInstall
 
 /-! Start or restart the LP price-game bit machine from the dimension, current anchor,
 and scratch-window pointer supplied by the outer arithmetic RAM. The exponent polynomial

@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.shells.Shells
-import measure_theory.falconer_completion.measures.AssemblyClassLaw
-import measure_theory.falconer_completion.shells.MonotoneShellTestDensity
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Shells.Shells
+import MeasureTheory.FalconerCompletion.Measures.AssemblyClassLaw
+import MeasureTheory.FalconerCompletion.Shells.MonotoneShellTestDensity
 
 namespace OAI
 

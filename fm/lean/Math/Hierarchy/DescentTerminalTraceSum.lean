@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalGroupPool
-import hierarchy.DescentTerminalLocalFactors
-import hierarchy.CatalystSubstitutionNetwork
+import Hierarchy.DescentTerminalGroupPool
+import Hierarchy.DescentTerminalLocalFactors
+import Hierarchy.CatalystSubstitutionNetwork
 
 namespace OAI
 /-! # One static scalar/padding circuit and the multiplicity of its histories -/

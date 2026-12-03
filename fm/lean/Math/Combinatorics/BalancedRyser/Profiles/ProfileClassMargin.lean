@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.profiles.ProfileClassLimits
-import combinatorics.balanced_ryser.profiles.ProfileDetectionSource
-import combinatorics.balanced_ryser.profiles.UniformDetectionMargin
+import Combinatorics.BalancedRyser.Profiles.ProfileClassLimits
+import Combinatorics.BalancedRyser.Profiles.ProfileDetectionSource
+import Combinatorics.BalancedRyser.Profiles.UniformDetectionMargin
 
 namespace OAI
 

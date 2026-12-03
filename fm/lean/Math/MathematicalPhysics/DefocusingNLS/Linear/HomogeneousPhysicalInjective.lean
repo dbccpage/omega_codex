@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalMap
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalMap
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 
 namespace OAI

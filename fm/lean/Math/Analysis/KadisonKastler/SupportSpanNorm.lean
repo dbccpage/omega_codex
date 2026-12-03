@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteSupportRows
+import Analysis.KadisonKastler.FiniteSupportRows
 
 namespace OAI
 

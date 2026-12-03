@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.counting.InitialMultiplierValues
-import combinatorics.contingency_tables.rooted.RootedMultiplierUpdate
-import combinatorics.contingency_tables.rooted.RootedWarmStart
-import combinatorics.contingency_tables.counting.CompanionPhaseComposition
+import Combinatorics.ContingencyTables.Counting.InitialMultiplierValues
+import Combinatorics.ContingencyTables.Rooted.RootedMultiplierUpdate
+import Combinatorics.ContingencyTables.Rooted.RootedWarmStart
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseComposition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NormalizedFixedPatchFunction
+import Combinatorics.Progressions.Estimates.NormalizedFixedPatchFunction
 
 namespace OAI
 

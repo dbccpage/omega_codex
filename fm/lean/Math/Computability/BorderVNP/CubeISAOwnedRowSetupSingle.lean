@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedRowSetupModel
+import Computability.BorderVNP.CubeISAOwnedRowSetupModel
 
 /-! # Native setup for the two orientations of an owned singleton row -/
 

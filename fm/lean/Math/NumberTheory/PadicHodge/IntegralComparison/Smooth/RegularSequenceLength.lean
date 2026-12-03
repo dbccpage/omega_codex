@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.etale.ConormalRank
-import number_theory.padic_hodge.integral_comparison.smooth.ClosedImmersionRegularity
+import NumberTheory.PadicHodge.IntegralComparison.Etale.ConormalRank
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ClosedImmersionRegularity
 
 /-! # Regular Sequence Length -/
 

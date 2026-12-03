@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.TensorCoordinates
+import Geometry.Immersion.ClosedSurface.TensorCoordinates
 
 namespace OAI
 

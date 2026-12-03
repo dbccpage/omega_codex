@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PrimeCellReplacementUniform
-import number_theory.ostmann.conclusion.RegularNorm
+import NumberTheory.Ostmann.Arithmetic.PrimeCellReplacementUniform
+import NumberTheory.Ostmann.Conclusion.RegularNorm
 
 namespace OAI
 

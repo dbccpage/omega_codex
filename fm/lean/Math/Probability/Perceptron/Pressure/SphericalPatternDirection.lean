@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.TensorFeatures
-import probability.perceptron.variational.NonlinearDirectionIBP
+import Probability.Perceptron.Variational.TensorFeatures
+import Probability.Perceptron.Variational.NonlinearDirectionIBP
 
 namespace OAI
 

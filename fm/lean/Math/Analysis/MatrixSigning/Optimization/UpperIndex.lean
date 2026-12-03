@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.optimization.RationalAtoms
-import analysis.matrix_signing.potential.RealTraceVarianceRank
+import Analysis.MatrixSigning.Optimization.RationalAtoms
+import Analysis.MatrixSigning.Potential.RealTraceVarianceRank
 
 namespace OAI
 

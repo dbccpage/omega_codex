@@ -1,5 +1,5 @@
 import Mathlib.Data.Finset.Card
-import combinatorics.progressions.estimates.CountingDeficitDetection
+import Combinatorics.Progressions.Estimates.CountingDeficitDetection
 
 namespace OAI
 

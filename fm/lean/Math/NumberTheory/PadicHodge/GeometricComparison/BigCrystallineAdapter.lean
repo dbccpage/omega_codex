@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.SmallCrystallineCohomologyAdapter
-import number_theory.padic_hodge.integral_comparison.crystalline.Map
+import NumberTheory.PadicHodge.GeometricComparison.SmallCrystallineCohomologyAdapter
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Map
 
 /-! # Big Crystalline Adapter -/
 

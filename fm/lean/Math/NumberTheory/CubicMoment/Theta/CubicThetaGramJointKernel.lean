@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaGramDenominatorIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaGramDenominatorIntegral
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FiniteDilation
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.Period
-import representation_theory.hecke.radial_dilation.CoordinateTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FiniteDilation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.Period
+import RepresentationTheory.Hecke.RadialDilation.CoordinateTheta
 
 /-! # Theta Scalar -/
 

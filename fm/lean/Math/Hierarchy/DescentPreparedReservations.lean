@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetStencil
-import hierarchy.DescentPreparedPrivateRoots
-import hierarchy.DescentRotorReservationSources
+import Hierarchy.DescentPhysicalResetStencil
+import Hierarchy.DescentPreparedPrivateRoots
+import Hierarchy.DescentRotorReservationSources
 
 namespace OAI
 /-! # The reservation lookup in the installed root pages -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.InverseCoefficientCancellation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.InverseCoefficientCancellation
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 
 /-! # Determinant Derivative -/

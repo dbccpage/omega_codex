@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.CechTensorPushforward
-import algebraic_geometry.abelian_moduli.hilbert_construction.quotient.TensorScalarChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.CechTensorPushforward
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quotient.TensorScalarChange
 
 /-! # Cech Model Comparison -/
 

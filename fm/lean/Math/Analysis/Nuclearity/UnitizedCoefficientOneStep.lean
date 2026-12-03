@@ -1,4 +1,4 @@
-import analysis.nuclearity.UnitizedCoefficients
+import Analysis.Nuclearity.UnitizedCoefficients
 
 namespace OAI
 

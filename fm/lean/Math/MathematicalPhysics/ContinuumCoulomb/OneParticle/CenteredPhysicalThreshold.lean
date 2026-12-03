@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.programs.SlabBoxProgram
-import mathematical_physics.continuum_coulomb.reduction.PhysicalThreshold
-import mathematical_physics.continuum_coulomb.programs.GaussianFrequencyProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.SlabBoxProgram
+import MathematicalPhysics.ContinuumCoulomb.Reduction.PhysicalThreshold
+import MathematicalPhysics.ContinuumCoulomb.Programs.GaussianFrequencyProgram
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAHeaderDecodeModel
+import Computability.BorderVNP.CubeISAHeaderDecodeModel
 
 /-! # Exact native upper-field and padding iterations of the public declaration -/
 

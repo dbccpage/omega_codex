@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamOwnedRole
-import computability.border_vnp.CubeTeamOwnedPhysicalSetup
+import Computability.BorderVNP.CubeTeamOwnedRole
+import Computability.BorderVNP.CubeTeamOwnedPhysicalSetup
 
 /-! # Retention of earlier native vertex triples at strict and diagonal visits
 

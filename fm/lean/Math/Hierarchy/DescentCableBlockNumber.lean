@@ -1,5 +1,5 @@
-import hierarchy.DescentBundleHistory
-import hierarchy.DescentRecipeFootprint
+import Hierarchy.DescentBundleHistory
+import Hierarchy.DescentRecipeFootprint
 
 namespace OAI
 namespace Hierarchy.DescentBundleHistory

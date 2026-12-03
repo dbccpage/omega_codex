@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarRampMoment
-import probability.sk_barriers.hierarchy.WeightedListIntegral
+import Probability.SKBarriers.Scalar.ScalarRampMoment
+import Probability.SKBarriers.Hierarchy.WeightedListIntegral
 
 namespace OAI
 

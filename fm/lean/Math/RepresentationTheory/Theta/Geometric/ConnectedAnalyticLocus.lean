@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.AnalyticIrreducibilityEq
+import Geometry.ComplexTorus.RiemannProjectivity.AnalyticIrreducibilityEq
 
 /-! # Connected Analytic Locus -/
 

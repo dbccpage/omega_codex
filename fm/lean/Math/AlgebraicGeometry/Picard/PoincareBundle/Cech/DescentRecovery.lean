@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.canonical.CechCoaction
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.CechCoaction
 
 /-! # Descent Recovery -/
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTerminalVertexFramePacked
-import computability.vpvnp.PairVertexRootFields
-import computability.vpvnp.PairTerminalPrefixBudget
+import Computability.VPVNP.PairTerminalVertexFramePacked
+import Computability.VPVNP.PairVertexRootFields
+import Computability.VPVNP.PairTerminalPrefixBudget
 
 /-!
 # Root-gather operands at every physical site

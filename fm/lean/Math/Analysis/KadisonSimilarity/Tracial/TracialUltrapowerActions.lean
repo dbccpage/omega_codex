@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.TracialUltrapowerGNS
+import Analysis.KadisonSimilarity.Tracial.TracialUltrapowerGNS
 
 namespace OAI
 

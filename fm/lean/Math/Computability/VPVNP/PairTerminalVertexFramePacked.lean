@@ -1,7 +1,7 @@
-import computability.vpvnp.PairTerminalVertexFrameLinked
-import computability.vpvnp.PairTerminalVertexMemory
-import computability.vpvnp.PairNativeFrameGroup
-import computability.vpvnp.PairTerminalShadowChronology
+import Computability.VPVNP.PairTerminalVertexFrameLinked
+import Computability.VPVNP.PairTerminalVertexMemory
+import Computability.VPVNP.PairNativeFrameGroup
+import Computability.VPVNP.PairTerminalShadowChronology
 
 /-!
 # Vertex readback in the packed live workspace

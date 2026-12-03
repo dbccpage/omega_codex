@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.MixedKoszulSheafExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.negative.ExactCochainEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.MixedKoszulEulerDifference
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.MixedKoszulSheafExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Negative.ExactCochainEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MixedKoszulEulerDifference
 
 /-! # Mixed Koszul Cokernel Euler -/
 

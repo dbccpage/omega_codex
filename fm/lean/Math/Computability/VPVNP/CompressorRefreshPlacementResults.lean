@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRefreshPlacementPacket
-import computability.vpvnp.CompressorSelectedDirectoryEmission
-import computability.vpvnp.CompressorSelectedChildDirectory
+import Computability.VPVNP.CompressorRefreshPlacementPacket
+import Computability.VPVNP.CompressorSelectedDirectoryEmission
+import Computability.VPVNP.CompressorSelectedChildDirectory
 
 /-!
 # Readback of the refresh placement and publication packets

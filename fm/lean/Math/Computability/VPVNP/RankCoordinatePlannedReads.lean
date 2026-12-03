@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryReaderFits
+import Computability.VPVNP.RankQueryReaderFits
 
 /-! # The native Cramer entries at the common reader-plan budgets
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameFreeModule
-import number_theory.padic_hodge.integral_comparison.module.ProductSections
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameFreeModule
+import NumberTheory.PadicHodge.IntegralComparison.Module.ProductSections
 
 /-! # Witt Form Sections -/
 

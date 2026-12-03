@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.WeakPairL2
-import analysis.circle_domains.sobolev.WeakBarrierEstimate
+import Analysis.CircleDomains.Sobolev.WeakPairL2
+import Analysis.CircleDomains.Sobolev.WeakBarrierEstimate
 
 namespace OAI
 

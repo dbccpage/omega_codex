@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMGateDirectory
-import hierarchy.ProtocolRAMPurchaseGateShape
+import Hierarchy.ProtocolRAMGateDirectory
+import Hierarchy.ProtocolRAMPurchaseGateShape
 
 namespace OAI
 /-! # Runtime materialization of the mark tape from dynamically generated DFS tile columns -/

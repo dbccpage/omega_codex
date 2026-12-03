@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveProgramHeaderFlags
-import computability.vpvnp.LiveProgramHeader
-import computability.vpvnp.LiveProgramUnit
-import computability.vpvnp.LiveHeaderFieldUnitPadding
+import Computability.VPVNP.LiveProgramHeaderFlags
+import Computability.VPVNP.LiveProgramHeader
+import Computability.VPVNP.LiveProgramUnit
+import Computability.VPVNP.LiveHeaderFieldUnitPadding
 
 /-!
 # The physical unit-mode group has one capped native path

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.CPDefect
-import analysis.weak_infiniteness.CuntzPairCorrection
+import Analysis.WeakInfiniteness.CPDefect
+import Analysis.WeakInfiniteness.CuntzPairCorrection
 
 namespace OAI
 

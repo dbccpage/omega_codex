@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeEnergyRestriction
-import number_theory.cubic_moment.theta.CubicThetaGlobalLocalRellich
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeEnergyRestriction
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalLocalRellich
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.CircleDifferential
+import Analysis.CircleDomains.Sobolev.CircleDifferential
 import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
 
 namespace OAI

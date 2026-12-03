@@ -1,4 +1,4 @@
-import probability.sle.gauge.PrescribedGridError
+import Probability.SLE.Gauge.PrescribedGridError
 
 namespace OAI
 

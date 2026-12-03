@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.MorphismEqualityIdeal
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.IdealParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveParameterCuts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.MorphismEqualityIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.IdealParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveParameterCuts
 
 /-! # Morphism Equality Parameters -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchRecordsCheck
+import Computability.BorderVNP.ParseBatchRecordsCheck
 
 /-! # Finite-index interface for the batched child lookups -/
 

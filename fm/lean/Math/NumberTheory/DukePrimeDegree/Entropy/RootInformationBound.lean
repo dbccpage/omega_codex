@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.RootInformationGrowth
+import NumberTheory.DukePrimeDegree.Entropy.RootInformationGrowth
 import Mathlib.Dynamics.BirkhoffSum.QuasiMeasurePreserving
 
 namespace OAI

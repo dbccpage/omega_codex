@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.ConsecutiveRationalTrialWitness
+import Probability.InvariantIsing.Cavity.ConsecutiveRationalTrialWitness
 
 namespace OAI
 

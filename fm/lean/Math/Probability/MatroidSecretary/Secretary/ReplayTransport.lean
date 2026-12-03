@@ -1,5 +1,5 @@
-import probability.matroid_secretary.secretary.ReplayRule
-import probability.matroid_secretary.transport.AdversarialMinimum
+import Probability.MatroidSecretary.Secretary.ReplayRule
+import Probability.MatroidSecretary.Transport.AdversarialMinimum
 
 namespace OAI
 

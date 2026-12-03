@@ -1,4 +1,4 @@
-import probability.fk_maps.BlockLaw
+import Probability.FKMaps.BlockLaw
 
 namespace OAI
 

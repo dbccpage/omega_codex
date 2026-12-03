@@ -1,5 +1,5 @@
-import hierarchy.TaggedPassFormat
-import hierarchy.TaggedRadixStages
+import Hierarchy.TaggedPassFormat
+import Hierarchy.TaggedRadixStages
 
 namespace OAI
 /-! # Exact staged records and native stage costs of a radix pass sequence -/

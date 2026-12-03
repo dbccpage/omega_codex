@@ -1,9 +1,9 @@
 import Mathlib
-import mathematical_physics.peps_filters.LocalOperators
-import mathematical_physics.peps_subvolume.RegionSSA
-import mathematical_physics.peps_subvolume.EntropyDimension
-import mathematical_physics.peps_subvolume.TilingEntropy
-import mathematical_physics.peps_subvolume.RectangleTiling
+import MathematicalPhysics.PEPSFilters.LocalOperators
+import MathematicalPhysics.PEPSSubvolume.RegionSSA
+import MathematicalPhysics.PEPSSubvolume.EntropyDimension
+import MathematicalPhysics.PEPSSubvolume.TilingEntropy
+import MathematicalPhysics.PEPSSubvolume.RectangleTiling
 
 namespace OAI
 

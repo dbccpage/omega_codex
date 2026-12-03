@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.coefficient.UnitCriterion
-import algebraic_geometry.resolution.blowups.relative.CoefficientTransform
-import algebraic_geometry.resolution.blowups.etale.CoefficientStep
-import algebraic_geometry.resolution.blowups.DifferentialLocalBound
-import algebraic_geometry.resolution.blowups.MaximumOrderTransform
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.UnitCriterion
+import AlgebraicGeometry.Resolution.Blowups.Relative.CoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoefficientStep
+import AlgebraicGeometry.Resolution.Blowups.DifferentialLocalBound
+import AlgebraicGeometry.Resolution.Blowups.MaximumOrderTransform
 
 /-! # Unit Blowup -/
 

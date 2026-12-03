@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PPTUnequalAlignment
+import NumberTheory.TotientAsymptotic.PPTUnequalAlignment
 
 namespace OAI
 

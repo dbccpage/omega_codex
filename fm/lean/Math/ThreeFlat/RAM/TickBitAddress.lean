@@ -1,5 +1,5 @@
-import three_flat.ram.ChunkRequestAddress
-import three_flat.ram.TickBitRelation
+import ThreeFlat.RAM.ChunkRequestAddress
+import ThreeFlat.RAM.TickBitRelation
 
 namespace OAI
 /-! # Eight physical request words for each auxiliary bit -/

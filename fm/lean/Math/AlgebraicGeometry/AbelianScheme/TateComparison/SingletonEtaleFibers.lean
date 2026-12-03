@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.Points
-import algebraic_geometry.abelian_scheme.tate_comparison.Correspondences
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.Points
+import AlgebraicGeometry.AbelianScheme.TateComparison.Correspondences
 import Mathlib.AlgebraicGeometry.Morphisms.FlatMono
 import Mathlib.SetTheory.Cardinal.Finite
 

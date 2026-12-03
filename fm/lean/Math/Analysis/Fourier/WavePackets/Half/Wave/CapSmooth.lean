@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.half.wave.CapPhase
+import Analysis.Fourier.WavePackets.Half.Wave.CapPhase
 
 open OAI.Analysis.Fourier.Wave
 

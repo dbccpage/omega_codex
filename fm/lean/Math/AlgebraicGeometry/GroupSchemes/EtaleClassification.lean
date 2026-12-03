@@ -1,5 +1,5 @@
-import algebraic_geometry.group_schemes.EtalePointFunctor
-import algebraic_geometry.group_schemes.EtaleGenerators
+import AlgebraicGeometry.GroupSchemes.EtalePointFunctor
+import AlgebraicGeometry.GroupSchemes.EtaleGenerators
 
 /-! # Etale Classification -/
 

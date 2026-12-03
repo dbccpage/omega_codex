@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TracialVectorExistence
-import analysis.kadison_kastler.StandardTracialPosition
-import analysis.kadison_kastler.FaithfulCyclicConstruction
+import Analysis.KadisonKastler.TracialVectorExistence
+import Analysis.KadisonKastler.StandardTracialPosition
+import Analysis.KadisonKastler.FaithfulCyclicConstruction
 
 namespace OAI
 

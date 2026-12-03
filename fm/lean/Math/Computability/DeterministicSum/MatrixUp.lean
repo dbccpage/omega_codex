@@ -1,6 +1,6 @@
 import Mathlib
-import computability.deterministic_sum.NewtonCommands
-import computability.deterministic_sum.MatrixDown
+import Computability.DeterministicSum.NewtonCommands
+import Computability.DeterministicSum.MatrixDown
 
 namespace OAI
 

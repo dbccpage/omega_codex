@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothSphereCharts
-import analysis.circle_domains.modulus.ConformalNormalization
+import Analysis.CircleDomains.Sobolev.SmoothSphereCharts
+import Analysis.CircleDomains.Modulus.ConformalNormalization
 
 namespace OAI
 

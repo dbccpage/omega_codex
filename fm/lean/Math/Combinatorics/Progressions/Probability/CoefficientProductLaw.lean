@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CoefficientProductHaar
+import Combinatorics.Progressions.Estimates.CoefficientProductHaar
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMStripNativeIDs
-import hierarchy.ProtocolRAMColumnReaderBounds
-import hierarchy.ProtocolRAMCatalogueEdgeCost
+import Hierarchy.ProtocolRAMStripNativeIDs
+import Hierarchy.ProtocolRAMColumnReaderBounds
+import Hierarchy.ProtocolRAMCatalogueEdgeCost
 
 namespace OAI
 /-! # Per-port cost of decoding the actual placed strip's physical edge -/

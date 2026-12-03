@@ -1,5 +1,5 @@
-import probability.spanning_forest.BinaryGaussianPosterior
-import probability.spanning_forest.PosteriorTiltLimit
+import Probability.SpanningForest.BinaryGaussianPosterior
+import Probability.SpanningForest.PosteriorTiltLimit
 
 namespace OAI
 

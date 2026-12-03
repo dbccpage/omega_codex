@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.Transport
-import algebraic_geometry.picard.poincare_bundle.geometric.KernelLinearization
-import algebraic_geometry.picard.poincare_bundle.geometric.PullHom
-import algebraic_geometry.picard.poincare_bundle.DescentReindexing
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.Transport
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.KernelLinearization
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.PullHom
+import AlgebraicGeometry.Picard.PoincareBundle.DescentReindexing
 
 /-! # Fibers -/
 

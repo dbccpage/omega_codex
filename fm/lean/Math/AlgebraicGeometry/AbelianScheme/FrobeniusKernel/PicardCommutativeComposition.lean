@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardCommutativeSheaf
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardCommutativeSheaf
 
 /-! # Picard Commutative Composition -/
 

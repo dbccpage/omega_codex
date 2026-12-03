@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.BoundPicardRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.AmpleTranslationGeometricPicard
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.ProjectiveDual
-import algebraic_geometry.abelian_moduli.hilbert_construction.KilledTranslationKernelQuotient
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.BoundPicardRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AmpleTranslationGeometricPicard
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.ProjectiveDual
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.KilledTranslationKernelQuotient
 
 /-! # Bound Projective Dual -/
 

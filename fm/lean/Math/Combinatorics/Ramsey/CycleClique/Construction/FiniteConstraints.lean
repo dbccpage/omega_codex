@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.FiniteBallBounds
+import Combinatorics.Ramsey.CycleClique.Construction.FiniteBallBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootWeights
-import number_theory.duke_prime_degree.dynamics.HopfTranslationOrbits
+import NumberTheory.DukePrimeDegree.Geometry.RootWeights
+import NumberTheory.DukePrimeDegree.Dynamics.HopfTranslationOrbits
 
 namespace OAI
 

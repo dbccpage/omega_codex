@@ -1,4 +1,4 @@
-import group_theory.boone_higman.Affine
+import GroupTheory.BooneHigman.Affine
 
 namespace OAI
 

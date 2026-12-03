@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELTransport
-import algebraic_geometry.isogenies.neighbor_counting.kernel.KernelIsoTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.KernelIsoTransport
 
 /-! # PEL Kernel Target Transport -/
 

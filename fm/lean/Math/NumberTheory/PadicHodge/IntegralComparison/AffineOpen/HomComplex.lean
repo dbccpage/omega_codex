@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.ProjectiveResolutionTerms
-import number_theory.padic_hodge.integral_comparison.affine.ModuleExactSections
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ProjectiveResolutionTerms
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ModuleExactSections
 
 /-! # Hom Complex -/
 

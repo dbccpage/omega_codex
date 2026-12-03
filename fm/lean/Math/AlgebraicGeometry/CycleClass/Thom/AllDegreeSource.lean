@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.FlasqueDerivedComparison
-import algebraic_geometry.cycle_class.thom.regular.SourceSheaf
-import algebraic_geometry.hodge_conjecture.degree_two.ThomShiftSections
-import algebraic_geometry.hodge_conjecture.degree_two.ThomGoodShiftFlasque
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FlasqueDerivedComparison
+import AlgebraicGeometry.CycleClass.Thom.Regular.SourceSheaf
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ThomShiftSections
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ThomGoodShiftFlasque
 
 /-! # All Degree Source -/
 

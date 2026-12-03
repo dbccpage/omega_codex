@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.SparseFineObservation
-import number_theory.duke_prime_degree.entropy.FinitePrefixChartCodes
+import NumberTheory.DukePrimeDegree.Entropy.SparseFineObservation
+import NumberTheory.DukePrimeDegree.Entropy.FinitePrefixChartCodes
 import Mathlib.Data.Nat.Pairing
 
 namespace OAI

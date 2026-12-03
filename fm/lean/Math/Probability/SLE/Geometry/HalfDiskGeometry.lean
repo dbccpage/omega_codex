@@ -1,5 +1,5 @@
-import probability.sle.geometry.DiskSemicircleGeometry
-import probability.sle.geometry.ComplexJordanRegions
+import Probability.SLE.Geometry.DiskSemicircleGeometry
+import Probability.SLE.Geometry.ComplexJordanRegions
 import Mathlib.Analysis.Normed.Operator.Banach
 
 namespace OAI

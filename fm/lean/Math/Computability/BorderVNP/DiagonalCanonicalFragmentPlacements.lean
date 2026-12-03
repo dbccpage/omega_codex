@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPinnedPlacementKeys
-import computability.border_vnp.DiagonalExternalFreeCell
-import computability.border_vnp.PackedReportPrivateSlotBound
+import Computability.BorderVNP.DiagonalPinnedPlacementKeys
+import Computability.BorderVNP.DiagonalExternalFreeCell
+import Computability.BorderVNP.PackedReportPrivateSlotBound
 
 /-! # Canonical private and live entries at a returned fragment bank -/
 

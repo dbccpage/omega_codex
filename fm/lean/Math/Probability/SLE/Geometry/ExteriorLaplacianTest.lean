@@ -1,5 +1,5 @@
-import probability.sle.geometry.CompactLaplacianIntegral
-import probability.sle.geometry.ConformalLaplacian
+import Probability.SLE.Geometry.CompactLaplacianIntegral
+import Probability.SLE.Geometry.ConformalLaplacian
 
 namespace OAI
 

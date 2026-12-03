@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenNetworkHost
+import Computability.BorderVNP.ShortenNetworkHost
 import Mathlib.Data.Finset.Sort
 
 /-!

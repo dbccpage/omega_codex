@@ -1,4 +1,4 @@
-import analysis.free_entropy.BilinearNet
+import Analysis.FreeEntropy.BilinearNet
 
 namespace OAI
 

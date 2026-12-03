@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandPreparedPackets
-import hierarchy.DescentOperandPreparedPacketPhase
+import Hierarchy.DescentOperandPreparedPackets
+import Hierarchy.DescentOperandPreparedPacketPhase
 
 namespace OAI
 /-! # Reading both field families from the same physically prepared packet image -/

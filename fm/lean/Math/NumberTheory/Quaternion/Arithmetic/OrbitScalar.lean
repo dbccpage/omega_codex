@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.FiniteOrbitCompact
-import number_theory.quaternion.arithmetic.MatrixScalarMap
+import NumberTheory.Quaternion.Arithmetic.FiniteOrbitCompact
+import NumberTheory.Quaternion.Arithmetic.MatrixScalarMap
 
 /-! # Orbit Scalar -/
 

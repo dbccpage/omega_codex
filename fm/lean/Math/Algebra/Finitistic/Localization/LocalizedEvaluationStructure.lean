@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.BoundedQuotientEvaluation
+import Algebra.Finitistic.Localization.BoundedQuotientEvaluation
 
 namespace OAI
 noncomputable section

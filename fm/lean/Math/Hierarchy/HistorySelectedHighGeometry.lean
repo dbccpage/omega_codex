@@ -1,4 +1,4 @@
-import three_flat.diagonal.TickWorkspace
+import ThreeFlat.Diagonal.TickWorkspace
 
 namespace OAI
 /-! # The receiver workspace below the original high journal -/

@@ -1,4 +1,4 @@
-import hierarchy.FactorCounterClear
+import Hierarchy.FactorCounterClear
 
 namespace OAI
 /-! # Fixed native compilation of the four-pass factor assignment -/

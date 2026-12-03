@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.RelativeBaseTwist
-import algebraic_geometry.picard.poincare_bundle.vertical.ParameterRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.RelativeBaseTwist
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.ParameterRecovery
 
 /-! # Homogeneity -/
 

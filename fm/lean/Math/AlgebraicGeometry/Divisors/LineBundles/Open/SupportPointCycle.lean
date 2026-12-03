@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.open.SupportRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Open.SupportRestriction
 
 /-! # Support Point Cycle -/
 

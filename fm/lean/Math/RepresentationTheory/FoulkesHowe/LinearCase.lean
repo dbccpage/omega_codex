@@ -1,5 +1,5 @@
-import representation_theory.foulkes_howe.DegreeOne
-import representation_theory.foulkes_howe.Functoriality
+import RepresentationTheory.FoulkesHowe.DegreeOne
+import RepresentationTheory.FoulkesHowe.Functoriality
 
 namespace OAI
 

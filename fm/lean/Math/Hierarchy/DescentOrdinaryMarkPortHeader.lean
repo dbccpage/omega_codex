@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryMarkShape
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentStaticWordColumn
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentOrdinaryMarkShape
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! Reuse the genuine old four-hop endpoint table at the incoming packed group width. -/

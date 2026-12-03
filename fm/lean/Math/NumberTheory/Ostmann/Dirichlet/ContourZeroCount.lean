@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.LocalZeroCount
+import NumberTheory.Ostmann.Dirichlet.LocalZeroCount
 
 namespace OAI
 

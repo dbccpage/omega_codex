@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.PartialKernelCoordinates
+import RepresentationTheory.Theta.Geometric.PartialKernelCoordinates
 import Mathlib.Topology.Compactness.Lindelof
 
 /-! # Countable Kernel Charts -/

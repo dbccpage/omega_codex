@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ComponentQuotientModel
-import analysis.circle_domains.topology.CircleMobiusImage
+import Analysis.CircleDomains.Topology.ComponentQuotientModel
+import Analysis.CircleDomains.Topology.CircleMobiusImage
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.ScalarQuotientMk
+import AlgebraicGeometry.PELModuli.CMPoints.ScalarQuotientMk
 import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 

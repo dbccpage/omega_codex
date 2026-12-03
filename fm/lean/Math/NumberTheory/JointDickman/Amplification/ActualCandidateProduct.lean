@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.RootComparisonScale
-import number_theory.joint_dickman.amplification.CandidateRepeatProbability
+import NumberTheory.JointDickman.Amplification.RootComparisonScale
+import NumberTheory.JointDickman.Amplification.CandidateRepeatProbability
 
 namespace OAI
 

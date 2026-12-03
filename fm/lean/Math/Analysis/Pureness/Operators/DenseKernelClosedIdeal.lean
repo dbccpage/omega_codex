@@ -1,4 +1,4 @@
-import analysis.pureness.operators.CStarHomClosedRange
+import Analysis.Pureness.Operators.CStarHomClosedRange
 import Mathlib.Topology.Algebra.Module.Basic
 
 namespace OAI

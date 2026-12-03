@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.localized.DegreeShift
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.DegreeShift
 
 /-! # Degree Power Frames -/
 

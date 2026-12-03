@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.JointCharacterDecomposition
-import algebraic_geometry.abelian_moduli.reference_family.constructed.ConormalLieRanks
-import algebraic_geometry.abelian_moduli.reference_family.integral.RosatiExtension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.JointCharacterDecomposition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.ConormalLieRanks
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.RosatiExtension
 
 /-! # Conormal Dual Character Spaces -/
 

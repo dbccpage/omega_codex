@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.frames.BandGauges
+import AlgebraicGeometry.CharacterVarieties.Frames.BandGauges
 
 namespace OAI
 

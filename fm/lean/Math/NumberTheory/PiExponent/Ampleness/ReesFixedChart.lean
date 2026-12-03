@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.ExceptionalAffineChart
-import number_theory.pi_exponent.ampleness.ReesProductFrames
+import NumberTheory.PiExponent.Ampleness.ExceptionalAffineChart
+import NumberTheory.PiExponent.Ampleness.ReesProductFrames
 
 namespace OAI
 

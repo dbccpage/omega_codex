@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMStageVerify
+import Computability.NearSquareRoot.InterchangeROMStageVerify
 
 /-! # Exact image of each typed rectangle register class -/
 

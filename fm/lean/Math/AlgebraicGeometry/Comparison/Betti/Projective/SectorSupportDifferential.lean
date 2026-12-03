@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.laurent.SectorCochainProduct
-import algebraic_geometry.comparison.betti.projective_twist.CechSectorDifferential
+import AlgebraicGeometry.Comparison.Betti.Laurent.SectorCochainProduct
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.CechSectorDifferential
 
 /-! # Sector Support Differential -/
 

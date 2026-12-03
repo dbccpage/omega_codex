@@ -1,5 +1,5 @@
-import combinatorics.infinite_matroid.SparsePerturbation
-import combinatorics.infinite_matroid.Interpolation
+import Combinatorics.InfiniteMatroid.SparsePerturbation
+import Combinatorics.InfiniteMatroid.Interpolation
 
 namespace OAI
 

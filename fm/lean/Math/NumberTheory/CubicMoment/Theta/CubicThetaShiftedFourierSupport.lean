@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspStep
-import number_theory.cubic_moment.theta.CubicThetaRowFiniteFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspStep
+import NumberTheory.CubicMoment.Theta.CubicThetaRowFiniteFourier
 
 namespace OAI
 

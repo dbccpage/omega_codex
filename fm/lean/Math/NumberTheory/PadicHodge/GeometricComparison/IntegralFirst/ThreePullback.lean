@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.first_three.FunctorialMap
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeSheafUnit
-import number_theory.padic_hodge.geometric_comparison.de_rham.SheafificationPullbackSquare
-import number_theory.padic_hodge.geometric_comparison.de_rham.SheafPullbackAdjoint
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.FunctorialMap
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeSheafUnit
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.SheafificationPullbackSquare
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.SheafPullbackAdjoint
 
 /-! # Three Pullback -/
 

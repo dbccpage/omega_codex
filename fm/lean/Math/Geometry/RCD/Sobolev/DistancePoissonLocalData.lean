@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.DistancePoissonErrors
-import geometry.rcd.sobolev.PoissonSourceLocalization
+import Geometry.RCD.Sobolev.DistancePoissonErrors
+import Geometry.RCD.Sobolev.PoissonSourceLocalization
 
 namespace OAI
 

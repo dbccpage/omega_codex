@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.pressure.IndexedTerminalProduct
+import Probability.Perceptron.Pressure.IndexedTerminalProduct
 
 namespace OAI
 

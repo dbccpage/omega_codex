@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.FormSections
-import number_theory.padic_hodge.integral_comparison.truncated.FrameMapVectors
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Diagonal
-import number_theory.padic_hodge.integral_comparison.module.PresheafSections
-import number_theory.padic_hodge.integral_comparison.relative_frame.FormNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.FormSections
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.FrameMapVectors
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Diagonal
+import NumberTheory.PadicHodge.IntegralComparison.Module.PresheafSections
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.FormNaturality
 
 /-! # Canonical Sections -/
 

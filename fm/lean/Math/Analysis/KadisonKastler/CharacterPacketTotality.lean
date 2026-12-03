@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FourierL1Uniqueness
-import analysis.kadison_kastler.RegularCoreHilbertSum
-import analysis.kadison_kastler.RegularCoreCharacters
+import Analysis.KadisonKastler.FourierL1Uniqueness
+import Analysis.KadisonKastler.RegularCoreHilbertSum
+import Analysis.KadisonKastler.RegularCoreCharacters
 
 namespace OAI
 

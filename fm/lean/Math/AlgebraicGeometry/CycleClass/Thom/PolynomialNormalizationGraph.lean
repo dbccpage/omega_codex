@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization.OpenGraph
-import algebraic_geometry.cycle_class.thom.affine.SchemeGraphAnalytic
+import AlgebraicGeometry.CycleClass.Thom.Normalization.OpenGraph
+import AlgebraicGeometry.CycleClass.Thom.Affine.SchemeGraphAnalytic
 
 /-! # Polynomial Normalization Graph -/
 

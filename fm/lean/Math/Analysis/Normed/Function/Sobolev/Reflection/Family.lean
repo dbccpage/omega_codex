@@ -1,6 +1,6 @@
-import analysis.normed.function.sobolev.reflection.Derivative
-import analysis.normed.function.sobolev.reflection.Support
-import analysis.normed.function.sobolev.reflection.Coefficients
+import Analysis.Normed.Function.Sobolev.Reflection.Derivative
+import Analysis.Normed.Function.Sobolev.Reflection.Support
+import Analysis.Normed.Function.Sobolev.Reflection.Coefficients
 
 open Set Filter _root_.MeasureTheory
 noncomputable section

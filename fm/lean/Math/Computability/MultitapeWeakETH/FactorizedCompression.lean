@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.PortTemplates
+import Computability.MultitapeWeakETH.PortTemplates
 
 /-! # Factorized evaluation of a branch of the iterated wire compressor
 

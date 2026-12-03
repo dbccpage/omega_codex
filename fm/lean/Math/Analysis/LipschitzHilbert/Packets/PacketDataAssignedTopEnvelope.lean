@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedTopEnvelope
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedTopBands
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedTopReference
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedTopSelector
-import analysis.lipschitz_hilbert.packets.PacketDataReferenceBand
+import Analysis.LipschitzHilbert.Trees.SourceAssignedTopEnvelope
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedTopBands
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedTopReference
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedTopSelector
+import Analysis.LipschitzHilbert.Packets.PacketDataReferenceBand
 
 namespace OAI
 

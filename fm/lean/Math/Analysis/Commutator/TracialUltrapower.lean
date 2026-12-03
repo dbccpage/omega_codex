@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.BicommutantRange
-import analysis.commutator.BoundedSequenceClosed
-import analysis.commutator.KaplanskyRange
-import analysis.commutator.TracialSequenceRight
+import Analysis.Commutator.BicommutantRange
+import Analysis.Commutator.BoundedSequenceClosed
+import Analysis.Commutator.KaplanskyRange
+import Analysis.Commutator.TracialSequenceRight
 
 namespace OAI
 

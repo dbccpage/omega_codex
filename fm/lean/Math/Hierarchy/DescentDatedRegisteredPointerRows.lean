@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedTypedPageReads
-import hierarchy.DescentDatedRegisteredHeaders
+import Hierarchy.DescentDatedTypedPageReads
+import Hierarchy.DescentDatedRegisteredHeaders
 
 namespace OAI
 /-! # Pointer types in the preceding seven-page register of the ordinary scalar resolver -/

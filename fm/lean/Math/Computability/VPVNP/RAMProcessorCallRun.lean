@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorProbeContinue
+import Computability.VPVNP.RAMProcessorProbeContinue
 
 /-!
 # Correctness of the physical call loop

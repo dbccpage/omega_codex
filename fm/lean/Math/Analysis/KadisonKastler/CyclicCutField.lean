@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularCyclicCuts
-import analysis.kadison_kastler.L2KernelSwap
+import Analysis.KadisonKastler.ModularCyclicCuts
+import Analysis.KadisonKastler.L2KernelSwap
 
 namespace OAI
 

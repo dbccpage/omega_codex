@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRecordsChosenGeometry
-import computability.vpvnp.CompressorShrinkBundleAbsolute
-import computability.vpvnp.CompressorShrinkBundleFrame
-import computability.vpvnp.CompressorRecordsShrinkSelectedInputs
+import Computability.VPVNP.CompressorRecordsChosenGeometry
+import Computability.VPVNP.CompressorShrinkBundleAbsolute
+import Computability.VPVNP.CompressorShrinkBundleFrame
+import Computability.VPVNP.CompressorRecordsShrinkSelectedInputs
 
 /-!
 # The ordered shrinking branch through the selected geometry

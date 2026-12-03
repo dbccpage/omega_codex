@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMFrontCost
-import computability.near_square_root.BoundedBranch
+import Computability.NearSquareRoot.InterchangeROMFrontCost
+import Computability.NearSquareRoot.BoundedBranch
 
 /-! # A physical Boolean branch shared by all recursive front-end instances -/
 

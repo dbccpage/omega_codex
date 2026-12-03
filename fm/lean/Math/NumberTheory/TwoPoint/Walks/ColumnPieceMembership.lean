@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ColumnNameTransport
-import number_theory.two_point.bounds.RunPartitionProperties
+import NumberTheory.TwoPoint.Walks.ColumnNameTransport
+import NumberTheory.TwoPoint.Bounds.RunPartitionProperties
 
 namespace OAI
 

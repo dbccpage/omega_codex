@@ -1,4 +1,4 @@
-import analysis.tree_potential.CostCompletion
+import Analysis.TreePotential.CostCompletion
 
 namespace OAI
 

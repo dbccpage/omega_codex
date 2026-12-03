@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.geometry.PotentialBounds
-import combinatorics.k_median.process.PhysicalBatchLaw
-import combinatorics.k_median.geometry.FixedBatchTransition
-import combinatorics.k_median.geometry.TimeAdvance
+import Combinatorics.KMedian.Geometry.PotentialBounds
+import Combinatorics.KMedian.Process.PhysicalBatchLaw
+import Combinatorics.KMedian.Geometry.FixedBatchTransition
+import Combinatorics.KMedian.Geometry.TimeAdvance
 
 namespace OAI
 

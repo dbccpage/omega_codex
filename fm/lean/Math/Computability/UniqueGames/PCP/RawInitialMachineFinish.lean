@@ -1,5 +1,5 @@
-import computability.unique_games.pcp.RawInitialMachinePhases
-import computability.unique_games.pcp.RawInitialTablesLemmas
+import Computability.UniqueGames.PCP.RawInitialMachinePhases
+import Computability.UniqueGames.PCP.RawInitialTablesLemmas
 
 namespace OAI
 

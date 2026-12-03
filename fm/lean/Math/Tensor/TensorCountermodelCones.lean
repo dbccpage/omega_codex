@@ -1,4 +1,4 @@
-import tensor.TensorPartialTranspose
+import Tensor.TensorPartialTranspose
 
 /-! Full separable, block-positive and partially transposed quantum cones.
 All local quantum spaces and matrix-coordinate conventions are supplied.

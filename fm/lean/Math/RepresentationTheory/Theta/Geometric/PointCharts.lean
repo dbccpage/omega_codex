@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ExtendedComplexPoints
-import representation_theory.theta.geometric.ChartTangents
+import RepresentationTheory.Theta.Geometric.ExtendedComplexPoints
+import RepresentationTheory.Theta.Geometric.ChartTangents
 
 /-! # Point Charts -/
 

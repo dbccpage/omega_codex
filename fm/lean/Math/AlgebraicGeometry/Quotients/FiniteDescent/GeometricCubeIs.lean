@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.GeometricCubeUniversal
-import algebraic_geometry.quotients.finite_descent.CubeProductEq
+import AlgebraicGeometry.Quotients.FiniteDescent.GeometricCubeUniversal
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductEq
 
 /-! # Geometric Cube Is -/
 

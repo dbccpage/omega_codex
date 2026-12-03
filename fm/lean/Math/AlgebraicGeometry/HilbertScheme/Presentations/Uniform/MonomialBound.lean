@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.MonomialBasis
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.MonomialBasis
 
 /-! # Monomial Bound -/
 

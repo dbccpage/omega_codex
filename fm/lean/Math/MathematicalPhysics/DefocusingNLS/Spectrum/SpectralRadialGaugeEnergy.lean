@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeEnergyComparison
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeJetIdentity
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalShellEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeEnergyComparison
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeJetIdentity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalShellEnergy
 
 namespace OAI
 

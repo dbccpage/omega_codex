@@ -1,6 +1,6 @@
-import geometry.rcd.metric.BoundaryExteriorBall
-import geometry.rcd.sobolev.ZeroFractionCoercivity
-import geometry.rcd.metric.RescaledBallVolume
+import Geometry.RCD.Metric.BoundaryExteriorBall
+import Geometry.RCD.Sobolev.ZeroFractionCoercivity
+import Geometry.RCD.Metric.RescaledBallVolume
 
 namespace OAI
 

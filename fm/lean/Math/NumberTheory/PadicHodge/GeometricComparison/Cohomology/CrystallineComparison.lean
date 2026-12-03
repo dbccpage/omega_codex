@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cohomology.Good
-import number_theory.padic_hodge.geometric_comparison.EquivalentScalarExtension
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.Good
+import NumberTheory.PadicHodge.GeometricComparison.EquivalentScalarExtension
 
 /-! # Crystalline Comparison -/
 

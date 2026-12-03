@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.Smooth
-import algebraic_topology.de_rham.comparison.StokesF
+import AlgebraicTopology.Cohomology.Singular.Smooth
+import AlgebraicTopology.DeRham.Comparison.StokesF
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.PiProd
 
 /-! # Cubical Triangulation -/

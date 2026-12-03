@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.TreeSegmentOccurrences
-import topology.artin_groups.parabolic_intersections.TreeConvexSupport
-import topology.artin_groups.parabolic_intersections.TreeShortcutMetric
+import Topology.ArtinGroups.ParabolicIntersections.TreeSegmentOccurrences
+import Topology.ArtinGroups.ParabolicIntersections.TreeConvexSupport
+import Topology.ArtinGroups.ParabolicIntersections.TreeShortcutMetric
 
 namespace OAI
 

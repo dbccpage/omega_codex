@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.ReductionProduct
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.FrameBijective
-import number_theory.padic_hodge.integral_comparison.balanced.CupCoverIndependence
-import number_theory.padic_hodge.integral_comparison.balanced.SmoothProperWittCup
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.ReductionProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.FrameBijective
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.CupCoverIndependence
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.SmoothProperWittCup
 
 /-! # Product Properties -/
 

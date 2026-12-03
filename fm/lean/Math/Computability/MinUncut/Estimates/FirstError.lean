@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.analysis.GradientEnergyFirstTables
-import computability.min_uncut.analysis.LowGradient
+import Computability.MinUncut.Analysis.GradientEnergyFirstTables
+import Computability.MinUncut.Analysis.LowGradient
 
 namespace OAI
 

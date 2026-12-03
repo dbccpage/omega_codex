@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedMatcherInvoice
-import hierarchy.DescentOrdinaryWordTariff
+import Hierarchy.DescentNamedMatcherInvoice
+import Hierarchy.DescentOrdinaryWordTariff
 
 namespace OAI
 /-! # Paid word tariff for the original dated rotation matcher -/

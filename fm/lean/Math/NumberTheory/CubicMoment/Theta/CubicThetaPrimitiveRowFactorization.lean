@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaFullLevelRows
+import NumberTheory.CubicMoment.Theta.CubicThetaFullLevelRows
 
 namespace OAI
 

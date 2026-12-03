@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.GraphTorusAngles
-import measure_theory.falconer.angular.CircleRotation
+import MeasureTheory.Falconer.Angular.GraphTorusAngles
+import MeasureTheory.Falconer.Angular.CircleRotation
 import Mathlib.MeasureTheory.Function.JacobianOneDim
 
 namespace OAI

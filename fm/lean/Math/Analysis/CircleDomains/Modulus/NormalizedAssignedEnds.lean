@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PrescribedMarkedEnds
-import analysis.circle_domains.topology.CompactCoreRetention
+import Analysis.CircleDomains.Selection.PrescribedMarkedEnds
+import Analysis.CircleDomains.Topology.CompactCoreRetention
 
 namespace OAI
 

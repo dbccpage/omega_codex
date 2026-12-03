@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.OutputLengthBound
+import Combinatorics.MatchingCount.Algorithm.OutputLengthBound
 
 namespace OAI
 

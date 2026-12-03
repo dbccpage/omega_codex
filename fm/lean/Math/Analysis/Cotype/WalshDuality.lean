@@ -1,5 +1,5 @@
-import analysis.cotype.WalshCoordinates
-import analysis.cotype.WalshLower
+import Analysis.Cotype.WalshCoordinates
+import Analysis.Cotype.WalshLower
 import Mathlib.Analysis.Normed.Module.HahnBanach
 
 namespace OAI

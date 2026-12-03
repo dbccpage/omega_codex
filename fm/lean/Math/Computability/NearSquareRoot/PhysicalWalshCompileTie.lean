@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshRecursion
-import computability.near_square_root.ScheduleGeneratorSyntax
-import computability.near_square_root.ScheduleRegisterWitness
-import computability.integer_multiplication.Interface
+import Computability.NearSquareRoot.PhysicalWalshRecursion
+import Computability.NearSquareRoot.ScheduleGeneratorSyntax
+import Computability.NearSquareRoot.ScheduleRegisterWitness
+import Computability.IntegerMultiplication.Interface
 
 /-! # Effective closure of the physical Walsh recursion
 

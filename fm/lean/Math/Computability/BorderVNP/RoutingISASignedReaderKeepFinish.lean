@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedReaderKeep
-import computability.border_vnp.DiagonalTallySignedFinish
+import Computability.BorderVNP.RoutingISASignedReaderKeep
+import Computability.BorderVNP.DiagonalTallySignedFinish
 
 /-! # Reader fields survive the full aligned native subtotal calculation -/
 

@@ -1,4 +1,4 @@
-import group_theory.thompson.Model
+import GroupTheory.Thompson.Model
 import Mathlib.Analysis.Normed.Lp.lpSpace
 import Mathlib.Analysis.Normed.Operator.Basic
 

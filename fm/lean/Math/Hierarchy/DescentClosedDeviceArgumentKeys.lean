@@ -1,5 +1,5 @@
-import hierarchy.DescentProgramArgumentKeys
-import hierarchy.DescentClosedFreshArgumentKeys
+import Hierarchy.DescentProgramArgumentKeys
+import Hierarchy.DescentClosedFreshArgumentKeys
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.ClosedReset.Window

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.calculus.CompactCoreRegularity
-import geometry.weak_hessian.calculus.CompactCoreIdentity
-import geometry.weak_hessian.local_bounds.FormCoreDense
-import geometry.weak_hessian.local_bounds.FormGamma
+import Geometry.WeakHessian.Calculus.CompactCoreRegularity
+import Geometry.WeakHessian.Calculus.CompactCoreIdentity
+import Geometry.WeakHessian.LocalBounds.FormCoreDense
+import Geometry.WeakHessian.LocalBounds.FormGamma
 
 namespace OAI
 

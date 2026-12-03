@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleInterpreterFencedRollback
-import computability.near_square_root.ScheduleInterpreterBudget
-import computability.near_square_root.ScheduleInterpreterSpace
+import Computability.NearSquareRoot.ScheduleInterpreterFencedRollback
+import Computability.NearSquareRoot.ScheduleInterpreterBudget
+import Computability.NearSquareRoot.ScheduleInterpreterSpace
 
 /-!
 # Returning from an unsuccessful physical attempt

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.EqualProjectionPartition
-import analysis.commutator.PartitionRankComparison
+import Analysis.Commutator.EqualProjectionPartition
+import Analysis.Commutator.PartitionRankComparison
 
 namespace OAI
 

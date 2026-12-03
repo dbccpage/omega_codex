@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.MaximalL2Energy
-import analysis.lipschitz_hilbert.estimates.MartingaleLocalMaximal
+import Analysis.LipschitzHilbert.Estimates.MaximalL2Energy
+import Analysis.LipschitzHilbert.Estimates.MartingaleLocalMaximal
 import Mathlib.MeasureTheory.Function.LpOrder
 
 namespace OAI

@@ -1,5 +1,5 @@
-import combinatorics.crossing.ExteriorCrossingCut
-import combinatorics.crossing.SurgeryPathWitnesses
+import Combinatorics.Crossing.ExteriorCrossingCut
+import Combinatorics.Crossing.SurgeryPathWitnesses
 
 namespace OAI
 

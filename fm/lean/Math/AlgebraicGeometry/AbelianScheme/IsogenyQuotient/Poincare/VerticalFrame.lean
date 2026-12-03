@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.AxisFrames
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.AxisFrames
 
 /-! # Vertical Frame -/
 

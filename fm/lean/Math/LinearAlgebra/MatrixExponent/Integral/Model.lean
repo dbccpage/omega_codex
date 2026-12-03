@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.rectangle.Model
+import LinearAlgebra.MatrixExponent.Rectangle.Model
 
 /-! Division-free circuits computing formal polynomial identities over a ring. -/
 

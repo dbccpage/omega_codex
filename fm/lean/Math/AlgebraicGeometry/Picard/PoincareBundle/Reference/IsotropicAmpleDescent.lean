@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.reference.IsotropicLineDescent
-import algebraic_geometry.picard.poincare_bundle.InducingLineFormulaTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GroupHomAmpleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointLineBundleTriviality
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.IsotropicLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.InducingLineFormulaTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GroupHomAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointLineBundleTriviality
 
 /-! # Isotropic Ample Descent -/
 

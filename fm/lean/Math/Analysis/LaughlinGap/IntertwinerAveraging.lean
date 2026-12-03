@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.IrrepAveraging
+import Analysis.LaughlinGap.IrrepAveraging
 
 namespace OAI
 

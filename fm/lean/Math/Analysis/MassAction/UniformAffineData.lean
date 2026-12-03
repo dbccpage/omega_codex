@@ -1,5 +1,5 @@
-import analysis.mass_action.AffineUniformCertificate
-import analysis.mass_action.Model
+import Analysis.MassAction.AffineUniformCertificate
+import Analysis.MassAction.Model
 
 namespace OAI
 

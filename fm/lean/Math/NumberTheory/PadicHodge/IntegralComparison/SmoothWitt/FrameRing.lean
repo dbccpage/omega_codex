@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.FlatWittDividedPowers
-import algebraic_geometry.crystalline.cohomology.pd.Truncation
+import NumberTheory.PadicHodge.IntegralComparison.FlatWittDividedPowers
+import AlgebraicGeometry.Crystalline.Cohomology.PD.Truncation
 
 /-! # Frame Ring -/
 

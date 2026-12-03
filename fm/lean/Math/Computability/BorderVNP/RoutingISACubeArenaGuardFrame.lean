@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISACubeArenaPreservePadding
-import computability.border_vnp.CubeScatterTransmissionRealization
-import computability.border_vnp.PrivatePlacementImage
-import computability.border_vnp.PackedHistoryGeometryExecute
+import Computability.BorderVNP.RoutingISACubeArenaPreservePadding
+import Computability.BorderVNP.CubeScatterTransmissionRealization
+import Computability.BorderVNP.PrivatePlacementImage
+import Computability.BorderVNP.PackedHistoryGeometryExecute
 
 /-! # Protected primary, secondary and powers words of the real padding invocation -/
 

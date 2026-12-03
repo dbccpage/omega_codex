@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.BasisGradedCoordinateBasis
+import Combinatorics.Progressions.Linear.BasisGradedCoordinateBasis
 
 namespace OAI
 

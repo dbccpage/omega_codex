@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenNetworkCut
+import Computability.BorderVNP.ShortenNetworkCut
 import Mathlib.Algebra.BigOperators.Fin
 
 /-!

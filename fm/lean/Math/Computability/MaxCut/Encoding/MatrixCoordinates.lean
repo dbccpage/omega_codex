@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.encoding.SurrogateFibers
-import computability.max_cut.games.AffineWitnessFiniteDensity
+import Computability.MaxCut.Encoding.SurrogateFibers
+import Computability.MaxCut.Games.AffineWitnessFiniteDensity
 
 namespace OAI
 

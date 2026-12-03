@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.FractionalGradientDomination
+import Analysis.RieszRectifiability.Rigidity.FractionalGradientDomination
 
 namespace OAI
 

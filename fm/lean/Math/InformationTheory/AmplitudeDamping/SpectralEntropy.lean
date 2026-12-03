@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.LogDetConvexity
+import InformationTheory.AmplitudeDamping.LogDetConvexity
 
 namespace OAI
 

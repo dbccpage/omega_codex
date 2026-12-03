@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.BilinearEnergy
-import number_theory.joint_dickman.amplification.FiniteAdditiveOrthogonality
+import NumberTheory.JointDickman.Counting.BilinearEnergy
+import NumberTheory.JointDickman.Amplification.FiniteAdditiveOrthogonality
 
 namespace OAI
 

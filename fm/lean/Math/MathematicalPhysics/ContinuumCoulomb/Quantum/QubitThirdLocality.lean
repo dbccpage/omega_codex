@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitThirdDecomposition
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalJoin
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitThirdDecomposition
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalJoin
 
 namespace OAI
 

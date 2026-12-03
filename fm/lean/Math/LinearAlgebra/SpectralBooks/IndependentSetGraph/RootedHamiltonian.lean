@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.independent_set_graph.TourOptions
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.TourOptions
 
 /-! # Rooted lists and full-cycle successor permutations -/
 

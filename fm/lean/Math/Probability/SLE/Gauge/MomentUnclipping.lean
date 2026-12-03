@@ -1,4 +1,4 @@
-import probability.sle.gauge.MomentCoefficientConvergence
+import Probability.SLE.Gauge.MomentCoefficientConvergence
 
 namespace OAI
 

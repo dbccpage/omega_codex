@@ -1,6 +1,6 @@
 import Mathlib.Probability.Distributions.Uniform
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.deletion.Deletion
+import Combinatorics.BalancedRyser.Deletion.Deletion
 
 namespace OAI
 

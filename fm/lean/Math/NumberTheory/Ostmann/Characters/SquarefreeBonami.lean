@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Squarefree
-import number_theory.ostmann.characters.BonamiMonomialFamily
+import NumberTheory.Ostmann.Characters.BonamiMonomialFamily
 
 namespace OAI
 

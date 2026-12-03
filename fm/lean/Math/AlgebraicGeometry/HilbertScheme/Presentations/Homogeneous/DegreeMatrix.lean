@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.CoordinateBasis
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.RelationPresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.CoordinateBasis
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.RelationPresentation
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.LinearAlgebra.StdBasis
 

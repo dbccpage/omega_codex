@@ -1,6 +1,6 @@
-import hierarchy.TaggedShorterBatchFormat
-import hierarchy.TaggedShorterNetwork
-import three_flat.bit_network.PinMap
+import Hierarchy.TaggedShorterBatchFormat
+import Hierarchy.TaggedShorterNetwork
+import ThreeFlat.BitNetwork.PinMap
 
 namespace OAI
 /-! # One numbered oracle occurrence for a complete positive-scale board -/

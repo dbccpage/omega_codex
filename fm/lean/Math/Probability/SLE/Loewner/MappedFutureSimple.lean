@@ -1,4 +1,4 @@
-import probability.sle.loewner.MappedFutureArc
+import Probability.SLE.Loewner.MappedFutureArc
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceConditionalReduction
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceConditionalReduction
 
 namespace OAI
 

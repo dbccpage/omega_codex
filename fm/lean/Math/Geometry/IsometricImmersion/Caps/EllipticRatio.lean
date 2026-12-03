@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.caps.EllipticCutoff
-import geometry.isometric_immersion.caps.EllipticAbsorption
+import Geometry.IsometricImmersion.Caps.EllipticCutoff
+import Geometry.IsometricImmersion.Caps.EllipticAbsorption
 
 namespace OAI
 

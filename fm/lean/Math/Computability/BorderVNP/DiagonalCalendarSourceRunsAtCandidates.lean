@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalAcquiredNativeSelection
-import computability.border_vnp.DiagonalCalendarIssuedOwnerPair
-import computability.border_vnp.DiagonalCalendarIssuedPlacementData
-import computability.border_vnp.DiagonalCalendarOriginalRunsAtNext
+import Computability.BorderVNP.DiagonalAcquiredNativeSelection
+import Computability.BorderVNP.DiagonalCalendarIssuedOwnerPair
+import Computability.BorderVNP.DiagonalCalendarIssuedPlacementData
+import Computability.BorderVNP.DiagonalCalendarOriginalRunsAtNext
 
 namespace OAI
 namespace Computability

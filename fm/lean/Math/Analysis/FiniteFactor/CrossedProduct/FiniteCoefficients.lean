@@ -1,6 +1,6 @@
-import analysis.finite_factor.crossed_product.BoundaryEvent
-import analysis.finite_factor.crossed_product.ProjectionColumns
-import analysis.finite_factor.coupling.BadEvents
+import Analysis.FiniteFactor.CrossedProduct.BoundaryEvent
+import Analysis.FiniteFactor.CrossedProduct.ProjectionColumns
+import Analysis.FiniteFactor.Coupling.BadEvents
 
 namespace OAI
 

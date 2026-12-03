@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.UniformLowerMass
+import Probability.Ballisticity.Estimates.UniformLowerMass
 
 namespace OAI
 

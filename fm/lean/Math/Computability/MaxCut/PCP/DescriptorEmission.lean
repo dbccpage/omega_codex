@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.EquationEmit
-import computability.max_cut.machines.MachineFiniteTable
+import Computability.MaxCut.PCP.EquationEmit
+import Computability.MaxCut.Machines.MachineFiniteTable
 
 namespace OAI
 

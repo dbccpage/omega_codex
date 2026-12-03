@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.GraphHausdorffDomination
-import analysis.circle_domains.sobolev.SobolevGraphEnergyRegular
-import analysis.circle_domains.sobolev.SobolevGraphLocalCover
+import Analysis.CircleDomains.Selection.GraphHausdorffDomination
+import Analysis.CircleDomains.Sobolev.SobolevGraphEnergyRegular
+import Analysis.CircleDomains.Sobolev.SobolevGraphLocalCover
 
 namespace OAI
 

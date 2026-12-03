@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Monicity
+import Combinatorics.ThinTrees.Monicity
 
 namespace OAI
 

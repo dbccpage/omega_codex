@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.EvenThresholdVolume
+import NumberTheory.Jacobsthal.Estimates.EvenThresholdVolume
 
 namespace OAI
 

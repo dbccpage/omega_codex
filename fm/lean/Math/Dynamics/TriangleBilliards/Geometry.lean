@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.Model
+import Dynamics.TriangleBilliards.Model
 
 namespace OAI
 

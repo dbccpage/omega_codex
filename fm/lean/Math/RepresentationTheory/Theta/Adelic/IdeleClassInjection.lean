@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.Characters
-import number_theory.adeles.LocalCompletions
+import RepresentationTheory.Weil.AdelicSplitting.Characters
+import NumberTheory.Adeles.LocalCompletions
 
 /-! # Idele Class Injection -/
 

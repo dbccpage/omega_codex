@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.MertensReciprocal
+import NumberTheory.TotientAsymptotic.MertensReciprocal
 
 namespace OAI
 

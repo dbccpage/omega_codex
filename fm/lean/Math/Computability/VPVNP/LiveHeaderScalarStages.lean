@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveHeaderProgramRun
-import computability.vpvnp.LiveGroupModeInput
-import computability.vpvnp.PrimedCounterCallPaths
+import Computability.VPVNP.LiveHeaderProgramRun
+import Computability.VPVNP.LiveGroupModeInput
+import Computability.VPVNP.PrimedCounterCallPaths
 
 /-!
 # Executions of the scalar stages of the live header program

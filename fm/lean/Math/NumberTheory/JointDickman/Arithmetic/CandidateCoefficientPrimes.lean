@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ArithmeticRootMask
-import number_theory.joint_dickman.arithmetic.CandidateDefectPrimes
+import NumberTheory.JointDickman.Amplification.ArithmeticRootMask
+import NumberTheory.JointDickman.Arithmetic.CandidateDefectPrimes
 
 namespace OAI
 

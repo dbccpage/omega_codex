@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.ResolutionHomologyData
-import number_theory.padic_hodge.integral_comparison.ext.ExactFunctorModule
-import number_theory.padic_hodge.integral_comparison.ShortCyclesExactFunctor
-import number_theory.padic_hodge.integral_comparison.ext.MappedSequenceConnecting
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ResolutionHomologyData
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ExactFunctorModule
+import NumberTheory.PadicHodge.IntegralComparison.ShortCyclesExactFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Ext.MappedSequenceConnecting
 
 /-! # Exact Functor Homology -/
 

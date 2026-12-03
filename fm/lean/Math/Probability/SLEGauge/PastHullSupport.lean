@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.HeightRadius
-import probability.sle_gauge.AngularControlMass
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.HeightRadius
+import Probability.SLEGauge.AngularControlMass
 
 namespace OAI
 

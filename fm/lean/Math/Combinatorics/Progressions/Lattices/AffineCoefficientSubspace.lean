@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.BoundedAmbientModeWitness
-import combinatorics.progressions.estimates.OrderedLayerSplit
-import combinatorics.progressions.polynomial.PolynomialSiteAbsorption
+import Combinatorics.Progressions.Estimates.BoundedAmbientModeWitness
+import Combinatorics.Progressions.Estimates.OrderedLayerSplit
+import Combinatorics.Progressions.Polynomial.PolynomialSiteAbsorption
 
 namespace OAI
 

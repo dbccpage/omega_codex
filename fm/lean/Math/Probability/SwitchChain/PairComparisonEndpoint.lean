@@ -1,5 +1,5 @@
-import probability.switch_chain.PairLocalComparison
-import probability.switch_chain.PairSwitchComparison
+import Probability.SwitchChain.PairLocalComparison
+import Probability.SwitchChain.PairSwitchComparison
 
 namespace OAI
 

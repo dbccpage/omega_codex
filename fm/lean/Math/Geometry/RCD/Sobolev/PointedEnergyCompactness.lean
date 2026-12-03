@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.NormalizedLocalEnergy
-import geometry.rcd.sobolev.WeakFiniteDomination
-import geometry.rcd.metric.PointedMeasureValues
+import Geometry.RCD.Coordinates.NormalizedLocalEnergy
+import Geometry.RCD.Sobolev.WeakFiniteDomination
+import Geometry.RCD.Metric.PointedMeasureValues
 
 namespace OAI
 

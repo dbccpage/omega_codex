@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationPrivateSlices
+import Computability.VPVNP.PairSimulationPrivateSlices
 
 /-! # Straight-line rows for initializing a final site's private DFS stack -/
 

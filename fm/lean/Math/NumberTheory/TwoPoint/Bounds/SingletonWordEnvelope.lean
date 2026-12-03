@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.WeightedWordEnvelope
-import number_theory.two_point.bounds.SingletonPaddingSupport
+import NumberTheory.TwoPoint.Walks.WeightedWordEnvelope
+import NumberTheory.TwoPoint.Bounds.SingletonPaddingSupport
 
 namespace OAI
 

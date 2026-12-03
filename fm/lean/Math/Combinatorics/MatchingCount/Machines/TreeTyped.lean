@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.arithmetic.TreeNumberOps
-import combinatorics.matching_count.machines.TreeFunction
+import Combinatorics.MatchingCount.Arithmetic.TreeNumberOps
+import Combinatorics.MatchingCount.Machines.TreeFunction
 
 namespace OAI
 

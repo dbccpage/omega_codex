@@ -1,5 +1,5 @@
-import optimization.linear_programming.bit_ram.Heap
-import optimization.linear_programming.bit_ram.IndexScript
+import Optimization.LinearProgramming.BitRAM.Heap
+import Optimization.LinearProgramming.BitRAM.IndexScript
 
 /-! Initialize all physical heads of the fixed finite controller and the linked heap. -/
 namespace OAI

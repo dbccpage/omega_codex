@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.PeriodProjectionNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PeriodProjectionNaturality
 
 /-! # Iso Kernel Comparison -/
 

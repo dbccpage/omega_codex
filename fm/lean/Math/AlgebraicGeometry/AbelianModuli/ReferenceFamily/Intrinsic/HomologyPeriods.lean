@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RationalPeriods
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Maps
-import algebraic_geometry.abelian_moduli.reference_family.LatticePeriodEvaluation
-import algebraic_topology.cohomology.singular.UniversalCoefficient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RationalPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Maps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LatticePeriodEvaluation
+import AlgebraicTopology.Cohomology.Singular.UniversalCoefficient
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Homology Periods -/

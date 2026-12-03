@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.mixed.CenterEtaleBaseChange
-import algebraic_geometry.resolution.blowups.mixed_boundary.CenterComposition
-import algebraic_geometry.resolution.blowups.etale.RefinementHelpers
-import algebraic_geometry.resolution.blowups.global.CanonicalBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Mixed.CenterEtaleBaseChange
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.CenterComposition
+import AlgebraicGeometry.Resolution.Blowups.Etale.RefinementHelpers
+import AlgebraicGeometry.Resolution.Blowups.Global.CanonicalBoundaryAtlas
 
 /-! # Comaximal Factor Boundary Center -/
 

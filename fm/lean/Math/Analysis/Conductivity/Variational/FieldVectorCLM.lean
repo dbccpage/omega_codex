@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.flux.SmoothFluxIntegrable
-import analysis.conductivity.variational.FieldVector
-import analysis.conductivity.sobolev.LpEllipticBounds
+import Analysis.Conductivity.Flux.SmoothFluxIntegrable
+import Analysis.Conductivity.Variational.FieldVector
+import Analysis.Conductivity.Sobolev.LpEllipticBounds
 
 namespace OAI
 

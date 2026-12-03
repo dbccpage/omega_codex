@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.TorsionCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.TorsionCoordinates
 
 /-! # All Torsion Coordinates -/
 

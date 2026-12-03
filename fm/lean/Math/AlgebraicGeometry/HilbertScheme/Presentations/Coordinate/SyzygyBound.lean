@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.uniform.SyzygyGenerators
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.SyzygyGenerators
 
 /-! # Syzygy Bound -/
 

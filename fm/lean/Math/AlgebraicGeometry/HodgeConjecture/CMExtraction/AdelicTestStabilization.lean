@@ -1,8 +1,8 @@
-import representation_theory.hecke.radial_dilation.IndexedPrimeBoundedMatrix
-import representation_theory.hecke.radial_dilation.FinitePrimePadic
-import representation_theory.hecke.radial_dilation.FinitePhaseImage
-import representation_theory.hecke.radial_dilation.FinitePrimeAssembly
-import algebraic_geometry.hodge_conjecture.cm_extraction.RationalTailTestPhase
+import RepresentationTheory.Hecke.RadialDilation.IndexedPrimeBoundedMatrix
+import RepresentationTheory.Hecke.RadialDilation.FinitePrimePadic
+import RepresentationTheory.Hecke.RadialDilation.FinitePhaseImage
+import RepresentationTheory.Hecke.RadialDilation.FinitePrimeAssembly
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RationalTailTestPhase
 
 /-! # Adelic Test Stabilization -/
 

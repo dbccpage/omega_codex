@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.blowup.Complement
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Complement
 
 /-! # Iteration -/
 

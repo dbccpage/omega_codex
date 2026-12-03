@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ImagPartLieReal
+import Analysis.SymmetricDomains.ImagPartLieReal
 
 namespace OAI
 

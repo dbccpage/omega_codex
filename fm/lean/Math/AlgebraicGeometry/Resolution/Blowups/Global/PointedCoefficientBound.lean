@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.pointed.EtaleAffineFactorization
-import algebraic_geometry.resolution.blowups.component.ChoiceBoundIdeal
-import algebraic_geometry.resolution.blowups.component.ChoiceBoundOverlap
+import AlgebraicGeometry.Resolution.Blowups.Pointed.EtaleAffineFactorization
+import AlgebraicGeometry.Resolution.Blowups.Component.ChoiceBoundIdeal
+import AlgebraicGeometry.Resolution.Blowups.Component.ChoiceBoundOverlap
 
 /-! # Pointed Coefficient Bound -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryFrequencyRealizationMetadataBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyRealizationMetadataBasic
 
 namespace OAI
 

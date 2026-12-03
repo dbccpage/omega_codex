@@ -1,6 +1,6 @@
-import probability.invariant_ising.gaussian.GaussianColumnDeviation
-import probability.invariant_ising.gaussian.GaussianGramTraceGap
-import probability.invariant_ising.gaussian.GaussianGramResolventBounds
+import Probability.InvariantIsing.Gaussian.GaussianColumnDeviation
+import Probability.InvariantIsing.Gaussian.GaussianGramTraceGap
+import Probability.InvariantIsing.Gaussian.GaussianGramResolventBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaIncomingCompactIntegral
-import number_theory.cubic_moment.theta.CubicThetaForcedResidue
-import number_theory.cubic_moment.theta.CubicThetaPositiveFourierMass
+import NumberTheory.CubicMoment.Theta.CubicThetaIncomingCompactIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaForcedResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveFourierMass
 
 namespace OAI
 

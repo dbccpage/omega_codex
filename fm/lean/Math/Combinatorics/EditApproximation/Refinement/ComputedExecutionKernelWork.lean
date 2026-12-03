@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.ComputedKernelWork
-import combinatorics.edit_approximation.refinement.ComputedReadChargedWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.ComputedKernelWork
+import Combinatorics.EditApproximation.Refinement.ComputedReadChargedWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

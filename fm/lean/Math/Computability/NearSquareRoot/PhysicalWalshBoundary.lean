@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshPieceExecution
-import computability.near_square_root.PhysicalWalshPaddingSetup
-import computability.near_square_root.PhysicalWalshPadProjection
-import computability.near_square_root.BoundedProductRight
+import Computability.NearSquareRoot.PhysicalWalshPieceExecution
+import Computability.NearSquareRoot.PhysicalWalshPaddingSetup
+import Computability.NearSquareRoot.PhysicalWalshPadProjection
+import Computability.NearSquareRoot.BoundedProductRight
 
 /-! # One physical selected-Walsh pass through both padding boundaries
 

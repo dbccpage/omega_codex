@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.ThetaFourierPositive
-import representation_theory.weil.adelic_splitting.PositiveScalarProduct
-import representation_theory.weil.adelic_splitting.RationalFourier
+import RepresentationTheory.Weil.AdelicSplitting.ThetaFourierPositive
+import RepresentationTheory.Weil.AdelicSplitting.PositiveScalarProduct
+import RepresentationTheory.Weil.AdelicSplitting.RationalFourier
 
 /-! # Rational Graph Positive -/
 

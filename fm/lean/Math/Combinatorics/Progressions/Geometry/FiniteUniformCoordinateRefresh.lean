@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialDifferencePermanentIndependence
+import Combinatorics.Progressions.Polynomial.PolynomialDifferencePermanentIndependence
 
 namespace OAI
 

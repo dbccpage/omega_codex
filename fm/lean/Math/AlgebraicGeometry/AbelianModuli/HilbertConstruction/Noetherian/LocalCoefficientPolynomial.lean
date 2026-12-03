@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.FamilyComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ProjectiveCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.FamilyComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ProjectiveCriterion
 
 /-! # Local Coefficient Polynomial -/
 

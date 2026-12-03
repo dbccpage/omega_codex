@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.AllocatedEarlyGenuineError
-import combinatorics.progressions.estimates.AllocatedEarlyGenuineSource
-import combinatorics.progressions.linear.AllocatedGenuineKernelBudget
-import combinatorics.progressions.probability.AllocatedProductCutoffMass
-import combinatorics.progressions.sampling.AllocatedFullGridCoefficientBudget
+import Combinatorics.Progressions.Estimates.AllocatedEarlyGenuineError
+import Combinatorics.Progressions.Estimates.AllocatedEarlyGenuineSource
+import Combinatorics.Progressions.Linear.AllocatedGenuineKernelBudget
+import Combinatorics.Progressions.Probability.AllocatedProductCutoffMass
+import Combinatorics.Progressions.Sampling.AllocatedFullGridCoefficientBudget
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.RationalSplitting
-import representation_theory.theta.PoissonAutomorphyGaussianParabolic
-import representation_theory.theta.geometric.LinearTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.RationalSplitting
+import RepresentationTheory.Theta.PoissonAutomorphyGaussianParabolic
+import RepresentationTheory.Theta.Geometric.LinearTheta
 
 /-! # Theta Transformation -/
 

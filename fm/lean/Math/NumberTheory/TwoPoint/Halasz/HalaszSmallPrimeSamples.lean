@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszSparseCofactor
-import number_theory.two_point.short_intervals.MRTSparseSplit
-import number_theory.two_point.short_intervals.MRTGeneralTypical
+import NumberTheory.TwoPoint.Halasz.HalaszSparseCofactor
+import NumberTheory.TwoPoint.ShortIntervals.MRTSparseSplit
+import NumberTheory.TwoPoint.ShortIntervals.MRTGeneralTypical
 
 namespace OAI
 

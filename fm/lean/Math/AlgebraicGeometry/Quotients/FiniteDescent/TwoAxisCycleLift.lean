@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.TwoAxis
-import algebraic_geometry.quotients.finite_descent.ScalarFunctor
-import algebraic_geometry.quotients.finite_descent.FlatCycle
+import AlgebraicGeometry.Quotients.FiniteDescent.TwoAxis
+import AlgebraicGeometry.Quotients.FiniteDescent.ScalarFunctor
+import AlgebraicGeometry.Quotients.FiniteDescent.FlatCycle
 import Mathlib.Algebra.Module.Projective
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.RingTheory.TensorProduct.Finite

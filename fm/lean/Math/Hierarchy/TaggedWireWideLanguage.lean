@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireWideAdmission
-import hierarchy.ProbeFixedWideAlphabetOrigin
+import Hierarchy.TaggedWireWideAdmission
+import Hierarchy.ProbeFixedWideAlphabetOrigin
 
 namespace OAI
 /-! # Every original admissible tape encodes one complete routed branch -/

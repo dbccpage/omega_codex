@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.CollectionHierarchySyntax
+import Computability.DegreeRigidity.Constructibility.CollectionHierarchySyntax
 
 namespace OAI
 

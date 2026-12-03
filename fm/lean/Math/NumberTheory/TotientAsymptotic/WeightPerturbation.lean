@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.Arithmetic
+import NumberTheory.TotientAsymptotic.Arithmetic
 
 namespace OAI
 

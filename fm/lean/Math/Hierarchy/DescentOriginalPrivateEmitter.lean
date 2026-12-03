@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalSectorRetention
-import hierarchy.DescentResetOriginalPosted
+import Hierarchy.DescentOriginalSectorRetention
+import Hierarchy.DescentResetOriginalPosted
 
 namespace OAI
 /-! The actual private chronology table with retained metadata, self rank and the printed slot address. -/

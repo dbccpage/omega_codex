@@ -1,4 +1,4 @@
-import information_theory.entanglement.FiniteInputInstrument
+import InformationTheory.Entanglement.FiniteInputInstrument
 
 namespace OAI
 

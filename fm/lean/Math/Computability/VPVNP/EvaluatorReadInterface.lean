@@ -1,4 +1,4 @@
-import computability.vpvnp.EvaluatorMatrixCallbacks
+import Computability.VPVNP.EvaluatorMatrixCallbacks
 
 /-!
 # Coordinate-reader interface for the binary evaluator

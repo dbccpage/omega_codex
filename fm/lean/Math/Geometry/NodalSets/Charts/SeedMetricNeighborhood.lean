@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.MetricJetAdmissibility
-import geometry.nodal_sets.elliptic.SeedRoundPatch
+import Geometry.NodalSets.Charts.MetricJetAdmissibility
+import Geometry.NodalSets.Elliptic.SeedRoundPatch
 
 namespace OAI
 

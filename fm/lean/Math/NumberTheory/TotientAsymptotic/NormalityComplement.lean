@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.NormalitySmoothCount
+import NumberTheory.TotientAsymptotic.NormalitySmoothCount
 
 namespace OAI
 

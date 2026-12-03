@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.NestedSupport
-import algebraic_geometry.intersection_theory.projection_formula.local.Principal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NestedSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.Principal
 
 /-! # Nested Support Stalk -/
 

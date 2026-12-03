@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.FreeSplit
-import number_theory.ordinary_correlations.high_trace.DivisorPathTemplate
-import number_theory.ordinary_correlations.high_trace.PackedGapPrefactor
+import NumberTheory.OrdinaryCorrelations.HighTrace.FreeSplit
+import NumberTheory.OrdinaryCorrelations.HighTrace.DivisorPathTemplate
+import NumberTheory.OrdinaryCorrelations.HighTrace.PackedGapPrefactor
 
 namespace OAI
 

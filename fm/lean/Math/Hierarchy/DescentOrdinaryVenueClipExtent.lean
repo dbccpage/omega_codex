@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryVenueClip
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentOrdinaryVenueClip
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Address range of the pitch-clipped ordinary receiver -/

@@ -1,7 +1,7 @@
-import hierarchy.DescentVenueMetadataPaidField
-import hierarchy.DescentOrdinaryArgumentsAfter
-import hierarchy.DescentDatedOrdinaryNodeBanks
-import hierarchy.DescentOrdinaryFinalCount
+import Hierarchy.DescentVenueMetadataPaidField
+import Hierarchy.DescentOrdinaryArgumentsAfter
+import Hierarchy.DescentDatedOrdinaryNodeBanks
+import Hierarchy.DescentOrdinaryFinalCount
 
 namespace OAI
 /-! # The original compact successor and its source metadata before the pair-count store -/

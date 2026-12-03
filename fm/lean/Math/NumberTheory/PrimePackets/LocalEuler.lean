@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.IdealSupport
-import number_theory.prime_packets.PrimeSums
+import NumberTheory.PrimePackets.IdealSupport
+import NumberTheory.PrimePackets.PrimeSums
 
 namespace OAI
 

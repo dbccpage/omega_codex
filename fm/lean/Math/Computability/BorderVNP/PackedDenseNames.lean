@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedNames
-import computability.border_vnp.ShortenEpochLocalRecords
+import Computability.BorderVNP.PackedNames
+import Computability.BorderVNP.ShortenEpochLocalRecords
 
 /-! # Dense physical layouts behind sparse descriptor arrays
 

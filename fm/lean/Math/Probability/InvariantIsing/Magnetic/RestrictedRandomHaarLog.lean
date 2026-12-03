@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.RestrictedCanonicalHaarLog
+import Probability.InvariantIsing.Magnetic.RestrictedCanonicalHaarLog
 
 namespace OAI
 

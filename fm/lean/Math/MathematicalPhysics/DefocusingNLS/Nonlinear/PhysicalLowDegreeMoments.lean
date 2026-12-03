@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSphereHarmonicSpan
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSphereHarmonicSpan
 
 namespace OAI
 

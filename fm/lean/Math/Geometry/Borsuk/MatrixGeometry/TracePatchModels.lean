@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.borsuk.local_parity.TraceLocalModels
-import geometry.borsuk.projectors.FinitePatch
-import geometry.borsuk.projectors.FiniteClosedCutoffs
+import Geometry.Borsuk.LocalParity.TraceLocalModels
+import Geometry.Borsuk.Projectors.FinitePatch
+import Geometry.Borsuk.Projectors.FiniteClosedCutoffs
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.MachinePadding
+import LinearAlgebra.SpectralBooks.MachinePadding
 import Mathlib.Tactic
 
 /-! # Local execution rules for the clocked signed computation tableau

@@ -1,4 +1,4 @@
-import measure_theory.self_similar.BallLimits
+import MeasureTheory.SelfSimilar.BallLimits
 
 namespace OAI
 

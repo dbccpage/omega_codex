@@ -1,4 +1,4 @@
-import analysis.nodal_length.GradientAnchors
+import Analysis.NodalLength.GradientAnchors
 
 namespace OAI
 

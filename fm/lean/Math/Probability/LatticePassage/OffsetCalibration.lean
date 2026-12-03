@@ -1,5 +1,5 @@
-import probability.lattice_passage.CalibrationShift
-import probability.lattice_passage.MetricConcentration
+import Probability.LatticePassage.CalibrationShift
+import Probability.LatticePassage.MetricConcentration
 
 namespace OAI
 

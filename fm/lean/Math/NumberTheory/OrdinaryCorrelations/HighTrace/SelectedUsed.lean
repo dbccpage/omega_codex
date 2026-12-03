@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.RootCode
-import number_theory.ordinary_correlations.high_trace.Index
+import NumberTheory.OrdinaryCorrelations.HighTrace.RootCode
+import NumberTheory.OrdinaryCorrelations.HighTrace.Index
 
 namespace OAI
 

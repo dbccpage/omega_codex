@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.TensorNilpotentDevissage
+import AlgebraicGeometry.HilbertScheme.Presentations.TensorNilpotentDevissage
 import Mathlib.RingTheory.Flat.Stability
 
 /-! # Maximal Ideal Flat Reduction -/

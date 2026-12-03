@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedCanonicalNativeSource
+import Combinatorics.Progressions.Estimates.PreparedCanonicalNativeSource
 
 namespace OAI
 

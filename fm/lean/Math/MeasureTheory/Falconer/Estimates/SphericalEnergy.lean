@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.GraphSchur
-import measure_theory.falconer.angular.SphereModel
-import measure_theory.falconer.shells.RadialShellMass
+import MeasureTheory.Falconer.Graphs.GraphSchur
+import MeasureTheory.Falconer.Angular.SphereModel
+import MeasureTheory.Falconer.Shells.RadialShellMass
 
 namespace OAI
 

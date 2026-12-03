@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.coordinate.LaurentSections
+import AlgebraicGeometry.Comparison.Betti.Coordinate.LaurentSections
 
 /-! # Sector To -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapePublicOperandStartup
-import computability.vpvnp.RAMProcessorBank
+import Computability.VPVNP.RAMTapePublicOperandStartup
+import Computability.VPVNP.RAMProcessorBank
 
 /-! # Installing the evaluated public operands in the actual processor bank
 

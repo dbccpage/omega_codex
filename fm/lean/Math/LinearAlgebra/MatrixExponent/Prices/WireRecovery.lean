@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.sphere.Seam
+import LinearAlgebra.MatrixExponent.Sphere.Seam
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import linear_algebra.matrix_exponent.prices.Space
-import linear_algebra.matrix_exponent.spectral.Placements
-import linear_algebra.matrix_exponent.spectral.Span
-import linear_algebra.matrix_exponent.sphere.TableMotion
-import linear_algebra.matrix_exponent.sphere.Width
-import linear_algebra.matrix_exponent.sphere.Coupled
+import LinearAlgebra.MatrixExponent.Prices.Space
+import LinearAlgebra.MatrixExponent.Spectral.Placements
+import LinearAlgebra.MatrixExponent.Spectral.Span
+import LinearAlgebra.MatrixExponent.Sphere.TableMotion
+import LinearAlgebra.MatrixExponent.Sphere.Width
+import LinearAlgebra.MatrixExponent.Sphere.Coupled
 
 section
 /-!

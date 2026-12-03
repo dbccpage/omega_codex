@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.RecordReplacementCatalogue
-import linear_algebra.spectral_books.port_graph.ReplacementCircuit
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementCatalogue
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementCircuit
 
 /-! # The shared table circuit attached to a catalogue of actual record terms -/
 

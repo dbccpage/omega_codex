@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.HilbertFamilyOfImmersion
-import algebraic_geometry.hilbert_scheme.presentations.HomFunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.HilbertFamilyOfImmersion
+import AlgebraicGeometry.HilbertScheme.Presentations.HomFunctor
 
 /-! # Fiber Hilbert Family -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.infinitesimal.ClopenSections
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.ClopenSections
 import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-! # Functions Comparison -/

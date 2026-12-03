@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.OpenFrames
-import algebraic_geometry.abelian_moduli.reference_family.open.FrameTransitionPullback
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FrameCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.OpenFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.FrameTransitionPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FrameCoordinates
 
 /-! # Transition -/
 

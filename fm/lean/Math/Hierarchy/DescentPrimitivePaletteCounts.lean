@@ -1,7 +1,7 @@
-import hierarchy.DescentRotorAlphabet
-import hierarchy.DescentPrimitiveRolePrice
-import hierarchy.DescentPrivateShapeNumbers
-import hierarchy.DescentGrainCalendar
+import Hierarchy.DescentRotorAlphabet
+import Hierarchy.DescentPrimitiveRolePrice
+import Hierarchy.DescentPrivateShapeNumbers
+import Hierarchy.DescentGrainCalendar
 
 namespace OAI
 /-! # Exact number and bit length of all possible primitive rotor labels -/

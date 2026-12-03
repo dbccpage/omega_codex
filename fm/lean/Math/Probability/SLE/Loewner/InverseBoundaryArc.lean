@@ -1,5 +1,5 @@
-import probability.sle.loewner.InverseBoundaryCluster
-import probability.sle.geometry.FiniteEnergyArcExtension
+import Probability.SLE.Loewner.InverseBoundaryCluster
+import Probability.SLE.Geometry.FiniteEnergyArcExtension
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeOwnPrefixStartup
+import Computability.VPVNP.RAMTapeOwnPrefixStartup
 
 /-!
 # Computing the live operand vector with the processor's own code as data

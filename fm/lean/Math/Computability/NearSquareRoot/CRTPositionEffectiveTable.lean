@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTPositionOpcodeCall
-import computability.near_square_root.CRTPositionEffectiveSweep
-import computability.near_square_root.CRTPositionProgramTableRun
-import computability.near_square_root.CRTPositionRowCommandClock
+import Computability.NearSquareRoot.CRTPositionOpcodeCall
+import Computability.NearSquareRoot.CRTPositionEffectiveSweep
+import Computability.NearSquareRoot.CRTPositionProgramTableRun
+import Computability.NearSquareRoot.CRTPositionRowCommandClock
 
 /-! # A generated P192 command for the complete position-table sweep -/
 

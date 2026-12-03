@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.DeterminantVariation
+import Analysis.AffineBernstein.DeterminantVariation
 
 namespace OAI
 

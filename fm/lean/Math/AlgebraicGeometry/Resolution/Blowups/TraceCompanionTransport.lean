@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.IncidenceTraceExponents
-import algebraic_geometry.resolution.blowups.IncidenceTraceComposition
-import algebraic_geometry.resolution.blowups.control_prefix.IdealTransforms
-import algebraic_geometry.resolution.blowups.uniform.WholePrefixCompanionTransport
+import AlgebraicGeometry.Resolution.Blowups.IncidenceTraceExponents
+import AlgebraicGeometry.Resolution.Blowups.IncidenceTraceComposition
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.IdealTransforms
+import AlgebraicGeometry.Resolution.Blowups.Uniform.WholePrefixCompanionTransport
 
 /-! # Trace Companion Transport -/
 

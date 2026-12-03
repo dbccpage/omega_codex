@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.NormFiberExtraction
-import number_theory.dirichlet_l.mellin.FiniteEulerRestoration
+import NumberTheory.DirichletL.PrimeRows.NormFiberExtraction
+import NumberTheory.DirichletL.Mellin.FiniteEulerRestoration
 
 namespace OAI
 

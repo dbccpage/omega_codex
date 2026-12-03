@@ -1,7 +1,7 @@
-import analysis.finite_factor.crossed_product.IndicatorProjection
-import analysis.finite_factor.diffuse.SmallPartitions
-import analysis.finite_factor.crossed_product.Trace
-import analysis.finite_factor.crossed_product.VacuumSeparating
+import Analysis.FiniteFactor.CrossedProduct.IndicatorProjection
+import Analysis.FiniteFactor.Diffuse.SmallPartitions
+import Analysis.FiniteFactor.CrossedProduct.Trace
+import Analysis.FiniteFactor.CrossedProduct.VacuumSeparating
 
 namespace OAI
 

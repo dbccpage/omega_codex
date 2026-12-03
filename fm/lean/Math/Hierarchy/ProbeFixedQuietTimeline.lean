@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedQuietCash
-import hierarchy.ProbeFixedQuietFeed
-import hierarchy.ProbeFixedQuietInputs
+import Hierarchy.ProbeFixedQuietCash
+import Hierarchy.ProbeFixedQuietFeed
+import Hierarchy.ProbeFixedQuietInputs
 
 namespace OAI
 /-! # The quiet intervals of the actual chronological billed register machine -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite_support.SupportRange
-import algebraic_geometry.divisors.line_bundles.finite_support.GraphProjection
-import algebraic_geometry.divisors.line_bundles.line_bundle.GenericClass
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.SupportRange
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.GraphProjection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GenericClass
 
 /-! # Whole Support -/
 

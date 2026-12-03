@@ -1,5 +1,5 @@
-import optimization.linear_programming.normal_subspace.Geometry
-import optimization.linear_programming.recovery.PriceMatrices
+import Optimization.LinearProgramming.NormalSubspace.Geometry
+import Optimization.LinearProgramming.Recovery.PriceMatrices
 
 /-! Populate the two high retained matrix windows from the ordinary row-major tape,
 including the empty system and the original register zero. -/

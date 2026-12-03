@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PeriodicLocalizedBump
+import Geometry.SurfaceImmersion.Primitive.PeriodicLocalizedBump
 
 namespace OAI
 

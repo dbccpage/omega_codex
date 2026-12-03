@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.SymmetryWordRange
+import Analysis.KadisonSimilarity.FreeProduct.SymmetryWordRange
 
 namespace OAI
 

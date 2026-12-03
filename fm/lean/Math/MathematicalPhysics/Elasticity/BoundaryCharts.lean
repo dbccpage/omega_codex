@@ -1,6 +1,6 @@
-import mathematical_physics.elasticity.Basic
-import mathematical_physics.elasticity.Extension
-import mathematical_physics.elasticity.BoundaryLayers
+import MathematicalPhysics.Elasticity.Basic
+import MathematicalPhysics.Elasticity.Extension
+import MathematicalPhysics.Elasticity.BoundaryLayers
 
 namespace OAI
 

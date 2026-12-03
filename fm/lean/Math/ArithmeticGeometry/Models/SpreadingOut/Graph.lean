@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.Image
+import ArithmeticGeometry.Models.SpreadingOut.Image
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-! # Graph -/

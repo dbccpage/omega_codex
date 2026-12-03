@@ -1,4 +1,4 @@
-import geometry.relativity.cks.HeatRadial
+import Geometry.Relativity.CKS.HeatRadial
 
 namespace OAI
 

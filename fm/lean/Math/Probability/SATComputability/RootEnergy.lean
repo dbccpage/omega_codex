@@ -1,5 +1,5 @@
-import probability.sat_computability.RelaxedEnergy
-import probability.diluted_spin.PoissonVariance
+import Probability.SATComputability.RelaxedEnergy
+import Probability.DilutedSpin.PoissonVariance
 
 namespace OAI
 

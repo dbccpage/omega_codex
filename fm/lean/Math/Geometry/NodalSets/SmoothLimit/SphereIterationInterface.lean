@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.RoundSphereEnergyData
-import geometry.nodal_sets.elliptic.IntrinsicOneStep
+import Geometry.NodalSets.Charts.RoundSphereEnergyData
+import Geometry.NodalSets.Elliptic.IntrinsicOneStep
 
 namespace OAI
 

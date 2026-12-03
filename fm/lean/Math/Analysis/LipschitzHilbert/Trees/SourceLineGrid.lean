@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourceGridPrediction
-import analysis.lipschitz_hilbert.trees.LineGridPrimitive
+import Analysis.LipschitzHilbert.Phase.SourceGridPrediction
+import Analysis.LipschitzHilbert.Trees.LineGridPrimitive
 
 namespace OAI
 

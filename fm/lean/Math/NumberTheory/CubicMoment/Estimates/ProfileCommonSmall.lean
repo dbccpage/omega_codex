@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ProfilePoissonTotal
-import number_theory.cubic_moment.estimates.SmallBCommonSum
+import NumberTheory.CubicMoment.Estimates.ProfilePoissonTotal
+import NumberTheory.CubicMoment.Estimates.SmallBCommonSum
 
 namespace OAI
 noncomputable section

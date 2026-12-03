@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HighIncidenceProgram
-import algorithms.subexponential_sat.sqrt_log.HashInputRestriction
-import algorithms.subexponential_sat.subexp.PaddedCompletion
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HighIncidenceProgram
+import Algorithms.SubexponentialSAT.SqrtLog.HashInputRestriction
+import Algorithms.SubexponentialSAT.Subexp.PaddedCompletion
 
 namespace OAI.Algorithms
 

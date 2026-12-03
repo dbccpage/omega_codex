@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.OrderedLatticeLevel
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.LatticeMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.OrderedLatticeLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.LatticeMap
 
 /-! # Division Naturality -/
 

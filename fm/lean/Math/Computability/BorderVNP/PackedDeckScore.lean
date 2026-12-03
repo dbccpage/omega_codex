@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedDeckScoreSum
-import computability.border_vnp.PackedDeckScoreMath
+import Computability.BorderVNP.PackedDeckScoreSum
+import Computability.BorderVNP.PackedDeckScoreMath
 
 /-! # Exact conditional-expectation score circuits at one deck refinement
 

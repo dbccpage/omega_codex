@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.WeakEquationLocalization
-import analysis.hodge_theory.decomposition.Local
+import Analysis.HodgeTheory.Decomposition.WeakEquationLocalization
+import Analysis.HodgeTheory.Decomposition.Local
 
 /-! # Weak -/
 

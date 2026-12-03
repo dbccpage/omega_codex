@@ -1,4 +1,4 @@
-import analysis.integral_means.CriticalCount
+import Analysis.IntegralMeans.CriticalCount
 
 namespace OAI
 

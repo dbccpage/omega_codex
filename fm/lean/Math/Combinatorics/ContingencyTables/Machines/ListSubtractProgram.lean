@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.BoundedCellShift
-import combinatorics.contingency_tables.machines.NetworkFeasibilityProgram
+import Combinatorics.ContingencyTables.Transport.BoundedCellShift
+import Combinatorics.ContingencyTables.Machines.NetworkFeasibilityProgram
 
 namespace OAI
 

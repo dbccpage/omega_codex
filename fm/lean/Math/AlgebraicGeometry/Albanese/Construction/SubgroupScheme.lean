@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.construction.ReducedFactor
-import algebraic_geometry.albanese.construction.WordPoints
+import AlgebraicGeometry.Albanese.Construction.ReducedFactor
+import AlgebraicGeometry.Albanese.Construction.WordPoints
 
 /-! # Subgroup Scheme -/
 

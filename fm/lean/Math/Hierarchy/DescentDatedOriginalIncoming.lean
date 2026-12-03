@@ -1,10 +1,10 @@
-import hierarchy.DescentOrdinarySignedEmission
-import hierarchy.DescentOrdinaryOriginalMarkBits
-import hierarchy.DescentDatedSignedDrawing
-import hierarchy.DescentDatedSignedNumbers
-import hierarchy.DescentDatedOriginalMarkKnown
-import hierarchy.DescentDatedOriginalSiteAddress
-import hierarchy.DescentOrdinaryPaddedParentGather
+import Hierarchy.DescentOrdinarySignedEmission
+import Hierarchy.DescentOrdinaryOriginalMarkBits
+import Hierarchy.DescentDatedSignedDrawing
+import Hierarchy.DescentDatedSignedNumbers
+import Hierarchy.DescentDatedOriginalMarkKnown
+import Hierarchy.DescentDatedOriginalSiteAddress
+import Hierarchy.DescentOrdinaryPaddedParentGather
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.SignedDrawing

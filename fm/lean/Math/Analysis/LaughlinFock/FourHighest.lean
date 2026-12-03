@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.FourTrace
+import Analysis.LaughlinFock.FourTrace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.coloring.Edges
-import linear_algebra.matrix_exponent.coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Coloring.Edges
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
 
 noncomputable section
 

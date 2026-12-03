@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSewnPhysicalOperands
-import computability.border_vnp.PackedSewnTileCost
-import computability.border_vnp.PackedSewnWireCost
+import Computability.BorderVNP.PackedSewnPhysicalOperands
+import Computability.BorderVNP.PackedSewnTileCost
+import Computability.BorderVNP.PackedSewnWireCost
 
 /-! # The gate and slot charge of both physical exterior operand passes -/
 

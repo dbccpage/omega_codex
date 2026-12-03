@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.vertical.DescentTranslation
-import algebraic_geometry.picard.poincare_bundle.FramedDescentPairing
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.DescentTranslation
+import AlgebraicGeometry.Picard.PoincareBundle.FramedDescentPairing
 
 /-! # Global Vertical Descent Character -/
 

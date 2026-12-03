@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.SlabPatch
+import RingTheory.DirectFiniteness.SlabPatch
 
 namespace OAI
 

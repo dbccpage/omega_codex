@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.SquareRootTransfer
+import NumberTheory.Ostmann.Preliminaries.SquareRootTransfer
 
 namespace OAI
 

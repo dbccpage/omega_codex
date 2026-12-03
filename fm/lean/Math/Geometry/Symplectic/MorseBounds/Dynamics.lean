@@ -1,4 +1,4 @@
-import geometry.symplectic.morse_bounds.FlowLinearization
+import Geometry.Symplectic.MorseBounds.FlowLinearization
 
 namespace OAI
 

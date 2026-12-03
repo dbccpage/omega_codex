@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.oracle_programs.TerminalMean
-import probability.log_concave.numerics.NormSubSqTwo
+import Probability.LogConcave.OraclePrograms.TerminalMean
+import Probability.LogConcave.Numerics.NormSubSqTwo
 
 namespace OAI
 

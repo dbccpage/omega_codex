@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.SpinWInv
+import Probability.ParisiFinite.SpinWInv
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.JointMixedCoefficientComparison
-import combinatorics.progressions.geometry.JetAxisCoordinates
-import combinatorics.progressions.sampling.ControlledJointGrid
-import combinatorics.progressions.sampling.CoveredJetSampler
+import Combinatorics.Progressions.Estimates.JointMixedCoefficientComparison
+import Combinatorics.Progressions.Geometry.JetAxisCoordinates
+import Combinatorics.Progressions.Sampling.ControlledJointGrid
+import Combinatorics.Progressions.Sampling.CoveredJetSampler
 
 namespace OAI
 

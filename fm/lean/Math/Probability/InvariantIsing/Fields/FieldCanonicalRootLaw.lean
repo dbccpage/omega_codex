@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldEndpointIntegrability
-import probability.invariant_ising.fields.FieldCanonicalVectorMoments
+import Probability.InvariantIsing.Fields.FieldEndpointIntegrability
+import Probability.InvariantIsing.Fields.FieldCanonicalVectorMoments
 
 namespace OAI
 

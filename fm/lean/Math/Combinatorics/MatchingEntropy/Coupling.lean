@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.Polyhedron
+import Combinatorics.MatchingEntropy.Polyhedron
 
 namespace OAI
 

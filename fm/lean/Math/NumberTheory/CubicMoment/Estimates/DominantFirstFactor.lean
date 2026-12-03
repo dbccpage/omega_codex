@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.FullSmoothFactor
-import number_theory.cubic_moment.estimates.DominantSmoothSizes
+import NumberTheory.CubicMoment.Estimates.FullSmoothFactor
+import NumberTheory.CubicMoment.Estimates.DominantSmoothSizes
 
 namespace OAI
 

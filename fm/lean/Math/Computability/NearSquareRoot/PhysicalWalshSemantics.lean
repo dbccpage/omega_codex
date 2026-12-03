@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshPlan
-import computability.near_square_root.KernelPassBank
+import Computability.NearSquareRoot.PhysicalWalshPlan
+import Computability.NearSquareRoot.KernelPassBank
 
 /-! # Exact semantics of normalized Walsh plans
 

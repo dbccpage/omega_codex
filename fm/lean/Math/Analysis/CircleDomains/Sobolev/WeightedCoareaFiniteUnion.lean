@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.WeightedCoareaUnion
+import Analysis.CircleDomains.Sobolev.WeightedCoareaUnion
 
 namespace OAI
 

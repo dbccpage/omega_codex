@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.C2HolderRegularity
+import Analysis.Normed.Function.Holder.C2HolderRegularity
 
 /-! A classical representative of a closed C²,α value has precisely the
 stored first and second derivatives, including at the boundary. -/

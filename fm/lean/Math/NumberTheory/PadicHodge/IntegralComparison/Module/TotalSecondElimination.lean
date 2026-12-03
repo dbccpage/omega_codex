@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.module.TotalSecondClasses
-import number_theory.padic_hodge.integral_comparison.module.TotalHorizontalBoundary
-import number_theory.padic_hodge.integral_comparison.module.CochainBoundary
+import NumberTheory.PadicHodge.IntegralComparison.Module.TotalSecondClasses
+import NumberTheory.PadicHodge.IntegralComparison.Module.TotalHorizontalBoundary
+import NumberTheory.PadicHodge.IntegralComparison.Module.CochainBoundary
 
 /-! # Total Second Elimination -/
 

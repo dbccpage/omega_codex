@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.AllTestPicardUniversality
-import algebraic_geometry.abelian_moduli.reference_family.reference.InfinitesimalPicardConstruction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.AllTestPicardUniversality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.InfinitesimalPicardConstruction
 
 /-! # Picard Construction -/
 

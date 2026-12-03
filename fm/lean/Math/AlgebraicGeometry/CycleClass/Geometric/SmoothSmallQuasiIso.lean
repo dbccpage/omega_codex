@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.SmoothSubdivisionSmall
-import algebraic_geometry.cycle_class.geometric.EventuallySmall
-import algebraic_topology.cohomology.singular.ManifoldSmoothSmallRange
+import AlgebraicGeometry.CycleClass.Geometric.SmoothSubdivisionSmall
+import AlgebraicGeometry.CycleClass.Geometric.EventuallySmall
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothSmallRange
 
 /-! # Smooth Small Quasi Iso -/
 

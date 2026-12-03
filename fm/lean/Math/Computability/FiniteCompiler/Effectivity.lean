@@ -1,4 +1,4 @@
-import computability.finite_compiler.Normalization
+import Computability.FiniteCompiler.Normalization
 
 namespace OAI
 

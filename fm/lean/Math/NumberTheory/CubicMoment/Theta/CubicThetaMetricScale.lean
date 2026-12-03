@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaHermitianMetric
+import NumberTheory.CubicMoment.Theta.CubicThetaHermitianMetric
 
 namespace OAI
 

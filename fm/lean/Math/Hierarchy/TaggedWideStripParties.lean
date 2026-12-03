@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideSiteNumber
-import hierarchy.TaggedWideSiteScatter
-import hierarchy.ProbePayloadPlacement
-import hierarchy.ProbeStripOccupancy
+import Hierarchy.TaggedWideSiteNumber
+import Hierarchy.TaggedWideSiteScatter
+import Hierarchy.ProbePayloadPlacement
+import Hierarchy.ProbeStripOccupancy
 
 namespace OAI
 /-! # The actual eligible strip parties in the native census -/

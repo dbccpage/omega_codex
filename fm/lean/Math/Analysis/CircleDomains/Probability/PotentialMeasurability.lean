@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.PotentialRectangleMeasurability
-import analysis.circle_domains.topology.RectangleNeighborhoods
-import analysis.circle_domains.sobolev.SmoothRealSphereMaps
+import Analysis.CircleDomains.Probability.PotentialRectangleMeasurability
+import Analysis.CircleDomains.Topology.RectangleNeighborhoods
+import Analysis.CircleDomains.Sobolev.SmoothRealSphereMaps
 
 namespace OAI
 

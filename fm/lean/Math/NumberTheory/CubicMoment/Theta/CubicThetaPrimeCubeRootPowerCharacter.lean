@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootDeepCharacter
-import number_theory.cubic_moment.theta.CubicThetaPrimePowerFourier
-import number_theory.cubic_moment.theta.CubicThetaPrimeDilation
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootDeepCharacter
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimePowerFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeDilation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.einstein_four.ActualJacobiODEExistence
-import geometry.einstein_four.JacobiODEPositivity
+import Geometry.EinsteinFour.ActualJacobiODEExistence
+import Geometry.EinsteinFour.JacobiODEPositivity
 import Mathlib.Analysis.Normed.Operator.Mul
 import Mathlib.Analysis.Normed.Operator.Prod
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ScalarRingAction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ScalarRingAction
 import Mathlib.Algebra.Algebra.Basic
 
 /-! # Sheaf Coefficient Algebra -/

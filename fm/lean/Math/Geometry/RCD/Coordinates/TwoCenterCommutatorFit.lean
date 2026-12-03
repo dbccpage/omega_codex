@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.TwoCenterRadialFits
-import geometry.rcd.harmonic.AffineCommutatorResidual
+import Geometry.RCD.Coordinates.TwoCenterRadialFits
+import Geometry.RCD.Harmonic.AffineCommutatorResidual
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.FibreContinuity
-import geometry.borsuk.support.PurityChart
-import geometry.borsuk.matrix_geometry.BlockVector
+import Geometry.Borsuk.MatrixGeometry.FibreContinuity
+import Geometry.Borsuk.Support.PurityChart
+import Geometry.Borsuk.MatrixGeometry.BlockVector
 
 namespace OAI
 

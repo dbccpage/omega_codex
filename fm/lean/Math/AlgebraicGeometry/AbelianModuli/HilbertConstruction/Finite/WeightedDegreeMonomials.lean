@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.WeightedVeroneseGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.WeightedVeroneseGeneration
 
 /-! # Weighted Degree Monomials -/
 

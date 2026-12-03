@@ -1,5 +1,5 @@
-import probability.free_ising.trees.OpenClusterGeometry
-import probability.free_ising.trees.PercolationSurvival
+import Probability.FreeIsing.Trees.OpenClusterGeometry
+import Probability.FreeIsing.Trees.PercolationSurvival
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorSlotOwnerFootprint
-import computability.vpvnp.CompressorSlotFillFootprint
-import computability.vpvnp.CompressorSlotBaseFootprint
-import computability.vpvnp.CompressorSlotRunUnique
-import computability.vpvnp.CompressorShrinkSlotFootprint
+import Computability.VPVNP.CompressorSlotOwnerFootprint
+import Computability.VPVNP.CompressorSlotFillFootprint
+import Computability.VPVNP.CompressorSlotBaseFootprint
+import Computability.VPVNP.CompressorSlotRunUnique
+import Computability.VPVNP.CompressorShrinkSlotFootprint
 
 /-!
 # Access bounds of the five sorted-slot workers on the selected branch

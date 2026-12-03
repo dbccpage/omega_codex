@@ -1,8 +1,8 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
-import computability.unique_games.decoding.MaskMomentLemmas
-import computability.unique_games.games.Variation
+import Computability.UniqueGames.Decoding.MaskMomentLemmas
+import Computability.UniqueGames.Games.Variation
 
 namespace OAI
 

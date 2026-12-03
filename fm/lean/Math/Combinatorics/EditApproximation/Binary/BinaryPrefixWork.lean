@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryDistanceWork
+import Combinatorics.EditApproximation.Binary.BinaryDistanceWork
 
 namespace OAI
 

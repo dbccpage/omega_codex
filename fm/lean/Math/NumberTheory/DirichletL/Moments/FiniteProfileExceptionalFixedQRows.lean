@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalFixedQBlock
-import number_theory.dirichlet_l.moments.SecondPhysicalBlock
-import number_theory.dirichlet_l.moments.SecondExceptionalKernel
-import number_theory.dirichlet_l.moments.SecondDivisorSupport
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalFixedQBlock
+import NumberTheory.DirichletL.Moments.SecondPhysicalBlock
+import NumberTheory.DirichletL.Moments.SecondExceptionalKernel
+import NumberTheory.DirichletL.Moments.SecondDivisorSupport
 
 namespace OAI
 

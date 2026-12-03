@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.evolution.JetParity
-import probability.sk_value.coercivity.ZeroFlux
+import Probability.SKValue.Evolution.JetParity
+import Probability.SKValue.Coercivity.ZeroFlux
 
 namespace OAI
 

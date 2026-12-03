@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.spectral.PolarOrbitInvariance
-import analysis.irrational_rotation.operators.AtomicNonscalarProjection
-import analysis.irrational_rotation.operators.ProjectionAtomOrbit
+import Analysis.IrrationalRotation.Spectral.PolarOrbitInvariance
+import Analysis.IrrationalRotation.Operators.AtomicNonscalarProjection
+import Analysis.IrrationalRotation.Operators.ProjectionAtomOrbit
 
 namespace OAI
 

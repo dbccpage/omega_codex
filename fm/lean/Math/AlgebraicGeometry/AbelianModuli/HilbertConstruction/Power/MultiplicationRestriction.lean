@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SectionTransitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.SectionRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.RestrictionMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SectionTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.SectionRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.RestrictionMaps
 
 /-! # Multiplication Restriction -/
 

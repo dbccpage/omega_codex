@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.RelativeDescending
-import topology.artin_groups.parabolic_intersections.RelativeTieLower
+import Topology.ArtinGroups.ParabolicIntersections.RelativeDescending
+import Topology.ArtinGroups.ParabolicIntersections.RelativeTieLower
 
 namespace OAI
 

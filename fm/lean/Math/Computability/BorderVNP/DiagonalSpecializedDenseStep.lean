@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenRetable
-import computability.border_vnp.PackedHistoryDenseStep
+import Computability.BorderVNP.ShortenRetable
+import Computability.BorderVNP.PackedHistoryDenseStep
 
 /-! # Specialized profile expansion in the serializer's actual row order
 

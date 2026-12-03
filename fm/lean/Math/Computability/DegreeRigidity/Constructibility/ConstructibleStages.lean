@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.ConstructibleBase
+import Computability.DegreeRigidity.Constructibility.ConstructibleBase
 import Mathlib.SetTheory.ZFC.Ordinal
 
 namespace OAI

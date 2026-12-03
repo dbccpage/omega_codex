@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.InitializedFluid
-import mathematical_physics.navier_stokes.forced_computation.programs.LogarithmicSpatialForce
-import mathematical_physics.navier_stokes.shear_flows.StageFlow
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.InitializedFluid
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.LogarithmicSpatialForce
+import MathematicalPhysics.NavierStokes.ShearFlows.StageFlow
 
 namespace OAI
 

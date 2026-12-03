@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.analysis.OwnListEnergy
-import computability.vertex_cover.analysis.SelectedIntegralAbs
+import Computability.VertexCover.Analysis.OwnListEnergy
+import Computability.VertexCover.Analysis.SelectedIntegralAbs
 
 namespace OAI
 

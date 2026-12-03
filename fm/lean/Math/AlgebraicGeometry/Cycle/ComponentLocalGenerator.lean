@@ -14,12 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.local_homology.ChartFundamentalClass
-import algebraic_geometry.cycle.ComponentNormalCoordinates
-import algebraic_geometry.complex_point.ProjectiveHausdorff
-import algebraic_topology.local_homology.ChartFundamentalClassGenerator
-import algebraic_topology.local_homology.FundamentalClassGenerator
-import algebraic_topology.local_homology.PuncturedEuclidean
+import AlgebraicTopology.LocalHomology.ChartFundamentalClass
+import AlgebraicGeometry.Cycle.ComponentNormalCoordinates
+import AlgebraicGeometry.ComplexPoint.ProjectiveHausdorff
+import AlgebraicTopology.LocalHomology.ChartFundamentalClassGenerator
+import AlgebraicTopology.LocalHomology.FundamentalClassGenerator
+import AlgebraicTopology.LocalHomology.PuncturedEuclidean
 
 /-! # Component Local Generator -/
 

@@ -1,7 +1,7 @@
-import algebraic_topology.de_rham.comparison.GeometricCycleTrace
-import algebraic_geometry.cycle_class.geometric.RegularFundamentalTrace
-import algebraic_geometry.cycle_class.geometric.RelativeUniversalCoefficientNaturality
-import algebraic_topology.duality.poincare.RelativeRationalEvaluationComparison
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleTrace
+import AlgebraicGeometry.CycleClass.Geometric.RegularFundamentalTrace
+import AlgebraicGeometry.CycleClass.Geometric.RelativeUniversalCoefficientNaturality
+import AlgebraicTopology.Duality.Poincare.RelativeRationalEvaluationComparison
 
 /-! # Geometric Cycle Trace Meaning -/
 

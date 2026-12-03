@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.FixedJoinSpectrum
-import analysis.biholder_transport.volume.UniformJacobian
-import analysis.biholder_transport.convexity.EndpointLowerJet
+import Analysis.BiholderTransport.LinearAlgebra.FixedJoinSpectrum
+import Analysis.BiholderTransport.Volume.UniformJacobian
+import Analysis.BiholderTransport.Convexity.EndpointLowerJet
 
 namespace OAI
 

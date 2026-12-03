@@ -1,5 +1,5 @@
-import combinatorics.second_neighborhood.SubsetAugmentation
-import combinatorics.second_neighborhood.Deletion
+import Combinatorics.SecondNeighborhood.SubsetAugmentation
+import Combinatorics.SecondNeighborhood.Deletion
 
 namespace OAI
 

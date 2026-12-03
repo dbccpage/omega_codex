@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.UpperScalarCutProjection
-import computability.perfect_completeness.decoding.UpperScalarFreshProjectionLemmas
-import computability.perfect_completeness.foundations.ProjectedWholeCut
+import Computability.PerfectCompleteness.Decoding.UpperScalarCutProjection
+import Computability.PerfectCompleteness.Decoding.UpperScalarFreshProjectionLemmas
+import Computability.PerfectCompleteness.Foundations.ProjectedWholeCut
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.periodic.Gradient
+import Analysis.PDE.Dirichlet.Periodic.Gradient
 
 open Set Filter Module
 open scoped Topology Matrix ComplexOrder

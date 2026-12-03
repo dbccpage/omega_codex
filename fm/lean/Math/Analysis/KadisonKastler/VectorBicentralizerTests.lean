@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CentralDefectStateBound
+import Analysis.KadisonKastler.CentralDefectStateBound
 import Mathlib.Analysis.CStarAlgebra.Unitary.Span
 
 namespace OAI

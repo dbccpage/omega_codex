@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SourceRectangleMask
-import number_theory.dirichlet_l.moments.SecondHeightFamily
-import number_theory.dirichlet_l.moments.RestrictedSource
+import NumberTheory.DirichletL.Moments.SourceRectangleMask
+import NumberTheory.DirichletL.Moments.SecondHeightFamily
+import NumberTheory.DirichletL.Moments.RestrictedSource
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.matroid_prophet.residual.Generators
-import probability.matroid_prophet.RankAccounting
+import Probability.MatroidProphet.Residual.Generators
+import Probability.MatroidProphet.RankAccounting
 
 namespace OAI
 

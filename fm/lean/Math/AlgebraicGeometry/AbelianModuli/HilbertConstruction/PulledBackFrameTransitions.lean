@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PulledBackFrameUnits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PulledBackFrameUnits
 
 /-! # Pulled Back Frame Transitions -/
 

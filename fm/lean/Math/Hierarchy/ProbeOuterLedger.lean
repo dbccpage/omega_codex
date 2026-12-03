@@ -1,6 +1,6 @@
-import hierarchy.ProbeOuterAccount
-import hierarchy.ProbeOuterSchedule
-import hierarchy.ProbeBudget
+import Hierarchy.ProbeOuterAccount
+import Hierarchy.ProbeOuterSchedule
+import Hierarchy.ProbeBudget
 
 namespace OAI
 /-! # Budget for every history of the finite outer probing procedure -/

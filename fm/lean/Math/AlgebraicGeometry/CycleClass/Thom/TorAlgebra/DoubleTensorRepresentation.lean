@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.TensorProjectionFormula
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.TensorProjectionFormula
 
 /-! # Double Tensor Representation -/
 

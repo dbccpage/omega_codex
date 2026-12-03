@@ -1,4 +1,4 @@
-import geometry.arnold.Model
+import Geometry.Arnold.Model
 
 namespace OAI
 

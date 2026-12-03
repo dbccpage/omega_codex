@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.EquivariantBicommutant
-import analysis.commutator.MatrixStageGNSGeneration
+import Analysis.Commutator.EquivariantBicommutant
+import Analysis.Commutator.MatrixStageGNSGeneration
 
 namespace OAI
 

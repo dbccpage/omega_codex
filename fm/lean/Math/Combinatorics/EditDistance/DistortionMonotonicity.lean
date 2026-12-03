@@ -1,5 +1,5 @@
-import combinatorics.edit_distance.Distortion
-import combinatorics.edit_distance.Metric
+import Combinatorics.EditDistance.Distortion
+import Combinatorics.EditDistance.Metric
 
 namespace OAI
 

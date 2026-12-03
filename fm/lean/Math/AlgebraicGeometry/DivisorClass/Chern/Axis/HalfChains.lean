@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.axis.Half
-import algebraic_geometry.divisor_class.chern.rational.AxisInterval
-import algebraic_geometry.divisor_class.chern.OrthantBoundaryRepresentatives
+import AlgebraicGeometry.DivisorClass.Chern.Axis.Half
+import AlgebraicGeometry.DivisorClass.Chern.Rational.AxisInterval
+import AlgebraicGeometry.DivisorClass.Chern.OrthantBoundaryRepresentatives
 
 /-! # Half Chains -/
 

@@ -1,4 +1,4 @@
-import linear_algebra.tensor_spectrum.Growth
+import LinearAlgebra.TensorSpectrum.Growth
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Order.ConditionallyCompleteLattice.Basic
 

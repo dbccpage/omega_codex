@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicPeriodAnalytic
-import representation_theory.theta.kernel.IntrinsicSquareRootAnalytic
-import representation_theory.theta.kernel.IntrinsicParameterGraph
+import RepresentationTheory.Theta.Kernel.IntrinsicPeriodAnalytic
+import RepresentationTheory.Theta.Kernel.IntrinsicSquareRootAnalytic
+import RepresentationTheory.Theta.Kernel.IntrinsicParameterGraph
 
 /-! # Intrinsic Frame Analytic -/
 

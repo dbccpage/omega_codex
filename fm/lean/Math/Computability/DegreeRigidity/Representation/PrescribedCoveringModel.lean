@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.PrescribedModelRestriction
+import Computability.DegreeRigidity.Representation.PrescribedModelRestriction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.EmbeddingProducts
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectiveTargetIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.EmbeddingProducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectiveTargetIso
 
 /-! # Presentation Section Data -/
 

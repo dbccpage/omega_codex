@@ -4,9 +4,9 @@ import Mathlib.Geometry.Manifold.Algebra.LieGroup
 import Mathlib.Geometry.Manifold.Diffeomorph
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import Mathlib.Topology.Algebra.Module.ModuleTopology
-import combinatorics.progressions.estimates.RightCosetEDistance
-import combinatorics.progressions.geometry.LieCoordinateSmooth
-import combinatorics.progressions.linear.RationalSpanCoordinates
+import Combinatorics.Progressions.Estimates.RightCosetEDistance
+import Combinatorics.Progressions.Geometry.LieCoordinateSmooth
+import Combinatorics.Progressions.Linear.RationalSpanCoordinates
 
 namespace OAI
 

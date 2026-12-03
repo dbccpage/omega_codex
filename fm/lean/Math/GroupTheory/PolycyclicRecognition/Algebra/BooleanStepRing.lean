@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RingTraceProjectivity
+import GroupTheory.PolycyclicRecognition.Algebra.RingTraceProjectivity
 import Mathlib.Data.Set.Finite.Powerset
 
 namespace OAI

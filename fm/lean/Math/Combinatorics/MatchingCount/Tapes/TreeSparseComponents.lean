@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeReachCorrect
+import Combinatorics.MatchingCount.Machines.TreeReachCorrect
 
 namespace OAI
 

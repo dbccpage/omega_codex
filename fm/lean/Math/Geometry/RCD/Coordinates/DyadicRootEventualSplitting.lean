@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.DyadicRootGramConvergence
-import geometry.rcd.harmonic.FirstOrderFromConvergingGrams
-import geometry.rcd.metric.RescaledBallVolume
+import Geometry.RCD.Harmonic.DyadicRootGramConvergence
+import Geometry.RCD.Harmonic.FirstOrderFromConvergingGrams
+import Geometry.RCD.Metric.RescaledBallVolume
 
 namespace OAI
 

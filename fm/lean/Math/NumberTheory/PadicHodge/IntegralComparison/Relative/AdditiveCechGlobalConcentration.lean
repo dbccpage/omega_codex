@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.additive.OrderedCechConcentration
-import number_theory.padic_hodge.integral_comparison.relative_cech.ConcentrationNaturality
-import number_theory.padic_hodge.integral_comparison.relative.SupportedPureClass
+import NumberTheory.PadicHodge.IntegralComparison.Additive.OrderedCechConcentration
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.ConcentrationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Relative.SupportedPureClass
 
 /-! # Additive Cech Global Concentration -/
 

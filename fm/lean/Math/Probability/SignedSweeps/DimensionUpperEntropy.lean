@@ -1,5 +1,5 @@
-import probability.signed_sweeps.SignedPairDimension
-import probability.signed_sweeps.PairDecomposition
+import Probability.SignedSweeps.SignedPairDimension
+import Probability.SignedSweeps.PairDecomposition
 
 namespace OAI
 

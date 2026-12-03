@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.OrientedSliceBalls
-import measure_theory.falconer.slicing.SliceScaling
+import MeasureTheory.Falconer.Slicing.OrientedSliceBalls
+import MeasureTheory.Falconer.Slicing.SliceScaling
 
 namespace OAI
 

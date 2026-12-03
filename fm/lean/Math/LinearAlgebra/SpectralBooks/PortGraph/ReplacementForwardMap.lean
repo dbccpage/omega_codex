@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.port_graph.PlanarAssemblyIncidence
-import linear_algebra.spectral_books.port_graph.ReplacementEncoder
-import linear_algebra.spectral_books.port_graph.ReplacementUniform
-import linear_algebra.spectral_books.port_graph.RecordReplacementSmallShape
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementEncoder
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementUniform
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementSmallShape
 
 /-! # The rooted numbered map of a forward replacement
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.MellinWeightedLogPhase
+import NumberTheory.JointDickman.Analysis.MellinWeightedLogPhase
 
 namespace OAI
 

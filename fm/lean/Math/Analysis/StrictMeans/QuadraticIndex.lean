@@ -1,4 +1,4 @@
-import analysis.strict_means.SmoothIndexHomotopy
+import Analysis.StrictMeans.SmoothIndexHomotopy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projection.RegularTo
-import algebraic_geometry.divisors.line_bundles.scheme.AbsoluteCycleClass
+import AlgebraicGeometry.Divisors.LineBundles.Projection.RegularTo
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.AbsoluteCycleClass
 
 /-! # Absolute Projection -/
 

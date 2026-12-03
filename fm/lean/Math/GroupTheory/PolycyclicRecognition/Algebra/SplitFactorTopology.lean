@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FactorExtensionTopology
-import group_theory.polycyclic_recognition.geometry.SemidirectProductTopology
+import GroupTheory.PolycyclicRecognition.Algebra.FactorExtensionTopology
+import GroupTheory.PolycyclicRecognition.Geometry.SemidirectProductTopology
 import Mathlib.GroupTheory.GroupExtension.Basic
 
 namespace OAI

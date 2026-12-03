@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PulledSectionCompletenessCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PulledSectionCompletenessCriterion
 
 /-! # Family Base Change -/
 

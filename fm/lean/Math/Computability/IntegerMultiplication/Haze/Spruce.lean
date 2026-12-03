@@ -1,4 +1,4 @@
-import computability.integer_multiplication.haze.Pal
+import Computability.IntegerMultiplication.Haze.Pal
 
 namespace OAI
 namespace Computability

@@ -1,8 +1,8 @@
-import hierarchy.DescentReachedPointerCases
-import hierarchy.DescentOrdinaryRawOperandOrigin
-import hierarchy.DescentDatedSampledDenseTicket
-import hierarchy.DescentIssuedOperandKey
-import hierarchy.DescentReachedPointerVenue
+import Hierarchy.DescentReachedPointerCases
+import Hierarchy.DescentOrdinaryRawOperandOrigin
+import Hierarchy.DescentDatedSampledDenseTicket
+import Hierarchy.DescentIssuedOperandKey
+import Hierarchy.DescentReachedPointerVenue
 
 namespace OAI
 /-! The selected original private column, its true old first-use ordinal, and the reached donor rank. -/

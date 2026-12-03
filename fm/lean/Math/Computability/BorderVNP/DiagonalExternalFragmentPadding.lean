@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalFragmentRestore
-import computability.border_vnp.DiagonalExternalFragmentCables
+import Computability.BorderVNP.DiagonalExternalFragmentRestore
+import Computability.BorderVNP.DiagonalExternalFragmentCables
 
 /-! # Grouped port coverage in the complete physical sparse stream
 

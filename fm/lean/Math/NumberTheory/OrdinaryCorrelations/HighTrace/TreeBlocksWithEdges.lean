@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.TreeEdgeInjective
+import NumberTheory.OrdinaryCorrelations.HighTrace.TreeEdgeInjective
 
 namespace OAI
 

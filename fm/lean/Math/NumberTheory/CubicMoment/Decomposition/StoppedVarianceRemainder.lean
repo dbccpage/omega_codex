@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedCommonRemainder
+import NumberTheory.CubicMoment.Decomposition.StoppedCommonRemainder
 
 namespace OAI
 

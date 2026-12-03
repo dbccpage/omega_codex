@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.SmoothCurveImage
-import analysis.circle_domains.sobolev.SmoothPathIntersections
-import analysis.circle_domains.probability.PathImageOccupation
+import Analysis.CircleDomains.Sobolev.SmoothCurveImage
+import Analysis.CircleDomains.Sobolev.SmoothPathIntersections
+import Analysis.CircleDomains.Probability.PathImageOccupation
 
 namespace OAI
 

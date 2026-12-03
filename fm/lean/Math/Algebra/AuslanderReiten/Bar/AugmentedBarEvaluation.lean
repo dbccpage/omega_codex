@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.BarBalancedEquiv
+import Algebra.AuslanderReiten.Bar.BarBalancedEquiv
 
 namespace OAI
 

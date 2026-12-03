@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedRectangle
-import hierarchy.DescentMeasuredPortProof
+import Hierarchy.DescentPackedRectangle
+import Hierarchy.DescentMeasuredPortProof
 
 namespace OAI
 /-! # Combine the true sparse header and the packed emitted estimator rectangle -/

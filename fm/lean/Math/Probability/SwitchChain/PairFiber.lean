@@ -1,4 +1,4 @@
-import probability.switch_chain.Definitions
+import Probability.SwitchChain.Definitions
 
 namespace OAI
 

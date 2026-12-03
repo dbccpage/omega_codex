@@ -1,4 +1,4 @@
-import hierarchy.DescentFiveRawFields
+import Hierarchy.DescentFiveRawFields
 
 namespace OAI
 /-! # Linear instruction price of the full padded five-column issued graph -/

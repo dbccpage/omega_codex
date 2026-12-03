@@ -1,6 +1,6 @@
 import Mathlib.Data.List.OfFn
-import computability.unique_games.games.SubdivisionTarget
-import computability.unique_games.reduction.GameEncodingSizeLemmas
+import Computability.UniqueGames.Games.SubdivisionTarget
+import Computability.UniqueGames.Reduction.GameEncodingSizeLemmas
 
 namespace OAI
 

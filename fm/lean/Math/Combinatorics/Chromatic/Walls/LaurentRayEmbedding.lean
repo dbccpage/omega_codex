@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.QuantumTorus
+import Combinatorics.Chromatic.QuantumTorus.QuantumTorus
 
 namespace OAI
 

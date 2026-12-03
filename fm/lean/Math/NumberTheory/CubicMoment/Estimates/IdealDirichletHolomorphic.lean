@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.IdealDirichletInverse
+import NumberTheory.CubicMoment.Estimates.IdealDirichletInverse
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 
 namespace OAI

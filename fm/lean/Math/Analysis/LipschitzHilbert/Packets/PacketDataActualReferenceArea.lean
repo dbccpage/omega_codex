@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataRecenteredReferenceConditions
+import Analysis.LipschitzHilbert.Packets.PacketDataRecenteredReferenceConditions
 
 namespace OAI
 

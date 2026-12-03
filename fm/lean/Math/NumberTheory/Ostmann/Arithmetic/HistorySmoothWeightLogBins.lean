@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightAtoms
-import number_theory.ostmann.arithmetic.HistorySmoothWeightProductDeriv
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightAtoms
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightProductDeriv
 
 namespace OAI
 

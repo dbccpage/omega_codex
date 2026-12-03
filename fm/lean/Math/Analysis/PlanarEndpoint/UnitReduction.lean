@@ -1,11 +1,11 @@
-import analysis.planar_endpoint.Extension
-import analysis.planar_endpoint.Fourier
-import analysis.planar_endpoint.FrequencyWeak
-import analysis.planar_endpoint.GraphReduction
-import analysis.planar_endpoint.GraphScaling
-import analysis.planar_endpoint.GraphSelection
-import analysis.planar_endpoint.GraphTree
-import analysis.planar_endpoint.UnitScaling
+import Analysis.PlanarEndpoint.Extension
+import Analysis.PlanarEndpoint.Fourier
+import Analysis.PlanarEndpoint.FrequencyWeak
+import Analysis.PlanarEndpoint.GraphReduction
+import Analysis.PlanarEndpoint.GraphScaling
+import Analysis.PlanarEndpoint.GraphSelection
+import Analysis.PlanarEndpoint.GraphTree
+import Analysis.PlanarEndpoint.UnitScaling
 
 namespace OAI
 

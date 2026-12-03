@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.batch_descent.Header
-import linear_algebra.matrix_exponent.assembly.Select
-import linear_algebra.matrix_exponent.batch_descent.Observed
+import LinearAlgebra.MatrixExponent.BatchDescent.Header
+import LinearAlgebra.MatrixExponent.Assembly.Select
+import LinearAlgebra.MatrixExponent.BatchDescent.Observed
 
 /-!
 # Summing the port tape

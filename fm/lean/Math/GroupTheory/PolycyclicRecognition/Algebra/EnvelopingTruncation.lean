@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.EnvelopingDerivation
-import group_theory.polycyclic_recognition.algebra.BoundedWordAlgebra
+import GroupTheory.PolycyclicRecognition.Algebra.EnvelopingDerivation
+import GroupTheory.PolycyclicRecognition.Algebra.BoundedWordAlgebra
 import Mathlib.RingTheory.TwoSidedIdeal.Operations
 
 namespace OAI

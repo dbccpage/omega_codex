@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeBootPinStart
-import computability.border_vnp.DiagonalNativeProfilePrefix
+import Computability.BorderVNP.DiagonalNativeBootPinStart
+import Computability.BorderVNP.DiagonalNativeProfilePrefix
 
 /-! # Readback on each returning geometry prefix of the physical pin start -/
 

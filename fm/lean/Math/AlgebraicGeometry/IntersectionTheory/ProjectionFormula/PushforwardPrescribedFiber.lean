@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.PushforwardFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PushforwardFiber
 
 /-! # Pushforward Prescribed Fiber -/
 

@@ -1,4 +1,4 @@
-import analysis.o_infinity.FockRangeProjection
+import Analysis.OInfinity.FockRangeProjection
 
 namespace OAI
 

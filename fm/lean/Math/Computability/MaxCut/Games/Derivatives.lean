@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.CoordinateTransport
+import Computability.MaxCut.Games.CoordinateTransport
 
 namespace OAI
 

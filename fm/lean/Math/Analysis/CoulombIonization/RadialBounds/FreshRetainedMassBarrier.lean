@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.ActualLowInverseBarrier
+import Analysis.CoulombIonization.RadialBounds.ActualLowInverseBarrier
 
 namespace OAI
 

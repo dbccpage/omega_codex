@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.IdealFactorization
-import number_theory.dirichlet_l.detector.IdealUnit
+import NumberTheory.DirichletL.Detector.IdealFactorization
+import NumberTheory.DirichletL.Detector.IdealUnit
 
 namespace OAI
 

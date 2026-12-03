@@ -1,5 +1,5 @@
-import analysis.cotype.FiniteL2Dual
-import analysis.cotype.Damping
+import Analysis.Cotype.FiniteL2Dual
+import Analysis.Cotype.Damping
 
 namespace OAI
 

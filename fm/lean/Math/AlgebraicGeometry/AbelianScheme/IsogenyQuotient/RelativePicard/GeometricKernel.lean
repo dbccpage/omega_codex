@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.ParameterCharacterRecovery
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.PicardPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.ParameterCharacterRecovery
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.PicardPullback
 
 /-! # Geometric Kernel -/
 

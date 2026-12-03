@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.tensor_products.MatrixTensorDecomposition
-import analysis.jiang_su.absorption.RealUnitaryFlow
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.TensorProducts.MatrixTensorDecomposition
+import Analysis.JiangSu.Absorption.RealUnitaryFlow
 
 namespace OAI
 

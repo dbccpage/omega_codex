@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.dimension.HistoryFiniteExistence
-import algebraic_geometry.resolution.blowups.dimension.HistoryProgramNaturality
-import algebraic_geometry.resolution.blowups.dimension.HistoryProgramAuxiliary
+import AlgebraicGeometry.Resolution.Blowups.Dimension.HistoryFiniteExistence
+import AlgebraicGeometry.Resolution.Blowups.Dimension.HistoryProgramNaturality
+import AlgebraicGeometry.Resolution.Blowups.Dimension.HistoryProgramAuxiliary
 
 /-! # Positive Dimension Has -/
 

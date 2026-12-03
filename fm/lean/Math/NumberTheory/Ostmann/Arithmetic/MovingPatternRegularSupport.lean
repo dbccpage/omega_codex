@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSeparatedPageDeletion
-import number_theory.ostmann.arithmetic.MovingPatternArithmeticData
+import NumberTheory.Ostmann.Arithmetic.MovingSeparatedPageDeletion
+import NumberTheory.Ostmann.Arithmetic.MovingPatternArithmeticData
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedData
-import three_flat.routing.PackedRows
-import three_flat.routing.CompareWord
+import Hierarchy.TaggedData
+import ThreeFlat.Routing.PackedRows
+import ThreeFlat.Routing.CompareWord
 import Mathlib.Data.Fin.Tuple.Sort
 
 namespace OAI

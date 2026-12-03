@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.machines.BlendSpec
-import combinatorics.k_median.machines.MatchingSpec
+import Combinatorics.KMedian.Machines.BlendSpec
+import Combinatorics.KMedian.Machines.MatchingSpec
 
 namespace OAI
 

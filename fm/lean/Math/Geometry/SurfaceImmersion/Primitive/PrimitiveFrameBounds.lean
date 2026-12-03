@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.TensorFrameAlgebra
-import geometry.surface_immersion.correction.TensorOperatorSmooth
-import geometry.surface_immersion.geometry.FiniteScalarBounds
+import Geometry.SurfaceImmersion.Geometry.TensorFrameAlgebra
+import Geometry.SurfaceImmersion.Correction.TensorOperatorSmooth
+import Geometry.SurfaceImmersion.Geometry.FiniteScalarBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.unique_games.games.ProductTarget
-import computability.unique_games.machines.MachineFixedCopiesLemmas
+import Computability.UniqueGames.Games.ProductTarget
+import Computability.UniqueGames.Machines.MachineFixedCopiesLemmas
 
 namespace OAI
 

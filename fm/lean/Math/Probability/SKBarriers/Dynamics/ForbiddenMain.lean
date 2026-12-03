@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.dynamics.ForbiddenDynamics
-import probability.sk_barriers.dynamics.IdentityMain
+import Probability.SKBarriers.Dynamics.ForbiddenDynamics
+import Probability.SKBarriers.Dynamics.IdentityMain
 
 namespace OAI
 

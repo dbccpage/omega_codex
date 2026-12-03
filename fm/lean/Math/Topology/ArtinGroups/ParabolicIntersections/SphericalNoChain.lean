@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.SphericalGap
-import topology.artin_groups.complexes.PositiveWordLowerBound
-import topology.artin_groups.complexes.InverseWordAction
+import Topology.ArtinGroups.ParabolicIntersections.SphericalGap
+import Topology.ArtinGroups.Complexes.PositiveWordLowerBound
+import Topology.ArtinGroups.Complexes.InverseWordAction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.period.Hermitian
+import RepresentationTheory.Theta.Geometric.Period.Hermitian
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.Dual.Lemmas
 

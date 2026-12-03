@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.quivers.Reduction
-import topology.artin_groups.cancellation.ScalarPivot
-import topology.artin_groups.cancellation.Retained
+import Topology.ArtinGroups.Quivers.Reduction
+import Topology.ArtinGroups.Cancellation.ScalarPivot
+import Topology.ArtinGroups.Cancellation.Retained
 
 namespace OAI
 

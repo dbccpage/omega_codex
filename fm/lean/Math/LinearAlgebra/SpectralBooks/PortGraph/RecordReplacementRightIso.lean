@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.ReplacementRightRoundTrip
-import linear_algebra.spectral_books.port_graph.RecordReplacementReverse
-import linear_algebra.spectral_books.port_graph.ReplacementRoundForward
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRightRoundTrip
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementReverse
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundForward
 
 /-! # The concrete catalogue's right inverse on role-decorated map classes -/
 

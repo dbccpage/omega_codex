@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.Basic
+import Analysis.SphereIsometry.Basic
 import Mathlib.Analysis.Normed.Module.RCLike.Real
 import Mathlib.Analysis.Normed.Affine.MazurUlam
 

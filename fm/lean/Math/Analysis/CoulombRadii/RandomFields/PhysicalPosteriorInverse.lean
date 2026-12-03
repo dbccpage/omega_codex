@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.InverseEventContradiction
-import analysis.coulomb_radii.random_fields.PosteriorDataMeasurable
+import Analysis.CoulombRadii.RandomFields.InverseEventContradiction
+import Analysis.CoulombRadii.RandomFields.PosteriorDataMeasurable
 
 namespace OAI
 

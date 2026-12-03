@@ -1,10 +1,10 @@
-import combinatorics.sharp_threshold.FourierRestriction
-import combinatorics.sharp_threshold.FourierSupportSplit
-import combinatorics.sharp_threshold.FourierRestrictionMass
-import combinatorics.sharp_threshold.FourierReindex
-import combinatorics.sharp_threshold.RestrictionMassSubtype
-import combinatorics.sharp_threshold.RestrictionInfluence
-import combinatorics.sharp_threshold.GraphRestrictionInfluence
+import Combinatorics.SharpThreshold.FourierRestriction
+import Combinatorics.SharpThreshold.FourierSupportSplit
+import Combinatorics.SharpThreshold.FourierRestrictionMass
+import Combinatorics.SharpThreshold.FourierReindex
+import Combinatorics.SharpThreshold.RestrictionMassSubtype
+import Combinatorics.SharpThreshold.RestrictionInfluence
+import Combinatorics.SharpThreshold.GraphRestrictionInfluence
 
 /-!
 Finite-product restriction identities: exact Fourier mass averaging,

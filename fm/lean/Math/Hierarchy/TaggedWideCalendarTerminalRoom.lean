@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideCalendarTerminalPins
-import hierarchy.TaggedWidePathTerminalPacking
-import hierarchy.TaggedWideBranchRoleHeight
-import hierarchy.TaggedWideFundedPrivateCells
+import Hierarchy.TaggedWideCalendarTerminalPins
+import Hierarchy.TaggedWidePathTerminalPacking
+import Hierarchy.TaggedWideBranchRoleHeight
+import Hierarchy.TaggedWideFundedPrivateCells
 
 namespace OAI
 /-! # Physical word and aperture bounds at the actual final shelf -/

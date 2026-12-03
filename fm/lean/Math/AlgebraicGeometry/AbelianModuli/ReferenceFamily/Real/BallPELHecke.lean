@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.real.BallPEL
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FieldMarkingBallTransport
-import algebraic_geometry.abelian_moduli.reference_family.polarized.ComparisonMarkedLevel
-import representation_theory.theta.geometric.intrinsic.PolarizedComparisonAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.BallPEL
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FieldMarkingBallTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.ComparisonMarkedLevel
+import RepresentationTheory.Theta.Geometric.Intrinsic.PolarizedComparisonAction
 
 /-! # Ball PEL Hecke -/
 

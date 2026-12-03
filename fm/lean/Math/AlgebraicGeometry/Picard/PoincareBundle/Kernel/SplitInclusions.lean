@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.Splitting
-import algebraic_geometry.picard.poincare_bundle.CoprimeOrthogonalProduct
-import algebraic_geometry.picard.poincare_bundle.TorsionPairing
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Splitting
+import AlgebraicGeometry.Picard.PoincareBundle.CoprimeOrthogonalProduct
+import AlgebraicGeometry.Picard.PoincareBundle.TorsionPairing
 
 /-! # Split Inclusions -/
 

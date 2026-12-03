@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarMixedGeometry
-import hierarchy.DescentCapturedRankChannels
-import hierarchy.DescentContactSparseSensors
+import Hierarchy.DescentCalendarMixedGeometry
+import Hierarchy.DescentCapturedRankChannels
+import Hierarchy.DescentContactSparseSensors
 
 namespace OAI
 /-! # Choosing every channel from the previous physical reset state -/

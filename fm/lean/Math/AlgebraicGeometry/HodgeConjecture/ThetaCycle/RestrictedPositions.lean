@@ -1,4 +1,4 @@
-import analysis.schwartz.TensorDecomposition
+import Analysis.Schwartz.TensorDecomposition
 
 /-! # Restricted Positions -/
 

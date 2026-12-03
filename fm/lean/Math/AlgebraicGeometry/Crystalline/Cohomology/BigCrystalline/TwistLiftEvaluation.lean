@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistSheafTransport
-import algebraic_geometry.crystalline.cohomology.ScalarRestricted
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistSheafTransport
+import AlgebraicGeometry.Crystalline.Cohomology.ScalarRestricted
 
 /-! # Twist Lift Evaluation -/
 

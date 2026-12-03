@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Exp
-import number_theory.ostmann.construction.RetainedSplitPrimeMass
+import NumberTheory.Ostmann.Construction.RetainedSplitPrimeMass
 
 namespace OAI
 

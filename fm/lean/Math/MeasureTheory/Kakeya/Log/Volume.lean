@@ -1,5 +1,5 @@
-import measure_theory.kakeya.CapReduction
-import measure_theory.kakeya.Volume
+import MeasureTheory.Kakeya.CapReduction
+import MeasureTheory.Kakeya.Volume
 
 open OAI.Analysis.Fourier.Wave
 

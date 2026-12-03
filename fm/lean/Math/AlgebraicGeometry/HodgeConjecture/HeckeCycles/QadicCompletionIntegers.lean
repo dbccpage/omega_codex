@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.LocalPadic
+import AlgebraicGeometry.PELModuli.CMPoints.LocalPadic
 import Mathlib.Topology.Clopen
 
 /-! # Qadic Completion Integers -/

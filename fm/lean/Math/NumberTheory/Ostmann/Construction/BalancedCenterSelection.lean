@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.BalancedCellScale
-import number_theory.ostmann.construction.IntegerCenterSelection
+import NumberTheory.Ostmann.Construction.BalancedCellScale
+import NumberTheory.Ostmann.Construction.IntegerCenterSelection
 
 namespace OAI
 

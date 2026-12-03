@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryDenseProgram
-import computability.border_vnp.PackedHistoryCorrect
+import Computability.BorderVNP.PackedHistoryDenseProgram
+import Computability.BorderVNP.PackedHistoryCorrect
 
 /-! # Actual public histogram words on the sorted adaptive layouts -/
 

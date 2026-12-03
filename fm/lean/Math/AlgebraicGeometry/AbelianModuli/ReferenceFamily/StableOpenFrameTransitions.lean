@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.pullback.SquareRestriction
-import algebraic_geometry.abelian_moduli.reference_family.pullback.FrameTransitionCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.UnitMapConjugation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.SquareRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.FrameTransitionCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.UnitMapConjugation
 
 /-! # Stable Open Frame Transitions -/
 

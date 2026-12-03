@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.PositiveDistanceSpatialKernel
+import MeasureTheory.Falconer.Fourier.PositiveDistanceSpatialKernel
 import Mathlib.MeasureTheory.Constructions.Pi
 
 namespace OAI

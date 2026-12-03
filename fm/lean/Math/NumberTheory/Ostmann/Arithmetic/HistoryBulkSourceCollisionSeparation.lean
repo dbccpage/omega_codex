@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSourceCollisionBasic
-import number_theory.ostmann.conclusion.BulkPermutation
-import number_theory.ostmann.construction.SourceAssignmentSupportCells
-import number_theory.ostmann.construction.SourceRangeSeparation
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSourceCollisionBasic
+import NumberTheory.Ostmann.Conclusion.BulkPermutation
+import NumberTheory.Ostmann.Construction.SourceAssignmentSupportCells
+import NumberTheory.Ostmann.Construction.SourceRangeSeparation
 
 namespace OAI
 

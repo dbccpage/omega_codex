@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.ConstantSections
-import algebraic_geometry.isogenies.neighbor_counting.SplitExtension
+import AlgebraicGeometry.Isogenies.NeighborCounting.ConstantSections
+import AlgebraicGeometry.Isogenies.NeighborCounting.SplitExtension
 
 /-! # Splitting -/
 

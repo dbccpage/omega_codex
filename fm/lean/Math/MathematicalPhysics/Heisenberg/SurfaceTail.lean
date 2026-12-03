@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.PinnedMagnetization
+import MathematicalPhysics.Heisenberg.PinnedMagnetization
 
 namespace OAI
 

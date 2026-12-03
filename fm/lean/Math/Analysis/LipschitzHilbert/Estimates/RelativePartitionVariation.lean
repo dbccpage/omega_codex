@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.RelativeExitEnergy
+import Analysis.LipschitzHilbert.Estimates.RelativeExitEnergy
 
 namespace OAI
 

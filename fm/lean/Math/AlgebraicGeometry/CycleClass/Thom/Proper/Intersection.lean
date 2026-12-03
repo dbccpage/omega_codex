@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.intersection.Supports
+import AlgebraicGeometry.CycleClass.Thom.Intersection.Supports
 
 /-! # Intersection -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricDerivative
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricDerivative
 import Mathlib.LinearAlgebra.Matrix.Trace
 
 /-! # Inverse Coefficient Cancellation -/

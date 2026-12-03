@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.DistanceLayers
+import Combinatorics.Ramsey.CycleClique.Construction.DistanceLayers
 
 namespace OAI
 

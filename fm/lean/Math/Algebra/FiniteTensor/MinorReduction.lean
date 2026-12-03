@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.KernelRelations
+import Algebra.FiniteTensor.KernelRelations
 
 namespace OAI
 

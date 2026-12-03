@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CanonicalUniformBridge
-import geometry.rcd.heat.CanonicalRoughGaussianLower
+import Geometry.RCD.Heat.CanonicalUniformBridge
+import Geometry.RCD.Heat.CanonicalRoughGaussianLower
 
 namespace OAI
 

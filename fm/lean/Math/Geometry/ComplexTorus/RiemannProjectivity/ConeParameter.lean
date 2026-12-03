@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.ConeTangentF
-import geometry.complex_torus.riemann_projectivity.FiniteCone
-import geometry.complex_torus.riemann_projectivity.DenseFiber
+import Geometry.ComplexTorus.RiemannProjectivity.ConeTangentF
+import Geometry.ComplexTorus.RiemannProjectivity.FiniteCone
+import Geometry.ComplexTorus.RiemannProjectivity.DenseFiber
 
 /-! # Cone Parameter -/
 

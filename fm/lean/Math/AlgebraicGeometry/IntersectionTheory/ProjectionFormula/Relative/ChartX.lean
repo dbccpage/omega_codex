@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.PolynomialChart
-import algebraic_geometry.intersection_theory.projection_formula.relative.ProjectiveI
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.PolynomialChart
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.ProjectiveI
 import Mathlib.AlgebraicGeometry.AffineSpace
 
 /-! # Chart X -/

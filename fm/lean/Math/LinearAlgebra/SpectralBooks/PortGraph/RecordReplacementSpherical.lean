@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.OldAssemblyForest
-import linear_algebra.spectral_books.port_graph.RecordReplacementDisk
-import linear_algebra.spectral_books.port_graph.PlanarAssemblySpherical
+import LinearAlgebra.SpectralBooks.PortGraph.OldAssemblyForest
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementDisk
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblySpherical
 
 /-! # The spherical map obtained from a choice of actual replacement terms
 

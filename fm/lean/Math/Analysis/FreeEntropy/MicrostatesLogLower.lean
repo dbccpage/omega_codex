@@ -1,4 +1,4 @@
-import analysis.free_entropy.GaussianAffineVolume
+import Analysis.FreeEntropy.GaussianAffineVolume
 
 namespace OAI
 

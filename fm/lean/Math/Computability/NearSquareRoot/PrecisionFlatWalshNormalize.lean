@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionInvSqrtWord
-import computability.near_square_root.PrecisionGrid
-import computability.near_square_root.SynchronizedPair
+import Computability.NearSquareRoot.PrecisionInvSqrtWord
+import Computability.NearSquareRoot.PrecisionGrid
+import Computability.NearSquareRoot.SynchronizedPair
 
 /-! # One final dyadic normalization after an exact integer Walsh transform -/
 

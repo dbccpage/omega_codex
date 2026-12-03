@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Affine
+import Combinatorics.ThinTrees.Affine
 
 namespace OAI
 

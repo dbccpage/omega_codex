@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline_principal.Continuous
-import number_theory.padic_hodge.integral_comparison.crystalline.RingDescent
+import NumberTheory.PadicHodge.IntegralComparison.CrystallinePrincipal.Continuous
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.RingDescent
 
 /-! # Principal Sections -/
 

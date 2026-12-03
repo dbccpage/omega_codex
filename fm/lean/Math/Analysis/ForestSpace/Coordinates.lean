@@ -1,4 +1,4 @@
-import analysis.forest_space.Renorming
+import Analysis.ForestSpace.Renorming
 
 namespace OAI
 

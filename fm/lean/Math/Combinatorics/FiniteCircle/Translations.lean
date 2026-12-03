@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.TreeBranching
+import Combinatorics.FiniteCircle.TreeBranching
 
 namespace OAI
 

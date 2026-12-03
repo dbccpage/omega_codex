@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnBranch
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnBranch
 import Mathlib.Topology.Algebra.Order.Field
 
 namespace OAI

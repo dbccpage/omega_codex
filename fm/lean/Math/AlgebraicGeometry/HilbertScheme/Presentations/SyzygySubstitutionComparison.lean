@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.SyzygyGraphProjection
-import algebraic_geometry.hilbert_scheme.presentations.SyzygiesFromPolynomialKernel
+import AlgebraicGeometry.HilbertScheme.Presentations.SyzygyGraphProjection
+import AlgebraicGeometry.HilbertScheme.Presentations.SyzygiesFromPolynomialKernel
 
 /-! # Syzygy Substitution Comparison -/
 

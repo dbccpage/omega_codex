@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Prod
-import combinatorics.progressions.fourier.TorusCircleActions
+import Combinatorics.Progressions.Fourier.TorusCircleActions
 
 namespace OAI
 

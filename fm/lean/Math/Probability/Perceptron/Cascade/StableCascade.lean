@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.BoundedC1
+import Probability.Perceptron.Variational.BoundedC1
 
 namespace OAI
 

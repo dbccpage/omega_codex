@@ -1,4 +1,4 @@
-import number_theory.power_free.IntegerPatches
+import NumberTheory.PowerFree.IntegerPatches
 
 namespace OAI
 

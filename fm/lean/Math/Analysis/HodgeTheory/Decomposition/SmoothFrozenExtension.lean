@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothMetricLocalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothMetricLocalization
 
 /-! # Smooth Frozen Extension -/
 

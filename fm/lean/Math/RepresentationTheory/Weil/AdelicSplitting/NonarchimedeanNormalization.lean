@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.NonarchimedeanReference
-import representation_theory.weil.adelic_splitting.TensorFourier
+import RepresentationTheory.Weil.AdelicSplitting.NonarchimedeanReference
+import RepresentationTheory.Weil.AdelicSplitting.TensorFourier
 
 /-! # Nonarchimedean Normalization -/
 

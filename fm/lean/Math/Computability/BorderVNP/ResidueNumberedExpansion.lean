@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueNumberedQuery
-import computability.border_vnp.ResidueParseReindex
+import Computability.BorderVNP.ResidueNumberedQuery
+import Computability.BorderVNP.ResidueParseReindex
 
 /-!
 # Relabeling the assigned terms of a substituted row

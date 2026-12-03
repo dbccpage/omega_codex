@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.FiniteFiberPMF
-import combinatorics.progressions.lattices.AffineModeratePlateauModel
-import combinatorics.progressions.lattices.AllocatedResidueInterpolationMixture
+import Combinatorics.Progressions.Estimates.FiniteFiberPMF
+import Combinatorics.Progressions.Lattices.AffineModeratePlateauModel
+import Combinatorics.Progressions.Lattices.AllocatedResidueInterpolationMixture
 
 namespace OAI
 

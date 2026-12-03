@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWLeafRestrictions
-import linear_algebra.matrix_multiplication.field_parameters.Basic
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWLeafRestrictions
+import LinearAlgebra.MatrixMultiplication.FieldParameters.Basic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.BoundaryAggregation
-import number_theory.totient_asymptotic.VolumeComparison
+import NumberTheory.TotientAsymptotic.BoundaryAggregation
+import NumberTheory.TotientAsymptotic.VolumeComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentFreshRoleHeaderData
-import hierarchy.DescentTerminalSliceRuns
+import Hierarchy.DescentFreshRoleHeaderData
+import Hierarchy.DescentTerminalSliceRuns
 
 namespace OAI
 /-! # The fresh role exposes one whole word per original operand -/

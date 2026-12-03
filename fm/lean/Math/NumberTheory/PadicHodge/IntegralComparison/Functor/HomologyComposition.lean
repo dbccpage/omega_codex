@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.functor.HomologySquare
-import number_theory.padic_hodge.integral_comparison.MapHomologyIsoCompose
+import NumberTheory.PadicHodge.IntegralComparison.Functor.HomologySquare
+import NumberTheory.PadicHodge.IntegralComparison.MapHomologyIsoCompose
 
 /-! # Homology Composition -/
 

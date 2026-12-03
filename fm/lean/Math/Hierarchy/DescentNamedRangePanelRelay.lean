@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedRelayRangeRead
-import hierarchy.DescentNamedTerminalMenu
-import hierarchy.DescentRelayVacantCoordinates
-import hierarchy.DescentRelayOccupiedLocation
-import hierarchy.DescentCapturedRelayRange
+import Hierarchy.DescentNamedRelayRangeRead
+import Hierarchy.DescentNamedTerminalMenu
+import Hierarchy.DescentRelayVacantCoordinates
+import Hierarchy.DescentRelayOccupiedLocation
+import Hierarchy.DescentCapturedRelayRange
 
 namespace OAI
 /-! # The original range output for an occupied or padded relay node -/

@@ -1,7 +1,7 @@
-import three_flat.diagonal.CompressorDemandROM
-import three_flat.diagonal.CompressorCandidateImage
-import three_flat.diagonal.CompressorOpsMap
-import three_flat.diagonal.CompressorTemplateEmit
+import ThreeFlat.Diagonal.CompressorDemandROM
+import ThreeFlat.Diagonal.CompressorCandidateImage
+import ThreeFlat.Diagonal.CompressorOpsMap
+import ThreeFlat.Diagonal.CompressorTemplateEmit
 
 namespace OAI
 /-! # The same local candidate traversal in syntax, memory words and physical motifs -/

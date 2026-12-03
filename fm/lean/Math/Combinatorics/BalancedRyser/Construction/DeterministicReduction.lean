@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.construction.ConfigurationRealizationBridge
-import combinatorics.balanced_ryser.probability.NoSmallBlockCover
+import Combinatorics.BalancedRyser.Construction.ConfigurationRealizationBridge
+import Combinatorics.BalancedRyser.Probability.NoSmallBlockCover
 
 namespace OAI
 

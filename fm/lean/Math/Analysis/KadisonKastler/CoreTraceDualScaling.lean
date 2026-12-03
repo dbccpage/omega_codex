@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CoreFrequencyCovariance
-import analysis.kadison_kastler.CoreTraceWeightShift
+import Analysis.KadisonKastler.CoreFrequencyCovariance
+import Analysis.KadisonKastler.CoreTraceWeightShift
 
 namespace OAI
 

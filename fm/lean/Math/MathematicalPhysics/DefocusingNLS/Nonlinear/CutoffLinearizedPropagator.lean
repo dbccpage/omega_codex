@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedProfileBounds
-import mathematical_physics.defocusing_nls.nonlinear.CutoffMovingPath
-import mathematical_physics.defocusing_nls.linear.ExpandingProfilePropagator
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedProfileBounds
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffMovingPath
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfilePropagator
 
 namespace OAI
 

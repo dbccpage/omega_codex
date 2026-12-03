@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.open.NormalNeighborhoodInverse
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologySections
+import AlgebraicGeometry.CycleClass.Thom.Open.NormalNeighborhoodInverse
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologySections
 
 /-! # Normal Pair Restriction -/
 

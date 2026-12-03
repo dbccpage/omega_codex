@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Colors
+import Computability.WeisfeilerLeman.Colors
 
 namespace OAI
 

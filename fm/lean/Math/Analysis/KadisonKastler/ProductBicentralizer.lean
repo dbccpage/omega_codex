@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.StateBicentralizerCentralizer
-import analysis.kadison_kastler.SpatialSliceRecovery
-import analysis.kadison_kastler.SpatialProductState
+import Analysis.KadisonKastler.StateBicentralizerCentralizer
+import Analysis.KadisonKastler.SpatialSliceRecovery
+import Analysis.KadisonKastler.SpatialProductState
 
 namespace OAI
 

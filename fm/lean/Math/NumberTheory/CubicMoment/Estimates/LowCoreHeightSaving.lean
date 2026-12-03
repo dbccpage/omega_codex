@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LowCoreHeightMean
-import number_theory.cubic_moment.estimates.NoncubeCutoffPowers
+import NumberTheory.CubicMoment.Estimates.LowCoreHeightMean
+import NumberTheory.CubicMoment.Estimates.NoncubeCutoffPowers
 
 namespace OAI
 

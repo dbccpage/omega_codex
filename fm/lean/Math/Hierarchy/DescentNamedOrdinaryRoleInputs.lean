@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedOrdinaryPublishedTags
+import Hierarchy.DescentNamedOrdinaryPublishedTags
 
 namespace OAI
 /-! Native ordinary primitive capture receives its W regulator rows and full four-hop

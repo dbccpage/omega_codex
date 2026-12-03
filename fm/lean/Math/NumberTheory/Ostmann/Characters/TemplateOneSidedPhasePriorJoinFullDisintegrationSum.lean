@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.ProductPriorSplit
+import NumberTheory.Ostmann.Characters.ProductPriorSplit
 
 namespace OAI
 

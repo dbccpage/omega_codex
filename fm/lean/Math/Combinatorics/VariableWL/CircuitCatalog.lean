@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.AffineCatalog
+import Combinatorics.VariableWL.AffineCatalog
 
 namespace OAI
 

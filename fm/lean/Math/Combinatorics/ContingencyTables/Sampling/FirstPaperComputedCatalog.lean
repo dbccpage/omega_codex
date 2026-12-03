@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.FirstPaperCodeProposal
-import combinatorics.contingency_tables.machines.BinaryExchangeProgram
+import Combinatorics.ContingencyTables.Sampling.FirstPaperCodeProposal
+import Combinatorics.ContingencyTables.Machines.BinaryExchangeProgram
 
 namespace OAI
 

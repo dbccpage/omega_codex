@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.relative_triviality.AffinePullback
+import AlgebraicGeometry.RelativeTriviality.AffinePullback
 
 namespace OAI
 

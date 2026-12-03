@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.MarkedTile
-import geometry.periodic_tiling.VoxelMeasure
+import Geometry.PeriodicTiling.MarkedTile
+import Geometry.PeriodicTiling.VoxelMeasure
 import Mathlib.MeasureTheory.Group.Measure
 
 namespace OAI

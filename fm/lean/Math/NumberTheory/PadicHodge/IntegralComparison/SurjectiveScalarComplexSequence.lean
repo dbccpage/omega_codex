@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.SurjectiveScalarSequence
+import NumberTheory.PadicHodge.IntegralComparison.SurjectiveScalarSequence
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 /-! # Surjective Scalar Complex Sequence -/

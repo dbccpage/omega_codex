@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspIntegratedHardy
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspIntegratedHardy
 
 namespace OAI
 

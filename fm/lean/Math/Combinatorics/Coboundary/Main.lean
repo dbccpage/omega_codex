@@ -1,6 +1,6 @@
-import geometry.coboundary.LatticeCones
-import combinatorics.coboundary.Skeleton
-import group_theory.congruence.FrameHomology
+import Geometry.Coboundary.LatticeCones
+import Combinatorics.Coboundary.Skeleton
+import GroupTheory.Congruence.FrameHomology
 
 namespace OAI
 

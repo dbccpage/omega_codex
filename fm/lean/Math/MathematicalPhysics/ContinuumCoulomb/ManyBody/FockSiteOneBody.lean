@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.FockChargePolynomial
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockChargePolynomial
 
 namespace OAI
 

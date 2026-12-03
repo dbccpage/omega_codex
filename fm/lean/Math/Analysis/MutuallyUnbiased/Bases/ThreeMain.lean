@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.bases.ThreeBases
+import Analysis.MutuallyUnbiased.Bases.ThreeBases
 
 namespace OAI
 

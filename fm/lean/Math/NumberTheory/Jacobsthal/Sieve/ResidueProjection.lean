@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.PrimeEventCounting
+import NumberTheory.Jacobsthal.Primes.PrimeEventCounting
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeTeamOwnedLabelWords
-import computability.border_vnp.CubeTeamOwnedArenaFacts
-import computability.border_vnp.CubeISALocalRowGroupLayout
-import computability.border_vnp.CubeISALocalRowPinnedBoot
+import Computability.BorderVNP.CubeTeamOwnedLabelWords
+import Computability.BorderVNP.CubeTeamOwnedArenaFacts
+import Computability.BorderVNP.CubeISALocalRowGroupLayout
+import Computability.BorderVNP.CubeISALocalRowPinnedBoot
 
 /-! # Physical load image from the chosen native labels and the actual decoded row table -/
 

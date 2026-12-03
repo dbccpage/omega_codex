@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallBCoprimeDispersion
-import number_theory.cubic_moment.estimates.CommonGramRemainder
+import NumberTheory.CubicMoment.Estimates.SmallBCoprimeDispersion
+import NumberTheory.CubicMoment.Estimates.CommonGramRemainder
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighFrontendSources
-import algorithms.subexponential_sat.sqrt_log_space.QueryScopeBudgets
-import algorithms.subexponential_sat.sqrt_log.LeafQueryFrontendHighRun
-import algorithms.subexponential_sat.sqrt_log.LeafQueryFrontendSemantics
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighFrontendSources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryScopeBudgets
+import Algorithms.SubexponentialSAT.SqrtLog.LeafQueryFrontendHighRun
+import Algorithms.SubexponentialSAT.SqrtLog.LeafQueryFrontendSemantics
 
 /-! Concrete scope resources of the actual serialized raw-formula query.
 The dependent clause-index cast preserves every repeated or zero raw slot;

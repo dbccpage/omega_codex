@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstOriginalProfileIdentity
-import number_theory.dirichlet_l.descent.FirstChildWindowsLive
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileIdentity
+import NumberTheory.DirichletL.Descent.FirstChildWindowsLive
 
 namespace OAI
 

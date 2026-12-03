@@ -1,7 +1,7 @@
-import optimization.linear_programming.ram.CallableBootFill
-import optimization.linear_programming.ram.CallableBootScatter
-import optimization.linear_programming.ram.CallableBootEven
-import optimization.linear_programming.ram.CallableBootRestore
+import Optimization.LinearProgramming.RAM.CallableBootFill
+import Optimization.LinearProgramming.RAM.CallableBootScatter
+import Optimization.LinearProgramming.RAM.CallableBootEven
+import Optimization.LinearProgramming.RAM.CallableBootRestore
 
 /-! Construct both physical address banks, including the bounded encoded-zero tail
 and exact erasure of all temporary high words. -/

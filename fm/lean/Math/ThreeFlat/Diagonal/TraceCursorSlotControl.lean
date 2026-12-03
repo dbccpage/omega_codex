@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryStageSetup
-import three_flat.diagonal.NativeNavigationAdmission
-import three_flat.diagonal.TraceSelectedS12Control
+import ThreeFlat.RAM.HistoryStageSetup
+import ThreeFlat.Diagonal.NativeNavigationAdmission
+import ThreeFlat.Diagonal.TraceSelectedS12Control
 
 namespace OAI
 /-! # The selection in the successful cursor slot determines the initial S44 row -/

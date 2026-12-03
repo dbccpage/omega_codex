@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.NormalizedSobolevMoment
-import geometry.rcd.sobolev.DirichletSobolevInput
+import Geometry.RCD.Coordinates.NormalizedSobolevMoment
+import Geometry.RCD.Sobolev.DirichletSobolevInput
 
 namespace OAI
 

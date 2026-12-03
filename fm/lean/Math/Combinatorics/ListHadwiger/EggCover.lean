@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.Reduction
+import Combinatorics.ListHadwiger.Reduction
 
 namespace OAI
 

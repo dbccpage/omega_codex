@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualNumberFieldEquiv
-import algebraic_geometry.abelian_scheme.frobenius_kernel.TestBaseChangePoints
-import algebraic_geometry.abelian_moduli.reference_family.LieTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualNumberFieldEquiv
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.TestBaseChangePoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LieTransport
 
 /-! # Lie Field Transport -/
 

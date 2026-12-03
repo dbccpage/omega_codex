@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryRawControlsRAM
-import hierarchy.DescentPackedMatchedAll
+import Hierarchy.DescentOrdinaryRawControlsRAM
+import Hierarchy.DescentPackedMatchedAll
 
 namespace OAI
 /-! # Work of the two measured parent-control reads -/

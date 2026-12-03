@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.OneTheta
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.OneIndex
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.OneUnitary
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.OneTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.OneIndex
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.OneUnitary
 
 /-! # One Coordinates -/
 

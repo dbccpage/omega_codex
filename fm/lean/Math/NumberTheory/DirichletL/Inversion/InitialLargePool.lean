@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialCommonTransform
+import NumberTheory.DirichletL.Inversion.InitialCommonTransform
 
 namespace OAI
 

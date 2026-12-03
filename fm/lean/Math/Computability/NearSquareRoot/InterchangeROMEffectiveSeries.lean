@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMEffectiveCell
-import computability.near_square_root.ScheduleGeneratorSyntaxFoldJoin
+import Computability.NearSquareRoot.InterchangeROMEffectiveCell
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxFoldJoin
 
 /-! # Effective bank routing -/
 

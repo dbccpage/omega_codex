@@ -1,9 +1,9 @@
 import Mathlib
-import topology.artin_groups.functors.Placement
-import topology.artin_groups.functors.TestIndex
-import topology.artin_groups.quivers.UnitTestVector
-import topology.artin_groups.quivers.TokenTestVector
-import topology.artin_groups.diagrams.CongrEquiv
+import Topology.ArtinGroups.Functors.Placement
+import Topology.ArtinGroups.Functors.TestIndex
+import Topology.ArtinGroups.Quivers.UnitTestVector
+import Topology.ArtinGroups.Quivers.TokenTestVector
+import Topology.ArtinGroups.Diagrams.CongrEquiv
 
 namespace OAI
 

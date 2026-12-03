@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentCharacterCoefficient
-import number_theory.ostmann.construction.ConstituentUnweighted
-import number_theory.ostmann.construction.FiniteMatchedPrior
+import NumberTheory.Ostmann.Construction.ConstituentCharacterCoefficient
+import NumberTheory.Ostmann.Construction.ConstituentUnweighted
+import NumberTheory.Ostmann.Construction.FiniteMatchedPrior
 
 namespace OAI
 

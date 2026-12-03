@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.NearRetained
-import measure_theory.falconer_completion.graphs.GraphFiniteHFBound2
-import measure_theory.falconer_completion.graphs.ProfileChildCard2
+import MeasureTheory.FalconerCompletion.Angular.NearRetained
+import MeasureTheory.FalconerCompletion.Graphs.GraphFiniteHFBound2
+import MeasureTheory.FalconerCompletion.Graphs.ProfileChildCard2
 
 namespace OAI
 

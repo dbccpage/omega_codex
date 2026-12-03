@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.Comparison
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.ComparisonEmbeddingPurity
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.Identity
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TateComparisonAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.Comparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.ComparisonEmbeddingPurity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.Identity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TateComparisonAction
 
 /-! # Projector Purity -/
 

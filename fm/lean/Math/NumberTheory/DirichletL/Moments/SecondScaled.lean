@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondDescent
-import number_theory.dirichlet_l.moments.Partition
-import number_theory.dirichlet_l.moments.ChildRows
+import NumberTheory.DirichletL.Moments.SecondDescent
+import NumberTheory.DirichletL.Moments.Partition
+import NumberTheory.DirichletL.Moments.ChildRows
 
 namespace OAI
 

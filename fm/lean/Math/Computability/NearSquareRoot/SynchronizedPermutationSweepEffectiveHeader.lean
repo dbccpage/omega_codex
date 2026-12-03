@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedCandidateEffectiveTask
-import computability.near_square_root.BoundedProduct
-import computability.integer_multiplication.code.CodePolyBasic
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.BoundedProduct
+import Computability.IntegerMultiplication.Code.CodePolyBasic
 
 /-! # Effective directory generation with the array parked on the data stack -/
 

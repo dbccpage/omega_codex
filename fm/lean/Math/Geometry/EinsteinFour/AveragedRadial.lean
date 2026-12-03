@@ -1,4 +1,4 @@
-import geometry.einstein_four.MatrixGeodesicAverage
+import Geometry.EinsteinFour.MatrixGeodesicAverage
 
 namespace OAI
 

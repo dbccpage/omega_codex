@@ -1,4 +1,4 @@
-import hierarchy.ProbeStripMenu
+import Hierarchy.ProbeStripMenu
 
 namespace OAI
 /-! # Per-copy incidence of the genuine positive demands of a strip menu -/

@@ -1,5 +1,5 @@
-import geometry.rcd.metric.NearbySmallBallMass
-import geometry.rcd.sobolev.FiniteDisjointIntegral
+import Geometry.RCD.Metric.NearbySmallBallMass
+import Geometry.RCD.Sobolev.FiniteDisjointIntegral
 
 namespace OAI
 

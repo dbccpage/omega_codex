@@ -1,4 +1,4 @@
-import analysis.modular_theory.RightContinuity
+import Analysis.ModularTheory.RightContinuity
 
 namespace OAI
 

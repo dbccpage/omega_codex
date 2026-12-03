@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevSecondDerivativeBounds
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevSecondDerivativeBounds
 
 namespace OAI
 

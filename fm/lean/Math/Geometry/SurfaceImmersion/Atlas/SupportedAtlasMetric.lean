@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.SupportedAtlasDifferential
-import geometry.surface_immersion.geometry.ManifoldMetricCalculus
-import geometry.surface_immersion.atlas.TensorPhaseDifferential
+import Geometry.SurfaceImmersion.Atlas.SupportedAtlasDifferential
+import Geometry.SurfaceImmersion.Geometry.ManifoldMetricCalculus
+import Geometry.SurfaceImmersion.Atlas.TensorPhaseDifferential
 
 namespace OAI
 

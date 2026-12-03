@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.RapidDecisionCorollaries
-import mathematical_physics.navier_stokes.forced_computation.programs.RapidMachineHaltingDischarge
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RapidDecisionCorollaries
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RapidMachineHaltingDischarge
 
 namespace OAI
 

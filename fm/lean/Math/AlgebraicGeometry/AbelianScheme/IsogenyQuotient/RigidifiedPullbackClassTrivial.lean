@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RigidifiedBundleRelativeZero
-import algebraic_geometry.picard.homomorphisms.SheafMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RigidifiedBundleRelativeZero
+import AlgebraicGeometry.Picard.Homomorphisms.SheafMaps
 
 /-! # Rigidified Pullback Class Trivial -/
 

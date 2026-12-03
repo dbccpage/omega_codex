@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.ActualWindowMass
-import number_theory.ordinary_correlations.absolute_defect.TerminalBinnedSparseExplicit
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ActualWindowMass
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.TerminalBinnedSparseExplicit
 
 namespace OAI
 

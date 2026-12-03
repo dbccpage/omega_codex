@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.deletion.Deletion
-import combinatorics.balanced_ryser.incidence.Stability
+import Combinatorics.BalancedRyser.Deletion.Deletion
+import Combinatorics.BalancedRyser.Incidence.Stability
 
 namespace OAI
 

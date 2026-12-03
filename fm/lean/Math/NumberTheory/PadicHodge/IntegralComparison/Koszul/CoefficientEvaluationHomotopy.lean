@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul_point.HomCoordinates
-import number_theory.padic_hodge.integral_comparison.koszul.SupportedCoefficientEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.HomCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.SupportedCoefficientEvaluation
 
 /-! # Coefficient Evaluation Homotopy -/
 

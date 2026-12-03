@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.RootCoulomb
-import analysis.coulomb_ionization.variational.CoherentResolution
+import Analysis.CoulombIonization.Variational.RootCoulomb
+import Analysis.CoulombIonization.Variational.CoherentResolution
 
 namespace OAI
 

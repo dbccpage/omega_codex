@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.RealFilling
+import Combinatorics.KMedianRecovery.Recovery.RealFilling
 
 namespace OAI
 

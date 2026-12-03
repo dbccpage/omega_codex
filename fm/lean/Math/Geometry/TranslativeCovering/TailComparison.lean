@@ -1,4 +1,4 @@
-import geometry.translative_covering.NumericTail
+import Geometry.TranslativeCovering.NumericTail
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceBitHeader
-import three_flat.diagonal.TraceArrayLayout
+import ThreeFlat.Diagonal.TraceBitHeader
+import ThreeFlat.Diagonal.TraceArrayLayout
 
 namespace OAI
 /-! # Restricting the open inputs of a row network -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.RegularDivisor
+import AlgebraicGeometry.Divisors.LineBundles.RegularDivisor
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Divisor Restriction -/

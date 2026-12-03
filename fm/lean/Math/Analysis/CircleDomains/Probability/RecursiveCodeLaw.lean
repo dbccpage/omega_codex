@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.DustPriorBudgets
-import analysis.circle_domains.selection.FullHitSupport
-import analysis.circle_domains.sobolev.FiniteSphericalArea
+import Analysis.CircleDomains.Modulus.DustPriorBudgets
+import Analysis.CircleDomains.Selection.FullHitSupport
+import Analysis.CircleDomains.Sobolev.FiniteSphericalArea
 
 namespace OAI
 

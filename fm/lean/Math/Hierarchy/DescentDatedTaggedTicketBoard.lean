@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedRegisteredTicketBoard
+import Hierarchy.DescentDatedRegisteredTicketBoard
 
 namespace OAI
 /-! # The original physical ticket board resolves reset pointers with unused stored fields -/

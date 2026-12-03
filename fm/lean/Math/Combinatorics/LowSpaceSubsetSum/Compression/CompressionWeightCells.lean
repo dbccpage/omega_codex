@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.MixerWeightCells
+import Combinatorics.LowSpaceSubsetSum.Storage.MixerWeightCells
 
 namespace OAI
 

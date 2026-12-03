@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorGreedyPrepareVisitAccess
-import computability.vpvnp.RAMChoicePrefix
+import Computability.VPVNP.CompressorGreedyPrepareVisitAccess
+import Computability.VPVNP.RAMChoicePrefix
 
 /-! # External accesses of the complete greedy preparation sweep
 

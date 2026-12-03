@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.NormalizedPairing
-import geometry.rcd.sobolev.DirichletPoincare
+import Geometry.RCD.Coordinates.NormalizedPairing
+import Geometry.RCD.Sobolev.DirichletPoincare
 
 namespace OAI
 

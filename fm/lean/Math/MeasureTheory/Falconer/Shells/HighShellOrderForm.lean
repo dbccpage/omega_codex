@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.HighShellMixture
-import measure_theory.falconer.estimates.ListBoundedFunctions
-import measure_theory.falconer.estimates.SpatialLeibnizSubpower
+import MeasureTheory.Falconer.Shells.HighShellMixture
+import MeasureTheory.Falconer.Estimates.ListBoundedFunctions
+import MeasureTheory.Falconer.Estimates.SpatialLeibnizSubpower
 
 namespace OAI
 

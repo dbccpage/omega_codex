@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.AveragedBarFaces
+import Analysis.BoundedHochschild.AveragedBarFaces
 
 namespace OAI
 

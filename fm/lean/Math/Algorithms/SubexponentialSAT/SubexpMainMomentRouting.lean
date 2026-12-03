@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainMomentStatics
-import algorithms.subexponential_sat.SubexpFactorRoutingAssignment
-import algorithms.subexponential_sat.SubexpMainPhysicalTables
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainMomentStatics
+import Algorithms.SubexponentialSAT.SubexpFactorRoutingAssignment
+import Algorithms.SubexponentialSAT.SubexpMainPhysicalTables
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkCallHeader
-import computability.vpvnp.PairSimulationMapHandlerImage
-import computability.vpvnp.PairSimulationMapInvocationClock
+import Computability.VPVNP.PairShrinkCallHeader
+import Computability.VPVNP.PairSimulationMapHandlerImage
+import Computability.VPVNP.PairSimulationMapInvocationClock
 
 /-!
 # Fixed map handlers at one shrinking substep

@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveVerticalTails
+import NumberTheory.TwoPoint.Fourier.ModFiveVerticalTails
 
 namespace OAI
 

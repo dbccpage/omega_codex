@@ -1,4 +1,4 @@
-import geometry.einstein_four.HighestCurvature
+import Geometry.EinsteinFour.HighestCurvature
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeBanks
-import computability.border_vnp.FiniteEvaluatorCubeVisitTeams
-import computability.border_vnp.FiniteDiagonalCubePlan
+import Computability.BorderVNP.FiniteEvaluatorCubeBanks
+import Computability.BorderVNP.FiniteEvaluatorCubeVisitTeams
+import Computability.BorderVNP.FiniteDiagonalCubePlan
 
 /-! # All native vertex reads on one complete routed field assignment
 

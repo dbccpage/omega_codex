@@ -1,4 +1,4 @@
-import probability.fk_pressure.Basic
+import Probability.FKPressure.Basic
 
 namespace OAI
 

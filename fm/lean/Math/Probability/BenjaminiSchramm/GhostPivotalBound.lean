@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.GhostAvoidance
-import probability.benjamini_schramm.GhostFanBK
+import Probability.BenjaminiSchramm.GhostAvoidance
+import Probability.BenjaminiSchramm.GhostFanBK
 
 namespace OAI
 

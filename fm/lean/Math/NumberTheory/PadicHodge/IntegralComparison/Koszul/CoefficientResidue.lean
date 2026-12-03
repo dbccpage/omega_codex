@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul_partial.PartialClass
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechTopNaturality
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.PartialClass
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechTopNaturality
 
 /-! # Coefficient Residue -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.analysis.ZeroMemIncidenceHull
-import computability.vertex_cover.analysis.DistanceMinusSelect
-import computability.vertex_cover.analysis.AeRegular
+import Computability.VertexCover.Analysis.ZeroMemIncidenceHull
+import Computability.VertexCover.Analysis.DistanceMinusSelect
+import Computability.VertexCover.Analysis.AeRegular
 
 namespace OAI
 

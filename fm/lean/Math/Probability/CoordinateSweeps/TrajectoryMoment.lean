@@ -1,6 +1,6 @@
 import Mathlib
-import probability.coordinate_sweeps.Attachment
-import probability.moments.LineExpansion
+import Probability.CoordinateSweeps.Attachment
+import Probability.Moments.LineExpansion
 
 namespace OAI
 

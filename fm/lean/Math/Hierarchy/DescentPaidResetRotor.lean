@@ -1,5 +1,5 @@
-import hierarchy.DescentBatchedRotor
-import hierarchy.DescentRotorPrivateFields
+import Hierarchy.DescentBatchedRotor
+import Hierarchy.DescentRotorPrivateFields
 
 namespace OAI
 /-! # Rotor operation counts from the mounted layer and fixed local leg -/

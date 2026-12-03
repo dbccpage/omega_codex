@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.BigCrystallineAdapter
-import number_theory.padic_hodge.integral_comparison.global.Crystalline
+import NumberTheory.PadicHodge.GeometricComparison.BigCrystallineAdapter
+import NumberTheory.PadicHodge.IntegralComparison.Global.Crystalline
 
 /-! # Global Crystalline Adapter -/
 

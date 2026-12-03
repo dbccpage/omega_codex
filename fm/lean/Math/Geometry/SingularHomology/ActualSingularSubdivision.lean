@@ -1,8 +1,8 @@
-import geometry.singular_homology.SimplexCoordinates
-import geometry.singular_homology.BarycentricSubdivision
-import geometry.singular_homology.AffineSingularRealization
-import geometry.singular_homology.SingularUniversalOperator
-import geometry.singular_homology.SimplexSingularRealization
+import Geometry.SingularHomology.SimplexCoordinates
+import Geometry.SingularHomology.BarycentricSubdivision
+import Geometry.SingularHomology.AffineSingularRealization
+import Geometry.SingularHomology.SingularUniversalOperator
+import Geometry.SingularHomology.SimplexSingularRealization
 
 namespace OAI
 

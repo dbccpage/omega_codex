@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.TrialSampling
-import analysis.irrational_rotation.model.StrictPhase
+import Analysis.IrrationalRotation.Model.TrialSampling
+import Analysis.IrrationalRotation.Model.StrictPhase
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterLookup
-import computability.integer_multiplication.strip.Encode
+import Computability.NearSquareRoot.ScheduleRegisterLookup
+import Computability.IntegerMultiplication.Strip.Encode
 
 /-! # Literal truth tables for an interchange bank instruction
 

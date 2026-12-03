@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.geometry.CartanStationaryFactor
-import group_theory.polycyclic_recognition.analysis.PairMeasureScaling
-import group_theory.polycyclic_recognition.analysis.PairSublinear
-import group_theory.polycyclic_recognition.geometry.CartanStationaryTemplateFactor
-import group_theory.polycyclic_recognition.algebra.TemplateComparisonTranslation
+import GroupTheory.PolycyclicRecognition.Geometry.CartanStationaryFactor
+import GroupTheory.PolycyclicRecognition.Analysis.PairMeasureScaling
+import GroupTheory.PolycyclicRecognition.Analysis.PairSublinear
+import GroupTheory.PolycyclicRecognition.Geometry.CartanStationaryTemplateFactor
+import GroupTheory.PolycyclicRecognition.Algebra.TemplateComparisonTranslation
 
 namespace OAI
 

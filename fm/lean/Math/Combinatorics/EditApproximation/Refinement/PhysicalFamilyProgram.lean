@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.PhysicalScalarReadCost
-import combinatorics.edit_approximation.geometry.ChargedRandomMemo
-import combinatorics.edit_approximation.refinement.ComputedChargedRandomSourceCost
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalScalarReadCost
+import Combinatorics.EditApproximation.Geometry.ChargedRandomMemo
+import Combinatorics.EditApproximation.Refinement.ComputedChargedRandomSourceCost
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.MoserEndpoint
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserEndpoint
 import Mathlib.Topology.MetricSpace.Antilipschitz
 
 namespace OAI

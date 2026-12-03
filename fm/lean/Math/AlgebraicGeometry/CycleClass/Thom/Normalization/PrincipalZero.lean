@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.normalization.Principal
+import AlgebraicGeometry.CycleClass.Thom.Normalization.Principal
 
 /-! # Principal Zero -/
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeNumericMinor
-import computability.near_square_root.InterchangeROMRepairPRDecode
+import Computability.NearSquareRoot.InterchangeNumericMinor
+import Computability.NearSquareRoot.InterchangeROMRepairPRDecode
 
 /-! # Packing the selected minor into three finite numerical tables -/
 

@@ -1,5 +1,5 @@
-import combinatorics.complete_crossing.CrossingCuts
-import combinatorics.crossing.PolygonalParametrizationCover
+import Combinatorics.CompleteCrossing.CrossingCuts
+import Combinatorics.Crossing.PolygonalParametrizationCover
 
 namespace OAI
 

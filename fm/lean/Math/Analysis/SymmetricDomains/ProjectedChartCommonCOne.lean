@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.symmetric_domains.CompleteGeneratorJetProjection
-import analysis.symmetric_domains.ProjectedChartObservableStrict
-import analysis.symmetric_domains.FiniteFlowParametrization
-import analysis.symmetric_domains.ProjectedChartObservableCont
+import Analysis.SymmetricDomains.CompleteGeneratorJetProjection
+import Analysis.SymmetricDomains.ProjectedChartObservableStrict
+import Analysis.SymmetricDomains.FiniteFlowParametrization
+import Analysis.SymmetricDomains.ProjectedChartObservableCont
 
 namespace OAI
 

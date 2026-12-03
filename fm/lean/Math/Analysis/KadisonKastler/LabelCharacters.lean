@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FinitePhases
+import Analysis.KadisonKastler.FinitePhases
 import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 import Mathlib.Data.Sym.Card
 

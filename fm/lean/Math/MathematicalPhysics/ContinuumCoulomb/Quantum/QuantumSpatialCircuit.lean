@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialGadgets
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialGadgets
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitRealBoundaryFlow
-import probability.sle.loewner.SlitPhysicalEvolution
+import Probability.SLE.Loewner.SlitRealBoundaryFlow
+import Probability.SLE.Loewner.SlitPhysicalEvolution
 
 namespace OAI
 

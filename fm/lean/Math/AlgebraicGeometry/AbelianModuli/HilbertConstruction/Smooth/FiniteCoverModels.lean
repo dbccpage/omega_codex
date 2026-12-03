@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.common.SmoothSchemeModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Common.SmoothSchemeModels
 
 /-! # Finite Cover Models -/
 

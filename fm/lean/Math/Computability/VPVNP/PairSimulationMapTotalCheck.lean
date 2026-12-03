@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationMapWidths
-import computability.vpvnp.PrimedInputRAMFlowLinks
-import computability.vpvnp.MotifPayload
+import Computability.VPVNP.PairSimulationMapWidths
+import Computability.VPVNP.PrimedInputRAMFlowLinks
+import Computability.VPVNP.MotifPayload
 
 /-!
 # Checking the entire supply width vector in private RAM

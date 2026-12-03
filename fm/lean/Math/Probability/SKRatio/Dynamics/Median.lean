@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.finite_chain.DiscreteDistanceNonneg
-import probability.sk_ratio.calculus.GibbsMeanCLM
+import Probability.SKRatio.FiniteChain.DiscreteDistanceNonneg
+import Probability.SKRatio.Calculus.GibbsMeanCLM
 
 namespace OAI
 

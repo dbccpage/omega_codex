@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.InteriorHolderOnSet
-import analysis.pde.dirichlet.LogData
+import Analysis.PDE.Dirichlet.InteriorHolderOnSet
+import Analysis.PDE.Dirichlet.LogData
 import Mathlib.Topology.MetricSpace.Thickening
 
 open Set Metric InnerProductSpace

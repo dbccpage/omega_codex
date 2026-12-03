@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPaidFactors
-import hierarchy.DescentTerminalSortPrice
-import hierarchy.DescentTerminalSortTrace
+import Hierarchy.DescentTerminalPaidFactors
+import Hierarchy.DescentTerminalSortPrice
+import Hierarchy.DescentTerminalSortTrace
 
 namespace OAI
 /-! # Coefficient and paid volume of the common terminal row host -/

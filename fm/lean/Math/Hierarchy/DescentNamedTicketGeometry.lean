@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedResetOutput
-import hierarchy.DescentResetOperandSetup
+import Hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentResetOperandSetup
 
 namespace OAI
 /-! Dimensions and bounds of the actual old/fresh query selector in the named physical reset. -/

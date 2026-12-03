@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GradedIdealReconstruction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GradedIdealReconstruction
 import Mathlib.RingTheory.Finiteness.Basic
 
 /-! # Graded Relations -/

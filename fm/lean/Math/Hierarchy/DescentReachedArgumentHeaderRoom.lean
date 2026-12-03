@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedIssuedHeaders
-import hierarchy.DescentResolvedHeaderRoom
+import Hierarchy.DescentReachedIssuedHeaders
+import Hierarchy.DescentResolvedHeaderRoom
 
 namespace OAI
 /-! Uniform output-width bounds from the ordinary resolved inputs and true source wire capacity. -/

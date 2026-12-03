@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.ExtremizerMass
+import Analysis.LiebThirring.ExtremizerMass
 
 namespace OAI
 

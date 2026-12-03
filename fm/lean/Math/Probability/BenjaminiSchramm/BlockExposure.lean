@@ -1,4 +1,4 @@
-import probability.critical_percolation.product_measure.ProductConditioning
+import Probability.CriticalPercolation.ProductMeasure.ProductConditioning
 
 namespace OAI
 

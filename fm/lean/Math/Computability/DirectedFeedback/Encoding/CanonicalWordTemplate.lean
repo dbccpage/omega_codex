@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineAddressHeaders
-import computability.directed_feedback.machines.MachineTemplateAddress
+import Computability.DirectedFeedback.Machines.MachineAddressHeaders
+import Computability.DirectedFeedback.Machines.MachineTemplateAddress
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.SupportNets
+import Analysis.DirectCrouzeix.SupportNets
 
 namespace OAI
 

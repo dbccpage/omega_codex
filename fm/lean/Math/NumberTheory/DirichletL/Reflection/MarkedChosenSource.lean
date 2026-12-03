@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.MarkedDualSource
+import NumberTheory.DirichletL.Reflection.MarkedDualSource
 
 namespace OAI
 

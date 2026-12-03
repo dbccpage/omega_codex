@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.RoundSupportedCorrection
-import geometry.nodal_sets.elliptic.RealCoordinateEllipticLemmas
+import Geometry.NodalSets.Coefficients.RoundSupportedCorrection
+import Geometry.NodalSets.Elliptic.RealCoordinateEllipticLemmas
 
 namespace OAI
 

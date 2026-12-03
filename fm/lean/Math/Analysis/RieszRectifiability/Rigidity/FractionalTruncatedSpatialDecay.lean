@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.FractionalWeightedDecay
-import analysis.riesz_rectifiability.rigidity.FractionalTruncatedTests
+import Analysis.RieszRectifiability.Rigidity.FractionalWeightedDecay
+import Analysis.RieszRectifiability.Rigidity.FractionalTruncatedTests
 
 namespace OAI
 

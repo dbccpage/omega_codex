@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FiniteIndexKernelQuotient
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteIndexKernelQuotient
 
 namespace OAI
 

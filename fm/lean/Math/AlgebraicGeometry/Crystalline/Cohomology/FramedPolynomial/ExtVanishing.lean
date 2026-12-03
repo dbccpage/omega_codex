@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.framed_polynomial.DerivedVanishing
-import algebraic_geometry.crystalline.cohomology.SheafGlobal
-import algebraic_geometry.crystalline.cohomology.ExactAdjunction
+import AlgebraicGeometry.Crystalline.Cohomology.FramedPolynomial.DerivedVanishing
+import AlgebraicGeometry.Crystalline.Cohomology.SheafGlobal
+import AlgebraicGeometry.Crystalline.Cohomology.ExactAdjunction
 
 /-! # Ext Vanishing -/
 

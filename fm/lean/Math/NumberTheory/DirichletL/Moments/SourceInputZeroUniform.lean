@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SourceInputTailUniform
+import NumberTheory.DirichletL.Moments.SourceInputTailUniform
 
 namespace OAI
 

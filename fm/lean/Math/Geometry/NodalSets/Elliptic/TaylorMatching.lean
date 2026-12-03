@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.SmoothOperatorJet
-import geometry.nodal_sets.elliptic.SmoothSymmetry
-import geometry.nodal_sets.elliptic.TaylorPolynomial
+import Geometry.NodalSets.Elliptic.SmoothOperatorJet
+import Geometry.NodalSets.Elliptic.SmoothSymmetry
+import Geometry.NodalSets.Elliptic.TaylorPolynomial
 
 namespace OAI
 

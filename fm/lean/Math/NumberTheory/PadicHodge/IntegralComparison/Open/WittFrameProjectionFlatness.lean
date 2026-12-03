@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.open.WittFrameLocalFlatness
+import NumberTheory.PadicHodge.IntegralComparison.Open.WittFrameLocalFlatness
 
 /-! # Witt Frame Projection Flatness -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBWeightedPrimitives
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBWeightedPrimitives
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledPrefixStage
-import computability.near_square_root.CRTControlledCross
-import computability.near_square_root.CRTPositionPairs
+import Computability.NearSquareRoot.CRTControlledPrefixStage
+import Computability.NearSquareRoot.CRTControlledCross
+import Computability.NearSquareRoot.CRTPositionPairs
 
 /-! # Native chunk positions and the binary prefix view -/
 

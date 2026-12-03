@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ProxyCacheCounters
-import optimization.linear_programming.compression.ProxyInputMove
-import optimization.linear_programming.compression.ParameterRAM
+import Optimization.LinearProgramming.Compression.ProxyCacheCounters
+import Optimization.LinearProgramming.Compression.ProxyInputMove
+import Optimization.LinearProgramming.Compression.ParameterRAM
 
 /-! Normal numerical entry point for the online service's isolated cache and bit solver. -/
 

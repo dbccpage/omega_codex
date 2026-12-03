@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.ImageExtensionSquare
+import AlgebraicGeometry.Comparison.Betti.ImageExtensionSquare
 
 /-! # Integer Image Quasi Iso -/
 

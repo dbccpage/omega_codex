@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.LatticeDivision
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LatticeDivision
 import Mathlib.GroupTheory.FiniteAbelian.Basic
 
 /-! # Lattice Congruence -/

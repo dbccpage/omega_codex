@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SquarefreeRankin
+import NumberTheory.CubicMoment.Estimates.SquarefreeRankin
 
 namespace OAI
 

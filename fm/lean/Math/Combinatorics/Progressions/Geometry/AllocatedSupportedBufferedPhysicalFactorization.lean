@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.AllocatedFullSiteRadiusBudget
-import combinatorics.progressions.estimates.AllocatedBufferedPhysicalFactorization
-import combinatorics.progressions.estimates.AllocatedCoveredSiteBuffer
+import Combinatorics.Progressions.Dynamics.AllocatedFullSiteRadiusBudget
+import Combinatorics.Progressions.Estimates.AllocatedBufferedPhysicalFactorization
+import Combinatorics.Progressions.Estimates.AllocatedCoveredSiteBuffer
 
 namespace OAI
 

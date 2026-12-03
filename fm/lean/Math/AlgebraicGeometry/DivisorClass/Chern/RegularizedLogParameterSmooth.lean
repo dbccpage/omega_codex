@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.RegularizedLogWeight
-import algebraic_geometry.divisor_class.chern.ParametricScalarCurvature
+import AlgebraicGeometry.DivisorClass.Chern.RegularizedLogWeight
+import AlgebraicGeometry.DivisorClass.Chern.ParametricScalarCurvature
 
 /-! # Regularized Log Parameter Smooth -/
 

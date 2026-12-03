@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.LevelReductionFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.LevelReductionFunctor
 
 /-! # Level Reduction Adjunction -/
 

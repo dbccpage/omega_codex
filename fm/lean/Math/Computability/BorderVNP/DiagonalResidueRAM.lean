@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISA
-import computability.vpvnp.BooleanTranscript
+import Computability.BorderVNP.RoutingISA
+import Computability.VPVNP.BooleanTranscript
 
 /-!
 # A fixed word-RAM reader for a Boolean residue-entry verifier

@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.OfRelabel
-import number_theory.ordinary_correlations.high_trace.GapPathCode
+import NumberTheory.OrdinaryCorrelations.HighTrace.OfRelabel
+import NumberTheory.OrdinaryCorrelations.HighTrace.GapPathCode
 
 namespace OAI
 

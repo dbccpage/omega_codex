@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.DiagonalQuotient
-import algebraic_geometry.cycle_class.thom.tor_algebra.Annihilator
-import algebraic_geometry.cycle_class.thom.tor_algebra.Euler
-import algebraic_geometry.cycle_class.thom.RetractLocalLength
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.DiagonalQuotient
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.Annihilator
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.Euler
+import AlgebraicGeometry.CycleClass.Thom.RetractLocalLength
 
 /-! # Diagonal Length -/
 

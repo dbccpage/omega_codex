@@ -1,7 +1,7 @@
-import algebraic_topology.duality.poincare.RelativeCochainDual
-import algebraic_topology.duality.poincare.CompactSupportExcision
-import algebraic_topology.duality.poincare.CompactSupportCohomology
-import algebraic_geometry.cycle_class.geometric.HomologyWithSupports
+import AlgebraicTopology.Duality.Poincare.RelativeCochainDual
+import AlgebraicTopology.Duality.Poincare.CompactSupportExcision
+import AlgebraicTopology.Duality.Poincare.CompactSupportCohomology
+import AlgebraicGeometry.CycleClass.Geometric.HomologyWithSupports
 import Mathlib.Algebra.Homology.ShortComplex.ConcreteCategory
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Biproducts

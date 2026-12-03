@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.profile.PhysicalBounds
+import MathematicalPhysics.Transonic.Profile.PhysicalBounds
 
 namespace OAI
 

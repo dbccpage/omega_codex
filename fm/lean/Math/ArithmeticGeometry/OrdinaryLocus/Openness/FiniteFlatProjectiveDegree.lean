@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.FlatProjectiveHilbertBounds
-import arithmetic_geometry.ordinary_locus.openness.EmbeddedAmpleSectionDimension
-import arithmetic_geometry.ordinary_locus.openness.PolynomialRankSandwich
+import ArithmeticGeometry.OrdinaryLocus.Openness.FlatProjectiveHilbertBounds
+import ArithmeticGeometry.OrdinaryLocus.Openness.EmbeddedAmpleSectionDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.PolynomialRankSandwich
 
 /-! # Finite Flat Projective Degree -/
 

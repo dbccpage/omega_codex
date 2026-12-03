@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.KMSBasisInvariant
-import computability.max_cut.games.A5ReverseIndex
+import Computability.MaxCut.Games.KMSBasisInvariant
+import Computability.MaxCut.Games.A5ReverseIndex
 
 namespace OAI
 

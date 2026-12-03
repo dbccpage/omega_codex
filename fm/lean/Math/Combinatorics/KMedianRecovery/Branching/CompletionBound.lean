@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.FiniteContinuation
-import combinatorics.k_median_recovery.recovery.LengthPolynomial
+import Combinatorics.KMedianRecovery.Recovery.FiniteContinuation
+import Combinatorics.KMedianRecovery.Recovery.LengthPolynomial
 
 namespace OAI
 

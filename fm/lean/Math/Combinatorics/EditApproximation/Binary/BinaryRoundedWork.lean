@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryRoundedKernel
+import Combinatorics.EditApproximation.Binary.BinaryRoundedKernel
 
 namespace OAI
 

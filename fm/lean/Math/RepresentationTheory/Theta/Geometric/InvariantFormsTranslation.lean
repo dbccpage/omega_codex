@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.InvariantAlgebraicForms
-import representation_theory.theta.geometric.GroupJetCoordinates
-import representation_theory.theta.geometric.CotangentValueExt
+import RepresentationTheory.Theta.Geometric.InvariantAlgebraicForms
+import RepresentationTheory.Theta.Geometric.GroupJetCoordinates
+import RepresentationTheory.Theta.Geometric.CotangentValueExt
 
 /-! # Invariant Forms Translation -/
 

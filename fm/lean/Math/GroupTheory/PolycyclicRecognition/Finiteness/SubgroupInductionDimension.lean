@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SubgroupInductionExact
-import group_theory.polycyclic_recognition.finiteness.NormalizedSyzygyFunctor
+import GroupTheory.PolycyclicRecognition.Algebra.SubgroupInductionExact
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalizedSyzygyFunctor
 import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 namespace OAI

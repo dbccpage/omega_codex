@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CollarCutoffs
+import Geometry.Relativity.CKS.CollarCutoffs
 
 namespace OAI
 

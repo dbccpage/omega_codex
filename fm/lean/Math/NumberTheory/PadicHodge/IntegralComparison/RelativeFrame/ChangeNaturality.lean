@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.relative_frame.ComplexMap
-import number_theory.padic_hodge.integral_comparison.relative.DiagramComplexMap
-import number_theory.padic_hodge.integral_comparison.pd.DeRhamComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.ComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.Relative.DiagramComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.PD.DeRhamComplexMap
 
 /-! # Change Naturality -/
 

@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.jets.BranchContactIdeal
-import number_theory.pi_exponent.jets.DVRBranchJet
-import number_theory.pi_exponent.jets.FormalBranchContact
+import NumberTheory.PiExponent.Jets.BranchContactIdeal
+import NumberTheory.PiExponent.Jets.DVRBranchJet
+import NumberTheory.PiExponent.Jets.FormalBranchContact
 
 namespace OAI
 

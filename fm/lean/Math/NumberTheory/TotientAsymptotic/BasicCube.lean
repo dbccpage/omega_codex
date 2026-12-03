@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SimplexCube
-import number_theory.totient_asymptotic.EnlargementTail
+import NumberTheory.TotientAsymptotic.SimplexCube
+import NumberTheory.TotientAsymptotic.EnlargementTail
 
 namespace OAI
 

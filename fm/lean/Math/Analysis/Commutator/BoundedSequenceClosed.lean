@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.HilbertSequence
-import analysis.commutator.UltrafilterDiagonal
+import Analysis.Commutator.HilbertSequence
+import Analysis.Commutator.UltrafilterDiagonal
 
 namespace OAI
 

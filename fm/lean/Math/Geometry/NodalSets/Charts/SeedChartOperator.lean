@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SeedChartPrincipal
-import geometry.nodal_sets.elliptic.FiniteLinearity
-import geometry.nodal_sets.elliptic.IntrinsicWeightedLift
+import Geometry.NodalSets.Charts.SeedChartPrincipal
+import Geometry.NodalSets.Elliptic.FiniteLinearity
+import Geometry.NodalSets.Elliptic.IntrinsicWeightedLift
 
 namespace OAI
 

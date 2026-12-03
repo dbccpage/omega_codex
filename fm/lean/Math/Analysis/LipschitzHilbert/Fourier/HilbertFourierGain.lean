@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.FiniteFourierGain
-import analysis.lipschitz_hilbert.estimates.IntegralMinkowski
+import Analysis.LipschitzHilbert.Phase.FiniteFourierGain
+import Analysis.LipschitzHilbert.Estimates.IntegralMinkowski
 
 namespace OAI
 

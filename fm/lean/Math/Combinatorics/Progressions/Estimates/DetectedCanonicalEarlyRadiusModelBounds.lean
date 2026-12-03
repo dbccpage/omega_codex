@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.NormalizedTwistNativeApproximationBudget
+import Combinatorics.Progressions.Dynamics.NormalizedTwistNativeApproximationBudget
 
 namespace OAI
 

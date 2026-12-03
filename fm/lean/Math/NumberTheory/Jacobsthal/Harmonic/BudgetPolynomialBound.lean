@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.UniformFailureBudget
-import number_theory.jacobsthal.sieve.ExponentialMesh
+import NumberTheory.Jacobsthal.Estimates.UniformFailureBudget
+import NumberTheory.Jacobsthal.Sieve.ExponentialMesh
 
 namespace OAI
 

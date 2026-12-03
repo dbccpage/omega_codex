@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.KMSMomentTheorem
+import Computability.MaxCut.Games.KMSMomentTheorem
 
 namespace OAI
 

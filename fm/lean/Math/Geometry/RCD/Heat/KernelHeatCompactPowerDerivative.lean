@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactProductPowerDerivative
-import geometry.rcd.heat.KernelHeatBackwardContinuity
-import geometry.rcd.heat.KernelHeatProductDerivative
+import Geometry.RCD.Heat.CompactProductPowerDerivative
+import Geometry.RCD.Heat.KernelHeatBackwardContinuity
+import Geometry.RCD.Heat.KernelHeatProductDerivative
 
 namespace OAI
 

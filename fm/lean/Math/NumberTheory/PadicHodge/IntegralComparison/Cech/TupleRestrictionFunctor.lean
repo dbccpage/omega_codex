@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.NonemptyCechDifferential
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech_tuple.SupportFunctoriality
+import NumberTheory.PadicHodge.IntegralComparison.NonemptyCechDifferential
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CechTuple.SupportFunctoriality
 
 /-! # Tuple Restriction Functor -/
 

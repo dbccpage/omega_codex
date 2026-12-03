@@ -1,4 +1,4 @@
-import hierarchy.Catalyst
+import Hierarchy.Catalyst
 
 namespace OAI
 /-! # The unit catalyst frame and simultaneous copies of all open ports -/

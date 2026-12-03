@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamContractionPhysical
+import Computability.BorderVNP.TeamContractionPhysical
 
 /-! # Signed contraction from a physical row dictionary with arbitrary finite leaf sets
 

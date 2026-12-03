@@ -1,4 +1,4 @@
-import geometry.kahler.HartogsCharts
+import Geometry.Kahler.HartogsCharts
 
 namespace OAI
 

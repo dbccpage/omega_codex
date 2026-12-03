@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.CutoffCommutator
-import analysis.hodge_theory.decomposition.AdjointLocality
-import analysis.hodge_theory.decomposition.CoefficientLinearity
+import Analysis.HodgeTheory.Decomposition.CutoffCommutator
+import Analysis.HodgeTheory.Decomposition.AdjointLocality
+import Analysis.HodgeTheory.Decomposition.CoefficientLinearity
 
 /-! # Real Multiplier -/
 

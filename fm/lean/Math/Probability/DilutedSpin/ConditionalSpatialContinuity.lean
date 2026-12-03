@@ -1,5 +1,5 @@
-import probability.diluted_spin.ConditionalScheduledMean
-import probability.diluted_spin.FirstSplitSchedule
+import Probability.DilutedSpin.ConditionalScheduledMean
+import Probability.DilutedSpin.FirstSplitSchedule
 
 namespace OAI
 

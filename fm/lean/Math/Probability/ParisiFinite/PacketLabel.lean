@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.Energy
+import Probability.ParisiFinite.Energy
 
 namespace OAI
 

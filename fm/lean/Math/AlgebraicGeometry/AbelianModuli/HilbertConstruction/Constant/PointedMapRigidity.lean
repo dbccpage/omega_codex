@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.FamilyMapRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.FamilyMapRigidity
 
 /-! # Pointed Map Rigidity -/
 

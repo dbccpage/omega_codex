@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.split_tangent.BoxTransportBase
-import geometry.split_tangent.FamilyPropagationStep
-import geometry.split_tangent.BracketIntegrability
-import geometry.split_tangent.Basic
-import geometry.split_tangent.RationalTrivialization
+import Geometry.SplitTangent.BoxTransportBase
+import Geometry.SplitTangent.FamilyPropagationStep
+import Geometry.SplitTangent.BracketIntegrability
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.RationalTrivialization
 
 namespace OAI
 

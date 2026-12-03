@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.OriginalWholeCutProjection
-import computability.perfect_completeness.decoding.UpperCutOldRecord
-import computability.perfect_completeness.foundations.ProjectedCutChoices
+import Computability.PerfectCompleteness.Decoding.OriginalWholeCutProjection
+import Computability.PerfectCompleteness.Decoding.UpperCutOldRecord
+import Computability.PerfectCompleteness.Foundations.ProjectedCutChoices
 
 namespace OAI
 

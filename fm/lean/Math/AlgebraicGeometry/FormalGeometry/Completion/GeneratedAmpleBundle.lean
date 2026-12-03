@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.geometric.Projectivity
-import algebraic_geometry.formal_geometry.completion.frame.SectionDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.FiniteMorphism
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.Projectivity
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.SectionDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.FiniteMorphism
 
 /-! # Generated Ample Bundle -/
 

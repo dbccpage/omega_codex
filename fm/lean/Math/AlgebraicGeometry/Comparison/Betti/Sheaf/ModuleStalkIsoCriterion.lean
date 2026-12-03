@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.module.StalkExact
+import AlgebraicGeometry.Comparison.Betti.Module.StalkExact
 
 /-! # Module Stalk Iso Criterion -/
 

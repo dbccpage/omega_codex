@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorOwnedContinuation
-import computability.border_vnp.FiniteEvaluatorCubeOpenReadback
+import Computability.BorderVNP.FiniteEvaluatorOwnedContinuation
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenReadback
 
 /-! # The local evaluation of a genuinely returned owned-group assignment
 

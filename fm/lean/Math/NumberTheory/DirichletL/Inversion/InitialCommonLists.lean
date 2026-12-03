@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialCommonTuples
-import number_theory.dirichlet_l.descent.CompleteMarkedPool
+import NumberTheory.DirichletL.Inversion.InitialCommonTuples
+import NumberTheory.DirichletL.Descent.CompleteMarkedPool
 
 namespace OAI
 

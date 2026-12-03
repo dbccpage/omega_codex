@@ -1,5 +1,5 @@
-import hierarchy.DescentObservedBitLoads
-import hierarchy.DescentGoodBaseRoom
+import Hierarchy.DescentObservedBitLoads
+import Hierarchy.DescentGoodBaseRoom
 
 namespace OAI
 /-! # The capacity of each observed contact pays for its actual old physical bit slots -/

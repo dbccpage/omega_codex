@@ -1,4 +1,4 @@
-import optimization.linear_programming.elimination.UniformProbe
+import Optimization.LinearProgramming.Elimination.UniformProbe
 
 /-! An adaptive independent-column scan compiled to a single fixed program. The public
 candidate order is `n-1,…,1,0`, matching the list-based solver. The integer counter is maintained by the RAM itself. -/

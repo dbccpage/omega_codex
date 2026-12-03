@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ResidueFieldDetection
-import algebraic_geometry.hilbert_scheme.presentations.flat.ExactKernels
+import AlgebraicGeometry.HilbertScheme.Presentations.ResidueFieldDetection
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ExactKernels
 import Mathlib.RingTheory.Finiteness.Finsupp
 
 /-! # Fiberwise Exactness -/

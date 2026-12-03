@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafQueryFrontendRawRun
-import algorithms.subexponential_sat.sqrt_log.LeafQueryFrontendHighRun
-import algorithms.subexponential_sat.sqrt_log.LeafQueryFrontendMeasure
-import algorithms.subexponential_sat.sqrt_log.LeafQueryFrontendNumericRun
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafQueryFrontendRawRun
+import Algorithms.SubexponentialSAT.SqrtLog.LeafQueryFrontendHighRun
+import Algorithms.SubexponentialSAT.SqrtLog.LeafQueryFrontendMeasure
+import Algorithms.SubexponentialSAT.SqrtLog.LeafQueryFrontendNumericRun
 
 namespace OAI.Algorithms
 

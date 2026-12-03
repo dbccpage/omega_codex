@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.CurvatureComparison
+import Analysis.LienardCycles.CurvatureComparison
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.representation.SpectralCutBounds
-import analysis.kadison_similarity.tracial.GNSProjectionContinuity
-import analysis.kadison_similarity.representation.StrongApplyLimits
+import Analysis.KadisonSimilarity.Representation.SpectralCutBounds
+import Analysis.KadisonSimilarity.Tracial.GNSProjectionContinuity
+import Analysis.KadisonSimilarity.Representation.StrongApplyLimits
 
 namespace OAI
 

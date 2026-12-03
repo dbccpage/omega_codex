@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReturnedFinishWindow
-import computability.border_vnp.RoutingISASignedReaderKeepActual
-import computability.border_vnp.DiagonalNativeReaderClock
+import Computability.BorderVNP.DiagonalReturnedFinishWindow
+import Computability.BorderVNP.RoutingISASignedReaderKeepActual
+import Computability.BorderVNP.DiagonalNativeReaderClock
 
 /-! # Uniform phase windows of actual local post-call receipts -/
 

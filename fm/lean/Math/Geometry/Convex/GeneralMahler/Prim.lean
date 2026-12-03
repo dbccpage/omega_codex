@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Eq14
+import Geometry.Convex.GeneralMahler.Eq14
 
 namespace OAI
 /-! Scalar primitive conventions and calculus for §04. -/

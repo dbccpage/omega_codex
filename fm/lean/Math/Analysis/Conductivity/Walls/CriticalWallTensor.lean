@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.conductivity.sobolev.WallParticular
-import analysis.conductivity.geometry.BoxCoordinateBridge
-import analysis.conductivity.variational.MatrixCompact
-import analysis.conductivity.sources.SymmetricCutoffSources
+import Analysis.Conductivity.Sobolev.WallParticular
+import Analysis.Conductivity.Geometry.BoxCoordinateBridge
+import Analysis.Conductivity.Variational.MatrixCompact
+import Analysis.Conductivity.Sources.SymmetricCutoffSources
 
 namespace OAI
 

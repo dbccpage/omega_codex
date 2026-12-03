@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.IdealTensorVanishing
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.IdealTensorVanishing
 
 /-! # Obstruction Module Descent -/
 

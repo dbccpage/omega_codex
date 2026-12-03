@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReportBatchFiber
-import computability.border_vnp.PackedBottomReportBundle
+import Computability.BorderVNP.DiagonalReportBatchFiber
+import Computability.BorderVNP.PackedBottomReportBundle
 
 /-! # Exact chronological source bundles of a returned physical cell -/
 

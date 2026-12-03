@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.DensityCancellation
+import Analysis.RieszRectifiability.Nets.DensityCancellation
 
 namespace OAI
 

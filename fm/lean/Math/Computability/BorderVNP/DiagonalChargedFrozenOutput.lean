@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalibratedSignedOutput
-import computability.border_vnp.DiagonalChargedSignedPacket
-import computability.border_vnp.DiagonalFixedSignedSites
+import Computability.BorderVNP.DiagonalCalibratedSignedOutput
+import Computability.BorderVNP.DiagonalChargedSignedPacket
+import Computability.BorderVNP.DiagonalFixedSignedSites
 
 /-! # The actual signed geometry table, input literal and paid reader on one schedule -/
 

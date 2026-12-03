@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.SiteCheck
-import computability.multitape_weak_eth.TerminalColumns
-import computability.multitape_weak_eth.FormulaLanes
+import Computability.MultitapeWeakETH.SiteCheck
+import Computability.MultitapeWeakETH.TerminalColumns
+import Computability.MultitapeWeakETH.FormulaLanes
 
 /-! # Lane and offset lookup in the packed formula endpoint addresses -/
 

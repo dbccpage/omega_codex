@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.central_sequences.NormTraceKernelSigma
-import analysis.jiang_su.traces.NormAnnihilatorTraceKernel
-import analysis.jiang_su.nonunital.ClosedIdealBasic
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CentralSequences.NormTraceKernelSigma
+import Analysis.JiangSu.Traces.NormAnnihilatorTraceKernel
+import Analysis.JiangSu.Nonunital.ClosedIdealBasic
 
 namespace OAI
 

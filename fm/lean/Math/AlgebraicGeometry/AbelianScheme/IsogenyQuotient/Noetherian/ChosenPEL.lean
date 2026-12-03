@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.RelativePEL
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.UniversalKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.RelativePEL
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.UniversalKernel
 
 /-! # Chosen PEL -/
 

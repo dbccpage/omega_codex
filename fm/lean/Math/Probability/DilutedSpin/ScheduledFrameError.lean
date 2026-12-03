@@ -1,5 +1,5 @@
-import probability.diluted_spin.HeightTransport
-import probability.diluted_spin.PrefixProjection
+import Probability.DilutedSpin.HeightTransport
+import Probability.DilutedSpin.PrefixProjection
 
 namespace OAI
 

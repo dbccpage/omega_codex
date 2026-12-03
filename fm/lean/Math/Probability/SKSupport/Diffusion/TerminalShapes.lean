@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.moments.BurgersJets
+import Probability.SKSupport.Moments.BurgersJets
 
 namespace OAI
 

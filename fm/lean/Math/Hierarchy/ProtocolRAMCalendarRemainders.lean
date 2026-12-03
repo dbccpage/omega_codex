@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarSegments
-import hierarchy.ProtocolRAMCalendarArena
+import Hierarchy.ProtocolRAMCalendarSegments
+import Hierarchy.ProtocolRAMCalendarArena
 
 namespace OAI
 /-! # Ordinals and authentic execution remainders of every scheduled event -/

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularScaleFirstCentralReduction
-import number_theory.cubic_moment.theta.CubicThetaCentralAngularScaleFirstReduction
-import number_theory.cubic_moment.theta.CubicThetaCentralAngularScaleFirstStoppedReduction
+import NumberTheory.CubicMoment.Angular.AngularScaleFirstCentralReduction
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralAngularScaleFirstReduction
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralAngularScaleFirstStoppedReduction
 
 namespace OAI
 

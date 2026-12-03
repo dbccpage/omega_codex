@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashCandidates
-import algorithms.subexponential_sat.sqrt_log_space.StructuredSpace
-import algorithms.subexponential_sat.ModularRingPrograms
-import algorithms.subexponential_sat.SubexpScanPrimitives
-import algorithms.subexponential_sat.CounterForPrograms
-import algorithms.subexponential_sat.sqrt_log.LeafOuterProgramStorage
-import algorithms.subexponential_sat.sqrt_log_space.ABI
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashCandidates
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StructuredSpace
+import Algorithms.SubexponentialSAT.ModularRingPrograms
+import Algorithms.SubexponentialSAT.SubexpScanPrimitives
+import Algorithms.SubexponentialSAT.CounterForPrograms
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterProgramStorage
+import Algorithms.SubexponentialSAT.SqrtLogSpace.ABI
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.HashCandidateProgram
 

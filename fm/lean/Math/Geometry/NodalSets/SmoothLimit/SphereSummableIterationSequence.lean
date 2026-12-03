@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.SphereFiniteCoefficientConstraints
-import geometry.nodal_sets.persistence.FiniteHistorySelection
-import geometry.nodal_sets.smooth_limit.SphereIterationInterface
+import Geometry.NodalSets.Coefficients.SphereFiniteCoefficientConstraints
+import Geometry.NodalSets.Persistence.FiniteHistorySelection
+import Geometry.NodalSets.SmoothLimit.SphereIterationInterface
 
 namespace OAI
 

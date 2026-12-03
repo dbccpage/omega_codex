@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.BlockTransverseElimination
+import NumberTheory.DukePrimeDegree.Dynamics.BlockTransverseElimination
 import Mathlib.Data.Finset.Max
 
 namespace OAI

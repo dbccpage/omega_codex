@@ -1,4 +1,4 @@
-import geometry.einstein_four.Bianchi
+import Geometry.EinsteinFour.Bianchi
 import Mathlib.LinearAlgebra.Matrix.Trace
 
 namespace OAI

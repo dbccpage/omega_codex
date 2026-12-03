@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth_hilbert.HilbertParameterGeometry
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.LocusUniversalMorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.GraphRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.BaseMapPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SmoothHilbert.HilbertParameterGeometry
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.LocusUniversalMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.GraphRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.BaseMapPullback
 
 /-! # Embedded Graph Parameters -/
 

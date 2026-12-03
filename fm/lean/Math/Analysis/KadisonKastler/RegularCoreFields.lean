@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RegularCoreRepresentation
-import analysis.kadison_kastler.RegularCoreInvariant
-import analysis.kadison_kastler.DirectIntegralConjugacy
+import Analysis.KadisonKastler.RegularCoreRepresentation
+import Analysis.KadisonKastler.RegularCoreInvariant
+import Analysis.KadisonKastler.DirectIntegralConjugacy
 
 namespace OAI
 

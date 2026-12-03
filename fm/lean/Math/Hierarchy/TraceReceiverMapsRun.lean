@@ -1,4 +1,4 @@
-import hierarchy.TraceReceiverMapProgram
+import Hierarchy.TraceReceiverMapProgram
 
 namespace OAI
 /-! # Counted execution and retained pin maps for the selected terminal roots -/

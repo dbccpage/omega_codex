@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.theta_construction.InfinitesimalPeriod
-import algebraic_geometry.picard.theta_construction.FirstJetGauge
-import representation_theory.theta.geometric.GlobalDualGauge
-import representation_theory.theta.geometric.IteratedQuotientIso
-import representation_theory.theta.geometric.intrinsic.DualZero
+import AlgebraicGeometry.Picard.ThetaConstruction.InfinitesimalPeriod
+import AlgebraicGeometry.Picard.ThetaConstruction.FirstJetGauge
+import RepresentationTheory.Theta.Geometric.GlobalDualGauge
+import RepresentationTheory.Theta.Geometric.IteratedQuotientIso
+import RepresentationTheory.Theta.Geometric.Intrinsic.DualZero
 
 /-! # Infinitesimal -/
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.SupportedWeightedSeminorm
-import geometry.immersion.closed_surface.MeanSupport
-import geometry.immersion.closed_surface.CoordinateBounds
+import Geometry.SurfaceImmersion.Atlas.SupportedWeightedSeminorm
+import Geometry.Immersion.ClosedSurface.MeanSupport
+import Geometry.Immersion.ClosedSurface.CoordinateBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.AbelianPartitions
-import analysis.bounded_hochschild.Conditional
-import analysis.bounded_hochschild.CochainLimitDifferential
+import Analysis.BoundedHochschild.AbelianPartitions
+import Analysis.BoundedHochschild.Conditional
+import Analysis.BoundedHochschild.CochainLimitDifferential
 
 namespace OAI
 

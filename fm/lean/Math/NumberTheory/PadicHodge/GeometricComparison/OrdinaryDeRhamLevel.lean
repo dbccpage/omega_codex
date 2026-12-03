@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.CoefficientQuotientNatural
-import number_theory.padic_hodge.geometric_comparison.OrdinaryDeRhamIs
+import NumberTheory.PadicHodge.GeometricComparison.CoefficientQuotientNatural
+import NumberTheory.PadicHodge.GeometricComparison.OrdinaryDeRhamIs
 
 /-! # Ordinary De Rham Level -/
 

@@ -1,4 +1,4 @@
-import combinatorics.ryser.incidence.WalkCounts
+import Combinatorics.Ryser.Incidence.WalkCounts
 import Mathlib.Algebra.Group.Pointwise.Finset.Basic
 import Mathlib.Combinatorics.Enumerative.DoubleCounting
 import Mathlib.Tactic.FieldSimp

@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamOpcode
-import computability.vpvnp.RAMTapeSuccessorEnds
+import Computability.BorderVNP.TeamOpcode
+import Computability.VPVNP.RAMTapeSuccessorEnds
 
 /-! # Physical word instructions in a signed RAM block
 

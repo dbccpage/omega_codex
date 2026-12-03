@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.EtaleDerivationExtensionUnique
+import Analysis.SymmetricDomains.EtaleDerivationExtensionUnique
 
 namespace OAI
 

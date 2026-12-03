@@ -1,7 +1,7 @@
-import combinatorics.progressions.fourier.IntegerPeriodicTorusLift
-import combinatorics.progressions.lattices.LatticeDualCoordinates
-import combinatorics.progressions.lattices.LatticeGaussianCoefficient
-import combinatorics.progressions.lattices.LatticeSheetHaar
+import Combinatorics.Progressions.Fourier.IntegerPeriodicTorusLift
+import Combinatorics.Progressions.Lattices.LatticeDualCoordinates
+import Combinatorics.Progressions.Lattices.LatticeGaussianCoefficient
+import Combinatorics.Progressions.Lattices.LatticeSheetHaar
 
 namespace OAI
 

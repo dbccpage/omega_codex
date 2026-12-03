@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.RealMetricDerivatives
+import Geometry.SurfaceImmersion.Geometry.RealMetricDerivatives
 
 namespace OAI
 

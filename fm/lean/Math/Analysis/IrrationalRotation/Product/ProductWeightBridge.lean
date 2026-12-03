@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.ProductBase
-import analysis.irrational_rotation.product.ProductCocycle
-import analysis.irrational_rotation.analysis.ExtendedExponential
+import Analysis.IrrationalRotation.Model.ProductBase
+import Analysis.IrrationalRotation.Product.ProductCocycle
+import Analysis.IrrationalRotation.Analysis.ExtendedExponential
 
 namespace OAI
 

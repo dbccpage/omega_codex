@@ -1,5 +1,5 @@
-import hierarchy.DescentNetworkReindex
-import hierarchy.DescentStageMeasures
+import Hierarchy.DescentNetworkReindex
+import Hierarchy.DescentStageMeasures
 
 namespace OAI
 /-! # Site and block charges under physical permutations -/

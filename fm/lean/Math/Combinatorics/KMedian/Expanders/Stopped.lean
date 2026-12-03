@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.expanders.WalkMoments
-import combinatorics.k_median.expanders.WalkSegments
+import Combinatorics.KMedian.Expanders.WalkMoments
+import Combinatorics.KMedian.Expanders.WalkSegments
 
 namespace OAI
 

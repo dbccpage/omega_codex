@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.FirstJetGoodEvent
-import geometry.nodal_sets.elliptic.FirstJetNonvanishing
+import Geometry.NodalSets.Elliptic.FirstJetGoodEvent
+import Geometry.NodalSets.Elliptic.FirstJetNonvanishing
 
 namespace OAI
 

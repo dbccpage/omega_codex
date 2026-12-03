@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.DerivativeLipschitzPartition
+import Analysis.CircleDomains.Sobolev.DerivativeLipschitzPartition
 import Mathlib.Analysis.Calculus.FDeriv.Add
 import Mathlib.Analysis.Calculus.FDeriv.Linear
 import Mathlib.Analysis.Normed.Operator.Bilinear

@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeBanksTeams
-import computability.border_vnp.FiniteEvaluatorCubeTriple
-import computability.border_vnp.FiniteEvaluatorCubePost
+import Computability.BorderVNP.FiniteEvaluatorCubeBanksTeams
+import Computability.BorderVNP.FiniteEvaluatorCubeTriple
+import Computability.BorderVNP.FiniteEvaluatorCubePost
 
 /-! # Native cube inputs at the published vertex count
 

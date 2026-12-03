@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlData
-import optimization.linear_programming.price_game.ControlPrefix
-import optimization.linear_programming.price_game.TrialExecutionSchedule
+import Optimization.LinearProgramming.PriceGame.ControlData
+import Optimization.LinearProgramming.PriceGame.ControlPrefix
+import Optimization.LinearProgramming.PriceGame.TrialExecutionSchedule
 
 /-! Finite traces of all queries and answers. No hidden-oracle assumption is needed
 to compile a trace, including the traces through an adaptive schedule. -/

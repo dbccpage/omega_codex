@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.product.ParameterTensorIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Product.ParameterTensorIso
 
 /-! # Graph Embedding Composition -/
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.FiniteLevelFutureLifts
+import NumberTheory.DukePrimeDegree.Entropy.FiniteLevelFutureLifts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkMotif
-import linear_algebra.spectral_books.PortWiring
+import ThreeFlat.Diagonal.ShrinkMotif
+import LinearAlgebra.SpectralBooks.PortWiring
 
 namespace OAI
 /-! # The finite CAT(0) shrink maps on the original half-wire coordinates -/

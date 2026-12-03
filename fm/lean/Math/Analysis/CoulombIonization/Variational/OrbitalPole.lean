@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.SlaterPole
+import Analysis.CoulombIonization.Fermionic.SlaterPole
 
 namespace OAI
 

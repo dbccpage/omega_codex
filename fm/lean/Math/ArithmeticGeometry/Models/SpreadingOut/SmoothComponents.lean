@@ -1,6 +1,6 @@
-import algebraic_geometry.foundations.scheme.SmoothLocalDomain
-import algebraic_geometry.foundations.scheme.LocalDomainComponents
-import algebraic_geometry.foundations.scheme.SpecScalarTransport
+import AlgebraicGeometry.Foundations.Scheme.SmoothLocalDomain
+import AlgebraicGeometry.Foundations.Scheme.LocalDomainComponents
+import AlgebraicGeometry.Foundations.Scheme.SpecScalarTransport
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 

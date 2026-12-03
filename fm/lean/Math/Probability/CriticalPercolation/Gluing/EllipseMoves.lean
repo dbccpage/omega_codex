@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.gluing.CorridorNormalization
-import probability.critical_percolation.gluing.MoveWitness
-import probability.critical_percolation.graph_geometry.EllipseExit
-import probability.critical_percolation.graph_geometry.EllipseLinear
+import Probability.CriticalPercolation.Gluing.CorridorNormalization
+import Probability.CriticalPercolation.Gluing.MoveWitness
+import Probability.CriticalPercolation.GraphGeometry.EllipseExit
+import Probability.CriticalPercolation.GraphGeometry.EllipseLinear
 
 namespace OAI
 

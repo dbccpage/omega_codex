@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.EuclideanPlaneCoordinates
-import analysis.circle_domains.topology.RectangleNeighborhoods
+import Analysis.CircleDomains.Topology.EuclideanPlaneCoordinates
+import Analysis.CircleDomains.Topology.RectangleNeighborhoods
 import Mathlib.Topology.MetricSpace.HausdorffDistance
 
 namespace OAI

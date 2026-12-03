@@ -1,6 +1,6 @@
-import analysis.pureness.group_algebra.FreeGroupUniformMultipliers
-import analysis.pureness.group_algebra.CauchyUniformFourierExactness
-import analysis.pureness.tensor.AlgebraicQuotientTensorLift
+import Analysis.Pureness.GroupAlgebra.FreeGroupUniformMultipliers
+import Analysis.Pureness.GroupAlgebra.CauchyUniformFourierExactness
+import Analysis.Pureness.Tensor.AlgebraicQuotientTensorLift
 
 namespace OAI
 noncomputable section

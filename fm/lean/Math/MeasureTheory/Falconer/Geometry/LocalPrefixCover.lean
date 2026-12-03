@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.FinitePrefixCover
-import measure_theory.falconer.estimates.LocalPacketRegularity
+import MeasureTheory.Falconer.Geometry.FinitePrefixCover
+import MeasureTheory.Falconer.Estimates.LocalPacketRegularity
 
 namespace OAI
 

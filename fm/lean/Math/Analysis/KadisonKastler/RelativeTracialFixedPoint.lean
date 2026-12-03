@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.NormalTracialSpatialSplit
+import Analysis.KadisonKastler.NormalTracialSpatialSplit
 
 namespace OAI
 

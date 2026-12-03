@@ -1,4 +1,4 @@
-import probability.sle.geometry.CenteredStoppedMonotonicity
+import Probability.SLE.Geometry.CenteredStoppedMonotonicity
 
 namespace OAI
 

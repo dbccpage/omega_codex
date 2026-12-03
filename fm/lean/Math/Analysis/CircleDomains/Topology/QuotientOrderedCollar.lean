@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.OrderedCollarLift
-import analysis.circle_domains.topology.PuncturedPhysicalCollar
+import Analysis.CircleDomains.Topology.OrderedCollarLift
+import Analysis.CircleDomains.Topology.PuncturedPhysicalCollar
 
 namespace OAI
 

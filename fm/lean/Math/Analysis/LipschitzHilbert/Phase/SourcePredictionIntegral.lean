@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.SkippedLineAverage
-import analysis.lipschitz_hilbert.phase.LocalPredictionAssembly
+import Analysis.LipschitzHilbert.Fourier.SkippedLineAverage
+import Analysis.LipschitzHilbert.Phase.LocalPredictionAssembly
 
 namespace OAI
 

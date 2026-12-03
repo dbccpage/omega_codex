@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.DiskRayJordan
-import analysis.circle_domains.topology.BoundaryArcComplement
-import analysis.circle_domains.topology.ConnectedDiskIntersection
+import Analysis.CircleDomains.Topology.DiskRayJordan
+import Analysis.CircleDomains.Topology.BoundaryArcComplement
+import Analysis.CircleDomains.Topology.ConnectedDiskIntersection
 
 namespace OAI
 

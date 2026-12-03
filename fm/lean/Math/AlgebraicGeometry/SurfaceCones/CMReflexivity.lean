@@ -1,5 +1,5 @@
-import algebraic_geometry.surface_cones.RingProperties
-import algebraic_geometry.surface_cones.ConeMorphism
+import AlgebraicGeometry.SurfaceCones.RingProperties
+import AlgebraicGeometry.SurfaceCones.ConeMorphism
 
 namespace OAI
 

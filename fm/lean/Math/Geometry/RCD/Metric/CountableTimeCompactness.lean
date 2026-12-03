@@ -1,6 +1,6 @@
-import geometry.rcd.transport.PairedLipschitzCompactness
-import geometry.rcd.sobolev.AlmostMonotoneUniformLimit
-import geometry.rcd.sobolev.DenseTimeSequence
+import Geometry.RCD.Transport.PairedLipschitzCompactness
+import Geometry.RCD.Sobolev.AlmostMonotoneUniformLimit
+import Geometry.RCD.Sobolev.DenseTimeSequence
 
 namespace OAI
 

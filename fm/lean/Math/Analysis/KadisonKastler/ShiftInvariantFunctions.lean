@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ShiftInvariantSigma
-import analysis.kadison_kastler.ScalarPullbackAlgebra
+import Analysis.KadisonKastler.ShiftInvariantSigma
+import Analysis.KadisonKastler.ScalarPullbackAlgebra
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.AEMeasurable
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ConstituentScheduleMap
+import NumberTheory.Ostmann.Construction.ConstituentScheduleMap
 
 namespace OAI
 

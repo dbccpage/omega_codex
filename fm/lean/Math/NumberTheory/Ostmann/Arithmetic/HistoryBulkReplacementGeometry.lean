@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReplacementGeometryBasic
-import number_theory.ostmann.arithmetic.HistoryBulkReplacementGeometryFrequency
-import number_theory.ostmann.construction.InitialSourceChoice
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReplacementGeometryBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReplacementGeometryFrequency
+import NumberTheory.Ostmann.Construction.InitialSourceChoice
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.AnisotropicTupleChoiceBudget
+import Combinatorics.Progressions.Dynamics.AnisotropicTupleChoiceBudget
 
 namespace OAI
 

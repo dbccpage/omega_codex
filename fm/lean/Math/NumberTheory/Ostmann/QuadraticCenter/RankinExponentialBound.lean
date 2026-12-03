@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.quadratic_center.HalfKernelRankin
+import NumberTheory.Ostmann.QuadraticCenter.HalfKernelRankin
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FixedCoordinateGrid
-import number_theory.totient_asymptotic.UnbandedSimplexMass
+import NumberTheory.TotientAsymptotic.FixedCoordinateGrid
+import NumberTheory.TotientAsymptotic.UnbandedSimplexMass
 
 namespace OAI
 

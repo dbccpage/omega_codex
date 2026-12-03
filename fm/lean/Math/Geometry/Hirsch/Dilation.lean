@@ -1,4 +1,4 @@
-import geometry.hirsch.StateVertex
+import Geometry.Hirsch.StateVertex
 
 noncomputable section
 

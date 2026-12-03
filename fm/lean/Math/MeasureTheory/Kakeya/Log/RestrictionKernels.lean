@@ -1,5 +1,5 @@
-import measure_theory.kakeya.log.RestrictionShift
-import measure_theory.kakeya.log.RestrictionExtraction
+import MeasureTheory.Kakeya.Log.RestrictionShift
+import MeasureTheory.Kakeya.Log.RestrictionExtraction
 
 open OAI.Analysis.Fourier.Wave
 

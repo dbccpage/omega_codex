@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.MainCommutantDistance
-import analysis.commutator.NormalOriginalTower
-import analysis.commutator.RepresentedTowerAverage
+import Analysis.Commutator.MainCommutantDistance
+import Analysis.Commutator.NormalOriginalTower
+import Analysis.Commutator.RepresentedTowerAverage
 
 namespace OAI
 

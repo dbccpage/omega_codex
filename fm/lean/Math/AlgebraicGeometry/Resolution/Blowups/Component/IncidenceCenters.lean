@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.surface.IncidenceCenters
-import algebraic_geometry.resolution.blowups.global_component.EtaleNaturality
+import AlgebraicGeometry.Resolution.Blowups.Surface.IncidenceCenters
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.EtaleNaturality
 
 /-! # Incidence Centers -/
 

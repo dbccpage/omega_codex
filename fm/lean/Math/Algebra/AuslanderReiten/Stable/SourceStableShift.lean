@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.hom_complex.FullHomShift
-import algebra.auslander_reiten.cones.CokernelShift
-import algebra.auslander_reiten.complete.CompleteShiftDual
-import algebra.auslander_reiten.stable.StableHomEquiv
+import Algebra.AuslanderReiten.HomComplex.FullHomShift
+import Algebra.AuslanderReiten.Cones.CokernelShift
+import Algebra.AuslanderReiten.Complete.CompleteShiftDual
+import Algebra.AuslanderReiten.Stable.StableHomEquiv
 
 namespace OAI
 

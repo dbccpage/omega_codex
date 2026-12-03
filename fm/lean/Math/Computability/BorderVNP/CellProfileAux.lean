@@ -1,5 +1,5 @@
-import computability.border_vnp.CellProfileGenerator
-import computability.border_vnp.CellAuxSlabs
+import Computability.BorderVNP.CellProfileGenerator
+import Computability.BorderVNP.CellAuxSlabs
 
 /-!
 # Exact summation of a profile checker's private guesses

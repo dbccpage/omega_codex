@@ -1,4 +1,4 @@
-import algebra.determinantal.Normalization
+import Algebra.Determinantal.Normalization
 
 namespace OAI
 

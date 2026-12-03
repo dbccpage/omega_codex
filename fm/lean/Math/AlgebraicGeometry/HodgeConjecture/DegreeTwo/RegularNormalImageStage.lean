@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RegularNormalThomComparison
-import algebraic_geometry.hodge_conjecture.degree_two.NormalSupportRelative
-import algebraic_geometry.hodge_conjecture.degree_two.LocalSupportNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularNormalThomComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalSupportRelative
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalSupportNaturality
 
 /-! # Regular Normal Image Stage -/
 

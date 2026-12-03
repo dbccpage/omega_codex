@@ -1,4 +1,4 @@
-import probability.classical_on.CenteredAnnulus
+import Probability.ClassicalON.CenteredAnnulus
 
 namespace OAI
 

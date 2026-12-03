@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.RetainedComparisonEnergy
+import NumberTheory.DirichletL.Moments.RetainedComparisonEnergy
 
 namespace OAI
 

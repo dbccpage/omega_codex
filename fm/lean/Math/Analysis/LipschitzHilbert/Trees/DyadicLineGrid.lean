@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularGeometry
+import Analysis.LipschitzHilbert.Phase.AngularGeometry
 import Mathlib.Algebra.Field.NegOnePow
 import Mathlib.Algebra.Order.Archimedean.Basic
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic

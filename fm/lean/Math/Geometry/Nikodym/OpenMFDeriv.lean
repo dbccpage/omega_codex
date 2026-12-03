@@ -1,4 +1,4 @@
-import geometry.nikodym.OpenTangent
+import Geometry.Nikodym.OpenTangent
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 
 noncomputable section

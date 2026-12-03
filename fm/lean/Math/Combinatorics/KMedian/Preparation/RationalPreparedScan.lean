@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalRoundParameters
-import combinatorics.k_median.geometry.RationalImageCost
-import combinatorics.k_median.geometry.RationalGridRound
+import Combinatorics.KMedian.Rounding.RationalRoundParameters
+import Combinatorics.KMedian.Geometry.RationalImageCost
+import Combinatorics.KMedian.Geometry.RationalGridRound
 
 namespace OAI
 

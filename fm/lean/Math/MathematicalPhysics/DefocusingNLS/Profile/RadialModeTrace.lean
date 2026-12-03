@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialModeLine
+import MathematicalPhysics.DefocusingNLS.Profile.RadialModeLine
 
 namespace OAI
 

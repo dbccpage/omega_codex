@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.sparse.Operator
+import Analysis.Fourier.Restriction.Sparse.Operator
 
 open _root_.MeasureTheory Set
 open scoped ENNReal BigOperators

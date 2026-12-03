@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.pcp.DistributionMaps
-import computability.max_cut.pcp.MatrixParityRow
-import computability.max_cut.games.MatrixNoise
+import Computability.MaxCut.PCP.DistributionMaps
+import Computability.MaxCut.PCP.MatrixParityRow
+import Computability.MaxCut.Games.MatrixNoise
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Exp
-import number_theory.ostmann.construction.WordTransferFullPeriod
+import NumberTheory.Ostmann.Construction.WordTransferFullPeriod
 
 namespace OAI
 

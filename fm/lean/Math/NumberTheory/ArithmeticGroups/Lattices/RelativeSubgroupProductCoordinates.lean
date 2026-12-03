@@ -1,5 +1,5 @@
 import Mathlib.Topology.Algebra.Group.Subgroup
-import number_theory.arithmetic_groups.lattices.compact.ClosedSubgroupCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Compact.ClosedSubgroupCoordinates
 
 /-! # Relative Subgroup Product Coordinates -/
 

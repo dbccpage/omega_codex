@@ -1,4 +1,4 @@
-import analysis.pureness.completion.CompletedSandwichBudget
+import Analysis.Pureness.Completion.CompletedSandwichBudget
 
 namespace OAI
 noncomputable section

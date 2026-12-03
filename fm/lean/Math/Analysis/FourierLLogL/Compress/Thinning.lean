@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.compress.ThinChoice
+import Analysis.FourierLLogL.Compress.ThinChoice
 /-! # Thinned coupling -/
 
 open Function Set Filter

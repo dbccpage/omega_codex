@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Derivatives
+import Combinatorics.HalvingLines.Derivatives
 
 namespace OAI
 

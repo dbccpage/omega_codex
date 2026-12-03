@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedLabelProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedWeightProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedLabelProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedWeightProgram
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.PolygonCommutingRepresentatives
-import group_theory.simple_amenable.homology.FullGroupStability
+import GroupTheory.SimpleAmenable.CentralCovers.PolygonCommutingRepresentatives
+import GroupTheory.SimpleAmenable.Homology.FullGroupStability
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.WitnessEmbeddingBound
+import Combinatorics.TriangleRemoval.Embeddings.WitnessEmbeddingBound
 
 namespace OAI
 

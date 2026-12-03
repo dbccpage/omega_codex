@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.QuotientTopology
-import analysis.circle_domains.modulus.ConformalNormalization
+import Analysis.CircleDomains.Topology.QuotientTopology
+import Analysis.CircleDomains.Modulus.ConformalNormalization
 
 namespace OAI
 

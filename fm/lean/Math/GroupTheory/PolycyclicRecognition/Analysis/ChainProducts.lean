@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.BoundedPathGrowth
-import group_theory.polycyclic_recognition.analysis.NilpotentBoxes
+import GroupTheory.PolycyclicRecognition.Analysis.BoundedPathGrowth
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentBoxes
 import Mathlib.Analysis.Normed.Group.Bounded
 
 namespace OAI

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceResidualGeometry
-import analysis.lipschitz_hilbert.trees.SourceShiftedScales
-import analysis.lipschitz_hilbert.trees.ResidualBlocks
+import Analysis.LipschitzHilbert.Trees.SourceResidualGeometry
+import Analysis.LipschitzHilbert.Trees.SourceShiftedScales
+import Analysis.LipschitzHilbert.Trees.ResidualBlocks
 
 namespace OAI
 

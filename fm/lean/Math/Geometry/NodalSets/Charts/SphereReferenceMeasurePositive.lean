@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Measure.OpenPos
-import geometry.nodal_sets.charts.SphereReferenceMeasureFinite
+import Geometry.NodalSets.Charts.SphereReferenceMeasureFinite
 
 namespace OAI
 

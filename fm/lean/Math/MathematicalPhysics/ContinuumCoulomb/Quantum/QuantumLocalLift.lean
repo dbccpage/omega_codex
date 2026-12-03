@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRealCircuit
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRealCircuit
 import Mathlib.LinearAlgebra.Matrix.Kronecker
 
 namespace OAI

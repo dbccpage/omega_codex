@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.SharpErrorLimitBarrier
-import analysis.coulomb_ionization.radial_bounds.FreshRetainedMassBarrier
-import analysis.coulomb_ionization.thomas_fermi.InverseThresholdLimitBarrier
+import Analysis.CoulombIonization.RadialBounds.SharpErrorLimitBarrier
+import Analysis.CoulombIonization.RadialBounds.FreshRetainedMassBarrier
+import Analysis.CoulombIonization.ThomasFermi.InverseThresholdLimitBarrier
 
 namespace OAI
 

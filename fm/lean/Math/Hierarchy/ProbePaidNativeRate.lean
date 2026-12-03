@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedFailureWords
-import hierarchy.ProbePublicStageCount
+import Hierarchy.ProbeFixedFailureWords
+import Hierarchy.ProbePublicStageCount
 
 namespace OAI
 /-! # A source-uniform per-event direct and mate width cap -/

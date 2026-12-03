@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.L2FourierNaturality
+import Analysis.KadisonKastler.L2FourierNaturality
 
 namespace OAI
 

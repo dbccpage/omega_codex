@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpRawIDTransportCore
-import algorithms.subexponential_sat.subexp.RawIdCollectProgram
-import algorithms.subexponential_sat.subexp.RawIdRenameBounds
-import algorithms.subexponential_sat.BitProgramCompile
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpRawIDTransportCore
+import Algorithms.SubexponentialSAT.Subexp.RawIdCollectProgram
+import Algorithms.SubexponentialSAT.Subexp.RawIdRenameBounds
+import Algorithms.SubexponentialSAT.BitProgramCompile
 
 namespace OAI.Algorithms
 

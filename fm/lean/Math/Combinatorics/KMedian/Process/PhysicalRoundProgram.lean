@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.PhysicalBatchUpdateProgram
-import combinatorics.k_median.sparse.SparseMapBind
+import Combinatorics.KMedian.Process.PhysicalBatchUpdateProgram
+import Combinatorics.KMedian.Sparse.SparseMapBind
 
 namespace OAI
 

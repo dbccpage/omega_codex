@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingAveragedIntegerNode
-import number_theory.ostmann.construction.SmoothGiantPrior
+import NumberTheory.Ostmann.Arithmetic.MovingAveragedIntegerNode
+import NumberTheory.Ostmann.Construction.SmoothGiantPrior
 
 namespace OAI
 

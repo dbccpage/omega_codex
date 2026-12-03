@@ -1,5 +1,5 @@
-import hierarchy.ProbeBroadcastPinValue
-import hierarchy.ProbeSiteHost
+import Hierarchy.ProbeBroadcastPinValue
+import Hierarchy.ProbeSiteHost
 
 namespace OAI
 /-! # Every native signed coefficient on untrusted public and private wires -/

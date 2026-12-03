@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.geometry.EmbeddingLayerLaw
-import combinatorics.independent_sets.pcp.CircleRound
-import combinatorics.independent_sets.reduction.SwapOccurrence
-import combinatorics.independent_sets.expansion.Supported2
+import Combinatorics.IndependentSets.Geometry.EmbeddingLayerLaw
+import Combinatorics.IndependentSets.PCP.CircleRound
+import Combinatorics.IndependentSets.Reduction.SwapOccurrence
+import Combinatorics.IndependentSets.Expansion.Supported2
 
 namespace OAI
 

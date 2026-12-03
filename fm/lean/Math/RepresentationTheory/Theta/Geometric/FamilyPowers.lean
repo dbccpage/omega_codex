@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.ConsecutiveEmbeddings
+import RepresentationTheory.Theta.Geometric.ConsecutiveEmbeddings
 
 /-! # Family Powers -/
 

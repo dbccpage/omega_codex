@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.AffineFrameCover
-import algebraic_geometry.crystalline.cohomology.cech.PresentationResolution
+import AlgebraicGeometry.Crystalline.Cohomology.AffineFrameCover
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.PresentationResolution
 
 /-! # Resolution -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_drop.DimensionDropPartitionWeights
-import analysis.jiang_su.dimension_drop.ConcreteLimit
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionDrop.DimensionDropPartitionWeights
+import Analysis.JiangSu.DimensionDrop.ConcreteLimit
 
 namespace OAI
 

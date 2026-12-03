@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundSmallFunctionSpaces
+import SetTheory.PartitionPrinciple.Transfinite.GroundSmallFunctionSpaces
 
 namespace OAI
 

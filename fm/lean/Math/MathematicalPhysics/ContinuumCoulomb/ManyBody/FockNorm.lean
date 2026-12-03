@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.SpinEmbedding
-import mathematical_physics.continuum_coulomb.many_body.GlobalSuperexchange
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.SpinEmbedding
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.GlobalSuperexchange
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.InnerProductSpace.Adjoint

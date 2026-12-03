@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed_dimension.LevelParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.UniversalFamilyRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FixedDimension.LevelParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.UniversalFamilyRecovery
 
 /-! # Level Universal Recovery -/
 

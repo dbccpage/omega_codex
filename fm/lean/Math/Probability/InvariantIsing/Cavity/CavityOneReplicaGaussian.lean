@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityOneReplicaPath
-import probability.invariant_ising.cavity.CavityGaussianSum
+import Probability.InvariantIsing.Cavity.CavityOneReplicaPath
+import Probability.InvariantIsing.Cavity.CavityGaussianSum
 
 namespace OAI
 

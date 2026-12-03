@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszCongruenceEnergy
+import NumberTheory.TwoPoint.Halasz.HalaszCongruenceEnergy
 
 namespace OAI
 

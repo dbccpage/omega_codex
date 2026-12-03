@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeHyperbolaDeletion
+import NumberTheory.JointDickman.Arithmetic.PrimeHyperbolaDeletion
 
 namespace OAI
 

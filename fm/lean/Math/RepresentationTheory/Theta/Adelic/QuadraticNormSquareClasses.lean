@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.QuadraticNormOperations
-import representation_theory.theta.adelic.QuadraticSquareBall
+import RepresentationTheory.Theta.Adelic.QuadraticNormOperations
+import RepresentationTheory.Theta.Adelic.QuadraticSquareBall
 
 /-! # Quadratic Norm Square Classes -/
 

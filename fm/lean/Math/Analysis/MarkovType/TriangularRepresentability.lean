@@ -1,6 +1,6 @@
-import analysis.markov_type.TriangularCoordinateEmbeddings
-import analysis.markov_type.FiniteRepresentation
-import analysis.markov_type.TriangularCounterexample
+import Analysis.MarkovType.TriangularCoordinateEmbeddings
+import Analysis.MarkovType.FiniteRepresentation
+import Analysis.MarkovType.TriangularCounterexample
 
 namespace OAI
 

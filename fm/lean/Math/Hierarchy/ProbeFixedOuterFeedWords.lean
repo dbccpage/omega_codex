@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedNativeStockRun
-import hierarchy.ProtocolRAMCalendarFeedStock
+import Hierarchy.ProbeFixedNativeStockRun
+import Hierarchy.ProtocolRAMCalendarFeedStock
 
 namespace OAI
 /-! # Physical retained and spilled stock at every fixed outer feed -/

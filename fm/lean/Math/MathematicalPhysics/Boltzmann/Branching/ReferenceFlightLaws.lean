@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.ReferenceMinorization
-import mathematical_physics.boltzmann.branching.ReferenceAngularCharts
+import MathematicalPhysics.Boltzmann.Branching.ReferenceMinorization
+import MathematicalPhysics.Boltzmann.Branching.ReferenceAngularCharts
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.Probability.Distributions.Poisson.Basic

@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.VectorEnergyLocalization
+import Analysis.HodgeTheory.Decomposition.VectorEnergyLocalization
 import Mathlib.Geometry.Manifold.BumpFunction
 
 /-! # Cutoff Existence -/

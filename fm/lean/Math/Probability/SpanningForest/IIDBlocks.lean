@@ -1,4 +1,4 @@
-import probability.spanning_forest.RandomReindex
+import Probability.SpanningForest.RandomReindex
 
 namespace OAI
 

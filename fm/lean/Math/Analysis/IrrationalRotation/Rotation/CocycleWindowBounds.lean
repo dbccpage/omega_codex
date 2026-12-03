@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.product.ProductCocycle
-import analysis.irrational_rotation.rotation.FiniteSupportCocycle
-import analysis.irrational_rotation.model.ConditionalConvolution
+import Analysis.IrrationalRotation.Product.ProductCocycle
+import Analysis.IrrationalRotation.Rotation.FiniteSupportCocycle
+import Analysis.IrrationalRotation.Model.ConditionalConvolution
 
 namespace OAI
 

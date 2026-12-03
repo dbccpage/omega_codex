@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.complex.SectionEvaluation
-import algebraic_geometry.sheaf_cohomology.projective.CoordinateExtensions
-import algebraic_geometry.foundations.scheme.ProjectiveChartPoint
-import algebraic_geometry.complex_points.analytic.ProjectiveScheme
+import RepresentationTheory.Theta.Geometric.Complex.SectionEvaluation
+import AlgebraicGeometry.SheafCohomology.Projective.CoordinateExtensions
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveChartPoint
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveScheme
 
 /-! # Section Evaluation -/
 

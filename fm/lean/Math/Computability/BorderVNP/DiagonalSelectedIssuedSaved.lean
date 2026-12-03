@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedIssuedSource
-import computability.border_vnp.DiagonalPublishedCallPlacement
+import Computability.BorderVNP.DiagonalSelectedIssuedSource
+import Computability.BorderVNP.DiagonalPublishedCallPlacement
 
 /-! # Retaining the actual emitted placement together with its issued cell input -/
 

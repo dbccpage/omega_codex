@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference.GlobalFiltration
-import algebraic_geometry.complex_multiplication.CMGlobalSheafCycles
-import algebraic_geometry.complex_multiplication.reference.AbelianInvariantClosed
+import AlgebraicGeometry.ComplexMultiplication.Reference.GlobalFiltration
+import AlgebraicGeometry.ComplexMultiplication.CMGlobalSheafCycles
+import AlgebraicGeometry.ComplexMultiplication.Reference.AbelianInvariantClosed
 
 /-! # Closed Holomorphic Classes -/
 

@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.FreshRows
+import Probability.GaussianReplacement.FreshRows
 
 namespace OAI
 

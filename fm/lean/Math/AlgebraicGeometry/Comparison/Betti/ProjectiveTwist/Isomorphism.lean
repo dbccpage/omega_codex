@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.projective.NonnegativeZero
-import algebraic_geometry.comparison.betti.projective.NegativeZeroCycles
-import algebraic_geometry.comparison.betti.projective.PositiveIsomorphism
-import algebraic_geometry.comparison.betti.NegativeCoefficientVanishing
+import AlgebraicGeometry.Comparison.Betti.Projective.NonnegativeZero
+import AlgebraicGeometry.Comparison.Betti.Projective.NegativeZeroCycles
+import AlgebraicGeometry.Comparison.Betti.Projective.PositiveIsomorphism
+import AlgebraicGeometry.Comparison.Betti.NegativeCoefficientVanishing
 
 /-! # Isomorphism -/
 

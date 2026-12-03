@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveLogarithmicCover
-import algebraic_geometry.divisor_class.chern.LogCech
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveLogarithmicCover
+import AlgebraicGeometry.DivisorClass.Chern.LogCech
 
 /-! # Projective Chern Cocycle -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientActionBase
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientActionBase
 import Mathlib.Data.Int.GCD
 
 /-! # Power -/

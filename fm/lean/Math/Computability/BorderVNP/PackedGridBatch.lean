@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridPublic
-import computability.border_vnp.ParseBatchQueries
+import Computability.BorderVNP.PackedGridPublic
+import Computability.BorderVNP.ParseBatchQueries
 
 /-! # Placement of the polynomial query batch on the public congruence-cover grid
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarObservedWriterOnOriginal
-import computability.border_vnp.DiagonalCalendarRegisteredResidentOwner
-import computability.border_vnp.DiagonalOriginalWriterResidentWords
+import Computability.BorderVNP.DiagonalCalendarObservedWriterOnOriginal
+import Computability.BorderVNP.DiagonalCalendarRegisteredResidentOwner
+import Computability.BorderVNP.DiagonalOriginalWriterResidentWords
 
 /-! # The resident report's writer on its original calendar field -/
 

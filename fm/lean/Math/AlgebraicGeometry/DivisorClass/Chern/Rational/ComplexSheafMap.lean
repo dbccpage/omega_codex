@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.rational.ComplexPresheaf
-import algebraic_geometry.divisor_class.chern.rational.BettiSheafComparison
-import algebraic_topology.cohomology.singular.SheafResolution
+import AlgebraicGeometry.DivisorClass.Chern.Rational.ComplexPresheaf
+import AlgebraicGeometry.DivisorClass.Chern.Rational.BettiSheafComparison
+import AlgebraicTopology.Cohomology.Singular.SheafResolution
 
 /-! # Complex Sheaf Map -/
 

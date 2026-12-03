@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RetentionExpressionResources
-import computability.quantum_factoring.NetworkPolyResources
+import Computability.QuantumFactoring.RetentionExpressionResources
+import Computability.QuantumFactoring.NetworkPolyResources
 
 namespace OAI
 

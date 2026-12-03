@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanWordLifts
-import group_theory.polycyclic_recognition.analysis.HaarPrefixCoordinates
-import group_theory.polycyclic_recognition.algebra.WordExtension
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWordLifts
+import GroupTheory.PolycyclicRecognition.Analysis.HaarPrefixCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.WordExtension
 
 namespace OAI
 

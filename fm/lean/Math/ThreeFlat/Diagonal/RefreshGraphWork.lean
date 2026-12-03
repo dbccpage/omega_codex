@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorStageMachine
+import ThreeFlat.Diagonal.CompressorStageMachine
 
 namespace OAI
 /-! # Uniform compiled size of both orientations of the refresh graph -/

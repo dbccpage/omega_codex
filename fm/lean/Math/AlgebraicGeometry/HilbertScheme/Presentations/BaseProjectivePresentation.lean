@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.PresentationProper
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectiveCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.PresentationProper
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectiveCharts
 
 /-! # Base Projective Presentation -/
 

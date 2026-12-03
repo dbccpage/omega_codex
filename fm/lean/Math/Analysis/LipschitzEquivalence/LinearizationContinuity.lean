@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.CompactReduction
+import Analysis.LipschitzEquivalence.CompactReduction
 
 namespace OAI
 

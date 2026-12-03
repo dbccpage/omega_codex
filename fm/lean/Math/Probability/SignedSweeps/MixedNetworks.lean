@@ -1,5 +1,5 @@
-import probability.signed_sweeps.MaskedKernels
-import probability.signed_sweeps.PermutationRows
+import Probability.SignedSweeps.MaskedKernels
+import Probability.SignedSweeps.PermutationRows
 
 namespace OAI
 

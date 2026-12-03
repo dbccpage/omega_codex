@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.RadialDerivativeError
-import geometry.rcd.coordinates.NormalizedLocalL2
+import Geometry.RCD.Harmonic.RadialDerivativeError
+import Geometry.RCD.Coordinates.NormalizedLocalL2
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentBundleHistory
-import hierarchy.DescentBitHistoryCombine
+import Hierarchy.DescentBundleHistory
+import Hierarchy.DescentBitHistoryCombine
 
 namespace OAI
 /-! # Whole-word operands through contraction into a private local label -/

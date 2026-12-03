@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.OuterAccuracy
+import Probability.Contingency.OuterAccuracy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import dynamics.standard_map.ScaleTestBounds
+import Dynamics.StandardMap.ScaleTestBounds
 
 namespace OAI
 

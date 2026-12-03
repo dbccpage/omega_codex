@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.SpecialUnitary
-import representation_theory.theta.adelic.DeterminantCoordinates
-import representation_theory.weil.adelic_splitting.TensorSpace
+import RepresentationTheory.Theta.Adelic.SpecialUnitary
+import RepresentationTheory.Theta.Adelic.DeterminantCoordinates
+import RepresentationTheory.Weil.AdelicSplitting.TensorSpace
 
 /-! # Ball Natural -/
 

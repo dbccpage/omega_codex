@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.PairPullback
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.CupSymmetry
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.PairPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.CupSymmetry
 
 /-! # Cup Pullback -/
 

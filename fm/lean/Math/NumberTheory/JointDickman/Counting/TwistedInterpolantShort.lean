@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.TwistedBinSpectral
-import number_theory.joint_dickman.counting.ShortAffineLimit
-import number_theory.joint_dickman.counting.ShortAffineBudget
+import NumberTheory.JointDickman.Amplification.TwistedBinSpectral
+import NumberTheory.JointDickman.Counting.ShortAffineLimit
+import NumberTheory.JointDickman.Counting.ShortAffineBudget
 
 namespace OAI
 

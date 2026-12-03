@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HarmonicBochnerHeat
-import geometry.rcd.heat.ActualHeatMass
+import Geometry.RCD.Heat.HarmonicBochnerHeat
+import Geometry.RCD.Heat.ActualHeatMass
 
 namespace OAI
 

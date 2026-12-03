@@ -1,5 +1,5 @@
-import hierarchy.DescentHostDirectory
-import hierarchy.DescentOldHostBall
+import Hierarchy.DescentHostDirectory
+import Hierarchy.DescentOldHostBall
 
 namespace OAI
 /-! # Earlier donor sites and the order of their physical coordinates -/

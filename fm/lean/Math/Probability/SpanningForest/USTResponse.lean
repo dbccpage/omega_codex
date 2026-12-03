@@ -1,5 +1,5 @@
-import probability.spanning_forest.Definitions
-import probability.spanning_forest.GibbsResponse
+import Probability.SpanningForest.Definitions
+import Probability.SpanningForest.GibbsResponse
 
 namespace OAI
 

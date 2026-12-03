@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalSubtractCorrect
-import analysis.matrix_signing.arithmetic.RationalDivisionMachine
-import analysis.matrix_signing.encoding.WireAppend
+import Analysis.MatrixSigning.Arithmetic.RationalSubtractCorrect
+import Analysis.MatrixSigning.Arithmetic.RationalDivisionMachine
+import Analysis.MatrixSigning.Encoding.WireAppend
 
 namespace OAI
 

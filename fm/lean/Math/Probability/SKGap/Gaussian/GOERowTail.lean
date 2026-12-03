@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.entropy.SparseSubsetEntropy
-import probability.sk_gap.matrix.TanhMatrixBounds
-import probability.sk_gap.matrix.GOERowLaw
+import Probability.SKGap.Entropy.SparseSubsetEntropy
+import Probability.SKGap.Matrix.TanhMatrixBounds
+import Probability.SKGap.Matrix.GOERowLaw
 
 namespace OAI
 

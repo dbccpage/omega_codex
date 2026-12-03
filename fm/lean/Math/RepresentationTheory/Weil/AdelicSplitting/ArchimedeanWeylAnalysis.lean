@@ -1,9 +1,9 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanSpace
-import representation_theory.weil.adelic_splitting.ArchimedeanPhasePlancherel
-import representation_theory.weil.adelic_splitting.ArchimedeanWeylEnergy
-import representation_theory.weil.adelic_splitting.CorrectedWeakAnalysis
-import representation_theory.weil.adelic_splitting.NonarchimedeanFourier
-import representation_theory.weil.unitary_splitting.WeylAnalysis
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanSpace
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanPhasePlancherel
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanWeylEnergy
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedWeakAnalysis
+import RepresentationTheory.Weil.AdelicSplitting.NonarchimedeanFourier
+import RepresentationTheory.Weil.UnitarySplitting.WeylAnalysis
 
 /-! # Archimedean Weyl Analysis -/
 

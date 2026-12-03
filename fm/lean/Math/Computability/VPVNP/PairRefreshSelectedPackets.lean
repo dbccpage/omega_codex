@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshSelectedParser
-import computability.vpvnp.PairSelectedPacketOrders
+import Computability.VPVNP.PairRefreshSelectedParser
+import Computability.VPVNP.PairSelectedPacketOrders
 
 /-! # Typed half-wire packets at selected refresh rows
 

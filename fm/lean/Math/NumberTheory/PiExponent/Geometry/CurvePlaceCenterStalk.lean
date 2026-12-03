@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.geometry.BirationalValuationStalk
-import number_theory.pi_exponent.geometry.CurveModelLocalOrder
-import number_theory.pi_exponent.geometry.CurvePlaceCenter
+import NumberTheory.PiExponent.Geometry.BirationalValuationStalk
+import NumberTheory.PiExponent.Geometry.CurveModelLocalOrder
+import NumberTheory.PiExponent.Geometry.CurvePlaceCenter
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryLinearization
-import number_theory.ostmann.characters.RationalHistoryDegree
+import NumberTheory.Ostmann.Arithmetic.HistoryLinearization
+import NumberTheory.Ostmann.Characters.RationalHistoryDegree
 
 namespace OAI
 

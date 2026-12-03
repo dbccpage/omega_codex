@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.affine.RecoveredGluing
-import algebraic_geometry.picard.poincare_bundle.affine.CechCanonicalCoordinates
-import algebraic_geometry.picard.poincare_bundle.affine.CanonicalGluingStandard
-import algebraic_geometry.picard.poincare_bundle.geometric.CocycleDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.RecoveredGluing
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.CechCanonicalCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.CanonicalGluingStandard
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CocycleDescent
 
 /-! # Cech Recovery -/
 

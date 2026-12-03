@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.trees.HistoryPrivateStream
-import combinatorics.ramsey_five.marking.HighFourPreRound
-import combinatorics.ramsey_five.streams.HighActualExtraction
+import Combinatorics.RamseyFive.Trees.HistoryPrivateStream
+import Combinatorics.RamseyFive.Marking.HighFourPreRound
+import Combinatorics.RamseyFive.Streams.HighActualExtraction
 
 namespace OAI
 

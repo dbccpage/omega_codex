@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.flux.FiniteEndPhysicalTensor
+import Analysis.Conductivity.Flux.FiniteEndPhysicalTensor
 
 namespace OAI
 

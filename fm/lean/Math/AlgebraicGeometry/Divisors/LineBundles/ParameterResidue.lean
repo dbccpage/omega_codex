@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.polynomial.Place
-import algebraic_geometry.divisors.line_bundles.affine.ResidueDegree
-import algebraic_geometry.divisors.line_bundles.LocalizationStalks
-import algebraic_geometry.divisors.line_bundles.BirationalStalk
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.Place
+import AlgebraicGeometry.Divisors.LineBundles.Affine.ResidueDegree
+import AlgebraicGeometry.Divisors.LineBundles.LocalizationStalks
+import AlgebraicGeometry.Divisors.LineBundles.BirationalStalk
 
 /-! # Parameter Residue -/
 

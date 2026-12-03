@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PeriodicCoefficientProfiles
+import Geometry.SurfaceImmersion.Primitive.PeriodicCoefficientProfiles
 
 namespace OAI
 

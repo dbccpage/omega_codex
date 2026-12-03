@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.BlockSearchEncoding
-import algorithms.subexponential_sat.subexp.BlockBasisProgram
-import algorithms.subexponential_sat.subexp.BlockCoefficientContext
-import algorithms.subexponential_sat.subexp.GatherProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchEncoding
+import Algorithms.SubexponentialSAT.Subexp.BlockBasisProgram
+import Algorithms.SubexponentialSAT.Subexp.BlockCoefficientContext
+import Algorithms.SubexponentialSAT.Subexp.GatherProgram
 
 namespace OAI.Algorithms
 

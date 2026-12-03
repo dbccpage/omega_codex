@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.BallChartPartialMap
-import analysis.riesz_rectifiability.restart.SelectedRestartAssembly
+import Analysis.RieszRectifiability.Surfaces.BallChartPartialMap
+import Analysis.RieszRectifiability.Restart.SelectedRestartAssembly
 
 namespace OAI
 

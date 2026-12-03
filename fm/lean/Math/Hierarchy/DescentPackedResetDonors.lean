@@ -1,8 +1,8 @@
-import hierarchy.DescentResetPrivateDonors
-import hierarchy.DescentPackedLocalLookup
-import hierarchy.DescentPackedPayloadBudget
-import hierarchy.DescentPackedFieldGather
-import hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.DescentResetPrivateDonors
+import Hierarchy.DescentPackedLocalLookup
+import Hierarchy.DescentPackedPayloadBudget
+import Hierarchy.DescentPackedFieldGather
+import Hierarchy.ProtocolRAMBinarySpan
 
 namespace OAI
 /-! # Packed renewal of retained reset aliases in each donor's old slot order -/

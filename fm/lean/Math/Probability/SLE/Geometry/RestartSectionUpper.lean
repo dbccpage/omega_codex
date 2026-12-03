@@ -1,4 +1,4 @@
-import probability.sle.geometry.RestartWeightedKernel
+import Probability.SLE.Geometry.RestartWeightedKernel
 
 namespace OAI
 

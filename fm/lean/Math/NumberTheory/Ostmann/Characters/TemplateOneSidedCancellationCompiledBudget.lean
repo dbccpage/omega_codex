@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.OneSidedScaleGap
-import number_theory.ostmann.characters.TemplateOneSidedCancellationDataNorm
+import NumberTheory.Ostmann.Characters.OneSidedScaleGap
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationDataNorm
 
 namespace OAI
 

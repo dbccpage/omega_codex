@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.IntertwiningEquiv
-import analysis.weak_infiniteness.TensorAbsorption
-import analysis.weak_infiniteness.OInfinityUniversal
+import Analysis.WeakInfiniteness.IntertwiningEquiv
+import Analysis.WeakInfiniteness.TensorAbsorption
+import Analysis.WeakInfiniteness.OInfinityUniversal
 
 namespace OAI
 

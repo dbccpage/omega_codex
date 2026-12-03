@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GramCanonicalSource
+import NumberTheory.DirichletL.Detector.GramCanonicalSource
 
 namespace OAI
 

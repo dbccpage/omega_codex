@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sources.ParametricPullback
-import analysis.conductivity.variational.LocalBoundedPiolaCorrection
+import Analysis.Conductivity.Sources.ParametricPullback
+import Analysis.Conductivity.Variational.LocalBoundedPiolaCorrection
 
 namespace OAI
 

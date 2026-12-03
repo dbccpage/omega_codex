@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.FrameChartCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ChartCrossMultiplication
-import algebraic_geometry.abelian_moduli.hilbert_construction.unit.MonomialFractions
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonomialExponentExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.FrameChartCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ChartCrossMultiplication
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Unit.MonomialFractions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonomialExponentExtension
 
 /-! # Ambient Frame -/
 

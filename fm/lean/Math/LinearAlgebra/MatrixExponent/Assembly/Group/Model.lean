@@ -1,12 +1,12 @@
-import linear_algebra.matrix_exponent.packing.BadBases
-import linear_algebra.matrix_exponent.coloring.Vector
-import linear_algebra.matrix_exponent.assembly.AppendAddress
-import linear_algebra.matrix_exponent.assembly.Matching
-import linear_algebra.matrix_exponent.packing.ResetLocation
-import linear_algebra.matrix_exponent.assembly.Compute
-import linear_algebra.matrix_exponent.processor.Labels
-import linear_algebra.matrix_exponent.assembly.Neighborhood
-import linear_algebra.matrix_exponent.packing.Projection
+import LinearAlgebra.MatrixExponent.Packing.BadBases
+import LinearAlgebra.MatrixExponent.Coloring.Vector
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.Assembly.Matching
+import LinearAlgebra.MatrixExponent.Packing.ResetLocation
+import LinearAlgebra.MatrixExponent.Assembly.Compute
+import LinearAlgebra.MatrixExponent.Processor.Labels
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Packing.Projection
 
 section
 /-! # Locality of dyadic marks -/

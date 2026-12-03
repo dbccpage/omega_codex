@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.recovery.PermutationMatchingMoments
+import LinearAlgebra.MatrixMultiplication.Recovery.PermutationMatchingMoments
 
 namespace OAI
 

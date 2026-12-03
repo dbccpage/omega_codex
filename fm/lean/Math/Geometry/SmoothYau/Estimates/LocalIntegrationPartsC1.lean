@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.limits.C1ExtensionNearCompact
+import Geometry.SmoothYau.Limits.C1ExtensionNearCompact
 
 namespace OAI
 

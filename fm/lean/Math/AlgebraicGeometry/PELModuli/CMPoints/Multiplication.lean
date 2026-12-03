@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.RelativeHeight
-import algebraic_geometry.pel_moduli.cm_points.PolarizedTorsionFiniteness
+import AlgebraicGeometry.PELModuli.CMPoints.RelativeHeight
+import AlgebraicGeometry.PELModuli.CMPoints.PolarizedTorsionFiniteness
 
 /-! # Multiplication -/
 

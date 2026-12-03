@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.analysis.FormalLogTailOrder
-import number_theory.pi_exponent.jets.FormalBranchCoordinates
+import NumberTheory.PiExponent.Analysis.FormalLogTailOrder
+import NumberTheory.PiExponent.Jets.FormalBranchCoordinates
 
 namespace OAI
 

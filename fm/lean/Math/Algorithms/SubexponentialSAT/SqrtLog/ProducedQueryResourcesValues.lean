@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryResourcesPacking
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryResourcesDomination
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyParameterValues
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryResourcesPacking
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryResourcesDomination
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyParameterValues
 
 namespace OAI.Algorithms
 

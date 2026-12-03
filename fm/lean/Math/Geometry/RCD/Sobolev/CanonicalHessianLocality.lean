@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CanonicalHessianApproximation
+import Geometry.RCD.Sobolev.CanonicalHessianApproximation
 
 namespace OAI
 

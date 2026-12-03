@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseHistoryBound
-import combinatorics.edit_approximation.coarse.CoarseCompleteWork
+import Combinatorics.EditApproximation.Coarse.CoarseHistoryBound
+import Combinatorics.EditApproximation.Coarse.CoarseCompleteWork
 
 namespace OAI
 

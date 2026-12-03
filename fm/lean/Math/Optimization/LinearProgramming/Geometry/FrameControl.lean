@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.Oracle
-import optimization.linear_programming.geometry.Projection
-import optimization.linear_programming.geometry.Triangular
+import Optimization.LinearProgramming.Geometry.Oracle
+import Optimization.LinearProgramming.Geometry.Projection
+import Optimization.LinearProgramming.Geometry.Triangular
 import Mathlib.LinearAlgebra.Matrix.Block
 
 /-! Conditioning and independence of the rounded pivot matrices, including zero row rank. -/

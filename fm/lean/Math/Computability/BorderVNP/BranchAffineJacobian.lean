@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchJacobianGeneric
-import computability.border_vnp.BranchChartIndependent
+import Computability.BorderVNP.BranchJacobianGeneric
+import Computability.BorderVNP.BranchChartIndependent
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-! # The Jacobian in the original affine parameters

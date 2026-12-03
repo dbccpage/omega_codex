@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ScalarNormalizedLogBudget
-import measure_theory.falconer.measures.ScalarDensityInverse
+import MeasureTheory.Falconer.Geometry.ScalarNormalizedLogBudget
+import MeasureTheory.Falconer.Measures.ScalarDensityInverse
 
 namespace OAI
 

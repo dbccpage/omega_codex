@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.ComplexClassifying
-import arithmetic_geometry.descent.cm_variety.PulledBackPresentations
-import algebraic_geometry.pel_moduli.cm_points.PolarizedIntrinsicPresentation
+import AlgebraicGeometry.PELModuli.CMPoints.ComplexClassifying
+import ArithmeticGeometry.Descent.CMVariety.PulledBackPresentations
+import AlgebraicGeometry.PELModuli.CMPoints.PolarizedIntrinsicPresentation
 
 /-! # Family Classifying -/
 

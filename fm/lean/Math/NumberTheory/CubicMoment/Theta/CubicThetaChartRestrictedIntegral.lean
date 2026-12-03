@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaLocalQuotientMeasure
+import NumberTheory.CubicMoment.Theta.CubicThetaLocalQuotientMeasure
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

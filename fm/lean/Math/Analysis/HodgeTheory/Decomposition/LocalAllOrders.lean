@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.LocalGain
-import analysis.hodge_theory.decomposition.NestedEnergy
-import analysis.hodge_theory.decomposition.NestedCutoffNeighborhood
+import Analysis.HodgeTheory.Decomposition.LocalGain
+import Analysis.HodgeTheory.Decomposition.NestedEnergy
+import Analysis.HodgeTheory.Decomposition.NestedCutoffNeighborhood
 
 /-! # Local All Orders -/
 

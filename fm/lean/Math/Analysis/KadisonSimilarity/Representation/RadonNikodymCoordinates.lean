@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.CommonSpectralMeasure
-import analysis.kadison_similarity.representation.SpectralDensityIsometry
+import Analysis.KadisonSimilarity.Representation.CommonSpectralMeasure
+import Analysis.KadisonSimilarity.Representation.SpectralDensityIsometry
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 namespace OAI

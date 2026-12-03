@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourceSupportedWeightedMaximal
-import analysis.lipschitz_hilbert.trees.SourceReferenceLabelCount
-import analysis.lipschitz_hilbert.trees.SourceReferenceSelectorGeometry
+import Analysis.LipschitzHilbert.Packets.SourceSupportedWeightedMaximal
+import Analysis.LipschitzHilbert.Trees.SourceReferenceLabelCount
+import Analysis.LipschitzHilbert.Trees.SourceReferenceSelectorGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PeriodicExpansionStep
+import Geometry.SurfaceImmersion.Primitive.PeriodicExpansionStep
 
 namespace OAI
 

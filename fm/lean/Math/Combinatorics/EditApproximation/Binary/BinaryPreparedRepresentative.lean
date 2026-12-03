@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryWideChildWork
-import combinatorics.edit_approximation.binary.BinaryBandTailWork
+import Combinatorics.EditApproximation.Binary.BinaryWideChildWork
+import Combinatorics.EditApproximation.Binary.BinaryBandTailWork
 
 namespace OAI
 

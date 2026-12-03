@@ -1,4 +1,4 @@
-import hierarchy.BinaryTreeCore
+import Hierarchy.BinaryTreeCore
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fintype.Pi
 

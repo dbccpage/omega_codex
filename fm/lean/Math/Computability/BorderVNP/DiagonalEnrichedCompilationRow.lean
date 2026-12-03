@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalEnrichedNamedRowStep
-import computability.border_vnp.DiagonalOriginalRowTree
-import computability.border_vnp.PackedHistoryNormalizedCompilation
+import Computability.BorderVNP.DiagonalEnrichedNamedRowStep
+import Computability.BorderVNP.DiagonalOriginalRowTree
+import Computability.BorderVNP.PackedHistoryNormalizedCompilation
 
 /-! # Numeric port rows across the actual compiled site epoch -/
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryTensorDirected
-import algebra.finitistic.encoding.ThreeVertexAlgebra
+import Algebra.Finitistic.Ordinary.OrdinaryTensorDirected
+import Algebra.Finitistic.Encoding.ThreeVertexAlgebra
 
 namespace OAI
 noncomputable section

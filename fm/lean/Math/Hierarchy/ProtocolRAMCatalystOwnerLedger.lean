@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCatalystLayoutTypes
-import hierarchy.ProtocolRAMCatalystOwnerWords
-import hierarchy.ProtocolRAMDisjointPassReads
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMCatalystLayoutTypes
+import Hierarchy.ProtocolRAMCatalystOwnerWords
+import Hierarchy.ProtocolRAMDisjointPassReads
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Executable owner lookup from the retained strip geometries -/

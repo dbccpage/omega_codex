@@ -1,5 +1,5 @@
-import computability.border_vnp.CellAddressLength
-import computability.border_vnp.CellGeneratorWire
+import Computability.BorderVNP.CellAddressLength
+import Computability.BorderVNP.CellGeneratorWire
 
 /-! # Length of the sparse program actually consumed by the private machine
 

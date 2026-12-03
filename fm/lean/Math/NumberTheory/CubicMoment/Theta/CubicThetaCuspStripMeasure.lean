@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspStrip
-import number_theory.cubic_moment.theta.CubicThetaChartEnergyDomination
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspStrip
+import NumberTheory.CubicMoment.Theta.CubicThetaChartEnergyDomination
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.smooth.CochainMap
+import AlgebraicGeometry.Comparison.Betti.Smooth.CochainMap
 
 /-! # Symbol Products -/
 

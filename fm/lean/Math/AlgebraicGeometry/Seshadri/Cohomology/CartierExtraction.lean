@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.local_algebra.LocalContainment
-import algebraic_geometry.seshadri.divisors.SectionCoefficientOrder
-import algebraic_geometry.seshadri.geometry.ResidualZero
+import AlgebraicGeometry.Seshadri.LocalAlgebra.LocalContainment
+import AlgebraicGeometry.Seshadri.Divisors.SectionCoefficientOrder
+import AlgebraicGeometry.Seshadri.Geometry.ResidualZero
 
 namespace OAI
 

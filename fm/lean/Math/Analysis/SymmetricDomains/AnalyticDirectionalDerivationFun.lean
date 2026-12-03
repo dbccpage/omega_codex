@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.AnalyticMulZeroGerm
+import Analysis.SymmetricDomains.AnalyticMulZeroGerm
 
 namespace OAI
 

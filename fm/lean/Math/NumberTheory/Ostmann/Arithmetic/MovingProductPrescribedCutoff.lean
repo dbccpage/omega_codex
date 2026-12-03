@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingProductFrequency
-import number_theory.ostmann.arithmetic.MovingProductGapBudget
-import number_theory.ostmann.arithmetic.MovingCompensationGapList
+import NumberTheory.Ostmann.Arithmetic.MovingProductFrequency
+import NumberTheory.Ostmann.Arithmetic.MovingProductGapBudget
+import NumberTheory.Ostmann.Arithmetic.MovingCompensationGapList
 
 namespace OAI
 

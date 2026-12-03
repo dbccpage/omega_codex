@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.FiniteModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.PrependComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.FiniteModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.PrependComparison
 
 /-! # Flat Model -/
 

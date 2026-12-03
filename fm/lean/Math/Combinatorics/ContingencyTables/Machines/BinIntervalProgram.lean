@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.SignedFloorProgram
-import combinatorics.contingency_tables.machines.ScaledWordProgram
-import combinatorics.contingency_tables.counting.CompanionBinIntervals
+import Combinatorics.ContingencyTables.Machines.SignedFloorProgram
+import Combinatorics.ContingencyTables.Machines.ScaledWordProgram
+import Combinatorics.ContingencyTables.Counting.CompanionBinIntervals
 
 namespace OAI
 

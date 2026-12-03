@@ -1,5 +1,5 @@
-import algebraic_geometry.abhyankar_sathaye.Quotient
-import algebraic_geometry.abhyankar_sathaye.Reconstruction
+import AlgebraicGeometry.AbhyankarSathaye.Quotient
+import AlgebraicGeometry.AbhyankarSathaye.Reconstruction
 import Mathlib.Algebra.Polynomial.AlgebraMap
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases

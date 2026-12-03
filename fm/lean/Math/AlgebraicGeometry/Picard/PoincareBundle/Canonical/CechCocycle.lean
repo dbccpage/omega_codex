@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.ExtendedTransitionUnits
-import algebraic_geometry.picard.poincare_bundle.CocycleEffectiveDescent
+import AlgebraicGeometry.Picard.PoincareBundle.ExtendedTransitionUnits
+import AlgebraicGeometry.Picard.PoincareBundle.CocycleEffectiveDescent
 
 /-! # Cech Cocycle -/
 

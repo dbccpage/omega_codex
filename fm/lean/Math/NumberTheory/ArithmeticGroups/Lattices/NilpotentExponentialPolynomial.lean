@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.positive.DerivationNilpotence
+import NumberTheory.ArithmeticGroups.Lattices.Positive.DerivationNilpotence
 import Mathlib.LinearAlgebra.Eigenspace.Zero
 
 /-! # Nilpotent Exponential Polynomial -/

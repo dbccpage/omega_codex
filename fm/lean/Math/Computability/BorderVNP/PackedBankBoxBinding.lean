@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankPacketBox
+import Computability.BorderVNP.PackedBankPacketBox
 
 /-! # Binding paid-site staging to the shared cable bank
 

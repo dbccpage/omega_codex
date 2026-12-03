@@ -1,6 +1,6 @@
-import hierarchy.DescentDatePortActorRoom
-import hierarchy.DescentDatePortHeaderRoom
-import hierarchy.DescentSeedRosterAccess
+import Hierarchy.DescentDatePortActorRoom
+import Hierarchy.DescentDatePortHeaderRoom
+import Hierarchy.DescentSeedRosterAccess
 
 namespace OAI
 /-! The finite public range of all three rank and chunk directories at each date. -/

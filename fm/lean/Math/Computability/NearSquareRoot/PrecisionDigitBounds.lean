@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionDiagonal
+import Computability.NearSquareRoot.PrecisionDiagonal
 import Mathlib.Algebra.Order.Floor.Div
 import Mathlib.Data.Nat.Log
 

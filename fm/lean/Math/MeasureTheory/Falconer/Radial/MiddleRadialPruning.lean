@@ -1,7 +1,7 @@
-import measure_theory.falconer.radial.MiddleHeavyRadialMass
-import measure_theory.falconer.measures.RepresentedPruning
-import measure_theory.falconer.radial.RadialBadWitness
-import measure_theory.falconer.angular.WitnessDirection
+import MeasureTheory.Falconer.Radial.MiddleHeavyRadialMass
+import MeasureTheory.Falconer.Measures.RepresentedPruning
+import MeasureTheory.Falconer.Radial.RadialBadWitness
+import MeasureTheory.Falconer.Angular.WitnessDirection
 
 namespace OAI
 

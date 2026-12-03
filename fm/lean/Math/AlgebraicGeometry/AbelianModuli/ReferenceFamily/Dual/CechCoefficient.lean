@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.SectionRestriction
-import algebraic_geometry.abelian_moduli.reference_family.regular.SectionTransport
-import algebraic_geometry.abelian_moduli.reference_family.dual.UnitCechCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.SectionRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.SectionTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.UnitCechCoefficients
 
 /-! # Cech Coefficient -/
 

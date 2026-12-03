@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryTensorFiniteMatrix
-import algebra.finitistic.ordinary.OrdinaryFiniteTotalMaps
+import Algebra.Finitistic.Ordinary.OrdinaryTensorFiniteMatrix
+import Algebra.Finitistic.Ordinary.OrdinaryFiniteTotalMaps
 
 namespace OAI
 noncomputable section

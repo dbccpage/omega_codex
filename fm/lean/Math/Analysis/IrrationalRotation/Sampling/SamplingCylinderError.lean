@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.SamplingCylinderWeak
+import Analysis.IrrationalRotation.Sampling.SamplingCylinderWeak
 import Mathlib
 
 namespace OAI

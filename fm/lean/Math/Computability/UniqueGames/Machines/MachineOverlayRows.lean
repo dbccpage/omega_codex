@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineLazyRows
-import computability.unique_games.pcp.PreprocessingOverlayWords
-import computability.unique_games.pcp.SourceMachine
+import Computability.UniqueGames.Machines.MachineLazyRows
+import Computability.UniqueGames.PCP.PreprocessingOverlayWords
+import Computability.UniqueGames.PCP.SourceMachine
 
 namespace OAI
 

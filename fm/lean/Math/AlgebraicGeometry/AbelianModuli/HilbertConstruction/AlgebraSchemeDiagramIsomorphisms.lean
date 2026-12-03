@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraSchemeDiagrams
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraSchemeDiagrams
 
 /-! # Algebra Scheme Diagram Isomorphisms -/
 

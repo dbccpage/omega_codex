@@ -1,5 +1,5 @@
-import probability.diluted_spin.PatternComparison
-import probability.diluted_spin.PhysicalOverlapAverage
+import Probability.DilutedSpin.PatternComparison
+import Probability.DilutedSpin.PhysicalOverlapAverage
 
 namespace OAI
 

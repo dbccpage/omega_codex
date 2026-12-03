@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedEstimatorWordProgram
-import combinatorics.contingency_tables.counting.EstimatorWordBanks
+import Combinatorics.ContingencyTables.Rooted.RootedEstimatorWordProgram
+import Combinatorics.ContingencyTables.Counting.EstimatorWordBanks
 
 namespace OAI
 

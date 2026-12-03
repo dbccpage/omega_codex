@@ -1,7 +1,7 @@
-import computability.depth_three.HardSliceMoment
-import computability.depth_three.SparseCorrelation
-import computability.depth_three.HashProbability
-import computability.depth_three.AlgebraQuotient
+import Computability.DepthThree.HardSliceMoment
+import Computability.DepthThree.SparseCorrelation
+import Computability.DepthThree.HashProbability
+import Computability.DepthThree.AlgebraQuotient
 import Mathlib.Tactic.Positivity
 
 namespace OAI

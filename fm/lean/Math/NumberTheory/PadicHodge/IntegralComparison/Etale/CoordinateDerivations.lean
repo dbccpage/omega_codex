@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.EtaleCoordinate
+import AlgebraicGeometry.Crystalline.Cohomology.EtaleCoordinate
 import Mathlib.RingTheory.Derivation.Lie
 
 /-! # Coordinate Derivations -/

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.SquarefreeQuotientSite
+import NumberTheory.JointDickman.Arithmetic.SquarefreeQuotientSite
 
 namespace OAI
 

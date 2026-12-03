@@ -1,4 +1,4 @@
-import analysis.nodal_length.ComplexDerivatives
+import Analysis.NodalLength.ComplexDerivatives
 
 namespace OAI
 

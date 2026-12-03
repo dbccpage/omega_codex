@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.ModelSelectedBarrier
-import analysis.circle_domains.sobolev.BarrierEnergyAssembly
+import Analysis.CircleDomains.Modulus.ModelSelectedBarrier
+import Analysis.CircleDomains.Sobolev.BarrierEnergyAssembly
 
 namespace OAI
 

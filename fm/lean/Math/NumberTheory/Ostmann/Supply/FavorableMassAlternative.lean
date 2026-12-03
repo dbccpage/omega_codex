@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.MertensHarmonicBands
-import number_theory.ostmann.supply.CollisionPrimeCellBudget
+import NumberTheory.Ostmann.Preliminaries.MertensHarmonicBands
+import NumberTheory.Ostmann.Supply.CollisionPrimeCellBudget
 
 namespace OAI
 

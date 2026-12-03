@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.trace_cone.Weights
-import analysis.jiang_su.trace_cone.CompactOperators
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.TraceCone.Weights
+import Analysis.JiangSu.TraceCone.CompactOperators
 
 namespace OAI
 

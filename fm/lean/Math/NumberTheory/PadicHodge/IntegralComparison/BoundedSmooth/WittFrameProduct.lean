@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameProduct
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameCover
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Diagram
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameProduct
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameCover
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Diagram
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.BinaryProducts
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 

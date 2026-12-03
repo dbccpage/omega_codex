@@ -1,8 +1,8 @@
-import computability.unique_games.machines.MachineDrainManyLemmas
-import computability.unique_games.machines.MachineRadixStepLemmas
-import computability.unique_games.pcp.SourceFieldArrayLemmas
-import computability.unique_games.reduction.EncodingLemmas
-import computability.unique_games.reduction.MachineFieldTemplate
+import Computability.UniqueGames.Machines.MachineDrainManyLemmas
+import Computability.UniqueGames.Machines.MachineRadixStepLemmas
+import Computability.UniqueGames.PCP.SourceFieldArrayLemmas
+import Computability.UniqueGames.Reduction.EncodingLemmas
+import Computability.UniqueGames.Reduction.MachineFieldTemplate
 
 namespace OAI
 

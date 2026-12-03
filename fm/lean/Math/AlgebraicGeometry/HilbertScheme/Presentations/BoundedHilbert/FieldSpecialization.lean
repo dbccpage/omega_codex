@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.DegreeLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.DegreeLocus
 
 /-! # Field Specialization -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedPrivateSum
-import hierarchy.DescentPrivateExponentRAM
+import Hierarchy.DescentPackedPrivateSum
+import Hierarchy.DescentPrivateExponentRAM
 
 namespace OAI
 /-! # Grouped terminal private names are counted in packed words on the actual emitter -/

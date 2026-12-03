@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPivotDerivative
+import NumberTheory.Ostmann.Arithmetic.MovingPivotDerivative
 
 namespace OAI
 

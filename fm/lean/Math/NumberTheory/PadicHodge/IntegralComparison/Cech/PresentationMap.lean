@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.cech.PresentationResolution
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.PresentationResolution
 
 /-! # Presentation Map -/
 

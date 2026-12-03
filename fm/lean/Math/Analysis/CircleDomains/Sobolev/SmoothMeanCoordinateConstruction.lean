@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.MeanCoordinateBudget
+import Analysis.CircleDomains.Modulus.MeanCoordinateBudget
 
 namespace OAI
 

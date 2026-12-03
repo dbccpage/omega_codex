@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlAssemblyValue
-import optimization.linear_programming.price_game.ControlWireTrial
-import optimization.linear_programming.price_game.LearningGenerationCost
-import optimization.linear_programming.oracle_spec.Arithmetic
+import Optimization.LinearProgramming.PriceGame.ControlAssemblyValue
+import Optimization.LinearProgramming.PriceGame.ControlWireTrial
+import Optimization.LinearProgramming.PriceGame.LearningGenerationCost
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
 
 /-! Public word layouts for assembling one completed trial frame. -/
 

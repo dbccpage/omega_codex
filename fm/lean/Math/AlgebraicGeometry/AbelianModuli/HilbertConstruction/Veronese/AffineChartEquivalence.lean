@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.veronese.Grading
-import algebraic_geometry.abelian_moduli.hilbert_construction.RegradedHomogeneousLocalizationMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.SubalgebraChartEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Veronese.Grading
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RegradedHomogeneousLocalizationMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.SubalgebraChartEmbedding
 
 /-! # Affine Chart Equivalence -/
 

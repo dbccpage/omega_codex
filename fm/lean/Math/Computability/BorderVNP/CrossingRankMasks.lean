@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingRankFrame
+import Computability.BorderVNP.CrossingRankFrame
 
 /-!
 # Unique Boolean encodings of admissible intermediate states

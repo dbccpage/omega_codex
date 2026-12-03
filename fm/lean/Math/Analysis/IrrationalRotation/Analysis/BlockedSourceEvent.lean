@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.BlockedSourceEvent
-import analysis.irrational_rotation.rotation.BlockedCircleEvent
-import analysis.irrational_rotation.analysis.BlockedEventConditions
-import analysis.irrational_rotation.product.ProductScaleConsequences
+import Analysis.IrrationalRotation.Model.BlockedSourceEvent
+import Analysis.IrrationalRotation.Rotation.BlockedCircleEvent
+import Analysis.IrrationalRotation.Analysis.BlockedEventConditions
+import Analysis.IrrationalRotation.Product.ProductScaleConsequences
 import Mathlib.Analysis.PSeries
 
 namespace OAI

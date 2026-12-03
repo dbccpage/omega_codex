@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.BasisConditioning
+import Combinatorics.HadwigerCounterexample.BasisConditioning
 
 namespace OAI
 

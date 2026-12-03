@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitPairing
-import algebraic_geometry.abelian_scheme.tate_comparison.BilinearBaseChange
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitPairing
+import AlgebraicGeometry.AbelianScheme.TateComparison.BilinearBaseChange
 
 /-! # Framed Pairing -/
 

@@ -1,7 +1,7 @@
-import hierarchy.Classes
-import hierarchy.FormulaToABP
-import hierarchy.ABPCircuit
-import hierarchy.WitnessSum
+import Hierarchy.Classes
+import Hierarchy.FormulaToABP
+import Hierarchy.ABPCircuit
+import Hierarchy.WitnessSum
 
 namespace OAI
 /-! # The inclusions of formal arithmetic complexity classes -/

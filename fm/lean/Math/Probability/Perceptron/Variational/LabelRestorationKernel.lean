@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.LabelRestorationMoments
+import Probability.Perceptron.Variational.LabelRestorationMoments
 
 namespace OAI
 

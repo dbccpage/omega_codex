@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchChooserInput
-import hierarchy.DescentDatedImage
+import Hierarchy.DescentPackedMatchChooserInput
+import Hierarchy.DescentDatedImage
 
 namespace OAI
 /-! # Install both literal ordinary-stage tables on the old numeric roster -/

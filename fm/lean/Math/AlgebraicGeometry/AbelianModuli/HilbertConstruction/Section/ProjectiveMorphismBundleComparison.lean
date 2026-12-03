@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectiveComparisonComponents
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectiveComparisonComponents
 
 /-! # Projective Morphism Bundle Comparison -/
 

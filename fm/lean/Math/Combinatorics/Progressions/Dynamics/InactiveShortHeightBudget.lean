@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ShortIntegerCubeBudget
+import Combinatorics.Progressions.Lattices.ShortIntegerCubeBudget
 
 namespace OAI
 

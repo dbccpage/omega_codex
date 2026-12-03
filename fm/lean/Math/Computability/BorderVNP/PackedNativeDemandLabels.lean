@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedNativeDemandRows
-import computability.border_vnp.PackedRoutingLabelBudget
-import computability.border_vnp.DiagonalPhysicalMeanOwner
-import computability.border_vnp.CubeDirectedIntervalPhysical
+import Computability.BorderVNP.PackedNativeDemandRows
+import Computability.BorderVNP.PackedRoutingLabelBudget
+import Computability.BorderVNP.DiagonalPhysicalMeanOwner
+import Computability.BorderVNP.CubeDirectedIntervalPhysical
 
 /-! # The label placement fixed by a history's actual delivery directory -/
 

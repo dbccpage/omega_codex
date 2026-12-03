@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedSeedBornCompilerFields
-import computability.border_vnp.PackedSeedSignFree
-import computability.border_vnp.PackedInheritedPlacementBoxes
-import computability.border_vnp.PackedBottomWiredSite
-import computability.border_vnp.PackedBottomBoxLocality
+import Computability.BorderVNP.PackedSeedBornCompilerFields
+import Computability.BorderVNP.PackedSeedSignFree
+import Computability.BorderVNP.PackedInheritedPlacementBoxes
+import Computability.BorderVNP.PackedBottomWiredSite
+import Computability.BorderVNP.PackedBottomBoxLocality
 
 /-! # Guard conditions at the actual original signed verifier banks -/
 

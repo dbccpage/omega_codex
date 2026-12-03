@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.FlowIntegrationByParts
-import group_theory.polycyclic_recognition.algebra.PolynomialCoordinateTopology
+import GroupTheory.PolycyclicRecognition.Geometry.FlowIntegrationByParts
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialCoordinateTopology
 import Mathlib.Analysis.Calculus.Deriv.Prod
 
 namespace OAI

@@ -1,8 +1,8 @@
-import number_theory.ostmann.characters.TemplateBranchProducts
-import number_theory.ostmann.characters.TemplatePhaseTransport
-import number_theory.ostmann.characters.TemplatePivotCollapse
-import number_theory.ostmann.characters.TemplatePrimeCharacterTransport
-import number_theory.ostmann.characters.TemplateSharedCharacterTransport
+import NumberTheory.Ostmann.Characters.TemplateBranchProducts
+import NumberTheory.Ostmann.Characters.TemplatePhaseTransport
+import NumberTheory.Ostmann.Characters.TemplatePivotCollapse
+import NumberTheory.Ostmann.Characters.TemplatePrimeCharacterTransport
+import NumberTheory.Ostmann.Characters.TemplateSharedCharacterTransport
 
 namespace OAI
 

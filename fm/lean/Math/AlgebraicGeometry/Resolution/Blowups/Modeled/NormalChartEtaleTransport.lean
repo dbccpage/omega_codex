@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_boundary.ModeledNormalChart
-import algebraic_geometry.resolution.blowups.ExplicitLogarithmicDerivationPullback
-import algebraic_geometry.resolution.blowups.affine.IdealOverlapEquality
-import algebraic_geometry.resolution.blowups.boundary_model.Operations
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.ModeledNormalChart
+import AlgebraicGeometry.Resolution.Blowups.ExplicitLogarithmicDerivationPullback
+import AlgebraicGeometry.Resolution.Blowups.Affine.IdealOverlapEquality
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Operations
 
 /-! # Normal Chart Etale Transport -/
 

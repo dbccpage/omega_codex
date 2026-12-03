@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Polynomial.Div
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import Mathlib.RingTheory.PowerSeries.Trunc
-import number_theory.siegel_zeros.structure.RectangleGenerators
+import NumberTheory.SiegelZeros.Structure.RectangleGenerators
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.StructuredStacks
+import Computability.VPVNP.StructuredStacks
 import Mathlib.Data.Fintype.Sum
 import Mathlib.Tactic.DeriveFintype
 

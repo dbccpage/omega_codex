@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.DivisorRawEnergy
-import number_theory.dirichlet_l.moments.RetainedProfile
+import NumberTheory.DirichletL.Moments.DivisorRawEnergy
+import NumberTheory.DirichletL.Moments.RetainedProfile
 
 namespace OAI
 

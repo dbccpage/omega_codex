@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityDeficitGap
-import probability.ising_perceptron.MomentLogLimit
-import probability.ising_perceptron.ArrayGeometry
+import Probability.InvariantIsing.Cavity.CavityDeficitGap
+import Probability.IsingPerceptron.MomentLogLimit
+import Probability.IsingPerceptron.ArrayGeometry
 
 namespace OAI
 

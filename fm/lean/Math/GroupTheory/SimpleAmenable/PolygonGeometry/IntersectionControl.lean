@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.SmallControlTransfer
-import group_theory.simple_amenable.central_covers.FullSector
-import group_theory.simple_amenable.central_covers.ControlCalculus
+import GroupTheory.SimpleAmenable.PolygonGeometry.SmallControlTransfer
+import GroupTheory.SimpleAmenable.CentralCovers.FullSector
+import GroupTheory.SimpleAmenable.CentralCovers.ControlCalculus
 
 namespace OAI
 

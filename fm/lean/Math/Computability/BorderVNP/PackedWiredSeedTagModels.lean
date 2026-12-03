@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedGridSeedTagRead
-import computability.border_vnp.PackedBankWiredSeedState
-import computability.border_vnp.DiagonalEnrichedInstalledTags
+import Computability.BorderVNP.PackedGridSeedTagRead
+import Computability.BorderVNP.PackedBankWiredSeedState
+import Computability.BorderVNP.DiagonalEnrichedInstalledTags
 
 /-! # The initial grouped seed models every tagged term in the selected history
 

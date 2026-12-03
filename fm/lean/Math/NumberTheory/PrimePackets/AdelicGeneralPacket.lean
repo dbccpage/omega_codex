@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.AdelicDiagonalizer
-import number_theory.prime_packets.AdelicGeneralPacketDefinitions
+import NumberTheory.PrimePackets.AdelicDiagonalizer
+import NumberTheory.PrimePackets.AdelicGeneralPacketDefinitions
 
 namespace OAI
 

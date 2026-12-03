@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ModularPositiveOperator
-import analysis.kadison_kastler.ModularGraphApproximation
-import analysis.kadison_kastler.ModularRightAction
+import Analysis.KadisonKastler.ModularPositiveOperator
+import Analysis.KadisonKastler.ModularGraphApproximation
+import Analysis.KadisonKastler.ModularRightAction
 
 namespace OAI
 

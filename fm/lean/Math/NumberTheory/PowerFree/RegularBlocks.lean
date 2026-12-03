@@ -1,4 +1,4 @@
-import number_theory.power_free.PrimeBlocks
+import NumberTheory.PowerFree.PrimeBlocks
 
 namespace OAI
 

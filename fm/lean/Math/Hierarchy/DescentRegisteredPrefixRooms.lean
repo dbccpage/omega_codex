@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisterCutInduction
-import hierarchy.DescentRegisteredWindowRooms
+import Hierarchy.DescentRegisterCutInduction
+import Hierarchy.DescentRegisteredWindowRooms
 
 namespace OAI
 /-! # Register dimensions and genuine reads along an allocated physical path -/

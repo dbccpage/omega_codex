@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.FinitePartition
+import Probability.SKBarriers.SpinGlass.FinitePartition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideScatter
-import hierarchy.ProtocolRAMDependentSeries
+import Hierarchy.TaggedWideScatter
+import Hierarchy.ProtocolRAMDependentSeries
 
 namespace OAI
 /-! # Preserving earlier input and output words during the concrete ordered replay -/

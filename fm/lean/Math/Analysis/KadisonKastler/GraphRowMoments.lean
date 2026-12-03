@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FlattenedGraphVector
-import analysis.kadison_kastler.FiniteIndependentSamples
+import Analysis.KadisonKastler.FlattenedGraphVector
+import Analysis.KadisonKastler.FiniteIndependentSamples
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.clique_free.MaxDegree
+import Combinatorics.CliqueFree.MaxDegree
 
 namespace OAI
 

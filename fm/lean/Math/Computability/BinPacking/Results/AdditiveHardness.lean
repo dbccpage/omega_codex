@@ -1,5 +1,5 @@
-import computability.bin_packing.results.PackingHardness
-import computability.bin_packing.search.ApproximationImpliesP
+import Computability.BinPacking.Results.PackingHardness
+import Computability.BinPacking.Search.ApproximationImpliesP
 
 namespace OAI
 

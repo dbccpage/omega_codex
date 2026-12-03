@@ -1,4 +1,4 @@
-import analysis.allen_cahn.Modica
+import Analysis.AllenCahn.Modica
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.regular.FrameAnalyticTransitions
+import AlgebraicGeometry.DivisorClass.Chern.Regular.FrameAnalyticTransitions
 
 /-! # Generating Frames -/
 

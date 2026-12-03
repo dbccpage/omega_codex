@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.QuadraticGaussianPairing
+import MeasureTheory.Falconer.Fourier.QuadraticGaussianPairing
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Linarith

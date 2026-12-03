@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.Chow
-import algebraic_geometry.divisors.line_bundles.graph.Chow
+import AlgebraicGeometry.Divisors.LineBundles.Chow
+import AlgebraicGeometry.Divisors.LineBundles.Graph.Chow
 
 /-! # Map Characterization -/
 

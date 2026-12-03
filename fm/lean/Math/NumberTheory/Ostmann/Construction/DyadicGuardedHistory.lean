@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.GuardedHistoryCancellation
-import number_theory.ostmann.construction.DyadicSupportedHistory
+import NumberTheory.Ostmann.Arithmetic.GuardedHistoryCancellation
+import NumberTheory.Ostmann.Construction.DyadicSupportedHistory
 
 namespace OAI
 

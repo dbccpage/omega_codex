@@ -1,7 +1,7 @@
 import Mathlib.Data.Fintype.Card
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Tactic.NormNum
-import number_theory.ostmann.construction.TransferGraph
+import NumberTheory.Ostmann.Construction.TransferGraph
 
 namespace OAI
 

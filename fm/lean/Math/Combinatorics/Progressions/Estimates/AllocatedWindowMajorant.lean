@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.AllocatedProbabilityMajorantMass
-import combinatorics.progressions.probability.AllocatedWindowProbability
+import Combinatorics.Progressions.Probability.AllocatedProbabilityMajorantMass
+import Combinatorics.Progressions.Probability.AllocatedWindowProbability
 
 namespace OAI
 

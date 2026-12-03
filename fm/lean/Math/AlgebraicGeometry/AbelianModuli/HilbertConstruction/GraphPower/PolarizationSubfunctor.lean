@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.EnhancementParameterPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.EnhancementParameterPullback
 
 /-! # Polarization Subfunctor -/
 

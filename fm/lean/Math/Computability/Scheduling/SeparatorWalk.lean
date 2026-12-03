@@ -1,4 +1,4 @@
-import computability.scheduling.Model
+import Computability.Scheduling.Model
 
 namespace OAI
 

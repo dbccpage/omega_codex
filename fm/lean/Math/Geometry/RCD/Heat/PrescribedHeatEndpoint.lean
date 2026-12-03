@@ -1,6 +1,6 @@
-import geometry.rcd.heat.NearEndpointTransfer
-import geometry.rcd.heat.KernelHeatSharpLipschitz
-import geometry.rcd.coordinates.SplittingCoordinateLipschitz
+import Geometry.RCD.Heat.NearEndpointTransfer
+import Geometry.RCD.Heat.KernelHeatSharpLipschitz
+import Geometry.RCD.Coordinates.SplittingCoordinateLipschitz
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.SupportedRecoverySlope
+import Geometry.RCD.Metric.SupportedRecoverySlope
 
 namespace OAI
 

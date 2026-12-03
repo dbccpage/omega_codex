@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEpochRoundRecordEquiv
-import computability.border_vnp.ShortenExecutedEpoch
+import Computability.BorderVNP.ShortenEpochRoundRecordEquiv
+import Computability.BorderVNP.ShortenExecutedEpoch
 
 /-!
 # Record fields on the original enumeration of a site execution

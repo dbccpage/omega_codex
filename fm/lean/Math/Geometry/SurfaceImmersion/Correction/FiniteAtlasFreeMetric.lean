@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.AtlasGlobalQuadratic
-import geometry.surface_immersion.correction.ChartedMeanFamily
+import Geometry.SurfaceImmersion.Atlas.AtlasGlobalQuadratic
+import Geometry.SurfaceImmersion.Correction.ChartedMeanFamily
 
 namespace OAI
 

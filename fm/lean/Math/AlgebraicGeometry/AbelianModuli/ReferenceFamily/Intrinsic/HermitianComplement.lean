@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.Complement
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.IsometryEmbedding
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.EmbeddingSigns
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.Complement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.IsometryEmbedding
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.EmbeddingSigns
 
 /-! # Hermitian Complement -/
 

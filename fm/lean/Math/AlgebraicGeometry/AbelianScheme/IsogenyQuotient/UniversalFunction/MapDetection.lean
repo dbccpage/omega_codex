@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.BaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.FieldPointDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.BaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.FieldPointDetection
 
 /-! # Map Detection -/
 

@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.algebra.ConnectedSolvableEigenvector
-import group_theory.polycyclic_recognition.algebra.PolynomialQuotientAction
-import group_theory.polycyclic_recognition.algebra.CommonEigenspaceCommutators
-import group_theory.polycyclic_recognition.algebra.IntertwinedActionWords
-import group_theory.polycyclic_recognition.algebra.ActionDepth
+import GroupTheory.PolycyclicRecognition.Algebra.ConnectedSolvableEigenvector
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialQuotientAction
+import GroupTheory.PolycyclicRecognition.Algebra.CommonEigenspaceCommutators
+import GroupTheory.PolycyclicRecognition.Algebra.IntertwinedActionWords
+import GroupTheory.PolycyclicRecognition.Algebra.ActionDepth
 
 namespace OAI
 

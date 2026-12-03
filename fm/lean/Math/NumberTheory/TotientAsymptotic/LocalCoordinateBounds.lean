@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.LocallyConcentratedFamily
+import NumberTheory.TotientAsymptotic.LocallyConcentratedFamily
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import hierarchy.ProtocolRAMFrozenSeries
+import Hierarchy.ProtocolRAMFrozenSeries
 
 namespace OAI
 /-! # Successive native publication regions for the authentic site and bank data -/

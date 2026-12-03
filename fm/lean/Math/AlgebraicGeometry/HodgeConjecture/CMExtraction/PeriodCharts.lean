@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.AffineEvaluation
-import algebraic_geometry.hodge_conjecture.cm_extraction.PeriodFamilies
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AffineEvaluation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PeriodFamilies
 
 /-! # Period Charts -/
 

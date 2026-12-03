@@ -1,5 +1,5 @@
-import computability.border_vnp.CellSparseSweep
-import computability.border_vnp.CellProfileGenerator
+import Computability.BorderVNP.CellSparseSweep
+import Computability.BorderVNP.CellProfileGenerator
 
 /-! # Signed and Boolean observations of the private one-copy boxes -/
 

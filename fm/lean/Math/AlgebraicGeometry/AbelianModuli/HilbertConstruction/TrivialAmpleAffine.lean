@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.Powers
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.Sections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.Sections
 
 /-! # Trivial Ample Affine -/
 

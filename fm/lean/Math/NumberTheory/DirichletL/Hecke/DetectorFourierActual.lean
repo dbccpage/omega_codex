@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorFourierSeparation
-import number_theory.dirichlet_l.hecke.DetectorPartition
+import NumberTheory.DirichletL.Hecke.DetectorFourierSeparation
+import NumberTheory.DirichletL.Hecke.DetectorPartition
 
 namespace OAI
 

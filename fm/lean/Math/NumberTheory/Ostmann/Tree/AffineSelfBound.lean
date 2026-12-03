@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.UnitSums
-import number_theory.ostmann.tree.WeightedAffineBound
+import NumberTheory.Ostmann.Tree.UnitSums
+import NumberTheory.Ostmann.Tree.WeightedAffineBound
 
 namespace OAI
 

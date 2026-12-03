@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondTripleBounds
-import number_theory.dirichlet_l.descent.Basic
+import NumberTheory.DirichletL.Descent.SecondTripleBounds
+import NumberTheory.DirichletL.Descent.Basic
 
 namespace OAI
 

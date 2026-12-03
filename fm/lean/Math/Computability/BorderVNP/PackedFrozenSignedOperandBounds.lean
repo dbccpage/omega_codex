@@ -1,9 +1,9 @@
-import computability.border_vnp.PackedFrozenSignedBoxResolution
-import computability.border_vnp.PackedTerminalRecordWordFits
-import computability.border_vnp.PackedHistoryBoxVolume
-import computability.border_vnp.PackedBankCompiledScalars
-import computability.border_vnp.PackedBankWiredSeedState
-import computability.border_vnp.PackedInheritedWorkSignedSewnRoom
+import Computability.BorderVNP.PackedFrozenSignedBoxResolution
+import Computability.BorderVNP.PackedTerminalRecordWordFits
+import Computability.BorderVNP.PackedHistoryBoxVolume
+import Computability.BorderVNP.PackedBankCompiledScalars
+import Computability.BorderVNP.PackedBankWiredSeedState
+import Computability.BorderVNP.PackedInheritedWorkSignedSewnRoom
 
 /-! # Actual record operands of every attained signed cell, including its final incidence bindings -/
 

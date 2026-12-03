@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalShrinkPrefix
-import three_flat.diagonal.ShrinkDescriptorSpan
+import ThreeFlat.Diagonal.PhysicalShrinkPrefix
+import ThreeFlat.Diagonal.ShrinkDescriptorSpan
 
 namespace OAI
 /-! # The canonical accepted word bank, true chosen layout and resident graph input -/

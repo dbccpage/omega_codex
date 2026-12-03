@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLineGrid
-import analysis.lipschitz_hilbert.phase.AngularGeometry
+import Analysis.LipschitzHilbert.Trees.SourceLineGrid
+import Analysis.LipschitzHilbert.Phase.AngularGeometry
 
 namespace OAI
 

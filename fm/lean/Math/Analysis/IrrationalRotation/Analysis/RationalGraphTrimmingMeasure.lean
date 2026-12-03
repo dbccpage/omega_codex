@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.RationalGraphTrimming
-import analysis.irrational_rotation.rotation.CircleWeightSupport
+import Analysis.IrrationalRotation.Analysis.RationalGraphTrimming
+import Analysis.IrrationalRotation.Rotation.CircleWeightSupport
 
 namespace OAI
 

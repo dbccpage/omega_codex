@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.criticality.FiniteSeedTree
-import probability.critical_percolation.gluing.CollarDistance
-import probability.critical_percolation.graph_geometry.FiniteInduced
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Criticality.FiniteSeedTree
+import Probability.CriticalPercolation.Gluing.CollarDistance
+import Probability.CriticalPercolation.GraphGeometry.FiniteInduced
 
 namespace OAI
 

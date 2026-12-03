@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularCoprimeLattice
-import number_theory.cubic_moment.angular.AngularSquarefreeIdentity
+import NumberTheory.CubicMoment.Angular.AngularCoprimeLattice
+import NumberTheory.CubicMoment.Angular.AngularSquarefreeIdentity
 
 namespace OAI
 

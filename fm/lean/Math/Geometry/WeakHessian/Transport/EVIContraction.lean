@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.EVICalculus
+import Geometry.WeakHessian.LocalBounds.EVICalculus
 
 namespace OAI
 

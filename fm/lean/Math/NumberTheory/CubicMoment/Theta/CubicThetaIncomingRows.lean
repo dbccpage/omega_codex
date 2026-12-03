@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaIncomingForcing
-import number_theory.cubic_moment.theta.CubicThetaEisensteinCusp
-import number_theory.cubic_moment.theta.CubicThetaCuspSeparation
+import NumberTheory.CubicMoment.Theta.CubicThetaIncomingForcing
+import NumberTheory.CubicMoment.Theta.CubicThetaEisensteinCusp
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspSeparation
 
 namespace OAI
 

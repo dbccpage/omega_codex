@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryStageGenericLeafResources
-import three_flat.ram.HistoryInitialBody
+import ThreeFlat.RAM.HistoryStageGenericLeafResources
+import ThreeFlat.RAM.HistoryInitialBody
 
 namespace OAI
 /-! # Static resources of the initial seed and ready tape -/

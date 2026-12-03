@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.LevelChartJordanSides
+import Analysis.CircleDomains.Topology.LevelChartJordanSides
 
 namespace OAI
 

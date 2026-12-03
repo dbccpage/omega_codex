@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.RegularProjectionEnvironment
-import geometry.rcd.coordinates.NormalizedCoordinateFrames
-import geometry.rcd.coordinates.ExactNormalizationComparison
-import geometry.rcd.harmonic.RadialVolumeUnits
+import Geometry.RCD.Coordinates.RegularProjectionEnvironment
+import Geometry.RCD.Coordinates.NormalizedCoordinateFrames
+import Geometry.RCD.Coordinates.ExactNormalizationComparison
+import Geometry.RCD.Harmonic.RadialVolumeUnits
 
 namespace OAI
 

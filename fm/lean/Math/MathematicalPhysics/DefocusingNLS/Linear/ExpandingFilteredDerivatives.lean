@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingFilteredLimit
-import mathematical_physics.defocusing_nls.linear.HomogeneousCommutatorSymbol
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFilteredLimit
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCommutatorSymbol
 
 namespace OAI
 

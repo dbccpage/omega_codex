@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialBudgetAlgebra
-import geometry.surface_immersion.geometry.InitializationPowers
+import Geometry.SurfaceImmersion.Correction.PolynomialBudgetAlgebra
+import Geometry.SurfaceImmersion.Geometry.InitializationPowers
 
 namespace OAI
 

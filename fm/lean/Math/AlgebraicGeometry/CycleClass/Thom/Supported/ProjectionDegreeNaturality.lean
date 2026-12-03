@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.supported.ProjectionDegree
-import algebraic_geometry.cycle_class.thom.supported.ProjectionNaturality
+import AlgebraicGeometry.CycleClass.Thom.Supported.ProjectionDegree
+import AlgebraicGeometry.CycleClass.Thom.Supported.ProjectionNaturality
 
 /-! # Projection Degree Naturality -/
 

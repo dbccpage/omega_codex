@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.ProfilePeriodizeEventuallyZero
+import Geometry.SmoothYau.Smoothness.ProfilePeriodizeEventuallyZero
 
 namespace OAI
 

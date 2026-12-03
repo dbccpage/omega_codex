@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.NormalizationQuadrature
-import mathematical_physics.continuum_coulomb.one_particle.PlanarNormalizationBox
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.NormalizationQuadrature
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarNormalizationBox
 
 namespace OAI
 

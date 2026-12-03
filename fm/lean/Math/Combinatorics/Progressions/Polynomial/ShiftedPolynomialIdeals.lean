@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ShiftedAdaptedIdeal
+import Combinatorics.Progressions.Estimates.ShiftedAdaptedIdeal
 
 namespace OAI
 

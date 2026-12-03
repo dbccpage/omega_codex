@@ -1,6 +1,6 @@
-import probability.free_ising.trees.ClusterColorMarginal
-import probability.free_ising.trees.ClusterComponentCount
-import probability.free_ising.trees.FiniteClusterLaw
+import Probability.FreeIsing.Trees.ClusterColorMarginal
+import Probability.FreeIsing.Trees.ClusterComponentCount
+import Probability.FreeIsing.Trees.FiniteClusterLaw
 
 namespace OAI
 

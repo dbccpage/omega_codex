@@ -1,5 +1,5 @@
-import mathematical_physics.rapid_forcing.Main
-import mathematical_physics.navier_stokes.forced_computation.programs.RapidConsequences
+import MathematicalPhysics.RapidForcing.Main
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RapidConsequences
 
 namespace OAI
 

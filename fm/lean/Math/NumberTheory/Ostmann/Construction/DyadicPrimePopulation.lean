@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.DyadicPrimeSelection
-import number_theory.ostmann.construction.DyadicShellBudget
+import NumberTheory.Ostmann.Construction.DyadicPrimeSelection
+import NumberTheory.Ostmann.Construction.DyadicShellBudget
 
 namespace OAI
 

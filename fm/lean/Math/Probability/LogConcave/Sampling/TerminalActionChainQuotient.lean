@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.Jet
+import Probability.LogConcave.Sampling.Jet
 
 namespace OAI
 

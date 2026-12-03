@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.HeckeAutomorphism
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HeckeAutomorphism
 
 /-! # Hecke Integral Conjugation -/
 

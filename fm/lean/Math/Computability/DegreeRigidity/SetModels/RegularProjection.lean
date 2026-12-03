@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.RegularCompletion
-import computability.degree_rigidity.cohen_forcing.QuotientDense
+import Computability.DegreeRigidity.SetModels.RegularCompletion
+import Computability.DegreeRigidity.CohenForcing.QuotientDense
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.EvenInverseBands
+import NumberTheory.Jacobsthal.Estimates.EvenInverseBands
 
 namespace OAI
 

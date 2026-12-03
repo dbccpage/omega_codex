@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.WeightedRealCayleyLifts
-import representation_theory.weil.unitary_splitting.WeightedGaussianRegularization
-import representation_theory.weil.unitary_splitting.CayleyMatrixCoordinates
+import RepresentationTheory.Weil.UnitarySplitting.WeightedRealCayleyLifts
+import RepresentationTheory.Weil.UnitarySplitting.WeightedGaussianRegularization
+import RepresentationTheory.Weil.UnitarySplitting.CayleyMatrixCoordinates
 
 /-! # Weighted Real Multiplication -/
 

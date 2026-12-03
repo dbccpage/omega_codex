@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.bases.Basic
-import analysis.mutually_unbiased.matrix.Hadamard
-import analysis.mutually_unbiased.completion.BasisFrame
+import Analysis.MutuallyUnbiased.Bases.Basic
+import Analysis.MutuallyUnbiased.Matrix.Hadamard
+import Analysis.MutuallyUnbiased.Completion.BasisFrame
 
 namespace OAI
 

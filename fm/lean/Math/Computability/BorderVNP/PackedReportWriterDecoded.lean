@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedReportWriterRun
-import computability.border_vnp.DiagonalTallySidecarDecode
+import Computability.BorderVNP.PackedReportWriterRun
+import Computability.BorderVNP.DiagonalTallySidecarDecode
 
 /-! # Report rows emitted from the physically decoded site sidecar -/
 

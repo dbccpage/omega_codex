@@ -1,6 +1,6 @@
-import hierarchy.DescentResetCandidateMeta
-import hierarchy.DescentClosedRosterCoverage
-import hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentResetCandidateMeta
+import Hierarchy.DescentClosedRosterCoverage
+import Hierarchy.DescentPackedColumnBatch
 
 namespace OAI
 /-! # One receiver sheet for all four disjoint reset-parent families -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ModuliMarkingMaps
-import algebraic_geometry.abelian_scheme.tate_comparison.Data
+import AlgebraicGeometry.AbelianScheme.TateComparison.ModuliMarkingMaps
+import AlgebraicGeometry.AbelianScheme.TateComparison.Data
 
 /-! # Marking Automorphism -/
 

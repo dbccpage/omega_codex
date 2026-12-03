@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedPurchasedRowWitness
-import hierarchy.ProbeFixedNativeStockRun
+import Hierarchy.ProbeFixedPurchasedRowWitness
+import Hierarchy.ProbeFixedNativeStockRun
 
 namespace OAI
 /-! # Genuine original purchase tile and socket records on the final reporter tape -/

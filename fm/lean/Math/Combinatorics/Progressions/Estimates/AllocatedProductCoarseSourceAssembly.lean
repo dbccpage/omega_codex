@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedOriginalGenuineAffine
+import Combinatorics.Progressions.Lattices.AllocatedOriginalGenuineAffine
 
 namespace OAI
 

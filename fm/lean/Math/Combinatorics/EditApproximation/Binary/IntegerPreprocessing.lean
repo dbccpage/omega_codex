@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.IntegerInputInspection
-import combinatorics.edit_approximation.refinement.ComputedWidthEnvelope
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.IntegerInputInspection
+import Combinatorics.EditApproximation.Refinement.ComputedWidthEnvelope
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

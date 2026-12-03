@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.ComplexGaussianFourier
-import representation_theory.theta.adelic.NormalizedNormGaussian
+import RepresentationTheory.Weil.UnitarySplitting.ComplexGaussianFourier
+import RepresentationTheory.Theta.Adelic.NormalizedNormGaussian
 
 /-! # Real Gaussian Phase Comparison -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.KernelComparison
-import algebraic_geometry.isogenies.neighbor_counting.NormalizedIntrinsicKernel
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.ActiveChoiceImage
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.KernelComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.NormalizedIntrinsicKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.ActiveChoiceImage
 
 /-! # Parameter Kernel -/
 

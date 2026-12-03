@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationWorkerControl
-import computability.vpvnp.LiveDeterministicReachable
+import Computability.VPVNP.PairSimulationWorkerControl
+import Computability.VPVNP.LiveDeterministicReachable
 
 /-!
 # Physical terminal frames on partial nondeterministic paths

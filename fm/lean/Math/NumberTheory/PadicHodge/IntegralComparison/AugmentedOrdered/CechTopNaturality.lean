@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechTopTotal
-import number_theory.padic_hodge.integral_comparison.module.CochainClassNaturality
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechTopTotal
+import NumberTheory.PadicHodge.IntegralComparison.Module.CochainClassNaturality
 
 /-! # Cech Top Naturality -/
 

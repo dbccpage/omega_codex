@@ -1,8 +1,8 @@
-import hierarchy.TaggedWireMatchingEntry
-import hierarchy.TaggedWirePartyTrace
-import hierarchy.TaggedWireReportAction
-import hierarchy.TaggedWireNativePassMatrix
-import hierarchy.TaggedWirePlacedBroadcast
+import Hierarchy.TaggedWireMatchingEntry
+import Hierarchy.TaggedWirePartyTrace
+import Hierarchy.TaggedWireReportAction
+import Hierarchy.TaggedWireNativePassMatrix
+import Hierarchy.TaggedWirePlacedBroadcast
 
 namespace OAI
 /-! # Each open tagged term as a product of its literal chronological site factors -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.DualFrameBlowupSmooth
+import AlgebraicGeometry.Resolution.Blowups.DualFrameBlowupSmooth
 
 /-! # Dual Pair Blowup Smooth -/
 

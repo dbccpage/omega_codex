@@ -1,5 +1,5 @@
-import probability.diluted_spin.FunctionalContinuity
-import probability.diluted_spin.IntegralError
+import Probability.DilutedSpin.FunctionalContinuity
+import Probability.DilutedSpin.IntegralError
 
 namespace OAI
 

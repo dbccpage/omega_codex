@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityPhysicalBase
-import probability.invariant_ising.cavity.CavityHaarRank
+import Probability.InvariantIsing.Cavity.CavityPhysicalBase
+import Probability.InvariantIsing.Cavity.CavityHaarRank
 
 namespace OAI
 

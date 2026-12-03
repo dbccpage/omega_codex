@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.CechCoverRows
+import AlgebraicTopology.DeRham.Comparison.CechCoverRows
 import Mathlib.AlgebraicTopology.SimplicialSet.Subcomplex
 
 /-! # Small Singular Set -/

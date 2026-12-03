@@ -1,4 +1,4 @@
-import dynamics.standard_map.VagueLimits
+import Dynamics.StandardMap.VagueLimits
 
 namespace OAI
 

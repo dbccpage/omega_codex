@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.LiftedRankAlgebras
-import analysis.kadison_kastler.CommonRankAlgebraFields
+import Analysis.KadisonKastler.LiftedRankAlgebras
+import Analysis.KadisonKastler.CommonRankAlgebraFields
 
 namespace OAI
 

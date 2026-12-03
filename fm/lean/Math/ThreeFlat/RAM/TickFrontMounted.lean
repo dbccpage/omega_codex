@@ -1,5 +1,5 @@
-import three_flat.ram.TickFrontRun
-import three_flat.ram.TickIdentityMounted
+import ThreeFlat.RAM.TickFrontRun
+import ThreeFlat.RAM.TickIdentityMounted
 
 namespace OAI
 /-! # Both physical marker outcomes on the mounted boundary pins -/

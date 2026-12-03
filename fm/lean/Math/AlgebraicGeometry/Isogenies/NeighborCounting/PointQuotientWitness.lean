@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.QuotientTargets
-import algebraic_geometry.isogenies.neighbor_counting.ActionFamilyComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.QuotientTargets
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActionFamilyComparison
 
 /-! # Point Quotient Witness -/
 

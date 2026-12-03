@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorGraphRuns
+import Computability.VPVNP.RAMProcessorGraphRuns
 
 /-!
 # Emitting and closing the physical site record buffer

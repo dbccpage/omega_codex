@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.bridges.LocalReference
+import Analysis.HardSphere.Bridges.LocalReference
 
 namespace OAI
 

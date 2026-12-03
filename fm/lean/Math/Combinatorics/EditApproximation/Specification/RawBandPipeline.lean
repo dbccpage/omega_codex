@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.specification.RawBandOuter
-import combinatorics.edit_approximation.specification.ConcreteFootprints
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Specification.RawBandOuter
+import Combinatorics.EditApproximation.Specification.ConcreteFootprints
+import Combinatorics.EditApproximation.Definitions
 
 section
 universe u v w u_1 u_2 u_3

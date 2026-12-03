@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.InactiveAggregation
+import NumberTheory.DirichletL.Reflection.InactiveAggregation
 
 namespace OAI
 

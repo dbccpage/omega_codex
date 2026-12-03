@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AbelianRankDimension
-import group_theory.polycyclic_recognition.lattices.LatticeQuotientDimension
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianRankDimension
+import GroupTheory.PolycyclicRecognition.Lattices.LatticeQuotientDimension
 
 namespace OAI
 

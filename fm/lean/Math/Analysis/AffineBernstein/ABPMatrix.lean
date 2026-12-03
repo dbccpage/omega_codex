@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.DetBarrierPhase
+import Analysis.AffineBernstein.DetBarrierPhase
 
 namespace OAI
 

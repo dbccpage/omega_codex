@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentSpanningOperators
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentSpanningOperators
 import Mathlib.Algebra.Lie.BaseChange
 
 namespace OAI

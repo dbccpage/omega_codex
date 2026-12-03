@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.affine_open.LinearHom
-import number_theory.padic_hodge.integral_comparison.affine.ResolutionDualPurity
-import number_theory.padic_hodge.integral_comparison.LinearHomDualPurity
-import number_theory.padic_hodge.integral_comparison.affine.ModuleHomology
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.LinearHom
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ResolutionDualPurity
+import NumberTheory.PadicHodge.IntegralComparison.LinearHomDualPurity
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ModuleHomology
 
 /-! # Linear Resolution Purity -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.homology.PiH1Coproduct
-import group_theory.simple_amenable.simplicial.IntervalBinary
-import group_theory.simple_amenable.homology.ComponentStable
-import group_theory.simple_amenable.homology.RegularBlock
+import GroupTheory.SimpleAmenable.Homology.PiH1Coproduct
+import GroupTheory.SimpleAmenable.Simplicial.IntervalBinary
+import GroupTheory.SimpleAmenable.Homology.ComponentStable
+import GroupTheory.SimpleAmenable.Homology.RegularBlock
 
 namespace OAI
 

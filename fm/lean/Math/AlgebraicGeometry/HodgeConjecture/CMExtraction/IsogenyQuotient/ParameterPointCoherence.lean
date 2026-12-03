@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.SquareProjection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.TestComparison
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterGroupPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.SquareProjection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.TestComparison
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterGroupPoints
 
 /-! # Parameter Point Coherence -/
 

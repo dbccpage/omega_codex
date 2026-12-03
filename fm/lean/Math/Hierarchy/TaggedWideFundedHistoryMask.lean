@@ -1,11 +1,11 @@
-import hierarchy.TaggedWidePathRoleRead
-import hierarchy.TaggedWideNumberedHistoryMask
-import hierarchy.TaggedWideBranchRoleHeight
-import hierarchy.TaggedWideNativeHistoryCells
-import hierarchy.TaggedWideInstalledHistory
-import hierarchy.TaggedWideDatedHistoryRange
-import hierarchy.TaggedWideInstalledPlane
-import hierarchy.TaggedWideCalendarReceipt
+import Hierarchy.TaggedWidePathRoleRead
+import Hierarchy.TaggedWideNumberedHistoryMask
+import Hierarchy.TaggedWideBranchRoleHeight
+import Hierarchy.TaggedWideNativeHistoryCells
+import Hierarchy.TaggedWideInstalledHistory
+import Hierarchy.TaggedWideDatedHistoryRange
+import Hierarchy.TaggedWideInstalledPlane
+import Hierarchy.TaggedWideCalendarReceipt
 
 namespace OAI
 /-! # The chronological mask on the same data pins as the funded cut cells -/

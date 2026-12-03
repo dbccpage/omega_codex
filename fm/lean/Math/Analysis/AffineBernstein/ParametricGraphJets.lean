@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.MatrixConcavity
-import analysis.affine_bernstein.ParametricVariationAlgebra
+import Analysis.AffineBernstein.MatrixConcavity
+import Analysis.AffineBernstein.ParametricVariationAlgebra
 
 namespace OAI
 

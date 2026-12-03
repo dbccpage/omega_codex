@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.VectorChartRead
-import geometry.surface_immersion.atlas.AtlasWeightedBounds
-import geometry.surface_immersion.atlas.SupportedCoordinateChange
+import Geometry.SurfaceImmersion.Atlas.VectorChartRead
+import Geometry.SurfaceImmersion.Atlas.AtlasWeightedBounds
+import Geometry.SurfaceImmersion.Atlas.SupportedCoordinateChange
 
 namespace OAI
 

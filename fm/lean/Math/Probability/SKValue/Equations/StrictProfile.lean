@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.evolution.GridConvergence
+import Probability.SKValue.Evolution.GridConvergence
 
 namespace OAI
 

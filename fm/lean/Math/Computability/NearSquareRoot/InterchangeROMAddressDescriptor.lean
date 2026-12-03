@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMAddressBank
-import computability.near_square_root.InterchangeROMAddressMirrorHeader
-import computability.near_square_root.InterchangeROMAddressAffineClass
+import Computability.NearSquareRoot.InterchangeROMAddressBank
+import Computability.NearSquareRoot.InterchangeROMAddressMirrorHeader
+import Computability.NearSquareRoot.InterchangeROMAddressAffineClass
 
 /-! # Compiling a complete affine routing header
 

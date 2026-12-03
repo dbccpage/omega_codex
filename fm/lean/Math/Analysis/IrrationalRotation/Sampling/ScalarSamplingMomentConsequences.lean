@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.ScalarSamplingEstimates
-import analysis.irrational_rotation.analysis.BanachPeriodicIntervalDiscrepancy
+import Analysis.IrrationalRotation.Sampling.ScalarSamplingEstimates
+import Analysis.IrrationalRotation.Analysis.BanachPeriodicIntervalDiscrepancy
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.complexes.Identity
-import topology.artin_groups.complexes.MinimalEmbedding
-import topology.artin_groups.quivers.LengthCases
-import topology.artin_groups.complexes.NegativeAmplitudeCoreIndex
+import Topology.ArtinGroups.Complexes.Identity
+import Topology.ArtinGroups.Complexes.MinimalEmbedding
+import Topology.ArtinGroups.Quivers.LengthCases
+import Topology.ArtinGroups.Complexes.NegativeAmplitudeCoreIndex
 
 namespace OAI
 

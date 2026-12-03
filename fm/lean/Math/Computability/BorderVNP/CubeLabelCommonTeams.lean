@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamOwnedLabelWords
-import computability.border_vnp.CubeGroupDirectoryBalances
+import Computability.BorderVNP.CubeTeamOwnedLabelWords
+import Computability.BorderVNP.CubeGroupDirectoryBalances
 
 /-! # The same physical label and demand at all teams
 

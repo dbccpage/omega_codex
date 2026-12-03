@@ -1,5 +1,5 @@
-import analysis.pureness.states.QuotientGenuineQuasitrace
-import analysis.pureness.states.RegularizedStateCStarValue
+import Analysis.Pureness.States.QuotientGenuineQuasitrace
+import Analysis.Pureness.States.RegularizedStateCStarValue
 
 namespace OAI
 noncomputable section

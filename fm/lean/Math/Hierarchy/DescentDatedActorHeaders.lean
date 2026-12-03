@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedActorSetup
-import hierarchy.DescentRawFieldOps
-import hierarchy.DescentNativeBankLookup
+import Hierarchy.DescentDatedActorSetup
+import Hierarchy.DescentRawFieldOps
+import Hierarchy.DescentNativeBankLookup
 
 namespace OAI
 /-! Issuing the six physical scalar columns used by the successor actor classifier. -/

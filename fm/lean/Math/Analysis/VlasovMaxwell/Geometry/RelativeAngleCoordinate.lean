@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.SelectedReceiverWeightBoundFinite
+import Analysis.VlasovMaxwell.Population.SelectedReceiverWeightBoundFinite
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.HolderCompactness
-import analysis.pde.dirichlet.DerivativeLimit
+import Analysis.PDE.Dirichlet.HolderCompactness
+import Analysis.PDE.Dirichlet.DerivativeLimit
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.Calculus.MeanValue
 

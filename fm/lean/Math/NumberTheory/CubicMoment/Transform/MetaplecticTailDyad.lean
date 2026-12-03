@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticLongSieveScale
+import NumberTheory.CubicMoment.Transform.MetaplecticLongSieveScale
 
 namespace OAI
 

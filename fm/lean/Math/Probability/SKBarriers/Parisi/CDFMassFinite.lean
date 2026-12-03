@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.parisi.QuantileTransportRemainder
-import probability.sk_barriers.scalar.OverlapModulus
-import probability.sk_barriers.scalar.SignedCDFTransport
+import Probability.SKBarriers.Parisi.QuantileTransportRemainder
+import Probability.SKBarriers.Scalar.OverlapModulus
+import Probability.SKBarriers.Scalar.SignedCDFTransport
 
 namespace OAI
 

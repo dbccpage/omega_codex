@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantCorrectedBoundsSource
-import number_theory.ostmann.arithmetic.HistorySelectedPairDerivativeBoundsAmplitude
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantCorrectedBoundsSource
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedPairDerivativeBoundsAmplitude
 
 namespace OAI
 

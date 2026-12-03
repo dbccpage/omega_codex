@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.calculus.ScalarSecond
-import analysis.biholder_transport.regularity.ActiveOuter
-import analysis.biholder_transport.coordinates.OuterCoordinate
-import analysis.biholder_transport.calculus.ScalarJetNeighborhood
+import Analysis.BiholderTransport.Calculus.ScalarSecond
+import Analysis.BiholderTransport.Regularity.ActiveOuter
+import Analysis.BiholderTransport.Coordinates.OuterCoordinate
+import Analysis.BiholderTransport.Calculus.ScalarJetNeighborhood
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.FiniteChannelSchur
-import number_theory.joint_dickman.amplification.ReciprocalTail
+import NumberTheory.JointDickman.Probability.FiniteChannelSchur
+import NumberTheory.JointDickman.Amplification.ReciprocalTail
 
 namespace OAI
 

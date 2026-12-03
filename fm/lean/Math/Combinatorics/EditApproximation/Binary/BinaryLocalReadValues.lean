@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryLocalGroupReads
-import combinatorics.edit_approximation.binary.BinaryLocalOnlineReads
-import combinatorics.edit_approximation.geometry.StateDomain
+import Combinatorics.EditApproximation.Binary.BinaryLocalGroupReads
+import Combinatorics.EditApproximation.Binary.BinaryLocalOnlineReads
+import Combinatorics.EditApproximation.Geometry.StateDomain
 
 namespace OAI
 

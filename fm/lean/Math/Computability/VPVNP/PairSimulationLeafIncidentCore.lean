@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationLeafSuccessorFields
-import computability.vpvnp.PairSimulationLeafSuccessorBits
-import computability.vpvnp.PairSimulationLeafSortStream
+import Computability.VPVNP.PairSimulationLeafSuccessorFields
+import Computability.VPVNP.PairSimulationLeafSuccessorBits
+import Computability.VPVNP.PairSimulationLeafSortStream
 
 /-!
 # The full native incident decoder for a cursor-zero leaf

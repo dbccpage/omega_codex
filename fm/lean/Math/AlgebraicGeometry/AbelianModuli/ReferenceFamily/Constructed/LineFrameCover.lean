@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.LineFrameAtlas
-import algebraic_geometry.abelian_moduli.hilbert_construction.NaturalSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.Frames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineFrameAtlas
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NaturalSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.Frames
 
 /-! # Line Frame Cover -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.SummandCoverageLower
-import number_theory.ostmann.preliminaries.SummandLogarithmicUpper
+import NumberTheory.Ostmann.Preliminaries.SummandCoverageLower
+import NumberTheory.Ostmann.Preliminaries.SummandLogarithmicUpper
 
 namespace OAI
 

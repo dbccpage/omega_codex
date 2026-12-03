@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.RootFactorHolonomy
-import number_theory.duke_prime_degree.entropy.NestedRealConditionals
-import number_theory.duke_prime_degree.geometry.LeafNormalizationInjectivity
+import NumberTheory.DukePrimeDegree.Geometry.RootFactorHolonomy
+import NumberTheory.DukePrimeDegree.Entropy.NestedRealConditionals
+import NumberTheory.DukePrimeDegree.Geometry.LeafNormalizationInjectivity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.NetworkMonomials
-import computability.vpvnp.CompressionBlock
-import computability.vpvnp.CompressionPowers
+import Computability.VPVNP.NetworkMonomials
+import Computability.VPVNP.CompressionBlock
+import Computability.VPVNP.CompressionPowers
 
 /-!
 # Parameter labels through a compressor execution

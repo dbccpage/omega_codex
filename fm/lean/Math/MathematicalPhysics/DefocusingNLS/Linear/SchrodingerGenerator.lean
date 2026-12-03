@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SchrodingerFlow
+import MathematicalPhysics.DefocusingNLS.Linear.SchrodingerFlow
 import Mathlib.Analysis.Calculus.UniformLimitsDeriv
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Analysis.Complex.RealDeriv

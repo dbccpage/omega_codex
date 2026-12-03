@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanJacobian
-import group_theory.polycyclic_recognition.analysis.NilpotentHaarAutomorphisms
-import group_theory.polycyclic_recognition.analysis.HaarMeasureTransfer
-import group_theory.polycyclic_recognition.geometry.ExponentialAutomorphismTopology
+import GroupTheory.PolycyclicRecognition.Geometry.CartanJacobian
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentHaarAutomorphisms
+import GroupTheory.PolycyclicRecognition.Analysis.HaarMeasureTransfer
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialAutomorphismTopology
 
 namespace OAI
 

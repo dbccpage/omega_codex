@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.BoundedFamilyIso
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalIn
-import number_theory.padic_hodge.integral_comparison.bounded_frame.FamilyIsoSections
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.BoundedFamilyIso
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalIn
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.FamilyIsoSections
 
 /-! # Principal Transported Family -/
 

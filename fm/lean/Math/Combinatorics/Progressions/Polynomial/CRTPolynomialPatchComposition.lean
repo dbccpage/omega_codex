@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.WeightedPatchReparam
-import combinatorics.progressions.geometry.RepresentativeWindowTransport
+import Combinatorics.Progressions.Estimates.WeightedPatchReparam
+import Combinatorics.Progressions.Geometry.RepresentativeWindowTransport
 
 namespace OAI
 

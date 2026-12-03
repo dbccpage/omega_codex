@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.exploration.ClusterUsers
-import probability.critical_percolation.criticality.ReverseReference
+import Probability.CriticalPercolation.Exploration.ClusterUsers
+import Probability.CriticalPercolation.Criticality.ReverseReference
 
 namespace OAI
 

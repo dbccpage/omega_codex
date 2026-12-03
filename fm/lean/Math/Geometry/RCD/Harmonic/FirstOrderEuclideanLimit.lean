@@ -1,7 +1,7 @@
-import geometry.rcd.harmonic.FirstOrderIsometricCompactness
-import geometry.rcd.harmonic.FirstOrderLimitNoSupport
-import geometry.rcd.metric.MetricLimitConvexImage
-import geometry.rcd.metric.MetricLimitBallImage
+import Geometry.RCD.Harmonic.FirstOrderIsometricCompactness
+import Geometry.RCD.Harmonic.FirstOrderLimitNoSupport
+import Geometry.RCD.Metric.MetricLimitConvexImage
+import Geometry.RCD.Metric.MetricLimitBallImage
 
 namespace OAI
 

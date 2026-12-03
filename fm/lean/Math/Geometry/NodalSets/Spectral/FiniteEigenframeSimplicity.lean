@@ -1,4 +1,4 @@
-import geometry.nodal_sets.spectral.FiniteEigenframeCaptureLemmas
+import Geometry.NodalSets.Spectral.FiniteEigenframeCaptureLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.kakeya.Packets
+import MeasureTheory.Kakeya.Packets
 
 open OAI.Analysis.Fourier.Wave
 

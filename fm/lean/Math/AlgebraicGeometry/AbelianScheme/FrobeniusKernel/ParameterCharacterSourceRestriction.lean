@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SourceSquareBaseChange
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterUnitValues
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SourceSquareBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterUnitValues
 
 /-! # Parameter Character Source Restriction -/
 

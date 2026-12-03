@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedChooserLayout
-import computability.border_vnp.CubeHostScatterChooserReceipt
-import computability.border_vnp.PackedNativeDemandIntervals
+import Computability.BorderVNP.DiagonalSignedChooserLayout
+import Computability.BorderVNP.CubeHostScatterChooserReceipt
+import Computability.BorderVNP.PackedNativeDemandIntervals
 
 /-! # Intervals on the actual signed cable addresses after the native chooser -/
 

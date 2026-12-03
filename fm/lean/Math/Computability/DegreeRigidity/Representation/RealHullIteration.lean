@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.TwoRealHull
-import computability.degree_rigidity.representation.SameExtensionIteration
+import Computability.DegreeRigidity.SetModels.TwoRealHull
+import Computability.DegreeRigidity.Representation.SameExtensionIteration
 
 namespace OAI
 

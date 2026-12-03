@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverSeedDimensions
-import hierarchy.TraceReceiverSeedPrice
-import three_flat.diagonal.PhysicalWordAssembly
+import Hierarchy.TraceReceiverSeedDimensions
+import Hierarchy.TraceReceiverSeedPrice
+import ThreeFlat.Diagonal.PhysicalWordAssembly
 
 namespace OAI
 /-! # The archived work seed for every native input bit and initial cursor tree -/

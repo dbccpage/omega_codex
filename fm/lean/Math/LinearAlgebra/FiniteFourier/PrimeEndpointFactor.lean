@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeEndpointSplit
-import linear_algebra.finite_fourier.PrimeCommonKernel
+import LinearAlgebra.FiniteFourier.PrimeEndpointSplit
+import LinearAlgebra.FiniteFourier.PrimeCommonKernel
 
 /-! # Separation of the free-rectangle query kernel
 

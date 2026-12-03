@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.PhysicalInitial
+import Combinatorics.EditApproximation.Refinement.PhysicalInitial
 
 namespace OAI
 

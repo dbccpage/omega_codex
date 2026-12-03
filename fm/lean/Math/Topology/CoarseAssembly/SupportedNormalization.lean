@@ -1,4 +1,4 @@
-import topology.coarse_assembly.ScalarCutDown
+import Topology.CoarseAssembly.ScalarCutDown
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 
 namespace OAI

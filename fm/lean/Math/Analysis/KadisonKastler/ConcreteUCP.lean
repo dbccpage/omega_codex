@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.UCP
-import analysis.kadison_kastler.PairedRepresentations
+import Analysis.KadisonKastler.UCP
+import Analysis.KadisonKastler.PairedRepresentations
 
 namespace OAI
 

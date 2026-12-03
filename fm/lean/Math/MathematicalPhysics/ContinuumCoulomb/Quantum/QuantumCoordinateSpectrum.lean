@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalFamily
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalRealification
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalFamily
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalRealification
 
 namespace OAI
 

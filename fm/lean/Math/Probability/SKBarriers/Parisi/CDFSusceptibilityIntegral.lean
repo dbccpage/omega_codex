@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFDerivativeConvergence
-import probability.sk_barriers.hierarchy.HierarchyAtomCoordinates
-import probability.sk_barriers.parisi.QuantileWeakIntegral
-import probability.sk_barriers.parisi.QuantileSpatial
+import Probability.SKBarriers.Parisi.CDFDerivativeConvergence
+import Probability.SKBarriers.Hierarchy.HierarchyAtomCoordinates
+import Probability.SKBarriers.Parisi.QuantileWeakIntegral
+import Probability.SKBarriers.Parisi.QuantileSpatial
 
 namespace OAI
 

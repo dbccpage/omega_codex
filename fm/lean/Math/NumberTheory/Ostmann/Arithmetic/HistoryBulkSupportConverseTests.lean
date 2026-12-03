@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConversePlanOwn
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseSourceUnits
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseSupport
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConversePlanOwn
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseSourceUnits
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseSupport
 
 namespace OAI
 

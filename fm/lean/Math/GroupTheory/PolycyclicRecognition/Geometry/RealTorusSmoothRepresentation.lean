@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.RealTorusContinuity
-import group_theory.polycyclic_recognition.geometry.RealNormedLieAlgebra
-import group_theory.polycyclic_recognition.geometry.AutomaticSmoothAlgebraHom
+import GroupTheory.PolycyclicRecognition.Algebra.RealTorusContinuity
+import GroupTheory.PolycyclicRecognition.Geometry.RealNormedLieAlgebra
+import GroupTheory.PolycyclicRecognition.Geometry.AutomaticSmoothAlgebraHom
 
 namespace OAI
 

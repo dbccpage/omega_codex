@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.ActualTransferInequality
-import analysis.biholder_transport.cost_geometry.ActualPoleKernel
-import analysis.biholder_transport.calculus.WeightedDefect
+import Analysis.BiholderTransport.Regularity.ActualTransferInequality
+import Analysis.BiholderTransport.CostGeometry.ActualPoleKernel
+import Analysis.BiholderTransport.Calculus.WeightedDefect
 
 namespace OAI
 

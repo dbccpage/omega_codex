@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CechChartAgreement
-import algebraic_geometry.hilbert_scheme.presentations.FiberwiseModuleCech
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CechChartAgreement
+import AlgebraicGeometry.HilbertScheme.Presentations.FiberwiseModuleCech
 
 /-! # Global Functions Cech -/
 

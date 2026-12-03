@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SmoothCrosscapSourceArc
-import geometry.surface_immersion.whitney.CrosscapSourceEndpoint
+import Geometry.SurfaceImmersion.Whitney.SmoothCrosscapSourceArc
+import Geometry.SurfaceImmersion.Whitney.CrosscapSourceEndpoint
 
 namespace OAI
 

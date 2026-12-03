@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalKernelStageCorrectedCoordinatesSmall
-import number_theory.ostmann.arithmetic.HistoryPairKernelReplacementGiantFree
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalKernelStageCorrectedCoordinatesSmall
+import NumberTheory.Ostmann.Arithmetic.HistoryPairKernelReplacementGiantFree
 
 namespace OAI
 

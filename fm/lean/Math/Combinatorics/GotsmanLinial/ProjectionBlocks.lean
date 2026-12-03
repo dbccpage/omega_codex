@@ -1,4 +1,4 @@
-import combinatorics.gotsman_linial.HilbertSchmidt
+import Combinatorics.GotsmanLinial.HilbertSchmidt
 import Mathlib.Analysis.CStarAlgebra.Matrix
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.LinearAlgebra.Trace

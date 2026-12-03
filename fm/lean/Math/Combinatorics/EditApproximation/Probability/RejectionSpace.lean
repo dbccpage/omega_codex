@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.ComputedFamilySampling
-import combinatorics.edit_approximation.probability.ExactSampling
+import Combinatorics.EditApproximation.Refinement.ComputedFamilySampling
+import Combinatorics.EditApproximation.Probability.ExactSampling
 
 namespace OAI
 

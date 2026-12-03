@@ -1,8 +1,8 @@
 import Mathlib.Tactic.Linarith
-import computability.perfect_completeness.machines.BinaryNameSearch
-import computability.perfect_completeness.machines.CanonicalDictionaryAppendMachine
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.machines.MachineSubroutineLemmas
+import Computability.PerfectCompleteness.Machines.BinaryNameSearch
+import Computability.PerfectCompleteness.Machines.CanonicalDictionaryAppendMachine
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
 
 namespace OAI
 

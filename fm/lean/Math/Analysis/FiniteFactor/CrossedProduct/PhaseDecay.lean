@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.PhaseCount
+import Analysis.FiniteFactor.CrossedProduct.PhaseCount
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

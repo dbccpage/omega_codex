@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingCrossingTest
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawFamilyProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingCrossingTest
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawFamilyProgram
 
 namespace OAI
 

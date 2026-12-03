@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.affine.FramedControlTree
-import algebraic_geometry.resolution.blowups.curve.CenterFiniteFrameCover
+import AlgebraicGeometry.Resolution.Blowups.Affine.FramedControlTree
+import AlgebraicGeometry.Resolution.Blowups.Curve.CenterFiniteFrameCover
 
 /-! # Framed Open Control Tree -/
 

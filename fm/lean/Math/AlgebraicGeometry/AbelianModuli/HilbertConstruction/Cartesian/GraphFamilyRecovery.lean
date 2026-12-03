@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.PullbackGraphEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.ReembeddingComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.PullbackGraphEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.ReembeddingComposition
 
 /-! # Graph Family Recovery -/
 

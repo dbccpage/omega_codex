@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.frame.OpenRestriction
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismFrameSource
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismSectionMap
+import NumberTheory.PadicHodge.GeometricComparison.Frame.OpenRestriction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismFrameSource
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismSectionMap
 
 /-! # Morphism Frame Open -/
 

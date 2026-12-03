@@ -1,4 +1,4 @@
-import combinatorics.boolean_functions.Conditioning
+import Combinatorics.BooleanFunctions.Conditioning
 
 namespace OAI
 

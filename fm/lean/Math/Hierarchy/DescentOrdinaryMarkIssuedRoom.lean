@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryMarkAfterHosts
-import hierarchy.DescentDatedSignedAny
-import hierarchy.DescentPhysicalSignedLayout
+import Hierarchy.DescentOrdinaryMarkAfterHosts
+import Hierarchy.DescentDatedSignedAny
+import Hierarchy.DescentPhysicalSignedLayout
 
 namespace OAI
 /-! The earlier matcher and the installed signed layout fit the mark reader at this date. -/

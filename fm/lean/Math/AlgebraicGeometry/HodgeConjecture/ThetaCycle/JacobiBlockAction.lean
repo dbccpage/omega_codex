@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SiegelOscillatorGraph
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SiegelOscillatorGraph
 
 /-! # Jacobi Block Action -/
 

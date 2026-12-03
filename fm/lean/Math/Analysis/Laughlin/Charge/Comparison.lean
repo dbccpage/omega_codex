@@ -1,4 +1,4 @@
-import analysis.laughlin.charge.Model
+import Analysis.Laughlin.Charge.Model
 
 namespace OAI
 

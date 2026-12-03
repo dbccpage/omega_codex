@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeObservation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeObservation
 
 namespace OAI
 

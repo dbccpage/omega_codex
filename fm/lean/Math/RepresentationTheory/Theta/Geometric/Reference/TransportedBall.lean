@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.reference.FieldMarkingBall
-import representation_theory.theta.geometric.reference_universal.ImaginarySign
-import representation_theory.theta.geometric.reference.TransportedKernel
-import representation_theory.theta.geometric.reference.TransportedPolarization
+import RepresentationTheory.Theta.Geometric.Reference.FieldMarkingBall
+import RepresentationTheory.Theta.Geometric.ReferenceUniversal.ImaginarySign
+import RepresentationTheory.Theta.Geometric.Reference.TransportedKernel
+import RepresentationTheory.Theta.Geometric.Reference.TransportedPolarization
 
 /-! # Transported Ball -/
 

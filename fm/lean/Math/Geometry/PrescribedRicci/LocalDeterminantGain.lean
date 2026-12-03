@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.LocalDeterminantBound
+import Geometry.PrescribedRicci.LocalDeterminantBound
 
 namespace OAI
 

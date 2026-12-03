@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.principal.SupportedOpenScalar
-import number_theory.padic_hodge.integral_comparison.principal_point.Fraction
-import number_theory.padic_hodge.integral_comparison.principal.AmbientProducts
-import number_theory.padic_hodge.integral_comparison.principal.TerminalScalars
-import number_theory.padic_hodge.integral_comparison.relative_cech.RefinementQuasiIso
-import number_theory.padic_hodge.integral_comparison.SectionIdealPuncturedCover
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SupportedOpenScalar
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.Fraction
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AmbientProducts
+import NumberTheory.PadicHodge.IntegralComparison.Principal.TerminalScalars
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.RefinementQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.SectionIdealPuncturedCover
 import Mathlib.CategoryTheory.Limits.Preserves.Lattice
 
 /-! # Support Conditions -/

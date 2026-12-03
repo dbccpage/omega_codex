@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.augmented_cech.CoefficientTotal
-import number_theory.padic_hodge.integral_comparison.TotalProjectionNaturality
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.CoefficientTotal
+import NumberTheory.PadicHodge.IntegralComparison.TotalProjectionNaturality
 
 /-! # Coefficient Forget -/
 

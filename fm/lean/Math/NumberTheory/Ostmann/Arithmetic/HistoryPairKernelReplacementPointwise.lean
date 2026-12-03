@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairKernelReplacementBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairKernelReplacementBasic
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.separation.Fourier
-import linear_algebra.matrix_multiplication.auxiliary_separation.separation.NoWrap
-import linear_algebra.matrix_multiplication.auxiliary_separation.separation.SquareWeights
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Separation.Fourier
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Separation.NoWrap
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Separation.SquareWeights
 import Mathlib.Algebra.Polynomial.Degree.Lemmas
 
 namespace OAI

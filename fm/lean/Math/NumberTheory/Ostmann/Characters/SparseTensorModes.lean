@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.SparseTensorPolynomial
-import number_theory.ostmann.supply.BilinearCubeSupport
+import NumberTheory.Ostmann.Characters.SparseTensorPolynomial
+import NumberTheory.Ostmann.Supply.BilinearCubeSupport
 
 namespace OAI
 

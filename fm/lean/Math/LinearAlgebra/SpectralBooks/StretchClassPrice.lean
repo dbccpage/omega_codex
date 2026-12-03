@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.StretchSupportedPrice
-import linear_algebra.spectral_books.ClassComparison
-import linear_algebra.spectral_books.BookDiagonalRaw
+import LinearAlgebra.SpectralBooks.StretchSupportedPrice
+import LinearAlgebra.SpectralBooks.ClassComparison
+import LinearAlgebra.SpectralBooks.BookDiagonalRaw
 
 /-! # Coordinate evaluation of a spectral price on nonzero tensor classes -/
 

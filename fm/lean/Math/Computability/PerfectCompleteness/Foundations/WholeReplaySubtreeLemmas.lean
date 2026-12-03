@@ -1,7 +1,7 @@
-import computability.perfect_completeness.foundations.WholeArraySubtreeSplit
-import computability.perfect_completeness.foundations.WholeCutReplayLemmas
-import computability.perfect_completeness.machines.OwnInputReferenceLemmas
-import computability.perfect_completeness.machines.WholeArrayInteriorOwnInputLaw
+import Computability.PerfectCompleteness.Foundations.WholeArraySubtreeSplit
+import Computability.PerfectCompleteness.Foundations.WholeCutReplayLemmas
+import Computability.PerfectCompleteness.Machines.OwnInputReferenceLemmas
+import Computability.PerfectCompleteness.Machines.WholeArrayInteriorOwnInputLaw
 
 namespace OAI
 

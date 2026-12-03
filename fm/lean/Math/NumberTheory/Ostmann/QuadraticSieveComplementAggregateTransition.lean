@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveComplementAggregateKernels
+import NumberTheory.Ostmann.QuadraticSieveComplementAggregateKernels
 
 namespace OAI
 

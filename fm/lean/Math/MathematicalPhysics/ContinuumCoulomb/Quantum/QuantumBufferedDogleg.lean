@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedFanout
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedFanout
 
 namespace OAI
 

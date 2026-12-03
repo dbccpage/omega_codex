@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Maps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Maps
 import Mathlib.Algebra.Group.Commute.Units
 import Mathlib.CategoryTheory.Endomorphism
 

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.taylor.ChainTermDerivative
+import Geometry.IsometricImmersion.Taylor.ChainTermDerivative
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.List.OfFn
 

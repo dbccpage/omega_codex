@@ -1,5 +1,5 @@
-import hierarchy.FactorBuckets
-import hierarchy.RoundRobin
+import Hierarchy.FactorBuckets
+import Hierarchy.RoundRobin
 
 namespace OAI
 /-! # Simultaneous allocation of the work, pairs and advice of the trace factors -/

@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.NormalizedInverseFactors
-import measure_theory.falconer.estimates.SpatialEndpointFamily
+import MeasureTheory.Falconer.Geometry.NormalizedInverseFactors
+import MeasureTheory.Falconer.Estimates.SpatialEndpointFamily
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalTaper
-import combinatorics.k_median.binary.BinaryAutoExtras
+import Combinatorics.KMedian.Rounding.RationalTaper
+import Combinatorics.KMedian.Binary.BinaryAutoExtras
 
 namespace OAI
 

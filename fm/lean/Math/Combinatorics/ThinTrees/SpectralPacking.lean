@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Shells
+import Combinatorics.ThinTrees.Shells
 
 namespace OAI
 

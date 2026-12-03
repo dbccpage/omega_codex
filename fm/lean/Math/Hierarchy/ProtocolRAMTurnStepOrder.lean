@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnOccurrence
-import hierarchy.ProtocolRAMTurnRead
+import Hierarchy.ProtocolRAMTurnOccurrence
+import Hierarchy.ProtocolRAMTurnRead
 
 namespace OAI
 /-! # The raw occurrence addresses of consecutive canonical spine steps -/

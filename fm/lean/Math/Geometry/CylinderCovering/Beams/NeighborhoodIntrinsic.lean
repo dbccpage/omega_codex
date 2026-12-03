@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.beams.FullDefinitions
-import geometry.cylinder_covering.beams.NeighborhoodFinite
-import geometry.cylinder_covering.convexity.AmbientCylinderBridge
+import Geometry.CylinderCovering.Beams.FullDefinitions
+import Geometry.CylinderCovering.Beams.NeighborhoodFinite
+import Geometry.CylinderCovering.Convexity.AmbientCylinderBridge
 
 namespace OAI
 

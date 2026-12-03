@@ -1,4 +1,4 @@
-import analysis.ancient_flat.regularity.HolderContinuity
+import Analysis.AncientFlat.Regularity.HolderContinuity
 
 namespace OAI
 noncomputable section

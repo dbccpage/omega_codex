@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkFragment
-import geometry.hyperbolic_groups.RelativeApexLocal
+import Geometry.HyperbolicGroups.WalkFragment
+import Geometry.HyperbolicGroups.RelativeApexLocal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.GridPacketRadius
+import Analysis.CoulombIonization.Localization.GridPacketRadius
 
 namespace OAI
 

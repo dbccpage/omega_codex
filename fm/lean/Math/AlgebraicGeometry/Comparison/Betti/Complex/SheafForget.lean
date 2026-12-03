@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.RationalSheafForget
+import AlgebraicTopology.DeRham.Comparison.RationalSheafForget
 import Mathlib.Basic.Complex.Basic
 
 /-! # Sheaf Forget -/

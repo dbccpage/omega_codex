@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.geometry.SparseUpperRootComparison
-import number_theory.duke_prime_degree.entropy.RegularRootEntropyUpper
-import number_theory.duke_prime_degree.entropy.BranchingSubordinateObservation
-import number_theory.duke_prime_degree.entropy.PeriodicEntropyZero
+import NumberTheory.DukePrimeDegree.Geometry.SparseUpperRootComparison
+import NumberTheory.DukePrimeDegree.Entropy.RegularRootEntropyUpper
+import NumberTheory.DukePrimeDegree.Entropy.BranchingSubordinateObservation
+import NumberTheory.DukePrimeDegree.Entropy.PeriodicEntropyZero
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.SamplingStage
-import geometry.hyperbolic_groups.RankSelection
+import Geometry.HyperbolicGroups.SamplingStage
+import Geometry.HyperbolicGroups.RankSelection
 
 namespace OAI
 

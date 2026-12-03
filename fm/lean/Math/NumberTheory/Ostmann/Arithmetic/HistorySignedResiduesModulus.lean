@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySignedResiduesTests
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesTests
 
 namespace OAI
 

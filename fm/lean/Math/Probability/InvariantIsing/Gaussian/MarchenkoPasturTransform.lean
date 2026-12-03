@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianGramResolventEquation
+import Probability.InvariantIsing.Gaussian.GaussianGramResolventEquation
 
 namespace OAI
 

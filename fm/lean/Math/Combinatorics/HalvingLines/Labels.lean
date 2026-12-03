@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Directions
+import Combinatorics.HalvingLines.Directions
 
 namespace OAI
 

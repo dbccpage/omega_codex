@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.BoundedC2
-import analysis.pde.dirichlet.DensityPath
+import Analysis.PDE.Dirichlet.BoundedC2
+import Analysis.PDE.Dirichlet.DensityPath
 
 open Set Module
 open scoped Matrix ComplexOrder

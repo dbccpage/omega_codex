@@ -1,6 +1,6 @@
-import hierarchy.DescentResetSourceFrame
-import hierarchy.DescentReentryCommonBlocks
-import hierarchy.DescentLocalAdapters
+import Hierarchy.DescentResetSourceFrame
+import Hierarchy.DescentReentryCommonBlocks
+import Hierarchy.DescentLocalAdapters
 
 namespace OAI
 /-! # Read and repack the true original pinned rows at a reset through its selected basis -/

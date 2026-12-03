@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.CentralRepeatedSum
+import NumberTheory.DirichletL.Detector.CentralRepeatedSum
 
 namespace OAI
 

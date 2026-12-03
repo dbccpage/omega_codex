@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.packets.MasterKernelDuality
-import analysis.coulomb_radii.thomas_fermi.PatchNegativeCost
+import Analysis.CoulombRadii.Packets.MasterKernelDuality
+import Analysis.CoulombRadii.ThomasFermi.PatchNegativeCost
 
 namespace OAI
 

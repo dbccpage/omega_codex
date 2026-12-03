@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.ExpandedAnnulusCapNumerics
-import analysis.coulomb_ionization.field_analysis.ExpandedAnnulusSmallEventIntegral
+import Analysis.CoulombIonization.RadialBounds.ExpandedAnnulusCapNumerics
+import Analysis.CoulombIonization.FieldAnalysis.ExpandedAnnulusSmallEventIntegral
 
 namespace OAI
 

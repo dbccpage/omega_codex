@@ -1,7 +1,7 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderEnergySpace
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderCutoffBounds
-import mathematical_physics.navier_stokes.forced_computation.detector.TriangularLift
-import mathematical_physics.navier_stokes.shear_flows.EnergyCalculus
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderEnergySpace
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderCutoffBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.TriangularLift
+import MathematicalPhysics.NavierStokes.ShearFlows.EnergyCalculus
 
 namespace OAI
 

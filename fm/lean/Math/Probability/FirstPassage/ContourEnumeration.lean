@@ -1,4 +1,4 @@
-import probability.first_passage.ContourLocalization
+import Probability.FirstPassage.ContourLocalization
 
 namespace OAI
 

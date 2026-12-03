@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.HolomorphicManifold
-import analysis.differential_forms.manifold.DeRhamDiffeomorph
-import analysis.differential_forms.manifold.PurePullback
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicManifold
+import Analysis.DifferentialForms.Manifold.DeRhamDiffeomorph
+import Analysis.DifferentialForms.Manifold.PurePullback
 
 /-! # Form Transport Iff -/
 

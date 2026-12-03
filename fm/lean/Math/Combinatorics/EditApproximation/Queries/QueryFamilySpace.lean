@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryScalarReadSpace
-import combinatorics.edit_approximation.queries.QueryRestrictionSpace
-import combinatorics.edit_approximation.queries.QueryFamilyActive
+import Combinatorics.EditApproximation.Queries.QueryScalarReadSpace
+import Combinatorics.EditApproximation.Queries.QueryRestrictionSpace
+import Combinatorics.EditApproximation.Queries.QueryFamilyActive
 
 namespace OAI
 

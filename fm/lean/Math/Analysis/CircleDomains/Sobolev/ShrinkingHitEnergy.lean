@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.ResidualTailNull
+import Analysis.CircleDomains.Probability.ResidualTailNull
 
 namespace OAI
 

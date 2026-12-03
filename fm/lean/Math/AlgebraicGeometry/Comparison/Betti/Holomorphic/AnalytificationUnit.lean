@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.StructureMorphism
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.StructureMorphism
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackFree
 import Mathlib.CategoryTheory.Limits.IsConnected
 

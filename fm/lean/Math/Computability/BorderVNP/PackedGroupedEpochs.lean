@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedSiteGrid
-import computability.border_vnp.PackedGridWidthBudget
-import computability.border_vnp.PackedGridExternal
-import computability.border_vnp.PackedSiteDecay
+import Computability.BorderVNP.PackedSiteGrid
+import Computability.BorderVNP.PackedGridWidthBudget
+import Computability.BorderVNP.PackedGridExternal
+import Computability.BorderVNP.PackedSiteDecay
 
 /-! # Feeding the grouped public bottom grid to the physical epochs
 

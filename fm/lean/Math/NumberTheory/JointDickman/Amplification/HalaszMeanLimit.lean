@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.amplification.HalaszArithmetic
-import number_theory.joint_dickman.counting.ComplexShortIntervalConsequences
-import number_theory.joint_dickman.amplification.ParameterEstimates
-import number_theory.joint_dickman.arithmetic.PrimeDistanceComparison
+import NumberTheory.JointDickman.Amplification.HalaszArithmetic
+import NumberTheory.JointDickman.Counting.ComplexShortIntervalConsequences
+import NumberTheory.JointDickman.Amplification.ParameterEstimates
+import NumberTheory.JointDickman.Arithmetic.PrimeDistanceComparison
 
 namespace OAI
 

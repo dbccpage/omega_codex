@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.UltraCayleyOperator
-import representation_theory.weil.unitary_splitting.DiagonalNormGaussian
+import RepresentationTheory.Weil.UnitarySplitting.UltraCayleyOperator
+import RepresentationTheory.Weil.UnitarySplitting.DiagonalNormGaussian
 
 /-! # Ultra Intertwiner Normalization -/
 

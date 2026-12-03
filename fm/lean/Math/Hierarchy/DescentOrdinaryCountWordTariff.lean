@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryFinalCount
-import hierarchy.DescentOrdinaryWordTariff
-import hierarchy.DescentMatcherCountTariff
+import Hierarchy.DescentOrdinaryFinalCount
+import Hierarchy.DescentOrdinaryWordTariff
+import Hierarchy.DescentMatcherCountTariff
 
 namespace OAI
 /-! # The high pair-count register on the actual ordinary date -/

@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityRationalMass
+import Probability.InvariantIsing.Cavity.CavityRationalMass
 
 namespace OAI
 

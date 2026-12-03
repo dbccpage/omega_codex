@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphGlobalBump
+import MeasureTheory.Falconer.Graphs.GraphGlobalBump
 
 namespace OAI
 

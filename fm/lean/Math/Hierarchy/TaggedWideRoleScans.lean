@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideDatedOperands
-import hierarchy.TaggedWideOriginalRoleShelf
-import hierarchy.TaggedWideRoleScatter
-import hierarchy.TaggedWideChronologicalOrder
-import hierarchy.TaggedWireRoleSemantics
+import Hierarchy.TaggedWideDatedOperands
+import Hierarchy.TaggedWideOriginalRoleShelf
+import Hierarchy.TaggedWideRoleScatter
+import Hierarchy.TaggedWideChronologicalOrder
+import Hierarchy.TaggedWireRoleSemantics
 
 namespace OAI
 /-! # Native widths, global sparse row ordinals and opposite sites at original spatial ports -/

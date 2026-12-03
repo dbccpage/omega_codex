@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.SemidirectProductTopology
-import group_theory.polycyclic_recognition.lattices.UniformLatticeMetric
+import GroupTheory.PolycyclicRecognition.Geometry.SemidirectProductTopology
+import GroupTheory.PolycyclicRecognition.Lattices.UniformLatticeMetric
 
 namespace OAI
 

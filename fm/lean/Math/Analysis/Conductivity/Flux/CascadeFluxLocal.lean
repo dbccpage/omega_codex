@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.AntisymmetricFlux
-import analysis.conductivity.branching.CascadeLocality
+import Analysis.Conductivity.Flux.AntisymmetricFlux
+import Analysis.Conductivity.Branching.CascadeLocality
 
 namespace OAI
 

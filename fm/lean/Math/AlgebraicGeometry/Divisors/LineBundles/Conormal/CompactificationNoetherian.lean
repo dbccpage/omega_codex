@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.conormal.InfinityProper
-import algebraic_geometry.divisors.line_bundles.global_conormal.InfinityBoundary
-import algebraic_geometry.divisors.line_bundles.open.ImmersionNoetherian
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.InfinityProper
+import AlgebraicGeometry.Divisors.LineBundles.GlobalConormal.InfinityBoundary
+import AlgebraicGeometry.Divisors.LineBundles.Open.ImmersionNoetherian
 
 /-! # Compactification Noetherian -/
 

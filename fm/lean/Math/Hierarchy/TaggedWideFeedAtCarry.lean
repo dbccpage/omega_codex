@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarLedgerCore
-import hierarchy.TaggedWireFeedRebase
+import Hierarchy.TaggedWideCalendarLedgerCore
+import Hierarchy.TaggedWireFeedRebase
 
 namespace OAI
 /-! # The carried hardware entry at a presented chronological feed -/

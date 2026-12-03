@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechForget
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechForget
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 

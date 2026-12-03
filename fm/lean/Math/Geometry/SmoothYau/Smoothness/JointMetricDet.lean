@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.ChartDerivativeNeZeroTransfer
-import geometry.smooth_yau.estimates.VaryingPatchCoefficients
-import geometry.smooth_yau.estimates.CoefficientPerturbationTendsto
+import Geometry.SmoothYau.Smoothness.ChartDerivativeNeZeroTransfer
+import Geometry.SmoothYau.Estimates.VaryingPatchCoefficients
+import Geometry.SmoothYau.Estimates.CoefficientPerturbationTendsto
 
 namespace OAI
 

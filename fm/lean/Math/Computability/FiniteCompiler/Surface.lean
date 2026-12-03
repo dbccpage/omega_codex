@@ -1,4 +1,4 @@
-import computability.finite_compiler.Control
+import Computability.FiniteCompiler.Control
 
 namespace OAI
 

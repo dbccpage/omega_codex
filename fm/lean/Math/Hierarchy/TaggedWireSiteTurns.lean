@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireWalkVisits
-import hierarchy.TaggedWireEquality
+import Hierarchy.TaggedWireWalkVisits
+import Hierarchy.TaggedWireEquality
 
 namespace OAI
 /-! # The concrete equality list on each party of the routed bit graph -/

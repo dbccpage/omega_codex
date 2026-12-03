@@ -1,5 +1,5 @@
-import hierarchy.ProbeNativePacketRows
-import hierarchy.ProtocolRAMCommonCopies
+import Hierarchy.ProbeNativePacketRows
+import Hierarchy.ProtocolRAMCommonCopies
 
 namespace OAI
 /-! # Portwise price quantization and the gain of the actual admitted row -/

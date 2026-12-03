@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.free.YonedaExtZeroEvaluation
-import number_theory.padic_hodge.integral_comparison.QuasiIsoFunctorIso
+import NumberTheory.PadicHodge.IntegralComparison.Free.YonedaExtZeroEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.QuasiIsoFunctorIso
 
 /-! # Yoneda Evaluation Quasi Iso -/
 

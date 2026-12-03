@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalSupported
-import analysis.hard_sphere.collisions.PhysicalCollision
+import Analysis.HardSphere.Allocation.PhysicalSupported
+import Analysis.HardSphere.Collisions.PhysicalCollision
 
 namespace OAI
 

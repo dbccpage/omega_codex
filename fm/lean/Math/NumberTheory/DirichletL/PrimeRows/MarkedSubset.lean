@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.MarkedNormalization
-import number_theory.dirichlet_l.detector.TuplePrime
+import NumberTheory.DirichletL.PrimeRows.MarkedNormalization
+import NumberTheory.DirichletL.Detector.TuplePrime
 
 namespace OAI
 

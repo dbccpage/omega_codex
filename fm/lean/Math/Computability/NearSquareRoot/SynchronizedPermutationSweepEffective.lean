@@ -1,6 +1,6 @@
-import computability.near_square_root.BoundedIndexedSweep
-import computability.near_square_root.FixedCandidateEffectiveTask
-import computability.near_square_root.ScheduleRegisterTagFold
+import Computability.NearSquareRoot.BoundedIndexedSweep
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.ScheduleRegisterTagFold
 
 /-! # Uniform compilation of indexed sweeps with physical workspace bounds -/
 

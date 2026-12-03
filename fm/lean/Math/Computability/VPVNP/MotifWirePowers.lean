@@ -1,4 +1,4 @@
-import computability.vpvnp.TensorRestrictionSemiring
+import Computability.VPVNP.TensorRestrictionSemiring
 
 /-!
 # Width arithmetic for binary wire networks

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.OrbitGenericity
+import NumberTheory.DukePrimeDegree.Dynamics.OrbitGenericity
 import Mathlib.Topology.Compactness.SigmaCompact
 
 namespace OAI

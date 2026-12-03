@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.ArvesonCorner
-import analysis.commutator.CpUltralimit
+import Analysis.Commutator.ArvesonCorner
+import Analysis.Commutator.CpUltralimit
 
 namespace OAI
 

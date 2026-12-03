@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.TopResolutionPullback
-import algebraic_geometry.abelian_moduli.reference_family.LiteralCechPullbackClasses
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.TopResolutionPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LiteralCechPullbackClasses
 
 /-! # Cech Sheaf Pullback -/
 

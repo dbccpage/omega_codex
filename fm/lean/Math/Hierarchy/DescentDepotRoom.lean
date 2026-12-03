@@ -1,6 +1,6 @@
-import hierarchy.DescentDepotPage
-import hierarchy.DescentDepotSetup
-import hierarchy.DescentDepotZipRoom
+import Hierarchy.DescentDepotPage
+import Hierarchy.DescentDepotSetup
+import Hierarchy.DescentDepotZipRoom
 
 namespace OAI
 /-! # Native address and dictionary bounds at the mounted ordinary-stage format -/

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.AlphabetGraph
+import Computability.MaxCut.Machines.AlphabetGraph
 
 namespace OAI
 

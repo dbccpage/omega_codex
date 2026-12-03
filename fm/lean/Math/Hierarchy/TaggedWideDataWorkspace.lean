@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideOutputPlane
+import Hierarchy.TaggedWideOutputPlane
 
 namespace OAI
 /-! # The common data workspace of the physical board -/

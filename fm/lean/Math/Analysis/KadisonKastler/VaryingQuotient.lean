@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.VaryingSequence
-import analysis.kadison_kastler.UltrapowerExpectation
+import Analysis.KadisonKastler.VaryingSequence
+import Analysis.KadisonKastler.UltrapowerExpectation
 
 namespace OAI
 

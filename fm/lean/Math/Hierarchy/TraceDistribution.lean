@@ -1,5 +1,5 @@
-import hierarchy.PairedCursor
-import three_flat.diagonal.NativeTrace
+import Hierarchy.PairedCursor
+import ThreeFlat.Diagonal.NativeTrace
 
 namespace OAI
 /-! # Distributing a capped weighted RAM trace with paired inputs

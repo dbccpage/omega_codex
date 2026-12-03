@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.walk.RegularPath
+import Probability.Ballisticity.Walk.RegularPath
 
 namespace OAI
 

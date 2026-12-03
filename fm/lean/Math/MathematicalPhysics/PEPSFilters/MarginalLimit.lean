@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_filters.JointCoordinates
+import MathematicalPhysics.PEPSFilters.JointCoordinates
 
 namespace OAI
 

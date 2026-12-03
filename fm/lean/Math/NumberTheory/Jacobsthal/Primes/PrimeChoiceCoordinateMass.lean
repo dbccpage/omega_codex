@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.ActualFirstTagExistence
+import NumberTheory.Jacobsthal.Paths.ActualFirstTagExistence
 
 namespace OAI
 

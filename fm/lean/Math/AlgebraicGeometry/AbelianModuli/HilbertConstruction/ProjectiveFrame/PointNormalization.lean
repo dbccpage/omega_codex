@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DeterminantFrameNormalizationValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.ProjectiveCoordinateAction
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_frame.Polynomials
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DeterminantFrameNormalizationValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.ProjectiveCoordinateAction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveFrame.Polynomials
 
 /-! # Point Normalization -/
 

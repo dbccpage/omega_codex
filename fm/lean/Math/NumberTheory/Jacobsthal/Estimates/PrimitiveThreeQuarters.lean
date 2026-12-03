@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.TwoPrimeRoots
+import NumberTheory.Jacobsthal.Primes.TwoPrimeRoots
 
 namespace OAI
 

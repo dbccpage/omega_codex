@@ -1,5 +1,5 @@
-import hierarchy.DescentPreparedRotorInputs
-import hierarchy.DescentRetainedControlWord
+import Hierarchy.DescentPreparedRotorInputs
+import Hierarchy.DescentRetainedControlWord
 
 namespace OAI
 /-! # Measured earlier socket and original-coordinate comparison in the retained route -/

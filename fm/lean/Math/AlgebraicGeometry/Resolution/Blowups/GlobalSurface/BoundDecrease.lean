@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.global_blowup.PointedBounds
-import algebraic_geometry.resolution.blowups.global_surface.CenterBlowupSmooth
-import algebraic_geometry.resolution.blowups.surface.TangentBoundCover
-import algebraic_geometry.resolution.blowups.surface.ChoiceEtaleMap
-import algebraic_geometry.resolution.blowups.global.Homogenization
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.PointedBounds
+import AlgebraicGeometry.Resolution.Blowups.GlobalSurface.CenterBlowupSmooth
+import AlgebraicGeometry.Resolution.Blowups.Surface.TangentBoundCover
+import AlgebraicGeometry.Resolution.Blowups.Surface.ChoiceEtaleMap
+import AlgebraicGeometry.Resolution.Blowups.Global.Homogenization
 
 /-! # Bound Decrease -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.RationalBasis
-import analysis.matrix_signing.potential.MovementBudget
-import analysis.matrix_signing.optimization.RealExtendCube
+import Analysis.MatrixSigning.Potential.RationalBasis
+import Analysis.MatrixSigning.Potential.MovementBudget
+import Analysis.MatrixSigning.Optimization.RealExtendCube
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.ProjectiveNaturality
-import algebraic_topology.de_rham.comparison.ProjectivePurePullback
+import AlgebraicTopology.DeRham.Comparison.ProjectiveNaturality
+import AlgebraicTopology.DeRham.Comparison.ProjectivePurePullback
 
 /-! # Projective Hodge Naturality -/
 

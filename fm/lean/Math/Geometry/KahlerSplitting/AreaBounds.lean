@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.MetricBounds
+import Geometry.KahlerSplitting.MetricBounds
 
 namespace OAI
 

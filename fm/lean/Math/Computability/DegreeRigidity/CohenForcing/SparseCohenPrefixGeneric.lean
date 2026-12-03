@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.SparseCohenRealValue
-import computability.degree_rigidity.cohen_forcing.CohenPrefixDensity
+import Computability.DegreeRigidity.CohenForcing.SparseCohenRealValue
+import Computability.DegreeRigidity.CohenForcing.CohenPrefixDensity
 
 namespace OAI
 

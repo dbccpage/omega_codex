@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereWeightedPairingLimit
+import Geometry.NodalSets.Charts.SphereWeightedPairingLimit
 
 namespace OAI
 

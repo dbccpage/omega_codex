@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryNormalizedProcessor
-import computability.border_vnp.PackedSelectedEpochNodeFrames
-import computability.border_vnp.PackedSelectedRecordRanges
+import Computability.BorderVNP.PackedHistoryNormalizedProcessor
+import Computability.BorderVNP.PackedSelectedEpochNodeFrames
+import Computability.BorderVNP.PackedSelectedRecordRanges
 
 /-! # Realizing the physical processor on every sufficiently large input length -/
 

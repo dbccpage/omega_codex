@@ -1,8 +1,8 @@
-import computability.border_vnp.CellSubtotalEmitCost
-import computability.border_vnp.CellTypedDirectorySize
-import computability.border_vnp.CellDirectoryInputSize
-import computability.border_vnp.CellReportRowScale
-import computability.border_vnp.CellReportFieldWidth
+import Computability.BorderVNP.CellSubtotalEmitCost
+import Computability.BorderVNP.CellTypedDirectorySize
+import Computability.BorderVNP.CellDirectoryInputSize
+import Computability.BorderVNP.CellReportRowScale
+import Computability.BorderVNP.CellReportFieldWidth
 
 /-! # Physical running time for all subtotal descriptors
 

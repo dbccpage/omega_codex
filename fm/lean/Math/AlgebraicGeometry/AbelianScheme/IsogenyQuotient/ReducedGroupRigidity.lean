@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.GroupRigidity
-import algebraic_geometry.quotients.finite_descent.SchemeSmooth
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.GroupRigidity
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeSmooth
 
 /-! # Reduced Group Rigidity -/
 

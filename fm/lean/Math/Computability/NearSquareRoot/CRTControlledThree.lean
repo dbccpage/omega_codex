@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledCoarse
+import Computability.NearSquareRoot.CRTControlledCoarse
 
 /-! # Choosing source, target and auxiliary among three equal chunks -/
 

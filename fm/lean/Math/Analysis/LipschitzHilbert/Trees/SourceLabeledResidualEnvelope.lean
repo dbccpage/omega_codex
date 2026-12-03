@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledPositiveSplit
-import analysis.lipschitz_hilbert.trees.SourceSlottedCoefficient
-import analysis.lipschitz_hilbert.trees.SourceResidualSquare
+import Analysis.LipschitzHilbert.Trees.SourceLabeledPositiveSplit
+import Analysis.LipschitzHilbert.Trees.SourceSlottedCoefficient
+import Analysis.LipschitzHilbert.Trees.SourceResidualSquare
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.ChernBochner
-import geometry.prescribed_ricci.HermitianTensorEnergy
-import geometry.prescribed_ricci.MatrixWirtingerExtra
+import Geometry.PrescribedRicci.ChernBochner
+import Geometry.PrescribedRicci.HermitianTensorEnergy
+import Geometry.PrescribedRicci.MatrixWirtingerExtra
 
 namespace OAI
 

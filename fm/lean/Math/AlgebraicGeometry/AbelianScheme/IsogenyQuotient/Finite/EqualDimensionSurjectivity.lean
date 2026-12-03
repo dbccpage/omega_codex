@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.IntegralDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.IntegralDimension
 
 /-! # Equal Dimension Surjectivity -/
 

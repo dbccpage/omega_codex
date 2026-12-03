@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenStaticRowsAccess
+import Computability.BorderVNP.ShortenStaticRowsAccess
 
 /-!
 # Occupancy of the static hook and retained rectangles

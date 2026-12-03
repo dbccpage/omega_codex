@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.CompositeBadModuli
-import number_theory.egyptian_fractions.SparseBadDivisorTail
+import NumberTheory.EgyptianFractions.CompositeBadModuli
+import NumberTheory.EgyptianFractions.SparseBadDivisorTail
 
 namespace OAI
 noncomputable section

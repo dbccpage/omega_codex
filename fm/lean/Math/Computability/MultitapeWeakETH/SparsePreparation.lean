@@ -1,8 +1,8 @@
-import computability.multitape_weak_eth.BitInterpreter
-import computability.multitape_weak_eth.LeafSyntax
-import computability.integer_multiplication.carry.Figure
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseBudgetProgram
-import algorithms.subexponential_sat.SubexpNormalizationCorrectness
+import Computability.MultitapeWeakETH.BitInterpreter
+import Computability.MultitapeWeakETH.LeafSyntax
+import Computability.IntegerMultiplication.Carry.Figure
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseBudgetProgram
+import Algorithms.SubexponentialSAT.SubexpNormalizationCorrectness
 
 /-! # Executable threshold selection and normalization for variable-count sparsification -/
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarRoutedAt
-import computability.border_vnp.DiagonalSelectedReportRows
-import computability.border_vnp.DiagonalAdmittedPinnedFrames
-import computability.border_vnp.FiniteEvaluatorSignedCubeAllocation
+import Computability.BorderVNP.DiagonalCalendarRoutedAt
+import Computability.BorderVNP.DiagonalSelectedReportRows
+import Computability.BorderVNP.DiagonalAdmittedPinnedFrames
+import Computability.BorderVNP.FiniteEvaluatorSignedCubeAllocation
 
 /-! # The inverse of the actual calendar's admitted candidate routing -/
 

@@ -1,10 +1,10 @@
-import probability.free_ising.ising.CanonicalNormalizedField
-import probability.free_ising.ising.CanonicalResponseIntegrals
-import probability.free_ising.ising.CopiedDriftDecomposition
-import probability.free_ising.ising.CopyResponseIdentification
-import probability.free_ising.ising.CopySquareDensity
-import probability.free_ising.ising.JoinedResponseIntegrals
-import probability.free_ising.ising.StoppedSquareAssembly
+import Probability.FreeIsing.Ising.CanonicalNormalizedField
+import Probability.FreeIsing.Ising.CanonicalResponseIntegrals
+import Probability.FreeIsing.Ising.CopiedDriftDecomposition
+import Probability.FreeIsing.Ising.CopyResponseIdentification
+import Probability.FreeIsing.Ising.CopySquareDensity
+import Probability.FreeIsing.Ising.JoinedResponseIntegrals
+import Probability.FreeIsing.Ising.StoppedSquareAssembly
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.DifferentialCoordinates
-import number_theory.padic_hodge.integral_comparison.principal_source.ClassCoordinates
-import number_theory.padic_hodge.integral_comparison.IdentityPushforwardModule
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.DifferentialCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.ClassCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.IdentityPushforwardModule
 
 /-! # Form Source Coordinates -/
 

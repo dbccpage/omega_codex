@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.NeumannWeak
-import analysis.coulomb_ionization.variational.ConfigurationCoordinates
+import Analysis.CoulombIonization.FieldAnalysis.NeumannWeak
+import Analysis.CoulombIonization.Variational.ConfigurationCoordinates
 
 namespace OAI
 

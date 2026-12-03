@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ClassifyingDataIso
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointDatumTorsion
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PolarizedIsogenyOrdinary
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientWitnessConstruction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ClassifyingDataIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointDatumTorsion
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PolarizedIsogenyOrdinary
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientWitnessConstruction
 
 /-! # Quotient Ordinary Point -/
 

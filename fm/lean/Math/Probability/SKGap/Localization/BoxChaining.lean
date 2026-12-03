@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.brownian.IntervalMesh
-import probability.sk_gap.localization.ChainingCore
+import Probability.SKGap.Brownian.IntervalMesh
+import Probability.SKGap.Localization.ChainingCore
 
 namespace OAI
 

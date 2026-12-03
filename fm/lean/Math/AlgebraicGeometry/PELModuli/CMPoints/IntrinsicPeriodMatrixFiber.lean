@@ -1,10 +1,10 @@
-import algebraic_geometry.pel_moduli.cm_points.FixedHolomorphicCoefficientPatch
-import algebraic_geometry.pel_moduli.cm_points.MarkedKernelLabels
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicLabelRealization
-import algebraic_geometry.pel_moduli.cm_points.PeriodFiberCountability
-import algebraic_geometry.pel_moduli.cm_points.MarkedPeriodKernel
-import algebraic_geometry.pel_moduli.cm_points.HolomorphicKernelProjection
-import algebraic_geometry.pel_moduli.cm_points.LocalCoordinateFiber
+import AlgebraicGeometry.PELModuli.CMPoints.FixedHolomorphicCoefficientPatch
+import AlgebraicGeometry.PELModuli.CMPoints.MarkedKernelLabels
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicLabelRealization
+import AlgebraicGeometry.PELModuli.CMPoints.PeriodFiberCountability
+import AlgebraicGeometry.PELModuli.CMPoints.MarkedPeriodKernel
+import AlgebraicGeometry.PELModuli.CMPoints.HolomorphicKernelProjection
+import AlgebraicGeometry.PELModuli.CMPoints.LocalCoordinateFiber
 
 /-! # Intrinsic Period Matrix Fiber -/
 

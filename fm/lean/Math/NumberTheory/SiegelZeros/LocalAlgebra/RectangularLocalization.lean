@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.Localization.Basic
 import Mathlib.RingTheory.Nilpotent.Basic
 import Mathlib.Tactic.Ring
-import number_theory.siegel_zeros.structure.RectangleGenerators
+import NumberTheory.SiegelZeros.Structure.RectangleGenerators
 
 namespace OAI
 

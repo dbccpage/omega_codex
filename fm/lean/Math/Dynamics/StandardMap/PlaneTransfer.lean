@@ -1,4 +1,4 @@
-import dynamics.standard_map.PlaneGeometry
+import Dynamics.StandardMap.PlaneGeometry
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialModelDifference
-import group_theory.polycyclic_recognition.algebra.PolynomialDerivationAction
-import group_theory.polycyclic_recognition.algebra.NilpotentAutomorphismDifference
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialModelDifference
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialDerivationAction
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentAutomorphismDifference
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.LayeredPredecessors
+import NumberTheory.DukePrimeDegree.Entropy.LayeredPredecessors
 
 namespace OAI
 

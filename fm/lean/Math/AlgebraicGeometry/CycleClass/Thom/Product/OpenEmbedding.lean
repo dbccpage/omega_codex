@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.GraphOpenImmersion
+import AlgebraicGeometry.CycleClass.Thom.GraphOpenImmersion
 
 /-! # Open Embedding -/
 

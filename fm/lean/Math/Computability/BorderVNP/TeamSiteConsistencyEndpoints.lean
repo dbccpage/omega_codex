@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteConsistencyPaths
-import computability.border_vnp.TeamSiteConsistencyEndpointBounds
-import computability.border_vnp.TeamSiteEndpointTimes
+import Computability.BorderVNP.TeamSiteConsistencyPaths
+import Computability.BorderVNP.TeamSiteConsistencyEndpointBounds
+import Computability.BorderVNP.TeamSiteEndpointTimes
 
 /-! # Direct local endpoint checks for a concrete team history
 

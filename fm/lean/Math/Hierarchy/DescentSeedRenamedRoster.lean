@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedRosterCoordinate
-import hierarchy.DescentSeedWorldNames
+import Hierarchy.DescentSeedRosterCoordinate
+import Hierarchy.DescentSeedWorldNames
 
 namespace OAI
 /-! # Renaming the seed's sites and cables preserves its ranked host roster -/

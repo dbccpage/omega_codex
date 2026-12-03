@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedActorMask
+import Hierarchy.DescentPackedActorMask
 
 namespace OAI
 /-! # Retained, dyadic banks for every ordinary successor's paid and occupied rows -/

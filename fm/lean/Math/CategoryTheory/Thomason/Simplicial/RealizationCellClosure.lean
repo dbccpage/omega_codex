@@ -1,6 +1,6 @@
-import category_theory.thomason.simplicial.HornWeakEquivalences
-import category_theory.thomason.simplicial.LoopDimensionShift
-import category_theory.thomason.simplicial.RealizationSubcomplexSemantics
+import CategoryTheory.Thomason.Simplicial.HornWeakEquivalences
+import CategoryTheory.Thomason.Simplicial.LoopDimensionShift
+import CategoryTheory.Thomason.Simplicial.RealizationSubcomplexSemantics
 import Mathlib.AlgebraicTopology.SimplicialSet.NonDegenerateSimplices
 import Mathlib.Geometry.Convex.ConvexSpace.Barycenter
 import Mathlib.Geometry.Convex.ConvexSpace.PathConnectedSpaceStdSimplex

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.IntegerShiftGeometry
+import NumberTheory.TwoPoint.Bounds.IntegerShiftGeometry
 
 namespace OAI
 

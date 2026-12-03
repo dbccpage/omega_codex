@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Closing the address bound on the actual date-dependent sequence of floors -/

@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.TupleCenterExpansion
-import number_theory.two_point.bounds.NonrawPrefix
+import NumberTheory.TwoPoint.Walks.TupleCenterExpansion
+import NumberTheory.TwoPoint.Bounds.NonrawPrefix
 
 namespace OAI
 

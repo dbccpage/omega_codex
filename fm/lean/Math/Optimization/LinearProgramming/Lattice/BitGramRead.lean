@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitTables
-import optimization.linear_programming.lattice.BitArithmetic
+import Optimization.LinearProgramming.Lattice.BitTables
+import Optimization.LinearProgramming.Lattice.BitArithmetic
 
 /-! Read the three neighboring Gram determinants and the pivot coefficient used by
 the Lovász test and adjacent swap. All four reads use the framed input tables. -/

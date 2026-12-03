@@ -1,4 +1,4 @@
-import analysis.free_entropy.NormalLaw
+import Analysis.FreeEntropy.NormalLaw
 
 namespace OAI
 

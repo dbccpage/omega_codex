@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.evaluation.ConcreteBetaTransfer
-import algebra.auslander_reiten.evaluation.ConcreteBetaHom
-import algebra.auslander_reiten.evaluation.ConcreteBranchTop
+import Algebra.AuslanderReiten.Evaluation.ConcreteBetaTransfer
+import Algebra.AuslanderReiten.Evaluation.ConcreteBetaHom
+import Algebra.AuslanderReiten.Evaluation.ConcreteBranchTop
 
 namespace OAI
 

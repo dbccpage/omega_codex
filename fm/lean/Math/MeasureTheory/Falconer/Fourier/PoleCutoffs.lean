@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.SmoothCapPartition
-import measure_theory.falconer.geometry.QuadraticChart
-import measure_theory.falconer.graphs.AllDimensionalGraphGeometry
+import MeasureTheory.Falconer.Angular.SmoothCapPartition
+import MeasureTheory.Falconer.Geometry.QuadraticChart
+import MeasureTheory.Falconer.Graphs.AllDimensionalGraphGeometry
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

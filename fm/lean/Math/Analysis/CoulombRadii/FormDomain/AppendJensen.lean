@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.CoreReindex
+import Analysis.CoulombRadii.FieldAnalysis.CoreReindex
 
 namespace OAI
 

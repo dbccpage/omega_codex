@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.FiniteMatrixDiagonalization
-import analysis.jiang_su.trace_cone.Cuntz
+import Analysis.PureInfiniteness.FiniteMatrixDiagonalization
+import Analysis.JiangSu.TraceCone.Cuntz
 
 namespace OAI
 

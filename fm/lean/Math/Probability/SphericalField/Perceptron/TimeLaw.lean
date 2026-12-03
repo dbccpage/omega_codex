@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.perceptron.Model
+import Probability.SphericalField.Perceptron.Model
 
 namespace OAI
 

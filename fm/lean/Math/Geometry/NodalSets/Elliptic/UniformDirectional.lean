@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.ContinuousPolynomialFamily
+import Geometry.NodalSets.Elliptic.ContinuousPolynomialFamily
 
 namespace OAI
 

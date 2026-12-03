@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.AffineContainmentRepresentation
-import algebraic_geometry.hilbert_scheme.presentations.ideal.ContainmentParameterBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.AffineContainmentRepresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Ideal.ContainmentParameterBaseChange
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Containment Affine Charts -/

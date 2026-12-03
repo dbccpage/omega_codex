@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_construction.InitialSource
-import linear_algebra.matrix_multiplication.joint_extraction.CanonicalInitial
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.InitialSource
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CanonicalInitial
 
 namespace OAI
 

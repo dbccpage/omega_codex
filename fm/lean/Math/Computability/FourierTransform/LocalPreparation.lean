@@ -1,4 +1,4 @@
-import computability.fourier_transform.ParameterPrograms
+import Computability.FourierTransform.ParameterPrograms
 
 namespace OAI
 

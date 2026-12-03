@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.CotangentAlgebraEquiv
+import AlgebraicGeometry.Resolution.Blowups.CotangentAlgebraEquiv
 import Mathlib.RingTheory.Ideal.CotangentBaseChange
 import Mathlib.RingTheory.TensorProduct.Maps
 

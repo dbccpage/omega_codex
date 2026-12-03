@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.circle_packing.OpenEuclideanFan
-import geometry.cannon.circle_packing.PetalAngle
+import Geometry.Cannon.CirclePacking.OpenEuclideanFan
+import Geometry.Cannon.CirclePacking.PetalAngle
 
 namespace OAI
 

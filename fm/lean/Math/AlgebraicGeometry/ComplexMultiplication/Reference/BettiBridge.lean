@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.PointBettiBridge
-import algebraic_geometry.complex_multiplication.CanonicalSheafComparison
-import algebraic_geometry.complex_multiplication.GroupPullback
-import algebraic_geometry.complex_multiplication.AbelianGroups
+import AlgebraicGeometry.ComplexMultiplication.PointBettiBridge
+import AlgebraicGeometry.ComplexMultiplication.CanonicalSheafComparison
+import AlgebraicGeometry.ComplexMultiplication.GroupPullback
+import AlgebraicGeometry.ComplexMultiplication.AbelianGroups
 
 /-! # Betti Bridge -/
 

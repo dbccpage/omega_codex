@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.local.CoefficientLieSpace
-import algebraic_geometry.pel_moduli.integral_model.StalkLiftEquivalence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.CoefficientLieSpace
+import AlgebraicGeometry.PELModuli.IntegralModel.StalkLiftEquivalence
 
 /-! # Coefficient Lie Action -/
 

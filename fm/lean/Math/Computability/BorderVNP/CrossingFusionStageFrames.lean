@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingFusionVerifierInput
-import computability.border_vnp.CrossingParallelFrame
-import computability.vpvnp.OracleBinaryTarget
+import Computability.BorderVNP.CrossingFusionVerifierInput
+import Computability.BorderVNP.CrossingParallelFrame
+import Computability.VPVNP.OracleBinaryTarget
 
 /-!
 # Wiring all signed stages to one Boolean input

@@ -1,5 +1,5 @@
-import analysis.plane_spectrum.Characters
-import analysis.plane_spectrum.InvariantMean
+import Analysis.PlaneSpectrum.Characters
+import Analysis.PlaneSpectrum.InvariantMean
 
 namespace OAI
 

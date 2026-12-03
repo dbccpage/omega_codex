@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tensor.NaturalAssociativity
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCrossSupport
+import AlgebraicGeometry.CycleClass.Thom.Tensor.NaturalAssociativity
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCrossSupport
 
 /-! # Associativity Support -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.regular.ProductOver
-import algebraic_geometry.cycle_class.thom.product.SmoothPoints
-import algebraic_geometry.cycle_class.thom.open.ImmersionPointIso
-import algebraic_geometry.complex_points.analytic.SchemeImmersionPointTopology
+import AlgebraicGeometry.CycleClass.Thom.Regular.ProductOver
+import AlgebraicGeometry.CycleClass.Thom.Product.SmoothPoints
+import AlgebraicGeometry.CycleClass.Thom.Open.ImmersionPointIso
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeImmersionPointTopology
 
 /-! # Product Iso -/
 

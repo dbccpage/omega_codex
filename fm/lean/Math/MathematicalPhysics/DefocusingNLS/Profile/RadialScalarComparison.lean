@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialPowerSlope
-import mathematical_physics.defocusing_nls.profile.RadialLinearComparison
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPowerSlope
+import MathematicalPhysics.DefocusingNLS.Profile.RadialLinearComparison
 
 namespace OAI
 

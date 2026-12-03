@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RefinementEnergy
+import Combinatorics.HadwigerCounterexample.RefinementEnergy
 
 namespace OAI
 

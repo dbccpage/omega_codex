@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.isoperimetry.SmallSets
-import geometry.cat0_fillings.sobolev.SmallSupport
-import geometry.cat0_fillings.sobolev.Truncation
+import Geometry.CAT0Fillings.Isoperimetry.SmallSets
+import Geometry.CAT0Fillings.Sobolev.SmallSupport
+import Geometry.CAT0Fillings.Sobolev.Truncation
 
 namespace OAI
 

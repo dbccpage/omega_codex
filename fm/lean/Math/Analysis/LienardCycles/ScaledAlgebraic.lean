@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.AlgebraicNotation
+import Analysis.LienardCycles.AlgebraicNotation
 
 namespace OAI
 

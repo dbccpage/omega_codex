@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.RadialStationaryProfile
-import measure_theory.falconer_completion.fourier.SignedDistanceFrequency
-import measure_theory.falconer_completion.sphere.SphereShift
+import MeasureTheory.FalconerCompletion.Angular.RadialStationaryProfile
+import MeasureTheory.FalconerCompletion.Fourier.SignedDistanceFrequency
+import MeasureTheory.FalconerCompletion.Sphere.SphereShift
 
 namespace OAI
 

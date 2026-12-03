@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.level.Data
-import algebraic_geometry.abelian_moduli.reference_family.level.IsoCalculus
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.LevelFamilies
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.Data
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.IsoCalculus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.LevelFamilies
 
 /-! # Added Level Isomorphisms -/
 

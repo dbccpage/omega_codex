@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedLocatedEmitterOperands
+import Computability.BorderVNP.PackedLocatedEmitterOperands
 
 /-! # Address the two original-bundle arrays in a located signed table -/
 

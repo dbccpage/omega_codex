@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ComplexCovector
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ComplexCovector
 
 /-! # Sesquilinear Metric -/
 

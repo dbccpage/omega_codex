@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.BorelCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.PadicUnitValuation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.BorelCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PadicUnitValuation
 
 /-! # Height Fibers -/
 

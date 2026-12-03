@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.charts.RadialCutoffErrors
-import geometry.taming_compatibility.differential_forms.RadialScalarOff
-import geometry.taming_compatibility.differential_forms.RadialJetConstants
+import Geometry.TamingCompatibility.Charts.RadialCutoffErrors
+import Geometry.TamingCompatibility.DifferentialForms.RadialScalarOff
+import Geometry.TamingCompatibility.DifferentialForms.RadialJetConstants
 
 namespace OAI
 

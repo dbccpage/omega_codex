@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.QCoefficientTube
+import Geometry.IsometricImmersion.Darboux.QCoefficientTube
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

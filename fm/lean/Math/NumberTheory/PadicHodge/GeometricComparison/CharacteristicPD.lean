@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.CharacteristicForm
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamGlobal
+import NumberTheory.PadicHodge.GeometricComparison.CharacteristicForm
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamGlobal
 
 /-! # Characteristic PD -/
 

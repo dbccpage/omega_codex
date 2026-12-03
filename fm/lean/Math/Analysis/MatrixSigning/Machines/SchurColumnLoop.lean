@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.complexity.SchurCellCost
-import analysis.matrix_signing.machines.SchurTableInvariant
-import analysis.matrix_signing.potential.SchurLoopState
+import Analysis.MatrixSigning.Complexity.SchurCellCost
+import Analysis.MatrixSigning.Machines.SchurTableInvariant
+import Analysis.MatrixSigning.Potential.SchurLoopState
 
 namespace OAI
 

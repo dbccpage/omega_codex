@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.additive.OrderedCoverRefinement
-import number_theory.padic_hodge.integral_comparison.intrinsic_ordered.CechTransferCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Additive.OrderedCoverRefinement
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicOrdered.CechTransferCoordinates
 
 /-! # Ordered Cover -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.SmoothSchemeManifold
-import algebraic_geometry.complex_points.analytic.AffineOverlap
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothSchemeManifold
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineOverlap
 
 /-! # Affine Open Transitions -/
 

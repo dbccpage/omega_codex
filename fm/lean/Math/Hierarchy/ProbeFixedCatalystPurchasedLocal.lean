@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedCatalystBirth
-import hierarchy.ProbeFixedCatalystDateFrames
-import hierarchy.ProbeFixedCatalystMask
-import hierarchy.ProbeFixedStripCounts
+import Hierarchy.ProbeFixedCatalystBirth
+import Hierarchy.ProbeFixedCatalystDateFrames
+import Hierarchy.ProbeFixedCatalystMask
+import Hierarchy.ProbeFixedStripCounts
 
 namespace OAI
 /-! # Every purchased local date on the native priced calendar -/

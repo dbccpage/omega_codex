@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.AllocatedKernelJointComparison
+import Combinatorics.Progressions.Linear.AllocatedKernelJointComparison
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.surface_immersion.geometry.LocalIntegratedCovariance
-import geometry.surface_immersion.primitive.LocalPeriodicCalculus
-import geometry.surface_immersion.correction.SmoothPeriodicCorrector
-import geometry.surface_immersion.correction.PeriodicCorrectorFormula
+import Geometry.SurfaceImmersion.Geometry.LocalIntegratedCovariance
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicCalculus
+import Geometry.SurfaceImmersion.Correction.SmoothPeriodicCorrector
+import Geometry.SurfaceImmersion.Correction.PeriodicCorrectorFormula
 
 namespace OAI
 

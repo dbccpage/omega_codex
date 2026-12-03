@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.integral.ZeroForms
+import NumberTheory.PadicHodge.GeometricComparison.Integral.ZeroForms
 import Mathlib.RingTheory.Smooth.Basic
 import Mathlib.RingTheory.Flat.Stability
 import Mathlib.RingTheory.Flat.TorsionFree

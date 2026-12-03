@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.PrimeBlockPacket
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeBlockPacket
 
 namespace OAI
 

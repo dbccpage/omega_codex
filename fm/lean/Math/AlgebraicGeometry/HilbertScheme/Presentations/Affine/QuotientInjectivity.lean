@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.QuotientClassifyingMap
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.QuotientClassifyingMap
 import Mathlib.RingTheory.LocalProperties.Submodule
 
 /-! # Quotient Injectivity -/

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.TopDyadicDomination
+import Analysis.LipschitzHilbert.Estimates.TopDyadicDomination
 
 namespace OAI
 

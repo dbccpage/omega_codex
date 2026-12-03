@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PositiveCount
+import NumberTheory.TotientAsymptotic.PositiveCount
 
 namespace OAI
 

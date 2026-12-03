@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CopyObservables
-import probability.free_ising.ising.ObservationComparison
+import Probability.FreeIsing.Ising.CopyObservables
+import Probability.FreeIsing.Ising.ObservationComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.EuclideanHarmonicWideExtension
-import geometry.rcd.coordinates.NormalizedLocalL2
+import Geometry.RCD.Harmonic.EuclideanHarmonicWideExtension
+import Geometry.RCD.Coordinates.NormalizedLocalL2
 
 namespace OAI
 

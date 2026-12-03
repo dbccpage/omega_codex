@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTerminalOutputBits
-import hierarchy.TaggedWireTerminalOutputSite
+import Hierarchy.TaggedWireTerminalOutputBits
+import Hierarchy.TaggedWireTerminalOutputSite
 
 namespace OAI
 /-! # Original native row bits on the literal fixed wiring of the turn barrel -/

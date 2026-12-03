@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.LogDyadic
-import number_theory.dirichlet_l.moments.SecondSectorRetained
+import NumberTheory.DirichletL.Moments.LogDyadic
+import NumberTheory.DirichletL.Moments.SecondSectorRetained
 
 namespace OAI
 

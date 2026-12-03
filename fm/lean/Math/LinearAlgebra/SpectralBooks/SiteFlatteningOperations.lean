@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.SiteFlattening
-import linear_algebra.spectral_books.site_tensor.SumDef
-import linear_algebra.spectral_books.BlockDiagRank
+import LinearAlgebra.SpectralBooks.SiteFlattening
+import LinearAlgebra.SpectralBooks.SiteTensor.SumDef
+import LinearAlgebra.SpectralBooks.BlockDiagRank
 
 /-! # Additivity of bipartite flattening rank
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.normal.CompactDegenerationTransfer
+import Geometry.BallPacking.Normal.CompactDegenerationTransfer
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LargestPrimeCancellation
+import NumberTheory.CubicMoment.Estimates.LargestPrimeCancellation
 
 namespace OAI
 

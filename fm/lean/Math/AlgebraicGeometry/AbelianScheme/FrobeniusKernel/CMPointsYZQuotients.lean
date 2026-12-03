@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsKernels
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsAction
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsTorsion
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsAction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsTorsion
 
 /-! # CM Points YZ Quotients -/
 

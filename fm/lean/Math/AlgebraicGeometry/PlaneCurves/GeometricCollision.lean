@@ -1,6 +1,6 @@
-import algebraic_geometry.plane_curves.BasisNoncancellation
-import algebraic_geometry.plane_curves.MarkedDisplacements
-import algebraic_geometry.plane_curves.UniversalSections
+import AlgebraicGeometry.PlaneCurves.BasisNoncancellation
+import AlgebraicGeometry.PlaneCurves.MarkedDisplacements
+import AlgebraicGeometry.PlaneCurves.UniversalSections
 
 namespace OAI
 

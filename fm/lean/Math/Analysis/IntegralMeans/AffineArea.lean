@@ -1,5 +1,5 @@
-import analysis.integral_means.DomainArea
-import analysis.integral_means.SharpModel
+import Analysis.IntegralMeans.DomainArea
+import Analysis.IntegralMeans.SharpModel
 
 namespace OAI
 

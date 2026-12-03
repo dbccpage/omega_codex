@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalBooleanTop
-import computability.degree_rigidity.set_models.InternalSubsetSequence
+import Computability.DegreeRigidity.SetModels.InternalBooleanTop
+import Computability.DegreeRigidity.SetModels.InternalSubsetSequence
 
 namespace OAI
 

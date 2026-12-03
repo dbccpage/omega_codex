@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CompactTransverseField
+import Analysis.CircleDomains.Topology.CompactTransverseField
 import Mathlib.Topology.MetricSpace.Thickening
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 

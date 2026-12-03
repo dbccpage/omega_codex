@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.MetricCurveLocal
+import Analysis.BiholderTransport.Geodesics.MetricCurveLocal
 
 namespace OAI
 

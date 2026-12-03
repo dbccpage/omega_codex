@@ -1,4 +1,4 @@
-import analysis.ode.smooth_flow.Integral
+import Analysis.ODE.SmoothFlow.Integral
 
 noncomputable section
 open Set

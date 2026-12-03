@@ -1,7 +1,7 @@
-import hierarchy.ProbeLocalReplacement
-import hierarchy.ProbeHistogram
-import three_flat.diagonal.MotifBinaryPacking
-import three_flat.diagonal.TraceCircuitArray
+import Hierarchy.ProbeLocalReplacement
+import Hierarchy.ProbeHistogram
+import ThreeFlat.Diagonal.MotifBinaryPacking
+import ThreeFlat.Diagonal.TraceCircuitArray
 
 namespace OAI
 /-! # Replacing a batch on a failed price ball -/

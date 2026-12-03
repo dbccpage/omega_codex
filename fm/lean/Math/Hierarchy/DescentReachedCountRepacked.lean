@@ -1,4 +1,4 @@
-import hierarchy.DescentReachedCountRepitch
+import Hierarchy.DescentReachedCountRepitch
 
 namespace OAI
 /-! The charged donor count at every canonical old vertex and every padding row. -/

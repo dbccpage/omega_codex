@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.ShearedCoordinates
-import algebraic_geometry.resolution.blowups.NonzeroPartialTangentComparison
+import AlgebraicGeometry.Resolution.Blowups.Etale.ShearedCoordinates
+import AlgebraicGeometry.Resolution.Blowups.NonzeroPartialTangentComparison
 
 /-! # Tangent Comparison -/
 

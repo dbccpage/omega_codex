@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.CoveringPresentationPresheaf
-import number_theory.padic_hodge.integral_comparison.CoveringPresheafQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.CoveringPresentationPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.CoveringPresheafQuasiIso
 
 /-! # Covering Presentation Resolution -/
 

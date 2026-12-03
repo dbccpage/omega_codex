@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.NestedPullbackChartFrames
+import RepresentationTheory.Theta.Geometric.NestedPullbackChartFrames
 
 /-! # Open Frame Restriction -/
 

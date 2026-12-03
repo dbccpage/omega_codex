@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.PresentationGradedModule
-import algebraic_geometry.sheaf_cohomology.projective.GradedQuotientDegreeMap
-import algebraic_geometry.sheaf_cohomology.projective.SurjectiveLinearCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.PresentationGradedModule
+import AlgebraicGeometry.SheafCohomology.Projective.GradedQuotientDegreeMap
+import AlgebraicGeometry.SheafCohomology.Projective.SurjectiveLinearCoordinates
 
 /-! # Presentation Quotient Coordinates -/
 

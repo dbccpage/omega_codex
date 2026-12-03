@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.TypeIPowers
+import NumberTheory.CubicMoment.Estimates.TypeIPowers
 
 namespace OAI
 

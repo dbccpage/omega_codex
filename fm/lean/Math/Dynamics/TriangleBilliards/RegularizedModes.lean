@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.Localization
+import Dynamics.TriangleBilliards.Localization
 
 namespace OAI
 

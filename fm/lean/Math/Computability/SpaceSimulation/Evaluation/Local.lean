@@ -1,4 +1,4 @@
-import computability.space_simulation.evaluation.Interpolation
+import Computability.SpaceSimulation.Evaluation.Interpolation
 
 namespace OAI
 

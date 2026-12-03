@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredEntryAddress
-import hierarchy.DescentDatedRootSourceAddress
-import hierarchy.DescentDatedMouthRate
-import hierarchy.DescentDatedMouthBounds
+import Hierarchy.DescentRegisteredEntryAddress
+import Hierarchy.DescentDatedRootSourceAddress
+import Hierarchy.DescentDatedMouthRate
+import Hierarchy.DescentDatedMouthBounds
 
 namespace OAI
 /-! The genuine registered reference reservation, from ingress to the eight selector results,

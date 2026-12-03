@@ -1,8 +1,8 @@
-import hierarchy.DescentPhysicalIssuedOperandColumns
-import hierarchy.DescentDatedPacketSnapshot
-import hierarchy.DescentDatedControlFrame
-import hierarchy.DescentPhysicalOperandCuts
-import hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentPhysicalIssuedOperandColumns
+import Hierarchy.DescentDatedPacketSnapshot
+import Hierarchy.DescentDatedControlFrame
+import Hierarchy.DescentPhysicalOperandCuts
+import Hierarchy.DescentNamedResetOutput
 
 namespace OAI
 /-! The earlier actor, allocated old archive and guarded root rows stay available to both native operand moves. -/

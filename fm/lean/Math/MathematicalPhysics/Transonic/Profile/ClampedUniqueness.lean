@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.profile.PhysicalExterior
+import MathematicalPhysics.Transonic.Profile.PhysicalExterior
 
 namespace OAI
 

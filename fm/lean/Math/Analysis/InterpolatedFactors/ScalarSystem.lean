@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.RelativeClosure
+import Analysis.InterpolatedFactors.RelativeClosure
 
 namespace OAI
 

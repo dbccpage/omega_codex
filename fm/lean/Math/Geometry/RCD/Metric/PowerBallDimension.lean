@@ -1,5 +1,5 @@
-import geometry.rcd.metric.VanishingBallRatio
-import geometry.rcd.sobolev.EuclideanEnergyRatios
+import Geometry.RCD.Metric.VanishingBallRatio
+import Geometry.RCD.Sobolev.EuclideanEnergyRatios
 
 namespace OAI
 

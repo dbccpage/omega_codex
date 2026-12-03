@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TypeIIISpectralMatrix
-import analysis.factor_generation.MatrixSequence
+import Analysis.KadisonKastler.TypeIIISpectralMatrix
+import Analysis.FactorGeneration.MatrixSequence
 
 namespace OAI
 

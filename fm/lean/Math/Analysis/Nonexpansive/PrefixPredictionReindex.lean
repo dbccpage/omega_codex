@@ -1,4 +1,4 @@
-import analysis.nonexpansive.PrefixPredictionOutputs
+import Analysis.Nonexpansive.PrefixPredictionOutputs
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.support.DisjointChambers
+import Geometry.Borsuk.Support.DisjointChambers
 
 namespace OAI
 

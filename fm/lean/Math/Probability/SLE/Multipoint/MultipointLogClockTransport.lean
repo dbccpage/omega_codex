@@ -1,6 +1,6 @@
-import probability.sle.multipoint.MultipointFactorBranches
-import probability.sle.multipoint.MultipointRegulatorTransport
-import probability.sle.DiskHalfPlane
+import Probability.SLE.Multipoint.MultipointFactorBranches
+import Probability.SLE.Multipoint.MultipointRegulatorTransport
+import Probability.SLE.DiskHalfPlane
 
 namespace OAI
 

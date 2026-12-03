@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Normed.Group.Constructions
 import Mathlib.Data.Finset.Powerset
-import analysis.laughlin.exterior.ScalingWedge
+import Analysis.Laughlin.Exterior.ScalingWedge
 
 namespace OAI
 

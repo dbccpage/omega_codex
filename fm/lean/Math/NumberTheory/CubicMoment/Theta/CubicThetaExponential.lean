@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaHeightDecay
-import number_theory.cubic_moment.estimates.CubicWhittakerExponential
+import NumberTheory.CubicMoment.Theta.CubicThetaHeightDecay
+import NumberTheory.CubicMoment.Estimates.CubicWhittakerExponential
 
 namespace OAI
 

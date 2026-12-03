@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.DualData
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.PoincarePullbackLine
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.PicardPullback
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ParameterKernel
-import algebraic_geometry.picard.poincare_bundle.product.Covers
-import algebraic_geometry.picard.poincare_bundle.product.Noetherian
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.DualData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.PoincarePullbackLine
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.PicardPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ParameterKernel
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Covers
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Noetherian
 
 /-! # Picard Dual -/
 

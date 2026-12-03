@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.DyadicLineRootCount
-import analysis.lipschitz_hilbert.estimates.RootTailGluing
+import Analysis.LipschitzHilbert.Fourier.DyadicLineRootCount
+import Analysis.LipschitzHilbert.Estimates.RootTailGluing
 
 namespace OAI
 

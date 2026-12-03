@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedOrdinaryRegisteredOperand
-import hierarchy.DescentArchivePointerRows
-import hierarchy.DescentOrdinaryArchiveHeaders
-import hierarchy.DescentOrdinaryRegisteredHeaderRoom
-import hierarchy.DescentRegisteredHeaderFrames
+import Hierarchy.DescentDatedOrdinaryRegisteredOperand
+import Hierarchy.DescentArchivePointerRows
+import Hierarchy.DescentOrdinaryArchiveHeaders
+import Hierarchy.DescentOrdinaryRegisteredHeaderRoom
+import Hierarchy.DescentRegisteredHeaderFrames
 
 namespace OAI
 /-! The registered ordinary tape returns the four original pointer «metadataWords» at its actual next cursor. -/

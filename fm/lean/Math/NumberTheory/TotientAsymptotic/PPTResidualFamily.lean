@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTGridSeparation
-import number_theory.totient_asymptotic.PPTComparisonBlockDecay
+import NumberTheory.TotientAsymptotic.PPTGridSeparation
+import NumberTheory.TotientAsymptotic.PPTComparisonBlockDecay
 
 namespace OAI
 

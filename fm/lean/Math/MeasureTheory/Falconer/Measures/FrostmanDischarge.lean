@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.CubeBallBound
-import measure_theory.falconer.measures.FrostmanWeakLimit
+import MeasureTheory.Falconer.Geometry.CubeBallBound
+import MeasureTheory.Falconer.Measures.FrostmanWeakLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.TagValidity
-import analysis.circle_domains.topology.ComponentLocalization
+import Analysis.CircleDomains.Selection.TagValidity
+import Analysis.CircleDomains.Topology.ComponentLocalization
 
 namespace OAI
 

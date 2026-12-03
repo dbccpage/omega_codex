@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.TraceTransfer
-import analysis.free_words.TupleHull
+import Analysis.FreeWords.TraceTransfer
+import Analysis.FreeWords.TupleHull
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalDataLog
-import computability.quantum_factoring.DivisorData
+import Computability.QuantumFactoring.PhysicalDataLog
+import Computability.QuantumFactoring.DivisorData
 
 namespace OAI
 

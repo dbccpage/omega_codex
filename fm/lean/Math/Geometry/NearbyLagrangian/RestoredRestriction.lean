@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.TameBounds
-import geometry.nearby_lagrangian.Restoration
+import Geometry.NearbyLagrangian.TameBounds
+import Geometry.NearbyLagrangian.Restoration
 
 namespace OAI
 

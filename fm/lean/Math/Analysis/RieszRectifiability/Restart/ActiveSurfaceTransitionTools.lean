@@ -1,4 +1,4 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveSurfaceChartStep
-import analysis.riesz_rectifiability.restart.ActiveSurfaceSuccessorMovement
-import analysis.riesz_rectifiability.surfaces.ParentToChildInputChart
+import Analysis.RieszRectifiability.Restart.ActiveSurfaceChartStep
+import Analysis.RieszRectifiability.Restart.ActiveSurfaceSuccessorMovement
+import Analysis.RieszRectifiability.Surfaces.ParentToChildInputChart

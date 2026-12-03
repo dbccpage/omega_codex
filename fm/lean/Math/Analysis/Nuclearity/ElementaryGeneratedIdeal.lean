@@ -1,5 +1,5 @@
-import analysis.weak_infiniteness.TensorAbsorption
-import analysis.jiang_su.nonunital.ClosedIdealBasic
+import Analysis.WeakInfiniteness.TensorAbsorption
+import Analysis.JiangSu.Nonunital.ClosedIdealBasic
 
 namespace OAI
 

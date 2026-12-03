@@ -1,6 +1,6 @@
-import hierarchy.DescentCutRegisteredHeaderPrefix
-import hierarchy.DescentSelectedBirthWords
-import hierarchy.DescentRegisteredBirthChip
+import Hierarchy.DescentCutRegisteredHeaderPrefix
+import Hierarchy.DescentSelectedBirthWords
+import Hierarchy.DescentRegisteredBirthChip
 
 namespace OAI
 /-! The selected ordinary board's first donor supplies all native newborn header fields. -/

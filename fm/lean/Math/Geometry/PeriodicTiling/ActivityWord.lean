@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.Dependence
+import Geometry.PeriodicTiling.Dependence
 import Mathlib.GroupTheory.OrderOfElement
 
 namespace OAI

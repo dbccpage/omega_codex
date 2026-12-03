@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechProducts
-import algebraic_geometry.sheaf_cohomology.cech.Cochains
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechProducts
+import AlgebraicGeometry.SheafCohomology.Cech.Cochains
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! # Cech Tuple Pi -/

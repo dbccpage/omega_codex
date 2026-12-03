@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowKummerEquation
+import MathematicalPhysics.DefocusingNLS.Profile.SlowKummerEquation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPinnedRouteObservation
-import computability.border_vnp.DiagonalBootLookupOwnership
-import computability.border_vnp.DiagonalAdmittedPinnedFrames
+import Computability.BorderVNP.DiagonalPinnedRouteObservation
+import Computability.BorderVNP.DiagonalBootLookupOwnership
+import Computability.BorderVNP.DiagonalAdmittedPinnedFrames
 
 /-! # A returned ownership receipt from the actual admitted pinned writer -/
 

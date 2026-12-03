@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FreeSymmetry7
-import analysis.commutator.StageGeneration
-import analysis.commutator.TensorAdjoints
+import Analysis.Commutator.FreeSymmetry7
+import Analysis.Commutator.StageGeneration
+import Analysis.Commutator.TensorAdjoints
 
 namespace OAI
 

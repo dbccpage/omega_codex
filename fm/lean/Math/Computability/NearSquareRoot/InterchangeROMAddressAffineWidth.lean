@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMAddressAffineProgram
-import computability.near_square_root.InterchangeROMAddressAffineWidthRestore
+import Computability.NearSquareRoot.InterchangeROMAddressAffineProgram
+import Computability.NearSquareRoot.InterchangeROMAddressAffineWidthRestore
 
 /-! # The standalone signed affine width command on native packed records -/
 

@@ -1,5 +1,5 @@
-import hierarchy.TraceShrinkRoom
-import three_flat.diagonal.PhysicalShrinkAdmission
+import Hierarchy.TraceShrinkRoom
+import ThreeFlat.Diagonal.PhysicalShrinkAdmission
 
 namespace OAI
 /-! # Native shrinking writer at the trace word width

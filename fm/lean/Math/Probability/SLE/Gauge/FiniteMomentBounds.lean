@@ -1,4 +1,4 @@
-import probability.sle.gauge.FiniteMomentIdentification
+import Probability.SLE.Gauge.FiniteMomentIdentification
 
 namespace OAI
 

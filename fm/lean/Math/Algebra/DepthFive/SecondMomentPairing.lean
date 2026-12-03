@@ -1,4 +1,4 @@
-import algebra.depth_five.PairingPartition
+import Algebra.DepthFive.PairingPartition
 
 namespace OAI
 

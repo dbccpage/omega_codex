@@ -1,5 +1,5 @@
 import Mathlib.Logic.Equiv.Fin.Basic
-import number_theory.ostmann.characters.OneSidedCharacterBound
+import NumberTheory.Ostmann.Characters.OneSidedCharacterBound
 
 namespace OAI
 

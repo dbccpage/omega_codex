@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.Dilation
-import number_theory.two_point.bounds.CharacterTwists
+import NumberTheory.TwoPoint.Bounds.Dilation
+import NumberTheory.TwoPoint.Bounds.CharacterTwists
 import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
 import Mathlib.NumberTheory.MulChar.Lemmas
 import Mathlib.Analysis.Complex.Polynomial.Basic

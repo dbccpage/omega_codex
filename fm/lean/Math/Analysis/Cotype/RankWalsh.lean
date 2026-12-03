@@ -1,5 +1,5 @@
-import analysis.cotype.TaggedCoefficient
-import analysis.cotype.RankFactors
+import Analysis.Cotype.TaggedCoefficient
+import Analysis.Cotype.RankFactors
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

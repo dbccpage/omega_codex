@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenSeedIntervalsNetwork
-import computability.border_vnp.ShortenEpochProfileWidth
+import Computability.BorderVNP.ShortenSeedIntervalsNetwork
+import Computability.BorderVNP.ShortenEpochProfileWidth
 
 /-!
 # Local descriptor and expanded counts

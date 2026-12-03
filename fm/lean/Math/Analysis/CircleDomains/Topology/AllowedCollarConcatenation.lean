@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.CountablePhysicalLength
-import analysis.circle_domains.selection.AllowedCountableConcatenation
+import Analysis.CircleDomains.Modulus.CountablePhysicalLength
+import Analysis.CircleDomains.Selection.AllowedCountableConcatenation
 
 namespace OAI
 

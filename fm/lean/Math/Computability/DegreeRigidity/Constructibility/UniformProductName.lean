@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.UniformPowerName
-import computability.degree_rigidity.constructibility.UniformSeparationName
+import Computability.DegreeRigidity.Constructibility.UniformPowerName
+import Computability.DegreeRigidity.Constructibility.UniformSeparationName
 
 namespace OAI
 

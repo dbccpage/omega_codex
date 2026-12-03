@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumListScheduleGeometry
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListScheduleGeometry
 
 namespace OAI
 

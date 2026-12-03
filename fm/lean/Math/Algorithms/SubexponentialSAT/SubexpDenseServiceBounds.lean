@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpDenseMultiplication
-import algorithms.subexponential_sat.SubexpDenseProductBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpDenseMultiplication
+import Algorithms.SubexponentialSAT.SubexpDenseProductBounds
 
 namespace OAI.Algorithms
 

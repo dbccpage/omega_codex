@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.PrimeFiltrationEuler
-import algebraic_geometry.intersection_theory.projection_formula.tor.EulerTransport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PrimeFiltrationEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.EulerTransport
 import Mathlib.RingTheory.Regular.Category
 
 /-! # Quotient Finite Support -/

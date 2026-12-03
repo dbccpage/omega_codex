@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorLabelEvaluator
-import computability.vpvnp.CountedLabelReadback
-import computability.vpvnp.ParseOracleResources
+import Computability.VPVNP.CompressorLabelEvaluator
+import Computability.VPVNP.CountedLabelReadback
+import Computability.VPVNP.ParseOracleResources
 
 /-!
 # Coefficient queries for the grammar and the two compressor templates

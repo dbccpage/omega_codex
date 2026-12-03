@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PackingIncidenceInputPackingTransport
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryRankProvenance
-import algorithms.subexponential_sat.sqrt_log.LeafStatisticsSemanticsEnumeration
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PackingIncidenceInputPackingTransport
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryRankProvenance
+import Algorithms.SubexponentialSAT.SqrtLog.LeafStatisticsSemanticsEnumeration
 
 namespace OAI.Algorithms
 

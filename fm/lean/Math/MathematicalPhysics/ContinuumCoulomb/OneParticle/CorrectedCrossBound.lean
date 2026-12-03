@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CorrectedCrossForm
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CorrectedCrossForm
 import Mathlib.Algebra.Order.Chebyshev
 
 namespace OAI

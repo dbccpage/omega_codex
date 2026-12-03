@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.witt.ReferenceCechHomology
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.IntegralComparison.Witt.ReferenceCechHomology
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Coefficient Composite -/
 

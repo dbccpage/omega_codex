@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.CyclicAlgebra
-import computability.quantum_factoring.ModularMultiply
-import computability.quantum_factoring.WordBlocks
+import Computability.QuantumFactoring.CyclicAlgebra
+import Computability.QuantumFactoring.ModularMultiply
+import Computability.QuantumFactoring.WordBlocks
 
 namespace OAI
 

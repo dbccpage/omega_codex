@@ -1,5 +1,5 @@
-import representation_theory.weil.local.RadialTailSmooth
-import representation_theory.weil.local.PlanarCompactTransfer
+import RepresentationTheory.Weil.Local.RadialTailSmooth
+import RepresentationTheory.Weil.Local.PlanarCompactTransfer
 
 /-! # Radial Annulus Weight -/
 

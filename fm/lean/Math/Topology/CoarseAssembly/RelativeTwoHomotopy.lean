@@ -1,4 +1,4 @@
-import topology.coarse_assembly.RelativeTwoByTwo
+import Topology.CoarseAssembly.RelativeTwoByTwo
 
 namespace OAI
 

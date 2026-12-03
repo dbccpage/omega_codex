@@ -1,4 +1,4 @@
-import computability.integer_multiplication.Goal
+import Computability.IntegerMultiplication.Goal
 
 /-!
 # Uniform integer multiplication on fixed tapes

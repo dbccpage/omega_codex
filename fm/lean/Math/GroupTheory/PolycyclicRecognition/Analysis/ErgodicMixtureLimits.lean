@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ErgodicDecompositionInput
+import GroupTheory.PolycyclicRecognition.Analysis.ErgodicDecompositionInput
 import Mathlib.MeasureTheory.Measure.GiryMonad
 import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
 

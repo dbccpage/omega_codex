@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.MatrixArithmetic
-import number_theory.pi_exponent.geometry.CurveInequalityIntrinsic
+import NumberTheory.PiExponent.Approximation.MatrixArithmetic
+import NumberTheory.PiExponent.Geometry.CurveInequalityIntrinsic
 
 namespace OAI
 

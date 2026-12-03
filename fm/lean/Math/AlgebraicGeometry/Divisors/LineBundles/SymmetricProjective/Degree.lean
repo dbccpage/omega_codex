@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Has
-import algebraic_geometry.divisors.line_bundles.cartier.IsomorphicDivisorDegree
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.ChowIntersection
-import algebraic_geometry.divisors.line_bundles.affine_space.SourceChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Has
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IsomorphicDivisorDegree
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.ChowIntersection
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SourceChowPointClass
 
 /-! # Degree -/
 

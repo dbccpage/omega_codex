@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.sparsification.HalfNumeric
+import Combinatorics.ThinTrees.Sparsification.HalfNumeric
 
 namespace OAI
 

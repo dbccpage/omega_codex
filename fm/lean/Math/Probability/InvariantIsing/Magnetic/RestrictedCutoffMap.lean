@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCutoffMap
-import probability.invariant_ising.magnetic.RestrictedProductPrior
+import Probability.InvariantIsing.Cavity.CavityCutoffMap
+import Probability.InvariantIsing.Magnetic.RestrictedProductPrior
 
 namespace OAI
 

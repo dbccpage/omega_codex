@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_construction.Witness
-import linear_algebra.matrix_multiplication.recovery.FiniteSchedule
-import linear_algebra.matrix_multiplication.arithmetic.Exponent
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.Witness
+import LinearAlgebra.MatrixMultiplication.Recovery.FiniteSchedule
+import LinearAlgebra.MatrixMultiplication.Arithmetic.Exponent
 
 namespace OAI
 

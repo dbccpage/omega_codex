@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsShrinkRAM
-import computability.vpvnp.RAMChain
-import computability.vpvnp.RAMBuckets
+import Computability.VPVNP.CompressorRecordsShrinkRAM
+import Computability.VPVNP.RAMChain
+import Computability.VPVNP.RAMBuckets
 
 /-!
 # Native scan of the shrinking placement rows

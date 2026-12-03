@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.PrimeEndpointFactor
-import linear_algebra.finite_fourier.PrimeEndpointLabelCoordinates
-import linear_algebra.finite_fourier.PrimeRectangleCrossCoordinates
-import linear_algebra.finite_fourier.PrimeCommonCostPhase
+import LinearAlgebra.FiniteFourier.PrimeEndpointFactor
+import LinearAlgebra.FiniteFourier.PrimeEndpointLabelCoordinates
+import LinearAlgebra.FiniteFourier.PrimeRectangleCrossCoordinates
+import LinearAlgebra.FiniteFourier.PrimeCommonCostPhase
 
 /-! # Cross frequencies in both halves and all columns of a work row
 

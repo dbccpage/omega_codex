@@ -1,5 +1,5 @@
-import analysis.laughlin.fock.UnitaryFamilies
-import analysis.laughlin.pair.FockCovariance
+import Analysis.Laughlin.Fock.UnitaryFamilies
+import Analysis.Laughlin.Pair.FockCovariance
 
 namespace OAI
 

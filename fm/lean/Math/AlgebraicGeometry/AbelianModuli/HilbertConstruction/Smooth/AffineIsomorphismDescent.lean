@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PullbackIsoConverse
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AffineSchemeModels
-import algebraic_geometry.abelian_moduli.hilbert_construction.NaturalTensorMapDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PullbackIsoConverse
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AffineSchemeModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NaturalTensorMapDescent
 
 /-! # Affine Isomorphism Descent -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.GeneratedFreePair
-import analysis.commutator.TracialDoubleCompression
-import analysis.commutator.TracialSmallCorners
+import Analysis.Commutator.GeneratedFreePair
+import Analysis.Commutator.TracialDoubleCompression
+import Analysis.Commutator.TracialSmallCorners
 
 namespace OAI
 

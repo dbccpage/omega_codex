@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.RadialMaxSplice
+import Analysis.CoulombRadii.Propagation.RadialMaxSplice
 
 namespace OAI
 

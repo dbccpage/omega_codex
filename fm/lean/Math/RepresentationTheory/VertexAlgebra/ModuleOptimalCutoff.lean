@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleSharpBounded
+import RepresentationTheory.VertexAlgebra.ModuleSharpBounded
 
 namespace OAI
 

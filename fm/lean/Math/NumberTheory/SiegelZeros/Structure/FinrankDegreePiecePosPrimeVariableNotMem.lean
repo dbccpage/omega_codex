@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.hilbert.HilbertSeries
-import number_theory.siegel_zeros.structure.ConeMapEval
+import NumberTheory.SiegelZeros.Hilbert.HilbertSeries
+import NumberTheory.SiegelZeros.Structure.ConeMapEval
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.RawInitialTables
-import computability.min_uncut.machines.PoweringMachineRuntime
+import Computability.MinUncut.PCP.RawInitialTables
+import Computability.MinUncut.Machines.PoweringMachineRuntime
 
 namespace OAI
 

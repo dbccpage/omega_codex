@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTerminalGatherGeometry
-import computability.vpvnp.PairSimulationTerminalRootGather
+import Computability.VPVNP.PairTerminalGatherGeometry
+import Computability.VPVNP.PairSimulationTerminalRootGather
 
 /-!
 # Native terminal gathers in the selected wire geometry

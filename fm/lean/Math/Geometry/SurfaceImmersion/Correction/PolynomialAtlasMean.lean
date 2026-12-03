@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.TensorAtlasMeanExplicit
-import geometry.surface_immersion.correction.PolynomialMeanTransport
+import Geometry.SurfaceImmersion.Correction.TensorAtlasMeanExplicit
+import Geometry.SurfaceImmersion.Correction.PolynomialMeanTransport
 
 namespace OAI
 

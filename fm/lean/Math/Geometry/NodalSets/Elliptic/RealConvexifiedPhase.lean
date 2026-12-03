@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealCarlemanLocalConditions
+import Geometry.NodalSets.Elliptic.RealCarlemanLocalConditions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMDateSpillRank
-import hierarchy.ProtocolRAMTurnLiveGeometry
+import Hierarchy.ProtocolRAMDateSpillRank
+import Hierarchy.ProtocolRAMTurnLiveGeometry
 
 namespace OAI
 /-! # Exact edge keys on each chronological visit of an active original commodity -/

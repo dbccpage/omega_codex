@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.CharacterZeroSet
-import number_theory.ostmann.zero_density.SmoothZeroCountFamily
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroSet
+import NumberTheory.Ostmann.ZeroDensity.SmoothZeroCountFamily
 
 namespace OAI
 

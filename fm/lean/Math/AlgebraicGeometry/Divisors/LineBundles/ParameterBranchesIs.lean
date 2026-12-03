@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.CurveParameterImage
-import algebraic_geometry.divisors.line_bundles.polynomial.Place
-import algebraic_geometry.divisors.line_bundles.affine.SpecifiedNorm
+import AlgebraicGeometry.Divisors.LineBundles.CurveParameterImage
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.Place
+import AlgebraicGeometry.Divisors.LineBundles.Affine.SpecifiedNorm
 import Mathlib.RingTheory.DedekindDomain.IntegralClosure
 
 /-! # Parameter Branches Is -/

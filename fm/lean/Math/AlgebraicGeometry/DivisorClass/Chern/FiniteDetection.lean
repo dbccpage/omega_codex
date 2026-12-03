@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.CodimensionOneDetection
-import algebraic_geometry.divisor_class.chern.Support
+import AlgebraicGeometry.DivisorClass.Chern.CodimensionOneDetection
+import AlgebraicGeometry.DivisorClass.Chern.Support
 
 /-! # Finite Detection -/
 

@@ -1,6 +1,6 @@
-import algebra.finitistic.ordinary.OrdinaryBimoduleTensorFunctor
-import algebra.finitistic.ordinary.OrdinaryTensorBimoduleResolution
-import algebra.finitistic.ordinary.OrdinarySimulationComparison
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleTensorFunctor
+import Algebra.Finitistic.Ordinary.OrdinaryTensorBimoduleResolution
+import Algebra.Finitistic.Ordinary.OrdinarySimulationComparison
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.analysis.PrimitivePotentialModeBounds
-import probability.log_concave.sampling.UnitUniform
+import Probability.LogConcave.Analysis.PrimitivePotentialModeBounds
+import Probability.LogConcave.Sampling.UnitUniform
 
 namespace OAI
 

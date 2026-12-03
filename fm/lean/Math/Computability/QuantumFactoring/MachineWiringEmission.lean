@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.NetworkDependentEmission
-import computability.quantum_factoring.CircuitPreparationEmission
+import Computability.QuantumFactoring.NetworkDependentEmission
+import Computability.QuantumFactoring.CircuitPreparationEmission
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.KernelRelativeEntropy
+import Probability.InvariantIsing.Core.KernelRelativeEntropy
 
 namespace OAI
 

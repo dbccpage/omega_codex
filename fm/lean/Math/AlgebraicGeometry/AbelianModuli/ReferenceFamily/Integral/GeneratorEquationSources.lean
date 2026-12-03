@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.presentations.Generator
-import algebraic_geometry.hilbert_scheme.presentations.closed.AmbientProjectivePresentation
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.Generator
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.AmbientProjectivePresentation
 
 /-! # Generator Equation Sources -/
 

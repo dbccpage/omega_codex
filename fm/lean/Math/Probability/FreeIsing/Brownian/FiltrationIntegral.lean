@@ -1,4 +1,4 @@
-import probability.free_ising.brownian.SimpleIntegral
+import Probability.FreeIsing.Brownian.SimpleIntegral
 
 namespace OAI
 

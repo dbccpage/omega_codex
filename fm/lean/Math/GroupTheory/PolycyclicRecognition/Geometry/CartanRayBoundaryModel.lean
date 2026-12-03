@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanPolarConeModels
-import group_theory.polycyclic_recognition.geometry.CartanConeAmbientAction
-import group_theory.polycyclic_recognition.geometry.CartanRayCompactCollapse
-import group_theory.polycyclic_recognition.analysis.CompactLiftQuotient
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarConeModels
+import GroupTheory.PolycyclicRecognition.Geometry.CartanConeAmbientAction
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayCompactCollapse
+import GroupTheory.PolycyclicRecognition.Analysis.CompactLiftQuotient
 
 namespace OAI
 

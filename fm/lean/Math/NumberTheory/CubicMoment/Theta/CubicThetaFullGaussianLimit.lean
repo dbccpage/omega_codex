@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaFullGaussianBound
+import NumberTheory.CubicMoment.Theta.CubicThetaFullGaussianBound
 
 namespace OAI
 

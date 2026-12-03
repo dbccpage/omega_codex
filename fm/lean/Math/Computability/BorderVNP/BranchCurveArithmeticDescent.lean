@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchCurveArithmeticPlace
+import Computability.BorderVNP.BranchCurveArithmeticPlace
 
 /-!
 # The arithmetic field of the branch

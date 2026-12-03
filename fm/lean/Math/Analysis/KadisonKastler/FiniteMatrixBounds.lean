@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CompleteLinearOperations
-import analysis.kadison_kastler.RectangularCorner
+import Analysis.KadisonKastler.CompleteLinearOperations
+import Analysis.KadisonKastler.RectangularCorner
 import Mathlib.Analysis.CStarAlgebra.Hom
 
 namespace OAI

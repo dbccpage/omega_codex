@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceThresholdWeights
+import Analysis.LipschitzHilbert.Trees.SourceThresholdWeights
 
 namespace OAI
 

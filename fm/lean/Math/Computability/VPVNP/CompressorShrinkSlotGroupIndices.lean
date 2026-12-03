@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkSlotPackets
-import computability.vpvnp.CompressorShrinkSlotWindow
-import computability.vpvnp.CompressorBlockGroups
-import computability.vpvnp.CompressorWindowPackets
+import Computability.VPVNP.CompressorShrinkSlotPackets
+import Computability.VPVNP.CompressorShrinkSlotWindow
+import Computability.VPVNP.CompressorBlockGroups
+import Computability.VPVNP.CompressorWindowPackets
 
 /-! # Calendar indices of the 22 selected shrinking slot passes -/
 

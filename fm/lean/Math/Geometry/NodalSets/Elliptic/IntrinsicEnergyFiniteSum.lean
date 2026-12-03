@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.IntrinsicEnergyIntegrable
+import Geometry.NodalSets.Elliptic.IntrinsicEnergyIntegrable
 
 namespace OAI
 

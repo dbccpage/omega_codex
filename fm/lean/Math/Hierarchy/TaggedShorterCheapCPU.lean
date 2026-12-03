@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProgram
+import Computability.VPVNP.RAMProgram
 
 namespace OAI
 /-! # The bounded-cost deterministic instruction fragment for tagged control -/

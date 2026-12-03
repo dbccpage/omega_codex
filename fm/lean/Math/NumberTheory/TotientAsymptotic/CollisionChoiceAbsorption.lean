@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CollisionChoiceCost
-import number_theory.totient_asymptotic.FordCollisionCutoffs
+import NumberTheory.TotientAsymptotic.CollisionChoiceCost
+import NumberTheory.TotientAsymptotic.FordCollisionCutoffs
 
 namespace OAI
 

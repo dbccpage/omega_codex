@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.pairing.LayerProduct
-import combinatorics.polynomial_vacuum.pairing.StackReindex
+import Combinatorics.PolynomialVacuum.Pairing.LayerProduct
+import Combinatorics.PolynomialVacuum.Pairing.StackReindex
 
 namespace OAI
 

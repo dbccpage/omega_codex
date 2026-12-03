@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine_principal.Sections
-import algebraic_geometry.crystalline.cohomology.IntrinsicScalarExtension
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Sections
+import AlgebraicGeometry.Crystalline.Cohomology.IntrinsicScalarExtension
 
 /-! # Principal Complex -/
 

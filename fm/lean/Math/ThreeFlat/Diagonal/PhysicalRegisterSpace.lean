@@ -1,9 +1,9 @@
-import three_flat.diagonal.FoldPhysicalClock
-import three_flat.diagonal.TraceCursorOrdinals
-import three_flat.diagonal.TraceSeedWork
-import three_flat.diagonal.TickProgramRegister
-import three_flat.diagonal.PhysicalRunCharges
-import three_flat.diagonal.DefectBudget
+import ThreeFlat.Diagonal.FoldPhysicalClock
+import ThreeFlat.Diagonal.TraceCursorOrdinals
+import ThreeFlat.Diagonal.TraceSeedWork
+import ThreeFlat.Diagonal.TickProgramRegister
+import ThreeFlat.Diagonal.PhysicalRunCharges
+import ThreeFlat.Diagonal.DefectBudget
 
 namespace OAI
 /-! # The complete shared register fits on every physical cursor history -/

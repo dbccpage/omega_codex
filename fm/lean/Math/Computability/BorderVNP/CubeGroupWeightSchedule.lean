@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeGroupWeightProgram
+import Computability.BorderVNP.CubeGroupWeightProgram
 
 /-! # Composing the sparse weight pass with native least-load assignment -/
 

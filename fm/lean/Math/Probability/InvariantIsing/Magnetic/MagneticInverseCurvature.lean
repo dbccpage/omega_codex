@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticScalarFourth
-import probability.invariant_ising.magnetic.MagneticInverseVariation
-import probability.invariant_ising.magnetic.MagneticFieldInverse
+import Probability.InvariantIsing.Magnetic.MagneticScalarFourth
+import Probability.InvariantIsing.Magnetic.MagneticInverseVariation
+import Probability.InvariantIsing.Magnetic.MagneticFieldInverse
 
 namespace OAI
 

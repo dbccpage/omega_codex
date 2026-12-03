@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.LocalizedCompositionBounds
+import Geometry.SurfaceImmersion.Geometry.LocalizedCompositionBounds
 
 namespace OAI
 

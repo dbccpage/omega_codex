@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.ConvexChartContraction
+import Analysis.RieszRectifiability.Surfaces.ConvexChartContraction
 
 namespace OAI
 

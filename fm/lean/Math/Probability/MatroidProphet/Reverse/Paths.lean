@@ -1,4 +1,4 @@
-import probability.matroid_prophet.density.Guarded
+import Probability.MatroidProphet.Density.Guarded
 
 namespace OAI
 

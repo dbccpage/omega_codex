@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.InverseTails
+import Analysis.LipschitzEquivalence.InverseTails
 
 namespace OAI
 

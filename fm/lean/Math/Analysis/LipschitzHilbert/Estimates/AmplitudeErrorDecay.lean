@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.AmplitudeTailCost
+import Analysis.LipschitzHilbert.Estimates.AmplitudeTailCost
 
 namespace OAI
 

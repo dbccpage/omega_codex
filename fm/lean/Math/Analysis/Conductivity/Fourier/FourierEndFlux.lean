@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.flux.TorusFluxDecay
-import analysis.conductivity.fourier.AffineFourierField
-import analysis.conductivity.geometry.TorusIntegralAlgebra
+import Analysis.Conductivity.Flux.TorusFluxDecay
+import Analysis.Conductivity.Fourier.AffineFourierField
+import Analysis.Conductivity.Geometry.TorusIntegralAlgebra
 
 namespace OAI
 

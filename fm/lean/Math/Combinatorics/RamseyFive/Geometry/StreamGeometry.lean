@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.streams.DependentPrivateStream
-import combinatorics.ramsey_five.streams.PreparedStream
+import Combinatorics.RamseyFive.Streams.DependentPrivateStream
+import Combinatorics.RamseyFive.Streams.PreparedStream
 
 namespace OAI
 

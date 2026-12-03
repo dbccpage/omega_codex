@@ -1,6 +1,6 @@
-import hierarchy.DescentLaneAtomAllowance
-import hierarchy.DescentResetAtomBudget
-import hierarchy.DescentResetBirthLoad
+import Hierarchy.DescentLaneAtomAllowance
+import Hierarchy.DescentResetAtomBudget
+import Hierarchy.DescentResetBirthLoad
 
 namespace OAI
 /-! # Fixed history allowance on the actual installed ordered reset bit program -/

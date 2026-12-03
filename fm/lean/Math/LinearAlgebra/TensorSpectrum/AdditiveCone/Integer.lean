@@ -1,5 +1,5 @@
-import linear_algebra.tensor_spectrum.additive_cone.Rational
-import linear_algebra.tensor_spectrum.additive_cone.Denominators
+import LinearAlgebra.TensorSpectrum.AdditiveCone.Rational
+import LinearAlgebra.TensorSpectrum.AdditiveCone.Denominators
 import Mathlib.Data.Rat.BigOperators
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Linarith

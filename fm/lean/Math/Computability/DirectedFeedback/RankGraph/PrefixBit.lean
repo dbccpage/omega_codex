@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.rank_graph.RoundBoolean
+import Computability.DirectedFeedback.RankGraph.RoundBoolean
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.FiniteSymplectic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.SymplecticRestriction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.FiniteSymplectic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.SymplecticRestriction
 
 /-! # Symplectic Topology -/
 

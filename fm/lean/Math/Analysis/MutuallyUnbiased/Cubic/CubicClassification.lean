@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.cubic.CubicExclusion
-import analysis.mutually_unbiased.cubic.NormalizedCubic
-import analysis.mutually_unbiased.matrix.Equivalence
+import Analysis.MutuallyUnbiased.Cubic.CubicExclusion
+import Analysis.MutuallyUnbiased.Cubic.NormalizedCubic
+import Analysis.MutuallyUnbiased.Matrix.Equivalence
 
 namespace OAI
 

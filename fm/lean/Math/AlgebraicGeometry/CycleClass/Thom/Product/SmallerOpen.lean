@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.product.SmallerOpenCoordinates
-import algebraic_geometry.cycle_class.thom.AmbientInverse
-import algebraic_geometry.cycle_class.thom.product.Immersion
+import AlgebraicGeometry.CycleClass.Thom.Product.SmallerOpenCoordinates
+import AlgebraicGeometry.CycleClass.Thom.AmbientInverse
+import AlgebraicGeometry.CycleClass.Thom.Product.Immersion
 
 /-! # Smaller Open -/
 

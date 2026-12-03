@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.Model
-import geometry.weak_mtw.coordinates.IntrinsicNormal
+import Geometry.WeakMTW.Model
+import Geometry.WeakMTW.Coordinates.IntrinsicNormal
 
 namespace OAI
 

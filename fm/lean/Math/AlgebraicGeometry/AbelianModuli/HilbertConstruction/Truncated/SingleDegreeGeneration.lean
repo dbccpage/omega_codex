@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.DegreeGenerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.DegreeGenerators
 
 /-! # Single Degree Generation -/
 

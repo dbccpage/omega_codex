@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.RelativePureLift
-import number_theory.padic_hodge.integral_comparison.relative_cech.RefinementTransfer
+import NumberTheory.PadicHodge.IntegralComparison.Principal.RelativePureLift
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.RefinementTransfer
 
 /-! # Relative Transfer -/
 

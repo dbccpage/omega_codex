@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionArithmeticProposal
-import combinatorics.contingency_tables.sampling.SmallPatternProgram
+import Combinatorics.ContingencyTables.Counting.CompanionArithmeticProposal
+import Combinatorics.ContingencyTables.Sampling.SmallPatternProgram
 
 namespace OAI
 

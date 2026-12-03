@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.frames.MirrorSeamCoordinates
-import algebraic_geometry.character_varieties.frames.SeamFactors
+import AlgebraicGeometry.CharacterVarieties.Frames.MirrorSeamCoordinates
+import AlgebraicGeometry.CharacterVarieties.Frames.SeamFactors
 
 namespace OAI
 

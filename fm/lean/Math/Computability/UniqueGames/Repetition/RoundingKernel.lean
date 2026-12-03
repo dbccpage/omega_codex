@@ -1,6 +1,6 @@
-import computability.unique_games.repetition.CollisionLemmas
-import computability.unique_games.repetition.RoundingPaddingLemmas
-import computability.unique_games.repetition.RoundingThresholdLemmas
+import Computability.UniqueGames.Repetition.CollisionLemmas
+import Computability.UniqueGames.Repetition.RoundingPaddingLemmas
+import Computability.UniqueGames.Repetition.RoundingThresholdLemmas
 
 namespace OAI
 

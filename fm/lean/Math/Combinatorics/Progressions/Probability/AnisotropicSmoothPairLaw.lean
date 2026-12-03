@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.SmoothIntegerTranslation
+import Combinatorics.Progressions.Lattices.SmoothIntegerTranslation
 
 namespace OAI
 

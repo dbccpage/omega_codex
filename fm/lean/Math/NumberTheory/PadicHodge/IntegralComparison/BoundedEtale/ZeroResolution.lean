@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_etale.ZeroFrameProduct
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.ModulePoincare
-import number_theory.padic_hodge.integral_comparison.bounded.RelativeSheafComplex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedEtale.ZeroFrameProduct
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.ModulePoincare
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.RelativeSheafComplex
 
 /-! # Zero Resolution -/
 

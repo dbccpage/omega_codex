@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.StrongInvariantState
-import analysis.kadison_kastler.NormalMarginalAgreement
-import analysis.kadison_kastler.InvariantStateExtension
+import Analysis.KadisonKastler.StrongInvariantState
+import Analysis.KadisonKastler.NormalMarginalAgreement
+import Analysis.KadisonKastler.InvariantStateExtension
 
 namespace OAI
 

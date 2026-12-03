@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.OneBounded
-import number_theory.ordinary_correlations.absolute_defect.Factor
-import number_theory.ordinary_correlations.absolute_defect.NormOneAddLeExp
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.OneBounded
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Factor
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.NormOneAddLeExp
 
 namespace OAI
 

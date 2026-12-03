@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.polynomial.DimensionBound
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Polynomial.DimensionBound
 import Mathlib.RingTheory.Unramified.Finite
 import Mathlib.RingTheory.Flat.Localization
 

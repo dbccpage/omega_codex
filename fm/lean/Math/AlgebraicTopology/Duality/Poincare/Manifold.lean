@@ -1,12 +1,12 @@
-import algebraic_topology.duality.poincare.Property
-import algebraic_topology.duality.poincare.OpenUnion
-import algebraic_topology.duality.poincare.Empty
-import algebraic_topology.duality.poincare.MayerVietoris
-import algebraic_topology.duality.poincare.OpenEuclidean
-import algebraic_topology.duality.poincare.CompactMeaning
-import topology.euclidean.FiniteChartCover
-import topology.euclidean.CountableBootstrap
-import algebraic_geometry.complex_points.analytic.ProjectiveVarietyRealization
+import AlgebraicTopology.Duality.Poincare.Property
+import AlgebraicTopology.Duality.Poincare.OpenUnion
+import AlgebraicTopology.Duality.Poincare.Empty
+import AlgebraicTopology.Duality.Poincare.MayerVietoris
+import AlgebraicTopology.Duality.Poincare.OpenEuclidean
+import AlgebraicTopology.Duality.Poincare.CompactMeaning
+import Topology.Euclidean.FiniteChartCover
+import Topology.Euclidean.CountableBootstrap
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveVarietyRealization
 import Mathlib.Topology.Bases
 
 /-! # Manifold -/

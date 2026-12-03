@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.KernelAverageBound
-import analysis.lipschitz_hilbert.fourier.LineKernelDecay
-import analysis.lipschitz_hilbert.trees.SourceThreeGridMaximal
+import Analysis.LipschitzHilbert.Fourier.KernelAverageBound
+import Analysis.LipschitzHilbert.Fourier.LineKernelDecay
+import Analysis.LipschitzHilbert.Trees.SourceThreeGridMaximal
 
 namespace OAI
 

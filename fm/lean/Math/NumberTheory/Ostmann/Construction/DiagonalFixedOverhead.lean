@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedCounterpartBound
-import number_theory.ostmann.construction.SelectedDiagonalCountBudget
+import NumberTheory.Ostmann.Construction.SelectedCounterpartBound
+import NumberTheory.Ostmann.Construction.SelectedDiagonalCountBudget
 
 namespace OAI
 

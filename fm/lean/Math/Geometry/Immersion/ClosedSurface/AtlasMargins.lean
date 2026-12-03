@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.ChartTransition
-import geometry.immersion.closed_surface.CoordinateMargins
+import Geometry.Immersion.ClosedSurface.ChartTransition
+import Geometry.Immersion.ClosedSurface.CoordinateMargins
 
 namespace OAI
 

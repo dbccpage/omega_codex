@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.CechScalarProduct
-import algebraic_geometry.crystalline.cohomology.base.IntrinsicCechScalarTotal
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.CechScalarProduct
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IntrinsicCechScalarTotal
 
 /-! # Cech Scalar Coordinates -/
 

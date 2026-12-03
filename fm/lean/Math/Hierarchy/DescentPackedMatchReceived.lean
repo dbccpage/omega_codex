@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedMatchPhysicalOrder
-import hierarchy.DescentPackedMatchSourceSeat
-import hierarchy.DescentPackedMatchProfilePass
-import hierarchy.DescentPackedProfileOrder
+import Hierarchy.DescentPackedMatchPhysicalOrder
+import Hierarchy.DescentPackedMatchSourceSeat
+import Hierarchy.DescentPackedMatchProfilePass
+import Hierarchy.DescentPackedProfileOrder
 
 namespace OAI
 /-! # Each profile digit at an occupied physical matching seat -/

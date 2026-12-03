@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.SmallContextEnumeration
-import combinatorics.contingency_tables.transport.ExcessPairCoordinates
+import Combinatorics.ContingencyTables.Sampling.SmallContextEnumeration
+import Combinatorics.ContingencyTables.Transport.ExcessPairCoordinates
 
 namespace OAI
 

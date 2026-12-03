@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealEllipticLocalityLemmas
-import geometry.nodal_sets.elliptic.RealEllipticProducts
+import Geometry.NodalSets.Elliptic.RealEllipticLocalityLemmas
+import Geometry.NodalSets.Elliptic.RealEllipticProducts
 
 namespace OAI
 

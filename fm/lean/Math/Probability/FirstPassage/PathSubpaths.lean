@@ -1,6 +1,6 @@
-import probability.first_passage.PathConcatenation
-import probability.first_passage.Reversal
-import probability.first_passage.LocalizedEvents
+import Probability.FirstPassage.PathConcatenation
+import Probability.FirstPassage.Reversal
+import Probability.FirstPassage.LocalizedEvents
 
 namespace OAI
 

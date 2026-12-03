@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.FrozenArithmeticFactors
-import number_theory.ostmann.arithmetic.FrozenFrequencySupport
+import NumberTheory.Ostmann.Arithmetic.FrozenArithmeticFactors
+import NumberTheory.Ostmann.Arithmetic.FrozenFrequencySupport
 
 namespace OAI
 

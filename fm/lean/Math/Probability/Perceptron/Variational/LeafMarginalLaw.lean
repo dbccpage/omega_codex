@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.LeafGibbsMarginal
+import Probability.Perceptron.Variational.LeafGibbsMarginal
 
 namespace OAI
 

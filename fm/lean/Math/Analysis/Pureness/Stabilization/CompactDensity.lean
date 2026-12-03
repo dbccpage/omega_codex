@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.CompactMatrixUnits
+import Analysis.Pureness.Stabilization.CompactMatrixUnits
 
 namespace OAI
 noncomputable section

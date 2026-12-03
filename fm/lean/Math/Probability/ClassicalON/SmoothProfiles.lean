@@ -1,4 +1,4 @@
-import probability.classical_on.DyadicFourier
+import Probability.ClassicalON.DyadicFourier
 
 namespace OAI
 

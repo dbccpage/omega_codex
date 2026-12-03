@@ -1,8 +1,8 @@
-import computability.border_vnp.FiniteDiagonalSewnGrid
-import computability.border_vnp.DiagonalExternalSewFieldRows
-import computability.border_vnp.FiniteSewnFieldLanes
-import computability.border_vnp.FiniteCandidatePortNames
-import computability.border_vnp.DiagonalPayloadBound
+import Computability.BorderVNP.FiniteDiagonalSewnGrid
+import Computability.BorderVNP.DiagonalExternalSewFieldRows
+import Computability.BorderVNP.FiniteSewnFieldLanes
+import Computability.BorderVNP.FiniteCandidatePortNames
+import Computability.BorderVNP.DiagonalPayloadBound
 
 /-! # Actual sparse row names and exterior lane reads of a finite candidate -/
 

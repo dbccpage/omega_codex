@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.contact.CoordinateScalarSupport
-import analysis.biholder_transport.regularity.CenterFullPullback
+import Analysis.BiholderTransport.Contact.CoordinateScalarSupport
+import Analysis.BiholderTransport.Regularity.CenterFullPullback
 
 namespace OAI
 

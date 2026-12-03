@@ -1,4 +1,4 @@
-import dynamics.smooth_obstruction.DensityBounds
+import Dynamics.SmoothObstruction.DensityBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.Schur
+import MeasureTheory.Falconer.Measures.Schur
 
 namespace OAI
 

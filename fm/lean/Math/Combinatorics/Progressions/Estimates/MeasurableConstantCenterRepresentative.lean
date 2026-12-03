@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedFiberCap
-import combinatorics.progressions.lattices.LatticeMeasurableRepresentative
+import Combinatorics.Progressions.Estimates.AllocatedFiberCap
+import Combinatorics.Progressions.Lattices.LatticeMeasurableRepresentative
 
 namespace OAI
 

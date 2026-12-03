@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PeriodAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PeriodAction
 
 /-! # Period Point Detection -/
 

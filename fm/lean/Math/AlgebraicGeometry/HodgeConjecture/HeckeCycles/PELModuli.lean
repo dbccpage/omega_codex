@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PELReconstruction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PELFamily
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PELReconstruction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PELFamily
 
 /-! # PEL Moduli -/
 

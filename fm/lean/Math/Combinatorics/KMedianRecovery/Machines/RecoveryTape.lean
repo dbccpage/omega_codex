@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.RecoveryEnumeration
-import combinatorics.k_median_recovery.branching.BranchTapeBound
+import Combinatorics.KMedianRecovery.Recovery.RecoveryEnumeration
+import Combinatorics.KMedianRecovery.Branching.BranchTapeBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.EntropyPowerRateContinuous
-import analysis.rcd_heat.SignedEntropySupport
+import Geometry.RCD.Heat.EntropyPowerRateContinuous
+import Analysis.RCDHeat.SignedEntropySupport
 
 namespace OAI
 

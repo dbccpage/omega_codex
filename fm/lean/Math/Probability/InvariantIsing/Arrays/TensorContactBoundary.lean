@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorContactMinimum
-import probability.invariant_ising.spectral.SpectralTemperatureFunctional
+import Probability.InvariantIsing.Arrays.TensorContactMinimum
+import Probability.InvariantIsing.Spectral.SpectralTemperatureFunctional
 
 namespace OAI
 

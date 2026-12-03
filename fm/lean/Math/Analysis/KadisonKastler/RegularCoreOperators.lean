@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BoundaryErgodicReduction
-import analysis.kadison_kastler.FaithfulRepresentation
+import Analysis.KadisonKastler.BoundaryErgodicReduction
+import Analysis.KadisonKastler.FaithfulRepresentation
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator

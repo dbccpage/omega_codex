@@ -1,6 +1,6 @@
-import combinatorics.honeycomb_chords.Interlacing
-import combinatorics.honeycomb_chords.Pollaczek
-import combinatorics.honeycomb_chords.PhysicalFactors
+import Combinatorics.HoneycombChords.Interlacing
+import Combinatorics.HoneycombChords.Pollaczek
+import Combinatorics.HoneycombChords.PhysicalFactors
 
 namespace OAI
 

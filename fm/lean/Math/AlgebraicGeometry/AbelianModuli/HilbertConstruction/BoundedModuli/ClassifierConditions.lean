@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded_moduli.Classifier
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.Recovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.PreservationRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.PolarizationEqualityParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BoundedModuli.Classifier
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.Recovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.PreservationRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.PolarizationEqualityParameters
 
 /-! # Classifier Conditions -/
 

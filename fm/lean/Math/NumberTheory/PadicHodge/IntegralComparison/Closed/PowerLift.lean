@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.NilpotentPowerLift
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.Transitions
+import NumberTheory.PadicHodge.IntegralComparison.NilpotentPowerLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.Transitions
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Power Lift -/

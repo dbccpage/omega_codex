@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.BulkWeightedCellComparison
+import NumberTheory.Ostmann.Arithmetic.BulkWeightedCellComparison
 
 namespace OAI
 

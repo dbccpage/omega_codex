@@ -1,10 +1,10 @@
-import hierarchy.TraceRegisteredVolume
-import hierarchy.TraceReceiverForest
-import hierarchy.TraceAdmittedFactor
-import hierarchy.TracePhysicalCharges
-import hierarchy.TraceFactorHeight
-import three_flat.diagonal.PhysicalProgramFreshPrices
-import hierarchy.TraceReceiverSeedBudget
+import Hierarchy.TraceRegisteredVolume
+import Hierarchy.TraceReceiverForest
+import Hierarchy.TraceAdmittedFactor
+import Hierarchy.TracePhysicalCharges
+import Hierarchy.TraceFactorHeight
+import ThreeFlat.Diagonal.PhysicalProgramFreshPrices
+import Hierarchy.TraceReceiverSeedBudget
 
 namespace OAI
 /-! # Archived work of the actual native verifier's selected terminal factors -/

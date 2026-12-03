@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.Vertex
+import Analysis.HardSphere.Geometry.Vertex
 
 namespace OAI
 

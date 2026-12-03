@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalystStripRun
-import hierarchy.ProtocolRAMCatalystDateHeader
+import Hierarchy.ProtocolRAMCatalystStripRun
+import Hierarchy.ProtocolRAMCatalystDateHeader
 
 namespace OAI
 /-! # Settlement with the literal subdivision columns and signed header at every date -/

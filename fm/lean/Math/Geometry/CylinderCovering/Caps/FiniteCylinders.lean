@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.caps.FiniteDefinitions
-import geometry.cylinder_covering.convexity.AmbientCylinderBridge
-import geometry.cylinder_covering.angular.Geometry
+import Geometry.CylinderCovering.Caps.FiniteDefinitions
+import Geometry.CylinderCovering.Convexity.AmbientCylinderBridge
+import Geometry.CylinderCovering.Angular.Geometry
 
 namespace OAI
 

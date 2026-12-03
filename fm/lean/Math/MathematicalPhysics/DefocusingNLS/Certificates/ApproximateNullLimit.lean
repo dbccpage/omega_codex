@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.UniformCutoffLimit
+import MathematicalPhysics.DefocusingNLS.Certificates.UniformCutoffLimit
 
 namespace OAI
 

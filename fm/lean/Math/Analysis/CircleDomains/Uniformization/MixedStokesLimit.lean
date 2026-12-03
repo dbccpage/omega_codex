@@ -1,7 +1,7 @@
-import analysis.circle_domains.sobolev.MixedCircuitSmoothness
-import analysis.circle_domains.rigidity.MaskedCircuitLift
-import analysis.circle_domains.uniformization.CircuitUniformError
-import analysis.circle_domains.transfer.SourceStokesEventual
+import Analysis.CircleDomains.Sobolev.MixedCircuitSmoothness
+import Analysis.CircleDomains.Rigidity.MaskedCircuitLift
+import Analysis.CircleDomains.Uniformization.CircuitUniformError
+import Analysis.CircleDomains.Transfer.SourceStokesEventual
 
 namespace OAI
 

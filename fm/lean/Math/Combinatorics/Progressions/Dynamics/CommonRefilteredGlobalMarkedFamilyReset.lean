@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.ControlledPrescribedMarkedNativeFactorization
-import combinatorics.progressions.geometry.GlobalMarkedNativeChartResetConditions
-import combinatorics.progressions.polynomial.PolynomialCoordinateFreezeBounds
+import Combinatorics.Progressions.Estimates.ControlledPrescribedMarkedNativeFactorization
+import Combinatorics.Progressions.Geometry.GlobalMarkedNativeChartResetConditions
+import Combinatorics.Progressions.Polynomial.PolynomialCoordinateFreezeBounds
 
 namespace OAI
 

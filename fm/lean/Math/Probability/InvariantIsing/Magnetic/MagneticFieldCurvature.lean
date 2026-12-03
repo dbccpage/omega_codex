@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticFieldMinimum
-import probability.invariant_ising.fields.FieldScalarLogCoshSecond
+import Probability.InvariantIsing.Magnetic.MagneticFieldMinimum
+import Probability.InvariantIsing.Fields.FieldScalarLogCoshSecond
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.CubicalDegenerate
-import algebraic_topology.cohomology.singular.Normalized
-import algebraic_topology.de_rham.comparison.CubicalDegenerateQ
+import AlgebraicTopology.Cohomology.Singular.CubicalDegenerate
+import AlgebraicTopology.Cohomology.Singular.Normalized
+import AlgebraicTopology.DeRham.Comparison.CubicalDegenerateQ
 import Mathlib.GroupTheory.Perm.Sign
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 

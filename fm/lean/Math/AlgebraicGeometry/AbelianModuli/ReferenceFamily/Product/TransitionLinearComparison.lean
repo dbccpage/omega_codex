@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.product.ChartDifferenceCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.FiberCoefficientDerivationKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.ChartDifferenceCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FiberCoefficientDerivationKernel
 
 /-! # Transition Linear Comparison -/
 

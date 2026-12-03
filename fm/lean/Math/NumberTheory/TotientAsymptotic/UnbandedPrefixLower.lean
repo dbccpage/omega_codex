@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.FordSimplexEmbedding
-import number_theory.totient_asymptotic.RenewalInput
-import number_theory.totient_asymptotic.SimplexScaling
+import NumberTheory.TotientAsymptotic.FordSimplexEmbedding
+import NumberTheory.TotientAsymptotic.RenewalInput
+import NumberTheory.TotientAsymptotic.SimplexScaling
 
 namespace OAI
 

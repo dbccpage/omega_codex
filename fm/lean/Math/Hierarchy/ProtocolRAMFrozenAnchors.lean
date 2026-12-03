@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMFrozenWidthFrame
-import hierarchy.TaggedShorterSlotWidthPublish
+import Hierarchy.ProtocolRAMFrozenWidthFrame
+import Hierarchy.TaggedShorterSlotWidthPublish
 
 namespace OAI
 /-! # Publish all four physical field families from translated, immutable port anchors -/

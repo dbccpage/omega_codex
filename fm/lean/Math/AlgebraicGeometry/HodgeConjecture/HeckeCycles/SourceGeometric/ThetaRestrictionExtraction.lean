@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_geometric.ThetaBettiMatch
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SpanRestriction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceGeometric.ThetaBettiMatch
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SpanRestriction
 
 /-! # Theta Restriction Extraction -/
 

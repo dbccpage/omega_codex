@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.FiniteCoefficientExtension
-import analysis.bounded_hochschild.CompletelyPositiveLimits
+import Analysis.BoundedHochschild.FiniteCoefficientExtension
+import Analysis.BoundedHochschild.CompletelyPositiveLimits
 
 namespace OAI
 

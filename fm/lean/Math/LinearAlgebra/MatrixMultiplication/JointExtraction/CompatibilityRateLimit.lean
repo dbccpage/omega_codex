@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.joint_extraction.CompatibilityScaling
-import linear_algebra.matrix_multiplication.joint_extraction.CompatibilityEntropyBound
-import linear_algebra.matrix_multiplication.joint_extraction.AmbientRateLimit
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CompatibilityScaling
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CompatibilityEntropyBound
+import LinearAlgebra.MatrixMultiplication.JointExtraction.AmbientRateLimit
 
 namespace OAI
 

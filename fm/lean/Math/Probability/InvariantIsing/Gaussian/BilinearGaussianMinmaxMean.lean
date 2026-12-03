@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.BilinearGaussianMinmax
+import Probability.InvariantIsing.Gaussian.BilinearGaussianMinmax
 
 namespace OAI
 

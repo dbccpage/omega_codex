@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.ProductErrorJets
-import geometry.nodal_sets.elliptic.RescaledJetDecay
-import geometry.nodal_sets.waves.PlaneWaveJets
+import Geometry.NodalSets.Elliptic.ProductErrorJets
+import Geometry.NodalSets.Elliptic.RescaledJetDecay
+import Geometry.NodalSets.Waves.PlaneWaveJets
 
 namespace OAI
 

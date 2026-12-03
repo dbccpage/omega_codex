@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.LevelIsoFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.IsomorphismTransportEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally_noetherian.UniversalLevelRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.LevelIsoFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.IsomorphismTransportEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocallyNoetherian.UniversalLevelRigidity
 
 /-! # Family Level Iso Restriction -/
 

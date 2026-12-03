@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalBlock
-import three_flat.BitNetwork
+import ThreeFlat.Diagonal.PhysicalBlock
+import ThreeFlat.BitNetwork
 
 namespace OAI
 /-! # Tick-template pins for a physical block fixing

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.OptionalBoundaryLabels
-import algebraic_geometry.resolution.blowups.mixed.CoordinateBoundaryFamily
-import algebraic_geometry.resolution.blowups.mixed_boundary.Equations
+import AlgebraicGeometry.Resolution.Blowups.OptionalBoundaryLabels
+import AlgebraicGeometry.Resolution.Blowups.Mixed.CoordinateBoundaryFamily
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.Equations
 
 /-! # Mixed Boundary Family -/
 

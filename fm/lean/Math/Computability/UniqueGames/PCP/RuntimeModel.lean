@@ -1,7 +1,7 @@
 import Mathlib.Tactic.FinCases
-import computability.unique_games.machines.MachineCompare
-import computability.unique_games.machines.MachineControlLemmas
-import computability.unique_games.pcp.GenericGraphTables
+import Computability.UniqueGames.Machines.MachineCompare
+import Computability.UniqueGames.Machines.MachineControlLemmas
+import Computability.UniqueGames.PCP.GenericGraphTables
 
 namespace OAI
 

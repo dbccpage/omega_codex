@@ -1,5 +1,5 @@
-import algebraic_geometry.plane_curves.ChartMultiplicityBridge
-import algebraic_geometry.plane_curves.TaylorMultiplicity
+import AlgebraicGeometry.PlaneCurves.ChartMultiplicityBridge
+import AlgebraicGeometry.PlaneCurves.TaylorMultiplicity
 
 namespace OAI
 

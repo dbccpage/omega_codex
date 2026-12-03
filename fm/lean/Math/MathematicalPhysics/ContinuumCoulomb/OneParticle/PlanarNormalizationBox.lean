@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarNormalizationTail
-import mathematical_physics.continuum_coulomb.one_particle.PlanarHeatBoxBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarNormalizationTail
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarHeatBoxBounds
 
 namespace OAI
 

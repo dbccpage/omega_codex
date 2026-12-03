@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.TripleGridRounding
-import measure_theory.falconer.incidence.TransverseTubeCount
+import MeasureTheory.Falconer.Geometry.TripleGridRounding
+import MeasureTheory.Falconer.Incidence.TransverseTubeCount
 
 namespace OAI
 

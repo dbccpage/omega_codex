@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationExtraPreparation
-import combinatorics.low_space_subset_sum.representation.RepresentationFromFamilies
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationExtraPreparation
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationFromFamilies
 
 namespace OAI
 

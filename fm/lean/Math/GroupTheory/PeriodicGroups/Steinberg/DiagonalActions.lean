@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.presentation.SmallFaithful
+import GroupTheory.PeriodicGroups.Presentation.SmallFaithful
 
 namespace OAI
 

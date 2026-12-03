@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StarEquivTraceTransport
+import Analysis.KadisonKastler.StarEquivTraceTransport
 
 namespace OAI
 

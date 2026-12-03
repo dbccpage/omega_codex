@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.AdjunctionResolutionTransformation
+import NumberTheory.PadicHodge.GeometricComparison.AdjunctionResolutionTransformation
 
 /-! # Adjunction Resolution Augmentation -/
 

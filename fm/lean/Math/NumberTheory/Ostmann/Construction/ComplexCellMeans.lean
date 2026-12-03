@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.Basic
-import number_theory.ostmann.construction.FiniteCellMeans
+import NumberTheory.Ostmann.Construction.FiniteCellMeans
 
 namespace OAI
 

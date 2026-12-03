@@ -1,10 +1,10 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PrincipalGlobalLevel
-import number_theory.padic_hodge.geometric_comparison.CochainQuotientLimit
-import number_theory.padic_hodge.geometric_comparison.OpSequence
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CoefficientLimits
-import number_theory.padic_hodge.geometric_comparison.CoefficientLimit
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.BoundedExtTower
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CoefficientLimit
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PrincipalGlobalLevel
+import NumberTheory.PadicHodge.GeometricComparison.CochainQuotientLimit
+import NumberTheory.PadicHodge.GeometricComparison.OpSequence
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CoefficientLimits
+import NumberTheory.PadicHodge.GeometricComparison.CoefficientLimit
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.BoundedExtTower
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CoefficientLimit
 
 /-! # Principal Tower -/
 

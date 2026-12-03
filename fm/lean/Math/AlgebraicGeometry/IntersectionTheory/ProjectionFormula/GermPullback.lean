@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.FormStalkComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FormStalkComparison
 
 /-! # Germ Pullback -/
 

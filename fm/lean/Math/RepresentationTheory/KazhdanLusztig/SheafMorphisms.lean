@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.MinimalExtensions
+import RepresentationTheory.KazhdanLusztig.MinimalExtensions
 
 namespace OAI
 

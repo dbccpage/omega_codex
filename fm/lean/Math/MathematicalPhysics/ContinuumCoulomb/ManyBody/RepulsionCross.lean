@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.many_body.RepulsionBound
-import mathematical_physics.continuum_coulomb.one_particle.BoundedFormCross
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.RepulsionBound
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.BoundedFormCross
 import Mathlib.Algebra.Order.Chebyshev
-import analysis.coulomb_radii.field_analysis.ConfigurationMeasurableEquiv
+import Analysis.CoulombRadii.FieldAnalysis.ConfigurationMeasurableEquiv
 
 namespace OAI
 

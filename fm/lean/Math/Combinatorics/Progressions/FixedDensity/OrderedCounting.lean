@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.BigOperators.Expect
-import combinatorics.progressions.fixed_density.GeneratorCells
-import combinatorics.progressions.fixed_density.OrderedPattern
+import Combinatorics.Progressions.FixedDensity.GeneratorCells
+import Combinatorics.Progressions.FixedDensity.OrderedPattern
 
 namespace OAI
 

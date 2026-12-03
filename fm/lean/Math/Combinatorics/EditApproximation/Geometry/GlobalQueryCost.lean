@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.ChargedGlobalQuery
-import combinatorics.edit_approximation.refinement.PhysicalQueryProgress
+import Combinatorics.EditApproximation.Geometry.ChargedGlobalQuery
+import Combinatorics.EditApproximation.Refinement.PhysicalQueryProgress
 
 namespace OAI
 

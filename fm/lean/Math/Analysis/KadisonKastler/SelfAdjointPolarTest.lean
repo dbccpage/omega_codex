@@ -1,5 +1,5 @@
-import analysis.factor_generation.Supports
-import analysis.kadison_kastler.Algebra
+import Analysis.FactorGeneration.Supports
+import Analysis.KadisonKastler.Algebra
 
 namespace OAI
 

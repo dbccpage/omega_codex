@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantPrincipalTransportModulus
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceNewModuliBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantPrincipalTransportModulus
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceNewModuliBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.plateau.Output
-import analysis.fourier_l_log_l.finite.Tail
+import Analysis.FourierLLogL.Plateau.Output
+import Analysis.FourierLLogL.Finite.Tail
 
 /-! # Finite joint observation moments -/
 open Function Set Filter

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally_noetherian.RelativeCube
-import algebraic_geometry.picard.theta_construction.ReferenceLineValues
-import algebraic_geometry.picard.homomorphisms.HomogeneousGroup
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ClassGroup
-import algebraic_geometry.abelian_moduli.reference_family.HomogeneousLinePowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocallyNoetherian.RelativeCube
+import AlgebraicGeometry.Picard.ThetaConstruction.ReferenceLineValues
+import AlgebraicGeometry.Picard.Homomorphisms.HomogeneousGroup
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ClassGroup
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomogeneousLinePowers
 
 /-! # Difference Point Bundles -/
 

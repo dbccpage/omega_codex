@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.OperatorRowAverages
-import analysis.bounded_hochschild.NormalGNSMatrices
+import Analysis.BoundedHochschild.OperatorRowAverages
+import Analysis.BoundedHochschild.NormalGNSMatrices
 
 namespace OAI
 

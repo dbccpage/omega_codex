@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.RestrictionNormalization
-import number_theory.padic_hodge.integral_comparison.affine.IntrinsicCoefficientHom
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.RestrictionNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Affine.IntrinsicCoefficientHom
 
 /-! # Unit Normalization -/
 

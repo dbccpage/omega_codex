@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.GoodTraceCost
+import NumberTheory.TwoPoint.Bounds.GoodTraceCost
 
 namespace OAI
 

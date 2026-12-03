@@ -1,6 +1,6 @@
-import analysis.pureness.tensor.FiniteMatrixTensor
-import analysis.pureness.cuntz.MatrixNormCorner
-import analysis.pureness.stabilization.MatrixCorners
+import Analysis.Pureness.Tensor.FiniteMatrixTensor
+import Analysis.Pureness.Cuntz.MatrixNormCorner
+import Analysis.Pureness.Stabilization.MatrixCorners
 
 namespace OAI
 noncomputable section

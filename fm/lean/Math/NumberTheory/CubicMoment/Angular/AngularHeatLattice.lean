@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.IdealHeatCompletion
-import number_theory.cubic_moment.estimates.ResidueThetaLattice
-import number_theory.cubic_moment.angular.AngularHeckeCharacter
+import NumberTheory.CubicMoment.Estimates.IdealHeatCompletion
+import NumberTheory.CubicMoment.Estimates.ResidueThetaLattice
+import NumberTheory.CubicMoment.Angular.AngularHeckeCharacter
 
 namespace OAI
 

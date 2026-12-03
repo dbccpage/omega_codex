@@ -1,6 +1,6 @@
-import geometry.nodal_sets.waves.FiniteWaveSupport
-import geometry.nodal_sets.waves.LatticeFieldBounds
-import geometry.nodal_sets.waves.LocalWaveSupportCore
+import Geometry.NodalSets.Waves.FiniteWaveSupport
+import Geometry.NodalSets.Waves.LatticeFieldBounds
+import Geometry.NodalSets.Waves.LocalWaveSupportCore
 
 namespace OAI
 

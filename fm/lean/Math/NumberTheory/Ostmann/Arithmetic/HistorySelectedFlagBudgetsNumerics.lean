@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySelectedFlagBudgetsHeight
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedFlagBudgetsHeight
 
 namespace OAI
 

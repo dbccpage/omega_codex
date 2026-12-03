@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.HolomorphicFormPullback
-import algebraic_geometry.hodge.HolomorphicDeRham
+import AlgebraicGeometry.ComplexMultiplication.Reference.HolomorphicFormPullback
+import AlgebraicGeometry.Hodge.HolomorphicDeRham
 import Mathlib.Topology.Sheaves.Functors
 
 /-! # De Rham Presheaf Pullback -/

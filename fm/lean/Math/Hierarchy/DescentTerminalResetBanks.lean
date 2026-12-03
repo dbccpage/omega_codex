@@ -1,6 +1,6 @@
-import hierarchy.DescentResetTerminalRegisterLayout
-import hierarchy.DescentPhysicalResetDateVenue
-import hierarchy.DescentTerminalPreflightPointerPages
+import Hierarchy.DescentResetTerminalRegisterLayout
+import Hierarchy.DescentPhysicalResetDateVenue
+import Hierarchy.DescentTerminalPreflightPointerPages
 
 namespace OAI
 /-! # Terminal pointer and token banks at the physical reset's actual endpoints -/

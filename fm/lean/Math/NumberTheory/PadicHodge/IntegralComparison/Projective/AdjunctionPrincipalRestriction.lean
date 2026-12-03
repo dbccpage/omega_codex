@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.OrientedPurityRestriction
-import number_theory.padic_hodge.integral_comparison.projective.AdjunctionResidueRestriction
-import number_theory.padic_hodge.integral_comparison.intrinsic.ClosedFormRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Projective.OrientedPurityRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Projective.AdjunctionResidueRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ClosedFormRestriction
 
 /-! # Adjunction Principal Restriction -/
 

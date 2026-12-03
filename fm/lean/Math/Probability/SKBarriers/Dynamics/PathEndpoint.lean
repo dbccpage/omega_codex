@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.dynamics.GreedyRecursion
+import Probability.SKBarriers.Dynamics.GreedyRecursion
 
 namespace OAI
 

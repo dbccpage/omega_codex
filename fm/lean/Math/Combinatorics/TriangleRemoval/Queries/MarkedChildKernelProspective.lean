@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.coupling.GridUniformError
-import combinatorics.triangle_removal.probability.MarkedSuccessTrueProbability
-import combinatorics.triangle_removal.coupling.SelectedClockLawPair
+import Combinatorics.TriangleRemoval.Coupling.GridUniformError
+import Combinatorics.TriangleRemoval.Probability.MarkedSuccessTrueProbability
+import Combinatorics.TriangleRemoval.Coupling.SelectedClockLawPair
 
 namespace OAI
 

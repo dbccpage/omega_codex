@@ -1,8 +1,8 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrincipalWeight
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportGermOrder
-import algebraic_geometry.intersection_theory.projection_formula.affine.ChartGerm
-import algebraic_geometry.intersection_theory.projection_formula.GlobalWeightDivisorOrder
-import algebraic_geometry.intersection_theory.projection_formula.affine.Prime
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrincipalWeight
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportGermOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ChartGerm
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GlobalWeightDivisorOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.Prime
 
 /-! # Principal Weight Transport -/
 

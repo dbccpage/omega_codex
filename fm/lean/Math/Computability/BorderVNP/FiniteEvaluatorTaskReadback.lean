@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorCubeReadSet
-import computability.border_vnp.FiniteEvaluatorPrepareReportsMemory
-import computability.border_vnp.RoutingISATypedTaskMemory
-import computability.border_vnp.CellPacketSupplementalBatchMemory
+import Computability.BorderVNP.FiniteEvaluatorCubeReadSet
+import Computability.BorderVNP.FiniteEvaluatorPrepareReportsMemory
+import Computability.BorderVNP.RoutingISATypedTaskMemory
+import Computability.BorderVNP.CellPacketSupplementalBatchMemory
 
 /-! # Finite cube words across the three physical task writers
 

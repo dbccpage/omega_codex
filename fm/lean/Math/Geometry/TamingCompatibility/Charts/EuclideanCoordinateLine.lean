@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.EuclideanUnitPlanes
-import geometry.taming_compatibility.hodge.HodgeActualAngular
-import geometry.taming_compatibility.differential_forms.WedgeTransform
+import Geometry.TamingCompatibility.DifferentialForms.EuclideanUnitPlanes
+import Geometry.TamingCompatibility.Hodge.HodgeActualAngular
+import Geometry.TamingCompatibility.DifferentialForms.WedgeTransform
 
 namespace OAI
 

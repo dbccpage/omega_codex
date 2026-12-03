@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.Model
+import MathematicalPhysics.Boltzmann.Model
 import Mathlib.Analysis.Calculus.ContDiff.Basic
 import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 import Mathlib.Tactic.Positivity

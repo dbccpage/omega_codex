@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.TrialWireBound
-import optimization.linear_programming.price_game.TrialLogDepth
-import optimization.linear_programming.price_game.ControlEncodingPopulation
-import optimization.linear_programming.price_game.ControlSession
+import Optimization.LinearProgramming.PriceGame.TrialWireBound
+import Optimization.LinearProgramming.PriceGame.TrialLogDepth
+import Optimization.LinearProgramming.PriceGame.ControlEncodingPopulation
+import Optimization.LinearProgramming.PriceGame.ControlSession
 
 /-! Uniform bounds for all prices and all earlier price rows in an adaptive campaign. -/
 

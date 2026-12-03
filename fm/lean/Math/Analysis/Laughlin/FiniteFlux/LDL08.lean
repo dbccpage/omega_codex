@@ -1,7 +1,7 @@
-import analysis.laughlin.finite_flux.Error08
-import analysis.laughlin.finite_flux.Gram08
-import analysis.laughlin.finite_flux.LDLData08
-import analysis.laughlin.four_body.NumericBridge
+import Analysis.Laughlin.FiniteFlux.Error08
+import Analysis.Laughlin.FiniteFlux.Gram08
+import Analysis.Laughlin.FiniteFlux.LDLData08
+import Analysis.Laughlin.FourBody.NumericBridge
 
 namespace OAI
 

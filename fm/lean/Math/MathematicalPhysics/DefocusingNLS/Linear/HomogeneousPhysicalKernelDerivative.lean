@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalFreeKernel
-import mathematical_physics.defocusing_nls.linear.HomogeneousFreeTestDerivative
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalFreeKernel
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFreeTestDerivative
 
 namespace OAI
 

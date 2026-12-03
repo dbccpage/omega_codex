@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLocalFluxPrimitive
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLocalFluxPrimitive
 
 namespace OAI
 

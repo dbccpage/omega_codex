@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.boundary.BoundaryModulusBounded
-import geometry.cannon.energy.ApproxSelfSimilar
-import geometry.cannon.uniformization.LayerFamily
+import Geometry.Cannon.Boundary.BoundaryModulusBounded
+import Geometry.Cannon.Energy.ApproxSelfSimilar
+import Geometry.Cannon.Uniformization.LayerFamily
 
 namespace OAI
 

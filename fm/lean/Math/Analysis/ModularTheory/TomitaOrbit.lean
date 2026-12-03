@@ -1,4 +1,4 @@
-import analysis.modular_theory.WeightedFourierBound
+import Analysis.ModularTheory.WeightedFourierBound
 
 namespace OAI
 

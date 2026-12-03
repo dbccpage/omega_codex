@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.InversePullback
-import analysis.pde.elliptic.boundary.SlopeFromGradient
+import Analysis.PDE.Elliptic.Boundary.InversePullback
+import Analysis.PDE.Elliptic.Boundary.SlopeFromGradient
 
 /-! Boundary Hölder estimate transported through an actual local chart.
 All constants are uniform in the chart and solution subject to the displayed

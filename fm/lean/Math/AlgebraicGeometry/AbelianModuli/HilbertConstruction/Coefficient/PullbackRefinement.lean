@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.RefinementOpenValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PullbackSectionMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.RefinementOpenValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PullbackSectionMap
 
 /-! # Pullback Refinement -/
 

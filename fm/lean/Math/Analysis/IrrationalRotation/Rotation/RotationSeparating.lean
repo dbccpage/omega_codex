@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.TracialVectorSeparating
-import analysis.irrational_rotation.rotation.RotationTrace
+import Analysis.IrrationalRotation.Operators.TracialVectorSeparating
+import Analysis.IrrationalRotation.Rotation.RotationTrace
 
 namespace OAI
 

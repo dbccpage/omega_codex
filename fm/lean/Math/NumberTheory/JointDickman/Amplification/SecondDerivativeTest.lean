@@ -1,1 +1,1 @@
-import number_theory.egyptian_fractions.SecondDerivativeTest
+import NumberTheory.EgyptianFractions.SecondDerivativeTest

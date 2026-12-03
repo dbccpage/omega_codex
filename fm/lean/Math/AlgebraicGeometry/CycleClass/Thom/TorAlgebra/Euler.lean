@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.ExactSequence
-import algebraic_geometry.cycle_class.thom.tor_algebra.ExactLength
-import algebraic_geometry.cycle_class.thom.tor_algebra.BoundedResolution
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.ExactSequence
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.ExactLength
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.BoundedResolution
 
 /-! # Euler -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.QuantumNumber
+import Topology.ArtinGroups.Harmonic.QuantumNumber
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamPrivateCompiler
-import computability.vpvnp.StructuredStackClock
+import Computability.BorderVNP.TeamPrivateCompiler
+import Computability.VPVNP.StructuredStackClock
 
 /-!
 # Signed path value of the complete private call

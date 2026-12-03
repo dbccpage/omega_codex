@@ -1,6 +1,6 @@
-import hierarchy.DescentNativeProfileScan
-import hierarchy.ProtocolRAMSchedule
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentNativeProfileScan
+import Hierarchy.ProtocolRAMSchedule
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Integer seed and propagation operations on the physical reset tape -/

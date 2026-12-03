@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.repetition.CompletedSampling
-import computability.vertex_cover.repetition.GameConditioning
+import Computability.VertexCover.Repetition.CompletedSampling
+import Computability.VertexCover.Repetition.GameConditioning
 
 namespace OAI
 

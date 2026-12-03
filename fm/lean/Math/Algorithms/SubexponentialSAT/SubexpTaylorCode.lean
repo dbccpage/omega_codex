@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpArgumentCode
-import algorithms.subexponential_sat.PolynomialAlgorithm
-import algorithms.subexponential_sat.SubexpRowInterpolation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpArgumentCode
+import Algorithms.SubexponentialSAT.PolynomialAlgorithm
+import Algorithms.SubexponentialSAT.SubexpRowInterpolation
 
 namespace OAI.Algorithms
 

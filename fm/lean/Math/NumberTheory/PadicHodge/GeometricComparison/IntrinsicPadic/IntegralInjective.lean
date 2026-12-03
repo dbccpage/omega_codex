@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ReducedDeRhamIso
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameInjective
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ReducedDeRhamIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameInjective
 
 /-! # Integral Injective -/
 

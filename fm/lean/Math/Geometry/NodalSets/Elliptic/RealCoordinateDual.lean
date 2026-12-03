@@ -1,5 +1,5 @@
 import Mathlib.Topology.UniformSpace.UniformConvergence
-import geometry.nodal_sets.elliptic.RealPartialJetLipschitz
+import Geometry.NodalSets.Elliptic.RealPartialJetLipschitz
 
 namespace OAI
 

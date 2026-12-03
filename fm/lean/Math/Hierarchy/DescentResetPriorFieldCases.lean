@@ -1,4 +1,4 @@
-import hierarchy.DescentResetRetainedPriorBanks
+import Hierarchy.DescentResetRetainedPriorBanks
 
 namespace OAI
 /-! # Elimination of the two metadata and seven operand channels in the reset directory -/

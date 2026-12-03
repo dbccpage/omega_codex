@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionDataMaterialized
-import computability.border_vnp.TransmissionSharedLastWrite
-import computability.border_vnp.PrivatePlacementNetwork
+import Computability.BorderVNP.TransmissionDataMaterialized
+import Computability.BorderVNP.TransmissionSharedLastWrite
+import Computability.BorderVNP.PrivatePlacementNetwork
 
 /-! # Last writers across the combined data and shared symbol-pair layout -/
 

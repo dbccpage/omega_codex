@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.LatticeNumerator
+import RepresentationTheory.RestrictedTilting.LatticeNumerator
 
 namespace OAI
 

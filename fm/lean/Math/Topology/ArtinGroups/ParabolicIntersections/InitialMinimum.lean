@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.PointedInitialCounts
-import topology.artin_groups.parabolic_intersections.RelativeTranslation
+import Topology.ArtinGroups.ParabolicIntersections.PointedInitialCounts
+import Topology.ArtinGroups.ParabolicIntersections.RelativeTranslation
 
 namespace OAI
 

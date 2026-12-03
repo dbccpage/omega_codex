@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ProjectiveEulerFunction
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ComplexEulerFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ProjectiveEulerFunction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ComplexEulerFormula
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.FunctorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.FunctorComparison
 
 /-! # Projective Fiber Euler -/
 

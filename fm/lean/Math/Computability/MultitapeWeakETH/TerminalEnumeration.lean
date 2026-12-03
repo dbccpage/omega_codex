@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.TerminalProgram
-import computability.multitape_weak_eth.SearchWidth
-import computability.multitape_weak_eth.VolumeBounds
+import Computability.MultitapeWeakETH.TerminalProgram
+import Computability.MultitapeWeakETH.SearchWidth
+import Computability.MultitapeWeakETH.VolumeBounds
 
 /-! # The two outer finite tape searches on the sparse formula grid -/
 

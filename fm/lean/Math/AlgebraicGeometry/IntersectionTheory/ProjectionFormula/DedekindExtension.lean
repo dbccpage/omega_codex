@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.ValuationExtension
-import algebraic_geometry.intersection_theory.projection_formula.CurveLocalRings
-import algebraic_geometry.intersection_theory.projection_formula.BranchStalkField
-import algebraic_geometry.intersection_theory.projection_formula.ValuativeCenterFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ValuationExtension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CurveLocalRings
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BranchStalkField
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ValuativeCenterFields
 
 /-! # Dedekind Extension -/
 

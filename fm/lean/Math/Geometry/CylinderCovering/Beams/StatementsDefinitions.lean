@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.beams.sDefinitions
-import geometry.cylinder_covering.beams.CostDefinitions
-import geometry.cylinder_covering.radial.RiemannDefinitions
-import geometry.triangular_covering.Basic
+import Geometry.CylinderCovering.Beams.sDefinitions
+import Geometry.CylinderCovering.Beams.CostDefinitions
+import Geometry.CylinderCovering.Radial.RiemannDefinitions
+import Geometry.TriangularCovering.Basic
 
 namespace OAI
 

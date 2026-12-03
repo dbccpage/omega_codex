@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeMaps
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeMaps
 import Mathlib.RingTheory.TensorProduct.Maps
 
 /-! # Affine Families M -/

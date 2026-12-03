@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PrimeCellIntegralFreezing
-import number_theory.ostmann.arithmetic.PrimeCellJointNormMass
+import NumberTheory.Ostmann.Arithmetic.PrimeCellIntegralFreezing
+import NumberTheory.Ostmann.Arithmetic.PrimeCellJointNormMass
 
 namespace OAI
 

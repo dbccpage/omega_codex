@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.BoundaryModel
-import algebraic_geometry.resolution.blowups.MvPolynomialRelativeLine
+import AlgebraicGeometry.Resolution.Blowups.Etale.BoundaryModel
+import AlgebraicGeometry.Resolution.Blowups.MvPolynomialRelativeLine
 
 /-! # Coordinate Separation -/
 

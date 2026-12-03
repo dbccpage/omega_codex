@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.StepSuccess
+import Combinatorics.PlanarL1.StepSuccess
 
 namespace OAI
 

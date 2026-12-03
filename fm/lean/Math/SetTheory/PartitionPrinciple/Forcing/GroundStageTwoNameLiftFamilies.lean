@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundStageTwoNamePositionSupports
+import SetTheory.PartitionPrinciple.Forcing.GroundStageTwoNamePositionSupports
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalProgramComparisonRegret
-import combinatorics.edit_approximation.refinement.PhysicalTreeBudget
-import combinatorics.edit_approximation.geometry.RefinementErrorTerms
+import Combinatorics.EditApproximation.Refinement.PhysicalProgramComparisonRegret
+import Combinatorics.EditApproximation.Refinement.PhysicalTreeBudget
+import Combinatorics.EditApproximation.Geometry.RefinementErrorTerms
 
 namespace OAI
 

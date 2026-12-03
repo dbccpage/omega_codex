@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.PoissonWeight
-import probability.sk_gap.localization.DerivNonnegRightMin
-import probability.sk_gap.stability.HalfDiffField
+import Probability.SKGap.Localization.PoissonWeight
+import Probability.SKGap.Localization.DerivNonnegRightMin
+import Probability.SKGap.Stability.HalfDiffField
 
 namespace OAI
 

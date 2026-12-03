@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RoundDiskSlices
-import analysis.circle_domains.rigidity.TypicalAxialDiskTolls
+import Analysis.CircleDomains.Topology.RoundDiskSlices
+import Analysis.CircleDomains.Rigidity.TypicalAxialDiskTolls
 
 namespace OAI
 

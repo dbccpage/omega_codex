@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.ModuleActionCompatibility
+import Algebra.Finitistic.Localization.ModuleActionCompatibility
 import Mathlib.CategoryTheory.Idempotents.FunctorExtension
 
 namespace OAI

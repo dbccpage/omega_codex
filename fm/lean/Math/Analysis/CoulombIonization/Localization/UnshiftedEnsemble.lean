@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.UnshiftedCellCountBarrier
+import Analysis.CoulombIonization.RadialBounds.UnshiftedCellCountBarrier
 
 namespace OAI
 

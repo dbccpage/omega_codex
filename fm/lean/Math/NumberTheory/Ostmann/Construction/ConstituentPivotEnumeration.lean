@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentScheduleEquiv
-import number_theory.ostmann.construction.ScheduledPivotPartition
+import NumberTheory.Ostmann.Construction.ConstituentScheduleEquiv
+import NumberTheory.Ostmann.Construction.ScheduledPivotPartition
 
 namespace OAI
 

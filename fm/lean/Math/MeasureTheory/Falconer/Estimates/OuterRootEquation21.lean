@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ActualRootEquation21
+import MeasureTheory.Falconer.Estimates.ActualRootEquation21
 
 namespace OAI
 

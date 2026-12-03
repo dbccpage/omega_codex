@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.MatrixVonNeumann
-import analysis.kadison_kastler.MatrixCorners
-import analysis.factor_generation.ProjectionComparison
-import analysis.factor_generation.MatrixSequence
+import Analysis.KadisonKastler.MatrixVonNeumann
+import Analysis.KadisonKastler.MatrixCorners
+import Analysis.FactorGeneration.ProjectionComparison
+import Analysis.FactorGeneration.MatrixSequence
 
 namespace OAI
 

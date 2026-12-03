@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartLpPullback
-import algebraic_geometry.complex_multiplication.hodge_comparison.ScalarChartLocalization
-import algebraic_geometry.complex_multiplication.hodge_comparison.CutoffDifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartLpPullback
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ScalarChartLocalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CutoffDifferential
 
 /-! # Chart Cutoff Lp -/
 

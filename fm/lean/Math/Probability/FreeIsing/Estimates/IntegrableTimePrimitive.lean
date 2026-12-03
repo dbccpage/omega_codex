@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.ProgressiveTimePrimitive
+import Probability.FreeIsing.Estimates.ProgressiveTimePrimitive
 
 namespace OAI
 

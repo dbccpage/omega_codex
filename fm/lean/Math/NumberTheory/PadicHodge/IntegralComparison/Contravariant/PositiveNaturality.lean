@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.contravariant.ShortNaturality
-import number_theory.padic_hodge.integral_comparison.cochain.HomologyTripleNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ShortNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.HomologyTripleNaturality
 
 /-! # Positive Naturality -/
 

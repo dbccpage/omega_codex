@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.AsymptoticRigidity
-import analysis.bounded_hochschild.WalkSelection
+import Analysis.BoundedHochschild.AsymptoticRigidity
+import Analysis.BoundedHochschild.WalkSelection
 
 namespace OAI
 

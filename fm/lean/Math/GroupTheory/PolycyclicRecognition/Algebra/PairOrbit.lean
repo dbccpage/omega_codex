@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.PairErgodic
-import group_theory.polycyclic_recognition.analysis.ErgodicMap
+import GroupTheory.PolycyclicRecognition.Analysis.PairErgodic
+import GroupTheory.PolycyclicRecognition.Analysis.ErgodicMap
 
 namespace OAI
 

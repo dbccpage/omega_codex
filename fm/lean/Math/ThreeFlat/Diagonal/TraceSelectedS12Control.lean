@@ -1,7 +1,7 @@
-import three_flat.diagonal.InitialMetadataActual
-import three_flat.diagonal.PhysicalNodeArchiveRun
-import three_flat.diagonal.NavigationRootPublication
-import three_flat.ram.HistoryInitialControl
+import ThreeFlat.Diagonal.InitialMetadataActual
+import ThreeFlat.Diagonal.PhysicalNodeArchiveRun
+import ThreeFlat.Diagonal.NavigationRootPublication
+import ThreeFlat.RAM.HistoryInitialControl
 
 namespace OAI
 /-! # Selected initial control fields from the native S44 and S49 publishers -/

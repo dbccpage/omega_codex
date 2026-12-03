@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.ZeroExpression
-import number_theory.ordinary_correlations.high_trace.GapPathCode
-import number_theory.ordinary_correlations.high_trace.GapEmpty
-import number_theory.ordinary_correlations.high_trace.Constant
+import NumberTheory.OrdinaryCorrelations.HighTrace.ZeroExpression
+import NumberTheory.OrdinaryCorrelations.HighTrace.GapPathCode
+import NumberTheory.OrdinaryCorrelations.HighTrace.GapEmpty
+import NumberTheory.OrdinaryCorrelations.HighTrace.Constant
 
 namespace OAI
 

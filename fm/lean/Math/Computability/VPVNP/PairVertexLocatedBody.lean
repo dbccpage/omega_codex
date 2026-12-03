@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVertexStagePrefix
-import computability.vpvnp.PairVertexStageSegment
+import Computability.VPVNP.PairVertexStagePrefix
+import Computability.VPVNP.PairVertexStageSegment
 
 /-!
 # Shared locator registers across stage-specific bodies

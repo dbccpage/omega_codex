@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularEnvelope
-import measure_theory.falconer.graphs.ProfileGraphEstimate
+import MeasureTheory.Falconer.Angular.AngularEnvelope
+import MeasureTheory.Falconer.Graphs.ProfileGraphEstimate
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine_product.Coordinates
-import algebraic_geometry.abelian_moduli.reference_family.affine.AlgebraAutomorphismNaturality
-import algebraic_geometry.abelian_moduli.reference_family.IsoNaturalitySquares
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoordinateDiagramIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AffineProduct.Coordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.AlgebraAutomorphismNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IsoNaturalitySquares
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoordinateDiagramIso
 
 /-! # Coordinate Naturality -/
 

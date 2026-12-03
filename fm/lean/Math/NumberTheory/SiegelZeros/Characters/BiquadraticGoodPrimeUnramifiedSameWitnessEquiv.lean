@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.characters.BiquadraticGoodPrimeUnramified
+import NumberTheory.SiegelZeros.Characters.BiquadraticGoodPrimeUnramified
 
 namespace OAI
 

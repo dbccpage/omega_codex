@@ -1,10 +1,10 @@
-import number_theory.padic_hodge.geometric_comparison.bounded.LargeOpenMap
-import number_theory.padic_hodge.geometric_comparison.bounded.InjectivePullbackCoordinates
-import number_theory.padic_hodge.geometric_comparison.section.CochainPullback
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
-import number_theory.padic_hodge.integral_comparison.bounded_open.SectionGlobal
-import number_theory.padic_hodge.integral_comparison.bounded_general.ResolutionPresheaf
-import number_theory.padic_hodge.integral_comparison.InverseCoordinateHomology
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.LargeOpenMap
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.InjectivePullbackCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Section.CochainPullback
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.SectionGlobal
+import NumberTheory.PadicHodge.IntegralComparison.BoundedGeneral.ResolutionPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.InverseCoordinateHomology
 
 /-! # Open Cohomology -/
 

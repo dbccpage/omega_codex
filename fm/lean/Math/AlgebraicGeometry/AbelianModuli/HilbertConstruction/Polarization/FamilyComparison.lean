@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.FamilyTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.FiberComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.FamilyTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.FiberComparison
 
 /-! # Family Comparison -/
 

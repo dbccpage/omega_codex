@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicGaussianPlaceOrthogonality
-import representation_theory.theta.kernel.IntrinsicLocalPositionBlocks
+import RepresentationTheory.Theta.Kernel.IntrinsicGaussianPlaceOrthogonality
+import RepresentationTheory.Theta.Kernel.IntrinsicLocalPositionBlocks
 
 /-! # Intrinsic Local Jacobi Phase -/
 

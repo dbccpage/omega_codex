@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.augmented.ResolutionHomotopy
-import number_theory.padic_hodge.integral_comparison.bounded.RelativeSheafComplex
-import number_theory.padic_hodge.integral_comparison.bounded.SheafInjectives
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.ResolutionHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.RelativeSheafComplex
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.SheafInjectives
 
 /-! # Injective -/
 

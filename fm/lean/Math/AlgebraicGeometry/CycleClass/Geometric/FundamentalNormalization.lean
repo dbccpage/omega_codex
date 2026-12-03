@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.ComplexCompactFundamental
-import algebraic_geometry.cycle_class.geometric.IntegralGeneratorChange
+import AlgebraicGeometry.CycleClass.Geometric.ComplexCompactFundamental
+import AlgebraicGeometry.CycleClass.Geometric.IntegralGeneratorChange
 
 /-! # Fundamental Normalization -/
 

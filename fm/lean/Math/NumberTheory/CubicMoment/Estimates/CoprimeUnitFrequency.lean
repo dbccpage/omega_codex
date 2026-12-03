@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CoprimeZeroMode
+import NumberTheory.CubicMoment.Estimates.CoprimeZeroMode
 
 namespace OAI
 

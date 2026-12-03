@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.RealCriticalPoints
-import number_theory.jacobsthal.estimates.RegularImplicitArc
+import NumberTheory.Jacobsthal.Estimates.RealCriticalPoints
+import NumberTheory.Jacobsthal.Estimates.RegularImplicitArc
 
 namespace OAI
 

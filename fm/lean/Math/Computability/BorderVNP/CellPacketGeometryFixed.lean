@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryReserved
+import Computability.BorderVNP.CellPacketGeometryReserved
 
 /-! # Executing a fixed geometry gate table against the branch's sparse directory -/
 

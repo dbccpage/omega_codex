@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorCoefficientNorm
-import analysis.lipschitz_hilbert.trees.SourceLabeledDerivative
+import Analysis.LipschitzHilbert.Packets.SourceSelectorCoefficientNorm
+import Analysis.LipschitzHilbert.Trees.SourceLabeledDerivative
 
 namespace OAI
 

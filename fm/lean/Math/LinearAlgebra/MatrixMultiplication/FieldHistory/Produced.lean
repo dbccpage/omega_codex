@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.field_history.ProducedBase
-import linear_algebra.matrix_multiplication.field_history.ProducedMasks
-import linear_algebra.matrix_multiplication.field_history.RecoveryCore
-import linear_algebra.matrix_multiplication.field_history.Regrouping
+import LinearAlgebra.MatrixMultiplication.FieldHistory.ProducedBase
+import LinearAlgebra.MatrixMultiplication.FieldHistory.ProducedMasks
+import LinearAlgebra.MatrixMultiplication.FieldHistory.RecoveryCore
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Regrouping
 
 namespace OAI
 

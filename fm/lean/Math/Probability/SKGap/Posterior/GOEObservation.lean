@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.gaussian.GOEGaussian
+import Probability.SKGap.Gaussian.GOEGaussian
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.QuarterCoarseCover
+import MeasureTheory.Falconer.Geometry.QuarterCoarseCover
 
 namespace OAI
 

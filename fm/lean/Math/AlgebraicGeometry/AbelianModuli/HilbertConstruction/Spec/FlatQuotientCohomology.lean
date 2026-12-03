@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.FlatCohomologyBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.BaseChangeQuotientCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FlatCohomologyBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.FlatCohomologyBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.BaseChangeQuotientCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FlatCohomologyBaseChange
 
 /-! # Flat Quotient Cohomology -/
 

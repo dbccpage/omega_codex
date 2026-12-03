@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.ParameterizedPicardClass
-import algebraic_geometry.picard.homomorphisms.RelativeGroup
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import RepresentationTheory.Theta.Geometric.ParameterizedPicardClass
+import AlgebraicGeometry.Picard.Homomorphisms.RelativeGroup
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 
 /-! # Hom Kernel Injectivity -/
 

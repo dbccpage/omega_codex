@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.OrientedSlice
-import measure_theory.falconer.slicing.GaussianPrunedBalls
+import MeasureTheory.Falconer.Slicing.OrientedSlice
+import MeasureTheory.Falconer.Slicing.GaussianPrunedBalls
 
 namespace OAI
 

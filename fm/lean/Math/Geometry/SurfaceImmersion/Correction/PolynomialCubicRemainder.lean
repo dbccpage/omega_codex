@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.GlobalCubicRemainder
-import geometry.surface_immersion.correction.PolynomialBudgetAlgebra
+import Geometry.SurfaceImmersion.Geometry.GlobalCubicRemainder
+import Geometry.SurfaceImmersion.Correction.PolynomialBudgetAlgebra
 
 namespace OAI
 

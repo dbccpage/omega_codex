@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.PartitionApproximation
-import analysis.circle_domains.sobolev.PartitionMixing
-import analysis.circle_domains.sobolev.LocallyFiniteL2Sum
+import Analysis.CircleDomains.Sobolev.PartitionApproximation
+import Analysis.CircleDomains.Sobolev.PartitionMixing
+import Analysis.CircleDomains.Sobolev.LocallyFiniteL2Sum
 
 namespace OAI
 

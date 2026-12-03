@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CorePriceExcess
-import analysis.coulomb_ionization.ionization.PricedUpperComparison
+import Analysis.CoulombIonization.Variational.CorePriceExcess
+import Analysis.CoulombIonization.Ionization.PricedUpperComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.GaugeAverages
+import MathematicalPhysics.BFSS.GaugeAverages
 
 namespace OAI
 

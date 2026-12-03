@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.MonoidalLine
-import algebraic_geometry.quotients.finite_descent.LineBundleFree
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleTensorCoherent
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleTensorEquivalence
+import AlgebraicGeometry.Quotients.FiniteDescent.MonoidalLine
+import AlgebraicGeometry.Quotients.FiniteDescent.LineBundleFree
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleTensorCoherent
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleTensorEquivalence
 
 /-! # Coherent Line Bundle Tensor -/
 

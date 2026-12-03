@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.geometry.SumCoordinateNorm
+import Combinatorics.IndependentSets.Geometry.SumCoordinateNorm
 
 namespace OAI
 

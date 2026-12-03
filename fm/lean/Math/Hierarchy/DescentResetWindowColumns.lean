@@ -1,6 +1,6 @@
-import hierarchy.DescentFallbackPacket
-import hierarchy.DescentProjectedResetShelves
-import hierarchy.DescentFallbackPeriodBanks
+import Hierarchy.DescentFallbackPacket
+import Hierarchy.DescentProjectedResetShelves
+import Hierarchy.DescentFallbackPeriodBanks
 
 namespace OAI
 /-! # The actual tagged shape and signed-slot columns consumed by every reset root -/

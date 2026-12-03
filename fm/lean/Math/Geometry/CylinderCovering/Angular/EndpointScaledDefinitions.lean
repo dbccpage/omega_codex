@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.angular.EndpointCoverDefinitions
-import geometry.cylinder_covering.convexity.SimilarityDefinitions
+import Geometry.CylinderCovering.Angular.EndpointCoverDefinitions
+import Geometry.CylinderCovering.Convexity.SimilarityDefinitions
 
 namespace OAI
 

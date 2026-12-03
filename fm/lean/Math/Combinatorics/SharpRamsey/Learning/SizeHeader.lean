@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.FiniteHeaderUnion
+import Combinatorics.SharpRamsey.Learning.FiniteHeaderUnion
 
 namespace OAI
 

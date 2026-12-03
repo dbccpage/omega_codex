@@ -1,5 +1,5 @@
-import analysis.laughlin.fock.Bidegree
-import analysis.laughlin.four_body.PhysicalSlaterReadout
+import Analysis.Laughlin.Fock.Bidegree
+import Analysis.Laughlin.FourBody.PhysicalSlaterReadout
 
 namespace OAI
 

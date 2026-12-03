@@ -1,4 +1,4 @@
-import computability.random_mean.Preparation
+import Computability.RandomMean.Preparation
 
 namespace OAI
 

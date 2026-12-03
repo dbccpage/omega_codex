@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondLiveEnergy
-import number_theory.dirichlet_l.moments.RestrictedSourceNormalization
+import NumberTheory.DirichletL.Moments.SecondLiveEnergy
+import NumberTheory.DirichletL.Moments.RestrictedSourceNormalization
 
 namespace OAI
 

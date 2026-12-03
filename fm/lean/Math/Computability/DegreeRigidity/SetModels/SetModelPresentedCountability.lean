@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.SetModelCountablePresentation
+import Computability.DegreeRigidity.SetModels.SetModelCountablePresentation
 
 namespace OAI
 

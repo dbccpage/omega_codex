@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.global_function.WittResidue
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CrystallineResidueCoordinates
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.SectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.GlobalFunction.WittResidue
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CrystallineResidueCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.SectionRestriction
 
 /-! # Residue Evaluation -/
 

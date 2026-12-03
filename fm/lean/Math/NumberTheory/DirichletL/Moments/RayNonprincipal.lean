@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.NonprincipalGate
-import number_theory.dirichlet_l.hecke.MaskDescent
-import number_theory.dirichlet_l.hecke.PrimeRay
+import NumberTheory.DirichletL.Moments.NonprincipalGate
+import NumberTheory.DirichletL.Hecke.MaskDescent
+import NumberTheory.DirichletL.Hecke.PrimeRay
 
 namespace OAI
 

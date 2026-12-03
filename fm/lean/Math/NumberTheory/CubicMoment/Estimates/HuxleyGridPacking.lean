@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HuxleyLiftedPacking
+import NumberTheory.CubicMoment.Estimates.HuxleyLiftedPacking
 
 namespace OAI
 

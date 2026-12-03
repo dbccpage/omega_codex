@@ -1,9 +1,9 @@
-import three_flat.diagonal.PhysicalRunRecasts
-import three_flat.diagonal.PhysicalStageShrink
-import three_flat.diagonal.PhysicalStageRefresh
-import three_flat.diagonal.CompressorScanCost
-import three_flat.diagonal.CompressorEdgeKey
-import three_flat.diagonal.CompressorDemandOrdinal
+import ThreeFlat.Diagonal.PhysicalRunRecasts
+import ThreeFlat.Diagonal.PhysicalStageShrink
+import ThreeFlat.Diagonal.PhysicalStageRefresh
+import ThreeFlat.Diagonal.CompressorScanCost
+import ThreeFlat.Diagonal.CompressorEdgeKey
+import ThreeFlat.Diagonal.CompressorDemandOrdinal
 
 namespace OAI
 /-! # The two physical passes on a binary lane array, with their actual integer orderings -/

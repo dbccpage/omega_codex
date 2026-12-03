@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.DensePolynomialProgramSemantics
-import algorithms.subexponential_sat.SubexpPolynomialAddService
-import algorithms.subexponential_sat.SubexpDensePaddingSpec
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.DensePolynomialProgramSemantics
+import Algorithms.SubexponentialSAT.SubexpPolynomialAddService
+import Algorithms.SubexponentialSAT.SubexpDensePaddingSpec
 
 namespace OAI.Algorithms
 

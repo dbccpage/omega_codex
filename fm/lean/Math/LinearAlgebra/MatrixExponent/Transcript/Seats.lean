@@ -3,8 +3,8 @@ import Mathlib.Data.Finset.Sort
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.Positivity
-import linear_algebra.matrix_exponent.install.Weight
-import linear_algebra.matrix_exponent.diagram.Present
+import LinearAlgebra.MatrixExponent.Install.Weight
+import LinearAlgebra.MatrixExponent.Diagram.Present
 
 section
 /-!

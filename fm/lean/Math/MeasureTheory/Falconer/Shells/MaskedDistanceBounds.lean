@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.WeightedLowpass
-import measure_theory.falconer.shells.PositiveLowFrequency
+import MeasureTheory.Falconer.Estimates.WeightedLowpass
+import MeasureTheory.Falconer.Shells.PositiveLowFrequency
 
 namespace OAI
 

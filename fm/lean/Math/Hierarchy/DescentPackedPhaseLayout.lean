@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedPhaseTables
-import hierarchy.DescentPackedTrialLayout
-import hierarchy.DescentPackedColonySheets
+import Hierarchy.DescentPackedPhaseTables
+import Hierarchy.DescentPackedTrialLayout
+import Hierarchy.DescentPackedColonySheets
 
 namespace OAI
 /-! # Public placement of all ordinary-phase reads and writes -/

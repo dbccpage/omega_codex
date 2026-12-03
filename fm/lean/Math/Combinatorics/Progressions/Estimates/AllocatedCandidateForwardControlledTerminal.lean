@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.AllocatedCandidateBudgetedTreeTerminal
+import Combinatorics.Progressions.Dynamics.AllocatedCandidateBudgetedTreeTerminal
 
 namespace OAI
 

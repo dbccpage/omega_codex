@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.SmoothFrobeniusRank
+import AlgebraicGeometry.Picard.Homomorphisms.SmoothFrobeniusRank
 
 /-! # Frobenius Degree -/
 

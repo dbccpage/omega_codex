@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.CanonicalHistoryLeafBulkBasic
-import number_theory.ostmann.arithmetic.PermutationDiagramComparisonProducts
-import number_theory.ostmann.arithmetic.TreePermutationHaar
+import NumberTheory.Ostmann.Arithmetic.CanonicalHistoryLeafBulkBasic
+import NumberTheory.Ostmann.Arithmetic.PermutationDiagramComparisonProducts
+import NumberTheory.Ostmann.Arithmetic.TreePermutationHaar
 
 namespace OAI
 

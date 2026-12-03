@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteSewnFieldUnique
+import Computability.BorderVNP.FiniteSewnFieldUnique
 
 /-! # Distinct physical cable and grouped-port input intervals at one real sewn site -/
 

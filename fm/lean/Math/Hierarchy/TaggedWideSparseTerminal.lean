@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideSparseLivePlacement
-import hierarchy.TaggedWideDatedRows
-import hierarchy.TaggedWireTerminalPorts
-import hierarchy.TaggedWireCalendarPorts
+import Hierarchy.TaggedWideSparseLivePlacement
+import Hierarchy.TaggedWideDatedRows
+import Hierarchy.TaggedWireTerminalPorts
+import Hierarchy.TaggedWireCalendarPorts
 
 namespace OAI
 /-! # Actual chronological role bits in the original terminal matrix packing -/

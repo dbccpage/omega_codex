@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.conormal.PolynomialCoordinates
-import algebraic_geometry.divisors.line_bundles.section.CoordinateCone
-import algebraic_geometry.divisors.line_bundles.normal.ConeSymmetric
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.PolynomialCoordinates
+import AlgebraicGeometry.Divisors.LineBundles.Section.CoordinateCone
+import AlgebraicGeometry.Divisors.LineBundles.Normal.ConeSymmetric
 
 /-! # Normal Cone Equiv -/
 

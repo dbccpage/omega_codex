@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.ground_state.TreeProductLaw
+import Probability.SKValue.GroundState.TreeProductLaw
 
 namespace OAI
 

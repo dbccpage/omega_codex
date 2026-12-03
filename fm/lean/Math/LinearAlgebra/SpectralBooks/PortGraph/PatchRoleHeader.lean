@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.PlanarPatchRecord
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecord
 
 /-! # Header bits and gates for the patch replacement catalogue -/
 

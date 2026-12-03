@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.FusionColorRegion
-import topology.artin_groups.quivers.ClosedNeighborhood
+import Topology.ArtinGroups.Harmonic.FusionColorRegion
+import Topology.ArtinGroups.Quivers.ClosedNeighborhood
 
 namespace OAI
 

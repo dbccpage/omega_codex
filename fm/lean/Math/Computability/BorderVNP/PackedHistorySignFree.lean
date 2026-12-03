@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSignFreeSites
-import computability.border_vnp.PackedFlatCompilerRows
-import computability.border_vnp.PackedSubdivisionPrivatePrograms
+import Computability.BorderVNP.PackedSignFreeSites
+import Computability.BorderVNP.PackedFlatCompilerRows
+import Computability.BorderVNP.PackedSubdivisionPrivatePrograms
 
 /-! # Sign-free private factors along the true selected histories
 

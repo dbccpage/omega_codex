@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FactorFieldLocalization
-import analysis.commutator.FieldMembership
+import Analysis.Commutator.FactorFieldLocalization
+import Analysis.Commutator.FieldMembership
 
 namespace OAI
 

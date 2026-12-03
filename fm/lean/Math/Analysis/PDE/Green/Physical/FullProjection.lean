@@ -1,6 +1,6 @@
-import analysis.pde.green.physical.CellGeometry
-import analysis.pde.green.physical.JointExtension
-import analysis.pde.green.ActualSmooth
+import Analysis.PDE.Green.Physical.CellGeometry
+import Analysis.PDE.Green.Physical.JointExtension
+import Analysis.PDE.Green.ActualSmooth
 
 /-! The exact physical complex coordinates as a surjective real-linear map
 from all three-slot spacetime coordinates. -/

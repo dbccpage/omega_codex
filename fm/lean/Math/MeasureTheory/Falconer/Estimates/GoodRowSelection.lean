@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.BadRowIncidence
-import measure_theory.falconer.slicing.SliceSelectionMean
+import MeasureTheory.Falconer.Incidence.BadRowIncidence
+import MeasureTheory.Falconer.Slicing.SliceSelectionMean
 
 namespace OAI
 

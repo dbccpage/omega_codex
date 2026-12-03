@@ -1,4 +1,4 @@
-import probability.sle.mass.LevelStoppingTests
+import Probability.SLE.Mass.LevelStoppingTests
 
 namespace OAI
 

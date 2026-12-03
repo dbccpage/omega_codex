@@ -1,4 +1,4 @@
-import probability.sle.gauge.MomentBatches
+import Probability.SLE.Gauge.MomentBatches
 
 namespace OAI
 

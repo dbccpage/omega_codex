@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanStationaryTemplateLabel
-import group_theory.polycyclic_recognition.analysis.PairMeanApproximation
+import GroupTheory.PolycyclicRecognition.Geometry.CartanStationaryTemplateLabel
+import GroupTheory.PolycyclicRecognition.Analysis.PairMeanApproximation
 
 namespace OAI
 

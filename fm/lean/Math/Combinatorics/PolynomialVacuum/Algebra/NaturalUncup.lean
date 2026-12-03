@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.NaturalCup
-import combinatorics.polynomial_vacuum.algebra.HomogeneousCupUnslide
+import Combinatorics.PolynomialVacuum.Algebra.NaturalCup
+import Combinatorics.PolynomialVacuum.Algebra.HomogeneousCupUnslide
 
 namespace OAI
 

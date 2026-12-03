@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Enhancement
+import Combinatorics.HalvingLines.Enhancement
 
 namespace OAI
 

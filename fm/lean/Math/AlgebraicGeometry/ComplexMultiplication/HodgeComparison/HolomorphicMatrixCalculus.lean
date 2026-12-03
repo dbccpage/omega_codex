@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.DeterminantDerivative
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DeterminantDerivative
 
 /-! # Holomorphic Matrix Calculus -/
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.CallableProxyOffset
-import optimization.linear_programming.ram.CallableReentrant
-import optimization.linear_programming.compression.SmallProxyTapeLayout
+import Optimization.LinearProgramming.Compression.CallableProxyOffset
+import Optimization.LinearProgramming.RAM.CallableReentrant
+import Optimization.LinearProgramming.Compression.SmallProxyTapeLayout
 
 /-! Stage a new offset row from the caller's physical buffers before invoking it. -/
 

@@ -1,5 +1,5 @@
-import combinatorics.ryser.selection.DensityConstants
-import combinatorics.ryser.selection.KChoice
+import Combinatorics.Ryser.Selection.DensityConstants
+import Combinatorics.Ryser.Selection.KChoice
 
 namespace OAI
 

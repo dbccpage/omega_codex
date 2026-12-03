@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.currents.ProductRule
+import Geometry.CAT0Fillings.Currents.ProductRule
 
 namespace OAI
 

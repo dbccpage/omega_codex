@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.trees.ReachedFailure
+import Combinatorics.RamseyFive.Trees.ReachedFailure
 
 namespace OAI
 

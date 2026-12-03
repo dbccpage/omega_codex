@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.uniform_k_server.LevelAllowances
-import combinatorics.uniform_k_server.ScaleAllowances
-import combinatorics.uniform_k_server.ActualAuxiliary
-import combinatorics.uniform_k_server.ActualPilot
+import Combinatorics.UniformKServer.LevelAllowances
+import Combinatorics.UniformKServer.ScaleAllowances
+import Combinatorics.UniformKServer.ActualAuxiliary
+import Combinatorics.UniformKServer.ActualPilot
 
 namespace OAI
 

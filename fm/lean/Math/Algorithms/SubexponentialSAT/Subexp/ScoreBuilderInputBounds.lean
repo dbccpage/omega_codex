@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.ScoreBuilderBounds
-import algorithms.subexponential_sat.subexp.ScoreBuilderRefinement
-import algorithms.subexponential_sat.ScoreBuilderSizeBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.ScoreBuilderBounds
+import Algorithms.SubexponentialSAT.Subexp.ScoreBuilderRefinement
+import Algorithms.SubexponentialSAT.ScoreBuilderSizeBounds
 
 namespace OAI.Algorithms
 

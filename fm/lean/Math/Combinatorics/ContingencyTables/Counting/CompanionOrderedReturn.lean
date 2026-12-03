@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionBoundedWalkProgram
-import combinatorics.contingency_tables.counting.CompanionCappedReturnProgram
-import combinatorics.contingency_tables.counting.CompanionComputedProposal
+import Combinatorics.ContingencyTables.Counting.CompanionBoundedWalkProgram
+import Combinatorics.ContingencyTables.Counting.CompanionCappedReturnProgram
+import Combinatorics.ContingencyTables.Counting.CompanionComputedProposal
 
 namespace OAI
 

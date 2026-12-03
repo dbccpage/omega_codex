@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PortTables
+import Combinatorics.IndependentSets.Expansion.PortTables
 
 namespace OAI
 

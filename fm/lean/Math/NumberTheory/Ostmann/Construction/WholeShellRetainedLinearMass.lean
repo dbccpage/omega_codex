@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.WholeShellLinearMass
-import number_theory.ostmann.construction.RetainedPrimeNormalization
+import NumberTheory.Ostmann.Construction.WholeShellLinearMass
+import NumberTheory.Ostmann.Construction.RetainedPrimeNormalization
 
 namespace OAI
 

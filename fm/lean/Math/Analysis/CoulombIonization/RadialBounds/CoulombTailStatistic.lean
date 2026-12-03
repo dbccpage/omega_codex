@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.Inner
-import analysis.coulomb_ionization.fermionic.WeightedCoreStatistics
+import Analysis.CoulombIonization.Variational.Inner
+import Analysis.CoulombIonization.Fermionic.WeightedCoreStatistics
 
 namespace OAI
 

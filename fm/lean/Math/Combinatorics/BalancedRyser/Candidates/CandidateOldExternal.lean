@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.candidates.CandidateOldExternalOverlap
+import Combinatorics.BalancedRyser.Candidates.CandidateOldExternalOverlap
 
 namespace OAI
 

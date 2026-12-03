@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.NaturalPrincipalOpenImmersion
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrincipalCoverExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NaturalPrincipalOpenImmersion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrincipalCoverExtension
 
 /-! # Principal Open Immersion Descent -/
 

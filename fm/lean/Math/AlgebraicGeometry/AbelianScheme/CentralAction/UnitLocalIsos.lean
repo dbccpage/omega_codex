@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.PullbackUnits
-import algebraic_geometry.abelian_scheme.central_action.LocalLineIsoGluing
+import AlgebraicGeometry.AbelianScheme.CentralAction.PullbackUnits
+import AlgebraicGeometry.AbelianScheme.CentralAction.LocalLineIsoGluing
 
 /-! # Unit Local Isos -/
 

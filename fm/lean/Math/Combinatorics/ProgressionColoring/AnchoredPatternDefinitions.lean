@@ -1,6 +1,6 @@
-import combinatorics.progression_coloring.UniformMesh
-import combinatorics.progression_coloring.AdaptiveMesh
-import combinatorics.progression_coloring.LabelCounts
+import Combinatorics.ProgressionColoring.UniformMesh
+import Combinatorics.ProgressionColoring.AdaptiveMesh
+import Combinatorics.ProgressionColoring.LabelCounts
 
 namespace OAI
 

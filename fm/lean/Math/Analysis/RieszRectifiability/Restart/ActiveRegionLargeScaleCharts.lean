@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionTransitionMovement
+import Analysis.RieszRectifiability.Restart.ActiveRegionTransitionMovement
 
 namespace OAI
 

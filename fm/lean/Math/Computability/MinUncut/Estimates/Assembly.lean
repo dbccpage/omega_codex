@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.search.Parameters
-import computability.min_uncut.estimates.AnalyticOuter
-import computability.min_uncut.analysis.GaussianAssembly
+import Computability.MinUncut.Search.Parameters
+import Computability.MinUncut.Estimates.AnalyticOuter
+import Computability.MinUncut.Analysis.GaussianAssembly
 
 namespace OAI
 

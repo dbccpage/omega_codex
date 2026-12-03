@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CubeProductSectionsNaturality
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductSectionsNaturality
 
 /-! # Product Sections One Factor -/
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! A fixed register-level decision for each entry of the masked Gram matrix. The arithmetic
 uses only copies and the constants zero and one; the other cases do not multiply large entries. -/

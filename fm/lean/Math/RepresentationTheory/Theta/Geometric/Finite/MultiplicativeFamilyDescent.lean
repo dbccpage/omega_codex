@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.finite.AbelianFamilyIsoDescent
-import representation_theory.theta.geometric.MultiplicativeFamilyBaseChange
+import RepresentationTheory.Theta.Geometric.Finite.AbelianFamilyIsoDescent
+import RepresentationTheory.Theta.Geometric.MultiplicativeFamilyBaseChange
 
 /-! # Multiplicative Family Descent -/
 

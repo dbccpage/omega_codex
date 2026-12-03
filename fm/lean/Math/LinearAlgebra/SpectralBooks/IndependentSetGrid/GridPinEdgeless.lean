@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.GridRecurrence
-import linear_algebra.spectral_books.planar_patch.PlanarPatchFormula
+import LinearAlgebra.SpectralBooks.GridRecurrence
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchFormula
 
 /-! # The edgeless case in the independent-set grid lower bound
 

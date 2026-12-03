@@ -1,4 +1,4 @@
-import combinatorics.square_difference.MixedCrude
+import Combinatorics.SquareDifference.MixedCrude
 
 namespace OAI
 

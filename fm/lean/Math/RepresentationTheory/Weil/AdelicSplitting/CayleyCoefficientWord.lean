@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.CayleyMatrixBaseChange
-import representation_theory.weil.adelic_splitting.GaussianOneReciprocity
+import RepresentationTheory.Weil.AdelicSplitting.CayleyMatrixBaseChange
+import RepresentationTheory.Weil.AdelicSplitting.GaussianOneReciprocity
 
 /-! # Cayley Coefficient Word -/
 

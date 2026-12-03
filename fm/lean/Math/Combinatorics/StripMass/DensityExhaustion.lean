@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.PositiveAssociation
+import Combinatorics.StripMass.PositiveAssociation
 
 namespace OAI
 

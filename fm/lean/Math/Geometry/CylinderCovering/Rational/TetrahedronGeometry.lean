@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.rational.TetrahedronGeometryDefinitions
-import geometry.cylinder_covering.simplex.ProjectionIdentity
+import Geometry.CylinderCovering.Rational.TetrahedronGeometryDefinitions
+import Geometry.CylinderCovering.Simplex.ProjectionIdentity
 
 namespace OAI
 

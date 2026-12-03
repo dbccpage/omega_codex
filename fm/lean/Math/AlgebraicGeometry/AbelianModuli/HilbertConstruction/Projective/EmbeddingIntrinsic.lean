@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.IntrinsicPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.EmbeddingIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.IntrinsicPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.EmbeddingIso
 
 /-! # Embedding Intrinsic -/
 

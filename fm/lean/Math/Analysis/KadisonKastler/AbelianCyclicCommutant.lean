@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CommonRightAction
-import analysis.kadison_kastler.BoundaryFiniteIsomorphism
+import Analysis.KadisonKastler.CommonRightAction
+import Analysis.KadisonKastler.BoundaryFiniteIsomorphism
 
 namespace OAI
 

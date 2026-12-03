@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateSourceDefs
-import number_theory.ostmann.characters.TemplateScheduledBounds
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSourceDefs
+import NumberTheory.Ostmann.Characters.TemplateScheduledBounds
 
 namespace OAI
 

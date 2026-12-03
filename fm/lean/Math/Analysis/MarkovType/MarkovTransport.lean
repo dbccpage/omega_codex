@@ -1,4 +1,4 @@
-import analysis.markov_type.FiniteChains
+import Analysis.MarkovType.FiniteChains
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Logic.Equiv.Basic
 import Mathlib.Tactic.Ring

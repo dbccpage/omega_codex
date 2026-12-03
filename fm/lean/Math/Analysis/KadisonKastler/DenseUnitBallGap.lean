@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.WeakCPLimits
+import Analysis.KadisonKastler.WeakCPLimits
 
 namespace OAI
 

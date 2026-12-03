@@ -1,4 +1,4 @@
-import dynamics.standard_map.BridgeWeights
+import Dynamics.StandardMap.BridgeWeights
 
 namespace OAI
 

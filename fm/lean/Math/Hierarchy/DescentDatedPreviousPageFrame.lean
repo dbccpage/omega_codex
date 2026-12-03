@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPreviousHeaderWords
-import hierarchy.DescentOrdinaryAfterSigned
+import Hierarchy.DescentDatedPreviousHeaderWords
+import Hierarchy.DescentOrdinaryAfterSigned
 
 namespace OAI
 /-! Every gathered operand word survives the ordinary origin and resolution programs. -/

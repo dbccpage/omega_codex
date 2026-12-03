@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.PartitionMatching
-import number_theory.ostmann.tree.ComponentFactorial
-import number_theory.ostmann.tree.PartitionProducts
+import NumberTheory.Ostmann.Tree.PartitionMatching
+import NumberTheory.Ostmann.Tree.ComponentFactorial
+import NumberTheory.Ostmann.Tree.PartitionProducts
 
 namespace OAI
 

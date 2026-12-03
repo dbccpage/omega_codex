@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.principal.PresheafReindex
-import number_theory.padic_hodge.integral_comparison.principal.PresheafFunctorCongruence
-import number_theory.padic_hodge.integral_comparison.principal_source.OpenReindex
-import number_theory.padic_hodge.integral_comparison.principal_point.Fraction
-import number_theory.padic_hodge.integral_comparison.affine_principal.Products
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PresheafReindex
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PresheafFunctorCongruence
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.OpenReindex
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.Fraction
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Products
 
 /-! # Intrinsic -/
 

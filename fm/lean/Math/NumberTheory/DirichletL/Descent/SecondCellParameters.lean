@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondCellPhysical
-import number_theory.dirichlet_l.descent.PhysicalBlockBudget
+import NumberTheory.DirichletL.Descent.SecondCellPhysical
+import NumberTheory.DirichletL.Descent.PhysicalBlockBudget
 
 namespace OAI
 

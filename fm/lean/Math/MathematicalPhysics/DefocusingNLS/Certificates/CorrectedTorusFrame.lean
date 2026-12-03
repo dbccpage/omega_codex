@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.SampledSchwartzFrame
-import mathematical_physics.defocusing_nls.certificates.NearIdentityInverse
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphReconstruction
+import MathematicalPhysics.DefocusingNLS.Nonlinear.SampledSchwartzFrame
+import MathematicalPhysics.DefocusingNLS.Certificates.NearIdentityInverse
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphReconstruction
 
 namespace OAI
 

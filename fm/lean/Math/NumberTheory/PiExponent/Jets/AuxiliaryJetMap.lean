@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.polynomials.AuxiliaryPolynomial
+import NumberTheory.PiExponent.Polynomials.AuxiliaryPolynomial
 
 namespace OAI
 

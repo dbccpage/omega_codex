@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.dual.CoefficientRestrictions
-import representation_theory.theta.geometric.IsoDualFrameValues
+import RepresentationTheory.Theta.Geometric.Dual.CoefficientRestrictions
+import RepresentationTheory.Theta.Geometric.IsoDualFrameValues
 
 /-! # Coefficient Transitions -/
 

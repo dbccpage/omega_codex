@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.nonlinear.FiniteInvariantInverse
-import mathematical_physics.defocusing_nls.nonlinear.CutoffCoordinateOperator
-import mathematical_physics.defocusing_nls.nonlinear.CutoffProfileEndpoint
-import mathematical_physics.defocusing_nls.linear.TorusStableBlocks
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FiniteInvariantInverse
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffCoordinateOperator
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffProfileEndpoint
+import MathematicalPhysics.DefocusingNLS.Linear.TorusStableBlocks
 
 namespace OAI
 

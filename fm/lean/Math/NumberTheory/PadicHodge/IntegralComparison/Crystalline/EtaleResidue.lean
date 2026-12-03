@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.ConstantSections
-import number_theory.padic_hodge.integral_comparison.etale.NilLifting
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ConstantSections
+import NumberTheory.PadicHodge.IntegralComparison.Etale.NilLifting
 
 /-! # Etale Residue -/
 

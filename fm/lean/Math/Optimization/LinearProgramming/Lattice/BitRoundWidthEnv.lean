@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitRoundWidthCore
-import optimization.linear_programming.lattice.BitRoundCodes
+import Optimization.LinearProgramming.Lattice.BitRoundWidthCore
+import Optimization.LinearProgramming.Lattice.BitRoundCodes
 
 /-! Width of the persistent adaptive-rounding environment before any projector is run. -/
 namespace OAI

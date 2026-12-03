@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.DerivationSpectralDecomposition
-import number_theory.arithmetic_groups.lattices.bracket.KillingDeterminant
+import NumberTheory.ArithmeticGroups.Lattices.DerivationSpectralDecomposition
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.KillingDeterminant
 
 /-! # Faithful Derivation Commutator -/
 

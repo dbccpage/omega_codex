@@ -1,4 +1,4 @@
-import computability.loop_matching.ExpandBijection
+import Computability.LoopMatching.ExpandBijection
 
 namespace OAI
 

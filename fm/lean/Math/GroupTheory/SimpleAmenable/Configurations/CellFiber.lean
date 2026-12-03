@@ -1,12 +1,12 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.StageFiberSum
-import group_theory.simple_amenable.simplicial.TripleComposition
-import group_theory.simple_amenable.configurations.EmptyStage
-import group_theory.simple_amenable.configurations.PointFiberEvaluation
-import group_theory.simple_amenable.configurations.CellFunctor
-import group_theory.simple_amenable.simplicial.CellMonoidal
-import group_theory.simple_amenable.simplicial.PointFiberMonoidal
-import group_theory.simple_amenable.simplicial.StageMonoidal
+import GroupTheory.SimpleAmenable.Configurations.StageFiberSum
+import GroupTheory.SimpleAmenable.Simplicial.TripleComposition
+import GroupTheory.SimpleAmenable.Configurations.EmptyStage
+import GroupTheory.SimpleAmenable.Configurations.PointFiberEvaluation
+import GroupTheory.SimpleAmenable.Configurations.CellFunctor
+import GroupTheory.SimpleAmenable.Simplicial.CellMonoidal
+import GroupTheory.SimpleAmenable.Simplicial.PointFiberMonoidal
+import GroupTheory.SimpleAmenable.Simplicial.StageMonoidal
 
 namespace OAI
 

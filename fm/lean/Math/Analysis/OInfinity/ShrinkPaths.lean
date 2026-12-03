@@ -1,4 +1,4 @@
-import analysis.o_infinity.MixedComplement
+import Analysis.OInfinity.MixedComplement
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorSequenceRows
-import computability.near_square_root.ScheduleStagingCycle
+import Computability.NearSquareRoot.ScheduleGeneratorSequenceRows
+import Computability.NearSquareRoot.ScheduleStagingCycle
 
 /-! # Effective transitions for fixed controllers and repeated digit calls -/
 

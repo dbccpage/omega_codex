@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.compact.ThomIso
-import algebraic_geometry.hodge_conjecture.degree_two.CompactThomZero
+import AlgebraicGeometry.DivisorClass.Chern.Compact.ThomIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactThomZero
 
 /-! # Image Support -/
 

@@ -1,4 +1,4 @@
-import analysis.character_criterion.BalancedChannels
+import Analysis.CharacterCriterion.BalancedChannels
 
 namespace OAI
 

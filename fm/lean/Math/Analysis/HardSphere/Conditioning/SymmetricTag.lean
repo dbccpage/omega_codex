@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.comparison.IntegratedFiber
-import analysis.hard_sphere.conditioning.BathPhase
-import analysis.hard_sphere.allocation.TaggedReference
+import Analysis.HardSphere.Comparison.IntegratedFiber
+import Analysis.HardSphere.Conditioning.BathPhase
+import Analysis.HardSphere.Allocation.TaggedReference
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.ClockWitnesses
+import MathematicalPhysics.Heisenberg.ClockWitnesses
 
 namespace OAI
 

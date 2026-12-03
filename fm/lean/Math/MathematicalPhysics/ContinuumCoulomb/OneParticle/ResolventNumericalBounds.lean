@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalResolventError
-import mathematical_physics.continuum_coulomb.one_particle.ResolventSchedule
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalResolventError
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ResolventSchedule
 
 namespace OAI
 

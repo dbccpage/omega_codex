@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.SmoothExponentialCurve
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothExponentialCurve
 import Mathlib.Geometry.Manifold.Riemannian.Basic
 
 namespace OAI

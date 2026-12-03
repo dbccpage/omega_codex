@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TwoPrimeResidualMass
-import number_theory.totient_asymptotic.PreimageLoglogBound
+import NumberTheory.TotientAsymptotic.TwoPrimeResidualMass
+import NumberTheory.TotientAsymptotic.PreimageLoglogBound
 
 namespace OAI
 

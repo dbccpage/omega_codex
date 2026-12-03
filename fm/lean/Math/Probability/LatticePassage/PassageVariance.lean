@@ -1,6 +1,6 @@
-import probability.lattice_passage.EfronStein
-import probability.lattice_passage.FiniteResampling
-import probability.lattice_passage.LocalizationMean
+import Probability.LatticePassage.EfronStein
+import Probability.LatticePassage.FiniteResampling
+import Probability.LatticePassage.LocalizationMean
 
 namespace OAI
 

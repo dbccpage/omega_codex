@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.CircuitComposition
-import linear_algebra.finite_fourier.CircuitReindex
-import linear_algebra.spectral_books.FormalCircuit
+import LinearAlgebra.FiniteFourier.CircuitComposition
+import LinearAlgebra.FiniteFourier.CircuitReindex
+import LinearAlgebra.SpectralBooks.FormalCircuit
 import Mathlib.Algebra.MvPolynomial.PDeriv
 
 /-! # Pinned arithmetic circuits

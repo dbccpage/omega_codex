@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalIntrinsicPairing
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicAnnihilatorPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalIntrinsicPairing
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicAnnihilatorPoints
 
 /-! # Canonical Opposite Points -/
 

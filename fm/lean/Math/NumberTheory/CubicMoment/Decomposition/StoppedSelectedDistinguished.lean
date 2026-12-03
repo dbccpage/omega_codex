@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedSelectedBeta
-import number_theory.cubic_moment.decomposition.DistinguishedRoughness
-import number_theory.cubic_moment.estimates.PrimaryConvolutionEnergy
+import NumberTheory.CubicMoment.Decomposition.StoppedSelectedBeta
+import NumberTheory.CubicMoment.Decomposition.DistinguishedRoughness
+import NumberTheory.CubicMoment.Estimates.PrimaryConvolutionEnergy
 
 namespace OAI
 

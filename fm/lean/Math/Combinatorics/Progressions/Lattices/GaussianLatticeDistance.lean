@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.LatticeGaussianMeanFourier
+import Combinatorics.Progressions.Fourier.LatticeGaussianMeanFourier
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialCoefficientContinuity
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialCoefficientContinuity
 
 namespace OAI
 

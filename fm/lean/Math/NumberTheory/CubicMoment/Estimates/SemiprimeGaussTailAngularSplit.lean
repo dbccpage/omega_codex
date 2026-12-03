@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SemiprimeGaussTailAngularHigh
-import number_theory.cubic_moment.estimates.SemiprimeCentralWindow
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussTailAngularHigh
+import NumberTheory.CubicMoment.Estimates.SemiprimeCentralWindow
 
 namespace OAI
 

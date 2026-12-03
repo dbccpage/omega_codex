@@ -1,4 +1,4 @@
-import analysis.strict_means.LatticeEuler
+import Analysis.StrictMeans.LatticeEuler
 
 namespace OAI
 

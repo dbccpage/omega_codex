@@ -1,5 +1,5 @@
-import hierarchy.ProbePaidBirthRow
-import hierarchy.ProbePaidStripHits
+import Hierarchy.ProbePaidBirthRow
+import Hierarchy.ProbePaidStripHits
 
 namespace OAI
 /-! # Native direct and second-radius occupancy at every original reporter row -/

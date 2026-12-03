@@ -1,8 +1,8 @@
-import probability.spanning_forest.USTFiniteDeterminantal
-import probability.spanning_forest.GraphFreeKernel
-import probability.spanning_forest.FUSFExistenceReduction
-import probability.spanning_forest.IntrinsicExhaustion
-import probability.spanning_forest.Exhaustion
+import Probability.SpanningForest.USTFiniteDeterminantal
+import Probability.SpanningForest.GraphFreeKernel
+import Probability.SpanningForest.FUSFExistenceReduction
+import Probability.SpanningForest.IntrinsicExhaustion
+import Probability.SpanningForest.Exhaustion
 
 namespace OAI
 

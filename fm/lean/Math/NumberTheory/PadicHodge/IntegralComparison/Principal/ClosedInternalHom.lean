@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.principal.ClosedScalars
-import number_theory.padic_hodge.integral_comparison.principal.InternalHom
-import number_theory.padic_hodge.integral_comparison.principal.HomEvaluation
-import number_theory.padic_hodge.integral_comparison.HomCoefficientScalarRestriction
-import number_theory.padic_hodge.integral_comparison.HomCoefficientTarget
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ClosedScalars
+import NumberTheory.PadicHodge.IntegralComparison.Principal.InternalHom
+import NumberTheory.PadicHodge.IntegralComparison.Principal.HomEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.HomCoefficientScalarRestriction
+import NumberTheory.PadicHodge.IntegralComparison.HomCoefficientTarget
 
 /-! # Closed Internal Hom -/
 

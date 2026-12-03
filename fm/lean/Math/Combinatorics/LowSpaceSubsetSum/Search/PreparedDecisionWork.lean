@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.search.PreparedDecisionRound
-import combinatorics.low_space_subset_sum.representation.RepresentationPreparationWork
-import combinatorics.low_space_subset_sum.representation.RepresentationFamilyWork
-import combinatorics.low_space_subset_sum.search.DecisionRepetition
+import Combinatorics.LowSpaceSubsetSum.Search.PreparedDecisionRound
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationPreparationWork
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationFamilyWork
+import Combinatorics.LowSpaceSubsetSum.Search.DecisionRepetition
 
 namespace OAI
 

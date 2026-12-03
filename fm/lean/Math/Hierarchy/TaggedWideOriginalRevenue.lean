@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideOriginalRoleFacts
-import hierarchy.TaggedWideStageWidthRun
-import hierarchy.TaggedWidePublishedSlots
+import Hierarchy.TaggedWideOriginalRoleFacts
+import Hierarchy.TaggedWideStageWidthRun
+import Hierarchy.TaggedWidePublishedSlots
 
 namespace OAI
 /-! # Genuine emitted positive widths and original packed port words in the dated scan -/

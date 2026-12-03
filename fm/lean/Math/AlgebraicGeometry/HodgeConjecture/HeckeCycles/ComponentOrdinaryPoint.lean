@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.OrdinaryEquiv
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.AlbaneseImage
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.ComponentIntrinsicLift
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.OrdinaryEquiv
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.AlbaneseImage
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.ComponentIntrinsicLift
 
 /-! # Component Ordinary Point -/
 

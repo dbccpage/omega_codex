@@ -1,6 +1,6 @@
-import computability.vpvnp.LivePublicPaperParser
-import computability.vpvnp.LivePublicIncidentWidth
-import computability.vpvnp.PairedChain
+import Computability.VPVNP.LivePublicPaperParser
+import Computability.VPVNP.LivePublicIncidentWidth
+import Computability.VPVNP.PairedChain
 
 /-!
 # Assembler operands for the primed pair

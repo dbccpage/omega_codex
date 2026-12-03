@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.UnboundedCaccioppoli
-import geometry.rcd.sobolev.GammaL2Bound
-import geometry.rcd.harmonic.HarmonicGrams
+import Geometry.RCD.Harmonic.UnboundedCaccioppoli
+import Geometry.RCD.Sobolev.GammaL2Bound
+import Geometry.RCD.Harmonic.HarmonicGrams
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideEdgeBasis
-import hierarchy.TaggedWideFreeEdges
+import Hierarchy.TaggedWideEdgeBasis
+import Hierarchy.TaggedWideFreeEdges
 
 namespace OAI
 /-! # The paid shorter-bank and private-switch product has one bond per emitted row -/

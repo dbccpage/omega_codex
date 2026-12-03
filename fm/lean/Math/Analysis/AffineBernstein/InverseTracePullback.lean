@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.FlatLogEuler
+import Analysis.AffineBernstein.FlatLogEuler
 
 namespace OAI
 

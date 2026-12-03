@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ZeroAmplitudeJet
-import geometry.surface_immersion.geometry.BoundaryNormalMatch
+import Geometry.SurfaceImmersion.Geometry.ZeroAmplitudeJet
+import Geometry.SurfaceImmersion.Geometry.BoundaryNormalMatch
 
 namespace OAI
 

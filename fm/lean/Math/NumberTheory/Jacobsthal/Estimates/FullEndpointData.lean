@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.paths.RawBoxRationalWitness
-import number_theory.jacobsthal.probability.FullBoxVarianceGeometry
-import number_theory.jacobsthal.sieve.EndpointCofactorSplit
+import NumberTheory.Jacobsthal.Paths.RawBoxRationalWitness
+import NumberTheory.Jacobsthal.Probability.FullBoxVarianceGeometry
+import NumberTheory.Jacobsthal.Sieve.EndpointCofactorSplit
 
 namespace OAI
 

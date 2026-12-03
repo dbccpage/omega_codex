@@ -1,4 +1,4 @@
-import hierarchy.TaggedRadixScales
+import Hierarchy.TaggedRadixScales
 
 namespace OAI
 /-! # Heights, copy counts and payloads of a physical radix pass -/

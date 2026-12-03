@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.cubical.FamilySeparation
-import representation_theory.theta.geometric.AutomorphicFamilyProducts
-import representation_theory.theta.geometric.TriplePeriodMaps
-import representation_theory.theta.geometric.AutomorphicFamilies
+import RepresentationTheory.Theta.Geometric.Cubical.FamilySeparation
+import RepresentationTheory.Theta.Geometric.AutomorphicFamilyProducts
+import RepresentationTheory.Theta.Geometric.TriplePeriodMaps
+import RepresentationTheory.Theta.Geometric.AutomorphicFamilies
 
 /-! # Triple Embedding -/
 

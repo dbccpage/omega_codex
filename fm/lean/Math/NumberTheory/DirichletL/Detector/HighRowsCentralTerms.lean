@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.HighRowsSelectedTerms
+import NumberTheory.DirichletL.Detector.HighRowsSelectedTerms
 
 namespace OAI
 

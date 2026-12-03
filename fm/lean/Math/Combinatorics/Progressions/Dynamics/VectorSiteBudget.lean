@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.SpatialSiteShift
+import Combinatorics.Progressions.Geometry.SpatialSiteShift
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.ProductSamplingWeightTests
-import analysis.irrational_rotation.sampling.TestedSamplingMoments
+import Analysis.IrrationalRotation.Sampling.ProductSamplingWeightTests
+import Analysis.IrrationalRotation.Sampling.TestedSamplingMoments
 
 namespace OAI
 

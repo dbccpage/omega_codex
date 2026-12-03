@@ -1,4 +1,4 @@
-import combinatorics.complete_crossing.Triangle
+import Combinatorics.CompleteCrossing.Triangle
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

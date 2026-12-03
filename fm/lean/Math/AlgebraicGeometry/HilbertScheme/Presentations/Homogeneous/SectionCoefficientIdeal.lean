@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.SectionCoefficientIdeal
-import algebraic_geometry.hilbert_scheme.presentations.graded.BaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.SectionCoefficientIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.BaseChange
 
 /-! # Section Coefficient Ideal -/
 

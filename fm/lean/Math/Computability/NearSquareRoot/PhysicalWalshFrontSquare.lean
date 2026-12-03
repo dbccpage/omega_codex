@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshFrontNamed
-import computability.near_square_root.PhysicalWalshFrontSquareSelector
-import computability.near_square_root.PhysicalWalshXorSquareClock
+import Computability.NearSquareRoot.PhysicalWalshFrontNamed
+import Computability.NearSquareRoot.PhysicalWalshFrontSquareSelector
+import Computability.NearSquareRoot.PhysicalWalshXorSquareClock
 
 /-! # Uniform square-log dispatch for the native Walsh gate -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalStableSortRAM
-import hierarchy.DescentTerminalExteriorPackets
-import hierarchy.DescentTerminalPublicWordRAM
+import Hierarchy.DescentTerminalStableSortRAM
+import Hierarchy.DescentTerminalExteriorPackets
+import Hierarchy.DescentTerminalPublicWordRAM
 
 namespace OAI
 /-! # End-to-end native publication of aggregate exterior rows after the basis remix -/

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingTemplateTransferSupport
-import number_theory.ostmann.arithmetic.MovingFullTransformTransfer
-import number_theory.ostmann.arithmetic.MovingTemplateTransferRaw
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateTransferSupport
+import NumberTheory.Ostmann.Arithmetic.MovingFullTransformTransfer
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateTransferRaw
 
 namespace OAI
 

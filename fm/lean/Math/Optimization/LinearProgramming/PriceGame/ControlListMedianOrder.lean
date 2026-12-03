@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.TrialExecutionTypes
+import Optimization.LinearProgramming.PriceGame.TrialExecutionTypes
 import Mathlib.Data.List.Sort
 
 namespace OAI

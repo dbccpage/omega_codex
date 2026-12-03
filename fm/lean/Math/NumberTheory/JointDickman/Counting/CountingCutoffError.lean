@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.RampedCandidate
-import number_theory.joint_dickman.counting.PeriodicCountingBand
+import NumberTheory.JointDickman.Amplification.RampedCandidate
+import NumberTheory.JointDickman.Counting.PeriodicCountingBand
 
 namespace OAI
 

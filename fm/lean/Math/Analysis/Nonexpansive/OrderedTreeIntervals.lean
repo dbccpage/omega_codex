@@ -1,4 +1,4 @@
-import analysis.nonexpansive.OrderedTree
+import Analysis.Nonexpansive.OrderedTree
 import Mathlib.Data.Finset.Max
 
 namespace OAI

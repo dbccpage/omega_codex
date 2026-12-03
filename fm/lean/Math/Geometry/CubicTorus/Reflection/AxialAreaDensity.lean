@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.PlanarRadialDownset
+import Geometry.CubicTorus.Profiles.PlanarRadialDownset
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.exterior.KoszulResolution
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.KoszulResolution
 
 /-! # Koszul Basis Resolution -/
 

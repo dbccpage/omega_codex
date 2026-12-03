@@ -1,6 +1,6 @@
-import hierarchy.TraceShrinkRetained
-import three_flat.diagonal.ShrinkNativeHalfRows
-import three_flat.diagonal.PhysicalMoveShrinkWidth
+import Hierarchy.TraceShrinkRetained
+import ThreeFlat.Diagonal.ShrinkNativeHalfRows
+import ThreeFlat.Diagonal.PhysicalMoveShrinkWidth
 
 namespace OAI
 /-! # Reopening the half-edge rows written by a shrink step at the trace width -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveSurfaceChartStep
+import Analysis.RieszRectifiability.Restart.ActiveSurfaceChartStep
 
 namespace OAI
 

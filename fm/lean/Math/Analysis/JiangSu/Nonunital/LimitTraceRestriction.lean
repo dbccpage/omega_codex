@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.nonunital.QuotientSurjective
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Nonunital.QuotientSurjective
 
 namespace OAI
 

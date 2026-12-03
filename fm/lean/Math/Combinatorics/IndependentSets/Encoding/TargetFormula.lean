@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.Model
-import combinatorics.independent_sets.encoding.Target
+import Combinatorics.IndependentSets.Model
+import Combinatorics.IndependentSets.Encoding.Target
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.gluing.ContourWords
+import Probability.CriticalPercolation.Gluing.ContourWords
 
 namespace OAI
 

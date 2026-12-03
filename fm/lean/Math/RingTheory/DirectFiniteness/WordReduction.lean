@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.WordDiagrams
+import RingTheory.DirectFiniteness.WordDiagrams
 
 namespace OAI
 

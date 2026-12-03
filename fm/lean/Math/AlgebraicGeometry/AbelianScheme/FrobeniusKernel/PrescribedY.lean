@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedQuotientPoint
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleLineMultisetTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedQuotientPoint
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleLineMultisetTransport
 
 /-! # Prescribed Y -/
 

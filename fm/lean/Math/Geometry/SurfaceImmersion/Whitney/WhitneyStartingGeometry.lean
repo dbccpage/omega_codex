@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.C1ImmersionApproximation
-import geometry.surface_immersion.geometry.PublishedInputs
-import geometry.surface_immersion.atlas.SphericalMetricPhaseData
+import Geometry.SurfaceImmersion.Geometry.C1ImmersionApproximation
+import Geometry.SurfaceImmersion.Geometry.PublishedInputs
+import Geometry.SurfaceImmersion.Atlas.SphericalMetricPhaseData
 
 namespace OAI
 

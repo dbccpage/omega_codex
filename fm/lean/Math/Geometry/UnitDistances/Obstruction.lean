@@ -1,4 +1,4 @@
-import geometry.unit_distances.Blocks
+import Geometry.UnitDistances.Blocks
 
 namespace OAI
 

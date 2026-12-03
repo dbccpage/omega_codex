@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.RepeatedPrimeGroups
+import NumberTheory.Ostmann.Construction.RepeatedPrimeGroups
 
 namespace OAI
 

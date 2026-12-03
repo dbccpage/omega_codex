@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.IntrinsicPrincipalDimension
-import algebraic_geometry.intersection_theory.projection_formula.IntrinsicParameterLength
-import algebraic_geometry.intersection_theory.projection_formula.FiberPrimeTor
-import algebraic_geometry.intersection_theory.projection_formula.flat.AffineParameter
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IntrinsicPrincipalDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IntrinsicParameterLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FiberPrimeTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.AffineParameter
 
 /-! # Intrinsic Fiber Weighted Euler -/
 

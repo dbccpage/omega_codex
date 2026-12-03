@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.VerticalBinKernel
+import Analysis.LipschitzHilbert.Fourier.VerticalBinKernel
 
 namespace OAI
 

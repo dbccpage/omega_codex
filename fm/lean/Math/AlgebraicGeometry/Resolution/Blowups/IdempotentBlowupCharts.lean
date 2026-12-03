@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.blowup.Localization
-import algebraic_geometry.resolution.blowups.boundary.MonomialTransform
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Localization
+import AlgebraicGeometry.Resolution.Blowups.Boundary.MonomialTransform
 import Mathlib.RingTheory.RingHom.Etale
 
 /-! # Idempotent Blowup Charts -/

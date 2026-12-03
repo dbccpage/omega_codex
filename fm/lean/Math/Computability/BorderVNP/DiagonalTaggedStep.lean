@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTaggedRound
-import computability.border_vnp.DiagonalPowerCopies
-import computability.border_vnp.ShortenPlacedStep
+import Computability.BorderVNP.DiagonalTaggedRound
+import Computability.BorderVNP.DiagonalPowerCopies
+import Computability.BorderVNP.ShortenPlacedStep
 
 /-! # Conditioned input entries on the very same step as the physical pack geometry -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.PullbackPointMorphism
-import algebraic_geometry.picard.poincare_bundle.geometric.KernelLinearization
-import algebraic_geometry.picard.poincare_bundle.DescentReindexing
+import AlgebraicGeometry.PELModuli.IntegralModel.PullbackPointMorphism
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.KernelLinearization
+import AlgebraicGeometry.Picard.PoincareBundle.DescentReindexing
 
 /-! # Pullback Point Morphism Over -/
 

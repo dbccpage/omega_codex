@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.IdealOrder
-import algebraic_geometry.hilbert_scheme.presentations.affine.HomogeneousCoordinateBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.IdealOrder
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.HomogeneousCoordinateBaseChange
 
 /-! # Projective Ideal Coordinates -/
 

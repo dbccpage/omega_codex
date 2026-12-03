@@ -1,4 +1,4 @@
-import computability.mean_payoff.Stack
+import Computability.MeanPayoff.Stack
 
 namespace OAI
 

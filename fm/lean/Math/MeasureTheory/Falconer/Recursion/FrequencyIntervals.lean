@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.FrequencyShell
+import MeasureTheory.Falconer.Shells.FrequencyShell
 
 namespace OAI
 

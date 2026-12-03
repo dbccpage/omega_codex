@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.SobolevMultiplierProduct
-import geometry.rcd.sobolev.HessianLaplacianPairing
+import Geometry.RCD.Sobolev.SobolevMultiplierProduct
+import Geometry.RCD.Sobolev.HessianLaplacianPairing
 
 namespace OAI
 

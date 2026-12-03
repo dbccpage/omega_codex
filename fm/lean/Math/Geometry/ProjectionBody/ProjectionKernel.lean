@@ -1,4 +1,4 @@
-import geometry.projection_body.Definitions
+import Geometry.ProjectionBody.Definitions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.ExtArrow
-import topology.artin_groups.harmonic.PositivePrefixMulLeft
+import Topology.ArtinGroups.Quivers.ExtArrow
+import Topology.ArtinGroups.Harmonic.PositivePrefixMulLeft
 
 namespace OAI
 

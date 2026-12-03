@@ -1,4 +1,4 @@
-import analysis.quantum.dimension_ten.PencilModel
+import Analysis.Quantum.DimensionTen.PencilModel
 
 namespace OAI
 

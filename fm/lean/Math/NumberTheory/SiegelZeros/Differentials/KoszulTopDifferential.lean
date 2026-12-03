@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.structure.KoszulTopTerm
+import NumberTheory.SiegelZeros.Structure.KoszulTopTerm
 
 namespace OAI
 

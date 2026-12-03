@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective_twist.IntersectionMaps
-import algebraic_geometry.comparison.betti.projective_twist.AcyclicCover
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.IntersectionMaps
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.AcyclicCover
 
 /-! # Cech Coordinates -/
 

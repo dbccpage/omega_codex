@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.relative.HodgePointMap
-import representation_theory.theta.geometric.intrinsic.BetweenCenter
-import representation_theory.theta.geometric.PresentedLevelComparison
+import RepresentationTheory.Theta.Geometric.Relative.HodgePointMap
+import RepresentationTheory.Theta.Geometric.Intrinsic.BetweenCenter
+import RepresentationTheory.Theta.Geometric.PresentedLevelComparison
 
 /-! # Hodge Level -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.ReferenceLineTranslation
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.FamilySheafMaps
+import AlgebraicGeometry.Picard.ThetaConstruction.ReferenceLineTranslation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.FamilySheafMaps
 
 /-! # Reference Line Values -/
 

@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.Young
-import analysis.fourier.local_smoothing.L2
+import Analysis.Fourier.WavePackets.Young
+import Analysis.Fourier.LocalSmoothing.L2
 
 open OAI.Analysis.Fourier.Wave
 

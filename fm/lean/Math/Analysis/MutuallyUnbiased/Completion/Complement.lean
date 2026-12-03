@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.completion.Superoperator
+import Analysis.MutuallyUnbiased.Completion.Superoperator
 
 namespace OAI
 

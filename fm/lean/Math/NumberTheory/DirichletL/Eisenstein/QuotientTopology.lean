@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.HighKernelGeometry
+import NumberTheory.DirichletL.QuadraticSieve.HighKernelGeometry
 
 namespace OAI
 

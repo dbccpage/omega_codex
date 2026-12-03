@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.LocalDoubleCurveLift
-import geometry.surface_immersion.whitney.DoubleCurveParameter
+import Geometry.SurfaceImmersion.Whitney.LocalDoubleCurveLift
+import Geometry.SurfaceImmersion.Whitney.DoubleCurveParameter
 
 namespace OAI
 

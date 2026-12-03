@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedRawDonor
-import hierarchy.DescentPackedReverseMatch
+import Hierarchy.DescentPackedRawDonor
+import Hierarchy.DescentPackedReverseMatch
 
 namespace OAI
 /-! # The ordinary donor panel carries the actual three old cluster anchors -/

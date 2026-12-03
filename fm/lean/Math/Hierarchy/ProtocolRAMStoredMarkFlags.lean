@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseShelfRecords
-import hierarchy.ProtocolRAMPurchaseMarks
+import Hierarchy.ProtocolRAMPurchaseShelfRecords
+import Hierarchy.ProtocolRAMPurchaseMarks
 
 namespace OAI
 /-! # Original signed purchase strata and their physical flag words -/

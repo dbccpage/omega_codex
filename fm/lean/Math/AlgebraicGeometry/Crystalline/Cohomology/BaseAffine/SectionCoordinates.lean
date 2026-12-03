@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.CoordinateSections
-import algebraic_geometry.crystalline.cohomology.base_affine.SectionTowers
+import NumberTheory.PadicHodge.IntegralComparison.Affine.CoordinateSections
+import AlgebraicGeometry.Crystalline.Cohomology.BaseAffine.SectionTowers
 import Mathlib.RingTheory.Etale.Basic
 
 /-! # Section Coordinates -/

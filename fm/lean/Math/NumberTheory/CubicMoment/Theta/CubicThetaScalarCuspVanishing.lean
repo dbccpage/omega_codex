@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCompactCuspCutoff
-import number_theory.cubic_moment.theta.CubicThetaCompactHeight
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactCuspCutoff
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactHeight
 
 namespace OAI
 

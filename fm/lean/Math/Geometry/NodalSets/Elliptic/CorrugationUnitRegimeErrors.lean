@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.CorrugationFrameBounds
-import geometry.nodal_sets.charts.CorrugationMetricErrorRescale
-import geometry.nodal_sets.elliptic.CorrugationOldData
+import Geometry.NodalSets.Charts.CorrugationFrameBounds
+import Geometry.NodalSets.Charts.CorrugationMetricErrorRescale
+import Geometry.NodalSets.Elliptic.CorrugationOldData
 
 namespace OAI
 

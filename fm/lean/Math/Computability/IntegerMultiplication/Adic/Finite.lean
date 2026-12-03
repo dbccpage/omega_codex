@@ -1,5 +1,5 @@
-import computability.integer_multiplication.adic.Words
-import computability.integer_multiplication.bits.Small -- fin codec
+import Computability.IntegerMultiplication.Adic.Words
+import Computability.IntegerMultiplication.Bits.Small -- fin codec
 
 namespace OAI
 namespace Computability

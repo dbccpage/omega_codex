@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.integral.ClosedImageDimension
-import algebraic_geometry.divisors.line_bundles.integral.PulledSupport
-import algebraic_geometry.cycle_class.thom.scheme.ProductDimension
+import AlgebraicGeometry.Divisors.LineBundles.Integral.ClosedImageDimension
+import AlgebraicGeometry.Divisors.LineBundles.Integral.PulledSupport
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ProductDimension
 
 /-! # Product Fiber Support Dimension -/
 

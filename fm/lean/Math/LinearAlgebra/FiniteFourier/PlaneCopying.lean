@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.Geometry
-import linear_algebra.spectral_books.PlacedLabelCopy
-import linear_algebra.spectral_books.TriangleSemiperimeter
+import LinearAlgebra.FiniteFourier.Geometry
+import LinearAlgebra.SpectralBooks.PlacedLabelCopy
+import LinearAlgebra.SpectralBooks.TriangleSemiperimeter
 
 /-! # Copying a common basis label in the spectral plane
 

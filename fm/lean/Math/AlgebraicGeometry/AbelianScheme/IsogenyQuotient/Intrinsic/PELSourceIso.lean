@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.PELBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SourceTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.PELBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SourceTransport
 
 /-! # PEL Source Iso -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.SuffixDescendants
-import measure_theory.falconer_completion.measures.Ambient
+import MeasureTheory.FalconerCompletion.Graphs.SuffixDescendants
+import MeasureTheory.FalconerCompletion.Measures.Ambient
 
 namespace OAI
 

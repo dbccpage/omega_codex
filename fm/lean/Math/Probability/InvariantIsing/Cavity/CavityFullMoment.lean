@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySpectralMoment
-import probability.invariant_ising.cavity.CavityFullTilt
+import Probability.InvariantIsing.Cavity.CavitySpectralMoment
+import Probability.InvariantIsing.Cavity.CavityFullTilt
 
 namespace OAI
 

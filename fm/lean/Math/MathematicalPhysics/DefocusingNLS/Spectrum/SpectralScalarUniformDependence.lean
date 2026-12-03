@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarIntervalStability
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarIntervalStability
 import Mathlib.Topology.UniformSpace.UniformConvergence
 
 namespace OAI

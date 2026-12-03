@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.BoundaryArcComplement
+import Analysis.CircleDomains.Topology.BoundaryArcComplement
 
 namespace OAI
 

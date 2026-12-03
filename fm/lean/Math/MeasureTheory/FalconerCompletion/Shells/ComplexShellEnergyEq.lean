@@ -1,12 +1,12 @@
 import Mathlib
-import measure_theory.falconer.fourier.LowFrequencyKernel
-import measure_theory.falconer.fourier.MeasureKernelConvolution
-import measure_theory.falconer.graphs.SourceSpatialEnergy
-import measure_theory.falconer.Model
-import measure_theory.falconer.shells.ShellKernels
-import measure_theory.falconer.shells.Shells
-import measure_theory.falconer.shells.SmoothShellPartition
-import measure_theory.falconer_completion.angular.InverseAdd
+import MeasureTheory.Falconer.Fourier.LowFrequencyKernel
+import MeasureTheory.Falconer.Fourier.MeasureKernelConvolution
+import MeasureTheory.Falconer.Graphs.SourceSpatialEnergy
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Shells.ShellKernels
+import MeasureTheory.Falconer.Shells.Shells
+import MeasureTheory.Falconer.Shells.SmoothShellPartition
+import MeasureTheory.FalconerCompletion.Angular.InverseAdd
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.FragmentBucketWordImage
-import computability.border_vnp.FiniteEvaluatorSparseProgram
-import computability.border_vnp.FiniteEvaluatorTaskCubeRun
-import computability.border_vnp.RoutingISAScheduleClockArgumentVisits
+import Computability.BorderVNP.FragmentBucketWordImage
+import Computability.BorderVNP.FiniteEvaluatorSparseProgram
+import Computability.BorderVNP.FiniteEvaluatorTaskCubeRun
+import Computability.BorderVNP.RoutingISAScheduleClockArgumentVisits
 
 /-! # Native returns from the five public sparse task producers
 

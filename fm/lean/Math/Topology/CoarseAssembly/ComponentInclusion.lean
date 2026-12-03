@@ -1,5 +1,5 @@
-import topology.coarse_assembly.RipsFamilyRestriction
-import topology.coarse_assembly.RoeInclusion
+import Topology.CoarseAssembly.RipsFamilyRestriction
+import Topology.CoarseAssembly.RoeInclusion
 
 namespace OAI
 

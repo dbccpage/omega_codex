@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RegularDualRepresentation
+import GroupTheory.PolycyclicRecognition.Algebra.RegularDualRepresentation
 import Mathlib.Algebra.MonoidAlgebra.Module
 import Mathlib.LinearAlgebra.Pi
 

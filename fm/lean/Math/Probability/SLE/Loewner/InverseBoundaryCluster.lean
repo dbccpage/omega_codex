@@ -1,4 +1,4 @@
-import probability.sle.loewner.InverseBoundaryBound
+import Probability.SLE.Loewner.InverseBoundaryBound
 
 namespace OAI
 

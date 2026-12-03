@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.AxisParameterCoordinates
+import Geometry.SurfaceImmersion.Atlas.AxisParameterCoordinates
 
 namespace OAI
 

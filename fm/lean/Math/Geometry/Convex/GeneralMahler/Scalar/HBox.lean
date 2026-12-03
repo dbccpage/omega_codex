@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.scalar.HSeries
-import geometry.convex.general_mahler.intervals.Log
+import Geometry.Convex.GeneralMahler.Scalar.HSeries
+import Geometry.Convex.GeneralMahler.Intervals.Log
 
 namespace OAI
 namespace GeneralMahler.SCal

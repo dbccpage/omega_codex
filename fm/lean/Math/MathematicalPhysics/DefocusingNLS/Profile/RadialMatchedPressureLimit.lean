@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialShootingPressureLimit
-import mathematical_physics.defocusing_nls.profile.RadialUniformExteriorPressure
+import MathematicalPhysics.DefocusingNLS.Profile.RadialShootingPressureLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformExteriorPressure
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

@@ -1,6 +1,6 @@
-import representation_theory.foulkes_howe.BinaryFactorization
-import representation_theory.foulkes_howe.DiagonalCoefficient
-import representation_theory.foulkes_howe.Multiplication
+import RepresentationTheory.FoulkesHowe.BinaryFactorization
+import RepresentationTheory.FoulkesHowe.DiagonalCoefficient
+import RepresentationTheory.FoulkesHowe.Multiplication
 
 namespace OAI
 

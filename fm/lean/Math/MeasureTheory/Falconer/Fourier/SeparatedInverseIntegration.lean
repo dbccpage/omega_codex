@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.InverseSphereFubini
-import measure_theory.falconer.estimates.PatchedInverseFactors
+import MeasureTheory.Falconer.Angular.InverseSphereFubini
+import MeasureTheory.Falconer.Estimates.PatchedInverseFactors
 
 namespace OAI
 

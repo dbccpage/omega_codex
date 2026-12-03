@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.gaussian.GaussianSecondStep
-import probability.sk_barriers.calculus.ParameterComposition
-import probability.sk_barriers.calculus.ParameterIntegral
-import probability.sk_barriers.calculus.ParameterLinear
+import Probability.SKBarriers.Gaussian.GaussianSecondStep
+import Probability.SKBarriers.Calculus.ParameterComposition
+import Probability.SKBarriers.Calculus.ParameterIntegral
+import Probability.SKBarriers.Calculus.ParameterLinear
 
 namespace OAI
 

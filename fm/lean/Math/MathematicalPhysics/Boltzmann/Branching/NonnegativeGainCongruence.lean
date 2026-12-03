@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.CarlemanOperator
-import mathematical_physics.boltzmann.collision.CollisionMeasure
+import MathematicalPhysics.Boltzmann.Collision.CarlemanOperator
+import MathematicalPhysics.Boltzmann.Collision.CollisionMeasure
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.component.ChoiceBounds
-import algebraic_geometry.resolution.blowups.coefficient.Bound
-import algebraic_geometry.resolution.blowups.HomogenizationTangent
+import AlgebraicGeometry.Resolution.Blowups.Component.ChoiceBounds
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.Bound
+import AlgebraicGeometry.Resolution.Blowups.HomogenizationTangent
 
 /-! # Minimal Coefficient Bound -/
 

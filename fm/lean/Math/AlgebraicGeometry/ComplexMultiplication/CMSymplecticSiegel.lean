@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.CMSiegelMatrix
+import AlgebraicGeometry.ComplexMultiplication.CMSiegelMatrix
 import Mathlib.LinearAlgebra.SymplecticGroup
 import Mathlib.Tactic.NoncommRing
 

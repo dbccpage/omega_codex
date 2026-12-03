@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.model.Product
-import analysis.irrational_rotation.operators.ScalarMultiplierCommutation
-import analysis.irrational_rotation.analysis.ScalarMultiplierFields
-import analysis.irrational_rotation.analysis.GeneratedVonNeumann
-import analysis.irrational_rotation.rotation.FieldDiagonal
+import Analysis.IrrationalRotation.Model.Product
+import Analysis.IrrationalRotation.Operators.ScalarMultiplierCommutation
+import Analysis.IrrationalRotation.Analysis.ScalarMultiplierFields
+import Analysis.IrrationalRotation.Analysis.GeneratedVonNeumann
+import Analysis.IrrationalRotation.Rotation.FieldDiagonal
 
 namespace OAI
 

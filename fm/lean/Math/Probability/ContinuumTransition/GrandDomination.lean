@@ -1,4 +1,4 @@
-import probability.continuum_transition.GrandFinite
+import Probability.ContinuumTransition.GrandFinite
 
 namespace OAI
 

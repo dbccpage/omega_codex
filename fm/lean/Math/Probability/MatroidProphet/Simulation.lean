@@ -1,4 +1,4 @@
-import probability.matroid_prophet.Information
+import Probability.MatroidProphet.Information
 import Mathlib.Probability.Independence.Basic
 
 namespace OAI

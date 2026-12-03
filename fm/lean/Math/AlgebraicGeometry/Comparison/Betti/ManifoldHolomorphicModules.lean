@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.FunctionMultiplication
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FunctionMultiplication
 
 /-! # Manifold Holomorphic Modules -/
 

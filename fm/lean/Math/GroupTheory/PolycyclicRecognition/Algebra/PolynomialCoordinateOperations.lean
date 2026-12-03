@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialIntegerGrid
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialIntegerGrid
 import Mathlib.LinearAlgebra.StdBasis
 import Mathlib.LinearAlgebra.BilinearMap
 import Mathlib.Tactic.Ring

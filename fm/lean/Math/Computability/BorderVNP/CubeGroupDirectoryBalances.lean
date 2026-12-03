@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeGroupDirectoryWords
+import Computability.BorderVNP.CubeGroupDirectoryWords
 
 /-! # Balanced incoming loads on the native seven-word delivery array
 

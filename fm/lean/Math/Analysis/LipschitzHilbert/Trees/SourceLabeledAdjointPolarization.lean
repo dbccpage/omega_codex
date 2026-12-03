@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledPolarization
-import analysis.lipschitz_hilbert.trees.SourceOrdinaryAdjoint
-import analysis.lipschitz_hilbert.trees.SourceLabeledCrossIdentity
+import Analysis.LipschitzHilbert.Trees.SourceLabeledPolarization
+import Analysis.LipschitzHilbert.Trees.SourceOrdinaryAdjoint
+import Analysis.LipschitzHilbert.Trees.SourceLabeledCrossIdentity
 
 namespace OAI
 

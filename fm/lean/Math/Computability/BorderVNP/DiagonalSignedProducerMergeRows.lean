@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedSparseVisit
-import computability.border_vnp.DiagonalSignedReportPacketMemory
+import Computability.BorderVNP.DiagonalSignedSparseVisit
+import Computability.BorderVNP.DiagonalSignedReportPacketMemory
 
 /-! # The two real task headers on a returning signed report and fragment scan -/
 

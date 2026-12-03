@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.Radical.Basic
-import number_theory.dirichlet_l.moments.CommonMaskEnergy
-import number_theory.dirichlet_l.moments.RadialEligibleEnergy
-import number_theory.dirichlet_l.moments.CommonRadialData
+import NumberTheory.DirichletL.Moments.CommonMaskEnergy
+import NumberTheory.DirichletL.Moments.RadialEligibleEnergy
+import NumberTheory.DirichletL.Moments.CommonRadialData
 
 namespace OAI
 

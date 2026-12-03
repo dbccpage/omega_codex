@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarPolynomialTail
+import Probability.InvariantIsing.Haar.HaarPolynomialTail
 
 namespace OAI
 

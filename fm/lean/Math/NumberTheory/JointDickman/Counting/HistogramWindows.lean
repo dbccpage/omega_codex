@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.EndpointHistogramIdentity
-import number_theory.joint_dickman.probability.HistogramScaleDecay
+import NumberTheory.JointDickman.Probability.EndpointHistogramIdentity
+import NumberTheory.JointDickman.Probability.HistogramScaleDecay
 
 namespace OAI
 

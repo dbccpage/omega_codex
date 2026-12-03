@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.AddedCoordinateCharts
-import algebraic_geometry.hilbert_scheme.presentations.PiSupportedEquiv
-import algebraic_geometry.hilbert_scheme.presentations.cech.CechDifferential
+import AlgebraicGeometry.HilbertScheme.Presentations.AddedCoordinateCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.PiSupportedEquiv
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.CechDifferential
 
 /-! # Added Cech Kernel -/
 

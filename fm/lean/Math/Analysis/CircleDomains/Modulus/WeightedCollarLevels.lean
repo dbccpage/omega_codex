@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CoareaInput
-import analysis.circle_domains.sobolev.SmoothContours
+import Analysis.CircleDomains.Sobolev.CoareaInput
+import Analysis.CircleDomains.Sobolev.SmoothContours
 
 namespace OAI
 

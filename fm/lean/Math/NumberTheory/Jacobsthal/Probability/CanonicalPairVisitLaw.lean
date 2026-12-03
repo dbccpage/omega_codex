@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.ConsecutivePowerProjection
+import NumberTheory.Jacobsthal.Estimates.ConsecutivePowerProjection
 
 namespace OAI
 

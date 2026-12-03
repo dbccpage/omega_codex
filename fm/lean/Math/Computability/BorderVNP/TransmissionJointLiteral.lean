@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionReferencePacket
-import computability.border_vnp.TransmissionSiteStrings
-import computability.border_vnp.GeometryAdviceLiteral
+import Computability.BorderVNP.TransmissionReferencePacket
+import Computability.BorderVNP.TransmissionSiteStrings
+import Computability.BorderVNP.GeometryAdviceLiteral
 
 /-! # Joint placement of self-reading program, wide advice and private site descriptions
 

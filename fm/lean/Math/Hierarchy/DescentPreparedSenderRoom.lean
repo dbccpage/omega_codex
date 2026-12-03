@@ -1,6 +1,6 @@
-import hierarchy.DescentPreparedSenderPrior
-import hierarchy.DescentRootOperandRoom
-import hierarchy.DescentPackedMatchChooserFrame
+import Hierarchy.DescentPreparedSenderPrior
+import Hierarchy.DescentRootOperandRoom
+import Hierarchy.DescentPackedMatchChooserFrame
 
 namespace OAI
 /-! # Address bounds of the sender board carried out of the original reset roots -/

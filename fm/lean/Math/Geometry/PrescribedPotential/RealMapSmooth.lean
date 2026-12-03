@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.CircleRadialCalculus
-import geometry.prescribed_potential.CompletedRealification
-import geometry.prescribed_potential.NonlinearRemainder
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.RealNonlinearCommutator
+import Geometry.PrescribedPotential.CircleRadialCalculus
+import Geometry.PrescribedPotential.CompletedRealification
+import Geometry.PrescribedPotential.NonlinearRemainder
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.RealNonlinearCommutator
 
 namespace OAI
 

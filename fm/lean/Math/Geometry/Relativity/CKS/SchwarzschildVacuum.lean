@@ -1,4 +1,4 @@
-import geometry.relativity.cks.SchwarzschildVacuumSpherical
+import Geometry.Relativity.CKS.SchwarzschildVacuumSpherical
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.BoundaryFilling
+import RingTheory.DirectFiniteness.BoundaryFilling
 
 namespace OAI
 

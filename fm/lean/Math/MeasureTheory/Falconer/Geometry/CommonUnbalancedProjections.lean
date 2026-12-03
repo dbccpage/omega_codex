@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.UnbalancedRatioNormalization
+import MeasureTheory.Falconer.Geometry.UnbalancedRatioNormalization
 
 namespace OAI
 

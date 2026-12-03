@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.Quantiles
+import Analysis.LipschitzHilbert.Phase.Quantiles
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Finset.Sort
 

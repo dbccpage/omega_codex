@@ -1,5 +1,5 @@
-import combinatorics.crossing.TransversalityStability
-import combinatorics.crossing.PolygonStability
+import Combinatorics.Crossing.TransversalityStability
+import Combinatorics.Crossing.PolygonStability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.classical_on.BlockGeometry
+import Probability.ClassicalON.BlockGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.UniformPrimeProgressions
-import number_theory.ostmann.arithmetic.ArithmeticErrorRates
+import NumberTheory.Ostmann.ZeroDensity.UniformPrimeProgressions
+import NumberTheory.Ostmann.Arithmetic.ArithmeticErrorRates
 
 namespace OAI
 

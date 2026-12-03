@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ComparisonIntrinsicClass
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.Comap
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlbaneseModel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ComparisonIntrinsicClass
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.Comap
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlbaneseModel
 
 /-! # Comparison -/
 

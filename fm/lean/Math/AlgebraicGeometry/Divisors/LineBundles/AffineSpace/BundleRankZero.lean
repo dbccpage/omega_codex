@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.AffineSpaceBaseChange
-import algebraic_geometry.divisors.line_bundles.relative.AffineIsomorphism
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpaceBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Relative.AffineIsomorphism
 
 /-! # Bundle Rank Zero -/
 

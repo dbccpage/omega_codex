@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.RegularizedLogLevi
-import algebraic_geometry.divisor_class.chern.RealScalarCurvatureHessian
+import AlgebraicGeometry.DivisorClass.Chern.RegularizedLogLevi
+import AlgebraicGeometry.DivisorClass.Chern.RealScalarCurvatureHessian
 
 /-! # Regularized Log Positive -/
 

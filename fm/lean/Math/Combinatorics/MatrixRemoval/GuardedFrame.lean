@@ -1,5 +1,5 @@
-import combinatorics.matrix_removal.BodyExtension
-import combinatorics.matrix_removal.PathPropagation
+import Combinatorics.MatrixRemoval.BodyExtension
+import Combinatorics.MatrixRemoval.PathPropagation
 
 namespace OAI
 

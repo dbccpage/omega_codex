@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.GeneratingComplex
-import algebraic_geometry.pel_moduli.integral_model.ConstructionWordComparison
-import algebraic_geometry.pel_moduli.integral_model.AlbaneseIsogeny
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.GeneratingComplex
+import AlgebraicGeometry.PELModuli.IntegralModel.ConstructionWordComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.AlbaneseIsogeny
 
 /-! # Albanese Arithmetic Isogeny -/
 

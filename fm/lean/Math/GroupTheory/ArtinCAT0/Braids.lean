@@ -1,4 +1,4 @@
-import group_theory.artin_cat0.Pairing
+import GroupTheory.ArtinCAT0.Pairing
 
 namespace OAI
 
