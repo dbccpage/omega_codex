@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.bases.Tensor
-import analysis.mutually_unbiased.bases.SmallMatrices
+import Analysis.MutuallyUnbiased.Bases.Tensor
+import Analysis.MutuallyUnbiased.Bases.SmallMatrices
 
 namespace OAI
 

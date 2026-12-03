@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.arithmetic.LatticeCounting
-import group_theory.simple_amenable.arithmetic.PropagationArithmetic
+import GroupTheory.SimpleAmenable.Arithmetic.LatticeCounting
+import GroupTheory.SimpleAmenable.Arithmetic.PropagationArithmetic
 
 namespace OAI
 

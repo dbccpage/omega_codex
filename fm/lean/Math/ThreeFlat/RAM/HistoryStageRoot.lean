@@ -1,7 +1,7 @@
-import three_flat.ram.HistoryNodeValue
-import three_flat.ram.HistoryBoundedJoin
-import three_flat.ram.HistoryPortMap
-import three_flat.diagonal.HistoryPackedSources
+import ThreeFlat.RAM.HistoryNodeValue
+import ThreeFlat.RAM.HistoryBoundedJoin
+import ThreeFlat.RAM.HistoryPortMap
+import ThreeFlat.Diagonal.HistoryPackedSources
 
 namespace OAI
 /-! # Addressing the kernel and every actual old child of a chronological site -/

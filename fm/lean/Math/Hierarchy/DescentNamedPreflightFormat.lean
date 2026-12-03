@@ -1,7 +1,7 @@
-import hierarchy.DescentCensusPrecision
-import hierarchy.DescentTerminalPreflightAges
-import hierarchy.DescentTerminalIssuedScale
-import hierarchy.DescentTerminalPointerWordRoom
+import Hierarchy.DescentCensusPrecision
+import Hierarchy.DescentTerminalPreflightAges
+import Hierarchy.DescentTerminalIssuedScale
+import Hierarchy.DescentTerminalPointerWordRoom
 
 namespace OAI
 /-! # Public register dimensions printed by the named terminal prologue -/

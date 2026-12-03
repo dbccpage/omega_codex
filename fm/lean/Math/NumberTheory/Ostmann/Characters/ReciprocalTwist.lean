@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.AffineMean
+import NumberTheory.Ostmann.Characters.AffineMean
 
 namespace OAI
 

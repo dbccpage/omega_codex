@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.SourceBlockFibreBound
+import NumberTheory.Jacobsthal.Partitions.SourceBlockFibreBound
 
 namespace OAI
 

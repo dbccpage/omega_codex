@@ -1,4 +1,4 @@
-import group_theory.universal_group.MilnorControl
+import GroupTheory.UniversalGroup.MilnorControl
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.EligibleBatchAgreement
+import SetTheory.PartitionPrinciple.Geometry.EligibleBatchAgreement
 
 namespace OAI
 

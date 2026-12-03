@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.FreeSurjectiveImage
+import Analysis.FreeWords.FreeSurjectiveImage
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.AverageMajorant
+import MathematicalPhysics.Boltzmann.Branching.AverageMajorant
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 
 namespace OAI

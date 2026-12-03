@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeWordSlice
-import computability.vpvnp.RAMProgram
+import Computability.VPVNP.RAMTapeWordSlice
+import Computability.VPVNP.RAMProgram
 
 /-!
 # Logical shifts on fixed-width bit tapes

@@ -1,6 +1,6 @@
-import three_flat.diagonal.TickWorkspace
-import three_flat.diagonal.InitialMetadataActual
-import three_flat.diagonal.NavigationNodeArchive
+import ThreeFlat.Diagonal.TickWorkspace
+import ThreeFlat.Diagonal.InitialMetadataActual
+import ThreeFlat.Diagonal.NavigationNodeArchive
 
 namespace OAI
 /-! # The initial node bank fits in S49 and preserves the complete mounted navigation prefix -/

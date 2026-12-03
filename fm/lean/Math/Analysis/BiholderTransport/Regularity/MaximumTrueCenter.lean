@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.regularity.CenterSequenceOriginalLimit
-import analysis.biholder_transport.regularity.MaximumEndpoint
-import analysis.biholder_transport.calculus.MaximumScalarJets
-import analysis.biholder_transport.regularity.MaximumCenterLimit
-import analysis.biholder_transport.regularity.MaximumCenterRegular
+import Analysis.BiholderTransport.Regularity.CenterSequenceOriginalLimit
+import Analysis.BiholderTransport.Regularity.MaximumEndpoint
+import Analysis.BiholderTransport.Calculus.MaximumScalarJets
+import Analysis.BiholderTransport.Regularity.MaximumCenterLimit
+import Analysis.BiholderTransport.Regularity.MaximumCenterRegular
 
 namespace OAI
 

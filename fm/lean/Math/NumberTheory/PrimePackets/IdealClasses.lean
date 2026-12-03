@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.NormalClosure
+import NumberTheory.PrimePackets.NormalClosure
 
 namespace OAI
 

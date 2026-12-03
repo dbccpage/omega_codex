@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.EmptyCoefficientBase
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Morphisms
-import algebraic_geometry.pel_moduli.integral_model.group.BaseChangeComparisons
+import AlgebraicGeometry.PELModuli.CMPoints.EmptyCoefficientBase
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Morphisms
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.BaseChangeComparisons
 
 /-! # Fixed Coefficient Models -/
 

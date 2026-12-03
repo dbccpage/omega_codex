@@ -1,4 +1,4 @@
-import computability.vpvnp.Barycenter
+import Computability.VPVNP.Barycenter
 import Mathlib.Analysis.Real.Sqrt
 
 /-!

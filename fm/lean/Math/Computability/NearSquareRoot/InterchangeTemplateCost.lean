@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeConfiguredBatch
-import computability.near_square_root.InterchangeVerifiedAtlas
-import computability.near_square_root.InterchangeROMRepairLowerSizes
-import computability.near_square_root.ScheduleGeneratorStage
+import Computability.NearSquareRoot.InterchangeConfiguredBatch
+import Computability.NearSquareRoot.InterchangeVerifiedAtlas
+import Computability.NearSquareRoot.InterchangeROMRepairLowerSizes
+import Computability.NearSquareRoot.ScheduleGeneratorStage
 
 /-!
 # Integer contraction tests for interchange templates

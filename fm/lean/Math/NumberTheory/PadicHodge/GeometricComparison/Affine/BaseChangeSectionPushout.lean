@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.affine.OverSpec
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OverSpec
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import Mathlib.Algebra.Category.Ring.Constructions
 

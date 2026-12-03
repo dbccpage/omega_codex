@@ -1,4 +1,4 @@
-import analysis.pde.schauder.boundary.jet.LiftTaylor
+import Analysis.PDE.Schauder.Boundary.Jet.LiftTaylor
 
 noncomputable section
 open Filter

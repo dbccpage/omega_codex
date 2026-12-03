@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.CovectorMetricDifferential
-import analysis.hodge_theory.decomposition.ProjectiveCovectorConnection
+import Analysis.HodgeTheory.Decomposition.CovectorMetricDifferential
+import Analysis.HodgeTheory.Decomposition.ProjectiveCovectorConnection
 
 /-! # Projective Metric Compatibility -/
 

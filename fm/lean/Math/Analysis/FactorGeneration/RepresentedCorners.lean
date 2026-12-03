@@ -1,4 +1,4 @@
-import analysis.factor_generation.LocalQuantization
+import Analysis.FactorGeneration.LocalQuantization
 
 namespace OAI
 

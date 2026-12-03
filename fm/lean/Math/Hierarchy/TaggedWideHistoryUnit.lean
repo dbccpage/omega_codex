@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedCalendarParameters
-import hierarchy.ProbeCatalystArchiveRows
+import Hierarchy.ProbeFixedCalendarParameters
+import Hierarchy.ProbeCatalystArchiveRows
 
 namespace OAI
 /-! # Public clock and uniform width per registered calendar role -/

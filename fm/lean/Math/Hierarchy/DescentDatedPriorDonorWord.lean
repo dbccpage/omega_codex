@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedLocalDonorDigit
-import hierarchy.DescentDatedPriorHeaderReceipt
+import Hierarchy.DescentDatedLocalDonorDigit
+import Hierarchy.DescentDatedPriorHeaderReceipt
 
 namespace OAI
 /-! # The local private key read from the actual original four-walk header -/

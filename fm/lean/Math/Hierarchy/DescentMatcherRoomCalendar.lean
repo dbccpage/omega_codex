@@ -1,6 +1,6 @@
-import hierarchy.DescentMatcherCensusRoom
-import hierarchy.DescentPrivateDonorActual
-import hierarchy.DescentIssuedPublicDonor
+import Hierarchy.DescentMatcherCensusRoom
+import Hierarchy.DescentPrivateDonorActual
+import Hierarchy.DescentIssuedPublicDonor
 
 namespace OAI
 /-! # The signed census, matched rows, and donor rows share one width at every date -/

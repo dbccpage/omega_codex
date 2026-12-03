@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaExceptionalProjection
-import number_theory.cubic_moment.theta.CubicThetaMeromorphicLinear
+import NumberTheory.CubicMoment.Theta.CubicThetaExceptionalProjection
+import NumberTheory.CubicMoment.Theta.CubicThetaMeromorphicLinear
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.SymbolicQueryLayout
-import optimization.linear_programming.compression.SmallProxyCacheFrame
+import Optimization.LinearProgramming.Compression.SymbolicQueryLayout
+import Optimization.LinearProgramming.Compression.SmallProxyCacheFrame
 
 /-! Stability of a previously computed log cache through a mixed query. The
 allocator reserves disjoint caller pages for the cache, row and temporary power tapes. -/

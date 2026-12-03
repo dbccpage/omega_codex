@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ProjectionError
+import Combinatorics.HadwigerCounterexample.ProjectionError
 
 namespace OAI
 

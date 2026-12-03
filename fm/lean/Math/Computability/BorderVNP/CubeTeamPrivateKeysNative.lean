@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeTeamPrivateKeys
-import computability.border_vnp.CubeTeamPrivateKeysTrials
-import computability.border_vnp.CubeScatterPaddingBanks
-import computability.border_vnp.CubeTeamRowFold
+import Computability.BorderVNP.CubeTeamPrivateKeys
+import Computability.BorderVNP.CubeTeamPrivateKeysTrials
+import Computability.BorderVNP.CubeScatterPaddingBanks
+import Computability.BorderVNP.CubeTeamRowFold
 
 /-! # Equality with the private tape of the actual symbol-row dispatcher
 

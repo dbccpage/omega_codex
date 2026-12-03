@@ -1,12 +1,12 @@
-import number_theory.pi_exponent.ampleness.ClosedAmpleRestriction
-import number_theory.pi_exponent.ampleness.LineAmpleOperations
-import number_theory.pi_exponent.ampleness.ZeroDimensionalAmple
-import number_theory.pi_exponent.approximation.GeneratorsSectionCover
-import number_theory.pi_exponent.approximation.RegularSectionChoice
-import number_theory.pi_exponent.cohomology.CartierMixedEuler
-import number_theory.pi_exponent.cohomology.EulerSupportDimension
-import number_theory.pi_exponent.cohomology.EulerZeroDimensional
-import number_theory.pi_exponent.cohomology.NoetherianAmpleSerreVanishing
+import NumberTheory.PiExponent.Ampleness.ClosedAmpleRestriction
+import NumberTheory.PiExponent.Ampleness.LineAmpleOperations
+import NumberTheory.PiExponent.Ampleness.ZeroDimensionalAmple
+import NumberTheory.PiExponent.Approximation.GeneratorsSectionCover
+import NumberTheory.PiExponent.Approximation.RegularSectionChoice
+import NumberTheory.PiExponent.Cohomology.CartierMixedEuler
+import NumberTheory.PiExponent.Cohomology.EulerSupportDimension
+import NumberTheory.PiExponent.Cohomology.EulerZeroDimensional
+import NumberTheory.PiExponent.Cohomology.NoetherianAmpleSerreVanishing
 
 namespace OAI
 

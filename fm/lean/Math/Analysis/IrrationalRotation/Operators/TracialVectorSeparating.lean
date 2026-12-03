@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.VectorTraceState
+import Analysis.IrrationalRotation.Model.VectorTraceState
 
 namespace OAI
 

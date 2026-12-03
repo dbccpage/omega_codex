@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.TracialDihedralColumns
+import Analysis.KadisonSimilarity.FreeProduct.TracialDihedralColumns
 import Mathlib.Analysis.CStarAlgebra.Projection
 
 namespace OAI

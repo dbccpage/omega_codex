@@ -1,6 +1,6 @@
-import computability.near_square_root.CommonAlphabetPublic
-import computability.near_square_root.CommonAlphabetAlignComplete
-import computability.near_square_root.CommonAlphabetAlignVisited
+import Computability.NearSquareRoot.CommonAlphabetPublic
+import Computability.NearSquareRoot.CommonAlphabetAlignComplete
+import Computability.NearSquareRoot.CommonAlphabetAlignVisited
 
 /-! # Public serialization with a charged and physically aligned output interface -/
 

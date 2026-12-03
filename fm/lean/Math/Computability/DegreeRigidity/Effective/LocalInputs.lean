@@ -1,6 +1,6 @@
-import computability.degree_rigidity.effective.LocalPair
-import computability.degree_rigidity.effective.LocalOpen
-import computability.degree_rigidity.effective.LocalColumnIndices
+import Computability.DegreeRigidity.Effective.LocalPair
+import Computability.DegreeRigidity.Effective.LocalOpen
+import Computability.DegreeRigidity.Effective.LocalColumnIndices
 
 namespace OAI
 

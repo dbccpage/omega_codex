@@ -1,5 +1,5 @@
-import probability.lattice_passage.CalibrationShift
-import probability.lattice_passage.SecondMoment
+import Probability.LatticePassage.CalibrationShift
+import Probability.LatticePassage.SecondMoment
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.circle_domains.sobolev.LocalSobolevGluing
-import analysis.circle_domains.rigidity.LocalTraceMaskSobolev
-import analysis.circle_domains.rigidity.TraceMaskPlateauSobolev
-import analysis.circle_domains.topology.RectangleNeighborhoods
+import Analysis.CircleDomains.Sobolev.LocalSobolevGluing
+import Analysis.CircleDomains.Rigidity.LocalTraceMaskSobolev
+import Analysis.CircleDomains.Rigidity.TraceMaskPlateauSobolev
+import Analysis.CircleDomains.Topology.RectangleNeighborhoods
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 namespace OAI

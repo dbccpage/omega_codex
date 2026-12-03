@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedLocalEnumeration
-import hierarchy.DescentLocalArchiveOrder
-import hierarchy.DescentNormalizedEpochs
+import Hierarchy.DescentSeedLocalEnumeration
+import Hierarchy.DescentLocalArchiveOrder
+import Hierarchy.DescentNormalizedEpochs
 
 namespace OAI
 /-! # Iterating the physical per-site scalar order along a reached path -/

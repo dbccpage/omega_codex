@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedCounterGuessWord
+import Computability.VPVNP.PrimedCounterGuessWord
 
 /-!
 # Checking a running exponent one bit at a time

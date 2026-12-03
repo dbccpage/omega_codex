@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.fields.CoupledDual
-import probability.spherical_field.fields.UniformGrid
+import Probability.SphericalField.Fields.CoupledDual
+import Probability.SphericalField.Fields.UniformGrid
 
 namespace OAI
 

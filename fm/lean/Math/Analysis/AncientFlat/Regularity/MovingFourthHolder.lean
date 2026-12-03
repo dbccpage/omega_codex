@@ -1,5 +1,5 @@
-import analysis.ancient_flat.regularity.SourceHolderEvolution
-import analysis.ancient_flat.evolution.SourceDuhamel
+import Analysis.AncientFlat.Regularity.SourceHolderEvolution
+import Analysis.AncientFlat.Evolution.SourceDuhamel
 
 namespace OAI
 noncomputable section

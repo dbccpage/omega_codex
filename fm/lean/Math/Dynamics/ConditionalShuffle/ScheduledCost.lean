@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.OverlayRate
+import Dynamics.ConditionalShuffle.OverlayRate
 
 namespace OAI
 

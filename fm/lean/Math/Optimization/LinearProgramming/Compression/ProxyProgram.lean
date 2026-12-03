@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ProxyRangeFrame
-import optimization.linear_programming.compression.ProxyMantissaProgram
-import optimization.linear_programming.compression.ProxyOracle
+import Optimization.LinearProgramming.Compression.ProxyRangeFrame
+import Optimization.LinearProgramming.Compression.ProxyMantissaProgram
+import Optimization.LinearProgramming.Compression.ProxyOracle
 
 /-! The linked, uniform arithmetic RAM for one online logarithm proxy. -/
 

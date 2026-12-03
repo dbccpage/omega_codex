@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.ProductScaleTagAttenuation
-import analysis.irrational_rotation.product.ProductScaleTailAssignment
+import Analysis.IrrationalRotation.Product.ProductScaleTagAttenuation
+import Analysis.IrrationalRotation.Product.ProductScaleTailAssignment
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.SmoothStalk
-import algebraic_geometry.quotients.finite_descent.Factorial
+import AlgebraicGeometry.Quotients.FiniteDescent.SmoothStalk
+import AlgebraicGeometry.Quotients.FiniteDescent.Factorial
 import Mathlib.AlgebraicGeometry.Geometrically.Integral
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 

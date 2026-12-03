@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.RectangleAffine
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RectangleAffine
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.calculus.CoordinateJetBounds
-import geometry.isometric_immersion.metrics.MetricSmoothness
+import Geometry.IsometricImmersion.Calculus.CoordinateJetBounds
+import Geometry.IsometricImmersion.Metrics.MetricSmoothness
 
 namespace OAI
 

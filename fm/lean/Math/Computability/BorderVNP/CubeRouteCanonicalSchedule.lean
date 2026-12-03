@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRoutePinnedSchedule
-import computability.border_vnp.CubeTeamOwnedCanonicalInput
+import Computability.BorderVNP.CubeRoutePinnedSchedule
+import Computability.BorderVNP.CubeTeamOwnedCanonicalInput
 
 /-! # The actual schedule return on the canonical declaration of a packet assignment -/
 

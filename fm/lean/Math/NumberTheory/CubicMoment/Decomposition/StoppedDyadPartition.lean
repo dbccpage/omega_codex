@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticNormDyads
-import number_theory.cubic_moment.estimates.CoreIndexLogCount
+import NumberTheory.CubicMoment.Transform.MetaplecticNormDyads
+import NumberTheory.CubicMoment.Estimates.CoreIndexLogCount
 
 namespace OAI
 

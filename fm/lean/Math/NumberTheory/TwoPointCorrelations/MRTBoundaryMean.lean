@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTDyadicMeanSquare
+import NumberTheory.TwoPointCorrelations.MRTDyadicMeanSquare
 
 namespace OAI
 

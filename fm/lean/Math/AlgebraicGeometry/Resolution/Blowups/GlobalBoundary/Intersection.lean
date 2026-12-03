@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.IntersectionCenters
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IntersectionCenters
 import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 
 /-! # Intersection -/

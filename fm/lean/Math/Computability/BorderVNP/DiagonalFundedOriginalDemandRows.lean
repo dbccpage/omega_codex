@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFundedReportAddresses
-import computability.border_vnp.PackedNativeDemandCableCast
+import Computability.BorderVNP.DiagonalFundedReportAddresses
+import Computability.BorderVNP.PackedNativeDemandCableCast
 
 /-! # The same funded report on the original demand row indices -/
 

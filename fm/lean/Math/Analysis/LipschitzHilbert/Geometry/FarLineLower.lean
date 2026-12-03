@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.FarStripGeometry
+import Analysis.LipschitzHilbert.Geometry.FarStripGeometry
 
 namespace OAI
 

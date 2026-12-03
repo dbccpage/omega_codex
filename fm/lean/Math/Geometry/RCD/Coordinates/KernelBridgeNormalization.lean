@@ -1,4 +1,4 @@
-import geometry.rcd.heat.NonnegativeKernelBridgeMass
+import Geometry.RCD.Heat.NonnegativeKernelBridgeMass
 import Mathlib.MeasureTheory.Measure.WithDensity
 import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
 

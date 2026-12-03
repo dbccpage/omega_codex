@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcOriginSum
+import NumberTheory.TwoPoint.Fourier.MinorArcOriginSum
 
 namespace OAI
 

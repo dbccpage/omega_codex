@@ -1,5 +1,5 @@
-import three_flat.routing.BitonicComparator
-import three_flat.routing.TypedWiring
+import ThreeFlat.Routing.BitonicComparator
+import ThreeFlat.Routing.TypedWiring
 
 namespace OAI
 /-! # Local site update in an addressed bitonic layer -/

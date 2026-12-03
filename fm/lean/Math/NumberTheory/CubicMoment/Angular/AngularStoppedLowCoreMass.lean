@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularStoppedCubeSW
-import number_theory.cubic_moment.estimates.LowCoreSupport
+import NumberTheory.CubicMoment.Angular.AngularStoppedCubeSW
+import NumberTheory.CubicMoment.Estimates.LowCoreSupport
 
 namespace OAI
 

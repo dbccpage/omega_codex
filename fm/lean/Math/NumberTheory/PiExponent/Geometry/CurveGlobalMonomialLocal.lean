@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.geometry.CurveGlobalMonomial
-import number_theory.pi_exponent.geometry.CurvePlaceCenter
-import number_theory.pi_exponent.geometry.ProjectiveLatticePullback
-import number_theory.pi_exponent.geometry.ProjectiveSpaceBasics
+import NumberTheory.PiExponent.Geometry.CurveGlobalMonomial
+import NumberTheory.PiExponent.Geometry.CurvePlaceCenter
+import NumberTheory.PiExponent.Geometry.ProjectiveLatticePullback
+import NumberTheory.PiExponent.Geometry.ProjectiveSpaceBasics
 
 namespace OAI
 

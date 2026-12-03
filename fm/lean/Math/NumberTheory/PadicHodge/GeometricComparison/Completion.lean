@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.Geometry
-import number_theory.padic_hodge.geometric_comparison.WeilRoot
-import number_theory.padic_hodge.geometric_comparison.Integrality
-import algebraic_geometry.formal_geometry.completion.CohomologyPullback
+import NumberTheory.PadicHodge.GeometricComparison.Geometry
+import NumberTheory.PadicHodge.GeometricComparison.WeilRoot
+import NumberTheory.PadicHodge.GeometricComparison.Integrality
+import AlgebraicGeometry.FormalGeometry.Completion.CohomologyPullback
 
 /-! # Completion -/
 

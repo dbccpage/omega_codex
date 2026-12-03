@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.AsymptoticEquicontinuity
+import GroupTheory.PolycyclicRecognition.Analysis.AsymptoticEquicontinuity
 import Mathlib.Topology.Compactness.Compact
 import Mathlib.Topology.Instances.Real.Lemmas
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.TestNormDensity
+import MeasureTheory.Falconer.Measures.TestNormDensity
 
 namespace OAI
 

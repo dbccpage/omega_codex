@@ -1,7 +1,7 @@
-import hierarchy.DescentCalendarSenderRoster
-import hierarchy.DescentCalendarWindowOrigins
-import hierarchy.DescentCalendarIssuedRootPages
-import hierarchy.DescentPreparedSenderRoom
+import Hierarchy.DescentCalendarSenderRoster
+import Hierarchy.DescentCalendarWindowOrigins
+import Hierarchy.DescentCalendarIssuedRootPages
+import Hierarchy.DescentPreparedSenderRoom
 
 namespace OAI
 /-! # The dated reset peer directory and private pages from the one original root packet -/

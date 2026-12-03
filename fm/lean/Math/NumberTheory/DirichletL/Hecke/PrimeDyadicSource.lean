@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.PrimeDyadicScaled
-import number_theory.dirichlet_l.PrimeLogProfile
-import number_theory.dirichlet_l.hecke.DyadicTailBudget
+import NumberTheory.DirichletL.Hecke.PrimeDyadicScaled
+import NumberTheory.DirichletL.PrimeLogProfile
+import NumberTheory.DirichletL.Hecke.DyadicTailBudget
 
 namespace OAI
 

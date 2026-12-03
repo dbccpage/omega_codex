@@ -1,4 +1,4 @@
-import combinatorics.discrete_convexity.FiniteProbability
+import Combinatorics.DiscreteConvexity.FiniteProbability
 
 namespace OAI
 

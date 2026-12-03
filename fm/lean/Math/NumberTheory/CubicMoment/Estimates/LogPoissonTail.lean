@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LogPoissonEnvelope
-import number_theory.cubic_moment.estimates.PoissonTailSum
+import NumberTheory.CubicMoment.Estimates.LogPoissonEnvelope
+import NumberTheory.CubicMoment.Estimates.PoissonTailSum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.perfect_completeness.algebra.FixedRankContradiction
-import computability.perfect_completeness.decoding.FixedDecoderCleanRateLemmas
+import Computability.PerfectCompleteness.Algebra.FixedRankContradiction
+import Computability.PerfectCompleteness.Decoding.FixedDecoderCleanRateLemmas
 
 namespace OAI
 

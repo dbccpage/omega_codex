@@ -1,5 +1,5 @@
-import algebraic_geometry.cartier_duality.PolarizedTorsion
-import algebraic_geometry.picard.poincare_bundle.reference.StandardWeilValue
+import AlgebraicGeometry.CartierDuality.PolarizedTorsion
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.StandardWeilValue
 
 /-! # Weil Data -/
 

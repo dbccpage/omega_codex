@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.construction.ConstructionPartners
-import combinatorics.balanced_ryser.construction.CoverObstruction
-import combinatorics.balanced_ryser.construction.LocalCoverObstruction
-import combinatorics.balanced_ryser.probability.BlockCapacity
+import Combinatorics.BalancedRyser.Construction.ConstructionPartners
+import Combinatorics.BalancedRyser.Construction.CoverObstruction
+import Combinatorics.BalancedRyser.Construction.LocalCoverObstruction
+import Combinatorics.BalancedRyser.Probability.BlockCapacity
 
 namespace OAI
 

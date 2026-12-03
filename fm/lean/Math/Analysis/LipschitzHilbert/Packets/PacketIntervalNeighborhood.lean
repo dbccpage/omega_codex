@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PlanarPacketContinuity
-import analysis.lipschitz_hilbert.fourier.LineNeighborhoodMoments
+import Analysis.LipschitzHilbert.Packets.PlanarPacketContinuity
+import Analysis.LipschitzHilbert.Fourier.LineNeighborhoodMoments
 
 namespace OAI
 

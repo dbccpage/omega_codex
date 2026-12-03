@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalCalendarSparsePlacementEvidence
-import computability.border_vnp.DiagonalCalendarReportReadbackAt
-import computability.border_vnp.DiagonalCalendarRoutedInputs
-import computability.border_vnp.DiagonalRoutedIssuedInputs
-import computability.border_vnp.DiagonalSelectedIssuedReportData
-import computability.border_vnp.DiagonalCalendarOriginalGeometry
-import computability.border_vnp.DiagonalCalendarOriginalPublishedSlots
+import Computability.BorderVNP.DiagonalCalendarSparsePlacementEvidence
+import Computability.BorderVNP.DiagonalCalendarReportReadbackAt
+import Computability.BorderVNP.DiagonalCalendarRoutedInputs
+import Computability.BorderVNP.DiagonalRoutedIssuedInputs
+import Computability.BorderVNP.DiagonalSelectedIssuedReportData
+import Computability.BorderVNP.DiagonalCalendarOriginalGeometry
+import Computability.BorderVNP.DiagonalCalendarOriginalPublishedSlots
 
 /-! # The issued packet on the actual routed bare tuple of the frozen calendar -/
 

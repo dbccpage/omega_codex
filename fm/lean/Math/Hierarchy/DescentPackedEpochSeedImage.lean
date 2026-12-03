@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedEpochSeed
-import hierarchy.DescentPackedRejectionImage
+import Hierarchy.DescentPackedEpochSeed
+import Hierarchy.DescentPackedRejectionImage
 
 namespace OAI
 /-! # Seed validation in the same originally mounted full packed epoch image -/

@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeFirstFourier
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeSecondFourier
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeHorizontalMean
-import number_theory.cubic_moment.theta.CubicThetaHorizontalPeriodFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeFirstFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeSecondFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeHorizontalMean
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalPeriodFourier
 
 namespace OAI
 

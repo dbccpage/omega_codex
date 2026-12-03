@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.ReciprocalPhaseCancellation
-import number_theory.egyptian_fractions.FinitePowerSaving
+import NumberTheory.EgyptianFractions.ReciprocalPhaseCancellation
+import NumberTheory.EgyptianFractions.FinitePowerSaving
 
 namespace OAI
 noncomputable section

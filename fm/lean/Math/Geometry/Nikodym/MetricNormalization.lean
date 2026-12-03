@@ -1,5 +1,5 @@
-import geometry.nikodym.riemannian.Volume
-import analysis.pde.schauder.calculus.schauder.Normalization
+import Geometry.Nikodym.Riemannian.Volume
+import Analysis.PDE.Schauder.Calculus.Schauder.Normalization
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.SmoothCoordinateMetric

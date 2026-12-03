@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.EntryLM
+import Probability.SKGap.Localization.EntryLM
 
 namespace OAI
 

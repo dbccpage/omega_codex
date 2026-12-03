@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.HereditaryAlgebras
+import Analysis.TracialSplitting.HereditaryAlgebras
 
 namespace OAI
 

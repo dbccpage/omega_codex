@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRawVoronoi
-import number_theory.cubic_moment.transform.MetaplecticRetainedContinuity
+import NumberTheory.CubicMoment.Theta.CubicThetaRawVoronoi
+import NumberTheory.CubicMoment.Transform.MetaplecticRetainedContinuity
 
 namespace OAI
 

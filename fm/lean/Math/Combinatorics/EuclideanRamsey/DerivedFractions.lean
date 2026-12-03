@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.PathFractions
+import Combinatorics.EuclideanRamsey.PathFractions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWindowsAtoms
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWindowsRoles
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWindowsAtoms
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWindowsRoles
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideBranchRoleMap
-import hierarchy.TaggedWideCalendarFirst
+import Hierarchy.TaggedWideBranchRoleMap
+import Hierarchy.TaggedWideCalendarFirst
 
 namespace OAI
 /-! # Endpoint transports of a funded role map -/

@@ -1,5 +1,5 @@
-import analysis.planar_packing.NormalizedCandidate
-import analysis.planar_packing.GlobalSign
+import Analysis.PlanarPacking.NormalizedCandidate
+import Analysis.PlanarPacking.GlobalSign
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.PermEuler
-import geometry.hyperbolic_groups.PictureTriangulation
-import geometry.hyperbolic_groups.PictureUnderlyingGraph
-import geometry.hyperbolic_groups.PictureMapFurther
+import Geometry.HyperbolicGroups.PermEuler
+import Geometry.HyperbolicGroups.PictureTriangulation
+import Geometry.HyperbolicGroups.PictureUnderlyingGraph
+import Geometry.HyperbolicGroups.PictureMapFurther
 
 namespace OAI
 

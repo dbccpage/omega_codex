@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.PathExpansion
+import Analysis.LipschitzHilbert.Trees.PathExpansion
 
 namespace OAI
 

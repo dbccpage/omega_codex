@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.ClosedQuadraticEnergy
-import geometry.weak_hessian.entropy.NonnegativeParallelogram
+import Geometry.WeakHessian.LocalBounds.ClosedQuadraticEnergy
+import Geometry.WeakHessian.Entropy.NonnegativeParallelogram
 
 namespace OAI
 

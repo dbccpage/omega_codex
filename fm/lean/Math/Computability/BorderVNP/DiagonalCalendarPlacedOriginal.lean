@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalCalendarOriginalReport
-import computability.border_vnp.PackedNativeDemandDestination
-import computability.border_vnp.DiagonalCalendarPlacementExtents
-import computability.border_vnp.DiagonalFrozenOwnedBundleTransport
-import computability.border_vnp.DiagonalDeployedOriginalMarked
-import computability.border_vnp.DiagonalCalendarSourceRoom
-import computability.border_vnp.PackedRetainedReportUse
+import Computability.BorderVNP.DiagonalCalendarOriginalReport
+import Computability.BorderVNP.PackedNativeDemandDestination
+import Computability.BorderVNP.DiagonalCalendarPlacementExtents
+import Computability.BorderVNP.DiagonalFrozenOwnedBundleTransport
+import Computability.BorderVNP.DiagonalDeployedOriginalMarked
+import Computability.BorderVNP.DiagonalCalendarSourceRoom
+import Computability.BorderVNP.PackedRetainedReportUse
 
 /-! # The placed, numbered original reports of a returned calendar history -/
 

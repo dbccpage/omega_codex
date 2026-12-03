@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_history.Geometry
-import linear_algebra.matrix_multiplication.field_history.ChildLaws
-import linear_algebra.matrix_multiplication.field_construction.FiniteFamily
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Geometry
+import LinearAlgebra.MatrixMultiplication.FieldHistory.ChildLaws
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.FiniteFamily
 
 namespace OAI
 

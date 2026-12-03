@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszShortTransfer
-import number_theory.two_point.fourier.MinorArcTypicalRemoval
+import NumberTheory.TwoPoint.Halasz.HalaszShortTransfer
+import NumberTheory.TwoPoint.Fourier.MinorArcTypicalRemoval
 
 namespace OAI
 

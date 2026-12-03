@@ -1,4 +1,4 @@
-import probability.sle.gauge.CoverGrid
+import Probability.SLE.Gauge.CoverGrid
 
 namespace OAI
 

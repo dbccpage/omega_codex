@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.TopExteriorCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TopExteriorCoordinates
 
 /-! # Power Vanishing -/
 

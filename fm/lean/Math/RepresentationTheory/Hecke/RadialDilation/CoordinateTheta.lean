@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.GeometricSpecs
+import RepresentationTheory.Hecke.RadialDilation.GeometricSpecs
 
 /-! # Coordinate Theta -/
 

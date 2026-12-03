@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeIndicatorRegularity
-import number_theory.joint_dickman.amplification.AuxiliaryOdds
+import NumberTheory.JointDickman.Arithmetic.PrimeIndicatorRegularity
+import NumberTheory.JointDickman.Amplification.AuxiliaryOdds
 
 namespace OAI
 

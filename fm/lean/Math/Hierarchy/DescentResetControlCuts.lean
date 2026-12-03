@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPublicCuts
+import Hierarchy.DescentResetPublicCuts
 
 namespace OAI
 /-! # Physical actor, roster and operand address bounds for the control scan -/

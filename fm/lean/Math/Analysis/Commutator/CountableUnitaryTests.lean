@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FiniteFullUnitaryTests
-import analysis.commutator.PartialWordReindex
+import Analysis.Commutator.FiniteFullUnitaryTests
+import Analysis.Commutator.PartialWordReindex
 
 namespace OAI
 

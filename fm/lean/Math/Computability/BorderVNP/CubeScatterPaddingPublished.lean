@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterPaddingOperands
+import Computability.BorderVNP.CubeScatterPaddingOperands
 
 /-! # Recovering the native padding layout from the literal and computed frame words -/
 

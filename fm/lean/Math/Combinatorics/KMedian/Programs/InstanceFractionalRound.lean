@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.geometry.RationalFractionalScan
-import combinatorics.k_median.geometry.RationalIndexedCost
+import Combinatorics.KMedian.Geometry.RationalFractionalScan
+import Combinatorics.KMedian.Geometry.RationalIndexedCost
 
 namespace OAI
 

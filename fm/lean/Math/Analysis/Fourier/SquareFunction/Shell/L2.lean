@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.shell.Mixed
-import analysis.fourier.wave.Schwartz
+import Analysis.Fourier.SquareFunction.Shell.Mixed
+import Analysis.Fourier.Wave.Schwartz
 
 open OAI.Analysis.Fourier.Wave
 

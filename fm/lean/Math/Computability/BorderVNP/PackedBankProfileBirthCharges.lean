@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankBirthCharges
-import computability.border_vnp.PackedInheritedProfileState
+import Computability.BorderVNP.PackedBankBirthCharges
+import Computability.BorderVNP.PackedInheritedProfileState
 
 /-! # Cumulative costs of the intrinsic origin and terminal programs
 

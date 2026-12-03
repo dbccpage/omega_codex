@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.BivariateSurfaceEuler
+import AlgebraicGeometry.Seshadri.Intersection.BivariateSurfaceEuler
 
 namespace OAI
 

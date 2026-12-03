@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.nodal_measure.CompactRegularLevelIntrinsicFinite
+import Geometry.SmoothYau.NodalMeasure.CompactRegularLevelIntrinsicFinite
 
 namespace OAI
 

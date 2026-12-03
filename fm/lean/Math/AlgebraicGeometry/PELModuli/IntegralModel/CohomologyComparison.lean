@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.CoherentComparison
-import algebraic_geometry.pel_moduli.integral_model.ModuleVanishingOpen
-import algebraic_geometry.pel_moduli.integral_model.CohomologyExactFiniteness
+import AlgebraicGeometry.PELModuli.IntegralModel.CoherentComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.ModuleVanishingOpen
+import AlgebraicGeometry.PELModuli.IntegralModel.CohomologyExactFiniteness
 
 /-! # Cohomology Comparison -/
 

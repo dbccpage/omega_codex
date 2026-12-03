@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityReservoirFrame
+import Probability.InvariantIsing.Cavity.CavityReservoirFrame
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.PositiveOrderIs
+import AlgebraicGeometry.Divisors.LineBundles.PositiveOrderIs
 import Mathlib.Analysis.AbsoluteValue.Equivalence
 
 /-! # DVR Absolute Value -/

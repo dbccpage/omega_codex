@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.AeKernelHistoryOrder
+import MathematicalPhysics.Boltzmann.Branching.AeKernelHistoryOrder
 import Mathlib.Probability.Kernel.Composition.MeasureComp
 
 namespace OAI

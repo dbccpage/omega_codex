@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.IntrinsicSchemeLevelRigidity
-import arithmetic_geometry.descent.cm_variety.FixedEnhancementPeriods
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicSchemeLevelRigidity
+import ArithmeticGeometry.Descent.CMVariety.FixedEnhancementPeriods
 
 /-! # Fixed Scheme Level Rigidity -/
 

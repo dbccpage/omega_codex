@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.FrameInsertion
-import algebraic_geometry.divisor_class.chern.holomorphic.AntiSchwartzTests
-import analysis.hodge_theory.decomposition.ChartTestAbsorption
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.FrameInsertion
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AntiSchwartzTests
+import Analysis.HodgeTheory.Decomposition.ChartTestAbsorption
 
 /-! # Chart Insertion -/
 

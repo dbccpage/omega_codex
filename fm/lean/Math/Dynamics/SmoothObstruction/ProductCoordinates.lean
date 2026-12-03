@@ -1,4 +1,4 @@
-import dynamics.smooth_obstruction.TubeProjection
+import Dynamics.SmoothObstruction.TubeProjection
 
 namespace OAI
 

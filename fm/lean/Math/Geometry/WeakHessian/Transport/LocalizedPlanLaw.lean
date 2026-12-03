@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.transport.LocalizedPlanDual
-import geometry.weak_hessian.transport.PlanComparisonLaw
-import geometry.weak_hessian.entropy.ExplicitDensityNorm
+import Geometry.WeakHessian.Transport.LocalizedPlanDual
+import Geometry.WeakHessian.Transport.PlanComparisonLaw
+import Geometry.WeakHessian.Entropy.ExplicitDensityNorm
 
 namespace OAI
 

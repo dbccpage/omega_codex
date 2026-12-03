@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.fourier.EndPoissonJets
-import analysis.conductivity.sources.AngularCoefficient
-import analysis.conductivity.geometry.TorusDirectionalDerivative
+import Analysis.Conductivity.Fourier.EndPoissonJets
+import Analysis.Conductivity.Sources.AngularCoefficient
+import Analysis.Conductivity.Geometry.TorusDirectionalDerivative
 
 namespace OAI
 

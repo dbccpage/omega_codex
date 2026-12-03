@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.RadialPatchGeometry
-import analysis.coulomb_ionization.localization.FormRawLaw
+import Analysis.CoulombIonization.RadialBounds.RadialPatchGeometry
+import Analysis.CoulombIonization.Localization.FormRawLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.ComparisonCatalyst
+import LinearAlgebra.SpectralBooks.ComparisonCatalyst
 
 /-!
 # Adjoining a reversed tensor comparison

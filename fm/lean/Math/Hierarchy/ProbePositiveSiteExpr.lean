@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireRolePageCore
+import Hierarchy.TaggedWireRolePageCore
 
 namespace OAI
 /-! # Native expressions for the supergroup and socket tables -/

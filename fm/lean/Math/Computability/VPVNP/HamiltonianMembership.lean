@@ -1,6 +1,6 @@
-import computability.vpvnp.VerifierFamily
-import computability.vpvnp.HamiltonianProjection
-import computability.vpvnp.ProjectionClosure
+import Computability.VPVNP.VerifierFamily
+import Computability.VPVNP.HamiltonianProjection
+import Computability.VPVNP.ProjectionClosure
 
 /-! # VNP membership of the directed Hamiltonian cycle family -/
 

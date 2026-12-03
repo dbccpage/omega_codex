@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.HeckeEndDescent
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseTraceConvolution
+import AlgebraicGeometry.AbelianScheme.TateComparison.HeckeEndDescent
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseTraceConvolution
 
 /-! # Hecke End Points -/
 

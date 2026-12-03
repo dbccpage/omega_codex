@@ -1,9 +1,9 @@
-import hierarchy.DescentNamedResetDateInputs
-import hierarchy.DescentDatedPublicValues
-import hierarchy.DescentExteriorStaticHops
-import hierarchy.DescentNamedRotorAddressRoom
-import hierarchy.DescentMeasuredBankBadge
-import hierarchy.DescentCapCalendarPositive
+import Hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentDatedPublicValues
+import Hierarchy.DescentExteriorStaticHops
+import Hierarchy.DescentNamedRotorAddressRoom
+import Hierarchy.DescentMeasuredBankBadge
+import Hierarchy.DescentCapCalendarPositive
 
 namespace OAI
 /-! # The four issued public control registers of a realized good rotor -/

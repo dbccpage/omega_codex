@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredWindowRooms
-import hierarchy.DescentResetReceiverPitch
+import Hierarchy.DescentRegisteredWindowRooms
+import Hierarchy.DescentResetReceiverPitch
 
 namespace OAI
 /-! # The named reset receiver's lane count fits the physical word -/

@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.BoundaryEnumeration
-import geometry.hyperbolic_groups.MacroFaceFilling
-import geometry.hyperbolic_groups.ConeExteriorWalk
-import geometry.hyperbolic_groups.ConeCellCollapse
-import geometry.hyperbolic_groups.PolygonFilling
+import Geometry.HyperbolicGroups.BoundaryEnumeration
+import Geometry.HyperbolicGroups.MacroFaceFilling
+import Geometry.HyperbolicGroups.ConeExteriorWalk
+import Geometry.HyperbolicGroups.ConeCellCollapse
+import Geometry.HyperbolicGroups.PolygonFilling
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedPacketWord
-import hierarchy.TaggedWireNativeContinuation
+import Hierarchy.TaggedWireFundedPacketWord
+import Hierarchy.TaggedWireNativeContinuation
 
 namespace OAI
 /-! # Every actual funded prefix has a complete histogram history -/

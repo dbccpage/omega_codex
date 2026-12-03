@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.CircuitMachine
+import Optimization.LinearProgramming.Compression.CircuitMachine
 
 namespace OAI
 namespace Optimization

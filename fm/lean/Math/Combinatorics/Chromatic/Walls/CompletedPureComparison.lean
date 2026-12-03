@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.LaurentPureAction
+import Combinatorics.Chromatic.GradedAlgebra.LaurentPureAction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.HardnessCNF
-import computability.vpvnp.HardnessQuery
+import Computability.VPVNP.HardnessCNF
+import Computability.VPVNP.HardnessQuery
 
 /-!
 # Generating polynomials of satisfying assignments

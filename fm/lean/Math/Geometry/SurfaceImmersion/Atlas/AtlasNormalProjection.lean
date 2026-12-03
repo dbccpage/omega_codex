@@ -1,10 +1,10 @@
-import geometry.surface_immersion.geometry.PreferredNormal
-import geometry.surface_immersion.geometry.VectorPlaneRestore
-import geometry.surface_immersion.geometry.VectorReadDifferential
-import geometry.immersion.closed_surface.NormalProjection
-import geometry.surface_immersion.primitive.VelocityFrame
-import geometry.surface_immersion.geometry.C1ImmersionJets
-import geometry.immersion.closed_surface.SecondForms
+import Geometry.SurfaceImmersion.Geometry.PreferredNormal
+import Geometry.SurfaceImmersion.Geometry.VectorPlaneRestore
+import Geometry.SurfaceImmersion.Geometry.VectorReadDifferential
+import Geometry.Immersion.ClosedSurface.NormalProjection
+import Geometry.SurfaceImmersion.Primitive.VelocityFrame
+import Geometry.SurfaceImmersion.Geometry.C1ImmersionJets
+import Geometry.Immersion.ClosedSurface.SecondForms
 
 namespace OAI
 

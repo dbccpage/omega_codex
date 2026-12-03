@@ -1,4 +1,4 @@
-import analysis.nodal_length.HolomorphicGradient
+import Analysis.NodalLength.HolomorphicGradient
 
 namespace OAI
 

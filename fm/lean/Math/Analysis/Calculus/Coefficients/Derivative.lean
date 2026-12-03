@@ -1,4 +1,4 @@
-import analysis.calculus.coefficients.Global
+import Analysis.Calculus.Coefficients.Global
 
 open Set Filter _root_.MeasureTheory
 open scoped Topology ContDiff

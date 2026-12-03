@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualGoodPrincipalDensity
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalCollisionNormalForm
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalCollisionValue
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualGoodPrincipalDensity
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalCollisionNormalForm
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalCollisionValue
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedBirthFees
-import hierarchy.ProbeFixedPrintedRole
-import hierarchy.ProbeFixedOriginalPrice
-import hierarchy.ProtocolRAMBoughtPaidSupport
+import Hierarchy.ProbeFixedBirthFees
+import Hierarchy.ProbeFixedPrintedRole
+import Hierarchy.ProbeFixedOriginalPrice
+import Hierarchy.ProtocolRAMBoughtPaidSupport
 
 namespace OAI
 /-! # Re-evaluating the actual paid edge price from the terminal history -/

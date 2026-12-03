@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Subalgebras
+import Analysis.InterpolatedFactors.Subalgebras
 
 namespace OAI
 

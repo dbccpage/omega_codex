@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.CoordinateTensorPullback
+import Geometry.SurfaceImmersion.Atlas.CoordinateTensorPullback
 
 namespace OAI
 

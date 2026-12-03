@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.GraphAction
-import geometry.hyperbolic_groups.TableSelection
-import geometry.hyperbolic_groups.SixRows
+import Geometry.HyperbolicGroups.GraphAction
+import Geometry.HyperbolicGroups.TableSelection
+import Geometry.HyperbolicGroups.SixRows
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cech_prism.Homotopy
-import number_theory.padic_hodge.integral_comparison.cech_prism.GlobalAugmentation
-import number_theory.padic_hodge.integral_comparison.cech_prism.DiagonalAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.Homotopy
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.GlobalAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.DiagonalAugmentation
 
 /-! # Augmentation Homotopy -/
 

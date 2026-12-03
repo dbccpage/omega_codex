@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryExecute
+import Computability.BorderVNP.CellPacketGeometryExecute
 
 /-! # Exact readback of the inverse descriptor permutation from the joint output -/
 

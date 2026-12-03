@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.DualAlgebra
+import AlgebraicGeometry.AbelianScheme.CartierDuality.DualAlgebra
 import Mathlib.Algebra.Category.CommAlgCat.Basic
 import Mathlib.CategoryTheory.Yoneda
 

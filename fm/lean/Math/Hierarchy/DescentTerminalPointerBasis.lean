@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalGrainPrefix
-import hierarchy.DescentTerminalBoundaryBasis
+import Hierarchy.DescentTerminalGrainPrefix
+import Hierarchy.DescentTerminalBoundaryBasis
 
 namespace OAI
 /-! # The native cable and exterior counters give the true scalar argument slot -/

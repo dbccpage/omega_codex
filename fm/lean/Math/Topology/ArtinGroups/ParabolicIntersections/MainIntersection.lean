@@ -1,7 +1,7 @@
-import topology.artin_groups.parabolic_intersections.SphericalReduction
-import topology.artin_groups.parabolic_intersections.RelativeInvisibleFactor
-import topology.artin_groups.parabolic_intersections.RelativeInitialStabilizer
-import topology.artin_groups.parabolic_intersections.RankReduction
+import Topology.ArtinGroups.ParabolicIntersections.SphericalReduction
+import Topology.ArtinGroups.ParabolicIntersections.RelativeInvisibleFactor
+import Topology.ArtinGroups.ParabolicIntersections.RelativeInitialStabilizer
+import Topology.ArtinGroups.ParabolicIntersections.RankReduction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Spectrum
-import linear_algebra.spectral_books.PolynomialOverhead
+import LinearAlgebra.SpectralBooks.Spectrum
+import LinearAlgebra.SpectralBooks.PolynomialOverhead
 
 /-! # Restricting strict spectral comparisons along a semiring homomorphism -/
 

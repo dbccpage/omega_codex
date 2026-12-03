@@ -1,9 +1,9 @@
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.machines.MachineFiniteAlphabet
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.reduction.MachineFieldTemplate
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.Machines.MachineFiniteAlphabet
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Reduction.MachineFieldTemplate
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentResetOriginalZeroHalo
+import Hierarchy.DescentResetOriginalZeroHalo
 
 namespace OAI
 /-! # The original numbered reset operands on the emitted native tape -/

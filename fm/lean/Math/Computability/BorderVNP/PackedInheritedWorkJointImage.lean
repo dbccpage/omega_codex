@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedInheritedWorkJoint
-import computability.border_vnp.PackedInheritedWorkPorts
-import computability.border_vnp.PackedInheritedWorkTransport
-import computability.border_vnp.PackedInheritedWorkReturn
+import Computability.BorderVNP.PackedInheritedWorkJoint
+import Computability.BorderVNP.PackedInheritedWorkPorts
+import Computability.BorderVNP.PackedInheritedWorkTransport
+import Computability.BorderVNP.PackedInheritedWorkReturn
 
 /-! # Genuine lineage readback on the assembled geometry and width kernel -/
 

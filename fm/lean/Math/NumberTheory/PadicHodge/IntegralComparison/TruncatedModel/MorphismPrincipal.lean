@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismRings
-import number_theory.padic_hodge.geometric_comparison.crystalline.FrameDiagramPullback
-import number_theory.padic_hodge.geometric_comparison.PrincipalFrameSquare
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismRings
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FrameDiagramPullback
+import NumberTheory.PadicHodge.GeometricComparison.PrincipalFrameSquare
 
 /-! # Morphism Principal -/
 

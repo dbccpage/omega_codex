@@ -1,4 +1,4 @@
-import analysis.metric_entropy.Basic
+import Analysis.MetricEntropy.Basic
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Tactic.Ring
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.SmoothFamilies
-import geometry.nearby_lagrangian.FamilyApproximation
+import Geometry.NearbyLagrangian.SmoothFamilies
+import Geometry.NearbyLagrangian.FamilyApproximation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.AffineTorusGeometry
-import combinatorics.progressions.lattices.WeightedSliceIntegerImage
+import Combinatorics.Progressions.Fourier.AffineTorusGeometry
+import Combinatorics.Progressions.Lattices.WeightedSliceIntegerImage
 
 namespace OAI
 

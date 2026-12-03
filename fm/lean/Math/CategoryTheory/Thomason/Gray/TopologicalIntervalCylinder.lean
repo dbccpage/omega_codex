@@ -1,12 +1,12 @@
-import category_theory.thomason.chains.FinalPositiveSimplexSupport
-import category_theory.thomason.gray.DirectedGlobeFaces
-import category_theory.thomason.gray.DirectedGlobeUniversal
-import category_theory.thomason.gray.GrayChainGlobeRestriction
-import category_theory.thomason.gray.OrderedAtomGrouping
-import category_theory.thomason.gray.PastingGlobeCylinderPath
-import category_theory.thomason.simplicial.RealizedSimplexWeakEquivalences
-import category_theory.thomason.strict.StrictCompositeListReplacement
-import category_theory.thomason.strict.StrictIsomorphisms
+import CategoryTheory.Thomason.Chains.FinalPositiveSimplexSupport
+import CategoryTheory.Thomason.Gray.DirectedGlobeFaces
+import CategoryTheory.Thomason.Gray.DirectedGlobeUniversal
+import CategoryTheory.Thomason.Gray.GrayChainGlobeRestriction
+import CategoryTheory.Thomason.Gray.OrderedAtomGrouping
+import CategoryTheory.Thomason.Gray.PastingGlobeCylinderPath
+import CategoryTheory.Thomason.Simplicial.RealizedSimplexWeakEquivalences
+import CategoryTheory.Thomason.Strict.StrictCompositeListReplacement
+import CategoryTheory.Thomason.Strict.StrictIsomorphisms
 import Mathlib.CategoryTheory.Adjunction.Limits
 import Mathlib.CategoryTheory.Generator.StrongGenerator
 

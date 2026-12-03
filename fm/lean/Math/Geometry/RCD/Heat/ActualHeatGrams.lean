@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularizedGram
+import Geometry.RCD.Coordinates.RegularizedGram
 
 namespace OAI
 

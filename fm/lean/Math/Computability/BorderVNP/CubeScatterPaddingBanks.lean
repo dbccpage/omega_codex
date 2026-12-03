@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeScatterHostPins
-import computability.border_vnp.CubeScatterPacketPreservation
-import computability.border_vnp.CubeScatterSingletonReadback
-import computability.border_vnp.CubeScatterCommonPrepared
+import Computability.BorderVNP.CubeScatterHostPins
+import Computability.BorderVNP.CubeScatterPacketPreservation
+import Computability.BorderVNP.CubeScatterSingletonReadback
+import Computability.BorderVNP.CubeScatterCommonPrepared
 
 /-! # Readback of packet vertices and singleton endpoints across mixed scatter rows
 

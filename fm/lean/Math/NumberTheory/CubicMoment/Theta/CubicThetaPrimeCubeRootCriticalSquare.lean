@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootNormBalance
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootResidueAverage
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootNormBalance
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootResidueAverage
 
 namespace OAI
 

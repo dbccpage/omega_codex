@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.ContactRationalGlobal
-import mathematical_physics.continuum_coulomb.one_particle.CoulombTargetLipschitz
-import mathematical_physics.continuum_coulomb.one_particle.CalibrationGraphBudget
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactRationalGlobal
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombTargetLipschitz
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibrationGraphBudget
 
 namespace OAI
 

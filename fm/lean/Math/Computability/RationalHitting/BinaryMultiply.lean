@@ -1,4 +1,4 @@
-import computability.rational_hitting.BinaryAddition
+import Computability.RationalHitting.BinaryAddition
 
 namespace OAI
 

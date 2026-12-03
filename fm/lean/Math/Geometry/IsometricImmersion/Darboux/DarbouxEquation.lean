@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.DarbouxJet
+import Geometry.IsometricImmersion.Darboux.DarbouxJet
 import Mathlib.Tactic.Linarith
 
 namespace OAI

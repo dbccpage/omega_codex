@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshNodeXorBits
+import Computability.NearSquareRoot.PhysicalWalshNodeXorBits
 
 /-! # Exchanging two complete bit fields of a binary ordinal -/
 

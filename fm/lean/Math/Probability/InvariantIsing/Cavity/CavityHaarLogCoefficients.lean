@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityHaarSpinModel
-import probability.invariant_ising.cavity.CavityCappedBlockLog
-import probability.invariant_ising.cavity.CavityCoefficientSampling
+import Probability.InvariantIsing.Cavity.CavityHaarSpinModel
+import Probability.InvariantIsing.Cavity.CavityCappedBlockLog
+import Probability.InvariantIsing.Cavity.CavityCoefficientSampling
 
 namespace OAI
 

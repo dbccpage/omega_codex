@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedSevenBits
-import hierarchy.DescentOriginalRetainedSpace
+import Hierarchy.DescentRetainedSevenBits
+import Hierarchy.DescentOriginalRetainedSpace
 
 namespace OAI
 /-! # Word apertures of the selected chronological seven-field operand transfer -/

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalDecomposition
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalDecomposition
 
 namespace OAI
 

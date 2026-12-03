@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.HomFieldDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.IsomorphismUniquenessOverField
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.Products
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.HomFieldDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.IsomorphismUniquenessOverField
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.Products
 
 /-! # Rigidity Projective Base -/
 

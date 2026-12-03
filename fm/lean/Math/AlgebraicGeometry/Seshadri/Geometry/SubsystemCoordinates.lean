@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.NormalizedMixed
+import AlgebraicGeometry.Seshadri.Geometry.NormalizedMixed
 
 namespace OAI
 

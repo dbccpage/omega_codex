@@ -1,8 +1,8 @@
-import analysis.mutually_unbiased.gram_assembly.Block0Reindex0
-import analysis.mutually_unbiased.gram_assembly.Block0Reindex1
-import analysis.mutually_unbiased.gram_assembly.Block0Reindex2
-import analysis.mutually_unbiased.gram_assembly.Block0Reindex3
-import analysis.mutually_unbiased.gram_assembly.Block0Reindex4
+import Analysis.MutuallyUnbiased.GramAssembly.Block0Reindex0
+import Analysis.MutuallyUnbiased.GramAssembly.Block0Reindex1
+import Analysis.MutuallyUnbiased.GramAssembly.Block0Reindex2
+import Analysis.MutuallyUnbiased.GramAssembly.Block0Reindex3
+import Analysis.MutuallyUnbiased.GramAssembly.Block0Reindex4
 
 namespace OAI
 

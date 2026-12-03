@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarNonporousGrowth
-import measure_theory.falconer.estimates.ScalarSumsetPacking
+import MeasureTheory.Falconer.Estimates.ScalarNonporousGrowth
+import MeasureTheory.Falconer.Estimates.ScalarSumsetPacking
 
 namespace OAI
 

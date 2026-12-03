@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.scheme.OpenSupportRemoval
-import algebraic_geometry.cycle_class.thom.cycle.RegularNeighborhoodDetection
-import algebraic_topology.duality.poincare.ImmersionLocalPurity
+import AlgebraicGeometry.CycleClass.Thom.Scheme.OpenSupportRemoval
+import AlgebraicGeometry.CycleClass.Thom.Cycle.RegularNeighborhoodDetection
+import AlgebraicTopology.Duality.Poincare.ImmersionLocalPurity
 
 /-! # Open Regular Map -/
 

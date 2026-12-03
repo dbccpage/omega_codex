@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.ActualRegularAdmission
-import number_theory.jacobsthal.paths.FullWordHighAlignment
+import NumberTheory.Jacobsthal.Estimates.ActualRegularAdmission
+import NumberTheory.Jacobsthal.Paths.FullWordHighAlignment
 
 namespace OAI
 

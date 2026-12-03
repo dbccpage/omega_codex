@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.PicardSheaf
-import algebraic_geometry.quotients.finite_descent.PicardPullbackId
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.PicardSheaf
+import AlgebraicGeometry.Quotients.FiniteDescent.PicardPullbackId
 
 /-! # Relative Picard -/
 

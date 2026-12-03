@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_ricci.MomentBoundPointwise
-import geometry.prescribed_ricci.MongeAmpereMoments
-import geometry.prescribed_ricci.MongeAmpereL2
-import geometry.prescribed_ricci.KahlerIntegralPos
-import geometry.prescribed_potential.VolumePath
+import Geometry.PrescribedRicci.MomentBoundPointwise
+import Geometry.PrescribedRicci.MongeAmpereMoments
+import Geometry.PrescribedRicci.MongeAmpereL2
+import Geometry.PrescribedRicci.KahlerIntegralPos
+import Geometry.PrescribedPotential.VolumePath
 
 namespace OAI
 

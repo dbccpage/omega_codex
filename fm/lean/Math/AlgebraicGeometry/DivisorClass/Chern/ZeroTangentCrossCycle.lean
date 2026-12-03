@@ -1,8 +1,8 @@
-import algebraic_geometry.divisor_class.chern.rational.PointGenerator
-import algebraic_geometry.divisor_class.chern.RightPointProjectionFilling
-import algebraic_geometry.divisor_class.chern.relative.CrossFilling
-import algebraic_geometry.divisor_class.chern.complex.FactorCrossCycle
-import algebraic_geometry.hodge_conjecture.degree_two.LocalProductGenerator
+import AlgebraicGeometry.DivisorClass.Chern.Rational.PointGenerator
+import AlgebraicGeometry.DivisorClass.Chern.RightPointProjectionFilling
+import AlgebraicGeometry.DivisorClass.Chern.Relative.CrossFilling
+import AlgebraicGeometry.DivisorClass.Chern.Complex.FactorCrossCycle
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalProductGenerator
 
 /-! # Zero Tangent Cross Cycle -/
 

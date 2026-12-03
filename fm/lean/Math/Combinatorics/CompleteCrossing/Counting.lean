@@ -1,4 +1,4 @@
-import combinatorics.complete_crossing.Residues
+import Combinatorics.CompleteCrossing.Residues
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 import Mathlib.Algebra.BigOperators.Ring.Finset

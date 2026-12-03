@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceMaskTail
-import analysis.lipschitz_hilbert.trees.SourceInsignificantShrink
+import Analysis.LipschitzHilbert.Trees.SourceMaskTail
+import Analysis.LipschitzHilbert.Trees.SourceInsignificantShrink
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.AngularHFSmul2
-import measure_theory.falconer_completion.graphs.GraphFiniteCutoffEstimate2
-import measure_theory.falconer_completion.graphs.GraphFiniteHFBound
+import MeasureTheory.FalconerCompletion.Angular.AngularHFSmul2
+import MeasureTheory.FalconerCompletion.Graphs.GraphFiniteCutoffEstimate2
+import MeasureTheory.FalconerCompletion.Graphs.GraphFiniteHFBound
 
 namespace OAI
 

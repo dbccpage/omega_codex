@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.NormalFamilyInputs
-import analysis.circle_domains.topology.MarkedDiskLimits
+import Analysis.CircleDomains.Modulus.NormalFamilyInputs
+import Analysis.CircleDomains.Topology.MarkedDiskLimits
 
 namespace OAI
 

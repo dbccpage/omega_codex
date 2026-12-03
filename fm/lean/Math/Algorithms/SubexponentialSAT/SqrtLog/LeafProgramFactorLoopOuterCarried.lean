@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorLoopOuterTapeAssignment
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorLoopOuterTapeMoments
-import algorithms.subexponential_sat.sqrt_log.LeafIncidenceOuterCarried
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorLoopOuterTapeAssignment
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorLoopOuterTapeMoments
+import Algorithms.SubexponentialSAT.SqrtLog.LeafIncidenceOuterCarried
 
 namespace OAI.Algorithms
 

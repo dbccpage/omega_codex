@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Polynomial.Eval.Defs
-import computability.unique_games.pcp.Clone100
+import Computability.UniqueGames.PCP.Clone100
 
 namespace OAI
 

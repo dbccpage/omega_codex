@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_fluctuations.CavityActualEndpoint
-import probability.sk_fluctuations.ActualPairCut
-import probability.sk_fluctuations.WeightedClockPDE
+import Probability.SKFluctuations.CavityActualEndpoint
+import Probability.SKFluctuations.ActualPairCut
+import Probability.SKFluctuations.WeightedClockPDE
 
 namespace OAI
 

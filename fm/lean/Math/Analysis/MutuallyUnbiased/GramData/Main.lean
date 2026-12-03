@@ -1,8 +1,8 @@
-import analysis.mutually_unbiased.gram_data.Block0
-import analysis.mutually_unbiased.gram_data.Block1
-import analysis.mutually_unbiased.gram_data.Block2
-import analysis.mutually_unbiased.gram_data.Block3
-import analysis.mutually_unbiased.gram_data.Block4
-import analysis.mutually_unbiased.gram_data.Block5
+import Analysis.MutuallyUnbiased.GramData.Block0
+import Analysis.MutuallyUnbiased.GramData.Block1
+import Analysis.MutuallyUnbiased.GramData.Block2
+import Analysis.MutuallyUnbiased.GramData.Block3
+import Analysis.MutuallyUnbiased.GramData.Block4
+import Analysis.MutuallyUnbiased.GramData.Block5
 
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.geometry.PublicDecoder
-import combinatorics.ramsey_five.decoding.ReverseCap
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Geometry.PublicDecoder
+import Combinatorics.RamseyFive.Decoding.ReverseCap
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.harmonic.CappedReflectedHigh
-import topology.artin_groups.harmonic.CanonicalFusionMultiplicity
-import topology.artin_groups.harmonic.NegativePrepend
-import topology.artin_groups.harmonic.RowReflectWordReverse
+import Topology.ArtinGroups.Harmonic.CappedReflectedHigh
+import Topology.ArtinGroups.Harmonic.CanonicalFusionMultiplicity
+import Topology.ArtinGroups.Harmonic.NegativePrepend
+import Topology.ArtinGroups.Harmonic.RowReflectWordReverse
 
 namespace OAI
 

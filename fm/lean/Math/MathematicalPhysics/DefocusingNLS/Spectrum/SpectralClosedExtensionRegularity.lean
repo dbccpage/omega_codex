@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralClosedClassicalExtension
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralClosedClassicalExtension
 
 namespace OAI
 

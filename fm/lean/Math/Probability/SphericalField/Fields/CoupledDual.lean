@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.entropy.StationaryExistence
+import Probability.SphericalField.Entropy.StationaryExistence
 
 namespace OAI
 

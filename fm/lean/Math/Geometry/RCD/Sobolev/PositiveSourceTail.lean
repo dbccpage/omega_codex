@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PositiveSourceMoment
-import geometry.rcd.sobolev.PositiveSourceTruncation
+import Geometry.RCD.Sobolev.PositiveSourceMoment
+import Geometry.RCD.Sobolev.PositiveSourceTruncation
 
 namespace OAI
 

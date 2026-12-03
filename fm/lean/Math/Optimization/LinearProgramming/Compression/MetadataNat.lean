@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.MetadataPacket
-import optimization.linear_programming.compression.MetadataDivide
+import Optimization.LinearProgramming.Compression.MetadataPacket
+import Optimization.LinearProgramming.Compression.MetadataDivide
 
 /-! Emit a small RAM address in the oracle's self-delimiting, little-endian binary
 format. The writer reads only natural address registers and the two fixed bit cells. -/

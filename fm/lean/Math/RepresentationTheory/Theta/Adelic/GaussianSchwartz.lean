@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.RealCharacters
+import RepresentationTheory.Weil.AdelicSplitting.RealCharacters
 
 /-! # Gaussian Schwartz -/
 

@@ -1,4 +1,4 @@
-import probability.classical_on.ModeBounds
+import Probability.ClassicalON.ModeBounds
 
 namespace OAI
 

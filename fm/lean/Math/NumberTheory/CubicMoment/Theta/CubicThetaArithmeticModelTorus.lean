@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticRowSeries
-import number_theory.cubic_moment.theta.CubicThetaHorizontalCoefficient
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticRowSeries
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalCoefficient
 
 namespace OAI
 

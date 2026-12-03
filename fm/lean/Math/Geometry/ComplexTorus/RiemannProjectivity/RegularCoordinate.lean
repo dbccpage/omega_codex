@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.PolynomialSimple
-import geometry.complex_torus.riemann_projectivity.GlobalEquation
-import algebraic_geometry.complex_points.analytic.PolynomialDerivative
+import Geometry.ComplexTorus.RiemannProjectivity.PolynomialSimple
+import Geometry.ComplexTorus.RiemannProjectivity.GlobalEquation
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialDerivative
 
 /-! # Regular Coordinate -/
 

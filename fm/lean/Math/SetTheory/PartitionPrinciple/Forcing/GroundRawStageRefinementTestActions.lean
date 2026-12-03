@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundStageThreeDataBoundFixation
+import SetTheory.PartitionPrinciple.Forcing.GroundStageThreeDataBoundFixation
 
 namespace OAI
 

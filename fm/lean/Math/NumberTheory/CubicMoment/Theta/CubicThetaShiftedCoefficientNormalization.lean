@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaShiftedWhittaker
-import number_theory.cubic_moment.theta.CubicThetaCoefficientScalar
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedWhittaker
+import NumberTheory.CubicMoment.Theta.CubicThetaCoefficientScalar
 
 namespace OAI
 

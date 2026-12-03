@@ -1,7 +1,7 @@
-import algebraic_geometry.plane_curves.ChartJets
-import algebraic_geometry.plane_curves.CycleMultiplicity
-import algebraic_geometry.plane_curves.NormalCharts
-import algebraic_geometry.plane_curves.NormalCoefficients
+import AlgebraicGeometry.PlaneCurves.ChartJets
+import AlgebraicGeometry.PlaneCurves.CycleMultiplicity
+import AlgebraicGeometry.PlaneCurves.NormalCharts
+import AlgebraicGeometry.PlaneCurves.NormalCoefficients
 
 namespace OAI
 

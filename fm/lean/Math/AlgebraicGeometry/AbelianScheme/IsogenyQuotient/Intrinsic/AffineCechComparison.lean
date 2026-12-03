@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.DualOpenChartCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.affine.PresentationSectionMorphism
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.DualOpenChartCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.PresentationSectionMorphism
 
 /-! # Affine Cech Comparison -/
 

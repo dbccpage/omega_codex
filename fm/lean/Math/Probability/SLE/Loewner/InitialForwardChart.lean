@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialInverseChart
-import probability.sle.geometry.HalfPlaneCayleyInverse
+import Probability.SLE.Loewner.InitialInverseChart
+import Probability.SLE.Geometry.HalfPlaneCayleyInverse
 
 namespace OAI
 

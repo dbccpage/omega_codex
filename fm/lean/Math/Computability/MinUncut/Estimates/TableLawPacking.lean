@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.analysis.LiteralGaussian
+import Computability.MinUncut.Analysis.LiteralGaussian
 
 namespace OAI
 

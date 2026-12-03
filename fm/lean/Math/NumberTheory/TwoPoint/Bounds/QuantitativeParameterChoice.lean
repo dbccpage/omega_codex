@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.RetainedRowScale
+import NumberTheory.TwoPoint.Walks.RetainedRowScale
 
 namespace OAI
 

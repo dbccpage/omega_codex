@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpClauseMastersProgram
-import algorithms.subexponential_sat.SubexpUnaryFamily
-import algorithms.subexponential_sat.SubexpSetupFrames
-import algorithms.subexponential_sat.RegisterResetProgram
-import algorithms.subexponential_sat.BitProgramSpace
-import algorithms.subexponential_sat.SubexpPreparedSetupBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpClauseMastersProgram
+import Algorithms.SubexponentialSAT.SubexpUnaryFamily
+import Algorithms.SubexponentialSAT.SubexpSetupFrames
+import Algorithms.SubexponentialSAT.RegisterResetProgram
+import Algorithms.SubexponentialSAT.BitProgramSpace
+import Algorithms.SubexponentialSAT.SubexpPreparedSetupBounds
 
 namespace OAI.Algorithms
 

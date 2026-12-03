@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.ActionCanonicalRestriction
-import algebraic_geometry.abelian_moduli.reference_family.open.ActionMatchingCompatibility
+import AlgebraicGeometry.PELModuli.IntegralModel.ActionCanonicalRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.ActionMatchingCompatibility
 
 /-! # Action Functor Descent -/
 

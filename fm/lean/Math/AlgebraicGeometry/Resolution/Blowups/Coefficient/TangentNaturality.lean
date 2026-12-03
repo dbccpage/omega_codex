@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coefficient.CenterDescent
-import algebraic_geometry.resolution.blowups.smooth.DifferentialMap
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.CenterDescent
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialMap
 
 /-! # Tangent Naturality -/
 

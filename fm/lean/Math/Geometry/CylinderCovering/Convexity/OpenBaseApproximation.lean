@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.convexity.OpenBaseComparison
-import geometry.cylinder_covering.convexity.OpenBaseThickening
+import Geometry.CylinderCovering.Convexity.OpenBaseComparison
+import Geometry.CylinderCovering.Convexity.OpenBaseThickening
 
 namespace OAI
 

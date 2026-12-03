@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarization.HomologyForm
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HomologyNaturality
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.LevelStabilizers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.HomologyForm
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HomologyNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.LevelStabilizers
 
 /-! # Period Adjoints -/
 

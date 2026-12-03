@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.ModifiedWeightSameBand
-import number_theory.ordinary_correlations.high_trace.TopologyTreeSteps
-import number_theory.ordinary_correlations.high_trace.VertexIndex
+import NumberTheory.OrdinaryCorrelations.HighTrace.ModifiedWeightSameBand
+import NumberTheory.OrdinaryCorrelations.HighTrace.TopologyTreeSteps
+import NumberTheory.OrdinaryCorrelations.HighTrace.VertexIndex
 
 namespace OAI
 

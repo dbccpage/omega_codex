@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ImmersionFactorization
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.GraphSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ImmersionFactorization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.GraphSupport
 
 /-! # Factorization Base Change Ideal -/
 

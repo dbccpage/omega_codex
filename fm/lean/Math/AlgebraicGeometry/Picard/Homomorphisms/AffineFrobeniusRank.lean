@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.MvPolynomialRank
-import algebraic_geometry.picard.homomorphisms.Affine
+import AlgebraicGeometry.Picard.Homomorphisms.MvPolynomialRank
+import AlgebraicGeometry.Picard.Homomorphisms.Affine
 import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 
 /-! # Affine Frobenius Rank -/

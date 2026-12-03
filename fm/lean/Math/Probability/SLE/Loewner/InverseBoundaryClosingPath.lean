@@ -1,5 +1,5 @@
-import probability.sle.loewner.InverseSmallSemicircles
-import probability.sle.loewner.TraceBoundaryBarrier
+import Probability.SLE.Loewner.InverseSmallSemicircles
+import Probability.SLE.Loewner.TraceBoundaryBarrier
 
 namespace OAI
 

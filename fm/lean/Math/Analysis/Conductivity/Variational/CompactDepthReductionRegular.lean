@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.TsupportFiniteSumSubset
-import analysis.conductivity.variational.Unchanged
+import Analysis.Conductivity.Variational.TsupportFiniteSumSubset
+import Analysis.Conductivity.Variational.Unchanged
 
 namespace OAI
 

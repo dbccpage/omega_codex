@@ -1,6 +1,6 @@
-import hierarchy.DescentRotorAlphabet
-import hierarchy.DescentGateGather
-import hierarchy.DescentRotorRootRefs
+import Hierarchy.DescentRotorAlphabet
+import Hierarchy.DescentGateGather
+import Hierarchy.DescentRotorRootRefs
 
 namespace OAI
 /-! # A shared scalar instruction alphabet for all physical reset sites -/

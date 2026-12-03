@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundMainFinalFairPreparationOrbits
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalFairPreparationOrbits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorCountFromMoments
-import number_theory.dirichlet_l.hecke.DetectorRowCountEndpoint
+import NumberTheory.DirichletL.Hecke.DetectorCountFromMoments
+import NumberTheory.DirichletL.Hecke.DetectorRowCountEndpoint
 
 namespace OAI
 

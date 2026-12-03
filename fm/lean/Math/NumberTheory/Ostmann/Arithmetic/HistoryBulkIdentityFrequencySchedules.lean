@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkIdentityFrequencyBasic
-import number_theory.ostmann.arithmetic.HistoryFrequencyRealizationMetadata
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIdentityFrequencyBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyRealizationMetadata
 
 namespace OAI
 

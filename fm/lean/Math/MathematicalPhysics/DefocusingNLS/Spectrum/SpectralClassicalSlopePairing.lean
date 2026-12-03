@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralClassicalTestForms
-import mathematical_physics.defocusing_nls.spectrum.SpectralChainScalarEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralClassicalTestForms
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralChainScalarEquation
 
 namespace OAI
 

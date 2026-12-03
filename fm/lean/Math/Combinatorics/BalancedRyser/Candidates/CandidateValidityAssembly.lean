@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.candidates.CandidateConstituentTarget
-import combinatorics.balanced_ryser.candidates.CandidateRootFibers
-import combinatorics.balanced_ryser.candidates.CandidateValidityWitness
+import Combinatorics.BalancedRyser.Candidates.CandidateConstituentTarget
+import Combinatorics.BalancedRyser.Candidates.CandidateRootFibers
+import Combinatorics.BalancedRyser.Candidates.CandidateValidityWitness
 
 namespace OAI
 

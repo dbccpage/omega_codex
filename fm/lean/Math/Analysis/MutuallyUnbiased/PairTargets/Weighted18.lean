@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.pair_targets.Partition18
-import analysis.mutually_unbiased.pair_targets.IntegerTerms
+import Analysis.MutuallyUnbiased.PairTargets.Partition18
+import Analysis.MutuallyUnbiased.PairTargets.IntegerTerms
 
 namespace OAI
 

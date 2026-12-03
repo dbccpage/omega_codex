@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.CMPointsBlockComparison
-import algebraic_geometry.pel_moduli.cm_points.RelativeBlockFlatness
-import algebraic_geometry.pel_moduli.cm_points.PolarizedTorsionFiniteness
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.CMPointsBlockComparison
+import AlgebraicGeometry.PELModuli.CMPoints.RelativeBlockFlatness
+import AlgebraicGeometry.PELModuli.CMPoints.PolarizedTorsionFiniteness
 
 /-! # Integral Intrinsic Block -/
 

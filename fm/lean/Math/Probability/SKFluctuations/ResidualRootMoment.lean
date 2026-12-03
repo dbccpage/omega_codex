@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.FinitePrefixRoot
+import Probability.SKFluctuations.FinitePrefixRoot
 
 namespace OAI
 

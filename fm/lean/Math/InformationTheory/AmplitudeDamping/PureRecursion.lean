@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.TensorEntropy
+import InformationTheory.AmplitudeDamping.TensorEntropy
 
 namespace OAI
 

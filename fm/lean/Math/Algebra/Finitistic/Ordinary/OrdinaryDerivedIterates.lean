@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinarySourceDerivedComparison
+import Algebra.Finitistic.Ordinary.OrdinarySourceDerivedComparison
 import Mathlib.Logic.Function.Iterate
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebra.determinantal.ProjectiveCounts
+import Algebra.Determinantal.ProjectiveCounts
 
 namespace OAI
 

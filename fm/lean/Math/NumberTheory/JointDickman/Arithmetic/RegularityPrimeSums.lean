@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.AuxiliaryLogarithms
-import number_theory.joint_dickman.arithmetic.PrimeIntervalSums
+import NumberTheory.JointDickman.Amplification.AuxiliaryLogarithms
+import NumberTheory.JointDickman.Arithmetic.PrimeIntervalSums
 
 namespace OAI
 

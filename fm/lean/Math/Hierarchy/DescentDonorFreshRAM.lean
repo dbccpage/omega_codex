@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorFreshDigits
-import hierarchy.DescentColonySplitRAM
+import Hierarchy.DescentDonorFreshDigits
+import Hierarchy.DescentColonySplitRAM
 
 namespace OAI
 /-! # A shared packed scan from the originally issued topology and birth words -/

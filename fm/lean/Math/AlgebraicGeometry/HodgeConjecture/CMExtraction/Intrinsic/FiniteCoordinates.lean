@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.LocalCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FiniteDilation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.LocalCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FiniteDilation
 
 /-! # Finite Coordinates -/
 

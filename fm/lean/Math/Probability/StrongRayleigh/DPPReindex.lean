@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.Model
-import probability.strong_rayleigh.InclusionUniqueness
+import Probability.StrongRayleigh.Model
+import Probability.StrongRayleigh.InclusionUniqueness
 
 namespace OAI
 

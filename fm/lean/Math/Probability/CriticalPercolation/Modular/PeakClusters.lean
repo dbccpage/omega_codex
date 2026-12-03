@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.modular.ModularClusterMass
+import Probability.CriticalPercolation.Modular.ModularClusterMass
 
 namespace OAI
 

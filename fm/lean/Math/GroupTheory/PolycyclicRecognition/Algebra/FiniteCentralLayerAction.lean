@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteRationalRepresentation
-import group_theory.polycyclic_recognition.algebra.RationalNilpotentQuotient
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteRationalRepresentation
+import GroupTheory.PolycyclicRecognition.Algebra.RationalNilpotentQuotient
 
 namespace OAI
 

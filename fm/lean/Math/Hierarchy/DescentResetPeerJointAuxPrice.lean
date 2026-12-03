@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPeerJointAux
-import hierarchy.DescentResetPeerJointPackedPrice
+import Hierarchy.DescentResetPeerJointAux
+import Hierarchy.DescentResetPeerJointPackedPrice
 
 namespace OAI
 /-! # Native work for all four auxiliary coordinates of the packed peer table -/

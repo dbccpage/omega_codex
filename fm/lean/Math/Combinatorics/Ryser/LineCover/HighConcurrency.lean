@@ -1,4 +1,4 @@
-import combinatorics.ryser.line_cover.HighProbability
+import Combinatorics.Ryser.LineCover.HighProbability
 
 namespace OAI
 

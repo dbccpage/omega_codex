@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.radial.TetraGeometryDefinitions
-import geometry.cylinder_covering.cubic.Similarity
+import Geometry.CylinderCovering.Radial.TetraGeometryDefinitions
+import Geometry.CylinderCovering.Cubic.Similarity
 
 namespace OAI
 

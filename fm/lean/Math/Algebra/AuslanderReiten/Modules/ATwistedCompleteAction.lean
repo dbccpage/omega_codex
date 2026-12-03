@@ -1,8 +1,8 @@
-import algebra.auslander_reiten.ext.ATwistedTensorExt
-import algebra.auslander_reiten.tensor.TwistedEnvelopingProjective
-import algebra.auslander_reiten.tensor.BalancedTensorPositiveAction
-import algebra.auslander_reiten.tensor.BalancedTensorCompleteInverse
-import algebra.auslander_reiten.hom_complex.TensorFullHomZero
+import Algebra.AuslanderReiten.Ext.ATwistedTensorExt
+import Algebra.AuslanderReiten.Tensor.TwistedEnvelopingProjective
+import Algebra.AuslanderReiten.Tensor.BalancedTensorPositiveAction
+import Algebra.AuslanderReiten.Tensor.BalancedTensorCompleteInverse
+import Algebra.AuslanderReiten.HomComplex.TensorFullHomZero
 
 namespace OAI
 

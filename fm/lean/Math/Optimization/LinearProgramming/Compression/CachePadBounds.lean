@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.NativeCache
+import Optimization.LinearProgramming.Compression.NativeCache
 
 /-! Padding an epoch query for the shared magnitude oracle preserves its actual exponent
 budget and its coefficient widths. The trailing affine constant stays in the last slot. -/

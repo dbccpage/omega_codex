@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSameReportVisits
-import computability.border_vnp.DiagonalOwnedControlReportSetup
-import computability.border_vnp.CubePhysicalReceivedLedgerOrder
-import computability.border_vnp.DiagonalCanonicalReportDirectory
+import Computability.BorderVNP.DiagonalSameReportVisits
+import Computability.BorderVNP.DiagonalOwnedControlReportSetup
+import Computability.BorderVNP.CubePhysicalReceivedLedgerOrder
+import Computability.BorderVNP.DiagonalCanonicalReportDirectory
 
 /-! # Source reports on the returned control memory and the native cell stream -/
 

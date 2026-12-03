@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.bridges.MeshLegHit
+import Analysis.HardSphere.Bridges.MeshLegHit
 
 namespace OAI
 

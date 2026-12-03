@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.compression.CompressionCallbacks
-import combinatorics.low_space_subset_sum.storage.StoredEncodingCells
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionCallbacks
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredEncodingCells
 
 namespace OAI
 

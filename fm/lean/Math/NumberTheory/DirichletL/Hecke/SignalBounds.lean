@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.SignalShift
-import number_theory.dirichlet_l.hecke.ReciprocalGrowth
+import NumberTheory.DirichletL.Hecke.SignalShift
+import NumberTheory.DirichletL.Hecke.ReciprocalGrowth
 
 namespace OAI
 

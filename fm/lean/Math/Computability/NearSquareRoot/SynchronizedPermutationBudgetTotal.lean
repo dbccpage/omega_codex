@@ -1,4 +1,4 @@
-import computability.near_square_root.FixedLayerEffectiveDispatch
+import Computability.NearSquareRoot.FixedLayerEffectiveDispatch
 
 /-! # Truthful width-only physical budgets for the same file on all candidate tuples -/
 

@@ -1,11 +1,11 @@
-import algebraic_geometry.picard.poincare_bundle.finite.DualPullback
-import algebraic_geometry.picard.poincare_bundle.DescendedScalarComplement
-import algebraic_geometry.picard.poincare_bundle.scalar.Complement
-import algebraic_geometry.picard.poincare_bundle.ComplementaryIsogeny
-import algebraic_geometry.picard.poincare_bundle.EffectiveOverQuotient
-import algebraic_geometry.abelian_scheme.cartier_duality.MultiplicationCovers
-import algebraic_geometry.abelian_scheme.cartier_duality.IntrinsicRankAnnihilation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.GroupHomFlat
+import AlgebraicGeometry.Picard.PoincareBundle.Finite.DualPullback
+import AlgebraicGeometry.Picard.PoincareBundle.DescendedScalarComplement
+import AlgebraicGeometry.Picard.PoincareBundle.Scalar.Complement
+import AlgebraicGeometry.Picard.PoincareBundle.ComplementaryIsogeny
+import AlgebraicGeometry.Picard.PoincareBundle.EffectiveOverQuotient
+import AlgebraicGeometry.AbelianScheme.CartierDuality.MultiplicationCovers
+import AlgebraicGeometry.AbelianScheme.CartierDuality.IntrinsicRankAnnihilation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.GroupHomFlat
 
 /-! # Descended Isogeny -/
 

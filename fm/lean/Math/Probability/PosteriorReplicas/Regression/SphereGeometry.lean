@@ -1,4 +1,4 @@
-import probability.posterior_replicas.regression.SphereBounds
+import Probability.PosteriorReplicas.Regression.SphereBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.fk_maps.TreeCode
+import Probability.FKMaps.TreeCode
 
 namespace OAI
 

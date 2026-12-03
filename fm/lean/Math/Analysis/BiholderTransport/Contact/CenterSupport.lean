@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.contact.ActiveLocalGrowth
-import analysis.biholder_transport.calculus.SecondFderivScalarComp
+import Analysis.BiholderTransport.Contact.ActiveLocalGrowth
+import Analysis.BiholderTransport.Calculus.SecondFderivScalarComp
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.HighCount
+import Algebra.OddKaplansky.HighCount
 
 namespace OAI
 

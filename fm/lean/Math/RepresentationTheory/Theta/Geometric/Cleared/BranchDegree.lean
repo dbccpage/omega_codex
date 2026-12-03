@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.intrinsic.BranchLattices
-import representation_theory.theta.geometric.active.DoubleCosetFibers
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SplitHeckeChoices
+import RepresentationTheory.Theta.Geometric.Intrinsic.BranchLattices
+import RepresentationTheory.Theta.Geometric.Active.DoubleCosetFibers
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SplitHeckeChoices
 
 /-! # Branch Degree -/
 

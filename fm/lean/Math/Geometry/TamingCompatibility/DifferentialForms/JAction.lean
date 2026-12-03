@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.Model
+import Geometry.TamingCompatibility.Model
 
 namespace OAI
 

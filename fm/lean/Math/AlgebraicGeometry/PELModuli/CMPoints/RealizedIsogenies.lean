@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.RealizedMaps
-import arithmetic_geometry.descent.cm_variety.Faithfulness
-import algebraic_geometry.abelian_variety.PowerCohomology
-import algebraic_geometry.abelian_scheme.tate_comparison.BaseChange
+import AlgebraicGeometry.PELModuli.CMPoints.RealizedMaps
+import ArithmeticGeometry.Descent.CMVariety.Faithfulness
+import AlgebraicGeometry.AbelianVariety.PowerCohomology
+import AlgebraicGeometry.AbelianScheme.TateComparison.BaseChange
 
 /-! # Realized Isogenies -/
 

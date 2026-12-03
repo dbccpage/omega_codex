@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.InactiveShortLogBounds
-import combinatorics.progressions.estimates.SelectedOutputL1
+import Combinatorics.Progressions.Estimates.InactiveShortLogBounds
+import Combinatorics.Progressions.Estimates.SelectedOutputL1
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedGridTrueReports
+import Computability.BorderVNP.PackedGridTrueReports
 
 /-! # Actual physical sidecar ordinals enumerate the owned exponent slots once -/
 

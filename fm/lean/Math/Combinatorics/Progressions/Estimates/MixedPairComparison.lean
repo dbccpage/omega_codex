@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.MixedPairStepDrop
-import combinatorics.progressions.lattices.CommonLocalAffineFamily
-import combinatorics.progressions.lattices.NativeCorrelatedAffineExistence
-import combinatorics.progressions.polynomial.MixedPairPolynomial
+import Combinatorics.Progressions.Estimates.MixedPairStepDrop
+import Combinatorics.Progressions.Lattices.CommonLocalAffineFamily
+import Combinatorics.Progressions.Lattices.NativeCorrelatedAffineExistence
+import Combinatorics.Progressions.Polynomial.MixedPairPolynomial
 
 namespace OAI
 

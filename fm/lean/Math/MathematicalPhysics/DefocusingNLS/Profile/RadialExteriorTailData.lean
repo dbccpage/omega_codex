@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorBoundedExpansion
-import mathematical_physics.defocusing_nls.profile.RadialExteriorUnweight
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorBoundedExpansion
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorUnweight
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RegularFourierTransport
-import analysis.kadison_kastler.RegularCoreDensePeriods
-import analysis.kadison_kastler.ModularSpectralPhase
+import Analysis.KadisonKastler.RegularFourierTransport
+import Analysis.KadisonKastler.RegularCoreDensePeriods
+import Analysis.KadisonKastler.ModularSpectralPhase
 
 namespace OAI
 

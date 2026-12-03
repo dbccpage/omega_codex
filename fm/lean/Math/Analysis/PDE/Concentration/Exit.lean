@@ -1,5 +1,5 @@
-import analysis.pde.concentration.Supermean
-import analysis.fourier.wave_packets.Cubes
+import Analysis.PDE.Concentration.Supermean
+import Analysis.Fourier.WavePackets.Cubes
 
 namespace OAI.Analysis.PDE.Concentration
 

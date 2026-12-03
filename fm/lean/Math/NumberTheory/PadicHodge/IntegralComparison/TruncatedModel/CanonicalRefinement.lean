@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.FlasqueRelativeCechRefinement
-import number_theory.padic_hodge.integral_comparison.principal.CanonicalCover
-import number_theory.padic_hodge.integral_comparison.truncated_model.AdditiveGlobal
+import NumberTheory.PadicHodge.IntegralComparison.FlasqueRelativeCechRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CanonicalCover
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.AdditiveGlobal
 
 /-! # Canonical Refinement -/
 

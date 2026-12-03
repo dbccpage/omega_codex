@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.GoodShiftComparison
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSupportExactnessShift
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GoodShiftComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSupportExactnessShift
 
 /-! # Good Shift Functor Naturality -/
 

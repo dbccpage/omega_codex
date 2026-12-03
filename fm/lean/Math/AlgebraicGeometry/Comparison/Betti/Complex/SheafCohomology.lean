@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.ConstantCoefficients
-import algebraic_geometry.sheaf_cohomology.ExtNaturality
-import algebraic_geometry.comparison.betti.smooth.AffineAcyclicity
+import AlgebraicGeometry.SheafCohomology.ConstantCoefficients
+import AlgebraicGeometry.SheafCohomology.ExtNaturality
+import AlgebraicGeometry.Comparison.Betti.Smooth.AffineAcyclicity
 
 /-! # Sheaf Cohomology -/
 

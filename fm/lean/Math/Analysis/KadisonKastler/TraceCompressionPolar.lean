@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SquareRootCompression
+import Analysis.KadisonKastler.SquareRootCompression
 
 namespace OAI
 

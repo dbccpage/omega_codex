@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemotePhysicalFrame
-import mathematical_physics.defocusing_nls.linear.HomogeneousDefectEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemotePhysicalFrame
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDefectEnergy
 
 namespace OAI
 

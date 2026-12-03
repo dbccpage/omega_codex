@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationMapArgumentInput
-import computability.vpvnp.PairSimulationMapPost
-import computability.vpvnp.PairNodeChildLoop
+import Computability.VPVNP.PairSimulationMapArgumentInput
+import Computability.VPVNP.PairSimulationMapPost
+import Computability.VPVNP.PairNodeChildLoop
 
 /-!
 # Executing a resident motif call on the enclosing RAM

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.closed.ImmersionIdealEmbedding
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.ImmersionIdealEmbedding
 import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-! # Kernel Flat Base Change -/

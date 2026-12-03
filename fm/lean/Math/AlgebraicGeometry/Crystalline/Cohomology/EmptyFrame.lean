@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.DerivedVanishing
+import AlgebraicGeometry.Crystalline.Cohomology.DerivedVanishing
 
 /-! # Empty Frame -/
 

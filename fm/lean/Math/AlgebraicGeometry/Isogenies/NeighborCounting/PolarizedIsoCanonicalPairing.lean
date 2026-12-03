@@ -1,8 +1,8 @@
-import algebraic_geometry.isogenies.neighbor_counting.canonical.PairingMorphism
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ReducedPolarizationAdapter
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardAdjoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.UnbundledPicardComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Isomorphisms
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.PairingMorphism
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ReducedPolarizationAdapter
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardAdjoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.UnbundledPicardComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Isomorphisms
 
 /-! # Polarized Iso Canonical Pairing -/
 

@@ -1,7 +1,7 @@
 import Mathlib.Data.ZMod.Defs
-import three_flat.diagonal.BoundaryWire
-import three_flat.ram.ContractionMemory
-import three_flat.ram.DescriptorExpr
+import ThreeFlat.Diagonal.BoundaryWire
+import ThreeFlat.RAM.ContractionMemory
+import ThreeFlat.RAM.DescriptorExpr
 
 namespace OAI
 /-! # Paired external input and the native gather for the physical H evaluator -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.cech.Cocycle
-import algebraic_geometry.picard.poincare_bundle.cech.Diagonal
-import algebraic_geometry.picard.poincare_bundle.cech.Symmetry
-import algebraic_geometry.picard.poincare_bundle.SwitchLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.Cocycle
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.Diagonal
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.Symmetry
+import AlgebraicGeometry.Picard.PoincareBundle.SwitchLineDescent
 
 /-! # Effective Cech Descent -/
 

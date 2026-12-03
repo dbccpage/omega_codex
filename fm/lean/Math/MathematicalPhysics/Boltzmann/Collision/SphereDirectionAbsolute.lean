@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.RadialReflectionChangeVariables
-import mathematical_physics.boltzmann.collision.VelocityFourierMultiplier
+import MathematicalPhysics.Boltzmann.Branching.RadialReflectionChangeVariables
+import MathematicalPhysics.Boltzmann.Collision.VelocityFourierMultiplier
 
 namespace OAI
 

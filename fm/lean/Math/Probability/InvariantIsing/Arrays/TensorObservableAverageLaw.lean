@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorReplicaAverageLaw
-import probability.invariant_ising.spectral.SpectralDiagonalCenters
+import Probability.InvariantIsing.Arrays.TensorReplicaAverageLaw
+import Probability.InvariantIsing.Spectral.SpectralDiagonalCenters
 
 namespace OAI
 

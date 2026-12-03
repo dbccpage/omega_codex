@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.Algebra
-import analysis.factor_generation.TracialInclusion
+import Analysis.KadisonKastler.Algebra
+import Analysis.FactorGeneration.TracialInclusion
 
 namespace OAI
 

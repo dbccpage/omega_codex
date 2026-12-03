@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.variations.RadialComparison
-import geometry.weak_mtw.support.CriticalJensen
+import Geometry.WeakMTW.Variations.RadialComparison
+import Geometry.WeakMTW.Support.CriticalJensen
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.SpatialCalculus
-import mathematical_physics.navier_stokes.velocity_detection.HeatKernels
+import MathematicalPhysics.NavierStokes.VelocityDetection.SpatialCalculus
+import MathematicalPhysics.NavierStokes.VelocityDetection.HeatKernels
 
 namespace OAI
 

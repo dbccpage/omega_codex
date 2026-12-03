@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SphericalWeightedCoarea
-import analysis.circle_domains.sobolev.CircleBranchEnergy
+import Analysis.CircleDomains.Sobolev.SphericalWeightedCoarea
+import Analysis.CircleDomains.Sobolev.CircleBranchEnergy
 
 namespace OAI
 

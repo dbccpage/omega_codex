@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.ExponentialLevelBudget
-import number_theory.duke_prime_degree.geometry.VaryingCutBoundary
+import NumberTheory.DukePrimeDegree.Geometry.ExponentialLevelBudget
+import NumberTheory.DukePrimeDegree.Geometry.VaryingCutBoundary
 
 namespace OAI
 

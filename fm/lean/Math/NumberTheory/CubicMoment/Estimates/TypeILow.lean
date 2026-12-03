@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularTypeILow
-import number_theory.cubic_moment.estimates.RadialTypeILow
+import NumberTheory.CubicMoment.Angular.AngularTypeILow
+import NumberTheory.CubicMoment.Estimates.RadialTypeILow
 
 namespace OAI
 

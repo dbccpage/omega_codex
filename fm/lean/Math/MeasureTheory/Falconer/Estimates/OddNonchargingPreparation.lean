@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.OddOriginalCaps
-import measure_theory.falconer.estimates.OddProjectedPieces
-import measure_theory.falconer.angular.EvenStartingCaps
+import MeasureTheory.Falconer.Angular.OddOriginalCaps
+import MeasureTheory.Falconer.Estimates.OddProjectedPieces
+import MeasureTheory.Falconer.Angular.EvenStartingCaps
 
 namespace OAI
 

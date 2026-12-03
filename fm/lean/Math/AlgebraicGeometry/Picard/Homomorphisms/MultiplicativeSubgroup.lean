@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.Diagonalizable
-import algebraic_geometry.picard.homomorphisms.KernelGroup
+import AlgebraicGeometry.Picard.Homomorphisms.Diagonalizable
+import AlgebraicGeometry.Picard.Homomorphisms.KernelGroup
 import Mathlib.CategoryTheory.Subobject.Basic
 
 /-! # Multiplicative Subgroup -/

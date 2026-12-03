@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorSignedRouteProduct
+import Computability.BorderVNP.FiniteEvaluatorSignedRouteProduct
 
 /-! # Physical input to a signed finite-field route and its exact path sum
 

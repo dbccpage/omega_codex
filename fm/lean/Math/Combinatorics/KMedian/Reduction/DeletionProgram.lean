@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.k_median.reduction.RationalDeletion
-import combinatorics.k_median.programs.NearestMaskProgram
-import combinatorics.k_median.programs.InstanceZeroProgram
-import combinatorics.k_median.reduction.ReductionCostProgram
-import combinatorics.k_median.programs.RestrictionProgram
+import Combinatorics.KMedian.Reduction.RationalDeletion
+import Combinatorics.KMedian.Programs.NearestMaskProgram
+import Combinatorics.KMedian.Programs.InstanceZeroProgram
+import Combinatorics.KMedian.Reduction.ReductionCostProgram
+import Combinatorics.KMedian.Programs.RestrictionProgram
 
 namespace OAI
 

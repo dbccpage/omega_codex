@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.ThetaManifoldPullback
-import algebraic_geometry.hodge_conjecture.hecke_cycles.theta.Projection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.ThetaManifoldPullback
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Theta.Projection
 
 /-! # Theta Manifold Theta -/
 

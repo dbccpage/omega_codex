@@ -1,4 +1,4 @@
-import analysis.ancient_flat.weighted.ExactXNorm
+import Analysis.AncientFlat.Weighted.ExactXNorm
 
 namespace OAI
 noncomputable section

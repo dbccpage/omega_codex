@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.BlocksProjectors
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterSheaf
-import algebraic_geometry.abelian_moduli.reference_family.ActionData
+import AlgebraicGeometry.PELModuli.CMPoints.BlocksProjectors
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterSheaf
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ActionData
 
 /-! # Duality Pairing -/
 

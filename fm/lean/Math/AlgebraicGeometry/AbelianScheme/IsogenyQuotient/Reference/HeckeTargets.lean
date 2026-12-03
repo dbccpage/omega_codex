@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.ComplexTarget
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ChoiceMultisets
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.ComplexTarget
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ChoiceMultisets
 
 /-! # Hecke Targets -/
 

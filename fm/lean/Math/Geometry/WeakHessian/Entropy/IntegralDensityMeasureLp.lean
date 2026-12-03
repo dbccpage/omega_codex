@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.HeatDensityCouplingCost
-import geometry.weak_hessian.sobolev.EndpointPairingBound
+import Geometry.WeakHessian.HeatFlow.HeatDensityCouplingCost
+import Geometry.WeakHessian.Sobolev.EndpointPairingBound
 
 namespace OAI
 

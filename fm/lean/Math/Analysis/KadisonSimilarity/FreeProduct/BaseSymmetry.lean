@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialBaseGeometry
-import analysis.kadison_similarity.free_product.WordMultiplicities
+import Analysis.KadisonSimilarity.Tracial.TracialBaseGeometry
+import Analysis.KadisonSimilarity.FreeProduct.WordMultiplicities
 
 namespace OAI
 

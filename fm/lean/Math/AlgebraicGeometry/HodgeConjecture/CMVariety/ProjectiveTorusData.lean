@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.PeriodCoordinatesReal
-import algebraic_geometry.hodge_conjecture.cm_variety.RiemannForm
-import algebraic_geometry.hodge_conjecture.cm_variety.IntegralLattice
-import geometry.complex_torus.riemann_projectivity.ProjectivityCriterion
+import AlgebraicGeometry.HodgeConjecture.CMVariety.PeriodCoordinatesReal
+import AlgebraicGeometry.HodgeConjecture.CMVariety.RiemannForm
+import AlgebraicGeometry.HodgeConjecture.CMVariety.IntegralLattice
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectivityCriterion
 
 /-! # Projective Torus Data -/
 

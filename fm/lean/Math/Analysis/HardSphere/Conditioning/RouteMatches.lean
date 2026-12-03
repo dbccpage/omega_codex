@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.comparison.PartialLabelMoment
-import analysis.hard_sphere.geometry.PathSlots
+import Analysis.HardSphere.Comparison.PartialLabelMoment
+import Analysis.HardSphere.Geometry.PathSlots
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexGeometryRun
-import computability.vpvnp.PairNativeFrameFootprint
-import computability.vpvnp.PairVertexSiteSegments
+import Computability.VPVNP.PairVertexGeometryRun
+import Computability.VPVNP.PairNativeFrameFootprint
+import Computability.VPVNP.PairVertexSiteSegments
 
 /-! # Starting an actual nonterminal-ordinal call of the assembled vertex RAM -/
 

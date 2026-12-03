@@ -1,8 +1,8 @@
-import number_theory.ostmann.arithmetic.MovingBulkOriginalCoefficient
-import number_theory.ostmann.arithmetic.MovingBulkLogFactors
-import number_theory.ostmann.construction.ScheduledTreeBulkCoordinates
-import number_theory.ostmann.characters.TreeTupleProfiles
-import number_theory.ostmann.arithmetic.MovingPatternBulkBudgets
+import NumberTheory.Ostmann.Arithmetic.MovingBulkOriginalCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingBulkLogFactors
+import NumberTheory.Ostmann.Construction.ScheduledTreeBulkCoordinates
+import NumberTheory.Ostmann.Characters.TreeTupleProfiles
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkBudgets
 
 namespace OAI
 

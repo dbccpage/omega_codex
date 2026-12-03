@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramResidualNativeReachableNode
-import algorithms.subexponential_sat.sqrt_log.LeafProgramResidualNativeRun
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramResidualNativeReachableNode
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramResidualNativeRun
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.IndexedLinear
-import analysis.pde.nonlinear.CoefficientJet
+import Analysis.PDE.Nonlinear.IndexedLinear
+import Analysis.PDE.Nonlinear.CoefficientJet
 
 /-! The second nonlinear regularity upgrade for the actual Moore equation. -/
 

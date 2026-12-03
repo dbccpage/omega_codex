@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.reflection.BVTorusGraphFlux
+import Geometry.CubicTorus.Reflection.BVTorusGraphFlux
 
 namespace OAI
 

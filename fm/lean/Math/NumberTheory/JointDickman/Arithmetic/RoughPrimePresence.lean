@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimePresenceBound
-import number_theory.joint_dickman.arithmetic.RepeatedPrimeDensity
+import NumberTheory.JointDickman.Arithmetic.PrimePresenceBound
+import NumberTheory.JointDickman.Arithmetic.RepeatedPrimeDensity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeBitLetter
-import linear_algebra.finite_fourier.PrimeRoutingGram
+import LinearAlgebra.FiniteFourier.PrimeBitLetter
+import LinearAlgebra.FiniteFourier.PrimeRoutingGram
 
 /-! # The bit rectangles for the Hamming-distance correction
 

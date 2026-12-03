@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.FiniteChannels
+import NumberTheory.JointDickman.Probability.FiniteChannels
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.HomogeneousZeroPiece
+import RingTheory.Multiplicity.HomogeneousZeroPiece
 
 namespace OAI
 

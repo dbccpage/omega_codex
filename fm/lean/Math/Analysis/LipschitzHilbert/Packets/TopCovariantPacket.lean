@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.TopWeightedPacket
+import Analysis.LipschitzHilbert.Packets.TopWeightedPacket
 
 namespace OAI
 

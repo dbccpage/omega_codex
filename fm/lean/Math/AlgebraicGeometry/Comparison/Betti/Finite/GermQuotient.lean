@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.GermPolynomialDivision
-import algebraic_geometry.comparison.betti.GermPreparation
-import algebraic_geometry.comparison.betti.GermPolynomialNe
-import algebraic_geometry.comparison.betti.finite.PolynomialQuotient
+import AlgebraicGeometry.Comparison.Betti.GermPolynomialDivision
+import AlgebraicGeometry.Comparison.Betti.GermPreparation
+import AlgebraicGeometry.Comparison.Betti.GermPolynomialNe
+import AlgebraicGeometry.Comparison.Betti.Finite.PolynomialQuotient
 
 /-! # Germ Quotient -/
 

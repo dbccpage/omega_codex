@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.CayleySpectral
+import Computability.DirectedFeedback.Games.CayleySpectral
 
 namespace OAI
 

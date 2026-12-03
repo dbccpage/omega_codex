@@ -1,5 +1,5 @@
-import algebra.finitistic.dimension.PDResidueProjection
-import algebra.finitistic.dimension.PDBarTensorComparison
+import Algebra.Finitistic.Dimension.PDResidueProjection
+import Algebra.Finitistic.Dimension.PDBarTensorComparison
 
 namespace OAI
 noncomputable section

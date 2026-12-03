@@ -1,4 +1,4 @@
-import probability.switch_chain.SpectralFromSquare
+import Probability.SwitchChain.SpectralFromSquare
 
 namespace OAI
 

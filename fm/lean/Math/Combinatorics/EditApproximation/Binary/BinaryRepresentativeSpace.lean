@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryBandSpace
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryBandSpace
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

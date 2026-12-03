@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.FiniteTraceMask
-import analysis.circle_domains.rigidity.TraceCompression
+import Analysis.CircleDomains.Rigidity.FiniteTraceMask
+import Analysis.CircleDomains.Rigidity.TraceCompression
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

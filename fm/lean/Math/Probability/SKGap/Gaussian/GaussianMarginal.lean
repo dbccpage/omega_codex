@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.posterior.History
+import Probability.SKGap.Posterior.History
 
 namespace OAI
 

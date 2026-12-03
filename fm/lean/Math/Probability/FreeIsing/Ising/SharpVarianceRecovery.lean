@@ -1,8 +1,8 @@
-import probability.free_ising.estimates.FreeIsingMeasure
-import probability.free_ising.factors.Necessity
-import probability.free_ising.factors.ZeroFactor
-import probability.free_ising.ising.CriticalSpatialRecovery
-import probability.free_ising.ising.StrictFactorRecovery
+import Probability.FreeIsing.Estimates.FreeIsingMeasure
+import Probability.FreeIsing.Factors.Necessity
+import Probability.FreeIsing.Factors.ZeroFactor
+import Probability.FreeIsing.Ising.CriticalSpatialRecovery
+import Probability.FreeIsing.Ising.StrictFactorRecovery
 
 namespace OAI
 

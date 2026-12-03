@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.MaskedProgram
-import optimization.linear_programming.recovery.PairWidth
-import optimization.linear_programming.recovery.PairTime
+import Optimization.LinearProgramming.Recovery.MaskedProgram
+import Optimization.LinearProgramming.Recovery.PairWidth
+import Optimization.LinearProgramming.Recovery.PairTime
 
 /-! Closed unary polynomial bounds at the actual row-constraint memory layout of a masked LP test. -/
 namespace OAI

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.machines.BinaryToUnary
-import analysis.matrix_signing.machines.BinaryToUnaryDeterministic
-import analysis.matrix_signing.arithmetic.RationalComparePrimitives
+import Analysis.MatrixSigning.Machines.BinaryToUnary
+import Analysis.MatrixSigning.Machines.BinaryToUnaryDeterministic
+import Analysis.MatrixSigning.Arithmetic.RationalComparePrimitives
 
 namespace OAI
 

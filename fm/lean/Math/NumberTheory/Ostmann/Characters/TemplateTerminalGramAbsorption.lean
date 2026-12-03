@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.OneSidedScaleGapSum
-import number_theory.ostmann.characters.TemplateNormAsymptoticPrecision
-import number_theory.ostmann.characters.TemplateOneSidedBudgetHistoryCount
-import number_theory.ostmann.characters.TemplateTerminalGramMean
+import NumberTheory.Ostmann.Characters.OneSidedScaleGapSum
+import NumberTheory.Ostmann.Characters.TemplateNormAsymptoticPrecision
+import NumberTheory.Ostmann.Characters.TemplateOneSidedBudgetHistoryCount
+import NumberTheory.Ostmann.Characters.TemplateTerminalGramMean
 
 namespace OAI
 

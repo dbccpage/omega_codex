@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorBoundedSequence
+import Computability.BorderVNP.FiniteEvaluatorBoundedSequence
 
 /-! # Moving a sequence boundary in a compiled field evaluator
 

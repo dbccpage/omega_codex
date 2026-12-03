@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.RelativeDifferentialGenerators
-import algebraic_geometry.resolution.blowups.etale.RelativePartialBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Etale.RelativeDifferentialGenerators
+import AlgebraicGeometry.Resolution.Blowups.Etale.RelativePartialBaseChange
 
 /-! # Differential Base Change -/
 

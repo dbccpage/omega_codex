@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealL2PointwiseLimit
-import geometry.nodal_sets.elliptic.RealWeakJetConvolution
+import Geometry.NodalSets.Elliptic.RealL2PointwiseLimit
+import Geometry.NodalSets.Elliptic.RealWeakJetConvolution
 
 namespace OAI
 

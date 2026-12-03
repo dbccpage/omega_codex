@@ -1,5 +1,5 @@
 import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
-import number_theory.pi_exponent.geometry.CurveMorphismFinite
+import NumberTheory.PiExponent.Geometry.CurveMorphismFinite
 
 namespace OAI
 

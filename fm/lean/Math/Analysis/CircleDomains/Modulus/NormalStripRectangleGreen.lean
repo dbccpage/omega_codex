@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.PlanarRectangleGreen
-import analysis.circle_domains.topology.PlanarMapChangeVariables
-import analysis.circle_domains.modulus.RegularCurveNormalStrip
+import Analysis.CircleDomains.Topology.PlanarRectangleGreen
+import Analysis.CircleDomains.Topology.PlanarMapChangeVariables
+import Analysis.CircleDomains.Modulus.RegularCurveNormalStrip
 
 namespace OAI
 

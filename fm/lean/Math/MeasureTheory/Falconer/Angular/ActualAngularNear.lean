@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.RegularizedAngularNear
-import measure_theory.falconer.angular.AngularParentNearFar
-import measure_theory.falconer.graphs.ActualProductEnergyFinite
+import MeasureTheory.Falconer.Angular.RegularizedAngularNear
+import MeasureTheory.Falconer.Angular.AngularParentNearFar
+import MeasureTheory.Falconer.Graphs.ActualProductEnergyFinite
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalArchiveRows
-import three_flat.diagonal.PhysicalRecordFamily
+import ThreeFlat.Diagonal.PhysicalArchiveRows
+import ThreeFlat.Diagonal.PhysicalRecordFamily
 
 namespace OAI
 /-! # Joining a selected native record to its typed tail history and published rows -/

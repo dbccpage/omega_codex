@@ -1,6 +1,6 @@
-import geometry.rcd.heat.KernelTwoTimeAbsoluteSlope
-import geometry.rcd.heat.KernelHeatTimeContinuity
-import geometry.rcd.harmonic.TimeQuadraticRate
+import Geometry.RCD.Heat.KernelTwoTimeAbsoluteSlope
+import Geometry.RCD.Heat.KernelHeatTimeContinuity
+import Geometry.RCD.Harmonic.TimeQuadraticRate
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.TupleGrowth
-import number_theory.dirichlet_l.prime_rows.ReciprocalGrowth
+import NumberTheory.DirichletL.PrimeRows.TupleGrowth
+import NumberTheory.DirichletL.PrimeRows.ReciprocalGrowth
 
 namespace OAI
 

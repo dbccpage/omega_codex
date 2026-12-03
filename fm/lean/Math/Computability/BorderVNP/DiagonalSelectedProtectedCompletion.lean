@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedTermCompletion
-import computability.border_vnp.DiagonalSelectedReportPass
+import Computability.BorderVNP.DiagonalSelectedTermCompletion
+import Computability.BorderVNP.DiagonalSelectedReportPass
 
 /-! # Protected native completion on the canonical guarded routed bank -/
 

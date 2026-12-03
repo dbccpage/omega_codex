@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.proper_image.ResidueDegree
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.ResidueDegree
 import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-! # Affine Generic Rank -/

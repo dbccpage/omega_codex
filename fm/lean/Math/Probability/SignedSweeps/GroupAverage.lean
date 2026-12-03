@@ -1,4 +1,4 @@
-import probability.signed_sweeps.Model
+import Probability.SignedSweeps.Model
 
 namespace OAI
 

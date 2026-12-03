@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.FrankWolfe
-import optimization.linear_programming.ram.Basic
+import Optimization.LinearProgramming.Geometry.FrankWolfe
+import Optimization.LinearProgramming.RAM.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 

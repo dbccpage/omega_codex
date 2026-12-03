@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedCatalystDateFrames
-import hierarchy.ProbeFixedCatalystBirth
-import hierarchy.ProbeFixedStripCounts
-import hierarchy.ProbeFixedCatalystMask
+import Hierarchy.ProbeFixedCatalystDateFrames
+import Hierarchy.ProbeFixedCatalystBirth
+import Hierarchy.ProbeFixedStripCounts
+import Hierarchy.ProbeFixedCatalystMask
 
 namespace OAI
 /-! # The original paid outer row of the fixed calendar -/

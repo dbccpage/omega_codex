@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.DilatedWindowScale
+import NumberTheory.TwoPoint.Bounds.DilatedWindowScale
 
 namespace OAI
 

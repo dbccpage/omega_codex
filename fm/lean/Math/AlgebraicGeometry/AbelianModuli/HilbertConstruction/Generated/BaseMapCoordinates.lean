@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.BaseMapClassifiers
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.FamilyClassification
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.PullbackAffineCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.BaseMapClassifiers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.FamilyClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.PullbackAffineCharts
 
 /-! # Base Map Coordinates -/
 

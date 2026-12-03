@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSuccessorEdgeValues
-import computability.vpvnp.RAMTapeSuccessorGuard
+import Computability.VPVNP.RAMTapeSuccessorEdgeValues
+import Computability.VPVNP.RAMTapeSuccessorGuard
 
 /-!
 # Typed values of the two physical successor checks

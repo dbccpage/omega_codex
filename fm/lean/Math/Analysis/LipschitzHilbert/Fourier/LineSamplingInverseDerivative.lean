@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineSamplingInverse
+import Analysis.LipschitzHilbert.Fourier.LineSamplingInverse
 
 namespace OAI
 

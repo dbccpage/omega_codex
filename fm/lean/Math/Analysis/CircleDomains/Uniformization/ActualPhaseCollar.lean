@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.BoundedAnalyticCollar
-import analysis.circle_domains.rigidity.FiniteCoreAnalyticTrace
-import analysis.circle_domains.uniformization.SelectedPhaseBoundary
-import analysis.circle_domains.reflection.MovingCircleReflectionLimit
+import Analysis.CircleDomains.Topology.BoundedAnalyticCollar
+import Analysis.CircleDomains.Rigidity.FiniteCoreAnalyticTrace
+import Analysis.CircleDomains.Uniformization.SelectedPhaseBoundary
+import Analysis.CircleDomains.Reflection.MovingCircleReflectionLimit
 
 namespace OAI
 

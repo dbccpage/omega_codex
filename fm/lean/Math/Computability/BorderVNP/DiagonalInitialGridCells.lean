@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCellEntries
-import computability.border_vnp.PackedGridCells
+import Computability.BorderVNP.DiagonalCellEntries
+import Computability.BorderVNP.PackedGridCells
 
 /-! # Private assignments inside the boxes of the initial grid
 

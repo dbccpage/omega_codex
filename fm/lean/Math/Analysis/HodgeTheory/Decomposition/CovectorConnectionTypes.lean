@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.CovectorConnection
-import analysis.differential_forms.manifold.DolbeaultCoefficientType
+import Analysis.HodgeTheory.Decomposition.CovectorConnection
+import Analysis.DifferentialForms.Manifold.DolbeaultCoefficientType
 
 /-! # Covector Connection Types -/
 

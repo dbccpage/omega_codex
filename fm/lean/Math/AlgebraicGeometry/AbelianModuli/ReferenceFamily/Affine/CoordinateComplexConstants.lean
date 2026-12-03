@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.CoordinateSectionMap
-import algebraic_geometry.abelian_moduli.reference_family.open.ComplexConstants
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.CoordinateSectionMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.ComplexConstants
 
 /-! # Coordinate Complex Constants -/
 

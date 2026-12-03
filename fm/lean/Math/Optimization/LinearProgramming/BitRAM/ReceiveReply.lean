@@ -1,4 +1,4 @@
-import optimization.linear_programming.bit_ram.Receive
+import Optimization.LinearProgramming.BitRAM.Receive
 
 /-! The physical incoming-packet routine resumes the exact frozen bit machine after `ask`. -/
 namespace OAI

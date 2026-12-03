@@ -1,5 +1,5 @@
-import three_flat.diagonal.LaneCursorTrace
-import three_flat.diagonal.LaneCursorPorts
+import ThreeFlat.Diagonal.LaneCursorTrace
+import ThreeFlat.Diagonal.LaneCursorPorts
 
 namespace OAI
 /-! # The initial physical cursor network for the trace -/

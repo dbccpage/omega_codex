@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedDistinguishedIdentity
-import number_theory.cubic_moment.decomposition.DistinguishedRowsSaving
+import NumberTheory.CubicMoment.Decomposition.StoppedDistinguishedIdentity
+import NumberTheory.CubicMoment.Decomposition.DistinguishedRowsSaving
 
 namespace OAI
 

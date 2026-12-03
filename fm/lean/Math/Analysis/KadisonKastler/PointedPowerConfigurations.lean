@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.HilbertMatrix
+import Analysis.KadisonKastler.HilbertMatrix
 import Mathlib.Analysis.InnerProductSpace.l2Space
 import Mathlib.Data.Finsupp.Encodable
 import Mathlib.Data.Finsupp.Single

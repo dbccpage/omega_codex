@@ -1,7 +1,7 @@
-import optimization.linear_programming.geometry.MinorExactInstall
-import optimization.linear_programming.geometry.MinorNativeReply
-import optimization.linear_programming.ram.CallableControl
-import optimization.linear_programming.ram.CallableResume
+import Optimization.LinearProgramming.Geometry.MinorExactInstall
+import Optimization.LinearProgramming.Geometry.MinorNativeReply
+import Optimization.LinearProgramming.RAM.CallableControl
+import Optimization.LinearProgramming.RAM.CallableResume
 
 /-! A physical realization of one scalar geometric query with its actual persistent
 compression routine, including the restarting exit, packet words, and register frames. -/

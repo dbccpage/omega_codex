@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterResolventBound
-import number_theory.ostmann.zero_density.CharacterHadamardBounds
+import NumberTheory.Ostmann.Characters.CharacterResolventBound
+import NumberTheory.Ostmann.ZeroDensity.CharacterHadamardBounds
 
 namespace OAI
 

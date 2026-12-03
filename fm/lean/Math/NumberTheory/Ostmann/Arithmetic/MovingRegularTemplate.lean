@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternBulkBudgets
-import number_theory.ostmann.arithmetic.BulkSlotNodup
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkBudgets
+import NumberTheory.Ostmann.Arithmetic.BulkSlotNodup
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedPrefixRangeRoom
-import hierarchy.DescentProfiledResetPaidRoles
-import hierarchy.DescentProfiledRootRegister
-import hierarchy.DescentProfiledInheritedRoles
-import hierarchy.DescentMatchedPrimitiveVenue
+import Hierarchy.DescentNamedPrefixRangeRoom
+import Hierarchy.DescentProfiledResetPaidRoles
+import Hierarchy.DescentProfiledRootRegister
+import Hierarchy.DescentProfiledInheritedRoles
+import Hierarchy.DescentMatchedPrimitiveVenue
 
 namespace OAI
 /-! # Paid node counts and primitive instructions from the chronological reset -/

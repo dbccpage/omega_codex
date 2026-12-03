@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Normed.Operator.ContinuousLinearMap
-import analysis.normed.function.holder.banach.Composition
+import Analysis.Normed.Function.Holder.Banach.Composition
 
 noncomputable section
 namespace OAI.Analysis.PDE.Dirichlet

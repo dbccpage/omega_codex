@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.NormalProductCohomology
-import algebraic_geometry.cycle_class.geometric.RationalLocalPurity
+import AlgebraicGeometry.CycleClass.Geometric.NormalProductCohomology
+import AlgebraicGeometry.CycleClass.Geometric.RationalLocalPurity
 
 /-! # Normal Product Purity -/
 

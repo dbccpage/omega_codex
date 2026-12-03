@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.BoundedChartFineGain
-import measure_theory.falconer.incidence.InterpolatedPencilGain
-import measure_theory.falconer.incidence.PencilGainAlgebra
+import MeasureTheory.Falconer.Geometry.BoundedChartFineGain
+import MeasureTheory.Falconer.Incidence.InterpolatedPencilGain
+import MeasureTheory.Falconer.Incidence.PencilGainAlgebra
 
 namespace OAI
 

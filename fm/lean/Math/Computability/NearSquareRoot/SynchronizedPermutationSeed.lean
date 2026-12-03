@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationActiveIDs
-import computability.near_square_root.SynchronizedPermutationPrepare
+import Computability.NearSquareRoot.SynchronizedPermutationActiveIDs
+import Computability.NearSquareRoot.SynchronizedPermutationPrepare
 
 /-! # Building a physical switch-pass header from its directed Fourier row -/
 

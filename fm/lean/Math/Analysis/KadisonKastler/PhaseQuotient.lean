@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FreeHaar
-import analysis.kadison_kastler.UltrapowerExpectation
+import Analysis.KadisonKastler.FreeHaar
+import Analysis.KadisonKastler.UltrapowerExpectation
 
 namespace OAI
 

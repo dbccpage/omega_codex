@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.CoefficientResidueCoordinates
-import number_theory.padic_hodge.integral_comparison.ResolutionMapBaseChange
-import number_theory.padic_hodge.integral_comparison.affine_principal.Cohomology
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CoefficientResidueCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ResolutionMapBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Cohomology
 
 /-! # Coefficient Residue Homology -/
 

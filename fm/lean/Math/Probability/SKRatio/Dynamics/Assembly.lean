@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.finite_chain.RatioProbabilityUniformBounds
-import probability.sk_ratio.dynamics.ClockLower
-import probability.sk_ratio.dynamics.ClockTransfer
+import Probability.SKRatio.FiniteChain.RatioProbabilityUniformBounds
+import Probability.SKRatio.Dynamics.ClockLower
+import Probability.SKRatio.Dynamics.ClockTransfer
 
 namespace OAI
 

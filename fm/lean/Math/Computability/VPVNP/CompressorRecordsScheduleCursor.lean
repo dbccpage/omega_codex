@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsSchedule
-import computability.vpvnp.CompressorRecordsCursor
+import Computability.VPVNP.CompressorRecordsSchedule
+import Computability.VPVNP.CompressorRecordsCursor
 
 /-!
 # Executing the cursor incidence scan in the descriptor dispatcher

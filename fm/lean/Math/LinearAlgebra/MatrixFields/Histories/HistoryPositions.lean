@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.arithmetic.CommonDimensions
-import linear_algebra.matrix_fields.histories.HistoryChildLaws
+import LinearAlgebra.MatrixFields.Arithmetic.CommonDimensions
+import LinearAlgebra.MatrixFields.Histories.HistoryChildLaws
 
 namespace OAI
 

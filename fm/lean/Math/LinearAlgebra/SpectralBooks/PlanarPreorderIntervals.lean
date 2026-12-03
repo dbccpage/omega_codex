@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_patch.PlanarTreeTotals
-import linear_algebra.spectral_books.PlanarSlotIntervals
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarTreeTotals
+import LinearAlgebra.SpectralBooks.PlanarSlotIntervals
 import Mathlib.Order.Interval.Finset.Nat
 
 /-! # Preorder names from the local tree equations

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalBareOwnedHandoff
-import computability.border_vnp.DiagonalJointSparseInputClock
+import Computability.BorderVNP.DiagonalBareOwnedHandoff
+import Computability.BorderVNP.DiagonalJointSparseInputClock
 
 /-! # Reading the argument scanner directly from the returned joint route -/
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafStatisticsSemantics
-import algorithms.subexponential_sat.sqrt_log.PackingIncidenceInputSemantics
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafStatisticsSemantics
+import Algorithms.SubexponentialSAT.SqrtLog.PackingIncidenceInputSemantics
 
 namespace OAI.Algorithms
 

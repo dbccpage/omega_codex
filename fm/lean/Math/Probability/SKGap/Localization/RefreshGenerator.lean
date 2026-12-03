@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.ResidualRecipe
-import probability.sk_gap.localization.TargetAttempt
+import Probability.SKGap.Localization.ResidualRecipe
+import Probability.SKGap.Localization.TargetAttempt
 
 namespace OAI
 

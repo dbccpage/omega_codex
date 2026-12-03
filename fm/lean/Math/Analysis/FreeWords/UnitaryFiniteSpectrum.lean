@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.NormalFiniteSpectrum
-import analysis.free_words.PartitionHom
+import Analysis.FreeWords.NormalFiniteSpectrum
+import Analysis.FreeWords.PartitionHom
 
 namespace OAI
 

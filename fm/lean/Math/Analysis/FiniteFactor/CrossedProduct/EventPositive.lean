@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.EventLossAssembly
-import analysis.finite_factor.crossed_product.ProjectionDiagonal
+import Analysis.FiniteFactor.CrossedProduct.EventLossAssembly
+import Analysis.FiniteFactor.CrossedProduct.ProjectionDiagonal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetReceivedTariff
-import hierarchy.DescentFrontEarlierRoot
+import Hierarchy.DescentResetReceivedTariff
+import Hierarchy.DescentFrontEarlierRoot
 
 namespace OAI
 /-! The concrete signed, rotor, stem and peer expression costs in an issued reset scene. -/
