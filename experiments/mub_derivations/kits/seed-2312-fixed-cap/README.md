@@ -72,7 +72,7 @@ The audit enumerates all 216 histories of three named agents each signing two of
 
 ## Replay
 
-Run these commands in this directory with Python 3.12 and Rust. The graph replay uses the standard library and the bundled graph files.
+Run these commands in this directory with Python 3.12 and Rust. The graph replay uses the Python standard library and the bundled graph files. It compares the computed verdicts with the saved audit. Passing the Rust checker also verifies the exact neighbor clique counts. For seed 2312 the saved count belongs to the original cap. The enlarged cap inherits the forced hit by inclusion.
 
 ~~~sh
 rustc --edition 2021 -O graph_check.rs -o /tmp/mub-graph-check

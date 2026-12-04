@@ -6,7 +6,8 @@
   "children": 16,
   "child_bin_total": 216865,
   "child_inside_total": 2885,
-  "seed_2312_six_cliques_outside_each_cap": 0,
+  "parent_original_cap_outside_six_cliques": 0,
+  "parent_enlarged_cap_hit": "by_inclusion",
   "neighboring_seeds": {
     "seed-2343": {
       "status": "forced_hit",

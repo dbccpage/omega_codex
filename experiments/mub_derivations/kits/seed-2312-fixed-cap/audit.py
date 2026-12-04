@@ -140,31 +140,35 @@ def audit(folder, rust):
     if rust:
         assert rust_count(mutant, rust) > 0
 
-    print(
-        json.dumps(
-            dict(
-                parent_bins=parent["bins"],
-                parent_inside=parent["cap_bins"],
-                parent_vertices=len(adj),
-                parent_edges=parent["direct"]["edges"],
-                children=len(children),
-                child_bin_total=sum(r["bins"] for r in children),
-                child_inside_total=sum(r["cap_bins"] for r in children),
-                seed_2312_six_cliques_outside_each_cap=0,
-                neighboring_seeds=neighbors,
-                center=CENTER,
-                half_width=HALF,
-                phase_denominator=DEN,
-                squared_overlap_floor=str(floor),
-                rust_checked=bool(rust),
-                planted_clique_detected=True,
-                full_width_rejected=True,
-                self_comparison_squared_sum="5/6",
-                signoffs=signoff_test(folder),
-            ),
-            indent=2,
-        )
+    result = dict(
+        parent_bins=parent["bins"],
+        parent_inside=parent["cap_bins"],
+        parent_vertices=len(adj),
+        parent_edges=parent["direct"]["edges"],
+        children=len(children),
+        child_bin_total=sum(r["bins"] for r in children),
+        child_inside_total=sum(r["cap_bins"] for r in children),
+        parent_original_cap_outside_six_cliques=0,
+        parent_enlarged_cap_hit="by_inclusion",
+        neighboring_seeds=neighbors,
+        center=list(CENTER),
+        half_width=list(HALF),
+        phase_denominator=DEN,
+        squared_overlap_floor=str(floor),
+        rust_checked=bool(rust),
+        planted_clique_detected=True,
+        full_width_rejected=True,
+        self_comparison_squared_sum="5/6",
+        signoffs=signoff_test(folder),
     )
+    expected = json.loads((folder / "audit.json").read_text())
+    if rust is None:
+        expected["rust_checked"] = False
+        for neighbor in expected["neighboring_seeds"].values():
+            neighbor["six_cliques"] = None
+    if json.dumps(result, sort_keys=True) != json.dumps(expected, sort_keys=True):
+        raise ValueError("graph replay differs from the recorded audit")
+    print(json.dumps(result, indent=2))
 
 
 if __name__ == "__main__":
