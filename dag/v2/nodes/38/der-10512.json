@@ -37,7 +37,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "The gate on Nat role identifiers accepts proposer 1, evaluator 2, authorizer 3, prose false, and root 4 against the root list [4]. It refuses a proposer equal to the authorizer, an evaluator equal to the authorizer, a prose flag, a missing root, and a root equal to the proposer. Acceptance of that packet leaves the mark (1 == 0) false, so a passed identifier gate does not mark an action. A Bool chain is false when any step is false. This is an identifier gate on Nat tokens, not a claim about persons.",
   "statement_sha256": "f3d28fdd9a053f63deac5f75004de7649b74f9ace9affcb5e469317ccf02b316",

@@ -76,9 +76,8 @@ defaultFacets = ["extraDep"]
 name = "SpineReplays"
 roots = [
   "AdditiveTensorCompletion",
-  "CayleyStep",
   "DaggerObserverPairing",
-  "FiniteHermitianization",
+  "WitnessedDifference.FiniteHermitianization",
   "FiniteStateEffectReadout",
   "HappyMincut",
   "MatrixAdapter",
@@ -621,18 +620,19 @@ roots = [
   "Computation.SourceCoding",
   "Computation.TuringRewriting",
   "FiniteToContinuum.DyadicDualThreads",
+  "PhaseKernels.CayleyStep",
+  "PhaseKernels.QiMatrixCayley",
 ]
 
 [[lean_lib]]
 name = "CheckpointMathInputs"
 srcDir = "ImportAliases"
-roots = ["PhaseKernels.QiMatrixCayley", "WitnessedDifference.F2.DyadicSchedules"]
+roots = ["WitnessedDifference.F2.DyadicSchedules"]
 needs = ["CheckpointMathSources"]
 
 [[lean_lib]]
 name = "CheckpointMathSources"
 roots = [
-  "QiMatrixCayley",
   "WitnessedDifference.DyadicPresentation",
   "WitnessedDifference.DyadicSchedules",
   "WitnessedDifference.ShadowPhaseBlindDescent",

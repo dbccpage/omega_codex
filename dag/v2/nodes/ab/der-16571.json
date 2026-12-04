@@ -8,7 +8,7 @@
       "file": "lean4/Reasoning/EncounterTestimony.lean",
       "kind": "lean_decl",
       "module": "Reasoning.EncounterTestimony",
-      "receipt_path": "dag/derivations/integration/encounter_and_replay/evidence/EncounterTestimony.json",
+      "receipt_path": "dag/derivations/integration/encounter_and_replay/evidence/EncounterTestimony.compat-4.33.json",
       "role": "primary_lean_proof",
       "source_sha256": "f7a4c0ae8a5874b53efe3659c1bc3b0df2626ea428b99b008dd6be50c92c45f3",
       "theorems": [
@@ -54,7 +54,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the agreed self-report terms, matching the participant and original event, sealing before review, and confirmed readback make a definite answer usable as testimony. In four stipulated histories one shared pulse removes delivery ambiguity. Every prediction from the refined packet disagrees with at least one sealed answer. Appending the answer separates all four records. The test concerns an attribution under these terms and contains no participant observation.",
   "statement_sha256": "3ccd765c7c40cd0cd9928babec4847ba77273fc48db6a7fb6863c90533616e30",

@@ -34,11 +34,11 @@
       "target": "test:test_cheap_phases"
     },
     {
-      "bound_sha256": "1c367459f93b16b67ae5d85e666f27718a53f2132c366e35e844c18c966a9f28",
+      "bound_sha256": "caef7eae20d1d01bed3699e445b43754e0dc3af0b96ffa0a5340cdaa2d0b54a3",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cheap_phases_mutations.json",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_cheap_phases_mutations.json",
       "role": "rust_check",
       "target": "test:test_cheap_phases_mutations"
     },
@@ -70,7 +70,7 @@
   "research_map_refs": [
     "N23"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/CheapPhases/WeightsFromTable.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). The states reached from the zero state by V, P and the controlled sign number 6 (one register) and 60 (two registers), closed under the generators with exact halving and pairwise not proportional; for two registers the 60 are written out and certified (each is reached from the zero state by a recorded gate word, and the list is closed), so the list is the orbit. Every such state has squared amplitudes 0 or N/s with support size s in {1, 2} or {1, 2, 4}; each two-register state is fixed up to sign by exactly 4 Pauli strings, and its support size equals the number of distinct x parts among them. This is the weight form of the Gottesman-Knill theorem for one and two registers; the all-register amplitude form is DER-9802 (clifford_amplitude). A Rust check extends the weight statement to three and four registers (1080 and 36720 states, affine supports). Known results; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
   "statement_sha256": "8deb89d8f89b768efa485b695f0bbd9836c5da5ec98fc411aabe9784fc42b2a2",

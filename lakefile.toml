@@ -1163,7 +1163,18 @@ roots = [
 
 # Milestone 5, Dynamics (DER-11500..11506): phase kernels on Z/p, the Gauss-sum norm and site costs; core only.
 [[lean_lib]]
+name = "PhaseKernelsMath"
+srcDir = "fm/lean/Math"
+roots = ["PhaseKernels.CayleyStep", "PhaseKernels.QiMatrixCayley"]
+
+[[lean_lib]]
 name = "PhaseKernels"
+roots = []
+needs = ["PhaseKernelsCore", "PhaseKernelsMath"]
+defaultFacets = ["extraDep"]
+
+[[lean_lib]]
+name = "PhaseKernelsCore"
 srcDir = "lean4"
 roots = [
   "PhaseKernels.QuadraticMassKeeping",
@@ -1181,8 +1192,6 @@ roots = [
   "PhaseKernels.PlaceQuadraticCalculus",
   "PhaseKernels.SiteCost",
   "PhaseKernels.DestinationCost",
-  "PhaseKernels.CayleyStep",
-  "PhaseKernels.QiMatrixCayley",
   "PhaseKernels.ClassicalBranchResidual",
   "PhaseKernels.PointSourceCurvature",
   "PhaseKernels.TransferSums"
@@ -1401,15 +1410,19 @@ roots = [
 ]
 
 [[lean_lib]]
-name = "CompositionalAssurance"
-srcDir = "lean4"
+name = "CompositionalAssuranceMath"
+srcDir = "fm/lean/Math"
 roots = [
   "CompositionalAssurance.Basic",
   "CompositionalAssurance.EvaluatedPathKernel",
   "CompositionalAssurance.CarrierCollision",
   "CompositionalAssurance.MasterSoundness",
-  "CompositionalAssurance.AgentComposition"
 ]
+
+[[lean_lib]]
+name = "CompositionalAssurance"
+srcDir = "lean4"
+roots = ["CompositionalAssurance.AgentComposition"]
 
 [[lean_lib]]
 name = "EschatonObsDescent"

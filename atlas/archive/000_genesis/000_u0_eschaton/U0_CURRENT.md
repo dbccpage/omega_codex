@@ -11,6 +11,8 @@ something. Its adjectives and adverbs offer clues he can correct. We have
 no supplied sensation to insert on his behalf. His doubt about time and
 place remains a question.
 
+For the current result, read [what the carrot exchanges establish](#what-the-archive-establishes-about-first-person-experience) and [the comparison Bob could try next](#the-next-question-and-the-receipt-it-needs).
+
 Someone tells you, “I was present. It was meaningful. I remained silent.”
 Take them at their word. What does their silence settle about the
 encounter? That question matters to U0, our working name for whatever, if
@@ -71,9 +73,9 @@ The quiet “I am” supplies no pair for this test. Writing 0 there would
 already add a comparison. Whether awareness itself requires a cut, or
 whether every occurrence does, remains open.
 
-[pd-xor]: ../../lean4/PrimitiveDifference.lean
-[pd-model]: ../../lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean
-[pd-bridge]: ../../dag/derivations/owe_05_occurrence_license/README.md
+[pd-xor]: ../../../../lean4/PrimitiveDifference.lean
+[pd-model]: ../../../../lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean
+[pd-bridge]: ../../../../dag/derivations/owe_05_occurrence_license/README.md
 
 ## Which box can you cross off?
 
@@ -471,7 +473,37 @@ Liv can ask whether her “Who?” came after the first pause or the second. Tom
 
 The model gives her a vocabulary and a choice. A next question is whether a distinction either twin introduces in their own words leads them to design a different comparison together. Keep the wording even if they never settle on a timing test. [Worked rehearsal, proof and controls](participation/README.md#4-which-pause-did-liv-mean) · [Round 60, including both full reviews](prompt_60.md)
 
+## What the archive establishes about first-person experience
+
+**Two records can agree on every word and still leave open a distinction that changes what a participant wants to do next.** In the imagined rehearsal the audience laughs. Liv asks to do the line again because she wanted the machine to sound baffled and heard herself heckling. A laugh counter has answered its question correctly. It gives Tom no way to recover the correction Liv just offered. Once she offers it, he can try a different delivery with her. If she later revises her account, the old wording, its author and its occasion still matter. The twins have a protocol and printable sheets for a real retake. The rehearsal in the campaign is an invented case. [Fifty-round review](U0_REVIEW_10_59.md) · [Later review on revisions](U0_REVIEW_61_65.md) · [Timing protocol](U0_TWIN_COMIC_TIMING.md)
+
+The same issue appears in touch. A participant might call two contacts *wet* yet distinguish a spreading film from clinging damp. The Lean example proves that its two distinct descriptions can map to one word. Round 5 gives the same yes/no answers under two explanations. Cooling could affect the evidence for wetness, or it could change the threshold for saying “wet.” Astra proposed asking for a live fingertip comparison. Fugu proposed matching the cooled pad against a pad with adjustable moisture. Either result would need a control for using cold itself as a cue. We have those proposals and the finite example. What makes a touch feel wet to a participant remains open. [Wetness review](prompt_5.md#review-summary) · [Teaching proof](../../../../fm/lean/U0/U0Beginning.lean)
+
+### What the three carrot exchanges changed
+
+**1. Build the room.** Each speaker has a person-specific experience type, a seeing function and a naming rule. The original discussion requires both people to say *orange*. Agreement follows by construction. There is no comparison here for how alike their seeings are. Giving the two types different names supplies no evidence that the seeings differ either. [First exchange and model](carrot/01-scene/CarrotRoom.lean)
+
+**2. Read Alice’s sentence twice.** Hold Alice, the carrot and her episode fixed. On the adjectival reading *orange* qualifies the carrot as it appears to her. On the adverbial reading it qualifies her manner of seeing it. Bob’s “too” gives Alice his public commitment. Grant accurate reports and a rule under which the two readings agree on whether *orange* applies. Even then, the same exchange fits all four combinations of same or different apparent quality and same or different manner across the speakers. Asking whether two values are equal already uses a common scale. Whether the two descriptions pick out independently varying aspects of an actual seeing remains open. [Second exchange and four finite interpretations](carrot/02-two-readings/CarrotTwoReadings.lean)
+
+**3. Change what Bob hears.** The third model lets Bob dissent. When Alice says “orange,” Bob hears her and accurately replies “orange.” One rule names his own visual state. Another repeats Alice. If she says “white” about the same carrot, the first rule still gives “orange” and the second gives “white,” with Bob’s seeing held fixed. Even accurate recall of planning to say “orange” fits either outcome. To predict his answer from his plan, we also need grounds that he keeps it. [Third exchange and checked reply rules](carrot/03-hearing/BobHearingChecked.lean)
+
+These are claims about specified comparisons. The second exchange has an [archived theorem audit](carrot/02-two-readings/All-theorem-axioms.txt). The third submission had [three failing proof steps](carrot/03-hearing/Lean-check.txt). Its [repaired audit](carrot/03-hearing/Checked-theorem-audit.txt) covers the original 87 statements. The [memory example](carrot/03-hearing/PriorIntention.lean) checks a further claim. None of these files contains an observation of a human seeing orange.
+
+For U0, the distinction is immediate. A person can offer a contrast that makes a particular description inadequate. In the models we can show exactly which question that description loses. In a life we also need the person’s words, the occasion, and room for the person to correct our question. From the existence of a contrast in a later telling we cannot infer that quiet awareness already contained that cut, that every occurrence requires one, or that reality began at some time or place. [Quiet presence and the denial case](prompt_9.md#round-9-review) · [U0 and the frozen Genesis starting terms](reviews/u0-frozen-genesis-review.md)
+
+### The next question and the receipt it needs
+
+**When Alice changes her word, can Bob keep track of a difference in how the carrot looks to him even on takes where his spoken answer follows hers?** This asks about one person across several occasions. It gives us a comparison to try before asking two people whether orange feels identical to them.
+
+1. Before hearing Alice, let Bob choose a comparison he finds meaningful. For instance, he might introduce two unlabelled orange samples and match one to the carrot. Adding the samples makes this a new task. Let him describe what he attends to in his own words, change the comparison, or pass.
+2. Keep the carrot and illumination steady. Across new takes, vary whether Alice says “orange,” says “white” about the carrot as an agreed cue, or stays silent. Set the cue order before seeing Bob’s choices, mix it across takes, and swap the sample positions. For each take keep the cue, Bob’s initial match, his spoken answer, and his second private match and description before any discussion. Keep a later correction alongside the first account. These are successive looks at the same object.
+3. Suppose his spoken answer follows Alice while his matches and wording stay stable. That would distinguish speech from his chosen appearance comparison on those takes. If the matches move as well, ask whether the word changed what he attended to, how he chose the sample, or how the carrot appeared. A matching choice can also be influenced by the cue. If both accounts still fit, keep both. A pass leaves the comparison unanswered.
+
+The receipt owed is a set of attributed takes, including repeats, misses and revisions, with the comparison and the rival predictions recorded before looking at the results. We have no such takes in this archive. Even a repeatable match would tell us what Bob can distinguish under these terms. Explaining why seeing has a felt character, or comparing it with Alice’s on a scale both can defend, requires further evidence. [Work the two-rule example](../../../../education/000_u0_eschaton/levels/03_what_did_hearing_change.md)
+
 ## U0 prompt queue
+
+[Rounds 66–75 are queued for research](U0_PLAN_66_75.md). Start with Bob choosing his own carrot swatches. The plan gives ten prompts, the terms each would test, and a reading guide to the eleven finite-obstruction papers. The entries below record earlier rounds.
 
 **Rounds 61–65 are complete.** Astra 6.2 max and Fugu Ultra V2 each answered every prompt independently. The GRM replay shows what happens when two independently writable numeric inputs share one storage location. Round 62 uses the twins to ask what that error would do to authorship. In the [worked rehearsal record](participation/README.md#if-liv-withdraws-her-keep-tomorrow), Liv can retract her own dated endorsement. Tom’s last recorded words are still his. Whether either twin hears the take differently today is a question for that person. [Read the five-round review and replay receipts](U0_REVIEW_61_65.md)
 
@@ -503,7 +535,6 @@ a preservation receipt with the byte count, source file hash and member hash.
 
 Historical-record SHA-256: `4f8e97d8c26472ef20de8daed138b293f43a3f5d518fc795cc8af8cc99d7fcbc`.
 
-This working note carries the current account through Round 65. Exact sent
-prompts and full answers remain in the corresponding round records.
+This working note covers the [numbered rounds](README.md#numbered-prompts-and-responses) through Round 65 and the [three subsequent carrot exchanges](carrot/README.md). Each record preserves the submitted prompt and the responses collected for it.
 
 The [split-cue timing result](../../../../fm/lean/U0/README.md#did-who-follow-the-lean-or-the-beat) gives the smallest frame separation that lets the twins distinguish the two timing predictions at an agreed error. Each twin still records how the take felt before playback.

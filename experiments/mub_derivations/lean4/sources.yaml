@@ -15,6 +15,7 @@ groups:
   "Additional named repository sources and comparisons":
     - "fm/lean/MUB/MUBN6Full/MUBN6Full.lean"
     - "fm/lean/MUB/MUBN6Full/MUBN6Full/Smoke.lean"
+    - "fm/lean/MUBFullBridge/MUBFullBridge/Basic.lean"
     - "fm/lean/Math/ComparatorChallenges/MUBSix.lean"
   "MUB conformance test":
     - "fm/lean/MUB/Tests/CubeFibersOracle.lean"

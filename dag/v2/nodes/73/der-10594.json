@@ -8,9 +8,9 @@
       "file": "lean4/CognitiveWarfare/Source/LatencyEndpoints.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.LatencyEndpoints",
-      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/latency_endpoints_verification.json",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/latency_endpoints_verification.compat-4.33.json",
       "role": "primary_lean_proof",
-      "source_sha256": "5dcc1ce4b4120b9cf4c4dfc40eac016e09af8cafa7310caa184b151ca066b05d",
+      "source_sha256": "4f12167c2655790936ad1c9c922b88843d41c673b295946129d36f590c4972c5",
       "theorems": [
         "constant_window_agrees",
         "full_windows_iff_periodic",
@@ -111,7 +111,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -135,7 +135,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 5,
+  "revision": 7,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.LatencyEndpoints, 62 theorems check the following. Endpoint windows at a positive lag that all agree force a constant report, and full windows agree exactly when the report is periodic. Probe defects are zero exactly when no probe is bad, and forced agreement between ticks is equivalent to connection under the comparisons. When every stream repeats an earlier value from a seed tick on, the distinct joint states up to the last tick number at most the product of the seed palette sizes. A zero defect on the live probes forces a zero defect on the declared probes for every bad set exactly when the declared probes are among the live ones. The first covered change is detected and blocks admission. Binary comparison walks have a unique parity, and binary comparison evidence has a model exactly when no closed walk has odd parity. Finite comparison models are colourings: with three colours, two values that both differ from two distinct values are equal, and with four colours they need not be. A colouring within a mismatch budget on the required pairs exists exactly when waiving at most that many required pairs leaves the rest satisfiable as agreements. On the required pairs 0, 1 and 1, 2, each pair alone can agree under a Bool report with different values at 0 and 2, and every such report has exactly one mismatch. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/latency_endpoints.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/latency_endpoints.rs (28 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "f8caf235109248454054540b11a8799a8118c99706ed9635a892aeea5473c6e9",

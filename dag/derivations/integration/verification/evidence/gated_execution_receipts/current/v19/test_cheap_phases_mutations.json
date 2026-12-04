@@ -1,0 +1,60 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
+  "nodes": [
+    "DER-9820",
+    "DER-9821",
+    "DER-9822",
+    "DER-9823",
+    "DER-9824"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_cheap_phases_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.100.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-12-03T22:38:04+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs": "d07b136d92f64df76eb6cfa64c2075f03349da25fa141c368f70d604a2e4671e",
+    "dag/derivations/10_finite_qm_core/cheap_phases/clifford_from_booked_phases/evidence/lean.json": "8a4e9468f353b9f3b7f5024deafc11de4dbc939a05e9c97b204a763c50da16aa",
+    "dag/derivations/10_finite_qm_core/cheap_phases/eighth_turn_boundary/evidence/lean.json": "33286a8211433d0abbf6e6f8d7fcc2d8e198312ddb51a0f7425065b4f931f41b",
+    "dag/derivations/10_finite_qm_core/cheap_phases/qutrit_wigner/evidence/lean.json": "63f15502985dc77df180cf9ca45e2b9c597af56bcf9257baacdaf82de209a266",
+    "dag/derivations/10_finite_qm_core/cheap_phases/symplectic_presentation/evidence/lean.json": "30582e780d7198e1c8b6cf35af04524abcc1ad16041e73fb0c5ed88ff09ef7e2",
+    "dag/derivations/10_finite_qm_core/cheap_phases/weights_from_table/evidence/lean.json": "f58dd19b123a8b3773b204e8d95734272a8a1a272ee43662d428bd121107b1b2",
+    "lean4/CheapPhases/CliffordFromBookedPhases.lean": "9975bd36e3817faed160523a66fe90325ca58bf0c3eb49dff63d02fa6fb3fce3",
+    "lean4/CheapPhases/EighthTurnBoundary.lean": "92b24c49f4855d51cb1f20db765aeef14374944007b8438f12292aded12e02bf",
+    "lean4/CheapPhases/QutritWigner.lean": "97bc2721e5d3747ecf666c183e55ffff1873c37c4019aef4a40e69745457b570",
+    "lean4/CheapPhases/SymplecticPresentation.lean": "cff38ecccf8bc9c3928bd4bfef5dee234157fee6e4f720003bd27fb757a577d5",
+    "lean4/CheapPhases/WeightsFromTable.lean": "afa6ee8419ed4f038e500652471540db3a07ca240a45f5ffab7c4d878c735ce3",
+    "lean4/WitnessedDifference/AmplitudeBridge.lean": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
+    "lean4/WitnessedDifference/ClassicalCorner.lean": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b",
+    "lean4/WitnessedDifference/ComponentQuantum.lean": "99fa906766b5f81bb0c48c3bc251ca6e6c4a97b410ad4d420529a58256592e5f",
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/DropOneImports.lean": "fdfde8948855484b8229376f98bca704d95f4428fa20f0b831bdb9b85a3e0476",
+    "lean4/WitnessedDifference/PathAction.lean": "d3ad10104b7fd291e82ede0f2494351109a897ca4670f3c7f24a7a3332a3ded3",
+    "lean4/WitnessedDifference/PathSum.lean": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b",
+    "lean4/WitnessedDifference/QuadraticPathSum.lean": "3c4ed411e6281a6247aa92c78f1bef0c2a32dd0549553ae2246f4aacf03ba878",
+    "lean4/WitnessedDifference/Succession.lean": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

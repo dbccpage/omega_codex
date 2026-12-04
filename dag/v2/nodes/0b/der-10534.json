@@ -45,7 +45,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -69,7 +69,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "The numerals written in the archive index satisfy 22 + 14 + 9 = 45, 10 is at most 27 and distinct from 27, and 16 * 5 = 80 with 16 distinct from both 80 and 0. The numerals 8 and 17 differ. 8 + 13 = 21. The wiki numerals 41 and 0 differ. The Bell index numerals satisfy 55 at most 656, 60 at most 656, and 55 distinct from 60. The embedded-release numerals satisfy 73 + 2 = 75 and 101 + 153 = 254. The gateway numeral 24 differs from the 15-node numeral. Six curriculum pages differ from 0. The numerical-repair numerals satisfy 204 + 170 = 374, 712 differs from 57, 6 differs from 16, 16 differs from 50, 11 differs from 7, and 95 differs from 0. These are arithmetic identities of the stated numerals in CognitiveWarfare.ResearchDossiers. They are not a replay of the host logs. The host logs stay at OWE-8019. Relational checks stay at DER-154. Bell checks stay at DER-200. Institution checks stay at DER-209.",
   "statement_sha256": "6d45ec9bf9436cf20e6b3b0ee8271ecfcadce0992936d2101745a01e09612c66",

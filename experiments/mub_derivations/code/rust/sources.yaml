@@ -65,7 +65,9 @@ groups:
     - "experiments/pfp/code/rust/tests/core_wdp/derivation_controls/wdp_21_16_mub6.rs"
     - "experiments/pfp/dag/reviews/additional_rust_quantum_physics_probe_11_mub.rs"
   "Dimension-six cover verifier":
+    - "code/rust/math/mub_n6_cover/src/bin/mub_n6_cover.rs"
     - "code/rust/math/mub_n6_cover/src/cover_tree.rs"
+    - "code/rust/math/mub_n6_cover/src/dita_torus_global.rs"
     - "code/rust/math/mub_n6_cover/src/hadamard.rs"
     - "code/rust/math/mub_n6_cover/src/interval.rs"
     - "code/rust/math/mub_n6_cover/src/lib.rs"
@@ -93,6 +95,7 @@ groups:
     - "code/rust/math/mub/openai_bridge.rs"
     - "code/rust/math/mub/published_ratios.rs"
     - "code/rust/math/mub/quaternionic_obstructions/circles.rs"
+    - "code/rust/math/mub/quaternionic_obstructions/circles_compact_cover.rs"
     - "code/rust/math/mub/quaternionic_obstructions/fixed_pair.rs"
     - "code/rust/math/mub/quaternionic_obstructions/mod.rs"
     - "code/rust/math/mub/quaternionic_obstructions/pairs.rs"

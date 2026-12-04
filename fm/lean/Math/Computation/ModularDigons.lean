@@ -4,7 +4,8 @@ import Computation.TagColouring
 namespace OmegaCodex.Computation.ModularDigons
 
 open PhiOneDichotomyFixtures TagColouring
-local instance : ReflBEq Nat := Nat.instLawfulBEq.toReflBEq
+local instance : ReflBEq Nat where
+  rfl := beq_iff_eq.mpr rfl
 
 /-- A bouquet of one-cells, with one two-cell attached along u followed by
 the reverse of v for each nonzero target residue. Faces retain multiplicity. -/

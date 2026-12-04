@@ -37,7 +37,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "Of the 4096 masks on three blocks of 4 bits, 3375 have every block nonzero, and 15 * 15 * 15 = 3375. On the three binary contexts whose rows are (0, 0) and (1, 1), closed by (0, 1) and (1, 0), the least overlap defect is 1 and no choice has defect 0. The pairs (0, 0) with (0, 0), (0, 0) with (0, 1), and (1, 0) with (0, 0) agree on the shared coordinate. Every singleton measurement-outcome on that cover is locally admitted, and none of the 8 full assignments is admitted. The four-context overlap count is 2. The consistent values are 1 at 300, 0 at 42, and 9 at 7, with those three keys distinct. The first child row that matches parent values 30 and 10 is index 1, the other row has 11 rather than 10, and the join assigns 7 measurements. One binary chain on measurements 0, 1, 2, and 3 has overlap defect 0, and 2^12 = 4096. These are finite identities in CognitiveWarfare.CochainBoundary. The contextual-fraction checks stay at DER-201.",
   "statement_sha256": "ef9ae30564ae728f872fea7c626b53620c2319dd653b8af8699b33229ef0070e",

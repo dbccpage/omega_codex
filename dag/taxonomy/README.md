@@ -51,9 +51,9 @@ For a planned move, identify the old and new names and enumerate every consumer 
 From the repository root with Python 3.12 and Git on PATH:
 
 ```powershell
-py -3.12 dag/taxonomy/catalogue.py generate
-py -3.12 dag/taxonomy/catalogue.py check
-py -3.12 -m unittest discover -s dag/taxonomy -p "test_*.py"
+py -3.12 operations/dag/taxonomy/catalogue.py generate
+py -3.12 operations/dag/taxonomy/catalogue.py check
+py -3.12 -m unittest discover -s operations/dag/taxonomy -p "test_*.py"
 ```
 
 `--revision <git-revision>` uses that revision's DAG and tracked tree. Each generation binds the rows to the DAG text hash with LF line endings. If a reviewed statement changes, the generator asks for a new classification review by failing on the affected ID. Source review can start with the current statement, the named evidence, and the existing rationale in [reviews.json](reviews.json).
@@ -69,7 +69,7 @@ At the pinned revision, 29,962 of the 32,716 supplied paths match exactly. All 1
 The remaining 425 supplied paths are unpaired. These include 182 Lean paths, 211 Rust paths, and 32 experiment paths. Use the supplied spelling to locate the source revision or local checkout before relying on it for a move.
 
 ```powershell
-py -3.12 -B dag/taxonomy/compare_inventory.py PATH_TO_INVENTORY --revision 85aa5df2954871e49ed7ac1e27c4ca693f023e4b --prior-revision 04220d74e^ --output-dir dag/taxonomy
+py -3.12 -B operations/dag/taxonomy/compare_inventory.py PATH_TO_INVENTORY --revision 85aa5df2954871e49ed7ac1e27c4ca693f023e4b --prior-revision 04220d74e^ --output-dir dag/taxonomy
 ```
 
 The unmatched Rust paths include 206 under `code/rust/src/protocol` and five under `gleason_checks`. The latter have plausible counterparts named `tfq_0307.rs` and `tfq_1057_s9.rs` through `tfq_1057_s12.rs` based on their module headers. The inventory supplies only names for those five files, so their file identity is unresolved. [difference table](inventory_path_differences.tsv)

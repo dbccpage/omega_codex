@@ -334,7 +334,7 @@ def lean_map(revision):
         "CenterLocus.lean": "new module; the Rust census supplies the rank hypotheses",
         "FramePotential.lean": "new module; the Rust census supplies the ensemble potential",
     }
-    certificate_roles = {
+    module_roles = {
         "CenterGramBridge.lean": "center Gram margin from supplied conditioning and preimage bounds",
         "CombinatorialGluing.lean": "polymorphic finite-family gluing combinatorics, S(n) rigidity and supplied label-partition bounds",
         "DimensionTenStabilizer.lean": "dimension-10 antiunitary Clifford stabilizer identities over Z[i, omega_5] and rational fixed-locus half-dimension",
@@ -360,10 +360,10 @@ def lean_map(revision):
         current = file.relative_to(ROOT).as_posix()
         if file.name in relocated:
             rows.append(("lean4/MUB/" + file.name, current, digest, "active Omega MUB library",
-                         certificate_roles.get(file.name, "moved; original module name retained")))
+                         module_roles.get(file.name, "moved; original module name retained")))
         else:
             original = "fm/lean/mub/MUB/" + file.name if file.name in first_edition else current
-            note = first_edition.get(file.name) or certificate_roles.get(file.name, "registered MUB library module")
+            note = first_edition.get(file.name) or module_roles.get(file.name, "registered MUB library module")
             rows.append((original, current, digest, "active Omega MUB library", note))
     oracle = form / "Tests" / "CubeFibersOracle.lean"
     current = oracle.relative_to(ROOT).as_posix()

@@ -383,9 +383,14 @@ pub fn verify_locator_hash(
     }
 }
 
+fn lean_source_path<'a>(relocations: &'a BTreeMap<String, String>, path: &'a str) -> &'a str {
+    relocations.get(path).map(String::as_str).unwrap_or(path)
+}
+
 pub fn verify_lean_locator(
     reader: &dyn StoreReader,
     memo: &mut CheckMemo,
+    relocations: &BTreeMap<String, String>,
     module: &str,
     file: &str,
     theorems: &[String],
@@ -411,7 +416,9 @@ pub fn verify_lean_locator(
     if receipt.get("verified").and_then(Value::as_bool) != Some(true) {
         failures.push(format!("{context}: Lean receipt '{rec_rel}' is not verified: true"));
     }
-    if receipt.get("source").and_then(Value::as_str) != Some(file) {
+    let file = lean_source_path(relocations, file);
+    let source = receipt.get("source").and_then(Value::as_str);
+    if source.map(|path| lean_source_path(relocations, path)) != Some(file) {
         failures.push(format!(
             "{context}: Lean receipt '{rec_rel}' source mismatch (expected '{file}')"
         ));
@@ -457,7 +464,7 @@ pub fn verify_lean_locator(
     if let Some(direct) = receipt.get("direct_imports").and_then(Value::as_object) {
         for (imp_rel, imp_sha) in direct {
             match imp_sha.as_str() {
-                Some(expected) => match memo.sha256_repo(reader, imp_rel) {
+                Some(expected) => match memo.sha256_repo(reader, lean_source_path(relocations, imp_rel)) {
                     Ok(actual) if actual == expected => {}
                     Ok(_) => failures.push(format!(
                         "{context}: Lean receipt '{rec_rel}' direct_import SHA-256 mismatch for '{imp_rel}'"
@@ -481,17 +488,21 @@ pub fn verify_lean_locator(
     };
 
     // Check transitive closure completeness if module maps via lean_module_source or root file
-    let expected_closure = compute_lean_closure(reader, memo, module, file);
+    let expected_closure = compute_lean_closure(reader, memo, relocations, module, file);
+    let recorded: BTreeSet<_> = closure.keys().map(|key| lean_source_path(relocations, key)).collect();
+    if recorded.len() != closure.len() {
+        failures.push(format!("{context}: Lean receipt '{rec_rel}' repeats a relocated import"));
+    }
     for exp_rel in &expected_closure {
-        if !closure.contains_key(exp_rel) {
+        if !recorded.contains(exp_rel.as_str()) {
             failures.push(format!(
                 "{context}: Lean receipt '{rec_rel}' import_closure omits transitive import '{exp_rel}'"
             ));
         }
     }
     let expected_set: BTreeSet<&str> = expected_closure.iter().map(String::as_str).collect();
-    for k in closure.keys() {
-        if !expected_set.contains(k.as_str()) {
+    for k in recorded {
+        if !expected_set.contains(k) {
             failures.push(format!(
                 "{context}: Lean receipt '{rec_rel}' import_closure lists non-imported '{k}'"
             ));
@@ -499,7 +510,7 @@ pub fn verify_lean_locator(
     }
     for (imp_rel, imp_sha) in closure {
         match imp_sha.as_str() {
-            Some(expected) => match memo.sha256_repo(reader, imp_rel) {
+            Some(expected) => match memo.sha256_repo(reader, lean_source_path(relocations, imp_rel)) {
                 Ok(actual) if actual == expected => {}
                 Ok(_) => failures.push(format!(
                     "{context}: Lean receipt '{rec_rel}' import_closure SHA-256 mismatch for '{imp_rel}'"
@@ -586,6 +597,7 @@ pub fn verify_lean_locator(
 fn compute_lean_closure(
     reader: &dyn StoreReader,
     memo: &mut CheckMemo,
+    relocations: &BTreeMap<String, String>,
     root_module: &str,
     root_file: &str,
 ) -> Vec<String> {
@@ -604,13 +616,14 @@ fn compute_lean_closure(
             }
             codex_check_common::lean_module_source(&m)
         });
-        if !reader.repo_file_exists(&rel) {
+        let rel = lean_source_path(relocations, &rel);
+        if !reader.repo_file_exists(rel) {
             continue;
         }
         if m != root_module {
-            out.push(rel.clone());
+            out.push(rel.to_owned());
         }
-        for imp in memo.lean_imports_for(reader, &rel) {
+        for imp in memo.lean_imports_for(reader, rel) {
             if seen.insert(imp.clone()) {
                 stack.push((imp, None));
             }

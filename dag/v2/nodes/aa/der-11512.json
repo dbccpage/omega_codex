@@ -62,7 +62,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "bfe4560aea2eb163f0cd3cad92a0a115951f68ce2128d426dbdbbd536e31c42c",
+      "content_sha256": "26616f08f3214f09a1cb4dc1af1607c10d8c7e3526b20744dff6e61c5fed5d08",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md",
       "role": "document_reference"
@@ -89,7 +89,7 @@
     "N20",
     "N23"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/PhaseKernels/DestinationCost.lean, discharges OWE-9503 at every odd prime p: for K(y, x) = z^(alpha(x)(x - y)^2) with z of exact order p, character projection over d < p and finite pigeonhole establish that distinct rows pair to zero iff alpha(x) == alpha(0) mod p for all x < p and p does not divide alpha(0) (dest_mass_keeping_iff, dest_uniform_coefficient, dest_nonzero_coefficient).",
   "statement_sha256": "b3068478b4d89c414659816d07408c9805ab146a813c1d4c3b6639771524c59d",

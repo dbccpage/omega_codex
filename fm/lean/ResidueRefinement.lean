@@ -1,7 +1,7 @@
 import ReportClosure
 import ReportDescent
 import SummarySufficiency
-import FiniteHermitianization
+import WitnessedDifference.FiniteHermitianization
 import ConstructiveRationalHost
 
 /-!

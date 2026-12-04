@@ -8,9 +8,9 @@
       "file": "lean4/Computation/ModularDigons.lean",
       "kind": "lean_decl",
       "module": "Computation.ModularDigons",
-      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/ModularDigons.json",
+      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/ModularDigons.compat-4.33.json",
       "role": "primary_lean_proof",
-      "source_sha256": "a75cc654ffeffecfdbca0280a82e2c2b635d100bb10be8ffef4a2d1f597b0410",
+      "source_sha256": "a91619eedf6cf10d5e45ce2caf13218c84b595fc54e9e8267af489fcd2ef80b7",
       "theorems": [
         "diff_zero",
         "mismatch_interval",
@@ -76,7 +76,7 @@
     "N26",
     "RT-04"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "For every p at least two, a graph with m edges gives m(p-1) digons. On the residue face checker their cost is m(p-2) plus the monochromatic-edge count. At p=2 it is the complement of cut size. The rational dual certificate is in DER-12910. The Rust census checks moduli 2 through 4, vertex counts 0 through 3, every edge list of length 0 through 2 whose endpoints are strictly below that vertex count, and every assignment of that length with each label strictly below the modulus (9648 rows): each such row has face count m(p-1) and unsatisfied-face count m(p-2) plus the monochromatic-edge count, and at p=2 the unsatisfied-face count plus the cut size equals m; that census does not claim every graph or every modulus.",
   "statement_sha256": "e4d094ae9f4620601c46966e51331cac36e00e57d47e6a5d382f3147addf6cda",

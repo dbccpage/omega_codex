@@ -154,8 +154,7 @@ lean_lib OmegaCodexMathImports where
   srcDir := "../../../lean4"
   leanOptions := #[⟨`autoImplicit, true⟩]
   roots := #[`BookedPhase.Kernel, `LGGR.PrimitiveDifference, `LocalStrategyCapacity,
-    `MirrorNonIdentification, `OmegaCodex.Presentation, `PhaseKernels.CayleyStep,
-    `PhaseKernels.QiMatrixCayley, `PrimitiveDifference, `ProfilePreorderAndGenerator,
+    `MirrorNonIdentification, `OmegaCodex.Presentation, `PrimitiveDifference, `ProfilePreorderAndGenerator,
     `Research.UnnamedStructure.C2.UnnamedStructure, `Research.UnnamedStructure.C4.ContextualModels,
     `Research.UnnamedStructure.C4.LocalDifference, `TorsorAndOperations,
     `WitnessedDifference.ActivationScore, `WitnessedDifference.AdditiveTensorCompletion,
@@ -197,6 +196,9 @@ lean_lib computation where
 lean_lib finite_to_continuum where
   leanOptions := #[⟨`autoImplicit, true⟩]
   globs := #[`FiniteToContinuum.+]
+lean_lib phase_kernels where
+  leanOptions := #[⟨`autoImplicit, true⟩]
+  roots := #[`PhaseKernels.CayleyStep, `PhaseKernels.QiMatrixCayley]
 lean_lib fqcd where globs := #[`FQCD.+]
 lean_lib projection_obstruction where globs := #[`ProjectionObstruction.+]
 lean_lib tensor where globs := #[`Tensor.+]
