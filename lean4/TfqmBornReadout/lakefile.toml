@@ -31,3 +31,8 @@ roots = [
 name = "GleasonSpheres"
 srcDir = "../../fm/lean/Math/QuantumInfo"
 roots = ["GleasonComplexSphere", "GleasonRealSphere"]
+
+[[lean_lib]]
+name = "GleasonContinuum"
+srcDir = "../../fm/lean/sciences/physics/quantum"
+roots = ["GleasonContinuumDevelopment", "GleasonContinuumShadow"]

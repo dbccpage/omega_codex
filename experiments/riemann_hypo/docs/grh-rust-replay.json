@@ -1,0 +1,29 @@
+{
+  "challenge": {
+    "bytes": 354827875,
+    "declarations": 52173,
+    "file": "challenge.ndjson",
+    "sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"
+  },
+  "jobs": 4,
+  "justified_theorems": [
+    "riemannHypothesis",
+    "riemannZeta_eq_zero_re",
+    "LFunction_ne_zero_of_half_lt_re",
+    "LFunction_eq_zero_re",
+    "LFunction_eq_zero_re_of_isPrimitive"
+  ],
+  "kernel": {
+    "binary_sha256": "61762788bb51bee4c0bcb9d6585e23bd0851215a7ae263d5e52a08baaf766553",
+    "mode": "verified-compare",
+    "revision": "3f22699b8fd370f97fa9a784f7df7c5decf8e100",
+    "source": "leanprover/con-ron"
+  },
+  "schema": "grh-compact-rust-comparison-v1",
+  "solution": {
+    "bytes": 5172274528,
+    "declarations": 204583,
+    "file": "compact-solution.ndjson",
+    "sha256": "ab7b4223b9bd748a1aa68bdb63afb6d6264121fc834aadba7ba3d3796c32115b"
+  }
+}

@@ -29,11 +29,15 @@ def lean_source(module: str) -> str:
 CHECKPOINT_SOURCE_MOVES = {lean_source(old): lean_source(new) for old, new in CHECKPOINT_IMPORT_MOVES.items()}
 CHECKPOINT_FORWARDER_MOVES = {"ImportAliases/" + path: "Compatibility/" + path for path in CHECKPOINT_SOURCE_MOVES}
 QUANTUM_SOURCE_ROOT = "sciences/physics/quantum"
-SPHERE_SOURCE_ROOT = "Math/QuantumInfo"
-SPHERE_MODULES = ("GleasonComplexSphere", "GleasonRealSphere")
+# Source root, former flat modules, and the dependency that keeps them in SpineReferences.
+CHECKPOINT_FLAT_LIBRARIES = {
+    "QuantumPhysics": (QUANTUM_SOURCE_ROOT, ("GleasonRationalPlane",), "+GleasonRationalPlane"),
+    "GleasonSpheres": ("Math/QuantumInfo", ("GleasonComplexSphere", "GleasonRealSphere"), "GleasonSpheres"),
+    "GleasonContinuum": (QUANTUM_SOURCE_ROOT, ("GleasonContinuumDevelopment", "GleasonContinuumShadow"), "GleasonContinuum"),
+}
 CHECKPOINT_FLAT_HOMES = {
-    "GleasonRationalPlane.lean": f"{QUANTUM_SOURCE_ROOT}/GleasonRationalPlane.lean",
-    **{lean_source(name): f"{SPHERE_SOURCE_ROOT}/{lean_source(name)}" for name in SPHERE_MODULES},
+    lean_source(name): f"{source_root}/{lean_source(name)}"
+    for source_root, names, _ in CHECKPOINT_FLAT_LIBRARIES.values() for name in names
 }
 
 
@@ -156,7 +160,11 @@ def lake_builds_module(lib: dict, module: str) -> bool:
 def scoped_sources(package: Path, targets: list[str]) -> set[str]:
     """Follow the selected libraries and their actual imports through every local source root."""
     repository = package.parents[1].resolve()
-    libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
+    config = tomllib.loads((package / "lakefile.toml").read_text())
+    libs = config["lean_lib"]
+    external = {"Init", "Lean", "Std"}
+    if any(dependency["name"] == "mathlib" for dependency in config.get("require", [])):
+        external.add("Mathlib")
     by_name = {lib["name"]: lib for lib in libs}
     owners = lake_sources(package, libs)
     pending = list(targets)
@@ -185,7 +193,7 @@ def scoped_sources(package: Path, targets: list[str]) -> set[str]:
                 for dep in match[1].split():
                     if dep in owners:
                         todo.append(owners[dep])
-                    elif dep.split(".")[0] not in {"Init", "Lean", "Std"}:
+                    elif dep.split(".")[0] not in external:
                         raise ValueError(f"Unregistered scoped import {dep} in {rel}")
     return paths
 
@@ -559,28 +567,25 @@ def checkpoint_inputs_header(aliases: list[str], source_root: str = "Compatibili
 
 def before_quantum_placement(config: bytes) -> bytes:
     """Restore the former SpineReferences block for its byte-pinned scoped build."""
-    quantum = f'name = "QuantumPhysics"\nsrcDir = "{QUANTUM_SOURCE_ROOT}"\n'.encode()
-    header = quantum + b'roots = ["GleasonRationalPlane"]\n\n[[lean_lib]]\n'
-    needs = ["SpineReferenceModules", "+GleasonRationalPlane"]
-    restore = {"GleasonRealSphere": ["GleasonRationalPlane"]}
-    if b'name = "GleasonSpheres"' in config:
-        header += (f'name = "GleasonSpheres"\nsrcDir = "{SPHERE_SOURCE_ROOT}"\n'
-                   f'roots = {json.dumps(SPHERE_MODULES)}\n\n[[lean_lib]]\n').encode()
-        needs.append("GleasonSpheres")
-        restore = {"GleasonContinuumDevelopment": ["GleasonComplexSphere"],
-                   "GraphGenesis": ["GleasonRationalPlane", "GleasonRealSphere"]}
+    header = b""
+    needs = ["SpineReferenceModules"]
+    moved = set()
+    for library, (source_root, names, dependency) in CHECKPOINT_FLAT_LIBRARIES.items():
+        if f'name = "{library}"\n'.encode() in config:
+            header += (f'name = "{library}"\nsrcDir = "{source_root}"\n'
+                       f'roots = {json.dumps(names)}\n\n[[lean_lib]]\n').encode()
+            needs.append(dependency)
+            moved.update(names)
     header += (f'name = "SpineReferences"\nroots = []\nneeds = {json.dumps(needs)}\n'
                'defaultFacets = ["extraDep"]\n\n[[lean_lib]]\nname = "SpineReferenceModules"\n').encode()
-    if config.count(header) != 1:
+    prior = ("GleasonBornCompletion", "GleasonComplexSphere", "GleasonContinuumDevelopment",
+             "GleasonContinuumShadow", "GleasonGaussianBridge", "GleasonRationalPlane", "GleasonRealSphere")
+    old_rows = "".join(f'  "{name}",\n' for name in prior).encode()
+    remaining = "".join(f'  "{name}",\n' for name in prior if name not in moved).encode()
+    if config.count(header) != 1 or config.count(remaining) != 1:
         raise ValueError("The quantum library or the SpineReferences targets differ from the recorded transfer")
     config = config.replace(header, b'name = "SpineReferences"\n', 1)
-    for following, names in restore.items():
-        anchor = f'  "{following}",\n'.encode()
-        if config.count(anchor) != 1:
-            raise ValueError(f"Missing or repeated SpineReferences root {following}")
-        prior = "".join(f'  "{name}",\n' for name in names).encode()
-        config = config.replace(anchor, prior + anchor, 1)
-    return config
+    return config.replace(remaining, old_rows, 1)
 
 
 def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:

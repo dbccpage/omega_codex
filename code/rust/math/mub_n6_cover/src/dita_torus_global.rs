@@ -187,9 +187,9 @@ impl DyadicBox5 {
     fn split_axis(&self) -> usize {
         let mut best = 0usize;
         let mut min_d = self.depth[0];
-        for k in 1..5 {
-            if self.depth[k] < min_d {
-                min_d = self.depth[k];
+        for (k, &d) in self.depth.iter().enumerate().skip(1) {
+            if d < min_d {
+                min_d = d;
                 best = k;
             }
         }
@@ -293,9 +293,8 @@ impl<'a> Col3ProdTable<'a> {
             let width = 1usize << d_usize;
             let mut buf = Vec::with_capacity(3 * 5 * width);
             let c_row = &self.circle.levels[d_usize];
-            for c_loc in 0..3 {
-                for k_row in 1..6 {
-                    let hc = self.h_conj[c_loc][k_row];
+            for h_col in &self.h_conj {
+                for &hc in &h_col[1..6] {
                     for &v in c_row {
                         buf.push(hc * v);
                     }
@@ -516,9 +515,8 @@ impl<'a> FastCol3ProdTable<'a> {
             let width = 1usize << d_usize;
             let mut buf = Vec::with_capacity(3 * 5 * width);
             let c_row = &self.circle.levels[d_usize];
-            for c_loc in 0..3 {
-                for k_row in 1..6 {
-                    let hc = self.h_conj[c_loc][k_row];
+            for h_col in &self.h_conj {
+                for &hc in &h_col[1..6] {
                     for &v in c_row {
                         buf.push(hc.mul(v));
                     }
