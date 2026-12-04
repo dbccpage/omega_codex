@@ -1,0 +1,62 @@
+{
+  "purpose": "Independent advisory answers to one bounded U0/U1 question",
+  "attempts": [
+    {
+      "provider": "astra",
+      "attempt": 1,
+      "model": "gpt-6.2-astra",
+      "effort": "max",
+      "max_output_tokens": 6500,
+      "response_id": "resp_03734f8c16a0fcd9006b124fa43e3c87d2a3b09c5355ee9ca3",
+      "status": "incomplete",
+      "incomplete_details": {
+        "reason": "max_output_tokens"
+      },
+      "request_sha256": "da17d3a18003031a5229756613638fda168a5b8a2d1005931aa74357806e24d2",
+      "response_sha256": "c8ac375afe2d0be84e86532578b749bfbf9f76c2133bf7440e7b7835e8c618ea",
+      "answer": ""
+    },
+    {
+      "provider": "astra",
+      "attempt": 2,
+      "model": "gpt-6.2-astra",
+      "effort": "max",
+      "max_output_tokens": 20000,
+      "response_id": "resp_00628898873379b7006b1250b495e487d28f3f2995a74f6fbd",
+      "status": "completed",
+      "incomplete_details": null,
+      "request_sha256": "b06f2ccf69b7ff6b0a9c68796d0843ed76555a3a43f0633bc849fc00c7df2bb7",
+      "response_sha256": "dde093616330d26ccbb83bbb660740604d0e726d4e99e6eda7ecbc1525c0d576",
+      "answer": "Yes, for chronologically new entries under a match-and-clear withdrawal rule. Key \\(M\\) by the full question. A keep sets \\(M[q]\\) to the next ID \\(n\\), then increments \\(n\\). A withdrawal citing \\(i\\) clears \\(M[q]\\) iff \\(M[q]=i\\); otherwise nothing changes. A reviewer stands on \\(q\\) iff \\(M[q]\\) is nonempty. By induction, equal summaries give identical endorsement updates on any common continuation. Unbounded IDs still require unbounded bits.\n\nFrom empty, keep \\(A\\#1\\) then \\(B\\#2\\) for the two reviewers. Give keep \\(\\#3\\) to \\(B\\) on one sheet and to \\(A\\) on another. Both reviewers stand on both sheets, with next ID 4. Withdrawing \\(A\\#1\\) clears \\(A\\) only on the first.\n\nSeparately, encode each registered position’s vector of answers over the supplied contexts injectively. Codes agree iff every supplied context gives the same observed answer for both positions. This covers neither other contexts nor richer observations and does not prove the sheet summary minimal.\n\nStanding is a fact, not a grant. Disposable-test permission requires joint standing, a matching grant and a fresh passing check; permission does not establish execution. Contact or replay must itself be in scope. An observable “duplicate” versus “new” acknowledgment could distinguish histories the compiler merged; a missing acknowledgment does not prove nonexecution."
+    },
+    {
+      "provider": "fugu",
+      "attempt": 1,
+      "model": "fugu-ultra-v2.0",
+      "effort": "xhigh",
+      "max_output_tokens": 6500,
+      "response_id": "resp-47a652a9e250",
+      "status": "incomplete",
+      "incomplete_details": {
+        "reason": "max_output_tokens"
+      },
+      "request_sha256": "ba00946513beb6f021b2ee1a69bafd1b8c9b551f4b26b51430ef63491ecafec2",
+      "response_sha256": "0a59f9c184687b72d382558b487bfc4aa7bd82a3390f29a64cd7f7968ec2b439",
+      "answer": ""
+    },
+    {
+      "provider": "fugu",
+      "attempt": 2,
+      "model": "fugu-ultra-v2.0",
+      "effort": "xhigh",
+      "max_output_tokens": 20000,
+      "response_id": "resp-2e70e5105a10",
+      "status": "completed",
+      "incomplete_details": null,
+      "request_sha256": "50df96a60d00f505fd8e07818b87d5e2f58647cf5a5e0dcd738658bc854b7f68",
+      "response_sha256": "e31f11343532bae3426547ffdb244f2c61dd90265fdf924372a0b30ab2e13319",
+      "answer": "**Facts.** Conditional yes: with an immutable external registry, serialized updates, and a never-reused, unbounded ID sequence, ⟨`next`,`current[q]`⟩ is sufficient. `Keep(q)` stores `next` and increments it; `Withdraw(q,i)` clears iff `current[q]=i`. Equal summaries stay equal under all updates. Dates and the sheet serve presentation/audit, not these transitions. Finitely many fields is not finite-state storage; fixed-width wrap restores reuse.\n\n**Counterexample.** From `next=17`: A is `Keep(q)→17`; B is `Keep(q)→17, Withdraw(q,17), Keep(q)→18`. Both yield `stands(q)=true`, yet `Withdraw(q,17)` succeeds in A and fails in B. Booleans also cannot allocate fresh IDs.\n\n**Compiler.** For finite registered \\(P\\) and supplied \\(C\\), with pure, deterministic, total \\(A\\), define \\(K(p)\\) as the canonical, collision-free vector \\((A(p,c))_{c∈C}\\). Then \\(K(p)=K(r)\\) iff \\(\\forall c∈C,\\ A(p,c)=A(r,c)\\). This equivalence is relative to \\(C\\): it implies neither future-context agreement nor identity/provenance or compositional substitutability. Nondeterminism, state/effects, nontermination, or lossy hashing invalidates it.\n\n**Grants/execution.** Current keeps are facts; a matching grant is authority, and a fresh checker result is evidence—not execution. The summary alone proves neither. Freshness must bind case/version/terms/use, grant, both keep IDs, and a nonce/window. Replayed `Keep` can re-stand a withdrawn question unless requests are deduplicated; replayed checks can be stale. Contact creates TOCTOU, requiring atomic revalidation/effect fencing. An ACK proves at most receipt, not success or exactly-once execution; a lost ACK and retry can duplicate the disposable test. Silence proves nothing."
+    }
+  ],
+  "prompt": "Review this finite decision-memory proposal. A sheet stores dated entries, newest first. Each question names a reviewer, immutable case/version/terms and use. A keep gets the next sequential ID. A withdrawal succeeds only if it cites the current keep for that question. Joint permission for a disposable test requires both reviewers to stand plus a matching grant and a fresh checker result. The proposed summary stores the next ID and the current keep ID (if any) per question. Is this sufficient to update endorsements? Give a reachable counterexample to keeping only current booleans and state the theorem boundary for a separate finite context compiler: equal compiled answers iff two registered positions collapse under all supplied contexts. How could contact/replay or effect acknowledgment break an inference? Max 220 words; distinguish facts from grants and execution."
+}

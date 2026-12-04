@@ -8,8 +8,15 @@ import sys
 
 import center_locus
 import exceptional
+import finite_bridge
+import jaswal_a2
+import isolated_locus
+import isolated_wall
+import family_bounds
 import product_ceilings
+import quaternionic_obstructions
 import quadrant
+import published_ratios
 
 # Coordinates in the integral basis (1, exp(i*pi/3)).
 ROOTS = ((1, 0), (0, 1), (-1, 1), (-1, 0), (0, -1), (1, -1))
@@ -234,6 +241,24 @@ def margin(floor, radius, calibration):
 
 
 def report(arguments):
+    if arguments[:1] == ["quaternionic-obstructions"]:
+        return quaternionic_obstructions.report(arguments[1:])
+    if arguments[:1] == ["isolated-wall"]:
+        return isolated_wall.report(arguments[1:])
+    if arguments[:1] == ["isolated-locus"]:
+        return isolated_locus.report(arguments[1:])
+    if arguments == ["jaswal-appendix-a2"]:
+        return jaswal_a2.report()
+    if arguments == ["openai-bridge"]:
+        return finite_bridge.report()
+    if arguments[:1] == ["published-ratios"]:
+        return published_ratios.report(arguments[1:])
+    if arguments[:1] == ["family-archive-sample"] and len(arguments) <= 2:
+        return family_bounds.sample(*arguments[1:])
+    if arguments[:2] == ["family-bounds", "--mode"] and len(arguments) in (3, 4):
+        modes = {"boundary": family_bounds.boundary, "maximum": family_bounds.maximum, "minimum": family_bounds.minimum}
+        if arguments[2] in modes:
+            return modes[arguments[2]](*arguments[3:])
     if arguments and arguments[0] == "tao-cross-ratios" and len(arguments) in (1, 2):
         return exceptional.cross_ratios(*arguments[1:])
     if arguments == ["balanced-words"]:

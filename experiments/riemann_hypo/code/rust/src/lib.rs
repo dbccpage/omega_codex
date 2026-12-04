@@ -1,5 +1,11 @@
 //! Numerical routines translated from the RH laboratory's Python reference.
 
+pub mod schoenfeld;
+
+pub mod dirichlet;
+
+pub mod grh_contract;
+
 use std::fmt;
 
 /// Failure to select a panel count on the requested grid.

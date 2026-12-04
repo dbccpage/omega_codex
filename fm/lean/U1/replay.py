@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import re
 import subprocess
+import sys
 import tomllib
 
 U1 = Path(__file__).resolve().parent
@@ -14,6 +15,23 @@ AXIOMS = re.compile(r"'([^'\s]+)' (?:does not depend on any axioms|depends on ax
 def check_hash(data, expected, label):
     if hashlib.sha256(data).hexdigest() != expected:
         raise ValueError(f"Source digest differs for {label}")
+
+
+def check_bypass_enumeration(record):
+    source = record["python_source"].encode("utf-8")
+    check_hash(source, record["source_sha256"], "bypass-contact enumeration")
+    # Run only the reviewed enumerator, even if a receipt changes both source and digest.
+    check_hash(source, "6a25b3b8c2ffc50e0512f58ac899ed5b2b30e64765d03e329e9130ceb5229066",
+               "reviewed bypass-contact enumeration")
+    output = subprocess.check_output([sys.executable, "-I", "-S", "-"], input=source)
+    actual = json.loads(output)
+    expected = record["result"]
+    # JSON comparison keeps integer counts distinct from Python-equal floats and Booleans.
+    if json.dumps(actual, sort_keys=True) != json.dumps(expected, sort_keys=True):
+        raise ValueError(f"Bypass-contact counts differ: expected {expected}, observed {actual}")
+    totals = actual["totals"]
+    print(f"Bypass contact: {actual['queries']} queries, {totals['examined']} rows examined, "
+          f"{totals['on_terms']} on terms, {totals['reader_accepts']} accepted.", flush=True)
 
 
 def run_lean(client):
@@ -138,6 +156,7 @@ def main():
     fixed = json.loads(fixed_bytes)
     bypass = json.loads((U1 / "bypass_contact_verification.json").read_bytes())
     check_hash(fixed_bytes, bypass["previous_receipt"]["sha256"], "fixed_cue_verification.json")
+    check_bypass_enumeration(bypass["finite_check"])
     program = json.loads((U1 / "program_verification.json").read_bytes())
     check_hash(contact_bytes, fixed["previous_receipt"]["sha256"], "contact_verification.json")
     subprocess.run(["lake", "build", "GenesisFoundations", "GenesisPrototype", "U1ContactChecks", "LegacyU1Imports",
