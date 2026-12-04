@@ -276,3 +276,250 @@ fn runtime_adapter_accepts_m3_exact_suites_and_refuses_floating_input() {
     ));
     assert_eq!(err.terminal(), CodaTerminal::Refused);
 }
+
+#[test]
+fn representations_mub_cross_verify_d6_t0_and_f2_kron_f3_exact_parity_with_omega_mub_math() {
+    use engine_number_theory::cyclotomic::Cyc12;
+    use engine_quantum_physics::mub::algebra::ProjectorAlgebraStatus;
+    use engine_quantum_physics::mub::char_two::build_char_two_mub_d2;
+    use engine_quantum_physics::mub::composite::build_composite_tensor_mub;
+    use engine_quantum_physics::mub::composite_controls::build_d6_product_three_mubs;
+    use engine_quantum_physics::mub::odd_prime::build_odd_prime_mub_d3;
+    use engine_quantum_physics::mub::MubSystem;
+    use linear_algebra::backend::basic_matrix::BasicMatrix;
+    use linear_algebra::exact_field::matrix;
+
+    fn lift_cyc12_to_cyc24(z: &Cyc12) -> Cyc24 {
+        let mut acc = Cyc24::zero();
+        for (k, coeff) in z.a.iter().enumerate() {
+            acc = acc.add(&Cyc24::zeta24((2 * k) as i32).mul(&Cyc24::rat(coeff.clone())));
+        }
+        acc
+    }
+
+    let (t0_cyc12, norms) = omega_mub::openai_bridge::build_t0_triple_cyc12();
+    assert_eq!(norms, [1, 6, 6]);
+    assert!(omega_mub::openai_bridge::check_cyc12_mub_triple(
+        &t0_cyc12, norms
+    ));
+
+    // Convert unnormalized Cyc12 columns (with squared norm norms[b]) into exact 6x6 Cyc24 projectors.
+    let mut t0_projs = Vec::with_capacity(3);
+    for b in 0..3 {
+        let inv_norm = Cyc24::rat(rq(1, norms[b]));
+        let mut basis_projs = Vec::with_capacity(6);
+        for col in 0..6 {
+            let mut proj = matrix::zeros::<Cyc24>(6, 6).unwrap();
+            for r in 0..6 {
+                let vr = lift_cyc12_to_cyc24(&t0_cyc12[b][col][r]);
+                for c in 0..6 {
+                    let vc = lift_cyc12_to_cyc24(&t0_cyc12[b][col][c]);
+                    let entry = vr.mul(&vc.conj()).mul(&inv_norm);
+                    proj.set(r, c, entry).unwrap();
+                }
+            }
+            basis_projs.push(proj);
+        }
+        t0_projs.push(basis_projs);
+    }
+
+    // Exact 18/18 projector parity with engine_quantum_physics::mub::composite_controls
+    let ctrl_d6 = build_d6_product_three_mubs();
+    let ctrl_projs: Vec<Vec<BasicMatrix<Cyc24>>> = ctrl_d6
+        .iter()
+        .map(|basis| {
+            basis
+                .iter()
+                .map(|vec| {
+                    let mut p = matrix::zeros::<Cyc24>(6, 6).unwrap();
+                    for r in 0..6 {
+                        for c in 0..6 {
+                            p.set(r, c, vec[r].mul(&vec[c].conj())).unwrap();
+                        }
+                    }
+                    p
+                })
+                .collect()
+        })
+        .collect();
+    assert_eq!(t0_projs, ctrl_projs);
+
+    // Exact 18/18 projector parity with aligned build_composite_tensor_mub
+    let d2 = build_char_two_mub_d2();
+    let d3 = build_odd_prime_mub_d3();
+    let aligned =
+        build_composite_tensor_mub(&d2, 2, &[d3[0].clone(), d3[1].clone(), d3[3].clone()], 3)
+            .expect("aligned tensor MUB");
+    assert_eq!(t0_projs, aligned);
+
+    // MubSystem algebra + isolated_wall + openai_bridge agreement
+    let sys = MubSystem::try_new(6, t0_projs.clone()).expect("T_0 MubSystem");
+    assert_eq!(
+        sys.verify_projector_algebra().status,
+        ProjectorAlgebraStatus::AlgebraVerified
+    );
+    assert_eq!(sys.basis_count(), 3);
+    assert!(!sys.is_complete());
+
+    let wall = omega_mub::isolated_wall::certify_t0_wall_attainment(Default::default())
+        .expect("isolated wall attainment");
+    assert!(wall.triple_is_mub);
+    assert!(wall.accepted);
+
+    let constructive = omega_mub::openai_bridge::verify_constructive_mub6_triple()
+        .expect("constructive mub6 triple");
+    assert!(constructive.t0_is_exact_mub_triple);
+    assert!(constructive.f2_kron_f3_in_z6);
+    assert_eq!(constructive.mu6_vectors_unbiased_to_f2_kron_f3, 0);
+
+    // Negative control: single-entry mutation in Basis 1 breaks both MubSystem::try_new and check_cyc12_mub_triple
+    let mut mutated_cyc12 = t0_cyc12;
+    mutated_cyc12[1][0][0] = mutated_cyc12[1][0][0].add(&Cyc12::one());
+    assert!(!omega_mub::openai_bridge::check_cyc12_mub_triple(
+        &mutated_cyc12,
+        norms
+    ));
+
+    let mut mutated_projs = t0_projs;
+    let bumped = mutated_projs[1][0]
+        .get_ref(0, 0)
+        .unwrap()
+        .add(&Cyc24::one());
+    mutated_projs[1][0].set(0, 0, bumped).unwrap();
+    assert!(MubSystem::try_new(6, mutated_projs).is_err());
+}
+
+#[test]
+fn representations_mub_cross_verify_tao_s6_and_two_circulant_with_omega_mub_math() {
+    use engine_quantum_physics::mub::non_cyclic_falser::{
+        build_petrescu_matrix, build_tao_s6_matrix, projectors_from_chm, search_petrescu_points,
+        verify_chm, FalsificationVerdict, MubAdversarialFalser, TAO_PHASES,
+    };
+
+    // Exact phase-table equality between representations/mub/non_cyclic_falser and omega_mub_math::openai_bridge
+    for i in 0..6 {
+        for j in 0..6 {
+            assert_eq!(
+                TAO_PHASES[i][j],
+                omega_mub::openai_bridge::CARROLL_PHASE_TABLE[i][j] as i64
+            );
+        }
+    }
+
+    // taoPerm = [0, 1, 2, 5, 4, 3] bridges TAO_PHASES to OPENAI_TAO_EXPONENT and 2x -> TAO_SIXTH_ROOT_EXPONENTS
+    let bridges =
+        omega_mub::openai_bridge::verify_tao_phase_bridges().expect("Tao phase bridges");
+    assert_eq!(bridges.matching_bridges, 20);
+    assert!(bridges.tao_perm_present);
+    let tao_perm = [0usize, 1, 2, 5, 4, 3];
+    for i in 0..6 {
+        for j in 0..6 {
+            let mapped = TAO_PHASES[tao_perm[i]][tao_perm[j]] as u8;
+            assert_eq!(mapped, omega_mub::openai_bridge::OPENAI_TAO_EXPONENT[i][j]);
+            assert_eq!(
+                2 * omega_mub::openai_bridge::OPENAI_TAO_EXPONENT[i][j],
+                omega_mub::exceptional_corners::TAO_SIXTH_ROOT_EXPONENTS[i][j]
+            );
+        }
+    }
+
+    // MubAdversarialFalser falsifies Tao S_6 against cyclic Weyl triad alongside frame_potential and exceptional_corners
+    let falser = MubAdversarialFalser::try_new().expect("Weyl triad falser");
+    let tao_mat = build_tao_s6_matrix().expect("Tao S_6 matrix");
+    assert!(verify_chm(&tao_mat).expect("Tao S_6 CHM check"));
+    let tao_projs = projectors_from_chm(&tao_mat).expect("Tao S_6 projectors");
+    assert!(matches!(
+        falser.attack(&tao_projs).expect("attack Tao S_6"),
+        FalsificationVerdict::Falsified { .. }
+    ));
+
+    let fp = omega_mub::frame_potential::certify_frame_potential(Default::default())
+        .expect("frame potential");
+    assert_eq!(fp.total, "45");
+    assert_eq!(fp.ideal, "36");
+    assert_eq!(fp.defect, "9");
+    assert!(!fp.nonexistence_established);
+
+    let ec = omega_mub::exceptional_corners::verify_exceptional_corners_800()
+        .expect("800-corner R-invariant");
+    assert!(ec.f6_separated_from_tao);
+    assert!(ec.accepted);
+
+    // Petrescu/two-circulant 144-point search contains both Entry 179 complex contrast witnesses
+    let points = search_petrescu_points();
+    assert_eq!(points.len(), 144);
+    for witness in [(0usize, 4usize, 0usize, 4usize), (0, 3, 0, 6)] {
+        assert!(
+            points.contains(&witness),
+            "Petrescu search must contain Entry 179 contrast witness {witness:?}"
+        );
+        let mat = build_petrescu_matrix(witness.0, witness.1, witness.2, witness.3)
+            .expect("Petrescu contrast matrix");
+        assert!(verify_chm(&mat).expect("Petrescu witness CHM check"));
+        let projs = projectors_from_chm(&mat).expect("Petrescu witness projectors");
+        assert!(matches!(
+            falser.attack(&projs).expect("attack Petrescu witness"),
+            FalsificationVerdict::Falsified { .. }
+        ));
+    }
+    assert_eq!(
+        omega_mub::two_circulant::verify_two_circulant_characters(),
+        Ok(80)
+    );
+}
+
+#[test]
+fn representations_mub_cross_verify_d10_lower_control_and_ownership_contract() {
+    use engine_contracts::mub_domain_ownership::{
+        validate_mub_ownership_contract_v1, MubConversionClassV1, MubOwnershipRoleV1,
+        MubSemanticOwnerV1, MubSemanticSurfaceV1, MUB_CONVERSION_LEDGER_V1,
+        MUB_OWNERSHIP_LEDGER_V1,
+    };
+    use engine_quantum_physics::mub::composite_completion_gate::{
+        verify_current_composite_completion_gates, CompositeCompletionStatus,
+        CompositeCompletionTarget,
+    };
+    use engine_quantum_physics::mub::d10_controls::{
+        verify_d10_product_three_mub_control, Cyclotomic120Status,
+    };
+    use omega_mub::native::float_check::d10_wall_status::consolidate_d10_summary;
+
+    validate_mub_ownership_contract_v1().expect("MUB domain ownership contract valid");
+    let finite_record = MUB_OWNERSHIP_LEDGER_V1
+        .iter()
+        .find(|r| r.surface == MubSemanticSurfaceV1::FiniteMubSystem)
+        .expect("FiniteMubSystem record");
+    assert_eq!(finite_record.owner, MubSemanticOwnerV1::OmegaQuantumPhysics);
+    assert_eq!(finite_record.type_or_module_id, "engine_quantum_physics::mub");
+
+    let canonical_owners: Vec<_> = MUB_OWNERSHIP_LEDGER_V1
+        .iter()
+        .filter(|r| r.role == MubOwnershipRoleV1::CanonicalDomainOwner)
+        .map(|r| r.owner)
+        .collect();
+    assert!(!canonical_owners.is_empty());
+    assert!(canonical_owners
+        .iter()
+        .all(|&o| o == MubSemanticOwnerV1::OmegaMub));
+
+    assert!(MUB_CONVERSION_LEDGER_V1.iter().any(|r| {
+        r.source.contains("F64Diagnostic")
+            && r.class == MubConversionClassV1::ForbiddenLossyPromotion
+    }));
+
+    let d10_ctrl = verify_d10_product_three_mub_control();
+    assert_eq!(d10_ctrl.status, Cyclotomic120Status::ExactPartialSet);
+    assert_eq!(d10_ctrl.dimension, 10);
+    assert_eq!(d10_ctrl.basis_count, 3);
+
+    let gates = verify_current_composite_completion_gates(true, true, false);
+    assert_eq!(gates.len(), 2);
+    assert_eq!(gates[0].target, CompositeCompletionTarget::Mub6);
+    assert_eq!(gates[0].status, CompositeCompletionStatus::LowerControlOnly);
+    assert_eq!(gates[1].target, CompositeCompletionTarget::Mub10);
+    assert_eq!(gates[1].status, CompositeCompletionStatus::LowerControlOnly);
+
+    let d10_summary = consolidate_d10_summary(460, false).expect("d=10 summary");
+    assert_eq!(d10_summary.global_optimum_status, "OPEN");
+}
+

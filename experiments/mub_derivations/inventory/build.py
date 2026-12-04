@@ -338,14 +338,21 @@ def lean_map(revision):
         "FramePotential.lean": "new module; the Rust census supplies the ensemble potential",
     }
     module_roles = {
-        "DimensionTenStabilizer.lean": "dimension-10 antiunitary Clifford stabilizer identities over Z[i, omega_5] and rational fixed-locus half-dimension",
-        "ExceptionalCorners.lean": "exceptional 800-corner R-invariant F6 vs Tao separation over Z[omega_6]",
-        "OpenAIFiniteBridge.lean": "finite OpenAI Entry 266/179 bridges, constructive N(6)>=3 over Z[zeta_6], Tao countermodel, and Terms wrappers",
-        "TwoCirculant.lean": "moved and extended with odd-dilation and Jaswal Appendix A.2 algebraic bridges",
         "CenterGramBridge.lean": "center Gram margin from supplied conditioning and preimage bounds",
+        "CombinatorialGluing.lean": "polymorphic finite-family gluing combinatorics, S(n) rigidity and supplied label-partition bounds",
+        "DimensionTenStabilizer.lean": "dimension-10 antiunitary Clifford stabilizer identities over Z[i, omega_5] and rational fixed-locus half-dimension",
+        "ExceptionalCorners.lean": "exceptional 800-corner R-invariant F6 vs Tao separation over Z[omega_6] and 225 cross-ratio Z/24Z spectra",
+        "FiniteCornerReduction.lean": "generalized 3x3 invertible-block forced-corner reduction over Z with concrete witness and control",
         "IsolatedLocus.lean": "equality count from supplied rank, evaluation and orbit bounds",
         "IsolatedWall.lean": "isolated wall, exact witness arithmetic and mixed-state control",
+        "OpenAIFiniteBridge.lean": "finite OpenAI Entry 266/179 bridges, constructive N(6)>=3 over Z[zeta_12] (F_2 tensor F_3 in Z[zeta_6]), Tao countermodel, and Terms wrappers",
+        "PrimePowerOddChar.lean": "core-only odd prime-power complete q+1 MUB Weil-sum theorem with d=3, d=5 witnesses and Fin 2 char-2 conclusion countermodels",
         "QuaternionicObstructions.lean": "circle incidence, Cayley identities and rational physical-trace bounds",
+        "SmallDimensionMUB.lean": "d=2 Z[i] 3-MUB, Clifton-Kent octahedral obstruction, d=3 4-MUB tomography inversion and d=4 15-Pauli isotropic subspace partition",
+        "TaoLaurentRing.lean": "universal EisensteinStarRing Tao balanced-mask Laurent norm, bit-mask-free row norm and scalar Int parity identities",
+        "TensorComposition.lean": "bilinear Kronecker product uniqueness on Bool x Bool, tagged rival exclusion, local-unitary covariance failure and finite-dimensional Kronecker inner-product factorization",
+        "TwoCirculant.lean": "moved and extended with odd-dilation and Jaswal Appendix A.2 algebraic bridges",
+        "WeylHeisenbergD6.lean": "d=6 Weyl-Heisenberg algebra over Z[zeta_6] and Z_6^2 CRT full-line cap=3 with z2z3 certification (Apache-2.0 derivative crediting Noah Erlwein / Invariant Systems)",
     }
     # Only the registered MUB library roots are active. Historical copies share the directory.
     libraries = tomllib.loads((ROOT / "lakefile.toml").read_text(encoding="utf-8"))["lean_lib"]

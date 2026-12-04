@@ -1462,4 +1462,27 @@ mod tests {
             [4_000_000_000_000_000_000, 6, 6]
         ));
     }
+
+    #[test]
+    fn combinatorics_mub_operator_configuration_prime_vs_composite_contrast() {
+        use engine_combinatorics::mub_configurations::{MubConfigError, MubOperatorConfiguration};
+
+        for p in [2usize, 3, 5, 7, 11, 13] {
+            let cfg = MubOperatorConfiguration::canonical_prime(p)
+                .unwrap_or_else(|e| panic!("canonical_prime({p}) failed: {e}"));
+            assert_eq!(cfg.dim(), p);
+            assert_eq!(cfg.num_bases(), p + 1);
+            assert!(cfg.is_complete());
+            let total_ops: usize = cfg.bundles().iter().map(Vec::len).sum();
+            assert_eq!(total_ops, p * p - 1);
+        }
+
+        for d in [4usize, 6, 9, 10] {
+            assert_eq!(
+                MubOperatorConfiguration::canonical_prime(d),
+                Err(MubConfigError::InvalidDimension)
+            );
+        }
+    }
 }
+
