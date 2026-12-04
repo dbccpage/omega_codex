@@ -69543,6 +69543,7 @@ fm/lean/MUB/ConcreteMubMoments.lean	lean	pascal-case	no-direct-reference
 fm/lean/MUB/ConcreteMubPolynomials.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/ConcreteMubProjectors.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/Conjecture2GeneralMechanization.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/CoverTreeSoundness.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/CubeFibers.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/DimensionTenStabilizer.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/ExceptionalCorners.lean	lean	pascal-case	no-direct-reference		
@@ -69553,6 +69554,7 @@ fm/lean/MUB/FramePotential.lean	lean	pascal-case	no-direct-reference
 fm/lean/MUB/HermitianSylvester.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/HilbertMubFamily.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/HilbertMubStructure.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/IntervalSoundness.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/IsolatedLocus.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/IsolatedWall.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/IsolatedWallGlobal.lean	lean	pascal-case	no-direct-reference		
@@ -69563,6 +69565,8 @@ fm/lean/MUB/KernelReflectionSzollosiDeltoid.lean	lean	pascal-case	no-direct-refe
 fm/lean/MUB/KernelReflectionTaoHaagerup.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/MUB.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/MUBN6Full.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/MUBN6Full.md	lean		no-direct-reference		
+fm/lean/MUB/Model.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/Mub4GaloisFieldContextuality.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/Mub6.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/Mub6FiniteCornerReduction.lean	lean	pascal-case	no-direct-reference		
@@ -69620,6 +69624,7 @@ fm/lean/MUB/QuaternionicObstructions.lean	lean	pascal-case	no-direct-reference
 fm/lean/MUB/README.md	lean		no-direct-reference		
 fm/lean/MUB/RankLift.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/RaysAndCharts.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/ReflectedSlices.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/SmallDimensionMUB.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/Smoke.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/SolutionFqTensorLuRivalExclusion.lean	lean	pascal-case	no-direct-reference		
@@ -69688,6 +69693,8 @@ fm/lean/MUB/TensorComposition.lean	lean	pascal-case	no-direct-reference
 fm/lean/MUB/Tests/CubeFibersOracle.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/TwoCirculant.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/WeylHeisenbergD6.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/dita_torus_global_cover.json	lean		no-direct-reference		
+fm/lean/MUB/dita_torus_lean_slice.json	lean		no-direct-reference		
 fm/lean/MUB/lake-manifest.json	lean		no-direct-reference		
 fm/lean/MUB/lakefile.toml	lean		no-direct-reference		
 fm/lean/MUB/lean-toolchain	lean		no-direct-reference		
