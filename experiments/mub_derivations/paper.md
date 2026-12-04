@@ -138,6 +138,16 @@ To audit their exceptional-matrix separation without floating-point rounding, Mi
 
 Both external classification proofs (Jaswal and Cárdenes Wuttig–Tindall) remain externally supplied on their declared arithmetic, branch, and coverage terms. The [seed 2312 replay](../product_paper_ripper/mub6_classification/1_README.md#replay-seed-2312) closed all 16 leaves with the authors’ verifier. Halving one leaf radius reopened the tree.
 
+#### Forced rays and transport to another reference pair
+
+Fix the coordinate basis $I$ by a common unitary. For a second basis $H$ mutually unbiased to $I$, call an orthonormal basis a completion if it is unbiased to both $I$ and $H$. A set $K$ excludes a quartet over this pair whenever every completion meets $K$ and every two of its rays have squared overlap different from $1/6$. Indeed, choose one ray from each of two completions in the same $K$. That pair violates a necessary equality for mutual unbiasedness.
+
+Carroll's box at the CWT seeds has circular center $(128,14,0,126,114)$ and half-widths $(15,16,29,13,11)$ in units of $1/192$ turn. Its squared overlap floor is $1289456281/7169347584>1/6$. The earlier zero-clique tests on 2312, 2343 and 2206 give hits by inclusion. Rebuilding the new outside graph on 1912 gives zero six-cliques on 1,453 vertices. These conclusions use the CWT whole-seed enclosure and guarded orthogonality terms. [MUB-26 graph receipts and checks](kits/seed-2312-fixed-cap/README.md)
+
+At $F_6$, Grassl's Theorem 2 enumerates 48 common unbiased rays and 16 completing bases. Carroll selects eight rays that hit all 16. Eight disjoint bases prove minimality. Among the 28 selected pairs the smallest distance of the squared overlap from $1/6$ is $(3\sqrt3-5)/6$. The parity argument in the two-page proof gives three completions that no all-above-$1/6$ set can hit. The eight-ray construction uses overlaps on both sides. [Two-page proof](manuscript/forced-rays/mub-forced-cap-two-page-proof.pdf) · [MUB-27 exact arithmetic](kits/fourier-eight-rays/README.md) · [Grassl, Theorem 2](https://arxiv.org/pdf/quant-ph/0406175v2#page=6)
+
+In projective chord distance, moving each endpoint by less than $r$ changes squared overlap by less than $4r$. Thus the union $U$ of the eight open ray balls of radius $1/128$ still avoids the unbiased value. If pairs approaching Fourier had completions missing $U$, a convergent subsequence of those completions in $U(6)$ would give a Fourier completion with all its rays in the closed complement. This contradicts the hitting property. A quantitative radius for the **reference basis** and a cover of arbitrary pairs by this method are the next obligations. CWT present a separate global quartet exclusion on their atlas and certificate terms. [Research tasks](manuscript/forced-rays/proof-tasks.md) · [CWT global argument](https://github.com/JoeyT1994/NoFourMUBS/blob/ab10f340db18562797139a8e8cd2abc72aaf9fb4/PROOF.md)
+
 #### OpenAI Entry 266 & Entry 179 synthesis and finite bridges
 
 The external OpenAI Research Catalog reference (`/home/antigravity/overview.tex`, external host file with no embedded license—never committed into this repository) and commit-pinned Apache-2.0 sources at `https://github.com/openai/math` (commits `1581d4cbdd69a0faf34b2089614fe2a814316a6a`, `3344da59991ed94f9ba711217b29c1d760badfa6`, and `7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a`) contain two distinct MUB/Hadamard entries whose statements must never be conflated:
@@ -370,6 +380,8 @@ Together with [`Tfqm.SzollosiLaurentPairing`](../../fm/lean/Compatibility/Tfqm/S
 
 ### 13. Running the program
 
+For the forced-ray proofs, start with the [Fourier verifier](kits/fourier-eight-rays/README.md) or the [four-seed graph replay](kits/seed-2312-fixed-cap/README.md#replay). The [reading edition](manuscript/forced-rays/README.md) includes the publication build command.
+
 Use the [Rust map](code/rust/sources.yaml), [Python map](code/python/sources.yaml), and [Lean map](lean4/sources.yaml) to locate physical repository sources (all repository-relative). Run from the repository root with the pinned toolchains (`Lean 4.33.0`, Rust workspace cache, Python 3.11+):
 
 ```sh
@@ -427,6 +439,7 @@ Both June collections (`0_mub_invariant_systems` and `1_mub_omega_extension`) en
 
 | Open obligation | Current verified status | Missing step required to close |
 | --- | --- | --- |
+| Forced-ray coverage of all complex reference pairs | Four named seed regions and a qualitative Fourier neighborhood (MUB-26, MUB-27) | Certify a numerical Fourier reference radius and an exhaustive witness cover, including chart seams and exceptional pairs. [Fugu and Astra tasks](manuscript/forced-rays/proof-tasks.md) |
 | Dimension-10 global agreement/wall optimum | `OPEN` (`global_optimum_status = "OPEN"`) | All-state global polynomial/Gram upper bound in $\mathbb C^{10}$ (beyond the 460-digit stationary ray, 77 PSLQ exclusions, and antiunitary stabilizer). |
 | General right-quaternionic $\mathbb H^6$ fifth basis & unclassified rays | `OPEN` (4 equal-sign $v = iu$ components covered by 40,922 Rust intervals) | Remaining circle-pair loci, classification of all unbiased rays outside the 384 isolated + 8 circles catalog, and a Lean replay of the 40,922-interval compact cover. |
 | Whole-domain Fourier–Diţă `mub_n6_cover` certificate | `OPEN` (active tile `dita_fourier_tile.json` replayed) | Successfully generated and `verify-dita`-replayed whole-domain cover on declared symmetry terms. |

@@ -67,13 +67,16 @@ def main():
               (2-sqrt(3))/2, (7-4*sqrt(3))/3]
     expected = Counter(dict(zip(map(field.convert, values), (2, 1, 10, 6, 6, 3))))
     assert Counter(overlap(x, y) for x, y in combinations(W, 2)) == expected
-    assert min(abs(value-Rational(1, 6)) for value in values) == (3*sqrt(3)-5)/6
+    gap = min(abs(value - Rational(1, 6)) for value in values)
+    assert gap == (3*sqrt(3) - 5) / 6 and Rational(4, 128) < gap
 
     cap = (2-s3)/2
     for labels in product(range(6), repeat=3):
         chosen = [v[t, k] for t, k in zip((0, 2, 4), labels)]
         pair_values = [overlap(x, y) for x, y in combinations(chosen, 2)]
-        assert any(value in (field.zero, cap) for value in pair_values)
+        same_parity = [(a, b) for a, b in combinations(range(3), 2) if labels[a] % 2 == labels[b] % 2]
+        assert same_parity
+        assert all(overlap(chosen[a], chosen[b]) in (field.zero, cap) for a, b in same_parity)
         if labels == (0, 2, 4):
             assert all(value == cap for value in pair_values)
     print("48 rays, 16 bases, 8 disjoint bases, 28 witness overlaps, 216 parity selections verified.")

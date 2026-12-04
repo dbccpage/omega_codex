@@ -96,9 +96,9 @@ def check_graph(orth):
     ), adj
 
 
-def check_cell(job):
+def check_cell(job, *, base_half=HALF):
     base, seed, cell, payload, graphs, compare, padding = job
-    half = tuple(h + padding for h in HALF)
+    half = tuple(h + padding for h in base_half)
     floor = cap_floor(half)
     os.environ["MUB_CERTIFIER_ROOT"] = str(base)
     for key in (

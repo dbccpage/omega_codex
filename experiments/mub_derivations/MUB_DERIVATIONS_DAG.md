@@ -2,9 +2,9 @@
 
 **AuthorityEffect:** None
 
-[Unified Monograph](paper.md) · [25-Claim Ledger](paper_claim_ledger.md) · [Machine-Readable DAG](mub_derivations_dag.json) · [Attribution & Licenses](ATTRIBUTION_AND_LICENSES.md) · [Classification Dissection DAG](../product_paper_ripper/mub6_classification/2_dag.json) · [Historical `mub6` Roadmap](mub6/research/mub6_roadmap.md)
+[Unified Monograph](paper.md) · [27-Claim Ledger](paper_claim_ledger.md) · [Machine-Readable DAG](mub_derivations_dag.json) · [Attribution & Licenses](ATTRIBUTION_AND_LICENSES.md) · [Classification Dissection DAG](../product_paper_ripper/mub6_classification/2_dag.json) · [Historical `mub6` Roadmap](mub6/research/mub6_roadmap.md)
 
-This document records the dependency graph of the `experiments/mub_derivations` research program after the merge of PRs [#848](https://github.com/dbccpage/omega_codex/pull/848), [#881](https://github.com/dbccpage/omega_codex/pull/881), [#892](https://github.com/dbccpage/omega_codex/pull/892), [#900](https://github.com/dbccpage/omega_codex/pull/900), [#901](https://github.com/dbccpage/omega_codex/pull/901), and [#903](https://github.com/dbccpage/omega_codex/pull/903) onto `main` (`d8e922628b` / `989e849756`). Every node states what has been certified in Lean 4 (`v4.33.0`, 20 core-only `MUB.*` roots with `538` public theorems and standard Lean kernel `axioms` $\subseteq \{\text{propext}, \text{Classical.choice}, \text{Quot.sound}\}$), zero-float Rust, and exact Python, the **terms** (`holds_on`) on which each result has force, and the remaining steps required to establish $N(6) = 3$ ($N(6) < 4$) independently in this repository and extract `mub_derivations` into a standalone dual-language repository.
+This document records the dependency graph of the `experiments/mub_derivations` research program after the merge of PRs [#848](https://github.com/dbccpage/omega_codex/pull/848), [#881](https://github.com/dbccpage/omega_codex/pull/881), [#892](https://github.com/dbccpage/omega_codex/pull/892), [#900](https://github.com/dbccpage/omega_codex/pull/900), [#901](https://github.com/dbccpage/omega_codex/pull/901), and [#903](https://github.com/dbccpage/omega_codex/pull/903) for the M5 edition. The baseline at `436db19bbf4a` includes the [three-seed replay](https://github.com/dbccpage/omega_codex/pull/943) and the [fourth seed and eight-ray Fourier proof](https://github.com/dbccpage/omega_codex/pull/945). Every node states what has been certified in Lean 4 (`v4.33.0`, 20 core-only `MUB.*` roots with `538` public theorems and standard Lean kernel `axioms` $\subseteq \{\text{propext}, \text{Classical.choice}, \text{Quot.sound}\}$), zero-float Rust, and exact Python, the **terms** (`holds_on`) on which each result has force, and the remaining steps required to establish $N(6) = 3$ ($N(6) < 4$) independently in this repository and extract `mub_derivations` into a standalone dual-language repository.
 
 ---
 
@@ -22,6 +22,8 @@ This document records the dependency graph of the `experiments/mub_derivations` 
 
 ---
 
+Carroll’s forced-ray route excludes quartets on four CWT seed regions. At Fourier an eight-ray hitting set gives local transport by compactness. The missing step is an exhaustive cover of reference pairs, including the exceptional charts. CWT present a separate global proof. [MUB-26 and MUB-27](paper_claim_ledger.md#mub-26--one-forced-ray-region-on-four-cwt-seeds) · [Proof tasks](manuscript/forced-rays/proof-tasks.md)
+
 ## 2. Program Dependency Graph
 
 ```mermaid
@@ -37,7 +39,7 @@ flowchart TD
         N_FW["DAG-08: Negative-Result Firewall R6/R7 = NOT_A_CERTIFICATE (MUB-09, MUB-25) [ENFORCED]"]
     end
 
-    subgraph S2["2. Three Candidate Routes to Exhaustive Coverage (Need ANY ONE for N(6) = 3)"]
+    subgraph S2["2. Candidate Routes to Exhaustive Coverage (Need ANY ONE for N(6) = 3)"]
         CT_ACC["CT-01: CWT 2,775 Seed Index & 383,829-Cell Receipt Bookkeeping (MUB-03) [CERTIFIED]"]
         NEXT_CT1["NEXT-CT-1: Replay 1 of 402 CWT Subdivision Trees + Invalid-Leaf Rejection [EXACT GEOMETRY PASSED, INDEPENDENT NORMAL FORMS OPEN]"]
         NEXT_CT2["NEXT-CT-2: Replay All 402 CWT Trees + 383,829 Fourier-Shell Inequalities Locally [OPEN]"]
@@ -46,6 +48,9 @@ flowchart TD
         J_PART["J-01: Jaswal 1,565 Survivor Set Partition Across 9 Lists (MUB-03) [CERTIFIED]"]
         OPT_J1["OPT-J-1: Optional Backup - Jaswal 8,630 Seed Cover & Clock Characterization [DEFERRED]"]
 
+        RAY_SEED["RAY-SEEDS: one box for four CWT seed regions (MUB-26)"]
+        RAY_FOURIER["RAY-FOURIER: eight-ray minimum and local transport (MUB-27)"]
+        RAY_COVER["NEXT-RAY-COVER: exhaustive witness cover [OPEN]"]
         W_ENG["W-01: Zero-Float mub_n6_cover + Lean MUBN6Full & DitaTorus Replay (MUB-10, MUB-25) [CERTIFIED]"]
         NEXT_W1["NEXT-W-1: Close Roadmap G1 Parameterization Coverage + Full CoverCertificate [OPEN]"]
     end
@@ -83,10 +88,14 @@ flowchart TD
     W_ENG --> NEXT_W1
     NEXT_W1 -.-> N_EXH
 
+    RAY_SEED --> RAY_COVER
+    RAY_FOURIER --> RAY_COVER
+    RAY_COVER -.-> N_EXH
+
     N_LOW --> N_MAIN
-    N_MARGIN --> N_MAIN
-    N_T0 --> N_MAIN
-    N_FAM --> N_MAIN
+    N_MARGIN -. classification route .-> N_EXH
+    N_T0 -. classification route .-> N_EXH
+    N_FAM -. classification route .-> N_EXH
     N_EXH --> N_MAIN
     N_FW -.-> N_EXH
 
@@ -120,14 +129,17 @@ flowchart TD
 | Node ID | Route | Status | Exact Scope & Verification Target | Depends On |
 | --- | --- | --- | --- | --- |
 | `CT-01` | Route CT (Primary) | `CERTIFIED` | Audited all `2,775` seed IDs across 4 scopes (`balls.tsv`, `seed-summary.json`) and receipt totals for the `383,829`-cell Fourier shell (`fourier-shell.json`) in [`8_checks.py`](../product_paper_ripper/mub6_classification/8_checks.py). | `DAG-05` |
-| `NEXT-CT-1` | Route CT | `PARTIAL` | The [seed 2312 replay](../product_paper_ripper/mub6_classification/1_README.md#replay-seed-2312) reproduces the upstream tree verdict and its negative control. Independent Rust and Python verify all 16 cell enclosures and 32 oriented center-side roots. At each center the exact unitary completion encloses all nine proposed corner entries within an entrywise error below 2⁻²². The controls reject a radius mutation, a geometric gap, a changed side phase, a reversed orientation and a changed completion entry. Both side roots now continue with their center orientation throughout each of the 16 child balls. The parent center identifies each labelled branch on its entire convex overlap. Full-completion flatness and the normal-form inequalities remain open. [Geometry and terms](../product_paper_ripper/mub6_classification/evidence/b2312/geometry.md) | `CT-01` |
+| `NEXT-CT-1` | Route CT | `PARTIAL` | The [seed 2312 replay](../product_paper_ripper/mub6_classification/1_README.md#replay-seed-2312) reproduces the upstream tree verdict and its negative control. Independent Rust and Python verify all 16 cell enclosures and 32 oriented center-side roots. At each center the exact unitary completion encloses all nine proposed corner entries within an entrywise error below 2⁻²². The controls reject a radius mutation, a geometric gap, a changed side phase, a reversed orientation and a changed completion entry. Both side roots now continue with their center orientation throughout each of the 16 child balls. The parent center identifies each labelled branch on its entire convex overlap. The published weighted-defect theorem gives whole-cell flatness for these labelled sides. Independent proofs of the 215 pattern inequalities remain open. [Side bridge](kits/seed-2312-fixed-cap/side-bridge.json) [Geometry and terms](../product_paper_ripper/mub6_classification/evidence/b2312/geometry.md) | `CT-01` |
 | `NEXT-CT-2` | Route CT (Primary) | `OPEN` | Scale the local zero-float tree verifier across **all 402 subdivision trees** (`2,775` seed balls) and recompute the **383,829-cell Fourier shell** inequalities directly from the analytic bounds rather than reading the summary receipt. | `NEXT-CT-1` |
 | `NEXT-CT-3` | Route CT (Primary) | `OPEN` | Mechanize or exact-certify the upstream analytic steps of Route CT (`2_dag.json` nodes `CT-reconstruction`, `CT-connected`, `CT-atlas`): 4-phase reconstruction away from $F_6$ and $S_6$, connectedness of the non-Tao Hadamard quotient, and finite seed-ball + Fourier chart coverage. | `NEXT-CT-2`, `DAG-05` |
 | `J-01` | Route J (Backup) | `CERTIFIED` | Exact set-identity, disjointness, and range verification of Jaswal's `1,565` surviving IDs across the 9 deposited assembly lists (`jaswal-assembly-lists.zip`) in [`8_checks.py`](../product_paper_ripper/mub6_classification/8_checks.py). | `DAG-06` |
 | `OPT-J-1` | Route J (Backup) | `DEFERRED` | Replay Jaswal's `8,630` seed cover records, local descent lemmas (`J-cover`), and order-3 clock characterization (`J-clock`). **Deferred** unless Route CT encounters an obstruction, because a single verified classification settles `GOAL-EXH`. | `J-01` |
 | `W-01` | Route W (Internal) | `CERTIFIED` | Standalone Apache-2.0 zero-float interval certifier [`mub_n6_cover`](../../code/rust/math/mub_n6_cover/src/lib.rs) + isolated Lean reflection package [`MUBN6Full.lean`](../../fm/lean/MUB/MUBN6Full.lean) + six-seed `DitaTorus` replay receipt (`MUB-10`, `MUB-25`). | `DAG-05` |
 | `NEXT-W-1` | Route W (Internal) | `OPEN` | Close Roadmap `G1` (the coverage reduction from arbitrary complex Hadamard pairs $(H_1, H_2)$ in $\mathbb C^6$ to the parameterized Diţă / Karlsson domain plus exceptional corners) and emit a complete `CoverCertificate` checked by `MUBN6Full` in Lean. | `W-01` |
-| `GOAL-EXH` | Convergence Gate | `OPEN_GATE` | **Exhaustive Triplet / Nonextension Coverage (`MUB-03`):** Satisfied as soon as **either** `NEXT-CT-3` (Route CT), `NEXT-W-1` (Route W), **or** `OPT-J-1` (Route J) is certified on explicit in-repo receipts. | `NEXT-CT-3` *or* `NEXT-W-1` *or* `OPT-J-1` |
+| RAY-SEEDS | Forced rays | LOCAL | The 1912 graph has zero outside six-cliques after a one-unit widening. The other three seed hits transfer by inclusion. [MUB-26 receipts](kits/seed-2312-fixed-cap/README.md) | CWT whole-seed enclosures |
+| RAY-FOURIER | Forced rays | LOCAL | Eight rays hit all 16 Fourier completions. Every mutual squared overlap avoids 1/6. [MUB-27 replay](kits/fourier-eight-rays/README.md) | Grassl’s Theorem 2 |
+| NEXT-RAY-COVER | Forced rays | OPEN | Certify the Fourier parameter neighborhood quantitatively and prove that local witnesses cover arbitrary reference pairs. [Fugu and Astra tasks](manuscript/forced-rays/proof-tasks.md) | RAY-SEEDS, RAY-FOURIER |
+| `GOAL-EXH` | Convergence Gate | `OPEN_GATE` | **Exhaustive Triplet / Nonextension Coverage (`MUB-03`):** Satisfied as soon as one of `NEXT-CT-3`, `NEXT-W-1`, `OPT-J-1` or `NEXT-RAY-COVER` covers the full domain on in-repo receipts. A classification route must also exclude quartets in each class. | `NEXT-CT-3` *or* `NEXT-W-1` *or* `OPT-J-1` *or* `NEXT-RAY-COVER` |
 | `GOAL-N6-EQ-3` | Main complex dimension-six target | `TARGET` | The construction supplies three bases. A complete quartet exclusion supplies the upper bound. A quantitative global floor requires separate bounds and attainment. | `DAG-01`, `GOAL-EXH` |
 
 ### 3.3 Companion Frontiers (`H6-*`, `D10-*`) and Standalone Dual-Repo Track (`REFAC-*`)

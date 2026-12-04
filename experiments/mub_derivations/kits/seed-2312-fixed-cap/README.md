@@ -1,14 +1,14 @@
-# A common ray region for MUB(6) seeds 2312, 2343 and 2206
+# A common ray region for MUB(6) seeds 2312, 2343, 2206 and 1912
 
-[Read the one-page argument](one-page.md).
+[Current two-page proof](../../manuscript/forced-rays/mub-forced-cap-two-page-proof.pdf) · [Earlier three-seed argument](one-page.md) · [Fourier witness](../fourier-eight-rays/README.md)
 
-**Statement** Every orthonormal basis unbiased to the reference pair represented by seed 2312 has a ray in one fixed phase region. Two such rays have squared overlap at least 1042837849/1792336896. Consequently a pair in this seed cannot extend to a quartet. The same region works unchanged on seed 2343. Expanding its five half-widths by seven grid units gives a single region that works on 2312, 2343 and 2206. A separate calculation on 2312 binds the actual side solutions throughout the 16 child cells to the hypotheses of the published flatness theorem.
+**Statement** Every orthonormal basis unbiased to the reference pair represented by seed 2312 has a ray in one fixed phase region. Two such rays have squared overlap at least 1042837849/1792336896. Consequently a pair in this seed cannot extend to a quartet. The same region works unchanged on seed 2343. Expanding its five half-widths by seven grid units gives a single region that works on 2312, 2343 and 2206. Increasing only the second enlarged half-width from 15 to 16 covers seed 1912 too and retains a common squared overlap floor of 1289456281/7169347584 > 1/6. A separate calculation on 2312 binds the actual side solutions throughout the 16 child cells to the hypotheses of the published flatness theorem.
 
 **Holds On (Terms)** The quartet tests use the Cárdenes Wuttig–Tindall (CWT) original seed records, their whole-ball enclosures and their Stage C error bounds. The corner calculation uses Omega’s labelled Gram solutions of that same seed and the cited upstream weighted-defect theorem.
 
 **Discharges / Extends** A single graph on the unsplit seed suffices for its quartet exclusion. The side calculation identifies both actual roots of one quadratic at each parameter and hence gives flatness of the forced corner on the stated theorem terms.
 
-**Counterexamples / Excluded Scope** Child addresses 0000 and 0010 agree on the other three bits and have different recorded leaf verdicts. Within 0010 the third bit is fixed while both pattern verdicts occur. Those examples obstruct recovery of a finer answer. The conservative graph for seed 1912 still has a six-clique after both cuts. The 215 individual pattern inequalities on 2312 and an atlas-wide quartet exclusion remain separate obligations.
+**Counterexamples / Excluded Scope** Child addresses 0000 and 0010 agree on the other three bits and have different recorded leaf verdicts. Within 0010 the third bit is fixed while both pattern verdicts occur. Those examples obstruct recovery of a finer answer. The seed 1912 graph still has six-cliques after the original and uniformly enlarged cuts. The second-coordinate widening removes all of them. The 215 individual pattern inequalities on 2312 and an atlas-wide quartet exclusion remain separate obligations.
 
 **Lean / Rust / Receipt Pointers** Python and Rust checked the saved outside graphs independently. The corner calculation replays Omega geometry in Python and checks explicit Laurent identities. Its last implication uses CWT’s published Lean statements. There was no new Lean compilation or axiom audit in this run. [Parent graph receipt](parent.jsonl) · [Independent checks](audit.json) · [Side receipt](side-bridge.json) · [Address receipt](leaf-projection.json)
 
@@ -41,9 +41,20 @@ The neighbor test fixes the center and half-widths learned on 2312. It selects t
 
 For the second pass, add the same integer to every half-width while keeping the center fixed. Seven units are the largest uniform increase for which this cosine bound still exceeds 1/6. At seven the bound is 2413658641/12745506816, about 0.18937. At eight the bound is 27867841/199148544, about 0.13993. Any seed certified with the original cap already hits the enlarged one by inclusion. The independent Rust count on 2206 fell from 233,723 outside six-cliques to zero. For 1912 it fell from 57,477 to 1,461. [Unchanged-cap results](neighbors.jsonl) · [Enlarged-cap results](neighbors-expanded.jsonl) · [Independent graph counts](audit.json)
 
-countermodel: The enlarged outside graph for 1912 contains the six mutually adjacent vertices 242, 331, 581, 923, 1021 and 1280, with zero-based vertex indices.
+countermodel: The uniformly enlarged outside graph for 1912 contains the six mutually adjacent vertices 242, 331, 581, 923, 1021 and 1280, with zero-based vertex indices.
 
 obstructs: Absence of an outside six-clique cannot certify a forced hit in this graph. Its edges record possible pairwise orthogonality, so a surviving clique does not establish an actual outside basis.
+
+### One more grid unit on seed 1912
+
+Keep the center and set the half-widths to (15,16,29,13,11). The pinned CWT cover returns 44,913 bins for both cuts. All 1,461 six-cliques in the old outside graph contain zero-based vertex 1021, their unique common vertex. The extra grid unit absorbs its 14 bins. Rebuilding the widened graph gives the following counts.
+
+| Half-widths | Bins inside | Outside vertices | Outside edges | Outside six-cliques |
+| --- | ---: | ---: | ---: | ---: |
+| (15,15,29,13,11) | 1,674 | 1,454 | 120,290 | 1,461 |
+| (15,16,29,13,11) | 1,716 | 1,453 | 120,027 | 0 |
+
+Every completion on 1912 therefore enters the widened box. On the earlier three seeds the smaller tested boxes lie inside it. The same cosine inequality gives the widened floor 1289456281/7169347584 > 1/6. [1912 graph receipt](seed-1912-second-16.json) · [Saved graph](graphs/seed-1912-second-16.json.gz) · [Two-cut regeneration and clique intersection](check_1912.py)
 
 There is also an exact use of the same question in the project's canonical product triple, whose qubit factors are the X, Y and Z Pauli bases. Suppose a fourth ray had probability 1/6 on every outcome of all three product measurements. Summing the three qutrit outcomes gives each qubit sign probability 1/2, hence all three Pauli expectations vanish. The ray's qubit marginal is then I/2. A product ray has a pure qubit marginal, so every possible fourth ray would have to be maximally entangled across the qubit and qutrit. This three-number observation eliminates the entire product-ray search. Entangled rays require a further witness. [Canonical triple and its full feasibility wall](../isolated-wall/README.md)
 
@@ -92,6 +103,7 @@ python -B side_bridge.py "$OMEGA"
 python -B fixed_cap.py "$CWT" "$EVIDENCE" --graphs replay-graphs
 python -B fixed_cap.py "$CWT" --neighbors --graphs replay-graphs
 python -B fixed_cap.py "$CWT" --neighbors --padding 7 --graphs replay-graphs
+python -B check_1912.py "$CWT"
 ~~~
 
 The Rust audit counts every six-clique in each neighboring outside graph. The transfer argument uses the same implication formalized in [MirrorWitnessTransport](../../../../education/002_sn/lean4/MirrorWitnessTransport.lean#L13-L18). The parent receipt includes optional uncut controls generated with --compare. The independent graph digest refers to little-endian packed adjacency rows, individually padded to a whole byte. A regenerated parent graph should have SHA-256 3720df64f63f3b691968718b66a5b44f213a051e993a56195585c55463b184b3 in that format.

@@ -132,6 +132,16 @@ def audit(folder, rust):
                 six_cliques=count,
             )
 
+    widened = json.loads((folder / "seed-1912-second-16.json").read_text())
+    assert widened["cell"] == "seed-1912-second-16"
+    assert widened["half_widths"] == [15, 16, 29, 13, 11]
+    floor_1912 = cap_floor(widened["half_widths"])
+    assert floor_1912 == Fraction(1289456281, 7169347584) > Fraction(1, 6)
+    assert all(h + 7 <= w for h, w in zip(HALF, widened["half_widths"]))
+    assert widened["direct"]["witness"] is None
+    _, count = audit_graph(folder, widened, floor_1912, rust)
+    neighbors[widened["cell"]] = dict(status="forced_hit", six_cliques=count)
+
     # Both searches must detect a deliberately planted six-clique.
     mutant = list(adj)
     for i in range(6):

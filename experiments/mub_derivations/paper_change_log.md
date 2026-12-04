@@ -2,6 +2,10 @@
 
 **AuthorityEffect:** None.
 
+## 4 December 2026 · Two-page forced-ray proof and reading edition
+
+The [MUB manuscript](manuscript/forced-rays/README.md) owns Carroll's two-page proof, the eight-page ISP comparison, and the remaining [coverage tasks](manuscript/forced-rays/proof-tasks.md). MUB-26 records the four-seed phase box, including the regenerated seed 1912 graph. MUB-27 records the eight Fourier rays and their parity obstruction on Grassl's classification terms. The 24 saved outside graphs can be replayed locally. The two documentation routes lead to the same PDF and source files. [Seed replay](kits/seed-2312-fixed-cap/README.md) · [Fourier replay](kits/fourier-eight-rays/README.md)
+
 ## December 2026 · Reconstruction of the two source editions
 
 The topical collection preserves both signed verification kits. The edition checker reconstructs all 607 entries at `c5735d7f` and all 429 entries of the M5 collection, including original link text and the hydrated family archive. The current links lead to their new locations. Original versions of edited sources remain available by their SHA-256. [Edition checker](inventory/check_decomposition_bijection.py) · [Provenance ledger](monograph_disposition.jsonl)
