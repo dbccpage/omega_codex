@@ -38,3 +38,15 @@ cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p engine_maj
 ~~~
 
 The crate exports `kitaev_ring_parity_product(sites, t, delta, mu)` for rational parameters and $2\le L\le64$. It uses two $2L$-dimensional coupling matrices and $O(L^3)$ rational field operations. It returns `Some(1)` or `Some(-1)` on nonsingular twists, `None` if either Pfaffian vanishes, and an error for unsupported sizes. The tests check skew symmetry, $A_s^2=-I$, each individual Pfaffian and the product. On three sites the Fock-space check also finds the ground energy $-3/2$ in exactly the parity sector predicted by each Pfaffian. Two separate three-site controls close the gap at just one twist each.
+
+## A zero syndrome and two loop readings
+
+**Statement** On the 2×2 periodic grid, the 32 zero-syndrome edge records form four classes under vertex coboundary changes. Horizontal and vertical loop parities distinguish all four classes. For this task, one four-valued tag or two binary readings are minimal.
+
+**Holds On (Terms)** The supplied carrier has four vertices, eight ordered edges and four plaquettes. Face and loop parities use GF(2). The comparison identifies records differing by a vertex coboundary. The two loop parities must be obtainable as readouts of the actual record.
+
+**Discharges / Extends** The existing [syndrome test](../../../../code/rust/tests/tfqm_majorana/majorana_syndrome_readout.rs) exhibits different closed classes with equal syndrome. The [finite replay](../../../../experiments/rsabreak/code/tests/torus_readout.py) enumerates 256 records and 16 vertex assignments, finding 32 closed records, eight distinct coboundary changes and four loop labels with eight records each.
+
+**Counterexamples / Excluded Scope** countermodel: a zero record and a nontrivial closed loop representative both return four zero face readings but lie in different classes. obstructs: recovering the class from face readings alone. The two-bit result concerns this finite model and its stated readout task. A physical measurement must supply and resolve the loop parities.
+
+**Lean / Rust / Receipt Pointers** The local enumeration complements the Rust test and is a finite check, with no new Lean theorem. [Comparison with factoring](../../../../experiments/rsabreak/paper.md#two-loop-readouts-and-computational-work).
