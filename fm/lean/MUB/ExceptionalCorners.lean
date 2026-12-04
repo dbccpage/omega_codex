@@ -290,4 +290,92 @@ theorem ft_zeta6_one_separated_from_f6_and_tao :
     countR ftZeta6OneExp 0 ≠ countR f6Exp 0 ∧
     countR ftZeta6OneExp 0 ≠ countR taoExp 0 := by decide
 
+-- ============================================================================
+-- Section 5: OWE-4825 225 Cross-Ratio Exponent Spectra in Z/24Z
+-- (Ported from `lean4/Reasoning/GradeTwo/SourceChecks.lean` &
+--  `lean4/Tfqm/KernelReflectionTaoConfluence.lean`)
+-- ============================================================================
+
+/-- Carroll's recorded phase table for Tao's `S_6` in cube-root exponents mod 3. -/
+def taoCarrollPhases : List (List Nat) :=
+  [[0, 0, 0, 0, 0, 0], [0, 0, 1, 1, 2, 2], [0, 1, 0, 2, 2, 1],
+   [0, 1, 2, 0, 1, 2], [0, 2, 2, 1, 0, 1], [0, 2, 1, 2, 1, 0]]
+
+/-- Tao's `S_6` exponents in `Z/24Z` (`8 * phase`). -/
+def taoExp24 (i j : Nat) : Nat :=
+  8 * ((taoCarrollPhases.getD i []).getD j 0)
+
+/-- Two-circulant Hadamard witness with top circulants `(1, 1, i)` and `(1, 1, -1)`
+and bottom blocks `B^*` and `-A^*`, encoded in `Z/24Z` exponents. -/
+def twoCirculantExp24 (i j : Nat) : Nat :=
+  let circulant (last row col : Nat) := if (col + 3 - row) % 3 == 2 then last else 0
+  let r := i % 3
+  let c := j % 3
+  if i < 3 then circulant (if j < 3 then 6 else 12) r c
+  else if j < 3 then (24 - circulant 12 c r) % 24
+  else (36 - circulant 6 c r) % 24
+
+/-- Fourier `F_6` exponents embedded in `Z/24Z` (`4 * f6Exp`). -/
+def f6Exp24 (i j : Nat) : Nat := (4 * f6Exp i j) % 24
+
+/-- All `C(6, 2) = 15` strictly increasing index pairs `(i, j)` with `0 ≤ i < j < 6`. -/
+def indexPairs : List (Nat × Nat) :=
+  (List.range 6).flatMap fun i =>
+    ((List.range 6).filter (i < ·)).map (i, ·)
+
+/-- All `15 * 15 = 225` cross-ratio exponents `(M_{ik} + M_{jl} - M_{il} - M_{jk}) mod 24`. -/
+def crossRatioExponents24 (matrix : Nat → Nat → Nat) : List Nat :=
+  indexPairs.flatMap fun (i, j) =>
+    indexPairs.map fun (k, l) =>
+      (matrix i k + matrix j l + 48 - matrix i l - matrix j k) % 24
+
+/-- Histogram counts of `crossRatioExponents24 matrix` at the specified `keys`. -/
+def crossRatioBins24 (matrix : Nat → Nat → Nat) (keys : List Nat) : List Nat :=
+  keys.map fun k => (crossRatioExponents24 matrix).count k
+
+set_option maxRecDepth 10000 in
+/-- OWE-4825: Tao's `S_6` has 225 cross-ratio exponents in `Z/24Z` with
+histogram `[0, 8, 16] ↦ [45, 93, 87]`. -/
+theorem tao_cross_ratio_spectrum :
+    (crossRatioExponents24 taoExp24).length = 225 ∧
+    crossRatioBins24 taoExp24 [0, 8, 16] = [45, 93, 87] := by decide
+
+set_option maxRecDepth 10000 in
+/-- Every cross-ratio exponent of Tao's `S_6` is a cube root (`3 * e % 24 = 0`)
+and never hits `-1` (`e ≠ 12`). -/
+theorem tao_cross_ratio_never_minus_one :
+    ∀ e ∈ crossRatioExponents24 taoExp24, (3 * e) % 24 = 0 ∧ e ≠ 12 := by decide
+
+set_option maxRecDepth 10000 in
+/-- OWE-4825: the two-circulant witness `(1, 1, i) / (1, 1, -1)` has 225
+cross-ratio exponents in `Z/24Z` with histogram `[0, 6, 12, 18] ↦ [30, 60, 75, 60]`. -/
+theorem two_circulant_cross_ratio_spectrum :
+    (crossRatioExponents24 twoCirculantExp24).length = 225 ∧
+    crossRatioBins24 twoCirculantExp24 [0, 6, 12, 18] = [30, 60, 75, 60] := by decide
+
+set_option maxRecDepth 10000 in
+/-- Exact `Z/24Z` 225 cross-ratio census on `F_6`:
+histogram `[0, 4, 8, 12, 16, 20] ↦ [36, 26, 60, 45, 48, 10]`. -/
+theorem f6_cross_ratio_spectrum :
+    (crossRatioExponents24 f6Exp24).length = 225 ∧
+    crossRatioBins24 f6Exp24 [0, 4, 8, 12, 16, 20] = [36, 26, 60, 45, 48, 10] := by decide
+
+set_option maxRecDepth 10000 in
+/-- Cross-ratio `-1` (`12 mod 24`) count separates Tao's `S_6` (`0`) from the
+two-circulant witness (`75`). -/
+theorem tao_ne_two_circulant_by_cross_ratio_spectrum :
+    (crossRatioExponents24 taoExp24).count 12 = 0 ∧
+    (crossRatioExponents24 twoCirculantExp24).count 12 = 75 ∧
+    (crossRatioExponents24 taoExp24).count 12 ≠
+      (crossRatioExponents24 twoCirculantExp24).count 12 := by decide
+
+set_option maxRecDepth 10000 in
+/-- Cross-ratio `-1` (`12 mod 24`) count separates `F_6` (`45`) from Tao's `S_6` (`0`). -/
+theorem f6_ne_tao_by_cross_ratio_spectrum :
+    (crossRatioExponents24 f6Exp24).count 12 = 45 ∧
+    (crossRatioExponents24 taoExp24).count 12 = 0 ∧
+    (crossRatioExponents24 f6Exp24).count 12 ≠
+      (crossRatioExponents24 taoExp24).count 12 := by decide
+
 end MUB.ExceptionalCorners
+
