@@ -11,7 +11,7 @@ This directory holds the LGGR sub-DAG, layer fixtures, receipts, Volume I review
 | `atlas/retired_code/` (retired Python, pending Omega Engine) | [`atlas/archive/120_lggr_retired_code/`](../../../atlas/archive/120_lggr_retired_code/README.md) |
 | `dag/derivation_dag.json` | [`dag/derivations/lggr/derivation_dag.json`](derivation_dag.json) (and registered as `DER-16001..16038`, `OWE-8101..8132` in [`dag/derivation_dag.json`](../../derivation_dag.json)) |
 | `dag/derivations/` | [`dag/derivations/lggr/`](.) |
-| `lean4/` | [`lean4/LGGR/`](../../../lean4/LGGR/README.md) (standalone Lake package, toolchain v4.33.0) |
+| `lean4/` | [`fm/lean/LGGR/`](../../../fm/lean/LGGR/README.md) (standalone Lake package, toolchain v4.33.0) |
 | `code/rust/` | [`code/rust/src/lggr/`](../../../code/rust/src/lggr/README.md) (crate `lggr_derivations`, a member of the shared Cargo workspace using its `Cargo.lock`) |
 | `README.md`, `LICENSE`, `MANIFEST.sha256`, `provenance.json` | `dag/derivations/lggr/LGGR_README.md`, `LICENSE`, `MANIFEST.sha256`, `provenance.json` |
 

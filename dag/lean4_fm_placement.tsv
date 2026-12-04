@@ -2044,3 +2044,12 @@ lean4/GleasonContinuumShadow.lean	fm/lean/sciences/physics/quantum/GleasonContin
 lean4/TfqmAuth/Omega/lake-manifest.json	fm/lean/TfqmAuth/Omega/lake-manifest.json	cc301e538464ee8d04e5b69760b8aa9afdc111b6	companion_moved
 lean4/TfqmAuth/Omega/lakefile.toml	fm/lean/TfqmAuth/Omega/lakefile.toml	e033d3237c260343c92fabb062f7bdbc0caacc9c	companion_moved
 lean4/TfqmAuth/Omega/lean-toolchain	fm/lean/TfqmAuth/Omega/lean-toolchain	025e59548e48cf71f2744154e2890beefe30a258	companion_moved
+lean4/Tfqm/.gitattributes	fm/lean/ProofChecks/Tfqm/.gitattributes	826e4c3bef3cbaaa5eb0b9c21ffece92208acba5	companion_moved
+lean4/Tfqm/majorana_claim_oracle.py	fm/lean/Studies/majorana_claim_oracle.py	e16a494945abc59bb9478e9950256eb3c77e44d4	companion_moved
+lean4/Tfqm/test_majorana_boundary.py	fm/lean/Studies/test_majorana_boundary.py	7092accc589d73036c2aa0aab0836c036a1c9f0d	companion_moved
+lean4/Tfqm/provenance.md	fm/lean/Studies/provenance.md	fa9244a0c43cfb05131132420e5403ec6e681636	companion_moved
+lean4/LGGR/.gitignore	fm/lean/LGGR/.gitignore	7803477aea7c07e83a66342066e9d9f3c41a73a8	companion_moved
+lean4/LGGR/lake-manifest.json	fm/lean/LGGR/lake-manifest.json	5d1810c0cc597b21df0af5b0ff7494a2b40c053e	companion_moved
+lean4/LGGR/lean-toolchain	fm/lean/LGGR/lean-toolchain	025e59548e48cf71f2744154e2890beefe30a258	companion_moved
+lean4/LGGR/README.md	fm/lean/LGGR/README.md	60ac5744a05b3dbfbca7c876048a67a1e50460cf	companion_moved
+lean4/OmegaCodexEschaton/README.md	fm/lean/OmegaCodexEschaton/README.md	cdc3f71935d8e5e085080ccb95cc75b1c465a441	companion_moved

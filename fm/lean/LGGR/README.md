@@ -1,15 +1,15 @@
 # LGGR Lean 4 Formalizations (`LGGR` / Volume VII)
 
-> **In Omega Codex (imported 2026-11-16).** This directory is a standalone Lake package pinned to Lean `v4.33.0`. The root [Lake configuration](../../lakefile.toml) also exposes `LGGR.PrimitiveDifference` and `LGGR.LggrVIII` through the narrow `LggrQuotientSource` target. The standalone `PrimitiveDifference` uses namespace `OmegaCore`. Omega's own `fm/lean/PrimitiveDifference.lean` uses a separate namespace. From the repository root:
+> **In Omega Codex (imported 2026-11-16).** This directory is a standalone Lake package pinned to Lean `v4.33.0`. The root [Lake configuration](../../../lakefile.toml) also exposes `LGGR.PrimitiveDifference` and `LGGR.LggrVIII` through the narrow `LggrQuotientSource` target. The standalone `PrimitiveDifference` uses namespace `OmegaCore`. Omega's own `fm/lean/PrimitiveDifference.lean` uses a separate namespace. From the repository root:
 >
 > ```console
-> lake -d lean4/LGGR build
+> lake -d fm/lean/LGGR build
 > M=code/rust/Cargo.toml
-> cargo run -q --locked --manifest-path $M -p lggr_derivations --bin lean_census -- emit > lean4/LGGR/Census.lean && (cd lean4/LGGR && lake env lean Census.lean) | cargo run -q --locked --manifest-path $M -p lggr_derivations --bin lean_census -- check
-> cargo run -q --locked --manifest-path $M -p lggr_derivations --bin lean_census -- emit-types > lean4/LGGR/Types.lean && (cd lean4/LGGR && lake env lean Types.lean) | cargo run -q --locked --manifest-path $M -p lggr_derivations --bin lean_census -- check-types
+> cargo run -q --locked --manifest-path $M -p lggr_derivations --bin lean_census -- emit > fm/lean/LGGR/Census.lean && (cd fm/lean/LGGR && lake env lean Census.lean) | cargo run -q --locked --manifest-path $M -p lggr_derivations --bin lean_census -- check
+> cargo run -q --locked --manifest-path $M -p lggr_derivations --bin lean_census -- emit-types > fm/lean/LGGR/Types.lean && (cd fm/lean/LGGR && lake env lean Types.lean) | cargo run -q --locked --manifest-path $M -p lggr_derivations --bin lean_census -- check-types
 > ```
 >
-> Under 4.33.0, three theorems drop `Classical.choice`. They are listed in [`omega_toolchain_axiom_delta.json`](../../dag/derivations/lggr/omega_toolchain_axiom_delta.json). The text below is the original LGGR README.
+> Under 4.33.0, three theorems drop `Classical.choice`. They are listed in [`omega_toolchain_axiom_delta.json`](../../../dag/derivations/lggr/omega_toolchain_axiom_delta.json). The text below is the original LGGR README.
 
 
 **AuthorityEffect: None.**
