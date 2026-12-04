@@ -66,7 +66,7 @@ def check_geometry():
         print("PASS", label)
 
     check("seed-2312-geometry", packet, dict(seed=2312, scope="all", splits=1,
-          cells_contained=16, center_side_roots=32, normal_form_leaves_replayed=0), 0)
+          cells_contained=16, center_side_roots=32, center_unitary_completions=16, normal_form_leaves_replayed=0), 0)
     for value in ("0x0.0p+0", "-0x1.0p-10"):
         invalid_seed = copy.deepcopy(packet)
         invalid_seed["seed"]["r"] = value
@@ -95,6 +95,11 @@ def check_geometry():
     phases = wrong_phase["leaves"][0]["horizontal_phases"]
     phases[9] = phases[10]
     check("center_side_rejected", wrong_phase, dict(seed=2312, refusal="center_side_not_certified", cell=origin), 1)
+    wrong_corner = copy.deepcopy(packet)
+    corner = wrong_corner["leaves"][0]["horizontal_phases"]
+    corner[21] = corner[22]
+    check("center_completion_rejected", wrong_corner,
+          dict(seed=2312, refusal="center_completion_not_certified", cell=origin), 1)
     wrong_sign = copy.deepcopy(packet)
     wrong_sign["seed"]["o"] *= -1
     for leaf in wrong_sign["leaves"]:

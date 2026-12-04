@@ -43,3 +43,19 @@ Let `Y` be the exact rational inverse of the sampled Jacobian at the proposed si
 This gives both strict self-mapping and a contraction for `x ↦ x − Y F(x)` on that cube. Each successful comparison certifies a unique zero there. For the resulting side matrix `S` with first row all ones, the verifier also checks the sign of the imaginary part of `perm(S) det(S)^2 conjugate(product(S))` against the deposited orientation, reversing the sign for the transposed system. Expanded out, this expression has 216 unit-product terms with 12 phase factors apiece. Each sampled factor differs from its value at the root by at most `h + 2e`. Telescoping the products and using `(1+2e)^11 < 2` gives total error below `216 × 24 × (h+2e)`. [Pinned upstream center equations and signature](https://github.com/JoeyT1994/NoFourMUBS/blob/ab10f340db18562797139a8e8cd2abc72aaf9fb4/proof/seed_atlas/cert/wholeball.py#L135-L181)
 
 All 32 local side systems passed in both languages. Replacing a deposited side phase and reversing the declared orientation each produced `center_side_not_certified` on the first cell. These center checks leave the full-cell continuation and the normal-form pattern inequalities open.
+
+## Unitary completion at the centers
+
+On the two certified side cubes, let E be the upper-left seed block, B the upper-right side and C the lower-left side. All their entries have modulus one. The two systems of Gram equations give EE* + BB* = 6I and E*E + C*C = 6I. The completion formula in the source is D = −CE*(B*)⁻¹. [Upstream formula](https://github.com/JoeyT1994/NoFourMUBS/blob/ab10f340db18562797139a8e8cd2abc72aaf9fb4/proof/seed_atlas/cert/patches.py#L24-L43)
+
+Both implementations use the rational Taylor samples above. Each differs from its unit-modulus entry by at most δ = 2⁻³² + 2·2⁻⁷² in the complex plane. Each product of two samples differs from the exact product by at most 2δ + δ² < 3δ. The first row of B consists of ones, so its determinant has six two-factor terms. Subtracting 18δ from the larger absolute component of the sampled determinant gives a positive lower bound s for |det B|. Each cofactor has absolute value at most two, hence every column sum of |(B*)⁻¹| is at most 6/s.
+
+Let D₀ consist of the nine unit-modulus entries proposed in the dephased record. The cross-row residual R = CE* + D₀B* has six terms per entry. For each sampled entry the verifier checks
+
+```text
+6 (|Re R_sample| + |Im R_sample| + 18δ) < 2⁻²² s .
+```
+
+Since D₀ − D = R(B*)⁻¹, every entry of D is within 2⁻²² of its proposed value. The completed matrix divided by √6 is unitary. Indeed BB* = 6I − EE* is positive definite, and E*E and EE* have the same eigenvalues. Thus C*C = 6I − E*E is invertible. The identity I + E*(6I − EE*)⁻¹E = 6(6I − E*E)⁻¹ gives CC* + DD* = 6I, and the defining equation for D makes the cross block zero.
+
+The 16 checks cover 144 proposed entries. Replacing the first child's (3,3) phase by its (3,4) phase, with zero-based indices, preserves both oriented side checks and produces `center_completion_not_certified`. Exact unimodularity of the nine inferred entries, continuation across each cell, and the normal-form verdicts are separate obligations.
