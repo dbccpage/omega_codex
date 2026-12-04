@@ -1,5 +1,8 @@
 // SPDX-License-Identifier: Apache-2.0
 //! Replay the 16 chart-containment inequalities of CWT seed 2312 on exact rationals.
+#[path = "../ct_center_sides.rs"]
+mod ct_center_sides;
+
 use num_bigint::BigInt;
 use num_rational::BigRational as Q;
 use num_traits::{One, Zero};
@@ -23,6 +26,7 @@ struct Leaf {
     cell: [usize; 4],
     bounds: [[String; 2]; 4],
     chart: Chart,
+    horizontal_phases: Vec<String>,
 }
 
 #[derive(Deserialize)]
@@ -154,9 +158,24 @@ fn replay(packet: Packet) -> Result<Value, String> {
         if margin <= Q::zero() || (&det * margin).pow(2) <= squared {
             return Ok(refusal("cell_not_contained", Some(bits)));
         }
+        let angles = rec
+            .theta0
+            .iter()
+            .map(|v| hex_rational(v))
+            .collect::<Result<Vec<_>, _>>()?;
+        let phases: [Q; 36] = leaf
+            .horizontal_phases
+            .iter()
+            .map(|v| hex_rational(v))
+            .collect::<Result<Vec<_>, _>>()?
+            .try_into()
+            .map_err(|_| "expected 36 horizontal phases")?;
+        if !ct_center_sides::verify(&angles, &phases, rec.o)? {
+            return Ok(refusal("center_side_not_certified", Some(bits)));
+        }
     }
     Ok(
-        json!({"seed":2312,"scope":"all","splits":1,"cells_contained":16,"normal_form_leaves_replayed":0}),
+        json!({"seed":2312,"scope":"all","splits":1,"cells_contained":16,"center_side_roots":32,"normal_form_leaves_replayed":0}),
     )
 }
 

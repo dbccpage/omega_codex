@@ -9,6 +9,8 @@ from fractions import Fraction
 from itertools import product
 from pathlib import Path
 
+import ct_center_sides
+
 EVIDENCE = Path(__file__).resolve().parents[3] / "product_paper_ripper/mub6_classification/evidence/b2312"
 CHART_HASH = "0b257de1c462baaf92b28999bc665a279eab7acb2c54e2a65ef39b37f329d525"
 TREE_HASH = "51469cd5125493d5af8f73ff0205b4acf455ee1d1e471fdc056941a20bdcadbc"
@@ -58,7 +60,10 @@ def read_packet(directory=EVIDENCE):
             if data["record_sha256"] != record_hash or data["normal_form"]["record_sha256"] != record_hash:
                 raise ValueError("leaf record digest")
             bounds = [[str(bit-1), str(bit)] for bit in cell]
-            leaves.append(dict(cell=list(cell), bounds=bounds, chart=chart(data["record"])))
+            if data["record"]["gauge"] != "hor":
+                raise ValueError("unsupported phase gauge")
+            leaves.append(dict(cell=list(cell), bounds=bounds, chart=chart(data["record"]),
+                               horizontal_phases=data["record"]["P"]))
     return dict(seed=json.loads(seed), leaves=leaves)
 
 
@@ -105,7 +110,12 @@ def replay(packet):
         margin = rational(rec["r"]) - radius
         if margin <= 0 or margin**2 <= sum(x*x for x in offset):
             return refuse("cell_not_contained", cell)
-    return dict(seed=2312, scope="all", splits=1, cells_contained=16, normal_form_leaves_replayed=0)
+        angles = [rational(x) for x in rec["theta0"]]
+        phases = [rational(x) for x in leaf["horizontal_phases"]]
+        if len(phases) != 36 or not ct_center_sides.verify(angles, phases, rec["o"]):
+            return refuse("center_side_not_certified", cell)
+    return dict(seed=2312, scope="all", splits=1, cells_contained=16, center_side_roots=32,
+                normal_form_leaves_replayed=0)
 
 
 if __name__ == "__main__":

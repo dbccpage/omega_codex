@@ -41,10 +41,19 @@ def check_geometry():
         print("PASS", label)
 
     check("seed-2312-geometry", packet, dict(seed=2312, scope="all", splits=1,
-          cells_contained=16, normal_form_leaves_replayed=0), 0)
+          cells_contained=16, center_side_roots=32, normal_form_leaves_replayed=0), 0)
     smaller = copy.deepcopy(packet)
     smaller["leaves"][0]["chart"]["r"] = packet["seed"]["r"]
     check("invalid_leaf_rejected", smaller, dict(seed=2312, refusal="cell_not_contained", cell=origin), 1)
+    wrong_phase = copy.deepcopy(packet)
+    phases = wrong_phase["leaves"][0]["horizontal_phases"]
+    phases[9] = phases[10]
+    check("center_side_rejected", wrong_phase, dict(seed=2312, refusal="center_side_not_certified", cell=origin), 1)
+    wrong_sign = copy.deepcopy(packet)
+    wrong_sign["seed"]["o"] *= -1
+    for leaf in wrong_sign["leaves"]:
+        leaf["chart"]["o"] *= -1
+    check("center_orientation_rejected", wrong_sign, dict(seed=2312, refusal="center_side_not_certified", cell=origin), 1)
     gap = copy.deepcopy(packet)
     # Bounds are stored in units of seed radius. Remove 10^-12 in chart coordinates.
     gap["leaves"][0]["bounds"][0][1] = str(-Fraction(1, 10**12) / geometry.rational(packet["seed"]["r"]))

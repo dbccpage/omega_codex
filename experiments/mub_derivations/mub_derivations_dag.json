@@ -179,7 +179,7 @@
       "status": "PARTIAL",
       "claim_ids": ["MUB-03"],
       "upstream_refs": ["CT-class"],
-      "title": "Seed 2312 has independent exact geometry and two rejection controls. Independent normal-form replay remains open.",
+      "title": "Seed 2312 has independent exact cell geometry, 32 oriented center-side roots and four rejection controls. Independent normal-form replay remains open.",
       "holds_on": [
         "Exact rational/interval evaluation of split rules and leaf elimination inequalities from the defining equations",
         "Negative control mutating a valid leaf and confirming verifier refusal"

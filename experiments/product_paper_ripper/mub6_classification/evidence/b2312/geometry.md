@@ -23,3 +23,23 @@ python3 -B experiments/mub_derivations/code/python/check_parity.py --ct-seed-geo
 Both verifiers checked all 16 cells. On the first cell they rejected a leaf radius reduced to the seed radius and a face moved inward by exactly `1/10^12` in chart coordinates. These controls mutate the mathematical inputs after the archive checks. The matching refusal codes were `cell_not_contained` and `incomplete_split`.
 
 Independent classification still requires the branch-overlap check, the Stage C preconditions, construction of the complete column-pattern cover, and the inequalities for each excluded or classified pattern. The geometry receipt reports zero normal-form leaves replayed. The separate upstream replay records eight empty and eight classified leaves. [Upstream replay receipt](../b2312-replay.json)
+
+## The two side systems at each center
+
+The deposited horizontal phase matrix gives a dephased phase at entry `(i,j)` by subtracting entries `(i,0)` and `(0,j)` and adding `(0,0)`. Read the six side phases in rows 1–2 and columns 3–5. Transpose for the column system. Write the two complete phase rows as `u,v`. Their first three entries are fixed by the four seed phases, including the leading zero. The other six entries are variables. The map `F` consists of the real and imaginary parts of the following three sums.
+
+```text
+sum_j exp(i u_j)       sum_j exp(i v_j)       sum_j exp(i (u_j-v_j))
+```
+
+Each component of a sampled exponential has error below `e = 2^-72`. Both implementations evaluate the degree-80 Taylor polynomial by Horner's rule on a grid of spacing `2^-90`, refusing arguments of magnitude above 8. Rounding at each step propagates additively to at most `exp(8) 2^-90` per component. The integral Taylor remainder is bounded by `8^81/81!`. Their sum is smaller than `e`.
+
+Let `Y` be the exact rational inverse of the sampled Jacobian at the proposed six phases, and `h = 2^-32`. Over the closed cube of radius `h`, each entry of the true Jacobian differs from the sampled entry by at most `2h + e`. Each phase difference moves by at most `2h`, and the derivatives of sine and cosine have absolute value at most one. If `f` is the infinity norm of the sampled residual, the check evaluates
+
+```text
+||Y||∞ ( f + 6e + 6(2h+e)h ) < h .
+```
+
+This gives both strict self-mapping and a contraction for `x ↦ x − Y F(x)` on that cube. Each successful comparison certifies a unique zero there. For the resulting side matrix `S` with first row all ones, the verifier also checks the sign of the imaginary part of `perm(S) det(S)^2 conjugate(product(S))` against the deposited orientation, reversing the sign for the transposed system. Expanded out, this expression has 216 unit-product terms with 12 phase factors apiece. Each sampled factor differs from its value at the root by at most `h + 2e`. Telescoping the products and using `(1+2e)^11 < 2` gives total error below `216 × 24 × (h+2e)`. [Pinned upstream center equations and signature](https://github.com/JoeyT1994/NoFourMUBS/blob/ab10f340db18562797139a8e8cd2abc72aaf9fb4/proof/seed_atlas/cert/wholeball.py#L135-L181)
+
+All 32 local side systems passed in both languages. Replacing a deposited side phase and reversing the declared orientation each produced `center_side_not_certified` on the first cell. These center checks leave the full-cell continuation and the normal-form pattern inequalities open.
