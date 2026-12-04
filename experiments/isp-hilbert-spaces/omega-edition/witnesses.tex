@@ -40,12 +40,15 @@ overlaps to lie above $1/6$.
 \href{https://arxiv.org/pdf/quant-ph/0406175v2#page=6}{Grassl, Theorem 2, p.~6}.
 
 \textbf{Why the witness travels.}
-The strict gap lets us thicken the eight rays to an open set $U$ while every
-pair in $U$ still avoids overlap squared $1/6$. If reference pairs approaching
+One explicit choice of $U$ is the union of open ray balls of radius $1/128$
+about the eight rays, using $\min_{|\lambda|=1}\|x-\lambda y\|$ for unit
+representatives. Moving each endpoint by less than $r$ changes the inner
+product by less than $2r$ after phase alignment, hence its squared modulus by
+less than $4r$. Here $4/128< (3\sqrt3-5)/6$. If reference pairs approaching
 Fourier had completions missing $U$, compactness of $U(6)$ would give a limiting
 completion. Its columns still miss $U$ because the complement is closed.
 Unbiasedness passes to the limit by continuity, contradicting the Fourier hitting
-property. This gives an open neighborhood with no specified radius. On four
+property. This gives a neighborhood of reference bases whose radius is still unspecified. On four
 explicit seed regions (2312, 2343, 2206 and 1912) the fixed-box argument instead
 gives a rational lower bound $1289456281/7169347584>1/6$.
 
