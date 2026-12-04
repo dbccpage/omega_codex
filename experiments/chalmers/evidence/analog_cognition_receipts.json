@@ -1,0 +1,590 @@
+{
+  "groups": {
+    "averaging": {
+      "mean_trace": {
+        "histories": [
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        ],
+        "report": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "targets": [
+          true,
+          false
+        ]
+      },
+      "with_any_zero_bit": {
+        "decoder": [
+          {
+            "report": [
+              1,
+              1,
+              1,
+              1,
+              false
+            ],
+            "target": true
+          },
+          {
+            "report": [
+              1,
+              1,
+              1,
+              1,
+              true
+            ],
+            "target": false
+          }
+        ]
+      }
+    },
+    "context_sums": {
+      "boolean_readers": 8,
+      "histories": 4,
+      "passing": 0,
+      "sum_only": {
+        "histories": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "report": [
+          3,
+          3
+        ],
+        "targets": [
+          0,
+          1
+        ]
+      },
+      "with_second_context_bit": {
+        "decoder": [
+          {
+            "report": [
+              3,
+              3,
+              0
+            ],
+            "target": 0
+          },
+          {
+            "report": [
+              2,
+              4,
+              1
+            ],
+            "target": 0
+          },
+          {
+            "report": [
+              4,
+              2,
+              0
+            ],
+            "target": 1
+          },
+          {
+            "report": [
+              3,
+              3,
+              1
+            ],
+            "target": 1
+          }
+        ]
+      }
+    },
+    "fixed_recurrence": {
+      "trajectory": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "weights": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "weights_only": {
+        "histories": [
+          0,
+          1
+        ],
+        "report": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "targets": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "with_first_state_bit": {
+        "decoder": [
+          {
+            "report": [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              1
+            ],
+            "target": [
+              0,
+              1
+            ]
+          },
+          {
+            "report": [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              0
+            ],
+            "target": [
+              1,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "interference": {
+      "amplitude_pairs": 16,
+      "common_phase_checks": 64,
+      "component_powers": {
+        "histories": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "report": [
+          1,
+          1
+        ],
+        "targets": [
+          4,
+          2
+        ]
+      },
+      "quarter_turn_collision": {
+        "histories": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ]
+        ],
+        "report": [
+          1,
+          1,
+          0
+        ],
+        "targets": [
+          0,
+          4
+        ]
+      },
+      "real_cross_term": {
+        "decoder": [
+          {
+            "report": [
+              1,
+              1,
+              1
+            ],
+            "target": 4
+          },
+          {
+            "report": [
+              1,
+              1,
+              0
+            ],
+            "target": 2
+          },
+          {
+            "report": [
+              1,
+              1,
+              -1
+            ],
+            "target": 0
+          }
+        ]
+      },
+      "signed_collision": {
+        "histories": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              -1,
+              0
+            ]
+          ]
+        ],
+        "report": [
+          1,
+          1
+        ],
+        "targets": [
+          4,
+          0
+        ]
+      },
+      "two_intervention_decoder": {
+        "decoder": [
+          {
+            "report": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "target": [
+              4,
+              2
+            ]
+          },
+          {
+            "report": [
+              1,
+              1,
+              0,
+              -1
+            ],
+            "target": [
+              2,
+              0
+            ]
+          },
+          {
+            "report": [
+              1,
+              1,
+              -1,
+              0
+            ],
+            "target": [
+              0,
+              2
+            ]
+          },
+          {
+            "report": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "target": [
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    "phase_locking": {
+      "offset_plv_squared_alignment": [
+        [
+          [
+            1,
+            0
+          ],
+          1,
+          1
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          1,
+          0
+        ],
+        [
+          [
+            -1,
+            0
+          ],
+          1,
+          -1
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          1,
+          0
+        ]
+      ],
+      "plv_only": {
+        "histories": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "report": 1,
+        "targets": [
+          1,
+          0
+        ]
+      },
+      "trials_per_offset": 4,
+      "with_referenced_cosine": {
+        "decoder": [
+          {
+            "report": [
+              1,
+              1
+            ],
+            "target": 1
+          },
+          {
+            "report": [
+              1,
+              0
+            ],
+            "target": 0
+          },
+          {
+            "report": [
+              1,
+              -1
+            ],
+            "target": -1
+          }
+        ]
+      }
+    },
+    "recurrence": {
+      "endpoint_difference": [
+        0,
+        0,
+        4
+      ],
+      "path": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          2
+        ],
+        [
+          0,
+          -1,
+          3
+        ],
+        [
+          1,
+          0,
+          4
+        ]
+      ],
+      "projection": {
+        "histories": [
+          0,
+          4
+        ],
+        "report": [
+          1,
+          0
+        ],
+        "targets": [
+          0,
+          4
+        ]
+      },
+      "with_final_visit_bit": {
+        "decoder": [
+          {
+            "report": [
+              1,
+              0,
+              0
+            ],
+            "target": 0
+          },
+          {
+            "report": [
+              0,
+              1,
+              0
+            ],
+            "target": 1
+          },
+          {
+            "report": [
+              -1,
+              0,
+              0
+            ],
+            "target": 2
+          },
+          {
+            "report": [
+              0,
+              -1,
+              0
+            ],
+            "target": 3
+          },
+          {
+            "report": [
+              1,
+              0,
+              1
+            ],
+            "target": 4
+          }
+        ]
+      }
+    }
+  },
+  "phase_helpers_sha256": "27bb7a54c867a0bc1a0f942f1e40b1a5b3da61a502b5a9e56e329e016040446c",
+  "scope": "constructed finite cases; exact arithmetic",
+  "script_sha256": "9990ab807c67f4717fcb3c1fd6bdb24f8d3863b72c3aca4780ccbc0581509b65"
+}

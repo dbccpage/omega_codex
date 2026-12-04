@@ -3730,7 +3730,7 @@ education/9_omega_engine_documentation/019_oeops/curriculum	education	6	0
 education/9_omega_engine_documentation/019_oeops/curriculum/concepts	education	3	0		
 education/9_omega_engine_documentation/019_oeops/curriculum/scripts	education	1	0		
 education/9_omega_engine_documentation/019_oeops/curriculum/videos	education	1	0		
-experiments	experiments	40132	3	DER-16570,DER-16571,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578,OWE-206	algebraic-topology,codes,combinatorial-geometry,epistemology,formal-verification,general-relativity,group-theory,information-theory,mechanized-proof,numerical-analysis,order-theory,philosophy-of-mind,quantum-entanglement,quantum-gravity,relational-structures,sets-and-relations,special-relativity,type-theory
+experiments	experiments	40135	3	DER-16570,DER-16571,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578,OWE-206	algebraic-topology,codes,combinatorial-geometry,epistemology,formal-verification,general-relativity,group-theory,information-theory,mechanized-proof,numerical-analysis,order-theory,philosophy-of-mind,quantum-entanglement,quantum-gravity,relational-structures,sets-and-relations,special-relativity,type-theory
 experiments/002_projection_obstruction	experiments	329	0		
 experiments/002_projection_obstruction/002_projection_residuals_ai_governance	experiments	77	0		
 experiments/002_projection_obstruction/002_projection_residuals_ai_governance/code	experiments	4	0		
@@ -3791,12 +3791,12 @@ experiments/authorization_incompleteness/evidence/original/formal	experiments	12
 experiments/authorization_incompleteness/evidence/reconstructed	experiments	1	0		
 experiments/authorization_incompleteness/evidence/replay_results	experiments	1	0		
 experiments/authorization_incompleteness/evidence/tools	experiments	1	0		
-experiments/chalmers	experiments	200	2	DER-16570,DER-16571,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578	algebraic-topology,codes,combinatorial-geometry,epistemology,formal-verification,general-relativity,group-theory,information-theory,numerical-analysis,order-theory,philosophy-of-mind,quantum-entanglement,quantum-gravity,relational-structures,sets-and-relations,special-relativity
-experiments/chalmers/code	experiments	27	0		
-experiments/chalmers/code/python	experiments	26	0		
+experiments/chalmers	experiments	203	2	DER-16570,DER-16571,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578	algebraic-topology,codes,combinatorial-geometry,epistemology,formal-verification,general-relativity,group-theory,information-theory,numerical-analysis,order-theory,philosophy-of-mind,quantum-entanglement,quantum-gravity,relational-structures,sets-and-relations,special-relativity
+experiments/chalmers/code	experiments	28	0		
+experiments/chalmers/code/python	experiments	27	0		
 experiments/chalmers/code/rust	experiments	1	0		
-experiments/chalmers/docs	experiments	22	1	DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578	algebraic-topology,codes,combinatorial-geometry,epistemology,formal-verification,general-relativity,group-theory,information-theory,numerical-analysis,philosophy-of-mind,quantum-entanglement,quantum-gravity,sets-and-relations,special-relativity
-experiments/chalmers/evidence	experiments	28	0		
+experiments/chalmers/docs	experiments	23	1	DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578	algebraic-topology,codes,combinatorial-geometry,epistemology,formal-verification,general-relativity,group-theory,information-theory,numerical-analysis,philosophy-of-mind,quantum-entanglement,quantum-gravity,sets-and-relations,special-relativity
+experiments/chalmers/evidence	experiments	29	0		
 experiments/chalmers/lean4	experiments	20	0		
 experiments/chalmers/lean4/review	experiments	6	0		
 experiments/chalmers/manifests	experiments	5	0		
