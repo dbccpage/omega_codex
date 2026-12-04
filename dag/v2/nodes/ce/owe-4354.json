@@ -3,7 +3,7 @@
     {
       "content_sha256": "cb6ea864c35aed2c0d74f99255b41d210761ed8618a0316e57d8589a873c6117",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Expressivity.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/Expressivity.lean",
       "role": "document_reference"
     },
     {

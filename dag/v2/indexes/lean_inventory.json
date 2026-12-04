@@ -747,7 +747,7 @@
     ],
     "module": "ProjectionObstruction.Curvature.CurvedDerivation",
     "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_curved_derivation_verification.json",
-    "source": "lean4/ProjectionObstruction/Curvature/CurvedDerivation.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/Curvature/CurvedDerivation.lean",
     "theorems_checked": 1
   },
   {
@@ -757,7 +757,7 @@
     ],
     "module": "ProjectionObstruction.DualWitness.WeakDuality",
     "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_dual_witness_weak_duality_verification.json",
-    "source": "lean4/ProjectionObstruction/DualWitness/WeakDuality.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/DualWitness/WeakDuality.lean",
     "theorems_checked": 2
   },
   {
@@ -767,7 +767,7 @@
     ],
     "module": "ProjectionObstruction.DualWitness.ZeroGap",
     "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_dual_witness_zero_gap_verification.json",
-    "source": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap.lean",
     "theorems_checked": 5
   },
   {
@@ -777,7 +777,7 @@
     ],
     "module": "ProjectionObstruction.Factorization.AuthorizationBoundary",
     "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_authorization_boundary_verification.json",
-    "source": "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/Factorization/AuthorizationBoundary.lean",
     "theorems_checked": 7
   },
   {
@@ -787,7 +787,7 @@
     ],
     "module": "ProjectionObstruction.Factorization.ProjectionFactor",
     "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_projection_factor_verification.json",
-    "source": "lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/Factorization/ProjectionFactor.lean",
     "theorems_checked": 8
   },
   {
@@ -797,7 +797,7 @@
     ],
     "module": "ProjectionObstruction.Factorization.ShortTimeJets",
     "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_short_time_jets_verification.json",
-    "source": "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/Factorization/ShortTimeJets.lean",
     "theorems": [
       "one_site_rising",
       "two_site_rising",
@@ -861,7 +861,7 @@
     ],
     "module": "ProjectionObstruction.GaugeRigidity.CycleQuotient",
     "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_gauge_rigidity_cycle_quotient_verification.json",
-    "source": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean",
     "theorems_checked": 4
   },
   {
@@ -871,7 +871,7 @@
     ],
     "module": "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
     "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_gauge_rigidity_discrete_coordinate_l1_verification.json",
-    "source": "lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean",
     "theorems_checked": 6
   },
   {
@@ -881,7 +881,7 @@
     ],
     "module": "ProjectionObstruction.HigherCell.Theorem41Idempotence",
     "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_higher_cell_theorem41_idempotence_verification.json",
-    "source": "lean4/ProjectionObstruction/HigherCell/Theorem41Idempotence.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/HigherCell/Theorem41Idempotence.lean",
     "theorems_checked": 6
   },
   {
@@ -891,7 +891,7 @@
     ],
     "module": "ProjectionObstruction.OperatorNorm.SchattenOrthogonal",
     "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_operator_norm_schatten_orthogonal_verification.json",
-    "source": "lean4/ProjectionObstruction/OperatorNorm/SchattenOrthogonal.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/OperatorNorm/SchattenOrthogonal.lean",
     "theorems_checked": 14
   },
   {
@@ -901,7 +901,7 @@
     ],
     "module": "ProjectionObstruction.Presheaf.PrimeTriadRouter",
     "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_presheaf_prime_triad_router_verification.json",
-    "source": "lean4/ProjectionObstruction/Presheaf/PrimeTriadRouter.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/Presheaf/PrimeTriadRouter.lean",
     "theorems_checked": 3
   },
   {
@@ -911,7 +911,7 @@
     ],
     "module": "ProjectionObstruction.Presheaf.SheafContextuality",
     "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_presheaf_sheaf_contextuality_verification.json",
-    "source": "lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/Presheaf/SheafContextuality.lean",
     "theorems_checked": 5
   },
   {
@@ -921,7 +921,7 @@
     ],
     "module": "ProjectionObstruction.Presheaf.StrictCompletion",
     "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_presheaf_strict_completion_verification.json",
-    "source": "lean4/ProjectionObstruction/Presheaf/StrictCompletion.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/Presheaf/StrictCompletion.lean",
     "theorems_checked": 9
   },
   {
@@ -961,7 +961,7 @@
     ],
     "module": "ProjectionObstruction.Curvature.ReggeBianchi",
     "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_regge_bianchi_verification.json",
-    "source": "lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/Curvature/ReggeBianchi.lean",
     "theorems_checked": 2
   },
   {
@@ -971,7 +971,7 @@
     ],
     "module": "ProjectionObstruction.Curvature.SU2Curvature",
     "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_su2_curvature_verification.json",
-    "source": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/Curvature/SU2Curvature.lean",
     "theorems_checked": 19
   },
   {
@@ -981,7 +981,7 @@
     ],
     "module": "ProjectionObstruction.Factorization.EvalAuthFactor",
     "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_eval_auth_factor_verification.json",
-    "source": "lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/Factorization/EvalAuthFactor.lean",
     "theorems_checked": 10
   },
   {
@@ -991,7 +991,7 @@
     ],
     "module": "ProjectionObstruction.HigherCell.Theorem42Isolation",
     "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_higher_cell_theorem42_isolation_verification.replay-2026-11-24.json",
-    "source": "lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/HigherCell/Theorem42Isolation.lean",
     "theorems_checked": 6
   },
   {
@@ -1912,7 +1912,7 @@
     ],
     "module": "ProjectionObstruction.DualWitness.GeneralCertificate",
     "receipt": "dag/derivations/integration/evidence/lean_receipts/po_dual_witness_general_certificate_verification.json",
-    "source": "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/DualWitness/GeneralCertificate.lean",
     "theorems_checked": 18
   },
   {
@@ -1962,7 +1962,7 @@
     ],
     "module": "ProjectionObstruction.Curvature.CurvatureCochain",
     "receipt": "dag/derivations/integration/evidence/lean_receipts/po_curvature_curvature_cochain_verification.json",
-    "source": "lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/Curvature/CurvatureCochain.lean",
     "theorems_checked": 18
   },
   {
@@ -2262,7 +2262,7 @@
     ],
     "module": "ProjectionObstruction.DualWitness.CertificateCountermodels",
     "receipt": "dag/derivations/integration/evidence/lean_receipts/po_dual_witness_certificate_countermodels_verification.json",
-    "source": "lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/DualWitness/CertificateCountermodels.lean",
     "theorems_checked": 28
   },
   {
@@ -2632,7 +2632,7 @@
     ],
     "module": "ProjectionObstruction.Curvature.GroupPlaquetteHolonomy",
     "receipt": "dag/derivations/integration/evidence/lean_receipts/po_curvature_group_plaquette_holonomy_verification.json",
-    "source": "lean4/ProjectionObstruction/Curvature/GroupPlaquetteHolonomy.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/Curvature/GroupPlaquetteHolonomy.lean",
     "theorems_checked": 75
   },
   {
@@ -2682,7 +2682,7 @@
     ],
     "module": "ProjectionObstruction.DualWitness.LinearCertificates",
     "receipt": "dag/derivations/integration/evidence/lean_receipts/po_dual_witness_linear_certificates_verification.json",
-    "source": "lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/DualWitness/LinearCertificates.lean",
     "theorems_checked": 61
   },
   {
@@ -2692,7 +2692,7 @@
     ],
     "module": "ProjectionObstruction.DualWitness.CombinatorialCertificates",
     "receipt": "dag/derivations/integration/evidence/lean_receipts/po_dual_witness_combinatorial_certificates_verification.json",
-    "source": "lean4/ProjectionObstruction/DualWitness/CombinatorialCertificates.lean",
+    "source": "fm/lean/Math/ProjectionObstruction/DualWitness/CombinatorialCertificates.lean",
     "theorems_checked": 50
   },
   {
@@ -4435,7 +4435,7 @@
     ],
     "module": "Handoffs.InvolutionPrimitive.InvolutionPrimitiveTrial",
     "receipt": "dag/derivations/11_registered_modules/involution_primitive_trial/evidence/lean.json",
-    "source": "lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean",
+    "source": "fm/lean/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean",
     "theorems_checked": 26
   },
   {
@@ -4445,7 +4445,7 @@
     ],
     "module": "Handoffs.InvolutionPrimitive.PostMergeReviewChecks",
     "receipt": "dag/derivations/11_registered_modules/post_merge_review_checks/evidence/lean.json",
-    "source": "lean4/Handoffs/InvolutionPrimitive/PostMergeReviewChecks.lean",
+    "source": "fm/lean/Handoffs/InvolutionPrimitive/PostMergeReviewChecks.lean",
     "theorems_checked": 7
   },
   {

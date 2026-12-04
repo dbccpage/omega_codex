@@ -1,5 +1,7 @@
 # Omega Codex Atlas
 
+The [Lean source ownership register](../fm/lean/SourceTaxonomy.md) links the Lean source editions to this Atlas, the native DAG and the imported TFQM stages.
+
 Open the [wall overview](reconstruction_wall.svg), the [interactive reconstruction](reconstruction_map.html), or the [searchable DAG files](derivation_files.html). The [file table](derivation_files.tsv) includes earlier paths and byte-identical copies.
 
 On the Floor, [DER-9167 · An edge without nodes](reconstruction_map.html#DER-9167) compares two disjoint strokes with two that share one end. The [derivation and Lean receipt](../dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md) give the terms for each comparison.

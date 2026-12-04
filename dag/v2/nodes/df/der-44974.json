@@ -35,7 +35,7 @@
     {
       "content_sha256": "50bb10f4167b9cbb6f779ad2d4684989ceaa38318ad6622653a745f0f601abd6",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Horizon.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/Horizon.lean",
       "role": "document_reference"
     }
   ],

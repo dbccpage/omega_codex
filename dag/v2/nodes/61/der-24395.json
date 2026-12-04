@@ -24,7 +24,7 @@
     {
       "content_sha256": "fb1a9de7271ee6d134d2a0e42d6b39bf606ff33e045ff8fd0f189f84799fd0cb",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TokenFrontier.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TokenFrontier.lean",
       "role": "document_reference"
     }
   ],

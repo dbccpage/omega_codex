@@ -24,7 +24,7 @@
     {
       "content_sha256": "3098ce5d29fd2dafe95aba064aae2ce0829ec8e19f910a8f19cbe81a879d14b3",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/OperationTreeFold.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/OperationTreeFold.lean",
       "role": "document_reference"
     }
   ],

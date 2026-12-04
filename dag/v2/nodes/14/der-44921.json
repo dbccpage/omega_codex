@@ -32,7 +32,7 @@
     {
       "content_sha256": "d1f26cc4b3765e06b22bfca6fa643e36c1ce0b2dd9055f9c089d99f7fdc3e706",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/InterpreterBoundary.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/InterpreterBoundary.lean",
       "role": "document_reference"
     }
   ],

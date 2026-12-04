@@ -34,7 +34,7 @@
     {
       "content_sha256": "3519b757605bf025fcf513c0970de4fe9eb5b16c4977f574254ff0924c482055",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Bridge.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/Bridge.lean",
       "role": "document_reference"
     }
   ],

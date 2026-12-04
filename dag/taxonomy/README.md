@@ -1,5 +1,7 @@
 # DAG subject taxonomy and naming
 
+The [Lean source register](../../fm/lean/SourceTaxonomy.md) resolves the original Lean paths to their current files and distinguishes native artifact roles from upstream programme references.
+
 The [subject crosswalk](dag_subjects.tsv) joins every canonical ID in [the derivation DAG](../derivation_dag.json) to its title, research route, recorded status, and subject review. Start from the ID. Use the [artifact index](artifact_references.tsv) to see the linked documents, Lean sources, Rust modules, checks, adapters, and receipts. The [folder index](estate_folders.tsv) and [file inventory](file_estate.tsv) support reverse lookup across all covered roots. The [derivation folder index](derivation_folders.tsv) provides the same path and DAG lookup in a derivation-only table.
 
 The Eschaton edition updates the file and folder inventories for its four archive directories. The [paper concordance](../../atlas/archive/000_genesis/docs/sources.md) identifies the historical editions used by the derivation records. The supplied-path comparison remains tied to its original Git revision.

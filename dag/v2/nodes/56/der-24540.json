@@ -24,7 +24,7 @@
     {
       "content_sha256": "3f17b34b45a12f40e9c4a62f1c3a776a57c2f61f977f62686bc893ea1e3575d4",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TablePolynomial.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TablePolynomial.lean",
       "role": "document_reference"
     }
   ],

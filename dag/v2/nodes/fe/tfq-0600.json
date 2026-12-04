@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean",
+      "file": "fm/lean/Math/ProjectionObstruction/Factorization/ProjectionFactor.lean",
       "kind": "lean_decl",
       "module": "ProjectionObstruction.Factorization.ProjectionFactor",
       "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_projection_factor_verification.json",

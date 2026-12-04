@@ -24,7 +24,7 @@
     {
       "content_sha256": "79af1f8d61596e2a386312b7b3baabf45d83b3cbfa8b7d899064c75aca757c15",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/JointPayoffs.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/JointPayoffs.lean",
       "role": "document_reference"
     }
   ],

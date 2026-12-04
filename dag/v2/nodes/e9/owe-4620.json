@@ -3,7 +3,7 @@
     {
       "content_sha256": "a36be8a268d52ae6a285dc6bb261be7c72be0669c3d36926513eb1491ee8691d",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CohomologyClass.lean",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CohomologyClass.lean",
       "role": "document_reference"
     },
     {

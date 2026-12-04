@@ -869,6 +869,54 @@ def check_mub_source_map(package: Path, mapping: Path) -> tuple[set[Path], set[P
     return registered, active
 
 
+def registered_study_sources(package: Path) -> set[Path]:
+    """Bind study, replay and source-edition homes to their recorded bytes."""
+    inventory = package / "SourceTaxonomy.tsv"
+    if not inventory.exists():
+        return set()
+    root = package.parents[1]
+    moves = json.loads((root / "dag/derivations/lean_receipt_relocations.json").read_bytes())
+    areas = tuple(Path(p) for p in ("Archive", "U1/Archive", "ProofChecks", "Handoffs", "LGGR"))
+    owners = {}
+    with inventory.open(encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream, delimiter="\t"):
+            home = Path(row["current_home"])
+            if not home.is_relative_to("fm/lean"):
+                continue
+            relative = home.relative_to("fm/lean")
+            if not any(relative.is_relative_to(area) for area in areas):
+                continue
+            if ".." in relative.parts or moves.get(row["source"]) != home.as_posix():
+                raise ValueError(f"Incorrect study source home: {home}")
+            digest = row["source_sha256"]
+            if relative in owners:
+                if owners[relative] != digest:
+                    raise ValueError(f"Conflicting study source editions: {home}")
+                continue
+            source = package / relative
+            if not source.is_file() or source.is_symlink() or hashlib.sha256(source.read_bytes()).hexdigest() != digest:
+                raise ValueError(f"Study source missing or changed: {home}")
+            owners[relative] = digest
+    # Where the DAG predates the lean4 import, its frozen manifest binds the older bytes.
+    layout = root / "dag/derivation_layout.tsv"
+    if layout.is_file():
+        with layout.open(encoding="utf-8", newline="") as stream:
+            for row in csv.DictReader(stream, delimiter="\t"):
+                home = Path(row["current_path"])
+                if not home.is_relative_to("fm/lean/Archive/DagEditions"):
+                    continue
+                source = root / home
+                if (".." in home.parts or row["kind"] != "lean-source"
+                        or source.is_symlink() or not source.is_file()):
+                    raise ValueError(f"Invalid historical DAG source: {home}")
+                data = source.read_bytes()
+                blob = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+                if blob != row["previous_git_blob"]:
+                    raise ValueError(f"Historical DAG source bytes changed: {home}")
+                owners[home.relative_to("fm/lean")] = hashlib.sha256(data).hexdigest()
+    return set(owners)
+
+
 def check_nested_sources(package: Path) -> None:
     """Check nested study roots and the source-bound MUB intake."""
     registered = set()
@@ -902,10 +950,17 @@ def check_nested_sources(package: Path) -> None:
     flat = package / "MUB/SzollosiLaurentPairing.lean"
     if pairing_libs or flat.is_file():
         pairing = "Tfqm.SzollosiLaurentPairing"
-        source = repository_lake.parent / "lean4/Tfqm/SzollosiLaurentPairing.lean"
+        source = package / "Compatibility/Tfqm/SzollosiLaurentPairing.lean"
+        implementation = "MUB.SzollosiLaurentPairing"
+        implementations = [lib for lib in libs if lib["name"] == "MUBPairingImplementation"]
         if (lake_sources(root_src_dir, pairing_libs) != {pairing: source}
-                or not source.is_file() or not flat.is_file() or source.read_bytes() != flat.read_bytes()):
+                or lake_sources(root_src_dir, implementations) != {implementation: flat}
+                or not source.is_file() or not flat.is_file()
+                or source.read_text(encoding="utf-8") != f"import {implementation}\n"):
             raise ValueError(f"Published pairing import differs from the flat MUB source: {pairing}")
+        registered.add(source.relative_to(package))
+        registered.add(flat.relative_to(package))
+        public_owners[implementation] = "MUBPairingImplementation"
         public_owners[pairing] = "MUBPairingSource"
     for module, expected_owner in public_owners.items():
         owners = [lib["name"] for lib in libs if lake_builds_module(lib, module)]
@@ -924,6 +979,7 @@ def check_nested_sources(package: Path) -> None:
                 rel = path.resolve().relative_to(package.resolve())
                 if len(rel.parts) > 1 and rel.parts[0] != "Math":
                     registered.add(rel)
+    registered.update(registered_study_sources(package))
     isolated_sources = {}
     for project in (Path("MUB/MUBN6Full"), Path("MUBFullBridge")):
         isolated = package / project

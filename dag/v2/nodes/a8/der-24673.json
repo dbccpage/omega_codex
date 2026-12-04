@@ -24,7 +24,7 @@
     {
       "content_sha256": "d0e55ef5ba198a905491fd149b0a58fdbd4d89d2a5d6d924e40f1baaa9512789",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/IdentityTypes.lean",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/IdentityTypes.lean",
       "role": "document_reference"
     }
   ],

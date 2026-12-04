@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Handoffs/InvolutionPrimitive/PostMergeReviewChecks.lean",
+      "file": "fm/lean/Handoffs/InvolutionPrimitive/PostMergeReviewChecks.lean",
       "kind": "lean_decl",
       "module": "Handoffs.InvolutionPrimitive.PostMergeReviewChecks",
       "receipt_path": "dag/derivations/11_registered_modules/post_merge_review_checks/evidence/lean.json",

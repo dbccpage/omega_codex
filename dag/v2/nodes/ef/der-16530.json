@@ -31,7 +31,7 @@
     {
       "content_sha256": "befd30cb8ff4a865e5009d26753a8506b6f2fe41dd60b1c5fd3e8cc346326804",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/SharedKernel/PrimitiveDifference.lean",
+      "path": "fm/lean/Archive/RecoveredSources/Archive/SharedKernel/PrimitiveDifference.lean",
       "role": "document_reference"
     }
   ],

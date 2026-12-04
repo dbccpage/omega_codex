@@ -24,7 +24,7 @@
     {
       "content_sha256": "94982201338429c18df28d814b25b2e31148d8a6cb41b5f9a483e71ef1630533",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N005TheAuthorityGap/Lean4/AuthorityGap.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N005TheAuthorityGap/Lean4/AuthorityGap.lean",
       "role": "document_reference"
     }
   ],

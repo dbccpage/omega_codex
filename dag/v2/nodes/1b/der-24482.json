@@ -24,7 +24,7 @@
     {
       "content_sha256": "91ebcff75bf0102531c2139de4f7d268ffb4de92aeecc10e7db5405455dfff35",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/CompactlyGenerated.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/CompactlyGenerated.lean",
       "role": "document_reference"
     }
   ],

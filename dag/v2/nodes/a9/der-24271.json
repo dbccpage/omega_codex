@@ -24,13 +24,13 @@
     {
       "content_sha256": "8cc5d145752d3acc7a190f32433eed6a0262c58889df206c877ce8f63edeb8b5",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/N20261106TowerZeta/Er007TowerZeta.lean",
+      "path": "fm/lean/Archive/RecoveredSources/N20261106TowerZeta/Er007TowerZeta.lean",
       "role": "document_reference"
     },
     {
       "content_sha256": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean",
       "role": "document_reference"
     }
   ],

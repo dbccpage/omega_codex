@@ -175,8 +175,19 @@ class BuildDagFileIndexUseCase:
             return Err(ledger_res.unwrap_err())
         ledger_tsv = ledger_res.unwrap().decode("utf-8")
         relocations = list(csv.DictReader(io.StringIO(ledger_tsv), delimiter="\t"))
-        has_external = any(row["current_path"].startswith("lean4/") for row in relocations)
-        roots = ("dag", "lean4") if has_external else ("dag",)
+        # The layout names the exact sources incorporated into this edition. Avoid
+        # enumerating the unrelated standalone Math collection under fm/lean.
+        external = set()
+        for row in relocations:
+            path = PurePosixPath(row["current_path"])
+            if path.parts[:1] == ("lean4",):
+                external.add("lean4")
+            elif path.parts[:2] == ("fm", "lean"):
+                depth = 4 if path.parts[2:3] == ("Math",) else 3
+                external.add("/".join(path.parts[:depth]))
+            elif path.parts[:1] == ("experiments",):
+                external.add(path.as_posix())
+        roots = ("dag", *sorted(external))
 
         tree_res = self._git.list_tree_blobs(rev, paths=roots, include_sizes=True)
         if tree_res.is_err:
