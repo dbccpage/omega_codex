@@ -18,7 +18,7 @@
       ]
     },
     {
-      "bound_sha256": "f7d33c6f49b21c27fab5ca9ee3750f1052557a8a93fab88dac761ca413e2d7f5",
+      "bound_sha256": "c7c21d65b5fc11f086b0485af6f6c5e002bec115d46d2f6944baf5f264de58cc",
       "crate": "checks_g02",
       "file": "code/rust/checks/checks_g02/bin/check_grade_one_original_hosts.rs",
       "kind": "rust_check",

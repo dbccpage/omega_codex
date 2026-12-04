@@ -150,11 +150,17 @@ The book's `claims/claim_evidence_map.md` has digest `f925a809ecd6b0341387cb30d3
 
 The maintained Lean modules live under [`fm/lean/Authorization/AuthIncompleteness`](../../fm/lean/Authorization/AuthIncompleteness). Both existing Lake entry points select these source bytes. The earlier Lean 4.35.0 evidence checked 84 authorization declarations and one quotient theorem. Of those 85, 55 have empty axiom lists, 21 list `propext`, five list `propext` and `Quot.sound`, and the four Mathlib declarations also list `Classical.choice`. The earlier Lean 4.33.0 comparison checked ten declarations, nine with empty axiom lists and one with `propext` and `Quot.sound`. The relocation ledger records each former path and Git blob. [Proof and build crosswalk](../../dag/derivations/integration/tfqm/authorization_formal.md) · [Theorem-level receipt](../../dag/derivations/integration/tfqm/authorization_formal_verification.json) · [Relocation ledger](../../dag/derivation_layout.tsv)
 
-The commands below use the pinned toolchains. The Mathlib profile uses the dependency revisions in its checked-in lock. The comparison uses Omega's Lean core profile.
+The relocation replay built both profiles and checked every axiom list again. All 95 lists matched the recorded evidence. The Mathlib profile uses the dependency revisions in its checked-in lock. Start each block from the repository root in a separate shell. The cache command runs from the Mathlib project directory, where Lake reads that project's toolchain pin.
 
 ```text
-elan run leanprover/lean4:v4.35.0 lake -d lean4/TfqmAuth build AuthIncompleteness
-elan run leanprover/lean4:v4.33.0 lake -d lean4/TfqmAuth/Omega build AuthorizationComparison
+cd lean4/TfqmAuth
+elan run leanprover/lean4:v4.35.0 lake exe cache --repo=leanprover-community/mathlib4 get Mathlib.Computability.Halting
+elan run leanprover/lean4:v4.35.0 lake build AuthIncompleteness
+```
+
+```text
+cd lean4/TfqmAuth/Omega
+elan run leanprover/lean4:v4.33.0 lake build AuthorizationComparison
 ```
 
 ## 9. Conclusion

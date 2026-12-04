@@ -101,7 +101,7 @@
       ]
     },
     {
-      "bound_sha256": "784f11f34ec00f5c6a9aa6d98b106e63b79f60f1190d9971f61f8c1291ba5e63",
+      "bound_sha256": "ef9b1872ef3758a72abf1a1f5f5fb447466ae12b39df7dba815c2791f1459f99",
       "crate": "checks_g02",
       "file": "code/rust/checks/checks_g02/tests/test_fermat_witness.rs",
       "kind": "rust_check",
