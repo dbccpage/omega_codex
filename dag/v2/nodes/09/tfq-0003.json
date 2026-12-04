@@ -1,6 +1,26 @@
 {
   "artifacts": [
     {
+      "kind": "lean_decl",
+      "role": "primary_lean_proof",
+      "file": "fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap/TwoComplexes.lean",
+      "module": "ProjectionObstruction.DualWitness.ZeroGap.TwoComplexes",
+      "source_sha256": "fab5ba8bcf2f450486ea9412108f9ff6c6fa9d0960d9358ead3d266f0cce8ff3",
+      "theorems": [
+        "phi1_lower",
+        "phi1_attained",
+        "sample_phi1",
+        "phi1Cycle_lower",
+        "phi1Cycle_attained",
+        "cycle_signature"
+      ],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "receipt_path": "dag/v2/receipts/genesis_evidence_review/two_complexes_lean.json"
+    },
+    {
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -9,7 +29,7 @@
       "kind": "lean_decl",
       "module": "ProjectionObstruction.DualWitness.ZeroGap",
       "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_dual_witness_zero_gap_verification.json",
-      "role": "primary_lean_proof",
+      "role": "related_unit_triangle_proof",
       "source_sha256": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c",
       "theorems": [
         "zero_gap_identity",
@@ -42,7 +62,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e6b015eee2da52d774edee875bc3dc41e7072745281319ec7313a87a0a561174",
+      "content_sha256": "eab747b97fb3f60d3d77af7a89895633948a598da3e89e3109466c043c08cb81",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tfq_0003_finite_obstruction_calculus_on_a_declared_carrier.md",
       "role": "document_reference"
@@ -52,13 +72,38 @@
       "kind": "local_disk",
       "path": "code/rust/po/core_types.rs",
       "role": "tfq_primary_rust_module"
+    },
+    {
+      "kind": "local_disk",
+      "role": "archived_replay",
+      "path": "dag/derivations/integration/tfqm/two_complexes_replay.json",
+      "content_sha256": "4a61679c763ce77baea91745a17c67e70b8b41bec70d7b25c0e23f5694b88d47"
+    },
+    {
+      "kind": "local_disk",
+      "role": "rust_implementation",
+      "path": "code/rust/po/finite_signature.rs",
+      "content_sha256": "4fba4d885ef2a41fc91307982348957e7c02e04f3123723eda1583037d8dd8a0"
+    },
+    {
+      "kind": "local_disk",
+      "role": "rust_certificate_verifier",
+      "path": "code/rust/po/dual_certifier.rs",
+      "content_sha256": "77a0bee5e5325feb75256f45f9af6e9887dd990bde6cb328d9348b00502f478b"
+    },
+    {
+      "kind": "local_disk",
+      "role": "rust_fixture",
+      "path": "code/rust/tests/port/po/finite_signature.rs",
+      "content_sha256": "29df78e6e7b4620b6d3ae744ae3799166f06e94b9bd3465f99261f95f9749f30"
     }
   ],
   "bucket": "DERIVED",
   "claim_alignment": {
-    "note": "The statement gives Phi_1 = 2 on the triangle with H = (1,1,0). The recorded module ZeroGap works the unit defect (1,0,0) on the cyclically oriented triangle with circulation 1 (atlas, Gaps in the evidence). Not restated in this pass.",
-    "reviewed": "2026-11-17",
-    "status": "MISMATCH"
+    "status": "MATCHED",
+    "reviewed": "2026-12-04",
+    "note": "TwoComplexes supplies both lower bounds and attainments under the written edge and gauge conventions. The Rust fixture checks exact zero-gap certificates on the same data. ZeroGap uses a separate cyclic triangle.",
+    "reviewed_statement_sha256": "73ba49cf1eeb323c13cfb57781a186537083727c92aeab913800dd4affe3c083"
   },
   "claim_role": "verification",
   "code": "PGW-FO-CARRIER-SIGNATURE",
@@ -101,8 +146,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "On a declared finite complex X, the quotient obstruction distance Phi_1([H]) = min_T ||H - d_0 T||_{1,w} evaluates to 2 on the triangle with H=(1,1,0) and to 1 on the unfilled 4-cycle, with exact duality gap zero.",
-  "statement_sha256": "d6e68da8c53f98c6d3998864c8538a715fb5e848d48b501b495bc766aebc3f21",
+  "statement": "For unit edge weights and integer vertex gauges, the least residual mass is 2 on the filled triangle with edges (01,12,02) and cochain (1,1,0), and 1 on the unfilled cycle with edges (01,12,23,30) and cochain (1,0,0,0). Both minima are attained. The exact rational Rust fixture checks a zero-gap certificate for each complex.",
+  "statement_sha256": "73ba49cf1eeb323c13cfb57781a186537083727c92aeab913800dd4affe3c083",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {
@@ -111,7 +156,7 @@
       "label": "Mathematical programming",
       "review_slug": "finite-cycle-l1-dual-certificates",
       "role": "primary",
-      "statement_sha256": "d6e68da8c53f98c6d3998864c8538a715fb5e848d48b501b495bc766aebc3f21",
+      "statement_sha256": "73ba49cf1eeb323c13cfb57781a186537083727c92aeab913800dd4affe3c083",
       "system": "MSC2020"
     },
     {
@@ -120,13 +165,13 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "finite-cycle-l1-dual-certificates",
       "role": "secondary",
-      "statement_sha256": "d6e68da8c53f98c6d3998864c8538a715fb5e848d48b501b495bc766aebc3f21",
+      "statement_sha256": "73ba49cf1eeb323c13cfb57781a186537083727c92aeab913800dd4affe3c083",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The claimed triangle and square values are objectives for weighted quotient L1 repair. ZeroGap supplies a certificate on a different triangle with defect (1,0,0) and optimum 1. Read the concrete evidence for each instance before using the registered module as support for the two named values.",
-    "reviewed_statement_sha256": "d6e68da8c53f98c6d3998864c8538a715fb5e848d48b501b495bc766aebc3f21",
+    "reviewed_statement_sha256": "73ba49cf1eeb323c13cfb57781a186537083727c92aeab913800dd4affe3c083",
     "slug": "finite-cycle-l1-dual-certificates",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -1379,7 +1379,7 @@ No subsingleton image admits an irreflexive witness; indexed pair admission requ
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Distinction
 
-Under swap-equivariant access on S2Bool, internal observation-only procedures give identical outputs on both slots, whereas external referent-indexed identity queries distinguish them; symmetry-preserving multi-element offers avoid single-choice collapse on Fin 3.
+The one-referent and two-referent assignments to the same two Bool presentations have the same accessible relation table and different referent-identity answers. No deterministic decoder of that table answers both correctly. Given decidable equality on the extra observation type, the enhanced report permits a correct decoder exactly when the added observation distinguishes those two assignments.
 
 - Terms: `S0_lean_core_host`, `S2_symmetric_closure`
 - Derivation: [dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md](../dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md)
@@ -4053,7 +4053,7 @@ Under closed baseline conditions, tree census of readings L and F confirms that 
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
 
-On a declared finite complex X, the quotient obstruction distance Phi_1([H]) = min_T ||H - d_0 T||_{1,w} evaluates to 2 on the triangle with H=(1,1,0) and to 1 on the unfilled 4-cycle, with exact duality gap zero.
+For unit edge weights and integer vertex gauges, the least residual mass is 2 on the filled triangle with edges (01,12,02) and cochain (1,1,0), and 1 on the unfilled cycle with edges (01,12,23,30) and cochain (1,0,0,0). Both minima are attained. The exact rational Rust fixture checks a zero-gap certificate for each complex.
 
 - Terms: `S0_lean_core_host`
 - Derivation: [dag/derivations/03_finite_obstruction/tfq_0003_finite_obstruction_calculus_on_a_declared_carrier.md](../dag/derivations/03_finite_obstruction/tfq_0003_finite_obstruction_calculus_on_a_declared_carrier.md)

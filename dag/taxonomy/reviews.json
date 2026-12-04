@@ -40,14 +40,14 @@
   {
     "dag_id": "DER-04",
     "code": "N11-MIRROR-NON-IDENTIFICATION",
-    "statement_sha256": "1b1065951736c3e47f19a69e5e96863a268533131fc4ae021367703053f67a3d",
+    "statement_sha256": "7f864508688625286c78816396954c44cc3ba3a177f76319c141b2645b24d19d",
     "primary": "group-theory",
     "secondary": [
       "relational-structures"
     ],
     "role": "impossibility",
     "slug": "mirror-non-identification",
-    "rationale": "The supplied swap action and equivariant observations identify no preferred slot. An indexed identity query adds access beyond the invariant observations."
+    "rationale": "A swap-invariant table has two assignments with opposite referent-identity answers. An extra observation separates the assignments exactly when its two values differ."
   },
   {
     "dag_id": "DER-05",
@@ -57093,14 +57093,14 @@
   {
     "dag_id": "TFQ-0003",
     "code": "PGW-FO-CARRIER-SIGNATURE",
-    "statement_sha256": "d6e68da8c53f98c6d3998864c8538a715fb5e848d48b501b495bc766aebc3f21",
+    "statement_sha256": "73ba49cf1eeb323c13cfb57781a186537083727c92aeab913800dd4affe3c083",
     "primary": "optimization",
     "secondary": [
       "chain-complexes"
     ],
     "role": "verification",
     "slug": "finite-cycle-l1-dual-certificates",
-    "rationale": "The claimed triangle and square values are objectives for weighted quotient L1 repair. ZeroGap supplies a certificate on a different triangle with defect (1,0,0) and optimum 1. Read the concrete evidence for each instance before using the registered module as support for the two named values."
+    "rationale": "The triangle and four-cycle are explicit unit-weight quotient L1 repair cases. Their Lean lower bounds match the supplied repairs, and exact Rust certificates check primal-dual equality on both cases."
   },
   {
     "dag_id": "TFQ-0293",
@@ -57134,12 +57134,7 @@
     "secondary": [],
     "role": "construction",
     "slug": "apartness-on-a-carrier-partition",
-    "rationale": "The described operation distinguishes classes of a discrete carrier. The shared ZeroGap module checks dual certificates for linear repair, so the claim about the partition requires its own source correspondence.",
-    "comparison": {
-      "dag_id": "TFQ-0003",
-      "statement_sha256": "d6e68da8c53f98c6d3998864c8538a715fb5e848d48b501b495bc766aebc3f21",
-      "basis": "shared-lean-declarations"
-    }
+    "rationale": "The described operation distinguishes classes of a discrete carrier. The cited ZeroGap module checks dual certificates for linear repair, so the claim about the partition requires its own source correspondence."
   },
   {
     "dag_id": "TFQ-0321",
@@ -57151,12 +57146,7 @@
     ],
     "role": "theorem",
     "slug": "zero-gap-under-objective-equality",
-    "rationale": "Equality of the two objective values gives zero after subtraction. The Lean identity takes their equality as a term.",
-    "comparison": {
-      "dag_id": "TFQ-0003",
-      "statement_sha256": "d6e68da8c53f98c6d3998864c8538a715fb5e848d48b501b495bc766aebc3f21",
-      "basis": "shared-lean-declarations"
-    }
+    "rationale": "Equality of the two objective values gives zero after subtraction. The Lean identity takes their equality as a term."
   },
   {
     "dag_id": "TFQ-0322",

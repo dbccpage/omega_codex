@@ -1,105 +1,61 @@
 ---
 id: "TFQ-0003"
 code: "PGW-FO-CARRIER-SIGNATURE"
-title: "finite-obstruction-calculus-on-a-declared-carrier"
+title: "Finite obstruction on two declared complexes"
 stage: "03_finite_obstruction"
-status: "OPEN_OBLIGATION"
+status: "DERIVED"
+status_detail: "LEAN4_AND_RUST_VERIFIED"
 uuid: "da17a26b-624d-5a88-9183-1ef5a3ddf622"
 parents:
-  - "TFQ-0002"
+  - "DER-09"
 children:
   - "TFQ-0319"
   - "TFQ-0600"
 ledger_rows:
   - "FO-S000-01"
-lean_module: "ProjectionObstruction.DualWitness.ZeroGap"
+lean_module: "ProjectionObstruction.DualWitness.ZeroGap.TwoComplexes"
+lean_file: "fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap/TwoComplexes.lean"
 lean_theorems:
-  - "ProjectionObstruction.DualWitness.zero_gap_identity"
-  - "ProjectionObstruction.DualWitness.certificate_optimality"
-  - "ProjectionObstruction.DualWitness.triangle_witness_is_cocycle"
-  - "ProjectionObstruction.DualWitness.triangle_weak_duality"
-  - "ProjectionObstruction.DualWitness.triangle_certificate_optimal"
-rust_oracle: "code/rust/src/po/core_types.rs"
-test_tiers:
-  unit: "code/rust/tests/port/po/unit.rs"
-  integration: "code/rust/tests/port/po/integration.rs"
-  e2e: "code/rust/tests/port/po/e2e.rs"
-  mutation: "code/rust/tests/port/po/mutation.rs"
-claim_hygiene: "STRICT_COMPLIANT"
+  - "FiniteObstructionTwoComplexes.phi1_lower"
+  - "FiniteObstructionTwoComplexes.phi1_attained"
+  - "FiniteObstructionTwoComplexes.sample_phi1"
+  - "FiniteObstructionTwoComplexes.phi1Cycle_lower"
+  - "FiniteObstructionTwoComplexes.phi1Cycle_attained"
+  - "FiniteObstructionTwoComplexes.cycle_signature"
+rust_oracle: "code/rust/po/dual_certifier.rs"
+rust_checks:
+  - "code/rust/tests/port/po/finite_signature.rs"
 ---
 
-# [TFQ-0003] finite-obstruction-calculus-on-a-declared-carrier
+<!-- markdownlint-configure-file { "MD013": false, "MD025": {"front_matter_title": ""} } -->
 
-The [TFQM two-complex crosswalk](../integration/tfqm/stage_03_finite_obstruction.md)
-identifies the Lean proof and executable Rust cases for the unit-weight triangle
-of mass 2 and unfilled four-cycle of mass 1. The original `ZeroGap` module
-below uses a cyclic triangle with unit circulation.
+# TFQ-0003: Finite obstruction on two declared complexes
 
-> **Stage**: `03_finite_obstruction` | **Status**: `OPEN_OBLIGATION`  
-> **UUID**: `da17a26b-624d-5a88-9183-1ef5a3ddf622`  
-> **Parent Derivation(s)**: TFQ-0002  
-> **Lean 4 Correspondence**: `ProjectionObstruction.DualWitness.ZeroGap` (`lean4/ProjectionObstruction/DualWitness/ZeroGap.lean`)  
-> **Rust Mechanization**: [Integer signature](../../../code/rust/src/po/finite_signature.rs) · [Exact parity tests](../../../code/rust/tests/port/po/finite_signature.rs)
+- **Statement** For unit edge weights and integer vertex gauges, the least residual mass is 2 on the filled triangle with edges (01,12,02) and cochain (1,1,0), and 1 on the unfilled cycle with edges (01,12,23,30) and cochain (1,0,0,0). Both minima are attained. The exact rational Rust fixture checks a zero-gap certificate for each complex.
+- **Holds On (Terms)** `S0_lean_core_host` and the two supplied oriented complexes, integer edge cochains and vertex gauges, and unit edge weights. The cost is the sum of the absolute values of the edge residuals after subtracting the gauge coboundary. The Rust comparison uses the same complexes and defects in its edge order, over rational gauges.
+- **Discharges / Extends** A fixed absolute face charge gives the triangle's lower bound and a gauge that clears the first two edges attains it. A fixed absolute circulation gives the unfilled cycle's lower bound and a gauge that clears the first three edges attains it. The face charges are 2 and 0 respectively. Rust recomputes the residual and verifies both primal and dual evidence by exact arithmetic.
+- **Counterexamples / Excluded Scope** The indicated masses depend on both the oriented carrier and the supplied cochain. The corresponding topology supplies no construction from Genesis regime events or a theorem for arbitrary weights and complexes.
+- **Lean / Rust / Receipt Pointers** [Two-complex proof](../../../fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap/TwoComplexes.lean) · [Native Lean receipt](../../v2/receipts/genesis_evidence_review/two_complexes_lean.json) · [Exact Rust fixture](../../../code/rust/tests/port/po/finite_signature.rs) · [Rust certificate verifier](../../../code/rust/po/dual_certifier.rs#L362)
 
----
+countermodel: On the same filled triangle, the zero cochain with the zero vertex gauge has residual mass 0. The cochain (1,1,0) on those same oriented edges has minimum 2.
 
-## §1. Mathematical Statement
+obstructs: The choice of the filled triangle, its edge orientation, and the unit weights alone do not determine the minimum residual mass.
 
-### 1.1 Context & Scope
-Finite sets, typed distinction steps, combinatorial coboundaries, and finite witness functionals on a declared carrier.
+## Separate triangle certificate
 
-### 1.2 Formal Mathematical Statement
-With unit edge weights, minimize the sum of absolute residuals over integer vertex gauges. The filled triangle has edges `(01, 12, 02)` and cochain `(1, 1, 0)`. Its minimum is 2 and its absolute face charge is 2. The unfilled four-cycle has edges `(01, 12, 23, 30)` and cochain `(1, 0, 0, 0)`. Its minimum is 1 and its face charge is zero. The Rust fixtures independently check both minima with the exact rational solver and its certificate verifier.
+The earlier `ZeroGap` module checks the oriented cycle (01,12,20) with cochain
+(1,0,0) and unit weights. Its zero gauge and constant dual witness (1,1,1)
+give primal and dual value 1. The declaration `triangle_certificate_optimal`
+proves that every integer vertex gauge has cost at least 1 in that instance.
+Its certificate interface supplies the weak-duality inequality and
+primal–dual equality for `certificate_optimality`. [Earlier Lean source](../../../fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap.lean) ·
+[Earlier ZeroGap receipt](evidence/lean_receipts/po_dual_witness_zero_gap_verification.json)
 
-### 1.3 Admitted Structural Imports
-- **Terms**: Declared vertices and oriented incidences, integer edge cochains and vertex gauges, and unit edge weights. The rational solver is used for the comparison.
+## Historical source and replay
 
-### 1.4 Governing Obligation
-State the finite obstruction signature on a declared discrete carrier with cross-language exact rational mechanization.
-
-### 1.5 Claim Hygiene Scope
-1. **What it supports**: Exact quotient obstruction distance evaluations on finite simplicial complexes under rational arithmetic.
-2. **What it does not support**: Continuous manifold limits, smooth differential forms, or infinite Hilbert spaces.
-3. **The narrowest defensible claim**: The specified triangle and unfilled four-cycle cochains have exact minima 2 and 1.
-4. **The next test needed**: Evaluate obstruction distance across non-planar graphs of higher chromatic index.
-
----
-
-## §2. Formal Proof Correspondence
-
-### 2.1 Lean 4 Module
-- **Module**: `ProjectionObstruction.DualWitness.ZeroGap`
-- **Source File**: `lean4/ProjectionObstruction/DualWitness/ZeroGap.lean`
-
-### 2.2 Primary Declarations & Theorems
-- `ProjectionObstruction.DualWitness.zero_gap_identity`
-- `ProjectionObstruction.DualWitness.certificate_optimality`
-- `ProjectionObstruction.DualWitness.triangle_certificate_optimal`
-
-### 2.3 Proofs of the two exact minima
-
-[TwoComplexes.lean](../../../lean4/ProjectionObstruction/DualWitness/ZeroGap/TwoComplexes.lean) proves the triangle bounds in `phi1_lower` and `phi1_attained`, and the cycle bounds in `phi1Cycle_lower` and `phi1Cycle_attained`. The [replay receipt](../integration/tfqm/two_complexes_replay.json) records each theorem's axiom dependencies. The earlier `ZeroGap` receipt applies to its own unit-circulation triangle and general certificate interface.
-
----
-
-## §3. Computational checks
-
-[FiniteSignature](../../../code/rust/src/po/finite_signature.rs) computes the triangle charge and the cycle circulation using arbitrary-precision integers. The fixtures also check the exact rational certificate and orientation conversion. The closed formulas visit each edge of the stated complex. Their arithmetic cost depends on operand size.
-
----
-
-## §4. Falsification Criteria / Negative Controls
-
-### 4.1 Epistemic Falsification Boundary
-Any valid coboundary shift altering the evaluated quotient distance refutes this derivation.
-
-### 4.2 Concrete Negative Controls & Countermodels
-Corrupted non-exact cochain claiming zero obstruction distance.
-
-### 4.3 Test Suite Integration
-
-[Run the finite signature checks](../../../code/rust/tests/port/po/finite_signature.rs) with `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test port_po tfqm_`. The tests cover exact evaluation, a bounded gauge box, the zero cochain, and the zero-mass positive-charge refusal.
-
-### 4.4 DAG Dependency Linkages
-- **Incoming Parent Nodes**: TFQ-0002
-- **Outgoing Downstream Nodes**: TFQ-0319, TFQ-0600
+The imported TFQM dossier preserves the original `OPEN_OBLIGATION` grade
+for the broader finite-obstruction program. The recorded two-complex replay
+preserves the original source path, toolchain, axiom reports and explicit
+evaluations. [Imported source dossier](../tfqm/derivations/03_finite_obstruction/tfq_0003_finite_obstruction_calculus_on_a_declared_carrier.md) ·
+[Recorded two-complex replay](../integration/tfqm/two_complexes_replay.json) ·
+[Stage 03 source comparison](../integration/tfqm/stage_03_finite_obstruction.md)

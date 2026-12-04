@@ -9799,5 +9799,15 @@
     "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json",
     "source": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
     "theorems_checked": 94
+  },
+  {
+    "module": "ProjectionObstruction.DualWitness.ZeroGap.TwoComplexes",
+    "source": "fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap/TwoComplexes.lean",
+    "receipt": "dag/v2/receipts/genesis_evidence_review/two_complexes_lean.json",
+    "theorems_checked": 38,
+    "allowed_axioms": [
+      "Quot.sound",
+      "propext"
+    ]
   }
 ]

@@ -314,6 +314,10 @@
       "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_dual_witness_zero_gap_verification.json"
     ],
     [
+      "ProjectionObstruction.DualWitness.ZeroGap.TwoComplexes",
+      "dag/v2/receipts/genesis_evidence_review/two_complexes_lean.json"
+    ],
+    [
       "ProjectionObstruction.Factorization.AuthorizationBoundary",
       "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_authorization_boundary_verification.json"
     ],
@@ -927,7 +931,7 @@
     ],
     [
       "WitnessedDifference.TseitinParity",
-      "dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.compat-4.33.json"
     ],
     [
       "WitnessedDifference.EvaluatorGluingDefect",
@@ -2333,7 +2337,7 @@
       "id": "TFQ-0003",
       "filename": "tfq_0003_finite_obstruction_calculus_on_a_declared_carrier.md",
       "title": "finite-obstruction-calculus-on-a-declared-carrier",
-      "lean_module": "ProjectionObstruction.DualWitness.ZeroGap",
+      "lean_module": "ProjectionObstruction.DualWitness.ZeroGap.TwoComplexes",
       "parents": [
         "TFQ-0002"
       ],
@@ -2343,7 +2347,7 @@
       ],
       "uuid": "da17a26b-624d-5a88-9183-1ef5a3ddf622",
       "status": "OPEN_OBLIGATION",
-      "statement": "On a declared finite complex X, the quotient obstruction distance Phi_1([H]) = min_T ||H - d_0 T||_{1,w} evaluates to 2 on the triangle with H=(1,1,0) and to 1 on the unfilled 4-cycle, with exact duality gap zero.",
+      "statement": "For unit edge weights and integer vertex gauges, the least residual mass is 2 on the filled triangle with edges (01,12,02) and cochain (1,1,0), and 1 on the unfilled cycle with edges (01,12,23,30) and cochain (1,0,0,0). Both minima are attained. The exact rational Rust fixture checks a zero-gap certificate for each complex.",
       "python_oracle": "code/python/src/po/core.py"
     },
     {
