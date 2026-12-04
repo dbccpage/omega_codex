@@ -11,6 +11,7 @@ from pathlib import Path, PurePosixPath
 
 from audit import REPO, git, math_review_destinations, pinned, pinned_blobs, tree
 from compare_moves import MAP, read_checkpoint
+from mixed_declarations import declaration_report, load_decisions
 from tfqm_contracts import GRAPH, ROOT as CONTRACT_PATH, fixture_roles
 
 
@@ -19,7 +20,8 @@ CATALOG_SHA256 = "96e32e9ed6eda1218945729c2d35fce904b03bc8e00f354ed44514df54da27
 REGISTER = REPO / "fm/lean/SourceTaxonomy.tsv"
 COLUMNS = (
     "source", "source_blob", "source_sha256", "source_collection", "role", "disposition",
-    "purpose", "review_evidence", "contract_node", "paired_source", "source_lake_targets", "native_artifact_roles", "native_dag_ids",
+    "purpose", "review_evidence", "slice2_parse_status", "slice2_named_declarations",
+    "mixed_declarations_reviewed", "contract_node", "paired_source", "source_lake_targets", "native_artifact_roles", "native_dag_ids",
     "reviewed_subjects", "atlas_file_topic", "atlas_primary_claims", "atlas_claim_specific",
     "atlas_context_claims", "tfqm_source_ids", "tfqm_stages", "tfqm_stage_topics", "current_home",
     "current_blob", "reviewed_math_destination", "proposed_home", "proposed_existing_blob", "home_basis", "other_exact_sources", "placement",
@@ -138,6 +140,11 @@ def rows(checkpoint, target):
     stages = json.loads(pinned(COHORT, "dag/taxonomy/source_stage_topics.json"))["tfqm"]
     topics = {s["stage"]: s["topics"] for s in stages}
     decisions = math_review_destinations(target, {p: catalog[p]["review"] for p in initial})
+    mixed = {p: catalog[p] for p in initial if decisions[p]["disposition"] == "extract_math"}
+    ledger = pinned(target, "governance/lean/math_ownership/mixed_declarations.tsv").encode()
+    declarations = declaration_report(mixed, load_decisions(ledger), current, moves)
+    reviewed_counts = {entry["source"]: sum(d["action"] in ("propose_extraction", "retain_with_caller")
+                                           for d in entry["declarations"]) for entry in declarations}
     contract_paths = {p for p in initial if p.startswith(CONTRACT_PATH)}
     fixture_sources = {p: b.decode() for p, b in pinned_blobs(COHORT, contract_paths)}
     source_graph = json.loads(pinned(COHORT, GRAPH))
@@ -170,6 +177,7 @@ def rows(checkpoint, target):
             basis = "different edition at proposed home; reconcile declarations and imports"
         yield (source, blob, digests.get(source, catalog[source]["sha256"]), collection,
                fixture.get("role") or source_role(path, disposition), disposition, review["reason"], review["evidence"],
+               catalog[source]["syntax_status"], len(catalog[source]["declarations"]), reviewed_counts.get(source, ""),
                fixture.get("dag_node", ""), fixture.get("paired_path", ""),
                joined(catalog[source]["lake_targets"]), joined(artifacts[source]), joined(ids),
                native.get("linked_reviewed_subjects", ""),

@@ -5,6 +5,7 @@ import csv
 import hashlib
 import io
 import json
+import tempfile
 from collections import defaultdict
 from pathlib import Path, PurePosixPath
 
@@ -41,8 +42,11 @@ def verified_edition(revision):
         listed = "|".join(sorted(peers[current[home]] - {home}))
         if listed != row["other_exact_sources"]:
             raise ValueError(f"Incorrect duplicate-body inventory: {source}")
+        if len(peers[current[home]]) > 2:
+            raise ValueError(f"Cohort source has three or more physical copies: {source}")
         if row["disposition"] == "preserve_historical":
-            if not home.startswith("fm/lean/") or historical.setdefault(sources[source], home) != home:
+            if (not home.startswith("fm/lean/") or peers[current[home]] != {home}
+                    or historical.setdefault(sources[source], home) != home):
                 raise ValueError(f"Inconsistent historical owner: {source} -> {home}")
         plan = row["proposed_home"]
         location = PurePosixPath(plan)
@@ -88,7 +92,6 @@ def export(revision, entries, prefix, destination):
         if row and blob == row["current_blob"]:
             ref, owner = revision, row["current_home"]
         inputs[ref].setdefault(owner, []).append(path)
-    import tempfile
     with tempfile.TemporaryDirectory(dir=destination.parent) as scratch:
         staging = Path(scratch) / "package"
         for ref, owners in inputs.items():
