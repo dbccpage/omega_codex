@@ -3,7 +3,7 @@
     {
       "content_sha256": "f64ff0ca87c216ee8c1f3d43470c827fae69688b1feeba37ced8fff3cd9ec945",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/DendroidalSet.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/DendroidalSet.lean",
       "role": "document_reference"
     },
     {

@@ -9,7 +9,7 @@ rev = "v4.35.0"
 
 [[lean_lib]]
 name = "Core"
-srcDir = ".."
+srcDir = "../../fm/lean/Math/ProjectionObstruction/Factorization/ProjectionFactor/Fibers"
 
 [[lean_lib]]
 name = "AuthIncompleteness"

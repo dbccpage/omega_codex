@@ -24,7 +24,7 @@
     {
       "content_sha256": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean",
       "role": "document_reference"
     }
   ],

@@ -1,6 +1,6 @@
 //! DER-11513 (`OWE-9504`). Exact Cayley unitary step over `Q(i)` for `n x n` Hermitian matrices.
 //!
-//! Mirrors `lean4/PhaseKernels/QiMatrixCayley.lean`:
+//! Mirrors `fm/lean/Math/PhaseKernels/QiMatrixCayley.lean`:
 //! - for every `n x n` Hermitian matrix `H` over `Q(i)` and every rational half-step `s = dt / 2`,
 //!   `I + i s H` is invertible (`||(I + i s H) v||^2 = ||v||^2 + s^2 ||H v||^2 > 0` for `v != 0`);
 //! - exact Gauss-Jordan inversion over `Q(i)` constructs `U = (I - i s H)(I + i s H)^(-1)`, which

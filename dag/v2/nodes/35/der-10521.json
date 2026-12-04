@@ -32,7 +32,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -56,7 +56,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "The pairs (80, 20) and (120, -20) both sum to 100, and only the first pair is nonnegative in both coordinates. No Bool function of the sum alone returns true on exactly the nonnegative pairs. This is an Int identity in CognitiveWarfare.Papers004to008. It is an arithmetic split, and the fixed-bit side bound stays at DER-209.",
   "statement_sha256": "5750faf2c0abe2979b3fb13035d4960d4de881f31c07defefa82896db855664f",

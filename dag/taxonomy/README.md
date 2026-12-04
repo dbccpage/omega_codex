@@ -1,8 +1,14 @@
 # DAG subject taxonomy and naming
 
+The [Lean source register](../../fm/lean/SourceTaxonomy.md) resolves the original Lean paths to their current files and distinguishes native artifact roles from upstream programme references.
+
 The [subject crosswalk](dag_subjects.tsv) joins every canonical ID in [the derivation DAG](../derivation_dag.json) to its title, research route, recorded status, and subject review. Start from the ID. Use the [artifact index](artifact_references.tsv) to see the linked documents, Lean sources, Rust modules, checks, adapters, and receipts. The [folder index](estate_folders.tsv) and [file inventory](file_estate.tsv) support reverse lookup across all covered roots. The [derivation folder index](derivation_folders.tsv) provides the same path and DAG lookup in a derivation-only table.
 
 The Eschaton edition updates the file and folder inventories for its four archive directories. The [paper concordance](../../atlas/archive/000_genesis/docs/sources.md) identifies the historical editions used by the derivation records. The supplied-path comparison remains tied to its original Git revision.
+
+For a particular commit, the source crosswalk follows an Atlas claim through its native DAG record, derivation documents, source hashes and governance envelopes. It also supports lookup by source path and comparison with the published PostgreSQL edition. [Lean and Rust crosswalk commands](../../documentation/dag/03_taxonomy_and_subject_classification.md#6-trace-a-claim-to-its-lean-and-rust-sources)
+
+The file inventory includes both physical Lean roots, `fm/lean/` and `lean4/`. The receipt index follows documented source relocations and compares exact Git bytes. For the 968 registered modules, 851 match at their original path and 104 match through a relocation. Select `source_binding = source-digest-mismatch` to find the 13 changed sources, their original receipts, both digests, and the affected DAG IDs. [Lean receipt index](lean_source_bindings.tsv)
 
 ## Classification
 
@@ -48,12 +54,14 @@ For a planned move, identify the old and new names and enumerate every consumer 
 
 ## Reproduce the tables
 
-From the repository root with Python 3.12 and Git on PATH:
+With `--revision REV`, the catalogue reads the derivation graph, tracked paths, source and receipt bytes, and source placement records from that Git revision. The vocabulary, statement reviews, inherited discharge records, source-stage topics, and Atlas relocation table come from the checked-out `dag/taxonomy/` directory. Use a checkout of the same revision for those inputs when reproducing a historical edition.
+
+Run these commands from the repository root with Python 3.12, Git, and PyYAML.
 
 ```powershell
-py -3.12 dag/taxonomy/catalogue.py generate
-py -3.12 dag/taxonomy/catalogue.py check
-py -3.12 -m unittest discover -s dag/taxonomy -p "test_*.py"
+py -3.12 operations/dag/taxonomy/catalogue.py generate
+py -3.12 operations/dag/taxonomy/catalogue.py check
+py -3.12 -m unittest discover -s operations/dag/taxonomy -p "test_*.py"
 ```
 
 `--revision <git-revision>` uses that revision's DAG and tracked tree. Each generation binds the rows to the DAG text hash with LF line endings. If a reviewed statement changes, the generator asks for a new classification review by failing on the affected ID. Source review can start with the current statement, the named evidence, and the existing rationale in [reviews.json](reviews.json).
@@ -69,7 +77,7 @@ At the pinned revision, 29,962 of the 32,716 supplied paths match exactly. All 1
 The remaining 425 supplied paths are unpaired. These include 182 Lean paths, 211 Rust paths, and 32 experiment paths. Use the supplied spelling to locate the source revision or local checkout before relying on it for a move.
 
 ```powershell
-py -3.12 -B dag/taxonomy/compare_inventory.py PATH_TO_INVENTORY --revision 85aa5df2954871e49ed7ac1e27c4ca693f023e4b --prior-revision 04220d74e^ --output-dir dag/taxonomy
+py -3.12 -B operations/dag/taxonomy/compare_inventory.py PATH_TO_INVENTORY --revision 85aa5df2954871e49ed7ac1e27c4ca693f023e4b --prior-revision 04220d74e^ --output-dir dag/taxonomy
 ```
 
 The unmatched Rust paths include 206 under `code/rust/src/protocol` and five under `gleason_checks`. The latter have plausible counterparts named `tfq_0307.rs` and `tfq_1057_s9.rs` through `tfq_1057_s12.rs` based on their module headers. The inventory supplies only names for those five files, so their file identity is unresolved. [difference table](inventory_path_differences.tsv)

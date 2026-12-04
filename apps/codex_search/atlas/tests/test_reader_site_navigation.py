@@ -131,7 +131,7 @@ def test_original_atlas_links_and_pilot_exports_resolve(tmp_path: Path) -> None:
 
     rendered = RenderPilotPagesUseCase().execute(
         workspace_root=REPO_ROOT,
-        manifest_path=REPO_ROOT / "plans" / "dag_v2" / "pilot_source_manifest.json",
+        manifest_path=REPO_ROOT / "apps" / "codex_search" / "atlas" / "pilot_manifests" / "pilot_source_manifest.json",
         out_root=site / "pilot",
         edition_label=COMMIT,
     )

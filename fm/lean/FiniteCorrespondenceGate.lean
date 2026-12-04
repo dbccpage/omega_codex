@@ -1,7 +1,7 @@
 import ReportDescent
 import LocalGlobalObstructionSchema
 import NonabelianCurvatureShadow
-import FiniteHermitianization
+import WitnessedDifference.FiniteHermitianization
 import HappyMincut
 
 /-!

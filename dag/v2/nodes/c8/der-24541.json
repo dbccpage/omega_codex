@@ -24,7 +24,7 @@
     {
       "content_sha256": "c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean",
       "role": "document_reference"
     }
   ],

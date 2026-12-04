@@ -3,7 +3,7 @@
     {
       "content_sha256": "62414135a2239c7fa944d1998aee48626c7daa461c9b4a7e0eeda9a22f5b87a4",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Level18ZeroFloatLaw.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/Level18ZeroFloatLaw.lean",
       "role": "document_reference"
     },
     {

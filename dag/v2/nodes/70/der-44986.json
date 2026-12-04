@@ -42,15 +42,15 @@
       ]
     },
     {
-      "content_sha256": "0aff3bd78ce6be656c139761d8edbda3388313351d80e4142db3b375b5200c73",
+      "content_sha256": "489eb04a922128d08f468826bb9f7659618be8d6b7c837fdf8c3aa341f27aa20",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44986_linear_machine_compiler.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "880d000f304e298491d7e73b7e1255b944fdf37eb63a47797e3974867495a462",
+      "content_sha256": "58efd6caa5d89c993dec9ae44bf9c83e0272e3d4046a15594df7aad6cbc25604",
       "kind": "local_disk",
-      "path": "experiments/computation/witnessed_difference_erasure/paper.md",
+      "path": "experiments/computation/papers/witnessed_difference_erasure_paper.md",
       "role": "document_reference"
     }
   ],
@@ -78,7 +78,7 @@
     "N01",
     "N21"
   ],
-  "revision": 6,
+  "revision": 7,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/LinearMachineCompiler.lean (core-only Lean 4.33.0, 20 public theorems, 0 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): replaces the repeated-port pipeline of DER-44977 (which inherited (flag, bot, bot) from SATGraphGadgets.cnf_to_nae) with a direct strictly 3-uniform linear compiler on LocalTableau.Machine (DER-16200). Introduces three distinct constant reference wires ref0, ref1, ref2 forced equal by 4 distinct-variable signed NAE-3 clauses (refEqClauses_distinct, refEqClauses_iff), compiles every CNF clause of width 0, 1, 2, or >= 3 into distinct-variable signed NAE-3 clauses (cnfToDistinctSigned_distinct, cnfToDistinctSigned_length, cnfToDistinctSigned_iff), and pipes them through compileLinear (DER-44982) into a strictly 3-uniform, strictly linear pure monotone AllMixed hypergraph (compileLinear_length, cnfToLinearMonotone_strictlyLinear, cnfToLinearMonotone_iff, cnfToLinearMonotone_length). Over the exact finite tableau carrier BoundedTableauVar w t ((t + 1) * w + t base variables, boundedFormula_iff, boundedFormula_size), every clocked LocalTableau.Machine w with tap arity <= k compiles to compileMachineLinear m s t satisfying StrictlyLinear, exact acceptance equisatisfiability, clause count <= w + t * (w * 2^(k + 1)) + 1, max clause width <= k + 2, and exact closed-form report count (local_machine_to_strictly_linear_monotone). Scope: establishes equisatisfiability and strict linearity without asserting exact x1 witness-count parsimony across CNF Tseitin splits or settling OWE-51.",
   "statement_sha256": "92f55504b3c95e0874b1debdcc922fcfff6954fe88323eb6a8710024c95f1d04",

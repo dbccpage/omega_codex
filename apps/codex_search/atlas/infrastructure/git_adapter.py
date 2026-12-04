@@ -93,20 +93,29 @@ class SubprocessGitRepository:
 
     @contextmanager
     def open_snapshot_blobs(
-        self, revision: str
+        self, revision: str, *, regular_only: bool = False, nonregular_paths: set[str] | None = None
     ) -> Iterator[Result[Tuple[dict[str, bytes], Callable[[str], bytes]], Refusal]]:
+        """Open a batch reader. Optionally report nonregular blob names from the same listing."""
         try:
             entries = subprocess.check_output(["git", "ls-tree", "-rz", revision], cwd=self._root)
         except subprocess.CalledProcessError as exc:
             yield Err(Refusal(AtlasErrorCode.GIT_ERROR, f"git ls-tree failed for {revision}: {exc}"))
             return
         blobs: dict[str, bytes] = {}
+        if nonregular_paths is not None:
+            nonregular_paths.clear()
         for entry in entries.split(b"\0"):
             if entry:
                 meta, path = entry.split(b"\t", 1)
-                _, kind, oid = meta.split()
-                if kind == b"blob":
-                    blobs[path.decode("utf-8")] = oid
+                mode, kind, oid = meta.split()
+                if kind != b"blob":
+                    continue
+                if mode not in (b"100644", b"100755"):
+                    if nonregular_paths is not None:
+                        nonregular_paths.add(path.decode("utf-8"))
+                    if regular_only:
+                        continue
+                blobs[path.decode("utf-8")] = oid
         with subprocess.Popen(
             ["git", "cat-file", "--batch"],
             cwd=self._root,

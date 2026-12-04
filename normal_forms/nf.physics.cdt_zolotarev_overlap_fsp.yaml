@@ -87,7 +87,7 @@ extensions:
     kind: operational_contract
     claim_scope: Operational evidence contract; no canonical representative, idempotence, or equivalence
       completeness is established by its route predicates.
-    evidence: ../atlas/archive/quantum_like_files/fsp/docs/normal_form_audit.md
+    evidence: ../atlas/archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/docs/normal_form_audit.md
     withdrawal: The former verified label was unsupported as certification of normalization laws. Executable
       means local diagnostic code exists, not that its physical assumptions or exactness are proved.
     legacy_claim_boundary: Named physics identities and tolerance-based routes below are model declarations

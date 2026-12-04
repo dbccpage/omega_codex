@@ -1,0 +1,29 @@
+{
+  "programme": "004_projection_obstruction",
+  "published_root": "omega_engine/research/published/004_projection_obstruction",
+  "lean_home": "omega_engine/lean4/research_programs/004_projection_obstruction",
+  "date": "2026-07-28",
+  "authority_effect": "None",
+  "files_by_paper_key": {
+    "po000": [
+      "omega_engine/lean4/research_programs/004_projection_obstruction/004_po000_axiom_audit.lean",
+<<<<<<< HEAD
+      "omega_engine/lean4/research_programs/004_projection_obstruction/004_pocore.lean",
+=======
+      "omega_engine/lean4/research_programs/004_projection_obstruction/004_po000_core.lean",
+>>>>>>> origin/main
+      "omega_engine/lean4/research_programs/004_projection_obstruction/004_po000_l001_projection_transfer.lean",
+      "omega_engine/lean4/research_programs/004_projection_obstruction/004_po000_l001_replica_hierarchy.lean"
+    ],
+    "po001": [
+      "omega_engine/lean4/research_programs/001_coda/010_gtoc/core.lean",
+      "omega_engine/lean4/research_programs/004_projection_obstruction/004_po001_l001a_01_strict_completion.lean",
+      "omega_engine/lean4/research_programs/004_projection_obstruction/004_po001_l001a_02_curvature_cochain.lean",
+      "omega_engine/lean4/research_programs/004_projection_obstruction/004_po001_l001a_03_primitive_difference_lggr.lean"
+    ],
+    "po004": [
+      "omega_engine/lean4/research_programs/004_projection_obstruction/004_po004_matching_skeleton.lean"
+    ]
+  },
+  "file_count": 9
+}

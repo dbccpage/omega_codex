@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/PhaseKernels/QiMatrixCayley.lean",
+      "file": "fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
       "kind": "lean_decl",
       "module": "PhaseKernels.QiMatrixCayley",
       "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/qi_matrix_cayley/evidence/lean.json",
@@ -87,13 +87,13 @@
       "target": "test:test_phase_kernels_m5_extensions"
     },
     {
-      "content_sha256": "989bf1b9f6e3951fa4822c19f8183bdc3ded23c664b1de75b25c20582ce58e4c",
+      "content_sha256": "9510c4a0211e9a8fa3e040a7e02144a3a448f5ff7e08b241317e2d75e1685b8e",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/phase_kernels/qi_matrix_cayley.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "bfe4560aea2eb163f0cd3cad92a0a115951f68ce2128d426dbdbbd536e31c42c",
+      "content_sha256": "26616f08f3214f09a1cb4dc1af1607c10d8c7e3526b20744dff6e61c5fed5d08",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md",
       "role": "document_reference"
@@ -121,7 +121,7 @@
     "N20",
     "N23"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/PhaseKernels/QiMatrixCayley.lean, discharges OWE-9504 in Lean 4.33 core: constructs n x n matrices over Q(i) with conjugate transpose meeting the StarAlg terms of DER-11507, establishes trivial kernel of I + i s H for every self-adjoint H and rational half-step s via v* v + i s v* H v = 0, builds a constructive Gauss-Jordan two-sided inverse over Q(i), and checks unitary Cayley evolution U = (I - i s H)(I + i s H)^(-1) against first-order Euler norm growth.",
   "statement_sha256": "fc246faabc38259be78340ef9dd9e713c27b5e1f8b2555ba8877dd31f6700750",

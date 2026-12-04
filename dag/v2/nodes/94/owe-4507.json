@@ -3,7 +3,7 @@
     {
       "content_sha256": "5b4d07db8910d6c5e0593c847445976ab8daf3ff4d9edaf753de917d5bc8fbe4",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Ribbon.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Ribbon.lean",
       "role": "document_reference"
     },
     {

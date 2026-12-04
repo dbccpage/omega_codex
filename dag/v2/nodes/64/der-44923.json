@@ -31,7 +31,7 @@
     {
       "content_sha256": "bf8129032ba563c82f951b085ec9af606335a7573b9527c3c08df0651ead7284",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/NoOutside.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/NoOutside.lean",
       "role": "document_reference"
     }
   ],

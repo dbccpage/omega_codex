@@ -10,7 +10,7 @@ The overlap construction supplies a finite operator whose chiral residual and in
 
 Compare the finite operator residual and action change with their tolerances and inspect the gap and index diagnostics.
 
-This operational contract has **active** status. The source contract lists verification as **executable**. The four-pillar assessment leaves relational true-normal-form qualification false. [FSP audit](../atlas/archive/quantum_like_files/fsp/docs/normal_form_audit.md)
+This operational contract has **active** status. The source contract lists verification as **executable**. The four-pillar assessment leaves relational true-normal-form qualification false. [FSP audit](../atlas/archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/docs/normal_form_audit.md)
 
 ## Terminal routes
 

@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "The container-review narrative, quantum-round essays, proposal notes, large-archive custody notes, and measured rates in the minimum-card note are not finite Bool or Int identities in CognitiveWarfare.ResearchDossiers. The card cost identities are DER-10533. The coboundary obstruction stays at DER-52. The query budget stays at DER-152. Repair prose stays at OWE-8015.",
   "statement_sha256": "44127ffba1cd6b8c42e6a292e8bbc2b8dd7f970a71e75d000c78c2cc8c553604",

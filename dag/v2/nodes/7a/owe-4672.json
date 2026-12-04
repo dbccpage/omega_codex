@@ -3,7 +3,7 @@
     {
       "content_sha256": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean",
       "role": "document_reference"
     },
     {

@@ -223,9 +223,9 @@ theorem count_even (n j : Nat) (es : List (Nat × Nat)) (hw : WF n es) :
       exact h1 v
     rw [h2, head_count j k a b n hab.1 hab.2]
     have := ih hrest (k + 1)
-    rcases Nat.decEq k j with h3 | h3
-    · rw [if_neg h3]; omega
-    · rw [if_pos h3]; omega
+    by_cases heq : k = j
+    · rw [if_pos heq]; omega
+    · rw [if_neg heq]; omega
 
 theorem incidence_allEven (n : Nat) (es : List (Nat × Nat)) (hw : WF n es) :
     AllEven (incidence n es) := by

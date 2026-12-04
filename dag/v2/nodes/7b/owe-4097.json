@@ -3,7 +3,7 @@
     {
       "content_sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVII.lean",
+      "path": "fm/lean/Math/LGGR/LggrVII.lean",
       "role": "document_reference"
     },
     {

@@ -34,13 +34,13 @@
     {
       "content_sha256": "785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/Constitution.lean",
       "role": "document_reference"
     },
     {
       "content_sha256": "50bb10f4167b9cbb6f779ad2d4684989ceaa38318ad6622653a745f0f601abd6",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Horizon.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/Horizon.lean",
       "role": "document_reference"
     }
   ],

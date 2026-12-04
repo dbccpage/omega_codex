@@ -3,8 +3,13 @@ version = "0.1.0"
 defaultTargets = ["TFQMStage08Imports"]
 
 [[lean_lib]]
+name = "TensorProductImport"
+srcDir = "../../fm/lean/Math/Tensor"
+
+[[lean_lib]]
 name = "TFQMStage08Imports"
 srcDir = ".."
+needs = ["TensorProductImport"]
 roots = [
   "CircleU1Import",
   "ComplexFieldImport",
@@ -13,5 +18,4 @@ roots = [
   "CptpClassImport",
   "GleasonImport",
   "L1U1SelectorOtherSegment",
-  "TensorProductImport",
 ]

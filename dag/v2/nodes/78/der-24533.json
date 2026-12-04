@@ -24,7 +24,7 @@
     {
       "content_sha256": "eb54618ead435950b3e41dc35d97c4da3c6bdb7a263bd518766a099fec344b02",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ScaleSteps.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ScaleSteps.lean",
       "role": "document_reference"
     }
   ],

@@ -122,6 +122,24 @@ def blob_at(repo, revision, path):
     return bind_paths(repo, revision, [path])[path]
 
 
+# These public commits contain the original z_jhc intake paths. Each fallback
+# must match the recorded Git blob before any bytes can be restored.
+INTAKE_REPLAY_COMMITS = {
+    "5add6bb4b7d4dc2872e14464e8fa3b6159fc0d6a": "ccdba1245885bbf97ef62c53ee836cb9117d2472",
+    "bf95a156dba2ba3562804493cdadbfbf789a7317": "32e16bdf8d0dc67c46508057cf59d5d110b4aec1",
+}
+
+
+def intake_snapshot(repo, snap):
+    alternate = INTAKE_REPLAY_COMMITS.get(snap["revision"])
+    path = snap["path"]
+    if (alternate and snap["repository"] == "omega_codex" and path.startswith(Z_JHC_RECORDED)
+            and blob_at(repo, snap["revision"], path) is None
+            and blob_at(repo, alternate, path) == snap["blob"]):
+        return dict(snap, revision=alternate)
+    return snap
+
+
 def restore_group(repo, entries):
     with subprocess.Popen(["git", "-C", str(repo), "cat-file", "--batch"],
                           stdin=subprocess.PIPE, stdout=subprocess.PIPE) as proc:
@@ -147,6 +165,32 @@ def restore_group(repo, entries):
 # valid() still requires the recorded size and sha256, so an edited copy is not accepted.
 Z_JHC_RECORDED = "experiments/z_jhc/"
 DOCS = "experiments/computation/docs/"
+PAPERS = "experiments/computation/papers/"
+LEAN4 = "experiments/computation/lean4/"
+MOVED_ZJHC_DOCS = (
+    "u0_to_a_bit.md",
+    "chatgpt_vs_jeremy_what_is_a_computation.md",
+    "classical_computation_definitions.md",
+    "deepseek.md",
+    "fugu.md",
+    "gemini_carbon_high.md",
+)
+EXACT_ALIASES = {
+    **{Z_JHC_RECORDED + name: PAPERS + name for name in MOVED_ZJHC_DOCS},
+    **{"experiments/computation/intake/z_jhc/" + name: PAPERS + name for name in MOVED_ZJHC_DOCS},
+    "experiments/computation/from_u0_to_computation/sources/computation_proofs.md": PAPERS + "computation_proofs_frozen.md",
+    "experiments/computation/from_u0_to_computation/sources/from_first_mark_to_quantum_computing.md": PAPERS + "from_first_mark_to_quantum_computing_frozen.md",
+    "experiments/computation/from_u0_to_computation/sources/p_vs_np_and_eth_from_genesis.md": PAPERS + "p_vs_np_and_eth_from_genesis_frozen.md",
+    "experiments/computation/from_u0_to_computation/sources/pequalnp_and_external_lean_2026_11_24_receipt.md": PAPERS + "pequalnp_and_external_lean_2026_11_24_receipt.md",
+    "experiments/computation/from_u0_to_computation/sources/perplexity_p_np_2026_11_23_receipt.md": PAPERS + "perplexity_p_np_2026_11_23_receipt.md",
+    "experiments/computation/from_u0_to_computation/sources/u0_to_a_bit.md": PAPERS + "u0_to_a_bit.md",
+    "experiments/computation/computation_proofs.md": PAPERS + "computation_proofs.md",
+    "experiments/computation/from_first_mark_to_quantum_computing.md": PAPERS + "from_first_mark_to_quantum_computing.md",
+    "experiments/computation/p_vs_np_and_eth_from_genesis.md": PAPERS + "p_vs_np_and_eth_from_genesis.md",
+    "experiments/computation/witnessed_difference_erasure/sources/WitnessedDifferenceErasure_seed.lean": LEAN4 + "WitnessedDifferenceErasure_seed.lean",
+    "experiments/computation/witnessed_difference_erasure/sources/fano_retraction_gambit/FanoRetractionProbe.lean": LEAN4 + "FanoRetractionProbe.lean",
+    "experiments/computation/witnessed_difference_erasure/sources/review_526_witnesses/Review526.lean": LEAN4 + "Review526.lean",
+}
 RECORDED_DOC_ROOTS = {
     "atlas/archive/080_projection_obstruction/": "atlas/archive/003_projection_obstruction/",
     Z_JHC_RECORDED: DOCS,
@@ -159,6 +203,9 @@ RECORDED_DOC_ROOTS = {
 
 def intake_alias(recorded):
     if isinstance(recorded, str):
+        exact = EXACT_ALIASES.get(recorded)
+        if exact is not None:
+            return exact
         for old, current in RECORDED_DOC_ROOTS.items():
             if recorded.startswith(old):
                 return current + recorded[len(old):]
@@ -217,6 +264,7 @@ def resolve_sources(rows, root=ROOT):
         dest = cache / row["sha256"] / logical
         require(re.fullmatch(r"[0-9a-f]{64}", row["sha256"]) and dest.resolve().is_relative_to(cache), logical)
         if snap:
+            snap = intake_snapshot(repos[snap["repository"]], snap)
             require(re.fullmatch(r"[0-9a-f]{40}", snap["blob"]) and
                     blob_at(repos[snap["repository"]], snap["revision"], snap["path"]) == snap["blob"],
                     f"unbound revision, path or blob for {row['id']}")

@@ -3,7 +3,7 @@
     {
       "content_sha256": "f47b3671cced226aa80e52d361c8bf6270812572cc4b509a09841727c22d1404",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/DoubleCategory.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/DoubleCategory.lean",
       "role": "document_reference"
     },
     {

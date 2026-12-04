@@ -3,7 +3,7 @@
     {
       "content_sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean",
+      "path": "fm/lean/Archive/Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean",
       "role": "document_reference"
     },
     {

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean",
+      "file": "fm/lean/Math/ProjectionObstruction/DualWitness/LinearCertificates.lean",
       "kind": "lean_decl",
       "module": "ProjectionObstruction.DualWitness.LinearCertificates",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/po_dual_witness_linear_certificates_verification.json",

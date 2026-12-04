@@ -3,7 +3,7 @@
     {
       "content_sha256": "f59243d870e042b6c44b46de65f54cca9f78edad19cb527e333a76b32cdc6dc4",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/Tfqm/PrimitiveDifference.lean",
+      "path": "fm/lean/Archive/RecoveredSources/Tfqm/PrimitiveDifference.lean",
       "role": "document_reference"
     },
     {

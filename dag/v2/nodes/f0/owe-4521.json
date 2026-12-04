@@ -3,7 +3,7 @@
     {
       "content_sha256": "5e7516e4adcbd1f3f97ebaac4feed559a31eccaec801fcefe84d341d278ae1b8",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/IsolatedRoots.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/IsolatedRoots.lean",
       "role": "document_reference"
     },
     {

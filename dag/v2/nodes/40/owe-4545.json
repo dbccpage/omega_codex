@@ -3,7 +3,7 @@
     {
       "content_sha256": "d5e2e87809b2a6d87519911e6330c81eeb816ed76e572d80dfe674a36afa4fd8",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/WitnessedTriples.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/WitnessedTriples.lean",
       "role": "document_reference"
     },
     {

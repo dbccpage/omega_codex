@@ -1,0 +1,3 @@
+# Nonclaims
+
+AuthorityEffect: None.

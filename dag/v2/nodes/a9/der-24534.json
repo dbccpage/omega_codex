@@ -24,7 +24,7 @@
     {
       "content_sha256": "73ebba38bb9f7386d7025617239eb3b3084af2b3d82ef9ef8eda40c1d113a1b8",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ScopeFence.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ScopeFence.lean",
       "role": "document_reference"
     }
   ],

@@ -423,7 +423,7 @@ def build_dag_inventory_rows(
     dag: dict[str, Any],
 ) -> Result[list[DagFileRow], Refusal]:
     relocations = list(csv.DictReader(io.StringIO(ledger_tsv), delimiter="\t"))
-    external = {row["current_path"] for row in relocations if row["current_path"].startswith("lean4/")}
+    external = {row["current_path"] for row in relocations if row["current_path"].startswith(("lean4/", "fm/lean/", "experiments/"))}
     files: dict[str, tuple[str, str, int]] = {}
     copies: dict[str, list[str]] = defaultdict(list)
     for name, (mode, oid, size) in tree_entries.items():
@@ -460,7 +460,7 @@ def build_dag_inventory_rows(
         path = PurePosixPath(name)
         topic = path.parts[2] if len(path.parts) > 3 and path.parts[1] == "derivations" else "DAG registers"
         if name in external:
-            topic = PurePosixPath(old[name][-1]).parts[2]
+            topic = ", ".join(sorted({PurePosixPath(origin).parts[2] for origin in old[name]}))
         rows.append(
             DagFileRow(
                 path=name,
@@ -538,7 +538,7 @@ def validate_relocation_verification(
 
     for row in sources + inputs:
         path = row["current_path"]
-        if not path.startswith("lean4/") or (row["kind"] == "lean-source" and not path.endswith(".lean")):
+        if not path.startswith(("lean4/", "fm/lean/", "experiments/")) or (row["kind"] == "lean-source" and not path.endswith(".lean")):
             return Err(Refusal(AtlasErrorCode.INVALID_RELOCATION, f"Invalid Lean source destination: {path}"))
         body_res = read_working_bytes(path)
         if body_res.is_err:
