@@ -8,6 +8,8 @@ from sympy import I, QQ, Rational, root, sqrt
 
 
 def main():
+    if not __debug__:
+        raise SystemExit("run with Python assertions enabled")
     field = QQ.algebraic_field(root(12, 4), I)
     u = field.from_sympy(root(12, 4))
     imag = field.from_sympy(I)
@@ -36,6 +38,14 @@ def main():
     def overlap(x, y):
         summands = [inverse(a) * b for a, b in zip(x, y)]
         return sum(summands) * sum(map(inverse, summands)) / 36
+
+    # Inversion in the overlap formula represents conjugation only on unit phases.
+    generator_conjugate = field.from_sympy(field.ext.as_expr().conjugate())
+    for entry in {z for x in (*rays, *fourier) for z in x}:
+        conjugate = field.zero
+        for coefficient in entry.to_list():
+            conjugate = conjugate * generator_conjugate + field.convert(coefficient)
+        assert entry * conjugate == field.one
 
     threshold = field.one / 6
     assert all(overlap(x, f) == threshold for x in rays for f in fourier)
