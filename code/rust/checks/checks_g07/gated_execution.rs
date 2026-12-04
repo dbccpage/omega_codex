@@ -207,13 +207,28 @@ fn new_current_receipt_path(check: &str, root: &Path) -> PathBuf {
     root.join(RECEIPT_DIR).join("current").join(format!("v{CURRENT_RECEIPT_EDITION}")).join(format!("{}.json", stem(check)))
 }
 
-/// F2 status may fall back to a frozen edition. Its replay writes always use the current edition.
-fn recording_path(check: &str, root: &Path, current_requested: bool) -> PathBuf {
-    if current_requested || current_f2_manifest(check).is_some() {
-        new_current_receipt_path(check, root)
-    } else {
-        receipt_path(check, root)
+const F2_SOURCE_EDITIONS: &[(&str, u8, &str)] = &[
+    ("code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs", 20, "f2_fundamental_calculus"),
+    ("code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs", 20, "f2_dyadic_schedules"),
+    ("code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs", 21, "f2_score_bounds"),
+];
+
+/// Receipt names use the test filename. Reserve each F2 name for its registered suite and
+/// run it on the canonical check path so its source manifest and owner checks also apply.
+fn recording_target<'a>(check: &'a str, root: &Path, current_requested: bool) -> Result<(&'a str, PathBuf), String> {
+    let path = Path::new(check);
+    if let Some(&(registered, _, _)) = F2_SOURCE_EDITIONS.iter()
+        .find(|(registered, _, _)| Path::new(registered).file_name() == path.file_name())
+    {
+        let relative = path.strip_prefix(root).unwrap_or(path);
+        let components = relative.components().filter(|part| *part != std::path::Component::CurDir);
+        if !components.eq(Path::new(registered).components()) {
+            return Err(format!("{check}: this F2 receipt name belongs to {registered}"));
+        }
+        return Ok((registered, new_current_receipt_path(registered, root)));
     }
+    let target = if current_requested { new_current_receipt_path(check, root) } else { receipt_path(check, root) };
+    Ok((check, target))
 }
 
 fn current_receipt_path(check: &str, root: &Path) -> PathBuf {
@@ -307,12 +322,7 @@ pub fn lean_import_closure_files(root: &Path, module: &str) -> Vec<String> {
 }
 
 fn current_f2_manifest(check: &str) -> Option<String> {
-    let (edition, family) = match check {
-        "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs" => (20, "f2_fundamental_calculus"),
-        "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs" => (20, "f2_dyadic_schedules"),
-        "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs" => (21, "f2_score_bounds"),
-        _ => return None,
-    };
+    let &(_, edition, family) = F2_SOURCE_EDITIONS.iter().find(|(path, _, _)| *path == check)?;
     Some(format!("dag/v2/receipts/f2_replay_sources/v{edition}/{family}.json"))
 }
 
@@ -1255,17 +1265,18 @@ fn ordered(v: &Value, keys: &[&str]) -> J {
 
 /// Run the gated check and write its receipt (fields in the order of [`RECEIPT_FIELDS`]).
 pub fn record(check: &str, root: &Path) -> Result<Value, String> {
-    record_at(check, root, &recording_path(check, root, false))
+    record_with_edition(check, root, false)
 }
 
-fn record_at(check: &str, root: &Path, path: &Path) -> Result<Value, String> {
+fn record_with_edition(check: &str, root: &Path, current_requested: bool) -> Result<Value, String> {
+    let (check, path) = recording_target(check, root, current_requested)?;
     let receipt = build_receipt(check, &owners(check, &load_nodes(root)?), root)?;
     if let Some(dir) = path.parent() {
         std::fs::create_dir_all(dir).map_err(|e| format!("{}: {e}", dir.display()))?;
     }
     let keys: Vec<&str> = RECEIPT_FIELDS.iter().map(|(k, _)| *k).collect();
     let style = Style { sort_keys: false, indent: Some(2), ensure_ascii: false };
-    std::fs::write(path, ordered(&receipt, &keys).dumps(style) + "\n").map_err(|e| format!("{}: {e}", path.display()))?;
+    std::fs::write(&path, ordered(&receipt, &keys).dumps(style) + "\n").map_err(|e| format!("{}: {e}", path.display()))?;
     Ok(receipt)
 }
 
@@ -1295,8 +1306,7 @@ pub fn main(args: &[String]) -> i32 {
         "record" | "record-current" | "replay" => {
             let [check] = rest else { return usage_error("exactly one check is required") };
             if cmd != "replay" {
-                let path = recording_path(check, &root, cmd == "record-current");
-                match record_at(check, &root, &path) {
+                match record_with_edition(check, &root, cmd == "record-current") {
                     Ok(r) => {
                         println!("{}", ordered(&r, &["check", "result", "tests_run", "skipped", "failures", "errors"]).dumps(Style::PLAIN));
                         i32::from(r["result"] != json!("PASS"))
@@ -1698,14 +1708,39 @@ mod tests {
             assert_eq!(receipt_path(check, &tmp.0), tmp.0.join(&prior));
             let target = new_current_receipt_path(check, &tmp.0);
             assert_ne!(target, tmp.0.join(&prior));
-            assert_eq!(recording_path(check, &tmp.0, false), target);
-            assert_eq!(recording_path(check, &tmp.0, true), target);
+            for current in [false, true] {
+                assert_eq!(recording_target(check, &tmp.0, current).unwrap(), (check, target.clone()));
+            }
         }
         let other = "code/rust/checks/checks_g07/tests/test_check_environment_axiom_census.rs";
         let prior = format!("{RECEIPT_DIR}/current/{}.json", stem(other));
         fixture_write(&tmp.0, &prior, "existing suite receipt");
-        assert_eq!(recording_path(other, &tmp.0, false), tmp.0.join(prior));
-        assert_eq!(recording_path(other, &tmp.0, true), new_current_receipt_path(other, &tmp.0));
+        assert_eq!(recording_target(other, &tmp.0, false).unwrap(), (other, tmp.0.join(prior)));
+        assert_eq!(recording_target(other, &tmp.0, true).unwrap(), (other, new_current_receipt_path(other, &tmp.0)));
+    }
+
+    #[test]
+    fn f2_recording_uses_the_registered_check_for_aliases_and_rejects_colliding_files() {
+        let tmp = checks_g09::lean_mutation::TempDir::new("f2-recording-aliases");
+        for &(check, _, _) in F2_SOURCE_EDITIONS {
+            let aliases = [
+                format!("./{check}"),
+                check.replace("/tests/", "//./tests/"),
+                check.replace('/', std::path::MAIN_SEPARATOR_STR),
+                tmp.0.join(check).to_string_lossy().into_owned(),
+            ];
+            let target = new_current_receipt_path(check, &tmp.0);
+            let colliding = format!("other/{}", Path::new(check).file_name().unwrap().to_str().unwrap());
+            fixture_write(&tmp.0, &colliding, "// separate Rust source with the same filename");
+            for current in [false, true] {
+                for alias in &aliases {
+                    assert_eq!(recording_target(alias, &tmp.0, current).unwrap(), (check, target.clone()));
+                }
+                let error = record_with_edition(&colliding, &tmp.0, current).unwrap_err();
+                assert!(error.contains(&format!("this F2 receipt name belongs to {check}")), "{error}");
+                assert!(!target.exists());
+            }
+        }
     }
 
     #[test]
