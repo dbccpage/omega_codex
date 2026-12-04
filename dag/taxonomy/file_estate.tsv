@@ -30520,6 +30520,7 @@ experiments/authorization_incompleteness/proof_program.md	experiments		no-direct
 experiments/authorization_incompleteness/seal_derivation_series.md	experiments		no-direct-reference		
 experiments/chalmers/README.md	experiments		no-direct-reference		
 experiments/chalmers/capstone_manifest.json	experiments		no-direct-reference		
+experiments/chalmers/code/python/analog_cognition_exact_checks.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/check_unified_package.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/classical_control.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/closed_interferometer_regge_audit.py	experiments		no-direct-reference		
@@ -30549,6 +30550,7 @@ experiments/chalmers/code/python/witnessed_second_end_audit.py	experiments		no-d
 experiments/chalmers/code/rust/README.md	experiments		no-direct-reference		
 experiments/chalmers/docs/.gitkeep	experiments		no-direct-reference		
 experiments/chalmers/docs/Chalmers_condensed.md	experiments		no-direct-reference		
+experiments/chalmers/docs/analog_cognition.md	experiments		no-direct-reference		
 experiments/chalmers/docs/antibody_catalog.md	experiments		no-direct-reference		
 experiments/chalmers/docs/capstone_contract.md	experiments		no-direct-reference		
 experiments/chalmers/docs/closed_interferometer_and_multi_hinge_regge.md	experiments		no-direct-reference		
@@ -30569,6 +30571,7 @@ experiments/chalmers/docs/sustained_witnessed_difference_program.md	experiments	
 experiments/chalmers/docs/ultimate_mystery_synthesis.md	experiments		no-direct-reference		
 experiments/chalmers/docs/unified_experiment_protocol.md	experiments		no-direct-reference		
 experiments/chalmers/docs/witnessed_second_end_computation_shadow.md	experiments		no-direct-reference		
+experiments/chalmers/evidence/analog_cognition_receipts.json	experiments		no-direct-reference		
 experiments/chalmers/evidence/capstone_recertification_receipt.json	experiments		no-direct-reference		
 experiments/chalmers/evidence/closed_interferometer_regge_receipt.json	experiments		no-direct-reference		
 experiments/chalmers/evidence/conformal_crossover_fixture.json	experiments		no-direct-reference		
