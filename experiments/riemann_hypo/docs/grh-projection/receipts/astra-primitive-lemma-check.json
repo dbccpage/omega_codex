@@ -1,0 +1,18 @@
+{
+  "scope": "Exact boundary example checks the signed common-height term in Astra equation (3). The general proof is algebraic and is reproduced in the assessment.",
+  "values": {
+    "d": "10",
+    "n": "8",
+    "m": "3",
+    "H": "-100",
+    "A": "7",
+    "B": "2",
+    "delta": "5",
+    "U": "11",
+    "R": "307/24",
+    "V": "-1080"
+  },
+  "bound_is_attained": true,
+  "lean_implementation": "pending",
+  "arithmetic_instantiation": "pending"
+}
