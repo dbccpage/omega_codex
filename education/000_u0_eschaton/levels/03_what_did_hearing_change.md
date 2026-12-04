@@ -1,5 +1,7 @@
 # What did hearing change?
 
+<!-- markdownlint-configure-file { "MD013": false, "MD033": { "allowed_elements": ["details", "summary"] } } -->
+
 Alice says “orange.” Bob hears her and says “orange.” The carrot looks orange to Bob in both of the following models. Predict what each Bob would say if Alice changed just one word.
 
 | Alice’s word about this carrot | Bob names what he sees | Bob repeats what he hears |
@@ -39,4 +41,4 @@ His spoken colour word moved. His answer on the chosen appearance comparison sta
 
 The first model of the room required agreement. The third lets Bob dissent. Its original submission failed three Lean proof steps. The repaired file checks the same 87 statements, including `reply_can_vary_while_appearance_is_fixed`. To see what would license the reverse inference, read `AppearanceFixesReply`. It requires equal appearances to give equal replies across the allowed hearings. The Bob who repeats Alice violates it. [Checked reply rules](../../../atlas/archive/000_genesis/000_u0_eschaton/carrot/03-hearing/BobHearingChecked.lean) · [Original diagnostics](../../../atlas/archive/000_genesis/000_u0_eschaton/carrot/03-hearing/Lean-check.txt) · [Repaired audit](../../../atlas/archive/000_genesis/000_u0_eschaton/carrot/03-hearing/Checked-theorem-audit.txt) · [Memory example](../../../atlas/archive/000_genesis/000_u0_eschaton/carrot/03-hearing/PriorIntention.lean)
 
-[Previous · One seeing](02_one_seeing.md) · [Try the proposed comparison in the running guide](../../../atlas/archive/000_genesis/000_u0_eschaton/U0_CURRENT.md#the-next-question-and-the-receipt-it-needs) · [Return to the course](../README.md)
+[Previous · One seeing](02_one_seeing.md) · [Try the proposed comparison in the running guide](../../../atlas/archive/000_genesis/000_u0_eschaton/U0_CURRENT.md#the-next-question-and-the-receipt-it-needs) · [Next · Follow the swatch](04_follow_the_swatch.md) · [Return to the course](../README.md)
