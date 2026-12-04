@@ -1,0 +1,65 @@
+{
+  "seeds": {
+    "2206": {
+      "checked": {
+        "bins": 19015,
+        "color_sizes": [
+          416,
+          505,
+          421,
+          438,
+          335
+        ],
+        "inside": 409,
+        "labels": 2115,
+        "monochromatic_pairs": 455753
+      },
+      "sha256": {
+        "bins": "02cffd7c7b980956d2f76ddb74464f1338029b61418f9ea728262c7daec012b5",
+        "colors": "37974b17f74d8d11e4feefb6eab7b4588632437fd03118d5b2932c8b126fe369",
+        "owners": "4d0ef6946545e6c541a8f1cd05a46a86c4613ce2397195a611f8280ffb1ba77d"
+      }
+    },
+    "2312": {
+      "checked": {
+        "bins": 13956,
+        "color_sizes": [
+          109,
+          107,
+          144,
+          135,
+          63
+        ],
+        "inside": 186,
+        "labels": 558,
+        "monochromatic_pairs": 33409
+      },
+      "sha256": {
+        "bins": "22ab6300987800463a39ff5c27f4c910426f85d339f7b1a90370af55c13596e5",
+        "colors": "d34b3f711d462074c6efd27b41058b7b4ebfbefad3979047e550b0a0528e9271",
+        "owners": "6d6a777af4357dcea2c46d850c270585b9b77a9a13c9fa901c5b2ddcd715ff15"
+      }
+    },
+    "2343": {
+      "checked": {
+        "bins": 27348,
+        "color_sizes": [
+          458,
+          653,
+          580,
+          413,
+          271
+        ],
+        "inside": 403,
+        "labels": 2375,
+        "monochromatic_pairs": 609479
+      },
+      "sha256": {
+        "bins": "af9351a17213401569f2cd41a5a1764fc82150eda6912cdcb076db0697aca8bd",
+        "colors": "278e37bb154c59279ae0fc1846fcdddb3220820b531158414808d7b92f30a998",
+        "owners": "e8618668d17f5594004843590fc9a4d645c5bdaf683fccf763001f820094409b"
+      }
+    }
+  },
+  "squared_overlap_floor": "1289456281/7169347584"
+}

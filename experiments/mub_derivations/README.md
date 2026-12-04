@@ -10,6 +10,10 @@ Read the [unified 7-part program monograph](paper.md), [program DAG and frontier
 
 Jeremy H. Carroll’s two-page proof gives a minimum eight-ray witness for the standard Fourier pair. On Cárdenes Wuttig–Tindall seeds 2312, 2343, 2206 and 1912, one closed phase box forces two proposed completing bases to have a ray pair above the unbiased overlap. Cárdenes Wuttig and Tindall give a global computer-assisted proof that $N(6)=3$. The open question here is whether explicit forced-ray regions can give a shorter certificate for every reference pair. [Their global argument](https://github.com/JoeyT1994/NoFourMUBS/blob/ab10f340db18562797139a8e8cd2abc72aaf9fb4/PROOF.md) [Two-page proof](manuscript/forced-rays/mub-forced-cap-two-page-proof.pdf) · [Eight-page ISP comparison](manuscript/forced-rays/paper-with-mub.pdf) · [Fourier check](kits/fourier-eight-rays/README.md) · [Four-seed replay](kits/seed-2312-fixed-cap/README.md) · [Fugu and Astra proof tasks](manuscript/forced-rays/proof-tasks.md)
 
+The five-seed paper adds seed 1923 and gives a common enclosing-box floor of $25/144$. On three original Stage C bin streams, five independent color classes exclude an exterior orthogonal basis. Both graph constructions on seed 1923 and all same-color comparisons are reproducible. [Four-page private draft and replay](manuscript/forced-rays/local-replacement/README.md)
+
+An exact extremum audit examines the equal-sign circle cover, the action of the isolated symmetry group and the local rank of the gauge-fixed triple equations. [Calculations and proof terms](kits/extremum-audit/README.md)
+
 ## Collections and implementations
 
 [Build the standalone Lean packages](lean4/README.md) · [Run the standalone Rust workspace](code/rust/README.md)

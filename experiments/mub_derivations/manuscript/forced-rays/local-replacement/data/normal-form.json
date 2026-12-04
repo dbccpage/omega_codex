@@ -1,0 +1,86 @@
+{
+  "1912-w16": {
+    "bins": 44913,
+    "grid_sha256": "023e4b98935120f2ee33babf80c057a778ee580f31d776a44d17cff7c9d0c31a",
+    "inside": 1716,
+    "integer": {
+      "edges": 120308,
+      "sha256": "bef0dd35a92e238171c49d57fde7949b4c4da8c3f06815246fb955f6d4c1eb4f"
+    },
+    "labels": 1453,
+    "stagec": {
+      "edges": 120027,
+      "sha256": "b655ad35dcb9f5b90faa9525d1f233f7ebb73965c2ba4d7848d2a60081d2f113"
+    }
+  },
+  "1923-w15": {
+    "bins": 45379,
+    "grid_sha256": "67eceb15ac7e87ced37f7b6e0b6216edcaee22e477aa6b0e16a6f8e51109f091",
+    "inside": 1646,
+    "integer": {
+      "edges": 120828,
+      "sha256": "748996972cb09341348db2c43e2ed5d5a431a368e2dddb40e785a0c535fd832b"
+    },
+    "labels": 1483,
+    "stagec": {
+      "edges": 120547,
+      "sha256": "ebbc0ce193651e21b094455f2829332b85e5edb542fe47d6b22791b98fd48d41"
+    }
+  },
+  "1923-w16": {
+    "bins": 45379,
+    "grid_sha256": "67eceb15ac7e87ced37f7b6e0b6216edcaee22e477aa6b0e16a6f8e51109f091",
+    "inside": 1693,
+    "integer": {
+      "edges": 120310,
+      "sha256": "c9090c65db72ce11b59b32931a8ab48a9d3f726a22ef3ed3e4ff43f31835abca"
+    },
+    "labels": 1480,
+    "stagec": {
+      "edges": 120028,
+      "sha256": "31e14f72e58d87c6303966ca22edb0b7b12ecafb73e0746f34d256c0e663a273"
+    }
+  },
+  "2206-w16": {
+    "bins": 18561,
+    "grid_sha256": "a58ab213e26fabc2ecb93b8616b2d1ab03e3207ba6647317fd306b1fda641c95",
+    "inside": 396,
+    "integer": {
+      "edges": 32380,
+      "sha256": "3650d68b4585f6f42e8871eaa795ccc7f4dca6793869fbddeb76dead01b38478"
+    },
+    "labels": 709,
+    "stagec": {
+      "edges": 32313,
+      "sha256": "c7dfa4718cc61cb317b51078c76f90c6feb19c24baf9fab3b6771b49f61f98d6"
+    }
+  },
+  "2312-w16": {
+    "bins": 13473,
+    "grid_sha256": "055c3e4fed73770749e5fde812cc059630a8a88a6418290556019d8c1a7a7bcc",
+    "inside": 182,
+    "integer": {
+      "edges": 21421,
+      "sha256": "09e90fd5ba786691968d36db06b18eda6249010a742496bd0a6a5b69448f6ded"
+    },
+    "labels": 551,
+    "stagec": {
+      "edges": 21373,
+      "sha256": "3720df64f63f3b691968718b66a5b44f213a051e993a56195585c55463b184b3"
+    }
+  },
+  "2343-w16": {
+    "bins": 25128,
+    "grid_sha256": "14a177fe43dc4c712307d2aaabac3da08b109bf73025064b932c9ba3d2d154a0",
+    "inside": 366,
+    "integer": {
+      "edges": 56403,
+      "sha256": "87e22c803e50265da3ad71dd7069320cf2a4587f6953b3b76085abaafc235f40"
+    },
+    "labels": 916,
+    "stagec": {
+      "edges": 56282,
+      "sha256": "9ef24b6fc044b7394c82a4f9c6e28302d04abd6015930be97500b19f448093e9"
+    }
+  }
+}

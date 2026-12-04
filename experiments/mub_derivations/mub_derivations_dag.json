@@ -276,9 +276,9 @@
       "kind": "certificate",
       "status": "LOCAL",
       "claim_ids": ["MUB-26"],
-      "title": "One fixed phase box forces a quartet obstruction on four named seed regions",
+      "title": "One fixed phase box forces a quartet obstruction on five named seed regions",
       "holds_on": ["Pinned CWT whole-seed enclosures and Stage C guard", "Rational overlap floor above 1/6 and exact outside-graph six-clique search"],
-      "evidence_paths": ["experiments/mub_derivations/kits/seed-2312-fixed-cap/audit.json", "experiments/mub_derivations/kits/seed-2312-fixed-cap/seed-1912-second-16.json", "experiments/mub_derivations/kits/seed-2312-fixed-cap/check_1912.py"],
+      "evidence_paths": ["experiments/mub_derivations/kits/seed-2312-fixed-cap/audit.json", "experiments/mub_derivations/kits/seed-2312-fixed-cap/seed-1912-second-16.json", "experiments/mub_derivations/kits/seed-2312-fixed-cap/check_1912.py", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/data/normal-form.json", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/data/results.json"],
       "depends_on": []
     },
     {

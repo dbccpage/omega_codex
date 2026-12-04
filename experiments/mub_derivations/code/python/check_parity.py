@@ -4,6 +4,7 @@ import copy
 import shutil
 from fractions import Fraction
 import json
+import math
 import os
 import subprocess
 from pathlib import Path
@@ -71,6 +72,14 @@ def check_geometry():
 
     check("seed-2312-geometry", packet, dict(seed=2312, scope="all", splits=1,
           cells_contained=16, center_side_roots=32, center_unitary_completions=16, whole_ball_side_branches=32, parent_side_overlaps=32, normal_form_leaves_replayed=0), 0)
+    changed_k = copy.deepcopy(packet)
+    for chart in [changed_k["seed"], *(leaf["chart"] for leaf in changed_k["leaves"])]:
+        chart["k"] = 99
+    check("consistent_chart_change_rejected", changed_k, {"refusal": "geometry_packet_digest"}, 1)
+    changed_leaf = copy.deepcopy(packet)
+    last_chart = changed_leaf["leaves"][-1]["chart"]
+    last_chart["r"] = math.nextafter(float.fromhex(last_chart["r"]), math.inf).hex()
+    check("unbound_leaf_radius_rejected", changed_leaf, {"refusal": "geometry_packet_digest"}, 1)
     for value in ("0x0.0p+0", "-0x1.0p-10"):
         invalid_seed = copy.deepcopy(packet)
         invalid_seed["seed"]["r"] = value

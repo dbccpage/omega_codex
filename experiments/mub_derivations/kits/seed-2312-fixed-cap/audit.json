@@ -67,5 +67,6 @@
     "pairwise_one": 48,
     "eligible": 24,
     "ineligible": 24
-  }
+  },
+  "geometry_inventory_sha256": "4d06481e5560213c093e4af09de904e2227d0391e2d36c916c5a65b3f14dd34e"
 }

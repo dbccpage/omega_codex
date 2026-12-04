@@ -101,9 +101,12 @@ def check_identities():
 
 
 OMEGA_CHECKERS = {
-    "ct_center_sides.py": "00e474657105a1d5237f238b75fae9d08d4d41faebeb627f94f371e20a91aa9a",
-    "ct_seed_geometry.py": "6a956ceca18b57df55c1e8a752a1cd53c6f184ba61373216cef32933bb0cbf56",
-    "ct_side_continuation.py": "9bb7f227c36b9d1ecf6b852de10df7f08434a60de43b00ee73ca6cfe333d5d0d",
+    "ct_center_sides.py": {"00e474657105a1d5237f238b75fae9d08d4d41faebeb627f94f371e20a91aa9a"},
+    "ct_seed_geometry.py": {
+        "6a956ceca18b57df55c1e8a752a1cd53c6f184ba61373216cef32933bb0cbf56",  # original pinned loader
+        "b1ab777f2cb18728b69dab93928b6a75072af610be4a23431f826b6f6048cb5b",  # also binds raw packets
+    },
+    "ct_side_continuation.py": {"9bb7f227c36b9d1ecf6b852de10df7f08434a60de43b00ee73ca6cfe333d5d0d"},
 }
 
 
@@ -113,8 +116,8 @@ def run(omega):
     identities = check_identities()
     base = omega / "experiments/mub_derivations"
     src = base / "code/python"
-    for name, digest in OMEGA_CHECKERS.items():
-        if sha256((src / name).read_bytes()).hexdigest() != digest:
+    for name, digests in OMEGA_CHECKERS.items():
+        if sha256((src / name).read_bytes()).hexdigest() not in digests:
             raise ValueError(f"unexpected Omega checker {name}")
     sys.path.insert(0, str(src))
     import ct_seed_geometry as geometry
