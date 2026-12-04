@@ -41,7 +41,7 @@ From the repository root, `lake -d fm/lean build GenesisFoundations` prepares bo
 
 ## The first U1 bridge
 
-The U1 replay checks both the earlier contact work and the joined program against their recorded theorem types and axiom lists.
+The U1 replay checks the earlier contact work and the joined program against their recorded theorem types and axiom lists. It also runs the reviewed bypass-contact enumeration and compares every count with the [bypass receipt](bypass_contact_verification.json), including counts per query and totals. Across eight queries, 13,128 of the 2,017,200 rows satisfy the wiring terms and the reader accepts 16.
 
 The [U1 work queue](WORK_QUEUE.md) follows the two-grip contact and fixed-cue choice tests. The [contact receipt](contact_verification.json) and [fixed-cue receipt](fixed_cue_verification.json) retain the kernel reports and independent Lean controls.
 
