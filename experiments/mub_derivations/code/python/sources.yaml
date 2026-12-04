@@ -66,8 +66,10 @@ groups:
   "Program inventories":
     - "experiments/mub_derivations/inventory/build.py"
     - "experiments/mub_derivations/inventory/check_decomposition_bijection.py"
+    - "experiments/mub_derivations/inventory/check_dual_home_parity.py"
     - "experiments/mub_derivations/inventory/language_maps.py"
     - "experiments/mub_derivations/inventory/test_build.py"
+    - "experiments/mub_derivations/inventory/test_dual_home_parity.py"
   "Repository MUB mathematics and certificate tests":
     - "code/rust/math/mub/check_center_witness.py"
   "kits":

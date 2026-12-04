@@ -2271,8 +2271,8 @@ mod tests {
     #[ignore = "whole-domain research run; use the release profile"]
     fn whole_domain_search_and_replay() {
         let eps = default_eps_cert();
-        let cert_path = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-            .join("../../../../fm/lean/MUB/dita_torus_global_cover.json");
+        let cert_path = crate::artifact_directory(std::path::Path::new(env!("CARGO_MANIFEST_DIR")))
+            .join("dita_torus_global_cover.json");
 
         // Verify the emitted certificate on disk if present; otherwise generate fresh.
         if cert_path.exists() {
@@ -2289,9 +2289,10 @@ mod tests {
 
     #[test]
     fn generator_reproduces_the_deposited_lean_slice() {
-        let expected = ExactCoverTreeV1::from_json(include_str!(
-            "../../../../../fm/lean/MUB/dita_torus_lean_slice.json"
-        ))
+        let directory = crate::artifact_directory(std::path::Path::new(env!("CARGO_MANIFEST_DIR")));
+        let deposited = std::fs::read_to_string(directory.join("dita_torus_lean_slice.json"))
+            .expect("read the deposited Dita slice");
+        let expected = ExactCoverTreeV1::from_json(&deposited)
         .unwrap();
         let bounds = [
             (rat_i64(-7, 128), rat_i64(-5, 96)),

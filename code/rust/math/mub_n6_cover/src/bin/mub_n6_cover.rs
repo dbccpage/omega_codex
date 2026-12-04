@@ -118,10 +118,9 @@ fn run() -> Result<(), Box<dyn Error>> {
         "dita-global" => {
             let mut eps_num: Option<i64> = None;
             let mut eps_den: Option<i64> = None;
-            let mut out_path =
-                PathBuf::from("fm/lean/MUB/dita_torus_global_cover.json");
-            let mut slice_path =
-                PathBuf::from("fm/lean/MUB/dita_torus_lean_slice.json");
+            let directory = mub_n6_cover::artifact_directory(&std::env::current_dir()?);
+            let mut out_path = directory.join("dita_torus_global_cover.json");
+            let mut slice_path = directory.join("dita_torus_lean_slice.json");
             let mut compact = false;
 
             let mut i = 2usize;

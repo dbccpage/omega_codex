@@ -54,6 +54,12 @@ groups:
     - "code/rust/math/mub_n6_cover/src/lib.rs"
   "Program interface and parity checks":
     - "experiments/mub_derivations/code/rust/mub_invariant_systems.rs"
+    - "experiments/mub_derivations/code/rust/mub_n6_cover/src/bin/mub_n6_cover.rs"
+    - "experiments/mub_derivations/code/rust/mub_n6_cover/src/cover_tree.rs"
+    - "experiments/mub_derivations/code/rust/mub_n6_cover/src/dita_torus_global.rs"
+    - "experiments/mub_derivations/code/rust/mub_n6_cover/src/hadamard.rs"
+    - "experiments/mub_derivations/code/rust/mub_n6_cover/src/interval.rs"
+    - "experiments/mub_derivations/code/rust/mub_n6_cover/src/lib.rs"
     - "experiments/mub_derivations/code/rust/omega-comparison/src/apache_verifier.rs"
     - "experiments/mub_derivations/code/rust/omega-comparison/src/artifact_manifest.rs"
     - "experiments/mub_derivations/code/rust/omega-comparison/src/bin/mub_cover.rs"
