@@ -31,7 +31,7 @@ def native(identifier, artifacts=()):
 
 def selection(**kwargs):
     return argparse.Namespace(**({"summary": False, "pair": None, "source": None,
-                                 "atlas_claim": None, "dag_id": [], "postgres": False} | kwargs))
+                                 "atlas_claim": None, "tfqm_record": None, "dag_id": [], "postgres": False} | kwargs))
 
 
 class CrosswalkTests(unittest.TestCase):

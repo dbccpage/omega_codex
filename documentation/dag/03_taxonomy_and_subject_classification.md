@@ -85,17 +85,22 @@ Each node carries one **primary** subject and zero or more **secondary** subject
 
 ## 6. Trace a claim to its Lean and Rust sources
 
-Run the crosswalk from the repository root with Git and PyYAML available. Every selector reads regular files from one commit, including in a sparse checkout. The output includes the resolved commit. For a historical replay replace `HEAD` with a commit hash.
+Run the crosswalk from the repository root with Git, Python 3.11 or later, and PyYAML. Python 3.12 is commonly used here. The selected commit supplies the crosswalk data, including in a sparse checkout. A TFQM record also cites a historical Git revision for its original ledger. The trace checks that ledger when the object is locally available.
 
 ```sh
 python operations/dag/taxonomy/source_crosswalk.py --revision HEAD --summary
 python operations/dag/taxonomy/source_crosswalk.py --revision HEAD --atlas-claim TFQ-0324
+python operations/dag/taxonomy/source_crosswalk.py --revision HEAD --tfqm-record TFQ-1014
 python operations/dag/taxonomy/source_crosswalk.py --revision HEAD --dag-id TFQ-0323 --dag-id TFQ-0324
 python operations/dag/taxonomy/source_crosswalk.py --revision HEAD --source code/rust/math/mub/cube_fibers.rs
 python operations/dag/taxonomy/source_crosswalk.py --revision HEAD --pair MUB-11
 python operations/dag/taxonomy/source_crosswalk.py --revision HEAD --pair TFQ-0324 --postgres
 python operations/dag/taxonomy/source_crosswalk.py --revision HEAD --summary --postgres
 ```
+
+`--tfqm-record` selects an imported derivation record. It reports both anchored ledger rows, their recorded and physical line numbers, the cited derivation document, and the source graph's linked nodes. The TFQM record and the master Atlas claim named `TFQ-0324` have separate registrations. `--postgres` reports `no_native_nodes` for this imported selection. [TFQM landing](../../dag/derivations/integration/tfqm/atlas_landing/README.md)
+
+At `e1cb1b12`, all 1,078 records have an integrated document. In the original ledger, 834 document citations pin a repository revision. Another 244 use historical relative targets whose paths differ from the displayed source path. Those links remain marked `unverified_relative_target`. Of 1,407 linked-node references across the records, 1,145 resolve to structured imported nodes and 262 retain their historical identifier without an imported node row.
 
 | Question | Evidence to inspect |
 | --- | --- |

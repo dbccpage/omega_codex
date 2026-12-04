@@ -1,6 +1,9 @@
 """Controls for the read-only native DAG projection comparison."""
 import hashlib
+import subprocess
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 from unittest.mock import Mock
 
@@ -27,7 +30,7 @@ class SourceDatabaseTests(unittest.TestCase):
         proof_path = "fm/lean/Math/Finite.lean"
         self.files = {proof_path: b"theorem finite_example : True := True.intro",
                       "dag/derivations/lean_receipt_relocations.json": b"{}"}
-        self.tree = SimpleNamespace(revision=self.revision, paths=self.files, read=self.files.__getitem__,
+        self.tree = SimpleNamespace(revision=self.revision, paths=self.files, locator_paths=self.files, read=self.files.__getitem__,
                                     sha256=lambda path: hashlib.sha256(self.files[path]).hexdigest())
         self.proof_digest = self.tree.sha256(proof_path)
         self.proof = {"kind": "lean_decl", "role": "primary_lean_proof",
@@ -206,6 +209,64 @@ class SourceDatabaseTests(unittest.TestCase):
         self.assertEqual(self.compare()["status"], "matched")
         self.locators[1] = (*self.locators[1][:-1], "PRESENT")
         self.assertEqual(self.compare()["differences"][0]["different_fields"], ["health_status"])
+
+    def test_symlink_is_a_published_locator_but_cannot_supply_source_or_digest(self):
+        from apps.codex_search.atlas.infrastructure.git_adapter import SubprocessGitRepository
+        from operations.dag.taxonomy.source_crosswalk import SourceTree
+
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+
+            def git(*args, data=None):
+                return subprocess.check_output(["git", "-C", str(root), *args], input=data).strip()
+
+            git("init", "-q")
+            for name, raw in self.files.items():
+                path = root / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes(raw)
+            git("add", ".")
+            # Write a real mode-120000 Git entry without requiring native symlink privileges.
+            alias = "fm/lean/Math/Alias.lean"
+            link_text = b"Finite.lean"
+            oid = git("hash-object", "-w", "--stdin", data=link_text).decode()
+            git("update-index", "--add", "--cacheinfo", f"120000,{oid},{alias}")
+            git("-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid",
+                "commit", "--no-gpg-sign", "-qm", "Locator fixture")
+            revision = git("rev-parse", "HEAD").decode()
+            repo = SubprocessGitRepository(root)
+            with repo.open_snapshot_blobs(revision) as opened:
+                all_paths, read = opened.unwrap()
+                self.assertIn(alias, all_paths)
+                self.assertEqual(read(alias), link_text)
+            nonregular = set()
+            with repo.open_snapshot_blobs(revision, regular_only=True, nonregular_paths=nonregular) as opened:
+                self.tree = SourceTree(revision, *opened.unwrap(), nonregular_paths=nonregular)
+                self.assertEqual(nonregular, {alias})
+                self.assertNotIn(alias, self.tree.paths)
+                with self.assertRaises(KeyError):
+                    self.tree.read(alias)
+                self.revision = self.result["revision"] = revision
+                regular = self.proof["file"]
+                for path, digest, health, differences in (
+                    (alias, None, "PRESENT", []),
+                    (alias, None, "MISSING", ["health_status"]),
+                    (alias, hashlib.sha256(link_text).hexdigest(), "PRESENT", ["nonregular_git_target"]),
+                    (alias, self.proof_digest, "PRESENT", ["nonregular_git_target"]),
+                    (regular, self.proof_digest, "PRESENT", []),
+                    (regular, "0" * 64, "PRESENT", ["git_content_sha256"]),
+                    ("absent.lean", None, "MISSING", []),
+                ):
+                    with self.subTest(path=path, digest=digest, health=health):
+                        locator = {"kind": "local_disk", "role": "document_reference", "path": path}
+                        if digest:
+                            locator["content_sha256"] = digest
+                        self.nodes["DER-1"]["artifacts"] = [locator]
+                        self.locators = [("DER-1", 0, "local_disk", "document_reference", locator, digest, health)]
+                        result = self.compare()
+                        self.assertEqual(result["status"], "mismatch" if differences else "matched")
+                        if differences:
+                            self.assertEqual(result["differences"][0]["different_fields"], differences)
 
 
 if __name__ == "__main__":

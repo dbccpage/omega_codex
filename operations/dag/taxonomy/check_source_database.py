@@ -152,7 +152,7 @@ def _compare(connection, selected, result, tree):
     ):
         artifacts[identifier][ordinal] = tuple(locator)
 
-    moves = locator_moves(tree.paths, tree.read)
+    moves = locator_moves(tree.locator_paths, tree.read)
 
     def current_path(path):
         return moves.get(path, path)
@@ -174,12 +174,17 @@ def _compare(connection, selected, result, tree):
                 differences.append({**entry, "reason": "missing" if ordinal not in actual else "extra"})
                 continue
             artifact = expected[ordinal]
-            _, path, digest, health = locator_binding(artifact, tree.paths, current_path)
+            _, path, digest, health = locator_binding(artifact, tree.locator_paths, current_path)
             fields = ("kind", "role", "locator_payload", "content_sha256", "health_status")
             values = (artifact["kind"], artifact["role"], artifact, digest, health)
             changed = [field for field, a, b in zip(fields, actual[ordinal], values) if a != b]
-            if digest and health == "PRESENT" and tree.sha256(path) != digest:
-                changed.append("git_content_sha256")
+            if digest and health == "PRESENT":
+                # The writer checks presence among all Git blobs, but refuses to
+                # bind a digest to a nonregular source. Never hash a link's text.
+                if path not in tree.paths:
+                    changed.append("nonregular_git_target")
+                elif tree.sha256(path) != digest:
+                    changed.append("git_content_sha256")
             if changed:
                 differences.append({**entry, "different_fields": changed})
     return {**result, "status": "mismatch" if differences else "matched",

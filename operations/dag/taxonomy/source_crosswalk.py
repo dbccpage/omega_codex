@@ -5,7 +5,7 @@ import argparse
 import hashlib
 import json
 import sys
-from collections import defaultdict
+from collections import ChainMap, defaultdict
 from pathlib import Path
 
 import yaml
@@ -18,15 +18,19 @@ from apps.codex_search.atlas.infrastructure.git_adapter import SubprocessGitRepo
 from operations.dag.taxonomy.contract_bindings import ContractBindings
 from operations.dag.taxonomy.reviewed_pairs import reviewed_pair, source_pairs
 from operations.dag.taxonomy.source_coverage import SOURCE_ROLES, coverage, source_digest, source_path
+from operations.dag.taxonomy.tfqm_records import trace_record
 from operations.dag.v2_tools.migrate_v1_to_v2 import node_rel_path
 
 ATLAS = "atlas/atlas_claim_map.yaml"
 
 
 class SourceTree:
-    def __init__(self, revision, paths, read):
+    def __init__(self, revision, paths, read, *, nonregular_paths=()):
         self.revision = revision
         self.paths = {path: oid.decode("ascii") for path, oid in paths.items()}
+        # Native locator presence includes symlink entries. Source custody and reads
+        # use only the regular-file index from the same committed tree.
+        self.locator_paths = ChainMap(self.paths, dict.fromkeys(nonregular_paths))
         self.read = read
         self._hashes = {}
 
@@ -38,9 +42,11 @@ class SourceTree:
 
 
 class AtlasLinks:
-    def __init__(self, tree):
+    def __init__(self, tree, *, include_tfqm=False):
         doc = yaml.load(tree.read(ATLAS), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
         self.edition = {"path": ATLAS, "map_revision": doc["revision"], "ledger": doc["sources"]["ledger"]}
+        if include_tfqm:
+            self.tfqm = doc["tfqm_source_claims"]
         self.claims = {}
         self.by_node = defaultdict(list)
         for claim in doc["claims"]:
@@ -134,7 +140,7 @@ def database_view(tree, nodes):
     return check_database(tree.revision, expected, repo_root=ROOT, tree=tree)
 
 
-def run(tree, args):
+def run(tree, args, repo=None):
     bindings = ContractBindings(tree)
     result = {"revision": tree.revision}
     if args.summary:
@@ -144,9 +150,12 @@ def run(tree, args):
             result["database"] = database_view(tree, nodes)
         result["coverage"] = coverage(tree, nodes, bindings)
         return result, not args.postgres or result["database"]["status"] == "matched"
-    atlas = AtlasLinks(tree)
+    atlas = AtlasLinks(tree, include_tfqm=bool(args.tfqm_record))
     result["atlas"] = atlas.edition
-    if args.pair:
+    if args.tfqm_record:
+        result["tfqm_record"] = trace_record(tree, atlas.tfqm, bindings, args.tfqm_record, repo)
+        nodes = []
+    elif args.pair:
         result["reviewed_pair"], nodes = reviewed_pair(tree, atlas, bindings, args.pair, load_node)
     elif args.source:
         path = bindings.current_path(args.source)
@@ -180,6 +189,7 @@ def main():
     select = parser.add_mutually_exclusive_group(required=True)
     select.add_argument("--dag-id", action="append", help="native DAG ID, repeatable")
     select.add_argument("--atlas-claim", help="ID in the master Atlas claim map")
+    select.add_argument("--tfqm-record", help="imported TFQM derivation record ID, such as TFQ-1014")
     select.add_argument("--source", help="repository-relative Lean or Rust source")
     select.add_argument("--pair", help="reviewed pair ID or unique reviewed claim ID")
     select.add_argument("--summary", action="store_true", help="count the source estate and native registrations")
@@ -188,9 +198,11 @@ def main():
     repo = SubprocessGitRepository(ROOT)
     try:
         revision = repo.resolve_commit(args.revision).unwrap()
-        with repo.open_snapshot_blobs(revision, regular_only=True) as opened:
+        nonregular_paths = set()
+        with repo.open_snapshot_blobs(revision, regular_only=True, nonregular_paths=nonregular_paths) as opened:
             paths, reader = opened.unwrap()
-            result, ok = run(SourceTree(revision, paths, reader), args)
+            tree = SourceTree(revision, paths, reader, nonregular_paths=nonregular_paths)
+            result, ok = run(tree, args, repo=repo)
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0 if ok else 1
     except (KeyError, ValueError, OSError, yaml.YAMLError) as err:
