@@ -1,5 +1,5 @@
 -- Omega Codex changed the local Lean import names in this file for its flat module layout.
-import LinearReflection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LinearReflection
 import Mathlib.Tactic.FieldSimp
 
 /-! # Reflection -/

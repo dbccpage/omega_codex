@@ -1,0 +1,99 @@
+{
+  "near_fourier": {
+    "32_direction_ortho_edges": 644,
+    "32_direction_region_gaps": [
+      {
+        "labels": [
+          23,
+          15
+        ],
+        "lower_bound": "4347173111397242587888705828555/243388915243820045087367015432192"
+      },
+      {
+        "labels": [
+          67,
+          31
+        ],
+        "lower_bound": "2986706918593962283638754689625/182541686432865033815525261574144"
+      }
+    ],
+    "64_direction_region_gaps": [
+      {
+        "labels": [
+          23,
+          15
+        ],
+        "lower_bound": "1142681776384390494288447733675/60847228810955011271841753858048"
+      },
+      {
+        "labels": [
+          67,
+          31
+        ],
+        "lower_bound": "2986706918593962283638754689625/182541686432865033815525261574144"
+      }
+    ],
+    "cliques": 310,
+    "labels": 68,
+    "one_product_refuted_selections": 36,
+    "original_ortho_edges": 652,
+    "original_unbiased_edges": 1309,
+    "refined_ortho_edges": 644,
+    "refined_unbiased_edges": 676,
+    "removed_unbiased_edges": 633,
+    "types": {
+      "0111": 160,
+      "1011": 64,
+      "1100": 86
+    },
+    "unordered_with_diagonal": 48205
+  },
+  "reflected": {
+    "32_direction_ortho_edges": 212,
+    "32_direction_region_gaps": [
+      {
+        "labels": [
+          24,
+          39
+        ],
+        "lower_bound": "173987877437226983534571876383/4279004562676934946003914609424"
+      },
+      {
+        "labels": [
+          17,
+          27
+        ],
+        "lower_bound": "1511781709709886571202926480655/60262647591033500489555130749388"
+      }
+    ],
+    "64_direction_region_gaps": [
+      {
+        "labels": [
+          24,
+          39
+        ],
+        "lower_bound": "3769783368570605788355736331873/91051096187959385037035834977938"
+      },
+      {
+        "labels": [
+          17,
+          27
+        ],
+        "lower_bound": "58696132464189767257322951357/2248175214517515679926810740196"
+      }
+    ],
+    "cliques": 12,
+    "labels": 51,
+    "one_product_refuted_selections": 36,
+    "original_ortho_edges": 218,
+    "original_unbiased_edges": 864,
+    "refined_ortho_edges": 212,
+    "refined_unbiased_edges": 544,
+    "removed_unbiased_edges": 320,
+    "types": {
+      "0111": 9,
+      "1100": 3
+    },
+    "unordered_with_diagonal": 78
+  }
+}

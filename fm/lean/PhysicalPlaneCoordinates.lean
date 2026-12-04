@@ -1,5 +1,5 @@
 -- Omega Codex changed the local Lean import names in this file for its flat module layout.
-import EuclideanPlaneCoordinates
+import Analysis.CircleDomains.Topology.EuclideanPlaneCoordinates
 import PotentialRectangleACL
 
 namespace OAI

@@ -58,7 +58,27 @@ def main():
     for basis in bases:
         assert len(basis) == 6
         assert all(overlap(x, y) == field.zero for x, y in combinations(basis, 2))
-    # Grassl's Theorem 2 supplies exhaustiveness of these 16 different bases.
+    # Grassl supplies exhaustion of the 48 eligible rays. Enumerate every
+    # orthogonal six-subset among them independently of the proposed 16 bases.
+    points = list(dict.fromkeys([*v.values(), *g.values()]))
+    adjacency = [0]*len(points)
+    for (i, x), (j, y) in combinations(enumerate(points), 2):
+        if overlap(x, y) == field.zero:
+            adjacency[i] |= 1 << j
+            adjacency[j] |= 1 << i
+
+    def orthogonal_sixes(pool, chosen=()):
+        need = 6 - len(chosen)
+        if not need:
+            yield frozenset(points[i] for i in chosen)
+            return
+        while pool.bit_count() >= need:
+            bit = pool & -pool
+            pool ^= bit
+            i = bit.bit_length() - 1
+            yield from orthogonal_sixes(pool & adjacency[i], chosen+(i,))
+
+    assert set(orthogonal_sixes((1 << 48)-1)) == set(map(frozenset, bases))
     W = {g[1, 0], g[-1, 1]} | {v[t, (t+1) % 6] for t in range(6)}
     assert len(W) == 8 and all(len(W & basis) == 1 for basis in bases)
     assert len(set.union(*rows, *signs)) == 8 * 6

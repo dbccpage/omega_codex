@@ -1,0 +1,8 @@
+{
+  "scope": "Exact rational execution of the opposition continuation. The projector coverage sufficient theorem was reviewed by hand, not compiled in Lean.",
+  "exact_recovery": true,
+  "gram_determinant": "1/1024",
+  "coverage_in_test_direction": "1/1025",
+  "proposed_coverage_1_over_4": false,
+  "smoothed_error_exceeds_sqrt_bound": true
+}

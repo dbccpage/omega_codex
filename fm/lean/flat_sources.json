@@ -436,13 +436,7 @@
       "file": "Reflection.lean",
       "original_sha256": "948eba003a43d10e230d8b1bcdd7b0462685412714acdc7f545219f6f67cca3a",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/AlgebraicGeometry/AbelianModuli/ReferenceFamily/Hermitian/Reflection.lean",
-      "flat_sha256": "d10e495596aa3046fe868083f169a5d700ab9fe16b4a7c7b3559d5fc3eaee904"
-    },
-    "spine/sources/external/math-openai/lean/OAI/AlgebraicGeometry/AbelianModuli/ReferenceFamily/LinearReflection.lean": {
-      "file": "LinearReflection.lean",
-      "original_sha256": "dc400c6188c8b667efb2203bb327e7c22c164d27d24a81dc9d8593a5ad48658d",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/AlgebraicGeometry/AbelianModuli/ReferenceFamily/LinearReflection.lean",
-      "flat_sha256": "dc400c6188c8b667efb2203bb327e7c22c164d27d24a81dc9d8593a5ad48658d"
+      "flat_sha256": "4912e4ce13bbdea906f7b903c1636afdcbbf4745b9cd6689087cc9f968482043"
     },
     "spine/sources/external/math-openai/lean/OAI/AlgebraicGeometry/AbelianModuli/ReferenceFamily/QuadraticCancellationEq.lean": {
       "file": "QuadraticCancellationEq.lean",
@@ -455,30 +449,6 @@
       "original_sha256": "b14740db6b4e5e4bfec70115a7b5257a6b953dc48e8ea789efd043f6f903b7db",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/AlgebraicGeometry/AbelianModuli/ReferenceFamily/QuaternionNormSymmetry.lean",
       "flat_sha256": "79bfe9a6ef6781dd2db946505f7405135bbcdf5f50ee3f421d95e4bae5f6593a"
-    },
-    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/Basic.lean": {
-      "file": "SingularBasic.lean",
-      "original_sha256": "1a641eb21a3089ec0b9f63c69b40c6e6aac52a1bedaf43aa9dcd690aaa1adaf5",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/AlgebraicTopology/Cohomology/Singular/Basic.lean",
-      "flat_sha256": "1a641eb21a3089ec0b9f63c69b40c6e6aac52a1bedaf43aa9dcd690aaa1adaf5"
-    },
-    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/Coefficients.lean": {
-      "file": "Coefficients.lean",
-      "original_sha256": "dc3e9d234d1e9d6b53da346753f4815e037858c706e83fd3942d95a74042771c",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/AlgebraicTopology/Cohomology/Singular/Coefficients.lean",
-      "flat_sha256": "03aa6682155c18715488df80d21c7a4029d485e193b1690856b61ce2e5102e7a"
-    },
-    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/Functor.lean": {
-      "file": "Functor.lean",
-      "original_sha256": "4a8cbc71b24b450f0123455a73eeeaf8bcb6495a335e4405aa7de26ce8d7a8ca",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/AlgebraicTopology/Cohomology/Singular/Functor.lean",
-      "flat_sha256": "e697c40db10ee64ef3b8ff550e88371f3276fad8c270ddf873f697f61977e93a"
-    },
-    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/LeftExactHomology.lean": {
-      "file": "LeftExactHomology.lean",
-      "original_sha256": "82a4f446a7902f88e59e36530c9cf05e626f9b176953ff3cf027bf403782add8",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/AlgebraicTopology/Cohomology/Singular/LeftExactHomology.lean",
-      "flat_sha256": "82a4f446a7902f88e59e36530c9cf05e626f9b176953ff3cf027bf403782add8"
     },
     "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/SheafGluing.lean": {
       "file": "SheafGluing.lean",
@@ -496,7 +466,7 @@
       "file": "SheafSections.lean",
       "original_sha256": "0abbf27950356ab623480886fed6d96b70693ff76670ca6314201607ba014b79",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/AlgebraicTopology/Cohomology/Singular/SheafSections.lean",
-      "flat_sha256": "7f9bfb0a906b357f27591b9f6746b1f211a2cd5e9e79acd8b80d89adcb5d4396"
+      "flat_sha256": "6bd5645a9cd8c76c65bda30fc26375fc78e017fe570cb6a6ea5d352f928ce248"
     },
     "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/Stalk.lean": {
       "file": "Stalk.lean",
@@ -508,19 +478,13 @@
       "file": "StalkExactnessAt.lean",
       "original_sha256": "2d71f0eafd9ed329ed82535125facebd0635186b38f51aac434435b567cbe693",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/AlgebraicTopology/Cohomology/Singular/StalkExactnessAt.lean",
-      "flat_sha256": "513752c7d0490b1fd11c3465fd78a67ff78a3d85939559712143b4048a2b8b9d"
+      "flat_sha256": "d139013135db2faf6cd2f456dc8bc1955b5561ab1e8586df03bc760ecca7d938"
     },
     "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/DeRham/Comparison/SingularPresheaf.lean": {
       "file": "SingularPresheaf.lean",
       "original_sha256": "23eab523236e05f7d837a2ef6c31ad5ec7e6138e869a582d755339547bbba79c",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/AlgebraicTopology/DeRham/Comparison/SingularPresheaf.lean",
-      "flat_sha256": "4598209b993bea217ffde37f0a876433c92ed5669735939e6bfbd0a4ebd34006"
-    },
-    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/LengthArea.lean": {
-      "file": "LengthArea.lean",
-      "original_sha256": "d72400f513be1e69ca706e1adafbf992c8dafb9dbfde7976deb102421b926c79",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/LengthArea.lean",
-      "flat_sha256": "d72400f513be1e69ca706e1adafbf992c8dafb9dbfde7976deb102421b926c79"
+      "flat_sha256": "b11eb49d754b188e44948f240e7509717308563c54a64915276df5e52edc12b9"
     },
     "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/AffinePhysicalArclength.lean": {
       "file": "AffinePhysicalArclength.lean",
@@ -617,12 +581,6 @@
       "original_sha256": "a80c2e2a6f6a4beccd0854fcdd49f0ebca8c85377a2f0197409d9202f2cdade6",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Modulus/IntervalChartCost.lean",
       "flat_sha256": "06efab1c4d8868be7f9eb305e825dc340908345e711e8c916bab77698f161c54"
-    },
-    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/NormalizedArgumentBasic.lean": {
-      "file": "NormalizedArgumentBasic.lean",
-      "original_sha256": "3192b8cc21b53a18d19a69683f953fe5bec3cf25c6e0d79d711fe854be0237cd",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Modulus/NormalizedArgumentBasic.lean",
-      "flat_sha256": "3192b8cc21b53a18d19a69683f953fe5bec3cf25c6e0d79d711fe854be0237cd"
     },
     "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/PathLengthKernel.lean": {
       "file": "PathLengthKernel.lean",
@@ -760,13 +718,7 @@
       "file": "DyadicPhysicalOccupation.lean",
       "original_sha256": "6f623df1fa915622fcdf4ba37e49da47e7e9e9da3e6da4f5b05bdd1bdbb9a442",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Probability/DyadicPhysicalOccupation.lean",
-      "flat_sha256": "c7673167507b6b040b55e939457811bd5c5446f7beee7d812a9041ae31558c27"
-    },
-    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/IncreasingMeasureLimit.lean": {
-      "file": "IncreasingMeasureLimit.lean",
-      "original_sha256": "03efd18362674ae56625774e4e8d921502d1738610f206002c41c3d506956f5d",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Probability/IncreasingMeasureLimit.lean",
-      "flat_sha256": "03efd18362674ae56625774e4e8d921502d1738610f206002c41c3d506956f5d"
+      "flat_sha256": "c724310873bd7077a710301d5ddb52bdf3d893a41f4e1030ead93d30648194c7"
     },
     "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/MomentLawBounds.lean": {
       "file": "MomentLawBounds.lean",
@@ -856,7 +808,7 @@
       "file": "ConductivityContraction.lean",
       "original_sha256": "e33a093c17914051be028d877f12de921ae199f80402cb38b6dedb9377d0b83c",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Rigidity/ConductivityContraction.lean",
-      "flat_sha256": "7c00e591553f96c0d000f4891c09126f25c89370a40ab6202e565595a987b8a9"
+      "flat_sha256": "62c67c97f8d338ff0321232bf4cc5370a9770fccaa0a799b33dc27fdb3f796d8"
     },
     "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Rigidity/PrincipalRealBeltrami.lean": {
       "file": "PrincipalRealBeltrami.lean",
@@ -929,12 +881,6 @@
       "original_sha256": "8b324d1a9b92005cc7060c3c1c00a616168bd2a3a8c19697ab561fab1db35c2f",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Selection/CountableTagAssembly.lean",
       "flat_sha256": "eb6524cf10b084a0b148f1485ab2e0b0744c7f21ca0e4b8fca8365a9749e7484"
-    },
-    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/DustCover.lean": {
-      "file": "DustCover.lean",
-      "original_sha256": "7b30544dcd8f9daeea003bfef1a8938a8afabd639b0a484ef3eb7bcf1ac10864",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Selection/DustCover.lean",
-      "flat_sha256": "7b30544dcd8f9daeea003bfef1a8938a8afabd639b0a484ef3eb7bcf1ac10864"
     },
     "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/DyadicPartition.lean": {
       "file": "DyadicPartition.lean",
@@ -1152,24 +1098,6 @@
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Selection/VisitCounts.lean",
       "flat_sha256": "913a4d0008aa17f33a321a3670ea867a170fbfb8ce90a80cb980e23ad9c60cc5"
     },
-    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/ComplexCovectorWedge.lean": {
-      "file": "ComplexCovectorWedge.lean",
-      "original_sha256": "0864e5aef64627da20c7b93ca25d00f543f00e86a04cf412a5ed98491231efb5",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Sobolev/ComplexCovectorWedge.lean",
-      "flat_sha256": "0864e5aef64627da20c7b93ca25d00f543f00e86a04cf412a5ed98491231efb5"
-    },
-    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/IntegralLineAbsoluteContinuity.lean": {
-      "file": "IntegralLineAbsoluteContinuity.lean",
-      "original_sha256": "dcc27145d4340e0e2514a7ecd608966c98b0e32e19297dcebf033bf01c0032f7",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Sobolev/IntegralLineAbsoluteContinuity.lean",
-      "flat_sha256": "dcc27145d4340e0e2514a7ecd608966c98b0e32e19297dcebf033bf01c0032f7"
-    },
-    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/LineLIntegralAbsoluteContinuity.lean": {
-      "file": "LineLIntegralAbsoluteContinuity.lean",
-      "original_sha256": "4e13d46183d5a587c6bf387c576f19a0a3cab280d1d264cb2e0d965a05d4aff1",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Sobolev/LineLIntegralAbsoluteContinuity.lean",
-      "flat_sha256": "0fc91c468d6a4b29d5057e2422a514d6de2802b74103820de3476985273a56c4"
-    },
     "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/LipschitzArclengthBounds.lean": {
       "file": "LipschitzArclengthBounds.lean",
       "original_sha256": "2be6ad80bbb915812ebefdf13ebe66af38c320f06d3ed39f3e9a519f25150926",
@@ -1198,7 +1126,7 @@
       "file": "LocalArgumentBranch.lean",
       "original_sha256": "8a1252ac184a8d3e2ed77d28326cd66660397d3f181eccf9dbc9353f442ed08b",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Sobolev/LocalArgumentBranch.lean",
-      "flat_sha256": "35d040dcabe42f794f9c919152aeedaaa8ba25832baa76452371116bb0cbacaf"
+      "flat_sha256": "26fb99a534fe90279895aebb0c0a0b452d9dfe72454afb3dbd88be3ef28f30ec"
     },
     "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/LocalComplexWitness.lean": {
       "file": "LocalComplexWitness.lean",
@@ -1216,7 +1144,7 @@
       "file": "PotentialLineRegularity.lean",
       "original_sha256": "6969260417c399c24f1f52e0d1533c57818ce38c2d27432fd48b9b79fd165c3c",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Sobolev/PotentialLineRegularity.lean",
-      "flat_sha256": "d54018ee74871ce57c4430c89e39f327a602f166782e1f97a376e37cbce33723"
+      "flat_sha256": "2b47c88a3c18ac9222ccb371fdffd32b73aec07c5f2119fa68b6b5913a632fa4"
     },
     "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/PotentialRectangleACL.lean": {
       "file": "PotentialRectangleACL.lean",
@@ -1240,7 +1168,7 @@
       "file": "SmoothPlaneSobolev.lean",
       "original_sha256": "de8d6294355f124af79453e11f05fccc22e692b343bd21a154b254ccfa65014f",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Sobolev/SmoothPlaneSobolev.lean",
-      "flat_sha256": "0cfb1b4a7ecb4f47a2148f02015d2bf0b47c6bcf69d4d422207812adf31a9765"
+      "flat_sha256": "191f631f57a1617f226def250357ff87d13c277260c5b98c80bc3b520fe737d6"
     },
     "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/SobolevRepresentative.lean": {
       "file": "SobolevRepresentative.lean",
@@ -1354,7 +1282,7 @@
       "file": "CompactTransverseField.lean",
       "original_sha256": "f17b5e7f166ea094e5bf8dd0d24604f4d3dfb4a6dfaae3c4cf03d43a15832811",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Topology/CompactTransverseField.lean",
-      "flat_sha256": "f6a73812d93b07c877a151500bf76812fd958470dd47267169c205de60498420"
+      "flat_sha256": "a1f9509ce838b1ffddd6ba6ebf627898e23b81c8f566c7bd35aaee25601f3b6b"
     },
     "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/CompactVectorFieldFlow.lean": {
       "file": "CompactVectorFieldFlow.lean",
@@ -1366,7 +1294,7 @@
       "file": "ComponentControl.lean",
       "original_sha256": "c7a3aaa5c61ffbbe40e1f75d0f677b2f7bb46aaf54e2b724fa9875857a79b7b6",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Topology/ComponentControl.lean",
-      "flat_sha256": "192c9d93b8044289671a63dc3fafa8e4f10d24f400df517f3d770309db55b533"
+      "flat_sha256": "5132a6ae9237011e700e0be9533e065f2ae91f8e14a4949b1824b4c8958cb088"
     },
     "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/ComponentLocalization.lean": {
       "file": "ComponentLocalization.lean",
@@ -1428,17 +1356,11 @@
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Topology/EmbeddedPathTags.lean",
       "flat_sha256": "ad2e1b9b3dddd6bd75feda0e42ce9975c0e1624a7c9036521e8140dc63749528"
     },
-    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/EuclideanPlaneCoordinates.lean": {
-      "file": "EuclideanPlaneCoordinates.lean",
-      "original_sha256": "77fc870972dd5d87d6b4e400eb2f08fee5cf63c82987d5c9f9be5e862e83db63",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Topology/EuclideanPlaneCoordinates.lean",
-      "flat_sha256": "77fc870972dd5d87d6b4e400eb2f08fee5cf63c82987d5c9f9be5e862e83db63"
-    },
     "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/GenericLevelTopology.lean": {
       "file": "GenericLevelTopology.lean",
       "original_sha256": "4f4c40b5b4bd8b1f48961e8a7d26ca58d923bd6251c78b784cbed7ec847be26b",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Topology/GenericLevelTopology.lean",
-      "flat_sha256": "4363267145133fe610a68354977558ce2a4a7f3488f5813158d3b21cf3c245fc"
+      "flat_sha256": "94376aba1ba69fe067d27cbe96fe7c4ce30e162d43d5b2dba288c5818798d8bd"
     },
     "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/InterleavedCollarPieces.lean": {
       "file": "InterleavedCollarPieces.lean",
@@ -1504,7 +1426,7 @@
       "file": "PhysicalPlaneCoordinates.lean",
       "original_sha256": "c89adbc92e31dd396264407ad42f5b03735421b8d874b4295db692a8738d3ddb",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Topology/PhysicalPlaneCoordinates.lean",
-      "flat_sha256": "4eda1febbae6568da6536c5be9d5a904372e31c0fa8b886745bb48ff2bd4bce1"
+      "flat_sha256": "0180a0c6c423b12d3e28f1d18ca63170367925ad24356a0fe3a6807b3f81927a"
     },
     "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/PotentialPhysicalPaths.lean": {
       "file": "PotentialPhysicalPaths.lean",
@@ -1596,83 +1518,23 @@
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/KLS/Sobolev/Witnesses.lean",
       "flat_sha256": "a15a49157fe76070180609e80d3b9e4ab6e9867837f8af57f18fc25c0da64de3"
     },
-    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/Basic.lean": {
-      "file": "EntangledGamesBasic.lean",
-      "original_sha256": "341ba6684473c9a0adad0544adf51de3a03ef5c95638393f9b5d2632d813aba3",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/Basic.lean",
-      "flat_sha256": "b897c33219318872111aabdaf1a294dcf5c89db0aeb2f3707262ef616927d9a2"
-    },
     "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/CoherentFilters.lean": {
-      "file": "CoherentFilters.lean",
+      "file": "Math/Probability/EntangledGames/CoherentFilters.lean",
       "original_sha256": "ec10fe35b7f41e0c586e934dd71518e997ab331ccf2329b2b89566ae96917242",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/CoherentFilters.lean",
-      "flat_sha256": "87facfdffd2538242296cbac5bbdcc97be3322e16bbe5322272132c308725451"
-    },
-    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/CorrelatedSampling.lean": {
-      "file": "CorrelatedSampling.lean",
-      "original_sha256": "59a6174eb432ff9944d463d95cd9733eb951ef175a28bfa258febe77a3f1bc22",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/CorrelatedSampling.lean",
-      "flat_sha256": "4caad0ed3f0774e3f7aea07268cbe1f909bd4464dc4f134d0f0f896cbce00618"
-    },
-    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/FiniteProbability.lean": {
-      "file": "FiniteProbability.lean",
-      "original_sha256": "aa710e00f334aaacb54cffee750ee1d0505f0da61e37786996b75f01471ffa0c",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/FiniteProbability.lean",
-      "flat_sha256": "22faab85782f96522086d3bcfe14e603f3c8de5abda99ec5e199a47046c26422"
-    },
-    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/HilbertSchmidt.lean": {
-      "file": "HilbertSchmidt.lean",
-      "original_sha256": "3e5863e2464730873bc37f9568fead75582550ec700291243bd9ebef349e2345",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/HilbertSchmidt.lean",
-      "flat_sha256": "e475b021cc9a0741f58c1b7e6fc4872c1972232e9f7c457d8bd22ea3e064e4f9"
-    },
-    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/MeasurementTransport.lean": {
-      "file": "MeasurementTransport.lean",
-      "original_sha256": "9402f7c92ea74107de492b4f7b59d8b4c8880ec5b8f87e6fbeebe068675b366c",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/MeasurementTransport.lean",
-      "flat_sha256": "f46ab075049a7d44e63d0aa2a76f9841838428aef57d35cc9f581d0edc004b67"
-    },
-    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/Model.lean": {
-      "file": "Model.lean",
-      "original_sha256": "a3abb24209f1f71ada35b39d3fbfcf356b6399e84e4da35ca30409dd09a851fb",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/Model.lean",
-      "flat_sha256": "a3abb24209f1f71ada35b39d3fbfcf356b6399e84e4da35ca30409dd09a851fb"
-    },
-    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/Purification.lean": {
-      "file": "Purification.lean",
-      "original_sha256": "f501f874db9b7df8b4ca65cb30a1c5218dc5d2998ad26a3577b83a2d978628a4",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/Purification.lean",
-      "flat_sha256": "b7e3e9b499ff355399a3a93a40b739dfc0c856f6c7ff617780424b335ef849ec"
+      "flat_sha256": "ccee8573fd59d38d6435066047867bba596fa8e0a7fafa3555bd0c0194149085"
     },
     "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/RelativeEntropy.lean": {
-      "file": "RelativeEntropy.lean",
+      "file": "Math/Probability/EntangledGames/RelativeEntropy.lean",
       "original_sha256": "57394268a223140549285cf7ca4d2e427ac6d1dc5ab4f8c587d04606643535ad",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/RelativeEntropy.lean",
-      "flat_sha256": "d8dd7d2802e319b1c1c14a9c22faaa4886473e169bd18384f600bbb17d481407"
-    },
-    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/Resolvent.lean": {
-      "file": "Resolvent.lean",
-      "original_sha256": "3dacecdf97f41e406e66c8282260ecaf6ac15c8f3490e063335c8610ae8b3c9f",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/Resolvent.lean",
-      "flat_sha256": "b8229de7fc139ce283a0577d28e171fbf4e9c1655d8be5ca6908bc8b2262accf"
+      "flat_sha256": "44fcaa2131443e6c2e44de3b0f70caf703eaf28edd8404ce128c7e1368bd1bd3"
     },
     "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/SamplingStrategy.lean": {
-      "file": "SamplingStrategy.lean",
+      "file": "Math/Probability/EntangledGames/SamplingStrategy.lean",
       "original_sha256": "3a5343b00588d9327320d0094b462b0c52386857cfbec0386561856f35708535",
       "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/SamplingStrategy.lean",
-      "flat_sha256": "8caddcad4692333d4f8954e83ccda48dfea9e97c0f793632215d59282180ff55"
-    },
-    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/SpectralBins.lean": {
-      "file": "SpectralBins.lean",
-      "original_sha256": "cd16e54f20f01fe5c496f5f1827482348aeb8ba3686d063dae86b4caf85a414b",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/SpectralBins.lean",
-      "flat_sha256": "3dd9f5f1983a15eabc66b7e37094eee6cd3be4792fae77db46388931e9ebbe32"
-    },
-    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/SpectralEntropy.lean": {
-      "file": "SpectralEntropy.lean",
-      "original_sha256": "27e3bfff2c6c57437e4123d99d4d2fe5e599503afde2601393a1480e9e02417b",
-      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/SpectralEntropy.lean",
-      "flat_sha256": "bf9ec6614053b9e370a2e2c951c792ade0f0d57e78d9461a48580e1d7cf982c1"
+      "flat_sha256": "6c1153e62d6f448744cf04b755318927883e17fb38710f93a2327e33935fbad4"
     },
     "spine/sources/external/math-openai/lean/OAI/Topology/CoarseAssembly/BlockOperators.lean": {
       "file": "BlockOperators.lean",
@@ -2895,6 +2757,144 @@
       "original_sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/ZeroEquivalence.lean",
       "flat_sha256": "8f0eecea4f024d5a540b191fdbfe3f53a0b1c2fd4c7e5106c3f9f14bcb0126fa"
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/Coefficients.lean": {
+      "file": "Math/AlgebraicTopology/Cohomology/Singular/Coefficients.lean",
+      "original_sha256": "dc3e9d234d1e9d6b53da346753f4815e037858c706e83fd3942d95a74042771c",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/AlgebraicTopology/Cohomology/Singular/Coefficients.lean",
+      "flat_sha256": "917ff4bb6bed5435113ebd89744a9212ace951100d0bd9de91bbb6a6aa070543"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/ComplexCovectorWedge.lean": {
+      "file": "Math/Analysis/CircleDomains/Sobolev/ComplexCovectorWedge.lean",
+      "original_sha256": "0864e5aef64627da20c7b93ca25d00f543f00e86a04cf412a5ed98491231efb5",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Sobolev/ComplexCovectorWedge.lean",
+      "flat_sha256": "0864e5aef64627da20c7b93ca25d00f543f00e86a04cf412a5ed98491231efb5"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/CorrelatedSampling.lean": {
+      "file": "Math/Probability/EntangledGames/CorrelatedSampling.lean",
+      "original_sha256": "59a6174eb432ff9944d463d95cd9733eb951ef175a28bfa258febe77a3f1bc22",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/CorrelatedSampling.lean",
+      "flat_sha256": "d247f445505c8e24f7bcb2191f6f15d1409b98d98eccfd719f2c0fbdf08e1957"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/DustCover.lean": {
+      "file": "Math/Analysis/CircleDomains/Selection/DustCover.lean",
+      "original_sha256": "7b30544dcd8f9daeea003bfef1a8938a8afabd639b0a484ef3eb7bcf1ac10864",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Selection/DustCover.lean",
+      "flat_sha256": "7b30544dcd8f9daeea003bfef1a8938a8afabd639b0a484ef3eb7bcf1ac10864"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/Basic.lean": {
+      "file": "Math/Probability/EntangledGames/Basic.lean",
+      "original_sha256": "341ba6684473c9a0adad0544adf51de3a03ef5c95638393f9b5d2632d813aba3",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/Basic.lean",
+      "flat_sha256": "71476e765d2cd617c61818add7227945ab89ac937764267b21e3425d59f0c0f5"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/EuclideanPlaneCoordinates.lean": {
+      "file": "Math/Analysis/CircleDomains/Topology/EuclideanPlaneCoordinates.lean",
+      "original_sha256": "77fc870972dd5d87d6b4e400eb2f08fee5cf63c82987d5c9f9be5e862e83db63",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Topology/EuclideanPlaneCoordinates.lean",
+      "flat_sha256": "77fc870972dd5d87d6b4e400eb2f08fee5cf63c82987d5c9f9be5e862e83db63"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/FiniteProbability.lean": {
+      "file": "Math/Probability/EntangledGames/FiniteProbability.lean",
+      "original_sha256": "aa710e00f334aaacb54cffee750ee1d0505f0da61e37786996b75f01471ffa0c",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/FiniteProbability.lean",
+      "flat_sha256": "0198cfb0305e03e781059d376f936ec8a8087a2af47bb7bd0abf5895be1de11a"
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/Functor.lean": {
+      "file": "Math/AlgebraicTopology/Cohomology/Singular/Functor.lean",
+      "original_sha256": "4a8cbc71b24b450f0123455a73eeeaf8bcb6495a335e4405aa7de26ce8d7a8ca",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/AlgebraicTopology/Cohomology/Singular/Functor.lean",
+      "flat_sha256": "a4fdb1e3251109e58084575c5b6b6fc6b49f0298140a4526b45de25a24740415"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/HilbertSchmidt.lean": {
+      "file": "Math/Probability/EntangledGames/HilbertSchmidt.lean",
+      "original_sha256": "3e5863e2464730873bc37f9568fead75582550ec700291243bd9ebef349e2345",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/HilbertSchmidt.lean",
+      "flat_sha256": "f2be729da4cef23921e8ac5b449098c2bd98e85bd51832911d7696b9a51d78f5"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/IncreasingMeasureLimit.lean": {
+      "file": "Math/Analysis/CircleDomains/Probability/IncreasingMeasureLimit.lean",
+      "original_sha256": "03efd18362674ae56625774e4e8d921502d1738610f206002c41c3d506956f5d",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Probability/IncreasingMeasureLimit.lean",
+      "flat_sha256": "03efd18362674ae56625774e4e8d921502d1738610f206002c41c3d506956f5d"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/IntegralLineAbsoluteContinuity.lean": {
+      "file": "Math/Analysis/CircleDomains/Sobolev/IntegralLineAbsoluteContinuity.lean",
+      "original_sha256": "dcc27145d4340e0e2514a7ecd608966c98b0e32e19297dcebf033bf01c0032f7",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Sobolev/IntegralLineAbsoluteContinuity.lean",
+      "flat_sha256": "dcc27145d4340e0e2514a7ecd608966c98b0e32e19297dcebf033bf01c0032f7"
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/LeftExactHomology.lean": {
+      "file": "Math/AlgebraicTopology/Cohomology/Singular/LeftExactHomology.lean",
+      "original_sha256": "82a4f446a7902f88e59e36530c9cf05e626f9b176953ff3cf027bf403782add8",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/AlgebraicTopology/Cohomology/Singular/LeftExactHomology.lean",
+      "flat_sha256": "82a4f446a7902f88e59e36530c9cf05e626f9b176953ff3cf027bf403782add8"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/LengthArea.lean": {
+      "file": "Math/Analysis/CircleDomains/LengthArea.lean",
+      "original_sha256": "d72400f513be1e69ca706e1adafbf992c8dafb9dbfde7976deb102421b926c79",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/LengthArea.lean",
+      "flat_sha256": "d72400f513be1e69ca706e1adafbf992c8dafb9dbfde7976deb102421b926c79"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/LineLIntegralAbsoluteContinuity.lean": {
+      "file": "Math/Analysis/CircleDomains/Sobolev/LineLIntegralAbsoluteContinuity.lean",
+      "original_sha256": "4e13d46183d5a587c6bf387c576f19a0a3cab280d1d264cb2e0d965a05d4aff1",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Sobolev/LineLIntegralAbsoluteContinuity.lean",
+      "flat_sha256": "14cf80d459ddcc5287fca96493af76908c60728d153f0a18637856388e2ff829"
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicGeometry/AbelianModuli/ReferenceFamily/LinearReflection.lean": {
+      "file": "Math/AlgebraicGeometry/AbelianModuli/ReferenceFamily/LinearReflection.lean",
+      "original_sha256": "dc400c6188c8b667efb2203bb327e7c22c164d27d24a81dc9d8593a5ad48658d",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/AlgebraicGeometry/AbelianModuli/ReferenceFamily/LinearReflection.lean",
+      "flat_sha256": "dc400c6188c8b667efb2203bb327e7c22c164d27d24a81dc9d8593a5ad48658d"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/MeasurementTransport.lean": {
+      "file": "Math/Probability/EntangledGames/MeasurementTransport.lean",
+      "original_sha256": "9402f7c92ea74107de492b4f7b59d8b4c8880ec5b8f87e6fbeebe068675b366c",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/MeasurementTransport.lean",
+      "flat_sha256": "78c0714b1e3061bd88680ea5c7b228723a27930633ece20f4c69fa8536c94eee"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/Model.lean": {
+      "file": "Math/Probability/EntangledGames/Model.lean",
+      "original_sha256": "a3abb24209f1f71ada35b39d3fbfcf356b6399e84e4da35ca30409dd09a851fb",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/Model.lean",
+      "flat_sha256": "a3abb24209f1f71ada35b39d3fbfcf356b6399e84e4da35ca30409dd09a851fb"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/NormalizedArgumentBasic.lean": {
+      "file": "Math/Analysis/CircleDomains/Modulus/NormalizedArgumentBasic.lean",
+      "original_sha256": "3192b8cc21b53a18d19a69683f953fe5bec3cf25c6e0d79d711fe854be0237cd",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/CircleDomains/Modulus/NormalizedArgumentBasic.lean",
+      "flat_sha256": "3192b8cc21b53a18d19a69683f953fe5bec3cf25c6e0d79d711fe854be0237cd"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/Purification.lean": {
+      "file": "Math/Probability/EntangledGames/Purification.lean",
+      "original_sha256": "f501f874db9b7df8b4ca65cb30a1c5218dc5d2998ad26a3577b83a2d978628a4",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/Purification.lean",
+      "flat_sha256": "c77dbed823d454a978973e67548c553ce50ed1d9e2a46cb36190568e47eae733"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/Resolvent.lean": {
+      "file": "Math/Probability/EntangledGames/Resolvent.lean",
+      "original_sha256": "3dacecdf97f41e406e66c8282260ecaf6ac15c8f3490e063335c8610ae8b3c9f",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/Resolvent.lean",
+      "flat_sha256": "04f48168435381a2e64e24393a50acc0588756a21fca647fc5101915666df5db"
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/Basic.lean": {
+      "file": "Math/AlgebraicTopology/Cohomology/Singular/Basic.lean",
+      "original_sha256": "1a641eb21a3089ec0b9f63c69b40c6e6aac52a1bedaf43aa9dcd690aaa1adaf5",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/AlgebraicTopology/Cohomology/Singular/Basic.lean",
+      "flat_sha256": "1a641eb21a3089ec0b9f63c69b40c6e6aac52a1bedaf43aa9dcd690aaa1adaf5"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/SpectralBins.lean": {
+      "file": "Math/Probability/EntangledGames/SpectralBins.lean",
+      "original_sha256": "cd16e54f20f01fe5c496f5f1827482348aeb8ba3686d063dae86b4caf85a414b",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/SpectralBins.lean",
+      "flat_sha256": "f3700fdc6772eb095ae7f30da6024df34089300884dbf5e9a8470388b1e4ffe1"
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/SpectralEntropy.lean": {
+      "file": "Math/Probability/EntangledGames/SpectralEntropy.lean",
+      "original_sha256": "27e3bfff2c6c57437e4123d99d4d2fe5e599503afde2601393a1480e9e02417b",
+      "upstream": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Probability/EntangledGames/SpectralEntropy.lean",
+      "flat_sha256": "0d3c75e83583d46f8aef3b93eea0447006f04eea509a8c8e204604d6b2e3455d"
     }
   },
   "retired": {
@@ -4309,8 +4309,8 @@
       ],
       "active_comparisons": [],
       "cited_lean_files": [
-        "CoherentFilters.lean",
-        "SamplingStrategy.lean",
+        "Math/Probability/EntangledGames/CoherentFilters.lean",
+        "Math/Probability/EntangledGames/SamplingStrategy.lean",
         "BornHermitianPsdDecomposition.lean",
         "CHSHNormAdmission.lean",
         "TensorMeasurements.lean",
@@ -4395,7 +4395,7 @@
       ],
       "active_comparisons": [],
       "cited_lean_files": [
-        "RelativeEntropy.lean",
+        "Math/Probability/EntangledGames/RelativeEntropy.lean",
         "BornHermitianTraceRepresentation.lean",
         "QuantumReadouts.lean",
         "EntropyDefs.lean"
@@ -5412,12 +5412,6 @@
     "ClosureSymmetry.lean": [
       "PresentationRelativity.lean"
     ],
-    "Coefficients.lean": [
-      "SingularBasic.lean"
-    ],
-    "CoherentFilters.lean": [
-      "SpectralBins.lean"
-    ],
     "CoherentPresentation2Groupoid.lean": [
       "WitnessedIdentityGroupoid.lean"
     ],
@@ -5443,7 +5437,7 @@
       "RegularLevelPeriodicParametrization.lean"
     ],
     "CompactTransverseField.lean": [
-      "ComplexCovectorWedge.lean",
+      "Math/Analysis/CircleDomains/Sobolev/ComplexCovectorWedge.lean",
       "SmoothContours.lean"
     ],
     "CompactVectorFieldFlow.lean": [
@@ -5456,9 +5450,6 @@
     "ComplexDimensionAndRungSymmetry.lean": [
       "RulerTransport.lean",
       "RungRegimesAndSectorWeights.lean"
-    ],
-    "ComponentControl.lean": [
-      "LengthArea.lean"
     ],
     "ComponentHolonomy.lean": [
       "NaturalSectionHolonomy.lean"
@@ -5500,9 +5491,6 @@
     "ConductivityCoefficient.lean": [
       "ConductivityContraction.lean"
     ],
-    "ConductivityContraction.lean": [
-      "EuclideanPlaneCoordinates.lean"
-    ],
     "ConfigurationNorm.lean": [
       "HitConfigurations.lean"
     ],
@@ -5541,9 +5529,6 @@
     ],
     "CorrectionOrigins.lean": [
       "TwoSidedCorrection.lean"
-    ],
-    "CorrelatedSampling.lean": [
-      "SamplingStrategy.lean"
     ],
     "CountTransport.lean": [
       "U1/DerivationBasic.lean"
@@ -5639,7 +5624,7 @@
       "DyadicTimes.lean"
     ],
     "DyadicPhysicalOccupation.lean": [
-      "IncreasingMeasureLimit.lean",
+      "Math/Analysis/CircleDomains/Probability/IncreasingMeasureLimit.lean",
       "PhysicalDyadicMonotone.lean"
     ],
     "WitnessedDifference/F2/DyadicSchedules.lean": [
@@ -5681,9 +5666,6 @@
     ],
     "EndogenousFidelityGenerator.lean": [
       "FidelityClosure.lean"
-    ],
-    "EntangledGamesBasic.lean": [
-      "Model.lean"
     ],
     "Erasure.lean": [
       "U1/DerivationBasic.lean"
@@ -5750,9 +5732,6 @@
       "DaggerObserverPairing.lean",
       "RawFractionArithmetic.lean"
     ],
-    "FiniteProbability.lean": [
-      "CorrelatedSampling.lean"
-    ],
     "FiniteProcessComposition.lean": [
       "FiniteStateEffectReadout.lean",
       "GaussianIntQuantumReadout.lean"
@@ -5769,9 +5748,6 @@
     "FixedReader.lean": [
       "WarrantHistories.lean"
     ],
-    "Functor.lean": [
-      "Coefficients.lean"
-    ],
     "FundamentalCalculus.lean": [
       "IntervalDomain.lean"
     ],
@@ -5787,7 +5763,7 @@
     ],
     "GenericLevelTopology.lean": [
       "CoreCrossing.lean",
-      "DustCover.lean"
+      "Math/Analysis/CircleDomains/Selection/DustCover.lean"
     ],
     "GenesisConstruction.lean": [
       "GenerativeHistoryCompression.lean"
@@ -5820,9 +5796,6 @@
     ],
     "HigherStructure.lean": [
       "PrimitivePassage.lean"
-    ],
-    "HilbertSchmidt.lean": [
-      "MeasurementTransport.lean"
     ],
     "HilbertSum.lean": [
       "BlockOperators.lean",
@@ -5913,9 +5886,6 @@
     "LevelQuotient.lean": [
       "GenericLevelTopology.lean"
     ],
-    "LineLIntegralAbsoluteContinuity.lean": [
-      "IntegralLineAbsoluteContinuity.lean"
-    ],
     "LipschitzArclengthBounds.lean": [
       "PathLengthMeasure.lean"
     ],
@@ -5927,9 +5897,6 @@
     ],
     "LipschitzMappedCost.lean": [
       "LipschitzMappedArclength.lean"
-    ],
-    "LocalArgumentBranch.lean": [
-      "NormalizedArgumentBasic.lean"
     ],
     "LocalCalculus.lean": [
       "ConstructiveOrderedField.lean"
@@ -5983,9 +5950,6 @@
     "MeanVisits.lean": [
       "MomentLawBounds.lean",
       "VisitCounts.lean"
-    ],
-    "MeasurementTransport.lean": [
-      "Purification.lean"
     ],
     "Mention.lean": [
       "U1/DerivationBasic.lean"
@@ -6200,7 +6164,7 @@
       "AffinePhysicalTimeMeasure.lean"
     ],
     "PhysicalPlaneCoordinates.lean": [
-      "EuclideanPlaneCoordinates.lean",
+      "Math/Analysis/CircleDomains/Topology/EuclideanPlaneCoordinates.lean",
       "PotentialRectangleACL.lean"
     ],
     "PhysicalSubpaths.lean": [
@@ -6243,7 +6207,7 @@
       "CountablePhysicalCost.lean"
     ],
     "PotentialLineRegularity.lean": [
-      "LineLIntegralAbsoluteContinuity.lean",
+      "Math/Analysis/CircleDomains/Sobolev/LineLIntegralAbsoluteContinuity.lean",
       "PotentialPhysicalPaths.lean"
     ],
     "PotentialPhysicalPaths.lean": [
@@ -6349,9 +6313,6 @@
       "Inertia.lean",
       "U1/DerivationBasic.lean"
     ],
-    "Purification.lean": [
-      "SpectralEntropy.lean"
-    ],
     "Math/PhaseKernels/QiMatrixCayley.lean": [
       "Math/PhaseKernels/CayleyStep.lean",
       "WitnessedDifference/FiniteHermitianization.lean"
@@ -6428,9 +6389,6 @@
       "PathOccupation.lean",
       "TagCodeSpace.lean"
     ],
-    "Reflection.lean": [
-      "LinearReflection.lean"
-    ],
     "Refusal.lean": [
       "Inertia.lean",
       "U1/DerivationBasic.lean",
@@ -6490,9 +6448,6 @@
       "ObsDescent.lean",
       "RelativeCompression.lean"
     ],
-    "RelativeEntropy.lean": [
-      "FiniteProbability.lean"
-    ],
     "RenamingStructure.lean": [
       "Attachment.lean"
     ],
@@ -6544,9 +6499,6 @@
       "SummarySufficiency.lean",
       "WitnessedDifference/FiniteHermitianization.lean"
     ],
-    "Resolvent.lean": [
-      "EntangledGamesBasic.lean"
-    ],
     "ResponsePrices.lean": [
       "MinimalityF.lean",
       "Rounds.lean",
@@ -6583,9 +6535,6 @@
     "RungSuccessionAndReachability.lean": [
       "ComplexDimensionAndRungSymmetry.lean"
     ],
-    "SamplingStrategy.lean": [
-      "CoherentFilters.lean"
-    ],
     "ScalarQuotientDescent.lean": [
       "ClosedMapDescent.lean"
     ],
@@ -6609,12 +6558,9 @@
       "StalkExactnessAt.lean"
     ],
     "SheafSections.lean": [
-      "LeftExactHomology.lean",
+      "Math/AlgebraicTopology/Cohomology/Singular/LeftExactHomology.lean",
       "SheafQuasiIso.lean",
       "Stalk.lean"
-    ],
-    "SingularPresheaf.lean": [
-      "Functor.lean"
     ],
     "SmallPhysicalDisks.lean": [
       "ComponentLocalization.lean",
@@ -6628,7 +6574,7 @@
       "JordanExteriors.lean"
     ],
     "SmoothPlaneSobolev.lean": [
-      "EuclideanPlaneCoordinates.lean",
+      "Math/Analysis/CircleDomains/Topology/EuclideanPlaneCoordinates.lean",
       "SobolevRepresentative.lean"
     ],
     "SobolevRepresentative.lean": [
@@ -6636,12 +6582,6 @@
     ],
     "math/Computation/SourceCoding.lean": [
       "math/Computation/BinaryCoding.lean"
-    ],
-    "SpectralBins.lean": [
-      "HilbertSchmidt.lean"
-    ],
-    "SpectralEntropy.lean": [
-      "Resolvent.lean"
     ],
     "SphereChartLipschitz.lean": [
       "SphereLevels.lean"
@@ -6674,9 +6614,6 @@
     ],
     "Stalk.lean": [
       "SingularPresheaf.lean"
-    ],
-    "StalkExactnessAt.lean": [
-      "SingularBasic.lean"
     ],
     "Succession.lean": [
       "Core.lean"
@@ -6957,6 +6894,69 @@
     ],
     "U1/BypassContact.lean": [
       "U1/FixedCueResponse.lean"
+    ],
+    "Math/Probability/EntangledGames/SamplingStrategy.lean": [
+      "Math/Probability/EntangledGames/CoherentFilters.lean"
+    ],
+    "ComponentControl.lean": [
+      "Math/Analysis/CircleDomains/LengthArea.lean"
+    ],
+    "ConductivityContraction.lean": [
+      "Math/Analysis/CircleDomains/Topology/EuclideanPlaneCoordinates.lean"
+    ],
+    "LocalArgumentBranch.lean": [
+      "Math/Analysis/CircleDomains/Modulus/NormalizedArgumentBasic.lean"
+    ],
+    "Reflection.lean": [
+      "Math/AlgebraicGeometry/AbelianModuli/ReferenceFamily/LinearReflection.lean"
+    ],
+    "SingularPresheaf.lean": [
+      "Math/AlgebraicTopology/Cohomology/Singular/Functor.lean"
+    ],
+    "StalkExactnessAt.lean": [
+      "Math/AlgebraicTopology/Cohomology/Singular/Basic.lean"
+    ],
+    "Math/AlgebraicTopology/Cohomology/Singular/Coefficients.lean": [
+      "Math/AlgebraicTopology/Cohomology/Singular/Basic.lean"
+    ],
+    "Math/Probability/EntangledGames/CoherentFilters.lean": [
+      "Math/Probability/EntangledGames/SpectralBins.lean"
+    ],
+    "Math/Probability/EntangledGames/CorrelatedSampling.lean": [
+      "Math/Probability/EntangledGames/SamplingStrategy.lean"
+    ],
+    "Math/Probability/EntangledGames/Basic.lean": [
+      "Math/Probability/EntangledGames/Model.lean"
+    ],
+    "Math/Probability/EntangledGames/FiniteProbability.lean": [
+      "Math/Probability/EntangledGames/CorrelatedSampling.lean"
+    ],
+    "Math/AlgebraicTopology/Cohomology/Singular/Functor.lean": [
+      "Math/AlgebraicTopology/Cohomology/Singular/Coefficients.lean"
+    ],
+    "Math/Probability/EntangledGames/HilbertSchmidt.lean": [
+      "Math/Probability/EntangledGames/MeasurementTransport.lean"
+    ],
+    "Math/Analysis/CircleDomains/Sobolev/LineLIntegralAbsoluteContinuity.lean": [
+      "Math/Analysis/CircleDomains/Sobolev/IntegralLineAbsoluteContinuity.lean"
+    ],
+    "Math/Probability/EntangledGames/MeasurementTransport.lean": [
+      "Math/Probability/EntangledGames/Purification.lean"
+    ],
+    "Math/Probability/EntangledGames/Purification.lean": [
+      "Math/Probability/EntangledGames/SpectralEntropy.lean"
+    ],
+    "Math/Probability/EntangledGames/RelativeEntropy.lean": [
+      "Math/Probability/EntangledGames/FiniteProbability.lean"
+    ],
+    "Math/Probability/EntangledGames/Resolvent.lean": [
+      "Math/Probability/EntangledGames/Basic.lean"
+    ],
+    "Math/Probability/EntangledGames/SpectralBins.lean": [
+      "Math/Probability/EntangledGames/HilbertSchmidt.lean"
+    ],
+    "Math/Probability/EntangledGames/SpectralEntropy.lean": [
+      "Math/Probability/EntangledGames/Resolvent.lean"
     ]
   },
   "host_imports": {
@@ -7065,10 +7065,6 @@
     "CompactVectorFieldFlow.lean": [
       "Mathlib.Geometry.Manifold.IntegralCurve.UniformTime"
     ],
-    "ComplexCovectorWedge.lean": [
-      "Mathlib.Analysis.Complex.Basic",
-      "Mathlib.Analysis.Normed.Operator.NormedSpace"
-    ],
     "ComponentControl.lean": [
       "Mathlib.Tactic.Linarith",
       "Mathlib.Topology.MetricSpace.Pseudo.Defs"
@@ -7112,20 +7108,12 @@
     "Definitions.lean": [
       "Mathlib"
     ],
-    "DustCover.lean": [
-      "Mathlib.Topology.MetricSpace.Bounded",
-      "Mathlib.Topology.Separation.DisjointCover"
-    ],
     "DyadicPartition.lean": [
       "Mathlib.Analysis.SpecificLimits.Basic",
       "Mathlib.Topology.MetricSpace.Thickening"
     ],
     "EmbeddedPathTags.lean": [
       "Mathlib.Topology.Order.IntermediateValue"
-    ],
-    "EuclideanPlaneCoordinates.lean": [
-      "Mathlib.Analysis.Calculus.ContDiff.Operations",
-      "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace"
     ],
     "FiberConstants.lean": [
       "Mathlib.Analysis.InnerProductSpace.l2Space"
@@ -7158,13 +7146,6 @@
       "Mathlib.Analysis.InnerProductSpace.l2Space",
       "Mathlib.Topology.Algebra.InfiniteSum.Real"
     ],
-    "IncreasingMeasureLimit.lean": [
-      "Mathlib.MeasureTheory.Integral.Lebesgue.Countable",
-      "Mathlib.MeasureTheory.Measure.GiryMonad"
-    ],
-    "IntegralLineAbsoluteContinuity.lean": [
-      "Mathlib.MeasureTheory.Function.AbsolutelyContinuous"
-    ],
     "JordanContours.lean": [
       "Mathlib.Analysis.Normed.Module.Connected",
       "Mathlib.Analysis.Normed.Module.RCLike.Real",
@@ -7175,22 +7156,8 @@
       "Mathlib.Analysis.Normed.Module.Ball.Pointwise",
       "Mathlib.Topology.Separation.DisjointCover"
     ],
-    "LeftExactHomology.lean": [
-      "Mathlib.Algebra.Homology.ShortComplex.Abelian",
-      "Mathlib.Algebra.Homology.ShortComplex.PreservesHomology",
-      "Mathlib.CategoryTheory.Abelian.Basic",
-      "Mathlib.CategoryTheory.Preadditive.AdditiveFunctor"
-    ],
-    "LengthArea.lean": [
-      "Mathlib"
-    ],
     "LevelFlowCoordinate.lean": [
       "Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv"
-    ],
-    "LinearReflection.lean": [
-      "Mathlib.LinearAlgebra.BilinearForm.Basic",
-      "Mathlib.Tactic.Abel",
-      "Mathlib.Tactic.Ring"
     ],
     "LipschitzArclengthBounds.lean": [
       "Mathlib.MeasureTheory.Measure.Hausdorff"
@@ -7212,17 +7179,11 @@
     "MeanVisits.lean": [
       "Mathlib.Probability.Kernel.MeasurableLIntegral"
     ],
-    "Model.lean": [
-      "Mathlib"
-    ],
     "MooreReduction.lean": [
       "Mathlib.Topology.Compactification.OnePoint.Sphere"
     ],
     "Nonseparation.lean": [
       "Mathlib.Topology.Connected.LocallyConnected"
-    ],
-    "NormalizedArgumentBasic.lean": [
-      "Mathlib.Analysis.SpecialFunctions.Complex.Circle"
     ],
     "OuterContours.lean": [
       "Mathlib.Order.Preorder.Finite"
@@ -7301,13 +7262,6 @@
     ],
     "SheafSections.lean": [
       "Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing"
-    ],
-    "SingularBasic.lean": [
-      "Mathlib.Algebra.Category.ModuleCat.Abelian",
-      "Mathlib.Algebra.Category.ModuleCat.Products",
-      "Mathlib.Algebra.Homology.Opposite",
-      "Mathlib.AlgebraicTopology.SingularHomology.Basic",
-      "Mathlib.CategoryTheory.Limits.Shapes.Opposites.Products"
     ],
     "SingularPresheaf.lean": [
       "Mathlib.Algebra.Homology.Functor",
@@ -7404,6 +7358,52 @@
     ],
     "RationalQubitCarrier.lean": [
       "Std"
+    ],
+    "Math/Analysis/CircleDomains/Sobolev/ComplexCovectorWedge.lean": [
+      "Mathlib.Analysis.Complex.Basic",
+      "Mathlib.Analysis.Normed.Operator.NormedSpace"
+    ],
+    "Math/Analysis/CircleDomains/Selection/DustCover.lean": [
+      "Mathlib.Topology.MetricSpace.Bounded",
+      "Mathlib.Topology.Separation.DisjointCover"
+    ],
+    "Math/Analysis/CircleDomains/Topology/EuclideanPlaneCoordinates.lean": [
+      "Mathlib.Analysis.Calculus.ContDiff.Operations",
+      "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace"
+    ],
+    "Math/Analysis/CircleDomains/Probability/IncreasingMeasureLimit.lean": [
+      "Mathlib.MeasureTheory.Integral.Lebesgue.Countable",
+      "Mathlib.MeasureTheory.Measure.GiryMonad"
+    ],
+    "Math/Analysis/CircleDomains/Sobolev/IntegralLineAbsoluteContinuity.lean": [
+      "Mathlib.MeasureTheory.Function.AbsolutelyContinuous"
+    ],
+    "Math/AlgebraicTopology/Cohomology/Singular/LeftExactHomology.lean": [
+      "Mathlib.Algebra.Homology.ShortComplex.Abelian",
+      "Mathlib.Algebra.Homology.ShortComplex.PreservesHomology",
+      "Mathlib.CategoryTheory.Abelian.Basic",
+      "Mathlib.CategoryTheory.Preadditive.AdditiveFunctor"
+    ],
+    "Math/Analysis/CircleDomains/LengthArea.lean": [
+      "Mathlib"
+    ],
+    "Math/AlgebraicGeometry/AbelianModuli/ReferenceFamily/LinearReflection.lean": [
+      "Mathlib.LinearAlgebra.BilinearForm.Basic",
+      "Mathlib.Tactic.Abel",
+      "Mathlib.Tactic.Ring"
+    ],
+    "Math/Probability/EntangledGames/Model.lean": [
+      "Mathlib"
+    ],
+    "Math/Analysis/CircleDomains/Modulus/NormalizedArgumentBasic.lean": [
+      "Mathlib.Analysis.SpecialFunctions.Complex.Circle"
+    ],
+    "Math/AlgebraicTopology/Cohomology/Singular/Basic.lean": [
+      "Mathlib.Algebra.Category.ModuleCat.Abelian",
+      "Mathlib.Algebra.Category.ModuleCat.Products",
+      "Mathlib.Algebra.Homology.Opposite",
+      "Mathlib.AlgebraicTopology.SingularHomology.Basic",
+      "Mathlib.CategoryTheory.Limits.Shapes.Opposites.Products"
     ]
   },
   "coverage": {

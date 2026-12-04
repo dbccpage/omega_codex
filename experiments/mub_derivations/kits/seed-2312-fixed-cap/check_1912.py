@@ -29,6 +29,12 @@ def clique_count_and_intersection(adj):
     return count, {i for i in range(len(adj)) if count and common >> i & 1}
 
 
+def check_saved(saved, regenerated, name):
+    for key in ("bins", "cap_bins", "outside_bins", "overlap_floor", "direct", "final"):
+        if saved[key] != regenerated[key]:
+            raise ValueError(f"{name}: saved {key} differs from geometry replay")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("cwt", type=Path)
@@ -41,7 +47,11 @@ def main():
         ((15, 16, 29, 13, 11), "seed-1912-second-16", 1716, 1453, 120027, 0, set(),
          "b655ad35dcb9f5b90faa9525d1f233f7ebb73965c2ba4d7848d2a60081d2f113"),
     ]
-    saved_graphs = Path(__file__).resolve().parent / "graphs"
+    kit = Path(__file__).resolve().parent
+    narrow = [json.loads(line) for line in (kit / "neighbors-expanded.jsonl").read_text().splitlines()]
+    wide = json.loads((kit / "seed-1912-second-16.json").read_text())
+    saved = {record["cell"]: record for record in [*narrow, wide]}
+    saved_graphs = kit / "graphs"
     for widths, name, inside, vertices, edges, count, common, digest in cases:
         with TemporaryDirectory() as tmp:
             row = fixed_cap.check_cell(
@@ -49,6 +59,9 @@ def main():
                 base_half=widths,
             )
             raw = gzip.decompress((Path(tmp) / "seed-1912.json.gz").read_bytes())
+        if name == wide["cell"] and wide["half_widths"] != list(widths):
+            raise ValueError("saved second-coordinate cap width differs")
+        check_saved(saved[name], row, name)
         assert raw == gzip.decompress((saved_graphs / (name + ".json.gz")).read_bytes())
         adjacency = [int(bits, 16) for bits in json.loads(raw)]
         direct = row["direct"]

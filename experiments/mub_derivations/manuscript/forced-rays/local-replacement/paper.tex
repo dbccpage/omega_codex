@@ -1,0 +1,381 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,microtype,xcolor}
+\usepackage[margin=0.92in]{geometry}
+\usepackage[colorlinks=true,urlcolor=blue!48!black,linkcolor=black]{hyperref}
+\hypersetup{pdftitle={Local witnesses for six-dimensional mutually unbiased bases},pdfauthor={Jeremy H. Carroll}}
+\pdftrailerid{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+\newcommand{\CWT}{Cárdenes Wuttig and Tindall}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\RR}{\mathbb R}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Local witnesses for six-dimensional\\[2pt] mutually unbiased bases}\\[0.65em]
+{\large Jeremy H. Carroll}\\[0.2em]
+Omega Codex \quad $\cdot$ \quad Research draft
+\end{center}
+
+\textbf{Abstract.}
+Given two bases unbiased to the same reference pair in $\mathbb C^6$, we seek
+two rays whose squared overlap differs from $1/6$. On two Fourier--Diţă
+tiles the choice depends only on three possible four-bit records. Six
+unordered cases select one of two products of phase regions. A rational
+bound on a single squared modulus certifies a strict gap throughout each
+product, $1/40$ on the reflected tile and $1/64$ near Fourier. An independent
+ray cover extends the latter to the entrywise Fourier neighborhood of
+radius $1/200$, which contains the $3/2000$ collars of all parameter pairs
+in $[-1/2048,1/2048]^2$. On five closed seed balls of \CWT, one common
+phase box meets every completion and gives squared overlap at least $25/144$.
+On three of these balls five colors suffice to verify the hitting property
+on the original atlas bins. Each conclusion specifies its reference domain.
+
+\section{What the ray witnesses}
+
+Fix the standard basis and a Hadamard basis $H$ in $\mathbb C^6$.
+A completing basis is orthonormal and its squared overlaps with both
+reference bases are all $1/6$. Every ray in it is flat in the standard
+coordinates. Fix its first phase to zero and write
+\[
+ x(t)=6^{-1/2}(1,e^{2\pi i t_1/192},\dots,e^{2\pi i t_5/192}),
+ \qquad t\in(\RR/192\ZZ)^5 .
+\]
+Let circular distance be measured in these grid units. Center both boxes
+at $c=(128,14,0,126,114)$. Write $K$ for the closed box with half-widths
+$(15,16,29,13,11)$ and $\widehat K$ for the one with half-widths
+$(16,16,32,16,16)$. This uses the same coordinate order on each
+labelled chart.
+
+\textbf{Local theorem.}
+For every $H$ on one of the original seed balls $1912,1923,2206,2312,2343$,
+represented in its checked chart, every completing basis meets $K$.
+Consequently the represented pair cannot belong to a quartet. The geometric
+input is the whole-ball enclosure and initial ray-bin cover of \CWT~\cite{cwt}.
+The finite parts of the proof are given in Sections 2 and 3.
+
+\textit{Overlap and exclusion.}
+For $x,y\in\widehat K$, four phase differences have absolute value
+at most $\pi/3$ and the fifth at most $2\pi/3$, modulo $2\pi$. Thus
+\[
+ 6|\langle x,y\rangle|
+ \ \ge\ \Re(6\langle x,y\rangle)
+ \ \ge\ 1+4\cos(\pi/3)+\cos(2\pi/3)=5/2 .
+\]
+Squaring yields $25/144$. Once a completing basis $B$ and a completing
+basis $D$ each meet $K\subset\widehat K$, the two hitting rays furnish
+a cross overlap above $1/6$. This argument uses the same region for
+both bases belonging to the same reference pair. A change of row
+monomial representative transports $B,D$ and the region together
+and preserves every squared overlap.
+
+\newpage
+\section{The exterior on five whole balls}
+
+For each named ball we load its original atlas record, certify the C1
+enclosure and use CWT's whole-ball normal-form parameters to generate
+the Stage C closed ray bins. A bin with midpoint $t$ lies in $K$ if,
+for each coordinate $j$, the circular distance from $t_j$ to $c_j$
+plus one is at most the $j$th half-width. The extra unit is the bin's
+half-width. A basis avoiding $K$ can use only bins left by this cut,
+including any bins that straddle the boundary.
+
+Cluster the remaining bins. First certify that no cluster can contain
+two orthogonal rays. Join distinct clusters if the edge test still
+allows orthogonality between rays they contain. A basis avoiding $K$
+would occupy six distinct vertices with all fifteen edges. A search
+over such candidate cliques is exhaustive even when some edges in this
+graph cannot be realized by rays. The table records two reconstructions
+on the same bin stream and cut. Both give zero exterior six-cliques
+in every row.
+
+\begin{center}
+\begin{tabular}{r r r r r r}
+\toprule
+Seed & Bins & Inside $K$ & Exterior labels & Stage C edges & Integer edges\\
+\midrule
+1912 & 44,913 & 1,716 & 1,453 & 120,027 & 120,308\\
+1923 & 45,379 & 1,693 & 1,480 & 120,028 & 120,310\\
+2206 & 18,561 & 396 & 709 & 32,313 & 32,380\\
+2312 & 13,473 & 182 & 551 & 21,373 & 21,421\\
+2343 & 25,128 & 366 & 916 & 56,282 & 56,403\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+CWT's direct orthogonality tests give the first edge column. For the
+second, let $q_j$ be the six center phasors for a pair of clusters,
+$S=\sum_j q_j$, and $R$ the sum of their radii in centered Euclidean
+phase distance, in turns. If orthogonality is possible, then every real
+support direction $w\in\RR^2$ obeys
+\begin{align*}
+ w\cdot S&\le 2\pi R\sqrt{6}\,|w|,\\
+ w\cdot S&\le 2\pi R\Big(\sum_j (w\cdot i q_j)^2\Big)^{1/2}
+                 +2\pi^2 R^2|w|.
+\end{align*}
+These follow by applying $|e^{it}-1|\le |t|$ and
+$|e^{it}-1-it|\le t^2/2$ to the centered displacement and using
+Cauchy--Schwarz. A common rotation leaves orthogonality invariant.
+The integer checker takes one bounded direction per pair, encloses
+the trigonometric values with rational series, and rounds both bounds
+outwards. It checks the diagonal as well. Greedy independent classes
+supply an upper bound on the size of any clique in a remaining search
+branch. A planted six-clique is a positive control.
+
+\textbf{Seed 1923 reconciled.}
+Keeping the second half-width at 15 gives 1,646 inside bins and 1,483
+exterior labels. The Stage C and integer graphs then have 120,547 and
+120,828 edges. Matching by their full cluster centers shows that the
+integer graph contains 281 additional edges and every Stage C edge.
+At width 16 the corresponding excess is 282. The 47 bins newly inside
+change the clustering. The replay supplies all 563 differing pairs
+with their centers.
+
+\newpage
+\section{Three replacements on the original Stage C inputs}
+
+The original atlas also supplies a direct enclosure from the stored
+center, tangent frame, tangential radius and normal error of each ball.
+Its surviving bin stream differs from the one in Section 2. To compare
+local tests on identical inputs, we use the original
+\texttt{seedcert.stage\_c\_args}, retain the capped Frobenius bound used in
+\texttt{stagec.stage\_c}, and check the regenerated midpoint bytes.
+For the following three streams we assign every exterior bin to a label
+and give each label one of five colors. Every two rays assigned the
+same color have nonzero inner product. Six mutually orthogonal rays
+outside $K$ would then require six colors. This proves the hitting
+property without constructing a possible-unbiased graph or searching
+for a clique.
+
+\begin{center}
+\begin{tabular}{r r r r r r}
+\toprule
+Seed & Direct bins & Inside $K$ & Exterior labels & Same-color pairs & CWT steps\\
+\midrule
+2206 & 19,015 & 409 & 2,115 & 455,753 & 1,148,621\\
+2312 & 13,956 & 186 & 558 & 33,409 & 160,159\\
+2343 & 27,348 & 403 & 2,375 & 609,479 & 4,153,743\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textit{Integer check of a color.}
+For five wrapped midpoint differences $d_j$ in ticks, prepend $d_0=0$.
+Removing their mean gives squared centered distance
+\[
+   Q(d)/(6\cdot192^2),\qquad Q(d)=6\sum_{j=0}^5 d_j^2-
+             \Big(\sum_{j=0}^5 d_j\Big)^2 .
+\]
+For the error within one bin $\max Q=29$. This convex quadratic attains
+a maximum at a corner of the five-cube. The five varying signs there have
+odd sum, whose least absolute value is one. For a label let $A$ be the
+largest $Q$ from its first assigned midpoint to any assigned midpoint.
+A covering radius in turns is $(\sqrt A+\sqrt{29})/(192\sqrt6)$.
+The assignment includes every exterior bin exactly once and the verifier
+recomputes $A$.
+
+For two labels let $r_1,r_2$ be these radii. Orthogonality would imply
+$|S|\le 2\pi\sqrt6(r_1+r_2)$, by the first-order bound above.
+The checker lower-bounds $|S|^2=6+2\sum_{j<k}\cos(\theta_j-\theta_k)$
+on the integer center grid and squares an upper bound on the right side.
+For the cosine table it uses $\pi<355/113$, reduction by symmetry, and
+the degree-22 lower Taylor polynomial. The grid point at $\pi$ is
+handled exactly. A strict gap certifies nonorthogonality. All same-color
+pairs, including the diagonal, pass in Python and in a separate Lean
+integer checker. The color arrays contain 5,048 bytes. The package also
+includes the owners and bins needed to check what those colors mean.
+
+The two baseline replays used the same prepared Stage C arguments as each
+replacement. For 2206, 2312 and 2343 the original test took respectively
+20.90--21.03, 2.58--3.14 and 74.06--76.06 seconds on this machine.
+The replacements, including generation of the same surviving bins, took
+3.17--3.23, 1.18--1.25 and 3.60--3.71 seconds. These are local elapsed
+times for two runs on one machine. Common enclosure preparation and
+discovery of the certificates are outside both timings. A same-color
+comparison and an upstream search step are different operations.
+
+\newpage
+\section{Where a common region stops working}
+
+At the standard Fourier pair, Grassl's classification gives 48 eligible
+rays~\cite{grassl}. Exact arithmetic on these rays gives 16 orthogonal
+six-subsets. An eight-ray set hits each once and has no internal
+unbiased pair. Eight disjoint bases force cardinality at least eight.
+Several overlaps within that set lie \emph{below} $1/6$.
+This differs from the one-sided overlap bound for the five seed balls.
+Carroll's Fourier certificate and its explicit phases are in the
+accompanying project~\cite{carroll}.
+
+There is a finite obstruction to using a single safe set at a coarser
+resolution. The deposited Fourier--Diţă tile has 68 labels, 310 candidate
+orthogonal six-cliques and no two candidates with all cross pairs possibly
+unbiased. Yet the following three cliques obstruct a common safe set of
+labels (zero-based indices):
+\[
+\begin{split}
+ &(0,1,20,21,42,43),\\[-1pt]
+ &(4,5,26,27,50,51),\\[-1pt]
+ &(6,7,30,31,54,55).
+\end{split}
+\]
+Every one of the $6^3=216$ selections has at least one possibly-unbiased
+pair in the saved graph. A safe set meeting all three would give a
+selection with none. This obstruction belongs to that edge relation.
+A sharper box comparison can certify additional safe pairs.
+
+\textbf{From one region to two products.}
+A product $L\times R$ certifies a gap for any ray in $L$ against any
+ray in $R$. Allowing two such products lets different completing bases
+supply different sides. We use that extra choice on two whole parameter
+tiles in Section 5. The deposited labels remain fixed while the coordinatewise phase differences
+supply the cross-overlap bounds.
+
+\textbf{Relation to earlier work.} \CWT\ supply the global classification
+and local enclosures~\cite{cwt}. OpenAI's direct test searches for two
+orthogonal six-cliques with all 36 cross overlaps compatible~\cite{oai}.
+Jaswal uses a single six-clique test for existence of a third basis
+\cite{jaswal}. Here the search is restricted to the exterior of a
+specified safe region. Its failure forces every completion to hit that
+region and excludes any pair of completions there. Global coverage and
+a comparison of full verification costs remain open for this method.
+
+\newpage
+\section{Two region products on closed Fourier--Diţă tiles}
+
+Let $F^{\mathsf T}(a,b)$ denote the unscaled Fourier--Diţă matrix in the
+pinned turn coordinates~\cite{tiles}. Let $H$ differ from a matrix on a
+tile below by at most $3/2000$ in each real and imaginary entry.
+For any two orthonormal bases $B,D$ individually unbiased to the
+standard basis and to the columns of $H/\sqrt6$, there exist
+$u\in B$, $v\in D$ with $\bigl|\,|\langle u,v\rangle|^2-1/6\,\bigr|>\eta$.
+
+\begin{center}
+\begin{tabular}{lccrrr}
+\toprule
+Tile & $a$ & $b$ & Labels & Six-cliques & $\eta$\\
+\midrule
+Reflected & $[-7/128,-5/96]$ & $[11/96,15/128]$ & 51 & 12 & $1/40$\\
+Near Fourier & $[-1/4096,0]$ & $[0,1/4096]$ & 68 & 310 & $1/64$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textit{A Fourier-centered extension.}
+At row 1 and column 3 (zero-based) the entry is $e^{2\pi i a}$.
+At the near endpoint its imaginary part moves by $\sin(2\pi/4096)>3/2000$.
+Even the unperturbed tile extends outside that centered box.
+A separate cover at $a=b=0$ passes for independent perturbations of
+$1/200$ to each real and imaginary entry. Since $|e^{2\pi it}-1|\le2\pi|t|$
+and $2\pi/2048+3/2000<1/200$, it covers the full collared square
+$[-1/2048,1/2048]^2$, sixteen times the original near-tile area.
+It also covers any ordered normalized basis within maximum column distance
+$1/500$ of the center, since $\sqrt6/500<1/200$. For $r=3u+v$, $c=3s+t$,
+the permutations $j=3u+2v$, $k=3s+4t$ modulo six identify this center with
+the standard Fourier matrix.
+
+\textit{Which product supplies the rays?}
+Write a candidate's hits as four bits in order $L_1,R_1,L_2,R_2$.
+The multiplicities of $1100,0111,1011$ are $(3,9,0)$ and $(86,160,64)$.
+A candidate of type $1100$ supplies whichever side of product 1 its partner
+needs. If neither has this type, both meet both sides of product 2. For
+$0111$ paired with $1011$ either product works. This proves all six unordered
+type cases. The 78 and 48,205 individual candidate pairings follow by counting.
+
+\begin{center}\small
+\begin{tabular}{lll}
+\toprule
+Region & Reflected label indices & Near-Fourier label indices\\
+\midrule
+$L_1$ & 24,41 & 8,10,21,23,41\\
+$R_1$ & 0,1,13,15,24,27,39,41,50 & 1,3,7,13,15,28,29,32,33,51,52,63,67\\
+$L_2$ & 17,18,27,32,33,39,48 & 3,5,36,39,55,59,65,67\\
+$R_2$ & 17,18,27,32,33,39,48 & 27,31,35,45,47,56,60,65\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textit{One squared modulus.}
+For the five coordinatewise phase differences and $\Delta_0=0$, let
+$v_j=e^{2\pi i\Delta_j}$, regarded as a real two-vector. Then
+\[
+ 36|\langle u,v\rangle|^2=Q(v_0,\ldots,v_5),
+ \qquad Q=6+2\sum_{j<k} v_j\cdot v_k .
+\]
+An arc with midpoint angle $m$ and half-width $r<\pi/2$ in radians
+lies in the triangle with vertices $e^{i(m-r)}$, $e^{i(m+r)}$ and $e^{im}/\cos r$.
+The chord and the two endpoint tangents bound this triangle.
+Since $Q$ is affine in each vector, its extrema on the product of triangles
+occur at vertex tuples. The fixed zeroth coordinate leaves at most $3^5$
+tuples. Rational cosine bounds give $Q<6-36\eta$ or $Q>6+36\eta$ throughout
+each product of two labels. Of 67 ordered instances on the reflected tile,
+48 fall below and 19 above. Near Fourier the split is 90 and 39 out of 129.
+The smallest certified gaps exceed $0.0264424$ and $0.0163618$.
+Real and imaginary interval sums alone recover all candidate orthogonal
+six-cliques. The original projection checks remain available for comparison.
+
+\newpage
+\section{Which parts of the witness extend?}
+
+\textit{Projected ray coverage.}
+Fix the first four free phases. In column $c$ write the sum as
+$A_c+b_c z$, $z=x+iy$ the remaining unit phasor. Its constraint becomes
+$p_c x+q_c y=t_c$, with $p_c=2\Re(\overline A_c b_c)$,
+$q_c=-2\Im(\overline A_c b_c)$ and $t_c=6-|A_c|^2-|b_c|^2$.
+For $D=p_c^2+q_c^2>0$, the possible points are
+\[
+ (x,y)=\bigl(t_c(p_c,q_c)\ \pm\sqrt{D-t_c^2}\,(-q_c,p_c)\bigr)/D .
+\]
+A negative discriminant excludes the column. At zero the branches coincide.
+On each closed four-dimensional cell the checker takes the union of fifth-phase
+arcs from labels covering all four ranges. It bounds both branches on the
+complement, with the same $(x,y)$ constrained by all six columns. Any
+unresolved cell splits in one of the four base coordinates. Both original
+collars pass, with 817,679 and 295,330 terminal cells. The five-dimensional
+check of the larger $1/200$ Fourier box uses 1,560,813 terminals. Exact input
+bounds and negative controls are in the replay. Despite the lower cell counts,
+the projected verifier took longer on both original inputs.
+
+\textit{When one product fails.}
+On either specified 64-direction possible-unbiased graph, require one product
+$L\times R$ to handle every pair, including $(C,C)$. Each candidate $C$
+must then hit both sides. On each tile two given candidates $A,B$ supply
+36 possible choices of $x\in A\cap L$, $y\in B\cap L$. For every choice the
+certificate supplies a candidate all of whose labels have an edge to $x$ or
+$y$, so it misses $R$. The two products in Section 5 attain this lower bound.
+Two different physical bases may have the same six labels. If any label is
+shared, its width below $1/8$ turn already gives $\Re\sum v_j>7/2$.
+Allowing this extra test leaves only 59 and 24,967 disjoint label-set pairs.
+The minimum above counts products for the original graph-only task.
+
+\textit{A boundary for extension.}
+At $(a,b)=(1/2,0)$ swap Fourier rows 1 and 4. The correspondingly permuted
+product ray $(1,i)\otimes(1,\omega,\omega)/\sqrt6$, $\omega=e^{2\pi i/3}$,
+is unbiased to both references. Its dephased turns are
+$(0,7/12,1/3,1/4,1/3,7/12)$. Its coordinatewise circular sup-distance
+from the two label unions is $155/1536$ and $5/24$ turns, respectively.
+Thus a global chart argument using these labels must transport its coordinates
+or change its cover. For a hypothetical quartet $H_{ij}=\sqrt6 B_i^*B_j$,
+one of the six transitions landing in a certified chart would suffice.
+The identities $H_{ij}H_{jk}=\sqrt6 H_{ik}$ share the intermediate basis
+gauge. Universal landing remains open for this method.
+
+\textit{Verification.}
+Python and Lean independently evaluated the 196 square-root-free product
+tests. Lean also checks the type cases and the conditional four-basis theorem.
+Continuous ray coverage is certified by integer computations with mathematical
+soundness arguments. Its end-to-end Mathlib integration remains open.
+Fugu Ultra v2.0 and Astra 6.2 assisted with earlier certificate discovery.
+
+{\small
+\begin{thebibliography}{9}\setlength{\itemsep}{0pt}
+\bibitem{cwt} M. Cárdenes Wuttig and J. Tindall,
+\href{https://github.com/JoeyT1994/NoFourMUBS/tree/ab10f340db18562797139a8e8cd2abc72aaf9fb4}{NoFourMUBS, proof, seed atlas and Stage C}, revision \texttt{ab10f340}.
+\bibitem{oai} OpenAI, \href{https://github.com/openai/math/tree/main/preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026}{The maximum number of mutually unbiased bases in dimension six}, \S6.
+\bibitem{jaswal} M. Jaswal, \href{https://manvirjaswal.github.io/papers/mub-triplets/jaswal-mub6-triplets.pdf}{dimension-six MUB triplets}, p.~18.
+\bibitem{grassl} M. Grassl, \href{https://arxiv.org/abs/quant-ph/0406175}{On SIC-POVMs and MUBs in dimension 6}, Theorem~2.
+\bibitem{carroll} J. H. Carroll, \href{https://github.com/dbccpage/omega_codex/tree/c4ab577e0b439645a0b7fcb53dab04fa0c7441f6/experiments/mub_derivations}{Omega Codex MUB derivations}, Fourier witness and fixed-cap replay.
+\bibitem{tiles} Omega Codex, \href{https://github.com/dbccpage/omega_codex/tree/68bf90c0f9fe2a04ff6f778a1254cb29b6b5d90f/fm/lean/MUB}{reflected Fourier--Diţă slice and interval soundness}, revision \texttt{68bf90c0f9}. The accompanying two-page note \emph{Two pairs of phase regions} specifies the four label unions on each tile.
+\end{thebibliography}}
+\end{document}
