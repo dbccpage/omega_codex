@@ -31,7 +31,7 @@
     {
       "content_sha256": "66cb3367a331c062fc1b456a05abcb84a58975058764d7a7afbc7e937779b98a",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Counting.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/Counting.lean",
       "role": "document_reference"
     }
   ],

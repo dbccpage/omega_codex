@@ -22,9 +22,9 @@ Created the unified TFQM monograph package inside `atlas/archive/006_quantum_mec
   - [`dag/derivations/`](../../../../dag/derivations/tfqm/README.md) (`dag/derivations/tfqm/`, `dag/derivations/integration/tfqm/*`, `dag/derivations/28_majorana/`, `dag/derivations/qm_problem_and_proof_atlas.md`, `dag/derivations/evidence/lean_receipts/`)
   - [`atlas/tfqm_migration.md`](../../../tfqm_migration.md)
   - [`atlas/reconstruction_tfqm.tsv`](../../../reconstruction_tfqm.tsv)
-  - [`atlas/archive/quantum_like_files/finite_carriers_to_born.md`](../../quantum_like_files/finite_carriers_to_born.md)
-  - [`atlas/archive/quantum_like_files/finite_dynamics_and_action.md`](../../quantum_like_files/finite_dynamics_and_action.md)
-  - [`atlas/archive/quantum_like_files/finite_quantum_mechanics.md`](../../quantum_like_files/finite_quantum_mechanics.md)
+  - [`docs/finite_carriers_to_born.md`](docs/finite_carriers_to_born.md) (moved from `atlas/archive/quantum_like_files/`)
+  - [`docs/finite_dynamics_and_action.md`](docs/finite_dynamics_and_action.md) (moved from `atlas/archive/quantum_like_files/`)
+  - [`docs/finite_quantum_mechanics.md`](docs/finite_quantum_mechanics.md) (moved from `atlas/archive/quantum_like_files/`)
 
 ### 3. Code Relocation (`atlas/archive/quantum_like_files/code/` → Package `code/python/` & `code/rust/`)
 
@@ -77,3 +77,13 @@ Note: the pre-edit SHA-256 above (`page_wootters_tsirelson_wigner_control.py`: `
 1. Export standalone package-local `code/tests/`, `lean4/` snapshot (`lakefile.toml`, `axiom_report.txt`), `docs/` companion sheets (`descriptions.md`, `references.md`, `keywords.md`), and interactive notebooks if packaging an external release deposit.
 2. Build publication LaTeX/PDF (`paper.tex`, `paper.pdf`) via `apps/codex_papers` once local verification is scheduled.
 3. Generate `MANIFEST.sha256` and `SHA256SUMS` after author sign-off.
+
+### 7. Docs Relocation (`atlas/archive/quantum_like_files/` → Package `docs/`, 2026-12-03)
+
+Moved the remaining five Markdown files out of `atlas/archive/quantum_like_files/` into [`docs/`](docs/finite_quantum_mechanics.md) and deleted the empty `atlas/archive/quantum_like_files/` directory:
+
+- [`docs/finite_carriers_to_born.md`](docs/finite_carriers_to_born.md) (byte-identical)
+- [`docs/finite_dynamics_and_action.md`](docs/finite_dynamics_and_action.md) (byte-identical)
+- [`docs/finite_quantum_mechanics.md`](docs/finite_quantum_mechanics.md) (relative link on line 557 updated for the new depth)
+- [`docs/finite_quantum_mechanics_claim_ledger.md`](docs/finite_quantum_mechanics_claim_ledger.md) (byte-identical)
+- [`docs/references.md`](docs/references.md) (relative links to `fermion_sign_on_finite_graphs.md`, `FermionSignOrbits.lean`, and `code/rust/sign_controls.rs` updated)

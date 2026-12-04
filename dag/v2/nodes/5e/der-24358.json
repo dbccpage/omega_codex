@@ -26,7 +26,7 @@
     {
       "content_sha256": "43a7b1cbdbc4d346dd4bf7cbdcf06379db12ea65ae9ffe4e04cd126d48493670",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FiniteConsequences.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/FiniteConsequences.lean",
       "role": "document_reference"
     }
   ],

@@ -709,7 +709,10 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
         "fm/lean/Math/Computation/**",
         "fm/lean/Math/DitaTorus/**", "fm/lean/Math/FiniteToContinuum/**",
         "fm/lean/Math/NumberTheory/**", "fm/lean/Math/PhaseKernels/**",
-        "fm/lean/Math/ProjectionObstruction/CAQD/**",
+        "fm/lean/Math/ProjectionObstruction/**", "fm/lean/Math/ProjectionObstruction.lean",
+        "fm/lean/Handoffs/**", "fm/lean/LGGR/**", "fm/lean/Compatibility/**",
+        "fm/lean/Archive/Reasoning/**", "fm/lean/U1/Archive/N19L57G1/**",
+        "fm/lean/MUB/SzollosiLaurentPairing.lean",
     ] {
         assert!(lean_paths.iter().any(|watched| watched == path), "unwatched root Lean input: {path}");
     }
@@ -748,7 +751,7 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     let s4_paths = list_of(s4, "paths");
     for path in ["code/rust/atpu/atpu_c5/**", "code/rust/autop/autop_s1/**", "code/rust/autop/autop_s2/**",
                  "operations/cicd/receipts/computation_archive_007/s4_circuit_lean_receipt.json",
-                 "operations/cicd/receipts/mub_math_workspace/firmware/**"] {
+                 "operations/cicd/receipts/computation_archive_007/firmware/**"] {
         assert!(s4_paths.iter().any(|watched| watched == path), "unwatched S4 input: {path}");
     }
 }

@@ -37,7 +37,7 @@
     {
       "content_sha256": "562f82c34e62c01d42ef677cad9329ccb210f121f6123a685603a0cdb8b67d3f",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/RenamingStructure.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/RenamingStructure.lean",
       "role": "document_reference"
     }
   ],

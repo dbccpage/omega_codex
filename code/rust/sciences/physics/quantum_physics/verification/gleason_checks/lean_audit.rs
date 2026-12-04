@@ -3,8 +3,8 @@
 //! AuthorityEffect: None. This reads Lean source text and a Lean output file; it does not run
 //! Lean and establishes no mathematical claim.
 //!
-//! The Gleason modules are not default Lake targets, so a green default build says nothing about
-//! them. This audit makes their kernel check explicit:
+//! The historical TFQM producer owns the Gleason Lake targets. From that checkout, generate
+//! the compiler transcript with its pinned toolchain before updating its receipt.
 //!
 //! ```text
 //! gleason-checks lean-audit inventory          # declarations, full Unicode names
@@ -12,6 +12,13 @@
 //! cd lean4 && lake build <the targets> && lake env lean .audit/GleasonAudit.lean > ../audit.txt 2>&1
 //! gleason-checks lean-audit verify --lean-output audit.txt
 //! gleason-checks lean-audit update --lean-output audit.txt   # maintainer: re-pin
+//! ```
+//!
+//! Omega imports the TFQM sources, project inputs and receipt. From the Omega root, replay
+//! the archived compiler output with the following command.
+//!
+//! ```text
+//! gleason-checks lean-audit verify --root . --lean-output dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/lean_output.stdout.txt
 //! ```
 //!
 //! `inventory` reads the module sources, strips comments, follows `namespace`, `section`,
@@ -38,8 +45,8 @@
 //! expectation's `modules` and `dependencies` must equal [`MODULES`] and [`DEPENDENCIES`].
 //!
 //! The expectation file is `dag/derivations/evidence/lean_receipts/gleason_lean_audit.json`.
-//! `update` rewrites it from the current sources and a passing Lean output; it is a maintainer
-//! action recorded in version control.
+//! The TFQM producer's `update` rewrites it from that project's sources and passing output.
+//! Omega preserves the imported receipt for replay.
 //!
 //! # Parity with the Python audit
 //!
@@ -73,7 +80,7 @@
 //!   `lean4/` and `dag/`. The Python used the checkout its script was in, wherever it was run.
 
 use crate::json::Json;
-use crate::lean_source::{splitlines, strip_lean_comments};
+use crate::lean_source::{input_bytes, regular_bytes, splitlines, strip_lean_comments, SourceMap};
 use crate::{Check, CheckError};
 use regex::{Captures, Regex};
 use serde_json::Value;
@@ -571,18 +578,90 @@ fn module_path(name: &str) -> String {
     format!("lean4/{name}.lean")
 }
 
-/// TFQM owns a Lake project in lean4/. Omega builds its lean4/ sources from the root.
+const TFQM_BUILD: [&str; 3] = ["lean4/lean-toolchain", "lean4/lake-manifest.json", "lean4/lakefile.lean"];
+const OMEGA_BUILD: [&str; 3] = ["lean-toolchain", "lake-manifest.json", "lakefile.toml"];
+const ARCHIVE_PROJECT: &str = "dag/derivations/integration/tfqm/gleason_build_inputs";
+const ARCHIVE_LAKE_SOURCE: &str = "lean4/DerivationSources/Integration/Tfqm/GleasonBuildInputs/lakefile.lean";
+const DAG_LAYOUT: &str = "dag/derivation_layout.tsv";
+
+/// New expectations bind the active project. Verification replays the host named in its pins.
 fn build_inputs(root: &Path) -> [&'static str; 3] {
     if !root.join("lean4/lakefile.lean").is_file() && root.join("lakefile.toml").is_file() {
-        ["lean-toolchain", "lake-manifest.json", "lakefile.toml"]
+        OMEGA_BUILD
     } else {
-        ["lean4/lean-toolchain", "lean4/lake-manifest.json", "lean4/lakefile.lean"]
+        TFQM_BUILD
     }
+}
+
+/// Omega records the imported Lakefile in both its DAG layout and its Lean receipt moves.
+fn imported_lakefile(root: &Path) -> Check<Option<&'static str>> {
+    if !root.join("lakefile.toml").is_file() {
+        return Ok(None);
+    }
+    let archive = root.join(ARCHIVE_PROJECT);
+    let previous = format!("{ARCHIVE_PROJECT}/lakefile.lean");
+    let missing = || CheckError(format!("missing {previous} relocation in {DAG_LAYOUT}"));
+    let Some(bytes) = regular_bytes(root, DAG_LAYOUT)? else {
+        return if archive.exists() { Err(missing()) } else { Ok(None) };
+    };
+    let layout = std::str::from_utf8(&bytes).map_err(|e| CheckError(format!("invalid {DAG_LAYOUT}: {e}")))?;
+    let mut rows = layout.lines().filter_map(|line| line.split_once('\t')).filter(|(old, _)| *old == previous);
+    let Some((_, row)) = rows.next() else {
+        return if archive.exists() { Err(missing()) } else { Ok(None) };
+    };
+    let current = codex_check_common::current_lean_source(ARCHIVE_LAKE_SOURCE);
+    let mut fields = row.split('\t');
+    let (owner, blob, kind) = (fields.next(), fields.next(), fields.next());
+    if rows.next().is_some() || fields.next().is_some() || owner != Some(current) || current == ARCHIVE_LAKE_SOURCE
+        || kind != Some("lean-source") || !blob.is_some_and(|id| id.len() == 40 && id.bytes().all(|b| b.is_ascii_hexdigit())) {
+        return err(format!("ambiguous or invalid {previous} relocation in {DAG_LAYOUT}"));
+    }
+    Ok(Some(current))
+}
+
+fn archived_input(root: &Path, key: &str, lakefile: &str) -> Check<Vec<u8>> {
+    let previous = format!("{ARCHIVE_PROJECT}/{}", key.trim_start_matches("lean4/"));
+    let owner = if key == "lean4/lakefile.lean" { lakefile } else { &previous };
+    let bytes = regular_bytes(root, owner)?.ok_or_else(|| CheckError(format!("cannot read archived {key} at {owner}")))?;
+    let legacy_source = (key == "lean4/lakefile.lean").then_some(ARCHIVE_LAKE_SOURCE);
+    for copy in [Some(previous.as_str()), Some(key), legacy_source].into_iter().flatten() {
+        if copy != owner && regular_bytes(root, copy)?.is_some_and(|other| other != bytes) {
+            return err(format!("conflicting archived project bytes for {key} at {owner} and {copy}"));
+        }
+    }
+    Ok(bytes)
+}
+
+/// The historical Spine receipt consumes Development without carrying its hash. On Omega's
+/// replay host, verify that dependency against the TFQM producer's own audit sheet.
+pub(crate) fn verify_imported_dependency(root: &Path, key: &str, bytes: &[u8]) -> Check<()> {
+    if imported_lakefile(root)?.is_none() {
+        return Ok(());
+    }
+    const PRODUCER_AUDIT: &str = "dag/derivations/tfqm/derivations/evidence/lean_receipts/gleason_lean_audit.json";
+    #[derive(serde::Deserialize)]
+    struct ProducerSheet {
+        pins: SourceMap,
+        #[serde(flatten)]
+        metadata: serde_json::Map<String, Value>,
+    }
+    let raw = regular_bytes(root, PRODUCER_AUDIT)?.ok_or_else(|| CheckError(format!("missing producer audit {PRODUCER_AUDIT}")))?;
+    let sheet: ProducerSheet = serde_json::from_slice(&raw).map_err(|e| CheckError(format!("invalid {PRODUCER_AUDIT}: {e}")))?;
+    let mut errors = Vec::new();
+    check_expectation_fields(rx()?, &Value::Object(sheet.metadata), &mut errors);
+    if !errors.is_empty() || !TFQM_BUILD.iter().all(|path| sheet.pins.0.contains_key(*path)) {
+        return err(format!("invalid TFQM producer audit {PRODUCER_AUDIT}: {errors:?}"));
+    }
+    let digest = hex::encode(Sha256::digest(bytes));
+    if sheet.pins.0.get(key) != Some(&digest) {
+        return err(format!("missing or stale TFQM producer pin for {key} in {PRODUCER_AUDIT}"));
+    }
+    Ok(())
 }
 
 /// A source file as text, with universal newlines.
 fn read(root: &Path, rel: &str) -> Check<String> {
-    let text = std::fs::read_to_string(root.join(rel)).map_err(|e| CheckError(format!("cannot read {rel}: {e}")))?;
+    let text = String::from_utf8(input_bytes(root, rel)?).map_err(|e| CheckError(format!("cannot read {rel}: {e}")))?;
     Ok(universal_newlines(&text))
 }
 
@@ -644,14 +723,25 @@ pub fn unpinned_imports(root: &Path) -> Check<Vec<String>> {
 }
 
 pub fn pins(root: &Path) -> Check<Vec<(String, String)>> {
-    let paths: Vec<String> = all_modules().map(module_path).chain(build_inputs(root).into_iter().map(str::to_owned)).collect();
-    paths
-        .into_iter()
-        .map(|p| {
-            let bytes = std::fs::read(root.join(&p)).map_err(|e| CheckError(format!("cannot read {p}: {e}")))?;
-            Ok((p, hex::encode(Sha256::digest(&bytes))))
-        })
-        .collect()
+    pins_for_project(root, build_inputs(root))
+}
+
+fn pins_for_project(root: &Path, project: [&str; 3]) -> Check<Vec<(String, String)>> {
+    let mut result = Vec::new();
+    for key in all_modules().map(module_path) {
+        let bytes = input_bytes(root, &key)?;
+        result.push((key, hex::encode(Sha256::digest(bytes))));
+    }
+    let archive = if project == TFQM_BUILD { imported_lakefile(root)? } else { None };
+    for key in project {
+        let bytes = if let Some(lakefile) = archive {
+            archived_input(root, key, lakefile)?
+        } else {
+            input_bytes(root, key)?
+        };
+        result.push((key.to_owned(), hex::encode(Sha256::digest(bytes))));
+    }
+    Ok(result)
 }
 
 /// Every `#print axioms` report, by declaration, in order of first appearance.
@@ -762,8 +852,12 @@ pub struct Sources {
 
 impl Sources {
     pub fn read(root: &Path) -> Check<Sources> {
+        Self::read_for_project(root, build_inputs(root))
+    }
+
+    fn read_for_project(root: &Path, project: [&str; 3]) -> Check<Sources> {
         Ok(Sources {
-            pins: pins(root)?,
+            pins: pins_for_project(root, project)?,
             inventory: inventory(root).map_err(|e| e.0),
             scan: forbidden_tokens(root).and_then(|f| Ok((f, unpinned_imports(root)?))).map_err(|e| e.0),
         })
@@ -772,7 +866,10 @@ impl Sources {
 
 /// Every reason the Lean output and sources fail the expectation; empty means the audit passes.
 pub fn verify(root: &Path, lean_output: &str, expectation: &Value) -> Check<Vec<String>> {
-    verify_sources(&Sources::read(root)?, lean_output, expectation)
+    let historical = expectation.get("pins").and_then(Value::as_object)
+        .is_some_and(|pins| TFQM_BUILD.iter().all(|key| pins.contains_key(*key)));
+    let project = if historical { TFQM_BUILD } else { build_inputs(root) };
+    verify_sources(&Sources::read_for_project(root, project)?, lean_output, expectation)
 }
 
 /// [`verify`] on sources already read.
@@ -1064,6 +1161,9 @@ pub fn run(root: &Path, command: &Command) -> Check<(String, bool)> {
 }
 
 fn update(root: &Path, lean_output: &str, rel: &str) -> Check<(String, bool)> {
+    if imported_lakefile(root)?.is_some() {
+        return err("Omega replays the imported TFQM receipt. Run lean-audit update in the TFQM producer checkout with fresh compiler output.".to_owned());
+    }
     let exp = expectation(root)?;
     let errors = verify(root, lean_output, &exp.to_value())?;
     if !errors.is_empty() {

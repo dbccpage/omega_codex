@@ -1,2 +1,21 @@
 # Keep the MUB(6) snapshot byte-identical to its atlas source on every checkout.
 mub6/** -text -whitespace
+
+# Preserve the source editions on checkouts that translate text by default.
+kits/** -text
+manuscript/** -text
+evidence/** -text
+docs/omega-extension/** -text
+code/rust/omega-comparison/** -text
+code/python/d10/** -text
+archive/originals/** -text -diff -whitespace
+archive/omega-extension.gitattributes -text
+kits/LICENSE-CC-BY-4.0 -whitespace
+
+# Mirrored source and fixture bytes participate in dual-home verification.
+lean4/MUB/** -text
+lean4/Tfqm/** -text
+code/rust/mub_n6_cover/** -text
+code/rust/mub_n6_cover/DESIGN.md -whitespace
+code/rust/mub_math/** -text
+code/rust/mub_math/openai_bridge.rs whitespace=-blank-at-eof

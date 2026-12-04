@@ -32,7 +32,7 @@
     {
       "content_sha256": "77811bd27d616e745e302504305963c5ca428a5d370e0a2f266cbcac42d79ab4",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Composing.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/Composing.lean",
       "role": "document_reference"
     }
   ],

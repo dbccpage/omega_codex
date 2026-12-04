@@ -142,6 +142,22 @@ fn check_digest(path: &Path, expected: &str) -> Result<(), ReplayError> {
 // Current checkouts store the repeated inputs in the July packet. Older
 // standalone roots expose the original paths only.
 fn extension_path(root: &Path, relative: &str) -> PathBuf {
+    if root.join("kits/isolated-wall").is_dir() {
+        let path = Path::new(relative);
+        if let Ok(member) = path.strip_prefix(EXPORT) {
+            return root.join("kits/isolated-wall").join(member);
+        }
+        match relative {
+            D10_PHASE => return root.join("kits/d10-upgrade/d10_extension/evidence/d10_phase_a_460_20260620.json"),
+            D10_FINDINGS => return root.join("kits/d10-upgrade/d10_extension/FINDINGS.md"),
+            D10_CENSUS => return root.join("evidence/d10/d10_clifford_census_20260728.json"),
+            QUADRANT => return root.join("evidence/t0/mub6_quadrant_cell_vector_cover_20260728.json"),
+            _ => {}
+        }
+        if let Ok(member) = path.strip_prefix("mub_d10_wall") {
+            return root.join("code/python/d10").join(member);
+        }
+    }
     let member = match relative {
         D10_PHASE => "evidence/d10_phase_a_460_20260620.json",
         D10_FINDINGS => "FINDINGS.md",
@@ -157,7 +173,7 @@ fn extension_path(root: &Path, relative: &str) -> PathBuf {
 
 /// Verify the bytes of the published export and the extension's inputs.
 pub fn check_invariant_systems_inputs(root: &Path) -> Result<InputManifestReplay, ReplayError> {
-    let export = root.join(EXPORT);
+    let export = extension_path(root, EXPORT);
     let manifest = export.join("SHA256SUMS");
     check_digest(
         &manifest,
@@ -303,7 +319,7 @@ pub fn replay_invariant_systems(root: &Path) -> Result<InvariantSystemsReplay, R
         replay_indirect_wall_attainment().map_err(|error| ReplayError::Check(error.into()))?;
     let product_ceilings =
         replay_product_ceilings().map_err(|error| ReplayError::Check(error.into()))?;
-    let transport = check_transport_receipt_at(&root.join(TRANSPORT));
+    let transport = check_transport_receipt_at(&extension_path(root, TRANSPORT));
     if transport.status != LocalTransportStatus::ReceiptChecked {
         return Err(ReplayError::Check(format!(
             "transport receipt: {:?}",
@@ -324,7 +340,7 @@ pub fn replay_invariant_systems(root: &Path) -> Result<InvariantSystemsReplay, R
         "Native 460-digit Phase A reproduced the recorded values and 77 bounded search results"
             .into(),
     );
-    let wall = replay_pinned_wall_certificate(&root.join(EXPORT).join("evidence"))
+    let wall = replay_pinned_wall_certificate(&extension_path(root, EXPORT).join("evidence"))
         .map_err(ReplayError::Check)?;
     if wall.weakest_margin_row != 23 || !wall.published_margin_bracket_reproduced {
         return Err(ReplayError::Check(

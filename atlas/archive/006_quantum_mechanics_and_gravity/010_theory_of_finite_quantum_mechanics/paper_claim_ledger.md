@@ -8,7 +8,7 @@
 
 **Version:** 1.0.0-draft · **Date:** 2026-12-03
 
-**Pinned Sources:** TFQM upstream `be848a5c3858ec1babe9201464bfc3cb66a2413a` · Omega Codex checkout `9e370b253c45c44d32215640ce85e678d7726d35` · Upstream crosswalk [`atlas/reconstruction_tfqm.tsv`](../../../reconstruction_tfqm.tsv) · Canonical TFQM DAG [`dag/derivations/tfqm/derivation_dag.json`](../../../../dag/derivations/tfqm/derivation_dag.json) · Historical FQM ledger [`finite_quantum_mechanics_claim_ledger.md`](../../quantum_like_files/finite_quantum_mechanics_claim_ledger.md) (`834` reconciled source rows).
+**Pinned Sources:** TFQM upstream `be848a5c3858ec1babe9201464bfc3cb66a2413a` · Omega Codex checkout `9e370b253c45c44d32215640ce85e678d7726d35` · Upstream crosswalk [`atlas/reconstruction_tfqm.tsv`](../../../reconstruction_tfqm.tsv) · Canonical TFQM DAG [`dag/derivations/tfqm/derivation_dag.json`](../../../../dag/derivations/tfqm/derivation_dag.json) · Historical FQM ledger [`finite_quantum_mechanics_claim_ledger.md`](docs/finite_quantum_mechanics_claim_ledger.md) (`834` reconciled source rows).
 
 ---
 

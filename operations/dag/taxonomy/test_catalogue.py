@@ -5,6 +5,7 @@ import io
 import json
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 try:
     from operations.dag.taxonomy import catalogue
@@ -362,8 +363,78 @@ class TestCatalogue(unittest.TestCase):
         blobs["source-blob"] += b"\n"
         _, counts = catalogue.render_lean_source_bindings(inventory, nodes, tracked, blobs)
         self.assertEqual(counts["source-digest-mismatch"], 1)
+        blobs["receipt-blob"] = json.dumps({"source": None, "source_sha256": saved_digest}).encode()
+        _, counts = catalogue.render_lean_source_bindings(inventory, nodes, tracked, blobs)
+        self.assertEqual(counts["source-path-mismatch"], 1)
         _, counts = catalogue.render_lean_source_bindings(inventory, nodes, {}, {})
         self.assertEqual(counts["missing-source-or-receipt"], 1)
+
+    def test_lean_estate_covers_both_roots_and_uses_root_relative_naming(self):
+        tracked = {"fm/lean/Math/Thing.lean", "lean4/Legacy/Good.lean",
+                   "fm/lean/Math/mixed_case.lean", "fm/lean/README.md"}
+        estate, _, _, folders = catalogue.render_estate(tracked, {}, set(), {})
+        entries = {r["path"]: r for r in rows(estate)}
+        self.assertEqual(set(entries), tracked)
+        self.assertEqual({r["estate"] for r in entries.values()}, {"lean"})
+        self.assertEqual(entries["fm/lean/Math/Thing.lean"]["name_style"], "pascal-case")
+        self.assertEqual(entries["lean4/Legacy/Good.lean"]["name_style"], "pascal-case")
+        self.assertEqual(entries["fm/lean/Math/mixed_case.lean"]["name_style"], "mixed-or-other")
+        self.assertEqual(entries["fm/lean/README.md"]["name_style"], "")
+        self.assertEqual({r["path"]: r["tracked_files_below"] for r in rows(folders)},
+                         {"fm/lean": "3", "fm/lean/Math": "2", "lean4": "1", "lean4/Legacy": "1"})
+
+    def test_symlink_digest_and_gitlink_are_excluded_from_proof_sources_in_both_git_modes(self):
+        link, executable, submodule = "fm/lean/Link.lean", "fm/lean/Real.lean", "fm/lean/Sub.lean"
+        receipt = "dag/derivations/receipt.json"
+        metadata = [("120000", "blob", "link-oid", link), ("100755", "blob", "src-oid", executable),
+                    ("160000", "commit", "sub-oid", submodule), ("100644", "blob", "rec-oid", receipt)]
+        target_name = b"Real.lean"
+        blobs = {"src-oid": b"theorem t : True := trivial", "link-oid": target_name,
+                 "rec-oid": json.dumps({"source": link, "source_sha256": catalogue.sha256(target_name.decode())}).encode()}
+        for rev in ("HEAD", None):
+            with self.subTest(rev=rev):
+                entries = "".join((f"{mode} {kind} {oid}" if rev else f"{mode} {oid} 0")
+                                  + f"\t{name}\0" for mode, kind, oid, name in metadata).encode()
+                with patch.object(catalogue, "git", side_effect=[b"{}", entries] if rev else [entries]), \
+                     patch.object(Path, "read_text", return_value="{}"):
+                    _, tracked, _, regular = catalogue._load_graph_sources(rev)
+                self.assertEqual(set(tracked), {link, executable, submodule, receipt})
+                self.assertEqual(regular, {executable: "src-oid", receipt: "rec-oid"})
+                inventory = [{"module": "Link", "source": link, "receipt": receipt}]
+                table, counts = catalogue.render_lean_source_bindings(inventory, {}, regular, blobs)
+                self.assertEqual(counts, {"missing-source-or-receipt": 1})
+                self.assertEqual(rows(table)[0]["source_sha256_in_git"], "")
+                estate, _, _, _ = catalogue.render_estate(set(tracked), {}, set(), {})
+                self.assertIn(link, {r["path"] for r in rows(estate)})
+
+    def test_relocated_receipt_requires_exact_bytes_and_same_node_and_source(self):
+        old, new = "lean4/Test.lean", "fm/lean/Math/Test.lean"
+        receipt = "dag/derivations/test.json"
+        paths = {new: "src", receipt: "rec", "dag/derivations/lean_receipt_relocations.json": "route"}
+        proof = b"theorem test : True := trivial"
+        data = {"src": proof, "rec": json.dumps({"source": old, "source_sha256": catalogue.sha256(proof.decode())}).encode(),
+                "route": json.dumps({old: new}).encode()}
+        tree = catalogue._CatalogueSourceTree(paths, data)
+        placements = catalogue.ContractBindings(tree)
+        inventory = [{"module": "Test", "source": old, "receipt": receipt}]
+        nodes = {"DER-1": {"artifacts": {"lean_file": old, "receipt_json": receipt}},
+                 "DER-2": {"artifacts": {"lean_file": old, "receipt_json": "another-receipt.json"}}}
+        for pin_status, artifact_status, estate_status in (
+                ("relocated-source-and-digest-match", "verified-relocation", "verified-relocation"),
+                ("source-digest-mismatch", "source-digest-mismatch", "no-direct-reference")):
+            with self.subTest(pin_status=pin_status):
+                table, counts, routes = catalogue._lean_binding_index(inventory, nodes, tree, placements)
+                self.assertEqual(counts[pin_status], 1)
+                row, = rows(table)
+                self.assertEqual((row["registered_source"], row["current_source"], row["source_in_receipt"]),
+                                 (old, new, old))
+                self.assertEqual(routes, {("DER-1", old): (new, artifact_status)})
+                # Even an identical-file relocation for another artifact cannot witness this node's proof.
+                refs, _, estate, _, _, _ = catalogue.render_files(nodes, set(paths), {old: new}, lean_placements=routes)
+                self.assertEqual({(r["dag_ids"], r["resolution"]) for r in rows(refs) if r["path"] == old},
+                                 {("DER-1", artifact_status), ("DER-2", "missing-from-tree")})
+                self.assertEqual(next(r for r in rows(estate) if r["path"] == new)["dag_registration"], estate_status)
+                data["src"] += b"!"
 
     def test_subject_view_keeps_subject_roles_and_implementation_roles_separate(self):
         source = "lean4/Some.lean"

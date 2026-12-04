@@ -1,28 +1,222 @@
 """Compare independent exact Python calculations with JSON from the Rust CLI."""
+import argparse
+import copy
+import shutil
+from fractions import Fraction
 import json
-from pathlib import Path
+import os
 import subprocess
-import sys
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from zipfile import ZipFile
 
+import classification_records
+import ct_seed_geometry as geometry
+import exceptional
+import family_bounds
+from mub_invariant_systems import CANONICAL, COLLECTION, available_homes, command
+import quaternionic_obstructions
 import reference
-
-RUNNER = Path(__file__).with_name("mub_invariant_systems.py")
 
 
 def compare(arguments):
     expected = reference.report(arguments)
-    output = subprocess.check_output([sys.executable, str(RUNNER), *arguments])
-    actual = json.loads(output)
-    if actual != expected:
-        raise ValueError(f"{arguments}: Rust {actual!r} differs from Python {expected!r}")
-    print("PASS", *arguments)
+    for home in available_homes():
+        output = subprocess.check_output([*command(home), *arguments])
+        actual = json.loads(output)
+        if json.dumps(actual, sort_keys=True) != json.dumps(expected, sort_keys=True):
+            raise ValueError(f"{arguments}: {home} Rust {actual!r} differs from Python {expected!r}")
+    print("PASS", arguments[0])
+
+
+def reject(arguments):
+    try:
+        reference.report(arguments)
+    except (ValueError, ZeroDivisionError):
+        pass
+    else:
+        raise ValueError(f"Python accepted {arguments}")
+    for home in available_homes():
+        proc = subprocess.run([*command(home), *arguments], capture_output=True)
+        if proc.returncode != 1 or proc.stdout or not proc.stderr.strip():
+            raise ValueError(f"{home} did not refuse {arguments}: {proc!r}")
+    print("PASS rejected", arguments[0])
+
+
+def check_geometry():
+    commands = {}
+    for home in available_homes():
+        if home == "canonical":
+            manifest, variable = CANONICAL, "MUB_CT_GEOMETRY_BIN"
+        else:
+            manifest, variable = COLLECTION / "code/rust/Cargo.toml", "MUB_STANDALONE_CT_GEOMETRY_BIN"
+        binary = os.environ.get(variable)
+        commands[home] = [binary] if binary else [
+            "cargo", "run", "--quiet", "--locked", "--offline", "--manifest-path",
+            str(manifest), "-p", "omega_mub_math", "--bin", "ct_seed_geometry",
+        ]
+    packet = geometry.read_packet()
+    origin = [0]*4
+
+    def check(label, data, expected, code):
+        actual = geometry.replay(data)
+        if actual != expected:
+            raise ValueError(f"{label}: Python produced {actual}")
+        for home, cmd in commands.items():
+            rust = subprocess.run(cmd, input=json.dumps(data), capture_output=True, text=True)
+            if rust.returncode != code or json.loads(rust.stdout) != expected:
+                raise ValueError(f"{label}: {home} {rust.returncode}: {rust.stdout} {rust.stderr}")
+        print("PASS", label)
+
+    check("seed-2312-geometry", packet, dict(seed=2312, scope="all", splits=1,
+          cells_contained=16, center_side_roots=32, center_unitary_completions=16, normal_form_leaves_replayed=0), 0)
+    for value in ("0x0.0p+0", "-0x1.0p-10"):
+        invalid_seed = copy.deepcopy(packet)
+        invalid_seed["seed"]["r"] = value
+        check(f"nonpositive_seed_radius_{value}", invalid_seed,
+              dict(seed=2312, refusal="nonpositive_seed_radius", cell=None), 1)
+    for label in ("seed", "leaf"):
+        invalid = copy.deepcopy(packet)
+        chart = invalid["seed"] if label == "seed" else invalid["leaves"][0]["chart"]
+        chart["theta0"].append("0x0.0p+0")
+        try:
+            geometry.replay(invalid)
+        except ValueError as error:
+            if str(error) != f"expected a four-dimensional {label} chart":
+                raise
+        else:
+            raise ValueError(f"Python accepted a five-dimensional {label} center")
+        for home, cmd in commands.items():
+            rust = subprocess.run(cmd, input=json.dumps(invalid), capture_output=True, text=True)
+            if rust.returncode != 1 or rust.stdout or not rust.stderr.strip():
+                raise ValueError(f"unexpected {home} {label} shape result: {rust}")
+        print("PASS", f"invalid_{label}_dimension")
+    smaller = copy.deepcopy(packet)
+    smaller["leaves"][0]["chart"]["r"] = packet["seed"]["r"]
+    check("invalid_leaf_rejected", smaller, dict(seed=2312, refusal="cell_not_contained", cell=origin), 1)
+    wrong_phase = copy.deepcopy(packet)
+    phases = wrong_phase["leaves"][0]["horizontal_phases"]
+    phases[9] = phases[10]
+    check("center_side_rejected", wrong_phase, dict(seed=2312, refusal="center_side_not_certified", cell=origin), 1)
+    wrong_corner = copy.deepcopy(packet)
+    corner = wrong_corner["leaves"][0]["horizontal_phases"]
+    corner[21] = corner[22]
+    check("center_completion_rejected", wrong_corner,
+          dict(seed=2312, refusal="center_completion_not_certified", cell=origin), 1)
+    wrong_sign = copy.deepcopy(packet)
+    wrong_sign["seed"]["o"] *= -1
+    for leaf in wrong_sign["leaves"]:
+        leaf["chart"]["o"] *= -1
+    check("center_orientation_rejected", wrong_sign, dict(seed=2312, refusal="center_side_not_certified", cell=origin), 1)
+    gap = copy.deepcopy(packet)
+    # Bounds are stored in units of seed radius. Remove 10^-12 in chart coordinates.
+    gap["leaves"][0]["bounds"][0][1] = str(-Fraction(1, 10**12) / geometry.rational(packet["seed"]["r"]))
+    check("incomplete_split_rejected", gap, dict(seed=2312, refusal="incomplete_split", cell=origin), 1)
+
+
+def check_records():
+    compare(["classification-records"])
+    with TemporaryDirectory() as temp:
+        folder = Path(temp)
+        for name in classification_records.DIGESTS:
+            shutil.copyfile(classification_records.EVIDENCE / name, folder / name)
+        table = folder / "balls.tsv"
+        lines = table.read_bytes().splitlines(keepends=True)
+        table.write_bytes(b"".join([lines[0], lines[2], *lines[2:]]))
+        reject(["classification-records", temp])
+        table.write_bytes(b"".join(lines).replace(b"minimum-transition", b"all", 1))
+        reject(["classification-records", temp])
+        table.write_bytes(b"".join(lines))
+        shell = folder / "fourier-shell.json"
+        account = json.loads(shell.read_bytes())
+        account["account"]["shell_tested"] -= 1
+        shell.write_text(json.dumps(account))
+        reject(["classification-records", temp])
+        shutil.copyfile(classification_records.EVIDENCE / shell.name, shell)
+        archive_path = folder / "jaswal-assembly-lists.zip"
+        with ZipFile(archive_path) as source:
+            members = {name: source.read(name) for name in source.namelist()}
+        key = "assembly/lists/k5_records.txt"
+        ids = members[key].split()
+        ids[0] = members["assembly/lists/k6_records.txt"].split()[0]
+        members[key] = b"\n".join(ids) + b"\n"
+        with ZipFile(archive_path, "w") as target:
+            for name, data in members.items():
+                target.writestr(name, data)
+        reject(["classification-records", temp])
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--ct-seed-geometry", action="store_true", help="run only the seed 2312 geometry controls")
+    parser.add_argument("--full", action="store_true", help="also replay all three continuous-family archives")
+    parser.add_argument("--published-ratios", metavar="PATH", help="also replay the external June evidence directory or v1.3 zip")
+    parser.add_argument("--isolated-ranks", metavar="Q_OR_ZIP", help="also recompute the three Macaulay rank certificates")
+    parser.add_argument("--isolated-psd", metavar="EVIDENCE_DIR", help="also replay the full June PSD certificate")
+    parser.add_argument("--classification-records", action="store_true", help="only verify the deposited classification indices")
+    args = parser.parse_args()
+    if args.classification_records:
+        check_records()
+        return
+    check_geometry()
+    if args.ct_seed_geometry:
+        return
+    check_records()
+    if args.published_ratios:
+        compare(["published-ratios", args.published_ratios])
+    with TemporaryDirectory() as directory:
+        (Path(directory) / "global-wall-certificate-Q-exact.json").write_bytes(b"{}")
+        reject(["published-ratios", directory])
+        damaged = Path(directory) / "v13.zip"
+        damaged.write_bytes(b"x")
+        reject(["published-ratios", "--v13-zip", str(damaged)])
+    compare(["family-archive-sample"])
+    with TemporaryDirectory() as temp:
+        wrong = bytearray((family_bounds.KITS / "boundary.zip").read_bytes())
+        wrong[len(wrong)//2] ^= 1
+        (Path(temp) / "boundary.zip").write_bytes(wrong)
+        reject(["family-archive-sample", temp])
+    if args.full:
+        for mode in ("boundary", "maximum", "minimum"):
+            compare(["family-bounds", "--mode", mode])
+    kit = COLLECTION / "kits/one-equator-three-axes/kits/isolated-equality.zip"
+    compare(["isolated-wall", "--psd-dir", args.isolated_psd] if args.isolated_psd else ["isolated-wall"])
+    with TemporaryDirectory() as temp:
+        damaged = Path(temp) / "damaged.json"
+        damaged.write_bytes(b"{}")
+        reject(["isolated-locus", str(damaged)])
+        reject(["isolated-locus", str(kit), "--q-file", str(damaged)])
+        reject(["isolated-wall", "--psd-dir", temp])
+    if args.isolated_ranks:
+        flag = "--v13-zip" if args.isolated_ranks.endswith(".zip") else "--q-file"
+        compare(["isolated-locus", str(kit), flag, args.isolated_ranks])
+    else:
+        compare(["isolated-locus", str(kit)])
+    compare(["jaswal-appendix-a2"])
+    compare(["openai-bridge"])
     compare(["cube-fibers"])
     compare(["quaternionic-quartet"])
+    for mode in ("fixed-pair", "regular"):
+        compare(["quaternionic-obstructions", "--mode", mode])
+        with TemporaryDirectory() as temp:
+            directory = Path(temp) / "kits"
+            directory.mkdir()
+            name = quaternionic_obstructions.ARCHIVES[mode][0]
+            damaged = bytearray((family_bounds.KITS / name).read_bytes())
+            damaged[len(damaged)//2] ^= 1
+            (directory / name).write_bytes(damaged)
+            reject(["quaternionic-obstructions", "--mode", mode, temp])
     compare(["two-circulant"])
     compare(["frame-potential"])
+    for job in ("exceptional-corners", "balanced-words", "tao-cross-ratios", "product-ceilings", "quadrant", "center-locus"):
+        compare([job])
+    rephased = [[x + 7*r - 11*c + 24*(r*c-9) for c, x in enumerate(row)]
+                for r, row in enumerate(exceptional.TAO_CHART)]
+    compare(["tao-cross-ratios", json.dumps(rephased)])
+    rephased[3][4] += 1
+    for bad in (["tao-cross-ratios", json.dumps(rephased)], ["tao-cross-ratios", "[[]]"],
+                ["agreement-margin", "1/6", "-1", "0"], ["agreement-margin", "1/0", "0", "0"]):
+        reject(bad)
     for inputs in (("6671528671451/39062500000000", "1/40", "1/1000"),
                    ("64021/375000", "1/40", "1/1000"), ("0", "0", "0")):
         compare(["agreement-margin", *inputs])

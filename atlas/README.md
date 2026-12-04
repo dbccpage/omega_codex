@@ -1,5 +1,7 @@
 # Omega Codex Atlas
 
+The [Lean source ownership register](../fm/lean/SourceTaxonomy.md) links the Lean source editions to this Atlas, the native DAG and the imported TFQM stages.
+
 Open the [wall overview](reconstruction_wall.svg), the [interactive reconstruction](reconstruction_map.html), or the [searchable DAG files](derivation_files.html). The [file table](derivation_files.tsv) includes earlier paths and byte-identical copies.
 
 On the Floor, [DER-9167 · An edge without nodes](reconstruction_map.html#DER-9167) compares two disjoint strokes with two that share one end. The [derivation and Lean receipt](../dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md) give the terms for each comparison.
@@ -72,7 +74,7 @@ The remaining folders in this repository (`everett_mw`, `finite_quantum_mechanic
 
 ## The fermion sign on finite graphs, 2026-11-17
 
-The [fermion sign on finite graphs](archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/fermion_sign_on_finite_graphs.md) covers the 41 records of the `FERMION_SIGN` stage, including diagonal sign gauges, cancellation by pairing, and Hubbard determinant sectors. The [meron benchmark](archive/006_quantum_mechanics_and_gravity/002_sign_problem_meron/README.md), [Hubbard controls](archive/006_quantum_mechanics_and_gravity/003_sign_problem_hubbard/README.md), and [fermion-sign claim ledger](archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/the_problem_of_the_fermion_sign_claim_ledger.md) are collected in archive band 006. The [companion references](archive/quantum_like_files/references.md) identify the Lean statements and Rust controls.
+The [fermion sign on finite graphs](archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/fermion_sign_on_finite_graphs.md) covers the 41 records of the `FERMION_SIGN` stage, including diagonal sign gauges, cancellation by pairing, and Hubbard determinant sectors. The [meron benchmark](archive/006_quantum_mechanics_and_gravity/002_sign_problem_meron/README.md), [Hubbard controls](archive/006_quantum_mechanics_and_gravity/003_sign_problem_hubbard/README.md), and [fermion-sign claim ledger](archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/the_problem_of_the_fermion_sign_claim_ledger.md) are collected in archive band 006. The [companion references](archive/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/references.md) identify the Lean statements and Rust controls.
 
 ## QM and computation consolidation, 2026-11-05
 

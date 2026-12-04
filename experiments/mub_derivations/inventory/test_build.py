@@ -41,3 +41,27 @@ class LeanInventoryTests(unittest.TestCase):
             with self.subTest(original=orig):
                 self.assertEqual(curr, build.relocate_project_path(orig))
                 self.assertTrue((build.ROOT / curr).is_file())
+
+
+class DecompositionTests(unittest.TestCase):
+    def test_dispositions_cover_both_original_editions(self):
+        from experiments.mub_derivations.inventory import check_decomposition_bijection as check
+        rows, pin = check.load_editions()
+        self.assertEqual((len(rows), len(pin)), (429, 607))
+        for name in build.PROGRAMS[:3]:
+            self.assertFalse((check.PROJECT / name).exists())
+            self.assertFalse((check.PROJECT / name).is_symlink())
+        for entry in pin:
+            original = check.relative(entry["repository_path"], check.PIN_PREFIX)
+            self.assertTrue(check.current_path(check.pin_owner(original, rows)["current_path"]).exists())
+
+    def test_equal_size_mutation_is_rejected(self):
+        from hashlib import sha256
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from experiments.mub_derivations.inventory import check_decomposition_bijection as check
+        with TemporaryDirectory() as temp:
+            source = Path(temp) / "receipt"
+            source.write_bytes(b"125")
+            with self.assertRaisesRegex(ValueError, "SHA-256 differs"):
+                check.validate_file(source, sha256(b"124").hexdigest(), 3)

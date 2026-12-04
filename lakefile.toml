@@ -801,7 +801,7 @@ roots = [
 # Curvature and DualWitness include the LGGR/PFP/CW integration waves.
 [[lean_lib]]
 name = "ProjectionObstruction"
-srcDir = "lean4"
+srcDir = "fm/lean/Math"
 roots = []
 globs = [
   "ProjectionObstruction",
@@ -987,14 +987,19 @@ roots = [
 ]
 
 [[lean_lib]]
+name = "MUBPairingImplementation"
+srcDir = "fm/lean"
+roots = ["MUB.SzollosiLaurentPairing"]
+
+[[lean_lib]]
 name = "MUBPairingSource"
-srcDir = "lean4"
+srcDir = "fm/lean/Compatibility"
 roots = ["Tfqm.SzollosiLaurentPairing"]
 
 [[lean_lib]]
 name = "MUB"
 srcDir = "fm/lean"
-roots = ["MUB.AgreementMargin", "MUB.CenterLocus", "MUB.CubeFibers", "MUB.FramePotential", "MUB.TwoCirculant", "MUB.QuaternionicMUB6", "MUB.IsolatedWall", "MUB.CenterGramBridge", "MUB.IsolatedLocus", "MUB.QuaternionicObstructions", "MUB.ExceptionalCorners", "MUB.OpenAIFiniteBridge", "MUB.DimensionTenStabilizer"]
+roots = ["MUB.AgreementMargin", "MUB.CenterLocus", "MUB.CubeFibers", "MUB.FramePotential", "MUB.TwoCirculant", "MUB.QuaternionicMUB6", "MUB.IsolatedWall", "MUB.CenterGramBridge", "MUB.IsolatedLocus", "MUB.QuaternionicObstructions", "MUB.ExceptionalCorners", "MUB.OpenAIFiniteBridge", "MUB.DimensionTenStabilizer", "MUB.PrimePowerOddChar", "MUB.WeylHeisenbergD6", "MUB.SmallDimensionMUB", "MUB.TaoLaurentRing", "MUB.TensorComposition", "MUB.FiniteCornerReduction", "MUB.CombinatorialGluing"]
 
 # Track N2 (HYP-N2-M0 / HYP-N2-M1): Fermat numbers, Goldbach coprimality, Euler-Lucas congruence; core only.
 [[lean_lib]]
@@ -1007,7 +1012,7 @@ roots = [
 # Handoff check files registered in the derivation DAG; core only.
 [[lean_lib]]
 name = "Handoffs"
-srcDir = "lean4"
+srcDir = "fm/lean"
 roots = [
   "Handoffs.InvolutionPrimitive.InvolutionPrimitiveTrial",
   "Handoffs.InvolutionPrimitive.PostMergeReviewChecks",
@@ -1110,6 +1115,11 @@ srcDir = "lean4"
 roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf", "SnfRetirement.SixNf", "SnfRetirement.SixNfDomains"]
 
 # Milestone 10.1 (DER-13000): engine claims checked by the DAG terms rules; core only.
+[[lean_lib]]
+name = "ArchivedReasoningSources"
+srcDir = "fm/lean/Archive"
+globs = ["Reasoning.AgentFour.Legacy.+"]
+
 [[lean_lib]]
 name = "Reasoning"
 srcDir = "lean4"
@@ -1227,7 +1237,7 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "RecoveryRegime"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = [
   "Derivation.Apartness",
   "Derivation.Attachment",
@@ -1317,7 +1327,12 @@ roots = [
 [[lean_lib]]
 name = "LggrQuotientSource"
 srcDir = "lean4"
-roots = ["LGGR.PrimitiveDifference", "LGGR.LggrVIII"]
+roots = ["LGGR.PrimitiveDifference"]
+
+[[lean_lib]]
+name = "LggrStreamingSource"
+srcDir = "fm/lean"
+roots = ["LGGR.LggrVIII"]
 
 [[lean_lib]]
 name = "RecoveredFiniteProjectors"
@@ -1506,7 +1521,7 @@ roots = ["OmegaCodexEschaton.ReportCollision"]
 
 [[lean_lib]]
 name = "EschatonFrozenSeparationCapacity"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.SeparationCapacity"]
 
 [[lean_lib]]
@@ -1536,12 +1551,12 @@ roots = ["OmegaCodexEschaton.ClosureContinuation"]
 
 [[lean_lib]]
 name = "EschatonFrozenNoOutsideFidelity"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.NoOutsideFidelity"]
 
 [[lean_lib]]
 name = "EschatonFrozenFidelityGenerator"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.EndogenousFidelityGenerator"]
 
 [[lean_lib]]
@@ -1551,17 +1566,17 @@ roots = ["OmegaCodexEschaton.NetworkFidelity"]
 
 [[lean_lib]]
 name = "EschatonFrozenMention"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.Mention"]
 
 [[lean_lib]]
 name = "EschatonFrozenTraceAlgebra"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.TraceAlgebra"]
 
 [[lean_lib]]
 name = "EschatonFrozenMinimalityF"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.MinimalityF"]
 
 [[lean_lib]]
@@ -1571,22 +1586,22 @@ roots = ["OmegaCodexEschaton.ResponsePrices"]
 
 [[lean_lib]]
 name = "EschatonFrozenQuot"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.Quot"]
 
 [[lean_lib]]
 name = "EschatonFrozenPigeonhole"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.Pigeonhole"]
 
 [[lean_lib]]
 name = "EschatonFrozenCapacityBound"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.CapacityBound"]
 
 [[lean_lib]]
 name = "EschatonFrozenObserverInventory"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.ObserverInventory"]
 
 [[lean_lib]]
@@ -1596,7 +1611,7 @@ roots = ["OmegaCodexEschaton.WindowCapacity"]
 
 [[lean_lib]]
 name = "EschatonFrozenHorizon"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.Horizon"]
 
 [[lean_lib]]
@@ -1606,22 +1621,22 @@ roots = ["OmegaCodexEschaton.PassageAttachment"]
 
 [[lean_lib]]
 name = "EschatonFrozenLadderGeneral"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.LadderGeneral"]
 
 [[lean_lib]]
 name = "EschatonFrozenBoundaryCancellation"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.BoundaryCancellation"]
 
 [[lean_lib]]
 name = "EschatonFrozenRenamingStructure"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.RenamingStructure"]
 
 [[lean_lib]]
 name = "EschatonFrozenWeightProfile"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.WeightProfile"]
 
 [[lean_lib]]
@@ -1631,17 +1646,17 @@ roots = ["OmegaCodexEschaton.BoundaryWeights"]
 
 [[lean_lib]]
 name = "EschatonFrozenInterpreterBoundary"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.InterpreterBoundary"]
 
 [[lean_lib]]
 name = "EschatonFrozenLocalStrategy"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.LocalStrategy"]
 
 [[lean_lib]]
 name = "EschatonFrozenG1Class"
-srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+srcDir = "fm/lean/U1/Archive/N19L57G1"
 roots = ["Derivation.G1Class"]
 
 [[lean_lib]]
@@ -1660,6 +1675,11 @@ srcDir = "lean4"
 roots = ["OmegaCodexEschaton.TransportObstruction"]
 
 [[lean_lib]]
+name = "ArchiveEmbeddedLimits"
+srcDir = "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4"
+roots = ["EmbeddedLimits"]
+
+[[lean_lib]]
 name = "U0Studies"
 srcDir = "fm/lean/U0"
-roots = ["U0Beginning", "CueWindows", "Participation", "ConcernRetake", "KeepEndorsement"]
+roots = ["U0Beginning", "CueWindows", "Participation", "ConcernRetake", "KeepEndorsement", "DecisionMemory"]

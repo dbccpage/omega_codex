@@ -3,7 +3,7 @@
     {
       "content_sha256": "0a8c3134e27542d4c0161f376a48846ed77a896c605ecdb09cf4f6d7c7310e42",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ReindexedFibres.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ReindexedFibres.lean",
       "role": "document_reference"
     },
     {

@@ -3,7 +3,7 @@
     {
       "content_sha256": "7ad8695bd56596bb5a3d4f3decb8a581f1cb4b09a3120ac4c5c2cb5af43d6b87",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Census.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Census.lean",
       "role": "document_reference"
     }
   ],

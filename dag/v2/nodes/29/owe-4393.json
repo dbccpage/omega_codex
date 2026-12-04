@@ -3,7 +3,7 @@
     {
       "content_sha256": "43905002cf5a62655fcd0a088723bc0f7f19f5bc69a101fabb5657c49f79acb2",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TerminalizerPolicy.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TerminalizerPolicy.lean",
       "role": "document_reference"
     },
     {

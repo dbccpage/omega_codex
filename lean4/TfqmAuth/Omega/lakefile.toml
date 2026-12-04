@@ -7,9 +7,15 @@ name = "omega_codex"
 path = "../../.."
 
 [[lean_lib]]
+name = "Core"
+srcDir = "../../../fm/lean/Math/ProjectionObstruction/Factorization/ProjectionFactor/Fibers"
+roots = ["Core"]
+
+[[lean_lib]]
 name = "SourceAuthorization"
+needs = ["Core"]
 srcDir = "../.."
-roots = ["Core", "AuthIncompleteness.Core", "AuthIncompleteness.GlobalLift", "AuthIncompleteness.PDBridge"]
+roots = ["AuthIncompleteness.Core", "AuthIncompleteness.GlobalLift", "AuthIncompleteness.PDBridge"]
 
 [[lean_lib]]
 name = "AuthorizationComparison"

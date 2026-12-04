@@ -3,7 +3,7 @@
     {
       "content_sha256": "a05c5fe3f31018a1666e5961ab3167dd7054958f5a7bcabe0b037b73258ade83",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/NamedFrames.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/NamedFrames.lean",
       "role": "document_reference"
     },
     {

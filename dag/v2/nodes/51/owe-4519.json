@@ -3,7 +3,7 @@
     {
       "content_sha256": "2fec7c3bfe80eb3976537ec0215927e6a9569b8437c145286755a6c0d77d7aa4",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/FaceProducts.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/FaceProducts.lean",
       "role": "document_reference"
     },
     {

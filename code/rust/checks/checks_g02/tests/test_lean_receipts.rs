@@ -82,8 +82,8 @@ fn mub_import_closure_uses_the_public_pairing_source() {
     let pairing = "lean4/Tfqm/SzollosiLaurentPairing.lean";
     for (relative, source) in [
         (active, "import Tfqm.SzollosiLaurentPairing\n"),
-        (pairing, "import Std\n"),
-        ("fm/lean/MUB/SzollosiLaurentPairing.lean", "-- reference copy\n"),
+        (pairing, "-- retired copy\n"),
+        ("fm/lean/MUB/SzollosiLaurentPairing.lean", "import Std\n"),
         ("fm/lean/mub/Tfqm/SzollosiLaurentPairing.lean", "-- retired pairing\n"),
         ("lean4/MUB/TwoCirculant.lean", "import Tfqm.SzollosiLaurentPairing\n"),
     ] {
@@ -93,7 +93,7 @@ fn mub_import_closure_uses_the_public_pairing_source() {
     }
     assert_eq!(module_source_rel("MUB.TwoCirculant"), active);
     assert_eq!(module_source_rel("Tfqm.SzollosiLaurentPairing"), pairing);
-    assert_ne!(module_source_rel("MUB.SzollosiLaurentPairing"),
+    assert_eq!(module_source_rel("MUB.SzollosiLaurentPairing"),
                "fm/lean/MUB/SzollosiLaurentPairing.lean");
     assert_eq!(module_source_rel("DitaTorus"), "fm/lean/mub/DitaTorus.lean");
     assert_eq!(import_closure(root, "MUB.TwoCirculant"),

@@ -1,10 +1,12 @@
 # U0 Eschaton research archive
 
+<!-- markdownlint-configure-file { "MD013": false } -->
+
 Jeremy’s starting question is what an account of the world must retain if it is to describe the world he experiences. Start with the [running explanation](U0_CURRENT.md). For a worked case, try the twins’ [comic-timing protocol](U0_TWIN_COMIC_TIMING.md) with the [six-page printable packet](U0_TWIN_COMIC_TIMING_SCORE_SHEET.pdf).
 
 ## Numbered prompts and responses
 
-All 66 original records are here in the order they were asked. Each file keeps its prompt, the responses recorded for that round, and any run notes or later review already present in the source. Round 9a is a separate exchange.
+There are 76 round records. The original 66 run through Round 65, including 9a. Rounds 66–75 add twenty independent provider responses. Each file keeps its prompt, the responses recorded for that round, and any run notes or later review already present in the source. Round 9a is a separate exchange.
 
 | Rounds | Read a round |
 | --- | --- |
@@ -15,8 +17,9 @@ All 66 original records are here in the order they were asked. Each file keeps i
 | 40–49 · Observers, replay, and the limits of a report | [40](prompt_40.md) · [41](prompt_41.md) · [42](prompt_42.md) · [43](prompt_43.md) · [44](prompt_44.md) · [45](prompt_45.md) · [46](prompt_46.md) · [47](prompt_47.md) · [48](prompt_48.md) · [49](prompt_49.md) |
 | 50–59 · Timing, witnesses, and what underpins the encounter | [50](prompt_50.md) · [51](prompt_51.md) · [52](prompt_52.md) · [53](prompt_53.md) · [54](prompt_54.md) · [55](prompt_55.md) · [56](prompt_56.md) · [57](prompt_57.md) · [58](prompt_58.md) · [59](prompt_59.md) |
 | 60–65 · Liv’s question and the terms of a comparison | [60](prompt_60.md) · [61](prompt_61.md) · [62](prompt_62.md) · [63](prompt_63.md) · [64](prompt_64.md) · [65](prompt_65.md) |
+| 66–75 · First-person comparisons and the Genesis handoff | [66](prompt_66.md) · [67](prompt_67.md) · [68](prompt_68.md) · [69](prompt_69.md) · [70](prompt_70.md) · [71](prompt_71.md) · [72](prompt_72.md) · [73](prompt_73.md) · [74](prompt_74.md) · [75](prompt_75.md) |
 
-For the campaign as a whole, see the [plan for Rounds 10–59](U0_PLAN_10_59.md), the [fifty-round review](U0_REVIEW_10_59.md), and the [review of Rounds 61–65](U0_REVIEW_61_65.md). Round 60 includes its own short review.
+For the campaign as a whole, see the [plan for Rounds 10–59](U0_PLAN_10_59.md), the [fifty-round review](U0_REVIEW_10_59.md), and the [review of Rounds 61–65](U0_REVIEW_61_65.md). Round 60 includes its own short review. The [review of Rounds 66–75](U0_REVIEW_66_75.md) gives the checks, open human receipts and Genesis handoff. The [six U0 lessons](../../../../education/000_u0_eschaton/README.md) work through examples from the archive.
 
 ## Experiments and supporting records
 
@@ -31,4 +34,4 @@ For the campaign as a whole, see the [plan for Rounds 10–59](U0_PLAN_10_59.md)
 | [Finite checks](U0_FINITE_CHECKS.py) | Executable checks of the two Round 9 records. |
 | [Maintained U0 Lean studies](../../../../fm/lean/U0/README.md) | The working proof modules and current build instructions for U0 alongside U1 Genesis. |
 
-The [source register](source-register.tsv) identifies the preserved round files, recovered drafts, chat attachments, and provider files by SHA-256. Run `python -B verify_archive.py` from this folder to check them together with both lab packages. The [retired-lab inventory](genesis/retired-lab-inventory.tsv) identifies individual documents and their package members. Earlier Git links can be resolved against the [pre-move edition](https://github.com/dbccpage/omega_codex/tree/365a377bea69e144fc0ebacd21646d61a21b590b/experiments/u0).
+The [source register](source-register.tsv) identifies the preserved round files, recovered drafts, chat attachments, and provider files by SHA-256. The [Rounds 66–75 register](U0_RUNS_66_75.tsv) binds the ten new prompts and twenty answers to their provider IDs, settings and hashes. Run `python -B verify_archive.py` from this folder to verify both registers and both lab packages. The [retired-lab inventory](genesis/retired-lab-inventory.tsv) identifies individual documents and their package members. Earlier Git links can be resolved against the [pre-move edition](https://github.com/dbccpage/omega_codex/tree/365a377bea69e144fc0ebacd21646d61a21b590b/experiments/u0).

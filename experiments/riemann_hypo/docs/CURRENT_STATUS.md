@@ -9,6 +9,10 @@ The [MSS-N research notes](mssn_tower_arithmetic_research/README.md) hold quaran
 research notes. They do not determine CLAIM-RH and are not laboratory
 certificates.
 
+## External Dirichlet GRH result
+
+The checked Alpöge–Sernau route establishes classical RH and the four accompanying statements about zeta and Dirichlet zeros. The imported contest edition has the accepted score of 49,372. The local Rust comparison checks Sernau’s full compact proof export against the independently specified five statements. CLAIM-RH below tracks this laboratory’s own operator and continuum argument. [Reproduction and scope](grh-replay.md) · [Comparison of Lean editions](grh-compression.md)
+
 ## Current result
 
 - CLAIM-RH is OPEN. The continuum infimum I_N, its sign, and its normalized

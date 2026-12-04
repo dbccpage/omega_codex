@@ -24,7 +24,7 @@
     {
       "content_sha256": "388f5d2d20c056aff3b1c9c0a1247cfefa588cf3b03a715b153ebed441345a56",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT04ComplementarySlackness.lean",
+      "path": "fm/lean/Archive/RecoveredSources/L1NativeCohomology/L1cT04ComplementarySlackness.lean",
       "role": "document_reference"
     }
   ],

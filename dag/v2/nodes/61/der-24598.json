@@ -28,7 +28,7 @@
     {
       "content_sha256": "1075f465d704a209fbf04916feee6370bd4b65fa0b4ae0698a097bf59a83c6a6",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/Publication/AuthorReview20261023/N004/Lean4/Topology50.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/Publication/AuthorReview20261023/N004/Lean4/Topology50.lean",
       "role": "document_reference"
     }
   ],

@@ -14,7 +14,7 @@ use num_traits::{One, Zero};
 
 const DIMENSION: usize = 6;
 const BASIS_COUNT: usize = 4;
-const TAO_PHASES: [[i64; DIMENSION]; DIMENSION] = [
+pub(crate) const TAO_PHASES: [[i64; DIMENSION]; DIMENSION] = [
     [0, 0, 0, 0, 0, 0],
     [0, 0, 1, 1, 2, 2],
     [0, 1, 0, 2, 2, 1],

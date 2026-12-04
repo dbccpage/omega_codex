@@ -6,8 +6,8 @@
   "lean_version": "4.33.0",
   "schema": "omega.autop.s3.lean.v1",
   "source_hashes_lf_sha256": {
-    "code/rust/Cargo.lock": "3c1b1da63700f677ac1b1dbe9c60810f09bc8ed937827605501453d34067e7b7",
-    "code/rust/Cargo.toml": "516e9774bd8fe55ae03a76f9aac87a6fc5461936168bbc487b7542b971a1dd7a",
+    "code/rust/Cargo.lock": "f5e0c487ddf5df4adfb05987266719725fb47a841cee10e0c0ab34674c6da74d",
+    "code/rust/Cargo.toml": "a727e1266ba3c2cbe032b02f6c5e01a3fbb58734ee75c47a4bf52bcb8aabff50",
     "code/rust/autop/autop_s1/Cargo.toml": "8f5b7d2bf272caef0d840e59b9ef8187a97fdeabd513e711004940b8cbbc573e",
     "code/rust/autop/autop_s1/contract.json": "1dc65d4064d9ad8c45c8f15619411151a2b81a45d6df85338d48c7b3fe1a404c",
     "code/rust/autop/autop_s1/kernel.rs": "2f80fc9198cb10da52cc61f76794e4eb5162a1a02cbb5c9372a798208fdbc367",
@@ -44,7 +44,7 @@
     "code/rust/autop/autop_s2/value.rs": "95a9d1ad1a27fe90bd2c0b673b67f61effedb618c7a6daf77462bae57b44ac16",
     "dag/derivations/integration/omega_products_2026-11-13/s3/coverage.json": "b77c785182b923a8388e72f0ebb1f1df024141901384642efc05f6d767e6b33f",
     "lake-manifest.json": "5d756095a6182b36249389628859e715ec266a935bd9047d5d755ac90cb6761a",
-    "lakefile.toml": "82824a91d5e44adaec82bf48d7f0950a729bea38dddff9ab4afef659e2c60fb5",
+    "lakefile.toml": "0fe35260a1a6a25ad5f3e7f863145ca2d3bc1ef09fe6e33f925105a7086c3b66",
     "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
     "lean4/AutoP/AutoPFinite/Boundary.lean": "71dcb619a7987f2a184b572f87045060b7a62d6fb0f77a235d37c82a25f66c17",
     "lean4/AutoP/AutoPFinite/Core.lean": "aef33c881c55632c93fdd7f35bb4cf743305c59faa816109035296478741e86f",
@@ -58,7 +58,7 @@
     "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
     "lean4/WitnessedDifference/HiddenChordSquare.lean": "ff87e437c049da12263b38e6db3939ee6664d94422d42750471fbfc25cd80190",
     "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
-    "operations/cicd/gates.toml": "02f6454c1b68abe73a5a51a3385bbd66ee380b7029eee456a04ccf3cea191040"
+    "operations/cicd/gates.toml": "924631713a793a885afbd131471bc106d4c55738e961c8c5edd57966a1e766cc"
   },
   "theorems": {
     "AutoPFinite.Boundary.accepted_repair_bound_and_minimum": {

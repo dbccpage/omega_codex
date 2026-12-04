@@ -8,11 +8,16 @@ git = "https://github.com/leanprover-community/mathlib4.git"
 rev = "v4.35.0"
 
 [[lean_lib]]
+name = "SharedTensorSources"
+srcDir = "../../fm/lean/Math/Tensor"
+roots = ["TensorConeReconstruction", "TensorSchmidt", "TensorTomography"]
+
+[[lean_lib]]
 name = "TFQMTensor"
+needs = ["SharedTensorSources"]
 srcDir = ".."
 roots = [
   "TensorComposition",
-  "TensorConeReconstruction",
   "TensorCoordinates",
   "TensorCountermodelCones",
   "TensorCountermodelEmbeddings",
@@ -24,6 +29,4 @@ roots = [
   "TensorOperationalCone",
   "TensorPartialTranspose",
   "TensorReachability",
-  "TensorSchmidt",
-  "TensorTomography",
 ]

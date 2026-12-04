@@ -90,7 +90,28 @@ roots = [
 ]
 
 [[lean_lib]]
+name = "QuantumPhysics"
+srcDir = "sciences/physics/quantum"
+roots = ["GleasonRationalPlane"]
+
+[[lean_lib]]
+name = "GleasonSpheres"
+srcDir = "Math/QuantumInfo"
+roots = ["GleasonComplexSphere", "GleasonRealSphere"]
+
+[[lean_lib]]
+name = "GleasonContinuum"
+srcDir = "sciences/physics/quantum"
+roots = ["GleasonContinuumDevelopment", "GleasonContinuumShadow"]
+
+[[lean_lib]]
 name = "SpineReferences"
+roots = []
+needs = ["SpineReferenceModules", "+GleasonRationalPlane", "GleasonSpheres", "GleasonContinuum"]
+defaultFacets = ["extraDep"]
+
+[[lean_lib]]
+name = "SpineReferenceModules"
 roots = [
   "ActivationScore",
   "AdmissionReplay",
@@ -266,12 +287,7 @@ roots = [
   "GenericLevelTopology",
   "GenesisConstruction",
   "GleasonBornCompletion",
-  "GleasonComplexSphere",
-  "GleasonContinuumDevelopment",
-  "GleasonContinuumShadow",
   "GleasonGaussianBridge",
-  "GleasonRationalPlane",
-  "GleasonRealSphere",
   "GraphGenesis",
   "GraphTallyCohomology",
   "HausdorffPayment",
@@ -626,7 +642,7 @@ roots = [
 
 [[lean_lib]]
 name = "CheckpointMathInputs"
-srcDir = "ImportAliases"
+srcDir = "Compatibility"
 roots = ["WitnessedDifference.F2.DyadicSchedules"]
 needs = ["CheckpointMathSources"]
 

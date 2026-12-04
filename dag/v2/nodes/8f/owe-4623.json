@@ -3,7 +3,7 @@
     {
       "content_sha256": "15b846108b96d3345dad5d90ed046c468121e36839a29a57f944080101c04b46",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvatureCochain.lean",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvatureCochain.lean",
       "role": "document_reference"
     },
     {

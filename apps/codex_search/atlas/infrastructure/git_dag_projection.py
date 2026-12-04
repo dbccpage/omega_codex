@@ -12,7 +12,7 @@ import json
 import re
 import subprocess
 from collections import defaultdict
-from collections.abc import Iterator
+from collections.abc import Callable, Collection, Iterator
 from contextlib import contextmanager
 from functools import lru_cache
 from pathlib import Path, PurePosixPath
@@ -52,6 +52,44 @@ def canonical_bytes(value: Any) -> bytes:
 
 def sha256(raw: bytes) -> str:
     return hashlib.sha256(raw).hexdigest()
+
+
+def locator_moves(entries: Collection[str], read: Callable[[str], bytes]) -> dict[str, str]:
+    """Resolve the explicit file moves used to publish native DAG locators."""
+    moves = json.loads(read("dag/derivations/lean_receipt_relocations.json"))
+    for path, old, new in [
+        ("code/rust/physics_inventory/relocation_map.jsonl", "from", "to"),
+        ("code/rust/physics_inventory/flattening_map.jsonl", "source", "target"),
+    ]:
+        if path in entries:
+            for line in read(path).splitlines():
+                if line:
+                    row = json.loads(line)
+                    if row[old] != row[new]:
+                        moves[row[old]] = row[new]
+    for path in list(moves):
+        target, seen = path, set()
+        while target in moves and moves[target] != target:
+            if target in seen:
+                raise ValueError("Relocation cycle")
+            seen.add(target)
+            target = moves[target]
+        moves[path] = target
+    return moves
+
+
+def locator_binding(artifact: dict, entries: Collection[str], current_path: Callable[[str], str]):
+    """Return the recorded path, resolved path, expected digest and published health."""
+    kind = artifact["kind"]
+    path = artifact.get("path") if kind == "local_disk" else artifact.get("file")
+    digest = artifact.get("content_sha256") or artifact.get("source_sha256")
+    if kind == "rust_check":
+        path = artifact.get("receipt_path")
+        digest = artifact.get("bound_sha256")
+    if not path:
+        return path, None, digest, "UNVERIFIED_EXTERNAL"
+    actual = current_path(path)
+    return path, actual, digest, "PRESENT" if actual in entries else "MISSING"
 
 
 def _f2_manifest_paths(declaration: str) -> dict[str, str]:
@@ -144,25 +182,7 @@ class GitDagProjection:
                     raise ValueError(f"Term links differ between v1/v2: {identifier}")
             if sha256(node["statement"].encode()) != node["statement_sha256"]:
                 raise ValueError(f"Stale statement hash: {identifier}")
-        self.moves = self.json("dag/derivations/lean_receipt_relocations.json")
-        for path, old, new in [
-            ("code/rust/physics_inventory/relocation_map.jsonl", "from", "to"),
-            ("code/rust/physics_inventory/flattening_map.jsonl", "source", "target"),
-        ]:
-            if path in entries:
-                for line in self.read(path).splitlines():
-                    if line:
-                        row = json.loads(line)
-                        if row[old] != row[new]:
-                            self.moves[row[old]] = row[new]
-        for path in list(self.moves):
-            target, seen = path, set()
-            while target in self.moves and self.moves[target] != target:
-                if target in seen:
-                    raise ValueError("Relocation cycle")
-                seen.add(target)
-                target = self.moves[target]
-            self.moves[path] = target
+        self.moves = locator_moves(entries, self.read)
         self.taxonomy = parse_subject_taxonomy(
             self.read("dag/taxonomy/dag_subjects.tsv").decode(),
             self.json("dag/taxonomy/vocabulary.json"),

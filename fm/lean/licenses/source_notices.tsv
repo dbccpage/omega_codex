@@ -814,6 +814,7 @@ google	Math/Topology/Sheaves/StalkExact.lean	2	Copyright 2026 The Formal Conject
 google	Math/ZetaBounds.lean	2821	-- **Another AlphaProof collaboration (thanks to Thomas Hubert!)**	Thomas Hubert and AlphaProof (collaboration credit)
 harmonic	Math/Isofibrations.lean	75	/-- Note: proven by Aristotle. -/	Aristotle (proof credit)
 harmonic	Math/Patches/gromov-lean4341.patch	7148	+and finite generation of finite-index subgroups. Formalized by Aristotle.	Aristotle (formalization credit)
+invariant-systems	MUB/WeylHeisenbergD6.lean	1,2,17	-- SPDX-License-Identifier: Apache-2.0 (Section 2 derivative of Invariant Systems Zenodo 20682233) | -- Copyright (c) 2026 Invariant Systems (Section 2 upstream source) | 2. Section 2 (Apache-2.0 derivative of Noah Erlwein / Invariant Systems' Zenodo	Noah Erlwein / Invariant Systems (Section 2 adaptation)
 jhu	Math/Isofibrations.lean	4,6	Copyright (c) 2024 Emily Riehl. All rights reserved. | Authors: JHU Category Theory Seminar	Copyright (c) 2024 Emily Riehl. | Authors: JHU Category Theory Seminar
 lana-agents	Math/Patches/elliptic-curves-lean4341.patch	505	Authors: The Elliptic Curves formalisation contributors	The Elliptic Curves formalisation contributors
 lana-agents	Math/Patches/oka-lean4341.patch	385	Authors: Yuichiro Hoshi, Junnosuke Koizumi, Christian Merten	Yuichiro Hoshi, Junnosuke Koizumi, Christian Merten | Christian Merten

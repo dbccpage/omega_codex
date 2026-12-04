@@ -24,7 +24,7 @@
     {
       "content_sha256": "f629eedc1ec343f72fa878b879fa67c430a58dfc9ebfa8483cb9d602139927b4",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N003L1ObstructionFramework/Lean4/LpCochains.lean",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N003L1ObstructionFramework/Lean4/LpCochains.lean",
       "role": "document_reference"
     }
   ],

@@ -424,3 +424,49 @@ mod tests {
         );
     }
 }
+
+/// Oriented 2×2 cross ratios, with row pairs and column pairs in lexicographic order.
+#[derive(Debug, Serialize)]
+pub struct TaoCrossRatios {
+    pub authority_effect: &'static str,
+    pub exponents_mod24: Vec<i64>,
+    pub histogram: BTreeMap<i64, usize>,
+    pub accepted: bool,
+}
+
+pub fn tao_cross_ratios(input: Option<[[i64; 6]; 6]>) -> Result<TaoCrossRatios, String> {
+    let chart = crate::frame_potential::TAO_PHASES.map(|row| row.map(|x| 8 * x));
+    let phases = input
+        .unwrap_or(chart)
+        .map(|row| row.map(|x| x.rem_euclid(24)));
+    let mut exponents_mod24 = Vec::with_capacity(225);
+    let mut histogram = BTreeMap::new();
+    for i in 0..6 {
+        for j in i + 1..6 {
+            for a in 0..6 {
+                for b in a + 1..6 {
+                    let exponent =
+                        (phases[i][a] + phases[j][b] - phases[i][b] - phases[j][a]).rem_euclid(24);
+                    let expected =
+                        (chart[i][a] + chart[j][b] - chart[i][b] - chart[j][a]).rem_euclid(24);
+                    if exponent != expected {
+                        return Err(format!(
+                            "unexpected Tao cross ratio at rows {i},{j} columns {a},{b}"
+                        ));
+                    }
+                    exponents_mod24.push(exponent);
+                    *histogram.entry(exponent).or_default() += 1;
+                }
+            }
+        }
+    }
+    if histogram != BTreeMap::from([(0, 45), (8, 93), (16, 87)]) {
+        return Err("Tao cross-ratio histogram differs".into());
+    }
+    Ok(TaoCrossRatios {
+        authority_effect: AUTHORITY_EFFECT_NONE,
+        exponents_mod24,
+        histogram,
+        accepted: true,
+    })
+}

@@ -457,11 +457,11 @@ fn committed_expectation_pins_the_current_sources() {
     let replay = empty_root();
     for module in MODULES.into_iter().chain(DEPENDENCIES) {
         let rel = format!("lean4/{module}.lean");
-        std::fs::copy(root.join(&rel), replay.join(rel)).unwrap();
+        std::fs::copy(codex_check_common::recorded_path(&root, &rel), replay.join(rel)).unwrap();
     }
-    let archived = root.join("dag/derivations/integration/tfqm/gleason_build_inputs");
     for name in ["lean-toolchain", "lake-manifest.json", "lakefile.lean"] {
-        std::fs::copy(archived.join(name), replay.join("lean4").join(name)).unwrap();
+        let archived = if name == "lakefile.lean" { ARCHIVE_OWNER.to_owned() } else { format!("{TFQM_ARCHIVE}/{name}") };
+        std::fs::copy(root.join(archived), replay.join("lean4").join(name)).unwrap();
     }
     assert_eq!(tfqm_gleason_checks::lean_audit::expectation(&replay).unwrap().dump_unicode(), want);
 }
@@ -480,6 +480,225 @@ fn omega_audit_detects_active_project_drift_with_an_archive_present() {
     assert!(expected["pins"]["lakefile.toml"].is_string());
     std::fs::write(root.join("lakefile.toml"), "name = \"changed\"\n").unwrap();
     assert!(has(&verify(&root, &good_output(), &expected).unwrap(), "stale source pin: lakefile.toml"));
+}
+
+const TFQM_ARCHIVE: &str = "dag/derivations/integration/tfqm/gleason_build_inputs";
+const ARCHIVE_OWNER: &str = "fm/lean/Archive/Tfqm/Integration/GleasonBuildInputs/lakefile.lean";
+const LAYOUT_HEADER: &str = "previous_path\tcurrent_path\tprevious_git_blob\tkind\n";
+
+fn import_tfqm_project(root: &Path) -> String {
+    let archive = root.join(TFQM_ARCHIVE);
+    std::fs::create_dir_all(&archive).unwrap();
+    for (key, active) in [("lean-toolchain", "lean-toolchain"), ("lake-manifest.json", "lake-manifest.json"), ("lakefile.lean", "lakefile.toml")] {
+        std::fs::rename(root.join("lean4").join(key), archive.join(key)).unwrap();
+        std::fs::write(root.join(active), "different active project").unwrap();
+    }
+    let current = root.join(ARCHIVE_OWNER);
+    std::fs::create_dir_all(current.parent().unwrap()).unwrap();
+    std::fs::rename(archive.join("lakefile.lean"), current).unwrap();
+    let row = format!("{TFQM_ARCHIVE}/lakefile.lean\t{ARCHIVE_OWNER}\td07e4545bc07e8b3394c03204a2b0e07485ff4e6\tlean-source\n");
+    std::fs::write(root.join("dag/derivation_layout.tsv"), format!("{LAYOUT_HEADER}{row}")).unwrap();
+    row
+}
+
+#[test]
+fn archived_transcript_uses_one_project_and_the_historical_pin_keys() {
+    let root = make_root(&MODULE_SOURCE);
+    let historical = expectation(&root);
+    import_tfqm_project(&root);
+    assert!(verify(&root, &good_output(), &historical).unwrap().is_empty());
+    std::fs::write(root.join(ARCHIVE_OWNER), "edited archival input").unwrap();
+    assert!(has(&verify(&root, &good_output(), &historical).unwrap(), "stale source pin: lean4/lakefile.lean"));
+    std::fs::remove_file(root.join(TFQM_ARCHIVE).join("lean-toolchain")).unwrap();
+    assert!(verify(&root, &good_output(), &historical).unwrap_err().0.contains("cannot read archived lean4/lean-toolchain"));
+}
+
+#[test]
+fn old_copies_cannot_mask_a_changed_or_missing_registered_lakefile() {
+    let root = make_root(&MODULE_SOURCE);
+    let historical = expectation(&root);
+    let row = import_tfqm_project(&root);
+    let current = root.join(ARCHIVE_OWNER);
+    let old = root.join(TFQM_ARCHIVE).join("lakefile.lean");
+    let nested = root.join("lean4/lakefile.lean");
+    std::fs::copy(&current, &old).unwrap();
+    std::fs::copy(&current, &nested).unwrap();
+    let check = || verify(&root, &good_output(), &historical);
+    assert!(check().unwrap().is_empty());
+    std::fs::write(&current, "changed canonical bytes").unwrap();
+    assert!(check().unwrap_err().0.contains("conflicting archived project bytes"));
+    std::fs::remove_file(&current).unwrap();
+    assert!(check().unwrap_err().0.contains("cannot read archived lean4/lakefile.lean"));
+    #[cfg(unix)]
+    {
+        std::os::unix::fs::symlink(&old, &current).unwrap();
+        assert!(check().unwrap_err().0.contains("expected a regular file"));
+        std::fs::remove_file(&current).unwrap();
+    }
+    std::fs::copy(&old, &current).unwrap();
+    std::fs::write(&nested, "changed nested bytes").unwrap();
+    assert!(check().unwrap_err().0.contains("conflicting archived project bytes"));
+    std::fs::remove_file(nested).unwrap();
+    let layout = root.join("dag/derivation_layout.tsv");
+    for bad in [format!("{row}{row}"), row.replace(ARCHIVE_OWNER, "other/lakefile.lean")] {
+        std::fs::write(&layout, format!("{LAYOUT_HEADER}{bad}")).unwrap();
+        assert!(check().unwrap_err().0.contains("ambiguous or invalid"));
+    }
+    std::fs::write(&layout, LAYOUT_HEADER).unwrap();
+    assert!(check().unwrap_err().0.contains("missing"));
+    std::fs::remove_file(&layout).unwrap();
+    assert!(check().unwrap_err().0.contains("missing"));
+}
+
+#[test]
+fn imported_transcript_cannot_overwrite_its_producers_receipt() {
+    let root = make_root(&MODULE_SOURCE);
+    let existing = serde_json::to_vec_pretty(&expectation(&root)).unwrap();
+    std::fs::write(root.join(EXPECTATION), &existing).unwrap();
+    let output = root.join("audit.txt");
+    std::fs::write(&output, good_output()).unwrap();
+    import_tfqm_project(&root);
+    assert!(run(&root, &verify_cmd(&output)).unwrap().1);
+    assert!(run(&root, &update_cmd(&output)).unwrap_err().0.contains("TFQM producer checkout"));
+    std::fs::copy(root.join(ARCHIVE_OWNER), root.join("lean4/lakefile.lean")).unwrap();
+    assert!(run(&root, &update_cmd(&output)).unwrap_err().0.contains("TFQM producer checkout"));
+    assert_eq!(std::fs::read(root.join(EXPECTATION)).unwrap(), existing);
+}
+
+#[test]
+fn independent_top_level_project_can_update_its_verified_output() {
+    let root = make_root(&MODULE_SOURCE);
+    for (old, new) in [("lean-toolchain", "lean-toolchain"), ("lake-manifest.json", "lake-manifest.json"), ("lakefile.lean", "lakefile.toml")] {
+        std::fs::rename(root.join("lean4").join(old), root.join(new)).unwrap();
+    }
+    let output = root.join("audit.txt");
+    std::fs::write(&output, good_output()).unwrap();
+    assert!(run(&root, &update_cmd(&output)).unwrap().1);
+    assert!(run(&root, &verify_cmd(&output)).unwrap().1);
+}
+
+#[test]
+fn sphere_move_keeps_logical_keys_and_verifies_current_bytes_and_imports() {
+    let root = make_root(&MODULE_SOURCE);
+    let historical = expectation(&root);
+    let mut registry = serde_json::Map::new();
+    let physical = root.join("fm/lean/Math/QuantumInfo");
+    std::fs::create_dir_all(&physical).unwrap();
+    for module in ["GleasonRealSphere", "GleasonComplexSphere"] {
+        let key = format!("lean4/{module}.lean");
+        let current = format!("fm/lean/Math/QuantumInfo/{module}.lean");
+        std::fs::rename(root.join(&key), root.join(&current)).unwrap();
+        registry.insert(key, json!(current));
+    }
+    let moves = root.join("dag/derivations/lean_receipt_relocations.json");
+    assert!(pins(&root).is_err());
+    std::fs::write(&moves, serde_json::to_vec(&registry).unwrap()).unwrap();
+    assert_eq!(historical, expectation(&root));
+    assert!(verify(&root, &good_output(), &historical).unwrap().is_empty());
+    let real = physical.join("GleasonRealSphere.lean");
+    let original = std::fs::read_to_string(&real).unwrap();
+    let flat = root.join("fm/lean/GleasonRealSphere.lean");
+    std::fs::write(&flat, &original).unwrap();
+    assert!(verify(&root, &good_output(), &historical).unwrap().is_empty());
+    std::fs::write(&flat, "different edition").unwrap();
+    assert!(pins(&root).unwrap_err().0.contains("conflicting sphere source bytes"));
+    std::fs::remove_file(flat).unwrap();
+    std::fs::write(&real, format!("import UnpinnedLocalModule\n{original}")).unwrap();
+    let errors = verify(&root, &good_output(), &historical).unwrap();
+    assert!(has(&errors, "stale source pin: lean4/GleasonRealSphere.lean"));
+    assert!(has(&errors, "unpinned import: GleasonRealSphere: UnpinnedLocalModule"));
+    std::fs::write(&real, format!("{original}\n-- maintained source edition\n")).unwrap();
+    let out = root.join("audit.txt");
+    std::fs::write(&out, good_output()).unwrap();
+    assert!(run(&root, &update_cmd(&out)).unwrap().1);
+    assert!(run(&root, &verify_cmd(&out)).unwrap().1);
+    let wrong = "lean4/GleasonRealSphere.lean";
+    registry.insert(wrong.to_owned(), json!("fm/lean/Unrelated/GleasonRealSphere.lean"));
+    std::fs::write(&moves, serde_json::to_vec(&registry).unwrap()).unwrap();
+    assert!(pins(&root).unwrap_err().0.contains("unexpected sphere relocation"));
+    let duplicate = r#"{"lean4/GleasonRealSphere.lean":"wrong","lean4/GleasonRealSphere.lean":"fm/lean/Math/QuantumInfo/GleasonRealSphere.lean"}"#;
+    std::fs::write(moves, duplicate).unwrap();
+    assert!(pins(&root).unwrap_err().0.contains("duplicate field"));
+}
+
+fn move_continuum_sources(root: &Path) -> PathBuf {
+    let directory = "fm/lean/sciences/physics/quantum";
+    let target = root.join(directory);
+    std::fs::create_dir_all(&target).unwrap();
+    let mut moves = serde_json::Map::new();
+    for name in ["GleasonContinuumShadow.lean", "GleasonContinuumDevelopment.lean"] {
+        let key = format!("lean4/{name}");
+        let current = format!("{directory}/{name}");
+        std::fs::rename(root.join(&key), root.join(&current)).unwrap();
+        moves.insert(key, json!(current));
+        moves.insert(format!("fm/lean/{name}"), json!(current));
+    }
+    std::fs::write(root.join("dag/derivations/lean_receipt_relocations.json"), serde_json::to_vec(&moves).unwrap()).unwrap();
+    target
+}
+
+#[test]
+fn continuum_audit_and_operational_receipts_require_the_registered_sources() {
+    use tfqm_gleason_checks::{development, receipt::Receipt, shadow};
+    let root = make_root(&MODULE_SOURCE);
+    let historical = expectation(&root);
+    let expected = Receipt::Shadow.render(&root).unwrap();
+    let current = move_continuum_sources(&root);
+    assert_eq!(expectation(&root), historical);
+    assert!(verify(&root, &good_output(), &historical).unwrap().is_empty());
+    assert_eq!(Receipt::Shadow.render(&root).unwrap(), expected);
+    let reference = root.join("shadow.json");
+    std::fs::write(&reference, expected).unwrap();
+    let file = current.join("GleasonContinuumShadow.lean");
+    let original = std::fs::read(&file).unwrap();
+    std::fs::write(&file, [original.as_slice(), b"\n-- changed edition\n"].concat()).unwrap();
+    assert!(Receipt::Shadow.check_against(&root, &reference).unwrap_err().0.contains("drifted"));
+    let flat = root.join("fm/lean/GleasonContinuumShadow.lean");
+    std::fs::write(&flat, &original).unwrap();
+    assert!(shadow::verify_all(&root).unwrap_err().0.contains("conflicting continuum source bytes"));
+    std::fs::write(root.join(shadow::LEAN_MODULE), original).unwrap();
+    std::fs::remove_file(&file).unwrap();
+    assert!(shadow::verify_all(&root).unwrap_err().0.contains("missing fm/lean/sciences/physics/quantum"));
+    let development_path = current.join("GleasonContinuumDevelopment.lean");
+    std::fs::write(&development_path, [0xff]).unwrap();
+    assert!(development::part_f(&root).unwrap_err().0.contains("utf-8"));
+    std::fs::rename(development_path, root.join(development::LEAN_MODULE)).unwrap();
+    assert!(Receipt::Development.build(&root).unwrap_err().0.contains("missing fm/lean/sciences/physics/quantum"));
+}
+
+#[test]
+fn historical_spine_checks_the_development_edition_that_its_output_omits() {
+    use tfqm_gleason_checks::{development, receipt::{find_repo_root, Receipt}, spine};
+    let root = make_root(&MODULE_SOURCE);
+    let repo = find_repo_root(Path::new(env!("CARGO_MANIFEST_DIR"))).unwrap();
+    for key in [development::LEAN_MODULE, spine::LEAN_MODULE] {
+        std::fs::copy(codex_check_common::recorded_lean_path(&repo, key), root.join(key)).unwrap();
+    }
+    let producer = expectation(&root);
+    let physical = move_continuum_sources(&root).join("GleasonContinuumDevelopment.lean");
+    let original = std::fs::read(&physical).unwrap();
+    let changed = [original.as_slice(), b"\n-- edition tested by a different producer\n"].concat();
+    std::fs::write(&physical, &changed).unwrap();
+    // Independent producers can use an edited source that passes the Part F checks.
+    assert!(spine::five_node_synthesis(&root).is_ok());
+    import_tfqm_project(&root);
+    let sheet = root.join("dag/derivations/tfqm/derivations/evidence/lean_receipts/gleason_lean_audit.json");
+    std::fs::create_dir_all(sheet.parent().unwrap()).unwrap();
+    let check = || spine::five_node_synthesis(&root);
+    assert!(check().unwrap_err().0.contains("missing producer audit"));
+    let mut edited_sheet = producer.clone();
+    edited_sheet["pins"][development::LEAN_MODULE] = json!(hex::encode(Sha256::digest(&changed)));
+    std::fs::write(root.join(EXPECTATION), serde_json::to_vec(&edited_sheet).unwrap()).unwrap();
+    std::fs::write(&sheet, serde_json::to_vec(&producer).unwrap()).unwrap();
+    assert!(check().unwrap_err().0.contains("stale TFQM producer pin"));
+    let stored = Receipt::Development.default_path(&repo);
+    assert!(Receipt::Development.check_against(&root, &stored).unwrap_err().0.contains("drifted"));
+    std::fs::write(physical, original).unwrap();
+    assert!(check().is_ok());
+    let mut wrong_family = producer;
+    wrong_family["schema_version"] = json!("unrelated");
+    std::fs::write(sheet, serde_json::to_vec(&wrong_family).unwrap()).unwrap();
+    assert!(check().unwrap_err().0.contains("invalid TFQM producer audit"));
 }
 
 #[test]

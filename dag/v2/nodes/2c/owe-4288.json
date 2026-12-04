@@ -3,7 +3,7 @@
     {
       "content_sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/Anomalon/PrimitiveDifference.lean",
+      "path": "fm/lean/Archive/RecoveredSources/Anomalon/PrimitiveDifference.lean",
       "role": "document_reference"
     },
     {

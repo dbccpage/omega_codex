@@ -30,7 +30,7 @@
     {
       "content_sha256": "1e49d258a52b7b42f2649ef91a0b3ee0686b3a2bb4c727db06098400755e801e",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Erasure.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/Erasure.lean",
       "role": "document_reference"
     }
   ],

@@ -32,7 +32,7 @@
     {
       "content_sha256": "6f2bbcb59b24397258e026959a31b4b02181ceb2a507a002ef4bda242c97c4e4",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ContactKernel.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/ContactKernel.lean",
       "role": "document_reference"
     }
   ],

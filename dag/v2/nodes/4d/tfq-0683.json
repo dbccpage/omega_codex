@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean",
+      "file": "fm/lean/Math/ProjectionObstruction/Curvature/SU2Curvature.lean",
       "kind": "lean_decl",
       "module": "ProjectionObstruction.Curvature.SU2Curvature",
       "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_su2_curvature_verification.json",

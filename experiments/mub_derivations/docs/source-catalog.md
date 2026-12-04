@@ -1,5 +1,7 @@
 # Source concordance
 
+**AuthorityEffect:** None.
+
 Companion to the [monograph](../paper.md). Each regular file in the reviewed edition has a corresponding entry here. The 169 original/extension pairs share one row each. The links open the surviving copy. Original bytes, including line endings, are available at [revision 365a377](https://github.com/dbccpage/omega_codex/tree/365a377bea69e144fc0ebacd21646d61a21b590b/experiments/mub_derivations). The [kit concordance](verification-kits.md) continues inside the compressed deposits.
 
 
@@ -10,295 +12,295 @@ Companion to the [monograph](../paper.md). Each regular file in the reviewed edi
 
 | Source | Contents |
 | --- | --- |
-| [.gitattributes](../1_mub_omega_extension/.gitattributes) | Checkout rules for byte-exact source and certificate files. |
-| [.gitignore](../1_mub_omega_extension/.gitignore) | Ignore rules for local outputs. |
-| [Cargo.toml](../1_mub_omega_extension/Cargo.toml) | Rust package targets and dependency declarations. |
-| [PROVENANCE.md](../1_mub_omega_extension/PROVENANCE.md) | PROVENANCE — crates/mub is a QUARANTINED Apache-derived port This crate is NOT native Omega work and carries NO Omega authority. It is a line-by-line Rust port of a third party's published artifact, kept only as a reproduction / comparison… |
+| [.gitattributes](../archive/omega-extension.gitattributes) | Checkout rules for byte-exact source and certificate files. |
+| [.gitignore](../code/rust/omega-comparison/.gitignore) | Ignore rules for local outputs. |
+| [Cargo.toml](../code/rust/omega-comparison/Cargo.toml) | Rust package targets and dependency declarations. |
+| [PROVENANCE.md](../code/rust/omega-comparison/PROVENANCE.md) | PROVENANCE — crates/mub is a QUARANTINED Apache-derived port This crate is NOT native Omega work and carries NO Omega authority. It is a line-by-line Rust port of a third party's published artifact, kept only as a reproduction / comparison… |
 
-### 1_mub_omega_extension/cover_certificates
-
-| Source | Contents |
-| --- | --- |
-| [mub6_quadrant_cell_vector_cover_20260728.json](../1_mub_omega_extension/cover_certificates/mub6_quadrant_cell_vector_cover_20260728.json) | COMPLETE local vector-level exclusion on the stated cell: no fourth mutually unbiased VECTOR exists for the canonical triple inside that cell. |
-
-### 1_mub_omega_extension/docs
+### evidence/t0
 
 | Source | Contents |
 | --- | --- |
-| [artifact_manifest.md](../1_mub_omega_extension/docs/artifact_manifest.md) | MUB Artifact Manifest This crate separates two lanes: apache_verifier: Apache-derived exact verifier surfaces and loaded certificate replay. omega_native: clean-room carrier declarations, primitive maps, and scope |
-| [deep_run_ledgers.md](../1_mub_omega_extension/docs/deep_run_ledgers.md) | MUB Deep-Run Ledgers These ledgers bind the current run to unified_mub_prompt.md. They summarize what is executable in Rust and what remains only a candidate obligation. 1. Encyclopedia Pull Report Local search of… |
-| [deep_run_report.md](../1_mub_omega_extension/docs/deep_run_report.md) | MUB Deep-Run Report Contract Executable target: cargo run -p mub --bin mub_deep_run -- --crate-root &lt;omega_engine/crates/mub The command emits JSON from mub::deep_run::run_deep_mub. The report is the current terminalization surface for the… |
-| [deep_run_terminalization_ledger.md](../1_mub_omega_extension/docs/deep_run_terminalization_ledger.md) | Deep MUB Run Terminalization Ledger This ledger records the current autonomous run boundary. Executable report: cargo run -p mub --bin mub_deep_run -- --crate-root &lt;omega_engine/crates/mub The report currently emits terminal state… |
-| [mub_first_run_A_F.md](../1_mub_omega_extension/docs/mub_first_run_A_F.md) | MUB First Run A-F Primitive Map Scope: first run only. This is a PrimitiveDifference map and obstruction ledger, not a terminalization run and not a general MUB(N) theorem. A. MUB Formulation Declaration Primary formulation: pinned triple… |
+| [mub6_quadrant_cell_vector_cover_20260728.json](../evidence/t0/mub6_quadrant_cell_vector_cover_20260728.json) | COMPLETE local vector-level exclusion on the stated cell: no fourth mutually unbiased VECTOR exists for the canonical triple inside that cell. |
 
-### 1_mub_omega_extension/mub_d10_wall
+### docs/omega-extension
 
 | Source | Contents |
 | --- | --- |
-| [.gitignore](../1_mub_omega_extension/mub_d10_wall/.gitignore) | Ignore rules for local outputs. |
-| [cerebras_v001.py](../1_mub_omega_extension/mub_d10_wall/cerebras_v001.py) | Python replay or fixture. |
-| [d10_census_receipt.py](../1_mub_omega_extension/mub_d10_wall/d10_census_receipt.py) | Emit a committed machine receipt for the d=10 full single-qudit Clifford census. |
-| [d10_census_verify.py](../1_mub_omega_extension/mub_d10_wall/d10_census_verify.py) | Decisive check of the full-Clifford census antiunitary hit, HIGH-PRECISION v*. |
-| [d10_findings_for_noah.md](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/FINDINGS.md) | d = 10 MUB wall — corrected status after full Clifford census This note supersedes the earlier draft titled "a structural no-go for the easy closed form." The high-precision wall value survived independent reproduction; the claimed trivial… |
-| [d10_full_clifford_census.py](../1_mub_omega_extension/mub_d10_wall/d10_full_clifford_census.py) | Full single-qudit Clifford stabilizer census of the d=10 maximizer. |
-| [d10_full_stabilizer.py](../1_mub_omega_extension/mub_d10_wall/d10_full_stabilizer.py) | Full stabilizer of the d=10 maximizer: unitary AND antiunitary. |
-| [d10_phase_a.py](../1_mub_omega_extension/mub_d10_wall/d10_phase_a.py) | Phase A of the d=10 MUB wall closed-form attack. |
-| [d10_pslq2.py](../1_mub_omega_extension/mub_d10_wall/d10_pslq2.py) | d=10 wall: aggressive PSLQ strike #2. |
-| [d10_real_locus_resolve.py](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/d10_real_locus_resolve.py) | Real-locus re-solve of the d=10 maximizer via the antiunitary Clifford involution K = conj o U (K^2 = +I), found by the full-Clifford census. |
-| [d10_reflection.py](../1_mub_omega_extension/mub_d10_wall/d10_reflection.py) | Historical broad stabilizer search for the d=10 maximizer. |
-| [d10_scale_digits.py](../1_mub_omega_extension/mub_d10_wall/d10_scale_digits.py) | Scale W_10 up the precision ladder (for fun): how many digits can Python hold? |
-| [d10_stabilizer.py](../1_mub_omega_extension/mub_d10_wall/d10_stabilizer.py) | Historical Weyl-Heisenberg stabilizer probe for the d=10 maximizer. |
-| [d10_symmetry.py](../1_mub_omega_extension/mub_d10_wall/d10_symmetry.py) | Step 9 (operator/operad/symmetry) for the d=10 wall, done structurally. |
-| [d10_symmetry_characterize.py](../1_mub_omega_extension/mub_d10_wall/d10_symmetry_characterize.py) | Characterize the antiunitary Clifford symmetry that fixes the d=10 maximizer. |
+| [artifact_manifest.md](omega-extension/artifact_manifest.md) | MUB Artifact Manifest This crate separates two lanes: apache_verifier: Apache-derived exact verifier surfaces and loaded certificate replay. omega_native: clean-room carrier declarations, primitive maps, and scope |
+| [deep_run_ledgers.md](omega-extension/deep_run_ledgers.md) | MUB Deep-Run Ledgers These ledgers bind the current run to unified_mub_prompt.md. They summarize what is executable in Rust and what remains only a candidate obligation. 1. Encyclopedia Pull Report Local search of… |
+| [deep_run_report.md](omega-extension/deep_run_report.md) | MUB Deep-Run Report Contract Executable target: cargo run -p mub --bin mub_deep_run -- --crate-root &lt;omega_engine/crates/mub The command emits JSON from mub::deep_run::run_deep_mub. The report is the current terminalization surface for the… |
+| [deep_run_terminalization_ledger.md](omega-extension/deep_run_terminalization_ledger.md) | Deep MUB Run Terminalization Ledger This ledger records the current autonomous run boundary. Executable report: cargo run -p mub --bin mub_deep_run -- --crate-root &lt;omega_engine/crates/mub The report currently emits terminal state… |
+| [mub_first_run_A_F.md](omega-extension/mub_first_run_A_F.md) | MUB First Run A-F Primitive Map Scope: first run only. This is a PrimitiveDifference map and obstruction ledger, not a terminalization run and not a general MUB(N) theorem. A. MUB Formulation Declaration Primary formulation: pinned triple… |
 
-### 1_mub_omega_extension/mub_d10_wall/evidence
+### code/python/d10
 
 | Source | Contents |
 | --- | --- |
-| [d10_clifford_census_20260728.json](../1_mub_omega_extension/mub_d10_wall/evidence/d10_clifford_census_20260728.json) | Full single-qudit Cl(2)xCl(5) Clifford census of the d=10 wall maximizer v*, decided with a high-precision v*. |
-| [d10_phase_a_460_20260620.json](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/evidence/d10_phase_a_460_20260620.json) | Recorded data. Fields include dps, stationarity_residual, W_120, mu_120, lam_plus_80, lam_minus_80, schmidt_det_80, schmidt_disc_80, abs_err_vs_noah_W. |
+| [.gitignore](../code/python/d10/.gitignore) | Ignore rules for local outputs. |
+| [cerebras_v001.py](../code/python/d10/cerebras_v001.py) | Python replay or fixture. |
+| [d10_census_receipt.py](../code/python/d10/d10_census_receipt.py) | Emit a committed machine receipt for the d=10 full single-qudit Clifford census. |
+| [d10_census_verify.py](../code/python/d10/d10_census_verify.py) | Decisive check of the full-Clifford census antiunitary hit, HIGH-PRECISION v*. |
+| [d10_findings_for_noah.md](../kits/d10-upgrade/d10_extension/FINDINGS.md) | d = 10 MUB wall — corrected status after full Clifford census This note supersedes the earlier draft titled "a structural no-go for the easy closed form." The high-precision wall value survived independent reproduction; the claimed trivial… |
+| [d10_full_clifford_census.py](../code/python/d10/d10_full_clifford_census.py) | Full single-qudit Clifford stabilizer census of the d=10 maximizer. |
+| [d10_full_stabilizer.py](../code/python/d10/d10_full_stabilizer.py) | Full stabilizer of the d=10 maximizer: unitary AND antiunitary. |
+| [d10_phase_a.py](../code/python/d10/d10_phase_a.py) | Phase A of the d=10 MUB wall closed-form attack. |
+| [d10_pslq2.py](../code/python/d10/d10_pslq2.py) | d=10 wall: aggressive PSLQ strike #2. |
+| [d10_real_locus_resolve.py](../kits/d10-upgrade/d10_extension/d10_real_locus_resolve.py) | Real-locus re-solve of the d=10 maximizer via the antiunitary Clifford involution K = conj o U (K^2 = +I), found by the full-Clifford census. |
+| [d10_reflection.py](../code/python/d10/d10_reflection.py) | Historical broad stabilizer search for the d=10 maximizer. |
+| [d10_scale_digits.py](../code/python/d10/d10_scale_digits.py) | Scale W_10 up the precision ladder (for fun): how many digits can Python hold? |
+| [d10_stabilizer.py](../code/python/d10/d10_stabilizer.py) | Historical Weyl-Heisenberg stabilizer probe for the d=10 maximizer. |
+| [d10_symmetry.py](../code/python/d10/d10_symmetry.py) | Step 9 (operator/operad/symmetry) for the d=10 wall, done structurally. |
+| [d10_symmetry_characterize.py](../code/python/d10/d10_symmetry_characterize.py) | Characterize the antiunitary Clifford symmetry that fixes the d=10 maximizer. |
 
-### 1_mub_omega_extension/mub_d10_wall/share
-
-| Source | Contents |
-| --- | --- |
-| [d10_wall_extension_for_noah_20260620.zip](../1_mub_omega_extension/mub_d10_wall/share/d10_wall_extension_for_noah_20260620.zip) | Verification package. See the kit concordance for member documents and programs. |
-
-### 1_mub_omega_extension/mub_d10_wall/share/d10_wall_extension_for_noah_20260620
-
-| Source | Contents |
-| --- | --- |
-| [CLAIM_PACKET.md](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/CLAIM_PACKET.md) | d=10 Wall Claim Packet Status: shareable obstruction-discipline packet Scope: canonical dimension-10 product triple {Z2 x Z5, X2 x Q0, Y2 x Q1}. This packet is a claim-boundary and replay guide. It is not a proof system and |
-| [FINDINGS.md](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/FINDINGS.md) | d = 10 MUB wall — corrected status after full Clifford census This note supersedes the earlier draft titled "a structural no-go for the easy closed form." The high-precision wall value survived independent reproduction; the claimed trivial… |
-| [README.md](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/README.md) | d=10 MUB Wall Extension Pack Standalone Python extension notes and scripts for the canonical dimension-10 MUB wall experiment. Baseline reference: Zenodo record: 20682233 |
-| [SHA256SUMS.txt](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/SHA256SUMS.txt) | Published file-integrity digests. |
-| [d10_census_verify.py](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/d10_census_verify.py) | Decisive check of the full-Clifford census antiunitary hit, HIGH-PRECISION v*. |
-| [d10_full_clifford_census.py](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/d10_full_clifford_census.py) | Full single-qudit Clifford stabilizer census of the d=10 maximizer. |
-| [d10_phase_a.py](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/d10_phase_a.py) | Phase A of the d=10 MUB wall closed-form attack. |
-| [d10_real_locus_resolve.py](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/d10_real_locus_resolve.py) | Real-locus re-solve of the d=10 maximizer via the antiunitary Clifford involution K = conj o U (K^2 = +I), found by the full-Clifford census. |
-| [d10_symmetry_characterize.py](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/d10_symmetry_characterize.py) | Characterize the antiunitary Clifford symmetry that fixes the d=10 maximizer. |
-| [requirements.txt](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/requirements.txt) | Python replay dependencies. |
-
-### 1_mub_omega_extension/mub_d10_wall/share/d10_wall_extension_for_noah_20260620/evidence
+### evidence/d10
 
 | Source | Contents |
 | --- | --- |
-| [d10_phase_a_460_20260620.json](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/evidence/d10_phase_a_460_20260620.json) | Recorded data. Fields include dps, stationarity_residual, W_120, mu_120, lam_plus_80, lam_minus_80, schmidt_det_80, schmidt_disc_80, abs_err_vs_noah_W. |
+| [d10_clifford_census_20260728.json](../evidence/d10/d10_clifford_census_20260728.json) | Full single-qudit Cl(2)xCl(5) Clifford census of the d=10 wall maximizer v*, decided with a high-precision v*. |
+| [d10_phase_a_460_20260620.json](../kits/d10-upgrade/d10_extension/evidence/d10_phase_a_460_20260620.json) | Recorded data. Fields include dps, stationarity_residual, W_120, mu_120, lam_plus_80, lam_minus_80, schmidt_det_80, schmidt_disc_80, abs_err_vs_noah_W. |
 
-### 1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724
-
-| Source | Contents |
-| --- | --- |
-| [CITATION.md](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/CITATION.md) | Citation Baseline (please continue to cite) Erlwein / Invariant Systems (2026). The exact fourth-vector feasibility wall of the canonical MUB triple in dimension six. Zenodo. DOI: 10.5281/zenodo.20682233. |
-| [NOTICE.md](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/NOTICE.md) | NOTICE Upstream MUB(6) wall artifact line: Copyright (c) 2026 Invariant Systems. License: Apache-2.0 (code), CC BY 4.0 (docs) as published on Zenodo 20682233. Extension scripts and 460 dps receipts in this pack: provided under Apache-2.0 for… |
-| [README.md](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/README.md) | MUB wall upgrade pack for Invariant Systems (2026-07-24) Audience: Noah Erlwein / Invariant Systems Baseline: Zenodo record 20682233, DOI 10.5281/zenodo.20682233 License: Code Apache-2.0; docs CC BY 4.0 where upstream used that split… |
-| [SHA256SUMS.txt](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/SHA256SUMS.txt) | Published file-integrity digests. |
-| [baseline_pointer.md](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/baseline_pointer.md) | Baseline pointer All numeric claims in this upgrade pack are extensions of that baseline, not independent discovery of your d=6 wall theorem. |
-
-### 1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/claim_packet
+### code/python/d10/share
 
 | Source | Contents |
 | --- | --- |
-| [CLAIM_BOUNDARY.md](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/claim_packet/CLAIM_BOUNDARY.md) | Claim boundary — d=10 extension (this pack) Asserted (evidence) 1. High-precision critical value / lower-bound witness at dps = 460. 2. Stationarity residual on the order of \(10^{-462}\) (see receipt). 3. Agreement with the baseline… |
-| [MECHANISM_INVENTORY.md](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/claim_packet/MECHANISM_INVENTORY.md) | Mechanism inventory template (public-safe) Use this table on any experimental claim packet so precision work cannot silently upgrade into a theorem. Instantiation for this pack’s d=10 critical value |
+| [d10_wall_extension_for_noah_20260620.zip](../kits/d10-wall-extension.zip) | Verification package. See the kit concordance for member documents and programs. |
 
-### 1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension
-
-| Source | Contents |
-| --- | --- |
-| [CLAIM_PACKET.md](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/CLAIM_PACKET.md) | d=10 Wall Claim Packet Status: shareable obstruction-discipline packet Scope: canonical dimension-10 product triple {Z2 x Z5, X2 x Q0, Y2 x Q1}. This packet is a claim-boundary and replay guide. It is not a proof system and |
-| [FINDINGS.md](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/FINDINGS.md) | d = 10 MUB wall — corrected status after full Clifford census This note supersedes the earlier draft titled "a structural no-go for the easy closed form." The high-precision wall value survived independent reproduction; the claimed trivial… |
-| [README.md](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/README.md) | d=10 MUB Wall Extension Pack Standalone Python extension notes and scripts for the canonical dimension-10 MUB wall experiment. Baseline reference: Zenodo record: 20682233 |
-| [SHA256SUMS.txt](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/SHA256SUMS.txt) | Published file-integrity digests. |
-| [d10_census_verify.py](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/d10_census_verify.py) | Decisive check of the full-Clifford census antiunitary hit, HIGH-PRECISION v*. |
-| [d10_full_clifford_census.py](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/d10_full_clifford_census.py) | Full single-qudit Clifford stabilizer census of the d=10 maximizer. |
-| [d10_phase_a.py](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/d10_phase_a.py) | Phase A of the d=10 MUB wall closed-form attack. |
-| [d10_real_locus_resolve.py](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/d10_real_locus_resolve.py) | Real-locus re-solve of the d=10 maximizer via the antiunitary Clifford involution K = conj o U (K^2 = +I), found by the full-Clifford census. |
-| [d10_symmetry_characterize.py](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/d10_symmetry_characterize.py) | Characterize the antiunitary Clifford symmetry that fixes the d=10 maximizer. |
-| [requirements.txt](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/requirements.txt) | Python replay dependencies. |
-
-### 1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/evidence
+### kits/d10-upgrade/d10_extension
 
 | Source | Contents |
 | --- | --- |
-| [d10_phase_a_460_20260620.json](../1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension/evidence/d10_phase_a_460_20260620.json) | Recorded data. Fields include dps, stationarity_residual, W_120, mu_120, lam_plus_80, lam_minus_80, schmidt_det_80, schmidt_disc_80, abs_err_vs_noah_W. |
+| [CLAIM_PACKET.md](../kits/d10-upgrade/d10_extension/CLAIM_PACKET.md) | d=10 Wall Claim Packet Status: shareable obstruction-discipline packet Scope: canonical dimension-10 product triple {Z2 x Z5, X2 x Q0, Y2 x Q1}. This packet is a claim-boundary and replay guide. It is not a proof system and |
+| [FINDINGS.md](../kits/d10-upgrade/d10_extension/FINDINGS.md) | d = 10 MUB wall — corrected status after full Clifford census This note supersedes the earlier draft titled "a structural no-go for the easy closed form." The high-precision wall value survived independent reproduction; the claimed trivial… |
+| [README.md](../kits/d10-upgrade/d10_extension/README.md) | d=10 MUB Wall Extension Pack Standalone Python extension notes and scripts for the canonical dimension-10 MUB wall experiment. Baseline reference: Zenodo record: 20682233 |
+| [SHA256SUMS.txt](../kits/d10-upgrade/d10_extension/SHA256SUMS.txt) | Published file-integrity digests. |
+| [d10_census_verify.py](../kits/d10-upgrade/d10_extension/d10_census_verify.py) | Decisive check of the full-Clifford census antiunitary hit, HIGH-PRECISION v*. |
+| [d10_full_clifford_census.py](../kits/d10-upgrade/d10_extension/d10_full_clifford_census.py) | Full single-qudit Clifford stabilizer census of the d=10 maximizer. |
+| [d10_phase_a.py](../kits/d10-upgrade/d10_extension/d10_phase_a.py) | Phase A of the d=10 MUB wall closed-form attack. |
+| [d10_real_locus_resolve.py](../kits/d10-upgrade/d10_extension/d10_real_locus_resolve.py) | Real-locus re-solve of the d=10 maximizer via the antiunitary Clifford involution K = conj o U (K^2 = +I), found by the full-Clifford census. |
+| [d10_symmetry_characterize.py](../kits/d10-upgrade/d10_extension/d10_symmetry_characterize.py) | Characterize the antiunitary Clifford symmetry that fixes the d=10 maximizer. |
+| [requirements.txt](../kits/d10-upgrade/d10_extension/requirements.txt) | Python replay dependencies. |
 
-### 1_mub_omega_extension/public-export
-
-| Source | Contents |
-| --- | --- |
-| [00_README.pdf](../1_mub_omega_extension/public-export/00_README.pdf) | Reader’s introduction to the original wall paper, its artifact and the verification route. |
-| [CITATION.pdf](../1_mub_omega_extension/public-export/CITATION.pdf) | Citation and licensing metadata for the original wall calculation and its software. |
-| [LICENSE](../1_mub_omega_extension/public-export/LICENSE) | Software and documentation licensing. |
-| [Makefile](../1_mub_omega_extension/public-export/Makefile) | Named replay targets for the public verification package. |
-| [README.md](../1_mub_omega_extension/public-export/README.md) | MUB(6) projector-polytope artifacts. Sections include Core verification path, Layout, Path convention, Module inventory, How to run, Long runs and the shipped artifacts. |
-| [SHA256SUMS](../1_mub_omega_extension/public-export/SHA256SUMS) | Published file-integrity digests. |
-| [VERIFYING.pdf](../1_mub_omega_extension/public-export/VERIFYING.pdf) | Short verification sequence for the witness, positive certificate and file digests. |
-| [mub6-wall-paper-v1.pdf](../1_mub_omega_extension/public-export/mub6-wall-paper-v1.pdf) | Original wall paper, including the sharp canonical wall, product ceiling, symmetry, certificate, and comparison dimensions. |
-| [verify_global_certificate.py](../1_mub_omega_extension/public-export/verify_global_certificate.py) | Minimal INDEPENDENT verifier for the d=6 global-wall exact certificate. |
-
-### 1_mub_omega_extension/public-export/docs
+### kits/d10-upgrade/d10_extension/evidence
 
 | Source | Contents |
 | --- | --- |
-| [D6_WALL_EXTREMAL_FAMILY.md](../1_mub_omega_extension/public-export/docs/D6_WALL_EXTREMAL_FAMILY.md) | The d=6 Closed Form W = (88 + 3√6)/100 Is Attained Exactly. Sections include Statement, The witness, Exact verification (no floats, no simplifier trust), Corollaries and structure, Discovery provenance (how the numbers were found), Open… |
-| [ICHING_GO_BOARDS.md](../1_mub_omega_extension/public-export/docs/ICHING_GO_BOARDS.md) | Go on the I Ching Board: the Two-Board Frame for MUB(6). Sections include The thesis, Board A — IChingGo-8: the solved game, Board B — MUBGo-6: the broken board, The fourth stone, The dictionary (sharpened by the rounds), Honest scope. |
-| [PRODUCT_CEILING_LAW.md](../1_mub_omega_extension/public-export/docs/PRODUCT_CEILING_LAW.md) | The Product-Ceiling Law: f_prod = (d − a)/(d − 1). Sections include Setting, Lemma 1 (the feasibility identity), Lemma 2 (the tiling/purity identity, self-contained), Theorem (product ceiling), Proof, Checks. |
-| [UNALIGNED_CEILING_NOTE.md](../1_mub_omega_extension/public-export/docs/UNALIGNED_CEILING_NOTE.md) | The Unaligned Product Ceiling: conditioning does not move (d − a)/(d − 1). Sections include Setting, Theorem (conditioned-product ceiling), Proof, Corollary (T1: exact ceiling 4/5, finite attainment), Remarks. |
+| [d10_phase_a_460_20260620.json](../kits/d10-upgrade/d10_extension/evidence/d10_phase_a_460_20260620.json) | Recorded data. Fields include dps, stationarity_residual, W_120, mu_120, lam_plus_80, lam_minus_80, schmidt_det_80, schmidt_disc_80, abs_err_vs_noah_W. |
 
-### 1_mub_omega_extension/public-export/evidence
+### kits/d10-upgrade
 
 | Source | Contents |
 | --- | --- |
-| [d10-wall-closed-form-hunt-2026-06-11.json](../1_mub_omega_extension/public-export/evidence/d10-wall-closed-form-hunt-2026-06-11.json) | invariant_systems.mub6_d10_wall_closed_form_hunt.v1. Fields include schema, created_at, seed, room, prior_reference, float64_stage, mp_stage, pslq, bonus_high_degree_minpoly_W. |
-| [d12-d24-closed-form-hunt-2026-06-12.json](../1_mub_omega_extension/public-export/evidence/d12-d24-closed-form-hunt-2026-06-12.json) | invariant_systems.mub6_d12_d24_closed_form_hunt.v1. Fields include schema, created_at, seed, prior_reference, pipeline, rooms, cross_room, closed_form_found, non_claims. |
-| [d16-room-2026-06-12.json](../1_mub_omega_extension/public-export/evidence/d16-room-2026-06-12.json) | invariant_systems.mub6_d16_room_scan.v1. Fields include schema, created_at, d, construction, self_dual_basis_correction, ambient_dim, rooms, runtime_seconds, non_claims. |
-| [d24-aligned-product-room-2026-06-11.json](../1_mub_omega_extension/public-export/evidence/d24-aligned-product-room-2026-06-11.json) | invariant_systems.mub6_d24_aligned_product_room.v1. Fields include schema, created_at, room, law, law_test, entangled_wall, prefix_doors, seeds, non_claims. |
-| [d6-spectraplex-shadow-exact-2026-06-11.json](../1_mub_omega_extension/public-export/evidence/d6-spectraplex-shadow-exact-2026-06-11.json) | invariant_systems.mub6_d6_spectraplex_shadow_exact.v1. Fields include schema, created_at, results, verification, non_claims. |
-| [d6-stabilizer-orbit-census-2026-06-11.json](../1_mub_omega_extension/public-export/evidence/d6-stabilizer-orbit-census-2026-06-11.json) | invariant_systems.mub6_d6_stabilizer_orbit_census.v1. Fields include schema, created_at, seed, wall, group, antiunitary, orbit, completeness, structure. |
-| [d6-w-prime-galois-shadow-2026-06-11.json](../1_mub_omega_extension/public-export/evidence/d6-w-prime-galois-shadow-2026-06-11.json) | invariant_systems.mub6_d6_w_prime_galois_shadow.v1. Fields include schema, created_at, results, verification, non_claims. |
-| [d6-wall-attainment-exact-2026-06-11.json](../1_mub_omega_extension/public-export/evidence/d6-wall-attainment-exact-2026-06-11.json) | attainment: max feasibility after the d=6 triple {Z2xZ3, X2xQ0, Y2xQ1} is &gt;= (88+3*sqrt(6))/100, witnessed by an explicit algebraic vector. This module proves the lower-bound (attainment) half only; the matching global upper bound max f &lt;= W… |
-| [d6-wall-hessian-study-2026-06-11.json](../1_mub_omega_extension/public-export/evidence/d6-wall-hessian-study-2026-06-11.json) | invariant_systems.mub6_d6_wall_hessian_study.v1. Fields include schema, created_at, method, round1_bug_resolution, critical_points, non_claims. |
-| [d6-wall-local-certificate-2026-06-11.json](../1_mub_omega_extension/public-export/evidence/d6-wall-local-certificate-2026-06-11.json) | f(u) &lt; W = (88+3*sqrt6)/100 for every unit u with 0 &lt; arccos\|&lt;u, v*&gt;\| &lt;= 111/12640 (= 111/12640 rad; closed ball via strictly positive LDL pivots =&gt; B - eps*I positive DEFINITE =&gt; strict Hessian inequality at the endpoint) |
-| [degree6-refutation-exact-2026-06-12.json](../1_mub_omega_extension/public-export/evidence/degree6-refutation-exact-2026-06-12.json) | invariant_systems.mub6_degree6_refutation_exact.v1. Fields include schema, created_at, seed, stages_completed, setup, elapsed_seconds, degree4, degree6, non_claims. |
-| [global-wall-exact-certificate-2026-06-12.json](../1_mub_omega_extension/public-export/evidence/global-wall-exact-certificate-2026-06-12.json) | for all v in C^6: sum_j (\|&lt;w_j,v&gt;\|^2 - \|v\|^2/6)^2 &gt;= c\|v\|^4 |
-| [global-wall-exact-run-log-2026-06-12.txt](../1_mub_omega_extension/public-export/evidence/global-wall-exact-run-log-2026-06-12.txt) | STAGE 1 — exact group + exact O_g cache STAGE 2 — exact invariant generating set (group averages) STAGE 3 — exact constraint rows (identity transport) + exact RHS c_L rows 0/330 t=0s c_L rows 60/330 t=9s |
-| [iching-weyl-boards-2026-06-11.json](../1_mub_omega_extension/public-export/evidence/iching-weyl-boards-2026-06-11.json) | invariant_systems.mub6_iching_weyl_boards.v1. Fields include schema, created_at, board_a, board_b_combinatorial, board_b_spectral, crt_bridge, go_reading, non_claims. |
-| [lift-law-lemma-2026-06-12.json](../1_mub_omega_extension/public-export/evidence/lift-law-lemma-2026-06-12.json) | invariant_systems.mub6_lift_law_lemma.v1. Fields include schema, created_at, seed, mechanism, proven, conjectured, exact_stage, float64_stage, mp_stage. |
-| [product-ceiling-law-verification-2026-06-11.json](../1_mub_omega_extension/public-export/evidence/product-ceiling-law-verification-2026-06-11.json) | invariant_systems.mub6_product_ceiling_law_verification.v1. Fields include schema, created_at, law, rooms, all_pass, non_claims. |
-| [projector-polytope-game-round-6-2026-06-12.json](../1_mub_omega_extension/public-export/evidence/projector-polytope-game-round-6-2026-06-12.json) | invariant_systems.mub6_projector_polytope_game_round.v2_k4_loop. Fields include status_note, schema, created_at, round, loop_shape, cores, collapse, non_claims. |
-| [projector-polytope-game-round-7-2026-06-12.json](../1_mub_omega_extension/public-export/evidence/projector-polytope-game-round-7-2026-06-12.json) | invariant_systems.mub6_projector_polytope_game_round.v2_k4_loop. Fields include schema, created_at, round, loop_shape, cores, collapse, non_claims. |
-| [projector-polytope-game-round-8-2026-06-12.json](../1_mub_omega_extension/public-export/evidence/projector-polytope-game-round-8-2026-06-12.json) | invariant_systems.mub6_projector_polytope_game_round.v2_k4_loop. Fields include schema, created_at, round, loop_shape, cores, non_claims. |
-| [projector-polytope-game-rounds-9-11-2026-06-12.json](../1_mub_omega_extension/public-export/evidence/projector-polytope-game-rounds-9-11-2026-06-12.json) | invariant_systems.mub6_projector_polytope_game_round.v2_k4_loop. Fields include schema, created_at, rounds, headline, chain, verification_status, operator_directives, non_claims. |
-| [projector-polytope-invariants-2026-06-11.json](../1_mub_omega_extension/public-export/evidence/projector-polytope-invariants-2026-06-11.json) | invariant_systems.mub6_projector_polytope_invariants.v1. Fields include schema, created_at, law, method, rooms, non_claims. |
-| [projector-polytope-symmetry-orbit-2026-06-11.json](../1_mub_omega_extension/public-export/evidence/projector-polytope-symmetry-orbit-2026-06-11.json) | invariant_systems.mub6_projector_polytope_symmetry_orbit.v1. Fields include schema, created_at, cycler_word, u_cubed_structure, u_projective_order, newton_polish, symmetry, extremal_cubic, witness_hints_mag2_fits. |
-| [round7-profile-lift-algebra-2026-06-11.json](../1_mub_omega_extension/public-export/evidence/round7-profile-lift-algebra-2026-06-11.json) | invariant_systems.mub6_round7_profile_lift_algebra.v1. Fields include schema, created_at, inputs, profile_lift, profile_defects, defect_algebra, negative_control, proof_obligation_next, non_claims. |
-| [sos-global-scout-2026-06-12.json](../1_mub_omega_extension/public-export/evidence/sos-global-scout-2026-06-12.json) | invariant_systems.mub6_sos_global_scout.v1. Fields include schema, created_at, seed, wall, objective, stages_completed, setup, elapsed_seconds, stage1_dimension_count. |
-| [t1-exact-attainment-2026-06-12.json](../1_mub_omega_extension/public-export/evidence/t1-exact-attainment-2026-06-12.json) | attainment: max feasibility after the McNulty-Weigert indirect product triple T1 (arXiv:1111.3632 Eq. 40) is &gt;= (1163+38*sqrt(3))/1265, witnessed by an explicit algebraic vector (in fact two Galois-conjugate ones); equality with the sampled… |
-| [t1-wall-study-2026-06-12.json](../1_mub_omega_extension/public-export/evidence/t1-wall-study-2026-06-12.json) | invariant_systems.mub6_t1_wall_study.v1. Fields include schema, created_at, seed, room, t1_verification, float64_stage, mp_stage, t0_comparison, product_ceiling_question. |
-| [transport-closure-exact-2026-06-12.json](../1_mub_omega_extension/public-export/evidence/transport-closure-exact-2026-06-12.json) | invariant_systems.mub6_transport_closure_exact.v1. Fields include schema, created_at, purpose, upstream, stages_completed, stage1_group, elapsed_seconds, stage2_ztilde_transport, stage4_dim_inv. |
-| [transport-closure-run-log-2026-06-12.txt](../1_mub_omega_extension/public-export/evidence/transport-closure-run-log-2026-06-12.txt) | STAGE 1 — exact group BFS (phase-invariant fingerprints) + generator facts STAGE 2 — deterministic ztilde transport for the generators (2,2) determining set: rank mod 67108439 = 441/441 gen 5: d*ztilde(Tu) == O ztilde(u) at 441/441 pts… |
-| [unaligned-product-ceiling-2026-06-12.json](../1_mub_omega_extension/public-export/evidence/unaligned-product-ceiling-2026-06-12.json) | invariant_systems.mub6_unaligned_product_ceiling.v1. Fields include schema, created_at, seed, statement, exact_stage, float64_stage, round6_comparison, consequence, non_claims. |
-| [verify-global-certificate-postfreeze-rerun-2026-06-12.txt](../1_mub_omega_extension/public-export/evidence/verify-global-certificate-postfreeze-rerun-2026-06-12.txt) | == post-freeze rerun: clean unpack of the exported bundle == == bundle as shipped; verifier + Q + witness hashes match SHA256SUMS == python3 verify_global_certificate.py == MUB6 global-wall certificate: INDEPENDENT verification ==… |
-| [verify-global-certificate-run-log-2026-06-12.txt](../1_mub_omega_extension/public-export/evidence/verify-global-certificate-run-log-2026-06-12.txt) | == MUB6 global-wall certificate: INDEPENDENT verification == stdlib-only; no construction code imported; Q is LOADED, never rebuilt. worst margin at row 23: exact F4 element with component bit-lengths \[7027, 7027, 7025, 7024\]; certified… |
-| [xspace-level2-certificate-2026-06-12.json](../1_mub_omega_extension/public-export/evidence/xspace-level2-certificate-2026-06-12.json) | invariant_systems.mub6_xspace_level2_certificate.v1. Fields include schema, created_at, seed, rng_streams, wall, target, stages_completed, setup, elapsed_seconds. |
+| [CITATION.md](../kits/d10-upgrade/CITATION.md) | Citation Baseline (please continue to cite) Erlwein / Invariant Systems (2026). The exact fourth-vector feasibility wall of the canonical MUB triple in dimension six. Zenodo. DOI: 10.5281/zenodo.20682233. |
+| [NOTICE.md](../kits/d10-upgrade/NOTICE.md) | NOTICE Upstream MUB(6) wall artifact line: Copyright (c) 2026 Invariant Systems. License: Apache-2.0 (code), CC BY 4.0 (docs) as published on Zenodo 20682233. Extension scripts and 460 dps receipts in this pack: provided under Apache-2.0 for… |
+| [README.md](../kits/d10-upgrade/README.md) | MUB wall upgrade pack for Invariant Systems (2026-07-24) Audience: Noah Erlwein / Invariant Systems Baseline: Zenodo record 20682233, DOI 10.5281/zenodo.20682233 License: Code Apache-2.0; docs CC BY 4.0 where upstream used that split… |
+| [SHA256SUMS.txt](../kits/d10-upgrade/SHA256SUMS.txt) | Published file-integrity digests. |
+| [baseline_pointer.md](../kits/d10-upgrade/baseline_pointer.md) | Baseline pointer All numeric claims in this upgrade pack are extensions of that baseline, not independent discovery of your d=6 wall theorem. |
 
-### 1_mub_omega_extension/public-export/lean
+### kits/d10-upgrade/claim_packet
 
 | Source | Contents |
 | --- | --- |
-| [AxiomAudit.lean](../1_mub_omega_extension/public-export/lean/AxiomAudit.lean) | Formal source or executable replay. |
-| [Mub6Lemmas.lean](../1_mub_omega_extension/public-export/lean/Mub6Lemmas.lean) | Formal source or executable replay. |
-| [README.md](../1_mub_omega_extension/public-export/lean/README.md) | mub6-lemmas — kernel-checked finite lemmas for the MUB(6) obstruction line Lifts the combinatorial spine of the MUB(6) theorem ledger from Python-checked evidence artifacts to Lean 4 theorems checked by the kernel. lake build Mub6Lemmas on… |
-| [lake-manifest.json](../1_mub_omega_extension/public-export/lean/lake-manifest.json) | Lake dependency manifest. |
-| [lakefile.lean](../1_mub_omega_extension/public-export/lean/lakefile.lean) | Formal source or executable replay. |
-| [lean-toolchain](../1_mub_omega_extension/public-export/lean/lean-toolchain) | Pinned Lean toolchain. |
+| [CLAIM_BOUNDARY.md](../kits/d10-upgrade/claim_packet/CLAIM_BOUNDARY.md) | Claim boundary — d=10 extension (this pack) Asserted (evidence) 1. High-precision critical value / lower-bound witness at dps = 460. 2. Stationarity residual on the order of \(10^{-462}\) (see receipt). 3. Agreement with the baseline… |
+| [MECHANISM_INVENTORY.md](../kits/d10-upgrade/claim_packet/MECHANISM_INVENTORY.md) | Mechanism inventory template (public-safe) Use this table on any experimental claim packet so precision work cannot silently upgrade into a theorem. Instantiation for this pack’s d=10 critical value |
 
-### 1_mub_omega_extension/public-export/lean/Mub6Lemmas
+### kits/d10-upgrade/d10_extension
 
 | Source | Contents |
 | --- | --- |
-| [CatalogIncidence.lean](../1_mub_omega_extension/public-export/lean/Mub6Lemmas/CatalogIncidence.lean) | Declarations include Mub6.Catalog, bases, productVectors, isProductVector, basis, interCount, productBases. |
-| [IChingBoardCap.lean](../1_mub_omega_extension/public-export/lean/Mub6Lemmas/IChingBoardCap.lean) | Declarations include Mub6.IChing, px, pz, smul, orderOf, points, order6_count. |
-| [RookBound.lean](../1_mub_omega_extension/public-export/lean/Mub6Lemmas/RookBound.lean) | Declarations include Mub6.Rook, rows, cols, choose2, popcount, rowCount, colCount. |
-| [WordCount.lean](../1_mub_omega_extension/public-export/lean/Mub6Lemmas/WordCount.lean) | Declarations include Mub6.WordCount, succs, count3Cycles, entangledInterior, tensorGridBoundary, nonGridOrigin, nonGridAxis. |
+| [CLAIM_PACKET.md](../kits/d10-upgrade/d10_extension/CLAIM_PACKET.md) | d=10 Wall Claim Packet Status: shareable obstruction-discipline packet Scope: canonical dimension-10 product triple {Z2 x Z5, X2 x Q0, Y2 x Q1}. This packet is a claim-boundary and replay guide. It is not a proof system and |
+| [FINDINGS.md](../kits/d10-upgrade/d10_extension/FINDINGS.md) | d = 10 MUB wall — corrected status after full Clifford census This note supersedes the earlier draft titled "a structural no-go for the easy closed form." The high-precision wall value survived independent reproduction; the claimed trivial… |
+| [README.md](../kits/d10-upgrade/d10_extension/README.md) | d=10 MUB Wall Extension Pack Standalone Python extension notes and scripts for the canonical dimension-10 MUB wall experiment. Baseline reference: Zenodo record: 20682233 |
+| [SHA256SUMS.txt](../kits/d10-upgrade/d10_extension/SHA256SUMS.txt) | Published file-integrity digests. |
+| [d10_census_verify.py](../kits/d10-upgrade/d10_extension/d10_census_verify.py) | Decisive check of the full-Clifford census antiunitary hit, HIGH-PRECISION v*. |
+| [d10_full_clifford_census.py](../kits/d10-upgrade/d10_extension/d10_full_clifford_census.py) | Full single-qudit Clifford stabilizer census of the d=10 maximizer. |
+| [d10_phase_a.py](../kits/d10-upgrade/d10_extension/d10_phase_a.py) | Phase A of the d=10 MUB wall closed-form attack. |
+| [d10_real_locus_resolve.py](../kits/d10-upgrade/d10_extension/d10_real_locus_resolve.py) | Real-locus re-solve of the d=10 maximizer via the antiunitary Clifford involution K = conj o U (K^2 = +I), found by the full-Clifford census. |
+| [d10_symmetry_characterize.py](../kits/d10-upgrade/d10_extension/d10_symmetry_characterize.py) | Characterize the antiunitary Clifford symmetry that fixes the d=10 maximizer. |
+| [requirements.txt](../kits/d10-upgrade/d10_extension/requirements.txt) | Python replay dependencies. |
 
-### 1_mub_omega_extension/public-export/python
-
-| Source | Contents |
-| --- | --- |
-| [mub6_d10_wall_closed_form_hunt.py](../1_mub_omega_extension/public-export/python/mub6_d10_wall_closed_form_hunt.py) | ~10–60 min · d10-wall-closed-form-hunt-2026-06-11.json |
-| [mub6_d12_d24_closed_form_hunt.py](../1_mub_omega_extension/public-export/python/mub6_d12_d24_closed_form_hunt.py) | ~10–60 min · d12-d24-closed-form-hunt-2026-06-12.json |
-| [mub6_d16_room_scan.py](../1_mub_omega_extension/public-export/python/mub6_d16_room_scan.py) | the d = 16 board room (round 10): 17 MUBs via the general dual-basis symplectic spread over GF(16), exact 255-dimensional tiling (residual 0) · exact chain + float |
-| [mub6_d24_aligned_product_room.py](../1_mub_omega_extension/public-export/python/mub6_d24_aligned_product_room.py) | ~10–60 min · d24-aligned-product-room-2026-06-11.json |
-| [mub6_d6_spectraplex_shadow_exact.py](../1_mub_omega_extension/public-export/python/mub6_d6_spectraplex_shadow_exact.py) | two exact results on the wall eigenspace E (the dim-3 cycler eigenspace): spectraplex shadow of the witness · exact |
-| [mub6_d6_stabilizer_orbit_census.py](../1_mub_omega_extension/public-export/python/mub6_d6_stabilizer_orbit_census.py) | ~10–60 min · d6-stabilizer-orbit-census-2026-06-11.json |
-| [mub6_d6_w_prime_galois_shadow.py](../1_mub_omega_extension/public-export/python/mub6_d6_w_prime_galois_shadow.py) | Galois transport σ₇ of the witness; the second critical value W′ and its transported moduli · exact |
-| [mub6_d6_wall_attainment_exact.py](../1_mub_omega_extension/public-export/python/mub6_d6_wall_attainment_exact.py) | Theorem. The explicit algebraic witness v\* attains W = (88+3√6)/100 after the canonical triple (18 overlap identities, democratic counts, W) · exact |
-| [mub6_d6_wall_hessian_study.py](../1_mub_omega_extension/public-export/python/mub6_d6_wall_hessian_study.py) | 60-digit Hessian of f on the CP⁵ tangent at both exact critical points (signature, nondegeneracy) · 60-digit (needs mpmath) |
-| [mub6_d6_wall_local_certificate.py](../1_mub_omega_extension/public-export/python/mub6_d6_wall_local_certificate.py) | Theorem (local certificate). f(u) &lt; W for every unit u with 0 &lt; θ(u, v*) ≤ r₀ = 111/12640 (round-6 widening, ×3.19 over the original 37/13440; closed ball via strictly positive interval-LDL pivots), by exact rational interval arithmetic ·… |
-| [mub6_degree6_refutation_exact.py](../1_mub_omega_extension/public-export/python/mub6_degree6_refutation_exact.py) | &gt; 5 min · degree6-refutation-exact-2026-06-12.json |
-| [mub6_global_wall_exact_certificate.py](../1_mub_omega_extension/public-export/python/mub6_global_wall_exact_certificate.py) | ~20 min · global-wall-exact-certificate-2026-06-12.json + run log |
-| [mub6_gw_exact_basis.py](../1_mub_omega_extension/public-export/python/mub6_gw_exact_basis.py) | Exact invariant basis of Sym(441)^G by group-averaging sparse seeds. |
-| [mub6_gw_exact_core.py](../1_mub_omega_extension/public-export/python/mub6_gw_exact_core.py) | Exact-arithmetic core for the global-wall exact certificate (round 9). |
-| [mub6_gw_exact_group.py](../1_mub_omega_extension/public-export/python/mub6_gw_exact_group.py) | Exact 432-element symmetry group and its exact 441x441 ztilde action. |
-| [mub6_gw_psd.py](../1_mub_omega_extension/public-export/python/mub6_gw_psd.py) | Exact PSD certification and final exact checks for the global wall. |
-| [mub6_gw_solve.py](../1_mub_omega_extension/public-export/python/mub6_gw_solve.py) | Exact affine system (identity + pinning) and the interior float solve. |
-| [mub6_gw_stages_f4.py](../1_mub_omega_extension/public-export/python/mub6_gw_stages_f4.py) | F4-formulation solve stages for the global-wall exact certificate. |
-| [mub6_gw_transport.py](../1_mub_omega_extension/public-export/python/mub6_gw_transport.py) | Exact (4,4)-form coefficient transport for the global-wall certificate. Both sides of the certificate identity are bidegree-(4,4) forms on C^6, written as Hermitian coefficient matrices on Sym^4(C^6) (dim 126): |
-| [mub6_gw_witness.py](../1_mub_omega_extension/public-export/python/mub6_gw_witness.py) | Exact witness ztilde vector z* in E8 = Q(sqrt2,sqrt3,sqrt5) (real, deg 8). |
-| [mub6_iching_weyl_boards.py](../1_mub_omega_extension/public-export/python/mub6_iching_weyl_boards.py) | the two-board frame: the F₂⁶ hexagram board (Board A) and the Z₆² Weyl board (Board B — 12 full lines, almost-disjoint cap at 3, 24 maximal triples, CRT factorization) · exact (+ kernel companion lean/Mub6Lemmas/IChingBoardCap.lean) |
-| [mub6_lift_law_lemma.py](../1_mub_omega_extension/public-export/python/mub6_lift_law_lemma.py) | Lemma (round 7). the lift law is stabilizer-code compression: the d12→d24 profile lift explained structurally (referee: sound with fixes, applied) · exact + float |
-| [mub6_product_ceiling_law_verifier.py](../1_mub_omega_extension/public-export/python/mub6_product_ceiling_law_verifier.py) | the product-ceiling law f_prod = (d−a)/(d−1): attainment / ceiling / identity-residual checks per room · float (law exact in the aligned model) |
-| [mub6_projector_polytope_invariants.py](../1_mub_omega_extension/public-export/python/mub6_projector_polytope_invariants.py) | the projector-polytope frame: MUB chains for d = 2…16 (incl. the complete GF(8) chain at d = 8 and, since round 10, the general dual-basis symplectic-spread chain at d = 16), residual spans and sampled per-room walls · float + exact chain… |
-| [mub6_projector_polytope_wall_study.py](../1_mub_omega_extension/public-export/python/mub6_projector_polytope_wall_study.py) | ~10–60 min · none — regenerate if wanted |
-| [mub6_round7_profile_lift_algebra.py](../1_mub_omega_extension/public-export/python/mub6_round7_profile_lift_algebra.py) | the profile-lift algebra deriving the 11/23 defect identity from the d12→d24 profile lift (consumes the two hunt artifacts) · exact (100-digit Decimal) |
-| [mub6_sos_global_scout.py](../1_mub_omega_extension/public-export/python/mub6_sos_global_scout.py) | degree-4 SOS feasibility scout for W − f: the certificate map that located the obstruction (round 7) · float |
-| [mub6_symmetry_orbit_study.py](../1_mub_omega_extension/public-export/python/mub6_symmetry_orbit_study.py) | order-3 ray-set cycler U = C⊗V of the canonical triple, exact permutation of the 18 projectors, orbit decomposition, Newton polish of the maximizer · exact permutation + float polish |
-| [mub6_t1_exact_attainment.py](../1_mub_omega_extension/public-export/python/mub6_t1_exact_attainment.py) | Theorem (round 7). the explicit algebraic witness attains W(T1) exactly (referee: sound, zero blockers; includes the in-module non-square certificate) · exact |
-| [mub6_t1_wall_study.py](../1_mub_omega_extension/public-export/python/mub6_t1_wall_study.py) | ~10–60 min · t1-wall-study-2026-06-12.json |
-| [mub6_transport_closure_exact.py](../1_mub_omega_extension/public-export/python/mub6_transport_closure_exact.py) | ~37 min · transport-closure-exact-2026-06-12.json + run log |
-| [mub6_unaligned_product_ceiling.py](../1_mub_omega_extension/public-export/python/mub6_unaligned_product_ceiling.py) | Theorem (conditioned product ceiling, round 7). the (d−a)/(d−1) ceiling holds without the alignment hypothesis; exact T1 attainment over Q(i,√2,√3); companion note docs/UNALIGNED_CEILING_NOTE.md · exact |
-| [mub6_xspace_level2_certificate.py](../1_mub_omega_extension/public-export/python/mub6_xspace_level2_certificate.py) | &gt; 5 min · xspace-level2-certificate-2026-06-12.json |
-
-### 1_mub_omega_extension/public-export/tests
+### kits/d10-upgrade/d10_extension/evidence
 
 | Source | Contents |
 | --- | --- |
-| [test_mub6_d6_round3_exact_modules.py](../1_mub_omega_extension/public-export/tests/test_mub6_d6_round3_exact_modules.py) | Python routines include test_spectraplex_shadow_exact_full_verification, test_w_prime_galois_shadow_full_verification, test_gf8_chain_verified. |
-| [test_mub6_d6_round4_modules.py](../1_mub_omega_extension/public-export/tests/test_mub6_d6_round4_modules.py) | Python routines include test_local_certificate_full_rigorous_run, test_local_certificate_evidence_records_round4_1_widening, test_interval_arithmetic_primitives, test_heavy_numeric_modules_compile_and_evidence_exists. |
-| [test_mub6_d6_wall_attainment_exact.py](../1_mub_omega_extension/public-export/tests/test_mub6_d6_wall_attainment_exact.py) | Python routines include test_cyclotomic_field_arithmetic, test_profile_symmetric_functions_exact, test_witness_moduli_and_denestings_exact, test_full_exact_attainment_verification. |
-| [test_mub6_iching_weyl_boards.py](../1_mub_omega_extension/public-export/tests/test_mub6_iching_weyl_boards.py) | Python routines include test_board_a_partition_exact, test_board_b_combinatorics_exact, test_full_boards_run. |
-| [test_mub6_round6_wall_ladders.py](../1_mub_omega_extension/public-export/tests/test_mub6_round6_wall_ladders.py) | Python routines include test_round6_ladder_modules_compile, test_t1_wall_closed_form_artifact, test_d12_d24_defect_relation_artifact, test_d10_closed_form_miss_is_not_qutrit_defect_ladder. |
-| [test_mub6_round7_profile_lift_algebra.py](../1_mub_omega_extension/public-export/tests/test_mub6_round7_profile_lift_algebra.py) | Python routines include test_round7_profile_lift_algebra_module_builds_receipt, test_round7_profile_lift_algebra_evidence_artifact. |
+| [d10_phase_a_460_20260620.json](../kits/d10-upgrade/d10_extension/evidence/d10_phase_a_460_20260620.json) | Recorded data. Fields include dps, stationarity_residual, W_120, mu_120, lam_plus_80, lam_minus_80, schmidt_det_80, schmidt_disc_80, abs_err_vs_noah_W. |
 
-### 1_mub_omega_extension/src
+### kits/isolated-wall
 
 | Source | Contents |
 | --- | --- |
-| [apache_verifier.rs](../1_mub_omega_extension/src/apache_verifier.rs) | Apache-derived verifier lane. This lane contains the Rust verifier surfaces that are derived from the Apache-2.0 MUB(6) artifact bundle. Omega-native carrier declarations live in the separate omega_mub crate (omega_mub::omega_native) and… |
-| [artifact_manifest.rs](../1_mub_omega_extension/src/artifact_manifest.rs) | Artifact manifest and replay target gate for the MUB(6) wall verifier. |
-| [d10_extension.rs](../1_mub_omega_extension/src/d10_extension.rs) | Shareable d=10 extension receipt for the Zenodo MUB(6) artifact line. This module does not verify a new theorem. It binds the published d=10 baseline receipt from the Invariant Systems bundle to the local extension scripts that improve the… |
-| [lib.rs](../1_mub_omega_extension/src/lib.rs) | Exact MUB(6) projector-polytope wall verifier — the Apache reproduction lane. Upstream: Apache-2.0 / Invariant Systems (c) 2026. See public-export/ for the original bundle and PROVENANCE.md for the quarantine boundary. This crate is a… |
+| [00_README.pdf](../kits/isolated-wall/00_README.pdf) | Reader’s introduction to the original wall paper, its artifact and the verification route. |
+| [CITATION.pdf](../kits/isolated-wall/CITATION.pdf) | Citation and licensing metadata for the original wall calculation and its software. |
+| [LICENSE](../kits/isolated-wall/LICENSE) | Software and documentation licensing. |
+| [Makefile](../kits/isolated-wall/Makefile) | Named replay targets for the public verification package. |
+| [README.md](../kits/isolated-wall/README.md) | MUB(6) projector-polytope artifacts. Sections include Core verification path, Layout, Path convention, Module inventory, How to run, Long runs and the shipped artifacts. |
+| [SHA256SUMS](../kits/isolated-wall/SHA256SUMS) | Published file-integrity digests. |
+| [VERIFYING.pdf](../kits/isolated-wall/VERIFYING.pdf) | Short verification sequence for the witness, positive certificate and file digests. |
+| [mub6-wall-paper-v1.pdf](../kits/isolated-wall/mub6-wall-paper-v1.pdf) | Original wall paper, including the sharp canonical wall, product ceiling, symmetry, certificate, and comparison dimensions. |
+| [verify_global_certificate.py](../kits/isolated-wall/verify_global_certificate.py) | Minimal INDEPENDENT verifier for the d=6 global-wall exact certificate. |
 
-### 1_mub_omega_extension/src/bin
-
-| Source | Contents |
-| --- | --- |
-| [mub_cover.rs](../1_mub_omega_extension/src/bin/mub_cover.rs) | Run an exact finite-cover exclusion certificate and write it as JSON. Usage: mub_cover \[--region full\|quadrant\] \[--depth N\] \[--nodes N\] \[--out FILE\] The certificate is local and vector-level: it says no fourth mutually unbiased VECTOR exists… |
-| [verify_global_certificate.rs](../1_mub_omega_extension/src/bin/verify_global_certificate.rs) | Independent Rust verification of the MUB(6) global-wall PSD certificate. Loads (never rebuilds) Q + the PSD witness from an evidence directory and checks \[A\] well-formedness, \[B\] the identity, and \[C\] PSD, proving max_{\|v\|=1} f(v) &lt;= W =… |
-
-### 1_mub_omega_extension/src/exact
+### kits/isolated-wall/docs
 
 | Source | Contents |
 | --- | --- |
-| [algebraic_field.rs](../1_mub_omega_extension/src/exact/algebraic_field.rs) | An algebraic number field K = Q(alpha) represented by a multiplication table over a rational basis, with exact element sign via isolating-interval refinement of the primitive generator. Sparse multiplication rule: basis_i * basis_j… |
-| [cyclotomic.rs](../1_mub_omega_extension/src/exact/cyclotomic.rs) | Exact cyclotomic arithmetic for the d=6 wall attainment proof. Cyc is the cyclotomic field Q(zeta_24): elements sum_{k&lt;8} a_k zeta^k with Phi_24(x) = x^8 - x^4 + 1 (so zeta^8 = zeta^4 - 1). L1 is the degree-2 extension K = Q(zeta_24)(sqrt5)… |
-| [f4.rs](../1_mub_omega_extension/src/exact/f4.rs) | Exact arithmetic in F4 = Q(sqrt2, sqrt3) on basis (1, sqrt2, sqrt3, sqrt6), and complex numbers over it (Cf4). Used by the global-wall certificate verifier (the upper bound max f &lt;= W). Basis product table: B\[i\]*B\[j\] = (k, m) meaning m *… |
-| [interval.rs](../1_mub_omega_extension/src/exact/interval.rs) | Closed intervals \[lo, hi\] over exact rationals, with the standard interval-arithmetic add/sub/mul. |
-| [mod.rs](../1_mub_omega_extension/src/exact/mod.rs) | Genuinely-new exact-arithmetic layer (no equivalent in our crates), ported from the upstream Apache-2.0 Python math/ and python/ modules. |
-| [real_algebraic_number.rs](../1_mub_omega_extension/src/exact/real_algebraic_number.rs) | A real algebraic number as a minimal polynomial plus an isolating interval (coefficients low-degree first). refine bisects the interval. |
+| [D6_WALL_EXTREMAL_FAMILY.md](../kits/isolated-wall/docs/D6_WALL_EXTREMAL_FAMILY.md) | The d=6 Closed Form W = (88 + 3√6)/100 Is Attained Exactly. Sections include Statement, The witness, Exact verification (no floats, no simplifier trust), Corollaries and structure, Discovery provenance (how the numbers were found), Open… |
+| [ICHING_GO_BOARDS.md](../kits/isolated-wall/docs/ICHING_GO_BOARDS.md) | Go on the I Ching Board: the Two-Board Frame for MUB(6). Sections include The thesis, Board A — IChingGo-8: the solved game, Board B — MUBGo-6: the broken board, The fourth stone, The dictionary (sharpened by the rounds), Honest scope. |
+| [PRODUCT_CEILING_LAW.md](../kits/isolated-wall/docs/PRODUCT_CEILING_LAW.md) | The Product-Ceiling Law: f_prod = (d − a)/(d − 1). Sections include Setting, Lemma 1 (the feasibility identity), Lemma 2 (the tiling/purity identity, self-contained), Theorem (product ceiling), Proof, Checks. |
+| [UNALIGNED_CEILING_NOTE.md](../kits/isolated-wall/docs/UNALIGNED_CEILING_NOTE.md) | The Unaligned Product Ceiling: conditioning does not move (d − a)/(d − 1). Sections include Setting, Theorem (conditioned-product ceiling), Proof, Corollary (T1: exact ceiling 4/5, finite attainment), Remarks. |
 
-### 1_mub_omega_extension/src/finite_cover
+### kits/isolated-wall/evidence
 
 | Source | Contents |
 | --- | --- |
-| [enclosure.rs](../1_mub_omega_extension/src/finite_cover/enclosure.rs) | Certified rational-interval enclosures for elements of Q(zeta_24). zeta = e^{i*pi/12}, so zeta^k = cos(pi k/12) + i sin(pi k/12). Every such cosine and sine lies in the real subfield Q(sqrt2, sqrt3, sqrt6): it is q0 + q2*sqrt2 + q3*sqrt3 +… |
-| [mod.rs](../1_mub_omega_extension/src/finite_cover/mod.rs) | Exact finite-cover exclusion certificates for a fourth mutually unbiased vector in dimension six. # What this computes Fix a mutually unbiased (MU) triple of orthonormal bases of C^6 whose first basis is the standard basis. Write the 18… |
+| [d10-wall-closed-form-hunt-2026-06-11.json](../kits/isolated-wall/evidence/d10-wall-closed-form-hunt-2026-06-11.json) | invariant_systems.mub6_d10_wall_closed_form_hunt.v1. Fields include schema, created_at, seed, room, prior_reference, float64_stage, mp_stage, pslq, bonus_high_degree_minpoly_W. |
+| [d12-d24-closed-form-hunt-2026-06-12.json](../kits/isolated-wall/evidence/d12-d24-closed-form-hunt-2026-06-12.json) | invariant_systems.mub6_d12_d24_closed_form_hunt.v1. Fields include schema, created_at, seed, prior_reference, pipeline, rooms, cross_room, closed_form_found, non_claims. |
+| [d16-room-2026-06-12.json](../kits/isolated-wall/evidence/d16-room-2026-06-12.json) | invariant_systems.mub6_d16_room_scan.v1. Fields include schema, created_at, d, construction, self_dual_basis_correction, ambient_dim, rooms, runtime_seconds, non_claims. |
+| [d24-aligned-product-room-2026-06-11.json](../kits/isolated-wall/evidence/d24-aligned-product-room-2026-06-11.json) | invariant_systems.mub6_d24_aligned_product_room.v1. Fields include schema, created_at, room, law, law_test, entangled_wall, prefix_doors, seeds, non_claims. |
+| [d6-spectraplex-shadow-exact-2026-06-11.json](../kits/isolated-wall/evidence/d6-spectraplex-shadow-exact-2026-06-11.json) | invariant_systems.mub6_d6_spectraplex_shadow_exact.v1. Fields include schema, created_at, results, verification, non_claims. |
+| [d6-stabilizer-orbit-census-2026-06-11.json](../kits/isolated-wall/evidence/d6-stabilizer-orbit-census-2026-06-11.json) | invariant_systems.mub6_d6_stabilizer_orbit_census.v1. Fields include schema, created_at, seed, wall, group, antiunitary, orbit, completeness, structure. |
+| [d6-w-prime-galois-shadow-2026-06-11.json](../kits/isolated-wall/evidence/d6-w-prime-galois-shadow-2026-06-11.json) | invariant_systems.mub6_d6_w_prime_galois_shadow.v1. Fields include schema, created_at, results, verification, non_claims. |
+| [d6-wall-attainment-exact-2026-06-11.json](../kits/isolated-wall/evidence/d6-wall-attainment-exact-2026-06-11.json) | attainment: max feasibility after the d=6 triple {Z2xZ3, X2xQ0, Y2xQ1} is &gt;= (88+3*sqrt(6))/100, witnessed by an explicit algebraic vector. This module proves the lower-bound (attainment) half only; the matching global upper bound max f &lt;= W… |
+| [d6-wall-hessian-study-2026-06-11.json](../kits/isolated-wall/evidence/d6-wall-hessian-study-2026-06-11.json) | invariant_systems.mub6_d6_wall_hessian_study.v1. Fields include schema, created_at, method, round1_bug_resolution, critical_points, non_claims. |
+| [d6-wall-local-certificate-2026-06-11.json](../kits/isolated-wall/evidence/d6-wall-local-certificate-2026-06-11.json) | f(u) &lt; W = (88+3*sqrt6)/100 for every unit u with 0 &lt; arccos\|&lt;u, v*&gt;\| &lt;= 111/12640 (= 111/12640 rad; closed ball via strictly positive LDL pivots =&gt; B - eps*I positive DEFINITE =&gt; strict Hessian inequality at the endpoint) |
+| [degree6-refutation-exact-2026-06-12.json](../kits/isolated-wall/evidence/degree6-refutation-exact-2026-06-12.json) | invariant_systems.mub6_degree6_refutation_exact.v1. Fields include schema, created_at, seed, stages_completed, setup, elapsed_seconds, degree4, degree6, non_claims. |
+| [global-wall-exact-certificate-2026-06-12.json](../kits/isolated-wall/evidence/global-wall-exact-certificate-2026-06-12.json) | for all v in C^6: sum_j (\|&lt;w_j,v&gt;\|^2 - \|v\|^2/6)^2 &gt;= c\|v\|^4 |
+| [global-wall-exact-run-log-2026-06-12.txt](../kits/isolated-wall/evidence/global-wall-exact-run-log-2026-06-12.txt) | STAGE 1 — exact group + exact O_g cache STAGE 2 — exact invariant generating set (group averages) STAGE 3 — exact constraint rows (identity transport) + exact RHS c_L rows 0/330 t=0s c_L rows 60/330 t=9s |
+| [iching-weyl-boards-2026-06-11.json](../kits/isolated-wall/evidence/iching-weyl-boards-2026-06-11.json) | invariant_systems.mub6_iching_weyl_boards.v1. Fields include schema, created_at, board_a, board_b_combinatorial, board_b_spectral, crt_bridge, go_reading, non_claims. |
+| [lift-law-lemma-2026-06-12.json](../kits/isolated-wall/evidence/lift-law-lemma-2026-06-12.json) | invariant_systems.mub6_lift_law_lemma.v1. Fields include schema, created_at, seed, mechanism, proven, conjectured, exact_stage, float64_stage, mp_stage. |
+| [product-ceiling-law-verification-2026-06-11.json](../kits/isolated-wall/evidence/product-ceiling-law-verification-2026-06-11.json) | invariant_systems.mub6_product_ceiling_law_verification.v1. Fields include schema, created_at, law, rooms, all_pass, non_claims. |
+| [projector-polytope-game-round-6-2026-06-12.json](../kits/isolated-wall/evidence/projector-polytope-game-round-6-2026-06-12.json) | invariant_systems.mub6_projector_polytope_game_round.v2_k4_loop. Fields include status_note, schema, created_at, round, loop_shape, cores, collapse, non_claims. |
+| [projector-polytope-game-round-7-2026-06-12.json](../kits/isolated-wall/evidence/projector-polytope-game-round-7-2026-06-12.json) | invariant_systems.mub6_projector_polytope_game_round.v2_k4_loop. Fields include schema, created_at, round, loop_shape, cores, collapse, non_claims. |
+| [projector-polytope-game-round-8-2026-06-12.json](../kits/isolated-wall/evidence/projector-polytope-game-round-8-2026-06-12.json) | invariant_systems.mub6_projector_polytope_game_round.v2_k4_loop. Fields include schema, created_at, round, loop_shape, cores, non_claims. |
+| [projector-polytope-game-rounds-9-11-2026-06-12.json](../kits/isolated-wall/evidence/projector-polytope-game-rounds-9-11-2026-06-12.json) | invariant_systems.mub6_projector_polytope_game_round.v2_k4_loop. Fields include schema, created_at, rounds, headline, chain, verification_status, operator_directives, non_claims. |
+| [projector-polytope-invariants-2026-06-11.json](../kits/isolated-wall/evidence/projector-polytope-invariants-2026-06-11.json) | invariant_systems.mub6_projector_polytope_invariants.v1. Fields include schema, created_at, law, method, rooms, non_claims. |
+| [projector-polytope-symmetry-orbit-2026-06-11.json](../kits/isolated-wall/evidence/projector-polytope-symmetry-orbit-2026-06-11.json) | invariant_systems.mub6_projector_polytope_symmetry_orbit.v1. Fields include schema, created_at, cycler_word, u_cubed_structure, u_projective_order, newton_polish, symmetry, extremal_cubic, witness_hints_mag2_fits. |
+| [round7-profile-lift-algebra-2026-06-11.json](../kits/isolated-wall/evidence/round7-profile-lift-algebra-2026-06-11.json) | invariant_systems.mub6_round7_profile_lift_algebra.v1. Fields include schema, created_at, inputs, profile_lift, profile_defects, defect_algebra, negative_control, proof_obligation_next, non_claims. |
+| [sos-global-scout-2026-06-12.json](../kits/isolated-wall/evidence/sos-global-scout-2026-06-12.json) | invariant_systems.mub6_sos_global_scout.v1. Fields include schema, created_at, seed, wall, objective, stages_completed, setup, elapsed_seconds, stage1_dimension_count. |
+| [t1-exact-attainment-2026-06-12.json](../kits/isolated-wall/evidence/t1-exact-attainment-2026-06-12.json) | attainment: max feasibility after the McNulty-Weigert indirect product triple T1 (arXiv:1111.3632 Eq. 40) is &gt;= (1163+38*sqrt(3))/1265, witnessed by an explicit algebraic vector (in fact two Galois-conjugate ones); equality with the sampled… |
+| [t1-wall-study-2026-06-12.json](../kits/isolated-wall/evidence/t1-wall-study-2026-06-12.json) | invariant_systems.mub6_t1_wall_study.v1. Fields include schema, created_at, seed, room, t1_verification, float64_stage, mp_stage, t0_comparison, product_ceiling_question. |
+| [transport-closure-exact-2026-06-12.json](../kits/isolated-wall/evidence/transport-closure-exact-2026-06-12.json) | invariant_systems.mub6_transport_closure_exact.v1. Fields include schema, created_at, purpose, upstream, stages_completed, stage1_group, elapsed_seconds, stage2_ztilde_transport, stage4_dim_inv. |
+| [transport-closure-run-log-2026-06-12.txt](../kits/isolated-wall/evidence/transport-closure-run-log-2026-06-12.txt) | STAGE 1 — exact group BFS (phase-invariant fingerprints) + generator facts STAGE 2 — deterministic ztilde transport for the generators (2,2) determining set: rank mod 67108439 = 441/441 gen 5: d*ztilde(Tu) == O ztilde(u) at 441/441 pts… |
+| [unaligned-product-ceiling-2026-06-12.json](../kits/isolated-wall/evidence/unaligned-product-ceiling-2026-06-12.json) | invariant_systems.mub6_unaligned_product_ceiling.v1. Fields include schema, created_at, seed, statement, exact_stage, float64_stage, round6_comparison, consequence, non_claims. |
+| [verify-global-certificate-postfreeze-rerun-2026-06-12.txt](../kits/isolated-wall/evidence/verify-global-certificate-postfreeze-rerun-2026-06-12.txt) | == post-freeze rerun: clean unpack of the exported bundle == == bundle as shipped; verifier + Q + witness hashes match SHA256SUMS == python3 verify_global_certificate.py == MUB6 global-wall certificate: INDEPENDENT verification ==… |
+| [verify-global-certificate-run-log-2026-06-12.txt](../kits/isolated-wall/evidence/verify-global-certificate-run-log-2026-06-12.txt) | == MUB6 global-wall certificate: INDEPENDENT verification == stdlib-only; no construction code imported; Q is LOADED, never rebuilt. worst margin at row 23: exact F4 element with component bit-lengths \[7027, 7027, 7025, 7024\]; certified… |
+| [xspace-level2-certificate-2026-06-12.json](../kits/isolated-wall/evidence/xspace-level2-certificate-2026-06-12.json) | invariant_systems.mub6_xspace_level2_certificate.v1. Fields include schema, created_at, seed, rng_streams, wall, target, stages_completed, setup, elapsed_seconds. |
 
-### 1_mub_omega_extension/src/wall
+### kits/isolated-wall/lean
 
 | Source | Contents |
 | --- | --- |
-| [attainment.rs](../1_mub_omega_extension/src/wall/attainment.rs) | EXACT attainment of the d=6 wall: f(v*) = W = (88 + 3*sqrt6)/100 is a theorem. Verifies, in exact field arithmetic over K = Q(zeta_24)(sqrt5) (degree 16), that an explicit algebraic vector v* attains feasibility W after the canonical triple… |
-| [certificate.rs](../1_mub_omega_extension/src/wall/certificate.rs) | Independent verifier of the global-wall PSD certificate (the upper bound max_{\|v\|=1} f(v) &lt;= W = (88+3*sqrt6)/100). Q is LOADED, never rebuilt. The canonical triple is rebuilt from first principles here so the verifier shares no construction… |
-| [mod.rs](../1_mub_omega_extension/src/wall/mod.rs) | The d=6 MUB wall calculation (the load-bearing theorem max f = W). Ported from the upstream Apache-2.0 python/ modules. attainment is the exact lower bound (f(v*) = W); certificate is the independent upper-bound verifier (max f &lt;= W) over… |
+| [AxiomAudit.lean](../kits/isolated-wall/lean/AxiomAudit.lean) | Formal source or executable replay. |
+| [Mub6Lemmas.lean](../kits/isolated-wall/lean/Mub6Lemmas.lean) | Formal source or executable replay. |
+| [README.md](../kits/isolated-wall/lean/README.md) | mub6-lemmas — kernel-checked finite lemmas for the MUB(6) obstruction line Lifts the combinatorial spine of the MUB(6) theorem ledger from Python-checked evidence artifacts to Lean 4 theorems checked by the kernel. lake build Mub6Lemmas on… |
+| [lake-manifest.json](../kits/isolated-wall/lean/lake-manifest.json) | Lake dependency manifest. |
+| [lakefile.lean](../kits/isolated-wall/lean/lakefile.lean) | Formal source or executable replay. |
+| [lean-toolchain](../kits/isolated-wall/lean/lean-toolchain) | Pinned Lean toolchain. |
 
-### 1_mub_omega_extension/tests
+### kits/isolated-wall/lean/Mub6Lemmas
 
 | Source | Contents |
 | --- | --- |
-| [global_certificate_target.rs](../1_mub_omega_extension/tests/global_certificate_target.rs) | Declarations include global_certificate_target_is_non_ignored_and_manifest_bound. |
+| [CatalogIncidence.lean](../kits/isolated-wall/lean/Mub6Lemmas/CatalogIncidence.lean) | Declarations include Mub6.Catalog, bases, productVectors, isProductVector, basis, interCount, productBases. |
+| [IChingBoardCap.lean](../kits/isolated-wall/lean/Mub6Lemmas/IChingBoardCap.lean) | Declarations include Mub6.IChing, px, pz, smul, orderOf, points, order6_count. |
+| [RookBound.lean](../kits/isolated-wall/lean/Mub6Lemmas/RookBound.lean) | Declarations include Mub6.Rook, rows, cols, choose2, popcount, rowCount, colCount. |
+| [WordCount.lean](../kits/isolated-wall/lean/Mub6Lemmas/WordCount.lean) | Declarations include Mub6.WordCount, succs, count3Cycles, entangledInterior, tensorGridBoundary, nonGridOrigin, nonGridAxis. |
+
+### kits/isolated-wall/python
+
+| Source | Contents |
+| --- | --- |
+| [mub6_d10_wall_closed_form_hunt.py](../kits/isolated-wall/python/mub6_d10_wall_closed_form_hunt.py) | ~10–60 min · d10-wall-closed-form-hunt-2026-06-11.json |
+| [mub6_d12_d24_closed_form_hunt.py](../kits/isolated-wall/python/mub6_d12_d24_closed_form_hunt.py) | ~10–60 min · d12-d24-closed-form-hunt-2026-06-12.json |
+| [mub6_d16_room_scan.py](../kits/isolated-wall/python/mub6_d16_room_scan.py) | the d = 16 board room (round 10): 17 MUBs via the general dual-basis symplectic spread over GF(16), exact 255-dimensional tiling (residual 0) · exact chain + float |
+| [mub6_d24_aligned_product_room.py](../kits/isolated-wall/python/mub6_d24_aligned_product_room.py) | ~10–60 min · d24-aligned-product-room-2026-06-11.json |
+| [mub6_d6_spectraplex_shadow_exact.py](../kits/isolated-wall/python/mub6_d6_spectraplex_shadow_exact.py) | two exact results on the wall eigenspace E (the dim-3 cycler eigenspace): spectraplex shadow of the witness · exact |
+| [mub6_d6_stabilizer_orbit_census.py](../kits/isolated-wall/python/mub6_d6_stabilizer_orbit_census.py) | ~10–60 min · d6-stabilizer-orbit-census-2026-06-11.json |
+| [mub6_d6_w_prime_galois_shadow.py](../kits/isolated-wall/python/mub6_d6_w_prime_galois_shadow.py) | Galois transport σ₇ of the witness; the second critical value W′ and its transported moduli · exact |
+| [mub6_d6_wall_attainment_exact.py](../kits/isolated-wall/python/mub6_d6_wall_attainment_exact.py) | Theorem. The explicit algebraic witness v\* attains W = (88+3√6)/100 after the canonical triple (18 overlap identities, democratic counts, W) · exact |
+| [mub6_d6_wall_hessian_study.py](../kits/isolated-wall/python/mub6_d6_wall_hessian_study.py) | 60-digit Hessian of f on the CP⁵ tangent at both exact critical points (signature, nondegeneracy) · 60-digit (needs mpmath) |
+| [mub6_d6_wall_local_certificate.py](../kits/isolated-wall/python/mub6_d6_wall_local_certificate.py) | Theorem (local certificate). f(u) &lt; W for every unit u with 0 &lt; θ(u, v*) ≤ r₀ = 111/12640 (round-6 widening, ×3.19 over the original 37/13440; closed ball via strictly positive interval-LDL pivots), by exact rational interval arithmetic ·… |
+| [mub6_degree6_refutation_exact.py](../kits/isolated-wall/python/mub6_degree6_refutation_exact.py) | &gt; 5 min · degree6-refutation-exact-2026-06-12.json |
+| [mub6_global_wall_exact_certificate.py](../kits/isolated-wall/python/mub6_global_wall_exact_certificate.py) | ~20 min · global-wall-exact-certificate-2026-06-12.json + run log |
+| [mub6_gw_exact_basis.py](../kits/isolated-wall/python/mub6_gw_exact_basis.py) | Exact invariant basis of Sym(441)^G by group-averaging sparse seeds. |
+| [mub6_gw_exact_core.py](../kits/isolated-wall/python/mub6_gw_exact_core.py) | Exact-arithmetic core for the global-wall exact certificate (round 9). |
+| [mub6_gw_exact_group.py](../kits/isolated-wall/python/mub6_gw_exact_group.py) | Exact 432-element symmetry group and its exact 441x441 ztilde action. |
+| [mub6_gw_psd.py](../kits/isolated-wall/python/mub6_gw_psd.py) | Exact PSD certification and final exact checks for the global wall. |
+| [mub6_gw_solve.py](../kits/isolated-wall/python/mub6_gw_solve.py) | Exact affine system (identity + pinning) and the interior float solve. |
+| [mub6_gw_stages_f4.py](../kits/isolated-wall/python/mub6_gw_stages_f4.py) | F4-formulation solve stages for the global-wall exact certificate. |
+| [mub6_gw_transport.py](../kits/isolated-wall/python/mub6_gw_transport.py) | Exact (4,4)-form coefficient transport for the global-wall certificate. Both sides of the certificate identity are bidegree-(4,4) forms on C^6, written as Hermitian coefficient matrices on Sym^4(C^6) (dim 126): |
+| [mub6_gw_witness.py](../kits/isolated-wall/python/mub6_gw_witness.py) | Exact witness ztilde vector z* in E8 = Q(sqrt2,sqrt3,sqrt5) (real, deg 8). |
+| [mub6_iching_weyl_boards.py](../kits/isolated-wall/python/mub6_iching_weyl_boards.py) | the two-board frame: the F₂⁶ hexagram board (Board A) and the Z₆² Weyl board (Board B — 12 full lines, almost-disjoint cap at 3, 24 maximal triples, CRT factorization) · exact (+ kernel companion lean/Mub6Lemmas/IChingBoardCap.lean) |
+| [mub6_lift_law_lemma.py](../kits/isolated-wall/python/mub6_lift_law_lemma.py) | Lemma (round 7). the lift law is stabilizer-code compression: the d12→d24 profile lift explained structurally (referee: sound with fixes, applied) · exact + float |
+| [mub6_product_ceiling_law_verifier.py](../kits/isolated-wall/python/mub6_product_ceiling_law_verifier.py) | the product-ceiling law f_prod = (d−a)/(d−1): attainment / ceiling / identity-residual checks per room · float (law exact in the aligned model) |
+| [mub6_projector_polytope_invariants.py](../kits/isolated-wall/python/mub6_projector_polytope_invariants.py) | the projector-polytope frame: MUB chains for d = 2…16 (incl. the complete GF(8) chain at d = 8 and, since round 10, the general dual-basis symplectic-spread chain at d = 16), residual spans and sampled per-room walls · float + exact chain… |
+| [mub6_projector_polytope_wall_study.py](../kits/isolated-wall/python/mub6_projector_polytope_wall_study.py) | ~10–60 min · none — regenerate if wanted |
+| [mub6_round7_profile_lift_algebra.py](../kits/isolated-wall/python/mub6_round7_profile_lift_algebra.py) | the profile-lift algebra deriving the 11/23 defect identity from the d12→d24 profile lift (consumes the two hunt artifacts) · exact (100-digit Decimal) |
+| [mub6_sos_global_scout.py](../kits/isolated-wall/python/mub6_sos_global_scout.py) | degree-4 SOS feasibility scout for W − f: the certificate map that located the obstruction (round 7) · float |
+| [mub6_symmetry_orbit_study.py](../kits/isolated-wall/python/mub6_symmetry_orbit_study.py) | order-3 ray-set cycler U = C⊗V of the canonical triple, exact permutation of the 18 projectors, orbit decomposition, Newton polish of the maximizer · exact permutation + float polish |
+| [mub6_t1_exact_attainment.py](../kits/isolated-wall/python/mub6_t1_exact_attainment.py) | Theorem (round 7). the explicit algebraic witness attains W(T1) exactly (referee: sound, zero blockers; includes the in-module non-square certificate) · exact |
+| [mub6_t1_wall_study.py](../kits/isolated-wall/python/mub6_t1_wall_study.py) | ~10–60 min · t1-wall-study-2026-06-12.json |
+| [mub6_transport_closure_exact.py](../kits/isolated-wall/python/mub6_transport_closure_exact.py) | ~37 min · transport-closure-exact-2026-06-12.json + run log |
+| [mub6_unaligned_product_ceiling.py](../kits/isolated-wall/python/mub6_unaligned_product_ceiling.py) | Theorem (conditioned product ceiling, round 7). the (d−a)/(d−1) ceiling holds without the alignment hypothesis; exact T1 attainment over Q(i,√2,√3); companion note docs/UNALIGNED_CEILING_NOTE.md · exact |
+| [mub6_xspace_level2_certificate.py](../kits/isolated-wall/python/mub6_xspace_level2_certificate.py) | &gt; 5 min · xspace-level2-certificate-2026-06-12.json |
+
+### kits/isolated-wall/tests
+
+| Source | Contents |
+| --- | --- |
+| [test_mub6_d6_round3_exact_modules.py](../kits/isolated-wall/tests/test_mub6_d6_round3_exact_modules.py) | Python routines include test_spectraplex_shadow_exact_full_verification, test_w_prime_galois_shadow_full_verification, test_gf8_chain_verified. |
+| [test_mub6_d6_round4_modules.py](../kits/isolated-wall/tests/test_mub6_d6_round4_modules.py) | Python routines include test_local_certificate_full_rigorous_run, test_local_certificate_evidence_records_round4_1_widening, test_interval_arithmetic_primitives, test_heavy_numeric_modules_compile_and_evidence_exists. |
+| [test_mub6_d6_wall_attainment_exact.py](../kits/isolated-wall/tests/test_mub6_d6_wall_attainment_exact.py) | Python routines include test_cyclotomic_field_arithmetic, test_profile_symmetric_functions_exact, test_witness_moduli_and_denestings_exact, test_full_exact_attainment_verification. |
+| [test_mub6_iching_weyl_boards.py](../kits/isolated-wall/tests/test_mub6_iching_weyl_boards.py) | Python routines include test_board_a_partition_exact, test_board_b_combinatorics_exact, test_full_boards_run. |
+| [test_mub6_round6_wall_ladders.py](../kits/isolated-wall/tests/test_mub6_round6_wall_ladders.py) | Python routines include test_round6_ladder_modules_compile, test_t1_wall_closed_form_artifact, test_d12_d24_defect_relation_artifact, test_d10_closed_form_miss_is_not_qutrit_defect_ladder. |
+| [test_mub6_round7_profile_lift_algebra.py](../kits/isolated-wall/tests/test_mub6_round7_profile_lift_algebra.py) | Python routines include test_round7_profile_lift_algebra_module_builds_receipt, test_round7_profile_lift_algebra_evidence_artifact. |
+
+### code/rust/omega-comparison/src
+
+| Source | Contents |
+| --- | --- |
+| [apache_verifier.rs](../code/rust/omega-comparison/src/apache_verifier.rs) | Apache-derived verifier lane. This lane contains the Rust verifier surfaces that are derived from the Apache-2.0 MUB(6) artifact bundle. Omega-native carrier declarations live in the separate omega_mub crate (omega_mub::omega_native) and… |
+| [artifact_manifest.rs](../code/rust/omega-comparison/src/artifact_manifest.rs) | Artifact manifest and replay target gate for the MUB(6) wall verifier. |
+| [d10_extension.rs](../code/rust/omega-comparison/src/d10_extension.rs) | Shareable d=10 extension receipt for the Zenodo MUB(6) artifact line. This module does not verify a new theorem. It binds the published d=10 baseline receipt from the Invariant Systems bundle to the local extension scripts that improve the… |
+| [lib.rs](../code/rust/omega-comparison/src/lib.rs) | Exact MUB(6) projector-polytope wall verifier — the Apache reproduction lane. Upstream: Apache-2.0 / Invariant Systems (c) 2026. See public-export/ for the original bundle and PROVENANCE.md for the quarantine boundary. This crate is a… |
+
+### code/rust/omega-comparison/src/bin
+
+| Source | Contents |
+| --- | --- |
+| [mub_cover.rs](../code/rust/omega-comparison/src/bin/mub_cover.rs) | Run an exact finite-cover exclusion certificate and write it as JSON. Usage: mub_cover \[--region full\|quadrant\] \[--depth N\] \[--nodes N\] \[--out FILE\] The certificate is local and vector-level: it says no fourth mutually unbiased VECTOR exists… |
+| [verify_global_certificate.rs](../code/rust/omega-comparison/src/bin/verify_global_certificate.rs) | Independent Rust verification of the MUB(6) global-wall PSD certificate. Loads (never rebuilds) Q + the PSD witness from an evidence directory and checks \[A\] well-formedness, \[B\] the identity, and \[C\] PSD, proving max_{\|v\|=1} f(v) &lt;= W =… |
+
+### code/rust/omega-comparison/src/exact
+
+| Source | Contents |
+| --- | --- |
+| [algebraic_field.rs](../code/rust/omega-comparison/src/exact/algebraic_field.rs) | An algebraic number field K = Q(alpha) represented by a multiplication table over a rational basis, with exact element sign via isolating-interval refinement of the primitive generator. Sparse multiplication rule: basis_i * basis_j… |
+| [cyclotomic.rs](../code/rust/omega-comparison/src/exact/cyclotomic.rs) | Exact cyclotomic arithmetic for the d=6 wall attainment proof. Cyc is the cyclotomic field Q(zeta_24): elements sum_{k&lt;8} a_k zeta^k with Phi_24(x) = x^8 - x^4 + 1 (so zeta^8 = zeta^4 - 1). L1 is the degree-2 extension K = Q(zeta_24)(sqrt5)… |
+| [f4.rs](../code/rust/omega-comparison/src/exact/f4.rs) | Exact arithmetic in F4 = Q(sqrt2, sqrt3) on basis (1, sqrt2, sqrt3, sqrt6), and complex numbers over it (Cf4). Used by the global-wall certificate verifier (the upper bound max f &lt;= W). Basis product table: B\[i\]*B\[j\] = (k, m) meaning m *… |
+| [interval.rs](../code/rust/omega-comparison/src/exact/interval.rs) | Closed intervals \[lo, hi\] over exact rationals, with the standard interval-arithmetic add/sub/mul. |
+| [mod.rs](../code/rust/omega-comparison/src/exact/mod.rs) | Genuinely-new exact-arithmetic layer (no equivalent in our crates), ported from the upstream Apache-2.0 Python math/ and python/ modules. |
+| [real_algebraic_number.rs](../code/rust/omega-comparison/src/exact/real_algebraic_number.rs) | A real algebraic number as a minimal polynomial plus an isolating interval (coefficients low-degree first). refine bisects the interval. |
+
+### code/rust/omega-comparison/src/finite_cover
+
+| Source | Contents |
+| --- | --- |
+| [enclosure.rs](../code/rust/omega-comparison/src/finite_cover/enclosure.rs) | Certified rational-interval enclosures for elements of Q(zeta_24). zeta = e^{i*pi/12}, so zeta^k = cos(pi k/12) + i sin(pi k/12). Every such cosine and sine lies in the real subfield Q(sqrt2, sqrt3, sqrt6): it is q0 + q2*sqrt2 + q3*sqrt3 +… |
+| [mod.rs](../code/rust/omega-comparison/src/finite_cover/mod.rs) | Exact finite-cover exclusion certificates for a fourth mutually unbiased vector in dimension six. # What this computes Fix a mutually unbiased (MU) triple of orthonormal bases of C^6 whose first basis is the standard basis. Write the 18… |
+
+### code/rust/omega-comparison/src/wall
+
+| Source | Contents |
+| --- | --- |
+| [attainment.rs](../code/rust/omega-comparison/src/wall/attainment.rs) | EXACT attainment of the d=6 wall: f(v*) = W = (88 + 3*sqrt6)/100 is a theorem. Verifies, in exact field arithmetic over K = Q(zeta_24)(sqrt5) (degree 16), that an explicit algebraic vector v* attains feasibility W after the canonical triple… |
+| [certificate.rs](../code/rust/omega-comparison/src/wall/certificate.rs) | Independent verifier of the global-wall PSD certificate (the upper bound max_{\|v\|=1} f(v) &lt;= W = (88+3*sqrt6)/100). Q is LOADED, never rebuilt. The canonical triple is rebuilt from first principles here so the verifier shares no construction… |
+| [mod.rs](../code/rust/omega-comparison/src/wall/mod.rs) | The d=6 MUB wall calculation (the load-bearing theorem max f = W). Ported from the upstream Apache-2.0 python/ modules. attainment is the exact lower bound (f(v*) = W); certificate is the independent upper-bound verifier (max f &lt;= W) over… |
+
+### code/rust/omega-comparison/tests
+
+| Source | Contents |
+| --- | --- |
+| [global_certificate_target.rs](../code/rust/omega-comparison/tests/global_certificate_target.rs) | Declarations include global_certificate_target_is_non_ignored_and_manifest_bound. |
 
 ## December manuscript and verification package
 
@@ -307,95 +309,95 @@ Companion to the [monograph](../paper.md). Each regular file in the reviewed edi
 
 | Source | Contents |
 | --- | --- |
-| [One_equator_three_axes.pdf](../2_mub_invariant_systems_20261201/One_equator_three_axes.pdf) | Full December manuscript with proofs, figures, bibliography and checker guide. |
+| [One_equator_three_axes.pdf](../manuscript/one-equator-three-axes/One_equator_three_axes.pdf) | Full December manuscript with proofs, figures, bibliography and checker guide. |
 
-### 2_mub_invariant_systems_20261201/One_equator_three_axes_sources
-
-| Source | Contents |
-| --- | --- |
-| [README.md](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/README.md) | One equator, three axes Editable manuscript and figures, 30 November 2026. This 12 pt manuscript extends the earlier v1.4 preprint. One equator, three axes, v1.4 To rebuild, extract this archive, set SOURCE_DATE_EPOCH to 1795996800 and run… |
-| [appendix-certificate.tex](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/appendix-certificate.tex) | The global certificate; Files and replay.; The polynomial identity.; Positivity.; A second check of the identity.; What equality determines. |
-| [appendix-no-third.tex](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/appendix-no-third.tex) | Why the certified pair cannot be extended; Relative phases.; Adding the signs.; Subtracting the signs. |
-| [appendix-pair.tex](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/appendix-pair.tex) | Certifying the quaternionic orthogonal pair; The polynomial system.; The contraction.; The orthogonal partner. |
-| [appendix-witness.tex](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/appendix-witness.tex) | Checking the attaining state |
-| [checker-guide.tex](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/checker-guide.tex) | Main typesetting source and statement assembly. |
-| [context.tex](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/context.tex) | Which question does the classification leave? |
-| [family.tex](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/family.tex) | The range over complex measurement triples; Coordinates and coverage; The second product triple is the center.; The weakest triple; The strongest triple in the continuous family; The floor at the family center; family:range; family:spectrum… |
-| [interpretation.tex](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/interpretation.tex) | What the four results tell us |
-| [isolated-orbit.tex](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/isolated-orbit.tex) | All states attaining equality for the isolated triple; thm:isolated-orbit |
-| [manuscript.bbl](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/manuscript.bbl) | Resolved manuscript bibliography. |
-| [manuscript.tex](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/manuscript.tex) | The isolated triple and its agreement score; Why two restrictions give the same score; The state that attains the bound; Why no pure state can do better; Four quaternionic bases and an unextendible pair; Methods and availability of the… |
-| [opening.tex](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/opening.tex) | A compass with six possible answers; A compass inside the six-outcome box. |
-| [quaternion-extension.tex](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/quaternion-extension.tex) | Which pairs can belong to an orthogonal triple?; thm:quat-isolated-pairs; lem:quat-physical-trace; cor:circle-max; prop:quat-circle-pairs |
-| [refs.bib](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/refs.bib) | Bibliographic source entries, identifiers and publication metadata. |
-
-### 2_mub_invariant_systems_20261201/One_equator_three_axes_sources/figures
+### manuscript/one-equator-three-axes
 
 | Source | Contents |
 | --- | --- |
-| [compass.pdf](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/figures/compass.pdf) | Diagram of the directions in the measurement construction. |
-| [draw_floor_range.py](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/figures/draw_floor_range.py) | Draw the set of possible minimum two-copy match rates. Uses ReportLab. |
-| [floor-range.pdf](../2_mub_invariant_systems_20261201/One_equator_three_axes_sources/figures/floor-range.pdf) | Plot of the interval of family floors and the isolated value. |
+| [README.md](../manuscript/one-equator-three-axes/README.md) | One equator, three axes Editable manuscript and figures, 30 November 2026. This 12 pt manuscript extends the earlier v1.4 preprint. One equator, three axes, v1.4 To rebuild, extract this archive, set SOURCE_DATE_EPOCH to 1795996800 and run… |
+| [appendix-certificate.tex](../manuscript/one-equator-three-axes/appendix-certificate.tex) | The global certificate; Files and replay.; The polynomial identity.; Positivity.; A second check of the identity.; What equality determines. |
+| [appendix-no-third.tex](../manuscript/one-equator-three-axes/appendix-no-third.tex) | Why the certified pair cannot be extended; Relative phases.; Adding the signs.; Subtracting the signs. |
+| [appendix-pair.tex](../manuscript/one-equator-three-axes/appendix-pair.tex) | Certifying the quaternionic orthogonal pair; The polynomial system.; The contraction.; The orthogonal partner. |
+| [appendix-witness.tex](../manuscript/one-equator-three-axes/appendix-witness.tex) | Checking the attaining state |
+| [checker-guide.tex](../manuscript/one-equator-three-axes/checker-guide.tex) | Main typesetting source and statement assembly. |
+| [context.tex](../manuscript/one-equator-three-axes/context.tex) | Which question does the classification leave? |
+| [family.tex](../manuscript/one-equator-three-axes/family.tex) | The range over complex measurement triples; Coordinates and coverage; The second product triple is the center.; The weakest triple; The strongest triple in the continuous family; The floor at the family center; family:range; family:spectrum… |
+| [interpretation.tex](../manuscript/one-equator-three-axes/interpretation.tex) | What the four results tell us |
+| [isolated-orbit.tex](../manuscript/one-equator-three-axes/isolated-orbit.tex) | All states attaining equality for the isolated triple; thm:isolated-orbit |
+| [manuscript.bbl](../manuscript/one-equator-three-axes/manuscript.bbl) | Resolved manuscript bibliography. |
+| [manuscript.tex](../manuscript/one-equator-three-axes/manuscript.tex) | The isolated triple and its agreement score; Why two restrictions give the same score; The state that attains the bound; Why no pure state can do better; Four quaternionic bases and an unextendible pair; Methods and availability of the… |
+| [opening.tex](../manuscript/one-equator-three-axes/opening.tex) | A compass with six possible answers; A compass inside the six-outcome box. |
+| [quaternion-extension.tex](../manuscript/one-equator-three-axes/quaternion-extension.tex) | Which pairs can belong to an orthogonal triple?; thm:quat-isolated-pairs; lem:quat-physical-trace; cor:circle-max; prop:quat-circle-pairs |
+| [refs.bib](../manuscript/one-equator-three-axes/refs.bib) | Bibliographic source entries, identifiers and publication metadata. |
 
-### 2_mub_invariant_systems_20261201/One_equator_three_axes_verification
-
-| Source | Contents |
-| --- | --- |
-| [LICENSE-CODE.txt](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/LICENSE-CODE.txt) | Apache-2.0 software license. |
-| [LICENSE.md](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/LICENSE.md) | Licensing and attribution Copyright 2026 Noah Erlwein. Noah Erlwein licenses the new software he authored for this verification supplement under the Apache License, Version 2.0. See the full Apache license. Noah Erlwein licenses the new… |
-| [README.md](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/README.md) | Checking the two-copy agreement results in dimension six. Sections include Theorem 3.2. The central product triple, Other checks, How to inspect the evidence. |
-| [REVIEWER-CHECKLIST.md](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/REVIEWER-CHECKLIST.md) | Referee checks for the agreement bounds. Sections include Reading the center receipt. |
-| [manifest.json](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/manifest.json) | Recorded data. Fields include format, files, external_input. |
-| [verify.py](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/verify.py) | Run the companion proof packages, using a fresh writable extraction for each job. |
-
-### 2_mub_invariant_systems_20261201/One_equator_three_axes_verification/circle-pairs
-
-| Source | Contents |
-| --- | --- |
-| [CIRCLE-PAIRS.md](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/circle-pairs/CIRCLE-PAIRS.md) | Generic orthogonal pairs on the eight circles have no unbiased orthogonal extension. Sections include The two linear reductions, Why one specialization proves an almost-everywhere result, Checks. |
-| [CIRCLE_FAMILY_PROOF.md](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/circle-pairs/CIRCLE_FAMILY_PROOF.md) | Eight circles of common unbiased rays with no orthogonal triple in their union. Sections include Vectors, Orthogonality. |
-| [MIXED_PROOF.md](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/circle-pairs/MIXED_PROOF.md) | Separation of the eight ray circles and 384 boxes. Sections include Label conventions, Extending the exact sampled bound, Replay. |
-| [circle-pair-receipt.json](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/circle-pairs/circle-pair-receipt.json) | Recorded data. Fields include status, prime, zeta24, grid_points, certified_points, cases, checker_sha256. |
-| [circle-trace-24-receipt.json](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/circle-pairs/circle-trace-24-receipt.json) | Recorded data. Fields include status, scale, physical_cube_lower, max_implied_cube_upper, cases, input_sha256. |
-| [circle-trace-receipt.json](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/circle-pairs/circle-trace-receipt.json) | Recorded data. Fields include status, scale, physical_cube_lower, max_implied_cube_upper, cases, input_sha256. |
-| [verify_circle_pluecker.py](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/circle-pairs/verify_circle_pluecker.py) | Exact specializations for generic circle-pair nonextension of the fixed quartet. |
-| [verify_circle_trace.py](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/circle-pairs/verify_circle_trace.py) | Bound the physical trace cubed for a third ray at exceptional circle phases. |
-
-### 2_mub_invariant_systems_20261201/One_equator_three_axes_verification/cross-checks
+### manuscript/one-equator-three-axes/figures
 
 | Source | Contents |
 | --- | --- |
-| [QUATERNIONIC-TRACE.md](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/cross-checks/QUATERNIONIC-TRACE.md) | A physical trace obstruction for the 192 exceptional isolated pairs. Sections include The physical constraint, Verified coordinates, Cubic polynomial check, Replay. |
-| [audit_pair_coverage.py](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/cross-checks/audit_pair_coverage.py) | Independently join the two extension obstructions to the original interval-box graph. |
-| [pair-coverage-audit.json](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/cross-checks/pair-coverage-audit.json) | Recorded data. Fields include status, boxes, tested_unordered_pairs, candidate_edges, quadratic, physical_trace_cubed, sign_flip_subset_of_quadratic, uncovered_candidate_edges, sha256. |
-| [pluecker-selected-diagnostic.json](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/cross-checks/pluecker-selected-diagnostic.json) | Recorded data. Fields include status, results. |
-| [trace-cubic-receipt.json](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/cross-checks/trace-cubic-receipt.json) | Recorded data. Fields include status, scale, pair_count, number_of_11_dimensional_cases, strict_physical_cube_lower_scaled, max_cube_upper_scaled, results, inputs. |
-| [verify_trace_cubic.py](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/cross-checks/verify_trace_cubic.py) | Certify that no normalized quaternionic projector extends any selected isolated pair. |
+| [compass.pdf](../manuscript/one-equator-three-axes/figures/compass.pdf) | Diagram of the directions in the measurement construction. |
+| [draw_floor_range.py](../manuscript/one-equator-three-axes/figures/draw_floor_range.py) | Draw the set of possible minimum two-copy match rates. Uses ReportLab. |
+| [floor-range.pdf](../manuscript/one-equator-three-axes/figures/floor-range.pdf) | Plot of the interval of family floors and the isolated value. |
 
-### 2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits
+### kits/one-equator-three-axes
 
 | Source | Contents |
 | --- | --- |
-| [.gitattributes](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/.gitattributes) | Checkout rules for byte-exact source and certificate files. |
-| [boundary.zip](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/boundary.zip) | Verification package. See the kit concordance for member documents and programs. |
-| [family-maximum.zip](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/family-maximum.zip) | Verification package. See the kit concordance for member documents and programs. |
-| [family-minimum.zip](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/family-minimum.zip) | Verification package. See the kit concordance for member documents and programs. |
-| [fixed-pair-v1.4.zip](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/fixed-pair-v1.4.zip) | Verification package. See the kit concordance for member documents and programs. |
-| [isolated-equality.zip](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/isolated-equality.zip) | Verification package. See the kit concordance for member documents and programs. |
-| [quaternionic-pairs.zip](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/quaternionic-pairs.zip) | Verification package. See the kit concordance for member documents and programs. |
-| [quaternionic-regular.zip](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/quaternionic-regular.zip) | Verification package. See the kit concordance for member documents and programs. |
+| [LICENSE-CODE.txt](../kits/one-equator-three-axes/LICENSE-CODE.txt) | Apache-2.0 software license. |
+| [LICENSE.md](../kits/one-equator-three-axes/LICENSE.md) | Licensing and attribution Copyright 2026 Noah Erlwein. Noah Erlwein licenses the new software he authored for this verification supplement under the Apache License, Version 2.0. See the full Apache license. Noah Erlwein licenses the new… |
+| [README.md](../kits/one-equator-three-axes/README.md) | Checking the two-copy agreement results in dimension six. Sections include Theorem 3.2. The central product triple, Other checks, How to inspect the evidence. |
+| [REVIEWER-CHECKLIST.md](../kits/one-equator-three-axes/REVIEWER-CHECKLIST.md) | Referee checks for the agreement bounds. Sections include Reading the center receipt. |
+| [manifest.json](../kits/one-equator-three-axes/manifest.json) | Recorded data. Fields include format, files, external_input. |
+| [verify.py](../kits/one-equator-three-axes/verify.py) | Run the companion proof packages, using a fresh writable extraction for each job. |
 
-### 2_mub_invariant_systems_20261201/One_equator_three_axes_verification/proofs
+### kits/one-equator-three-axes/circle-pairs
 
 | Source | Contents |
 | --- | --- |
-| [T1-center-proof.zip](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/proofs/T1-center-proof.zip) | Verification package. See the kit concordance for member documents and programs. |
+| [CIRCLE-PAIRS.md](../kits/one-equator-three-axes/circle-pairs/CIRCLE-PAIRS.md) | Generic orthogonal pairs on the eight circles have no unbiased orthogonal extension. Sections include The two linear reductions, Why one specialization proves an almost-everywhere result, Checks. |
+| [CIRCLE_FAMILY_PROOF.md](../kits/one-equator-three-axes/circle-pairs/CIRCLE_FAMILY_PROOF.md) | Eight circles of common unbiased rays with no orthogonal triple in their union. Sections include Vectors, Orthogonality. |
+| [MIXED_PROOF.md](../kits/one-equator-three-axes/circle-pairs/MIXED_PROOF.md) | Separation of the eight ray circles and 384 boxes. Sections include Label conventions, Extending the exact sampled bound, Replay. |
+| [circle-pair-receipt.json](../kits/one-equator-three-axes/circle-pairs/circle-pair-receipt.json) | Recorded data. Fields include status, prime, zeta24, grid_points, certified_points, cases, checker_sha256. |
+| [circle-trace-24-receipt.json](../kits/one-equator-three-axes/circle-pairs/circle-trace-24-receipt.json) | Recorded data. Fields include status, scale, physical_cube_lower, max_implied_cube_upper, cases, input_sha256. |
+| [circle-trace-receipt.json](../kits/one-equator-three-axes/circle-pairs/circle-trace-receipt.json) | Recorded data. Fields include status, scale, physical_cube_lower, max_implied_cube_upper, cases, input_sha256. |
+| [verify_circle_pluecker.py](../kits/one-equator-three-axes/circle-pairs/verify_circle_pluecker.py) | Exact specializations for generic circle-pair nonextension of the fixed quartet. |
+| [verify_circle_trace.py](../kits/one-equator-three-axes/circle-pairs/verify_circle_trace.py) | Bound the physical trace cubed for a third ray at exceptional circle phases. |
 
-### 2_mub_invariant_systems_20261201/One_equator_three_axes_verification/provenance
+### kits/one-equator-three-axes/cross-checks
 
 | Source | Contents |
 | --- | --- |
-| [component-checksums.json](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/provenance/component-checksums.json) | Recorded data. Fields include collection, author, included_components, published_fixed_pair, published_complex_input, central_product_triple. |
+| [QUATERNIONIC-TRACE.md](../kits/one-equator-three-axes/cross-checks/QUATERNIONIC-TRACE.md) | A physical trace obstruction for the 192 exceptional isolated pairs. Sections include The physical constraint, Verified coordinates, Cubic polynomial check, Replay. |
+| [audit_pair_coverage.py](../kits/one-equator-three-axes/cross-checks/audit_pair_coverage.py) | Independently join the two extension obstructions to the original interval-box graph. |
+| [pair-coverage-audit.json](../kits/one-equator-three-axes/cross-checks/pair-coverage-audit.json) | Recorded data. Fields include status, boxes, tested_unordered_pairs, candidate_edges, quadratic, physical_trace_cubed, sign_flip_subset_of_quadratic, uncovered_candidate_edges, sha256. |
+| [pluecker-selected-diagnostic.json](../kits/one-equator-three-axes/cross-checks/pluecker-selected-diagnostic.json) | Recorded data. Fields include status, results. |
+| [trace-cubic-receipt.json](../kits/one-equator-three-axes/cross-checks/trace-cubic-receipt.json) | Recorded data. Fields include status, scale, pair_count, number_of_11_dimensional_cases, strict_physical_cube_lower_scaled, max_cube_upper_scaled, results, inputs. |
+| [verify_trace_cubic.py](../kits/one-equator-three-axes/cross-checks/verify_trace_cubic.py) | Certify that no normalized quaternionic projector extends any selected isolated pair. |
+
+### kits/one-equator-three-axes/kits
+
+| Source | Contents |
+| --- | --- |
+| [.gitattributes](../kits/one-equator-three-axes/kits/.gitattributes) | Checkout rules for byte-exact source and certificate files. |
+| [boundary.zip](../kits/one-equator-three-axes/kits/boundary.zip) | Verification package. See the kit concordance for member documents and programs. |
+| [family-maximum.zip](../kits/one-equator-three-axes/kits/family-maximum.zip) | Verification package. See the kit concordance for member documents and programs. |
+| [family-minimum.zip](../kits/one-equator-three-axes/kits/family-minimum.zip) | Verification package. See the kit concordance for member documents and programs. |
+| [fixed-pair-v1.4.zip](../kits/one-equator-three-axes/kits/fixed-pair-v1.4.zip) | Verification package. See the kit concordance for member documents and programs. |
+| [isolated-equality.zip](../kits/one-equator-three-axes/kits/isolated-equality.zip) | Verification package. See the kit concordance for member documents and programs. |
+| [quaternionic-pairs.zip](../kits/one-equator-three-axes/kits/quaternionic-pairs.zip) | Verification package. See the kit concordance for member documents and programs. |
+| [quaternionic-regular.zip](../kits/one-equator-three-axes/kits/quaternionic-regular.zip) | Verification package. See the kit concordance for member documents and programs. |
+
+### kits/one-equator-three-axes/proofs
+
+| Source | Contents |
+| --- | --- |
+| [T1-center-proof.zip](../kits/one-equator-three-axes/proofs/T1-center-proof.zip) | Verification package. See the kit concordance for member documents and programs. |
+
+### kits/one-equator-three-axes/provenance
+
+| Source | Contents |
+| --- | --- |
+| [component-checksums.json](../kits/one-equator-three-axes/provenance/component-checksums.json) | Recorded data. Fields include collection, author, included_components, published_fixed_pair, published_complex_input, central_product_triple. |
 
 ## Carroll’s MUB(6) archive
 
@@ -698,12 +700,16 @@ Companion to the [monograph](../paper.md). Each regular file in the reviewed edi
 | Source | Contents |
 | --- | --- |
 | [.gitattributes](../.gitattributes) | Checkout rules for byte-exact source and certificate files. |
+| [ATTRIBUTION_AND_LICENSES.md](../ATTRIBUTION_AND_LICENSES.md) | Verbatim on-disk attribution, software/text license register (Apache-2.0, CC BY 4.0 and MIT), Rust `PolyForm-Noncommercial-1.0.0` dependency boundary, and pre-open-repository compliance checklist. |
+| [MUB_DERIVATIONS_DAG.md](../MUB_DERIVATIONS_DAG.md) | Program dependency graph, certified `M1`–`M5` spine, `holds_on` terms, and critical path to establishing $N(6) = 3$ ($< 4$) and standalone dual-repo extraction. |
 | [README.md](../README.md) | Mutually unbiased bases and invariant systems. Sections include Archive provenance. |
 | [grok_research_prompt.md](../grok_research_prompt.md) | Grok research handoff · One MUB paper with attributable, reproducible results. Sections include Start here, 1. Freeze the corpus and establish credit, 2. Recover the actual Rust and DAG map, 3. Consolidate Lean under fm/lean/MUB/, 4. Write… |
-| [paper.md](../paper.md) | Mutually unbiased bases in dimension six and beyond. Sections include Abstract, 1. The measurements and the four research programs, 2. The match probability and its extrema, 3. From a floor to a calibrated exclusion, 4. A character identity… |
-| [paper_change_log.md](../paper_change_log.md) | MUB paper change log and implementation plan. Sections include 1 December 2026 · First consolidated edition, Sources and credit, Native verification, December job recovery plan as of 1 December, Implementation sequence, 1 December 2026 ·… |
-| [paper_claim_ledger.md](../paper_claim_ledger.md) | MUB paper claim ledger. Sections include Contribution register, MUB-01 · The isolated complex wall, MUB-02 · Family extrema and the center, MUB-03 · Exhaustiveness over all complex triples, MUB-04 · A tolerance for a prospective fourth ray… |
-| [system_inventory.md](../system_inventory.md) | Carroll’s MUB research system in Omega Codex. Sections include Where the code came from, What the system can establish, Comparing four different mathematical questions, A first collaboration. |
+| [monograph_disposition.jsonl](../monograph_disposition.jsonl) | Machine-readable 429-line disposition ledger covering 100% of tracked `HEAD` entries across the four frozen research subtrees with live SHA-256 digests, symlink/LFS dual custody, contributor/license records, and exact reconciliation to 607 `PIN` rows in `archive/source_manifest.tsv`. |
+| [mub_derivations_dag.json](../mub_derivations_dag.json) | Machine-readable JSON dependency graph (`AuthorityEffect: None`) covering `DAG-01`–`DAG-08`, Routes CT/J/W to $N(6)=3$, $\mathbb H^6$ and $d=10$ frontiers, and standalone dual-repo refactoring nodes. |
+| [paper.md](../paper.md) | Unified 7-part monograph: Mutually unbiased bases in dimension six and beyond (Parts I–VII, sequential chapters 1–14, preserved `#13-running-the-program` and `#exact-replays-added-on-3-december` anchors). |
+| [paper_change_log.md](../paper_change_log.md) | MUB paper change log, M1–M5 milestone progression, and 10/10 December job recovery status table. |
+| [paper_claim_ledger.md](../paper_claim_ledger.md) | 25-claim 5-field Terms ledger (`MUB-01`–`MUB-25`) with explicit `countermodel:`/`obstructs:` tags, PR #848 conditional boundaries, and `R6`/`R7` `NOT_A_CERTIFICATE` firewall. |
+| [system_inventory.md](../system_inventory.md) | Carroll’s MUB research system in Omega Codex (pre-import Rust/Lean baseline, F11–F17 replays, 20 active `MUB.*` roots, and licensing boundaries). |
 
 ### archive
 

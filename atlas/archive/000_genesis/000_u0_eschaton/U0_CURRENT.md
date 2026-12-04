@@ -501,7 +501,17 @@ For U0, the distinction is immediate. A person can offer a contrast that makes a
 
 The receipt owed is a set of attributed takes, including repeats, misses and revisions, with the comparison and the rival predictions recorded before looking at the results. We have no such takes in this archive. Even a repeatable match would tell us what Bob can distinguish under these terms. Explaining why seeing has a felt character, or comparing it with Alice’s on a scale both can defend, requires further evidence. [Work the two-rule example](../../../../education/000_u0_eschaton/levels/03_what_did_hearing_change.md)
 
+### After the ten comparison tests
+
+Bob can reach for the same physical swatch after it moves and repeat whichever word Alice says. Those two actions can coexist. If he adds “I looked again, doubtfully,” the adverb is his. Asking whether it concerned the tip of the carrot or his readiness to answer is a distinction the investigator has offered. Bob can use it, change it or pass. Even a perfect prediction of his reach and his word leaves that question unanswered. [Follow the swatch](../../../../education/000_u0_eschaton/levels/04_follow_the_swatch.md)
+
+Liv and Tom can put numbers on a recorded handover. Six frames measure a quarter of a second at 24 frames per second. Tom can already be offering the line throughout a beat that Liv experiences as waiting. Likewise, both grips can register pressure while a motor supplies the force. Whose stroke arrived, which choice prompted it, and what the movement felt like have different possible sources of evidence. The campaign contains model responses and checked examples. Actual takes, separate accounts before playback or pooling, and routing checks on a working apparatus remain owed. [Work the grip case](../../../../education/000_u0_eschaton/levels/06_whose_stroke_reached_me.md)
+
+Jeremy supplies the words “I was, and now I am.” The contrast is available in his telling. It could express a difference he had already felt, or the later telling could first have drawn this particular division. His wording also permits continuity without naming a changed quality. A retained mark would give him something to revisit. A second mark, a way to order them and a calibrated interval would each add something further. None of those additions supplies the original feeling. The handoff to Genesis is the question of what **each party** can use to credit one another with responding here. [Round 75](prompt_75.md) · [Ten-round review and Genesis handoff](U0_REVIEW_66_75.md)
+
 ## U0 prompt queue
+
+**Rounds 66–75 are complete.** The [ten prompts](U0_PLAN_66_75.md), [twenty full answers, grouped by round](README.md#numbered-prompts-and-responses), and [review with independent checks](U0_REVIEW_66_75.md) close this U0 campaign. The entries below record earlier rounds.
 
 **Rounds 61–65 are complete.** Astra 6.2 max and Fugu Ultra V2 each answered every prompt independently. The GRM replay shows what happens when two independently writable numeric inputs share one storage location. Round 62 uses the twins to ask what that error would do to authorship. In the [worked rehearsal record](participation/README.md#if-liv-withdraws-her-keep-tomorrow), Liv can retract her own dated endorsement. Tom’s last recorded words are still his. Whether either twin hears the take differently today is a question for that person. [Read the five-round review and replay receipts](U0_REVIEW_61_65.md)
 
@@ -533,6 +543,10 @@ a preservation receipt with the byte count, source file hash and member hash.
 
 Historical-record SHA-256: `4f8e97d8c26472ef20de8daed138b293f43a3f5d518fc795cc8af8cc99d7fcbc`.
 
-This working note covers the [numbered rounds](README.md#numbered-prompts-and-responses) through Round 65 and the [three subsequent carrot exchanges](carrot/README.md). Each record preserves the submitted prompt and the responses collected for it.
+This working note covers the [numbered rounds](README.md#numbered-prompts-and-responses) through Round 75 and the [three carrot exchanges](carrot/README.md). Each record preserves the submitted prompt and the responses collected for it.
 
 The [split-cue timing result](../../../../fm/lean/U0/README.md#did-who-follow-the-lean-or-the-beat) gives the smallest frame separation that lets the twins distinguish the two timing predictions at an agreed error. Each twin still records how the take felt before playback.
+
+## What can the next reviewer decide?
+
+After Liv withdraws, the next reviewer needs to know whether Tom still stands. After Liv endorses again, a later withdrawal must cite her new entry. The [decision-memory proof and worked example](../../../../fm/lean/U0/README.md#what-survives-the-next-withdrawal) make both distinctions explicit. The [Woland replay and U1 review](../../../../experiments/u0_decision_memory/README.md) test what those records permit a receiving workflow to do.

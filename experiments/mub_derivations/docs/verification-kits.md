@@ -1,10 +1,18 @@
 # Inside the verification packages
 
+**AuthorityEffect:** None.
+
 The links open each versioned ZIP or its Git LFS entry. Names below are relative to that ZIP. Counts cover every non-directory member. The [monograph’s replay chapter](../paper.md#13-running-the-program) pairs the Python jobs with the Rust code.
+
+## June Q and PSD witness inputs
+
+The December self-contained reader includes the June inputs at `legacy/public-export/evidence/global-wall-certificate-Q-exact.json.gz` and `legacy/public-export/evidence/global-wall-certificate-psd-witness.json`. Their SHA-256 values are respectively `116f8e63a0c1686f9be732f10ba45317e011030a7fc27cb5a700f77ec9a16725` and `7c39bc0cecc7682c301f54f16be3339f05523ca5e24eff9af25a48525b5fdcd1`. The reader ZIP itself has SHA-256 `5633a9d19991a6e4bf3e518e349615986ecd6529ba8723a465f5e0718be3add1`. Supply both members in the evidence directory for a full PSD replay. [Reader release](https://zenodo.org/records/24805044) · [June signed manifest](../kits/isolated-wall/SHA256SUMS)
+
+We reconstructed a separate copy of the June export against all 91 entries of that manifest. Ten files matched the repository bytes directly. Converting CRLF to LF reproduced the signed digests for 79 text members. The two remaining members matched the December reader. This check measures byte identity.
 
 ## d10_wall_extension_for_noah_20260620.zip
 
-[Repository package](../1_mub_omega_extension/mub_d10_wall/share/d10_wall_extension_for_noah_20260620.zip) · SHA-256 `b2b8df9fcc2e9fda69d1c4255d7f5e11d84022d337a9d770ed113cfaacef6a60`.
+[Repository package](../kits/d10-wall-extension.zip) · SHA-256 `b2b8df9fcc2e9fda69d1c4255d7f5e11d84022d337a9d770ed113cfaacef6a60`.
 
 11 files. 1 × `.json`, 3 × `.md`, 5 × `.py`, 2 × `.txt`.
 
@@ -24,7 +32,7 @@ Python programs in this package
 
 ## boundary.zip
 
-[Repository package](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/boundary.zip) · SHA-256 `f8167939e79e96da96de623852c1d130c2968e2db0ca80b265741f36217790c1`.
+[Repository package](../kits/one-equator-three-axes/kits/boundary.zip) · SHA-256 `f8167939e79e96da96de623852c1d130c2968e2db0ca80b265741f36217790c1`.
 
 38 files. 5 × `.gz`, 13 × `.json`, 3 × `.md`, 17 × `.py`.
 
@@ -56,7 +64,7 @@ Python programs in this package
 
 ## family-maximum.zip
 
-[Repository package](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/family-maximum.zip) · SHA-256 `3545b012444dc6c207538abeb871ed0441ef51db0f26e46e259e193939bea878`.
+[Repository package](../kits/one-equator-three-axes/kits/family-maximum.zip) · SHA-256 `3545b012444dc6c207538abeb871ed0441ef51db0f26e46e259e193939bea878`.
 
 56 files. 1 × `.gz`, 21 × `.json`, 6 × `.md`, 28 × `.py`.
 
@@ -102,7 +110,7 @@ Python programs in this package
 
 ## family-minimum.zip
 
-[Repository package](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/family-minimum.zip) · SHA-256 `85d24b5de08aa4c99a109659e1104de1cebec942f87d9affc5815a2cc1fe26d8`.
+[Repository package](../kits/one-equator-three-axes/kits/family-minimum.zip) · SHA-256 `85d24b5de08aa4c99a109659e1104de1cebec942f87d9affc5815a2cc1fe26d8`.
 
 6948 files. 3341 × `.gz`, 3547 × `.json`, 17 × `.md`, 43 × `.py`.
 
@@ -174,7 +182,7 @@ Python programs in this package
 
 ## fixed-pair-v1.4.zip
 
-[Repository package](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/fixed-pair-v1.4.zip) · SHA-256 `db84ead4d53be6867e2b725dc0299603284c4c599d522ce5f932d4839d50d7c5`.
+[Repository package](../kits/one-equator-three-axes/kits/fixed-pair-v1.4.zip) · SHA-256 `db84ead4d53be6867e2b725dc0299603284c4c599d522ce5f932d4839d50d7c5`.
 
 11 files. 2 × `.json`, 3 × `.md`, 5 × `.py`, 1 × `.txt`.
 
@@ -194,7 +202,7 @@ Python programs in this package
 
 ## isolated-equality.zip
 
-[Repository package](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/isolated-equality.zip) · SHA-256 `5376c8dbcbe4a5b63d32628d8a97bd47b37b4b604eda179173fe81cb329e71f4`.
+[Repository package](../kits/one-equator-three-axes/kits/isolated-equality.zip) · SHA-256 `5376c8dbcbe4a5b63d32628d8a97bd47b37b4b604eda179173fe81cb329e71f4`.
 
 7 files. 2 × `.json`, 1 × `.md`, 4 × `.py`.
 
@@ -211,7 +219,7 @@ Python programs in this package
 
 ## quaternionic-pairs.zip
 
-[Repository package](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/quaternionic-pairs.zip) · SHA-256 `09073eb32fcbcdacbdfbf60386683729026805992253a377de265d76a8401ac1`.
+[Repository package](../kits/one-equator-three-axes/kits/quaternionic-pairs.zip) · SHA-256 `09073eb32fcbcdacbdfbf60386683729026805992253a377de265d76a8401ac1`.
 
 22 files. 9 × `.json`, 3 × `.md`, 9 × `.py`, 1 × `.txt`.
 
@@ -235,7 +243,7 @@ Python programs in this package
 
 ## quaternionic-regular.zip
 
-[Repository package](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/quaternionic-regular.zip) · SHA-256 `d8b78485bfc3a8efa5c6e973f2bdb71fdae9e51912fefdc2e382aa6a3949144f`.
+[Repository package](../kits/one-equator-three-axes/kits/quaternionic-regular.zip) · SHA-256 `d8b78485bfc3a8efa5c6e973f2bdb71fdae9e51912fefdc2e382aa6a3949144f`.
 
 26 files. 8 × `.json`, 7 × `.md`, 9 × `.py`, 1 × `.tex`, 1 × `.txt`.
 
@@ -264,7 +272,7 @@ Python programs in this package
 
 ## T1-center-proof.zip
 
-[Repository package](../2_mub_invariant_systems_20261201/One_equator_three_axes_verification/proofs/T1-center-proof.zip) · SHA-256 `80ed1c7b0aea532d55e0ab50f52de0ff821c9da9d69ce1fe89cbbcd9c3f8f72f`.
+[Repository package](../kits/one-equator-three-axes/proofs/T1-center-proof.zip) · SHA-256 `80ed1c7b0aea532d55e0ab50f52de0ff821c9da9d69ce1fe89cbbcd9c3f8f72f`.
 
 19 files. 2 × `.json`, 3 × `.md`, 2 × `.npz`, 11 × `.py`, 1 × `.txt`.
 
