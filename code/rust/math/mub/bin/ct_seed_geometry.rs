@@ -2,6 +2,8 @@
 //! Replay the 16 chart-containment inequalities of CWT seed 2312 on exact rationals.
 #[path = "../ct_center_sides.rs"]
 mod ct_center_sides;
+#[path = "../ct_side_continuation.rs"]
+mod ct_side_continuation;
 
 use num_bigint::BigInt;
 use num_rational::BigRational as Q;
@@ -27,6 +29,7 @@ struct Leaf {
     bounds: [[String; 2]; 4],
     chart: Chart,
     horizontal_phases: Vec<String>,
+    horizontal_tangent: Vec<String>,
 }
 
 #[derive(Deserialize)]
@@ -176,9 +179,26 @@ fn replay(packet: Packet) -> Result<Value, String> {
         if !ct_center_sides::center_completion(&angles, &phases)? {
             return Ok(refusal("center_completion_not_certified", Some(bits)));
         }
+        let tangent: Vec<Q> = leaf
+            .horizontal_tangent
+            .iter()
+            .map(|v| hex_rational(v))
+            .collect::<Result<_, _>>()?;
+        let Ok(tangent) = tangent.try_into() else {
+            return Ok(refusal("whole_ball_side_not_certified", Some(bits)));
+        };
+        if !ct_side_continuation::verify(
+            &angles,
+            &matrix,
+            &phases,
+            &tangent,
+            &hex_rational(&rec.r)?,
+        )? {
+            return Ok(refusal("whole_ball_side_not_certified", Some(bits)));
+        }
     }
     Ok(
-        json!({"seed":2312,"scope":"all","splits":1,"cells_contained":16,"center_side_roots":32,"center_unitary_completions":16,"normal_form_leaves_replayed":0}),
+        json!({"seed":2312,"scope":"all","splits":1,"cells_contained":16,"center_side_roots":32,"center_unitary_completions":16,"whole_ball_side_branches":32,"normal_form_leaves_replayed":0}),
     )
 }
 

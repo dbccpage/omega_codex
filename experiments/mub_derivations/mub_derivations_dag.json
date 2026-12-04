@@ -179,7 +179,7 @@
       "status": "PARTIAL",
       "claim_ids": ["MUB-03"],
       "upstream_refs": ["CT-class"],
-      "title": "Seed 2312 has independent exact cell geometry, 32 oriented center-side roots and 16 center unitary completions enclosing 144 proposed entries. Independent normal-form replay remains open.",
+      "title": "Seed 2312 has independent exact cell geometry, 32 oriented center-side roots and 16 center unitary completions enclosing 144 proposed entries. All 32 side branches continue throughout their child balls with the center orientation. Parent overlap and independent normal-form replay remain open.",
       "holds_on": [
         "Exact rational/interval evaluation of split rules and leaf elimination inequalities from the defining equations",
         "Negative control mutating a valid leaf and confirming verifier refusal"

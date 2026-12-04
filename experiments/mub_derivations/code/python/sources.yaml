@@ -52,6 +52,7 @@ groups:
     - "experiments/mub_derivations/code/python/check_parity.py"
     - "experiments/mub_derivations/code/python/ct_center_sides.py"
     - "experiments/mub_derivations/code/python/ct_seed_geometry.py"
+    - "experiments/mub_derivations/code/python/ct_side_continuation.py"
     - "experiments/mub_derivations/code/python/d10/cerebras_v001.py"
     - "experiments/mub_derivations/code/python/d10/d10_census_receipt.py"
     - "experiments/mub_derivations/code/python/d10/d10_census_verify.py"

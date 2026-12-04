@@ -76,7 +76,10 @@ This register attributes individual results and replays. Authorship of any futur
 
 The center checks for seed 2312 enclose every entry in the lower-right block of the unitary completion within 2⁻²² of the supplied phase representative at all 16 centers. Changing a corner phase while retaining both oriented sides obstructs identification with that completion. Whole-cell propagation and the 215 per-pattern decisions remain open. [Derivation and falsifier](../product_paper_ripper/mub6_classification/evidence/b2312/geometry.md#unitary-completion-at-the-centers)
 
+For seed 2312, the recorded tangents supply affine phase predictions on the 16 child balls. A uniform rational contraction in a six-phase tube of radius 1/64 continues all 32 side roots throughout these balls. The exact Jacobian/signature identity preserves the two center orientations. Parent-branch matching and the Stage C pattern inequalities remain open. [Uniform bounds](../product_paper_ripper/mub6_classification/evidence/b2312/geometry.md#continuation-of-the-side-roots-across-each-child-ball)
+
 **Counterexamples / Excluded Scope**
+- `countermodel:` Replacing one tangent entry by 64 preserves all center equations and breaks the uniform contraction. This obstructs passing from a center completion to a whole-ball side branch using the center receipt alone.
 - `countermodel:` (a) A pure cardinality bound $N(6) = 3$ leaves the list of triple equivalence classes and their floor spectrum undetermined; (b) the four restricted minimum-transition seed rows `{1035, 1217, 1622, 2705}` in CWT’s 2,775-row seed table fail on an arbitrary distinguished transition.
 - `obstructs:` Inferring the complete floor spectrum from $N(6) = 3$ alone or applying restricted seed rows outside their minimum-transition gauge. Halving one radius in seed 2312 leaves its cell uncovered.
 

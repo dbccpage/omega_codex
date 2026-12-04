@@ -10,6 +10,7 @@ from itertools import product
 from pathlib import Path
 
 import ct_center_sides
+import ct_side_continuation
 
 EVIDENCE = Path(__file__).resolve().parents[2] / "evidence/ct/b2312"
 CHART_HASH = "0b257de1c462baaf92b28999bc665a279eab7acb2c54e2a65ef39b37f329d525"
@@ -63,7 +64,7 @@ def read_packet(directory=EVIDENCE):
             if data["record"]["gauge"] != "hor":
                 raise ValueError("unsupported phase gauge")
             leaves.append(dict(cell=list(cell), bounds=bounds, chart=chart(data["record"]),
-                               horizontal_phases=data["record"]["P"]))
+                               horizontal_phases=data["record"]["P"], horizontal_tangent=data["record"]["U"]))
     return dict(seed=json.loads(seed), leaves=leaves)
 
 
@@ -122,7 +123,10 @@ def replay(packet):
             return refuse("center_side_not_certified", cell)
         if not ct_center_sides.center_completion(angles, phases):
             return refuse("center_completion_not_certified", cell)
-    return dict(seed=2312, scope="all", splits=1, cells_contained=16, center_side_roots=32, center_unitary_completions=16,
+        tangent = [rational(v) for v in leaf["horizontal_tangent"]]
+        if not ct_side_continuation.verify(angles, matrix, phases, tangent, rational(rec["r"])):
+            return refuse("whole_ball_side_not_certified", cell)
+    return dict(seed=2312, scope="all", splits=1, cells_contained=16, whole_ball_side_branches=32, center_side_roots=32, center_unitary_completions=16,
                 normal_form_leaves_replayed=0)
 
 
