@@ -117,7 +117,7 @@ fn div_floor_i64(a: i64, b: i64) -> i64 {
 /// Build the 18x6 `Jet3` marked-chart measurement frames at `(ur, vr)`.
 /// Matches `boundary/chart/centered_caps.py::frames` bit-for-bit.
 /// Shared by `maximum.rs` (Stage M3) and `minimum.rs` (Stages F5 & F7).
-pub(crate) fn centered_caps_frames(ur: ScaleR, vr: ScaleR) -> Result<[[Jet3; 6]; 18], String> {
+pub(crate) fn centered_caps_frames(ur: ScaleR, vr: ScaleR) -> Result<Vec<[Jet3; 6]>, String> {
     let one = Jet3::constant(ScaleZ::ONE, 0);
     let u = Jet3::constant(ScaleZ::from_re(ur), 0) + Jet3::constant(ScaleZ::ONE, 1);
     let v = Jet3::constant(ScaleZ::from_re(vr), 0) + Jet3::constant(ScaleZ::ONE, 2);
@@ -160,7 +160,7 @@ pub(crate) fn centered_caps_frames(ur: ScaleR, vr: ScaleR) -> Result<[[Jet3; 6];
     }
 
     let r6 = ScaleR::from_int(6).sqrt()?;
-    let mut rows = [[Jet3::ZERO; 6]; 18];
+    let mut rows = vec![[Jet3::ZERO; 6]; 18];
     for i in 0..6 {
         rows[i][i] = one;
     }

@@ -219,6 +219,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "omega_mub_math"
+version = "0.1.0"
+dependencies = [
+ "flate2",
+ "num-bigint",
+ "num-rational",
+ "num-traits",
+ "serde",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
 name = "proc-macro2"
 version = "1.0.107"
 source = "registry+https://github.com/rust-lang/crates.io-index"
