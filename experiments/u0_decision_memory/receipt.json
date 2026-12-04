@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-04",
+  "omega_codex_base": "f414db1a5c1cb9ba416cc8825ea5e37ebcdf0387",
+  "anomalon_python_revision": "ac4370501c60a8c1dc61d41063eaecc88799a4b1",
+  "native_executable_sha256": "4fc7969a2acb934e67f97c2a09aab44d5b76aa48c091f0bf9a45394d2073627e",
+  "replay_source_sha256": "595a816701a9109460ae76452fe09405a420aa34bdc5fc5e5001a2ce34343f95",
+  "scope": "Disposable single-writer study with fixture submissions and grants",
+  "exit_code": 0,
+  "histories": {
+    "current": {
+      "repair": "PRESERVE_WITH_FRESH_BINDING",
+      "finding": "Verified",
+      "effect": "APPLIED"
+    },
+    "liv_withdraws": {
+      "repair": "INVALIDATE_TRANSITIVE_DEPENDENTS",
+      "finding": "Verified",
+      "effect": "WITHHELD"
+    },
+    "both_withdraw": {
+      "repair": "INVALIDATE_TRANSITIVE_DEPENDENTS",
+      "finding": "Verified",
+      "effect": "WITHHELD"
+    },
+    "liv_reendorses": {
+      "repair": "INVALIDATE_TRANSITIVE_DEPENDENTS",
+      "finding": "Verified",
+      "effect": "APPLIED"
+    },
+    "both_then_liv": {
+      "repair": "INVALIDATE_TRANSITIVE_DEPENDENTS",
+      "finding": "Verified",
+      "effect": "WITHHELD"
+    },
+    "candidate_changes": {
+      "repair": "NEW_CANDIDATE_AND_RECHECK",
+      "finding": "InvalidateAndRecheck",
+      "effect": "WITHHELD",
+      "recheck": "Verified"
+    },
+    "source_changes": {
+      "repair": "INVALIDATE_TRANSITIVE_DEPENDENTS",
+      "finding": "InvalidateAndRecheck",
+      "effect": "WITHHELD",
+      "recheck": "OpenObstruction"
+    },
+    "policy_changes": {
+      "repair": "EXPLICIT_REVISION_REQUIRED",
+      "finding": "InvalidateAndRecheck",
+      "effect": "REVISION_REQUIRED"
+    },
+    "grant_revoked": {
+      "repair": "INVALIDATE_TRANSITIVE_DEPENDENTS",
+      "finding": "Verified",
+      "effect": "WITHHELD"
+    },
+    "wrong_target": {
+      "repair": "PRESERVE_WITH_FRESH_BINDING",
+      "finding": "Verified",
+      "effect": "WITHHELD"
+    },
+    "shared_allowance": {
+      "repair": "PRESERVE_WITH_FRESH_BINDING",
+      "finding": "Verified",
+      "effect": "WITHHELD"
+    },
+    "missing_ack": {
+      "repair": "PRESERVE_WITH_FRESH_BINDING",
+      "finding": "Verified",
+      "effect": "ACK_MISSING",
+      "reconciled": true
+    },
+    "bad_evidence": {
+      "repair": "PRESERVE_WITH_FRESH_BINDING",
+      "finding": "Verified",
+      "effect": "WITHHELD"
+    },
+    "concern_only": {
+      "repair": "PRESERVE_WITH_FRESH_BINDING",
+      "finding": "Verified",
+      "effect": "APPLIED"
+    },
+    "question_revision": {
+      "repair": "EXPLICIT_REVISION_REQUIRED",
+      "finding": "Verified",
+      "effect": "REVISION_REQUIRED"
+    }
+  }
+}

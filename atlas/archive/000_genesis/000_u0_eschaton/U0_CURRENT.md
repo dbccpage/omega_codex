@@ -546,3 +546,7 @@ Historical-record SHA-256: `4f8e97d8c26472ef20de8daed138b293f43a3f5d518fc795cc8a
 This working note covers the [numbered rounds](README.md#numbered-prompts-and-responses) through Round 75 and the [three carrot exchanges](carrot/README.md). Each record preserves the submitted prompt and the responses collected for it.
 
 The [split-cue timing result](../../../../fm/lean/U0/README.md#did-who-follow-the-lean-or-the-beat) gives the smallest frame separation that lets the twins distinguish the two timing predictions at an agreed error. Each twin still records how the take felt before playback.
+
+## What can the next reviewer decide?
+
+After Liv withdraws, the next reviewer needs to know whether Tom still stands. After Liv endorses again, a later withdrawal must cite her new entry. The [decision-memory proof and worked example](../../../../fm/lean/U0/README.md#what-survives-the-next-withdrawal) make both distinctions explicit. The [Woland replay and U1 review](../../../../experiments/u0_decision_memory/README.md) test what those records permit a receiving workflow to do.
