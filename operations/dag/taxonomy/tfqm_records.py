@@ -73,9 +73,12 @@ def _ledger_row(raw, path, revision, anchor, recorded_line, record, node_anchors
     expected = [token + f"`{record['record_id']}`", *(f"`{record[key]}`" for key in ("local_id", "stage", "ledger_status"))]
     if len(cells) != 6 or cells[:4] != expected or re.findall(r"`([^`]+)`", cells[4]) != record["linked_nodes"]:
         raise ValueError(f"Ledger row disagrees with imported record {record['record_id']} in {path}")
-    for label, href in LINK.findall(cells[4]):
-        if href != "#" + node_anchors.get(label, ""):
-            raise ValueError(f"Wrong linked-node anchor for {label} in {path}")
+    expected_nodes = [
+        f"[`{node}`](#{node_anchors[node]})" if node in node_anchors else f"`{node}`"
+        for node in record["linked_nodes"]
+    ]
+    if [token.strip() for token in cells[4].split(",") if token.strip()] != expected_nodes:
+        raise ValueError(f"Wrong linked-node anchor in {path} for {record['record_id']}")
     link = LINK.fullmatch(cells[5])
     if not link or link[1] != record["file"]:
         raise ValueError(f"Derivation label disagrees with {record['record_id']} in {path}")

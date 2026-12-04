@@ -98,6 +98,19 @@ class RecordTests(unittest.TestCase):
         self.assertEqual([node["dag_id"] for node in master["nodes"]], [ID])
         self.assertNotIn("tfqm_record", master)
 
+    def test_known_node_requires_its_link_but_unresolved_node_uses_plain_code(self):
+        linked = f"[`{ID}`](#tfqm-tfq-0324)".encode()
+        bare = f"`{ID}`".encode()
+        self.files[LEDGER] = self.files[LEDGER].replace(linked, bare)
+        with self.assertRaisesRegex(ValueError, "linked-node anchor"):
+            self.trace()
+        self.section["part_i_nodes"] = []
+        self.repo = Repo(row().replace(f"[`{ID}`](#tfq-0324)", f"`{ID}`").encode())
+        self.trace()
+        self.files[LEDGER] = self.files[LEDGER].replace(b" | " + bare + b" |", b" | [" + bare + b"](#) |")
+        with self.assertRaisesRegex(ValueError, "linked-node anchor"):
+            self.trace()
+
     def test_lf_physical_line_is_distinct_from_verified_legacy_index(self):
         self.files[LEDGER] = b"old\x0bseparator\n" + self.files[LEDGER]
         self.record["ledger_line"] = 3
