@@ -64,7 +64,7 @@ why = "Build the reciprocal checkpoint and six bridge replays on the pinned pack
 id = "partner_walk_observation"
 disposition = "REQUIRED"
 run = ["lake", "-d", "fm/lean", "lean", "fm/lean/U1/PartnerWalkObservation.lean"]
-paths = ["fm/lean/U1/PartnerWalkObservation.lean", "fm/lean/*.lean", "fm/lean/lakefile.toml", "fm/lean/lean-toolchain"]
+paths = ["fm/lean/**"]
 timeout = 1200
 why = "Build the partner-walk proof's imports and check its disconnected-pair theorem on the pinned toolchain."
 
