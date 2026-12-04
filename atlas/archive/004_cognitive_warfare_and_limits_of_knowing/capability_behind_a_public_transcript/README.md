@@ -21,3 +21,7 @@ A participant who already holds both source coordinates scores 12 of 12 with zer
 ## Evidence and scope
 
 This reading edition draws on the November 29 survey. Each source number links to the corresponding researcher evidence and verifier decision. The survey performed a document review. Its [original report](../known_unknowns_survey/REPORT.md) records the limits of that review.
+
+## Joint program review
+
+The review distinguishes a delivered correction ticket from checked agreement. To claim that capability and erasure give the same handoff, include the first-attempt note in the observations being compared. A retry that succeeds after the desk receives help leaves its earlier retention open. [Review and completion criteria](../institutional_program_review/REVIEW.md#2-darkening-mathematical-and-program-support-by-claim-family)

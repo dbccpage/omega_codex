@@ -3,10 +3,10 @@ import json
 from pathlib import Path
 import re
 
-ROOT = Path(__file__).resolve().parents[2]
-EXP = ROOT / "experiments"
-DARK = ROOT / "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening"
-IK = EXP / "institutional_knowledge_transfer"
+ARCHIVE = Path(__file__).resolve().parents[1]
+ROOT = ARCHIVE.parents[2]
+DARK = ARCHIVE / "institutional_darkening"
+IK = ARCHIVE / "institutional_knowledge_transfer"
 
 
 def require(condition, message):
@@ -36,6 +36,7 @@ def main():
     docs = [DARK / "paper.md", DARK / "paper_claim_ledger.md", DARK / "synthesis_report.md",
             IK / "paper_claim_ledger.md", IK / "paper.md", IK / "README.md",
             IK / "research_report.md", IK / "synthesis_report.md", Path(__file__).parent / "REVIEW.md"]
+    docs.extend(IK / "audit" / topic / "paper.md" for topic in ("protocol", "encounters", "adversary", "lggr"))
     links = 0
     for p in docs:
         for ref in re.findall(r"\]\(([^)]+)\)", p.read_text()):

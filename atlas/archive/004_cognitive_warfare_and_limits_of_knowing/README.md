@@ -1,6 +1,6 @@
 # Actors, evidence and institutional correction
 
-A desk can possess the correct answer, send a faithful report and still leave a known error in the ledger. The ten manuscripts below follow different parts of that event. The two experimental starting points are [Institutional Darkening](institutional_darkening/paper.md) and [From a stored answer to an answer someone can use](../../../experiments/institutional_knowledge_transfer/research_report.md).
+A desk can possess the correct answer, send a faithful report and still leave a known error in the ledger. The ten manuscripts below follow different parts of that event. The two experimental starting points are [Institutional Darkening](institutional_darkening/paper.md) and [From a stored answer to an answer someone can use](institutional_knowledge_transfer/research_report.md).
 
 | Manuscript | What it establishes on its terms |
 |---|---|
@@ -122,3 +122,11 @@ The [November 12 presentation and evaluation review](180_research/2026_11_12_con
 - [Paper 006: Uncertainty to whom? Abstraction, shortcuts and the limits of observers](070_uncertainty_abstraction_and_observer_limits/README.md), draft, 2026-11-06: kinds of uncertainty, the collision condition for a consistent coarse-grained rule, a small exhaustive cellular-automaton census (`coarse_grain_check.py`), and metric gaming as fiber steering.
 - [Paper 007: Mathematics without a human container](080_mathematics_without_a_human_container/README.md), draft 0.3, 2026-11-09: adversarial referee report on whether the Genesis / Omega Codex / Witnessed Difference corpus exposes an obstruction to shared mathematics between observers. Verdict: the objection survives as an accessibility claim (translation iff kernel inclusion; common invariant iff kernel join not total; repair needs occurrence alignment; kernel inclusion undecidable from either side alone) and fails as a claim about mathematics itself. 17 Lean theorems in `lean/ObserverBridge.lean`, exhaustive censuses in `code/`, pinned replays of three upstream repositories.
 - [Paper 008: Carrier-relative first contact](090_carrier_relative_first_contact/README.md), v0.1.0 recreated plus 0.2.0 development, 2026-11-09: the Zenodo deposit `10.5281/zenodo.20439167` transcribed with its PDFs and `WTFATA.lean` preserved in `sources/`, the deposit's five theorems replayed (no axioms), and `lean/CarrierBridge.lean` connecting its carrier model to Paper 007: interpretation transport iff kernel inclusion, acceptance as an independent obligation, and the sender's inability to decide transport existence.
+
+## Institutional knowledge transfer and program review
+
+- [What one message can convey](institutional_knowledge_transfer/audit/protocol/paper.md)
+- [What a recipient can decide on a fixed network](institutional_knowledge_transfer/audit/encounters/paper.md)
+- [What four paid examples teach after disconnection](institutional_knowledge_transfer/audit/adversary/paper.md)
+- [What the eight-volume source audit establishes](institutional_knowledge_transfer/audit/lggr/paper.md)
+- [Joint review of the Darkening and transfer claim families](institutional_program_review/REVIEW.md)

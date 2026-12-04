@@ -21,8 +21,8 @@ The 27 claim rows are in [claims.json](claims.json). The canonical receipt separ
 From the repository root use the pinned Lean 4.33.0 executable. The replay reads each project source from the audited Git commit, compares its bytes with the checkout and registered input digests, and elaborates the scoped import closure in dependency order. Only the fresh private library and Lean's installed standard library are in the project import search path. The receipt records the source and object digests, project imports, actual kernel types, proof dependencies and axioms. The archived packages retain their recorded evidence standing.
 
 ```powershell
-python -B experiments/institutional_knowledge_transfer/audit/formal/python/replay.py --lean <pinned-lean-executable>
-python -B experiments/institutional_knowledge_transfer/audit/formal/python/test_stale_cache.py --lean <pinned-lean-executable>
+python -B atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/audit/formal/python/replay.py --lean <pinned-lean-executable>
+python -B atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/audit/formal/python/test_stale_cache.py --lean <pinned-lean-executable>
 ```
 
 The scope includes the thirteen modules in `CENSUS`, their transitive project imports and the imports of the institutional correction fixture. The optional `--cache-repo <checkout>` compares a second checkout's source bytes. The regression compiles two editions of a fixture with the same theorem name and axiom set. It leaves the old module and its dependency in that checkout, restores the new sources and checks the type actually imported through the replay. Use `--record` on the replay command to record the three runs and refresh the [study validation report](../../validation_report.json).

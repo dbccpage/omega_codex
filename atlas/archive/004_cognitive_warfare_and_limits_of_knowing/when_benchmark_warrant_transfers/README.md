@@ -21,3 +21,7 @@ The code-golf table supplies a concrete transfer question. A shorter program on 
 ## Supporting material
 
 [Benchmark and external adequacy derivation](cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md).
+
+## Joint program review
+
+The joint review applies the benchmark criterion to all Option-valued reports. To use it for an external decision, identify the admissible report class and show how the benchmark covers every required unequal-target pair. An improving internal score cannot establish that coverage. [Review and completion criteria](../institutional_program_review/REVIEW.md#2-darkening-mathematical-and-program-support-by-claim-family)

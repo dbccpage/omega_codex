@@ -7,7 +7,7 @@ import subprocess
 import sys
 import tempfile
 
-from editions import BASE, OUT, ROOT, git
+from editions import BASE, OUT, RECORDED_TRANSFER, ROOT, git
 
 
 def execution_context(inputs):
@@ -58,7 +58,7 @@ def record_replay(records):
         index = json.loads(original[manifest])
         by_path = {row["path"]: row for row in index["file_hashes"]}
         for p, data in updated.items():
-            by_path[p.relative_to(ROOT).as_posix()].update(bytes=len(data), sha256=hashlib.sha256(data).hexdigest())
+            by_path[(RECORDED_TRANSFER / p.relative_to(OUT)).as_posix()].update(bytes=len(data), sha256=hashlib.sha256(data).hexdigest())
         updated[manifest] = json_bytes(index, original[manifest])
         report = OUT / "validation_report.json"
         original[report] = report.read_bytes()

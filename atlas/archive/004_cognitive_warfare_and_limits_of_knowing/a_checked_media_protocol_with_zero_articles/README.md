@@ -9,3 +9,7 @@ Population, confounders, and historical outcome observations are not supplied. T
 ## Supporting material
 
 [Preregistered protocol](ast07_media_protocol_preregistration.md) · [Configuration receipt](../institutional_darkening/receipts/promotion/ast07.json).
+
+## Joint program review
+
+The review records zero articles in AST-07. An estimate of prevalence needs the preregistered collection and independent annotations. A causal claim would also need a comparison design that addresses confounders. [Review and completion criteria](../institutional_program_review/REVIEW.md#6-additional-research-with-completion-criteria)
