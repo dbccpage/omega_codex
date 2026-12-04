@@ -3,7 +3,7 @@
     {
       "content_sha256": "f88694fc02e8592bf0320db84e63176b8ecefbf3eae0cd34c17aeb16004768a0",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N013OperatorLiftsTraceMetricsAndRepresentationLimits/Lean4/Lifts.lean",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N013OperatorLiftsTraceMetricsAndRepresentationLimits/Lean4/Lifts.lean",
       "role": "document_reference"
     },
     {

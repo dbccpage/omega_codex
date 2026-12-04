@@ -3,7 +3,7 @@
     {
       "content_sha256": "47f9674935d46d567d3ccc5b760f2f25fe775fe6a57f2ff64efae9de32d301d2",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Demo3ProtocolInvariants.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/Demo3ProtocolInvariants.lean",
       "role": "document_reference"
     },
     {

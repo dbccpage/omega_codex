@@ -128,13 +128,14 @@ pub fn read_json(rel: &str) -> Result<Value, String> {
 
 /// The repository-relative path that currently owns the bytes of a Lean source.
 pub fn current_lean_source(relative: &str) -> &str {
+    if relative.ends_with(".lean") { relocated_input(relative) } else { relative }
+}
+
+fn relocated_input(relative: &str) -> &str {
     use std::collections::HashMap;
     use std::sync::OnceLock;
 
     static MOVES: OnceLock<HashMap<&str, &str>> = OnceLock::new();
-    if !relative.ends_with(".lean") {
-        return relative;
-    }
     let moves = MOVES.get_or_init(|| serde_json::from_str(include_str!(
         "../../../../dag/derivations/lean_receipt_relocations.json"
     )).expect("valid Lean receipt relocation map"));
@@ -167,7 +168,7 @@ pub fn recorded_path(root: &Path, relative: impl AsRef<Path>) -> PathBuf {
             }
         }
     }
-    let target = current_lean_source(&key);
+    let target = if key.starts_with("lean4/") { relocated_input(&key) } else { current_lean_source(&key) };
     if target != key {
         return root.join(target);
     }
@@ -183,7 +184,7 @@ pub fn recorded_path(root: &Path, relative: impl AsRef<Path>) -> PathBuf {
             })
             .collect()
     });
-    moves.get(key.as_str()).map_or(direct, |target| root.join(target))
+    moves.get(key.as_str()).map_or(direct, |target| recorded_lean_path(root, target))
 }
 
 /// Lower-case hex SHA-256 of raw bytes.
@@ -220,6 +221,15 @@ mod tests {
         assert!(current.is_file());
         assert_eq!(recorded_path(&root, old), current);
     }
+    #[test]
+    fn archived_package_toolchain_resolves_from_its_recorded_location() {
+        let root = repo_root();
+        let old = "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/lean-toolchain";
+        let current = root.join("fm/lean/Archive/BookedPhase/lean-toolchain");
+        assert_eq!(recorded_path(&root, old), current);
+        assert_eq!(std::fs::read_to_string(current).unwrap().trim(), "leanprover/lean4:v4.33.0");
+    }
+
     #[test]
     fn sha256_known_vector() {
         assert_eq!(sha256_hex(b"abc"), "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad");

@@ -34,7 +34,7 @@
     {
       "content_sha256": "2a568d71625d3fbb5597a2a63064c5f1af3a6f988ab77b97494dc973c6021142",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/WeightProfile.lean",
+      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/WeightProfile.lean",
       "role": "document_reference"
     }
   ],

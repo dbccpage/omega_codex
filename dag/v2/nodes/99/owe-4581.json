@@ -3,7 +3,7 @@
     {
       "content_sha256": "0ad2309434388e1fee18379109104de3487dd5f28706048b8f8715b97ea9c1a5",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/QuotientBoundary.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/QuotientBoundary.lean",
       "role": "document_reference"
     },
     {

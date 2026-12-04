@@ -3,7 +3,7 @@
     {
       "content_sha256": "583fe25ed28a387bef5a7b01a4bdffd6e536eb8179b6a3182faea4056b9440f2",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/LggrNonFactorization.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/LggrNonFactorization.lean",
       "role": "document_reference"
     },
     {

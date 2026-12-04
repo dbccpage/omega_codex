@@ -282,6 +282,7 @@ def lean_map(revision):
     rows = []
     receipt = json.loads(git("show", revision + ":dag/derivations/integration/dita_torus_replay/DitaTorus.json"))
     signed = {receipt["source"]: receipt["source_sha256"], **receipt["import_closure"]}
+    moves = json.loads((ROOT / "dag/derivations/lean_receipt_relocations.json").read_bytes())
     with (ROOT / "lean4/MUB/inventory.tsv").open(encoding="utf-8") as stream:
         for row in csv.DictReader(stream, delimiter="\t"):
             path = row["source_path"]
@@ -298,7 +299,7 @@ def lean_map(revision):
                 status = "inspect owning target, callers and MUB declaration"
             # Locate historical sources by their original module path, independently
             # of the generated TSV. Every relocated byte must match the survey pin.
-            current = relocate_project_path(path)
+            current = moves.get(path, relocate_project_path(path))
             original = ROOT / current
             if path in intake:
                 intake.remove(path)
@@ -318,7 +319,9 @@ def lean_map(revision):
                 if path in signed:
                     status = "registered under fm/lean/Math; " + status
                 else:
-                    status = "historical package path retained; " + status
+                    status = ("edition retained by source digest; " if path in moves else "historical package path retained; ") + status
+            if path in moves and current != moves[path]:
+                raise ValueError(f"MUB intake disagrees with the registered owner: {path}")
             if path not in signed and (not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != digest):
                 raise ValueError(f"MUB source missing or changed: {current}")
             rows.append((path, current, digest, role, status))

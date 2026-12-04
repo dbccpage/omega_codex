@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/ProjectionObstruction/Presheaf/PrimeTriadRouter.lean",
+      "file": "fm/lean/Math/ProjectionObstruction/Presheaf/PrimeTriadRouter.lean",
       "kind": "lean_decl",
       "module": "ProjectionObstruction.Presheaf.PrimeTriadRouter",
       "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_presheaf_prime_triad_router_verification.json",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean",
+      "file": "fm/lean/Math/ProjectionObstruction/Curvature/ReggeBianchi.lean",
       "kind": "lean_decl",
       "module": "ProjectionObstruction.Curvature.ReggeBianchi",
       "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_regge_bianchi_verification.json",

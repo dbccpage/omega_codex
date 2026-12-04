@@ -24,3 +24,6 @@
 # U1 receipts retain the exact reviewed byte streams.
 /U1/*verification.json -text
 /U1/relocation.json -text whitespace=cr-at-eol
+
+# Original DAG source edition keeps its trailing blank line.
+/Archive/DagEditions/ExternalSources/Anomalon/Lean4/LGGR.lean whitespace=cr-at-eol,-blank-at-eof

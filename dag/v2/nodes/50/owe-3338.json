@@ -3,7 +3,7 @@
     {
       "content_sha256": "4e81ebd53f41c8e55668ce29917a78e16e4ecc9242b52c5f80852350271e608e",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ShadowFactorization.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ShadowFactorization.lean",
       "role": "document_reference"
     },
     {

@@ -24,7 +24,7 @@
     {
       "content_sha256": "b2d13bf20624b65e7017d97c58ea3cb65590f50720333742d4db871b5919331f",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/OverlapChoices.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/OverlapChoices.lean",
       "role": "document_reference"
     }
   ],

@@ -231,15 +231,15 @@ class CosmosAuditTests(unittest.TestCase):
             flat = package / "MUB/SzollosiLaurentPairing.lean"
             flat.parent.mkdir(parents=True)
             flat.write_text("def pairing := 1")
-            published = repo / "lean4/Tfqm/SzollosiLaurentPairing.lean"
+            published = package / "Compatibility/Tfqm/SzollosiLaurentPairing.lean"
             published.parent.mkdir(parents=True)
             published.write_text("def pairing := 2")
             (repo / "lakefile.toml").write_text(
-                '[[lean_lib]]\nname = "MUBPairingSource"\nsrcDir = "lean4"\nroots = ["Tfqm.SzollosiLaurentPairing"]\n'
+                '[[lean_lib]]\nname = "MUBPairingImplementation"\nsrcDir = "fm/lean"\nroots = ["MUB.SzollosiLaurentPairing"]\n\n[[lean_lib]]\nname = "MUBPairingSource"\nsrcDir = "fm/lean/Compatibility"\nroots = ["Tfqm.SzollosiLaurentPairing"]\n'
             )
             with self.assertRaisesRegex(ValueError, "Published pairing import differs"):
                 check_nested_sources(package)
-            published.write_bytes(flat.read_bytes())
+            published.write_text("import MUB.SzollosiLaurentPairing\n")
             manifest = repo / "lakefile.toml"
             pairing = manifest.read_text()
             for claim in ('roots = ["Tfqm.SzollosiLaurentPairing"]', 'roots = ["Tfqm"]', 'globs = "Tfqm.+"'):

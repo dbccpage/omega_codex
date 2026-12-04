@@ -3,7 +3,7 @@
     {
       "content_sha256": "886b54a8bb469334b35b5039713c431d4262f78761fa884f84a20213f9ff1a26",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/RoleFailure.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/RoleFailure.lean",
       "role": "document_reference"
     },
     {

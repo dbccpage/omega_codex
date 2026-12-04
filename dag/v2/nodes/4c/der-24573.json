@@ -24,7 +24,7 @@
     {
       "content_sha256": "e87e980bee3f3e8138c6e1b40bb83b99d546729727b193fa747fe0f1f4f53c29",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Simplex/AutoP/Semantics.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/Simplex/AutoP/Semantics.lean",
       "role": "document_reference"
     }
   ],

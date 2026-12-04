@@ -24,7 +24,7 @@
     {
       "content_sha256": "afbc803ad583b487883b64e28b194ce84d570e71e0c72eb2b333d8139e5f7dfb",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/WeightedUpdate.lean",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/WeightedUpdate.lean",
       "role": "document_reference"
     }
   ],
