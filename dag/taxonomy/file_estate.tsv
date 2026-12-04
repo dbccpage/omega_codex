@@ -12540,6 +12540,7 @@ code/rust/math/mub/family_bounds/fixed_int.rs	rust	snake-case	no-direct-referenc
 code/rust/math/mub/family_bounds/gram.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/family_bounds/maximum.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/family_bounds/minimum.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/family_bounds/sample.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/frame_potential.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/isolated_locus.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/isolated_wall.rs	rust	snake-case	no-direct-reference		
@@ -30691,6 +30692,7 @@ experiments/mub_derivations/code/python/d10/d10_stabilizer.py	experiments		no-di
 experiments/mub_derivations/code/python/d10/d10_symmetry.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/d10/d10_symmetry_characterize.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/exceptional.py	experiments		no-direct-reference		
+experiments/mub_derivations/code/python/family_bounds.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/mub_invariant_systems.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/product_ceilings.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/quadrant.py	experiments		no-direct-reference		
@@ -30719,6 +30721,7 @@ experiments/mub_derivations/code/rust/mub_math/family_bounds/fixed_int.rs	experi
 experiments/mub_derivations/code/rust/mub_math/family_bounds/gram.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/family_bounds/maximum.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/family_bounds/minimum.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/family_bounds/sample.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/frame_potential.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/isolated_locus.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/isolated_wall.rs	experiments		no-direct-reference		

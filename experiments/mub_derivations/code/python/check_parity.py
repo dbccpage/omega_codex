@@ -5,9 +5,12 @@ from fractions import Fraction
 import json
 import os
 import subprocess
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import ct_seed_geometry as geometry
 import exceptional
+import family_bounds
 from mub_invariant_systems import CANONICAL, COLLECTION, available_homes, command
 import reference
 
@@ -20,6 +23,20 @@ def compare(arguments):
         if actual != expected:
             raise ValueError(f"{arguments}: {home} Rust {actual!r} differs from Python {expected!r}")
     print("PASS", arguments[0])
+
+
+def reject(arguments):
+    try:
+        reference.report(arguments)
+    except (ValueError, ZeroDivisionError):
+        pass
+    else:
+        raise ValueError(f"Python accepted {arguments}")
+    for home in available_homes():
+        proc = subprocess.run([*command(home), *arguments], capture_output=True)
+        if proc.returncode == 0:
+            raise ValueError(f"{home} accepted {arguments}")
+    print("PASS rejected", arguments[0])
 
 
 def check_geometry():
@@ -91,10 +108,20 @@ def check_geometry():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--ct-seed-geometry", action="store_true", help="run only the seed 2312 geometry controls")
+    parser.add_argument("--full", action="store_true", help="also replay all three continuous-family archives")
     args = parser.parse_args()
     check_geometry()
     if args.ct_seed_geometry:
         return
+    compare(["family-archive-sample"])
+    with TemporaryDirectory() as temp:
+        wrong = bytearray((family_bounds.KITS / "boundary.zip").read_bytes())
+        wrong[len(wrong)//2] ^= 1
+        (Path(temp) / "boundary.zip").write_bytes(wrong)
+        reject(["family-archive-sample", temp])
+    if args.full:
+        for mode in ("boundary", "maximum", "minimum"):
+            compare(["family-bounds", "--mode", mode])
     compare(["cube-fibers"])
     compare(["quaternionic-quartet"])
     compare(["two-circulant"])
@@ -107,17 +134,7 @@ def main():
     rephased[3][4] += 1
     for bad in (["tao-cross-ratios", json.dumps(rephased)], ["tao-cross-ratios", "[[]]"],
                 ["agreement-margin", "1/6", "-1", "0"], ["agreement-margin", "1/0", "0", "0"]):
-        try:
-            reference.report(bad)
-        except (ValueError, ZeroDivisionError):
-            pass
-        else:
-            raise ValueError(f"Python accepted {bad}")
-        for home in available_homes():
-            proc = subprocess.run([*command(home), *bad], capture_output=True)
-            if proc.returncode == 0:
-                raise ValueError(f"{home} accepted {bad}")
-        print("PASS rejected", bad[0])
+        reject(bad)
     for inputs in (("6671528671451/39062500000000", "1/40", "1/1000"),
                    ("64021/375000", "1/40", "1/1000"), ("0", "0", "0")):
         compare(["agreement-margin", *inputs])
