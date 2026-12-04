@@ -385,7 +385,7 @@
       "target": "test:test_tm0_cost_model"
     },
     {
-      "bound_sha256": "41c599f5657308621c27e5bdc4febc15bdb6995c844e60e4c52b9f1dd5e8863e",
+      "bound_sha256": "eeac4db446625ffb44469fbc2a4a620cb4b29bac8122bf97bcb641fc5b3a923b",
       "crate": "checks_g08",
       "file": "code/rust/checks/checks_g08/tests/test_five_input_circuit_counting.rs",
       "kind": "rust_check",

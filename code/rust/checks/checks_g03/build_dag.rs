@@ -201,6 +201,7 @@ struct Chapter<'a> {
     module: &'a str,
     python_module: &'a str,
     extra_checks: Vec<String>,
+    lean_only: bool,
     doc_rel: String,
 }
 
@@ -209,9 +210,11 @@ fn chapter_node(c: Chapter, receipts: &Receipts) -> Result<J, String> {
     let root = receipts.src.root();
     let mut legacy = vec!["scripts/check_primitive_difference.py".to_string(), "scripts/check_wave2_and_po.py".to_string()];
     legacy.extend(c.extra_checks);
-    let checks = rust_checks_of(root, &legacy)?;
+    let checks = if c.lean_only { Vec::new() } else { rust_checks_of(root, &legacy)? };
     // the input tables name the Python module a node was checked against; the node names its port
-    let rust_module = if c.python_module.starts_with("code/rust") {
+    let rust_module = if c.lean_only {
+        None
+    } else if c.python_module.starts_with("code/rust") {
         Some(c.python_module.to_string())
     } else {
         map_kernel_source(root, c.python_module)
@@ -227,7 +230,7 @@ fn chapter_node(c: Chapter, receipts: &Receipts) -> Result<J, String> {
         ("claim_type", J::s(c.claim_type)),
         ("bucket", J::s("DERIVED")),
         ("layer", J::s(c.layer)),
-        ("status_detail", J::s("LEAN4_AND_RUST_VERIFIED")),
+        ("status_detail", J::s(if c.lean_only { "LEAN4_VERIFIED" } else { "LEAN4_AND_RUST_VERIFIED" })),
         ("title", J::Str(c.title)),
         ("statement", J::Str(c.statement)),
         ("research_map_refs", J::strs(&c.refs)),
@@ -342,6 +345,7 @@ pub fn wave2_and_po_extension(inputs: &J, src: &Source) -> Result<(Vec<J>, Vec<J
         let parents = vec![if idx == 0 { "DER-06".to_string() } else { w2_ids[idx - 1].clone() }];
         nodes.push(chapter_node(
             Chapter {
+                lean_only: false,
                 id: nid,
                 code: &code,
                 uuid: &uuid,
@@ -377,6 +381,7 @@ pub fn wave2_and_po_extension(inputs: &J, src: &Source) -> Result<(Vec<J>, Vec<J
         let statement = hygiene.sanitize(&format!("{} {}", text(spec, "ctx")?, text(spec, "narrowest")?))?;
         nodes.push(chapter_node(
             Chapter {
+                lean_only: matches!(spec.g("lean_only"), J::Bool(true)),
                 id: nid,
                 code: text(spec, "code")?,
                 uuid: text(spec, "uuid")?,
@@ -396,7 +401,13 @@ pub fn wave2_and_po_extension(inputs: &J, src: &Source) -> Result<(Vec<J>, Vec<J
             &receipts,
         )?);
         edges.push(owe01_edge(nid));
-        edges.push(edge(&parent, nid, "derives", format!("Wave 1 WDP progression derives {nid} from {parent}.")));
+        let relation = spec.g("previous_relation").as_str().unwrap_or("derives");
+        let note = if relation == "motivates_bridge" {
+            format!("Wave 1 reading order connects {parent} to {nid}. These results have independent proof evidence.")
+        } else {
+            format!("Wave 1 WDP progression derives {nid} from {parent}.")
+        };
+        edges.push(edge(&parent, nid, relation, note));
     }
 
     // 3. Milestone 4 finite obstruction and gauge selection nodes
@@ -415,6 +426,7 @@ pub fn wave2_and_po_extension(inputs: &J, src: &Source) -> Result<(Vec<J>, Vec<J
         }
         nodes.push(chapter_node(
             Chapter {
+                lean_only: false,
                 id: nid,
                 code: &code,
                 uuid: text(p, "uuid")?,
@@ -463,6 +475,7 @@ pub fn wave2_and_po_extension(inputs: &J, src: &Source) -> Result<(Vec<J>, Vec<J
         };
         nodes.push(chapter_node(
             Chapter {
+                lean_only: false,
                 id: nid,
                 code: text(p, "code")?,
                 uuid: &uuid,
@@ -514,6 +527,7 @@ pub fn wave2_and_po_extension(inputs: &J, src: &Source) -> Result<(Vec<J>, Vec<J
         };
         nodes.push(chapter_node(
             Chapter {
+                lean_only: false,
                 id: nid,
                 code: text(spec, "code")?,
                 uuid: &uuid,
@@ -828,6 +842,13 @@ mod tests {
         new.set("artifacts", old.g("artifacts").clone());
         new.set("holds_on", J::strs(&["S0", "S1"]));
         assert!(!same_reviewed_claim(&old, &new));
+    }
+
+    #[test]
+    fn registered_wave1_checker_uses_the_flattened_directory() {
+        let root = codex_check_common::repo_root();
+        let actual = map_check(&root, "scripts/check_primitive_difference.py").unwrap();
+        assert_eq!(actual.as_deref(), Some("code/rust/checks/checks_g02/bin/check_primitive_difference.rs"));
     }
 
     #[test]

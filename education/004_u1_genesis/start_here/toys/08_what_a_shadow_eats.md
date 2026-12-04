@@ -137,10 +137,10 @@ branch.
 
 ## Where this lives
 
-- [Core toy Lean file](../../../../lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean)
-- [Lean root for the topic](../../../../lean4/ProjectionObstruction.lean)
-- [Adaptive dynamics: Lean error bound](../../../../lean4/ProjectionObstruction/CAQD/ErrorBound.lean)
-- [Adaptive dynamics: certificate honesty](../../../../lean4/ProjectionObstruction/CAQD/LocalDecomposition.lean)
+- [Core toy Lean file](../../../../fm/lean/Math/ProjectionObstruction/Factorization/ProjectionFactor.lean)
+- [Lean root for the topic](../../../../fm/lean/Math/ProjectionObstruction.lean)
+- [Adaptive dynamics: Lean error bound](../../../../fm/lean/Math/ProjectionObstruction/CAQD/ErrorBound.lean)
+- [Adaptive dynamics: certificate honesty](../../../../fm/lean/Math/ProjectionObstruction/CAQD/LocalDecomposition.lean)
 - [Adaptive dynamics paper](../../../../atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/certified_adaptive_quantum_dynamics.md)
 - [Its claim ledger](../../../../atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/033_certified_adaptive_quantum_dynamics_claim_ledger.md)
 - [Main projection obstruction paper README](../../../../atlas/archive/003_projection_obstruction/010_projection_obstruction/README.md)

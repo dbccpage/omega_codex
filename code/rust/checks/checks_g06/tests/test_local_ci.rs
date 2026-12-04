@@ -659,8 +659,8 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     assert_eq!(ids, [
         "atpu_s4", "atpu_s4_firmware", "autop_s1", "autop_s2", "autop_s3",
         "cosmos_lean_build", "cosmos_source_audit", "cw_identity_across_presentations",
-        "cw_migration_sources", "cw_witness_independence", "lean_build", "lean_licenses",
-        "lggr_lean", "lggr_rust", "math_placements", "rust_build", "rust_fisher_check_tests_build",
+        "cw_migration_sources", "cw_witness_independence", "derivation_layout", "lean_build", "lean_licenses",
+        "lggr_lean", "lggr_rust", "math_placements", "partner_walk_observation", "rust_build", "rust_fisher_check_tests_build",
         "tfqm_ravera_dfm", "u0_lean_build", "zed_adapter_tests", "zed_witnessed_pairs_replay",
     ]);
     let by_id = |id: &str| *required.iter().find(|g| text_of(g, "id") == id).unwrap();
@@ -668,6 +668,15 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
         list_of(by_id("rust_build"), "run").join(" "),
         "cargo build --offline --manifest-path code/rust/Cargo.toml --workspace"
     );
+    let partner_walk = by_id("partner_walk_observation");
+    assert_eq!(list_of(partner_walk, "run").join(" "),
+        "lake -d fm/lean lean fm/lean/U1/PartnerWalkObservation.lean");
+    assert_eq!(list_of(partner_walk, "paths"), ["fm/lean/**"]);
+    let layout = by_id("derivation_layout");
+    assert_eq!(list_of(layout, "run").join(" "), "python -B -m operations.dag.derivation_layout check");
+    for path in ["dag/derivations/**", "dag/derivations_layout.json", "operations/dag/derivation_layout.py"] {
+        assert!(list_of(layout, "paths").contains(&path.to_string()), "unwatched derivation layout input: {path}");
+    }
     let adapter = by_id("zed_adapter_tests");
     let replay = by_id("zed_witnessed_pairs_replay");
     assert_eq!(list_of(adapter, "run").join(" "),

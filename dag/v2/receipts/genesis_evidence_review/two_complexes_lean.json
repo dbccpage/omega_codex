@@ -1,0 +1,118 @@
+{
+  "verified": true,
+  "source": "fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap/TwoComplexes.lean",
+  "source_sha256": "fab5ba8bcf2f450486ea9412108f9ff6c6fa9d0960d9358ead3d266f0cce8ff3",
+  "direct_imports": [],
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 38,
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "dependencies": {
+    "gamma2_eq_phi1": [],
+    "d1_d0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natAbs_sum3": [
+      "propext"
+    ],
+    "clear01_e01": [
+      "propext"
+    ],
+    "clear01_e12": [
+      "propext",
+      "Quot.sound"
+    ],
+    "clear01_e02": [
+      "propext"
+    ],
+    "residual_supported_on_e02": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi1_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi1_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "equiv_of_d1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d1_of_equiv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "equiv_iff_d1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rcl_refuses_zero_over_one": [],
+    "triangle_rcl_defined": [
+      "propext"
+    ],
+    "sample_d1": [],
+    "sample_phi1": [],
+    "sample_gamma2": [],
+    "sample_rcl": [],
+    "sample_ratio_one": [],
+    "recorded_residual_values": [],
+    "recorded_residual_l1": [],
+    "zero_signature": [],
+    "vertex_comparison": [],
+    "edge02_not_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "comparison_is_not_the_quotient": [
+      "propext",
+      "Quot.sound"
+    ],
+    "holonomy_d0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natAbs_sum4": [
+      "propext"
+    ],
+    "phi1Cycle_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi1Cycle_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle_not_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle_rcl_defined": [
+      "propext"
+    ],
+    "cycle_signature": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vertex_count": [],
+    "edge_count_triangle": [],
+    "edge_count_cycle": [],
+    "triangle_vertices_complete": [
+      "propext"
+    ],
+    "triangle_edges_complete": [
+      "propext"
+    ],
+    "cycle_edges_complete": [
+      "propext"
+    ]
+  },
+  "scope": "Lower bounds and attained minima on the two declared unit-weight complexes, and the exact evaluations of their stated fixtures."
+}

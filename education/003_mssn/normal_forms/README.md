@@ -19,7 +19,7 @@ last_verified: 2026-10-05
 # Normal Forms & Canonical Form Contracts — MSS-N Tower
 
 **AuthorityEffect:** None.\
-**Canonical Source:** [`omega_engine_education/documentation/014_normal_forms/contracts_normal_forms/`](../../000_eschaton/014_normal_forms/contracts_normal_forms)
+The [shared normal-form catalog](../../../normal_forms) is the current reference for these draft contracts.
 
 ---
 
@@ -29,7 +29,7 @@ The normal forms in this directory govern data representations in the Minimal Sy
 
 1. **Foundational Symbol System Contracts (The MSS-N Base):**
    - [`nf.mssn`](./nf.mssn.yaml): Minimal Symbol System Normal Form. Governs Levels -1 to 38 of the keyboard ladder, preventing smuggled ambient containers (the radical void vs. $\varepsilon$), enforcing the Syntactic Firewall, and verifying split retractions ($r_N \circ \ell_N = \operatorname{id}$) and Rent Rule diagonal avoidance.
-   - [`nf.mssn.bqnf`](./nf.mssn.bqnf.yaml): MSS-N Boundary-Quotient Normal Form. Derived from [`nf.change.bqnf`](../../000_eschaton/014_normal_forms/contracts_normal_forms/nf.change.bqnf.yaml); governs incremental repair, K0 cycle repair ($d_1 z = 0, z = d_{2,\text{ext}} c$), and boundary quotient exactness.
+   - [`nf.mssn.bqnf`](./nf.mssn.bqnf.yaml): MSS-N Boundary-Quotient Normal Form. Derived from [`nf.change.bqnf`](../../../normal_forms/nf.change.bqnf.yaml); governs incremental repair, K0 cycle repair ($d_1 z = 0, z = d_{2,\text{ext}} c$), and boundary quotient exactness.
 
 2. **Higher-Tower Extended Form Contracts:**
    - Higher-tier contracts ([`DHNF`](./nf.cochain.dhnf.yaml), [`OBNF`](./nf.derivation.obnf.yaml), [`SCNF`](./nf.derivation.scnf.yaml), [`ASRF`](./nf.recursion.asrf.yaml), [`TSNF`](./nf.coda.tsnf.yaml), [`GNF`](./nf.representation.gnf.yaml)) govern specialized homological decompositions, derivation costs, simplicial orientations, and representation transport further up the tower.

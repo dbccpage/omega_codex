@@ -20,7 +20,7 @@ related:
 - ../004_u1_genesis/primitives/README.md
 - ../002_sn/README.md
 - ../003_mssn/README.md
-- ../000_eschaton/004_oepfp/README.md
+- ../9_omega_engine_documentation/004_oepfp/README.md
 last_verified: 2026-10-06
 ---
 
@@ -35,7 +35,7 @@ Next: [002_sn](../002_sn/README.md).
 
 ## What this strand is
 
-Before Genesis admitted its first mark, the author gave a language model the
+Before Genesis supplied its first mark, the author gave a language model the
 bare inscription `<>`, then `<a>`, then a task about `<a>` and `<ab>`, and
 recorded what the model added, what it refused, and where it went wrong. There
 are three recorded runs: Trial 1, Trial 2 and a full-history replay. This
@@ -58,7 +58,7 @@ the repository; see the pull request that made this change for the list.
 | [`04_named_failure_modes.md`](04_named_failure_modes.md) | Names for the failures observed, each tied to its reply, and how PFP answers them. |
 | [`05_method_lessons.md`](05_method_lessons.md) | Working practice for running such trials. |
 | [`curriculum/`](curriculum/README.md) | Eight lessons with objectives, readings, exercises, answers, and 4-phase learning progression. |
-| [`video/script.yaml`](video/script.yaml) | Narration and visuals for the explainer video; build with [`../education_app/_docs/video_builder.md`](../education_app/_docs/video_builder.md). |
+| [`video/script.yaml`](video/script.yaml) | Narration and visuals for the explainer video. |
 | [`grammar/`](grammar/README.md) | `pre_genesis.ebnf`: a notation for the inscriptions that occurred, with conformance cases. |
 | [`code/`](code/) | `check_pre_genesis.py` and its tests. |
 
@@ -98,5 +98,4 @@ reading order. Links are relative POSIX paths.
 ```bash
 py -3.12 education/001_pregenesis/code/check_pre_genesis.py
 py -3.12 -m pytest education/001_pregenesis/code/tests/test_pre_genesis_grammar.py
-py -3.12 -m omega_engine_education.education_app.entrypoints.cli verify-strand 000
 ```

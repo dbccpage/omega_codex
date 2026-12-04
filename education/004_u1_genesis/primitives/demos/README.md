@@ -10,7 +10,7 @@ authority_effect: "None"
 source_paths:
   - education/004_u1_genesis/primitives/demos/
 related:
-  - ../adversarial_verification/README.md
+  - ../_docs/genesis_research_and_level_engine_synthesis.md
   - ../primitives/README.md
 last_verified: 2026-10-01
 ---
@@ -21,7 +21,7 @@ AuthorityEffect: None. **Correction, 2026-10-01:** these four programs are
 supplied educational illustrations. Their former claims of a forced
 12-stage evolution, general Čech obstruction calculations, finite univalence
 and completion of 40 advanced foundational targets are withdrawn at those
-scopes. See the [adversarial report](../adversarial_verification/docs/adversarial_report.md).
+scopes. See the [historical audit summary](../_docs/genesis_research_and_level_engine_synthesis.md#1-adversarial-verification-genesis_primitivesadversarial_verification).
 
 | Original program | What it illustrates | Unpaid or refuted claim |
 | --- | --- | --- |
@@ -30,13 +30,12 @@ scopes. See the [adversarial report](../adversarial_verification/docs/adversaria
 | [Demo 03](demo_03_regge_cech_curvature.py) | Numerical angles/deficits for chosen metric fixtures | Legacy metric validation is incomplete. A deficit alone neither constructs a Čech class nor bounds contextuality of an independent empirical model. |
 | [Demo 04](demo_04_sheaf_hott_quantum_regge.py) | Forty named helper operations and supplied numerical formulas | Passing illustration assertions is not a proof of general sheafification, HoTT/univalence, quantum Regge dynamics or a curvature/CHSH bridge. |
 
-The [checked replacement suite](../adversarial_verification/README.md)
-contains source-backed logic/Turing demos, exact finite chain and gluing
+The [historical audit summary](../_docs/genesis_research_and_level_engine_synthesis.md#1-adversarial-verification-genesis_primitivesadversarial_verification)
+describes source-backed logic/Turing demos, exact finite chain and gluing
 validators, validated two-dimensional Euclidean Regge metrics, and actual
-supplied Genesis hopping-Hamiltonian/sign controls. Every realization names
-its extra assumptions and rejects relevant forged records. It includes a
-curved metric with a globally glueable classical empirical model, explicitly
-refuting curvature-as-contextuality without an additional coupling.
+supplied Genesis hopping-Hamiltonian/sign controls. Every realization had declared terms. The recorded suite included a curved metric with a
+globally glueable classical empirical model, a counterexample to deriving
+contextuality from curvature alone.
 
 The aggregate runner is not in this tree. From the repository root, the illustration on disk is:
 

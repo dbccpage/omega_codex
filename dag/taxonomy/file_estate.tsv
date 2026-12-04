@@ -494,6 +494,7 @@ atlas/archive/000_genesis/code/replay.py	atlas-archive		no-direct-reference
 atlas/archive/000_genesis/code/tests/test_axiom_reports.py	atlas-archive		no-direct-reference		
 atlas/archive/000_genesis/code/tests/test_eschaton.py	atlas-archive		no-direct-reference		
 atlas/archive/000_genesis/code/tests/test_release_retirement.py	atlas-archive		no-direct-reference		
+atlas/archive/000_genesis/docs/evidence_crosswalk.md	atlas-archive		no-direct-reference		
 atlas/archive/000_genesis/docs/portable_keys.md	atlas-archive		no-direct-reference		
 atlas/archive/000_genesis/docs/replay.md	atlas-archive		no-direct-reference		
 atlas/archive/000_genesis/docs/source_coverage.md	atlas-archive		no-direct-reference		
@@ -9991,7 +9992,7 @@ code/rust/checks/checks_g02/bin/check_grade_one_original_hosts.rs	rust	snake-cas
 code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs	rust	snake-case	direct-reference	DER-26098,DER-26104,DER-26128,DER-26139,DER-26140,DER-26141,DER-26142,DER-26145,DER-26146,DER-26147,DER-26148,DER-26152,DER-26157,DER-26344,DER-26345,DER-26346,DER-26348,DER-26356,DER-26357,DER-26358,DER-26360,DER-26361,DER-26362,DER-26364,OWE-6098,OWE-6104,OWE-6128,OWE-6139,OWE-6140,OWE-6141,OWE-6142,OWE-6145,OWE-6146,OWE-6147,OWE-6148,OWE-6152,OWE-6157,OWE-6344,OWE-6345,OWE-6346,OWE-6348,OWE-6356,OWE-6357,OWE-6358,OWE-6360,OWE-6361,OWE-6362,OWE-6364	chain-complexes,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,game-theory,gauge-field-theory,graph-theory,group-theory,linear-algebra,mechanized-proof,number-theory,numerical-analysis,sets-and-relations,universal-algebra
 code/rust/checks/checks_g02/bin/check_grade_two_entropy.rs	rust	snake-case	direct-reference	DER-24849	information-theory,numerical-analysis,real-analysis
 code/rust/checks/checks_g02/bin/check_grade_two_receiver.rs	rust	snake-case	direct-reference	DER-24890,DER-24891	group-theory,number-theory
-code/rust/checks/checks_g02/bin/check_primitive_difference.rs	rust	snake-case	direct-reference	DER-01,DER-02,DER-04,DER-05,DER-06,DER-09,DER-15,DER-16,DER-17,DER-18,DER-31,DER-32,DER-33,DER-34,DER-35,DER-36,DER-37,DER-38,DER-39,DER-40,DER-41,DER-42,DER-43,DER-44,DER-45,DER-46,DER-47,DER-48,DER-49,DER-50,DER-51,DER-52,DER-53,DER-54,DER-55,DER-56,DER-57,DER-58,DER-59,DER-60,DER-61,DER-62,DER-63,DER-64,DER-65,DER-66,DER-67,DER-68,DER-69,DER-70,DER-71,DER-72,DER-73,DER-74,DER-75,DER-76,DER-77,DER-78,DER-79,DER-80,DER-81,DER-82,DER-83,DER-84,DER-85,DER-86,DER-87,DER-88,DER-89,DER-90,DER-91,DER-92,DER-93,DER-94,DER-95,DER-96,DER-97,DER-98,DER-99,DER-100,DER-101,DER-102,DER-103,DER-104,DER-105,DER-106,DER-107,DER-108,DER-109,DER-110,DER-111,DER-112,DER-113,DER-114,DER-115,DER-116,DER-117,DER-118,DER-119,DER-120,DER-121,DER-122,DER-123,DER-124,DER-125,DER-126,DER-127,DER-128,DER-129,DER-130,DER-131,DER-132,DER-133,DER-134,DER-135,DER-136,DER-137,DER-138,DER-139,DER-140,DER-141,DER-142,DER-143,DER-144,DER-145,DER-146,DER-147,DER-148,DER-149,DER-150,DER-151,DER-152,DER-153,DER-154,DER-155,DER-156,DER-157,DER-158,DER-159,DER-160,DER-161,DER-162,DER-163,DER-164,DER-173,DER-174,DER-175,DER-176,DER-177,DER-178,DER-179,DER-180,DER-181,DER-182,DER-183,DER-184,DER-185,DER-186,DER-187,DER-188,DER-189,DER-190,DER-191,DER-192,DER-193,DER-194,DER-195,DER-197,DER-198,DER-199,DER-200,DER-201,DER-202,DER-203,DER-204,DER-205,DER-206,DER-207,DER-208,DER-209,DER-210,DER-211,DER-212,DER-213,DER-214,DER-215,DER-216,DER-217,DER-218,DER-219,DER-250,DER-251,DER-252,DER-253,DER-254,DER-255,DER-256,DER-257,DER-258,DER-259,DER-260,DER-261,DER-262,DER-263,DER-330,DER-331,DER-332,DER-333,DER-335,DER-336,DER-337,DER-343,DER-344,DER-347,DER-348,DER-349,DER-364,DER-365,DER-366,DER-367,DER-368,DER-369,DER-370,DER-371,DER-372,DER-373,DER-374,DER-375,DER-376,DER-377,DER-378,DER-379,DER-380,DER-381,DER-382,DER-383,DER-400,DER-401,DER-402,DER-403,DER-500,DER-501,DER-502,DER-503,DER-600,DER-700,DER-701,DER-702,DER-703,DER-704,DER-705,DER-706,DER-707,DER-708,DER-709,DER-9101,DER-9102,DER-9103,DER-9104,DER-9105,DER-9106,DER-9107,DER-9108,DER-9109,DER-9110,DER-9111,DER-9112,DER-9113,DER-9114,DER-9115,DER-9116,DER-9117,DER-9118,DER-9119,DER-9120,DER-9121,DER-9122,DER-9123,DER-9124,DER-9125,DER-9126,DER-9128,DER-9129,DER-9132,DER-11101,DER-11300,DER-11301,DER-11510,DER-11511,DER-11512,DER-11513,DER-11514,DER-12101,DER-12102,DER-12310,DER-12311,DER-12312,DER-12410,DER-12610,DER-12611,DER-12612,DER-12700,DER-12701,DER-12703,DER-12710,DER-12802,DER-12910,DER-13010,DER-13011,DER-13012,DER-13013,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578,DER-16579,OWE-01,TFQ-0003,TFQ-0293,TFQ-0319,TFQ-0320,TFQ-0321,TFQ-0322,TFQ-0323,TFQ-0324,TFQ-0325,TFQ-0326,TFQ-0353,TFQ-0357,TFQ-0381,TFQ-0391,TFQ-0449,TFQ-0451,TFQ-0452,TFQ-0453,TFQ-0454,TFQ-0516,TFQ-0520,TFQ-0536,TFQ-0537,TFQ-0538,TFQ-0539,TFQ-0540,TFQ-0541,TFQ-0542,TFQ-0543,TFQ-0544,TFQ-0545,TFQ-0546,TFQ-0547,TFQ-0548,TFQ-0549,TFQ-0550,TFQ-0551,TFQ-0552,TFQ-0553,TFQ-0554,TFQ-0555,TFQ-0556,TFQ-0557,TFQ-0558,TFQ-0566,TFQ-0567,TFQ-0568,TFQ-0570,TFQ-0571,TFQ-0572,TFQ-0573,TFQ-0574,TFQ-0575,TFQ-0579,TFQ-0580,TFQ-0581,TFQ-0585,TFQ-0586,TFQ-0588,TFQ-0589,TFQ-0590,TFQ-0591,TFQ-0592,TFQ-0593,TFQ-0594,TFQ-0595,TFQ-0596,TFQ-0597,TFQ-0600,TFQ-0601,TFQ-0602,TFQ-0603,TFQ-0604,TFQ-0605,TFQ-0606,TFQ-0607,TFQ-0608,TFQ-0609,TFQ-0610,TFQ-0611,TFQ-0612,TFQ-0613,TFQ-0614,TFQ-0615,TFQ-0616,TFQ-0617,TFQ-0618,TFQ-0619,TFQ-0620,TFQ-0621,TFQ-0622,TFQ-0623,TFQ-0624,TFQ-0625,TFQ-0626,TFQ-0627,TFQ-0628,TFQ-0629,TFQ-0630,TFQ-0631,TFQ-0632,TFQ-0633,TFQ-0634,TFQ-0635,TFQ-0636,TFQ-0637,TFQ-0638,TFQ-0639,TFQ-0640,TFQ-0641,TFQ-0642,TFQ-0643,TFQ-0644,TFQ-0645,TFQ-0646,TFQ-0647,TFQ-0648,TFQ-0649,TFQ-0650,TFQ-0651,TFQ-0652,TFQ-0653,TFQ-0654,TFQ-0655,TFQ-0656,TFQ-0657,TFQ-0658,TFQ-0659,TFQ-0660,TFQ-0661,TFQ-0662,TFQ-0663,TFQ-0664,TFQ-0665,TFQ-0666,TFQ-0667,TFQ-0668,TFQ-0669,TFQ-0670,TFQ-0671,TFQ-0672,TFQ-0673,TFQ-0674,TFQ-0675,TFQ-0676,TFQ-0677,TFQ-0678,TFQ-0679,TFQ-0680,TFQ-0681,TFQ-0682,TFQ-0683,TFQ-0684,TFQ-0685,TFQ-0686,TFQ-0687,TFQ-0688,TFQ-0689,TFQ-0690,TFQ-0691,TFQ-0692,TFQ-0693,TFQ-0694,TFQ-0695,TFQ-0696,TFQ-0697,TFQ-0698,TFQ-0699,TFQ-0700,TFQ-0701,TFQ-0702,TFQ-1026,TFQ-1027	algebraic-topology,automata-and-languages,category-theory,chain-complexes,circuit-complexity,clifford-algebra,codes,combinatorial-geometry,computability,computational-complexity,contextuality,differential-equations,differential-geometry,discrete-optimization,elementary-number-theory,enumeration,epistemology,finite-state-behavior,formal-verification,functional-analysis,game-theory,gauge-field-theory,general-relativity,graph-theory,graph-trees,group-theory,harmonic-analysis,higher-categories,inequalities,information-theory,linear-algebra,logic,mechanized-proof,metric-completion,model-theory,monoidal-categories,number-theory,numerical-analysis,operator-theory,optimization,order-theory,ordered-fields,philosophy-of-mind,probability,proof-theory,quantum-bases,quantum-channels,quantum-circuits,quantum-entanglement,quantum-formalism,quantum-gravity,quantum-measurement,quantum-theory,real-analysis,relational-structures,rewriting,rings-and-algebras,scheduling,schrodinger-equation,sets-and-relations,special-relativity,statistics,topology,type-theory,universal-algebra,variational-calculus
+code/rust/checks/checks_g02/bin/check_primitive_difference.rs	rust	snake-case	direct-reference	DER-01,DER-02,DER-04,DER-05,DER-06,DER-09,DER-15,DER-16,DER-17,DER-18,DER-31,DER-32,DER-33,DER-34,DER-35,DER-36,DER-37,DER-38,DER-39,DER-40,DER-41,DER-42,DER-43,DER-44,DER-45,DER-46,DER-47,DER-48,DER-49,DER-50,DER-51,DER-52,DER-53,DER-54,DER-55,DER-56,DER-57,DER-58,DER-59,DER-60,DER-61,DER-62,DER-63,DER-64,DER-65,DER-66,DER-67,DER-68,DER-69,DER-70,DER-71,DER-72,DER-73,DER-74,DER-75,DER-76,DER-77,DER-78,DER-79,DER-80,DER-81,DER-82,DER-83,DER-84,DER-85,DER-86,DER-87,DER-88,DER-89,DER-90,DER-91,DER-92,DER-93,DER-94,DER-95,DER-96,DER-97,DER-98,DER-99,DER-100,DER-101,DER-102,DER-103,DER-104,DER-105,DER-106,DER-107,DER-108,DER-109,DER-110,DER-111,DER-112,DER-113,DER-114,DER-115,DER-116,DER-117,DER-118,DER-119,DER-120,DER-121,DER-122,DER-123,DER-124,DER-125,DER-126,DER-127,DER-128,DER-129,DER-130,DER-131,DER-132,DER-133,DER-134,DER-135,DER-136,DER-137,DER-138,DER-139,DER-140,DER-141,DER-142,DER-143,DER-144,DER-145,DER-146,DER-147,DER-148,DER-149,DER-150,DER-151,DER-152,DER-153,DER-154,DER-155,DER-156,DER-157,DER-158,DER-159,DER-160,DER-161,DER-162,DER-163,DER-164,DER-173,DER-174,DER-175,DER-176,DER-177,DER-178,DER-179,DER-180,DER-181,DER-182,DER-183,DER-184,DER-185,DER-186,DER-187,DER-188,DER-189,DER-190,DER-191,DER-192,DER-193,DER-194,DER-195,DER-197,DER-198,DER-199,DER-200,DER-201,DER-202,DER-203,DER-204,DER-205,DER-206,DER-207,DER-208,DER-209,DER-210,DER-211,DER-212,DER-213,DER-214,DER-215,DER-216,DER-217,DER-218,DER-219,DER-250,DER-251,DER-252,DER-253,DER-254,DER-255,DER-256,DER-257,DER-258,DER-259,DER-260,DER-261,DER-262,DER-263,DER-330,DER-331,DER-332,DER-333,DER-335,DER-336,DER-337,DER-343,DER-344,DER-347,DER-348,DER-349,DER-364,DER-365,DER-366,DER-367,DER-368,DER-369,DER-370,DER-371,DER-372,DER-373,DER-374,DER-375,DER-376,DER-377,DER-378,DER-379,DER-380,DER-381,DER-382,DER-383,DER-400,DER-401,DER-402,DER-403,DER-500,DER-501,DER-502,DER-503,DER-600,DER-700,DER-701,DER-702,DER-703,DER-704,DER-705,DER-706,DER-707,DER-708,DER-709,DER-9101,DER-9102,DER-9103,DER-9104,DER-9105,DER-9106,DER-9107,DER-9108,DER-9109,DER-9110,DER-9111,DER-9112,DER-9113,DER-9114,DER-9115,DER-9116,DER-9117,DER-9118,DER-9119,DER-9120,DER-9121,DER-9122,DER-9123,DER-9124,DER-9125,DER-9126,DER-9128,DER-9129,DER-9132,DER-11101,DER-11300,DER-11301,DER-11510,DER-11511,DER-11512,DER-11513,DER-11514,DER-12101,DER-12102,DER-12310,DER-12311,DER-12312,DER-12410,DER-12610,DER-12611,DER-12612,DER-12700,DER-12701,DER-12703,DER-12710,DER-12802,DER-12910,DER-13010,DER-13011,DER-13012,DER-13013,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578,DER-16579,OWE-01,TFQ-0003,TFQ-0293,TFQ-0319,TFQ-0320,TFQ-0321,TFQ-0322,TFQ-0323,TFQ-0324,TFQ-0325,TFQ-0326,TFQ-0353,TFQ-0357,TFQ-0381,TFQ-0391,TFQ-0449,TFQ-0451,TFQ-0452,TFQ-0453,TFQ-0454,TFQ-0516,TFQ-0536,TFQ-0537,TFQ-0538,TFQ-0539,TFQ-0540,TFQ-0541,TFQ-0542,TFQ-0543,TFQ-0544,TFQ-0545,TFQ-0546,TFQ-0547,TFQ-0548,TFQ-0549,TFQ-0550,TFQ-0551,TFQ-0552,TFQ-0553,TFQ-0554,TFQ-0555,TFQ-0556,TFQ-0557,TFQ-0558,TFQ-0566,TFQ-0567,TFQ-0568,TFQ-0570,TFQ-0571,TFQ-0572,TFQ-0573,TFQ-0574,TFQ-0575,TFQ-0579,TFQ-0580,TFQ-0581,TFQ-0585,TFQ-0586,TFQ-0588,TFQ-0589,TFQ-0590,TFQ-0591,TFQ-0592,TFQ-0593,TFQ-0594,TFQ-0595,TFQ-0596,TFQ-0597,TFQ-0600,TFQ-0601,TFQ-0602,TFQ-0603,TFQ-0604,TFQ-0605,TFQ-0606,TFQ-0607,TFQ-0608,TFQ-0609,TFQ-0610,TFQ-0611,TFQ-0612,TFQ-0613,TFQ-0614,TFQ-0615,TFQ-0616,TFQ-0617,TFQ-0618,TFQ-0619,TFQ-0620,TFQ-0621,TFQ-0622,TFQ-0623,TFQ-0624,TFQ-0625,TFQ-0626,TFQ-0627,TFQ-0628,TFQ-0629,TFQ-0630,TFQ-0631,TFQ-0632,TFQ-0633,TFQ-0634,TFQ-0635,TFQ-0636,TFQ-0637,TFQ-0638,TFQ-0639,TFQ-0640,TFQ-0641,TFQ-0642,TFQ-0643,TFQ-0644,TFQ-0645,TFQ-0646,TFQ-0647,TFQ-0648,TFQ-0649,TFQ-0650,TFQ-0651,TFQ-0652,TFQ-0653,TFQ-0654,TFQ-0655,TFQ-0656,TFQ-0657,TFQ-0658,TFQ-0659,TFQ-0660,TFQ-0661,TFQ-0662,TFQ-0663,TFQ-0664,TFQ-0665,TFQ-0666,TFQ-0667,TFQ-0668,TFQ-0669,TFQ-0670,TFQ-0671,TFQ-0672,TFQ-0673,TFQ-0674,TFQ-0675,TFQ-0676,TFQ-0677,TFQ-0678,TFQ-0679,TFQ-0680,TFQ-0681,TFQ-0682,TFQ-0683,TFQ-0684,TFQ-0685,TFQ-0686,TFQ-0687,TFQ-0688,TFQ-0689,TFQ-0690,TFQ-0691,TFQ-0692,TFQ-0693,TFQ-0694,TFQ-0695,TFQ-0696,TFQ-0697,TFQ-0698,TFQ-0699,TFQ-0700,TFQ-0701,TFQ-0702,TFQ-1026,TFQ-1027	algebraic-topology,automata-and-languages,category-theory,chain-complexes,circuit-complexity,clifford-algebra,codes,combinatorial-geometry,computability,computational-complexity,contextuality,differential-equations,differential-geometry,discrete-optimization,elementary-number-theory,enumeration,epistemology,finite-state-behavior,formal-verification,functional-analysis,game-theory,gauge-field-theory,general-relativity,graph-theory,graph-trees,group-theory,harmonic-analysis,higher-categories,inequalities,information-theory,linear-algebra,logic,mechanized-proof,metric-completion,model-theory,monoidal-categories,number-theory,numerical-analysis,operator-theory,optimization,order-theory,ordered-fields,philosophy-of-mind,probability,proof-theory,quantum-bases,quantum-channels,quantum-circuits,quantum-entanglement,quantum-formalism,quantum-gravity,quantum-measurement,quantum-theory,real-analysis,relational-structures,rewriting,rings-and-algebras,scheduling,schrodinger-equation,sets-and-relations,special-relativity,statistics,topology,type-theory,universal-algebra,variational-calculus
 code/rust/checks/checks_g02/bin/lean_math.rs	rust	snake-case	no-direct-reference		
 code/rust/checks/checks_g02/bin/omega_comparator.rs	rust	snake-case	no-direct-reference		
 code/rust/checks/checks_g02/bin/trotter_characteristic_polynomials.rs	rust	snake-case	direct-reference	DER-49	elementary-number-theory,linear-algebra
@@ -10788,7 +10789,7 @@ code/rust/checks/checks_g09/tests/test_z2_associator_mutations.rs	rust	snake-cas
 code/rust/checks/checks_g09/tests/test_zero_obstruction_without_fidelity_mutations.rs	rust	snake-case	direct-reference	DER-215	chain-complexes,discrete-optimization,formal-verification
 code/rust/checks/checks_g09/textscan.rs	rust	snake-case	no-direct-reference		
 code/rust/checks/checks_g10/Cargo.toml	rust		no-direct-reference		
-code/rust/checks/checks_g10/bin/check_wave2_and_po.rs	rust	snake-case	direct-reference	TFQ-0003,TFQ-0293,TFQ-0319,TFQ-0320,TFQ-0321,TFQ-0322,TFQ-0323,TFQ-0324,TFQ-0325,TFQ-0326,TFQ-0353,TFQ-0357,TFQ-0381,TFQ-0391,TFQ-0449,TFQ-0451,TFQ-0452,TFQ-0453,TFQ-0454,TFQ-0516,TFQ-0520,TFQ-0536,TFQ-0537,TFQ-0538,TFQ-0539,TFQ-0540,TFQ-0541,TFQ-0542,TFQ-0543,TFQ-0544,TFQ-0545,TFQ-0546,TFQ-0547,TFQ-0548,TFQ-0549,TFQ-0550,TFQ-0551,TFQ-0552,TFQ-0553,TFQ-0554,TFQ-0555,TFQ-0556,TFQ-0557,TFQ-0558,TFQ-0566,TFQ-0567,TFQ-0568,TFQ-0570,TFQ-0571,TFQ-0572,TFQ-0573,TFQ-0574,TFQ-0575,TFQ-0579,TFQ-0580,TFQ-0581,TFQ-0585,TFQ-0586,TFQ-0588,TFQ-0589,TFQ-0590,TFQ-0591,TFQ-0592,TFQ-0593,TFQ-0594,TFQ-0595,TFQ-0596,TFQ-0597,TFQ-0600,TFQ-0601,TFQ-0602,TFQ-0603,TFQ-0604,TFQ-0605,TFQ-0606,TFQ-0607,TFQ-0608,TFQ-0609,TFQ-0610,TFQ-0611,TFQ-0612,TFQ-0613,TFQ-0614,TFQ-0615,TFQ-0616,TFQ-0617,TFQ-0618,TFQ-0619,TFQ-0620,TFQ-0621,TFQ-0622,TFQ-0623,TFQ-0624,TFQ-0625,TFQ-0626,TFQ-0627,TFQ-0628,TFQ-0629,TFQ-0630,TFQ-0631,TFQ-0632,TFQ-0633,TFQ-0634,TFQ-0635,TFQ-0636,TFQ-0637,TFQ-0638,TFQ-0639,TFQ-0640,TFQ-0641,TFQ-0642,TFQ-0643,TFQ-0644,TFQ-0645,TFQ-0646,TFQ-0647,TFQ-0648,TFQ-0649,TFQ-0650,TFQ-0651,TFQ-0652,TFQ-0653,TFQ-0654,TFQ-0655,TFQ-0656,TFQ-0657,TFQ-0658,TFQ-0659,TFQ-0660,TFQ-0661,TFQ-0662,TFQ-0663,TFQ-0664,TFQ-0665,TFQ-0666,TFQ-0667,TFQ-0668,TFQ-0669,TFQ-0670,TFQ-0671,TFQ-0672,TFQ-0673,TFQ-0674,TFQ-0675,TFQ-0676,TFQ-0677,TFQ-0678,TFQ-0679,TFQ-0680,TFQ-0681,TFQ-0682,TFQ-0683,TFQ-0684,TFQ-0685,TFQ-0686,TFQ-0687,TFQ-0688,TFQ-0689,TFQ-0690,TFQ-0691,TFQ-0692,TFQ-0693,TFQ-0694,TFQ-0695,TFQ-0696,TFQ-0697,TFQ-0698,TFQ-0699,TFQ-0700,TFQ-0701,TFQ-0702,TFQ-1026,TFQ-1027	algebraic-topology,category-theory,chain-complexes,codes,contextuality,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,functional-analysis,game-theory,graph-theory,group-theory,harmonic-analysis,inequalities,information-theory,linear-algebra,logic,mechanized-proof,number-theory,numerical-analysis,operator-theory,optimization,order-theory,probability,proof-theory,quantum-channels,quantum-circuits,quantum-formalism,quantum-measurement,relational-structures,rewriting,rings-and-algebras,scheduling,sets-and-relations,topology,type-theory,universal-algebra
+code/rust/checks/checks_g10/bin/check_wave2_and_po.rs	rust	snake-case	direct-reference	TFQ-0003,TFQ-0293,TFQ-0319,TFQ-0320,TFQ-0321,TFQ-0322,TFQ-0323,TFQ-0324,TFQ-0325,TFQ-0326,TFQ-0353,TFQ-0357,TFQ-0381,TFQ-0391,TFQ-0449,TFQ-0451,TFQ-0452,TFQ-0453,TFQ-0454,TFQ-0516,TFQ-0536,TFQ-0537,TFQ-0538,TFQ-0539,TFQ-0540,TFQ-0541,TFQ-0542,TFQ-0543,TFQ-0544,TFQ-0545,TFQ-0546,TFQ-0547,TFQ-0548,TFQ-0549,TFQ-0550,TFQ-0551,TFQ-0552,TFQ-0553,TFQ-0554,TFQ-0555,TFQ-0556,TFQ-0557,TFQ-0558,TFQ-0566,TFQ-0567,TFQ-0568,TFQ-0570,TFQ-0571,TFQ-0572,TFQ-0573,TFQ-0574,TFQ-0575,TFQ-0579,TFQ-0580,TFQ-0581,TFQ-0585,TFQ-0586,TFQ-0588,TFQ-0589,TFQ-0590,TFQ-0591,TFQ-0592,TFQ-0593,TFQ-0594,TFQ-0595,TFQ-0596,TFQ-0597,TFQ-0600,TFQ-0601,TFQ-0602,TFQ-0603,TFQ-0604,TFQ-0605,TFQ-0606,TFQ-0607,TFQ-0608,TFQ-0609,TFQ-0610,TFQ-0611,TFQ-0612,TFQ-0613,TFQ-0614,TFQ-0615,TFQ-0616,TFQ-0617,TFQ-0618,TFQ-0619,TFQ-0620,TFQ-0621,TFQ-0622,TFQ-0623,TFQ-0624,TFQ-0625,TFQ-0626,TFQ-0627,TFQ-0628,TFQ-0629,TFQ-0630,TFQ-0631,TFQ-0632,TFQ-0633,TFQ-0634,TFQ-0635,TFQ-0636,TFQ-0637,TFQ-0638,TFQ-0639,TFQ-0640,TFQ-0641,TFQ-0642,TFQ-0643,TFQ-0644,TFQ-0645,TFQ-0646,TFQ-0647,TFQ-0648,TFQ-0649,TFQ-0650,TFQ-0651,TFQ-0652,TFQ-0653,TFQ-0654,TFQ-0655,TFQ-0656,TFQ-0657,TFQ-0658,TFQ-0659,TFQ-0660,TFQ-0661,TFQ-0662,TFQ-0663,TFQ-0664,TFQ-0665,TFQ-0666,TFQ-0667,TFQ-0668,TFQ-0669,TFQ-0670,TFQ-0671,TFQ-0672,TFQ-0673,TFQ-0674,TFQ-0675,TFQ-0676,TFQ-0677,TFQ-0678,TFQ-0679,TFQ-0680,TFQ-0681,TFQ-0682,TFQ-0683,TFQ-0684,TFQ-0685,TFQ-0686,TFQ-0687,TFQ-0688,TFQ-0689,TFQ-0690,TFQ-0691,TFQ-0692,TFQ-0693,TFQ-0694,TFQ-0695,TFQ-0696,TFQ-0697,TFQ-0698,TFQ-0699,TFQ-0700,TFQ-0701,TFQ-0702,TFQ-1026,TFQ-1027	algebraic-topology,category-theory,chain-complexes,codes,contextuality,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,functional-analysis,game-theory,graph-theory,group-theory,harmonic-analysis,inequalities,information-theory,linear-algebra,logic,mechanized-proof,number-theory,numerical-analysis,operator-theory,optimization,order-theory,probability,proof-theory,quantum-channels,quantum-circuits,quantum-formalism,quantum-measurement,relational-structures,rewriting,rings-and-algebras,scheduling,sets-and-relations,topology,type-theory,universal-algebra
 code/rust/checks/checks_g10/bin/mirror_models.rs	rust	snake-case	no-direct-reference		
 code/rust/checks/checks_g10/bin/zero_equivalence_models.rs	rust	snake-case	no-direct-reference		
 code/rust/checks/checks_g10/h3_accounts.rs	rust	snake-case	no-direct-reference		
@@ -13479,8 +13480,8 @@ code/rust/physics_inventory/relocation_map.jsonl	rust		no-direct-reference
 code/rust/po/caqd.rs	rust	snake-case	no-direct-reference		
 code/rust/po/core_types.rs	rust	snake-case	no-direct-reference		
 code/rust/po/covering_edge.rs	rust	snake-case	no-direct-reference		
-code/rust/po/dual_certifier.rs	rust	snake-case	no-direct-reference		
-code/rust/po/finite_signature.rs	rust	snake-case	no-direct-reference		
+code/rust/po/dual_certifier.rs	rust	snake-case	direct-reference	TFQ-0003	chain-complexes,optimization
+code/rust/po/finite_signature.rs	rust	snake-case	direct-reference	TFQ-0003	chain-complexes,optimization
 code/rust/po/higher_cell.rs	rust	snake-case	no-direct-reference		
 code/rust/po/lggr_l1.rs	rust	snake-case	direct-reference	DER-115	formal-verification,linear-algebra,optimization
 code/rust/po/mod.rs	rust	snake-case	no-direct-reference		
@@ -16312,7 +16313,7 @@ dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_curved
 dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_regge_bianchi_verification.json	derivations		direct-reference	TFQ-0682	chain-complexes,rings-and-algebras
 dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_su2_curvature_verification.json	derivations		direct-reference	TFQ-0683	chain-complexes,group-theory,rings-and-algebras
 dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_dual_witness_weak_duality_verification.json	derivations		direct-reference	TFQ-0326	chain-complexes,optimization
-dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_dual_witness_zero_gap_verification.json	derivations		direct-reference	TFQ-0003,TFQ-0320,TFQ-0321	chain-complexes,elementary-number-theory,optimization,relational-structures
+dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_dual_witness_zero_gap_verification.json	derivations		direct-reference	TFQ-0320,TFQ-0321	elementary-number-theory,optimization,relational-structures
 dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_authorization_boundary_verification.json	derivations		direct-reference	TFQ-0319,TFQ-0323,TFQ-0324,TFQ-0325	category-theory,formal-verification,sets-and-relations
 dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_eval_auth_factor_verification.json	derivations		direct-reference	TFQ-0684	formal-verification,sets-and-relations
 dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_projection_factor_verification.json	derivations		direct-reference	TFQ-0600,TFQ-0612	finite-state-behavior,formal-verification,sets-and-relations
@@ -19462,6 +19463,7 @@ dag/derivations/36_foc035_observer_presheaf/tfq_2531_ops_refuted_earlier_rust.md
 dag/derivations/36_foc035_observer_presheaf/tfq_2532_ops_pr1050_absence.md	derivations		no-direct-reference		
 dag/derivations/CLAIM_LEDGER.md	derivations		no-direct-reference		
 dag/derivations/FILE_RECEIPTS.tsv	derivations		direct-reference	DER-26099,DER-26115,DER-26122,DER-26123,DER-26125,DER-26131,DER-26133,DER-26136,DER-26151,DER-26366,OWE-3000,OWE-3001,OWE-3002,OWE-3003,OWE-3004,OWE-3005,OWE-3006,OWE-3007,OWE-3008,OWE-3076,OWE-3077,OWE-3078,OWE-3079,OWE-3080,OWE-3081,OWE-3082,OWE-3083,OWE-3084,OWE-3085,OWE-3086,OWE-3087,OWE-3088,OWE-3089,OWE-3090,OWE-3091,OWE-3092,OWE-3093,OWE-3094,OWE-3095,OWE-3096,OWE-3097,OWE-3098,OWE-3099,OWE-3100,OWE-3101,OWE-3102,OWE-3103,OWE-3104,OWE-3105,OWE-3106,OWE-3107,OWE-3108,OWE-3109,OWE-3110,OWE-3111,OWE-3112,OWE-3113,OWE-3114,OWE-3115,OWE-3116,OWE-3117,OWE-3118,OWE-3119,OWE-3120,OWE-3121,OWE-3122,OWE-3123,OWE-3124,OWE-3125,OWE-3126,OWE-3127,OWE-3128,OWE-3129,OWE-3130,OWE-3131,OWE-3132,OWE-3133,OWE-3134,OWE-3135,OWE-3136,OWE-3137,OWE-3138,OWE-3139,OWE-3140,OWE-3141,OWE-3142,OWE-3143,OWE-3144,OWE-3145,OWE-3146,OWE-3147,OWE-3148,OWE-3149,OWE-3150,OWE-3151,OWE-3152,OWE-3153,OWE-3154,OWE-3155,OWE-3156,OWE-3157,OWE-3158,OWE-3159,OWE-3160,OWE-3161,OWE-3162,OWE-3163,OWE-3164,OWE-3165,OWE-3166,OWE-3167,OWE-3168,OWE-3169,OWE-3170,OWE-3171,OWE-3172,OWE-3173,OWE-3174,OWE-3175,OWE-3176,OWE-3177,OWE-3178,OWE-3179,OWE-3180,OWE-3181,OWE-3182,OWE-3183,OWE-3184,OWE-3185,OWE-3593,OWE-3594,OWE-3595,OWE-3596,OWE-3597,OWE-3598,OWE-3599,OWE-3600,OWE-3601,OWE-3602,OWE-3603,OWE-3604,OWE-3605,OWE-3606,OWE-3607,OWE-3608,OWE-3609,OWE-3610,OWE-3611,OWE-3612,OWE-3613,OWE-3614,OWE-3615,OWE-3616,OWE-3617,OWE-3618,OWE-3619,OWE-3620,OWE-3621,OWE-3622,OWE-3623,OWE-3624,OWE-3625,OWE-3626,OWE-3627,OWE-3628,OWE-3629,OWE-3630,OWE-3631,OWE-3632,OWE-3633,OWE-3634,OWE-3635,OWE-3636,OWE-3637,OWE-3638,OWE-3639,OWE-3640,OWE-3641,OWE-3642,OWE-3643,OWE-3644,OWE-3645,OWE-3646,OWE-3647,OWE-3648,OWE-3649,OWE-3650,OWE-3651,OWE-3652,OWE-3653,OWE-3654,OWE-3655,OWE-3656,OWE-3657,OWE-3658,OWE-3659,OWE-3660,OWE-3661,OWE-3662,OWE-3663,OWE-3664,OWE-3665,OWE-3666,OWE-3667,OWE-3668,OWE-3669,OWE-3670,OWE-3671,OWE-3672,OWE-3673,OWE-3674,OWE-3675,OWE-3676,OWE-3677,OWE-3678,OWE-3679,OWE-3680,OWE-3681,OWE-3682,OWE-3683,OWE-3684,OWE-3685,OWE-3686,OWE-3687,OWE-3688,OWE-3689,OWE-3690,OWE-3691,OWE-3692,OWE-3693,OWE-3694,OWE-3695,OWE-3696,OWE-3697,OWE-3698,OWE-3699,OWE-3700,OWE-3701,OWE-3702,OWE-3703,OWE-3704,OWE-3705,OWE-3706,OWE-3707,OWE-3708,OWE-3709,OWE-3710,OWE-3711,OWE-3712,OWE-3713,OWE-3714,OWE-3715,OWE-3716,OWE-3717,OWE-3718,OWE-3719,OWE-3720,OWE-3721,OWE-3722,OWE-3723,OWE-3724,OWE-3725,OWE-3726,OWE-3727,OWE-3728,OWE-3729,OWE-3730,OWE-3731,OWE-3732,OWE-3733,OWE-3734,OWE-3735,OWE-3736,OWE-3737,OWE-3738,OWE-3739,OWE-3740,OWE-3741,OWE-3742,OWE-3743,OWE-3744,OWE-3745,OWE-3746,OWE-3747,OWE-3748,OWE-3749,OWE-3750,OWE-3751,OWE-3752,OWE-3753,OWE-3754,OWE-3755,OWE-3756,OWE-3757,OWE-3758,OWE-3759,OWE-3760,OWE-3761,OWE-3762,OWE-3763,OWE-3764,OWE-3765,OWE-3766,OWE-3767,OWE-3768,OWE-3769,OWE-3770,OWE-3771,OWE-3772,OWE-3773,OWE-3774,OWE-3775,OWE-3776,OWE-3777,OWE-3778,OWE-3779,OWE-3780,OWE-3781,OWE-3782,OWE-3783,OWE-3784,OWE-3785,OWE-3786,OWE-3787,OWE-3788,OWE-3789,OWE-3790,OWE-3791,OWE-3792,OWE-3793,OWE-3794,OWE-3795,OWE-3796,OWE-3797,OWE-3798,OWE-3799,OWE-3800,OWE-3801,OWE-3802,OWE-3803,OWE-3804,OWE-3805,OWE-3806,OWE-3807,OWE-3808,OWE-3809,OWE-3810,OWE-3811,OWE-3812,OWE-3813,OWE-3814,OWE-3815,OWE-3816,OWE-3817,OWE-3818,OWE-3819,OWE-3820,OWE-3821,OWE-3822,OWE-3823,OWE-3824,OWE-3825,OWE-3826,OWE-3827,OWE-3828,OWE-3829,OWE-3830,OWE-3831,OWE-3832,OWE-3833,OWE-3834,OWE-3835,OWE-3836,OWE-3837,OWE-3838,OWE-3839,OWE-3840,OWE-3841,OWE-3842,OWE-3843,OWE-3844,OWE-3845,OWE-3846,OWE-3847,OWE-3848,OWE-3849,OWE-3850,OWE-3851,OWE-3852,OWE-3853,OWE-3854,OWE-3855,OWE-3856,OWE-3857,OWE-3858,OWE-3859,OWE-3860,OWE-3861,OWE-3862,OWE-3863,OWE-3864,OWE-3865,OWE-3866,OWE-3867,OWE-3868,OWE-3869,OWE-3870,OWE-3871,OWE-3872,OWE-3873,OWE-3874,OWE-3875,OWE-3876,OWE-3877,OWE-3878,OWE-3879,OWE-3880,OWE-3881,OWE-3882,OWE-3883,OWE-3884,OWE-3885,OWE-3886,OWE-3887,OWE-3888,OWE-3889,OWE-3890,OWE-3891,OWE-3892,OWE-3893,OWE-3894,OWE-3895,OWE-3896,OWE-3897,OWE-3898,OWE-3899,OWE-3900,OWE-3901,OWE-3902,OWE-3903,OWE-3904,OWE-3905,OWE-3906,OWE-3907,OWE-3908,OWE-3909,OWE-3910,OWE-3911,OWE-3912,OWE-3913,OWE-3914,OWE-3915,OWE-3916,OWE-3917,OWE-3918,OWE-3919,OWE-3920,OWE-3921,OWE-3922,OWE-3923,OWE-3924,OWE-3925,OWE-3926,OWE-3927,OWE-3928,OWE-3929,OWE-3930,OWE-3931,OWE-3932,OWE-3933,OWE-3934,OWE-3935,OWE-3936,OWE-3937,OWE-3938,OWE-3939,OWE-3940,OWE-4948,OWE-4949,OWE-4950,OWE-4951,OWE-4952,OWE-4953,OWE-4954,OWE-4955,OWE-4956,OWE-4957,OWE-4958,OWE-4959,OWE-4960,OWE-4961,OWE-4962,OWE-4963,OWE-4964,OWE-4965,OWE-4966,OWE-4967,OWE-4968,OWE-4969,OWE-4970,OWE-4971,OWE-4972,OWE-4973,OWE-4974,OWE-4975,OWE-4976,OWE-4977,OWE-4978,OWE-4979,OWE-4980,OWE-4981,OWE-4982,OWE-4983,OWE-4984,OWE-4985,OWE-4986,OWE-4987,OWE-4988,OWE-4989,OWE-4990,OWE-4991,OWE-4992,OWE-4993,OWE-4994,OWE-4995,OWE-4996,OWE-4997,OWE-4998,OWE-4999,OWE-6000,OWE-6001,OWE-6002,OWE-6003,OWE-6004,OWE-6005,OWE-6006,OWE-6007,OWE-6008,OWE-6009,OWE-6010,OWE-6011,OWE-6012,OWE-6013,OWE-6014,OWE-6015,OWE-6016,OWE-6017,OWE-6018,OWE-6019,OWE-6020,OWE-6021,OWE-6022,OWE-6023,OWE-6024,OWE-6025,OWE-6026,OWE-6027,OWE-6028,OWE-6029,OWE-6030,OWE-6031,OWE-6032,OWE-6033,OWE-6034,OWE-6035,OWE-6036,OWE-6037,OWE-6038,OWE-6039,OWE-6040,OWE-6041,OWE-6042,OWE-6043,OWE-6044,OWE-6045,OWE-6046,OWE-6047,OWE-6048,OWE-6049,OWE-6050,OWE-6051,OWE-6052,OWE-6053,OWE-6054,OWE-6055,OWE-6056,OWE-6057,OWE-6058,OWE-6059,OWE-6060,OWE-6061,OWE-6062,OWE-6063,OWE-6064,OWE-6065,OWE-6066,OWE-6067,OWE-6068,OWE-6069,OWE-6070,OWE-6071,OWE-6072,OWE-6073,OWE-6074,OWE-6075,OWE-6076,OWE-6077,OWE-6078,OWE-6079,OWE-6080,OWE-6081,OWE-6082,OWE-6083,OWE-6084,OWE-6085,OWE-6086,OWE-6087,OWE-6088,OWE-6089,OWE-6090,OWE-6091,OWE-6092,OWE-6093,OWE-6094,OWE-6095,OWE-6096,OWE-6097,OWE-6098,OWE-6099,OWE-6100,OWE-6101,OWE-6102,OWE-6103,OWE-6104,OWE-6105,OWE-6106,OWE-6107,OWE-6108,OWE-6109,OWE-6110,OWE-6111,OWE-6112,OWE-6113,OWE-6114,OWE-6115,OWE-6116,OWE-6117,OWE-6118,OWE-6119,OWE-6120,OWE-6121,OWE-6122,OWE-6123,OWE-6124,OWE-6125,OWE-6126,OWE-6127,OWE-6128,OWE-6129,OWE-6130,OWE-6131,OWE-6132,OWE-6133,OWE-6134,OWE-6135,OWE-6136,OWE-6137,OWE-6138,OWE-6139,OWE-6140,OWE-6141,OWE-6142,OWE-6143,OWE-6144,OWE-6145,OWE-6146,OWE-6147,OWE-6148,OWE-6149,OWE-6150,OWE-6151,OWE-6152,OWE-6153,OWE-6154,OWE-6155,OWE-6156,OWE-6157,OWE-6158,OWE-6159,OWE-6160,OWE-6161,OWE-6162,OWE-6163,OWE-6164,OWE-6165,OWE-6166,OWE-6167,OWE-6168,OWE-6169,OWE-6170,OWE-6171,OWE-6172,OWE-6173,OWE-6174,OWE-6175,OWE-6176,OWE-6177,OWE-6178,OWE-6179,OWE-6180,OWE-6181,OWE-6182,OWE-6183,OWE-6184,OWE-6185,OWE-6186,OWE-6187,OWE-6188,OWE-6189,OWE-6190,OWE-6191,OWE-6192,OWE-6193,OWE-6194,OWE-6195,OWE-6196,OWE-6197,OWE-6198,OWE-6199,OWE-6200,OWE-6201,OWE-6202,OWE-6203,OWE-6204,OWE-6205,OWE-6206,OWE-6207,OWE-6208,OWE-6209,OWE-6210,OWE-6211,OWE-6212,OWE-6213,OWE-6214,OWE-6215,OWE-6216,OWE-6217,OWE-6218,OWE-6219,OWE-6220,OWE-6221,OWE-6222,OWE-6223,OWE-6224,OWE-6225,OWE-6226,OWE-6227,OWE-6228,OWE-6229,OWE-6230,OWE-6231,OWE-6232,OWE-6233,OWE-6234,OWE-6235,OWE-6236,OWE-6237,OWE-6238,OWE-6239,OWE-6240,OWE-6241,OWE-6242,OWE-6243,OWE-6244,OWE-6245,OWE-6246,OWE-6247,OWE-6248,OWE-6249,OWE-6250,OWE-6251,OWE-6252,OWE-6253,OWE-6254,OWE-6255,OWE-6256,OWE-6257,OWE-6258,OWE-6259,OWE-6260,OWE-6261,OWE-6262,OWE-6263,OWE-6264,OWE-6265,OWE-6266,OWE-6267,OWE-6268,OWE-6269,OWE-6270,OWE-6271,OWE-6272,OWE-6273,OWE-6274,OWE-6275,OWE-6276,OWE-6277,OWE-6278,OWE-6279,OWE-6280,OWE-6281,OWE-6282,OWE-6283,OWE-6284,OWE-6285,OWE-6286,OWE-6287,OWE-6288,OWE-6289,OWE-6290,OWE-6291,OWE-6292,OWE-6293,OWE-6294,OWE-6295,OWE-6296,OWE-6297,OWE-6298,OWE-6299,OWE-6300,OWE-6301,OWE-6302,OWE-6303,OWE-6304,OWE-6305,OWE-6306,OWE-6307,OWE-6308,OWE-6309,OWE-6310,OWE-6311,OWE-6312,OWE-6313,OWE-6314,OWE-6315,OWE-6316,OWE-6317,OWE-6318,OWE-6319,OWE-6320,OWE-6321,OWE-6322,OWE-6323,OWE-6324,OWE-6325,OWE-6326,OWE-6327,OWE-6328,OWE-6329,OWE-6330,OWE-6331,OWE-6332,OWE-6333,OWE-6334,OWE-6335,OWE-6336,OWE-6337,OWE-6338,OWE-6339,OWE-6340,OWE-6341,OWE-6342,OWE-6343,OWE-6344,OWE-6345,OWE-6346,OWE-6347,OWE-6348,OWE-6349,OWE-6350,OWE-6351,OWE-6352,OWE-6353,OWE-6354,OWE-6355,OWE-6356,OWE-6357,OWE-6358,OWE-6359,OWE-6360,OWE-6361,OWE-6362,OWE-6363,OWE-6364,OWE-6365,OWE-6366,OWE-6367,OWE-6368,OWE-6369,OWE-6370,OWE-6371,OWE-6372,OWE-6373,OWE-6374,OWE-6375,OWE-6376,OWE-6377,OWE-6378,OWE-6379,OWE-6380,OWE-6381,OWE-6382,OWE-6383,OWE-6384,OWE-6385,OWE-6386,OWE-6387,OWE-6388,OWE-6389,OWE-6390,OWE-6391,OWE-6392,OWE-6393,OWE-6394,OWE-6395,OWE-6396,OWE-6397,OWE-6398,OWE-6399,OWE-6400	algebraic-topology,automata-and-languages,category-theory,causal-inference,chain-complexes,clifford-algebra,codes,coding-and-cryptography,combinatorial-geometry,computability,computational-complexity,contextuality,databases,differential-equations,differential-geometry,discrete-optimization,elementary-number-theory,enumeration,epistemology,finite-state-behavior,formal-verification,functional-analysis,game-theory,gauge-field-theory,general-relativity,geometry,graph-theory,graph-trees,group-theory,harmonic-analysis,higher-categories,inequalities,information-theory,lie-algebras,linear-algebra,logic,mechanized-proof,metric-completion,model-theory,monoidal-categories,number-theory,numerical-analysis,operads,operator-theory,optimization,order-theory,ordered-fields,probability,proof-theory,quantum-bases,quantum-channels,quantum-circuits,quantum-entanglement,quantum-field-theory,quantum-formalism,quantum-gravity,quantum-measurement,quantum-theory,real-analysis,relational-structures,rewriting,ribbon-categories,rings-and-algebras,scheduling,sets-and-relations,special-relativity,statistical-mechanics,statistics,topology,type-theory,universal-algebra,variational-calculus
+dag/derivations/README.md	derivations		no-direct-reference		
 dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md	derivations		direct-reference	OWE-3280,OWE-3281,OWE-4188,OWE-4189	enumeration,formal-verification,information-theory,linear-algebra,mechanized-proof,relational-structures
 dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz	derivations		no-direct-reference		
 dag/derivations/architecture_review/2026-11-13/evidence/anomalon_review_component_census/receipt.json	derivations		no-direct-reference		
@@ -20591,7 +20593,10 @@ dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.json	d
 dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.replay-2026-11-24.json	derivations		direct-reference	DER-24685,DER-24686,DER-24742,DER-24746,DER-24754,DER-24756,DER-24759,DER-24765,DER-24804,DER-24836	chain-complexes,enumeration,formal-verification,linear-algebra,probability,quantum-channels,rings-and-algebras
 dag/derivations/integration/agent3_grade_one_fixtures/evidence/source_layout/OriginalRationalGates.json	derivations		no-direct-reference		
 dag/derivations/integration/agent3_grade_one_fixtures/evidence/source_layout/OriginalTopology.json	derivations		no-direct-reference		
+dag/derivations/integration/agent3_grade_one_fixtures/evidence/source_layout_v2/original_rational_gates.json	derivations		no-direct-reference		
+dag/derivations/integration/agent3_grade_one_fixtures/evidence/source_layout_v2/original_topology.json	derivations		no-direct-reference		
 dag/derivations/integration/agent3_grade_one_fixtures/lakefile.toml	derivations		no-direct-reference		
+dag/derivations/integration/agent3_grade_one_fixtures/lakefile_original_hosts.toml	derivations		no-direct-reference		
 dag/derivations/integration/agent4_final_grade_one/Aliases.json	derivations		no-direct-reference		
 dag/derivations/integration/agent4_final_grade_one/Aliases.replay-2026-11-24.json	derivations		direct-reference	DER-34977,DER-34978,DER-34984,DER-34986,DER-34988,DER-36001,DER-36004,DER-36016,DER-36031,DER-36042,DER-36043,DER-36094,DER-36103,DER-36227,DER-36238,DER-36295,DER-36316,DER-36325,DER-36326,DER-36396	category-theory,chain-complexes,computability,enumeration,finite-state-behavior,formal-verification,graph-theory,group-theory,linear-algebra,logic,mechanized-proof,model-theory,order-theory,quantum-formalism,relational-structures,sets-and-relations,type-theory
 dag/derivations/integration/agent4_final_grade_one/Constructive.json	derivations		no-direct-reference		
@@ -20734,8 +20739,8 @@ dag/derivations/integration/evidence/lean_receipts/wdp_tolerance_holonomy_bound_
 dag/derivations/integration/evidence/lean_receipts/wdp_toric_code_small_surfaces_verification.compat-4.33.json	derivations		no-direct-reference		
 dag/derivations/integration/evidence/lean_receipts/wdp_toric_code_small_surfaces_verification.json	derivations		direct-reference	DER-205	chain-complexes,gauge-field-theory,quantum-theory
 dag/derivations/integration/evidence/lean_receipts/wdp_torsion_pairing_certificate_verification.json	derivations		direct-reference	DER-204	chain-complexes,linear-algebra,number-theory
-dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.compat-4.33.json	derivations		no-direct-reference		
-dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.json	derivations		direct-reference	DER-161	enumeration,graph-theory,logic
+dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.compat-4.33.json	derivations		direct-reference	DER-161	enumeration,graph-theory,logic
+dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.json	derivations		no-direct-reference		
 dag/derivations/integration/evidence/lean_receipts/wdp_tsirelson_operator_sos_verification.json	derivations		direct-reference	DER-257	contextuality,operator-theory,rings-and-algebras
 dag/derivations/integration/evidence/lean_receipts/wdp_walk_transport_covariance_verification.json	derivations		direct-reference	DER-198	category-theory,graph-theory,group-theory
 dag/derivations/integration/evidence/lean_receipts/wdp_z2_associator_verification.json	derivations		direct-reference	DER-206	chain-complexes,group-theory,monoidal-categories
@@ -22145,6 +22150,9 @@ dag/derivations/integration/verification/evidence/gated_execution_receipts/curre
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v20/test_f2_dyadic_schedules.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v20/test_f2_fundamental_calculus.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v20/test_f2_score_bounds.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v22/test_f2_dyadic_schedules.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v22/test_f2_fundamental_calculus.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v22/test_f2_score_bounds.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/attempts/test_f2_score_bounds_windows_lock.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/test_f2_dyadic_schedules.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/test_f2_fundamental_calculus.json	derivations		no-direct-reference		
@@ -22790,7 +22798,6 @@ dag/derivations/lggr/derivation_dag.json	derivations		no-direct-reference
 dag/derivations/lggr/omega_toolchain_axiom_delta.json	derivations		no-direct-reference		
 dag/derivations/lggr/provenance.json	derivations		no-direct-reference		
 dag/derivations/owe_05_occurrence_license/CLAIM_LEDGER.md	derivations		no-direct-reference		
-dag/derivations/owe_05_occurrence_license/PartnerWalkObservation.lean	derivations		no-direct-reference		
 dag/derivations/owe_05_occurrence_license/README.md	derivations		no-direct-reference		
 dag/derivations/owe_05_occurrence_license/campaign.md	derivations		no-direct-reference		
 dag/derivations/owe_05_occurrence_license/chart_gluing.md	derivations		no-direct-reference		
@@ -27179,6 +27186,7 @@ education/002_sn/_images/sn_20_autopoietic_reflection.svg	education		no-direct-r
 education/002_sn/_images/sn_21_discrete_4d_regge_curvature.svg	education		no-direct-reference		
 education/002_sn/code/README.md	education		no-direct-reference		
 education/002_sn/code/__init__.py	education		no-direct-reference		
+education/002_sn/code/check_mirror_witnesses.py	education		no-direct-reference		
 education/002_sn/code/check_sn.py	education		no-direct-reference		
 education/002_sn/code/sn_applications.py	education		no-direct-reference		
 education/002_sn/code/sn_audit.py	education		no-direct-reference		
@@ -27194,6 +27202,73 @@ education/002_sn/code/tests/test_sn_grammar.py	education		no-direct-reference
 education/002_sn/code/tests/test_sn_realizations.py	education		no-direct-reference		
 education/002_sn/code/tests/test_sn_verification.py	education		no-direct-reference		
 education/002_sn/curriculum.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/README.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/erasure_audit.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/grh_erasure_prompt.txt	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/lean_build.txt	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/licenses/grh-lean/LICENSE	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/licenses/grh-lean/NOTICE	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/prompt_4_with_context.txt	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/prompt_6_with_context.txt	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/prompts.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/python_check.txt	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/receipts.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_1.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_1.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_1.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_2.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_2.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_2.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_3.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_3.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_3.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_4.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_4.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_4.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_4_context.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_4_context.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_4_context.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_5.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_5.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_5.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_6.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_6.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_6.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_6_context.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_6_context.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_6_context.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_grh_erasure.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_grh_erasure.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_grh_erasure.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_1.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_1.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_1.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_2.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_2.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_2.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_3.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_3.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_3.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_4.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_4.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_4.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_4_context.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_4_context.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_4_context.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_5.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_5.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_5.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_6.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_6.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_6.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_6_context.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_6_context.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_6_context.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_grh_erasure.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_grh_erasure.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_grh_erasure.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/supplied_fugu_max.txt	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/verification.json	education		no-direct-reference		
 education/002_sn/docs/off_image_refusal_note.md	education		no-direct-reference		
 education/002_sn/domains/README.md	education		no-direct-reference		
 education/002_sn/domains/databases/s21_topological_query.md	education		no-direct-reference		
@@ -27204,6 +27279,7 @@ education/002_sn/domains/protocols/s24_session_types.md	education		no-direct-ref
 education/002_sn/grammar/sn.ebnf	education		no-direct-reference		
 education/002_sn/grammar/sn_conformance_cases.json	education		no-direct-reference		
 education/002_sn/grammar/sn_guide.md	education		no-direct-reference		
+education/002_sn/lean4/MirrorWitnessTransport.lean	education		no-direct-reference		
 education/002_sn/lean4/SnCarrier.lean	education		no-direct-reference		
 education/002_sn/lean4/SnOffImage.lean	education		no-direct-reference		
 education/002_sn/lean4/SnSyntax.lean	education		no-direct-reference		
@@ -30155,6 +30231,7 @@ experiments/authorization_incompleteness/evidence/reconstructed/lean-toolchain	e
 experiments/authorization_incompleteness/evidence/replay_results/recompute_report.json	experiments		no-direct-reference		
 experiments/authorization_incompleteness/evidence/tools/recompute.py	experiments		no-direct-reference		
 experiments/authorization_incompleteness/goals.yaml	experiments		no-direct-reference		
+experiments/authorization_incompleteness/paper.md	experiments		no-direct-reference		
 experiments/authorization_incompleteness/proof_program.md	experiments		no-direct-reference		
 experiments/authorization_incompleteness/seal_derivation_series.md	experiments		no-direct-reference		
 experiments/chalmers/README.md	experiments		no-direct-reference		
@@ -30641,6 +30718,13 @@ experiments/isp-hilbert-spaces/comparator.json	experiments		no-direct-reference
 experiments/isp-hilbert-spaces/lake-manifest.json	experiments		no-direct-reference		
 experiments/isp-hilbert-spaces/lakefile.toml	experiments		no-direct-reference		
 experiments/isp-hilbert-spaces/lean-toolchain	experiments		no-direct-reference		
+experiments/isp-hilbert-spaces/omega-edition/README.md	experiments		no-direct-reference		
+experiments/isp-hilbert-spaces/omega-edition/build.py	experiments		no-direct-reference		
+experiments/isp-hilbert-spaces/omega-edition/check_1912.py	experiments		no-direct-reference		
+experiments/isp-hilbert-spaces/omega-edition/check_fourier.py	experiments		no-direct-reference		
+experiments/isp-hilbert-spaces/omega-edition/mub-forced-cap-two-page-proof.pdf	experiments		no-direct-reference		
+experiments/isp-hilbert-spaces/omega-edition/paper-with-mub.pdf	experiments		no-direct-reference		
+experiments/isp-hilbert-spaces/omega-edition/witnesses.tex	experiments		no-direct-reference		
 experiments/isp-hilbert-spaces/paper.pdf	experiments		no-direct-reference		
 experiments/isp-hilbert-spaces/paper.tex	experiments		no-direct-reference		
 experiments/isp-hilbert-spaces/scripts/PrintAxioms.lean	experiments		no-direct-reference		
@@ -30970,6 +31054,46 @@ experiments/mub_derivations/kits/one-equator-three-axes/manifest.json	experiment
 experiments/mub_derivations/kits/one-equator-three-axes/proofs/T1-center-proof.zip	experiments		no-direct-reference		
 experiments/mub_derivations/kits/one-equator-three-axes/provenance/component-checksums.json	experiments		no-direct-reference		
 experiments/mub_derivations/kits/one-equator-three-axes/verify.py	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/README.md	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/audit.json	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/audit.py	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/fixed-cap.jsonl	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/fixed_cap.py	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graph_check.rs	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/0000.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/0001.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/0010.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/0011.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/0100.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/0101.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/0110.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/0111.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/1000.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/1001.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/1010.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/1011.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/1100.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/1101.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/1110.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/1111.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/parent.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/seed-1912-pad-7.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/seed-1912.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/seed-2206-pad-7.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/seed-2206.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/seed-2343-pad-7.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs/seed-2343.json.gz	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/leaf-projection.json	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/leaf_projection.py	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/neighbors-expanded.jsonl	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/neighbors.jsonl	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/one-page.md	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/parent.jsonl	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/seed2312.jsonl	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/side-bridge.json	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/side_bridge.py	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/signoffs.sql	experiments		no-direct-reference		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/try_projection.py	experiments		no-direct-reference		
 experiments/mub_derivations/lean4/.gitignore	experiments		no-direct-reference		
 experiments/mub_derivations/lean4/MUB/AgreementMargin.lean	experiments		no-direct-reference		
 experiments/mub_derivations/lean4/MUB/BraPerturbation.lean	experiments		no-direct-reference		
@@ -70243,6 +70367,20 @@ fm/lean/Archive/Tfqm/Imported/WitnessedDifferenceProgramme/GenesisIncidence.lean
 fm/lean/Archive/Tfqm/Integration/GleasonBuildInputs/lakefile.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Attachment.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AttestationControls.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Authorization/AuthIncompleteness.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Authorization/AuthIncompleteness/.gitattributes	lean		no-direct-reference		
+fm/lean/Authorization/AuthIncompleteness/Core.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Authorization/AuthIncompleteness/DirectTM.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Authorization/AuthIncompleteness/Externality.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Authorization/AuthIncompleteness/PDBridge.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Authorization/AuthIncompleteness/PDModels.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Authorization/AuthIncompleteness/Replay.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Authorization/AuthIncompleteness/TapeControl.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Authorization/AuthIncompleteness/Terminal.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Authorization/AuthIncompleteness/TokenCode.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AutonomousStepping.lean	lean	pascal-case	no-direct-reference		
 fm/lean/BasePathCodes.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Beginning.lean	lean	pascal-case	no-direct-reference		
@@ -252238,7 +252376,7 @@ fm/lean/Math/ProjectionObstruction/DualWitness/GeneralCertificate.lean	lean	pasc
 fm/lean/Math/ProjectionObstruction/DualWitness/LinearCertificates.lean	lean	pascal-case	direct-reference	DER-202	formal-verification,linear-algebra,optimization
 fm/lean/Math/ProjectionObstruction/DualWitness/WeakDuality.lean	lean	pascal-case	direct-reference	TFQ-0326	chain-complexes,optimization
 fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap.lean	lean	pascal-case	direct-reference	TFQ-0003,TFQ-0320,TFQ-0321	chain-complexes,elementary-number-theory,optimization,relational-structures
-fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap/TwoComplexes.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap/TwoComplexes.lean	lean	pascal-case	direct-reference	TFQ-0003	chain-complexes,optimization
 fm/lean/Math/ProjectionObstruction/Factorization/AuthorizationBoundary.lean	lean	pascal-case	direct-reference	TFQ-0319,TFQ-0323,TFQ-0324,TFQ-0325	category-theory,formal-verification,sets-and-relations
 fm/lean/Math/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkReport.lean	lean	pascal-case	no-direct-reference		
@@ -261395,6 +261533,7 @@ fm/lean/U1/GenesisRealization.lean	lean	pascal-case	no-direct-reference
 fm/lean/U1/GenesisRoster.lean	lean	pascal-case	no-direct-reference		
 fm/lean/U1/LocalContactWarrant.lean	lean	pascal-case	no-direct-reference		
 fm/lean/U1/PartialObservation.lean	lean	pascal-case	no-direct-reference		
+fm/lean/U1/PartnerWalkObservation.lean	lean	pascal-case	no-direct-reference		
 fm/lean/U1/PassageReadings.lean	lean	pascal-case	no-direct-reference		
 fm/lean/U1/PrimDiff.lean	lean	pascal-case	no-direct-reference		
 fm/lean/U1/PrimitiveCore.lean	lean	pascal-case	no-direct-reference		
@@ -261522,20 +261661,6 @@ lean4/AlphaEngine/Phases.lean	lean	pascal-case	no-direct-reference
 lean4/AlphaEngineAxioms.lean	lean	pascal-case	no-direct-reference		
 lean4/Atpu/AtpuC5Census.lean	lean	pascal-case	no-direct-reference		
 lean4/Atpu/AtpuC5Circuit.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/.gitattributes	lean		no-direct-reference		
-lean4/AuthIncompleteness/Core.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/DirectTM.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/Externality.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/GlobalLift.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/MathlibBridge.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/PDBridge.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/PDModels.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/Replay.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/TapeControl.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/TapeTransition.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/Terminal.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/TokenCode.lean	lean	pascal-case	no-direct-reference		
 lean4/AutoP/AutoPFinite/Boundary.lean	lean	pascal-case	no-direct-reference		
 lean4/AutoP/AutoPFinite/Core.lean	lean	pascal-case	no-direct-reference		
 lean4/AutoP/AutoPFinite/Relations.lean	lean	pascal-case	no-direct-reference		

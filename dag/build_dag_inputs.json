@@ -314,6 +314,10 @@
       "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_dual_witness_zero_gap_verification.json"
     ],
     [
+      "ProjectionObstruction.DualWitness.ZeroGap.TwoComplexes",
+      "dag/v2/receipts/genesis_evidence_review/two_complexes_lean.json"
+    ],
+    [
       "ProjectionObstruction.Factorization.AuthorizationBoundary",
       "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_authorization_boundary_verification.json"
     ],
@@ -927,7 +931,7 @@
     ],
     [
       "WitnessedDifference.TseitinParity",
-      "dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.compat-4.33.json"
     ],
     [
       "WitnessedDifference.EvaluatorGluingDefect",
@@ -2266,18 +2270,21 @@
     },
     {
       "id": "TFQ-0520",
+      "previous_relation": "motivates_bridge",
+      "lean_only": true,
       "filename": "tfq_0520_sn_postnikov_refusal.md",
       "lean_mod": "WitnessedDifference.WdpBatch8",
       "py_mod": "code/python/src/wdp/genesis_and_sn.py",
       "title": "sn-postnikov-refusal",
-      "ctx": "The sequence S(n) cannot be interpreted as the Postnikov truncation tower of a single topological space.",
-      "narrowest": "Postnikov towers preserve $\\pi_0$; differing $\\pi_0$ between $S(0)$ and $S(1)$ refutes the Postnikov tower hypothesis.",
+      "ctx": "The declared finite S(n) count is 0 at stage 0 and 1 at stage 1, so no natural number equals it at every stage. At fixed stage the declared count is independent of the separately supplied depth.",
+      "narrowest": "A Postnikov comparison requires a topological realization whose component counts agree with this code and a fixed-space tower preserving those counts.",
       "code": "PGW-SN-POSTNIKOV-REFUSAL",
       "uuid": "e3ff16d7-f5d8-5b58-983b-34d9b2631e2b",
       "status": "SOURCE_RECORD"
     },
     {
       "id": "TFQ-0381",
+      "previous_relation": "motivates_bridge",
       "filename": "tfq_0381_cost_two_first_separation.md",
       "lean_mod": "WitnessedDifference.WdpBatch8",
       "py_mod": "code/python/src/wdp/genesis_and_sn.py",
@@ -2330,7 +2337,7 @@
       "id": "TFQ-0003",
       "filename": "tfq_0003_finite_obstruction_calculus_on_a_declared_carrier.md",
       "title": "finite-obstruction-calculus-on-a-declared-carrier",
-      "lean_module": "ProjectionObstruction.DualWitness.ZeroGap",
+      "lean_module": "ProjectionObstruction.DualWitness.ZeroGap.TwoComplexes",
       "parents": [
         "TFQ-0002"
       ],
@@ -2340,7 +2347,7 @@
       ],
       "uuid": "da17a26b-624d-5a88-9183-1ef5a3ddf622",
       "status": "OPEN_OBLIGATION",
-      "statement": "On a declared finite complex X, the quotient obstruction distance Phi_1([H]) = min_T ||H - d_0 T||_{1,w} evaluates to 2 on the triangle with H=(1,1,0) and to 1 on the unfilled 4-cycle, with exact duality gap zero.",
+      "statement": "For unit edge weights and integer vertex gauges, the least residual mass is 2 on the filled triangle with edges (01,12,02) and cochain (1,1,0), and 1 on the unfilled cycle with edges (01,12,23,30) and cochain (1,0,0,0). Both minima are attained. The exact rational Rust fixture checks a zero-gap certificate for each complex.",
       "python_oracle": "code/python/src/po/core.py"
     },
     {

@@ -2806,7 +2806,7 @@
     {
       "module": "WitnessedDifference.TseitinParity",
       "source": "lean4/WitnessedDifference/TseitinParity.lean",
-      "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.json",
+      "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.compat-4.33.json",
       "theorems_checked": 25,
       "allowed_axioms": [
         "Quot.sound",
@@ -10237,6 +10237,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "ProjectionObstruction.DualWitness.ZeroGap.TwoComplexes",
+      "source": "fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap/TwoComplexes.lean",
+      "receipt": "dag/v2/receipts/genesis_evidence_review/two_complexes_lean.json",
+      "theorems_checked": 38,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -10929,7 +10939,7 @@
         "N12",
         "N33"
       ],
-      "statement": "Under swap-equivariant access on S2Bool, internal observation-only procedures give identical outputs on both slots, whereas external referent-indexed identity queries distinguish them; symmetry-preserving multi-element offers avoid single-choice collapse on Fin 3.",
+      "statement": "The one-referent and two-referent assignments to the same two Bool presentations have the same accessible relation table and different referent-identity answers. No deterministic decoder of that table answers both correctly. Given decidable equality on the extra observation type, the enhanced report permits a correct decoder exactly when the added observation distinguishes those two assignments.",
       "artifacts": {
         "lean_file": "lean4/MirrorNonIdentification.lean",
         "lean_theorems": [
@@ -10984,9 +10994,10 @@
       ],
       "defines_terms": [],
       "claim_alignment": {
-        "status": "MISMATCH",
-        "reviewed": "2026-11-17",
-        "note": "The statement says internal observation-only procedures give identical outputs on both slots. The recorded theorems compare two supplied models of one presentation pair, one referent or two (atlas, Gaps in the evidence). Not restated in this pass."
+        "status": "MATCHED",
+        "reviewed": "2026-12-04",
+        "note": "mirror_non_identification excludes a correct decoder of the shared table for the two assignments. extra_observation_completion gives the criterion for an added value. The constant Unit projection also refutes descent of presentation difference.",
+        "reviewed_statement_sha256": "7f864508688625286c78816396954c44cc3ba3a177f76319c141b2645b24d19d"
       }
     },
     {
@@ -18449,6 +18460,12 @@
         "recorded": "2026-11-13",
         "previous_statement": "Observer completion measures the dimensional expansion required when an observer must simultaneously reconstruct realization states and quotient repair classes. Joint completion dimension equals $\\dim(R + B_1) - \\dim((R \\cap B_1) \\cap \\ker O_0)$.",
         "finding": "The previous statement's formula dim(R + B_1) - dim((R cap B_1) cap ker O_0) is not the conclusion of any cited theorem. sharp_observer_completion_formula_gen_wdp_70 is about dim(R cap B_1) - dim((R cap B_1) cap ker O_0) and assumes attainment (hAttained). The joint lower bound is sharp_joint_completion_lower_bound. The previous formula is kept here as an unsupported claim."
+      },
+      "claim_alignment": {
+        "status": "MATCHED",
+        "reviewed": "2026-12-04",
+        "note": "The current statement records the supplied dimension hypotheses, three lower bounds, the gap identity, and the intersection formula conditional on attainment. The historical sum-space formula stays in the discrepancy record.",
+        "reviewed_statement_sha256": "bce52738a08fa751f6151e730b31d937e67416962a2cdadaf77efbf80c15be8d"
       }
     },
     {
@@ -20971,9 +20988,9 @@
       "claim_type": "SOURCE_RECORD",
       "bucket": "DERIVED",
       "layer": "6_WDP_CANONICAL_CHAPTER",
-      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "status_detail": "LEAN4_VERIFIED",
       "title": "Sn Postnikov Refusal",
-      "statement": "The sequence S(n) cannot be interpreted as the Postnikov truncation tower of a single topological space. Postnikov towers preserve $\\pi_0$; differing $\\pi_0$ between $S(0)$ and $S(1)$ refutes the Postnikov tower hypothesis.",
+      "statement": "The declared finite S(n) count is 0 at stage 0 and 1 at stage 1, so no natural number equals it at every stage. At fixed stage the declared count is independent of the separately supplied depth. A Postnikov comparison requires a topological realization whose component counts agree with this code and a fixed-space tower preserving those counts.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -20996,7 +21013,6 @@
         "closed_baseline_reading_l_and_f_tree_census",
         "all_branches_terminate_iff_zero_cut_or_open"
       ],
-      "rust_module": "code/rust/src/wdp/genesis_and_sn.rs",
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/WdpBatch8.lean",
         "lean_module": "WitnessedDifference.WdpBatch8",
@@ -21014,10 +21030,7 @@
           "closed_baseline_reading_l_and_f_tree_census",
           "all_branches_terminate_iff_zero_cut_or_open"
         ],
-        "rust_checks": [
-          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0520_sn_postnikov_refusal.md"
@@ -21315,7 +21328,7 @@
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Finite Obstruction Calculus On A Declared Carrier",
-      "statement": "On a declared finite complex X, the quotient obstruction distance Phi_1([H]) = min_T ||H - d_0 T||_{1,w} evaluates to 2 on the triangle with H=(1,1,0) and to 1 on the unfilled 4-cycle, with exact duality gap zero.",
+      "statement": "For unit edge weights and integer vertex gauges, the least residual mass is 2 on the filled triangle with edges (01,12,02) and cochain (1,1,0), and 1 on the unfilled cycle with edges (01,12,23,30) and cochain (1,0,0,0). Both minima are attained. The exact rational Rust fixture checks a zero-gap certificate for each complex.",
       "research_map_refs": [
         "N08",
         "RT-03"
@@ -21324,25 +21337,27 @@
         "S0_lean_core_host"
       ],
       "defines_terms": [],
-      "lean_module": "ProjectionObstruction.DualWitness.ZeroGap",
+      "lean_module": "ProjectionObstruction.DualWitness.ZeroGap.TwoComplexes",
       "lean_theorems": [
-        "zero_gap_identity",
-        "certificate_optimality",
-        "triangle_witness_is_cocycle",
-        "triangle_weak_duality",
-        "triangle_certificate_optimal"
+        "phi1_lower",
+        "phi1_attained",
+        "sample_phi1",
+        "phi1Cycle_lower",
+        "phi1Cycle_attained",
+        "cycle_signature"
       ],
-      "rust_module": "code/rust/src/po/core_types.rs",
+      "rust_module": "code/rust/po/finite_signature.rs",
       "artifacts": {
-        "lean_file": "fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap.lean",
-        "lean_module": "ProjectionObstruction.DualWitness.ZeroGap",
-        "receipt_json": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_dual_witness_zero_gap_verification.json",
+        "lean_file": "fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap/TwoComplexes.lean",
+        "lean_module": "ProjectionObstruction.DualWitness.ZeroGap.TwoComplexes",
+        "receipt_json": "dag/v2/receipts/genesis_evidence_review/two_complexes_lean.json",
         "lean_theorems": [
-          "zero_gap_identity",
-          "certificate_optimality",
-          "triangle_witness_is_cocycle",
-          "triangle_weak_duality",
-          "triangle_certificate_optimal"
+          "phi1_lower",
+          "phi1_attained",
+          "sample_phi1",
+          "phi1Cycle_lower",
+          "phi1Cycle_attained",
+          "cycle_signature"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
@@ -21351,12 +21366,20 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0003_finite_obstruction_calculus_on_a_declared_carrier.md"
+        ],
+        "lean_files": [
+          "fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap.lean"
+        ],
+        "rust_modules": [
+          "code/rust/po/finite_signature.rs",
+          "code/rust/po/dual_certifier.rs"
         ]
       },
       "claim_alignment": {
-        "status": "MISMATCH",
-        "reviewed": "2026-11-17",
-        "note": "The statement gives Phi_1 = 2 on the triangle with H = (1,1,0). The recorded module ZeroGap works the unit defect (1,0,0) on the cyclically oriented triangle with circulation 1 (atlas, Gaps in the evidence). Not restated in this pass."
+        "status": "MATCHED",
+        "reviewed": "2026-12-04",
+        "note": "TwoComplexes supplies both lower bounds and attainments under the written edge and gauge conventions. The Rust fixture checks exact zero-gap certificates on the same data. ZeroGap uses a separate cyclic triangle.",
+        "reviewed_statement_sha256": "73ba49cf1eeb323c13cfb57781a186537083727c92aeab913800dd4affe3c083"
       }
     },
     {
@@ -35645,7 +35668,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/TseitinParity.lean",
         "lean_module": "WitnessedDifference.TseitinParity",
-        "receipt_json": "dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.json",
+        "receipt_json": "dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.compat-4.33.json",
         "lean_theorems": [
           "val_le",
           "sum_map_add",
@@ -180283,8 +180306,8 @@
     {
       "from": "TFQ-0516",
       "to": "TFQ-0520",
-      "kind": "derives",
-      "note": "Wave 1 WDP progression derives TFQ-0520 from TFQ-0516."
+      "kind": "motivates_bridge",
+      "note": "Wave 1 reading order connects TFQ-0516 to TFQ-0520. These results have independent proof evidence."
     },
     {
       "from": "OWE-01",
@@ -180295,8 +180318,8 @@
     {
       "from": "TFQ-0520",
       "to": "TFQ-0381",
-      "kind": "derives",
-      "note": "Wave 1 WDP progression derives TFQ-0381 from TFQ-0520."
+      "kind": "motivates_bridge",
+      "note": "Wave 1 reading order connects TFQ-0520 to TFQ-0381. These results have independent proof evidence."
     },
     {
       "from": "OWE-01",
@@ -243886,9 +243909,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2096 derived results (checked by 23623 constructive Lean 4.33.0 theorems across 968 modules with 100% theorem coverage and Rust check programs), 2696 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph that records 2096 derived results, 2696 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions. The registered Lean inventory records 23661 theorem checks across 969 modules. Rust checks are recorded on their associated nodes.",
     "does_not_support": "Any claim that the 1352 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4802-node derivation DAG is explicitly typed as DERIVED (2096), OWED (2696), or IMAGINED (10), all 23623 theorems across 968 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "narrowest_defensible_claim": "The DAG types the 4802 nodes as DERIVED (2096), OWED (2696), or IMAGINED (10). The Lean inventory records 23661 theorem checks across 969 modules. Each node's statement, terms, and linked receipts determine what the evidence supports.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

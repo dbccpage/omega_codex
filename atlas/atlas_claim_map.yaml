@@ -20539,9 +20539,11 @@ claims:
 
   - claim_id: DER-04
     claim_name: Mirror Non-Identification and Internal-vs-External Asymmetry
-    claim_text: Under swap-equivariant access on S2Bool, internal observation-only procedures give identical outputs on
-      both slots, whereas external referent-indexed identity queries distinguish them; symmetry-preserving multi-element
-      offers avoid single-choice collapse on Fin 3.
+    claim_text: >-
+      The one-referent and two-referent assignments to the same two Bool presentations have the same accessible
+      relation table and different referent-identity answers. No deterministic decoder of that table answers both
+      correctly. Given decidable equality on the extra observation type, the enhanced report permits a correct
+      decoder exactly when the added observation distinguishes those two assignments.
     ledger_kind: node_entry
     ledger_lines: 1374-1378
     ledger_status: LEAN4_AND_RUST_VERIFIED
@@ -23935,8 +23937,10 @@ claims:
 
   - claim_id: TFQ-0003
     claim_name: Finite Obstruction Calculus On A Declared Carrier
-    claim_text: On a declared finite complex X, the quotient obstruction distance Phi_1([H]) = min_T ||H - d_0 T||_{1,w}
-      evaluates to 2 on the triangle with H=(1,1,0) and to 1 on the unfilled 4-cycle, with exact duality gap zero.
+    claim_text: >-
+      For unit edge weights and integer vertex gauges, the least residual mass is 2 on the filled triangle with edges
+      (01,12,02) and cochain (1,1,0), and 1 on the unfilled cycle with edges (01,12,23,30) and cochain (1,0,0,0).
+      Both minima are attained. The exact rational Rust fixture checks a zero-gap certificate for each complex.
     ledger_kind: node_entry
     ledger_lines: 4050-4054
     ledger_status: LEAN4_AND_RUST_VERIFIED

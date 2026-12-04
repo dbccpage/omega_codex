@@ -60,7 +60,7 @@ observational collapse. Matching the number 2 does not identify these objects.
 There is no demonstrated sequence of licensed lifts from MSS-0 to MSS-100.
 
 Supplying the literal `<>` in the canonical primitive regime does not admit a
-carrier datum. The [WDP construction supplement](/atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/derivations/genesis_construction.md)
+carrier datum. The [WDP construction supplement](../../atlas/archive/001_witnessed_difference_programme/docs/01_substantiated/derivations/genesis_construction.md)
 records an executable continuation with separate admissions and an explicit
 simplicial interpretation. That construction does not reopen the frozen source
 experiment or turn atlas headings into source discoveries.

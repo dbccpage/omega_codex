@@ -12,11 +12,11 @@ interface need not erase the differences among those profiles.
 
 ## Reuse the compiler and contract estate
 
-The [AutoP grammar](../../../../omega_simplex_autop/grammar/atp_grammar.ebnf) already declares structures,
+The [AutoP grammar](../../../../experiments/omega_simplex_autop/grammar/atp_grammar.ebnf) already declares structures,
 transformations, witnesses and obligations and labels future constructs.
-Its proof bodies are opaque. The [compiler root](../../../../omega_engine/crates_rs/auto_p/lib.rs)
+Its proof bodies are opaque. The [compiler root](../../../../code/rust/autop/auto_p/lib.rs)
 also labels several deleted-subsystem stubs. The
-[Proof-Carrying Topological IR](../../../../omega_engine/crates_rs/auto_p/compiler/ptir.rs)
+[Proof-Carrying Topological IR](../../../../code/rust/autop/auto_p/compiler/ptir.rs)
 already carries nodes, proof hashes and dual-witness flags. Those fields refer
 to evidence; a hash authenticates supplied bytes, and a conjunction of supplied
 flags is not independent mathematical verification. A production profile needs
@@ -60,7 +60,7 @@ general proof backend for HoTT or arbitrary mathematical statements.
 The first complete milestone is: one versioned contract through AutoP/PTIR,
 SQL storage and queries, an actual native certificate check, independent replay,
 and rejection of altered data or an incompatible reconstruction claim. The selected milestone is now delivered by the
-[native/SQL presentation](/atlas/archive/001_witnessed_difference_programme/docs/01_substantiated/sql_normal_form_presentation.md) and its
+[native/SQL presentation](../../../../atlas/archive/001_witnessed_difference_programme/docs/01_substantiated/sql_normal_form_presentation.md) and its
 [normal form standards](../../../../normal_forms/normal_forms_schema.sql). Eight native and
 twenty-two actual compiler/SQLite checks pass. It admits immutable text sets,
 FDs and binary splits, separately reporting BCNF, lossless join and dependency
@@ -101,5 +101,5 @@ is a second actual domain using the same interface with preservation evidence. F
 kernel or a universal claim about twenty disciplines should wait until those
 paths show which abstractions are actually shared. The
 [Genesis/WDP crosswalk](../wdp_integration.md) and
-[native owner map](/atlas/archive/001_witnessed_difference_programme/docs/01_substantiated/native_owner_decomposition.md) keep the central reference connected
+[native owner map](../../../../atlas/archive/001_witnessed_difference_programme/docs/01_substantiated/native_owner_decomposition.md) keep the central reference connected
 to its current implementations.

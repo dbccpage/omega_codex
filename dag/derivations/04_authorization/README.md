@@ -1,5 +1,9 @@
 # Stage 04 · Authorization Boundary & Non-Impersonation Records
 
+<!-- markdownlint-configure-file { "MD013": false } -->
+
+The [authorization paper](../../../experiments/authorization_incompleteness/paper.md) relates these chapter records to the finite report and replay models, the terminalization theorem, and the computability results.
+
 - **Folder Path**: `dag/derivations/04_authorization/`
 - **Place in the Derivation**: Rung 3–4 (Authority firewall, four-stage authorization pipeline, and TFQM Stage 04 records)
 - **Canonical Reading Entry**: [`dag/derivations/04_authorization/tfq_0327_keep_proposal_spaces_and_reporting_alphabets_separate_from_the_unjoined.md`](tfq_0327_keep_proposal_spaces_and_reporting_alphabets_separate_from_the_unjoined.md)
@@ -19,21 +23,21 @@ Across `14` tracked files in `dag/derivations/04_authorization/` (prior to addin
 ### Role Breakdown
 
 | Role | File Count |
-|---|---|
+| --- | --- |
 | `derivation_text` | 3 |
 | `historical_archive` | 11 |
 
 ### Edition Breakdown
 
 | Edition | File Count |
-|---|---|
+| --- | --- |
 | `active_codex` | 3 |
 | `tfqm_pinned` | 11 |
 
 ### File DAG Status Breakdown
 
 | File DAG Status | File Count |
-|---|---|
+| --- | --- |
 | `SUPPORT_ARTIFACT` | 3 |
 | `TFQM_STAGE_RECORD` | 11 |
 

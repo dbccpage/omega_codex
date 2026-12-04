@@ -157,12 +157,16 @@ pub fn map_repo_python(root: &Path, py: &str) -> Result<Option<String>, String> 
     match parts.as_slice() {
         ["scripts", file] => {
             let Some(name) = stem(file) else { return Ok(None) };
-            let crates = check_crates(root);
-            let bin = find_unique(root, crates.iter().map(|c| format!("code/rust/src/checks/{c}/src/bin/{name}.rs")))?;
-            match bin {
-                Some(b) => Ok(Some(b)),
-                // a library script: the module of the same name
-                None => find_unique(root, crates.iter().map(|c| format!("code/rust/src/checks/{c}/src/{name}.rs"))),
+            let current = crate_names(&root.join(CHECKS));
+            let former = crate_names(&root.join(FORMER_CHECKS));
+            let lookup = |suffix: &str| {
+                let current_paths = current.iter().map(|c| format!("{CHECKS}/{c}{suffix}/{name}.rs"));
+                let former_paths = former.iter().map(|c| format!("{FORMER_CHECKS}/{c}/src{suffix}/{name}.rs"));
+                find_unique(root, current_paths.chain(former_paths))
+            };
+            match lookup("/bin")? {
+                Some(bin) => Ok(Some(bin)),
+                None => lookup(""),
             }
         }
         ["tests", file] => {

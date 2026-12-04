@@ -124,7 +124,7 @@
     "comparison": {
       "basis": "shared-lean-declarations",
       "dag_id": "TFQ-0520",
-      "statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44"
+      "statement_sha256": "6d53aa5ef0322d4c35ad29786696e321907d2221fb7c0ae269a1c4feede16ba5"
     },
     "rationale": "The claimed matrix realification concerns multiplication and adjoints. The registered Lean declarations act on an integer Gaussian coordinate pair via a 2 by 2 block. They do not give the full rational 4 by 4 matrix map described in the DAG.",
     "reviewed_statement_sha256": "f4891545ba7297dd191caf78d9a7ff015c885de7bab91ff8845cc2c7ca74f725",

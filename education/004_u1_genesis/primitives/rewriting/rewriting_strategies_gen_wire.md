@@ -491,7 +491,7 @@ In accordance with the workspace Claim Hygiene Rule, the claims supported by thi
 
 ## 8. Pilot Grounding & Ingress Rewrite Integration (Rewrite 08)
 
-In the empirical benchmark harness [`omega_engine_pfp/tests/pilot_0000000`](../../../../omega_engine_pfp/tests/pilot_0000000), Genesis metatheoretic admission and candidate stream syntax is evaluated as Ingress Dialect `rewrite_08` (`seed_rewrite_08.yaml` and `p_star_rewrite_08.yaml`):
+In the empirical benchmark harness [PFP dialect-sweep pilot](../../../../experiments/pfp/workflows/wf06_dialect_sweep/pilots/pilot_0000000), Genesis metatheoretic admission and candidate stream syntax is evaluated as Ingress Dialect `rewrite_08` (`seed_rewrite_08.yaml` and `p_star_rewrite_08.yaml`):
 
 ```text
 delta<NewDatum;NewDatum;NewForm(1);NewForm(2);NewInst(1,[1,2]);NewInst(2,[3,1]);NewRuleAll(1)>

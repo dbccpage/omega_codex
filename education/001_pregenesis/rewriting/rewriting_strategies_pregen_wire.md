@@ -8,9 +8,9 @@
 - [`Pre-Genesis Grammar Specification`](../grammar/pre_genesis.ebnf)
 - [`000_pre_genesis Strand Reference`](../README.md)
 - [`Pre-Genesis Results and Arguments`](../03_results_and_arguments.md)
-- [`Genesis Rewriting Strategies`](../../000_eschaton/001_genesis/rewriting/rewriting_strategies_gen_wire.md)
-- [`S(n) Wire Rewriting Strategies`](../../000_eschaton/002_s_n/rewriting/rewriting_strategies_sn_wire.md)
-- [`MSS-N Wire Rewriting Strategies`](../../000_eschaton/003_minimal_symbol_system_n_mssn/rewriting/rewriting_strategies_mssn_wire.md)
+- [`Genesis Rewriting Strategies`](../../004_u1_genesis/primitives/rewriting/rewriting_strategies_gen_wire.md)
+- [`S(n) Wire Rewriting Strategies`](../../002_sn/rewriting/rewriting_strategies_sn_wire.md)
+- [`MSS-N Wire Rewriting Strategies`](../../003_mssn/rewriting/rewriting_strategies_mssn_wire.md)
 
 ---
 

@@ -24,6 +24,6 @@ AuthorityEffect: None. Teaching milestone; no identity with an S(n) stage or MSS
 
 **Implementation or open obligation:** Native interchange is modulo the specified FarRel, not a strict higher-category claim.
 
-See the [current Genesis account](../genesis.md), [all-source crosswalk](../source_crosswalk.md), [selected families](../primitives/README.md) and [actual source adapters](../research_extension/docs/source_fidelity.md).
+See the [current Genesis account](../genesis.md), [all-source crosswalk](../source_crosswalk.md), [selected families](../primitives/README.md) and [source-adapter history](../_docs/genesis_research_and_level_engine_synthesis.md#2-executed-research-extension-genesis_primitivesresearch_extension).
 
 ![Traces and native swaps](../_images/genesis_11_trace_algebra_confluence.svg)

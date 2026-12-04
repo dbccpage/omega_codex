@@ -1,6 +1,8 @@
 # TFQM authorization proofs
 
-For every fixed natural-number input `n`, there is no total computable Boolean function that decides, for every Mathlib program code `c`, whether `Code.eval c n` halts. TFQM derives this from Mathlib's halting theorem. It also proves closure of computable Boolean decisions under precomposition with a computable reduction, transports the absence of a decider along such a reduction, and checks the identity reduction on halting. Applying the result to a different validity predicate requires its own computable reduction and both directions of predicate preservation. [Concrete Mathlib proofs](../../../../lean4/AuthIncompleteness/MathlibBridge.lean)
+<!-- markdownlint-configure-file { "MD013": false } -->
+
+For every fixed natural-number input `n`, there is no total computable Boolean function that decides, for every Mathlib program code `c`, whether `Code.eval c n` halts. TFQM derives this from Mathlib's halting theorem. It also proves closure of computable Boolean decisions under precomposition with a computable reduction, transports the absence of a decider along such a reduction, and checks the identity reduction on halting. Applying the result to a different validity predicate requires its own computable reduction and both directions of predicate preservation. [Concrete Mathlib proofs](../../../../fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean)
 
 ## Source and builds
 
@@ -18,7 +20,7 @@ elan run leanprover/lean4:v4.33.0 lake -d lean4/TfqmAuth/Omega build
 Lean checked the signatures and printed the axioms of all 84 explicit theorems in the twelve authorization modules and the quotient theorem in `Core`. The receipt includes each full signature. Lake reported two source warnings on 4.35.0, covering the deprecated `if_neg` spelling in the replay module and the older module syntax of the Mathlib bridge. [Declaration and file receipt](authorization_formal_verification.json)
 
 | Axioms reported by Lean 4.35 | Theorems |
-|---|---:|
+| --- | ---: |
 | None | 55 |
 | `propext` | 21 |
 | `propext`, `Quot.sound` | 5 |
@@ -40,6 +42,6 @@ Nine comparison theorems use no axioms. The transported quotient-equality theore
 
 ## Historical companion discrepancy
 
-All fourteen contract records bind the current source hashes. Twelve of thirteen documentation companions also match. The remaining companion describes the earlier ten-import root and binds its exact bytes at `01033518fe26f83c8298be8b1d4b353186d600c3`. The recovered root now imports eleven modules, including `PDBridge`. The receipt records the historical and current SHA-256 values and the eleven actual imports. [Original companion](../../../../governance/lean4/AuthIncompleteness.lean.doc.yaml) · [Current root](../../../../lean4/AuthIncompleteness.lean)
+All fourteen contract records bind the current source hashes. Twelve of thirteen documentation companions also match. The remaining companion describes the earlier ten-import root and binds its exact bytes at `01033518fe26f83c8298be8b1d4b353186d600c3`. The recovered root now imports eleven modules, including `PDBridge`. The receipt records the historical and current SHA-256 values and the eleven actual imports. [Original companion](../../../../governance/lean4/AuthIncompleteness.lean.doc.yaml) · [Current root](../../../../fm/lean/Authorization/AuthIncompleteness.lean)
 
 The [Stage 29 authorization records](computation_authorization.md) connect these proof results to their TFQM claim ledger, route inputs and six open obligations.

@@ -8,3 +8,4 @@ srcDir = "../../../../../atlas/archive/000_genesis/002_sn_mssn/lean4"
 
 [[lean_lib]]
 name = "DemandAndRecovery"
+srcDir = "../../../../../lean4/DerivationSources/Integration/Tfqm/Mssn"

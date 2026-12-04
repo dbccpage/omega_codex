@@ -33,12 +33,12 @@ last_verified: 2026-09-30
 > **Dated correction, 2026-10-01.** The descriptions and evidential labels below
 > are the historical pre-audit specification. Blanket full-fidelity, physical
 > emergence and advanced-target verification claims are withdrawn as evidence.
-> The [complete export inventory](../adversarial_verification/docs/primitive_inventory.md)
+> The [historical inventory summary](../_docs/genesis_research_and_level_engine_synthesis.md#1-adversarial-verification-genesis_primitivesadversarial_verification)
 > records fourteen defect families and historical-pin drift. Nine local Lean
 > theorems do not verify all these categories; a Python identity record is not
 > a HoTT proof, the old equivalence flag omits surjectivity/pointing, and the
 > general sheafification/quantum-Regge/curvature-contextuality bridges remain
-> unpaid. Use the [checked replacements](../adversarial_verification/README.md)
+> unpaid. Use the [historical audit summary](../_docs/genesis_research_and_level_engine_synthesis.md#1-adversarial-verification-genesis_primitivesadversarial_verification)
 > and their exact assumptions. Original source files remain unchanged.
 
 ## Executive Summary & Nineteen-Category Taxonomy

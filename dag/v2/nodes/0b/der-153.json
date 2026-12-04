@@ -82,7 +82,7 @@
       "target": "test:test_lggr_carrier_recovery"
     },
     {
-      "bound_sha256": "9c7366af2cb3809e05a4ffe3651578fff09c170775015bc78c718d47416e5895",
+      "bound_sha256": "47388838076aae96087b0a3a0d146b9a83c57e2c33b0e106f0fd5647adefd8cb",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs",
       "kind": "rust_check",

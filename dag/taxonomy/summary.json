@@ -1,5 +1,5 @@
 {
-  "dag_sha256_lf": "c8c0f0ada7356c26b77ad84b31f71425499f3a56f5cac9336128813857712a1d",
+  "dag_sha256_lf": "b6fec73c6511a4a13fb042c6617a9dfc1c6e1435aa87085636f74571a036774a",
   "canonical_nodes": 4802,
   "canonical_edges": 11231,
   "topic_review": {
@@ -12,34 +12,34 @@
     "priced-obligation-counterexample": 12,
     "recorded-correction": 2,
     "recorded-discharge": 674,
-    "shared-lean-declarations": 72
+    "shared-lean-declarations": 70
   },
   "file_index_by_resolution": {
     "missing-from-tree": 4,
     "source-digest-mismatch": 2,
-    "tracked": 4689,
+    "tracked": 4693,
     "verified-relocation": 79
   },
   "lean_receipt_source_bindings": {
     "relocated-source-and-digest-match": 104,
-    "source-digest-mismatch": 13,
-    "source-path-and-digest-match": 851
+    "source-digest-mismatch": 12,
+    "source-path-and-digest-match": 853
   },
   "estate_by_registration": {
     "atlas-archive/direct-reference": 37,
-    "atlas-archive/no-direct-reference": 9784,
+    "atlas-archive/no-direct-reference": 9785,
     "derivations/direct-reference": 2227,
-    "derivations/no-direct-reference": 9145,
+    "derivations/no-direct-reference": 9151,
     "education/direct-reference": 60,
-    "education/no-direct-reference": 2596,
+    "education/no-direct-reference": 2665,
     "experiments/direct-reference": 9,
-    "experiments/no-direct-reference": 39970,
-    "lean/direct-reference": 1178,
+    "experiments/no-direct-reference": 40018,
+    "lean/direct-reference": 1179,
     "lean/no-direct-reference": 192627,
     "lean/verified-relocation": 79,
     "normal-forms/no-direct-reference": 396,
-    "rust/direct-reference": 1156,
-    "rust/no-direct-reference": 4777
+    "rust/direct-reference": 1158,
+    "rust/no-direct-reference": 4775
   },
   "embedded_source_stage_context": {
     "tfqm": 609

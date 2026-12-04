@@ -1,0 +1,43 @@
+{
+  "authority_effect": "None",
+  "schema_version": "omega_codex.receipt_binding_updates/1",
+  "source_revision": "ce559d85f62f8bea08991f35923deaf247bf4707",
+  "updates": [
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v22/test_f2_fundamental_calculus.json",
+      "current_receipt_sha256": "87fcc5b82e1c96d02b688e8af3ed26a01ab90d0797a0f4960dac3118bf6659ff",
+      "execution_revision": "ce559d85f62f8bea08991f35923deaf247bf4707",
+      "node_id": "DER-9702",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_fundamental_calculus.json",
+      "previous_receipt_sha256": "154711fc0a6175ebcf97902050e09905065a066ba852f7c4bb3c3b33518f133a",
+      "reason": "The current lockfile and relocated Lean source registry are bound by the v22 input manifest and the fresh gated replay.",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v20/test_f2_fundamental_calculus.json",
+      "superseded_receipt_sha256": "a8639856b4d0e0b62aa5de9585f8762152004ac7b9442211ca4dbd3c53b596dc"
+    },
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v22/test_f2_dyadic_schedules.json",
+      "current_receipt_sha256": "6f080234272434ad950ce6e2688a13c9c5b8c1beebe8e844116c39df91260c60",
+      "execution_revision": "ce559d85f62f8bea08991f35923deaf247bf4707",
+      "node_id": "DER-9703",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_dyadic_schedules.json",
+      "previous_receipt_sha256": "8e40ada276c5532aeb7391161b5aba9eebb65e2fd54d50a52057d20ca2e23e50",
+      "reason": "The current lockfile and relocated Lean source registry are bound by the v22 input manifest and the fresh gated replay.",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v20/test_f2_dyadic_schedules.json",
+      "superseded_receipt_sha256": "7fd31f9e5c5a08c765ddaa8f4b16ac18efd8f56fa05a7837ec241465f9ab35d9"
+    },
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v22/test_f2_score_bounds.json",
+      "current_receipt_sha256": "33d433441f09b44d8bc108ae8081aece97e4460c45282a72915ddaba61a74868",
+      "execution_revision": "ce559d85f62f8bea08991f35923deaf247bf4707",
+      "node_id": "DER-9705",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_score_bounds.json",
+      "previous_receipt_sha256": "cafd4ca4822666f196bf32c37173052abe8a89bbcb0cb3edb5e5e071615e2b67",
+      "reason": "The current lockfile and relocated Lean source registry are bound by the v22 input manifest and the fresh gated replay.",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v20/test_f2_score_bounds.json",
+      "superseded_receipt_sha256": "6f0b63204e76c01db661da12934d16845378c745634d81ba515ffa3f3eae878f"
+    }
+  ]
+}

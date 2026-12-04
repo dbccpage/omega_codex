@@ -24,6 +24,6 @@ AuthorityEffect: None. Teaching milestone; no identity with an S(n) stage or MSS
 
 **Implementation or open obligation:** Retain continuation-relevant extension data or state the quotient question and loss.
 
-See the [current Genesis account](../genesis.md), [all-source crosswalk](../source_crosswalk.md), [selected families](../primitives/README.md) and [actual source adapters](../research_extension/docs/source_fidelity.md).
+See the [current Genesis account](../genesis.md), [all-source crosswalk](../source_crosswalk.md), [selected families](../primitives/README.md) and [source-adapter history](../_docs/genesis_research_and_level_engine_synthesis.md#2-executed-research-extension-genesis_primitivesresearch_extension).
 
 ![Retraction and observed transport](../_images/genesis_16_presentation_descent_coherence.svg)

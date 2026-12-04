@@ -15,12 +15,15 @@ editions.
 | [002_sn_mssn](002_sn_mssn/README.md) | Stage presentations, demand accounting, typed recovery, and counterexamples |
 | [003_u1_genesis](003_u1_genesis/README.md) | Experiment records, finite regime models, and source custody |
 
+The [Genesis evidence crosswalk](docs/evidence_crosswalk.md) connects this archive to the numbered DAG stages and the teaching sequence. It also records which material is ready for search import and which claims still need evidence.
+
 Use the [edition replay](docs/replay.md) for the finite examples and Lean
 comparisons. The [maintained Eschaton Lean modules](../../../lean4/OmegaCodexEschaton/README.md)
-have their own build targets and receipts. The education strands are
+have their own build targets and receipts. The teaching sequence begins with [U0 Eschaton](../../../education/000_u0_eschaton/README.md). It continues through
 [Pre-Genesis](../../../education/001_pregenesis/README.md),
-[S(n)](../../../education/002_sn/README.md), and
-[MSS-N](../../../education/003_mssn/README.md).
+[S(n)](../../../education/002_sn/README.md),
+[MSS-N](../../../education/003_mssn/README.md), and
+[U1 Genesis](../../../education/004_u1_genesis/README.md).
 
 This folder was `atlas/archive/000_eschaton`. The monograph files now live in
 `paper/`. The four source packages listed above sit beside that folder. Their

@@ -1,5 +1,9 @@
 # Recovery notes: authorization as an incompleteness boundary
 
+<!-- markdownlint-configure-file { "MD013": false } -->
+
+The [current manuscript](paper.md) integrates this recovered prospectus with Anomalon book EA:000.001.001, the Stage 04 and Stage 29 records, and the maintained Lean proofs. The notes below record the original recovery audit.
+
 **Recovery date:** 2026-10-21. **Branch:** `auth-prose`. **Scope:** the prose half of the package.
 
 Source: `C:\.ana\coda_university\coda_research\authorization_an_incompleteness_theory` (42 files, about 457 KB, read-only). The formal, code and evidence half (`formal/`, `code/`, `evidence/`, `*.json`, `formal_binding_manifest.md`, the PowerShell tooling) is recovered by the parallel branch `auth-formal`; this directory holds the prose half and this audit. Nothing in the source folder was executed.

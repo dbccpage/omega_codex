@@ -40,7 +40,7 @@ AuthorityEffect: None. These 33 numbers are teaching milestones, not identificat
 
 ## Selected primitive families
 
-These are the 19 selected educational families. Matching names do not prove completeness, implementation equivalence or original-seal attribution. The [October 1 inventory](../adversarial_verification/docs/primitive_inventory.md) preserves its original export census; later actual source adapters are recorded separately.
+These are the 19 selected educational families. Matching names do not prove completeness, implementation equivalence or original-seal attribution. The [historical inventory summary](../_docs/genesis_research_and_level_engine_synthesis.md#1-adversarial-verification-genesis_primitivesadversarial_verification) describes the scope of the original export census; later actual source adapters are recorded separately.
 
 | Family | Carriers | Lesson routes | Existing module / contract |
 | --- | --- | --- | --- |

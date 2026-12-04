@@ -132,7 +132,7 @@
     "comparison": {
       "basis": "shared-lean-declarations",
       "dag_id": "TFQ-0520",
-      "statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44"
+      "statement_sha256": "6d53aa5ef0322d4c35ad29786696e321907d2221fb7c0ae269a1c4feede16ba5"
     },
     "rationale": "The two supplied census summaries for readings L and F have every branch classified as terminated. The assigned scope is the closed baseline.",
     "reviewed_statement_sha256": "76f9d8b996bdad4ff48fb35366580e9e5d60e316232917fc9193039e0ede28c1",

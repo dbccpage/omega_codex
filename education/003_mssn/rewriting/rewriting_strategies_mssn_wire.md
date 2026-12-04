@@ -632,7 +632,7 @@ In accordance with the workspace Claim Hygiene Rule, the claims supported by thi
 
 ## 8. Pilot Grounding & Empirical Ingress Dialect Crosswalk (Pilot 0000000)
 
-The strategies defined in this specification directly instantiate the ingress dialects for [`omega_engine_pfp/tests/pilot_0000000`](../../../omega_engine_pfp/tests/pilot_0000000). The table below formalizes the mapping from the pilot rewrite cases to the governing MSS-N wire strategies:
+The strategies defined in this specification directly instantiate the ingress dialects for [`omega_engine_pfp/tests/pilot_0000000`](../../../experiments/pfp/workflows/wf06_dialect_sweep/pilots/pilot_0000000). The table below formalizes the mapping from the pilot rewrite cases to the governing MSS-N wire strategies:
 
 | Rewrite ID | Dialect Tier / Name | Governing Strategy | Ingress Formulation Example | Empirical Finding |
 |---|---|---|---|---|

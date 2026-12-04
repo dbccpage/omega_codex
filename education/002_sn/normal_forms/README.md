@@ -18,7 +18,7 @@ last_verified: 2026-09-29
 # Normal Forms & Canonical Form Contracts — S(n) Survivor Sequence
 
 **AuthorityEffect:** None.\
-**Canonical Source:** [`omega_engine_education/documentation/014_normal_forms/contracts_normal_forms/`](../../000_eschaton/014_normal_forms/contracts_normal_forms)
+The [shared normal-form catalog](../../../normal_forms) is the current reference for these draft contracts.
 
 ---
 
@@ -29,7 +29,7 @@ consumer, not evidence that the consumer exists.
 
 ## Architectural Taxonomy: True Normal Forms vs. Extended Form Contracts
 
-In accordance with [`standard.yaml`](../../000_eschaton/014_normal_forms/contracts_nf_standards/standard.yaml), contracts in the $S(n)$ domain are evaluated against the four foundational pillars of normalization:
+In accordance with [`standard.yaml`](../../../normal_forms/_golden_nfs/standard.yaml), contracts in the $S(n)$ domain are evaluated against the four foundational pillars of normalization:
 
 1. **Relational Database Normal Forms (`qualifies_as_true_normal_form: true`):**
    - Strictly satisfy relational project-join decomposition or functional/multivalued dependency preservation theorems (1NF–6NF, BCNF, ETNF).

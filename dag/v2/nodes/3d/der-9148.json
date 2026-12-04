@@ -23,7 +23,7 @@
       "target": "test:test_boundary_receipt"
     },
     {
-      "content_sha256": "537643e2c912102d6f79a8d0a687bc5b9ce87290e9c507a4e47822d2fdf14757",
+      "content_sha256": "fe389974709666a22dcad63ec1c7e47571a0a6854a3457a73b21d17e90112740",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/owe_05/der_9148_boundary_receipt.md",
       "role": "document_reference"

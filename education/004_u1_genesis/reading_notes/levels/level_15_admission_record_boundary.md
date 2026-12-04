@@ -25,7 +25,7 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](/atlas/archive/040_genesis_ongoing).
+**Package:** [`genesis_ongoing`](../../../../atlas/archive/040_genesis_ongoing).
 
 ![Level 15: reaching a result does not admit it](../_images/genesis_ongoing_15_admission_record_boundary.svg)
 
@@ -46,7 +46,7 @@ The working notes for the fifteenth derivation (`research/fifteenth/reading_the_
 
 ## Files
 
-- [`paper/fifteenth/paper.md`](/atlas/archive/040_genesis_ongoing/paper/fifteenth/paper.md)
-- [`research/fifteenth/reading_the_seed.md`](/atlas/archive/040_genesis_ongoing/research/fifteenth/reading_the_seed.md)
-- [`meta/review/derivation_review.md`](/atlas/archive/040_genesis_ongoing/meta/review/derivation_review.md)
-- [`ci/OEWAS_GATES.md`](/atlas/archive/040_genesis_ongoing/ci/OEWAS_GATES.md)
+- [`paper/fifteenth/paper.md`](../../../../atlas/archive/040_genesis_ongoing/paper/fifteenth/paper.md)
+- [`research/fifteenth/reading_the_seed.md`](../../../../atlas/archive/040_genesis_ongoing/research/fifteenth/reading_the_seed.md)
+- [`meta/review/derivation_review.md`](../../../../atlas/archive/040_genesis_ongoing/meta/review/derivation_review.md)
+- [`ci/OEWAS_GATES.md`](../../../../atlas/archive/040_genesis_ongoing/ci/OEWAS_GATES.md)

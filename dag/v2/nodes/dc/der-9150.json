@@ -35,7 +35,7 @@
       "target": "test:test_receipt_partner_incidence"
     },
     {
-      "content_sha256": "52d338cc7b2e00a274e8178f40ab38cde6f75fdcd86a8a4cc78f1fcfcbcb5ea9",
+      "content_sha256": "4da994c1d3102e2f79392f22623b851fa6c66e2e865fcd9ba4a1fcaa29435f51",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md",
       "role": "document_reference"

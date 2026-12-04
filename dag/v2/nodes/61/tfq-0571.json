@@ -156,5 +156,11 @@
     "status": "CURRENT",
     "topic_review": "statement-reviewed"
   },
-  "title": "Wdp Out 1 Sharp Observer Completion"
+  "title": "Wdp Out 1 Sharp Observer Completion",
+  "claim_alignment": {
+    "status": "MATCHED",
+    "reviewed": "2026-12-04",
+    "note": "The current statement records the supplied dimension hypotheses, three lower bounds, the gap identity, and the intersection formula conditional on attainment. The historical sum-space formula stays in the discrepancy record.",
+    "reviewed_statement_sha256": "bce52738a08fa751f6151e730b31d937e67416962a2cdadaf77efbf80c15be8d"
+  }
 }

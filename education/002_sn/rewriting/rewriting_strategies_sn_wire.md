@@ -49,7 +49,7 @@ remain separate checks.
 
 ## Retraction Down-Map Reductions & Pilot Grounding (Rewrite 09)
 
-In the empirical benchmark harness [`omega_engine_pfp/tests/pilot_0000000`](../../../omega_engine_pfp/tests/pilot_0000000), the S(n) Stage Wire & Retraction Down-Map Form is evaluated as Ingress Dialect `rewrite_09` (`seed_rewrite_09.yaml` and `p_star_rewrite_09.yaml`):
+In the empirical benchmark harness [`omega_engine_pfp/tests/pilot_0000000`](../../../experiments/pfp/workflows/wf06_dialect_sweep/pilots/pilot_0000000), the S(n) Stage Wire & Retraction Down-Map Form is evaluated as Ingress Dialect `rewrite_09` (`seed_rewrite_09.yaml` and `p_star_rewrite_09.yaml`):
 
 ```text
 r_1<x->y>

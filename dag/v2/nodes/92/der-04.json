@@ -67,7 +67,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "a62a15d3ed6fdf80c409ce76163e82858674ac490caba55f4493e4197d16213e",
+      "content_sha256": "13d686952b60e2b0118713de39f2d140986b8c2d0aad99f303dfe0753bd504b2",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md",
       "role": "document_reference"
@@ -79,7 +79,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5a44921dcbd32f081e3dc2e4a3ecf53f0f422bd18ebe8d8900ce62e6dafb2f10",
+      "content_sha256": "8370a9c21d6692beb77f7904e3f045a8846e8f32692cbb1066de290002977b60",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md",
       "role": "document_reference"
@@ -111,9 +111,10 @@
   ],
   "bucket": "DERIVED",
   "claim_alignment": {
-    "note": "The statement says internal observation-only procedures give identical outputs on both slots. The recorded theorems compare two supplied models of one presentation pair, one referent or two (atlas, Gaps in the evidence). Not restated in this pass.",
-    "reviewed": "2026-11-17",
-    "status": "MISMATCH"
+    "status": "MATCHED",
+    "reviewed": "2026-12-04",
+    "note": "mirror_non_identification excludes a correct decoder of the shared table for the two assignments. extra_observation_completion gives the criterion for an added value. The constant Unit projection also refutes descent of presentation difference.",
+    "reviewed_statement_sha256": "7f864508688625286c78816396954c44cc3ba3a177f76319c141b2645b24d19d"
   },
   "claim_role": "impossibility",
   "code": "N11-MIRROR-NON-IDENTIFICATION",
@@ -146,8 +147,8 @@
   ],
   "revision": 4,
   "schema_version": "2.0.0",
-  "statement": "Under swap-equivariant access on S2Bool, internal observation-only procedures give identical outputs on both slots, whereas external referent-indexed identity queries distinguish them; symmetry-preserving multi-element offers avoid single-choice collapse on Fin 3.",
-  "statement_sha256": "1b1065951736c3e47f19a69e5e96863a268533131fc4ae021367703053f67a3d",
+  "statement": "The one-referent and two-referent assignments to the same two Bool presentations have the same accessible relation table and different referent-identity answers. No deterministic decoder of that table answers both correctly. Given decidable equality on the extra observation type, the enhanced report permits a correct decoder exactly when the added observation distinguishes those two assignments.",
+  "statement_sha256": "7f864508688625286c78816396954c44cc3ba3a177f76319c141b2645b24d19d",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {
@@ -156,7 +157,7 @@
       "label": "Group theory and generalizations",
       "review_slug": "mirror-non-identification",
       "role": "primary",
-      "statement_sha256": "1b1065951736c3e47f19a69e5e96863a268533131fc4ae021367703053f67a3d",
+      "statement_sha256": "7f864508688625286c78816396954c44cc3ba3a177f76319c141b2645b24d19d",
       "system": "MSC2020"
     },
     {
@@ -165,13 +166,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "mirror-non-identification",
       "role": "secondary",
-      "statement_sha256": "1b1065951736c3e47f19a69e5e96863a268533131fc4ae021367703053f67a3d",
+      "statement_sha256": "7f864508688625286c78816396954c44cc3ba3a177f76319c141b2645b24d19d",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The supplied swap action and equivariant observations identify no preferred slot. An indexed identity query adds access beyond the invariant observations.",
-    "reviewed_statement_sha256": "1b1065951736c3e47f19a69e5e96863a268533131fc4ae021367703053f67a3d",
+    "reviewed_statement_sha256": "7f864508688625286c78816396954c44cc3ba3a177f76319c141b2645b24d19d",
     "slug": "mirror-non-identification",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"
