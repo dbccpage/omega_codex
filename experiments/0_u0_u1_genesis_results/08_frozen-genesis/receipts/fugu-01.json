@@ -1,0 +1,16 @@
+{
+  "prompt": "08_frozen-genesis",
+  "provider": "api.sakana.ai",
+  "requested_model": "fugu-ultra-v2.0",
+  "reasoning_effort": "xhigh",
+  "max_output_tokens": 32768,
+  "mode": "stream",
+  "prompt_sha256": "345e1b0cc3bd4135b7e047eb5c03284942e82c06ce94c36c3e2512e90d33dd38",
+  "request_sha256": "1891e2e3990519e4906121965ee66034ab7f0b8ed809f3219f1f15d5c2d9e053",
+  "started_utc": "2026-12-04T22:38:33.601476+00:00",
+  "state": "limited",
+  "http_status": 429,
+  "provider_error": "Subscription weekly limit is exhausted. Switch to pay as you go at https://console.sakana.ai/billing?tab=payAsYouGo. Try again after 2026-12-07T00:00:00+00:00",
+  "finished_utc": "2026-12-04T22:38:33.989326+00:00",
+  "retry_after_utc": 1796601605.0
+}
