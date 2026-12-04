@@ -9,7 +9,7 @@ Jeremy H. Carroll’s [two-page proof](mub-forced-cap-two-page-proof.pdf) gives 
 
 ## How far the witness travels
 
-Near Fourier, the strict overlap gap protects open ray balls of radius 1/128 in projective chord distance. Compactness gives an open neighborhood of **reference bases** to which the hitting property extends. Its numerical radius remains open. The four seed regions have explicit bounds on the pinned whole-seed enclosure terms. Extending this argument to arbitrary reference pairs requires an exhaustive cover with a witness on each piece. CWT give a separate global proof of $N(6)=3$. [Fugu and Astra proof tasks](proof-tasks.md) · [CWT global proof](https://github.com/JoeyT1994/NoFourMUBS/blob/ab10f340db18562797139a8e8cd2abc72aaf9fb4/PROOF.md)
+Near Fourier, the strict overlap gap protects open ray balls of radius 1/128 in projective chord distance. Compactness gives an open neighborhood of **reference bases** to which the hitting property extends. Its numerical radius remains open. The four seed regions have explicit bounds on the pinned whole-seed enclosure terms. CWT give a computer-assisted proof of $N(6)=3$ using a global atlas. Carroll’s remaining task is to show which ray regions certify each piece and which of the existing local quartet tests they replace. [Fugu and Astra proof tasks](proof-tasks.md) · [CWT global proof](https://github.com/JoeyT1994/NoFourMUBS/blob/ab10f340db18562797139a8e8cd2abc72aaf9fb4/PROOF.md)
 
 ## Rebuild the eight pages
 

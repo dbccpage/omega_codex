@@ -8,7 +8,7 @@ Read the [unified 7-part program monograph](paper.md), [program DAG and frontier
 
 ## Forced rays in dimension six
 
-Jeremy H. Carroll’s two-page proof gives a minimum eight-ray witness for the standard Fourier pair. On Cárdenes Wuttig–Tindall seeds 2312, 2343, 2206 and 1912, one closed phase box forces two proposed completing bases to have a ray pair above the unbiased overlap. Extending this route to arbitrary reference pairs requires a covering proof. [Two-page proof](manuscript/forced-rays/mub-forced-cap-two-page-proof.pdf) · [Eight-page ISP comparison](manuscript/forced-rays/paper-with-mub.pdf) · [Fourier check](kits/fourier-eight-rays/README.md) · [Four-seed replay](kits/seed-2312-fixed-cap/README.md) · [Fugu and Astra proof tasks](manuscript/forced-rays/proof-tasks.md)
+Jeremy H. Carroll’s two-page proof gives a minimum eight-ray witness for the standard Fourier pair. On Cárdenes Wuttig–Tindall seeds 2312, 2343, 2206 and 1912, one closed phase box forces two proposed completing bases to have a ray pair above the unbiased overlap. Cárdenes Wuttig and Tindall give a global computer-assisted proof that $N(6)=3$. The open question here is whether explicit forced-ray regions can give a shorter certificate for every reference pair. [Their global argument](https://github.com/JoeyT1994/NoFourMUBS/blob/ab10f340db18562797139a8e8cd2abc72aaf9fb4/PROOF.md) [Two-page proof](manuscript/forced-rays/mub-forced-cap-two-page-proof.pdf) · [Eight-page ISP comparison](manuscript/forced-rays/paper-with-mub.pdf) · [Fourier check](kits/fourier-eight-rays/README.md) · [Four-seed replay](kits/seed-2312-fixed-cap/README.md) · [Fugu and Astra proof tasks](manuscript/forced-rays/proof-tasks.md)
 
 ## Collections and implementations
 

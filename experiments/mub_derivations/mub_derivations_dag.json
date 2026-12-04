@@ -296,7 +296,7 @@
       "kind": "milestone",
       "status": "OPEN",
       "claim_ids": ["MUB-26", "MUB-27"],
-      "title": "Certify coverage of all reference pairs by local ray witnesses",
+      "title": "Give explicit forced-ray certificates for all reference pairs on Carroll’s route",
       "holds_on": ["Chart coverage up to equivalence, including seams and exceptional matrices", "Every candidate pair of completions hits a common indexed pair of regions with cross-overlap separated from 1/6"],
       "evidence_paths": ["experiments/mub_derivations/manuscript/forced-rays/proof-tasks.md"],
       "depends_on": ["RAY-SEEDS", "RAY-FOURIER"]

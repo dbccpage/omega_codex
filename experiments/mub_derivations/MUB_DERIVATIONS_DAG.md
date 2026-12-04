@@ -22,7 +22,7 @@ This document records the dependency graph of the `experiments/mub_derivations` 
 
 ---
 
-Carroll’s forced-ray route excludes quartets on four CWT seed regions. At Fourier an eight-ray hitting set gives local transport by compactness. The missing step is an exhaustive cover of reference pairs, including the exceptional charts. CWT present a separate global proof. [MUB-26 and MUB-27](paper_claim_ledger.md#mub-26--one-forced-ray-region-on-four-cwt-seeds) · [Proof tasks](manuscript/forced-rays/proof-tasks.md)
+Carroll’s forced-ray route excludes quartets on four CWT seed regions. At Fourier an eight-ray hitting set gives local transport by compactness. The open step for Carroll’s route is to certify forced-ray witnesses on a cover of every reference pair, including the exceptional charts. Cárdenes Wuttig and Tindall already give a computer-assisted proof of the global statement $N(6)=3$. Their 2,775 seed balls, a Fourier neighborhood and a separate Tao case cover all reference pairs up to equivalence. Certified boundary transfers and connectedness justify the passage to an arbitrary pair. On each seed ball their Stage C test can exclude two compatible completing bases directly. [Global cover, Step 5](https://github.com/JoeyT1994/NoFourMUBS/blob/ab10f340db18562797139a8e8cd2abc72aaf9fb4/PROOF.md#step-5-the-atlas-covers-x) · [Certificate and verification boundary](https://github.com/JoeyT1994/NoFourMUBS/blob/ab10f340db18562797139a8e8cd2abc72aaf9fb4/VERIFY.md) [MUB-26 and MUB-27](paper_claim_ledger.md#mub-26--one-forced-ray-region-on-four-cwt-seeds) · [Proof tasks](manuscript/forced-rays/proof-tasks.md)
 
 ## 2. Program Dependency Graph
 
