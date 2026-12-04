@@ -50,7 +50,7 @@ With $D(x,y)=y-x$ and $Z(r)\iff r=0$, changes from $0$ to $1$ and from $0$ to $-
 
 **Lean / Rust / Receipt Pointers**
 
-Lean checks the diagonal argument, the report-fiber obstruction, the two signed alternatives and the anchored-coordinate identity. [VirtualWork.lean](lean4/VirtualWork.lean)
+Lean checks the diagonal argument, the report-fiber obstruction, the two signed alternatives and the anchored-coordinate identity. [VirtualWork.lean](../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean)
 
 ## 2. First variation and discrete Lagrangian mechanics
 
@@ -87,7 +87,7 @@ At $a=q=b=0$, the first-order work vanishes in every direction but the shift $s=
 
 **Lean / Rust / Receipt Pointers**
 
-Lean proves that `AllNull` for the integer work comparison is equivalent to vanishing of every coordinate residual. It also checks the restricted-direction counterexample, the two-edge momentum test and the quadratic increment identity. The real derivative and symplectic statements have the derivations above. [VirtualWork.lean](lean4/VirtualWork.lean)
+Lean proves that `AllNull` for the integer work comparison is equivalent to vanishing of every coordinate residual. It also checks the restricted-direction counterexample, the two-edge momentum test and the quadratic increment identity. The real derivative and symplectic statements have the derivations above. [VirtualWork.lean](../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean)
 
 ## 3. Finite Hamilton–Jacobi by appending an edge
 
@@ -113,7 +113,7 @@ Suppose two prefixes give the same report $x$ with costs $0$ and $1$, but only t
 
 **Lean / Rust / Receipt Pointers**
 
-Lean proves `best_append` for integer costs and arbitrary indexed history types with attained witnesses. This formalizes lower-bounding every eligible continuation and producing an attaining continuation. [VirtualWork.lean](lean4/VirtualWork.lean)
+Lean proves `best_append` for integer costs and arbitrary indexed history types with attained witnesses. This formalizes lower-bounding every eligible continuation and producing an attaining continuation. [VirtualWork.lean](../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean)
 
 ## 4. Continuous Lagrange and Hamilton on smooth terms
 
@@ -146,7 +146,7 @@ The same ordered comparison of positions and the same null predicate work with $
 
 **Lean / Rust / Receipt Pointers**
 
-The derivation here is on paper. The integer coordinate tests in §2 check the finite analogue of isolating a residual. [VirtualWork.lean](lean4/VirtualWork.lean)
+The derivation here is on paper. The integer coordinate tests in §2 check the finite analogue of isolating a residual. [VirtualWork.lean](../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean)
 
 ## 5. Continuous Hamilton–Jacobi from endpoint comparison
 
@@ -184,14 +184,14 @@ Distinct stationary paths can reach the same endpoint with different momenta and
 
 **Lean / Rust / Receipt Pointers**
 
-The moving-endpoint calculation, the characteristic equations and the consistency calculation are on paper. The checked finite part is §3. No physical trial of a force or virtual displacement was performed. [VirtualWork.lean](lean4/VirtualWork.lean)
+The moving-endpoint calculation, the characteristic equations and the consistency calculation are on paper. The checked finite part is §3. No physical trial of a force or virtual displacement was performed. [VirtualWork.lean](../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean)
 
 ## Reproduce the finite checks
 
 From the repository root with its pinned Lean 4.33.0 toolchain, run
 
 ```sh
-lean experiments/hamilton_noether_sources/lean4/VirtualWork.lean
+lean fm/lean/Math/MathematicalPhysics/VirtualWork.lean
 ```
 
 The file uses only Lean's core imports and prints the dependencies of all twelve public theorems. Four use none, one uses `propext` only, three use `propext` and `Quot.sound`, and four use `propext`, `Classical.choice` and `Quot.sound`.
