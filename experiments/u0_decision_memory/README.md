@@ -43,9 +43,12 @@ The study driver supplies serial participant events to the native planner and us
 | Grant withdrawn, wrong target, or two requests for 2 against 3 | Three verified findings. All three actions withheld. |
 | Acknowledgment lost | The executor wrote once. Read-only reconciliation found the expected bytes. A different expected effect remained unresolved. |
 | Referenced finding replaced | The controller retained a verified finding. The executor withheld when it read the referenced bytes. |
+| Check cites the schema instead of the finding | Woland returned `Verified`. The correct finding was still present, but the stage-five check cited `source`. The executor withheld the write. |
 | Liv proposes a question, then the same proposal with a matching fixture revision grant | Both branches retained her statement. The first continued on the original terms. The second required explicit revision and verified the new obligation in a new mission while preserving the original finding. |
 
-All 15 histories reached their expected dispositions. Four wrote a test record, including the case with a lost acknowledgment. Reversed filing order, a superseded keep, a different target and a Boolean citation were checked against the filing rules. The driver also checked the native full-recompute route for an unknown dependency. Four rounds ran the schema checker: the original, two rechecks and the revised mission. They used 28 fixture submissions and zero live model calls. [Recorded outcomes and executable identity](receipt.json) The fixed execution target, serial delivery and disposable file define the tested scope. Authenticating a speaker, concurrent grant expiry, network retries and production effects remain open.
+The original run covered 15 histories in four native rounds with 28 fixture submissions. The review replay reproduced every recorded outcome and added the mismatched-reference history in a fifth round, for 35 submissions and zero live model calls. Four histories wrote a test record, including the lost acknowledgment. [Original outcomes and executable identity](receipt.json) · [Reference review receipt](reference_review.json)
+
+The driver also checked reversed filing order, a superseded keep, a different target, a Boolean citation and the native full-recompute route for an unknown dependency. The fixed execution target, serial delivery and disposable file define the tested scope. Authenticating a speaker, concurrent grant expiry, network retries and production effects remain open.
 
 The first positive run returned `NeedsExternalOracle`. Woland looks up host checks by the mission’s done-predicate ID. Binding the check and that predicate to `OBJECTION_FIELDS` made the positive case executable.
 

@@ -77,7 +77,7 @@ def inspect_schema(root, question):
             and all(field in names for field in required))
 
 
-def prepare(root, pack, required):
+def prepare(root, pack, required, *, evidence_ref=None):
     root.mkdir()
     question = "Does every stage-six objection require " + " and ".join(required) + "?"
     shutil.copyfile(pack / "contracts/response_p_research_06.schema.json", root / "source")
@@ -88,11 +88,11 @@ def prepare(root, pack, required):
     mission.update(run_id=RUN, original_question=question, required_claim_ids=[CLAIM],
                    done_predicates=[CLAIM], verifier_routes={CLAIM: "inspect_schema"})
     value(loop.start(mission))
-    execute_round(root, pack, question)
+    execute_round(root, pack, question, evidence_ref=evidence_ref)
     return question
 
 
-def execute_round(root, pack, question):
+def execute_round(root, pack, question, *, evidence_ref=None):
     captured = bindings(root)
     loop = study_loop(root, pack)
     value(loop.begin_round(RUN, captured["source"]))
@@ -103,7 +103,8 @@ def execute_round(root, pack, question):
     for stage in range(1, 9):
         if stage == 5:
             value(loop.evaluate(RUN, [{"check_id": CLAIM, "status": "PASS" if finding else "FAIL",
-                                       "evidence_refs": [evidence_path]}], captured["policy"]))
+                                       "evidence_refs": [evidence_path if evidence_ref is None else evidence_ref]}],
+                                captured["policy"]))
         else:
             raw = (root / "candidate").read_bytes() if stage == 4 else wire(response(pack, stage, question))
             submitted = value(loop.submit(RUN, stage=stage, attempt=1, raw=raw))
@@ -190,15 +191,21 @@ def route(root, pack, current):
     observation = {"accounted_critic_objections": True, "current_candidate_sha256": current["candidate"],
                    "current_source_sha256": current["source"], "current_checker_policy_sha256": current["policy"]}
     result = value(study_loop(root, pack).route(RUN, observation))
-    return result.terminal or result.output["disposition"]
+    disposition = result.terminal or result.output["disposition"]
+    checks = result.checkpoint["state"]["checks"]
+    check, = [item for item in checks if item["check_id"] == CLAIM]
+    return disposition, check["evidence_refs"] if check["status"] == "PASS" else []
 
 
-def apply_test(root, key, granted, sheet, disposition, requests, *, lose_ack=False):
+def apply_test(root, key, granted, sheet, routed, requests, *, lose_ack=False):
+    disposition, refs = routed
     if disposition != "Verified" or key not in granted or key.target != TARGET:
         return "WITHHELD"
     evidence = wire({"question": key.question, "pass": True,
                      "bindings": {n: getattr(key, n) for n in ("source", "candidate", "policy")}})
-    reference = root / f"finding-{hashlib.sha256(evidence).hexdigest()}.json"
+    if refs != [f"finding-{hashlib.sha256(evidence).hexdigest()}.json"]:
+        return "WITHHELD"
+    reference = root / refs[0]
     if not reference.is_file() or reference.read_bytes() != evidence:
         return "WITHHELD"
     if any(sheet.current.get((person, key)) is None for person in ("liv", "tom")):
@@ -234,9 +241,14 @@ def run(work, pack):
     for name in ("current", "liv_withdraws", "both_withdraw", "liv_reendorses",
                  "both_then_liv", "candidate_changes", "source_changes", "policy_changes",
                  "grant_revoked", "wrong_target", "shared_allowance", "missing_ack", "bad_evidence",
-                 "concern_only", "question_revision"):
+                 "concern_only", "question_revision", "wrong_reference"):
         root = work / name
-        shutil.copytree(baseline, root)
+        if name == "wrong_reference":
+            prepare(root, pack, ["candidate_sha256"], evidence_ref="source")
+            require((root / finding_path.name).read_bytes() == finding_path.read_bytes(),
+                    "Expected the correct unreferenced finding to remain available")
+        else:
+            shutil.copytree(baseline, root)
         sheet = Sheet()
         liv = sheet.receive("liv", original, b'{"statement":"keep"}')
         tom = sheet.receive("tom", original, b'{"statement":"keep"}')
@@ -287,7 +299,10 @@ def run(work, pack):
         if changes == {"liv"}:
             require(set(repair["invalidated"]) == {"liv", "decision"}, repair)
         key = Key(current_question, **now, target="production" if name == "wrong_target" else TARGET)
-        disposition = route(root, pack, now)
+        routed = route(root, pack, now)
+        disposition, refs = routed
+        if name == "wrong_reference":
+            require(refs == ["source"], "Native evaluation lost its supplied reference")
         if name in {"candidate_changes", "policy_changes", "source_changes"}:
             require(disposition == "InvalidateAndRecheck", (name, disposition))
         else:
@@ -296,7 +311,7 @@ def run(work, pack):
             outcome = "REVISION_REQUIRED"
         else:
             requests = [2, 2] if name == "shared_allowance" else [2]
-            outcome = apply_test(root, key, grants, sheet, disposition, requests, lose_ack=name == "missing_ack")
+            outcome = apply_test(root, key, grants, sheet, routed, requests, lose_ack=name == "missing_ack")
         expected = {"current": "APPLIED", "liv_reendorses": "APPLIED", "concern_only": "APPLIED", "missing_ack": "ACK_MISSING",
                     "question_revision": "REVISION_REQUIRED", "policy_changes": "REVISION_REQUIRED"}
         require(outcome == expected.get(name, "WITHHELD"), (name, outcome))
@@ -308,12 +323,12 @@ def run(work, pack):
             passed_again = execute_round(root, pack, question)
             rechecked = route(root, pack, bindings(root))
             require(passed_again == (name == "candidate_changes"), "Recheck ignored changed bytes")
-            require(rechecked == ("Verified" if passed_again else "OpenObstruction"), rechecked)
+            require(rechecked[0] == ("Verified" if passed_again else "OpenObstruction"), rechecked)
             require(apply_test(root, key, grants, sheet, rechecked, [2]) == "WITHHELD",
                     "New case reused the old authorization")
         results[name] = {"repair": repair["route"], "finding": disposition, "effect": outcome}
         if name in {"candidate_changes", "source_changes"}:
-            results[name]["recheck"] = rechecked
+            results[name]["recheck"] = rechecked[0]
         if name == "missing_ack":
             results[name]["reconciled"] = True
     revised = work / "revised"
@@ -321,7 +336,7 @@ def run(work, pack):
     new_question = prepare(revised, pack, revision["fields"])
     require(new_question == revision["question"] and inspect_schema(revised, new_question),
             "Revised finding missing")
-    require(route(revised, pack, bindings(revised)) == "Verified", "Revised round failed")
+    require(route(revised, pack, bindings(revised))[0] == "Verified", "Revised round failed")
     require(json.loads(finding_path.read_bytes()) == finding, "Original finding mutated")
     require(plan(host, {"unknown"})["route"] == "CONSERVATIVE_FULL_RECOMPUTE", "Unknown dependency")
     return results
