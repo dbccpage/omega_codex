@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/priced_observation_digests.rs": "be560c488b6d59accbbe3a2a2fddc9492e6945019981ac7eadb2ee7ffecef8f9",
     "docs/priced_observation_verification.json": "823baa6503c0833e87e047bd00e93a84db231e330893a5684f66e021f9dd97a4",
-    "fm/lean/Math/InformationTheory/PricedObservation.lean": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+    "lean4/PricedObservation.lean": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

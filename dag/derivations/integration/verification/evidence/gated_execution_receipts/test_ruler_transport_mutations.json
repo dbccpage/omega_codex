@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_ruler_transport_mutations.rs": "2df8ee0c9680c14ca7ffbcd169a0b5fe9e7c5213893b69652843a95400252117",
     "dag/derivations/03_finite_obstruction/gravity/ruler_transport_lean.json": "b73c5fd50ad916ed34570dca325963677294bf65ad7b5a67c42ca47ecbcb8c4b",
-    "fm/lean/RulerTransport.lean": "23b87c5ac89b80ffa3b0a82c3d2700226a56e382607860a428fef3556320f29f"
+    "lean4/WitnessedDifference/RulerTransport.lean": "23b87c5ac89b80ffa3b0a82c3d2700226a56e382607860a428fef3556320f29f"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

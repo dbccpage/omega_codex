@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_claim_terms_mutations.rs": "d7ce4e30782ea7f4963f76cd198b4ca516a1709f5effb98281806f6694f62337",
     "dag/derivations/12_reasoning/lean_receipts/reasoning_claim_terms_verification.json": "80ceae5dccdd2fbd848b59b470d2c001630cd3a44cb8855d532e715bb56a2629",
-    "fm/lean/Reasoning/ClaimTerms.lean": "1dd0f077557fa4b83ebbf0fee86999f205a03435adc59269f3a7f6cbb9e7cf4f"
+    "lean4/Reasoning/ClaimTerms.lean": "1dd0f077557fa4b83ebbf0fee86999f205a03435adc59269f3a7f6cbb9e7cf4f"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

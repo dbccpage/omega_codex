@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_sequential_retention_mutations.rs": "a3e1246c6439daf43727136573b6a23b0a7751311c419b44a8c8f4874e2369ed",
     "dag/derivations/09_information/lean_receipts/wdp_sequential_retention_verification.json": "b7cbbb79ba4ccb56b932c4a95f9e0a8890061f3156af56fab4aaae58051e874a",
-    "fm/lean/Math/WitnessedDifference/SequentialRetention.lean": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122"
+    "lean4/WitnessedDifference/SequentialRetention.lean": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

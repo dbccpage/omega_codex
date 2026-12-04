@@ -36,11 +36,11 @@
     "code/rust/checks/checks_g09/tests/test_cayley_menger_schlafli_mutations.rs": "4f0c790cebcac23d4b1371de06d6881c307cac3767bb5f5a4050e554b8bca2a9",
     "dag/derivations/08_spine/lean_receipts/wdp_cayley_menger_schlafli_verification.json": "bbe4265895be5e39c983b66c20701420cf5dabc32d41c434f6814ab4b41e7891",
     "dag/derivations/08_spine/lean_receipts/wdp_curvature_refinement_verification.json": "840bd9584731f144a324c9466c0fdac7dfba03a552e9c2d5ad1566610cc2b896",
-    "fm/lean/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
-    "fm/lean/CayleyMengerSchlafli.lean": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737",
-    "fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900",
-    "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
-    "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/CayleyMengerSchlafli.lean": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737",
+    "lean4/WitnessedDifference/CurvatureRefinement.lean": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_repair_pieces_mutations.rs": "22d4e9c816f1a3c9517608fbb2b732a844fc0603eb067393ad3ae379117727ae",
     "dag/derivations/09_information/lean_receipts/wdp_repair_pieces_verification.json": "a3cd039c063c2a0a6f590c2032bf3619af9f795466d12494c939d357622e8cd4",
-    "fm/lean/Math/WitnessedDifference/RepairPieces.lean": "265524c6e65c4bbf017ebab072aaa7461f24ffdede3f04301ea7c3f8f69c4a9f"
+    "lean4/WitnessedDifference/RepairPieces.lean": "265524c6e65c4bbf017ebab072aaa7461f24ffdede3f04301ea7c3f8f69c4a9f"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

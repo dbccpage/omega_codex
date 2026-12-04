@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs": "95cef9d62aa1921914f7c746645b23d1a7fbdc6880d76c82c6c3494e4c07159d",
     "dag/derivations/integration/lean_receipts/wdp_evaluator_gluing_defect_verification.json": "40bc7f62be3f156a85cd48da6748413b7f4c1a5681ec1b4f29d414d4596c5938",
-    "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

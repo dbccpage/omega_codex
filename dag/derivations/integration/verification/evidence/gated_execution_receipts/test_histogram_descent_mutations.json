@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_histogram_descent_mutations.rs": "44fd1d9df093899594ec0be5ca4bec4cc2bec217802cb8906af382fd771cff45",
     "dag/derivations/06_wdp_presentation/maps_test/histogram_lean.json": "5106690b5b8cfed4a24f06d13d7cdb198d21498016b6db1ab361d09a0569bed4",
-    "fm/lean/OmegaCodex/HistogramDescent.lean": "220216134c3dbf0e4c22757fc2721308ff0ccaf0d5d67a013615f81ac3a33189"
+    "lean4/OmegaCodex/HistogramDescent.lean": "220216134c3dbf0e4c22757fc2721308ff0ccaf0d5d67a013615f81ac3a33189"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

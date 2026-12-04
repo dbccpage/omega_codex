@@ -33,9 +33,9 @@
   "bound_sha256": {
     "code/rust/checks/checks_g10/tests/test_universal_image_descent_mutations.rs": "88b96fed9c34b84749e61294da48b58e88dc577fde5b4c3a497d18621bfd0132",
     "dag/derivations/06_wdp_presentation/lean_receipts/wdp_universal_image_descent_verification.json": "b5942ef9c46b1fa14811a36aec2223ff57268806e85c15a664a73142f1fd4e5a",
-    "fm/lean/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
-    "fm/lean/Math/WitnessedDifference/Descent.lean": "f5c7aa9f0a3776096ec3e86a6fc79a9fb5d9390ae541fb7fd4792c804490c4ac",
-    "fm/lean/Math/WitnessedDifference/UniversalImageDescent.lean": "412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d"
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/Descent.lean": "f5c7aa9f0a3776096ec3e86a6fc79a9fb5d9390ae541fb7fd4792c804490c4ac",
+    "lean4/WitnessedDifference/UniversalImageDescent.lean": "412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

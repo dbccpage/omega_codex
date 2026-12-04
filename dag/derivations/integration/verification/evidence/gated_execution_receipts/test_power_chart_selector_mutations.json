@@ -33,10 +33,10 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_power_chart_selector_mutations.rs": "cbdf0c3b060e3da6401378e17ccd94849a6c142140f3c641786dbd14fb7b2ddc",
     "dag/derivations/12_l1_to_l2/lean_receipts/wdp_power_chart_selector_verification.json": "b611b9ac02fda6e959a82e6f4de90b4dba79abc9b206e2b65835e086e0678443",
-    "fm/lean/CountingCost.lean": "0e3fbba3e3b2231e8bdf83ac2231f509e9b86f1f6de05fd4e57585bae45d8ecd",
-    "fm/lean/Math/WitnessedDifference/CountingFailure.lean": "2762d26882831501f3c1c3f4ab2cbdfb17a5f441a121be31a801172757ca5c92",
-    "fm/lean/Math/WitnessedDifference/PowerChartSelector.lean": "14707941eeec6113fb9334bb362cde9da0a5fb4d607411173d927235cbd39fd5",
-    "fm/lean/Math/WitnessedDifference/TwoMoves.lean": "d5c4df5f96984e3f8ddd66a611932100d07c3d69908f11910730e88647936952"
+    "lean4/WitnessedDifference/CountingCost.lean": "0e3fbba3e3b2231e8bdf83ac2231f509e9b86f1f6de05fd4e57585bae45d8ecd",
+    "lean4/WitnessedDifference/CountingFailure.lean": "2762d26882831501f3c1c3f4ab2cbdfb17a5f441a121be31a801172757ca5c92",
+    "lean4/WitnessedDifference/PowerChartSelector.lean": "14707941eeec6113fb9334bb362cde9da0a5fb4d607411173d927235cbd39fd5",
+    "lean4/WitnessedDifference/TwoMoves.lean": "d5c4df5f96984e3f8ddd66a611932100d07c3d69908f11910730e88647936952"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

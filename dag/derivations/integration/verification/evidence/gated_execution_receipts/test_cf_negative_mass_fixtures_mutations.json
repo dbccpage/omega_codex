@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_cf_negative_mass_fixtures_mutations.rs": "dc79c976c2731ffd7214a1ec46ff0ca951df6a58c4aa018db401a373fa3f34b4",
     "dag/derivations/integration/lean_receipts/wdp_cf_negative_mass_fixtures_verification.json": "a6c4ccdd2a9b0f9a88a945836b7d8a0a7edd268dec6b21cfe8dc3b1a01435bda",
-    "fm/lean/Math/WitnessedDifference/CfNegativeMassFixtures.lean": "5732e958b856c492c4c1f001ba6e51b05a2732a24f078a108f3400650261d753"
+    "lean4/WitnessedDifference/CfNegativeMassFixtures.lean": "5732e958b856c492c4c1f001ba6e51b05a2732a24f078a108f3400650261d753"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

@@ -34,8 +34,8 @@
     "code/rust/checks/checks_g10/tests/test_authorization_boundary_mutations.rs": "811b6d3b3aaa549ad832072ce1340337a57d4e408d1c87e0c8d3368fecc507e9",
     "dag/derivations/07_computation/lean_receipts/computation_authorization_boundary_verification.json": "3b8d97390636f777f1a59256ec1b53dfb2fae0b2a430d7c583cbc3f706c491ce",
     "lean4/Computation/AuthorizationBoundary.lean": "1e3d30e36cc9b750ec31e77ef39daef363873b49ea41f995ce20a203e071a767",
-    "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
-    "fm/lean/Studies/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

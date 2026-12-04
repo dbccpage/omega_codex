@@ -33,8 +33,8 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs": "ff46548f1fefd9734bd6be63724255ff8b6e50cab25202bd974e719c8fdd5da6",
     "dag/derivations/integration/lean_receipts/wdp_forced_sign_slackness_verification.json": "d4f6817b3adf3922d51a5ab1b80ddec58e66f11ab13b9cf5b126b96a9b2b8b44",
-    "fm/lean/Math/WitnessedDifference/ForcedSignSlackness.lean": "e40a5c376ca3e2d764dfdb140408817418caf6abcefb8a1501ab670c4d27ee39",
-    "fm/lean/Math/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346"
+    "lean4/WitnessedDifference/ForcedSignSlackness.lean": "e40a5c376ca3e2d764dfdb140408817418caf6abcefb8a1501ab670c4d27ee39",
+    "lean4/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

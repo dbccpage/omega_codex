@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs": "62e7c92aa7c7dd49b36beb8fc4b10052e1c2d57ee7f71252e6647d420e11df20",
     "dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json": "c01bceb56b1c675fc5d3b4db1d9b7715e9493bb209858b3028811d214f4e8284",
-    "fm/lean/Math/WitnessedDifference/DisjointAdditiveGauge.lean": "9daa28b6e61454624d8097f7ec33253c424e65c5b9cdc30b1f2a8521b9b9a6fa"
+    "lean4/WitnessedDifference/DisjointAdditiveGauge.lean": "9daa28b6e61454624d8097f7ec33253c424e65c5b9cdc30b1f2a8521b9b9a6fa"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

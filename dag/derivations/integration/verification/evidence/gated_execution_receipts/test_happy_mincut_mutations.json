@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_happy_mincut_mutations.rs": "b336c2d1402ce0e283769a11c12dbd8db25ecc8a4c048bd29993e3af626470f4",
     "dag/derivations/12_black_holes/lean_receipts/happy_mincut_verification.json": "e847d403666337f130fb9e0631fb6194bdad3d3e854e3e9bd06552e4c1e03240",
-    "fm/lean/HappyMincut.lean": "1749175ca39ae547bd8ce440a92d2cd159b0c99fa5570248e42a4b4d2384e0ad"
+    "lean4/BlackHoles/HappyMincut.lean": "1749175ca39ae547bd8ce440a92d2cd159b0c99fa5570248e42a4b4d2384e0ad"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_box_regge_action_mutations.rs": "e0ef2613eaf77a142984dc01bca970b379df768b651d76715fdca6a44ad56ea2",
     "dag/derivations/03_finite_obstruction/gravity/box_regge_action_lean.json": "91e617fedabb84deddc16b57a46eebf4ed8e1cbb30427b0950c26ba2c0c3ecdc",
-    "fm/lean/BoxReggeAction.lean": "34089a09aa6a06fdc4f24054cf9ed38e8b8ba99963bb3121e10c6d2bfb924d9c"
+    "lean4/WitnessedDifference/BoxReggeAction.lean": "34089a09aa6a06fdc4f24054cf9ed38e8b8ba99963bb3121e10c6d2bfb924d9c"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

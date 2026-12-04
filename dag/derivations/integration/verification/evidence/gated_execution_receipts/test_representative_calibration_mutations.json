@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g10/tests/test_representative_calibration_mutations.rs": "512bba6c07bf178884ead0cacba7c12c5912b57dec9b6994c53bf2e2f42df93b",
     "dag/derivations/09_information/lean_receipts/wdp_representative_calibration_verification.json": "e2cf07293f1f0d44cfb58fcd16815edd81703e59e137aa375f232d69e6ddd343",
-    "fm/lean/Math/WitnessedDifference/RepresentativeCalibration.lean": "5c9a6e8dfaf28ce7c039e34ecca993f054da47245f95e6cc97e964f7d814204d"
+    "lean4/WitnessedDifference/RepresentativeCalibration.lean": "5c9a6e8dfaf28ce7c039e34ecca993f054da47245f95e6cc97e964f7d814204d"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

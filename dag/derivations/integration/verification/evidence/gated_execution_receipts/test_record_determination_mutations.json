@@ -33,10 +33,10 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_record_determination_mutations.rs": "3374a948216911e57f4bc560e8c456d6f14eba7830900431f764dd7a79f72394",
     "dag/derivations/09_information/lean_receipts/wdp_record_determination_verification.json": "c9a60874ee4c99ed2c89fb50ebf0c4039365553f1bdeff92c5674629eb2a614a",
-    "fm/lean/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
-    "fm/lean/Math/WitnessedDifference/Descent.lean": "f5c7aa9f0a3776096ec3e86a6fc79a9fb5d9390ae541fb7fd4792c804490c4ac",
-    "fm/lean/Math/WitnessedDifference/RecordDetermination.lean": "448c88a2e7b73cdb2fb81d77765d87ac3eb9bfffb54fd9d26422d43e5d2321c8",
-    "fm/lean/Math/WitnessedDifference/UniversalImageDescent.lean": "412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d"
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/Descent.lean": "f5c7aa9f0a3776096ec3e86a6fc79a9fb5d9390ae541fb7fd4792c804490c4ac",
+    "lean4/WitnessedDifference/RecordDetermination.lean": "448c88a2e7b73cdb2fb81d77765d87ac3eb9bfffb54fd9d26422d43e5d2321c8",
+    "lean4/WitnessedDifference/UniversalImageDescent.lean": "412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

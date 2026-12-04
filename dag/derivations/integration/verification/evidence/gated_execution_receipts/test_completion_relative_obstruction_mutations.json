@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_completion_relative_obstruction_mutations.rs": "ca6960cd391522e4f895835c4aae26ffd8f8d7c1d757bf829bbe9011d897c9de",
     "dag/derivations/06_wdp_presentation/lean_receipts/wdp_completion_relative_obstruction_verification.json": "e1da27c50bbc18fdbf2eec7837b503fd58758f55c7be914441579ae9e0a9a31f",
-    "fm/lean/Math/WitnessedDifference/CompletionRelativeObstruction.lean": "d2c5087293025eb677055099af1f7089313644670890fab055615f0e3b40e80d"
+    "lean4/WitnessedDifference/CompletionRelativeObstruction.lean": "d2c5087293025eb677055099af1f7089313644670890fab055615f0e3b40e80d"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

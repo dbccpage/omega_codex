@@ -33,7 +33,7 @@
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_report_fibre_mutations.rs": "3d4777dfea83071c7075e145d15167be084d6b02bd92d00e426b5c5c99082307",
     "dag/derivations/12_black_holes/lean_receipts/report_fibre_verification.json": "2a05c0db07348997be8e8f062f0999f56e78a53de13cb84f5e64b20e28dc36a6",
-    "fm/lean/Math/BlackHoles/ReportFibre.lean": "5c066873f06c7d72c471fcf6220d7d2e15e14aec925c7ad8174c77e987cf50ec"
+    "lean4/BlackHoles/ReportFibre.lean": "5c066873f06c7d72c471fcf6220d7d2e15e14aec925c7ad8174c77e987cf50ec"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }
