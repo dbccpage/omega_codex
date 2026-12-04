@@ -1,6 +1,6 @@
 # References for "The fermion sign on finite graphs"
 
-Companion to [fermion_sign_on_finite_graphs.md](../006_quantum_mechanics_and_gravity/004_sign_problem_fermions/fermion_sign_on_finite_graphs.md). The paper names no file; this page does.
+Companion to [fermion_sign_on_finite_graphs.md](../../004_sign_problem_fermions/fermion_sign_on_finite_graphs.md). The paper names no file; this page does.
 
 ## Records
 
@@ -54,10 +54,10 @@ Every record of the fermion-sign stage of `dag/derivation_dag.json` (41), with t
 
 | Paper section | Evidence | What it checks |
 | --- | --- | --- |
-| 4.1 | [`FermionSignOrbits.lean`](../../../fm/FermionSignOrbits.lean) `involution_sum_zero` | Signed sum over any list that a sign-reversing map permutes is zero |
+| 4.1 | [`FermionSignOrbits.lean`](../../../../../fm/FermionSignOrbits.lean) `involution_sum_zero` | Signed sum over any list that a sign-reversing map permutes is zero |
 | 4.1 | same file, `unequal_cancellation` | $+2-1-1=0$ |
 | 4.2 | same file, `orbit_sum`, `meron_reduction`, `signed_sum_nonneg` | Per-orbit sum is 0 or $2^k$; summed over a list of graphs with natural weights it equals the meron-free sum and is nonnegative |
-| 2 | [`code/sign_controls.rs`](code/sign_controls.rs) `small.sample_bound` | 10,194 samples at sign 19/27 and 1% error |
+| 2 | [`code/rust/sign_controls.rs`](../code/rust/sign_controls.rs) `small.sample_bound` | 10,194 samples at sign 19/27 and 1% error |
 | 3 | `sign_controls.rs` `gauge.*` | The five occupation-basis gauge cases of the table, with shortest odd-cycle lengths 4, 4, 6 |
 | 3 | `sign_controls.rs` `small.cycle_rank` | $\lvert E\rvert-\lvert V\rvert+c$ for ring, chain, star, triangle |
 | 4.2 | `sign_controls.rs` `meron.*` | 256 / 1,296 / 192 / 57 / 199 / 384, character law on all configurations, $Z=912$ two ways |
