@@ -1,5 +1,5 @@
 -- Omega Codex changed the local Lean import names in this file for its flat module layout.
-import LeftExactHomology
+import AlgebraicTopology.Cohomology.Singular.LeftExactHomology
 import SheafQuasiIso
 import Stalk
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing

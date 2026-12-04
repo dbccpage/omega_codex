@@ -1,6 +1,6 @@
 -- Omega Codex changed the local Lean import names in this file for its flat module layout.
 import SobolevRepresentative
-import EuclideanPlaneCoordinates
+import Analysis.CircleDomains.Topology.EuclideanPlaneCoordinates
 import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
 
 namespace OAI

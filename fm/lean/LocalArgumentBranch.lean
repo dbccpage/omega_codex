@@ -1,5 +1,5 @@
 -- Omega Codex changed the local Lean import names in this file for its flat module layout.
-import NormalizedArgumentBasic
+import Analysis.CircleDomains.Modulus.NormalizedArgumentBasic
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 

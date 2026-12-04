@@ -1,6 +1,6 @@
 -- Omega Codex changed the local Lean import names in this file for its flat module layout.
 import PhysicalDyadicMonotone
-import IncreasingMeasureLimit
+import Analysis.CircleDomains.Probability.IncreasingMeasureLimit
 
 namespace OAI
 

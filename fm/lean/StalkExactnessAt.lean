@@ -1,5 +1,5 @@
 -- Omega Codex changed the local Lean import names in this file for its flat module layout.
-import SingularBasic
+import AlgebraicTopology.Cohomology.Singular.Basic
 import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Topology.Sheaves.Abelian

@@ -39,6 +39,78 @@ CHECKPOINT_FLAT_HOMES = {
     lean_source(name): f"{source_root}/{lean_source(name)}"
     for source_root, names, _ in CHECKPOINT_FLAT_LIBRARIES.values() for name in names
 }
+# Loose fm/lean copies whose subject-named Math files already hold the same text.
+# The pre-quantum spine listed these flat stems. Restoring that spine puts the lines back.
+FLAT_MATH_DUPLICATE_ANCHORS = (
+    ("Coefficients", "CoherentPresentation2Groupoid"),
+    ("CoherentFilters", "CoherentPresentation2Groupoid"),
+    ("ComplexCovectorWedge", "ComplexDimensionAndRungSymmetry"),
+    ("CorrelatedSampling", "CountTransport"),
+    ("DustCover", "DyadicCircleCharacters"),
+    ("EntangledGamesBasic", "EntropyDefs"),
+    ("EuclideanPlaneCoordinates", "ExternalWitness"),
+    ("FiniteProbability", "FiniteProcessComposition"),
+    ("Functor", "FundamentalCalculus"),
+    ("HilbertSchmidt", "HilbertSum"),
+    ("IncreasingMeasureLimit", "Inertia"),
+    ("IntegralLineAbsoluteContinuity", "InterleavedCollarCost"),
+    ("LeftExactHomology", "LevelFlowCoordinate"),
+    ("LengthArea", "LevelFlowCoordinate"),
+    ("LineLIntegralAbsoluteContinuity", "LipschitzArclengthBounds"),
+    ("LinearReflection", "LipschitzArclengthBounds"),
+    ("MeasurementTransport", "Mention"),
+    ("Model", "MomentLawBounds"),
+    ("NormalizedArgumentBasic", "Observation"),
+    ("Purification", "QuadraticCancellationEq"),
+    ("RelativeEntropy", "ReportClosure"),
+    ("Resolvent", "ResponsePrices"),
+    ("SamplingStrategy", "ScalarQuotientDescent"),
+    ("SingularBasic", "SingularPresheaf"),
+    ("SpectralBins", "SphereChartLipschitz"),
+    ("SpectralEntropy", "SphereChartLipschitz"),
+)
+FLAT_MATH_DUPLICATE_ROOTS = tuple(name for name, _anchor in FLAT_MATH_DUPLICATE_ANCHORS)
+MATH_DUPLICATE_HOME_ROOTS = (
+    "AlgebraicTopology.Cohomology.Singular.Coefficients",
+    "Probability.EntangledGames.CoherentFilters",
+    "Analysis.CircleDomains.Sobolev.ComplexCovectorWedge",
+    "Probability.EntangledGames.CorrelatedSampling",
+    "Analysis.CircleDomains.Selection.DustCover",
+    "Probability.EntangledGames.Basic",
+    "Analysis.CircleDomains.Topology.EuclideanPlaneCoordinates",
+    "Probability.EntangledGames.FiniteProbability",
+    "AlgebraicTopology.Cohomology.Singular.Functor",
+    "Probability.EntangledGames.HilbertSchmidt",
+    "Analysis.CircleDomains.Probability.IncreasingMeasureLimit",
+    "Analysis.CircleDomains.Sobolev.IntegralLineAbsoluteContinuity",
+    "AlgebraicTopology.Cohomology.Singular.LeftExactHomology",
+    "Analysis.CircleDomains.LengthArea",
+    "Analysis.CircleDomains.Sobolev.LineLIntegralAbsoluteContinuity",
+    "AlgebraicGeometry.AbelianModuli.ReferenceFamily.LinearReflection",
+    "Probability.EntangledGames.MeasurementTransport",
+    "Probability.EntangledGames.Model",
+    "Analysis.CircleDomains.Modulus.NormalizedArgumentBasic",
+    "Probability.EntangledGames.Purification",
+    "Probability.EntangledGames.RelativeEntropy",
+    "Probability.EntangledGames.Resolvent",
+    "Probability.EntangledGames.SamplingStrategy",
+    "AlgebraicTopology.Cohomology.Singular.Basic",
+    "Probability.EntangledGames.SpectralBins",
+    "Probability.EntangledGames.SpectralEntropy",
+)
+MATH_DUPLICATE_HOMES_BLOCK = (
+    b'\n[[lean_lib]]\n'
+    b'name = "MathDuplicateHomes"\n'
+    b'srcDir = "Math"\n'
+    b'roots = ' + json.dumps(list(MATH_DUPLICATE_HOME_ROOTS)).encode() + b'\n'
+)
+MATH_BODY_NOTICES = frozenset({
+    "-- Omega Codex changed the local Lean import names in this file for its flat module layout.",
+    "-- Omega Codex shares the closed-component theorem with FinitelySuslinian and Nonseparation.",
+    "-- Omega Codex reuses the closed-component theorem from ComponentTopology.",
+    "-- Omega Codex flattened the local imports and replaced the import-only Sobolev relay with Mathlib.",
+    "-- Omega Codex shares the adjoint-continuity proof between the two local ContinuousStar instances.",
+})
 
 
 def without_comments(source: str) -> str:
@@ -124,6 +196,39 @@ def module_name(file: str) -> str:
     return ".".join(Path(relative).with_suffix("").parts)
 
 
+def normalized_math_body_sha256(data: bytes) -> str:
+    """Hash the source after the leading blank lines, adaptation notices, and imports."""
+    text = data.replace(b"\r\n", b"\n").replace(b"\r", b"\n").decode("utf-8")
+    lines = text.split("\n")
+    index = 0
+    while index < len(lines):
+        line = lines[index]
+        if line.strip() == "" or line in MATH_BODY_NOTICES or IMPORT.match(line):
+            index += 1
+            continue
+        break
+    return hashlib.sha256("\n".join(lines[index:]).encode()).hexdigest()
+
+
+def checkpoint_import_sets(text: str, modules: dict[str, str], shared: dict[str, list[str]]) -> tuple[list[str], list[str]]:
+    """Classify one source the way the checkpoint audit records local and host imports."""
+    local, host = set(), set()
+    for raw in without_comments(text).splitlines():
+        match = IMPORT.match(raw)
+        if not match:
+            continue
+        for term in match[1].split():
+            if term in {"all", "private", "public", "meta"}:
+                continue
+            if term in shared:
+                local.update(modules[name] for name in shared[term])
+            elif term in modules:
+                local.add(modules[term])
+            else:
+                host.add(term)
+    return sorted(local), sorted(host)
+
+
 def lake_sources(package: Path, libs: list[dict]) -> dict[str, Path]:
     owners = {}
     for lib in libs:
@@ -157,6 +262,28 @@ def lake_builds_module(lib: dict, module: str) -> bool:
     return any(lake_glob_matches(glob, name) for glob in globs for name in candidates)
 
 
+def registered_repo_relative(source: Path, repository: Path) -> str:
+    """Path of a Lake root relative to the repo, in the spelling the lakefile registered.
+
+    Windows resolve() rewrites a directory to the casing stored on disk, so a
+    root registered as U1 is reported as u1. The receipt records the registered
+    spelling. The resolved file is still the one that must exist.
+    """
+    resolved = source.resolve(strict=True)
+    repo = repository.resolve()
+    fallback = resolved.relative_to(repo).as_posix()
+    constructed = source if source.is_absolute() else source.absolute()
+    if (len(constructed.parts) != len(resolved.parts)
+            or any(left.casefold() != right.casefold() for left, right in zip(constructed.parts, resolved.parts))):
+        return fallback
+    prefix = len(repo.parts)
+    if prefix >= len(constructed.parts):
+        return fallback
+    if any(left.casefold() != right.casefold() for left, right in zip(constructed.parts[:prefix], repo.parts)):
+        return fallback
+    return "/".join(constructed.parts[prefix:])
+
+
 def scoped_sources(package: Path, targets: list[str]) -> set[str]:
     """Follow the selected libraries and their actual imports through every local source root."""
     repository = package.parents[1].resolve()
@@ -183,12 +310,12 @@ def scoped_sources(package: Path, targets: list[str]) -> set[str]:
             pending.extend(lib.get("needs", []))
     paths = set()
     while todo:
-        source = todo.pop().resolve(strict=True)
-        rel = source.relative_to(repository).as_posix()
+        source = todo.pop()
+        rel = registered_repo_relative(source, repository)
         if rel in paths:
             continue
         paths.add(rel)
-        for line in without_comments(source.read_text(encoding="utf-8-sig")).splitlines():
+        for line in without_comments(source.resolve(strict=True).read_text(encoding="utf-8-sig")).splitlines():
             if match := IMPORT.match(line):
                 for dep in match[1].split():
                     if dep in owners:
@@ -567,6 +694,10 @@ def checkpoint_inputs_header(aliases: list[str], source_root: str = "Compatibili
 
 def before_quantum_placement(config: bytes) -> bytes:
     """Restore the former SpineReferences block for its byte-pinned scoped build."""
+    if MATH_DUPLICATE_HOMES_BLOCK in config:
+        if config.count(MATH_DUPLICATE_HOMES_BLOCK) != 1:
+            raise ValueError("MathDuplicateHomes block is repeated")
+        config = config.replace(MATH_DUPLICATE_HOMES_BLOCK, b"", 1)
     header = b""
     needs = ["SpineReferenceModules"]
     moved = set()
@@ -578,14 +709,23 @@ def before_quantum_placement(config: bytes) -> bytes:
             moved.update(names)
     header += (f'name = "SpineReferences"\nroots = []\nneeds = {json.dumps(needs)}\n'
                'defaultFacets = ["extraDep"]\n\n[[lean_lib]]\nname = "SpineReferenceModules"\n').encode()
-    prior = ("GleasonBornCompletion", "GleasonComplexSphere", "GleasonContinuumDevelopment",
-             "GleasonContinuumShadow", "GleasonGaussianBridge", "GleasonRationalPlane", "GleasonRealSphere")
-    old_rows = "".join(f'  "{name}",\n' for name in prior).encode()
-    remaining = "".join(f'  "{name}",\n' for name in prior if name not in moved).encode()
+    gleason_names = ("GleasonBornCompletion", "GleasonComplexSphere", "GleasonContinuumDevelopment",
+                     "GleasonContinuumShadow", "GleasonGaussianBridge", "GleasonRationalPlane", "GleasonRealSphere")
+    old_rows = "".join(f'  "{name}",\n' for name in gleason_names).encode()
+    remaining = "".join(f'  "{name}",\n' for name in gleason_names if name not in moved).encode()
     if config.count(header) != 1 or config.count(remaining) != 1:
         raise ValueError("The quantum library or the SpineReferences targets differ from the recorded transfer")
     config = config.replace(header, b'name = "SpineReferences"\n', 1)
-    return config.replace(remaining, old_rows, 1)
+    config = config.replace(remaining, old_rows, 1)
+    for name, following in FLAT_MATH_DUPLICATE_ANCHORS:
+        row = f'  "{name}",\n'.encode()
+        if row in config:
+            continue
+        anchor = f'  "{following}",\n'.encode()
+        if config.count(anchor) != 1:
+            raise ValueError(f"Missing or repeated SpineReferences root {following}")
+        config = config.replace(anchor, row + anchor, 1)
+    return config
 
 
 def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
@@ -1091,15 +1231,16 @@ def checkpoint_sources(package: Path, recorded_names: dict[str, str]) -> dict[st
     sources = {recorded_names.get(p.name, p.name): p for p in sorted(package.glob("*.lean"))}
     forwarders = set(CHECKPOINT_FORWARDER_MOVES.values())
     libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
-    for path in lake_sources(package, libs).values():
-        path = path.resolve()
-        if path.is_relative_to(package.resolve()) and path.parent != package.resolve():
-            relative = path.relative_to(package.resolve()).as_posix()
+    package_root = package.resolve()
+    for constructed in lake_sources(package, libs).values():
+        resolved = constructed.resolve()
+        if resolved.is_relative_to(package_root) and resolved.parent != package_root:
+            relative = registered_repo_relative(constructed, package)
             if relative not in forwarders:
                 recorded_name = recorded_names.get(relative, relative)
-                if recorded_name in sources and sources[recorded_name].resolve() != path:
-                    raise ValueError(f"Multiple FM sources for {recorded_name}: {sources[recorded_name]} and {path}")
-                sources[recorded_name] = path
+                if recorded_name in sources and sources[recorded_name].resolve() != resolved:
+                    raise ValueError(f"Multiple FM sources for {recorded_name}: {sources[recorded_name]} and {resolved}")
+                sources[recorded_name] = resolved
     return sources
 
 
