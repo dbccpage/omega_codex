@@ -636,7 +636,7 @@ def scan_repo_doc_index() -> set[str]:
     if _DOC_INDEX_CACHE is not None:
         return _DOC_INDEX_CACHE
     names: set[str] = set()
-    for base in (REPO_ROOT / "dag", REPO_ROOT / "atlas", COMP_ROOT, REPO_ROOT / "experiments" / "grade5_campaign", COMP_ROOT / "docs"):
+    for base in (REPO_ROOT / "dag", REPO_ROOT / "atlas", COMP_ROOT, COMP_ROOT / "docs"):
         if not base.exists():
             continue
         for p in base.rglob("*"):

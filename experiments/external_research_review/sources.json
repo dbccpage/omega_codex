@@ -1,0 +1,149 @@
+[
+  {
+    "repository": "Oichkatzelesfrettschen/gororoba-open",
+    "revision": "4f14031c55e2afae3a69d2925e15572ce2653a79",
+    "path": "README.md",
+    "local": "gororoba/README.md",
+    "sha256": "b1ef30841afb01f6fbd23457e0b13e8c46ee64403bdba706c4cf467943c99740"
+  },
+  {
+    "repository": "Oichkatzelesfrettschen/gororoba-open",
+    "revision": "4f14031c55e2afae3a69d2925e15572ce2653a79",
+    "path": "LICENSE",
+    "local": "gororoba/LICENSE",
+    "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6"
+  },
+  {
+    "repository": "Oichkatzelesfrettschen/gororoba-open",
+    "revision": "4f14031c55e2afae3a69d2925e15572ce2653a79",
+    "path": "docs/THEOREMS.md",
+    "local": "gororoba/docs/THEOREMS.md",
+    "sha256": "6a4c43a1889350b028732f3127fccc7946bdc67e1db6f0dbea6df55d8db3e07e"
+  },
+  {
+    "repository": "Oichkatzelesfrettschen/gororoba-open",
+    "revision": "4f14031c55e2afae3a69d2925e15572ce2653a79",
+    "path": "docs/external_sources/SEDENION_ZD_EXPERIMENTAL.md",
+    "local": "gororoba/docs/external_sources/SEDENION_ZD_EXPERIMENTAL.md",
+    "sha256": "b0c968704d49f37abcb1c56054f6b397e22c13bd2e9ab87f6683c72689d399b7"
+  },
+  {
+    "repository": "Oichkatzelesfrettschen/gororoba-open",
+    "revision": "4f14031c55e2afae3a69d2925e15572ce2653a79",
+    "path": "docs/external_sources/INVERSE_CD_FORMALISM.md",
+    "local": "gororoba/docs/external_sources/INVERSE_CD_FORMALISM.md",
+    "sha256": "0483a7f2ca36e3224e0b8982f545c067e484ec16f8a57e05487506e5758d91fc"
+  },
+  {
+    "repository": "Oichkatzelesfrettschen/gororoba-open",
+    "revision": "4f14031c55e2afae3a69d2925e15572ce2653a79",
+    "path": "docs/engineering/research_epistemics.md",
+    "local": "gororoba/docs/engineering/research_epistemics.md",
+    "sha256": "d7ed62dafce93cb0919520a427917dfff17a659cde116053eaf7d476b8f67436"
+  },
+  {
+    "repository": "Oichkatzelesfrettschen/gororoba-open",
+    "revision": "4f14031c55e2afae3a69d2925e15572ce2653a79",
+    "path": "docs/engineering/claim-family-evidence-adjudication.md",
+    "local": "gororoba/docs/engineering/claim-family-evidence-adjudication.md",
+    "sha256": "ba0c8443fbf69713c8bc6d5d2bedb1ffe22eb59ee7db31a62c00e67904b4b977"
+  },
+  {
+    "repository": "Oichkatzelesfrettschen/gororoba-open",
+    "revision": "4f14031c55e2afae3a69d2925e15572ce2653a79",
+    "path": "docs/engineering/rocq-proof-gate-evidence-2026_08_01.md",
+    "local": "gororoba/docs/engineering/rocq-proof-gate-evidence-2026_08_01.md",
+    "sha256": "f103d08d97915e19a304b03ea23dcffb4300ce7b341d9b6b4e53f6b2371c4d7c"
+  },
+  {
+    "repository": "Oichkatzelesfrettschen/gororoba-open",
+    "revision": "4f14031c55e2afae3a69d2925e15572ce2653a79",
+    "path": "docs/reports/POST_RC1_32D_EVIDENCE_NOTE.md",
+    "local": "gororoba/docs/reports/POST_RC1_32D_EVIDENCE_NOTE.md",
+    "sha256": "7771889392f089d3b0c90190128f19837d94afa359699696eedfc6436e94b2a8"
+  },
+  {
+    "repository": "google-deepmind/formal-conjectures",
+    "revision": "06e79e78c857e3dfd0cc5a780424d7712c157580",
+    "path": "README.md",
+    "local": "formal_conjectures/README.md",
+    "sha256": "f76f44765bb5e87474a6c6f52205ef9b699cc5e74b4db3be50c8448a93caee80"
+  },
+  {
+    "repository": "google-deepmind/formal-conjectures",
+    "revision": "06e79e78c857e3dfd0cc5a780424d7712c157580",
+    "path": "LICENSE",
+    "local": "formal_conjectures/LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "repository": "google-deepmind/formal-conjectures",
+    "revision": "06e79e78c857e3dfd0cc5a780424d7712c157580",
+    "path": "PROOFS.md",
+    "local": "formal_conjectures/PROOFS.md",
+    "sha256": "1c6113a5468b631a250fe7f1764847269478e43d3029653e13e54451bcefe593"
+  },
+  {
+    "repository": "google-deepmind/formal-conjectures",
+    "revision": "06e79e78c857e3dfd0cc5a780424d7712c157580",
+    "path": "STATEMENTS.md",
+    "local": "formal_conjectures/STATEMENTS.md",
+    "sha256": "382a6c9aa1e6af67ad97e04a74cb95fe5a921abc1b495499bada95fd4cd1c5f3"
+  },
+  {
+    "repository": "google-deepmind/formal-conjectures",
+    "revision": "06e79e78c857e3dfd0cc5a780424d7712c157580",
+    "path": "lean-toolchain",
+    "local": "formal_conjectures/lean-toolchain",
+    "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  {
+    "repository": "google-deepmind/formal-conjectures",
+    "revision": "06e79e78c857e3dfd0cc5a780424d7712c157580",
+    "path": "FormalConjectures/Millennium/PvsNP.lean",
+    "local": "formal_conjectures/FormalConjectures/Millennium/PvsNP.lean",
+    "sha256": "fbcce0fca33227c528eb2ab9960db5fb490bddae72df94cadbf263b1369e7d84"
+  },
+  {
+    "repository": "google-deepmind/formal-conjectures",
+    "revision": "06e79e78c857e3dfd0cc5a780424d7712c157580",
+    "path": "FormalConjectures/Millennium/RiemannHypothesis.lean",
+    "local": "formal_conjectures/FormalConjectures/Millennium/RiemannHypothesis.lean",
+    "sha256": "7699274d57b7af381004e7574c0de93478e84bcf8d2ae87f649fb3cbba832152"
+  },
+  {
+    "repository": "google-deepmind/formal-conjectures",
+    "revision": "06e79e78c857e3dfd0cc5a780424d7712c157580",
+    "path": "FormalConjectures/OpenQuantumProblems/13.lean",
+    "local": "formal_conjectures/FormalConjectures/OpenQuantumProblems/13.lean",
+    "sha256": "96153c3765c175654b45f4d94eaa7e8de1d110fa10c7fb36be794ca75fbc4551"
+  },
+  {
+    "repository": "google-deepmind/formal-conjectures",
+    "revision": "06e79e78c857e3dfd0cc5a780424d7712c157580",
+    "path": "FormalConjectures/OpenQuantumProblems/23.lean",
+    "local": "formal_conjectures/FormalConjectures/OpenQuantumProblems/23.lean",
+    "sha256": "db714f6e409ae019b2bc35bc002616dbabb438400ed888fb5ffe426eb73489ca"
+  },
+  {
+    "repository": "google-deepmind/formal-conjectures",
+    "revision": "06e79e78c857e3dfd0cc5a780424d7712c157580",
+    "path": "FormalConjectures/OpenQuantumProblems/35.lean",
+    "local": "formal_conjectures/FormalConjectures/OpenQuantumProblems/35.lean",
+    "sha256": "aa0b53bcd35236a5b35528f259aa4078d0bf6807a06b9e7494e2ee447e505d51"
+  },
+  {
+    "repository": "google-deepmind/formal-conjectures",
+    "revision": "06e79e78c857e3dfd0cc5a780424d7712c157580",
+    "path": "FormalConjectures/OpenQuantumProblems/4.lean",
+    "local": "formal_conjectures/FormalConjectures/OpenQuantumProblems/4.lean",
+    "sha256": "810213e3d60133ee0a14dc87e210e0f2a7e0032920e77eb8b6bfe210872f3a97"
+  },
+  {
+    "repository": "google-deepmind/formal-conjectures",
+    "revision": "06e79e78c857e3dfd0cc5a780424d7712c157580",
+    "path": "FormalConjecturesForMathlib/Computability/Complexity.lean",
+    "local": "formal_conjectures/FormalConjecturesForMathlib/Computability/Complexity.lean",
+    "sha256": "aca88dff2908a54d4995ce5a7e65066fca64fb291d834b349c630903ae325bd5"
+  }
+]

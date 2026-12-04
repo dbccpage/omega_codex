@@ -6,4 +6,8 @@ On $\{M, R\}$ at Cut 2, the public sort emits `(.regular, false, 2)` for writabl
 
 Separating one fixed policy's failure from the nonexistence of every permitted successful policy requires the whole accessible interface, including the absence of free side channels. A later repair does not certify prior retention. This is not an all-policy impossibility. This manuscript states no task, comparison class, or cost as a bound. The fibre criterion stays the declared comparison.
 
-[Institutional Darkening, §8](../../../../experiments/institutional_dark_age/paper.md) · [IDA-C01 through IDA-C04](../../../../experiments/institutional_dark_age/paper_claim_ledger.md) · [Institutional machine](../../../../experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean)
+[Institutional Darkening, §8](../institutional_darkening/paper.md) · [IDA-C01 through IDA-C04](../institutional_darkening/paper_claim_ledger.md) · [Institutional machine](../institutional_darkening/lean4/InstitutionalCorrectionModel.lean)
+
+## Supporting material
+
+[Diagnosis and repair derivation](CAND-04_capability_diagnosis_vs_repair_limits.md) · [Survey of public transcripts](../capability_behind_a_public_transcript/README.md).

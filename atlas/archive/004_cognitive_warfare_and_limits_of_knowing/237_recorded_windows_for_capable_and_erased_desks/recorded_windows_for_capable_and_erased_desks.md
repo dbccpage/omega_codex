@@ -8,4 +8,8 @@ A leaked attempt-1 note, or a root or row the reader can see, breaks the applica
 
 This is a performed witness on the named window. It is not unrestricted blindness, and it is not an all-policy theorem. The assigned publication counts on the same fixture are a separate manuscript.
 
-[Institutional Darkening, §5.1 and §9](../../../../experiments/institutional_dark_age/paper.md) · [IDA-O03 and IDA-O08](../../../../experiments/institutional_dark_age/paper_claim_ledger.md) · [Institutional machine](../../../../experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean)
+[Institutional Darkening, §5.1 and §9](../institutional_darkening/paper.md) · [IDA-O03 and IDA-O08](../institutional_darkening/paper_claim_ledger.md) · [Institutional machine](../institutional_darkening/lean4/InstitutionalCorrectionModel.lean)
+
+## Supporting material
+
+[Paired survey cases](../capability_behind_a_public_transcript/README.md).

@@ -24,4 +24,8 @@ Cardinality 1 admits no nonconstant Boolean question. On cardinality 2, every no
 
 Publication volume can rise while recoverability falls or stays unchanged. Volume alone determines neither, and the historical causal thesis is not established. Parity does not factor through the high bit. On this carrier $q_A \wedge q_B$ is identically false. An injective report can have split rate 0 on every nonempty subcarrier. Boolean inversion is its own decoder. Those notes stay in the source paper. They are not claims of this manuscript.
 
-[Institutional Darkening, §3](../../../../experiments/institutional_dark_age/paper.md) · [IDA-K01 through IDA-K04](../../../../experiments/institutional_dark_age/paper_claim_ledger.md) · [Cut tables](../../../../experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean)
+[Institutional Darkening, §3](../institutional_darkening/paper.md) · [IDA-K01 through IDA-K04](../institutional_darkening/paper_claim_ledger.md) · [Cut tables](../institutional_darkening/lean4/InstitutionalCorrectionModel.lean)
+
+## Supporting material
+
+[Survey of record limits](../limits_of_a_verified_record/README.md).

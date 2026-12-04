@@ -1,6 +1,6 @@
 # Actors, evidence and institutional correction
 
-A desk can possess the correct answer, send a faithful report and still leave a known error in the ledger. The ten manuscripts below follow different parts of that event. The two experimental starting points are [Institutional Darkening](../../../experiments/institutional_dark_age/paper.md) and [From a stored answer to an answer someone can use](../../../experiments/institutional_knowledge_transfer/research_report.md).
+A desk can possess the correct answer, send a faithful report and still leave a known error in the ledger. The ten manuscripts below follow different parts of that event. The two experimental starting points are [Institutional Darkening](institutional_darkening/paper.md) and [From a stored answer to an answer someone can use](institutional_knowledge_transfer/research_report.md).
 
 | Manuscript | What it establishes on its terms |
 |---|---|
@@ -45,7 +45,7 @@ The [worked-example checks](../../../code/rust/cognitive_warfare/tests/paper_syn
 
 Each manuscript develops a separate comparison from the earlier editions. Memory is priced in reusable bits, process attribution in trusted inspections, pursuit in regret, a council finding in authenticated returns, interpretation in named anchors, and duplicate detection in distinguishable histories. The final four studies price message width, teaching replies, diagnostic taps and case joins. Each gives a proof and a finite check with a stated comparison class. None estimates the frequency of a mechanism in a human population.
 
-The source editions came from Omega revision [a96fc45c5](https://github.com/dbccpage/omega_codex/tree/a96fc45c515d0c9fc261482d94babac8fab8420a/atlas/archive/100_cognitive_warfare). The [source index](#original-source-index) lists the original papers and releases. The [archive guide](reading_guide.md) identifies supporting material on observer limits, carrier-relative communication, suppression and repair. The [five OWE-8032 sources](../../../fm/lean/Archive/CognitiveWarfare/Lean4OwedOwe8032) belong to the outstanding rational-arithmetic port. Their relocation records no new proof.
+The source editions came from Omega revision [a96fc45c5](https://github.com/dbccpage/omega_codex/tree/a96fc45c515d0c9fc261482d94babac8fab8420a/atlas/archive/100_cognitive_warfare). The [source index](#original-source-index) lists the original papers and releases. The [archive guide](reading_guide.md) identifies supporting material on observer limits, carrier-relative communication, suppression and repair. The [five OWE-8032 sources](../../../fm/lean/Archive/CognitiveWarfare/Lean4OwedOwe8032/) belong to the outstanding rational-arithmetic port. Their relocation records no new proof.
 
 Replay the ten finite experiments with `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test actor_records --test institutional_interfaces`. Both [actor and record checks](../../../code/rust/cognitive_warfare/tests/actor_records.rs) and [institutional interface checks](../../../code/rust/cognitive_warfare/tests/institutional_interfaces.rs) use the standard library and can also run as standalone Rust test targets.
 
@@ -53,7 +53,7 @@ The November 20 checks passed for all ten manuscripts. The zero-error coding, mi
 
 ## Placement from Institutional Darkening
 
-These thirteen manuscripts restate claims already stated in [Institutional Darkening](../../../experiments/institutional_dark_age/paper.md). Each one keeps a single comparison class. They do not revise the ten manuscripts or the combined drafts above, and they do not add a declaration. The [claim ledger](../../../experiments/institutional_dark_age/paper_claim_ledger.md) remains the evidence index.
+These thirteen manuscripts restate claims already stated in [Institutional Darkening](institutional_darkening/paper.md). Each one keeps a single comparison class. They do not revise the ten manuscripts or the combined drafts above, and they do not add a declaration. The [claim ledger](institutional_darkening/paper_claim_ledger.md) remains the evidence index.
 
 | Manuscript | What it restates on its terms |
 | --- | --- |
@@ -70,6 +70,15 @@ These thirteen manuscripts restate claims already stated in [Institutional Darke
 | [Prescribed self-scores against external recovery](244_prescribed_self_scores_and_external_recovery/prescribed_self_scores_and_external_recovery.md) | Three specified reports carry scores 1, 2, 3, conflicts 1, 0, 0, and external recovery 2, 1, 0. |
 | [Named-scorer decisions on two synthetic fixture families](245_named_scorer_counts_on_two_fixture_families/named_scorer_counts_on_two_fixture_families.md) | On 27 single-turn fixtures the three named scorers made 21, 3, and 0 wrong decisions. On eight three-turn trajectories the counts were 5, 2, and 0. |
 | [A checked public-media protocol with no collected articles](246_a_checked_media_protocol_with_zero_articles/a_checked_media_protocol_with_zero_articles.md) | The prepared protocol has cohort cap 100, at least two annotators, and zero collected articles. |
+
+## Known-unknowns survey
+
+The [survey record](known_unknowns_survey/README.md) preserves all 23 candidate claims and their verifier decisions. Four reading editions organize the retained evidence by question.
+
+- [What a verified record can establish](limits_of_a_verified_record/README.md)
+- [What a public transcript can tell us about capability](capability_behind_a_public_transcript/README.md)
+- [When identification, evidence, and authority come apart](identity_evidence_and_authority/README.md)
+- [What changes when a route, witness, or cutoff changes](auditing_routes_and_shared_testimony/README.md)
 
 <a id="original-source-index"></a>
 
@@ -100,7 +109,7 @@ The separate [Contextual Prediction review response](020_contextual_prediction_a
 
 
 - [Paper 003: Bell positive extensions and projection residuals](040_bell_positive_extensions_and_projection_residuals/README.md), version 0.13.0: constructed complete quantum Bell behaviors with unbounded contextual-fraction/negative-mass ratio, Clifford realizations, and declared continuum-shadow limits.
-- [Bell research history](160_bell_research_history) preserves the preceding release audits.
+- [Bell research history](160_bell_research_history/) preserves the preceding release audits.
 
 ## Application papers, October–November 2026
 
@@ -113,3 +122,11 @@ The [November 12 presentation and evaluation review](180_research/2026_11_12_con
 - [Paper 006: Uncertainty to whom? Abstraction, shortcuts and the limits of observers](070_uncertainty_abstraction_and_observer_limits/README.md), draft, 2026-11-06: kinds of uncertainty, the collision condition for a consistent coarse-grained rule, a small exhaustive cellular-automaton census (`coarse_grain_check.py`), and metric gaming as fiber steering.
 - [Paper 007: Mathematics without a human container](080_mathematics_without_a_human_container/README.md), draft 0.3, 2026-11-09: adversarial referee report on whether the Genesis / Omega Codex / Witnessed Difference corpus exposes an obstruction to shared mathematics between observers. Verdict: the objection survives as an accessibility claim (translation iff kernel inclusion; common invariant iff kernel join not total; repair needs occurrence alignment; kernel inclusion undecidable from either side alone) and fails as a claim about mathematics itself. 17 Lean theorems in `lean/ObserverBridge.lean`, exhaustive censuses in `code/`, pinned replays of three upstream repositories.
 - [Paper 008: Carrier-relative first contact](090_carrier_relative_first_contact/README.md), v0.1.0 recreated plus 0.2.0 development, 2026-11-09: the Zenodo deposit `10.5281/zenodo.20439167` transcribed with its PDFs and `WTFATA.lean` preserved in `sources/`, the deposit's five theorems replayed (no axioms), and `lean/CarrierBridge.lean` connecting its carrier model to Paper 007: interpretation transport iff kernel inclusion, acceptance as an independent obligation, and the sender's inability to decide transport existence.
+
+## Institutional knowledge transfer and program review
+
+- [What one message can convey](institutional_knowledge_transfer/audit/protocol/paper.md)
+- [What a recipient can decide on a fixed network](institutional_knowledge_transfer/audit/encounters/paper.md)
+- [What four paid examples teach after disconnection](institutional_knowledge_transfer/audit/adversary/paper.md)
+- [What the eight-volume source audit establishes](institutional_knowledge_transfer/audit/lggr/paper.md)
+- [Joint review of the Darkening and transfer claim families](institutional_program_review/REVIEW.md)

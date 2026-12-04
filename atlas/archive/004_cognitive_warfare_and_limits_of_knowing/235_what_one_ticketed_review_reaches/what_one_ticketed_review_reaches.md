@@ -20,4 +20,8 @@ Accepted token fields match the expected key and the pinned digest. The tag uses
 
 Agreement of the Lean and Rust traces on these fixtures is finite conformance. A source-bound refinement is not claimed. No all-policy impossibility is claimed. Cryptographic unforgeability, freshness, an authentication protocol, and composition of token verification with the retry remain open. The older copy-count handoff fixture does not execute a longitudinal sequence of challenges. The observation windows for capable and erased desks are a separate manuscript.
 
-[Institutional Darkening, §4-§5 and §9](../../../../experiments/institutional_dark_age/paper.md) · [IDA-O01, IDA-O02, IDA-O07, IDA-O11, IDA-D03, IDA-S01](../../../../experiments/institutional_dark_age/paper_claim_ledger.md) · [Institutional machine](../../../../experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean)
+[Institutional Darkening, §4-§5 and §9](../institutional_darkening/paper.md) · [IDA-O01, IDA-O02, IDA-O07, IDA-O11, IDA-D03, IDA-S01](../institutional_darkening/paper_claim_ledger.md) · [Institutional machine](../institutional_darkening/lean4/InstitutionalCorrectionModel.lean)
+
+## Supporting material
+
+[Issuance and carried retry](CAND-01_institutional_issuance_and_carried_retry.md).

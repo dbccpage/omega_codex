@@ -2,8 +2,8 @@
 
 import sys
 
-from experiments import grade5_campaign as campaign
-from experiments.grade5_campaign import packet, providers, state
+from dag.derivations.integration.grade5_directed_search import coordinator as campaign
+from dag.derivations.integration.grade5_directed_search.coordinator import packet, providers, state
 
 # Keep the pilot on the same provider, state and lock implementations as the CLI.
 sys.modules.update({

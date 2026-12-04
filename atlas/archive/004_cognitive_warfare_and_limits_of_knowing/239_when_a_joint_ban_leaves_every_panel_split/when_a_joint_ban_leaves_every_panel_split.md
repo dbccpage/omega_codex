@@ -8,4 +8,8 @@ On target $(0, 1, 1)$ with the two named probes, each target-distinct pair has a
 
 Duplicate probe identities, prerequisite-gated probes inside a static panel, and typed request errors are protocol boundaries in the maintained solver. They are not a further comparison class here.
 
-[Institutional Darkening, §7](../../../../experiments/institutional_dark_age/paper.md) · [IDA-P01 and IDA-P03](../../../../experiments/institutional_dark_age/paper_claim_ledger.md) · [Observer completion](../../../../lean4/CognitiveWarfare/ObserverCompletion.lean)
+[Institutional Darkening, §7](../institutional_darkening/paper.md) · [IDA-P01 and IDA-P03](../institutional_darkening/paper_claim_ledger.md) · [Observer completion](../../../../lean4/CognitiveWarfare/ObserverCompletion.lean)
+
+## Supporting material
+
+[Observer completion derivation](CAND-03_constrained_observer_completion_hierarchy.md).

@@ -1,0 +1,33 @@
+{
+  "prompt": "03_glyph-growth",
+  "provider": "api.sakana.ai",
+  "requested_model": "fugu-ultra-v2.0",
+  "reasoning_effort": "xhigh",
+  "max_output_tokens": 32768,
+  "mode": "stream",
+  "prompt_sha256": "b2d0a994fccb0e763a8684f2b688dd3cfba3e0462e0c41993cb595c6b81c8cc8",
+  "request_sha256": "4f4cc9fb3422e1604de0a10a69b6f75dc8222edbcbfd9fb1cc6997cb1de930d3",
+  "started_utc": "2026-12-04T22:28:11.303799+00:00",
+  "state": "completed",
+  "response_id": "resp-44189d6b449b",
+  "returned_model": "fugu-ultra-v2.0",
+  "provider_status": "completed",
+  "usage": {
+    "input_tokens": 7338,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "orchestration_input_cached_tokens": 4744,
+      "orchestration_input_tokens": 49711
+    },
+    "output_tokens": 8547,
+    "output_tokens_details": {
+      "orchestration_output_tokens": 51380,
+      "reasoning_tokens": 5696
+    },
+    "total_tokens": 15885
+  },
+  "finished_utc": "2026-12-04T22:38:36.240484+00:00",
+  "answer_file": "fugu.md",
+  "answer_sha256": "81c7622397d5f3bd07469e9b438bbf78af0a793eae4d4be3c259e52750a7cc10",
+  "answer_bytes": 10878
+}

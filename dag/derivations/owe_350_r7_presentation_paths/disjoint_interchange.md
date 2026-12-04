@@ -1,6 +1,6 @@
 # OWE-350 · Two disjoint native swaps
 
-Rank 15 proves a local interchange for DER-702’s rule 12 → 21. Two swaps at disjoint occurrences can execute in either order. DER-14901 accepts both move lists, and their induced isomorphisms of named marks are equal. The move lists themselves are distinct. [Lean proofs and executable guards](../../../fm/lean/Math/Computation/R7DisjointInterchange.lean) · [Rank 15 task](../../../experiments/grade5_campaign/next_15_targets.md#first-five-to-start)
+Rank 15 proves a local interchange for DER-702’s rule 12 → 21. Two swaps at disjoint occurrences can execute in either order. DER-14901 accepts both move lists, and their induced isomorphisms of named marks are equal. The move lists themselves are distinct. [Lean proofs and executable guards](../../../fm/lean/Math/Computation/R7DisjointInterchange.lean) · [Rank 15 task](grade5_targets.md#rank-15)
 
 ## The two replays
 

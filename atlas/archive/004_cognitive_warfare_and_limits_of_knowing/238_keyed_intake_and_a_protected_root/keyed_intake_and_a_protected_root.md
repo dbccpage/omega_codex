@@ -15,4 +15,8 @@ This manuscript states no bound. Simultaneous archive faults and their precedenc
 
 The names T-05 and T-06 in the assumption ledger are a broader honest-work bundle and a fixed review procedure. This manuscript uses only the independent-root and readable-row pair required by IDA-A01 through IDA-A03.
 
-[Institutional Darkening, §6](../../../../experiments/institutional_dark_age/paper.md) · [IDA-A01 through IDA-A03](../../../../experiments/institutional_dark_age/paper_claim_ledger.md) · [Institutional machine](../../../../experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean)
+[Institutional Darkening, §6](../institutional_darkening/paper.md) · [IDA-A01 through IDA-A03](../institutional_darkening/paper_claim_ledger.md) · [Institutional machine](../institutional_darkening/lean4/InstitutionalCorrectionModel.lean)
+
+## Supporting material
+
+[Custody and access derivation](CAND-02_archive_custody_correspondence_and_access.md).

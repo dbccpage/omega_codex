@@ -8,4 +8,8 @@ Deleting the designated packet does not by itself establish loss of the archived
 
 The recorded transcripts of capable and erased desks are a separate manuscript. They use a different window.
 
-[Institutional Darkening, §9](../../../../experiments/institutional_dark_age/paper.md) · [IDA-K05 and the count sentence of IDA-O08](../../../../experiments/institutional_dark_age/paper_claim_ledger.md) · [Reviewed sources](../../../../experiments/institutional_dark_age/receipts/promotion/submitted_sources.json)
+[Institutional Darkening, §9](../institutional_darkening/paper.md) · [IDA-K05 and the count sentence of IDA-O08](../institutional_darkening/paper_claim_ledger.md) · [Reviewed sources](../institutional_darkening/receipts/promotion/submitted_sources.json)
+
+## Supporting material
+
+[Institutional correction model](../institutional_darkening/lean4/InstitutionalCorrectionModel.lean).
