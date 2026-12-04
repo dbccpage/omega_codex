@@ -37,7 +37,7 @@ The December 3–4, 2026 review used Git revision `2a9a9a3f35b8e83f14b23d1cde66a
 
 ## Produce the revision-bound source inventory
 
-Run the inventory against the commit selected for indexing. It reports the text-path and distinct-byte counts by default. With `--tsv` it streams revision, path, Git blob, raw SHA-256, byte and line counts, source role, and explicit native DAG references. Teaching and historical sources keep their roles even when a registered DAG claim cites them. Text deduplication can reuse a stored body or embedding while retaining each citation.
+Run the inventory against the commit selected for indexing. It reports the text-path and distinct-byte counts by default. With `--tsv` it streams revision, path, Git blob, raw SHA-256, byte and line counts, source role, derivation folder role, file type, and explicit native DAG references. The retained Pre-Genesis run packets have an archive role separate from current derivation evidence. Teaching and historical sources keep their roles even when a registered DAG claim cites them. Text deduplication can reuse a stored body or embedding while retaining each citation.
 
 ```sh
 python -B apps/codex_search/atlas/genesis_source_inventory.py --revision COMMIT

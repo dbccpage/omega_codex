@@ -37,6 +37,10 @@ LINKED_SOURCES = frozenset({
     "dag/derivations/owe_05_occurrence_license/whole_pair.md",
     "fm/lean/U1/PartnerWalkObservation.lean",
 })
+DERIVATION_ARCHIVES = (
+    "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/",
+    "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/",
+)
 TEXT_SUFFIXES = {".md", ".txt", ".lean", ".py", ".rs", ".ebnf", ".sql"}
 FIELDS = ("revision", "path", "git_blob", "byte_sha256", "bytes", "lines",
           "source_role", "derivation_folder_role", "file_type", "native_claim_ids")
@@ -48,7 +52,7 @@ def _value(result):
     return result.value
 
 
-def _owners(dag: dict) -> dict[str, set[str]]:
+def _owners(dag: dict, blobs) -> dict[str, set[str]]:
     owners = defaultdict(set)
     for node in dag["nodes"]:
         artifacts = node.get("artifacts") or {}
@@ -56,6 +60,8 @@ def _owners(dag: dict) -> dict[str, set[str]]:
                     "legacy_audit_scripts"):
             paths = artifacts.get(key) or []
             for path in [paths] if isinstance(paths, str) else paths:
+                if key == "doc_refs" and path not in blobs:
+                    path = path.partition("#")[0]
                 owners[path].add(node["id"])
     return owners
 
@@ -71,6 +77,8 @@ def _role(path: str) -> str:
         if path.startswith(ATLAS + "000_u0_eschaton/reviews/"):
             return "archived_review"
         return "atlas_source"
+    if path.startswith(DERIVATION_ARCHIVES):
+        return "archived_derivation_source"
     if path.startswith(DERIVATION_ROOTS) and PurePosixPath(path).name.startswith("tfq_"):
         return "tfqm_stage_record"
     return "derivation_evidence"
@@ -82,7 +90,7 @@ def inventory(repository: SubprocessGitRepository, revision: str, repo_root: Pat
     with repository.open_snapshot_blobs(commit, regular_only=True) as snapshot:
         blobs, read = _value(snapshot)
         folders = verify_revision(repo_root, commit)["folders"] if MANIFEST in blobs else {}
-        owners = _owners(json.loads(read("dag/derivation_dag.json")))
+        owners = _owners(json.loads(read("dag/derivation_dag.json")), blobs)
         paths = sorted(path for path in blobs if path.startswith(ROOTS) or path in LINKED_SOURCES)
         for path in paths:
             source_path = PurePosixPath(path)
