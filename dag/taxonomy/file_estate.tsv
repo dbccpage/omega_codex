@@ -12525,9 +12525,11 @@ code/rust/math/mub/README.md	rust		no-direct-reference
 code/rust/math/mub/agreement.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/archive_io.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/balanced_words.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/bin/ct_seed_geometry.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/center_locus.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/center_witness.txt	rust		no-direct-reference		
 code/rust/math/mub/check_center_witness.py	rust		no-direct-reference		
+code/rust/math/mub/ct_center_sides.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/cube_fibers.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/exceptional_corners.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/family_bounds.rs	rust	snake-case	no-direct-reference		
@@ -30669,6 +30671,8 @@ experiments/mub_derivations/archive/originals/e7d912051fb91611a402578555c364fe31
 experiments/mub_derivations/archive/originals/ef3075ddd7922126b8257e37d23c3784d7a4cd71fa445961f3049da7d9ceff0a	experiments		no-direct-reference		
 experiments/mub_derivations/archive/source_manifest.tsv	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/check_parity.py	experiments		no-direct-reference		
+experiments/mub_derivations/code/python/ct_center_sides.py	experiments		no-direct-reference		
+experiments/mub_derivations/code/python/ct_seed_geometry.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/d10/.gitignore	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/d10/cerebras_v001.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/d10/d10_census_receipt.py	experiments		no-direct-reference		
@@ -67536,7 +67540,9 @@ experiments/product_paper_ripper/mub6_classification/cardenes_wuttig_tindall/fig
 experiments/product_paper_ripper/mub6_classification/cardenes_wuttig_tindall/figures/figure-3.png	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/b2312/LICENSE	experiments		no-direct-reference		
+experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/b2312/leaves.tar	experiments		no-direct-reference		
+experiments/product_paper_ripper/mub6_classification/evidence/b2312/seed-chart.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/b2312/tree.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/balls.tsv	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/fourier-shell.json	experiments		no-direct-reference		
