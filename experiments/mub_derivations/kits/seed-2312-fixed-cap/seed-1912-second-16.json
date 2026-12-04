@@ -1,0 +1,39 @@
+{
+  "bins": 44913,
+  "cap_bins": 1716,
+  "cell": "seed-1912-second-16",
+  "control": {
+    "uncut_labels": 1503,
+    "uncut_six_clique": [
+      191,
+      236,
+      589,
+      857,
+      948,
+      1341
+    ]
+  },
+  "direct": {
+    "calls": 2042651,
+    "edges": 120027,
+    "graph_sha256": "b655ad35dcb9f5b90faa9525d1f233f7ebb73965c2ba4d7848d2a60081d2f113",
+    "nodes": 1453,
+    "witness": null
+  },
+  "final": {
+    "calls": 2042651,
+    "edges": 120027,
+    "graph_sha256": "b655ad35dcb9f5b90faa9525d1f233f7ebb73965c2ba4d7848d2a60081d2f113",
+    "nodes": 1453,
+    "witness": null
+  },
+  "half_widths": [
+    15,
+    16,
+    29,
+    13,
+    11
+  ],
+  "outside_bins": 43197,
+  "overlap_floor": "1289456281/7169347584"
+}

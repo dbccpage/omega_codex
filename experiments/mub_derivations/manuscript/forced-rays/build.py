@@ -1,5 +1,6 @@
 """Build the reading edition with pdfLaTeX and pypdf."""
 
+import argparse
 import os
 from pathlib import Path
 import subprocess
@@ -13,6 +14,13 @@ TITLE = "Which witness survives the projection?"
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--isp-paper", type=Path,
+        default=HERE.parents[2] / "isp-hilbert-spaces" / "paper.pdf",
+        help="Anthropic ISP paper.pdf from the pinned research snapshot",
+    )
+    isp_paper = parser.parse_args().isp_paper
     with tempfile.TemporaryDirectory() as tmp:
         # Use the same timestamp for the editorial pages on each build.
         env = {**os.environ, "SOURCE_DATE_EPOCH": "946684800", "FORCE_SOURCE_DATE": "1"}
@@ -27,7 +35,7 @@ def main():
             edition.append(Path(tmp) / "witnesses.pdf", outline_item=TITLE)
             edition.append(HERE / "mub-forced-cap-two-page-proof.pdf",
                            outline_item="Forced rays at the six-dimensional Fourier pair", import_outline=False)
-            edition.append(HERE.parent / "paper.pdf",
+            edition.append(isp_paper,
                            outline_item="A counterexample to the invariant subspace problem")
             edition.add_metadata({
                 "/Title": f"{TITLE} | Invariant subspaces and mutually unbiased bases",

@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "authority_effect": "None",
   "program": "experiments/mub_derivations",
-  "baseline_git_head": "989e849756",
-  "merged_prs": [848, 881, 892, 900, 901, 903],
+  "baseline_git_head": "436db19bbf4a61ff4bef50d4aeebfa0d5f2f43ed",
+  "merged_prs": [848, 881, 892, 900, 901, 903, 943, 945],
   "related_dags": [
     "experiments/product_paper_ripper/mub6_classification/2_dag.json",
     "experiments/mub_derivations/mub6/research/mub6_roadmap.md",
@@ -179,12 +179,12 @@
       "status": "PARTIAL",
       "claim_ids": ["MUB-03"],
       "upstream_refs": ["CT-class"],
-      "title": "Seed 2312 has independent exact cell geometry, 32 oriented center-side roots and 16 center unitary completions enclosing 144 proposed entries. All 32 side branches continue throughout their child balls with the center orientation. All 32 match the labelled parent branches on their intersections. Full-completion flatness and independent normal-form replay remain open.",
+      "title": "Seed 2312 has independent exact cell geometry, 32 oriented center-side roots and 16 center unitary completions enclosing 144 proposed entries. All 32 side branches continue throughout their child balls with the center orientation. All 32 match the labelled parent branches on their intersections. Whole-cell corner flatness follows on the published weighted-defect terms. The 215 independent pattern inequalities remain open.",
       "holds_on": [
         "Exact rational/interval evaluation of split rules and leaf elimination inequalities from the defining equations",
         "Negative control mutating a valid leaf and confirming verifier refusal"
       ],
-      "evidence_paths": ["experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json", "experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md", "code/rust/math/mub/bin/ct_seed_geometry.rs", "experiments/mub_derivations/code/python/ct_seed_geometry.py"],
+      "evidence_paths": ["experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json", "experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md", "code/rust/math/mub/bin/ct_seed_geometry.rs", "experiments/mub_derivations/code/python/ct_seed_geometry.py", "experiments/mub_derivations/kits/seed-2312-fixed-cap/side-bridge.json"],
       "depends_on": ["CT-01"]
     },
     {
@@ -272,16 +272,46 @@
       "depends_on": ["W-01"]
     },
     {
+      "id": "RAY-SEEDS",
+      "kind": "certificate",
+      "status": "LOCAL",
+      "claim_ids": ["MUB-26"],
+      "title": "One fixed phase box forces a quartet obstruction on four named seed regions",
+      "holds_on": ["Pinned CWT whole-seed enclosures and Stage C guard", "Rational overlap floor above 1/6 and exact outside-graph six-clique search"],
+      "evidence_paths": ["experiments/mub_derivations/kits/seed-2312-fixed-cap/audit.json", "experiments/mub_derivations/kits/seed-2312-fixed-cap/seed-1912-second-16.json", "experiments/mub_derivations/kits/seed-2312-fixed-cap/check_1912.py"],
+      "depends_on": []
+    },
+    {
+      "id": "RAY-FOURIER",
+      "kind": "certificate",
+      "status": "LOCAL",
+      "claim_ids": ["MUB-27"],
+      "title": "Minimum eight-ray hitting set for the 16 standard Fourier completions, with local transport",
+      "holds_on": ["Grassl Theorem 2 exhausts the 16 completions", "Exact overlap spectrum and compactness of U(6)"],
+      "evidence_paths": ["experiments/mub_derivations/manuscript/forced-rays/mub-forced-cap-two-page-proof.pdf", "experiments/mub_derivations/kits/fourier-eight-rays/check_fourier.py"],
+      "depends_on": []
+    },
+    {
+      "id": "NEXT-RAY-COVER",
+      "kind": "milestone",
+      "status": "OPEN",
+      "claim_ids": ["MUB-26", "MUB-27"],
+      "title": "Give explicit forced-ray certificates for all reference pairs on Carroll’s route",
+      "holds_on": ["Chart coverage up to equivalence, including seams and exceptional matrices", "Every candidate pair of completions hits a common indexed pair of regions with cross-overlap separated from 1/6"],
+      "evidence_paths": ["experiments/mub_derivations/manuscript/forced-rays/proof-tasks.md"],
+      "depends_on": ["RAY-SEEDS", "RAY-FOURIER"]
+    },
+    {
       "id": "GOAL-EXH",
       "kind": "convergence_gate",
       "status": "OPEN_GATE",
       "claim_ids": ["MUB-03"],
-      "title": "Exhaustive C^6 triplet classification or direct quartet nonextension cover (satisfied by ANY ONE of NEXT-CT-3, NEXT-W-1, or OPT-J-1)",
+      "title": "Exhaustive C^6 triplet classification or direct quartet nonextension cover (satisfied by any one of NEXT-CT-3, NEXT-W-1, OPT-J-1, or NEXT-RAY-COVER)",
       "holds_on": [
-        "Disjunctive closure: at least one complete moduli/subdivision route replayed from source equations without R6/R7 heuristics"
+        "At least one route covers all reference pairs from the source equations. A classification route must also exclude quartets in every resulting class."
       ],
       "evidence_paths": [],
-      "depends_on": ["NEXT-CT-3", "NEXT-W-1", "OPT-J-1"],
+      "depends_on": ["NEXT-CT-3", "NEXT-W-1", "OPT-J-1", "NEXT-RAY-COVER"],
       "dependency_mode": "any_one_route_suffices"
     },
     {
@@ -292,11 +322,11 @@
       "title": "Maximum mutually unbiased bases in complex dimension six is N(6) = 3",
       "holds_on": [
         "Constructive existence N(6) >= 3 (DAG-01)",
-        "Strict floor m(T) > 1/6 on T_0 (DAG-03) and continuous Szollosi family (DAG-04) bridged via DAG-02",
+        "For a classification route, combine coverage with the applicable nonextension proof in every class, including DAG-02 through DAG-04 where applicable",
         "Exhaustive triplet coverage or direct quartet exclusion (GOAL-EXH)"
       ],
       "evidence_paths": [],
-      "depends_on": ["DAG-01", "DAG-02", "DAG-03", "DAG-04", "GOAL-EXH"]
+      "depends_on": ["DAG-01", "GOAL-EXH"]
     },
     {
       "id": "H6-01",

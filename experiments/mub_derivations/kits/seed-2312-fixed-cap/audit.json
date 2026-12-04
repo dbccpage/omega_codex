@@ -32,6 +32,10 @@
     "seed-1912-pad-7": {
       "status": "inconclusive",
       "six_cliques": 1461
+    },
+    "seed-1912-second-16": {
+      "status": "forced_hit",
+      "six_cliques": 0
     }
   },
   "center": [

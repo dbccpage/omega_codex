@@ -97,6 +97,7 @@ groups:
     - "experiments/mub_derivations/kits/d10-upgrade/d10_extension/d10_phase_a.py"
     - "experiments/mub_derivations/kits/d10-upgrade/d10_extension/d10_real_locus_resolve.py"
     - "experiments/mub_derivations/kits/d10-upgrade/d10_extension/d10_symmetry_characterize.py"
+    - "experiments/mub_derivations/kits/fourier-eight-rays/check_fourier.py"
     - "experiments/mub_derivations/kits/isolated-wall/python/mub6_d10_wall_closed_form_hunt.py"
     - "experiments/mub_derivations/kits/isolated-wall/python/mub6_d12_d24_closed_form_hunt.py"
     - "experiments/mub_derivations/kits/isolated-wall/python/mub6_d16_room_scan.py"
@@ -142,7 +143,14 @@ groups:
     - "experiments/mub_derivations/kits/one-equator-three-axes/cross-checks/audit_pair_coverage.py"
     - "experiments/mub_derivations/kits/one-equator-three-axes/cross-checks/verify_trace_cubic.py"
     - "experiments/mub_derivations/kits/one-equator-three-axes/verify.py"
+    - "experiments/mub_derivations/kits/seed-2312-fixed-cap/audit.py"
+    - "experiments/mub_derivations/kits/seed-2312-fixed-cap/check_1912.py"
+    - "experiments/mub_derivations/kits/seed-2312-fixed-cap/fixed_cap.py"
+    - "experiments/mub_derivations/kits/seed-2312-fixed-cap/leaf_projection.py"
+    - "experiments/mub_derivations/kits/seed-2312-fixed-cap/side_bridge.py"
+    - "experiments/mub_derivations/kits/seed-2312-fixed-cap/try_projection.py"
   "manuscript":
+    - "experiments/mub_derivations/manuscript/forced-rays/build.py"
     - "experiments/mub_derivations/manuscript/one-equator-three-axes/figures/draw_floor_range.py"
   "mub6":
     - "experiments/mub_derivations/mub6/code/deposit_paths.py"

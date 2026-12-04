@@ -459,3 +459,5 @@ groups:
     - "code/rust/wdp_engine/tests/derivation_controls/mod.rs"
     - "code/rust/wdp_engine/tests/derivation_controls/plan_qp_10.rs"
     - "code/rust/wdp_engine/tests/derivation_controls/plan_qp_c8.rs"
+  "kits":
+    - "experiments/mub_derivations/kits/seed-2312-fixed-cap/graph_check.rs"

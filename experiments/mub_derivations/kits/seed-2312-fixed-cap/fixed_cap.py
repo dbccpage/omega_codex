@@ -52,6 +52,8 @@ def nearest_seeds(base):
 
 
 def cap_floor(half):
+    if len(half) != len(CENTER) or any(h < 0 for h in half):
+        raise ValueError("the phase box needs five nonnegative half-widths")
     lower = 6 - 2 * Q(22, 7) ** 2 * sum(Q(2 * h, DEN) ** 2 for h in half)
     if lower <= 0 or lower**2 <= 6:
         raise ValueError("cap allows the unbiased threshold")
@@ -96,9 +98,9 @@ def check_graph(orth):
     ), adj
 
 
-def check_cell(job):
+def check_cell(job, *, base_half=HALF):
     base, seed, cell, payload, graphs, compare, padding = job
-    half = tuple(h + padding for h in HALF)
+    half = tuple(h + padding for h in base_half)
     floor = cap_floor(half)
     os.environ["MUB_CERTIFIER_ROOT"] = str(base)
     for key in (

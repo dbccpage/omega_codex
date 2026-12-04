@@ -98,12 +98,13 @@ def audit(folder, rust):
 
     floor = cap_floor(HALF)
     assert floor == Fraction(32293, 6 * 7056) ** 2 > Fraction(1, 6)
-    try:
-        cap_floor([DEN // 2] * 5)
-    except ValueError:
-        pass
-    else:
-        raise ValueError("accepted an unrestricted cap")
+    for invalid in ([DEN // 2] * 5, [15], [8] * 6, [8, 8, 22, 6, -4]):
+        try:
+            cap_floor(invalid)
+        except ValueError:
+            pass
+        else:
+            raise ValueError(f"accepted an invalid cap: {invalid}")
     differences = [Fraction(5, 6)] + 5 * [Fraction(-1, 6)]
     assert sum(differences) == 0 and sum(x * x for x in differences) == Fraction(5, 6)
 
@@ -131,6 +132,16 @@ def audit(folder, rust):
                 else "inconclusive",
                 six_cliques=count,
             )
+
+    widened = json.loads((folder / "seed-1912-second-16.json").read_text())
+    assert widened["cell"] == "seed-1912-second-16"
+    assert widened["half_widths"] == [15, 16, 29, 13, 11]
+    floor_1912 = cap_floor(widened["half_widths"])
+    assert floor_1912 == Fraction(1289456281, 7169347584) > Fraction(1, 6)
+    assert all(h + 7 <= w for h, w in zip(HALF, widened["half_widths"]))
+    assert widened["direct"]["witness"] is None
+    _, count = audit_graph(folder, widened, floor_1912, rust)
+    neighbors[widened["cell"]] = dict(status="forced_hit", six_cliques=count)
 
     # Both searches must detect a deliberately planted six-clique.
     mutant = list(adj)

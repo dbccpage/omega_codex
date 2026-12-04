@@ -3,12 +3,11 @@
 import argparse
 from fractions import Fraction
 import gzip
-from hashlib import sha256
 import json
 from pathlib import Path
-import sys
 from tempfile import TemporaryDirectory
-from unittest.mock import patch
+
+import fixed_cap
 
 
 def clique_count_and_intersection(adj):
@@ -33,26 +32,24 @@ def clique_count_and_intersection(adj):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("cwt", type=Path)
-    parser.add_argument("kit", type=Path)
     args = parser.parse_args()
     if not __debug__:
         parser.error("the upstream certifier requires assertions")
-    kit = args.kit.resolve()
-    if sha256((kit / "fixed_cap.py").read_bytes()).hexdigest() != "2431051fe275047222b0f16a7003180f66d08cff9e49db591e79ea044f8cd50b":
-        parser.error("the kit's fixed_cap.py differs from the pinned source")
-    sys.path.insert(0, str(kit))
-    import fixed_cap
-
     cases = [
-        ((15, 15, 29, 13, 11), 1674, 1454, 120290, 1461, {1021},
+        ((15, 15, 29, 13, 11), "seed-1912-pad-7", 1674, 1454, 120290, 1461, {1021},
          "f745205c988e5cea4b1d9fcd2738462fd6514b26a7ae342c0c24979f1686b80c"),
-        ((15, 16, 29, 13, 11), 1716, 1453, 120027, 0, set(),
+        ((15, 16, 29, 13, 11), "seed-1912-second-16", 1716, 1453, 120027, 0, set(),
          "b655ad35dcb9f5b90faa9525d1f233f7ebb73965c2ba4d7848d2a60081d2f113"),
     ]
-    for widths, inside, vertices, edges, count, common, digest in cases:
-        with TemporaryDirectory() as tmp, patch.object(fixed_cap, "HALF", widths):
-            row = fixed_cap.check_cell((args.cwt.resolve(), 1912, None, None, Path(tmp), False, 0))
+    saved_graphs = Path(__file__).resolve().parent / "graphs"
+    for widths, name, inside, vertices, edges, count, common, digest in cases:
+        with TemporaryDirectory() as tmp:
+            row = fixed_cap.check_cell(
+                (args.cwt.resolve(), 1912, None, None, Path(tmp), False, 0),
+                base_half=widths,
+            )
             raw = gzip.decompress((Path(tmp) / "seed-1912.json.gz").read_bytes())
+        assert raw == gzip.decompress((saved_graphs / (name + ".json.gz")).read_bytes())
         adjacency = [int(bits, 16) for bits in json.loads(raw)]
         direct = row["direct"]
         assert (row["bins"], row["cap_bins"]) == (44913, inside)

@@ -1,7 +1,7 @@
 # MUB paper claim ledger
 
 **AuthorityEffect:** None.  
-**Edition:** 4 December 2026 (25 claims, `MUB-01`–`MUB-25`)
+**Edition:** 4 December 2026 (27 claims, `MUB-01`–`MUB-27`)
 
 The claim identifiers below track every principal theorem, exact replay, countermodel, and open obligation in the [unified 7-part monograph](paper.md). **Replayed** names a performed deterministic computation. **Kernel-checked** names a Lean `v4.33.0` declaration audited via `#print axioms` / `Lean.collectAxioms`. **Supplied** identifies an input from an external proof on its stated `Terms`. **Open** identifies work remaining for this program. Scope framing across the 20 active core-only `MUB.*` Lean roots (`538` public / `625` declared / `1,950` kernel `thmInfo`) and the zero-float Rust certifiers (`omega_mub_math`): this estate provides **exact Rust verification of the matrices and bounds, together with Lean proofs of the stated algebraic and scalar implications**. Authorship and verbatim licensing are detailed in [`ATTRIBUTION_AND_LICENSES.md`](ATTRIBUTION_AND_LICENSES.md); version history lives in [`paper_change_log.md`](paper_change_log.md).
 
@@ -31,6 +31,8 @@ The claim identifiers below track every principal theorem, exact replay, counter
 | `MUB-23` | **Jeremy H. Carroll** (M4 F16 core-only tensor factorization & forced-corner reduction). | `MUB.TensorComposition` (22 public thms) + `MUB.FiniteCornerReduction` (11 public thms, $C E^T + D B^T = 0 \iff D = -C E^T B_{\mathrm{inv}}^T$). |
 | `MUB-24` | **Jeremy H. Carroll** (M4 F16 core-only polymorphic gluing & $S(n)$ carrier rigidity). | `MUB.CombinatorialGluing` (18 public thms, zero `opaque`) with `Fin 7` `G1`/`G2` independence countermodels. |
 | `MUB-25` | **Jeremy H. Carroll** (M3/M4/`origin/main` cross-verified Rust engines, runtime honesty gate & `mub_n6_cover`). | `representations/mub` 10 zero-float cross-verification suites, `runtime_adapter.rs` (8 suites + strict `Visitor`), and standalone Apache-2.0 `mub_n6_cover` active-tile verifier + the MUBN6Full Mathlib target. |
+| MUB-26 | Jeremy H. Carroll's forced region on the Cárdenes Wuttig–Tindall seed enclosures. | Exact overlap floor and whole-seed outside-graph tests on 2312, 2343, 2206 and 1912. |
+| MUB-27 | Carroll's Fourier hitting set and parity obstruction, using Björck rays and Grassl's classification. | Exact overlaps, an eight-ray minimum and qualitative transport to nearby reference bases. |
 
 This register attributes individual results and replays. Authorship of any future external publication requires explicit consent from the named contributors.
 
@@ -74,7 +76,7 @@ This register attributes individual results and replays. Authorship of any futur
 
 **Discharges / Extends** Extends `MUB-01` and `MUB-02` from named families to all complex triples in $\mathbb C^6$ on the stated external classification terms.
 
-The center checks for seed 2312 enclose every entry in the lower-right block of the unitary completion within 2⁻²² of the supplied phase representative at all 16 centers. Changing a corner phase while retaining both oriented sides obstructs identification with that completion. Whole-cell bounds for the completed corner and the 215 per-pattern decisions remain open. [Derivation and falsifier](../product_paper_ripper/mub6_classification/evidence/b2312/geometry.md#unitary-completion-at-the-centers)
+The center checks for seed 2312 enclose every entry in the lower-right block of the unitary completion within 2⁻²² of the supplied phase representative at all 16 centers. Changing a corner phase while retaining both oriented sides obstructs identification with that completion. For these labelled sides, the published weighted-defect theorem gives unit modulus of the nine forced entries throughout each cell. Independent proofs of the 215 pattern inequalities remain open. [Side-bridge receipt and theorem terms](kits/seed-2312-fixed-cap/README.md#3-matching-the-actual-two-sides-over-each-child) [Derivation and falsifier](../product_paper_ripper/mub6_classification/evidence/b2312/geometry.md#unitary-completion-at-the-centers)
 
 For seed 2312, the recorded tangents supply affine phase predictions on the 16 child balls. A uniform rational contraction in a six-phase tube of radius 1/64 continues all 32 side roots throughout these balls. The exact Jacobian/signature identity preserves the two center orientations. At the original seed center the child tubes enclose the parent roots in their deposited order, identifying both branches on each parent–child intersection. The Stage C pattern inequalities remain open. [Uniform bounds](../product_paper_ripper/mub6_classification/evidence/b2312/geometry.md#continuation-of-the-side-roots-across-each-child-ball)
 
@@ -84,7 +86,7 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 - `countermodel:` (a) A pure cardinality bound $N(6) = 3$ leaves the list of triple equivalence classes and their floor spectrum undetermined; (b) the four restricted minimum-transition seed rows `{1035, 1217, 1622, 2705}` in CWT’s 2,775-row seed table fail on an arbitrary distinguished transition.
 - `obstructs:` Inferring the complete floor spectrum from $N(6) = 3$ alone or applying restricted seed rows outside their minimum-transition gauge. Halving one radius in seed 2312 leaves its cell uncovered.
 
-**Lean / Rust / Receipt Pointers** [Two classified routes](../product_paper_ripper/mub6_classification/2_dag.json) · [Independent record checks](../product_paper_ripper/mub6_classification/8_checks.py) (`1,565` Jaswal survivors, `2,775` CWT seeds, `383,829` Fourier shell leaves). The [seed 2312 replay](../product_paper_ripper/mub6_classification/1_README.md#replay-seed-2312) checks 16 leaves. The independent Rust and Python checks cover all 16 cell enclosures, certify 32 oriented side roots at the centers and reject a gap of exactly `1/10^12`. Branch identification and the normal-form inequalities for these leaves, the other 401 trees and the global atlas arguments remain external inputs. [Seed geometry](../product_paper_ripper/mub6_classification/evidence/b2312/geometry.md)
+**Lean / Rust / Receipt Pointers** [Two classified routes](../product_paper_ripper/mub6_classification/2_dag.json) · [Independent record checks](../product_paper_ripper/mub6_classification/8_checks.py) (`1,565` Jaswal survivors, `2,775` CWT seeds, `383,829` Fourier shell leaves). The [seed 2312 replay](../product_paper_ripper/mub6_classification/1_README.md#replay-seed-2312) checks 16 leaves. The independent Rust and Python checks cover all 16 cell enclosures, certify 32 oriented side roots at the centers and reject a gap of exactly `1/10^12`. The side-bridge replay checks the labelled branch identifications. The 215 pattern inequalities, other 401 tree replays and global atlas arguments still have separate verification obligations. [Seed geometry](../product_paper_ripper/mub6_classification/evidence/b2312/geometry.md)
 
 ## MUB-04 · A tolerance for a prospective fourth ray
 
@@ -398,3 +400,33 @@ The independent Python scalar replay reads the deposited interval numerators and
 - `obstructs:` Promoting an unbacked runtime flag, floating diagnostic, or single checked tile replay into a global complex $N(6) = 3$ certificate.
 
 **Lean / Rust / Receipt Pointers** [`representations/mub.rs`](../../code/rust/sciences/physics/quantum_physics/representations/mub.rs) · [`invariant_systems_replay.rs`](../../code/rust/sciences/physics/quantum_physics/mub/tests/invariant_systems_replay.rs) · [`runtime_adapter.rs`](../../code/rust/sciences/physics/quantum_physics/mub/runtime_adapter.rs) · [`mub_domain_ownership.rs`](../../code/rust/core/contracts/mub_domain_ownership.rs) · [`dita_torus_global.rs`](../../code/rust/math/mub_n6_cover/src/dita_torus_global.rs) · [`dita_fourier_tile.json`](../../code/rust/math/mub_n6_cover/tests/fixtures/dita_fourier_tile.json) · [`fm/lean/MUB/lakefile.toml`](../../fm/lean/MUB/lakefile.toml)
+
+## MUB-26 · One forced ray region on four CWT seeds
+
+**Statement** On each of seeds 2312, 2343, 2206 and 1912, every completing orthonormal basis hits the same closed phase box. The squared overlap of two rays there is at least $1289456281/7169347584>1/6$. Two completions each supply a ray in the box, so they cannot be mutually unbiased.
+
+**Holds On (Terms)** Use the CWT whole-seed enclosures, guarded Stage C predicates and labelled dephased coordinates in units of $1/192$ turn. The center is $(128,14,0,126,114)$ and the half-widths are $(15,16,29,13,11)$. Only bins wholly contained in the box may be discarded.
+
+**Discharges / Extends** The first three seeds inherit a hit from contained boxes. On 1912 the widened outside graph has 1,453 vertices, 120,027 edges and zero six-cliques. A basis avoiding the box would require one such clique.
+
+**Counterexamples / Excluded Scope**
+
+- countermodel: With second half-width 15 the outside graph has 1,461 six-cliques, all containing vertex 1021.
+- obstructs: The old graph cannot certify a forced hit by absence of a six-clique. Additional reference pairs require their own coverage arguments.
+
+**Lean / Rust / Receipt Pointers** [Whole-seed rebuild and Rust graph replay](kits/seed-2312-fixed-cap/README.md) · [Widened graph receipt](kits/seed-2312-fixed-cap/seed-1912-second-16.json) · [Two-page proof](manuscript/forced-rays/mub-forced-cap-two-page-proof.pdf)
+
+## MUB-27 · Minimum eight-ray witness at Fourier
+
+**Statement** At the standard coordinate and Fourier pair, eight rays meet all 16 completing bases and every squared overlap in the selected set differs from $1/6$. Eight disjoint completions require at least eight rays in any hitting set. The minimum distance of the selected overlaps from $1/6$ is $(3\sqrt3-5)/6$.
+
+**Holds On (Terms)** Grassl's Theorem 2 supplies the exhaustive count of 16 completions. The checks use unit rays modulo global phase, the complex inner product and exact arithmetic in $\mathbb Q(12^{1/4},i)$.
+
+**Discharges / Extends** The gap permits open ray neighborhoods of radius $1/128$ in projective chord distance. Compactness gives a neighborhood of reference bases throughout which the hitting property persists. A numerical radius for the reference bases and global coverage by such witnesses are open.
+
+**Counterexamples / Excluded Scope**
+
+- countermodel: Among rays chosen from the three specified translated Björck bases, two labels have the same parity. That pair has squared overlap zero or $1-\sqrt3/2<1/6$.
+- obstructs: No hitting set for all Fourier completions can require every squared overlap to exceed $1/6$.
+
+**Lean / Rust / Receipt Pointers** [Exact Fourier checker](kits/fourier-eight-rays/check_fourier.py) · [Grassl, Theorem 2](https://arxiv.org/pdf/quant-ph/0406175v2#page=6) · [Eight-page edition](manuscript/forced-rays/paper-with-mub.pdf)
