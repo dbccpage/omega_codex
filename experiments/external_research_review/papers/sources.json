@@ -1,0 +1,44 @@
+[
+  {
+    "file": "shirobokov-quantum-programs.pdf",
+    "arxiv": "2611.09822",
+    "url": "https://arxiv.org/pdf/2611.09822",
+    "sha256": "2974341a78b3a13e3378b9e9b39aef9f2b486ee1610d1af220698f2b46fd7ec8",
+    "bytes": 733593
+  },
+  {
+    "file": "reggiani-sedenion-zero-divisors.pdf",
+    "arxiv": "2411.18881",
+    "url": "https://arxiv.org/pdf/2411.18881",
+    "sha256": "12b3e6adcc432f2590b6883624778830e988a96dfb4a337f8ef5f5b5290e9d18",
+    "bytes": 226232
+  },
+  {
+    "file": "moreno-cayley-dickson-zero-divisors.pdf",
+    "arxiv": "q-alg/9710013",
+    "url": "https://arxiv.org/pdf/q-alg/9710013",
+    "sha256": "69c07b17e648ee079605d464902cd917c0d4e05857db35fb119285d2fc83b71b",
+    "bytes": 156678
+  },
+  {
+    "file": "grassl-sic-mub-dimension-six.pdf",
+    "arxiv": "quant-ph/0406175",
+    "url": "https://arxiv.org/pdf/quant-ph/0406175",
+    "sha256": "2a27888cfad2dc0af2c4ca0d379ccd3be8e2e50ef77cec88bb90d03843bbb6d5",
+    "bytes": 204685
+  },
+  {
+    "file": "klimesh-catalytic-majorization.pdf",
+    "arxiv": "0709.3680",
+    "url": "https://arxiv.org/pdf/0709.3680",
+    "sha256": "2cc24f5fbe8a4a77090579a3774c26688e6796d691fafbca9525d9f05f96c304",
+    "bytes": 240091
+  },
+  {
+    "file": "turgut-catalytic-majorization.pdf",
+    "arxiv": "0707.0444",
+    "url": "https://arxiv.org/pdf/0707.0444",
+    "sha256": "1310e6062df6734521b7401746fb6c7fcc37af78238b3679d0f49d02570f400f",
+    "bytes": 194026
+  }
+]
