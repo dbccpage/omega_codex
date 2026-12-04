@@ -2,7 +2,7 @@
 
 # Claim ledger
 
-Companion to [paper.md](paper.md). Edit record: [paper_change_log.md](paper_change_log.md).
+Companion to [paper.md](../190_benchmarks_and_claims_about_intelligence/edition.md). Edit record: [paper_change_log.md](paper_change_log.md).
 
 30 November 2026. This ledger is the status list. Section 8A of the paper is the argument. Neither file is a node in the derivation graph. This pass did not rerun the collectors’ arithmetic, and it did not re-elaborate any Lean file.
 
@@ -13,27 +13,34 @@ Status words:
 - **interpretive** — a reading of texts. It is not a new measurement.
 - **cited** — a collector or Codex result used at the scope named. Not re-elaborated here.
 
+| Original sections | Reading edition |
+| --- | --- |
+| 1, 2, 2A and 3 | [What a programming benchmark measures](../190_benchmarks_and_claims_about_intelligence/paper.md) |
+| 4 | [What sets the clock for recursive improvement?](../200_recursive_improvement_and_forecasts/paper.md) |
+| 5 and 6 | [When a technical option becomes an obligation](../210_technological_choice_and_authority/paper.md) |
+| 7, 8, 8A and 9 | [What must travel with a claim about intelligence?](paper.md) |
+
 ## Custody
 
 | ID | Claim | Status | Evidence | Scope |
 | --- | --- | --- | --- | --- |
-| P-01 | The paper assembles the HTC collectors, the link inventory, and scoped cognitive-warfare results. It replays no model and registers no derivation. | checked | [paper.md](paper.md) opening; [readme.md](docs/readme.md) | Editorial. Not a benchmark and not a proof. |
-| P-02 | Hotz’s post HTML, as inventoried, has SHA-256 `f5defc13527acd8c4384eb03f7cb8ba0c4c634ed4d014515ee38a8add6060007`. | cited | [cited_links.md](docs/cited_links.md) capture note | The captured page. A later edit of the live site is a different object. |
-| P-03 | The Yudkowsky 1.2.5 capture of 13 June 2007, 18:48:27, has retrieved HTML SHA-256 `bfe0024d105a5a29d9026dd68c9a88a593e36ffa3ee07fb2b98d0454dff3571b`. The document records created 18 November 1996 and updated 27 May 2001. | cited | [htc_singularity_collector.md](docs/htc_singularity_collector.md) | That capture. Not the unread copy from age fifteen, and not a present view. |
+| P-01 | The paper assembles the HTC collectors, the link inventory, and scoped cognitive-warfare results. It replays no model and registers no derivation. | checked | [paper.md](../190_benchmarks_and_claims_about_intelligence/edition.md) opening; [readme.md](collectors.md) | Editorial. Not a benchmark and not a proof. |
+| P-02 | Hotz’s post HTML, as inventoried, has SHA-256 `f5defc13527acd8c4384eb03f7cb8ba0c4c634ed4d014515ee38a8add6060007`. | cited | [cited_links.md](../190_benchmarks_and_claims_about_intelligence/sources/cited_links.md) capture note | The captured page. A later edit of the live site is a different object. |
+| P-03 | The Yudkowsky 1.2.5 capture of 13 June 2007, 18:48:27, has retrieved HTML SHA-256 `bfe0024d105a5a29d9026dd68c9a88a593e36ffa3ee07fb2b98d0454dff3571b`. The document records created 18 November 1996 and updated 27 May 2001. | cited | [htc_singularity_collector.md](../200_recursive_improvement_and_forecasts/sources/htc_singularity_collector.md) | That capture. Not the unread copy from age fifteen, and not a present view. |
 
 ## Craft comparisons
 
 | ID | Claim | Status | Evidence | Scope |
 | --- | --- | --- | --- | --- |
-| P-10 | On the pinned 96 JavaScript, Python, and C++ cells, the published aggregate is about 92.265 percent for Astra and 87.533 percent for the archived human records. The model side is shorter in 53, tied in 17, and longer in 26. | cited | [htc_codegolf_collector.md](docs/htc_codegolf_collector.md); [codegolf_audit/verification.json](docs/codegolf_audit/verification.json) | Recalculation of the pinned table. The human side is the best archived entry per cell. Original benchmark runtime unexecuted. |
-| P-11 | The inspected Life entry is 103 bytes against an archived human length of 123. With \(N\) live neighbors and center bit \(c\), the next center is live exactly when \(4 < 2N+c < 8\). A modeled width-100 all-dead row returns 99 cells. Published tests stay within width 66. | cited | [htc_codegolf_collector.md](docs/htc_codegolf_collector.md) | Handwritten model and an independent implementation. The contest’s Python 2 runtime was not executed. |
-| P-12 | The public 10-411 material includes a graph-identity assignment on which two expressions can share the value 36 and differ in static cost. | cited | [htc_scope_and_receipts.md](docs/htc_scope_and_receipts.md) | The published reference. Hotz’s hidden comparison was not in the bounded search. |
-| P-13 | tinygrad pull request 19665 is a merged series covering RDNA kernels, quantized matrix multiplication, and attention, with later commits that record bugs and regressions. | cited | [cited_links.md](docs/cited_links.md) entry 3 | Merge record and commit summaries. GPU measurements not rerun. |
-| P-14 | freegpt.party, the PokéBench category page, kimi.ai, z.ai, and the DeepSeek English homepage were identified as endpoints or product pages. | cited | [cited_links.md](docs/cited_links.md) entries 4, 5, 13, 14, 16 | Page identity. No local install, license audit, or run-log audit. |
-| P-15 | The two X posts, status `2124247270824812710` and status `2126853222648406305`, returned HTTP 403. No speedup is taken from them. | cited | [cited_links.md](docs/cited_links.md) entries 7 and 8 | Access failure. Contents unverified. |
-| P-16 | The Hutter prize page that answered is `https://www.hutter1.net/prize/`. `prize.hutter1.net` timed out. The scoring rule charges compressor size plus archive size and requires the archive alone to reproduce enwik9. | cited | [cited_links.md](docs/cited_links.md) entry 6; paper §3 | The page as read on 30 November 2026. The prize was not rerun. |
-| P-17 | `intelligence2.png` matches Tim Urban’s 22 January 2015 graphic visually and is not the same bytes: 688×562 against 1376×1124. The perplexity image has no recovered dataset, protocol, or provenance. | cited | [htc_urban_collector.md](docs/htc_urban_collector.md); [cited_links.md](docs/cited_links.md) V1 and V2 | Visual and file comparison. Not a calibrated intelligence measurement. |
-| P-18 | arXiv 2607.24653, version 2, revised 7 August 2026, names Kimi K3. The post names K3.1. | cited | [cited_links.md](docs/cited_links.md) entry 12 | Abstract and version record. Training and evaluations not replicated. |
+| P-10 | On the pinned 96 JavaScript, Python, and C++ cells, the published aggregate is about 92.265 percent for Astra and 87.533 percent for the archived human records. The model side is shorter in 53, tied in 17, and longer in 26. | cited | [htc_codegolf_collector.md](../190_benchmarks_and_claims_about_intelligence/sources/htc_codegolf_collector.md); [codegolf_audit/verification.json](../190_benchmarks_and_claims_about_intelligence/sources/codegolf_audit/verification.json) | Recalculation of the pinned table. The human side is the best archived entry per cell. Original benchmark runtime unexecuted. |
+| P-11 | The inspected Life entry is 103 bytes against an archived human length of 123. With \(N\) live neighbors and center bit \(c\), the next center is live exactly when \(4 < 2N+c < 8\). A modeled width-100 all-dead row returns 99 cells. Published tests stay within width 66. | cited | [htc_codegolf_collector.md](../190_benchmarks_and_claims_about_intelligence/sources/htc_codegolf_collector.md) | Handwritten model and an independent implementation. The contest’s Python 2 runtime was not executed. |
+| P-12 | The public 10-411 material includes a graph-identity assignment on which two expressions can share the value 36 and differ in static cost. | cited | [htc_scope_and_receipts.md](../190_benchmarks_and_claims_about_intelligence/sources/htc_scope_and_receipts.md) | The published reference. Hotz’s hidden comparison was not in the bounded search. |
+| P-13 | tinygrad pull request 19665 is a merged series covering RDNA kernels, quantized matrix multiplication, and attention, with later commits that record bugs and regressions. | cited | [cited_links.md](../190_benchmarks_and_claims_about_intelligence/sources/cited_links.md) entry 3 | Merge record and commit summaries. GPU measurements not rerun. |
+| P-14 | freegpt.party, the PokéBench category page, kimi.ai, z.ai, and the DeepSeek English homepage were identified as endpoints or product pages. | cited | [cited_links.md](../190_benchmarks_and_claims_about_intelligence/sources/cited_links.md) entries 4, 5, 13, 14, 16 | Page identity. No local install, license audit, or run-log audit. |
+| P-15 | The two X posts, status `2124247270824812710` and status `2126853222648406305`, returned HTTP 403. No speedup is taken from them. | cited | [cited_links.md](../190_benchmarks_and_claims_about_intelligence/sources/cited_links.md) entries 7 and 8 | Access failure. Contents unverified. |
+| P-16 | The Hutter prize page that answered is `https://www.hutter1.net/prize/`. `prize.hutter1.net` timed out. The scoring rule charges compressor size plus archive size and requires the archive alone to reproduce enwik9. | cited | [cited_links.md](../190_benchmarks_and_claims_about_intelligence/sources/cited_links.md) entry 6; paper §3 | The page as read on 30 November 2026. The prize was not rerun. |
+| P-17 | `intelligence2.png` matches Tim Urban’s 22 January 2015 graphic visually and is not the same bytes: 688×562 against 1376×1124. The perplexity image has no recovered dataset, protocol, or provenance. | cited | [htc_urban_collector.md](../200_recursive_improvement_and_forecasts/sources/htc_urban_collector.md); [cited_links.md](../190_benchmarks_and_claims_about_intelligence/sources/cited_links.md) V1 and V2 | Visual and file comparison. Not a calibrated intelligence measurement. |
+| P-18 | arXiv 2607.24653, version 2, revised 7 August 2026, names Kimi K3. The post names K3.1. | cited | [cited_links.md](../190_benchmarks_and_claims_about_intelligence/sources/cited_links.md) entry 12 | Abstract and version record. Training and evaluations not replicated. |
 
 ## Manifesto text
 

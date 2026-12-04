@@ -20,6 +20,17 @@ the [computation and information archive](../007_computation_and_information/REA
 connects report fibers, information loss, and the cost of carrying an answer
 across a handoff.
 
+## Claims about intelligence and technological change
+
+These four companion papers divide the November 30 reading of George Hotz and his sources by the question each piece of evidence can answer. [Edition and provenance](190_benchmarks_and_claims_about_intelligence/edition.md) · [Claim ledger](220_circulation_and_shared_warrant/paper_claim_ledger.md)
+
+| Original sections | Reading edition |
+| --- | --- |
+| 1, 2, 2A and 3 | [What a programming benchmark measures](190_benchmarks_and_claims_about_intelligence/paper.md) |
+| 4 | [What sets the clock for recursive improvement?](200_recursive_improvement_and_forecasts/paper.md) |
+| 5 and 6 | [When a technical option becomes an obligation](210_technological_choice_and_authority/paper.md) |
+| 7, 8, 8A and 9 | [What must travel with a claim about intelligence?](220_circulation_and_shared_warrant/paper.md) |
+
 ## Combined drafts
 
 | Manuscript | Reading copy | Inherited result | Contribution of the combined draft |

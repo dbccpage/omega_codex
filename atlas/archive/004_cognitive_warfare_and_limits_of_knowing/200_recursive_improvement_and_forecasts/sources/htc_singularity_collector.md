@@ -4,9 +4,9 @@
 
 Working collection — 30 November 2026
 
-Read under [Jeremy's HTC rubric](htc_rubric.md). The eight starting questions come from the [supplied reading note](htc_supplied_notes.md), preserved verbatim. Their inclusion does not establish that Jeremy endorses every objection or formulation in that note. The mathematical reconstructions and source checks below are this draft's contributions.
+Read under [Jeremy's HTC rubric](../../220_circulation_and_shared_warrant/sources/htc_rubric.md). The eight starting questions come from the [supplied reading note](htc_supplied_notes.md), preserved verbatim. Their inclusion does not establish that Jeremy endorses every objection or formulation in that note. The mathematical reconstructions and source checks below are this draft's contributions.
 
-The existing [Hotz first draft](first_draft.md) remains available as an assembled interpretation. This collector reopens questions before revising its verdict. [cited_links.md](cited_links.md) inventories Hotz's direct references; this document follows one of those references further.
+The existing [Hotz first draft](../../210_technological_choice_and_authority/sources/first_draft.md) remains available as an assembled interpretation. This collector reopens questions before revising its verdict. [cited_links.md](../../190_benchmarks_and_claims_about_intelligence/sources/cited_links.md) inventories Hotz's direct references; this document follows one of those references further.
 
 ## Source and custody
 

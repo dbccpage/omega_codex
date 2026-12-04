@@ -4,7 +4,7 @@
 
 Collection CG-01–CG-05 — 30 November 2026
 
-Use [HTC](htc_rubric.md): collect the result, its terms, and the missing receipts before assembling a verdict. Jeremy supplied [these ChatGPT notes](htc_codegolf_supplied_notes.md) as starting material. They are preserved verbatim; their inclusion does not make every suggested objection Jeremy's settled position.
+Use [HTC](../../220_circulation_and_shared_warrant/sources/htc_rubric.md): collect the result, its terms, and the missing receipts before assembling a verdict. Jeremy supplied [these ChatGPT notes](htc_codegolf_supplied_notes.md) as starting material. They are preserved verbatim; their inclusion does not make every suggested objection Jeremy's settled position.
 
 The notes' central numerical claims reproduce. Their strongest contribution is the distinction between the contest's objective and a broader interpretation. Two additions matter: the human comparator is a collection of records, and an inspected winning program contains both a mathematical insight and a concrete boundary.
 
@@ -19,7 +19,7 @@ The notes' central numerical claims reproduce. Their strongest contribution is t
 
 Sources: [Hotz](https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html), [frozen benchmark edition](https://github.com/bjin/go-codegolf-benchmark/tree/e962571532c03f4ef4d64d9f371e0770216f7975), [Urban's signed article](https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html).
 
-The author signature verifies Urban's article attribution. This pass does not establish a byte-for-byte provenance chain for the cartoon as reproduced by Hotz. Yudkowsky's historical essay has its own [collector](htc_singularity_collector.md); keep those authors and arguments separate.
+The author signature verifies Urban's article attribution. This pass does not establish a byte-for-byte provenance chain for the cartoon as reproduced by Hotz. Yudkowsky's historical essay has its own [collector](../../200_recursive_improvement_and_forecasts/sources/htc_singularity_collector.md); keep those authors and arguments separate.
 
 ## CG-01 — The measured task
 

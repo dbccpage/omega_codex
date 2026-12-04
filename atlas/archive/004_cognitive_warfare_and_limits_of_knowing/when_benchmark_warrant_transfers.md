@@ -13,3 +13,7 @@ Warrant means that equal reports inside a scope have equal target answers. For e
 The placement package asked for decidable equality on the carrier and both targets in all three statements. That package is stronger than the hypotheses of the second and third declarations. The transfers are proved under the hypotheses written on those declarations. No updater is constructed that meets the conditions. Sampling and a formal bridge to DER-14900 remain open. The finite self-score rows and the synthetic decision counts are not this result.
 
 [Institutional Darkening, §7.2](../../../experiments/institutional_dark_age/paper.md) · [IDA-C10 through IDA-C12](../../../experiments/institutional_dark_age/paper_claim_ledger.md) · [Benchmark warrant](../../../lean4/CognitiveWarfare/BenchmarkWarrant.lean)
+
+## Companion reading
+
+The code-golf table supplies a concrete transfer question. A shorter program on a named cell warrants a result on that task. Applying it to a compiler assignment also requires the assignment’s judge and cost rule. [What a programming benchmark measures](190_benchmarks_and_claims_about_intelligence/paper.md)

@@ -4,7 +4,7 @@
 
 Collection J-01 and U-01–U-08 — 30 November 2026
 
-The [supplied note](htc_urban_supplied_notes.md) is preserved verbatim. Its proposed findings are checked below under the [seven-field HTC rubric](htc_rubric.md). The [collection index](readme.md) locates the earlier Hotz, code-golf, scope, and Yudkowsky readings.
+The [supplied note](htc_urban_supplied_notes.md) is preserved verbatim. Its proposed findings are checked below under the [seven-field HTC rubric](../../220_circulation_and_shared_warrant/sources/htc_rubric.md). The [collection index](../../220_circulation_and_shared_warrant/collectors.md) locates the earlier Hotz, code-golf, scope, and Yudkowsky readings.
 
 The most useful issues are the graph's measurement basis, the survey target, and the worm demonstration's validation scope. Two boundaries qualify the supplied note: the screenshot it describes is absent from this request, and Urban's survey footnote runs through a book passage that has not been checked here.
 

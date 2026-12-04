@@ -10,19 +10,19 @@ Thomas Pynchon, and the working ideas of Omega Codex and Anomalon.
 
 The literary sections apply specified works as critical tools. Their
 applications to this essay are interpretations made here. The
-[companion link review](C:/Users/a343o/source/repos/_genesis_lean/single/docs/cited_links.md)
+[companion link review](../../190_benchmarks_and_claims_about_intelligence/sources/cited_links.md)
 records the article’s direct references, their roles, and the access limits.
-The [HTC collector](htc_singularity_collector.md) reopens the historical
+The [HTC collector](../../200_recursive_improvement_and_forecasts/sources/htc_singularity_collector.md) reopens the historical
 singularity reference as questions, countermodels, and receipts needed.
 This assembled first draft remains provisional.
-The [code-golf collector](htc_codegolf_collector.md) now checks the published
+The [code-golf collector](../../190_benchmarks_and_claims_about_intelligence/sources/htc_codegolf_collector.md) now checks the published
 scores and one winning method before we extend the benchmark's meaning.
-The [scope and receipts collection](htc_scope_and_receipts.md) adds the Istanbul
+The [scope and receipts collection](../../190_benchmarks_and_claims_about_intelligence/sources/htc_scope_and_receipts.md) adds the Istanbul
 passage, assignment evidence, and the institutional questions. See the
-[collection index](readme.md) for the working sequence.
-The [Urban collector](htc_urban_collector.md) checks the intelligence graphic,
+[collection index](../../220_circulation_and_shared_warrant/collectors.md) for the working sequence.
+The [Urban collector](../../200_recursive_improvement_and_forecasts/sources/htc_urban_collector.md) checks the intelligence graphic,
 its survey context, and the worm comparison before any public verdict.
-The [circulation collector](htc_circulation_and_purpose.md) records what
+The [circulation collector](../../220_circulation_and_shared_warrant/sources/htc_circulation_and_purpose.md) records what
 endorsements add and checks the Barzun interview's dates and historical scope.
 
 ## 1. The achievement and the inference
@@ -257,7 +257,7 @@ Omega Codex begins from a constraint on what a result can count for. The
 parties need terms that obtain between them; there is no outside viewer
 who settles every comparison from nowhere. The list of terms may remain
 open. This is the formulation in the project’s
-[working instructions](C:/Users/a343o/.codex/worktrees/dag-v2-evidence-repair/omega_codex/AGENTS.md).
+[working instructions](../../../../../AGENTS.md).
 
 Applied to a benchmark, terms include the task, available resources, and
 what the record must preserve for the participants to recognize the comparison.
@@ -297,7 +297,7 @@ of everything merely because its vocabulary was appealing.
 
 ## 8. Anomalon: an optimizer can remain a participant in a checkable process
 
-The [Anomalon README](C:/Users/a343o/source/repos/anomalon/README.md)
+The [Anomalon README](https://github.com/dbccpage/anomalon/blob/main/README.md) (the draft cites a local checkout)
 describes a proposer submitting a candidate to an independent host on a
 finite declared carrier. It distinguishes a completed run, a passing test
 suite, a theorem, and authority. The host’s operational role belongs inside

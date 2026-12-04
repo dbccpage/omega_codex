@@ -4,7 +4,7 @@
 
 Collection C-01–C-05 — 30 November 2026
 
-This follows the [supplied chat note](htc_circulation_supplied_notes.md), retaining its wording with chat formatting transcribed locally. It uses the existing [HTC rubric](htc_rubric.md). The [collection index](readme.md) keeps this inquiry separate from the earlier benchmark, forecast, and historical singularity investigations.
+This follows the [supplied chat note](htc_circulation_supplied_notes.md), retaining its wording with chat formatting transcribed locally. It uses the existing [HTC rubric](htc_rubric.md). The [collection index](../collectors.md) keeps this inquiry separate from the earlier benchmark, forecast, and historical singularity investigations.
 
 The unidentified X trend remains unidentified: this message supplies no trend URL, identifier, card, or exact quotation. The note reports an earlier unsuccessful search; that search cannot be independently repeated from this message alone. A separately located reaction to Hotz is recorded below without equating it with the missing trend.
 
@@ -22,7 +22,7 @@ The [source manifest](circulation_audit/source_manifest.json) distinguishes publ
 
 ## C-01 — A capability axis and a direction for living
 
-**Source:** The supplied “up or out” distinction, considered with the earlier [graph and scale analysis](htc_urban_collector.md).
+**Source:** The supplied “up or out” distinction, considered with the earlier [graph and scale analysis](../../200_recursive_improvement_and_forecasts/sources/htc_urban_collector.md).
 
 **Claim:** Analytic and normative proposal: increasing capability does not by itself choose the ends for which that capability should be used.
 
@@ -128,7 +128,7 @@ His own discussion gathers testimonies from several fields. The dependence quest
 
 ## C-05 — Preserve dignity as a normative commitment
 
-**Source:** The supplied note's final distinction; compare [U-08](htc_urban_collector.md).
+**Source:** The supplied note's final distinction; compare [U-08](../../200_recursive_improvement_and_forecasts/sources/htc_urban_collector.md).
 
 **Claim:** A person's claim to consideration should not expire because another person or machine performs a task better.
 
