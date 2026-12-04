@@ -74,6 +74,8 @@ This register attributes individual results and replays. Authorship of any futur
 
 **Discharges / Extends** Extends `MUB-01` and `MUB-02` from named families to all complex triples in $\mathbb C^6$ on the stated external classification terms.
 
+The center checks for seed 2312 enclose every entry in the lower-right block of the unitary completion within 2⁻²² of the supplied phase representative at all 16 centers. Changing a corner phase while retaining both oriented sides obstructs identification with that completion. Whole-cell propagation and the 215 per-pattern decisions remain open. [Derivation and falsifier](../product_paper_ripper/mub6_classification/evidence/b2312/geometry.md#unitary-completion-at-the-centers)
+
 **Counterexamples / Excluded Scope**
 - `countermodel:` (a) A pure cardinality bound $N(6) = 3$ leaves the list of triple equivalence classes and their floor spectrum undetermined; (b) the four restricted minimum-transition seed rows `{1035, 1217, 1622, 2705}` in CWT’s 2,775-row seed table fail on an arbitrary distinguished transition.
 - `obstructs:` Inferring the complete floor spectrum from $N(6) = 3$ alone or applying restricted seed rows outside their minimum-transition gauge. Halving one radius in seed 2312 leaves its cell uncovered.

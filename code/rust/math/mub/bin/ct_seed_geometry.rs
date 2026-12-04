@@ -173,9 +173,12 @@ fn replay(packet: Packet) -> Result<Value, String> {
         if !ct_center_sides::verify(&angles, &phases, rec.o)? {
             return Ok(refusal("center_side_not_certified", Some(bits)));
         }
+        if !ct_center_sides::center_completion(&angles, &phases)? {
+            return Ok(refusal("center_completion_not_certified", Some(bits)));
+        }
     }
     Ok(
-        json!({"seed":2312,"scope":"all","splits":1,"cells_contained":16,"center_side_roots":32,"normal_form_leaves_replayed":0}),
+        json!({"seed":2312,"scope":"all","splits":1,"cells_contained":16,"center_side_roots":32,"center_unitary_completions":16,"normal_form_leaves_replayed":0}),
     )
 }
 
