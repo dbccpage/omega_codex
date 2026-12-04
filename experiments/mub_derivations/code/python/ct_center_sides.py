@@ -93,3 +93,34 @@ def verify(theta, phases, sign):
     col = [dephased(j, i) for i in (1, 2) for j in (3, 4, 5)]
     return (sign in (-1, 1) and side_contracts(theta, row) and orientation(row, sign)
             and side_contracts([theta[i] for i in (0, 2, 1, 3)], col) and orientation(col, -sign))
+
+
+def center_completion(theta, phases):
+    """Check all nine proposed entries against the unitary block completion."""
+    h = [[phases[6*i+j] - phases[6*i] - phases[j] + phases[0] for j in range(6)]
+         for i in range(6)]
+    for (i, j), t in zip(((1, 1), (1, 2), (2, 1), (2, 2)), theta):
+        h[i][j] = t
+    sampled = [[cis(Fraction(t)) for t in row] for row in h]
+    # The first row of B consists of ones. Expand det B along this row.
+    real = imag = 0
+    for _, j, k in permutations(range(3)):
+        a, b = sampled[1][3+j]
+        x, y = sampled[2][3+k]
+        sign = 1 if k == (j+1) % 3 else -1
+        real += sign*(a*x-b*y)
+        imag += sign*(a*y+b*x)
+    error = RADIUS + 2*EPS
+    det_lower = max(abs(real), abs(imag)) - 18*error
+    if det_lower <= 0:
+        return False
+    for lower_row in sampled[3:]:
+        for upper_row in sampled[:3]:
+            re = im = 0
+            for (a, b), (x, y) in zip(lower_row, upper_row):
+                re += a*x+b*y
+                im += b*x-a*y
+            bound = abs(re) + abs(im) + 18*error
+            if 6*bound >= det_lower * Fraction(1, 1 << 22):
+                return False
+    return True

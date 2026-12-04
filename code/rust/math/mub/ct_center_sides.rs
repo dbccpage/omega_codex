@@ -152,3 +152,50 @@ pub fn verify(theta: &[Q], phases: &[Q; 36], sign: i32) -> Result<bool, String> 
     }
     Ok(true)
 }
+
+/// Enclose the lower-right block determined by the two certified center sides.
+pub fn center_completion(theta: &[Q], phases: &[Q; 36]) -> Result<bool, String> {
+    let mut rows = Vec::with_capacity(6);
+    for i in 0..6 {
+        let mut row = Vec::with_capacity(6);
+        for j in 0..6 {
+            let phase = if (1..3).contains(&i) && (1..3).contains(&j) {
+                theta[2 * (i - 1) + j - 1].clone()
+            } else {
+                &phases[6 * i + j] - &phases[6 * i] - &phases[j] + &phases[0]
+            };
+            row.push(cis(&phase)?);
+        }
+        rows.push(row);
+    }
+    let mut det = (Q::zero(), Q::zero());
+    for j in 0..3 {
+        let next = (j + 1) % 3;
+        let prev = (j + 2) % 3;
+        let plus = product(&rows[1][3 + next], &rows[2][3 + prev]);
+        let minus = product(&rows[1][3 + prev], &rows[2][3 + next]);
+        det.0 += plus.0 - minus.0;
+        det.1 += plus.1 - minus.1;
+    }
+    let error = (reciprocal_power(32) + reciprocal_power(71)) * Q::from_integer(18.into());
+    let det_lower = det.0.abs().max(det.1.abs()) - &error;
+    if det_lower <= Q::zero() {
+        return Ok(false);
+    }
+    let limit = det_lower * reciprocal_power(22);
+    for lower in &rows[3..] {
+        for upper in &rows[..3] {
+            let mut re = Q::zero();
+            let mut im = Q::zero();
+            for ((a, b), (x, y)) in lower.iter().zip(upper) {
+                re += a * x + b * y;
+                im += b * x - a * y;
+            }
+            let residual = re.abs() + im.abs() + &error;
+            if residual * Q::from_integer(6.into()) >= limit {
+                return Ok(false);
+            }
+        }
+    }
+    Ok(true)
+}
