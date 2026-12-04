@@ -2,7 +2,7 @@
 //! cost certifier, constructive party pseudometrics, and guarded DER-193 width-3 compiler.
 //!
 //! Mirrors `lean4/Computation/SignedTensorCrossing.lean` and
-//! `experiments/computation/lean4/FromU0ToComputation/SignedTensorReframing.lean`.
+//! `atlas/archive/007_computation_and_information/000_from_u0_to_computation/lean4/FromU0ToComputation/SignedTensorReframing.lean`.
 //! Scope: finite exact checks and constructive rational certificates on the cases tested.
 //! Nothing here bears on P versus NP (OWE-51), unconditional SAT runtimes, Lorentzian spacetime
 //! geometry, or matter-geometry dynamics. Exact integer and `ExactRat` arithmetic only, zero floats.

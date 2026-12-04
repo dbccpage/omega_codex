@@ -1,13 +1,16 @@
 """Compare independent exact Python calculations with JSON from the Rust CLI."""
 import argparse
 import copy
+import shutil
 from fractions import Fraction
 import json
 import os
 import subprocess
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from zipfile import ZipFile
 
+import classification_records
 import ct_seed_geometry as geometry
 import exceptional
 import family_bounds
@@ -124,6 +127,38 @@ def check_geometry():
     check("incomplete_split_rejected", gap, dict(seed=2312, refusal="incomplete_split", cell=origin), 1)
 
 
+def check_records():
+    compare(["classification-records"])
+    with TemporaryDirectory() as temp:
+        folder = Path(temp)
+        for name in classification_records.DIGESTS:
+            shutil.copyfile(classification_records.EVIDENCE / name, folder / name)
+        table = folder / "balls.tsv"
+        lines = table.read_bytes().splitlines(keepends=True)
+        table.write_bytes(b"".join([lines[0], lines[2], *lines[2:]]))
+        reject(["classification-records", temp])
+        table.write_bytes(b"".join(lines).replace(b"minimum-transition", b"all", 1))
+        reject(["classification-records", temp])
+        table.write_bytes(b"".join(lines))
+        shell = folder / "fourier-shell.json"
+        account = json.loads(shell.read_bytes())
+        account["account"]["shell_tested"] -= 1
+        shell.write_text(json.dumps(account))
+        reject(["classification-records", temp])
+        shutil.copyfile(classification_records.EVIDENCE / shell.name, shell)
+        archive_path = folder / "jaswal-assembly-lists.zip"
+        with ZipFile(archive_path) as source:
+            members = {name: source.read(name) for name in source.namelist()}
+        key = "assembly/lists/k5_records.txt"
+        ids = members[key].split()
+        ids[0] = members["assembly/lists/k6_records.txt"].split()[0]
+        members[key] = b"\n".join(ids) + b"\n"
+        with ZipFile(archive_path, "w") as target:
+            for name, data in members.items():
+                target.writestr(name, data)
+        reject(["classification-records", temp])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--ct-seed-geometry", action="store_true", help="run only the seed 2312 geometry controls")
@@ -131,10 +166,15 @@ def main():
     parser.add_argument("--published-ratios", metavar="PATH", help="also replay the external June evidence directory or v1.3 zip")
     parser.add_argument("--isolated-ranks", metavar="Q_OR_ZIP", help="also recompute the three Macaulay rank certificates")
     parser.add_argument("--isolated-psd", metavar="EVIDENCE_DIR", help="also replay the full June PSD certificate")
+    parser.add_argument("--classification-records", action="store_true", help="only verify the deposited classification indices")
     args = parser.parse_args()
+    if args.classification_records:
+        check_records()
+        return
     check_geometry()
     if args.ct_seed_geometry:
         return
+    check_records()
     if args.published_ratios:
         compare(["published-ratios", args.published_ratios])
     with TemporaryDirectory() as directory:

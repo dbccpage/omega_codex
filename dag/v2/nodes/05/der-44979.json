@@ -46,15 +46,15 @@
       ]
     },
     {
-      "content_sha256": "38b0e233c64f0c44935f1fcc972a636713d14907343be7dc0fc06eadedcf7dd7",
+      "content_sha256": "f7004a4fcdf6be12be1ee6bef2838dcd477369eced1f2316442f927b8fead7b7",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44979_local_replacement_obstructions.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "58efd6caa5d89c993dec9ae44bf9c83e0272e3d4046a15594df7aad6cbc25604",
+      "content_sha256": "0712df2dcb0823e4b1cdd9f8f6f7bed47f03cfc300d3afadf157f25faf70e761",
       "kind": "local_disk",
-      "path": "experiments/computation/papers/witnessed_difference_erasure_paper.md",
+      "path": "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md",
       "role": "document_reference"
     }
   ],
@@ -84,7 +84,7 @@
     "N01",
     "N21"
   ],
-  "revision": 7,
+  "revision": 8,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/LocalReplacementObstructions.lean (core-only Lean 4.33.0, 17 public theorems, 7 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): punctured-Fano replacement misses Fano-free unsatisfiable cores, witnessed by non-linear K_5^(3) (k5_unsat) and the strictly linear 9-vertex 12-line affine plane AG(2,3) / STS(9) (ag23_uniform_and_linear, ag23_unsat, ag23_eleven_impossible), in which every 7-vertex subset spans at most 5 lines (ag23_no_7v_6e_subpatch). Deleting two intersecting lines of AG(2,3) yields a 10-line linear Fano-free patch ag23TenPatch forcing a = b = c with unique interior realization (a, !a, !a, a, !a, !a) and exact x1 parsimonious counting compression on boundary-agreeing ambient assignments (empty-context countModels 9 ag23TenPatch = 2) (ten_forces_agreement, ten_realizes_agreement, ten_boundary_iff, ten_interior_unique, ten_extension_count, countModels_ten_parsimonious). On Boolean support (excluding a boundary assignment when the boundary contains no whole hyperedge), every finite 3-uniform hyperforest is satisfiable and 3-boundary transparent on any 3 distinct non-edge ports (hyperforest_distinct_ports, hyperforest_three_boundary_transparent, hyperforest_sat, hyperforest_forces_no_binary_relation, hyperforest_forces_no_nonedge_ternary_relation), fixing |B| = 4 as the exact threshold for acyclic Boolean-support exclusion (whereas exact multiplicity already detects structure at |B| = 2, DER-44984). Scope: high-girth 3-chromatic hypergraph existence is imported; OWE-51 stays open.",
   "statement_sha256": "159244b5ad337e07c05372db3f8ecaa2a271995a5c103e40690a033180e27ccb",

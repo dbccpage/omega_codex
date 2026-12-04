@@ -5,6 +5,7 @@ pub(crate) mod archive_io;
 pub mod agreement;
 pub mod balanced_words;
 pub mod center_locus;
+pub mod classification_records;
 pub mod cli;
 pub mod cube_fibers;
 pub mod exceptional_corners;

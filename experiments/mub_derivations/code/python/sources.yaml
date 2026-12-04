@@ -50,6 +50,7 @@ groups:
   "Program interface and parity checks":
     - "experiments/mub_derivations/code/python/center_locus.py"
     - "experiments/mub_derivations/code/python/check_parity.py"
+    - "experiments/mub_derivations/code/python/classification_records.py"
     - "experiments/mub_derivations/code/python/ct_center_sides.py"
     - "experiments/mub_derivations/code/python/ct_seed_geometry.py"
     - "experiments/mub_derivations/code/python/ct_side_continuation.py"
