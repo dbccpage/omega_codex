@@ -11,6 +11,19 @@ pub mod dita_torus_global;
 pub mod hadamard;
 pub mod interval;
 
+/// Locate the checked-in Dita certificates from either published package layout.
+pub fn artifact_directory(start: &std::path::Path) -> std::path::PathBuf {
+    for ancestor in start.ancestors() {
+        for relative in ["fm/lean/MUB", "lean4/MUB"] {
+            let candidate = ancestor.join(relative);
+            if candidate.join("dita_torus_lean_slice.json").is_file() {
+                return candidate;
+            }
+        }
+    }
+    start.join("fm/lean/MUB")
+}
+
 #[cfg(test)]
 mod source_audit_tests {
     use std::path::PathBuf;

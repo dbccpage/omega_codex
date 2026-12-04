@@ -1,0 +1,35 @@
+name = "MUBStandalone"
+defaultTargets = ["MUB"]
+
+[[lean_lib]]
+name = "MUB"
+roots = [
+  "MUB.AgreementMargin",
+  "MUB.CenterLocus",
+  "MUB.CubeFibers",
+  "MUB.FramePotential",
+  "MUB.TwoCirculant",
+  "MUB.QuaternionicMUB6",
+  "MUB.IsolatedWall",
+  "MUB.CenterGramBridge",
+  "MUB.IsolatedLocus",
+  "MUB.QuaternionicObstructions",
+  "MUB.ExceptionalCorners",
+  "MUB.OpenAIFiniteBridge",
+  "MUB.DimensionTenStabilizer",
+  "MUB.PrimePowerOddChar",
+  "MUB.WeylHeisenbergD6",
+  "MUB.SmallDimensionMUB",
+  "MUB.TaoLaurentRing",
+  "MUB.TensorComposition",
+  "MUB.FiniteCornerReduction",
+  "MUB.CombinatorialGluing",
+]
+
+[[lean_lib]]
+name = "MUBPairingImplementation"
+roots = ["MUB.SzollosiLaurentPairing"]
+
+[[lean_lib]]
+name = "MUBPairingSource"
+roots = ["Tfqm.SzollosiLaurentPairing"]

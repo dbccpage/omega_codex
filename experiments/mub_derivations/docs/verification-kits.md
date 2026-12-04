@@ -4,6 +4,12 @@
 
 The links open each versioned ZIP or its Git LFS entry. Names below are relative to that ZIP. Counts cover every non-directory member. The [monograph’s replay chapter](../paper.md#13-running-the-program) pairs the Python jobs with the Rust code.
 
+## June Q and PSD witness inputs
+
+The December self-contained reader includes the June inputs at `legacy/public-export/evidence/global-wall-certificate-Q-exact.json.gz` and `legacy/public-export/evidence/global-wall-certificate-psd-witness.json`. Their SHA-256 values are respectively `116f8e63a0c1686f9be732f10ba45317e011030a7fc27cb5a700f77ec9a16725` and `7c39bc0cecc7682c301f54f16be3339f05523ca5e24eff9af25a48525b5fdcd1`. The reader ZIP itself has SHA-256 `5633a9d19991a6e4bf3e518e349615986ecd6529ba8723a465f5e0718be3add1`. Supply both members in the evidence directory for a full PSD replay. [Reader release](https://zenodo.org/records/24805044) · [June signed manifest](../kits/isolated-wall/SHA256SUMS)
+
+We reconstructed a separate copy of the June export against all 91 entries of that manifest. Ten files matched the repository bytes directly. Converting CRLF to LF reproduced the signed digests for 79 text members. The two remaining members matched the December reader. This check measures byte identity.
+
 ## d10_wall_extension_for_noah_20260620.zip
 
 [Repository package](../kits/d10-wall-extension.zip) · SHA-256 `b2b8df9fcc2e9fda69d1c4255d7f5e11d84022d337a9d770ed113cfaacef6a60`.
