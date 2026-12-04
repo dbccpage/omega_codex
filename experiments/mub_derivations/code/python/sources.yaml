@@ -76,6 +76,7 @@ groups:
     - "experiments/mub_derivations/code/python/product_ceilings.py"
     - "experiments/mub_derivations/code/python/published_ratios.py"
     - "experiments/mub_derivations/code/python/quadrant.py"
+    - "experiments/mub_derivations/code/python/quaternionic_obstructions.py"
     - "experiments/mub_derivations/code/python/reference.py"
     - "experiments/mub_derivations/code/python/tests/test_macaulay.py"
   "Program inventories":
