@@ -74,9 +74,13 @@ This register attributes individual results and replays. Authorship of any futur
 
 **Discharges / Extends** Extends `MUB-01` and `MUB-02` from named families to all complex triples in $\mathbb C^6$ on the stated external classification terms.
 
-The center checks for seed 2312 enclose every entry in the lower-right block of the unitary completion within 2⁻²² of the supplied phase representative at all 16 centers. Changing a corner phase while retaining both oriented sides obstructs identification with that completion. Whole-cell propagation and the 215 per-pattern decisions remain open. [Derivation and falsifier](../product_paper_ripper/mub6_classification/evidence/b2312/geometry.md#unitary-completion-at-the-centers)
+The center checks for seed 2312 enclose every entry in the lower-right block of the unitary completion within 2⁻²² of the supplied phase representative at all 16 centers. Changing a corner phase while retaining both oriented sides obstructs identification with that completion. Whole-cell bounds for the completed corner and the 215 per-pattern decisions remain open. [Derivation and falsifier](../product_paper_ripper/mub6_classification/evidence/b2312/geometry.md#unitary-completion-at-the-centers)
+
+For seed 2312, the recorded tangents supply affine phase predictions on the 16 child balls. A uniform rational contraction in a six-phase tube of radius 1/64 continues all 32 side roots throughout these balls. The exact Jacobian/signature identity preserves the two center orientations. At the original seed center the child tubes enclose the parent roots in their deposited order, identifying both branches on each parent–child intersection. The Stage C pattern inequalities remain open. [Uniform bounds](../product_paper_ripper/mub6_classification/evidence/b2312/geometry.md#continuation-of-the-side-roots-across-each-child-ball)
 
 **Counterexamples / Excluded Scope**
+- `countermodel:` Exchanging two peripheral columns in the parent phase and tangent matrices preserves its side equations, orientation and whole-ball enclosure but fails the fixed-label overlap. This obstructs branch matching from orientation alone.
+- `countermodel:` Replacing one tangent entry by 64 preserves all center equations and breaks the uniform contraction. This obstructs passing from a center completion to a whole-ball side branch using the center receipt alone.
 - `countermodel:` (a) A pure cardinality bound $N(6) = 3$ leaves the list of triple equivalence classes and their floor spectrum undetermined; (b) the four restricted minimum-transition seed rows `{1035, 1217, 1622, 2705}` in CWT’s 2,775-row seed table fail on an arbitrary distinguished transition.
 - `obstructs:` Inferring the complete floor spectrum from $N(6) = 3$ alone or applying restricted seed rows outside their minimum-transition gauge. Halving one radius in seed 2312 leaves its cell uncovered.
 
@@ -273,6 +277,8 @@ The center checks for seed 2312 enclose every entry in the lower-right block of 
 **Holds On (Terms)** Right-quaternionic quartet of `MUB-07`; exact Cayley parameterization $u(t) = u_0(1 - t^2 + 2it)/(1 + t^2)$, $v(t) = iu(t)$ on the four equal-sign components `(l, s)`; outward-rounded `BigInt`/`BigRational` interval arithmetic ($S = 10^{14}$).
 
 **Discharges / Extends** Discharges Target B2 (M2b) and incorporates the full-circle compact cover (`origin/main` `9d68f8048f`), eliminating discrete-sampling gaps along all four equal-sign $v = iu$ components.
+
+The independent Python scalar replay reads the deposited interval numerators and denominators, checks all eight closed chart partitions, and evaluates the conditioning, rounding, normalization and cubic inequalities on every interval. Its smallest strict margin is 296868097/50000000000000. Rust additionally regenerates the matrix witnesses in its full-cover test. The scalar comparison runs with `python3 -B experiments/mub_derivations/code/python/check_parity.py --circle-cover`. [Python verifier](code/python/circle_cover.py)
 
 **Counterexamples / Excluded Scope**
 - `countermodel:` (a) Forged certificates violating $2 d_T < 1/2$ or relaxing the $1/8$ physical-trace threshold allow strict `z < 2` models (`neg_control_relaxing_one_eighth_permits_strict_z_lt_2_model`, `neg_control_relaxing_two_dT_half_permits_strict_z_lt_2_model`); (b) zero-length intervals fail the positive-length predicate; (c) other circle-pair loci and unclassified quaternionic rays lie outside the four $v = iu$ components.

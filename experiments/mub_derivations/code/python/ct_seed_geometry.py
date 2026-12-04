@@ -10,9 +10,11 @@ from itertools import product
 from pathlib import Path
 
 import ct_center_sides
+import ct_side_continuation
 
 EVIDENCE = Path(__file__).resolve().parents[2] / "evidence/ct/b2312"
 CHART_HASH = "0b257de1c462baaf92b28999bc665a279eab7acb2c54e2a65ef39b37f329d525"
+PARENT_PHASE_HASH = "0b0a0d463b500a0b9a5cb1b1239f5644bfa42922bae6c6837627496f0970e424"
 TREE_HASH = "51469cd5125493d5af8f73ff0205b4acf455ee1d1e471fdc056941a20bdcadbc"
 CELL_IDS = list(product(range(2), repeat=4))
 HEX = re.compile(r"(-?)0x([0-9a-f]+)\.([0-9a-f]+)p([+-][0-9]+)")
@@ -63,8 +65,14 @@ def read_packet(directory=EVIDENCE):
             if data["record"]["gauge"] != "hor":
                 raise ValueError("unsupported phase gauge")
             leaves.append(dict(cell=list(cell), bounds=bounds, chart=chart(data["record"]),
-                               horizontal_phases=data["record"]["P"]))
-    return dict(seed=json.loads(seed), leaves=leaves)
+                               horizontal_phases=data["record"]["P"], horizontal_tangent=data["record"]["U"]))
+    parent_bytes = (directory / "parent-phases.json").read_bytes()
+    if hashlib.sha256(parent_bytes).hexdigest() != PARENT_PHASE_HASH:
+        raise ValueError("parent phase digest")
+    parent = json.loads(parent_bytes)
+    if parent["gauge"] != "hor":
+        raise ValueError("unsupported parent phase gauge")
+    return dict(seed=json.loads(seed), parent_phases=parent["P"], parent_tangent=parent["U"], leaves=leaves)
 
 
 def solve(matrix, rhs):
@@ -98,6 +106,12 @@ def replay(packet):
     radius = rational(seed["r"])
     if radius <= 0:
         return refuse("nonpositive_seed_radius")
+    seed_angles = list(map(rational, seed["theta0"]))
+    parent = list(map(rational, packet["parent_phases"]))
+    parent_tangent = list(map(rational, packet["parent_tangent"]))
+    if (len(parent) != 36 or not ct_center_sides.verify(seed_angles, parent, seed["o"]) or
+            not ct_side_continuation.verify(seed_angles, matrix, parent, parent_tangent, radius)):
+        return refuse("parent_side_not_certified")
     for leaf, bits in zip(leaves, CELL_IDS):
         cell = list(bits)
         expected = [(b-1, b) for b in bits]
@@ -122,7 +136,15 @@ def replay(packet):
             return refuse("center_side_not_certified", cell)
         if not ct_center_sides.center_completion(angles, phases):
             return refuse("center_completion_not_certified", cell)
-    return dict(seed=2312, scope="all", splits=1, cells_contained=16, center_side_roots=32, center_unitary_completions=16,
+        tangent = [rational(v) for v in leaf["horizontal_tangent"]]
+        if not ct_side_continuation.verify(angles, matrix, phases, tangent, rational(rec["r"])):
+            return refuse("whole_ball_side_not_certified", cell)
+        anchor = solve(matrix, [a-b for a,b in zip(seed_angles, angles)])
+        if (sum(x*x for x in anchor) >= rational(rec["r"])**2 or
+                not ct_side_continuation.shared_anchor(parent, phases, tangent, anchor)):
+            return refuse("parent_overlap_not_certified", cell)
+    return dict(seed=2312, scope="all", splits=1, cells_contained=16, whole_ball_side_branches=32,
+                parent_side_overlaps=32, center_side_roots=32, center_unitary_completions=16,
                 normal_form_leaves_replayed=0)
 
 

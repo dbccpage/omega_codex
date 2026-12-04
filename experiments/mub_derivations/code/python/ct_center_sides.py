@@ -21,7 +21,7 @@ def cis(t):
     return Fraction(a, SCALE), Fraction(b, SCALE)
 
 
-def inverse_norm(matrix):
+def inverse(matrix):
     n = len(matrix)
     rows = [row + [Fraction(i == j) for j in range(n)] for i, row in enumerate(matrix)]
     for j in range(n):
@@ -35,7 +35,7 @@ def inverse_norm(matrix):
             if i != j:
                 weight = rows[i][j]
                 rows[i] = [x-weight*y for x, y in zip(rows[i], rows[j])]
-    return max(sum(map(abs, row[n:])) for row in rows)
+    return [row[n:] for row in rows]
 
 
 def side_contracts(theta, side):
@@ -53,9 +53,10 @@ def side_contracts(theta, side):
             for block, coeff in enumerate(((1, 0), (0, 1), (1, -1))[pair]):
                 jac[2*pair][3*block+col] = -coeff*im
                 jac[2*pair+1][3*block+col] = coeff*re
-    norm = inverse_norm(jac)
-    if norm is None:
+    inv = inverse(jac)
+    if inv is None:
         return False
+    norm = max(sum(map(abs, row)) for row in inv)
     slope = 6*norm*(2*RADIUS + EPS)
     return norm*(residual + 6*EPS) + slope*RADIUS < RADIUS
 

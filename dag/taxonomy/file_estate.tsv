@@ -13305,6 +13305,7 @@ code/rust/math/mub/check_center_witness.py	rust		no-direct-reference
 code/rust/math/mub/classification_records.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/cli.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/ct_center_sides.rs	rust	snake-case	no-direct-reference		
+code/rust/math/mub/ct_side_continuation.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/cube_fibers.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/exceptional_corners.rs	rust	snake-case	no-direct-reference		
 code/rust/math/mub/family_bounds.rs	rust	snake-case	no-direct-reference		
@@ -20592,6 +20593,8 @@ dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.json	d
 dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.replay-2026-11-24.json	derivations		direct-reference	DER-24685,DER-24686,DER-24742,DER-24746,DER-24754,DER-24756,DER-24759,DER-24765,DER-24804,DER-24836	chain-complexes,enumeration,formal-verification,linear-algebra,probability,quantum-channels,rings-and-algebras
 dag/derivations/integration/agent3_grade_one_fixtures/evidence/source_layout/OriginalRationalGates.json	derivations		no-direct-reference		
 dag/derivations/integration/agent3_grade_one_fixtures/evidence/source_layout/OriginalTopology.json	derivations		no-direct-reference		
+dag/derivations/integration/agent3_grade_one_fixtures/evidence/source_layout_v2/original_rational_gates.json	derivations		no-direct-reference		
+dag/derivations/integration/agent3_grade_one_fixtures/evidence/source_layout_v2/original_topology.json	derivations		no-direct-reference		
 dag/derivations/integration/agent3_grade_one_fixtures/lakefile.toml	derivations		no-direct-reference		
 dag/derivations/integration/agent3_grade_one_fixtures/lakefile_original_hosts.toml	derivations		no-direct-reference		
 dag/derivations/integration/agent4_final_grade_one/Aliases.json	derivations		no-direct-reference		
@@ -22147,6 +22150,9 @@ dag/derivations/integration/verification/evidence/gated_execution_receipts/curre
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v20/test_f2_dyadic_schedules.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v20/test_f2_fundamental_calculus.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v20/test_f2_score_bounds.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v22/test_f2_dyadic_schedules.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v22/test_f2_fundamental_calculus.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v22/test_f2_score_bounds.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/attempts/test_f2_score_bounds_windows_lock.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/test_f2_dyadic_schedules.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/test_f2_fundamental_calculus.json	derivations		no-direct-reference		
@@ -27180,6 +27186,7 @@ education/002_sn/_images/sn_20_autopoietic_reflection.svg	education		no-direct-r
 education/002_sn/_images/sn_21_discrete_4d_regge_curvature.svg	education		no-direct-reference		
 education/002_sn/code/README.md	education		no-direct-reference		
 education/002_sn/code/__init__.py	education		no-direct-reference		
+education/002_sn/code/check_mirror_witnesses.py	education		no-direct-reference		
 education/002_sn/code/check_sn.py	education		no-direct-reference		
 education/002_sn/code/sn_applications.py	education		no-direct-reference		
 education/002_sn/code/sn_audit.py	education		no-direct-reference		
@@ -27195,6 +27202,73 @@ education/002_sn/code/tests/test_sn_grammar.py	education		no-direct-reference
 education/002_sn/code/tests/test_sn_realizations.py	education		no-direct-reference		
 education/002_sn/code/tests/test_sn_verification.py	education		no-direct-reference		
 education/002_sn/curriculum.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/README.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/erasure_audit.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/grh_erasure_prompt.txt	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/lean_build.txt	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/licenses/grh-lean/LICENSE	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/licenses/grh-lean/NOTICE	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/prompt_4_with_context.txt	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/prompt_6_with_context.txt	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/prompts.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/python_check.txt	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/receipts.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_1.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_1.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_1.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_2.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_2.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_2.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_3.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_3.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_3.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_4.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_4.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_4.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_4_context.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_4_context.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_4_context.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_5.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_5.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_5.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_6.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_6.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_6.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_6_context.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_6_context.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_6_context.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_grh_erasure.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_grh_erasure.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/astra_grh_erasure.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_1.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_1.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_1.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_2.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_2.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_2.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_3.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_3.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_3.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_4.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_4.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_4.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_4_context.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_4_context.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_4_context.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_5.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_5.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_5.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_6.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_6.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_6.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_6_context.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_6_context.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_6_context.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_grh_erasure.md	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_grh_erasure.request.json	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/responses/fugu_grh_erasure.response.json.gz	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/supplied_fugu_max.txt	education		no-direct-reference		
+education/002_sn/docs/mirror_witnesses_20261204/verification.json	education		no-direct-reference		
 education/002_sn/docs/off_image_refusal_note.md	education		no-direct-reference		
 education/002_sn/domains/README.md	education		no-direct-reference		
 education/002_sn/domains/databases/s21_topological_query.md	education		no-direct-reference		
@@ -27205,6 +27279,7 @@ education/002_sn/domains/protocols/s24_session_types.md	education		no-direct-ref
 education/002_sn/grammar/sn.ebnf	education		no-direct-reference		
 education/002_sn/grammar/sn_conformance_cases.json	education		no-direct-reference		
 education/002_sn/grammar/sn_guide.md	education		no-direct-reference		
+education/002_sn/lean4/MirrorWitnessTransport.lean	education		no-direct-reference		
 education/002_sn/lean4/SnCarrier.lean	education		no-direct-reference		
 education/002_sn/lean4/SnOffImage.lean	education		no-direct-reference		
 education/002_sn/lean4/SnSyntax.lean	education		no-direct-reference		
@@ -30680,9 +30755,11 @@ experiments/mub_derivations/archive/originals/ef3075ddd7922126b8257e37d23c3784d7
 experiments/mub_derivations/archive/source_manifest.tsv	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/center_locus.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/check_parity.py	experiments		no-direct-reference		
+experiments/mub_derivations/code/python/circle_cover.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/classification_records.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/ct_center_sides.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/ct_seed_geometry.py	experiments		no-direct-reference		
+experiments/mub_derivations/code/python/ct_side_continuation.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/d10/.gitignore	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/d10/cerebras_v001.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/d10/d10_census_receipt.py	experiments		no-direct-reference		
@@ -30727,6 +30804,7 @@ experiments/mub_derivations/code/rust/mub_math/center_witness.txt	experiments		n
 experiments/mub_derivations/code/rust/mub_math/classification_records.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/cli.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/ct_center_sides.rs	experiments		no-direct-reference		
+experiments/mub_derivations/code/rust/mub_math/ct_side_continuation.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/cube_fibers.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/exceptional_corners.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_math/family_bounds.rs	experiments		no-direct-reference		
@@ -30807,6 +30885,7 @@ experiments/mub_derivations/evidence/classification/jaswal-assembly-lists.zip	ex
 experiments/mub_derivations/evidence/classification/seed-summary.json	experiments		no-direct-reference		
 experiments/mub_derivations/evidence/ct/b2312/LICENSE	experiments		no-direct-reference		
 experiments/mub_derivations/evidence/ct/b2312/leaves.tar	experiments		no-direct-reference		
+experiments/mub_derivations/evidence/ct/b2312/parent-phases.json	experiments		no-direct-reference		
 experiments/mub_derivations/evidence/ct/b2312/seed-chart.json	experiments		no-direct-reference		
 experiments/mub_derivations/evidence/ct/b2312/tree.json	experiments		no-direct-reference		
 experiments/mub_derivations/evidence/d10/d10_clifford_census_20260728.json	experiments		no-direct-reference		
@@ -67683,6 +67762,7 @@ experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json	
 experiments/product_paper_ripper/mub6_classification/evidence/b2312/LICENSE	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/b2312/leaves.tar	experiments		no-direct-reference		
+experiments/product_paper_ripper/mub6_classification/evidence/b2312/parent-phases.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/b2312/seed-chart.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/b2312/tree.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/balls.tsv	experiments		no-direct-reference		

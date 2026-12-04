@@ -100,7 +100,7 @@ def expected_files():
         for source in (COVER / dirname).rglob("*"):
             if source.is_file():
                 files[cover_home / source.relative_to(COVER)] = source
-    for name in ("LICENSE", "seed-chart.json", "tree.json", "leaves.tar"):
+    for name in ("LICENSE", "seed-chart.json", "parent-phases.json", "tree.json", "leaves.tar"):
         files[HERE / "evidence/ct/b2312" / name] = ROOT / "experiments/product_paper_ripper/mub6_classification/evidence/b2312" / name
     records = ROOT / "experiments/product_paper_ripper/mub6_classification/evidence"
     for name in ("balls.tsv", "fourier-shell.json", "seed-summary.json", "jaswal-assembly-lists.zip"):

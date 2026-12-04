@@ -701,7 +701,14 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     assert_eq!(list_of(by_id("lean_build"), "run").join(" "), "lake build");
     let u0 = by_id("u0_lean_build");
     assert_eq!(list_of(u0, "run").join(" "), "lake build U0Studies");
-    assert!(list_of(u0, "paths").contains(&"fm/lean/U0/**".to_string()));
+    let u0_paths = list_of(u0, "paths");
+    for path in [
+        "fm/lean/U0/**",
+        "fm/lean/LGGR/LggrVIII.lean",
+        "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean",
+    ] {
+        assert!(u0_paths.iter().any(|watched| watched == path), "unwatched U0 dependency: {path}");
+    }
     let lean_paths = list_of(by_id("lean_build"), "paths");
     for path in [
         "lean-toolchain", "lean4/**", "fm/lean/Math/DitaTorus.lean",
@@ -734,7 +741,7 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     let s3 = by_id("autop_s3");
     assert_eq!(list_of(s3, "run").join(" "),
         "cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1");
-    for path in ["code/rust/autop/autop_s2/**", "code/rust/autop/autop_s1/**", "operations/cicd/gates.toml", "lakefile.toml", "lean-toolchain", "lean4/WitnessedDifference/**", "dag/derivations/integration/omega_products_2026-11-13/s3/**", "operations/cicd/receipts/computation_archive_007/s3_lean_receipt.json"] {
+    for path in ["code/rust/autop/autop_s2/**", "code/rust/autop/autop_s1/**", "operations/cicd/gates.toml", "lakefile.toml", "lean-toolchain", "lean4/WitnessedDifference/**", "dag/derivations/integration/omega_products_2026-11-13/s3/**", "operations/cicd/receipts/u0_decision_memory/s3_lean_receipt.json"] {
         assert!(list_of(s3, "paths").contains(&path.to_string()), "unwatched S3 dependency: {path}");
     }
     let s4 = by_id("atpu_s4");
@@ -750,8 +757,8 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     }
     let s4_paths = list_of(s4, "paths");
     for path in ["code/rust/atpu/atpu_c5/**", "code/rust/autop/autop_s1/**", "code/rust/autop/autop_s2/**",
-                 "operations/cicd/receipts/computation_archive_007/s4_circuit_lean_receipt.json",
-                 "operations/cicd/receipts/computation_archive_007/firmware/**"] {
+                 "operations/cicd/receipts/u0_decision_memory/s4_circuit_lean_receipt.json",
+                 "operations/cicd/receipts/u0_decision_memory/firmware/**"] {
         assert!(s4_paths.iter().any(|watched| watched == path), "unwatched S4 input: {path}");
     }
 }

@@ -228,3 +228,7 @@ whose merged vertex touches a surviving face. Distinguish one balanced output
 from a rule valid for every old balanced state. Explain the three-face
 tetrahedron counterexample and the seven-directed-face implication. State why
 these balance rules still leave global quotient descent and higher sites open.
+
+## When a local witness reaches another fibre
+
+The [six mirror prompts and checked review](../002_sn/docs/mirror_witnesses_20261204/README.md) distinguish a local observation, a uniformly quantified law and its transported receipt. Under P→Q, a receipt of P gives Q. Under Q→P, a receipt of ¬P gives ¬Q. For sign characters modulo 12, multiplicativity supplies both directions between the two fibre-agreement questions. A common operation can act on both fibres while a readout has a different comparison coefficient on each. A tower implementation must establish its uniform law and its quantitative cost bounds.

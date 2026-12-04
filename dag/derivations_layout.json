@@ -12,8 +12,8 @@
     "qm_problem_and_proof_atlas.md"
   ],
   "totals": {
-    "folders": 1917,
-    "files": 11373,
+    "folders": 1919,
+    "files": 11378,
     "file_extensions": {
       "(no extension)": 26,
       ".bin": 2,
@@ -23,7 +23,7 @@
       ".gz": 13,
       ".html": 1,
       ".ini": 1,
-      ".json": 4527,
+      ".json": 4532,
       ".jsonl": 10,
       ".lock": 3,
       ".log": 8,
@@ -51,7 +51,7 @@
       "figure": 19,
       "prose": 5005,
       "receipt": 10,
-      "record": 4771,
+      "record": 4776,
       "retained:(no extension)": 13,
       "retained:.bin": 2,
       "retained:.cnf": 1,
@@ -70,7 +70,7 @@
       "table": 73,
       "text": 990
     },
-    "paths_sha256": "23c2abd7844c2f8e66fad9af1b5f546ca960c507eb483fa551607a6661d0eb60"
+    "paths_sha256": "6c838eafb0538742175bbf8ef1c85cda4e9add059be904bf1855668ae8c8f4ed"
   },
   "folders": {
     "01_pregenesis": {
@@ -637,13 +637,13 @@
     "integration": {
       "role": "support",
       "title": "Integration and verification",
-      "folders": 275,
-      "files": 2108,
+      "folders": 277,
+      "files": 2113,
       "file_extensions": {
         "(no extension)": 9,
         ".cnf": 1,
         ".drat": 1,
-        ".json": 1545,
+        ".json": 1550,
         ".lock": 1,
         ".md": 380,
         ".patch": 4,
@@ -664,7 +664,7 @@
         "figure": 1,
         "prose": 380,
         "receipt": 1,
-        "record": 1555,
+        "record": 1560,
         "retained:(no extension)": 8,
         "retained:.cnf": 1,
         "retained:.drat": 1,
@@ -676,7 +676,7 @@
         "table": 28,
         "text": 39
       },
-      "paths_sha256": "94408bd4e8c6129baa72db841b84da55982e5fc09e77f46d280182dfe5c28521"
+      "paths_sha256": "13b838bb950844286134fad372c2469bce11836752d954d82afbfac712bacde1"
     },
     "lggr": {
       "role": "support",
