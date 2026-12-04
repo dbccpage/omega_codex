@@ -3666,7 +3666,7 @@ education/9_omega_engine_documentation/019_oeops/curriculum	education	6	0
 education/9_omega_engine_documentation/019_oeops/curriculum/concepts	education	3	0		
 education/9_omega_engine_documentation/019_oeops/curriculum/scripts	education	1	0		
 education/9_omega_engine_documentation/019_oeops/curriculum/videos	education	1	0		
-experiments	experiments	39980	9	DER-10605,DER-10606,DER-10607,DER-10608,DER-10609,DER-16570,DER-16571,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578,OWE-206,OWE-8040	algebraic-topology,codes,combinatorial-geometry,discrete-optimization,epistemology,finite-state-behavior,formal-verification,general-relativity,group-theory,information-theory,logic,mechanized-proof,numerical-analysis,order-theory,philosophy-of-mind,quantum-entanglement,quantum-gravity,relational-structures,sets-and-relations,special-relativity,statistics,type-theory
+experiments	experiments	40027	9	DER-10605,DER-10606,DER-10607,DER-10608,DER-10609,DER-16570,DER-16571,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578,OWE-206,OWE-8040	algebraic-topology,codes,combinatorial-geometry,discrete-optimization,epistemology,finite-state-behavior,formal-verification,general-relativity,group-theory,information-theory,logic,mechanized-proof,numerical-analysis,order-theory,philosophy-of-mind,quantum-entanglement,quantum-gravity,relational-structures,sets-and-relations,special-relativity,statistics,type-theory
 experiments/002_projection_obstruction	experiments	329	0		
 experiments/002_projection_obstruction/002_projection_residuals_ai_governance	experiments	77	0		
 experiments/002_projection_obstruction/002_projection_residuals_ai_governance/code	experiments	4	0		
@@ -3795,11 +3795,12 @@ experiments/institutional_knowledge_transfer/receipts	experiments	9	0
 experiments/institutional_knowledge_transfer/rust	experiments	1	0		
 experiments/institutional_knowledge_transfer/visualization	experiments	11	0		
 experiments/institutional_program_review	experiments	5	0		
-experiments/isp-hilbert-spaces	experiments	28	0		
+experiments/isp-hilbert-spaces	experiments	35	0		
 experiments/isp-hilbert-spaces/Minimal	experiments	11	0		
+experiments/isp-hilbert-spaces/omega-edition	experiments	7	0		
 experiments/isp-hilbert-spaces/scripts	experiments	1	0		
 experiments/known_unknowns_survey_2026-11-29	experiments	5	0		
-experiments/mub_derivations	experiments	618	0		
+experiments/mub_derivations	experiments	658	0		
 experiments/mub_derivations/archive	experiments	23	0		
 experiments/mub_derivations/archive/originals	experiments	20	0		
 experiments/mub_derivations/code	experiments	116	0		
@@ -3833,7 +3834,7 @@ experiments/mub_derivations/evidence/ct/b2312	experiments	5	0
 experiments/mub_derivations/evidence/d10	experiments	1	0		
 experiments/mub_derivations/evidence/t0	experiments	1	0		
 experiments/mub_derivations/inventory	experiments	11	0		
-experiments/mub_derivations/kits	experiments	145	0		
+experiments/mub_derivations/kits	experiments	185	0		
 experiments/mub_derivations/kits/d10-upgrade	experiments	18	0		
 experiments/mub_derivations/kits/d10-upgrade/claim_packet	experiments	2	0		
 experiments/mub_derivations/kits/d10-upgrade/d10_extension	experiments	11	0		
@@ -3851,6 +3852,8 @@ experiments/mub_derivations/kits/one-equator-three-axes/cross-checks	experiments
 experiments/mub_derivations/kits/one-equator-three-axes/kits	experiments	8	0		
 experiments/mub_derivations/kits/one-equator-three-axes/proofs	experiments	1	0		
 experiments/mub_derivations/kits/one-equator-three-axes/provenance	experiments	1	0		
+experiments/mub_derivations/kits/seed-2312-fixed-cap	experiments	40	0		
+experiments/mub_derivations/kits/seed-2312-fixed-cap/graphs	experiments	23	0		
 experiments/mub_derivations/lean4	experiments	52	0		
 experiments/mub_derivations/lean4/MUB	experiments	46	0		
 experiments/mub_derivations/lean4/MUB/Tests	experiments	1	0		
