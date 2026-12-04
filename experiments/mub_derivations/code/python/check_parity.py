@@ -131,6 +131,7 @@ def main():
     if args.full:
         for mode in ("boundary", "maximum", "minimum"):
             compare(["family-bounds", "--mode", mode])
+    compare(["jaswal-appendix-a2"])
     compare(["openai-bridge"])
     compare(["cube-fibers"])
     compare(["quaternionic-quartet"])

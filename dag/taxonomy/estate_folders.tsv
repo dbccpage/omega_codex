@@ -3605,7 +3605,7 @@ education/9_omega_engine_documentation/019_oeops/curriculum	education	6	0
 education/9_omega_engine_documentation/019_oeops/curriculum/concepts	education	3	0		
 education/9_omega_engine_documentation/019_oeops/curriculum/scripts	education	1	0		
 education/9_omega_engine_documentation/019_oeops/curriculum/videos	education	1	0		
-experiments	experiments	39899	11	DER-10605,DER-10606,DER-10607,DER-10608,DER-10609,DER-16570,DER-16571,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578,DER-44977,DER-44978,DER-44979,DER-44980,DER-44981,DER-44982,DER-44983,DER-44984,DER-44985,DER-44986,DER-44987,DER-44988,DER-44989,DER-44990,DER-44991,DER-44992,OWE-206,OWE-8040	algebraic-topology,automata-and-languages,codes,combinatorial-geometry,computability,computational-complexity,discrete-optimization,enumeration,epistemology,finite-state-behavior,formal-verification,general-relativity,graph-theory,group-theory,information-theory,linear-algebra,logic,mechanized-proof,numerical-analysis,order-theory,philosophy-of-mind,quantum-entanglement,quantum-gravity,relational-structures,rewriting,sets-and-relations,special-relativity,statistics,type-theory,universal-algebra
+experiments	experiments	39900	11	DER-10605,DER-10606,DER-10607,DER-10608,DER-10609,DER-16570,DER-16571,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578,DER-44977,DER-44978,DER-44979,DER-44980,DER-44981,DER-44982,DER-44983,DER-44984,DER-44985,DER-44986,DER-44987,DER-44988,DER-44989,DER-44990,DER-44991,DER-44992,OWE-206,OWE-8040	algebraic-topology,automata-and-languages,codes,combinatorial-geometry,computability,computational-complexity,discrete-optimization,enumeration,epistemology,finite-state-behavior,formal-verification,general-relativity,graph-theory,group-theory,information-theory,linear-algebra,logic,mechanized-proof,numerical-analysis,order-theory,philosophy-of-mind,quantum-entanglement,quantum-gravity,relational-structures,rewriting,sets-and-relations,special-relativity,statistics,type-theory,universal-algebra
 experiments/002_projection_obstruction	experiments	329	0		
 experiments/002_projection_obstruction/002_projection_residuals_ai_governance	experiments	77	0		
 experiments/002_projection_obstruction/002_projection_residuals_ai_governance/code	experiments	4	0		
@@ -3793,11 +3793,11 @@ experiments/isp-hilbert-spaces	experiments	28	0
 experiments/isp-hilbert-spaces/Minimal	experiments	11	0		
 experiments/isp-hilbert-spaces/scripts	experiments	1	0		
 experiments/known_unknowns_survey_2026-11-29	experiments	5	0		
-experiments/mub_derivations	experiments	601	0		
+experiments/mub_derivations	experiments	602	0		
 experiments/mub_derivations/archive	experiments	23	0		
 experiments/mub_derivations/archive/originals	experiments	20	0		
-experiments/mub_derivations/code	experiments	105	0		
-experiments/mub_derivations/code/python	experiments	27	0		
+experiments/mub_derivations/code	experiments	106	0		
+experiments/mub_derivations/code/python	experiments	28	0		
 experiments/mub_derivations/code/python/d10	experiments	13	0		
 experiments/mub_derivations/code/rust	experiments	78	0		
 experiments/mub_derivations/code/rust/mub_math	experiments	43	0		
