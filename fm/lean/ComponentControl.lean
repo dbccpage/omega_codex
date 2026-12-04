@@ -1,5 +1,5 @@
 -- Omega Codex changed the local Lean import names in this file for its flat module layout.
-import LengthArea
+import Analysis.CircleDomains.LengthArea
 import Mathlib.Topology.MetricSpace.Pseudo.Defs
 import Mathlib.Tactic.Linarith
 

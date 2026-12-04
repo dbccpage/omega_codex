@@ -2,7 +2,9 @@
 import csv
 import hashlib
 import json
+import os
 import re
+import subprocess
 import tempfile
 import tomllib
 import unittest
@@ -11,7 +13,11 @@ from unittest.mock import patch
 
 from audit_lean_sources import (
     PACKAGE,
+    FLAT_MATH_DUPLICATE_ROOTS,
+    IMPORT,
+    MATH_DUPLICATE_HOME_ROOTS,
     before_quantum_placement,
+    normalized_math_body_sha256,
     check_lake_roots,
     check_mub_source_map,
     check_nested_sources,
@@ -64,8 +70,10 @@ class CosmosAuditTests(unittest.TestCase):
         spheres = next(lib for lib in libraries if lib["name"] == "GleasonSpheres")
         continuum = next(lib for lib in libraries if lib["name"] == "GleasonContinuum")
         self.assertEqual(len(old_spine["roots"]), 437)
-        self.assertEqual(set(old_spine["roots"]),
-                         {*new_spine["roots"], "GleasonRationalPlane", *spheres["roots"], *continuum["roots"]})
+        self.assertEqual(set(old_spine["roots"]), {
+            *new_spine["roots"], "GleasonRationalPlane", *spheres["roots"], *continuum["roots"],
+            *FLAT_MATH_DUPLICATE_ROOTS,
+        })
         with self.assertRaisesRegex(ValueError, "SpineReferences"):
             before_quantum_placement(config.replace(
                 b'"SpineReferenceModules", "+GleasonRationalPlane"', b'"SpineReferenceModules"'
@@ -643,6 +651,224 @@ class CosmosAuditTests(unittest.TestCase):
         graph["source_walk"]["sources"]["OmegaCodex.Core"]["source_sha256"] = "0" * 64
         with self.assertRaisesRegex(ValueError, "Shared source hash mismatch"):
             check_source_walk(PACKAGE, graph)
+
+
+class MathDuplicateRemovalTests(unittest.TestCase):
+    """The loose-versus-Math duplicate table, checked through the shipped audit helpers."""
+
+    TSV = Path(r"C:\Users\a343o\Downloads\lean-placement-764f4a46\loose-math-counterparts.tsv")
+    SIGN_OFF = PACKAGE / "math_duplicate_signoff.json"
+    ROLES = ("reviewer-a", "reviewer-b", "developer", "tester-opponent", "orchestrator")
+
+    @classmethod
+    def setUpClass(cls):
+        with cls.TSV.open(encoding="utf-8", newline="") as handle:
+            cls.rows = list(csv.DictReader(handle, delimiter="\t"))
+        cls.by_comparison = {}
+        for row in cls.rows:
+            cls.by_comparison.setdefault(row["comparison"], []).append(row)
+        cls.signoff = json.loads(cls.SIGN_OFF.read_bytes())
+        cls.manifest = json.loads((PACKAGE / "flat_sources.json").read_bytes())
+        cls.receipt = json.loads((PACKAGE / "checkpoint_verification.json").read_bytes())
+
+    def test_table_counts_and_survivors(self):
+        exact = self.by_comparison["byte_identical"]
+        header = self.by_comparison["same_text_after_import_header"]
+        divergent = self.by_comparison["differences_beyond_import_header"]
+        self.assertEqual(len(self.rows), 214)
+        self.assertEqual((len(exact), len(header), len(divergent)), (11, 199, 4))
+        removed_header = 0
+        deferred_header = 0
+        repository = PACKAGE.parents[1]
+        for row in exact:
+            loose = repository / row["root_path"]
+            nested = repository / row["nested_math_path"]
+            digest = hashlib.sha256(nested.read_bytes()).hexdigest()
+            self.assertFalse(loose.exists(), row["root_path"])
+            self.assertEqual(digest, row["root_sha256"])
+            self.assertEqual(digest, row["math_sha256"])
+            self.assertNotIn(row["root_path"], self.signoff["deferrals"])
+        for row in header:
+            loose = repository / row["root_path"]
+            nested = repository / row["nested_math_path"]
+            body = normalized_math_body_sha256(nested.read_bytes())
+            self.assertEqual(body, row["matching_normalized_body_sha256"], row["root_path"])
+            self.assertEqual(hashlib.sha256(nested.read_bytes()).hexdigest(), row["math_sha256"])
+            if loose.exists():
+                deferred_header += 1
+                deferral = self.signoff["deferrals"][row["root_path"]]
+                self.assertEqual(deferral["comparison"], "same_text_after_import_header")
+                self.assertTrue(deferral["unresolved_import"].strip())
+                self._require_signatures(deferral)
+                self.assertEqual(normalized_math_body_sha256(loose.read_bytes()), body)
+            else:
+                removed_header += 1
+                self.assertNotIn(row["root_path"], self.signoff["deferrals"])
+        self.assertEqual(deferred_header + removed_header, 199)
+        factoring = {
+            "ComponentTopology": "theorem isClosed_connectedComponentIn",
+            "FinitelySuslinian": "isClosed_connectedComponentIn",
+            "Nonseparation": "isClosed_connectedComponentIn",
+            "Definitions": "private theorem operatorContinuousStar",
+        }
+        stems = {Path(row["root_path"]).stem for row in divergent}
+        self.assertEqual(stems, set(factoring))
+        for row in divergent:
+            loose = repository / row["root_path"]
+            nested = repository / row["nested_math_path"]
+            stem = Path(row["root_path"]).stem
+            self.assertTrue(loose.is_file(), row["root_path"])
+            self.assertTrue(nested.is_file(), row["nested_math_path"])
+            self.assertEqual(hashlib.sha256(nested.read_bytes()).hexdigest(), row["math_sha256"])
+            text = loose.read_text(encoding="utf-8")
+            self.assertIn(factoring[stem], text)
+            if stem in {"FinitelySuslinian", "Nonseparation"}:
+                self.assertNotIn("theorem isClosed_connectedComponentIn", text)
+            if stem == "ComponentTopology":
+                self.assertEqual(text.count("theorem isClosed_connectedComponentIn"), 1)
+            deferral = self.signoff["deferrals"][row["root_path"]]
+            self.assertEqual(deferral["comparison"], "differences_beyond_import_header")
+            self.assertIn(factoring[stem], deferral["reason"])
+            self._require_signatures(deferral)
+        self.assertEqual(len(self.signoff["deferrals"]), deferred_header + len(divergent))
+        print(f"counts {len(exact)} {len(header)} {len(divergent)} "
+              f"removed_header {removed_header} deferred_header {deferred_header}")
+
+    def test_removed_spellings_are_retargeted(self):
+        removed = {Path(row["root_path"]).stem for row in self.rows
+                   if not (PACKAGE.parents[1] / row["root_path"]).exists()}
+        self.assertEqual(len(removed), 26)
+        self.assertTrue(set(FLAT_MATH_DUPLICATE_ROOTS) <= removed)
+        for path in PACKAGE.glob("*.lean"):
+            tokens = []
+            for line in without_comments(path.read_text(encoding="utf-8")).splitlines():
+                if match := IMPORT.match(line):
+                    tokens.extend(match[1].split())
+            self.assertTrue(set(tokens).isdisjoint(removed), path.name)
+        repository = PACKAGE.parents[1]
+        for directory, subdirs, filenames in os.walk(repository / "lean4"):
+            subdirs[:] = [name for name in subdirs if name != ".lake"]
+            for filename in filenames:
+                if not filename.endswith(".lean"):
+                    continue
+                source = Path(directory) / filename
+                for line in source.read_text(encoding="utf-8", errors="replace").splitlines():
+                    if match := IMPORT.match(line):
+                        self.assertTrue(set(match[1].split()).isdisjoint(removed), source)
+        libs = tomllib.loads((PACKAGE / "lakefile.toml").read_text(encoding="utf-8"))["lean_lib"]
+        spine = next(lib for lib in libs if lib["name"] == "SpineReferenceModules")
+        homes = next(lib for lib in libs if lib["name"] == "MathDuplicateHomes")
+        self.assertTrue(set(FLAT_MATH_DUPLICATE_ROOTS).isdisjoint(spine["roots"]))
+        self.assertEqual(homes["srcDir"], "Math")
+        self.assertEqual(homes["roots"], list(MATH_DUPLICATE_HOME_ROOTS))
+        located = lake_sources(PACKAGE, [homes])
+        for module in MATH_DUPLICATE_HOME_ROOTS:
+            self.assertEqual(module_name("Math/" + module.replace(".", "/") + ".lean"), module)
+            self.assertTrue(located[module].is_file())
+            self.assertTrue(lake_builds_module(homes, module), module)
+        external = {"Init", "Lean", "Std", "Mathlib"}
+        watched = list(located.values())
+        for path in PACKAGE.glob("*.lean"):
+            tokens = []
+            for line in without_comments(path.read_text(encoding="utf-8")).splitlines():
+                if match := IMPORT.match(line):
+                    tokens.extend(match[1].split())
+            if set(tokens) & set(MATH_DUPLICATE_HOME_ROOTS):
+                watched.append(path)
+        for path in watched:
+            for line in without_comments(path.read_text(encoding="utf-8")).splitlines():
+                if not (match := IMPORT.match(line)):
+                    continue
+                for token in match[1].split():
+                    if token in {"all", "private", "public", "meta"} or token.split(".")[0] in external:
+                        continue
+                    self.assertTrue(
+                        any(lake_builds_module(lib, token) for lib in libs),
+                        f"{path} imports unregistered {token}",
+                    )
+        names = [row["file"] for row in self.manifest["files"].values()]
+        homes_on_disk = {
+            row["nested_math_path"].removeprefix("fm/lean/")
+            for row in self.rows
+            if not (repository / row["root_path"]).exists()
+        }
+        self.assertEqual(
+            homes_on_disk,
+            {"Math/" + module.replace(".", "/") + ".lean" for module in MATH_DUPLICATE_HOME_ROOTS},
+        )
+        self.assertEqual(len(homes_on_disk), 26)
+        self.assertTrue(homes_on_disk <= set(names))
+        recorded = {name: name for name in homes_on_disk}
+        inventory = checkpoint_sources(PACKAGE, recorded)
+        folded = {name.casefold() for name in homes_on_disk}
+        self.assertEqual({key for key in inventory if key.casefold() in folded}, homes_on_disk)
+        for name in homes_on_disk:
+            self.assertEqual(inventory[name].resolve(), located[module_name(name)].resolve())
+        self.assertTrue(set(FLAT_MATH_DUPLICATE_ROOTS).isdisjoint({Path(name).stem for name in names if "/" not in name}))
+        for old, home in (
+            ("CoherentFilters.lean", "Math/Probability/EntangledGames/CoherentFilters.lean"),
+            ("SamplingStrategy.lean", "Math/Probability/EntangledGames/SamplingStrategy.lean"),
+            ("RelativeEntropy.lean", "Math/Probability/EntangledGames/RelativeEntropy.lean"),
+        ):
+            self.assertNotIn(old, names)
+            self.assertIn(home, names)
+            self.assertIn(home, json.dumps(self.manifest["nodes"]))
+        for name in removed:
+            self.assertNotIn(name + ".lean", self.manifest["local_imports"])
+            self.assertNotIn(name + ".lean", self.manifest["host_imports"])
+        raw_map = (PACKAGE / "flat_sources.json").read_bytes()
+        self.assertEqual(hashlib.sha256(raw_map).hexdigest(), self.receipt["layout_map_sha256"])
+        census = self.receipt["source_walk_verification"]["flat_audit"]
+        self.assertEqual(census["source_files"], len(names) + len(self.manifest["added"]))
+        self.assertEqual(census["raw_duplicate_groups"], 0)
+        head = subprocess.check_output(["git", "-C", str(repository), "show", "HEAD:fm/lean/lakefile.toml"])
+        self.assertEqual(
+            before_quantum_placement((PACKAGE / "lakefile.toml").read_bytes()),
+            before_quantum_placement(head),
+        )
+
+    def test_signoff_covers_the_diff(self):
+        repository = PACKAGE.parents[1]
+        diff = subprocess.check_output(
+            ["git", "-C", str(repository), "diff", "--name-status", "HEAD"], text=True)
+        changed = {line.split("\t")[-1].replace("\\", "/") for line in diff.splitlines() if line.strip()}
+        untracked = subprocess.check_output(
+            ["git", "-C", str(repository), "ls-files", "--others", "--exclude-standard"], text=True)
+        for line in untracked.splitlines():
+            relative = line.replace("\\", "/")
+            if relative != ".grok/workflows/integrate-paper.rhai":
+                changed.add(relative)
+        # Allowed edits are under fm/. Parallel manuscripts outside fm/, lean4/, and code/ stay put.
+        paths = {path for path in changed if path.startswith("fm/")}
+        outside = changed - paths
+        self.assertEqual(paths, set(self.signoff["paths"]))
+        self.assertTrue(all(not path.startswith(("fm/", "lean4/", "code/")) for path in outside))
+        self.assertIn("fm/lean/math_duplicate_signoff.json", paths)
+        for relative, record in self.signoff["paths"].items():
+            self._require_signatures(record)
+            target = repository / relative
+            if record["action"] == "deleted":
+                self.assertFalse(target.exists(), relative)
+            else:
+                self.assertTrue(target.is_file(), relative)
+        actors = {role: set() for role in self.ROLES}
+        for bucket in (self.signoff["paths"], self.signoff["deferrals"]):
+            for record in bucket.values():
+                for role, signature in record["signatures"].items():
+                    actors[role].add(signature["actor"])
+        self.assertTrue(all(len(names) == 1 for names in actors.values()))
+        self.assertEqual(len({next(iter(names)) for names in actors.values()}), len(self.ROLES))
+
+    def _require_signatures(self, record: dict) -> None:
+        signatures = record["signatures"]
+        self.assertEqual(set(signatures), set(self.ROLES))
+        reviewers = [signatures["reviewer-a"]["actor"], signatures["reviewer-b"]["actor"]]
+        self.assertNotEqual(*reviewers)
+        actors = [signatures[role]["actor"] for role in self.ROLES]
+        self.assertEqual(len(set(actors)), len(self.ROLES))
+        for role in self.ROLES:
+            self.assertTrue(signatures[role]["statement"].strip())
+            self.assertEqual(signatures[role]["actor"], role)
 
 
 if __name__ == "__main__":

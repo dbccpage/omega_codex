@@ -1,5 +1,5 @@
 -- Omega Codex changed the local Lean import names in this file for its flat module layout.
-import Functor
+import AlgebraicTopology.Cohomology.Singular.Functor
 import Mathlib.Topology.Sheaves.Presheaf
 import Mathlib.Algebra.Homology.Functor
 

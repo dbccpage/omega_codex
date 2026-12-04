@@ -5,7 +5,7 @@
   "source_bytes_commit": "71bfd31da1fc5502cee350fd7ea3906e099fddbd",
   "preceding_flat_layout": "95b0e7495808cd3ae8844a1908a3ac361a0d98f2",
   "spine_v2_sha256": "e86898be5294b3c314da932b65dfecf62a8384a7dd450927d543ecbd48e9ea1e",
-  "layout_map_sha256": "a34e246cf6cee565050ee9c6b213d071f0f122567c1b6f5f5e1af06b1525683d",
+  "layout_map_sha256": "53f415d1696dfa2709265f472afb1183d2a23f1bf272cfb98075cf7fca934542",
   "module_inventory": {
     "current_files": 580,
     "direct_graph_citations": 96,
@@ -13,7 +13,7 @@
     "distinct_development_roots": 156,
     "reachable_files": 580,
     "unreached_files": [],
-    "source_files_in_subdirectories": 45,
+    "source_files_in_subdirectories": 71,
     "registered_lake_roots": 580,
     "original_sources_preserved_at_baseline": 482,
     "retired_import_only_modules": [
