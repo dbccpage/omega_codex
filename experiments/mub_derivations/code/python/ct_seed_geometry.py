@@ -16,6 +16,8 @@ EVIDENCE = Path(__file__).resolve().parents[2] / "evidence/ct/b2312"
 CHART_HASH = "0b257de1c462baaf92b28999bc665a279eab7acb2c54e2a65ef39b37f329d525"
 PARENT_PHASE_HASH = "0b0a0d463b500a0b9a5cb1b1239f5644bfa42922bae6c6837627496f0970e424"
 TREE_HASH = "51469cd5125493d5af8f73ff0205b4acf455ee1d1e471fdc056941a20bdcadbc"
+# Canonical geometry fields projected by read_packet() from the four pinned source files.
+PACKET_HASH = "1ee9ae43af65118d05f7e51244e053008ce0c0c48bad09b055dfaae9bed79bb4"
 CELL_IDS = list(product(range(2), repeat=4))
 HEX = re.compile(r"(-?)0x([0-9a-f]+)\.([0-9a-f]+)p([+-][0-9]+)")
 
@@ -143,6 +145,9 @@ def replay(packet):
         if (sum(x*x for x in anchor) >= rational(rec["r"])**2 or
                 not ct_side_continuation.shared_anchor(parent, phases, tangent, anchor)):
             return refuse("parent_overlap_not_certified", cell)
+    canonical = json.dumps(packet, sort_keys=True, separators=(",", ":")).encode()
+    if hashlib.sha256(canonical).hexdigest() != PACKET_HASH:
+        return {"refusal": "geometry_packet_digest"}
     return dict(seed=2312, scope="all", splits=1, cells_contained=16, whole_ball_side_branches=32,
                 parent_side_overlaps=32, center_side_roots=32, center_unitary_completions=16,
                 normal_form_leaves_replayed=0)

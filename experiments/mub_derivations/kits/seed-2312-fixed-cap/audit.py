@@ -52,6 +52,15 @@ def signoff_test(folder):
     )
 
 
+def geometry_inventory(rows):
+    """Bind each saved bin partition to its named graph and overlap bound."""
+    entries = sorted((r["cell"], r["bins"], r["cap_bins"], r["outside_bins"],
+                      r["direct"]["graph_sha256"], r["overlap_floor"]) for r in rows)
+    if len({entry[0] for entry in entries}) != len(entries):
+        raise ValueError("duplicate geometry receipt")
+    return sha256(json.dumps(entries, separators=(",", ":")).encode()).hexdigest()
+
+
 def audit_graph(folder, receipt, floor, rust):
     graph = folder / "graphs" / (receipt["cell"] + ".json.gz")
     with gzip.open(graph, "rt") as stream:
@@ -96,6 +105,19 @@ def audit(folder, rust):
     expected = ["".join(map(str, bits)) for bits in product((0, 1), repeat=4)]
     assert [r["cell"] for r in children] == expected
 
+    neighbor_files = [
+        ([json.loads(s) for s in (folder / name).read_text().splitlines()], padding)
+        for name, padding in [("neighbors.jsonl", 0), ("neighbors-expanded.jsonl", 7)]
+    ]
+    widened = json.loads((folder / "seed-1912-second-16.json").read_text())
+    reference = json.loads((folder / "audit.json").read_text())
+    rows = [parent, *children, widened]
+    for group, _ in neighbor_files:
+        rows.extend(group)
+    inventory_digest = geometry_inventory(rows)
+    if inventory_digest != reference["geometry_inventory_sha256"]:
+        raise ValueError("saved bin partitions or their graph bindings differ from the geometry inventory")
+
     floor = cap_floor(HALF)
     assert floor == Fraction(32293, 6 * 7056) ** 2 > Fraction(1, 6)
     for invalid in ([DEN // 2] * 5, [15], [8] * 6, [8, 8, 22, 6, -4]):
@@ -115,10 +137,7 @@ def audit(folder, rust):
         audit_graph(folder, r, floor, rust)
 
     neighbors = {}
-    for filename, padding in [("neighbors.jsonl", 0), ("neighbors-expanded.jsonl", 7)]:
-        receipts = [
-            json.loads(row) for row in (folder / filename).read_text().splitlines()
-        ]
+    for receipts, padding in neighbor_files:
         suffix = f"-pad-{padding}" if padding else ""
         assert [r["cell"] for r in receipts] == [
             f"seed-{i}{suffix}" for i in (2343, 2206, 1912)
@@ -133,7 +152,6 @@ def audit(folder, rust):
                 six_cliques=count,
             )
 
-    widened = json.loads((folder / "seed-1912-second-16.json").read_text())
     assert widened["cell"] == "seed-1912-second-16"
     assert widened["half_widths"] == [15, 16, 29, 13, 11]
     floor_1912 = cap_floor(widened["half_widths"])
@@ -152,6 +170,7 @@ def audit(folder, rust):
         assert rust_count(mutant, rust) > 0
 
     result = dict(
+        geometry_inventory_sha256=inventory_digest,
         parent_bins=parent["bins"],
         parent_inside=parent["cap_bins"],
         parent_vertices=len(adj),
@@ -172,7 +191,7 @@ def audit(folder, rust):
         self_comparison_squared_sum="5/6",
         signoffs=signoff_test(folder),
     )
-    expected = json.loads((folder / "audit.json").read_text())
+    expected = reference
     if rust is None:
         expected["rust_checked"] = False
         for neighbor in expected["neighboring_seeds"].values():
