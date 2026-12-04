@@ -12,9 +12,9 @@ This is archive band 006.
 | Hubbard sign problem | [003_sign_problem_hubbard](003_sign_problem_hubbard/) |
 | Fermion sign problem | [004_sign_problem_fermions](004_sign_problem_fermions/) |
 | The Majorana problem | [005_majorana](005_majorana/) |
-| Quantum-like files | [quantum_like_files](../quantum_like_files/) |
+| Theory of finite quantum mechanics | [010_theory_of_finite_quantum_mechanics](010_theory_of_finite_quantum_mechanics/) |
 
-`000_general_relativity` holds the general-relativity records. `001_quantum_waves_exactly_from_classical_action` holds the records about computing a quantum wave from classical action. The folder name follows Lohmiller and Slotine, "On computing quantum waves exactly from classical action", Proc. R. Soc. A 482 (2026), 20250413. `005_majorana` holds the Majorana problem records. The other quantum-like files remain beside this band.
+`000_general_relativity` holds the general-relativity records. `001_quantum_waves_exactly_from_classical_action` holds the records about computing a quantum wave from classical action. The folder name follows Lohmiller and Slotine, "On computing quantum waves exactly from classical action", Proc. R. Soc. A 482 (2026), 20250413. `005_majorana` holds the Majorana problem records. `010_theory_of_finite_quantum_mechanics` holds the finite quantum mechanics monograph, controls, and the companion documents moved from `atlas/archive/quantum_like_files/` into `010_theory_of_finite_quantum_mechanics/docs/`.
 
 The accompanying source archives are [code.zip](code.zip) and [lean.zip](lean.zip).
 
