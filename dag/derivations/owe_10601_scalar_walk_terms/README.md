@@ -1,5 +1,7 @@
 # OWE-10601 · Which earlier terms would select the scalar quantum walk?
 
+[Grade 5 acceptance tests and results](grade5_targets.md)
+
 **Grade 5 · Open proof obligation · Six-month research program**
 
 [Current campaign results, counterexamples and replay commands](campaign.md)

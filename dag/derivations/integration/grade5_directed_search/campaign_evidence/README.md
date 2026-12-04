@@ -18,26 +18,33 @@ Each of the 32 mathematical task IDs has a receipt with its exact scoped stateme
 
 From the repository root use the pinned Lean toolchain and the Rust workspace. Start with the specific module and test in the OWE report. Before starting a build, compare existing receipts and check for active jobs on the machine. The index verifier checks task coverage, links between the DAG claim and its evidence, and content hashes. Lean 4.33.0 checked the nine campaign modules. Of the 109 displayed theorem dependency reports, the finite-list realization proof uses `Classical.choice` as well as `propext` and `Quot.sound`. The other 108 use at most `propext` and `Quot.sound`. Seventeen new Rust tests cover the five focused targets. Each report gives the command and the class of inputs tested. All six path-selected repository gates passed, including the full default Lake build (1,039 jobs). [Native gate receipts](native_gates.json)
 
+The 32 mathematical receipts bind the source bytes at [ae563ae6](https://github.com/dbccpage/omega_codex/commit/ae563ae653144ecd9e24df9798a16fe4c1cd8631). Run the verifier from a checkout of that revision. Later edits and relocations cause its source checks to fail on the current tree.
+
 ```sh
 python3 dag/derivations/integration/grade5_directed_search/campaign_evidence/verify.py
-python3 -m unittest discover -s experiments/grade5_campaign -t .
+```
+
+Run the coordinator tests from the current checkout.
+
+```sh
+python3 -m unittest discover -s dag/derivations/integration/grade5_directed_search/coordinator -t .
 ```
 
 ## Continue the campaign
 
 The weekend campaign uses one private spend journal. The shared state directory is `/workspace/shared/grade5-campaign-live`. A replacement checkout on this environment can use the existing mount. Credentials can come from environment secrets or an explicit private env file supplied with `--env-file` before the subcommand. The runner binds each attempt to its provider, request and checked inputs.
 
-Run this from the root of the campaign checkout to continue available work within the cumulative OpenAI ceiling.
+For an authorized continuation, run the current coordinator from the repository root and pass the receipt revision’s checkout as the evidence root. Use the same private journal to retain its reservations and cumulative spending limit.
 
 ```sh
-python3 -m experiments.grade5_campaign --state-dir /workspace/shared/grade5-campaign-live run --resume --openai-budget-usd 50
+python3 -m dag.derivations.integration.grade5_directed_search.coordinator --repo /path/to/ae563ae6-checkout --state-dir /workspace/shared/grade5-campaign-live run --resume --openai-budget-usd 50
 ```
 
 The continuation command imports the checked mathematical records and discovers jobs whose prerequisites are satisfied. Local evidence can carry a precise outstanding term into a downstream conditional check. Review disagreements and newly proposed terms in the appropriate OWE report before extending a claim. The coverage pilot uses its independent host grader. The cumulative ceiling includes previous OpenAI calls, incomplete outputs, challenges, repairs and unresolved charges. Fugu usage is accounted separately.
 
 ```sh
-python3 -m experiments.grade5_campaign --state-dir /workspace/shared/grade5-campaign-live status
-python3 -m experiments.grade5_campaign --state-dir /workspace/shared/grade5-campaign-live inspect 5
+python3 -m dag.derivations.integration.grade5_directed_search.coordinator --state-dir /workspace/shared/grade5-campaign-live status
+python3 -m dag.derivations.integration.grade5_directed_search.coordinator --state-dir /workspace/shared/grade5-campaign-live inspect 5
 ```
 
 `checkpoint` exports a coherent private audit copy. `handoff` acquires both exclusive locks and transfers the live directory by atomic rename on the same mounted filesystem. The private authority file at `/workspace/shared/grade5-campaign-authority.json` identifies that journal. Reconnect the shared storage when resuming paid work in a replacement environment. A backup supports inspection if the original storage is unavailable. Requests with uncertain delivery stay held for reconciliation. A measured terminal output-cap stop can receive a single bounded continuation with `consult --from-attempt`.

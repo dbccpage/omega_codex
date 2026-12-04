@@ -13,6 +13,8 @@ The December 3–4, 2026 review used Git revision `2a9a9a3f35b8e83f14b23d1cde66a
 
 ## Where to read each result
 
+For the original glyph-count question, start with Carroll’s [S(n) witness tower](sn_mssn_witness_tower.md). It distinguishes the glyph inventory of a run from its item, demand and history counts, and traces exactly which question a smaller record preserves in Dirichlet GRH and MUB(6). The [Stage 05 guide](../../../../dag/derivations/05_mssn_sn/README.md#witnesses-and-counts) locates the relevant source dossiers.
+
 | Question | Evidence | Teaching |
 | --- | --- | --- |
 | What did a comparison retain from the person’s account? | [U0 archive](../000_u0_eschaton/README.md) and [running account](../000_u0_eschaton/U0_CURRENT.md) | [000 · Swatches, felt waiting and local credit](../../../../education/000_u0_eschaton/README.md) |

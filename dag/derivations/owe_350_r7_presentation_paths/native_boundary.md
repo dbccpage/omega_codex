@@ -1,6 +1,6 @@
 # OWE-350 · Native R7 transport and the finite-wire boundary
 
-The fixed DER-702 swap transports the names present in a word whenever the raw paired readout must stay fixed. The finite swap equations also have an exact interpretation by families of tests in the DER-14901 rewrite machine. On an explicit infinite presentation, every partial decoder from finite R7 input words misses an automorphism. OWE-350 remains open for an internal path judgment on its intended domain. [Proofs](../../../fm/lean/Math/Computation/R7NativeBoundary.lean) · [Original scope and finite round trips](campaign.md) · [Ranked targets](../../../experiments/grade5_campaign/README.md#next-targets-in-priority-order)
+The fixed DER-702 swap transports the names present in a word whenever the raw paired readout must stay fixed. The finite swap equations also have an exact interpretation by families of tests in the DER-14901 rewrite machine. On an explicit infinite presentation, every partial decoder from finite R7 input words misses an automorphism. OWE-350 remains open for an internal path judgment on its intended domain. [Proofs](../../../fm/lean/Math/Computation/R7NativeBoundary.lean) · [Original scope and finite round trips](campaign.md) · [Ranked targets](grade5_targets.md)
 
 ## 3 · Derive a transport for an earlier primitive
 

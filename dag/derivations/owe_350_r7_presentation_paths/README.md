@@ -1,5 +1,7 @@
 # OWE-350 · Can R7 recognize identity of presentations without losing their symmetries?
 
+[Grade 5 acceptance tests and results](grade5_targets.md)
+
 **Grade 5 · Open proof obligation · Six-month research program**
 
 [Current campaign results, counterexamples and replay commands](campaign.md)

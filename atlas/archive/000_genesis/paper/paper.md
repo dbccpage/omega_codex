@@ -1,6 +1,6 @@
 # Omega Codex Eschaton
 
-Jeremy's Genesis-to-Cosmos reconstruction · Research draft · 28 November 2026
+Jeremy's Genesis-to-Cosmos reconstruction · Research draft · 4 December 2026
 
 ## A first experiment
 
@@ -85,6 +85,10 @@ The second continuation tried 144 engines from each reading under explicit limit
 <a id="stages"></a>
 
 ## 5. What is being counted?
+
+Carroll devised MSS-N as the whole Minimal Symbol System and S(n) as its tower of witnesses. His first question was how many glyphs the system has at each stage from Genesis onward and what forced each increase. A repair expressible with the inherited glyphs stays at S(n). Suppose the run starts with only `a` and the reader needs three distinct outcomes. Under a one-glyph report rule, two new glyphs are necessary and sufficient. That is one enlargement. Under the MSS `word` start, `a`, `aa` and `aaa` already suffice if the reader can distinguish length. In the S(n) wire grammar the ground inscription `<>` is one token spelled with two bytes. These are different counts with explicit terms. [S(n) grammar guide](../../../../education/002_sn/grammar/sn_guide.md) · [MSS-N productions](../../../../education/003_mssn/grammar/mssn.ebnf) · [Witness tower and worked counts](../docs/sn_mssn_witness_tower.md#count-the-glyphs-in-a-run)
+
+This gives the counting question a second use. Sometimes the witness establishes that the old vocabulary already suffices. Multiplicativity makes one value of a sign character decide descent from modulus 12 to modulus 4. In a dimension-six basis search, one address bit reproduces a stored verdict on 16 cells. A different task, exhibiting an overlap that obstructs two completing bases, has a minimum eight-ray witness at the standard Fourier pair among sets meeting all completions. [Arithmetic and MUB evidence](../docs/sn_mssn_witness_tower.md#where-the-witness-travels)
 
 A native stage S(n) names a presentation in a specified construction. Alphabet size counts tokens under a token policy. A grammar start selects well-formed inscriptions. An MSS atlas row describes an intended structure. Homological degree labels one group in a chain complex. Giving any two of these the same integer supplies no map between them. In the teaching crosswalk, two opaque retained data can still have identical profiles. The two-symbol target in an atlas already specifies a vocabulary. A construction connecting them would have to say which data are read as which symbols, and when that reading survives a change of presentation. [Stages and ground](../001_pregenesis_mssn/lean4/SnSyntax.lean) · [Corrected stage claims](paper_claim_ledger.md#wdp-p001-001)
 

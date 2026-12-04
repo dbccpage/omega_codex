@@ -4,7 +4,7 @@
 
 Alice says the carrot looks orange. Bob says so too. You have heard both people. What would you need to hear or see next to tell whether Alice’s words made any difference to Bob?
 
-Work through the six short lessons in order. Each gives you a case to decide, a change you can try on paper, and an answer you can uncover. No Lean installation is needed.
+Use the first six lessons to compare what two people experienced. For the cut itself, start with lesson 7 and a folded slip of paper. For what survives a handoff, start with lesson 10 and make two filing sheets. Each lesson lets you try a change and uncover the result on paper.
 
 | Lesson | What you will be able to do |
 | --- | --- |
@@ -14,6 +14,12 @@ Work through the six short lessons in order. Each gives you a case to decide, a 
 | [4. Follow the swatch](levels/04_follow_the_swatch.md) | Swap two swatches and track what Bob reaches for separately from what he says. |
 | [5. Six frames of waiting](levels/05_six_frames_of_waiting.md) | Score the same entrance two ways and decide what you still need to ask Liv. |
 | [6. Whose stroke reached me?](levels/06_whose_stroke_reached_me.md) | Disconnect one contribution and find a case where a real stroke stays hidden. |
+| [7. Swap the names](levels/07_swap_the_names.md) | Exchange the two labels on a cut, then try giving both sides the same label. |
+| [8. Can three castles share a label?](levels/08_three_castles.md) | Test whether one label per castle can reproduce every pair’s verdict. |
+| [9. Which box can you cross off?](levels/09_cross_off_a_box.md) | Find the inspection term that lets an empty report exclude a passport. |
+| [10. Does Tom still stand?](levels/10_does_tom_still_stand.md) | Give two sheets the same next filing and watch their joint answers separate. |
+| [11. Which keep is entry zero?](levels/11_which_keep_is_zero.md) | Run a cited withdrawal and keep enough information for every later filing. |
+| [12. May I write the record?](levels/12_may_i_write.md) | Trace a verified finding through permission, a shared allowance and a missing acknowledgment. |
 
 The [Rounds 66–75 review](../../atlas/archive/000_genesis/000_u0_eschaton/U0_REVIEW_66_75.md) connects the classroom examples to the model answers, the checks and the receipts still owed.
 
