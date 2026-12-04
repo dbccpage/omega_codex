@@ -39,26 +39,95 @@ def circulant_entry(row, col):
     return phase + 3 * (top != left), 1 if top else -1, 1 if top or left else -1
 
 
+def circulant_polynomial(charge, transpose):
+    coefficients = Counter()
+    for col in range(6):
+        sign, powers = 1, [0] * 6
+        for row, weight in enumerate(charge):
+            i, j = (col, row) if transpose else (row, col)
+            symbol, exponent, factor = circulant_entry(i, j)
+            powers[symbol] += exponent * weight
+            if weight % 2:
+                sign *= factor
+        coefficients[tuple(powers)] += sign
+    return {k: v for k, v in coefficients.items() if v}
+
+
+def fourier_polynomial(charge, transpose):
+    """Group columns by their powers of x and y, summing coefficients in Z[zeta6]."""
+    phases = {}
+    for col in range(6):
+        x = y = phase = 0
+        for row, weight in enumerate(charge):
+            i, j = (row, col) if transpose else (col, row)
+            a, b = divmod(i, 3)
+            c, k = divmod(j, 3)
+            phase += (3 * a * c - 2 * b * k) * weight
+            x += (b == 1) * c * weight
+            y += (b == 2) * c * weight
+        phases.setdefault((x, y), []).append(phase)
+    return {key: total for key, values in phases.items() if (total := root_sum(values)) != (0, 0)}
+
+
+def evaluate_at_twelfth_root(poly, x_power):
+    """Evaluate at x=zeta12^x_power and y=1, reducing modulo Phi_12."""
+    coefficients = [0] * 12
+    for (x, _), (a, b) in poly.items():
+        coefficients[(x * x_power) % 12] += a
+        coefficients[(x * x_power + 2) % 12] += b
+    for k in range(11, 3, -1):
+        coefficients[k-2] += coefficients[k]
+        coefficients[k-4] -= coefficients[k]
+    return coefficients[:4]
+
+
 def two_circulant():
-    verified = 0
-    for plus in combinations(range(6), 3):
-        for scale in (1, 3):
-            for transpose in (False, True):
-                coefficients = Counter()
-                for col in range(6):
-                    sign, powers = 1, [0] * 6
-                    for row in range(6):
-                        charge = scale if row in plus else -scale
-                        i, j = (col, row) if transpose else (row, col)
-                        symbol, exponent, factor = circulant_entry(i, j)
-                        powers[symbol] += exponent * charge
-                        if charge % 2:
-                            sign *= factor
-                    coefficients[tuple(powers)] += sign
-                if any(coefficients.values()):
-                    raise ValueError("nonzero Laurent coefficient")
-                verified += 1
-    return dict(identities=verified, status="all_laurent_coefficients_cancel")
+    scales = [-3, -1, 1, 3, 5, 7]
+    verified = circulants = direct = vanishing = 0
+    sixth_root = True
+    for m in scales:
+        residuals = Counter()
+        for plus in combinations(range(6), 3):
+            charge = [m if j in plus else -m for j in range(6)]
+            for transpose in (True, False):
+                if circulant_polynomial(charge, transpose):
+                    raise ValueError("nonzero circulant Laurent coefficient")
+                circulants += 1
+                verified += m in (1, 3)
+            if fourier_polynomial(charge, False):
+                raise ValueError("nonzero Fourier Laurent coefficient")
+            direct += 1
+            poly = fourier_polynomial(charge, True)
+            if m % 3:
+                if poly:
+                    raise ValueError("nonzero transposed Fourier coefficient")
+                vanishing += 1
+            else:
+                residuals[tuple(sorted(poly.items()))] += 1
+                if m == 3 and any(evaluate_at_twelfth_root(poly, 2)):
+                    sixth_root = False
+        if m % 3 == 0:
+            delta = 2 * m
+            exponents = [(delta, 0), (-delta, 0), (0, delta), (0, -delta),
+                         (delta, -delta), (-delta, delta)]
+            expected = {tuple(sorted([((0, 0), (3, 0)), (e, (-3, 0))])): 2 for e in exponents}
+            zero = residuals.pop((), 0)
+            if zero != 8 or residuals != expected:
+                raise ValueError("wrong Fourier residual partition")
+            nonzero = sum(residuals.values())
+    even = sum(circulant_polynomial([2, 2, 2, -2, -2, -2], False).values())
+    remark = fourier_polynomial([-3, 3, -3, -3, 3, 3], True)
+    countermodel = evaluate_at_twelfth_root(remark, 1) == [6, 0, 0, 0]
+    if even != 6 or not countermodel or not sixth_root:
+        raise ValueError("odd-dilation controls failed")
+    prop = dict(authority_effect="None", tested_odd_multipliers=scales,
+                two_circulant_identities_checked=circulants, fourier_f_identities_checked=direct,
+                fourier_ft_vanishing_checked=vanishing, fourier_ft_div3_zero_words_per_m=zero,
+                fourier_ft_div3_residual_words_per_m=nonzero, clocked_triplet_product_vanishes_all_odd=True,
+                even_m_two_circulant_all_one_value=even, remark_913_countermodel_m3_value_is_six=countermodel,
+                sixth_root_m3_all_vanish=sixth_root, accepted=True)
+    return dict(authority_effect="None", identities=verified,
+                status="all_laurent_coefficients_cancel", prop_9_12=prop)
 
 
 def frame_potential():
@@ -82,7 +151,7 @@ def frame_potential():
                     if i == j and prob != int(k == m):
                         orthonormal = False
     ideal, welch = 4 * (6 + 4 - 1), Fraction(2 * 24**2, 6 * 7)
-    return dict(accepted=orthonormal and total == 45, total=str(total),
+    return dict(authority_effect="None", accepted=orthonormal and total == 45, total=str(total),
                 ideal=str(ideal), defect=str(total - ideal), welch_bound=str(welch),
                 welch_bound_satisfied=total >= welch, bases_orthonormal=orthonormal,
                 nonexistence_established=False)
@@ -154,7 +223,7 @@ def margin(floor, radius, calibration):
     if not 0 <= lower <= 1 or r < 0 or e < 0:
         raise ValueError("floor must be in [0,1] and both tolerances nonnegative")
     gap = lower - Fraction(1, 6) - 6 * (r + e)**2
-    return dict(floor_lower_bound=str(lower), reported_radius=str(r),
+    return dict(authority_effect="None", floor_lower_bound=str(lower), reported_radius=str(r),
                 calibration_error=str(e), gap=str(gap),
                 status="excluded_on_supplied_floor" if gap > 0 else "inconclusive")
 

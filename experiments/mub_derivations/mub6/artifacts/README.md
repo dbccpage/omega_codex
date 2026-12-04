@@ -14,4 +14,4 @@ When a document here cites `artifacts/<name>` for one of those, read it as
 `omega_engine/crates_rs/tests/omega_mub/artifacts/<name>`.
 
 The notes that used to sit at the repository root `knowledge/` are in
-[`knowledge/`](knowledge/).
+[`knowledge/`](https://github.com/dbccpage/anomalon/tree/2d03b504106356593d76f5a6bafc259019d52247/omega_engine_atlas/coda_atlas/F004_papers/010_mub6/artifacts/knowledge).

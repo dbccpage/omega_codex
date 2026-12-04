@@ -838,7 +838,7 @@ def check_declaration_view(package: Path, manifest: dict) -> None:
 def consolidated_mub_pair(first: dict, second: dict, root: Path) -> bool:
     """Two historical editions of the same export may share a byte-identical destination."""
     current = Path(first["current_path"])
-    canonical = Path("experiments/mub_derivations/1_mub_omega_extension/public-export/lean")
+    canonical = Path("experiments/mub_derivations/kits/isolated-wall/lean")
     if not current.is_relative_to(canonical):
         return False
     suffix = Path("public-export/lean") / current.relative_to(canonical)

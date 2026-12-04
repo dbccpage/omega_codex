@@ -4,14 +4,6 @@ language: Lean
 path_base: repository root
 entrypoint: lakefile.toml
 groups:
-  "1_mub_omega_extension":
-    - "experiments/mub_derivations/1_mub_omega_extension/public-export/lean/AxiomAudit.lean"
-    - "experiments/mub_derivations/1_mub_omega_extension/public-export/lean/Mub6Lemmas.lean"
-    - "experiments/mub_derivations/1_mub_omega_extension/public-export/lean/Mub6Lemmas/CatalogIncidence.lean"
-    - "experiments/mub_derivations/1_mub_omega_extension/public-export/lean/Mub6Lemmas/IChingBoardCap.lean"
-    - "experiments/mub_derivations/1_mub_omega_extension/public-export/lean/Mub6Lemmas/RookBound.lean"
-    - "experiments/mub_derivations/1_mub_omega_extension/public-export/lean/Mub6Lemmas/WordCount.lean"
-    - "experiments/mub_derivations/1_mub_omega_extension/public-export/lean/lakefile.lean"
   "Additional named repository sources and comparisons":
     - "fm/lean/Compatibility/Tfqm/SzollosiLaurentPairing.lean"
     - "fm/lean/MUB/BraPerturbation.lean"
@@ -282,6 +274,14 @@ groups:
   "contract support":
     - "fm/lean/ProofChecks/Tfqm/Contract/Group/Challenge0.lean"
     - "fm/lean/ProofChecks/Tfqm/Contract/Group/Solution0.lean"
+  "kits":
+    - "experiments/mub_derivations/kits/isolated-wall/lean/AxiomAudit.lean"
+    - "experiments/mub_derivations/kits/isolated-wall/lean/Mub6Lemmas.lean"
+    - "experiments/mub_derivations/kits/isolated-wall/lean/Mub6Lemmas/CatalogIncidence.lean"
+    - "experiments/mub_derivations/kits/isolated-wall/lean/Mub6Lemmas/IChingBoardCap.lean"
+    - "experiments/mub_derivations/kits/isolated-wall/lean/Mub6Lemmas/RookBound.lean"
+    - "experiments/mub_derivations/kits/isolated-wall/lean/Mub6Lemmas/WordCount.lean"
+    - "experiments/mub_derivations/kits/isolated-wall/lean/lakefile.lean"
   "other repository source":
     - "fm/lean/GaussianIntQuantumReadout.lean"
   "other root Lean source":

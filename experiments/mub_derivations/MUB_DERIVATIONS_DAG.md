@@ -64,7 +64,7 @@ flowchart TD
 
     subgraph S5["5. Standalone Dual-Repo Refactoring & Pre-Open Compliance"]
         REF_M5["REFAC-00: Unified Monograph, 25-Claim Ledger & 429-Row Disposition (M5) [COMPLETE]"]
-        REF_DECOMP["REFAC-01: Decompose & Eliminate 0_, 1_, 2_ Folders into Clean mub_derivations Layout [CODEX PROMPT 1A]"]
+        REF_DECOMP["REFAC-01: Decompose & Eliminate 0_, 1_, 2_ Folders into Clean mub_derivations Layout [COMPLETE]"]
         REF_PARITY["REFAC-02: 100% Rust <-> Python Parity + Dual Standalone Apache-2.0 Rust & Lean [CODEX PROMPT 1B]"]
         REF_WEB["REFAC-03: Literature Radar & JoeyT1994/NoFourMUBS MIT Notice [CODEX PROMPT 3]"]
     end
@@ -139,6 +139,6 @@ flowchart TD
 | `H6-03` | $\mathbb H^6$ Frontier | `OPEN` | Certify remaining opposite-sign / mixed circle-pair families and classify unbiased rays in $\mathbb H^6$ outside the `384` isolated rays + `8` circles catalog to test whether $N_{\mathbb H}(6) = 4$. |
 | `D10-01` | $\mathbb C^{10}$ & Higher-$d$ | `CERTIFIED` | 460-digit critical ray stationary score `0.9775543185...`, 77 PSLQ exclusions, and 72,000-element product Clifford census (0 nontrivial unitary fixers, 1 antiunitary involution $K = \mathrm{conj} \circ U$ with $\dim_{\mathbb R}\mathrm{Fix}(K)=10$) in [`DimensionTenStabilizer.lean`](../../fm/lean/MUB/DimensionTenStabilizer.lean), plus product ceilings, $\mathbb Z_6^2$ Weyl board cap (`WeylHeisenbergD6.lean`), and $d = 12 \to 24$ Pauli code lift (`MUB-08`, `MUB-13`–`MUB-15`). |
 | `REFAC-00` | Dual-Repo Architecture | `COMPLETE` | Unified 7-part [`paper.md`](paper.md), 25-claim [`paper_claim_ledger.md`](paper_claim_ledger.md), [`ATTRIBUTION_AND_LICENSES.md`](ATTRIBUTION_AND_LICENSES.md), and 429-entry [`monograph_disposition.jsonl`](monograph_disposition.jsonl). |
-| `REFAC-01` | Dual-Repo Architecture | `READY_FOR_CODEX` | Decompose and remove `0_mub_invariant_systems` (symlink), `1_mub_omega_extension`, and `2_mub_invariant_systems_20261201`, recomposing their prose, evidence, tests, and scripts into clean topical directories under `experiments/mub_derivations/` while preserving SHA-256 provenance and Noah Erlwein / Jeremy H. Carroll authorship. |
+| `REFAC-01` | Dual-Repo Architecture | `COMPLETE` | Recovered all 429 M5 entries and all 607 historical PIN entries from the topical collection. [Edition checker](inventory/check_decomposition_bijection.py) |
 | `REFAC-02` | Dual-Repo Architecture | `READY_FOR_CODEX` | Implement 100% Rust ↔ Python equivalence across all verifiers in `experiments/mub_derivations/code/{rust,python}/` (`check_parity.py`), and maintain standalone pure-`Apache-2.0` Rust (`experiments/mub_derivations/code/rust/Cargo.toml`) and Lean (`experiments/mub_derivations/lean4/lakefile.toml`) mirrors in parity with `code/rust/math/mub/` and `fm/lean/MUB/`. |
 | `REFAC-03` | Literature and licensing | `READY_FOR_CODEX` | Review current literature and carry the verified MIT notice into any standalone distribution. |

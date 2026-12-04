@@ -6,10 +6,10 @@
 > **Historical record (2026-09-25).** The paths in this note describe an
 > earlier layout. The deposit now sits at
 > `atlas/mub6` in the source monorepo.
-> Current replay commands are in [the README](README.md) and section 6 of
-> [the paper](papers/paper.md).
+> Current replay commands are in [the README](https://github.com/dbccpage/anomalon/blob/2d03b504106356593d76f5a6bafc259019d52247/omega_engine_atlas/coda_atlas/F004_papers/010_mub6/README.md) and section 6 of
+> [the paper](https://github.com/dbccpage/anomalon/blob/2d03b504106356593d76f5a6bafc259019d52247/omega_engine_atlas/coda_atlas/F004_papers/010_mub6/papers/paper.md).
 
-The Python research modules live at [`code/mub_verify`](code/mub_verify)
+The Python research modules live at [`code/mub_verify`](https://github.com/dbccpage/anomalon/tree/2d03b504106356593d76f5a6bafc259019d52247/omega_engine_atlas/coda_atlas/F004_papers/010_mub6/code/mub_verify)
 (moved from the retired `omega_engine/crates/mub_verify` on 2026-09-25).
 The Rust engines live in the source monorepo at
 `omega_engine/crates_rs/omega_mub`; they are not part of this deposit.
