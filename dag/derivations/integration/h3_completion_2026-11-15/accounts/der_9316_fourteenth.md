@@ -6,7 +6,7 @@ DER-9301 already records the finite minima on the fourteenth, fifteenth, and nin
 
 Gap clauses:
 
-- The registered witness is `remove_length_three_size_one` in `lean4/WitnessedDifference/H3DischargeFourteenth.lean`. It reaches the one-term leftover in three changes, and the size is 1. The route is add-term, add-loop, remove-loop. `leftover.size = 1`. No shorter sequence of the four acts ends at the leftover. Supporting statements: `route_three`, `size_one`, `not_in_zero`, `not_in_one`, `not_in_two`. `lean4/WitnessedDifference/H3AccountFourteenth.lean` is not a DAG node and not a Lake root.
+- The registered witness is `remove_length_three_size_one` in `fm/lean/WitnessedDifference/H3DischargeFourteenth.lean`. It reaches the one-term leftover in three changes, and the size is 1. The route is add-term, add-loop, remove-loop. `leftover.size = 1`. No shorter sequence of the four acts ends at the leftover. Supporting statements: `route_three`, `size_one`, `not_in_zero`, `not_in_one`, `not_in_two`. `fm/lean/WitnessedDifference/H3AccountFourteenth.lean` is not a DAG node and not a Lake root.
 - The two-relation census had no live home. Census witness: `crate::h3_close_fourteen::fourteenth_tagged_census_bound2_rounds5`, called from `discharge_fourteenth` in `code/rust/checks/checks_g10/src/h3_discharge_fourteenth.rs`. The test call is `code/rust/checks/checks_g10/tests/h3_discharge_fourteenth.rs`.
 
 Counts checked inside that function: 131 tagged results, 101 ninth results, 30 costs other than the size, nothing-tag count 101 with cost equal to the size, one-term size 1, nothing-tag cost 1, pair-tag cost 3, merge-tag cost 3. Removals in `r` and in `s` write the same pair. The first change from empty adds a term and leaves nothing.

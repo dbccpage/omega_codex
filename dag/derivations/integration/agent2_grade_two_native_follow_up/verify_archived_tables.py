@@ -14,7 +14,7 @@ SHA256 = {
     "two_sided_commitment": "e49bbedb3f1d4f0b474c5c11da8129f63d5ecaa227fa23e69c6fd14e420538e1",
 }
 ROOT = Path(__file__).resolve().parents[4]
-LEAN = ROOT / "lean4/Reasoning/GradeTwo/Agent2ArchivedTables.lean"
+LEAN = ROOT / "fm/lean/ProofChecks/Reasoning/GradeTwo/Agent2ArchivedTables.lean"
 
 
 def require(holds, reason):

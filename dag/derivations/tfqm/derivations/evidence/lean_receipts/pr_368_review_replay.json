@@ -8,13 +8,13 @@
   "lean_replay": {
     "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
     "mathlib_source_sha": null,
-    "command": "lean lean4/ComputationC6Tm0OutputFormOpen.lean",
+    "command": "lean fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean",
     "cwd": ".",
     "results": [
       {
         "module": "ComputationC6Tm0OutputFormOpen",
         "dag_node": "COMP-C6-TM0-OUTPUT-FORM-OPEN",
-        "source": "lean4/ComputationC6Tm0OutputFormOpen.lean",
+        "source": "fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean",
         "sha256": "df403415af32c9a579466ea33a6aa790896381efbbe521322eb020f74e0d3fc5",
         "sha256_after_build": "df403415af32c9a579466ea33a6aa790896381efbbe521322eb020f74e0d3fc5",
         "source_unchanged_during_build": true,

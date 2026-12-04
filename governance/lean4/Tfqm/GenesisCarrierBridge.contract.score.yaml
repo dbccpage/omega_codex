@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GenesisCarrierBridge.lean",
+  "artifact": "fm/lean/Tfqm/GenesisCarrierBridge.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GenesisCarrierBridge.lean",
+      "path": "fm/lean/Tfqm/GenesisCarrierBridge.lean",
       "sha256": "ddded13a15134d217885f36270fce9a38aec9bf8780f1f9e579b8140f9a96316",
       "language": "Lean 4"
     },
@@ -37,7 +37,7 @@
       "inert_inscription_has_no_distinction"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GenesisCarrierBridge.lean at sha256 ddded13a15134d217885f36270fce9a38aec9bf8780f1f9e579b8140f9a96316.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/GenesisCarrierBridge.lean at sha256 ddded13a15134d217885f36270fce9a38aec9bf8780f1f9e579b8140f9a96316.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -46,7 +46,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GenesisCarrierBridge.lean",
+        "path": "fm/lean/Tfqm/GenesisCarrierBridge.lean",
         "sha256": "ddded13a15134d217885f36270fce9a38aec9bf8780f1f9e579b8140f9a96316"
       }
     ]
@@ -297,10 +297,67 @@
       "original_paths": [
         "lean4/Tfqm/GenesisCarrierBridge.lean"
       ]
+    },
+    {
+      "bytes": 1674,
+      "original_paths": [
+        "fm/lean/Tfqm/GenesisCarrierBridge.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/GenesisCarrierBridge.lean\",\n    \"sha256\": \"ddded13a15134d217885f36270fce9a38aec9bf8780f1f9e579b8140f9a96316\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GenesisCarrierBridge\",\n  \"symbols\": [\n    \"Datum\",\n    \"sourceRelation\",\n    \"source_relation_refl\",\n    \"source_relation_symm\",\n    \"source_relation_trans\",\n    \"certifiedDifference\",\n    \"certifiedSetoid\",\n    \"CertifiedCarrier\",\n    \"termMap\",\n    \"certified_zero_iff\",\n    \"termMap_eq_iff\",\n    \"termMap_surjective\",\n    \"separation_gives_raw_distinction\",\n    \"factorization_iff\",\n    \"separated\",\n    \"ruled\",\n    \"empty\",\n    \"sealed_response_reaches_separated\",\n    \"separated_witness\",\n    \"sealed_image_has_raw_distinction\",\n    \"undeclared_marks_collapse\",\n    \"uniform_rule_erases_distinction\",\n    \"inert_inscription_has_no_distinction\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/GenesisCarrierBridge.lean at sha256 ddded13a15134d217885f36270fce9a38aec9bf8780f1f9e579b8140f9a96316.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/GenesisCarrierBridge.lean\",\n      \"sha256\": \"ddded13a15134d217885f36270fce9a38aec9bf8780f1f9e579b8140f9a96316\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/GenesisCarrierBridge.lean",
+          "sha256": "ddded13a15134d217885f36270fce9a38aec9bf8780f1f9e579b8140f9a96316",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GenesisCarrierBridge",
+        "symbols": [
+          "Datum",
+          "sourceRelation",
+          "source_relation_refl",
+          "source_relation_symm",
+          "source_relation_trans",
+          "certifiedDifference",
+          "certifiedSetoid",
+          "CertifiedCarrier",
+          "termMap",
+          "certified_zero_iff",
+          "termMap_eq_iff",
+          "termMap_surjective",
+          "separation_gives_raw_distinction",
+          "factorization_iff",
+          "separated",
+          "ruled",
+          "empty",
+          "sealed_response_reaches_separated",
+          "separated_witness",
+          "sealed_image_has_raw_distinction",
+          "undeclared_marks_collapse",
+          "uniform_rule_erases_distinction",
+          "inert_inscription_has_no_distinction"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/GenesisCarrierBridge.lean at sha256 ddded13a15134d217885f36270fce9a38aec9bf8780f1f9e579b8140f9a96316.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/GenesisCarrierBridge.lean",
+            "sha256": "ddded13a15134d217885f36270fce9a38aec9bf8780f1f9e579b8140f9a96316"
+          }
+        ]
+      },
+      "sha256": "c332af82f8871b71f30d34d270a63a59d37b3e2138f86384fc8cf2c62306a1a6"
     }
   ],
-  "current_contract": "6f47cd03b1f1114e1dba3c74fe2fa45e455496b2d6b63f1ac472d31c9777566b",
-  "current_scoring": "42d4a9f62fa8aa4accd4686c4a1c86d9c050a5a5e47d0a454be2cd7a3fcf29ea",
+  "current_contract": "c332af82f8871b71f30d34d270a63a59d37b3e2138f86384fc8cf2c62306a1a6",
+  "current_scoring": "c89ba8aea254c910bb0b975f20e2237656311c628bc9949015a27b64e4858328",
   "legacy_paths": {
     "lean4/CampaignGenesisCarrierBridge.contract.score.yaml#campaign-tfq-0396-contract": "cec8db7abe5f86a6557d6d479f9794cf44bf925403deaf41b7d4d8e3b4a69987",
     "lean4/CampaignGenesisCarrierBridge.contract.score.yaml#campaign-tfq-0396-scoring": "ab259200616b6bfbde879562da3230e0859c593abd0a44de30364d029f7250da"
@@ -606,6 +663,57 @@
       "original_paths": [
         "lean4/Tfqm/GenesisCarrierBridge.lean"
       ]
+    },
+    {
+      "bytes": 1160,
+      "original_paths": [
+        "fm/lean/Tfqm/GenesisCarrierBridge.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/GenesisCarrierBridge.lean\",\n    \"sha256\": \"ddded13a15134d217885f36270fce9a38aec9bf8780f1f9e579b8140f9a96316\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 140,\n    \"size_bytes\": 5881,\n    \"theorem_count\": 14,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 23\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/GenesisCarrierBridge.lean\",\n      \"sha256\": \"ddded13a15134d217885f36270fce9a38aec9bf8780f1f9e579b8140f9a96316\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/GenesisCarrierBridge.lean",
+          "sha256": "ddded13a15134d217885f36270fce9a38aec9bf8780f1f9e579b8140f9a96316",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 140,
+          "size_bytes": 5881,
+          "theorem_count": 14,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 23
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/GenesisCarrierBridge.lean",
+            "sha256": "ddded13a15134d217885f36270fce9a38aec9bf8780f1f9e579b8140f9a96316"
+          }
+        ]
+      },
+      "sha256": "c89ba8aea254c910bb0b975f20e2237656311c628bc9949015a27b64e4858328"
     }
   ]
 }

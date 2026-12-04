@@ -31,8 +31,8 @@ The campaign module records the record status open, the direct candidate id AIT-
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/CarrierAdmissionGate.lean::directCeilings`
-- `lean4/CarrierAdmissionGate.lean::directNotSelected`
+- `fm/lean/Studies/CarrierAdmissionGate.lean::directCeilings`
+- `fm/lean/Studies/CarrierAdmissionGate.lean::directNotSelected`
 
 ### Rust Certifiers
 - `code/rust/src/auth_incompleteness/carrier_candidates.rs::validate_record`

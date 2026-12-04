@@ -12,7 +12,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/WitnessedDifference/ContextParityCertificates.lean"],
+    sources: &["fm/lean/ContextParityCertificates.lean"],
     mutant_file: "ContextParityCertificatesMutant.lean",
     lake_build: None,
     timeout: Timeout::None,

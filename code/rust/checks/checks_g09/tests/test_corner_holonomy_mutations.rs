@@ -90,7 +90,7 @@ const TABLE: &[Mutation] = &[
 ];
 
 fn harness() -> Harness {
-    Harness { timeout: true, ..Harness::new("lean4/WitnessedDifference/CornerHolonomy.lean", "CornerHolonomyMutant.lean") }
+    Harness { timeout: true, ..Harness::new("fm/lean/Math/WitnessedDifference/CornerHolonomy.lean", "CornerHolonomyMutant.lean") }
 }
 
 #[test]

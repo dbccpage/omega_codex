@@ -31,7 +31,7 @@ Collects research notes on non-perturbative Euclidean spacetime field limits (Ta
 Formalizes the question of constructing recovery cost witnesses for affine supports thickened by bounded independent measurement error $\varepsilon > 0$. The finite 1D rational interval cell partition, `ABSTAIN_NO_RULE` boundary soundness, and dyadic covering bound (`TFQ-0581`) are mechanized in `WdpBatch6.lean`; higher-dimensional and continuum measure extensions remain open.
 
 ### 4. WD2 Distinction Carrier General Proofs (`wd2_open_targets.md`)
-All 6 general Lean 4 formalization targets for finite Moore machine distinguishability (`TFQ-0559`, `TFQ-0561..0565`) are now discharged in `lean4/WitnessedDifference/FiniteDistinction.lean`:
+All 6 general Lean 4 formalization targets for finite Moore machine distinguishability (`TFQ-0559`, `TFQ-0561..0565`) are now discharged in `fm/lean/FiniteDistinction.lean`:
 - `WD2-DERIV-01` (`TFQ-0559`): Word kernel representation lemma (`Wd2.word_kernel_agreement`, `Wd2.poly_word_kernel_agreement`).
 - `WD2-DERIV-02` (`TFQ-0561`): General pigeonhole stabilization bound (`Wd2.stabilization_horizon_le_card_sub_b0`, `Wd2.sharp_chain_general_witness`).
 - `WD2-DERIV-03` (`TFQ-0562`): No-escape four-way characterization (`Wd2.no_escape_equivalence`, `Wd2.isUpdateCongruence_iff_r1_eq_r0`).

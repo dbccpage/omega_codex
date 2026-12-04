@@ -54,7 +54,7 @@ Constructive Lean 4.33.0 port of WitnessedDifference.FunctionalClassification (1
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.FunctionalClassification`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.FunctionalClassification` (`lean4/WitnessedDifference/FunctionalClassification.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/witness.py`.
+Establish and check the invariant declarations in `WitnessedDifference.FunctionalClassification` (`fm/lean/Math/WitnessedDifference/FunctionalClassification.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/witness.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.FunctionalClassification` (`11` checked declaration(s)) and the executable checks in `code/python/src/wdp/witness.py` within the declared finite discrete model.
@@ -68,7 +68,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Functiona
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.FunctionalClassification`
-- **Source File**: `lean4/WitnessedDifference/FunctionalClassification.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/FunctionalClassification.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_functional_classification_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

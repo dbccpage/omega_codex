@@ -19,7 +19,7 @@ polymer criterion is an external theorem. The exact finite checks are in
 `code/meron_thermodynamic_limit/` with tests in
 `code/tests/test_meron_thermodynamic_limit.py` and
 `code/tests/test_meron_positivity_window.py`; the rational constants are
-also stated in `lean4/WitnessedDifference/MeronThermoLimitConstants.lean`. The analytic estimates
+also stated in `fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean`. The analytic estimates
 below are written proofs. They are not Lean theorems.
 
 ## TL-0. The exact object

@@ -4,7 +4,7 @@
   "checked_at": "2026-10-25",
   "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
   "result": "Narrowed to one closed tape: mark A = 1, mark B = 2, blank = 0, the word followed by one blank cell equals the list 1, 2, 0, and the blank differs from each mark. The 2026-10-25 lake build of ComputationC8MinimalityFence exited 0 in 16137 ms, with the module job at 747 ms. Both printed axiom lists are empty. The node stays OPEN.",
-  "proof_boundary": "This receipt records that lean4/ComputationC8MinimalityFence.lean type-checks and which axioms its print-axioms lines report. The recorded arithmetic is mark A = 1, mark B = 2, blank = 0, the one word followed by one blank cell equal to the list 1, 2, 0, and the two differences. No machine is constructed. The node stays OPEN.",
+  "proof_boundary": "This receipt records that fm/lean/ProofChecks/ComputationC8MinimalityFence.lean type-checks and which axioms its print-axioms lines report. The recorded arithmetic is mark A = 1, mark B = 2, blank = 0, the one word followed by one blank cell equal to the list 1, 2, 0, and the two differences. No machine is constructed. The node stays OPEN.",
   "lean_replay": {
     "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
     "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
@@ -23,7 +23,7 @@
       {
         "module": "ComputationC8MinimalityFence",
         "dag_node": "COMP-C8-MINIMALITY-FENCE",
-        "source": "lean4/ComputationC8MinimalityFence.lean",
+        "source": "fm/lean/ProofChecks/ComputationC8MinimalityFence.lean",
         "sha256": "25c0d482ab5ec38503c85ce2d0e04d0bee0638fb31e31c2f8006a6e228d400eb",
         "sha256_after_build": "25c0d482ab5ec38503c85ce2d0e04d0bee0638fb31e31c2f8006a6e228d400eb",
         "source_unchanged_during_build": true,

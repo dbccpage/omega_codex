@@ -47,7 +47,7 @@ upstream serialization. The copy ledger `source_receipts.md`
 
 ## Formal statements
 
-`lean4/CognitiveWarfare/Source/ReplayDeceptionCorrection.lean` uses the
+`fm/lean/CognitiveWarfare/Source/ReplayDeceptionCorrection.lean` uses the
 namespace `ReplayDeceptionCorrection`.
 
 - **Names.** `manifest_iff` characterizes membership in both directions.

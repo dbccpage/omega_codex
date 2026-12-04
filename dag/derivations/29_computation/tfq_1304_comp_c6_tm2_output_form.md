@@ -31,7 +31,7 @@ tm2_computes_eval rewrites with Mathlib tr_eval, univCode_eval and univFun_apply
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisCompUniv.lean::tm2_computes_eval`
+- `fm/lean/Studies/GenesisCompUniv.lean::tm2_computes_eval`
 
 ### Rust Certifiers
 - *none*
@@ -54,4 +54,4 @@ tm2_computes_eval rewrites with Mathlib tr_eval, univCode_eval and univFun_apply
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:114-127`
-  - `lean4/GenesisCompUniv.lean:149-157`
+  - `fm/lean/Studies/GenesisCompUniv.lean:149-157`

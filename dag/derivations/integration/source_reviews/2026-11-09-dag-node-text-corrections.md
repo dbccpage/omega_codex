@@ -8,9 +8,9 @@ Checks after the edit: `python3 scripts/validate_derivation_dag.py` passes.
 
 ## DER-70
 
-Lean file: `lean4/WitnessedDifference/AdmissionCount.lean`
+Lean file: `fm/lean/WitnessedDifference/AdmissionCount.lean`
 
-Evidence: `lean4/WitnessedDifference/AdmissionCount.lean` declares no budget, remaining-budget or spent-admission quantity (grep for `budget` and `conserv` returns nothing). Its laws are `every_step_potential_upper` (line 40, `potential b <= potential a + 1`), `every_step_mass_monotone` (line 43) and `potential_is_exact_aggregate_minimum` (line 115). The new text states the minimum's task, comparison class and cost.
+Evidence: `fm/lean/WitnessedDifference/AdmissionCount.lean` declares no budget, remaining-budget or spent-admission quantity (grep for `budget` and `conserv` returns nothing). Its laws are `every_step_potential_upper` (line 40, `potential b <= potential a + 1`), `every_step_mass_monotone` (line 43) and `potential_is_exact_aggregate_minimum` (line 115). The new text states the minimum's task, comparison class and cost.
 
 Old title:
 
@@ -30,7 +30,7 @@ New statement:
 
 ## DER-72
 
-Lean file: `lean4/WitnessedDifference/WdpBatch10.lean`
+Lean file: `fm/lean/WitnessedDifference/WdpBatch10.lean`
 
 Evidence: `WdpBatch10.lean` header lists L1-IMP-COMPLEX-FIELD and rungs 2a, 3, 4, 5. It has no transport-composition, trace-concatenation or quotient-coherence lemma (grep for `quotient`, `concatenat`, `composition` returns nothing). The new text names only declarations at lines 42-458.
 
@@ -52,7 +52,7 @@ New statement:
 
 ## DER-73
 
-Lean file: `lean4/WitnessedDifference/WdpBatch11.lean`
+Lean file: `fm/lean/WitnessedDifference/WdpBatch11.lean`
 
 Evidence: `WdpBatch11.lean` header lists rungs 6-10. There is no window, glueing or subadditivity content (grep returns nothing). `size_iso` (line 160) takes `hIso : sameComponentCounts r1 r2`, defined at line 151 as equality of `data` and of four list lengths, so the iso is assumed as count equality.
 
@@ -74,7 +74,7 @@ New statement:
 
 ## DER-74
 
-Lean file: `lean4/WitnessedDifference/WdpBatch12.lean`
+Lean file: `fm/lean/WitnessedDifference/WdpBatch12.lean`
 
 Evidence: `WdpBatch12.lean` header lists PGW-C1-ENGINE-CLASS-144, PG-WDP-GENESIS-BRIDGE-OBLIGATIONS, TFQ-0385 and the O02/O04 bridge slices. There is no Bianchi, holonomy or Gauss-Bonnet content (grep returns nothing).
 
@@ -96,7 +96,7 @@ New statement:
 
 ## DER-16
 
-Lean file: `lean4/InternalMetatheory.lean`
+Lean file: `fm/lean/Studies/InternalMetatheory.lean`
 
 Evidence: `InternalMetatheory.lean` line 310: `d20_unique_compliant : allDescs.filter compliantB = [kernelDesc] /\ ...` is a uniqueness statement over the 64 descriptors in `allDescs`. No arrow or factorization structure is declared, so 'initiality' overstates it. The legacy refutation is in 19L57G1@217130a `lean4/Derivation/ControllerCategory.lean` (unit map L57-lean4-code/controller-category: constant simulation refutes initiality of the full controller over 1024 event grammars).
 
@@ -118,7 +118,7 @@ New statement:
 
 ## DER-17
 
-Lean file: `lean4/InternalMetatheory.lean`
+Lean file: `fm/lean/Studies/InternalMetatheory.lean`
 
 Evidence: `InternalMetatheory.lean` line 141: `supp w = <data, views, reqs, refusals, budget, augLicensed>` omits `notes`. Lines 541-543: `diagEvent` returns `{ w with notes := List.replicate (maxNote ns + 1) 0 }`, and `tower_persists` (line 548) compares `notes.length` only. The difference is invisible to `supp`.
 
@@ -140,7 +140,7 @@ New statement:
 
 ## DER-40
 
-Lean file: `lean4/WitnessedDifference/ContextReflection.lean`
+Lean file: `fm/lean/Math/WitnessedDifference/ContextReflection.lean`
 
 Evidence: `ContextReflection.lean` declares none of `run_empty`, `run_append`, `context_kernel_refl`, `context_kernel_symm`, `context_kernel_trans`, `empty_word_kernel_iff_observation`, `enlarged_words_refine_kernel`, `empty_included_refines_observation`, `all_words_kernel_invariant`, `constant_context_collapses_pairs`, `identity_only_no_strict_refinement`, `single_step_separation_witness`, `multi_step_horizon_lower_bound` or `reflection_requires_separating_context`. The file (lines 35-177) is a relation-coarsening reflection with `reflection_initial` and `no_reflecting_completion`. The new text names only the 14 theorems that are in the node's lean_theorems list.
 
@@ -154,15 +154,15 @@ New title:
 
 Old statement:
 
-> In lean4/WitnessedDifference/ContextReflection.lean, establishes context-word observation kernel properties and append/empty laws (run_empty, run_append, context_kernel_refl, context_kernel_symm, context_kernel_trans, empty_word_kernel_iff_observation), monotone kernel refinement under word-set enlargement and closure under identity/all-words (enlarged_words_refine_kernel, empty_included_refines_observation, all_words_kernel_invariant), pair-resolution counting and horizon budget lower bounds, and explicit countermodels to unconditional strict refinement when contexts are constant or collapsing (constant_context_collapses_pairs, identity_only_no_strict_refinement, single_step_separation_witness, multi_step_horizon_lower_bound, reflection_requires_separating_context).
+> In fm/lean/Math/WitnessedDifference/ContextReflection.lean, establishes context-word observation kernel properties and append/empty laws (run_empty, run_append, context_kernel_refl, context_kernel_symm, context_kernel_trans, empty_word_kernel_iff_observation), monotone kernel refinement under word-set enlargement and closure under identity/all-words (enlarged_words_refine_kernel, empty_included_refines_observation, all_words_kernel_invariant), pair-resolution counting and horizon budget lower bounds, and explicit countermodels to unconditional strict refinement when contexts are constant or collapsing (constant_context_collapses_pairs, identity_only_no_strict_refinement, single_step_separation_witness, multi_step_horizon_lower_bound, reflection_requires_separating_context).
 
 New statement:
 
-> In lean4/WitnessedDifference/ContextReflection.lean, systems with an equivalence relation and a context action form a category with extensional arrows (hom_ext, identity_left, identity_right, composition_associative); the closure reflection is congruent and the unit preserves the closure (reflection_congruent, closure_preserved); for arbitrary carriers the reflection is initial among arrows from S into congruent systems (reflection_initial) and is functorial and natural (reflection_identity, reflection_composition, unit_natural); a profile-reflecting arrow into a congruent system forces S to be congruent already, so a noncongruent system has no reflecting completion (reflecting_unit_requires_congruence, no_reflecting_completion), with an explicit 3-state countermodel (countermodel_noncongruent, countermodel_has_no_reflecting_initial_object).
+> In fm/lean/Math/WitnessedDifference/ContextReflection.lean, systems with an equivalence relation and a context action form a category with extensional arrows (hom_ext, identity_left, identity_right, composition_associative); the closure reflection is congruent and the unit preserves the closure (reflection_congruent, closure_preserved); for arbitrary carriers the reflection is initial among arrows from S into congruent systems (reflection_initial) and is functorial and natural (reflection_identity, reflection_composition, unit_natural); a profile-reflecting arrow into a congruent system forces S to be congruent already, so a noncongruent system has no reflecting completion (reflecting_unit_requires_congruence, no_reflecting_completion), with an explicit 3-state countermodel (countermodel_noncongruent, countermodel_has_no_reflecting_initial_object).
 
 ## DER-41
 
-Lean file: `lean4/WitnessedDifference/FaithfulRepresentation.lean`
+Lean file: `fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean`
 
 Evidence: `FaithfulRepresentation.lean` has no profile map, profile quotient or 3-state escape countermodel (grep for `profile` and `escape` returns nothing). Its 20 theorems (lines 51-249) cover transported soundness, coverage, fair search and guarded reentry.
 
@@ -176,15 +176,15 @@ New title:
 
 Old statement:
 
-> In lean4/WitnessedDifference/FaithfulRepresentation.lean, characterizes faithful state-to-profile representation and injective descent to the profile quotient, establishes when dynamics descend deterministically along a profile map versus when same-profile states escape to distinct successor profiles, and constructs concrete 3-state countermodels separating static profile faithfulness from dynamic update congruence.
+> In fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean, characterizes faithful state-to-profile representation and injective descent to the profile quotient, establishes when dynamics descend deterministically along a profile map versus when same-profile states escape to distinct successor profiles, and constructs concrete 3-state countermodels separating static profile faithfulness from dynamic update congruence.
 
 New statement:
 
-> In lean4/WitnessedDifference/FaithfulRepresentation.lean, soundness transports along every history of witness-system transports (transported_sound, every_history_sound); with soundness and forward coverage a solution exists iff the final system accepts a certificate, and target emptiness reflects back only with coverage (solution_iff_certificate, reflected_exhaustion), while soundness alone can discard the sole solution (soundness_does_not_give_coverage); finite scans are sound and exhaustive (scan_sound, scan_none_iff, finite_exhaustion); fair enumerations test every certificate in a finite prefix and give coverage-relative search completeness (enumeration_prefix_contains, fair_certificate_eventually_tested, fair_finite_prefix_discovery, faithful_fair_search_complete), and interleaving retains proposals within a length bound (interleave_retains, interleave_length_bound); guarded reentry keeps anchor and ceiling, spends one unit per step within the ceiling, refuses changed anchors and cannot reset (reentry_invariants, reentry_budget_bound, changed_anchor_refused, reentry_cannot_reset); a whole-space formal repair need not solve, while a realized zero candidate is sound (whole_space_repair_does_not_solve, realized_repair_is_sound).
+> In fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean, soundness transports along every history of witness-system transports (transported_sound, every_history_sound); with soundness and forward coverage a solution exists iff the final system accepts a certificate, and target emptiness reflects back only with coverage (solution_iff_certificate, reflected_exhaustion), while soundness alone can discard the sole solution (soundness_does_not_give_coverage); finite scans are sound and exhaustive (scan_sound, scan_none_iff, finite_exhaustion); fair enumerations test every certificate in a finite prefix and give coverage-relative search completeness (enumeration_prefix_contains, fair_certificate_eventually_tested, fair_finite_prefix_discovery, faithful_fair_search_complete), and interleaving retains proposals within a length bound (interleave_retains, interleave_length_bound); guarded reentry keeps anchor and ceiling, spends one unit per step within the ceiling, refuses changed anchors and cannot reset (reentry_invariants, reentry_budget_bound, changed_anchor_refused, reentry_cannot_reset); a whole-space formal repair need not solve, while a realized zero candidate is sound (whole_space_repair_does_not_solve, realized_repair_is_sound).
 
 ## DER-43
 
-Lean file: `lean4/WitnessedDifference/ObserverDescent.lean`
+Lean file: `fm/lean/Math/WitnessedDifference/ObserverDescent.lean`
 
 Evidence: `ObserverDescent.lean` declares no kernel-inclusion descent and no `Quotient.ind` factorization (grep for `Quotient`, `kernel` and `fiber` returns nothing). Its six theorems (lines 27-99) are sheaf/glue statements with a Bool countermodel.
 
@@ -198,8 +198,8 @@ New title:
 
 Old statement:
 
-> In lean4/WitnessedDifference/ObserverDescent.lean, establishes the necessary and sufficient kernel-inclusion condition for an observer readout or update map to descend across a quotient projection, uniqueness of the factored quotient map via Quotient.ind, and explicit obstruction witnesses whenever two states in the same fiber produce distinct target observations.
+> In fm/lean/Math/WitnessedDifference/ObserverDescent.lean, establishes the necessary and sufficient kernel-inclusion condition for an observer readout or update map to descend across a quotient projection, uniqueness of the factored quotient map via Quotient.ind, and explicit obstruction witnesses whenever two states in the same fiber produce distinct target observations.
 
 New statement:
 
-> In lean4/WitnessedDifference/ObserverDescent.lean, the cover sheaf condition is equivalent to existence plus separation of glued sections (sheaf_iff_existence_and_separated); with an explicit owner selector supplying the cover, compatible local sections have a pointwise union that restricts to each section and is the unique glued report (union_restricts, glued_report_unique); a constrained target family admits a glue exactly when that union is admissible (constrained_glue_iff_union_admissible); a Bool countermodel has compatible sections and no global glue satisfying the equality constraint, so compatibility does not force admissibility (equality_constraint_countermodel_compatible, equality_constraint_countermodel_no_global).
+> In fm/lean/Math/WitnessedDifference/ObserverDescent.lean, the cover sheaf condition is equivalent to existence plus separation of glued sections (sheaf_iff_existence_and_separated); with an explicit owner selector supplying the cover, compatible local sections have a pointwise union that restricts to each section and is the unique glued report (union_restricts, glued_report_unique); a constrained target family admits a glue exactly when that union is admissible (constrained_glue_iff_union_admissible); a Bool countermodel has compatible sections and no global glue satisfying the equality constraint, so compatibility does not force admissibility (equality_constraint_countermodel_compatible, equality_constraint_countermodel_no_global).

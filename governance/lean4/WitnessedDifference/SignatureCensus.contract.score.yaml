@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/SignatureCensus.lean",
+  "artifact": "fm/lean/WitnessedDifference/SignatureCensus.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/SignatureCensus.lean",
+      "path": "fm/lean/WitnessedDifference/SignatureCensus.lean",
       "sha256": "c28c9bb7ac74784c5a966b995d591a0a81261efc2ebd723d940582c57fad6301"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SignatureCensus.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/SignatureCensus.lean",
+        "path": "fm/lean/WitnessedDifference/SignatureCensus.lean",
         "sha256": "c28c9bb7ac74784c5a966b995d591a0a81261efc2ebd723d940582c57fad6301"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/SignatureCensus.lean (540 lines, 23943 bytes): 29 theorems/lemmas, 31 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/SignatureCensus.lean (540 lines, 23943 bytes): 29 theorems/lemmas, 31 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "9847d378c79f34292a8a654631963ad24f055da7582e4584bf8dc81219904b3c"
+    },
+    {
+      "bytes": 2387,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/SignatureCensus.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/SignatureCensus.lean\",\n    \"sha256\": \"c28c9bb7ac74784c5a966b995d591a0a81261efc2ebd723d940582c57fad6301\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/SignatureCensus.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/SignatureCensus.lean\",\n      \"sha256\": \"c28c9bb7ac74784c5a966b995d591a0a81261efc2ebd723d940582c57fad6301\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/SignatureCensus.lean (540 lines, 23943 bytes): 29 theorems/lemmas, 31 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Nontrivial\",\n    \"Reversible\",\n    \"Observable\",\n    \"Tolerance\",\n    \"Minimal\",\n    \"Active\",\n    \"RSig\",\n    \"RMatches\",\n    \"rcrit\",\n    \"RWit\",\n    \"RWit.rawF\",\n    \"RWit.recog\",\n    \"RWit.act\",\n    \"RWit.obs\",\n    \"rcheck\",\n    \"rreports\",\n    \"rsucc\",\n    \"rwit\",\n    \"retention_witness_check\",\n    \"rcrit_of_constraints\",\n    \"allBools\",\n    \"allRSigs\",\n    \"retention_count\",\n    \"retention_trivial_unique\",\n    \"false_of_iff\",\n    \"eq_false_of_iff\",\n    \"all_eq_of_trivial\",\n    \"identity_of_inactive\",\n    \"recognized_injective\",\n    \"observable_of_recognized\",\n    \"minimal_of_observable\",\n    \"inactive_minimal_iff\",\n    \"reversible_of_inactive\",\n    \"trivial_signature\",\n    \"retention_necessary\",\n    \"minimal_of_distinguishing\",\n    \"not_minimal_of_const\",\n    \"bool_iff_of_beq\",\n    \"rmatches_of_rcheck\",\n    \"retention_witness_matches\",\n    \"RRealisable\",\n    \"retention_census\",\n    \"FSig\",\n    \"Calibrated\",\n    \"FMatches\",\n    \"fcrit\",\n    \"FWit\",\n    \"FWit.qF\",\n    \"FWit.sF\",\n    \"FWit.bF\",\n    \"FWit.tF\",\n    \"fcheck\",\n    \"fdata\",\n    \"fwit\",\n    \"functional_witness_check\",\n    \"fcrit_of_constraints\",\n    \"allFSigs\",\n    \"functional_count\",\n    \"functional_exclusions_disjoint\",\n    \"functional_necessary\",\n    \"fmatches_of_fcheck\",\n    \"functional_witness_matches\",\n    \"FRealisable\",\n    \"functional_census\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/SignatureCensus.lean",
+          "sha256": "c28c9bb7ac74784c5a966b995d591a0a81261efc2ebd723d940582c57fad6301"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SignatureCensus.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/SignatureCensus.lean",
+            "sha256": "c28c9bb7ac74784c5a966b995d591a0a81261efc2ebd723d940582c57fad6301"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/SignatureCensus.lean (540 lines, 23943 bytes): 29 theorems/lemmas, 31 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Nontrivial",
+          "Reversible",
+          "Observable",
+          "Tolerance",
+          "Minimal",
+          "Active",
+          "RSig",
+          "RMatches",
+          "rcrit",
+          "RWit",
+          "RWit.rawF",
+          "RWit.recog",
+          "RWit.act",
+          "RWit.obs",
+          "rcheck",
+          "rreports",
+          "rsucc",
+          "rwit",
+          "retention_witness_check",
+          "rcrit_of_constraints",
+          "allBools",
+          "allRSigs",
+          "retention_count",
+          "retention_trivial_unique",
+          "false_of_iff",
+          "eq_false_of_iff",
+          "all_eq_of_trivial",
+          "identity_of_inactive",
+          "recognized_injective",
+          "observable_of_recognized",
+          "minimal_of_observable",
+          "inactive_minimal_iff",
+          "reversible_of_inactive",
+          "trivial_signature",
+          "retention_necessary",
+          "minimal_of_distinguishing",
+          "not_minimal_of_const",
+          "bool_iff_of_beq",
+          "rmatches_of_rcheck",
+          "retention_witness_matches",
+          "RRealisable",
+          "retention_census",
+          "FSig",
+          "Calibrated",
+          "FMatches",
+          "fcrit",
+          "FWit",
+          "FWit.qF",
+          "FWit.sF",
+          "FWit.bF",
+          "FWit.tF",
+          "fcheck",
+          "fdata",
+          "fwit",
+          "functional_witness_check",
+          "fcrit_of_constraints",
+          "allFSigs",
+          "functional_count",
+          "functional_exclusions_disjoint",
+          "functional_necessary",
+          "fmatches_of_fcheck",
+          "functional_witness_matches",
+          "FRealisable",
+          "functional_census"
+        ]
+      },
+      "sha256": "481c1c09bce5b013939887affd819128707e2ccb4c6000cc69ff9184cb35d943"
     }
   ],
-  "current_contract": "9847d378c79f34292a8a654631963ad24f055da7582e4584bf8dc81219904b3c",
-  "current_scoring": "6b9faed161db9879f3889d875bc65a0252601c22aa6e9eff26438601ab9419ce",
+  "current_contract": "481c1c09bce5b013939887affd819128707e2ccb4c6000cc69ff9184cb35d943",
+  "current_scoring": "71909fee3becee9b7abcd47ccd50013d26e15f63f3b5e3f8edeb82a2d7964351",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "6b9faed161db9879f3889d875bc65a0252601c22aa6e9eff26438601ab9419ce"
+    },
+    {
+      "bytes": 1036,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/SignatureCensus.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/SignatureCensus.lean\",\n    \"sha256\": \"c28c9bb7ac74784c5a966b995d591a0a81261efc2ebd723d940582c57fad6301\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/SignatureCensus.lean\",\n      \"sha256\": \"c28c9bb7ac74784c5a966b995d591a0a81261efc2ebd723d940582c57fad6301\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 31,\n    \"line_count\": 540,\n    \"size_bytes\": 23943,\n    \"sorry_count\": 0,\n    \"struct_count\": 4,\n    \"theorem_count\": 29\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/SignatureCensus.lean",
+          "sha256": "c28c9bb7ac74784c5a966b995d591a0a81261efc2ebd723d940582c57fad6301"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/SignatureCensus.lean",
+            "sha256": "c28c9bb7ac74784c5a966b995d591a0a81261efc2ebd723d940582c57fad6301"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 31,
+          "line_count": 540,
+          "size_bytes": 23943,
+          "sorry_count": 0,
+          "struct_count": 4,
+          "theorem_count": 29
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "71909fee3becee9b7abcd47ccd50013d26e15f63f3b5e3f8edeb82a2d7964351"
     }
   ]
 }

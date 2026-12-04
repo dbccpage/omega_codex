@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/DressingFieldHierarchicalBorel.lean",
+  "artifact": "fm/lean/Math/Tfqm/DressingFieldHierarchicalBorel.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/DressingFieldHierarchicalBorel.lean",
+      "path": "fm/lean/Math/Tfqm/DressingFieldHierarchicalBorel.lean",
       "sha256": "d5366519d454b57ed1a436eb257ff615fd94998cdc4fdf9cd7e15ec355ef117e",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "stage1_residual_torus"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/DressingFieldHierarchicalBorel.lean at sha256 d5366519d454b57ed1a436eb257ff615fd94998cdc4fdf9cd7e15ec355ef117e.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldHierarchicalBorel.lean at sha256 d5366519d454b57ed1a436eb257ff615fd94998cdc4fdf9cd7e15ec355ef117e.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,7 +83,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/DressingFieldHierarchicalBorel.lean",
+        "path": "fm/lean/Math/Tfqm/DressingFieldHierarchicalBorel.lean",
         "sha256": "d5366519d454b57ed1a436eb257ff615fd94998cdc4fdf9cd7e15ec355ef117e"
       }
     ]
@@ -423,10 +423,104 @@
       "original_paths": [
         "lean4/Tfqm/DressingFieldHierarchicalBorel.lean"
       ]
+    },
+    {
+      "bytes": 2563,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DressingFieldHierarchicalBorel.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DressingFieldHierarchicalBorel.lean\",\n    \"sha256\": \"d5366519d454b57ed1a436eb257ff615fd94998cdc4fdf9cd7e15ec355ef117e\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:DressingFieldHierarchicalBorel\",\n  \"symbols\": [\n    \"UpperTri2\",\n    \"mul_assoc\",\n    \"one_mul\",\n    \"mul_one\",\n    \"mul_sandwich_assoc\",\n    \"IsInvertible\",\n    \"inv\",\n    \"mul_inv_cancel\",\n    \"inv_mul_cancel\",\n    \"inv_isInvertible\",\n    \"one_isInvertible\",\n    \"mul_isInvertible\",\n    \"mul_right_cancel\",\n    \"inv_mul_rev\",\n    \"mul_inv_cancel_middle\",\n    \"mul_inv_right_cancel\",\n    \"left_inv_mul_cancel_right\",\n    \"inv_mul_mul_inv_mul\",\n    \"inv_inv\",\n    \"IsTorus\",\n    \"IsUnipotent\",\n    \"torusProj\",\n    \"unipotentPart\",\n    \"torusProj_isTorus\",\n    \"torusProj_isInvertible\",\n    \"unipotentPart_isUnipotent\",\n    \"unipotentPart_isInvertible\",\n    \"torus_mul_torus\",\n    \"torus_inv\",\n    \"torusProj_mul\",\n    \"b2_semidirect_factorization\",\n    \"b2_factorization_unique\",\n    \"unipotent_subgroup_normal\",\n    \"inv_unipotent\",\n    \"torusProj_unipotent_invariance\",\n    \"badProj\",\n    \"badProj_not_homomorphism\",\n    \"factorization_fails_if_singular\",\n    \"RootedTree\",\n    \"transportFuel\",\n    \"treeTransport\",\n    \"transportFuel_zero\",\n    \"transportFuel_succ_root\",\n    \"transportFuel_succ_of_ne\",\n    \"depth_zero_root\",\n    \"treeTransport_root\",\n    \"transportFuel_stable\",\n    \"transportFuel_of_le\",\n    \"treeTransport_step\",\n    \"treeTransport_invertible\",\n    \"D_tree\",\n    \"u_N\",\n    \"u_T\",\n    \"u_N_isUnipotent\",\n    \"u_N_isInvertible\",\n    \"inv_u_N_isUnipotent\",\n    \"u_N_mul_treeTransport\",\n    \"stage1_tree_edge\",\n    \"stage1_preserves_quotient\",\n    \"stage1_residual_torus\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldHierarchicalBorel.lean at sha256 d5366519d454b57ed1a436eb257ff615fd94998cdc4fdf9cd7e15ec355ef117e.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DressingFieldHierarchicalBorel.lean\",\n      \"sha256\": \"d5366519d454b57ed1a436eb257ff615fd94998cdc4fdf9cd7e15ec355ef117e\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DressingFieldHierarchicalBorel.lean",
+          "sha256": "d5366519d454b57ed1a436eb257ff615fd94998cdc4fdf9cd7e15ec355ef117e",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:DressingFieldHierarchicalBorel",
+        "symbols": [
+          "UpperTri2",
+          "mul_assoc",
+          "one_mul",
+          "mul_one",
+          "mul_sandwich_assoc",
+          "IsInvertible",
+          "inv",
+          "mul_inv_cancel",
+          "inv_mul_cancel",
+          "inv_isInvertible",
+          "one_isInvertible",
+          "mul_isInvertible",
+          "mul_right_cancel",
+          "inv_mul_rev",
+          "mul_inv_cancel_middle",
+          "mul_inv_right_cancel",
+          "left_inv_mul_cancel_right",
+          "inv_mul_mul_inv_mul",
+          "inv_inv",
+          "IsTorus",
+          "IsUnipotent",
+          "torusProj",
+          "unipotentPart",
+          "torusProj_isTorus",
+          "torusProj_isInvertible",
+          "unipotentPart_isUnipotent",
+          "unipotentPart_isInvertible",
+          "torus_mul_torus",
+          "torus_inv",
+          "torusProj_mul",
+          "b2_semidirect_factorization",
+          "b2_factorization_unique",
+          "unipotent_subgroup_normal",
+          "inv_unipotent",
+          "torusProj_unipotent_invariance",
+          "badProj",
+          "badProj_not_homomorphism",
+          "factorization_fails_if_singular",
+          "RootedTree",
+          "transportFuel",
+          "treeTransport",
+          "transportFuel_zero",
+          "transportFuel_succ_root",
+          "transportFuel_succ_of_ne",
+          "depth_zero_root",
+          "treeTransport_root",
+          "transportFuel_stable",
+          "transportFuel_of_le",
+          "treeTransport_step",
+          "treeTransport_invertible",
+          "D_tree",
+          "u_N",
+          "u_T",
+          "u_N_isUnipotent",
+          "u_N_isInvertible",
+          "inv_u_N_isUnipotent",
+          "u_N_mul_treeTransport",
+          "stage1_tree_edge",
+          "stage1_preserves_quotient",
+          "stage1_residual_torus"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/DressingFieldHierarchicalBorel.lean at sha256 d5366519d454b57ed1a436eb257ff615fd94998cdc4fdf9cd7e15ec355ef117e.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DressingFieldHierarchicalBorel.lean",
+            "sha256": "d5366519d454b57ed1a436eb257ff615fd94998cdc4fdf9cd7e15ec355ef117e"
+          }
+        ]
+      },
+      "sha256": "d73733d18a8badd6eeb57569653a079caee3f7a1b3e4caa613edc48531e542e8"
     }
   ],
-  "current_contract": "01cdf0df765723addfd04a86c9872bf839605f5421714bc1f3b55105bba23e4a",
-  "current_scoring": "84b9c651b65184e2c8de3879dc36aecd1722f884fb9fd0a13f1b142d7ca3e389",
+  "current_contract": "d73733d18a8badd6eeb57569653a079caee3f7a1b3e4caa613edc48531e542e8",
+  "current_scoring": "6b128cd76a334ccbe1430a682d6a857ee49ed1cce3ddf69e7529d5d9561b7447",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -733,6 +827,57 @@
       "original_paths": [
         "lean4/Tfqm/DressingFieldHierarchicalBorel.lean"
       ]
+    },
+    {
+      "bytes": 1191,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/DressingFieldHierarchicalBorel.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/DressingFieldHierarchicalBorel.lean\",\n    \"sha256\": \"d5366519d454b57ed1a436eb257ff615fd94998cdc4fdf9cd7e15ec355ef117e\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 791,\n    \"size_bytes\": 32185,\n    \"theorem_count\": 66,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 90\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/DressingFieldHierarchicalBorel.lean\",\n      \"sha256\": \"d5366519d454b57ed1a436eb257ff615fd94998cdc4fdf9cd7e15ec355ef117e\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/DressingFieldHierarchicalBorel.lean",
+          "sha256": "d5366519d454b57ed1a436eb257ff615fd94998cdc4fdf9cd7e15ec355ef117e",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 791,
+          "size_bytes": 32185,
+          "theorem_count": 66,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 90
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/DressingFieldHierarchicalBorel.lean",
+            "sha256": "d5366519d454b57ed1a436eb257ff615fd94998cdc4fdf9cd7e15ec355ef117e"
+          }
+        ]
+      },
+      "sha256": "6b128cd76a334ccbe1430a682d6a857ee49ed1cce3ddf69e7529d5d9561b7447"
     }
   ]
 }

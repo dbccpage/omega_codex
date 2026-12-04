@@ -28,9 +28,9 @@ A one-step case split on the if; the file compiles under v4.35.0 with one deprec
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replayed_status_requires_bound_submission`
-- `lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay`
-- `lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issueReceipt`
+- `fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replayed_status_requires_bound_submission`
+- `fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay`
+- `fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issueReceipt`
 
 ### Rust Certifiers
 - *none*
@@ -52,7 +52,7 @@ A one-step case split on the if; the file compiles under v4.35.0 with one deprec
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/Replay.lean:148-151`
-  - `lean4/AuthIncompleteness/Replay.lean:162-169`
-  - `lean4/AuthIncompleteness/Replay.lean:270-279`
+  - `fm/lean/Authorization/AuthIncompleteness/Replay.lean:148-151`
+  - `fm/lean/Authorization/AuthIncompleteness/Replay.lean:162-169`
+  - `fm/lean/Authorization/AuthIncompleteness/Replay.lean:270-279`
   - `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:86-86`

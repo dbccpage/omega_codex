@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean",
+      "file": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.GaussianIntQuantumReadout",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_gaussian_int_quantum_readout_verification.json",

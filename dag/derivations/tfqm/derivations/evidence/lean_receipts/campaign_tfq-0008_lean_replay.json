@@ -79,7 +79,7 @@
       {
         "module": "FiniteQM",
         "dag_node": "TFQ-0008",
-        "source": "lean4/FiniteQM.lean",
+        "source": "fm/lean/FiniteQM.lean",
         "sha256": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
         "sha256_after_build": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
         "source_unchanged_during_build": true,

@@ -2,7 +2,7 @@ Work in dbccpage/omega_codex. The audit baseline is bb729bda59a7a25071440f5d85a9
 
 Resolve these 15 Grade 1 obligations constructively on their original input domains. There are two source files and fifteen declarations. The line numbers below refer to the audit baseline.
 
-lean4/Tfqm/Imported/OperatorLifts/Lifts.lean
+fm/lean/Math/Tfqm/Imported/OperatorLifts/Lifts.lean
   OWE-4640   221  guardrail_rejects_before_primary
   OWE-4643   233  primary_decrease_accepts
   OWE-4644   240  primary_increase_rejects
@@ -37,7 +37,7 @@ Reproduce the baseline from the repo root with the pinned Lean toolchain on PATH
 
   export OMEGA_CODEX_ROOT="$PWD"
   cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_grade_one_original_hosts
-  LEAN_PATH="$PWD/.lake/agent3_grade_one_fixtures/lib/lean" lean lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean
-  LEAN_PATH="$PWD/.lake/agent3_grade_one_fixtures/lib/lean" lean lean4/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean
+  LEAN_PATH="$PWD/.lake/agent3_grade_one_fixtures/lib/lean" lean fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean
+  LEAN_PATH="$PWD/.lake/agent3_grade_one_fixtures/lib/lean" lean fm/lean/ProofChecks/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean
 
 For every claimed repair, report the exact file and declaration, run #print axioms on a definition of its proposition and on the theorem itself, and verify the relevant receipt. Compare the result with the repository's constructive allowlist of propext and Quot.sound. An equivalent branch-reduced theorem for OWE-4649 already admits that allowlist, but its compatibility theorem with the original ratioAdmits and its proof at the exact original type both report Classical.choice on this baseline.

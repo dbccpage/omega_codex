@@ -1,6 +1,6 @@
 //! DER-11510 (`OWE-9501`). Root-order forcing across all moduli `M >= 1` in `Z[z]`.
 //!
-//! Mirrors `lean4/PhaseKernels/RootOrderAllModuli.lean`:
+//! Mirrors `fm/lean/Math/PhaseKernels/RootOrderAllModuli.lean`:
 //! - `N = 2` for every modulus `M >= 1`: a shift-invariant cost `[0, c1]` (`c1 < M`) keeps mass in
 //!   `Z[z]` (`z` of exact order `M`) iff `4 | M` and `c1` is `M/4` or `3 M/4`, and every such
 //!   kernel has zero diagonal in `K^2`;

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/DiquarkAntitripletChannel.lean",
+  "artifact": "fm/lean/Tfqm/DiquarkAntitripletChannel.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/DiquarkAntitripletChannel.lean",
+      "path": "fm/lean/Tfqm/DiquarkAntitripletChannel.lean",
       "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6",
       "language": "Lean 4"
     },
@@ -40,7 +40,7 @@
       "tfq0033_baryon_contraction_scope_ledger_fence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/DiquarkAntitripletChannel.lean at sha256 d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/DiquarkAntitripletChannel.lean at sha256 d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -49,7 +49,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/DiquarkAntitripletChannel.lean",
+        "path": "fm/lean/Tfqm/DiquarkAntitripletChannel.lean",
         "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6"
       }
     ]
@@ -264,10 +264,70 @@
       "original_paths": [
         "lean4/Tfqm/DiquarkAntitripletChannel.lean"
       ]
+    },
+    {
+      "bytes": 1956,
+      "original_paths": [
+        "fm/lean/Tfqm/DiquarkAntitripletChannel.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/DiquarkAntitripletChannel.lean\",\n    \"sha256\": \"d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:DiquarkAntitripletChannel\",\n  \"symbols\": [\n    \"c2Fund\",\n    \"c2Antitriplet\",\n    \"c2Sextet\",\n    \"antitripletDiquarkCasimir\",\n    \"sextetDiquarkCasimir\",\n    \"su3_qq_diquark_casimir_channels\",\n    \"diquark_to_qqbar_singlet_half_strength_rule\",\n    \"su3_three_quark_dimension_decomposition\",\n    \"eps3\",\n    \"levi_civita_3d_antisymmetry_and_six_nonzero_permutations\",\n    \"eps3NormSq\",\n    \"eps3Contract2\",\n    \"levi_civita_contracted_square_and_norm_six\",\n    \"baryonEpsilonContract\",\n    \"det3Color\",\n    \"colorRed\",\n    \"colorGreen\",\n    \"colorBlue\",\n    \"three_index_epsilon_contraction_equals_det3\",\n    \"baryon_contraction_vanishes_on_identical_color_states\",\n    \"baryon_singlet_total_pairwise_casimir_equals_minus_two\",\n    \"exteriorColorDim\",\n    \"two_index_diquark_not_three_index_baryon_singlet_fence\",\n    \"Tfq0033ScopeLedger\",\n    \"tfq0033RepoLedger\",\n    \"tfq0033_baryon_contraction_scope_ledger_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/DiquarkAntitripletChannel.lean at sha256 d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/DiquarkAntitripletChannel.lean\",\n      \"sha256\": \"d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/DiquarkAntitripletChannel.lean",
+          "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:DiquarkAntitripletChannel",
+        "symbols": [
+          "c2Fund",
+          "c2Antitriplet",
+          "c2Sextet",
+          "antitripletDiquarkCasimir",
+          "sextetDiquarkCasimir",
+          "su3_qq_diquark_casimir_channels",
+          "diquark_to_qqbar_singlet_half_strength_rule",
+          "su3_three_quark_dimension_decomposition",
+          "eps3",
+          "levi_civita_3d_antisymmetry_and_six_nonzero_permutations",
+          "eps3NormSq",
+          "eps3Contract2",
+          "levi_civita_contracted_square_and_norm_six",
+          "baryonEpsilonContract",
+          "det3Color",
+          "colorRed",
+          "colorGreen",
+          "colorBlue",
+          "three_index_epsilon_contraction_equals_det3",
+          "baryon_contraction_vanishes_on_identical_color_states",
+          "baryon_singlet_total_pairwise_casimir_equals_minus_two",
+          "exteriorColorDim",
+          "two_index_diquark_not_three_index_baryon_singlet_fence",
+          "Tfq0033ScopeLedger",
+          "tfq0033RepoLedger",
+          "tfq0033_baryon_contraction_scope_ledger_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/DiquarkAntitripletChannel.lean at sha256 d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/DiquarkAntitripletChannel.lean",
+            "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6"
+          }
+        ]
+      },
+      "sha256": "2f2fad84a9d0922a9c156b3d3c6f954d90ebea9d84df40702ac41b73e04032b3"
     }
   ],
-  "current_contract": "5f8c6be1260994929e859ce945f4fe7a2676226659cc87feb0dc5bd38e2775cb",
-  "current_scoring": "13b0dc5cb2fde6ba3e4e84080eae4d0c0cd5051382010013b0dc6e2e59fb6540",
+  "current_contract": "2f2fad84a9d0922a9c156b3d3c6f954d90ebea9d84df40702ac41b73e04032b3",
+  "current_scoring": "1775be297af9ca40ae8c10f69073221b282fa95198f20e8dfb2429d8f895afd0",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0033-registration": "914db67eae73ec5d69f3634ae9b1a2d0664087166b5b7133722f16e3b49adc48",
@@ -522,6 +582,57 @@
       "original_paths": [
         "lean4/Tfqm/DiquarkAntitripletChannel.lean"
       ]
+    },
+    {
+      "bytes": 1171,
+      "original_paths": [
+        "fm/lean/Tfqm/DiquarkAntitripletChannel.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/DiquarkAntitripletChannel.lean\",\n    \"sha256\": \"d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 233,\n    \"size_bytes\": 11450,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 26\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/DiquarkAntitripletChannel.lean\",\n      \"sha256\": \"d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/DiquarkAntitripletChannel.lean",
+          "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 233,
+          "size_bytes": 11450,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 26
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/DiquarkAntitripletChannel.lean",
+            "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6"
+          }
+        ]
+      },
+      "sha256": "1775be297af9ca40ae8c10f69073221b282fa95198f20e8dfb2429d8f895afd0"
     }
   ]
 }

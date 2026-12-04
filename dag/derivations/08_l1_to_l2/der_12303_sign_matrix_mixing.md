@@ -4,7 +4,7 @@ Milestone 3 (L1 to L2), the N-sector follow-up to [DER-12301](der_12301_mixing_c
 Opens OWE-10303. Source: a further external model run (ChatGPT GPT-6 Astra Pro, 2026-11-18)
 whose Lean was axioms only; rewritten here.
 
-- Lean: [`lean4/WitnessedDifference/SignMatrixMixing.lean`](../../../lean4/WitnessedDifference/SignMatrixMixing.lean), 10 theorems, core only, imports `WitnessedDifference.MixingClassification`, axioms within `propext` and `Quot.sound`.
+- Lean: [`fm/lean/Math/WitnessedDifference/SignMatrixMixing.lean`](../../../lean4/WitnessedDifference/SignMatrixMixing.lean), 10 theorems, core only, imports `WitnessedDifference.MixingClassification`, axioms within `propext` and `Quot.sound`.
 - Receipt: [`lean_receipts/wdp_sign_matrix_mixing_verification.json`](evidence/lean_receipts/wdp_sign_matrix_mixing_verification.json).
 - Rust: [`mixing_classification.rs`](../../../code/rust/src/spine/information/mixing_classification.rs); checks in [`test_mixing_classification.rs`](../../../code/rust/checks/checks_g07/tests/test_mixing_classification.rs) (module `sign_matrices`) and 6 statement mutations in [`test_sign_matrix_mixing_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_sign_matrix_mixing_mutations.rs).
 

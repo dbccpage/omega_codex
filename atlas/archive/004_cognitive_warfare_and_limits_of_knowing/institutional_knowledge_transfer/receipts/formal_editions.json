@@ -152,17 +152,17 @@
     "source": "experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean",
     "source_sha256": "ef7ba617900de6f016950df2db01c869491e4bc0722fc07beb7c8c482af3dbdf",
     "imports_checked": {
-      "lean4/CognitiveWarfare/Papers009to014.lean": {
+      "fm/lean/CognitiveWarfare/Papers009to014.lean": {
         "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
         "olean_sha256": "b252e39b3495d3d0768319ba76055a94d5e88a4edb477e01ee045ef6d305a305",
         "project_imports": []
       },
-      "lean4/CognitiveWarfare/Source/CheckedArchive.lean": {
+      "fm/lean/Math/CognitiveWarfare/Source/CheckedArchive.lean": {
         "source_sha256": "cf8805c689efa6a03e279cb78839f415512ddd420779bff1415a9ff8af06deab",
         "olean_sha256": "df5b2827f7c93d85070b532dc2e22c280c4ed48a2333b02220be59b15c3c0a17",
         "project_imports": []
       },
-      "lean4/CognitiveWarfare/Source/InstitutionsCore.lean": {
+      "fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean": {
         "source_sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
         "olean_sha256": "bfc1e47bc6f90910d18fc31009d379f6a7ea0ed1c26e1e80562bfec6500be779",
         "project_imports": []

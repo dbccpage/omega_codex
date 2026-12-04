@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_family_knowledge_verification.json": "1e5663667db80248f80ec883477aa1c2df6e303df8dfc69c2bfed59635bfd137",
-    "lean4/WitnessedDifference/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
+    "fm/lean/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
     "tests/test_family_knowledge_mutations.py": "ce124199bcb2bb37875f9d4527c84c1fb7e74d962bc47fa11aa14ae56cf111a0"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

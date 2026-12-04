@@ -34,6 +34,6 @@ that are irrational or a restriction on the admitted legs.
 
 ```powershell
 lake build WitnessedDifference.FiniteHermitianization
-lake env lean lean4/WitnessedDifference/RationalLorentzBoost.lean
+lake env lean fm/lean/Math/WitnessedDifference/RationalLorentzBoost.lean
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test rational_lorentz_boost
 ```

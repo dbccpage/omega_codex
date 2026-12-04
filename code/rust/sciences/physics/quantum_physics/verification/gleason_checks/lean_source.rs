@@ -1,5 +1,5 @@
 //! Reading Lean source text: line splitting, comment stripping, and the declaration and
-//! hygiene checks the development receipt runs on `lean4/GleasonContinuumDevelopment.lean`.
+//! hygiene checks the development receipt runs on `fm/lean/sciences/physics/quantum/GleasonContinuumDevelopment.lean`.
 //!
 //! AuthorityEffect: None. These are text checks on a source file; they do not run Lean and do
 //! not stand in for a kernel replay.

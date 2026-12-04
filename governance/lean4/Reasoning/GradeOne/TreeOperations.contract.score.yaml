@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/GradeOne/TreeOperations.lean",
+  "artifact": "fm/lean/ProofChecks/Reasoning/GradeOne/TreeOperations.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/GradeOne/TreeOperations.lean",
+      "path": "fm/lean/ProofChecks/Reasoning/GradeOne/TreeOperations.lean",
       "sha256": "f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/TreeOperations.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/GradeOne/TreeOperations.lean",
+        "path": "fm/lean/ProofChecks/Reasoning/GradeOne/TreeOperations.lean",
         "sha256": "f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/GradeOne/TreeOperations.lean (146 lines, 6955 bytes): 16 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/ProofChecks/Reasoning/GradeOne/TreeOperations.lean (146 lines, 6955 bytes): 16 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -92,10 +92,59 @@
         ]
       },
       "sha256": "009ceb668fa43803e5dc6c914f8f465e41e17bd3025ba9a84997541ff5875ffa"
+    },
+    {
+      "bytes": 1615,
+      "original_paths": [
+        "fm/lean/ProofChecks/Reasoning/GradeOne/TreeOperations.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ProofChecks/Reasoning/GradeOne/TreeOperations.lean\",\n    \"sha256\": \"f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeOne/TreeOperations.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Reasoning/GradeOne/TreeOperations.lean\",\n      \"sha256\": \"f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/ProofChecks/Reasoning/GradeOne/TreeOperations.lean (146 lines, 6955 bytes): 16 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"comp_identity_laws\",\n    \"root_match_injective_laws\",\n    \"source_documents_preserved_laws\",\n    \"decode_render_laws\",\n    \"hint_sequences_preserve_boundary\",\n    \"step_is_admitted_laws\",\n    \"comp_assoc_laws\",\n    \"repeated_colour_slots_remain_distinct_laws\",\n    \"identity_survives_laws\",\n    \"fill_rejected_iff\",\n    \"repeated_colour_does_not_identify_slots_laws\",\n    \"reordered_slots_refused_laws\",\n    \"boundaryAccepted_iff_laws\",\n    \"select_nested_index_laws\",\n    \"typed_quotient_identity_survives_laws\",\n    \"identity_survives\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ProofChecks/Reasoning/GradeOne/TreeOperations.lean",
+          "sha256": "f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/TreeOperations.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Reasoning/GradeOne/TreeOperations.lean",
+            "sha256": "f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/ProofChecks/Reasoning/GradeOne/TreeOperations.lean (146 lines, 6955 bytes): 16 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "comp_identity_laws",
+          "root_match_injective_laws",
+          "source_documents_preserved_laws",
+          "decode_render_laws",
+          "hint_sequences_preserve_boundary",
+          "step_is_admitted_laws",
+          "comp_assoc_laws",
+          "repeated_colour_slots_remain_distinct_laws",
+          "identity_survives_laws",
+          "fill_rejected_iff",
+          "repeated_colour_does_not_identify_slots_laws",
+          "reordered_slots_refused_laws",
+          "boundaryAccepted_iff_laws",
+          "select_nested_index_laws",
+          "typed_quotient_identity_survives_laws",
+          "identity_survives"
+        ]
+      },
+      "sha256": "b1d097ef156a5048da9938713648296311881eda1b8474abc0e5ae7b450b0be7"
     }
   ],
-  "current_contract": "009ceb668fa43803e5dc6c914f8f465e41e17bd3025ba9a84997541ff5875ffa",
-  "current_scoring": "6357a39adac3a2a2cc1ce205165c9f7d935732a0427dafa81122c099f6b2a6af",
+  "current_contract": "b1d097ef156a5048da9938713648296311881eda1b8474abc0e5ae7b450b0be7",
+  "current_scoring": "e6ebb30f21b13a12ef2fc383ffe601d7bdfe62020fb141ece42bb31af63074e1",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -149,6 +198,56 @@
         "score_token": null
       },
       "sha256": "6357a39adac3a2a2cc1ce205165c9f7d935732a0427dafa81122c099f6b2a6af"
+    },
+    {
+      "bytes": 1054,
+      "original_paths": [
+        "fm/lean/ProofChecks/Reasoning/GradeOne/TreeOperations.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/ProofChecks/Reasoning/GradeOne/TreeOperations.lean\",\n    \"sha256\": \"f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Reasoning/GradeOne/TreeOperations.lean\",\n      \"sha256\": \"f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 146,\n    \"size_bytes\": 6955,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 16\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/ProofChecks/Reasoning/GradeOne/TreeOperations.lean",
+          "sha256": "f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Reasoning/GradeOne/TreeOperations.lean",
+            "sha256": "f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 146,
+          "size_bytes": 6955,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 16
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "e6ebb30f21b13a12ef2fc383ffe601d7bdfe62020fb141ece42bb31af63074e1"
     }
   ]
 }

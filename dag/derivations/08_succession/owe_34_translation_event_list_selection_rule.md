@@ -55,7 +55,7 @@ the translation are supplied by the author of the translation.
 
 ## §3. Partial Results Already Carried
 
-In `lean4/WitnessedDifference/SimulationCycleCollapse.lean` (DER-127), all with `tr` supplied:
+In `fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean` (DER-127), all with `tr` supplied:
 
 - a translation lifts runs and reachability: `run_trHist`, `lift_reach`;
 - a source cycle is sent to equal cores: `lift_cycle_core`;

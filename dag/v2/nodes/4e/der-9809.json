@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/BookedPhase/MinTwoCCZ.lean",
+      "file": "fm/lean/Math/BookedPhase/MinTwoCCZ.lean",
       "kind": "lean_decl",
       "module": "BookedPhase.MinTwoCCZ",
       "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/min_two_ccz/evidence/lean.json",
@@ -82,8 +82,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/BookedPhase/MinTwoCCZ.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/MinTwoCCZ.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.LowerBound (DER-9808).) The phase of two disjoint CCZ terms on six variables has a presentation with two booked forms and none with one or fewer (twoCCZ_min), by a finite witness table. Task: represent the phase mod 4 as a booked cubic presentation; comparison class: all booked cubic presentations; cost: the number of booked forms. It is not a minimum CCZ count over all circuits for the same operator. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
-  "statement_sha256": "b73f0ba98818041faba014feca28d111ad10211996bb22f1d485b455bb813a8e",
+  "statement": "In fm/lean/Math/BookedPhase/MinTwoCCZ.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/MinTwoCCZ.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.LowerBound (DER-9808).) The phase of two disjoint CCZ terms on six variables has a presentation with two booked forms and none with one or fewer (twoCCZ_min), by a finite witness table. Task: represent the phase mod 4 as a booked cubic presentation; comparison class: all booked cubic presentations; cost: the number of booked forms. It is not a minimum CCZ count over all circuits for the same operator. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "c1059f310ee3ada7dfa2583c9e9ed44610fbc63070d7ff1afd684791bb9d877a",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

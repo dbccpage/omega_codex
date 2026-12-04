@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/MeronCharacter.lean`
+### Lean: `fm/lean/Math/FermionSign/MeronCharacter.lean`
 
-- file: [lean4/MeronCharacter.lean](../../../../../../lean4/MeronCharacter.lean)
+- file: [fm/lean/Math/FermionSign/MeronCharacter.lean](../../../../../../lean4/MeronCharacter.lean)
 - sha256 (`bytes`): `bde7f9bade1d62d06e66a2671dfefdbac25c1f32011d32732169bc575e168c9d`
 - cited in: node.lean, record TFQ-0407
 - replay: `verified`

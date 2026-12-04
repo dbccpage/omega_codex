@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/PrimitiveDifference.lean",
+  "artifact": "fm/lean/PrimitiveDifference.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/PrimitiveDifference.lean",
+      "path": "fm/lean/PrimitiveDifference.lean",
       "sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
       "language": "Lean 4"
     },
@@ -49,7 +49,7 @@
       "static_relation_does_not_force_refusal"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/PrimitiveDifference.lean at sha256 8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8.",
+      "Source identity and static declaration census bound to fm/lean/PrimitiveDifference.lean at sha256 8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -58,7 +58,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/PrimitiveDifference.lean",
+        "path": "fm/lean/PrimitiveDifference.lean",
         "sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
       }
     ]
@@ -220,10 +220,79 @@
       "original_paths": [
         "lean4/PrimitiveDifference.lean"
       ]
+    },
+    {
+      "bytes": 2058,
+      "original_paths": [
+        "fm/lean/PrimitiveDifference.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/PrimitiveDifference.lean\",\n    \"sha256\": \"8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:PrimitiveDifference\",\n  \"symbols\": [\n    \"Irrefl\",\n    \"irrefl_witness_ne\",\n    \"irrefl_iff_soundness\",\n    \"universal_soundness_iff_entails_irrefl\",\n    \"local_pair_does_not_force_irrefl\",\n    \"S2\",\n    \"S2_legacy_reading\",\n    \"S2_irrefl\",\n    \"counterpart\",\n    \"counterpart_involution\",\n    \"counterpart_ne\",\n    \"counterpart_characterization\",\n    \"counterpart_unique\",\n    \"swap_preserves_relation\",\n    \"counterpart_equivariant\",\n    \"no_swap_fixed_participant\",\n    \"no_invariant_unary_separator\",\n    \"difference\",\n    \"difference_correct\",\n    \"binary_difference_swap_invariant\",\n    \"binary_difference_nonconstant\",\n    \"nontrivial_output_action\",\n    \"Push\",\n    \"identified_witness_violates_irrefl\",\n    \"reject\",\n    \"reject_iff_identifies\",\n    \"reject_invariant_under_input_swap\",\n    \"reject_invariant_under_output_swap\",\n    \"Register\",\n    \"recordRefusal\",\n    \"registered_refusal_correct\",\n    \"registered_refusal_on_collapse\",\n    \"registered_acceptance_on_identity\",\n    \"recordNoRefusal\",\n    \"static_relation_does_not_force_refusal\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/PrimitiveDifference.lean at sha256 8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/PrimitiveDifference.lean\",\n      \"sha256\": \"8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/PrimitiveDifference.lean",
+          "sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:PrimitiveDifference",
+        "symbols": [
+          "Irrefl",
+          "irrefl_witness_ne",
+          "irrefl_iff_soundness",
+          "universal_soundness_iff_entails_irrefl",
+          "local_pair_does_not_force_irrefl",
+          "S2",
+          "S2_legacy_reading",
+          "S2_irrefl",
+          "counterpart",
+          "counterpart_involution",
+          "counterpart_ne",
+          "counterpart_characterization",
+          "counterpart_unique",
+          "swap_preserves_relation",
+          "counterpart_equivariant",
+          "no_swap_fixed_participant",
+          "no_invariant_unary_separator",
+          "difference",
+          "difference_correct",
+          "binary_difference_swap_invariant",
+          "binary_difference_nonconstant",
+          "nontrivial_output_action",
+          "Push",
+          "identified_witness_violates_irrefl",
+          "reject",
+          "reject_iff_identifies",
+          "reject_invariant_under_input_swap",
+          "reject_invariant_under_output_swap",
+          "Register",
+          "recordRefusal",
+          "registered_refusal_correct",
+          "registered_refusal_on_collapse",
+          "registered_acceptance_on_identity",
+          "recordNoRefusal",
+          "static_relation_does_not_force_refusal"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/PrimitiveDifference.lean at sha256 8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/PrimitiveDifference.lean",
+            "sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+          }
+        ]
+      },
+      "sha256": "104fbe26b1fadfc8eb2737a395564ba549e815f8cb928e8e368050e3e77050f5"
     }
   ],
-  "current_contract": "8474dff568d381ece49d7ee6d6ca7eac0b3dad05fef0e152be0d71384722b8f3",
-  "current_scoring": "3d978512d641a85418d3aca3ccc3c46dbd06825365e5baa693902775dbb3a8a4",
+  "current_contract": "104fbe26b1fadfc8eb2737a395564ba549e815f8cb928e8e368050e3e77050f5",
+  "current_scoring": "ef9b3766bd18faeda0b0a5ef4f388500ba3f11889007e68e4b728a9a940e6eab",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -390,6 +459,57 @@
       "original_paths": [
         "lean4/PrimitiveDifference.lean"
       ]
+    },
+    {
+      "bytes": 1148,
+      "original_paths": [
+        "fm/lean/PrimitiveDifference.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/PrimitiveDifference.lean\",\n    \"sha256\": \"8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 189,\n    \"size_bytes\": 6978,\n    \"theorem_count\": 26,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 35\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/PrimitiveDifference.lean\",\n      \"sha256\": \"8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/PrimitiveDifference.lean",
+          "sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 189,
+          "size_bytes": 6978,
+          "theorem_count": 26,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 35
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/PrimitiveDifference.lean",
+            "sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+          }
+        ]
+      },
+      "sha256": "ef9b3766bd18faeda0b0a5ef4f388500ba3f11889007e68e4b728a9a940e6eab"
     }
   ]
 }

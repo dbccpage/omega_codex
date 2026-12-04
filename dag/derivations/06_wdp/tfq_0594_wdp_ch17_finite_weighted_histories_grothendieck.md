@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `f934d2a5-7b1a-5e48-a0d6-b8cc63d257eb`  
 > **Parent Derivation(s)**: TFQ-0593  
-> **Lean 4 Correspondence**: `WitnessedDifference.SemiringCoarseGraining` (`lean4/WitnessedDifference/SemiringCoarseGraining.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.SemiringCoarseGraining` (`fm/lean/Math/WitnessedDifference/SemiringCoarseGraining.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch17_weighted_histories.py` (`evaluate_ch17`)  
 
 ---
@@ -60,7 +60,7 @@ Establish history summation over zero-sum-free semirings before introducing sign
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.SemiringCoarseGraining`
-- **Source File**: `lean4/WitnessedDifference/SemiringCoarseGraining.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/SemiringCoarseGraining.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.SemiringCoarseGraining.powers_intertwine`

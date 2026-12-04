@@ -485,7 +485,7 @@ does not force the declared complex balance or its physical interpretation.
 Written, mechanized, and executable claims remain distinct.
 
 - Lean source:
-  `lean4/WitnessedDifference/AdditiveTensorCompletion.lean`
+  `fm/lean/AdditiveTensorCompletion.lean`
 - Lean receipt:
   `lean4/additive_tensor_completion_axioms.txt`
 - exact finite model and independent replay:

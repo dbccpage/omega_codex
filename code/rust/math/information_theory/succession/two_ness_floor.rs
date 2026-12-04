@@ -1,6 +1,6 @@
 //! DER-137 (L57-TWO-NESS-FLOOR-AND-STEP-KEEP).
 //!
-//! Lean module mirrored on finite instances: `lean4/WitnessedDifference/TwoNessFloor.lean`
+//! Lean module mirrored on finite instances: `fm/lean/WitnessedDifference/TwoNessFloor.lean`
 //! (`holdsTwo_parts`, `step_counts_le`, `replay_parts_le`, `replay_formInst_le`,
 //! `twoness_needs_four`, `twoness_floor_from_base`, `twoness_needs_two_from_R2L`,
 //! `twoness_needs_two_from_R2F`, `twoPoint_holdsTwo`, `twoness_floor_attained`,
@@ -11,7 +11,7 @@
 //! `rule_loss_needs_single_form`, `holdsTwo_of_reps`, `reps_of_no_insts`,
 //! `no_twoness_without_insts`, `reps_twoPoint`, `reps_length_one_no_twoness`), with
 //! `wfCtx`, `separable`, `collapsed`, `HoldsTwo`, `twoPoint`, `binaryForm`, `unaryOnBinary`
-//! of `lean4/WitnessedDifference/RungIso.lean`. The regime carrier is `rung_counts`.
+//! of `fm/lean/WitnessedDifference/RungIso.lean`. The regime carrier is `rung_counts`.
 //!
 //! Not mirrored: `reps_iso` (needs an isomorphism), and the statements about the Boolean
 //! unary reading `holdsTwoBool` (`holdsTwoBool_to_holdsTwo`, `bool_floor`,

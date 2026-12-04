@@ -930,8 +930,8 @@
       ],
       "parent_record": "TFQ-0398",
       "lean": [
-        "lean4/RaveraDfmFiniteToContinuum.lean::spanning_tree_nonabelian_mat2_factorization",
-        "lean4/RaveraDfmFiniteToContinuum.lean::mat2_mul_assoc"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::spanning_tree_nonabelian_mat2_factorization",
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::mat2_mul_assoc"
       ],
       "rust": [],
       "python": [
@@ -940,7 +940,7 @@
       "external_witnesses": [],
       "sources": [
         "dag/derivations/24_dressing_field/ravera_dfm_dossier.md:67-80",
-        "lean4/RaveraDfmFiniteToContinuum.lean:281-331"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:281-331"
       ],
       "audit": "spanning_tree_nonabelian_mat2_factorization is a calc proof on one fixed 3-vertex graph with Mat2Rat links and right-inverse hypotheses only; it establishes dressing invariance of the chord residual, not the coordinate bijection; no sorry, no axiom in the file.",
       "see_also": [
@@ -1172,7 +1172,7 @@
       ],
       "parent_record": "TFQ-1105",
       "lean": [
-        "lean4/RaveraDfmFiniteToContinuum.lean::spanning_tree_nonabelian_mat2_factorization"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::spanning_tree_nonabelian_mat2_factorization"
       ],
       "rust": [],
       "python": [
@@ -1705,20 +1705,20 @@
       ],
       "parent_record": "TFQ-1118",
       "lean": [
-        "lean4/RaveraDfmFiniteToContinuum.lean::ew_dfm_goldstone_elimination_on_sphere",
-        "lean4/RaveraDfmFiniteToContinuum.lean::ew_gaussian_4d_goldstone_elimination"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::ew_dfm_goldstone_elimination_on_sphere",
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::ew_gaussian_4d_goldstone_elimination"
       ],
       "rust": [],
       "python": [
         "code/rust/src/ravera_dfm/lib.rs::pillar6"
       ],
       "external_witnesses": [
-        "external:lean4/RaveraDfmFiniteToContinuum.lean::electroweak_su2_dressing_unitary_and_reduces_doublet (name cited by the dossier; no such declaration in the file)",
+        "external:fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::electroweak_su2_dressing_unitary_and_reduces_doublet (name cited by the dossier; no such declaration in the file)",
         "external:code/ravera_dfm_dossier_replay.py (path cited by the dossier; absent here, the same checks live in code/rust/src/ravera_dfm/lib.rs as pillar1 to pillar9)"
       ],
       "sources": [
         "dag/derivations/24_dressing_field/ravera_dfm_dossier.md:169-173",
-        "lean4/RaveraDfmFiniteToContinuum.lean:39-68",
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:39-68",
         "code/rust/src/ravera_dfm/lib.rs"
       ],
       "audit": "The cited theorem name does not exist; the closest declarations are ew_dfm_goldstone_elimination_on_sphere (real 2x2 rotation) and ew_gaussian_4d_goldstone_elimination (four grind identities, the fourth vanishes by commutativity); the Python instance has phi_2 = 0 and builds Q_EM Phi^u from dressed_phi[0] and zero.",
@@ -1747,19 +1747,19 @@
       ],
       "parent_record": "TFQ-1118",
       "lean": [
-        "lean4/RaveraDfmFiniteToContinuum.lean::weinberg_projectors_complete_orthogonal_idempotent",
-        "lean4/RaveraDfmFiniteToContinuum.lean::ew_custodial_rho_eq_one"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::weinberg_projectors_complete_orthogonal_idempotent",
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::ew_custodial_rho_eq_one"
       ],
       "rust": [],
       "python": [
         "code/rust/src/ravera_dfm/lib.rs::pillar6"
       ],
       "external_witnesses": [
-        "external:lean4/RaveraDfmFiniteToContinuum.lean::weinberg_rational_projectors_and_custodial_rho_one (name cited by the dossier; no such declaration in the file)"
+        "external:fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::weinberg_rational_projectors_and_custodial_rho_one (name cited by the dossier; no such declaration in the file)"
       ],
       "sources": [
         "dag/derivations/24_dressing_field/ravera_dfm_dossier.md:174-176",
-        "lean4/RaveraDfmFiniteToContinuum.lean:70-111"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:70-111"
       ],
       "audit": "The two existing theorems state exactly these identities by ext and grind over Rat; no sorry and no axiom in the file.",
       "see_also": [
@@ -1787,19 +1787,19 @@
       ],
       "parent_record": "TFQ-1118",
       "lean": [
-        "lean4/RaveraDfmFiniteToContinuum.lean::sm_anomaly_polynomials_general_nc",
-        "lean4/RaveraDfmFiniteToContinuum.lean::sm_all_four_anomalies_cancel_at_nc3_and_fail_at_nc1"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::sm_anomaly_polynomials_general_nc",
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::sm_all_four_anomalies_cancel_at_nc3_and_fail_at_nc1"
       ],
       "rust": [],
       "python": [
         "code/rust/src/ravera_dfm/lib.rs::pillar6"
       ],
       "external_witnesses": [
-        "external:lean4/RaveraDfmFiniteToContinuum.lean::sm_anomaly_polynomials_vanish_iff_nc_eq_three (name cited by the dossier; no such declaration in the file)"
+        "external:fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::sm_anomaly_polynomials_vanish_iff_nc_eq_three (name cited by the dossier; no such declaration in the file)"
       ],
       "sources": [
         "dag/derivations/24_dressing_field/ravera_dfm_dossier.md:178-185",
-        "lean4/RaveraDfmFiniteToContinuum.lean:113-139"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:113-139"
       ],
       "audit": "sm_anomaly_polynomials_general_nc states the four values and the two iff clauses for every rational nc by grind; the Python replay checks the SU(2)^2 U(1) and cubic traces at N_c = 3 and the cubic trace 1/4 at N_c = 2.",
       "see_also": [
@@ -1916,7 +1916,7 @@
       ],
       "parent_record": "TFQ-1123",
       "lean": [
-        "lean4/RaveraDfmFiniteToContinuum.lean::ckm_bipartite_dfm_parameter_count"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::ckm_bipartite_dfm_parameter_count"
       ],
       "rust": [],
       "python": [
@@ -1925,7 +1925,7 @@
       "external_witnesses": [],
       "sources": [
         "dag/derivations/24_dressing_field/ravera_dfm_dossier.md:199-203",
-        "lean4/RaveraDfmFiniteToContinuum.lean:166-176"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:166-176"
       ],
       "audit": "ckm_bipartite_dfm_parameter_count is rational arithmetic by grind; it contains no graph.",
       "see_also": [
@@ -1953,7 +1953,7 @@
       ],
       "parent_record": "TFQ-1123",
       "lean": [
-        "lean4/RaveraDfmFiniteToContinuum.lean::jarlskog_quartet_rephasing_dressing_invariance"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::jarlskog_quartet_rephasing_dressing_invariance"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/ravera_dfm.rs::test_ckm_jarlskog_bipartite_dfm_control"
@@ -1969,7 +1969,7 @@
       ],
       "sources": [
         "dag/derivations/24_dressing_field/ravera_dfm_dossier.md:204",
-        "lean4/RaveraDfmFiniteToContinuum.lean:178-197",
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:178-197",
         "code/rust/src/ravera_dfm/lib.rs"
       ],
       "audit": "The Lean theorem covers rephasing at one up vertex (and a column bilinear), not the simultaneous action on all four quartet entries; the Rust test calls an implementation in the external quantum_physics crate.",
@@ -1998,7 +1998,7 @@
       ],
       "parent_record": "TFQ-1125",
       "lean": [
-        "lean4/RaveraDfmFiniteToContinuum.lean::two_gen_cabibbo_artificial_cp_phase_zero"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::two_gen_cabibbo_artificial_cp_phase_zero"
       ],
       "rust": [],
       "python": [
@@ -2007,7 +2007,7 @@
       "external_witnesses": [],
       "sources": [
         "dag/derivations/24_dressing_field/ravera_dfm_dossier.md:203",
-        "lean4/RaveraDfmFiniteToContinuum.lean:199-211"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:199-211"
       ],
       "audit": "Lean statement matches; the Python field two_gen_jarlskog_invariant is the constant Q(0, 1).",
       "see_also": [
@@ -2035,7 +2035,7 @@
       ],
       "parent_record": "TFQ-1125",
       "lean": [
-        "lean4/RaveraDfmFiniteToContinuum.lean::three_gen_ckm_substantial_jarlskog_witness"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::three_gen_ckm_substantial_jarlskog_witness"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/ravera_dfm.rs::test_ckm_jarlskog_bipartite_dfm_control"
@@ -2048,7 +2048,7 @@
       ],
       "sources": [
         "dag/derivations/24_dressing_field/ravera_dfm_dossier.md:204-208",
-        "lean4/RaveraDfmFiniteToContinuum.lean:213-241",
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:213-241",
         "code/rust/src/ravera_dfm/lib.rs"
       ],
       "audit": "Lean evaluates one fixed instance by grind (three quartets, three row norms, one orthogonality); Python uses a different phase convention of the same parametrization and gets J = 5184/78125 for all 9 plaquettes.",
@@ -2166,7 +2166,7 @@
       ],
       "parent_record": "TFQ-1129",
       "lean": [
-        "lean4/RaveraDfmFiniteToContinuum.lean::su3_diagonal_klein_four_landau_gribov_copies"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::su3_diagonal_klein_four_landau_gribov_copies"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/ravera_dfm.rs::test_su3_spanning_tree_vs_landau_gribov_control"
@@ -2182,7 +2182,7 @@
       ],
       "sources": [
         "dag/derivations/24_dressing_field/ravera_dfm_dossier.md:222-230",
-        "lean4/RaveraDfmFiniteToContinuum.lean:244-265",
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:244-265",
         "code/rust/src/ravera_dfm/lib.rs"
       ],
       "audit": "su3_diagonal_klein_four_landau_gribov_copies is rational arithmetic on diagonal entries: its landau_anti_herm term is (d1-d1)+(d2-d2)+(d3-d3), zero by definition, and it checks 4^3 = 64 as a number; it does not mention a graph or SU(3). The Python replay is the substantive check.",
@@ -2214,7 +2214,7 @@
       ],
       "parent_record": "TFQ-1129",
       "lean": [
-        "lean4/RaveraDfmFiniteToContinuum.lean::spanning_tree_dfm_eliminates_gribov_copies"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::spanning_tree_dfm_eliminates_gribov_copies"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/ravera_dfm.rs::test_su3_spanning_tree_vs_landau_gribov_control"
@@ -2228,7 +2228,7 @@
       "sources": [
         "dag/derivations/24_dressing_field/ravera_dfm_dossier.md:228-230",
         "code/rust/src/ravera_dfm/lib.rs",
-        "lean4/RaveraDfmFiniteToContinuum.lean:267-279"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:267-279"
       ],
       "audit": "spanning_tree_dfm_eliminates_gribov_copies works in the commutative group of nonzero rationals on a triangle, not SU(3); the Python replay is the non-Abelian check and answers the Python-replay request of TFQ-0042.",
       "see_also": [
@@ -2343,8 +2343,8 @@
       ],
       "parent_record": "TFQ-1133",
       "lean": [
-        "lean4/RaveraDfmFiniteToContinuum.lean::lorentz_boost_preserves_minkowski_and_det_one",
-        "lean4/RaveraDfmFiniteToContinuum.lean::cartan_regge_tetrad_dressed_metric_invariance"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::lorentz_boost_preserves_minkowski_and_det_one",
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::cartan_regge_tetrad_dressed_metric_invariance"
       ],
       "rust": [],
       "python": [
@@ -2353,7 +2353,7 @@
       "external_witnesses": [],
       "sources": [
         "dag/derivations/24_dressing_field/ravera_dfm_dossier.md:241-249",
-        "lean4/RaveraDfmFiniteToContinuum.lean:334-363"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:334-363"
       ],
       "audit": "Both declarations use Mat2Rat with eta_2 = diag(1, -1); they establish the boost-plane block only.",
       "see_also": [
@@ -2426,7 +2426,7 @@
       ],
       "parent_record": "TFQ-1135",
       "lean": [
-        "lean4/RaveraDfmFiniteToContinuum.lean::cartan_regge_hinge_holonomy_and_bianchi_witness"
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::cartan_regge_hinge_holonomy_and_bianchi_witness"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/ravera_dfm.rs::test_cartan_regge_lorentz_tetrad_dfm_control"
@@ -2439,7 +2439,7 @@
       ],
       "sources": [
         "dag/derivations/24_dressing_field/ravera_dfm_dossier.md:258-260",
-        "lean4/RaveraDfmFiniteToContinuum.lean:365-385",
+        "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:365-385",
         "code/rust/src/ravera_dfm/lib.rs"
       ],
       "audit": "The Lean bianchi_loop is h1 h2 h2^{-1} h1^{-1} = I in the 2x2 boost plane, true by inverses; the trace 16/3 is Python-only; the substantial hinge is the boost Lambda(1/2) chosen by hand.",
@@ -3087,12 +3087,12 @@
       ],
       "parent_record": "TFQ-1153",
       "lean": [
-        "lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.d0_id",
-        "lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.nilpotent",
-        "lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.all_cocycle",
-        "lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.all_exact",
-        "lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.no_closed",
-        "lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.window_no_closed",
+        "fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.d0_id",
+        "fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.nilpotent",
+        "fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.all_cocycle",
+        "fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.all_exact",
+        "fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.no_closed",
+        "fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.window_no_closed",
         "atlas/archive/papers/core/majorana/lean4/MajoranaCore.lean::legacy_carrier_obstruction"
       ],
       "rust": [],
@@ -3195,15 +3195,15 @@
       ],
       "parent_record": "TFQ-1140",
       "lean": [
-        "lean4/MajoranaCosetWeightImport.lean::length_sixteen",
-        "lean4/MajoranaCosetWeightImport.lean::row1_matches",
-        "lean4/MajoranaCosetWeightImport.lean::row2_matches",
-        "lean4/MajoranaCosetWeightImport.lean::coset_is",
-        "lean4/MajoranaCosetWeightImport.lean::coset_weights",
-        "lean4/MajoranaCosetWeightImport.lean::min_weight_one",
-        "lean4/MajoranaCosetWeightImport.lean::weight_one_labels",
-        "lean4/MajoranaCosetWeightImport.lean::label_one_coordinates",
-        "lean4/MajoranaCosetWeightImport.lean::kernel_is"
+        "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::length_sixteen",
+        "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::row1_matches",
+        "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::row2_matches",
+        "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::coset_is",
+        "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::coset_weights",
+        "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::min_weight_one",
+        "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::weight_one_labels",
+        "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::label_one_coordinates",
+        "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean::kernel_is"
       ],
       "rust": [],
       "python": [
@@ -3536,10 +3536,10 @@
         "atlas/archive/papers/core/majorana/lean4/MajoranaCore.lean::KitaevSweetSpotChain",
         "atlas/archive/papers/core/majorana/lean4/MajoranaCore.lean::mzm_boundary_decoupling",
         "atlas/archive/papers/core/majorana/lean4/MajoranaCore.lean::disjoint_majorana_pair_commute",
-        "lean4/KitaevChainImport.lean::KitaevChainImport.edgeAbsent",
-        "lean4/KitaevChainImport.lean::KitaevChainImport.edgeWitness",
-        "lean4/KitaevChainImport.lean::KitaevChainImport.insidePoint",
-        "lean4/KitaevChainImport.lean::KitaevChainImport.outsidePoint"
+        "fm/lean/ProofChecks/KitaevChainImport.lean::KitaevChainImport.edgeAbsent",
+        "fm/lean/ProofChecks/KitaevChainImport.lean::KitaevChainImport.edgeWitness",
+        "fm/lean/ProofChecks/KitaevChainImport.lean::KitaevChainImport.insidePoint",
+        "fm/lean/ProofChecks/KitaevChainImport.lean::KitaevChainImport.outsidePoint"
       ],
       "rust": [],
       "python": [],
@@ -3873,11 +3873,11 @@
       ],
       "parent_record": "TFQ-1162",
       "lean": [
-        "lean4/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_one",
-        "lean4/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_two",
-        "lean4/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_three",
-        "lean4/MajoranaOpenLindbladTransferEnvelope.lean::envelope_positive",
-        "lean4/MajoranaOpenLindbladTransferEnvelope.lean::defect_zero_below_envelope"
+        "fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_one",
+        "fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_two",
+        "fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean::envelope_at_three",
+        "fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean::envelope_positive",
+        "fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean::defect_zero_below_envelope"
       ],
       "rust": [],
       "python": [
@@ -4062,9 +4062,9 @@
       ],
       "parent_record": "TFQ-1163",
       "lean": [
-        "lean4/MajoranaOpenEvidenceAdequacy.lean::diff_is_zero_neg_one",
-        "lean4/MajoranaOpenEvidenceAdequacy.lean::first_coord_kernel",
-        "lean4/MajoranaOpenEvidenceAdequacy.lean::second_coord_separates"
+        "fm/lean/Math/LinearAlgebra/MajoranaOpenEvidenceAdequacy.lean::diff_is_zero_neg_one",
+        "fm/lean/Math/LinearAlgebra/MajoranaOpenEvidenceAdequacy.lean::first_coord_kernel",
+        "fm/lean/Math/LinearAlgebra/MajoranaOpenEvidenceAdequacy.lean::second_coord_separates"
       ],
       "rust": [],
       "python": [
@@ -4212,13 +4212,13 @@
       ],
       "parent_record": "TFQ-1184",
       "lean": [
-        "lean4/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_star",
-        "lean4/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_ac",
-        "lean4/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.generated_algebra",
-        "lean4/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.occupation_sq",
-        "lean4/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.localParity_pair",
-        "lean4/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.parity_action",
-        "lean4/MajoranaCliffordParity.lean::MajoranaCliffordParity.parity_superselection_not_forced"
+        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_star",
+        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_ac",
+        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.generated_algebra",
+        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.occupation_sq",
+        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.localParity_pair",
+        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.parity_action",
+        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.parity_superselection_not_forced"
       ],
       "rust": [],
       "python": [
@@ -4604,17 +4604,17 @@
       ],
       "parent_record": "TFQ-0091",
       "lean": [
-        "lean4/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.fsp_u1_wilson_action",
-        "lean4/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_gauge_invariant",
-        "lean4/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_nonneg",
-        "lean4/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.loopHolonomy_gaugeAct",
-        "lean4/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.holonomy_gaugeAct",
-        "lean4/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.linkOfAngle_gaugeAngle",
-        "lean4/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_linkOfAngle",
-        "lean4/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_eq_zero_iff",
-        "lean4/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_nonneg_needs_beta",
-        "lean4/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.hypercubicWilson_gauge_invariant",
-        "lean4/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.hypercubicWilson_nonneg"
+        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.fsp_u1_wilson_action",
+        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_gauge_invariant",
+        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_nonneg",
+        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.loopHolonomy_gaugeAct",
+        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.holonomy_gaugeAct",
+        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.linkOfAngle_gaugeAngle",
+        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_linkOfAngle",
+        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_eq_zero_iff",
+        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_nonneg_needs_beta",
+        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.hypercubicWilson_gauge_invariant",
+        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.hypercubicWilson_nonneg"
       ],
       "rust": [],
       "python": [],
@@ -4688,31 +4688,31 @@
       ],
       "parent_record": "TFQ-1196",
       "lean": [
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter0",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter1",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter2",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter3",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter4",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.mulNegI_eq_gMul",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.phaseProduct",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight00",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight10",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight20",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight30",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight01",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight11",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight21",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight31",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im01",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im11",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im21",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im31",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im11_ne",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im31_ne",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.re21",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.notPositive21",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.positive01",
-        "lean4/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.charge1PositiveOnlyAtZero"
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter0",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter1",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter2",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter3",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter4",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.mulNegI_eq_gMul",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.phaseProduct",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight00",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight10",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight20",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight30",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight01",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight11",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight21",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight31",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im01",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im11",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im21",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im31",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im11_ne",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im31_ne",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.re21",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.notPositive21",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.positive01",
+        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.charge1PositiveOnlyAtZero"
       ],
       "rust": [],
       "python": [
@@ -4750,14 +4750,14 @@
       ],
       "parent_record": "TFQ-1197",
       "lean": [
-        "lean4/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.hopping_covariant",
-        "lean4/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.det_transport",
-        "lean4/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.chiral_fixed_basis_det",
-        "lean4/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.schur_covariant",
-        "lean4/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.cs_chain_variation",
-        "lean4/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_three_cs",
-        "lean4/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_four_cs",
-        "lean4/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.phase_times_det_ne"
+        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.hopping_covariant",
+        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.det_transport",
+        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.chiral_fixed_basis_det",
+        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.schur_covariant",
+        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.cs_chain_variation",
+        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_three_cs",
+        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_four_cs",
+        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.phase_times_det_ne"
       ],
       "rust": [],
       "python": [
@@ -4797,22 +4797,22 @@
       ],
       "parent_record": "TFQ-1196",
       "lean": [
-        "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_center_blind",
-        "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_transpose_mul_self",
-        "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_eq_norm_cube",
-        "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_one",
-        "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_conj",
-        "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_im_zero",
-        "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_two_flavor_nonneg",
-        "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.chargeConj4_intertwines_gamma4d",
-        "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_intertwined",
-        "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_conj",
-        "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_im_zero",
-        "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.reality_not_positivity_witness",
-        "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew2_det_eq_pfaffian2_sq",
-        "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian2_sign_flip",
-        "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew4_det_eq_pfaffian4_sq",
-        "lean4/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian4_sign_flip"
+        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_center_blind",
+        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_transpose_mul_self",
+        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_eq_norm_cube",
+        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_one",
+        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_conj",
+        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_im_zero",
+        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_two_flavor_nonneg",
+        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.chargeConj4_intertwines_gamma4d",
+        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_intertwined",
+        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_conj",
+        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_im_zero",
+        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.reality_not_positivity_witness",
+        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew2_det_eq_pfaffian2_sq",
+        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian2_sign_flip",
+        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew4_det_eq_pfaffian4_sq",
+        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian4_sign_flip"
       ],
       "rust": [],
       "python": [
@@ -4841,7 +4841,7 @@
       "status": "IMPORTED_ASSUMPTION",
       "source_claimed_status": "PROVED_LEAN",
       "statement": "For lattice Dirac operators with chemical potential, gamma5 D(mu) gamma5 = D(-mu*)^dagger, hence det D(mu)^* = det D(-mu*); for real mu != 0 this relates D(mu) to D(-mu) only and det D(mu) is in general complex.",
-      "obligation": "Standard continuum/thermodynamic QCD chemical-potential sign-problem framework imported; lean4/FermionSignQcdChemicalPotentialDet.lean establishes the exact gamma_5-chemical-potential determinant conjugation identity (det D(mu))* = det D(-mu*), reality at mu = 0 and purely imaginary mu = i mu_I, the Hasenfratz-Karsch and Kogut-Susskind staggered operator identities, the explicit SU(3) clock link U = diag(i,i,-1) with Im Tr(U) = 2 != 0, the 6x6 chiral SU(3) determinant witness det D_SU3(2) = 63/8 - 27i and det D_SU3(1/2) = 63/8 + 27i, and the diagonal SU(2) reality contrast; lean4/FQCD/StrongCouplingAreaLaw.lean establishes the finite-lattice Matrix (Site x Color x WeylSpinIdx) chemical-potential wrapper D_W(z), the matrix intertwining identity Gamma_5 D_W(z) Gamma_5 = D_W(z^-1)^H, determinant conjugation det D_W(z^-1) = star (det D_W(z)), and phase-quenched determinant positivity det(D_W(z) D_W(z^-1)) = |det D_W(z)|^2 >= 0 (assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity); while dag/derivations/26_fsp/checks/fsp-qcd-chemical-potential-det.py checks 1D and 2D staggered SU(3) vs SU(2) lattices.",
+      "obligation": "Standard continuum/thermodynamic QCD chemical-potential sign-problem framework imported; fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean establishes the exact gamma_5-chemical-potential determinant conjugation identity (det D(mu))* = det D(-mu*), reality at mu = 0 and purely imaginary mu = i mu_I, the Hasenfratz-Karsch and Kogut-Susskind staggered operator identities, the explicit SU(3) clock link U = diag(i,i,-1) with Im Tr(U) = 2 != 0, the 6x6 chiral SU(3) determinant witness det D_SU3(2) = 63/8 - 27i and det D_SU3(1/2) = 63/8 + 27i, and the diagonal SU(2) reality contrast; fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean establishes the finite-lattice Matrix (Site x Color x WeylSpinIdx) chemical-potential wrapper D_W(z), the matrix intertwining identity Gamma_5 D_W(z) Gamma_5 = D_W(z^-1)^H, determinant conjugation det D_W(z^-1) = star (det D_W(z)), and phase-quenched determinant positivity det(D_W(z) D_W(z^-1)) = |det D_W(z)|^2 >= 0 (assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity); while dag/derivations/26_fsp/checks/fsp-qcd-chemical-potential-det.py checks 1D and 2D staggered SU(3) vs SU(2) lattices.",
       "imported_structure": [
         "lattice QCD with staggered quarks at chemical potential (standard)"
       ],
@@ -4850,26 +4850,26 @@
       ],
       "parent_record": "TFQ-1200",
       "lean": [
-        "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.det_conj_by_involution",
-        "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_mu_intertwine_det_conj",
-        "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_real_mu_det_conj",
-        "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_zero_mu_det_im_zero",
-        "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_imag_mu_det_im_zero",
-        "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.diracMu_gamma5_adjoint",
-        "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.diracMu_det_conj",
-        "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.staggeredDiracMu_gamma5_adjoint",
-        "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.staggeredDiracMu_det_conj",
-        "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_unitary",
-        "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_det",
-        "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_trace_im_ne_zero",
-        "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_gamma5_intertwine",
-        "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_two",
-        "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_half",
-        "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_complex_det_witness",
-        "lean4/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su2DiagLink_block_det_im_zero",
-        "lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_gamma5_intertwine",
-        "lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_det_inv_eq_star",
-        "lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity"
+        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.det_conj_by_involution",
+        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_mu_intertwine_det_conj",
+        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_real_mu_det_conj",
+        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_zero_mu_det_im_zero",
+        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_imag_mu_det_im_zero",
+        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.diracMu_gamma5_adjoint",
+        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.diracMu_det_conj",
+        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.staggeredDiracMu_gamma5_adjoint",
+        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.staggeredDiracMu_det_conj",
+        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_unitary",
+        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_det",
+        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_trace_im_ne_zero",
+        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_gamma5_intertwine",
+        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_two",
+        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_half",
+        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_complex_det_witness",
+        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su2DiagLink_block_det_im_zero",
+        "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_gamma5_intertwine",
+        "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_det_inv_eq_star",
+        "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity"
       ],
       "rust": [],
       "python": [
@@ -4882,7 +4882,7 @@
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md:516-528",
         "dag/derivations/independent/fsp-qcd-chemical-potential-det.md"
       ],
-      "audit": "Replaced missing NonAbelianGaugeSigns.lean::su3_chemical_potential_complex_determinant reference with lean4/FermionSignQcdChemicalPotentialDet.lean and dag/derivations/26_fsp/checks/fsp-qcd-chemical-potential-det.py.",
+      "audit": "Replaced missing NonAbelianGaugeSigns.lean::su3_chemical_potential_complex_determinant reference with fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean and dag/derivations/26_fsp/checks/fsp-qcd-chemical-potential-det.py.",
       "see_also": [],
       "uses": []
     },
@@ -4938,12 +4938,12 @@
       ],
       "parent_record": "TFQ-1201",
       "lean": [
-        "lean4/FermionSignImaginaryMuRealDet.lean::staggered_adjoint",
-        "lean4/FermionSignImaginaryMuRealDet.lean::det_real_of_involution",
-        "lean4/FermionSignImaginaryMuRealDet.lean::two_flavor_nonneg",
-        "lean4/FermionSignImaginaryMuRealDet.lean::staggered_det_pos",
-        "lean4/FermionSignImaginaryMuRealDet.lean::gamma_hermitian_negative",
-        "lean4/FermionSignImaginaryMuRealDet.lean::centerSum_periodic"
+        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::staggered_adjoint",
+        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::det_real_of_involution",
+        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::two_flavor_nonneg",
+        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::staggered_det_pos",
+        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::gamma_hermitian_negative",
+        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::centerSum_periodic"
       ],
       "rust": [],
       "python": [
@@ -4972,7 +4972,7 @@
       "status": "OPEN",
       "source_claimed_status": "PROVED_LEAN",
       "statement": "Claimed: a finite-lattice 2D N=1 Wess-Zumino model with supercharges obeying {Q_a, Q_b} = 2 delta_ab H, H >= 0 and exact boson-fermion pairing of nonzero levels; no such lattice construction exists in this checkout, and lattice discretizations generally keep at most a subalgebra exact.",
-      "obligation": "Full interacting 2D continuum/lattice super-Poincare restoration remains open; lean4/FermionSignLatticeWessZuminoSusy.lean establishes the exact Z_2-graded block supercharge algebra (Q(A)^2 = 0, {Q_a, Q_b} = 2 delta_ab H(A, A^dagger), [Gamma_F, H] = 0, [Q, H] = 0), quadratic-form nonnegativity of A^T A and A A^T, supertrace vanishing Tr(Gamma_F H) = 0, exact nonzero-energy boson-fermion eigenstate pairing, the explicit 2-site lattice Wess-Zumino block wz2SiteBlock, and the 3-site discrete cubic Leibniz defect witness (-2 != 0), while dag/derivations/26_fsp/checks/fsp-lattice-wess-zumino-susy.py checks 1D and rectangular lattice Wess-Zumino models.",
+      "obligation": "Full interacting 2D continuum/lattice super-Poincare restoration remains open; fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean establishes the exact Z_2-graded block supercharge algebra (Q(A)^2 = 0, {Q_a, Q_b} = 2 delta_ab H(A, A^dagger), [Gamma_F, H] = 0, [Q, H] = 0), quadratic-form nonnegativity of A^T A and A A^T, supertrace vanishing Tr(Gamma_F H) = 0, exact nonzero-energy boson-fermion eigenstate pairing, the explicit 2-site lattice Wess-Zumino block wz2SiteBlock, and the 3-site discrete cubic Leibniz defect witness (-2 != 0), while dag/derivations/26_fsp/checks/fsp-lattice-wess-zumino-susy.py checks 1D and rectangular lattice Wess-Zumino models.",
       "imported_structure": [],
       "parent_nodes": [
         "FSP-CAR-EXTERIOR-FOCK",
@@ -4980,32 +4980,32 @@
       ],
       "parent_record": "TFQ-1184",
       "lean": [
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermionParity_sq",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_sq_zero",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_sq_zero",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_anticommutes_parity",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_anticommutes_parity",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.susyHamiltonian_eq_fromBlocks",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.susyHamiltonian_commutes_parity",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_commutes_susyHamiltonian",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_commutes_susyHamiltonian",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge1_hermitian",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge2_hermitian",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge1_sq",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge2_sq",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge_anticomm",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_eq_sum_sq",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_nonneg",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermionBlock_quadForm_nonneg",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_eq_fermion_trace",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supertrace_susyHamiltonian_eq_zero",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_to_fermion_eigenstate",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermion_to_boson_eigenstate",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_partner_ne_zero",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.wz2SiteBlock_boson_eq_fermion",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.wz2SiteBlock_det",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.leibnizCubicDefect3_witness",
-        "lean4/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.brokenSupercharge_sq_ne_zero"
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermionParity_sq",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_sq_zero",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_sq_zero",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_anticommutes_parity",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_anticommutes_parity",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.susyHamiltonian_eq_fromBlocks",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.susyHamiltonian_commutes_parity",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_commutes_susyHamiltonian",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_commutes_susyHamiltonian",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge1_hermitian",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge2_hermitian",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge1_sq",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge2_sq",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge_anticomm",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_eq_sum_sq",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_nonneg",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermionBlock_quadForm_nonneg",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_eq_fermion_trace",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supertrace_susyHamiltonian_eq_zero",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_to_fermion_eigenstate",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermion_to_boson_eigenstate",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_partner_ne_zero",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.wz2SiteBlock_boson_eq_fermion",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.wz2SiteBlock_det",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.leibnizCubicDefect3_witness",
+        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.brokenSupercharge_sq_ne_zero"
       ],
       "rust": [],
       "python": [
@@ -5018,7 +5018,7 @@
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md:558-570",
         "dag/derivations/independent/fsp-lattice-wess-zumino-susy.md"
       ],
-      "audit": "Replaced missing NonAbelianGaugeSigns.lean::susy_supercharge_positive_hamiltonian and trivial regge_wdw_core.lean placeholders with lean4/FermionSignLatticeWessZuminoSusy.lean and dag/derivations/26_fsp/checks/fsp-lattice-wess-zumino-susy.py.",
+      "audit": "Replaced missing NonAbelianGaugeSigns.lean::susy_supercharge_positive_hamiltonian and trivial regge_wdw_core.lean placeholders with fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean and dag/derivations/26_fsp/checks/fsp-lattice-wess-zumino-susy.py.",
       "see_also": [],
       "uses": []
     },
@@ -5073,8 +5073,8 @@
       ],
       "parent_record": "TFQ-1204",
       "lean": [
-        "lean4/WittenPairing.lean::WittenPairing.paired_trace",
-        "lean4/WittenPairing.lean::WittenPairing.weight_independent"
+        "fm/lean/Math/MathematicalPhysics/WittenPairing.lean::WittenPairing.paired_trace",
+        "fm/lean/Math/MathematicalPhysics/WittenPairing.lean::WittenPairing.weight_independent"
       ],
       "rust": [],
       "python": [
@@ -5114,13 +5114,13 @@
       ],
       "parent_record": "TFQ-1186",
       "lean": [
-        "lean4/KitaevSectorBlock.lean::KitaevSectorBlock.flux_involution",
-        "lean4/KitaevSectorBlock.lean::KitaevSectorBlock.hopping_involution",
-        "lean4/KitaevSectorBlock.lean::KitaevSectorBlock.flux_commutes_hopping",
-        "lean4/KitaevSectorBlock.lean::KitaevSectorBlock.project_commutes_hopping",
-        "lean4/KitaevSectorBlock.lean::KitaevSectorBlock.sector_decomposition",
-        "lean4/KitaevSectorBlock.lean::KitaevSectorBlock.restricted_hopping",
-        "lean4/KitaevSectorBlock.lean::KitaevSectorBlock.sectors_distinct"
+        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.flux_involution",
+        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.hopping_involution",
+        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.flux_commutes_hopping",
+        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.project_commutes_hopping",
+        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.sector_decomposition",
+        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.restricted_hopping",
+        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.sectors_distinct"
       ],
       "rust": [],
       "python": [
@@ -5160,9 +5160,9 @@
       ],
       "parent_record": "TFQ-1207",
       "lean": [
-        "lean4/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.two_distinct_exchange_roots",
-        "lean4/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.monodromy_not_injective",
-        "lean4/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.roots_at_third_filling"
+        "fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.two_distinct_exchange_roots",
+        "fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.monodromy_not_injective",
+        "fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.roots_at_third_filling"
       ],
       "rust": [],
       "python": [
@@ -5237,12 +5237,12 @@
       ],
       "parent_record": "TFQ-1208",
       "lean": [
-        "lean4/BfCocycleObstruction.lean::BfCocycleObstruction.normalized_cocycle",
-        "lean4/BfCocycleObstruction.lean::BfCocycleObstruction.cocycle_identity",
-        "lean4/BfCocycleObstruction.lean::BfCocycleObstruction.normalized_coboundary_at_generator",
-        "lean4/BfCocycleObstruction.lean::BfCocycleObstruction.not_a_normalized_coboundary",
-        "lean4/BfCocycleObstruction.lean::BfCocycleObstruction.generator_sign_survives_rephasing",
-        "lean4/BfCocycleObstruction.lean::BfCocycleObstruction.no_normalized_rephasing_makes_all_signs_positive"
+        "fm/lean/Math/Algebra/BfCocycleObstruction.lean::BfCocycleObstruction.normalized_cocycle",
+        "fm/lean/Math/Algebra/BfCocycleObstruction.lean::BfCocycleObstruction.cocycle_identity",
+        "fm/lean/Math/Algebra/BfCocycleObstruction.lean::BfCocycleObstruction.normalized_coboundary_at_generator",
+        "fm/lean/Math/Algebra/BfCocycleObstruction.lean::BfCocycleObstruction.not_a_normalized_coboundary",
+        "fm/lean/Math/Algebra/BfCocycleObstruction.lean::BfCocycleObstruction.generator_sign_survives_rephasing",
+        "fm/lean/Math/Algebra/BfCocycleObstruction.lean::BfCocycleObstruction.no_normalized_rephasing_makes_all_signs_positive"
       ],
       "rust": [],
       "python": [
@@ -5280,13 +5280,13 @@
       ],
       "parent_record": "TFQ-1210",
       "lean": [
-        "lean4/SignedTriangleSwitching.lean::SignedTriangleSwitching.parity_invariant",
-        "lean4/SignedTriangleSwitching.lean::SignedTriangleSwitching.switching_normal_form",
-        "lean4/SignedTriangleSwitching.lean::SignedTriangleSwitching.positive_switching_iff",
-        "lean4/SignedTriangleSwitching.lean::SignedTriangleSwitching.negative_cycle_obstruction",
-        "lean4/SignedTriangleSwitching.lean::SignedTriangleSwitching.edge_product_is_cycle_sign",
-        "lean4/SignedTriangleSwitching.lean::SignedTriangleSwitching.explicit_negative_cycle",
-        "lean4/SignedTriangleSwitching.lean::SignedTriangleSwitching.balanced_negative_edges_are_removable"
+        "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean::SignedTriangleSwitching.parity_invariant",
+        "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean::SignedTriangleSwitching.switching_normal_form",
+        "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean::SignedTriangleSwitching.positive_switching_iff",
+        "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean::SignedTriangleSwitching.negative_cycle_obstruction",
+        "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean::SignedTriangleSwitching.edge_product_is_cycle_sign",
+        "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean::SignedTriangleSwitching.explicit_negative_cycle",
+        "fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean::SignedTriangleSwitching.balanced_negative_edges_are_removable"
       ],
       "rust": [],
       "python": [
@@ -5327,12 +5327,12 @@
       ],
       "parent_record": "TFQ-0549",
       "lean": [
-        "lean4/ReggeFiniteAction.lean::ReggeFiniteAction.deficit_expansion",
-        "lean4/ReggeFiniteAction.lean::ReggeFiniteAction.area_linearity",
-        "lean4/ReggeFiniteAction.lean::ReggeFiniteAction.flat_deficits_give_zero",
-        "lean4/ReggeFiniteAction.lean::ReggeFiniteAction.same_deficit_area_split",
-        "lean4/ReggeFiniteAction.lean::ReggeFiniteAction.zero_action_does_not_imply_flat",
-        "lean4/ReggeFiniteAction.lean::ReggeFiniteAction.declared_areas_change_action"
+        "fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean::ReggeFiniteAction.deficit_expansion",
+        "fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean::ReggeFiniteAction.area_linearity",
+        "fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean::ReggeFiniteAction.flat_deficits_give_zero",
+        "fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean::ReggeFiniteAction.same_deficit_area_split",
+        "fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean::ReggeFiniteAction.zero_action_does_not_imply_flat",
+        "fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean::ReggeFiniteAction.declared_areas_change_action"
       ],
       "rust": [],
       "python": [
@@ -5371,15 +5371,15 @@
       ],
       "parent_record": "TFQ-1212",
       "lean": [
-        "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.constraint_symmetric",
-        "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.kernel_characterization",
-        "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.projector_idempotent",
-        "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.projected_vector_satisfies_constraint",
-        "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.projector_fixes_exactly_kernel",
-        "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.projection_residual_orthogonal_to_kernel",
-        "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.nontrivial_kernel",
-        "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.constraint_is_indefinite",
-        "lean4/ConstraintKernelProjector.lean::ConstraintKernelProjector.constraint_is_not_projector"
+        "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.constraint_symmetric",
+        "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.kernel_characterization",
+        "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.projector_idempotent",
+        "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.projected_vector_satisfies_constraint",
+        "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.projector_fixes_exactly_kernel",
+        "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.projection_residual_orthogonal_to_kernel",
+        "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.nontrivial_kernel",
+        "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.constraint_is_indefinite",
+        "fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean::ConstraintKernelProjector.constraint_is_not_projector"
       ],
       "rust": [],
       "python": [
@@ -5420,21 +5420,21 @@
       ],
       "parent_record": "TFQ-0397",
       "lean": [
-        "lean4/FiniteGroupPachner.lean::FiniteGroupPachner.face_is_in_a_facet",
-        "lean4/FiniteGroupPachner.lean::FiniteGroupPachner.local_facets_have_five_vertices",
-        "lean4/FiniteGroupPachner.lean::FiniteGroupPachner.facet_counts",
-        "lean4/FiniteGroupPachner.lean::FiniteGroupPachner.one_boundary_skeleton",
-        "lean4/FiniteGroupPachner.lean::FiniteGroupPachner.two_boundary_skeleton",
-        "lean4/FiniteGroupPachner.lean::FiniteGroupPachner.three_boundary_skeleton",
-        "lean4/FiniteGroupPachner.lean::FiniteGroupPachner.nonflat_boundary_has_no_extension",
-        "lean4/FiniteGroupPachner.lean::FiniteGroupPachner.oneFillingEquiv",
-        "lean4/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_one_five",
-        "lean4/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_two_four",
-        "lean4/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_three_three",
-        "lean4/FiniteGroupPachner.lean::FiniteGroupPachner.glued_one_five",
-        "lean4/FiniteGroupPachner.lean::FiniteGroupPachner.glued_two_four",
-        "lean4/FiniteGroupPachner.lean::FiniteGroupPachner.glued_three_three",
-        "lean4/FiniteGroupPachner.lean::FiniteGroupPachner.unnormalized_one_five_iff"
+        "fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.face_is_in_a_facet",
+        "fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.local_facets_have_five_vertices",
+        "fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.facet_counts",
+        "fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.one_boundary_skeleton",
+        "fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.two_boundary_skeleton",
+        "fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.three_boundary_skeleton",
+        "fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.nonflat_boundary_has_no_extension",
+        "fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.oneFillingEquiv",
+        "fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_one_five",
+        "fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_two_four",
+        "fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_three_three",
+        "fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.glued_one_five",
+        "fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.glued_two_four",
+        "fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.glued_three_three",
+        "fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.unnormalized_one_five_iff"
       ],
       "rust": [],
       "python": [
@@ -5600,18 +5600,18 @@
       ],
       "parent_record": "TFQ-1218",
       "lean": [
-        "lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_preserves_relative_order",
-        "lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_exchange_impossible",
-        "lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.discrete_ivt_zero",
-        "lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_lineon_exchange_collision_obstruction",
-        "lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_lineon_worldline_permutation_sign_trivial",
-        "lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.nonabelian_hinge_commutator_curvature_obstruction",
-        "lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.decoupled_foliated_lineon_sign_free",
-        "lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.y_junction_collision_free_exchange_exists",
-        "lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.y_junction_exchange_induces_negative_sign",
-        "lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.foliated_lineon_axis_conservation_forbids_branch_exchange",
-        "lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.anticommuting_mat2x2_commutator_trace_neg_two",
-        "lean4/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.noncommuting_su2_positive_commutator_trace_counterexample"
+        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_preserves_relative_order",
+        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_exchange_impossible",
+        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.discrete_ivt_zero",
+        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_lineon_exchange_collision_obstruction",
+        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_lineon_worldline_permutation_sign_trivial",
+        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.nonabelian_hinge_commutator_curvature_obstruction",
+        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.decoupled_foliated_lineon_sign_free",
+        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.y_junction_collision_free_exchange_exists",
+        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.y_junction_exchange_induces_negative_sign",
+        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.foliated_lineon_axis_conservation_forbids_branch_exchange",
+        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.anticommuting_mat2x2_commutator_trace_neg_two",
+        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.noncommuting_su2_positive_commutator_trace_counterexample"
       ],
       "rust": [
         "code/rust/src/fsp/foliated_fracton_lineon.rs",
@@ -5626,7 +5626,7 @@
         "atlas/archive/papers/core/fsp/the_problem_of_the_fermion_sign_claim_ledger.md:34-34",
         "dag/derivations/26_fsp/checks/check_tfq_1219_fsp_hinge_lineon_sign_claim.py"
       ],
-      "audit": "Formally proved in Lean 4 (lean4/FoliatedFracton2Gauge.lean) with zero sorry and standard axioms only: 1D collision-avoiding paths preserve relative ordering and forbid exchange without collision, while intersecting anticommuting 2x2 Pauli holonomies (AB = -BA) yield commutator trace -2 (contrasted with non-commuting SU(2) counterexamples with positive trace 14/25) and 3-prong multi-hinge Y-junctions admit a 6-step collision-free exchange unless hinge-axis conservation holds. Reference implementation and test suite verified in Python (code/python/src/fsp/foliated_fracton_2gauge_defects.py) and Rust (code/rust/src/fsp/foliated_fracton_lineon.rs), plus standalone check script (dag/derivations/26_fsp/checks/check_tfq_1219_fsp_hinge_lineon_sign_claim.py).",
+      "audit": "Formally proved in Lean 4 (fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean) with zero sorry and standard axioms only: 1D collision-avoiding paths preserve relative ordering and forbid exchange without collision, while intersecting anticommuting 2x2 Pauli holonomies (AB = -BA) yield commutator trace -2 (contrasted with non-commuting SU(2) counterexamples with positive trace 14/25) and 3-prong multi-hinge Y-junctions admit a 6-step collision-free exchange unless hinge-axis conservation holds. Reference implementation and test suite verified in Python (code/python/src/fsp/foliated_fracton_2gauge_defects.py) and Rust (code/rust/src/fsp/foliated_fracton_lineon.rs), plus standalone check script (dag/derivations/26_fsp/checks/check_tfq_1219_fsp_hinge_lineon_sign_claim.py).",
       "see_also": [],
       "uses": []
     },
@@ -5900,7 +5900,7 @@
       ],
       "parent_record": "TFQ-1225",
       "lean": [
-        "lean4/MasterClassification.lean::fourierDitaMatrix_isCH6"
+        "fm/lean/Studies/MasterClassification.lean::fourierDitaMatrix_isCH6"
       ],
       "rust": [],
       "python": [],
@@ -5936,7 +5936,7 @@
       ],
       "parent_record": "TFQ-1225",
       "lean": [
-        "lean4/MasterClassification.lean::haagerupMatrix_isCH6"
+        "fm/lean/Studies/MasterClassification.lean::haagerupMatrix_isCH6"
       ],
       "rust": [],
       "python": [],
@@ -5976,7 +5976,7 @@
         "lean4/SzollosiTwoCirculant.lean::normalized_unitary",
         "lean4/SzollosiTwoCirculant.lean::normalized_entry_modulus",
         "lean4/SzollosiTwoCirculant.lean::parameter_covers_intersection",
-        "lean4/MasterClassification.lean::szollosiMatrix_isCH6"
+        "fm/lean/Studies/MasterClassification.lean::szollosiMatrix_isCH6"
       ],
       "rust": [],
       "python": [],
@@ -6014,7 +6014,7 @@
       ],
       "parent_record": "TFQ-1225",
       "lean": [
-        "lean4/MasterClassification.lean::karlssonMatrix_isCH6"
+        "fm/lean/Studies/MasterClassification.lean::karlssonMatrix_isCH6"
       ],
       "rust": [],
       "python": [],
@@ -6050,7 +6050,7 @@
       ],
       "parent_record": "TFQ-1225",
       "lean": [
-        "lean4/MasterClassification.lean::taoMatrix_isCH6"
+        "fm/lean/Studies/MasterClassification.lean::taoMatrix_isCH6"
       ],
       "rust": [],
       "python": [],
@@ -6466,7 +6466,7 @@
         "atlas/archive/papers/core/mub6/mub6_change_log.md:22-30",
         "atlas/archive/papers/core/mub6/mub6_global_proof_atlas.md:1-24"
       ],
-      "audit": "lean4/MasterClassification.lean::singular_segre_stengle_identity is an identity in Q[a,b,c,d] on a declared slice in which the CHM equations do not enter.",
+      "audit": "fm/lean/Studies/MasterClassification.lean::singular_segre_stengle_identity is an identity in Q[a,b,c,d] on a declared slice in which the CHM equations do not enter.",
       "see_also": [],
       "uses": []
     },
@@ -6788,7 +6788,7 @@
         "atlas/archive/papers/core/mub6/mub6_claim_ledger.md:18-20",
         "atlas/archive/papers/core/mub6/mub6.md:485-534"
       ],
-      "audit": "lean4/MasterClassification.lean::full_moduli_variety_classification_of_five_branch and master_five_branch_non_extension take the branch realization and per-branch exclusions as hypotheses.",
+      "audit": "fm/lean/Studies/MasterClassification.lean::full_moduli_variety_classification_of_five_branch and master_five_branch_non_extension take the branch realization and per-branch exclusions as hypotheses.",
       "see_also": [],
       "uses": []
     },
@@ -7378,8 +7378,8 @@
       ],
       "parent_record": "TFQ-1225",
       "lean": [
-        "lean4/MasterClassification.lean::corner_routing_classification",
-        "lean4/MasterClassification.lean::dephase_and_route_corner"
+        "fm/lean/Studies/MasterClassification.lean::corner_routing_classification",
+        "fm/lean/Studies/MasterClassification.lean::dephase_and_route_corner"
       ],
       "rust": [],
       "python": [],
@@ -7955,10 +7955,10 @@
       ],
       "parent_record": "TFQ-0486",
       "lean": [
-        "lean4/GenesisComputation.lean::first_separation_replay",
-        "lean4/GenesisComputation.lean::first_separation_pairwise",
-        "lean4/GenesisComputation.lean::firstSeparationHistory",
-        "lean4/GenesisComputation.lean::Mark2.toDatum_bijective"
+        "fm/lean/Studies/GenesisComputation.lean::first_separation_replay",
+        "fm/lean/Studies/GenesisComputation.lean::first_separation_pairwise",
+        "fm/lean/Studies/GenesisComputation.lean::firstSeparationHistory",
+        "fm/lean/Studies/GenesisComputation.lean::Mark2.toDatum_bijective"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::replay_e",
@@ -8001,11 +8001,11 @@
       ],
       "parent_record": "TFQ-1283",
       "lean": [
-        "lean4/GenesisComputation.lean::canonicalRegime_pairwise",
-        "lean4/GenesisComputation.lean::canonicalRegime_four_pairwise_decide",
-        "lean4/GenesisComputation.lean::two_marks_without_forms_collapsed",
-        "lean4/GenesisComputation.lean::unarySep_iff",
-        "lean4/GenesisComputation.lean::pairwiseSeparated_iff"
+        "fm/lean/Studies/GenesisComputation.lean::canonicalRegime_pairwise",
+        "fm/lean/Studies/GenesisComputation.lean::canonicalRegime_four_pairwise_decide",
+        "fm/lean/Studies/GenesisComputation.lean::two_marks_without_forms_collapsed",
+        "fm/lean/Studies/GenesisComputation.lean::unarySep_iff",
+        "fm/lean/Studies/GenesisComputation.lean::pairwiseSeparated_iff"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::pairwise_separated",
@@ -8016,7 +8016,7 @@
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:56-66",
-        "lean4/GenesisComputation.lean:214-232"
+        "fm/lean/Studies/GenesisComputation.lean:214-232"
       ],
       "audit": "canonicalRegime_pairwise is a theorem for all n by cases on which of two distinct marks has index below n-1; canonicalRegime_four_pairwise_decide and two_marks_without_forms_collapsed are decide on closed terms; the Decidable instances come from unarySep_iff.",
       "see_also": [
@@ -8045,8 +8045,8 @@
       ],
       "parent_record": "TFQ-1283",
       "lean": [
-        "lean4/GenesisComputation.lean::separated_marks_not_collapsed",
-        "lean4/GenesisComputation.lean::IdentityConvention"
+        "fm/lean/Studies/GenesisComputation.lean::separated_marks_not_collapsed",
+        "fm/lean/Studies/GenesisComputation.lean::IdentityConvention"
       ],
       "rust": [],
       "python": [],
@@ -8079,12 +8079,12 @@
       ],
       "parent_record": "TFQ-1284",
       "lean": [
-        "lean4/GenesisComputation.lean::Step",
-        "lean4/GenesisComputation.lean::Reach",
-        "lean4/GenesisComputation.lean::Ctx.plug",
-        "lean4/GenesisComputation.lean::step_iff_plug",
-        "lean4/GenesisComputation.lean::Step.context",
-        "lean4/GenesisComputation.lean::Reach.context"
+        "fm/lean/Studies/GenesisComputation.lean::Step",
+        "fm/lean/Studies/GenesisComputation.lean::Reach",
+        "fm/lean/Studies/GenesisComputation.lean::Ctx.plug",
+        "fm/lean/Studies/GenesisComputation.lean::step_iff_plug",
+        "fm/lean/Studies/GenesisComputation.lean::Step.context",
+        "fm/lean/Studies/GenesisComputation.lean::Reach.context"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::Srs",
@@ -8094,7 +8094,7 @@
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:68-74",
-        "lean4/GenesisComputation.lean:267-271"
+        "fm/lean/Studies/GenesisComputation.lean:267-271"
       ],
       "audit": "Step is an existential over the context (u,v) and the rule; Ctx.plug is u ++ w ++ v; step_iff_plug is the equivalence with the plug form; Step.context adds an outer context.",
       "see_also": [],
@@ -8119,11 +8119,11 @@
       ],
       "parent_record": "TFQ-1286",
       "lean": [
-        "lean4/GenesisComputation.lean::Step.map",
-        "lean4/GenesisComputation.lean::Reach.map",
-        "lean4/GenesisComputation.lean::Reach.of_map",
-        "lean4/GenesisComputation.lean::Step.exists_of_map",
-        "lean4/GenesisComputation.lean::Reach.exists_of_map"
+        "fm/lean/Studies/GenesisComputation.lean::Step.map",
+        "fm/lean/Studies/GenesisComputation.lean::Reach.map",
+        "fm/lean/Studies/GenesisComputation.lean::Reach.of_map",
+        "fm/lean/Studies/GenesisComputation.lean::Step.exists_of_map",
+        "fm/lean/Studies/GenesisComputation.lean::Reach.exists_of_map"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::map_marks",
@@ -8135,7 +8135,7 @@
       ],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:68-74",
-        "lean4/GenesisComputation.lean:308-348"
+        "fm/lean/Studies/GenesisComputation.lean:308-348"
       ],
       "audit": "Step.map and Reach.map are by induction on the reach; Step.exists_of_map shows a step from a renamed word lands in the image, which is what Reach.of_map needs when the map is not onto.",
       "see_also": [
@@ -8162,11 +8162,11 @@
       ],
       "parent_record": "TFQ-1286",
       "lean": [
-        "lean4/GenesisComputation.lean::oneHole_iff_split",
-        "lean4/GenesisComputation.lean::ofSplit_injective",
-        "lean4/GenesisComputation.lean::plug1_ofSplit",
-        "lean4/GenesisComputation.lean::holes_ofSplit",
-        "lean4/GenesisComputation.lean::plug1_ofSplit_eq_plug"
+        "fm/lean/Studies/GenesisComputation.lean::oneHole_iff_split",
+        "fm/lean/Studies/GenesisComputation.lean::ofSplit_injective",
+        "fm/lean/Studies/GenesisComputation.lean::plug1_ofSplit",
+        "fm/lean/Studies/GenesisComputation.lean::holes_ofSplit",
+        "fm/lean/Studies/GenesisComputation.lean::plug1_ofSplit_eq_plug"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::contexts",
@@ -8178,7 +8178,7 @@
       ],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:68-74",
-        "lean4/GenesisComputation.lean:402-432"
+        "fm/lean/Studies/GenesisComputation.lean:402-432"
       ],
       "audit": "oneHole_iff_split is an iff by induction on the slot list; ofSplit_injective is by induction on the left part; plug1_ofSplit is a simp computation.",
       "see_also": [],
@@ -8203,9 +8203,9 @@
       ],
       "parent_record": "TFQ-1288",
       "lean": [
-        "lean4/GenesisComputation.lean::genesis_context_count_n2_a3",
-        "lean4/GenesisComputation.lean::genesis_one_hole_count_n2_a3",
-        "lean4/GenesisComputation.lean::allCtxs"
+        "fm/lean/Studies/GenesisComputation.lean::genesis_context_count_n2_a3",
+        "fm/lean/Studies/GenesisComputation.lean::genesis_one_hole_count_n2_a3",
+        "fm/lean/Studies/GenesisComputation.lean::allCtxs"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::context_count_formula_and_one_hole_splits"
@@ -8214,7 +8214,7 @@
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:68-74",
-        "lean4/GenesisComputation.lean:446-458"
+        "fm/lean/Studies/GenesisComputation.lean:446-458"
       ],
       "audit": "The two Lean theorems are decide on closed lists produced by allCtxs; the Rust and Python checks enumerate all slot tuples independently.",
       "see_also": [],
@@ -8239,11 +8239,11 @@
       ],
       "parent_record": "TFQ-1287",
       "lean": [
-        "lean4/ComputationC2Step3NotWordStep.lean::addTermWordStep",
-        "lean4/ComputationC2Step3NotWordStep.lean::addAssertionWordStep",
-        "lean4/ComputationC2Step3NotWordStep.lean::identifyWordStep",
-        "lean4/ComputationC2Step3NotWordStep.lean::merge01SendsBothToZero",
-        "lean4/ComputationC2Step3NotWordStep.lean::merge01FixesOther"
+        "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::addTermWordStep",
+        "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::addAssertionWordStep",
+        "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::identifyWordStep",
+        "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::merge01SendsBothToZero",
+        "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::merge01FixesOther"
       ],
       "rust": [],
       "python": [],
@@ -8279,12 +8279,12 @@
       ],
       "parent_record": "TFQ-1286",
       "lean": [
-        "lean4/GenesisComputation.lean::reachB_iff",
-        "lean4/GenesisComputation.lean::decideReachB_iff",
-        "lean4/GenesisComputation.lean::card_wordsLE",
-        "lean4/GenesisComputation.lean::mem_succList",
-        "lean4/GenesisComputation.lean::reachSet_card_le",
-        "lean4/GenesisComputation.lean::rtg_iff_mem_reachN_card"
+        "fm/lean/Studies/GenesisComputation.lean::reachB_iff",
+        "fm/lean/Studies/GenesisComputation.lean::decideReachB_iff",
+        "fm/lean/Studies/GenesisComputation.lean::card_wordsLE",
+        "fm/lean/Studies/GenesisComputation.lean::mem_succList",
+        "fm/lean/Studies/GenesisComputation.lean::reachSet_card_le",
+        "fm/lean/Studies/GenesisComputation.lean::rtg_iff_mem_reachN_card"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::reach_set_bounded",
@@ -8296,7 +8296,7 @@
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:78-90",
-        "lean4/GenesisComputation.lean:678-708"
+        "fm/lean/Studies/GenesisComputation.lean:678-708"
       ],
       "audit": "reachB_iff identifies ReachB with membership in reachSet = reachN with card(wordsLE) rounds, using the stabilisation argument reachN_grow and reachN_card_stable; card_wordsLE is a recurrence 1 + k * card.",
       "see_also": [],
@@ -8320,13 +8320,13 @@
       ],
       "parent_record": "TFQ-1291",
       "lean": [
-        "lean4/GenesisComputation.lean::verdict_reachable_sound",
-        "lean4/GenesisComputation.lean::verdict_unreachable_sound",
-        "lean4/GenesisComputation.lean::verdict_boundExceeded_witness",
-        "lean4/GenesisComputation.lean::closed_reach",
-        "lean4/GenesisComputation.lean::reach_iff_reachB_of_closed",
-        "lean4/GenesisComputation.lean::Reach.exists_bound",
-        "lean4/GenesisComputation.lean::ReachB.reach"
+        "fm/lean/Studies/GenesisComputation.lean::verdict_reachable_sound",
+        "fm/lean/Studies/GenesisComputation.lean::verdict_unreachable_sound",
+        "fm/lean/Studies/GenesisComputation.lean::verdict_boundExceeded_witness",
+        "fm/lean/Studies/GenesisComputation.lean::closed_reach",
+        "fm/lean/Studies/GenesisComputation.lean::reach_iff_reachB_of_closed",
+        "fm/lean/Studies/GenesisComputation.lean::Reach.exists_bound",
+        "fm/lean/Studies/GenesisComputation.lean::ReachB.reach"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::Verdict",
@@ -8337,7 +8337,7 @@
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:78-90",
-        "lean4/GenesisComputation.lean:783-843"
+        "fm/lean/Studies/GenesisComputation.lean:783-843"
       ],
       "audit": "verdict_unreachable_sound uses closed_reach, which keeps every reached word inside reachSet when no step leaves the bound; Reach.exists_bound takes the maximum length along a path.",
       "see_also": [
@@ -8366,10 +8366,10 @@
       ],
       "parent_record": "TFQ-1291",
       "lean": [
-        "lean4/GenesisComputation.lean::unarySep_iff",
-        "lean4/GenesisComputation.lean::pairwiseSeparated_iff",
-        "lean4/GenesisComputation.lean::two_marks_without_forms_collapsed",
-        "lean4/GenesisContextDecision.lean::GenesisContextDecision.collapseTest_correct"
+        "fm/lean/Studies/GenesisComputation.lean::unarySep_iff",
+        "fm/lean/Studies/GenesisComputation.lean::pairwiseSeparated_iff",
+        "fm/lean/Studies/GenesisComputation.lean::two_marks_without_forms_collapsed",
+        "fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.collapseTest_correct"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::unary_sep",
@@ -8379,7 +8379,7 @@
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:88-88",
-        "lean4/GenesisComputation.lean:127-155"
+        "fm/lean/Studies/GenesisComputation.lean:127-155"
       ],
       "audit": "The original unary instances remain scoped to unary forms. The campaign module supplies the full finite slot-context decision and quotient-count theorems, while the larger bundled target remains open.",
       "see_also": [
@@ -8406,12 +8406,12 @@
       ],
       "parent_record": "TFQ-1292",
       "lean": [
-        "lean4/GenesisCompTM.lean::runner_unbounded",
-        "lean4/GenesisCompTM.lean::runner_step",
-        "lean4/GenesisCompTM.lean::runner_not_closed",
-        "lean4/GenesisCompTM.lean::runner_unboundedSupply",
-        "lean4/GenesisComputation.lean::not_closed_of_unbounded",
-        "lean4/GenesisComputation.lean::closed_bounds_reach"
+        "fm/lean/Studies/GenesisCompTM.lean::runner_unbounded",
+        "fm/lean/Studies/GenesisCompTM.lean::runner_step",
+        "fm/lean/Studies/GenesisCompTM.lean::runner_not_closed",
+        "fm/lean/Studies/GenesisCompTM.lean::runner_unboundedSupply",
+        "fm/lean/Studies/GenesisComputation.lean::not_closed_of_unbounded",
+        "fm/lean/Studies/GenesisComputation.lean::closed_bounds_reach"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::right_runner",
@@ -8421,7 +8421,7 @@
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:90-90",
-        "lean4/GenesisCompTM.lean:448-468"
+        "fm/lean/Studies/GenesisCompTM.lean:448-468"
       ],
       "audit": "runner_step applies the right-end rule once per step so runnerWord n goes to runnerWord (n+1) with length n+4; not_closed_of_unbounded applies closed_reach at a bound below the reached length.",
       "see_also": [],
@@ -8446,14 +8446,14 @@
       ],
       "parent_record": "TFQ-1294",
       "lean": [
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.reach_eq",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.reaches_self",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.start_in",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.empty_in",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.long_len",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.long_out",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.not_long",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.not_empty"
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.reach_eq",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.reaches_self",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.start_in",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.empty_in",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.long_len",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.long_out",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.not_long",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.not_empty"
       ],
       "rust": [],
       "python": [],
@@ -8484,10 +8484,10 @@
       ],
       "parent_record": "TFQ-1283",
       "lean": [
-        "lean4/GenesisComputation.lean::replay_admitDatum_replicate",
-        "lean4/GenesisComputation.lean::genesis_unbounded_admission",
-        "lean4/GenesisComputation.lean::stepE_data_mono",
-        "lean4/GenesisComputation.lean::stepE"
+        "fm/lean/Studies/GenesisComputation.lean::replay_admitDatum_replicate",
+        "fm/lean/Studies/GenesisComputation.lean::genesis_unbounded_admission",
+        "fm/lean/Studies/GenesisComputation.lean::stepE_data_mono",
+        "fm/lean/Studies/GenesisComputation.lean::stepE"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::step_e",
@@ -8497,7 +8497,7 @@
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:92-99",
-        "lean4/GenesisComputation.lean:861-889"
+        "fm/lean/Studies/GenesisComputation.lean:861-889"
       ],
       "audit": "replay_admitDatum_replicate is by induction on k using that replayE of a cons is the bind of stepE; stepE_data_mono is a case split on the six event kinds.",
       "see_also": [],
@@ -8526,8 +8526,8 @@
       ],
       "parent_record": "TFQ-1296",
       "lean": [
-        "lean4/GenesisComputation.lean::UnboundedSupply",
-        "lean4/GenesisComputation.lean::not_closed_of_unbounded"
+        "fm/lean/Studies/GenesisComputation.lean::UnboundedSupply",
+        "fm/lean/Studies/GenesisComputation.lean::not_closed_of_unbounded"
       ],
       "rust": [],
       "python": [],
@@ -8563,14 +8563,14 @@
       ],
       "parent_record": "TFQ-1297",
       "lean": [
-        "lean4/GenesisComputation.lean::supply_growth"
+        "fm/lean/Studies/GenesisComputation.lean::supply_growth"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:92-99",
-        "lean4/GenesisComputation.lean:883-893"
+        "fm/lean/Studies/GenesisComputation.lean:883-893"
       ],
       "audit": "supply_growth is an omega argument per round and an induction on n; it uses the three hypotheses on d, s and b and no Genesis definition.",
       "see_also": [
@@ -8599,13 +8599,13 @@
       ],
       "parent_record": "TFQ-1286",
       "lean": [
-        "lean4/GenesisCompTM.lean::step_fwd",
-        "lean4/GenesisCompTM.lean::step_bwd",
-        "lean4/GenesisCompTM.lean::rep_exists",
-        "lean4/GenesisCompTM.lean::rep_unique",
-        "lean4/GenesisCompTM.lean::Rules",
-        "lean4/GenesisCompTM.lean::cfgWord",
-        "lean4/GenesisCompTM.lean::split_st"
+        "fm/lean/Studies/GenesisCompTM.lean::step_fwd",
+        "fm/lean/Studies/GenesisCompTM.lean::step_bwd",
+        "fm/lean/Studies/GenesisCompTM.lean::rep_exists",
+        "fm/lean/Studies/GenesisCompTM.lean::rep_unique",
+        "fm/lean/Studies/GenesisCompTM.lean::Rules",
+        "fm/lean/Studies/GenesisCompTM.lean::cfgWord",
+        "fm/lean/Studies/GenesisCompTM.lean::split_st"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::rules_of",
@@ -8618,7 +8618,7 @@
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:101-112",
-        "lean4/GenesisCompTM.lean:213-373"
+        "fm/lean/Studies/GenesisCompTM.lean:213-373"
       ],
       "audit": "step_fwd splits on the transition and on whether the relevant tape side is empty; step_bwd locates the redex at the unique state mark with split_st and reads the neighbours; rep_unique decodes by the same split.",
       "see_also": [
@@ -8645,18 +8645,18 @@
       ],
       "parent_record": "TFQ-1299",
       "lean": [
-        "lean4/GenesisCompTM.lean::reaches_fwd",
-        "lean4/GenesisCompTM.lean::reach_bwd",
-        "lean4/GenesisCompTM.lean::halts_iff",
-        "lean4/GenesisCompTM.lean::Halts",
-        "lean4/GenesisCompTM.lean::Irreducible"
+        "fm/lean/Studies/GenesisCompTM.lean::reaches_fwd",
+        "fm/lean/Studies/GenesisCompTM.lean::reach_bwd",
+        "fm/lean/Studies/GenesisCompTM.lean::halts_iff",
+        "fm/lean/Studies/GenesisCompTM.lean::Halts",
+        "fm/lean/Studies/GenesisCompTM.lean::Irreducible"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:101-112",
-        "lean4/GenesisCompTM.lean:390-440"
+        "fm/lean/Studies/GenesisCompTM.lean:390-440"
       ],
       "audit": "reaches_fwd and reach_bwd are inductions on the closure using step_fwd and step_bwd; halts_iff uses that an irreducible represented word has no machine step.",
       "see_also": [
@@ -8684,18 +8684,18 @@
       ],
       "parent_record": "TFQ-1299",
       "lean": [
-        "lean4/GenesisCompTM.lean::card_sym",
-        "lean4/GenesisCompTM.lean::ruleList",
-        "lean4/GenesisCompTM.lean::mem_ruleList",
-        "lean4/GenesisCompTM.lean::reach_ruleList_iff",
-        "lean4/GenesisComputation.lean::canonicalRegime_pairwise"
+        "fm/lean/Studies/GenesisCompTM.lean::card_sym",
+        "fm/lean/Studies/GenesisCompTM.lean::ruleList",
+        "fm/lean/Studies/GenesisCompTM.lean::mem_ruleList",
+        "fm/lean/Studies/GenesisCompTM.lean::reach_ruleList_iff",
+        "fm/lean/Studies/GenesisComputation.lean::canonicalRegime_pairwise"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:101-112",
-        "lean4/GenesisCompTM.lean:489-525"
+        "fm/lean/Studies/GenesisCompTM.lean:489-525"
       ],
       "audit": "card_sym is the cardinality of a sum type; mem_ruleList shows ruleList M contains exactly the pairs of Rules M by case analysis on the transition.",
       "see_also": [],
@@ -8719,7 +8719,7 @@
       ],
       "parent_record": "TFQ-1300",
       "lean": [
-        "lean4/GenesisCompTM.lean::writeOne_halts"
+        "fm/lean/Studies/GenesisCompTM.lean::writeOne_halts"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::busy_beaver_2",
@@ -8762,17 +8762,17 @@
       ],
       "parent_record": "TFQ-1300",
       "lean": [
-        "lean4/GenesisCompUniv.lean::univFun_partrec",
-        "lean4/GenesisCompUniv.lean::universal_code",
-        "lean4/GenesisCompUniv.lean::univCode_exists",
-        "lean4/GenesisCompUniv.lean::univCode_eval"
+        "fm/lean/Studies/GenesisCompUniv.lean::univFun_partrec",
+        "fm/lean/Studies/GenesisCompUniv.lean::universal_code",
+        "fm/lean/Studies/GenesisCompUniv.lean::univCode_exists",
+        "fm/lean/Studies/GenesisCompUniv.lean::univCode_eval"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:114-127",
-        "lean4/GenesisCompUniv.lean:62-76"
+        "fm/lean/Studies/GenesisCompUniv.lean:62-76"
       ],
       "audit": "universal_code applies exists_code to the partial recursive function m -> eval (ofNat (unpair m).1) (unpair m).2, whose partial recursiveness is eval_part composed with computable projections.",
       "see_also": [],
@@ -8798,14 +8798,14 @@
       ],
       "parent_record": "TFQ-1303",
       "lean": [
-        "lean4/GenesisCompUniv.lean::tm2_computes_eval"
+        "fm/lean/Studies/GenesisCompUniv.lean::tm2_computes_eval"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:114-127",
-        "lean4/GenesisCompUniv.lean:149-157"
+        "fm/lean/Studies/GenesisCompUniv.lean:149-157"
       ],
       "audit": "tm2_computes_eval rewrites with Mathlib tr_eval, univCode_eval and univFun_apply.",
       "see_also": [],
@@ -8834,18 +8834,18 @@
       ],
       "parent_record": "TFQ-1304",
       "lean": [
-        "lean4/GenesisCompUniv.lean::dom_chain",
-        "lean4/GenesisCompUniv.lean::halts_iff_dom",
-        "lean4/GenesisCompUniv.lean::halts_iff_eval_dom",
-        "lean4/GenesisCompUniv.lean::trCfg_init_gen",
-        "lean4/GenesisCompUniv.lean::initCfg0"
+        "fm/lean/Studies/GenesisCompUniv.lean::dom_chain",
+        "fm/lean/Studies/GenesisCompUniv.lean::halts_iff_dom",
+        "fm/lean/Studies/GenesisCompUniv.lean::halts_iff_eval_dom",
+        "fm/lean/Studies/GenesisCompUniv.lean::trCfg_init_gen",
+        "fm/lean/Studies/GenesisCompUniv.lean::initCfg0"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:114-127",
-        "lean4/GenesisCompUniv.lean:157-187"
+        "fm/lean/Studies/GenesisCompUniv.lean:157-187"
       ],
       "audit": "dom_chain composes tr_eval_dom along the TM1 to TM0 and TM2 to TM1 relations with the TM2 evaluation; trCfg_init_gen supplies the TrCfg relation at an arbitrary starting label.",
       "see_also": [],
@@ -8871,19 +8871,19 @@
       ],
       "parent_record": "TFQ-1305",
       "lean": [
-        "lean4/GenesisCompUniv.lean::used_marks_finite",
-        "lean4/GenesisCompUniv.lean::used_state_marks_finite",
-        "lean4/GenesisCompUniv.lean::card_G1",
-        "lean4/GenesisCompUniv.lean::step_closed",
-        "lean4/GenesisCompUniv.lean::init_mem",
-        "lean4/GenesisCompUniv.lean::markSet"
+        "fm/lean/Studies/GenesisCompUniv.lean::used_marks_finite",
+        "fm/lean/Studies/GenesisCompUniv.lean::used_state_marks_finite",
+        "fm/lean/Studies/GenesisCompUniv.lean::card_G1",
+        "fm/lean/Studies/GenesisCompUniv.lean::step_closed",
+        "fm/lean/Studies/GenesisCompUniv.lean::init_mem",
+        "fm/lean/Studies/GenesisCompUniv.lean::markSet"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:114-127",
-        "lean4/GenesisCompUniv.lean:250-262"
+        "fm/lean/Studies/GenesisCompUniv.lean:250-262"
       ],
       "audit": "step_closed derives closure of S0 under the machine from the composite tr_supports; used_marks_finite combines it with reach_bwd and the shape of cfgWord; card_G1 is a cardinality computation.",
       "see_also": [],
@@ -8907,9 +8907,9 @@
       ],
       "parent_record": "TFQ-1305",
       "lean": [
-        "lean4/ComputationC6Tm0OutputFormOpen.lean::writeHaltFromBlank",
-        "lean4/ComputationC6Tm0OutputFormOpen.lean::evalConstReturns",
-        "lean4/ComputationC6Tm0OutputFormOpen.lean::constAgrees"
+        "fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean::writeHaltFromBlank",
+        "fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean::evalConstReturns",
+        "fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean::constAgrees"
       ],
       "rust": [],
       "python": [],
@@ -8944,14 +8944,14 @@
       ],
       "parent_record": "TFQ-1305",
       "lean": [
-        "lean4/GenesisCompUniv.lean::halting_not_computable"
+        "fm/lean/Studies/GenesisCompUniv.lean::halting_not_computable"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:129-134",
-        "lean4/GenesisCompUniv.lean:189-197"
+        "fm/lean/Studies/GenesisCompUniv.lean:189-197"
       ],
       "audit": "halting_not_computable turns a decider for the predicate into a decider for (eval c n).Dom with ComputablePred.of_eq and halts_iff_eval_dom.",
       "see_also": [
@@ -8980,19 +8980,19 @@
       ],
       "parent_record": "TFQ-1308",
       "lean": [
-        "lean4/GenesisCompUniv.lean::reach_irreducible_iff",
-        "lean4/GenesisCompUniv.lean::reach_irreducible_not_computable",
-        "lean4/GenesisCompUniv.lean::nfReach_iff",
-        "lean4/GenesisCompUniv.lean::nfReach_not_computable",
-        "lean4/GenesisCompUniv.lean::startWord_rep"
+        "fm/lean/Studies/GenesisCompUniv.lean::reach_irreducible_iff",
+        "fm/lean/Studies/GenesisCompUniv.lean::reach_irreducible_not_computable",
+        "fm/lean/Studies/GenesisCompUniv.lean::nfReach_iff",
+        "fm/lean/Studies/GenesisCompUniv.lean::nfReach_not_computable",
+        "fm/lean/Studies/GenesisCompUniv.lean::startWord_rep"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:129-134",
-        "lean4/GenesisCompUniv.lean:207-221",
-        "lean4/GenesisCompUniv.lean:315-329"
+        "fm/lean/Studies/GenesisCompUniv.lean:207-221",
+        "fm/lean/Studies/GenesisCompUniv.lean:315-329"
       ],
       "audit": "reach_irreducible_iff and nfReach_iff combine halts_iff of C5 with the TM0 halting equivalence; the non-computability then follows from the halting problem as in COMP-C7a.",
       "see_also": [
@@ -9025,16 +9025,16 @@
       ],
       "parent_record": "TFQ-1309",
       "lean": [
-        "lean4/GenesisCompUniv.lean::reach_problem_not_computable",
-        "lean4/ComputationC7EncodedInstanceReduction.lean::ComputationC7EncodedInstanceReduction.encoded_instance_reduction"
+        "fm/lean/Studies/GenesisCompUniv.lean::reach_problem_not_computable",
+        "fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean::ComputationC7EncodedInstanceReduction.encoded_instance_reduction"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:129-134",
-        "lean4/GenesisCompUniv.lean:329-339",
-        "lean4/ComputationC7EncodedInstanceReduction.lean:13-17"
+        "fm/lean/Studies/GenesisCompUniv.lean:329-339",
+        "fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean:13-17"
       ],
       "audit": "encoded_instance_reduction has the same type as reach_problem_not_computable. Each takes a Primcodable instance on Sym G1 (TM1to0.Λ' M1) and Computable startWord, and the conclusion is that the word predicate for Rules M0 is not ComputablePred. Printed axioms are propext, Classical.choice, and Quot.sound. The antecedent is a hypothesis of that implication. Review retains CONDITIONAL status because the named operational antecedents have not been constructed; the replay certifies the implication only.",
       "see_also": [],
@@ -9058,8 +9058,8 @@
       ],
       "parent_record": "TFQ-1309",
       "lean": [
-        "lean4/ComputationC7FixedTargetOpen.lean::eraseOneToFixed",
-        "lean4/ComputationC7FixedTargetOpen.lean::eraseTwoToFixed"
+        "fm/lean/ProofChecks/ComputationC7FixedTargetOpen.lean::eraseOneToFixed",
+        "fm/lean/ProofChecks/ComputationC7FixedTargetOpen.lean::eraseTwoToFixed"
       ],
       "rust": [],
       "python": [],
@@ -9092,12 +9092,12 @@
       ],
       "parent_record": "TFQ-1284",
       "lean": [
-        "lean4/GenesisComputation.lean::decode_encode",
-        "lean4/GenesisComputation.lean::encodeWord_injective",
-        "lean4/GenesisComputation.lean::encodeMarks_injective",
-        "lean4/GenesisComputation.lean::encodeMarks_append",
-        "lean4/GenesisComputation.lean::decodeMarks_encodeMarks",
-        "lean4/GenesisComputation.lean::bits_injective"
+        "fm/lean/Studies/GenesisComputation.lean::decode_encode",
+        "fm/lean/Studies/GenesisComputation.lean::encodeWord_injective",
+        "fm/lean/Studies/GenesisComputation.lean::encodeMarks_injective",
+        "fm/lean/Studies/GenesisComputation.lean::encodeMarks_append",
+        "fm/lean/Studies/GenesisComputation.lean::decodeMarks_encodeMarks",
+        "fm/lean/Studies/GenesisComputation.lean::bits_injective"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::encode_binary",
@@ -9109,7 +9109,7 @@
       "external_witnesses": [],
       "sources": [
         "dag/derivations/29_computation/genesis_to_universal_computation.md:136-141",
-        "lean4/GenesisComputation.lean:1022-1030"
+        "fm/lean/Studies/GenesisComputation.lean:1022-1030"
       ],
       "audit": "bits_injective compares testBit on indices below 2^k; dec1_enc recovers the letter by search over finRange; decodeFuel_encode is induction on the word.",
       "see_also": [
@@ -9137,8 +9137,8 @@
       ],
       "parent_record": "TFQ-1312",
       "lean": [
-        "lean4/ComputationC8MinimalityFence.lean::oneWordThenBlank",
-        "lean4/ComputationC8MinimalityFence.lean::blankDiffersFromMarks"
+        "fm/lean/ProofChecks/ComputationC8MinimalityFence.lean::oneWordThenBlank",
+        "fm/lean/ProofChecks/ComputationC8MinimalityFence.lean::blankDiffersFromMarks"
       ],
       "rust": [],
       "python": [],
@@ -9214,9 +9214,9 @@
       ],
       "parent_record": "TFQ-1314",
       "lean": [
-        "lean4/QcRepairQueue.lean::backlog",
-        "lean4/QcRepairQueue.lean::drift",
-        "lean4/QcConcatenation.lean::pairCount"
+        "fm/lean/Math/Computation/QcRepairQueue.lean::backlog",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::drift",
+        "fm/lean/Math/Computation/QcConcatenation.lean::pairCount"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::backlog",
@@ -9258,12 +9258,12 @@
       ],
       "parent_record": "TFQ-1315",
       "lean": [
-        "lean4/QcRepairQueue.lean::backlog_bounded_iff",
-        "lean4/QcRepairQueue.lean::no_bounded_backlog_if_unit_gain",
-        "lean4/QcRepairQueue.lean::fresh_supply_threshold",
-        "lean4/QcRepairQueue.lean::no_supply_linear_growth",
-        "lean4/QcRepairQueue.lean::backlog_linear",
-        "lean4/QcRepairQueue.lean::backlog_le_initial"
+        "fm/lean/Math/Computation/QcRepairQueue.lean::backlog_bounded_iff",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::no_bounded_backlog_if_unit_gain",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::fresh_supply_threshold",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::no_supply_linear_growth",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::backlog_linear",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::backlog_le_initial"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::backlog",
@@ -9304,10 +9304,10 @@
       ],
       "parent_record": "TFQ-1315",
       "lean": [
-        "lean4/QcConcatenation.lean::lin_not_goesToZero",
-        "lean4/QcConcatenation.lean::lin_closed",
-        "lean4/QcConcatenation.lean::pairCount_mono",
-        "lean4/QcConcatenation.lean::threshold_decreases_with_repair"
+        "fm/lean/Math/Computation/QcConcatenation.lean::lin_not_goesToZero",
+        "fm/lean/Math/Computation/QcConcatenation.lean::lin_closed",
+        "fm/lean/Math/Computation/QcConcatenation.lean::pairCount_mono",
+        "fm/lean/Math/Computation/QcConcatenation.lean::threshold_decreases_with_repair"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::linear_level",
@@ -9346,15 +9346,15 @@
       ],
       "parent_record": "TFQ-0269",
       "lean": [
-        "lean4/ThresholdTheoremImport.lean::t_spec",
-        "lean4/ThresholdTheoremImport.lean::step_zero",
-        "lean4/ThresholdTheoremImport.lean::step_one",
-        "lean4/ThresholdTheoremImport.lean::step_two",
-        "lean4/ThresholdTheoremImport.lean::step_eight",
-        "lean4/ThresholdTheoremImport.lean::orbit_three",
-        "lean4/ThresholdTheoremImport.lean::mul_eight",
-        "lean4/ThresholdTheoremImport.lean::scale_zero",
-        "lean4/ThresholdTheoremImport.lean::scale_one"
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::t_spec",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::step_zero",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::step_one",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::step_two",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::step_eight",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::orbit_three",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::mul_eight",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::scale_zero",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::scale_one"
       ],
       "rust": [],
       "python": [
@@ -9390,15 +9390,15 @@
       ],
       "parent_record": "TFQ-1315",
       "lean": [
-        "lean4/QcConcatenation.lean::conc_closed",
-        "lean4/QcConcatenation.lean::conc_eq_div",
-        "lean4/QcConcatenation.lean::threshold_trichotomy",
-        "lean4/QcConcatenation.lean::goesToZero_iff_below_threshold",
-        "lean4/QcConcatenation.lean::sub_bound",
-        "lean4/QcConcatenation.lean::sub_half_bound",
-        "lean4/QcConcatenation.lean::super_bound",
-        "lean4/QcConcatenation.lean::super_diverges",
-        "lean4/QcConcatenation.lean::fixed_point"
+        "fm/lean/Math/Computation/QcConcatenation.lean::conc_closed",
+        "fm/lean/Math/Computation/QcConcatenation.lean::conc_eq_div",
+        "fm/lean/Math/Computation/QcConcatenation.lean::threshold_trichotomy",
+        "fm/lean/Math/Computation/QcConcatenation.lean::goesToZero_iff_below_threshold",
+        "fm/lean/Math/Computation/QcConcatenation.lean::sub_bound",
+        "fm/lean/Math/Computation/QcConcatenation.lean::sub_half_bound",
+        "fm/lean/Math/Computation/QcConcatenation.lean::super_bound",
+        "fm/lean/Math/Computation/QcConcatenation.lean::super_diverges",
+        "fm/lean/Math/Computation/QcConcatenation.lean::fixed_point"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::conc",
@@ -9443,19 +9443,19 @@
       ],
       "parent_record": "TFQ-1319",
       "lean": [
-        "lean4/QcConcatenation.lean::concv_eq_amp",
-        "lean4/QcConcatenation.lean::threshold_region_iff",
-        "lean4/QcConcatenation.lean::region_empty_iff",
-        "lean4/QcConcatenation.lean::ampBounded_of_bounded",
-        "lean4/QcConcatenation.lean::bounded_overhead_goesToZero",
-        "lean4/QcConcatenation.lean::ampBounded_of_geom",
-        "lean4/QcConcatenation.lean::ampBounded_poly",
-        "lean4/QcConcatenation.lean::ampBounded_of_sizes",
-        "lean4/QcConcatenation.lean::blockExp_le",
-        "lean4/QcConcatenation.lean::dexp_not_ampBounded",
-        "lean4/QcConcatenation.lean::dexp_region_empty",
-        "lean4/QcConcatenation.lean::sizes_not_ampBounded",
-        "lean4/QcConcatenation.lean::amp_dexp_sq"
+        "fm/lean/Math/Computation/QcConcatenation.lean::concv_eq_amp",
+        "fm/lean/Math/Computation/QcConcatenation.lean::threshold_region_iff",
+        "fm/lean/Math/Computation/QcConcatenation.lean::region_empty_iff",
+        "fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_of_bounded",
+        "fm/lean/Math/Computation/QcConcatenation.lean::bounded_overhead_goesToZero",
+        "fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_of_geom",
+        "fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_poly",
+        "fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_of_sizes",
+        "fm/lean/Math/Computation/QcConcatenation.lean::blockExp_le",
+        "fm/lean/Math/Computation/QcConcatenation.lean::dexp_not_ampBounded",
+        "fm/lean/Math/Computation/QcConcatenation.lean::dexp_region_empty",
+        "fm/lean/Math/Computation/QcConcatenation.lean::sizes_not_ampBounded",
+        "fm/lean/Math/Computation/QcConcatenation.lean::amp_dexp_sq"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::amp",
@@ -9508,25 +9508,25 @@
       ],
       "parent_record": "TFQ-0269",
       "lean": [
-        "lean4/NoisyReversibleLimitsImport.lean::u_zero",
-        "lean4/NoisyReversibleLimitsImport.lean::v_zero",
-        "lean4/NoisyReversibleLimitsImport.lean::w_zero",
-        "lean4/NoisyReversibleLimitsImport.lean::u_step",
-        "lean4/NoisyReversibleLimitsImport.lean::v_step",
-        "lean4/NoisyReversibleLimitsImport.lean::w_step",
-        "lean4/NoisyReversibleLimitsImport.lean::u1",
-        "lean4/NoisyReversibleLimitsImport.lean::v1",
-        "lean4/NoisyReversibleLimitsImport.lean::u2",
-        "lean4/NoisyReversibleLimitsImport.lean::v2",
-        "lean4/NoisyReversibleLimitsImport.lean::u3",
-        "lean4/NoisyReversibleLimitsImport.lean::v3",
-        "lean4/NoisyReversibleLimitsImport.lean::below1",
-        "lean4/NoisyReversibleLimitsImport.lean::below2",
-        "lean4/NoisyReversibleLimitsImport.lean::below3",
-        "lean4/NoisyReversibleLimitsImport.lean::w0_u",
-        "lean4/NoisyReversibleLimitsImport.lean::w1",
-        "lean4/NoisyReversibleLimitsImport.lean::w2",
-        "lean4/NoisyReversibleLimitsImport.lean::w3"
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::u_zero",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::v_zero",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w_zero",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::u_step",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::v_step",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w_step",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::u1",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::v1",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::u2",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::v2",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::u3",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::v3",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::below1",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::below2",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::below3",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w0_u",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w1",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w2",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w3"
       ],
       "rust": [],
       "python": [
@@ -9562,16 +9562,16 @@
       ],
       "parent_record": "TFQ-1315",
       "lean": [
-        "lean4/QcEntropySink.lean::tn",
-        "lean4/QcEntropySink.lean::tn_smul",
-        "lean4/QcEntropySink.lean::tn_conj",
-        "lean4/QcEntropySink.lean::pairingSet_bddAbove",
-        "lean4/QcEntropySink.lean::depol_dist",
-        "lean4/QcEntropySink.lean::noisyStep_dist",
-        "lean4/QcEntropySink.lean::run_dist",
-        "lean4/QcEntropySink.lean::run_dist_le",
-        "lean4/QcEntropySink.lean::decay_le_inv",
-        "lean4/QcEntropySink.lean::decay_below"
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::tn",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::tn_smul",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::tn_conj",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::pairingSet_bddAbove",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::depol_dist",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::noisyStep_dist",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::run_dist",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::run_dist_le",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::decay_le_inv",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::decay_below"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::decay_le_inv_holds",
@@ -9616,11 +9616,11 @@
       ],
       "parent_record": "TFQ-1322",
       "lean": [
-        "lean4/QcEntropySink.lean::sqDist_runB",
-        "lean4/QcEntropySink.lean::sqDist_runB_le",
-        "lean4/QcEntropySink.lean::sqDist_stepB",
-        "lean4/QcEntropySink.lean::rot_dot",
-        "lean4/QcEntropySink.lean::blochMat_sq"
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::sqDist_runB",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::sqDist_runB_le",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::sqDist_stepB",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::rot_dot",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::blochMat_sq"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::bloch_step",
@@ -9670,13 +9670,13 @@
       ],
       "parent_record": "TFQ-1320",
       "lean": [
-        "lean4/QcSelfObstruction.lean::conditional_viability",
-        "lean4/QcSelfObstruction.lean::conditional_viability_explicit",
-        "lean4/QcSelfObstruction.lean::conditional_viability_instance",
-        "lean4/QcSelfObstruction.lean::level_error_le",
-        "lean4/QcSelfObstruction.lean::explicit_level",
-        "lean4/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_nonneg_initial",
-        "lean4/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_explicit_level"
+        "fm/lean/Studies/QcSelfObstruction.lean::conditional_viability",
+        "fm/lean/Studies/QcSelfObstruction.lean::conditional_viability_explicit",
+        "fm/lean/Studies/QcSelfObstruction.lean::conditional_viability_instance",
+        "fm/lean/Studies/QcSelfObstruction.lean::level_error_le",
+        "fm/lean/Studies/QcSelfObstruction.lean::explicit_level",
+        "fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_nonneg_initial",
+        "fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_explicit_level"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::viability_report",
@@ -9690,7 +9690,7 @@
       "sources": [
         "dag/derivations/29_computation/quantum_computation_self_obstruction.md:123-136",
         "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt:51-55",
-        "lean4/NoisyComputationViabilityCertificate.lean:9-35"
+        "fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean:9-35"
       ],
       "audit": "viability_nonneg_initial is conditional_viability with nonnegative initial backlog q0. viability_explicit_level applies conditional_viability_explicit after that backlog predicate holds, when max(C,1)*p(0) <= 1/2. Printed axioms are propext, Classical.choice, and Quot.sound. A negative initial backlog is outside the narrowed statement. Review retains CONDITIONAL status because the named operational antecedents have not been constructed; the replay certifies the implication only.",
       "see_also": [
@@ -9716,11 +9716,11 @@
       ],
       "parent_record": "TFQ-1324",
       "lean": [
-        "lean4/QcSelfObstruction.lean::model_viable_iff",
-        "lean4/QcSelfObstruction.lean::not_viable_without_supply",
-        "lean4/QcSelfObstruction.lean::not_viable_unit_gain",
-        "lean4/QcSelfObstruction.lean::not_viable_dexp_profile",
-        "lean4/QcSelfObstruction.lean::level_error_ge"
+        "fm/lean/Studies/QcSelfObstruction.lean::model_viable_iff",
+        "fm/lean/Studies/QcSelfObstruction.lean::not_viable_without_supply",
+        "fm/lean/Studies/QcSelfObstruction.lean::not_viable_unit_gain",
+        "fm/lean/Studies/QcSelfObstruction.lean::not_viable_dexp_profile",
+        "fm/lean/Studies/QcSelfObstruction.lean::level_error_ge"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::viability_report"
@@ -9791,8 +9791,8 @@
       ],
       "parent_record": "TFQ-1322",
       "lean": [
-        "lean4/QcRepairQueue.lean::rounds_le_budget",
-        "lean4/QcRepairQueue.lean::budget_exhausted"
+        "fm/lean/Math/Computation/QcRepairQueue.lean::rounds_le_budget",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::budget_exhausted"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::rounds_upper_bound"
@@ -10057,8 +10057,8 @@
       ],
       "parent_record": "TFQ-1332",
       "lean": [
-        "lean4/ComputabilityDtm2InputRequestPlanned.lean::oneRequestEncoding",
-        "lean4/ComputabilityDtm2InputRequestPlanned.lean::zeroHeadDiffersFromHeader"
+        "fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean::oneRequestEncoding",
+        "fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean::zeroHeadDiffersFromHeader"
       ],
       "rust": [],
       "python": [],
@@ -10217,18 +10217,18 @@
       ],
       "parent_record": "TFQ-1336",
       "lean": [
-        "lean4/ComputabilityRiceTheoremImport.lean::beh00",
-        "lean4/ComputabilityRiceTheoremImport.lean::beh01",
-        "lean4/ComputabilityRiceTheoremImport.lean::beh10",
-        "lean4/ComputabilityRiceTheoremImport.lean::beh11",
-        "lean4/ComputabilityRiceTheoremImport.lean::beh20",
-        "lean4/ComputabilityRiceTheoremImport.lean::beh21",
-        "lean4/ComputabilityRiceTheoremImport.lean::id0",
-        "lean4/ComputabilityRiceTheoremImport.lean::id1",
-        "lean4/ComputabilityRiceTheoremImport.lean::id2",
-        "lean4/ComputabilityRiceTheoremImport.lean::z0",
-        "lean4/ComputabilityRiceTheoremImport.lean::z1",
-        "lean4/ComputabilityRiceTheoremImport.lean::z2"
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh00",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh01",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh10",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh11",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh20",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh21",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::id0",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::id1",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::id2",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::z0",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::z1",
+        "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::z2"
       ],
       "rust": [],
       "python": [
@@ -10344,14 +10344,14 @@
       ],
       "parent_record": "TFQ-0390",
       "lean": [
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Machine",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Rule",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Configuration",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.StepResult",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.lookup",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.isDeclaredHalt"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Machine",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Rule",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Configuration",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.StepResult",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.lookup",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.isDeclaredHalt"
       ],
       "rust": [],
       "python": [],
@@ -10359,13 +10359,13 @@
         "external:the recovered source folder named in atlas/archive/papers/foundations/authorization_incompleteness/evidence/README.md (original path C:/.ana/coda_university/coda_research/authorization_an_incompleteness_theory)"
       ],
       "sources": [
-        "lean4/AuthIncompleteness/DirectTM.lean:44-50",
-        "lean4/AuthIncompleteness/DirectTM.lean:57-60",
-        "lean4/AuthIncompleteness/DirectTM.lean:64-66",
-        "lean4/AuthIncompleteness/DirectTM.lean:70-74",
-        "lean4/AuthIncompleteness/DirectTM.lean:91-92",
-        "lean4/AuthIncompleteness/DirectTM.lean:120-126",
-        "lean4/AuthIncompleteness/DirectTM.lean:130-140",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:44-50",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:57-60",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:64-66",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:70-74",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:91-92",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:120-126",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:130-140",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:84-84"
       ],
       "audit": "These are plain Lean structures and total functions; no Mathlib import. Rows with state equal to the halt state are never fired because the halt test comes first. The tape is an arbitrary function Int to symbol, so configurations include tapes with infinitely many marks; Mathlib's TM0 tape has finite support. Duplicate rows are allowed and resolved by list order. The definitions are faithful to a deterministic two-symbol Turing-style machine with a stay move, but no theorem relates them to any computability notion.",
@@ -10394,15 +10394,15 @@
       ],
       "parent_record": "TFQ-1340",
       "lean": [
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
-        "lean4/AuthIncompleteness/DirectTM.lean:206-214",
-        "lean4/AuthIncompleteness/DirectTM.lean:218-227"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:206-214",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:218-227"
       ],
       "audit": "Both theorems unfold the definitions: halted is by construction the halt-state test, so they check the evaluator's internal consistency. The #print axioms report lists propext only (from simp); no Classical.choice.",
       "see_also": [],
@@ -10427,21 +10427,21 @@
       ],
       "parent_record": "TFQ-1340",
       "lean": [
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_writes_mark",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_reaches_declared_halt",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck",
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_writes_mark",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_reaches_declared_halt",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
-        "lean4/AuthIncompleteness/DirectTM.lean:230-233",
-        "lean4/AuthIncompleteness/DirectTM.lean:236-239",
-        "lean4/AuthIncompleteness/DirectTM.lean:256-258",
-        "lean4/AuthIncompleteness/DirectTM.lean:243-245",
-        "lean4/AuthIncompleteness/DirectTM.lean:249-252"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:230-233",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:236-239",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:256-258",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:243-245",
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:249-252"
       ],
       "audit": "Each declaration is rfl on a fixed machine, so the kernel evaluates the fixture. Nothing here generalizes beyond the three machines.",
       "see_also": [
@@ -10468,21 +10468,21 @@
       ],
       "parent_record": "TFQ-1340",
       "lean": [
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeMachine",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRules",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRule"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeMachine",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRules",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRule"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
-        "lean4/AuthIncompleteness/TokenCode.lean:65-67",
-        "lean4/AuthIncompleteness/TokenCode.lean:70-72",
-        "lean4/AuthIncompleteness/TokenCode.lean:76-92",
-        "lean4/AuthIncompleteness/TokenCode.lean:96-97",
-        "lean4/AuthIncompleteness/TokenCode.lean:100-105"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:65-67",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:70-72",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:76-92",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:96-97",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:100-105"
       ],
       "audit": "A list of naturals is not a single natural, so this is not a Goedel numbering; Mathlib's Nat.Partrec.Code encoding is not used. The grammar is a tiny parser with a fixed-width frame.",
       "see_also": [],
@@ -10506,19 +10506,19 @@
       ],
       "parent_record": "TFQ-1343",
       "lean": [
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeTapeSymbol_encodeTapeSymbol",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMove_encodeMove"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeTapeSymbol_encodeTapeSymbol",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMove_encodeMove"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
-        "lean4/AuthIncompleteness/TokenCode.lean:108-110",
-        "lean4/AuthIncompleteness/TokenCode.lean:113-115",
-        "lean4/AuthIncompleteness/TokenCode.lean:118-127",
-        "lean4/AuthIncompleteness/TokenCode.lean:131-135"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:108-110",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:113-115",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:118-127",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:131-135"
       ],
       "audit": "Structural induction on the rule list with simp; the tag lemmas print no axioms and the rule-list and machine lemmas print propext.",
       "see_also": [
@@ -10545,19 +10545,19 @@
       ],
       "parent_record": "TFQ-1343",
       "lean": [
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected",
-        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
-        "lean4/AuthIncompleteness/TokenCode.lean:138-140",
-        "lean4/AuthIncompleteness/TokenCode.lean:143-145",
-        "lean4/AuthIncompleteness/TokenCode.lean:148-150",
-        "lean4/AuthIncompleteness/TokenCode.lean:153-155"
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:138-140",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:143-145",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:148-150",
+        "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean:153-155"
       ],
       "audit": "Each is rfl on a concrete list. The source manifest records mutation sensitivity for three of these parser branches; that mutation run is not re-executed here.",
       "see_also": [],
@@ -10581,17 +10581,17 @@
       ],
       "parent_record": "TFQ-0556",
       "lean": [
-        "lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_splits_validity",
-        "lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_blocks_authorization",
-        "lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.complete_receipt_decides_toy_contract"
+        "fm/lean/Authorization/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_splits_validity",
+        "fm/lean/Authorization/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_blocks_authorization",
+        "fm/lean/Authorization/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.complete_receipt_decides_toy_contract"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
-        "lean4/AuthIncompleteness/Core.lean:78-82",
-        "lean4/AuthIncompleteness/Core.lean:86-90",
-        "lean4/AuthIncompleteness/Core.lean:97-100",
+        "fm/lean/Authorization/AuthIncompleteness/Core.lean:78-82",
+        "fm/lean/Authorization/AuthIncompleteness/Core.lean:86-90",
+        "fm/lean/Authorization/AuthIncompleteness/Core.lean:97-100",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:78-78"
       ],
       "audit": "Direct instance of total_authorization_requires_adequacy with witnesses false and true; axiom-free.",
@@ -10616,12 +10616,12 @@
       ],
       "parent_record": "TFQ-0497",
       "lean": [
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.Decides",
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider",
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ValidityReduction",
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ClosedUnderReduction",
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider",
-        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer"
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.Decides",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ValidityReduction",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ClosedUnderReduction",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer"
       ],
       "rust": [],
       "python": [],
@@ -10629,12 +10629,12 @@
         "external:Mathlib ComputablePred.halting_problem and ComputablePred.rice (Mathlib.Computability.Halting), the natural instance, not used by the recovered files"
       ],
       "sources": [
-        "lean4/AuthIncompleteness/GlobalLift.lean:35-37",
-        "lean4/AuthIncompleteness/GlobalLift.lean:41-43",
-        "lean4/AuthIncompleteness/GlobalLift.lean:47-50",
-        "lean4/AuthIncompleteness/GlobalLift.lean:54-60",
-        "lean4/AuthIncompleteness/GlobalLift.lean:64-81",
-        "lean4/AuthIncompleteness/GlobalLift.lean:86-97"
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:35-37",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:41-43",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:47-50",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:54-60",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:64-81",
+        "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean:86-97"
       ],
       "audit": "Pure logic over predicates and Bool functions; no Mathlib import. If the allowed class is all Bool functions, every predicate has a classical decider and the premise is false, so the theorem has content only for a restricted class such as computable functions. That instantiation (Mathlib's ManyOneReducible and ComputablePred) is the missing step and is not done in the recovered files. Axiom-free.",
       "see_also": [
@@ -10662,10 +10662,10 @@
       ],
       "parent_record": "TFQ-1347",
       "lean": [
-        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_has_no_computable_decider",
-        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.computable_closed_under_computable_reduction",
-        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.no_computable_authorizer_of_computable_reduction",
-        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_transport_instance"
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_has_no_computable_decider",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.computable_closed_under_computable_reduction",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.no_computable_authorizer_of_computable_reduction",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_transport_instance"
       ],
       "rust": [],
       "python": [],
@@ -10673,10 +10673,10 @@
         "external:Mathlib.Computability.Halting ComputablePred.halting_problem and ComputablePred.computable_iff"
       ],
       "sources": [
-        "lean4/AuthIncompleteness/MathlibBridge.lean:32-39",
-        "lean4/AuthIncompleteness/MathlibBridge.lean:42-47",
-        "lean4/AuthIncompleteness/MathlibBridge.lean:51-57",
-        "lean4/AuthIncompleteness/MathlibBridge.lean:66-69",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean:32-39",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean:42-47",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean:51-57",
+        "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean:66-69",
         "atlas/archive/papers/foundations/authorization_incompleteness/FORMAL_RECOVERY_NOTES.md:85-91"
       ],
       "audit": "Written during recovery, not recovered: compiled with lean v4.35.0 against the Mathlib v4.35.0 build, exit 0 and no warning, but it is not a lakefile root, so the repository build does not replay it. Axioms are propext, Classical.choice and Quot.sound, all from Mathlib's computability library. The first theorem restates ComputablePred.halting_problem through ComputablePred.computable_iff. The binding manifest does not list this declaration; the claim of PROVED_LEAN is the recovery notes (FORMAL_RECOVERY_NOTES.md:85-91), which record it as new and compiled outside lake.",
@@ -10704,17 +10704,17 @@
       ],
       "parent_record": "TFQ-1347",
       "lean": [
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_true_iff",
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete",
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_true_iff",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
-        "lean4/AuthIncompleteness/Terminal.lean:80-84",
-        "lean4/AuthIncompleteness/Terminal.lean:88-101",
-        "lean4/AuthIncompleteness/Terminal.lean:106-116"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean:80-84",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean:88-101",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean:106-116"
       ],
       "audit": "The conclusion False is derived from NoTotalDecider by exhibiting the acceptance bit; it is the contrapositive of a definition unfolding. These print propext. Conditional on supplied premises, not a Rice theorem.",
       "see_also": [],
@@ -10738,15 +10738,15 @@
       ],
       "parent_record": "TFQ-1349",
       "lean": [
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete",
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
-        "lean4/AuthIncompleteness/Terminal.lean:120-132",
-        "lean4/AuthIncompleteness/Terminal.lean:139-151"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean:120-132",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean:139-151"
       ],
       "audit": "Case analysis on the three terminals; the first theorem is axiom-free and the second prints propext. Conditional on the supplied no-decider premise.",
       "see_also": [
@@ -10773,17 +10773,17 @@
       ],
       "parent_record": "TFQ-1350",
       "lean": [
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible",
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize",
-        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
-        "lean4/AuthIncompleteness/Terminal.lean:155-155",
-        "lean4/AuthIncompleteness/Terminal.lean:160-162",
-        "lean4/AuthIncompleteness/Terminal.lean:187-195"
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean:155-155",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean:160-162",
+        "fm/lean/Authorization/AuthIncompleteness/Terminal.lean:187-195"
       ],
       "audit": "Case analysis over Bool; prints propext.",
       "see_also": [],
@@ -10807,19 +10807,19 @@
       ],
       "parent_record": "TFQ-1340",
       "lean": [
-        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider",
-        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider",
-        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters",
-        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.shared_halt_control_splits_content_contract"
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.shared_halt_control_splits_content_contract"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
-        "lean4/AuthIncompleteness/TapeControl.lean:154-157",
-        "lean4/AuthIncompleteness/TapeControl.lean:149-152",
-        "lean4/AuthIncompleteness/TapeControl.lean:166-178",
-        "lean4/AuthIncompleteness/TapeControl.lean:182-194",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:154-157",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:149-152",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:166-178",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:182-194",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:82-82"
       ],
       "audit": "Each is a two-witness split-fibre argument on the six presentations; axiom-free.",
@@ -10846,17 +10846,17 @@
       ],
       "parent_record": "TFQ-1340",
       "lean": [
-        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.syntactic_halt_does_not_select_direct_machine_policy",
-        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.terminal_policy_is_not_selected_by_verification"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.syntactic_halt_does_not_select_direct_machine_policy",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.terminal_policy_is_not_selected_by_verification"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
-        "lean4/AuthIncompleteness/DirectTM.lean:261-264",
-        "lean4/AuthIncompleteness/TapeControl.lean:159-162",
-        "lean4/AuthIncompleteness/Replay.lean:281-284"
+        "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:261-264",
+        "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:159-162",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:281-284"
       ],
       "audit": "Each is a pair of rfl facts about two constant-style policy values; the content is the definitional separation of policy from outcome, not a theorem about computation. DirectTM's version prints propext.",
       "see_also": [],
@@ -10880,19 +10880,19 @@
       ],
       "parent_record": "TFQ-1340",
       "lean": [
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_output_satisfies_clean_terminal_contract"
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_output_satisfies_clean_terminal_contract"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
-        "lean4/AuthIncompleteness/TapeTransition.lean:119-125",
-        "lean4/AuthIncompleteness/TapeTransition.lean:129-132",
-        "lean4/AuthIncompleteness/TapeTransition.lean:136-139",
-        "lean4/AuthIncompleteness/TapeTransition.lean:142-147",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:119-125",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:129-132",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:136-139",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:142-147",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:83-83"
       ],
       "audit": "Case analysis on four constructors with rfl; axiom-free.",
@@ -10919,10 +10919,10 @@
       ],
       "parent_record": "TFQ-1354",
       "lean": [
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_admits_marked_cell_decider",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract",
-        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider"
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_admits_marked_cell_decider",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider"
       ],
       "rust": [
         "code/rust/src/auth_incompleteness/replay_packet.rs::transition_evaluation"
@@ -10930,10 +10930,10 @@
       "python": [],
       "external_witnesses": [],
       "sources": [
-        "lean4/AuthIncompleteness/TapeTransition.lean:159-171",
-        "lean4/AuthIncompleteness/TapeTransition.lean:175-180",
-        "lean4/AuthIncompleteness/TapeTransition.lean:185-189",
-        "lean4/AuthIncompleteness/TapeTransition.lean:194-202"
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:159-171",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:175-180",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:185-189",
+        "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:194-202"
       ],
       "audit": "The positive half is trivial (the identity report); the negative half is the split-fibre obstruction at the shared stay fibre. Axiom-free.",
       "see_also": [],
@@ -10957,17 +10957,17 @@
       ],
       "parent_record": "TFQ-0486",
       "lean": [
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replayed_status_requires_bound_submission",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issueReceipt"
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replayed_status_requires_bound_submission",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issueReceipt"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
-        "lean4/AuthIncompleteness/Replay.lean:148-151",
-        "lean4/AuthIncompleteness/Replay.lean:162-169",
-        "lean4/AuthIncompleteness/Replay.lean:270-279",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:148-151",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:162-169",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:270-279",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:86-86"
       ],
       "audit": "A one-step case split on the if; the file compiles under v4.35.0 with one deprecation warning for if_neg that does not affect the result. Axiom-free.",
@@ -10992,23 +10992,23 @@
       ],
       "parent_record": "TFQ-1356",
       "lean": [
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.self_pass_cannot_authorize_invalid_content",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.checker_substitution_is_binding_rejected",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.contract_version_substitution_is_binding_rejected",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.schema_version_substitution_is_binding_rejected",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issued_receipt_replays_exact_submission",
-        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay_rejects_payload_substitution"
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.self_pass_cannot_authorize_invalid_content",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.checker_substitution_is_binding_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.contract_version_substitution_is_binding_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.schema_version_substitution_is_binding_rejected",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issued_receipt_replays_exact_submission",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay_rejects_payload_substitution"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
-        "lean4/AuthIncompleteness/Replay.lean:244-246",
-        "lean4/AuthIncompleteness/Replay.lean:248-250",
-        "lean4/AuthIncompleteness/Replay.lean:252-254",
-        "lean4/AuthIncompleteness/Replay.lean:256-258",
-        "lean4/AuthIncompleteness/Replay.lean:260-263",
-        "lean4/AuthIncompleteness/Replay.lean:265-268"
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:244-246",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:248-250",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:252-254",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:256-258",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:260-263",
+        "fm/lean/Authorization/AuthIncompleteness/Replay.lean:265-268"
       ],
       "audit": "Kernel evaluation of fixed structures; axiom-free. The selfPass field is present and unused by verify, which is the point of the first fixture.",
       "see_also": [],
@@ -11032,17 +11032,17 @@
       ],
       "parent_record": "TFQ-0556",
       "lean": [
-        "lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.physical_separation_neither_needed_nor_sufficient_for_toy_authorization",
-        "lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_can_authorize",
-        "lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_cannot_authorize"
+        "fm/lean/Authorization/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.physical_separation_neither_needed_nor_sufficient_for_toy_authorization",
+        "fm/lean/Authorization/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_can_authorize",
+        "fm/lean/Authorization/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_cannot_authorize"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
-        "lean4/AuthIncompleteness/Externality.lean:67-71",
-        "lean4/AuthIncompleteness/Externality.lean:92-95",
-        "lean4/AuthIncompleteness/Externality.lean:99-105",
+        "fm/lean/Authorization/AuthIncompleteness/Externality.lean:67-71",
+        "fm/lean/Authorization/AuthIncompleteness/Externality.lean:92-95",
+        "fm/lean/Authorization/AuthIncompleteness/Externality.lean:99-105",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:81-81"
       ],
       "audit": "Because Site never appears in the authorization predicate, the theorem is the split-fibre obstruction on two Bool presentations with arbitrary labels attached; axiom-free.",
@@ -11067,19 +11067,19 @@
       ],
       "parent_record": "TFQ-0332",
       "lean": [
-        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.primitive_interface_has_distinct_authorization_extensions",
-        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_validity",
-        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_policy",
-        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive"
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.primitive_interface_has_distinct_authorization_extensions",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_validity",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_policy",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive"
       ],
       "rust": [],
       "python": [],
       "external_witnesses": [],
       "sources": [
-        "lean4/AuthIncompleteness/PDModels.lean:36-42",
-        "lean4/AuthIncompleteness/PDModels.lean:60-62",
-        "lean4/AuthIncompleteness/PDModels.lean:66-68",
-        "lean4/AuthIncompleteness/PDModels.lean:84-95",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean:36-42",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean:60-62",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean:66-68",
+        "fm/lean/Authorization/AuthIncompleteness/PDModels.lean:84-95",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:79-79"
       ],
       "audit": "Conjunction of rfl facts about two named functions; axiom-free. Non-uniqueness is witnessed by choosing two different functions.",
@@ -11106,11 +11106,11 @@
       ],
       "parent_record": "TFQ-0332",
       "lean": [
-        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_total_decision_requires_zeroRel_constancy",
-        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_split_blocks_report_only_authorization",
-        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pdQuotientDecision",
-        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_decision_if_zeroRel_constant",
-        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.collapse_pd_blocks_report_only_authorization"
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_total_decision_requires_zeroRel_constancy",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_split_blocks_report_only_authorization",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pdQuotientDecision",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_decision_if_zeroRel_constant",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.collapse_pd_blocks_report_only_authorization"
       ],
       "rust": [],
       "python": [],
@@ -11118,10 +11118,10 @@
         "external:lean4/genx/_work_review_queue/grok_pd_night_20260814/J011_minimal_publication.lean (cited by the source, not recovered)"
       ],
       "sources": [
-        "lean4/AuthIncompleteness/PDBridge.lean:56-67",
-        "lean4/AuthIncompleteness/PDBridge.lean:71-81",
-        "lean4/AuthIncompleteness/PDBridge.lean:86-93",
-        "lean4/AuthIncompleteness/PDBridge.lean:95-101",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean:56-67",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean:71-81",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean:86-93",
+        "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean:95-101",
         "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:80-80"
       ],
       "audit": "The source records propext and Quot.sound for the negative theorems and none for the positive one; those reports are not reproducible without J011. Mathematically the argument is the same equality chain as the split-fibre obstruction.",
@@ -11182,8 +11182,8 @@
       ],
       "parent_record": "TFQ-0486",
       "lean": [
-        "lean4/CarrierAdmissionGate.lean::directCeilings",
-        "lean4/CarrierAdmissionGate.lean::directNotSelected"
+        "fm/lean/Studies/CarrierAdmissionGate.lean::directCeilings",
+        "fm/lean/Studies/CarrierAdmissionGate.lean::directNotSelected"
       ],
       "rust": [
         "code/rust/src/auth_incompleteness/carrier_candidates.rs::validate_record",

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/SelfReferenceBridges.lean",
+  "artifact": "fm/lean/WitnessedDifference/SelfReferenceBridges.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/SelfReferenceBridges.lean",
+      "path": "fm/lean/WitnessedDifference/SelfReferenceBridges.lean",
       "sha256": "f53be048e4d0f94425dbe47b8eb2461edd1e2ab84333c318054507edb99516d2"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SelfReferenceBridges.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/SelfReferenceBridges.lean",
+        "path": "fm/lean/WitnessedDifference/SelfReferenceBridges.lean",
         "sha256": "f53be048e4d0f94425dbe47b8eb2461edd1e2ab84333c318054507edb99516d2"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/SelfReferenceBridges.lean (218 lines, 10147 bytes): 10 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/SelfReferenceBridges.lean (218 lines, 10147 bytes): 10 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -100,10 +100,63 @@
         ]
       },
       "sha256": "d5e42116a8de0b537cfdc39be7fa55dc7a273413c18b4068d06d20dcc4bffb2e"
+    },
+    {
+      "bytes": 1645,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/SelfReferenceBridges.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/SelfReferenceBridges.lean\",\n    \"sha256\": \"f53be048e4d0f94425dbe47b8eb2461edd1e2ab84333c318054507edb99516d2\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/SelfReferenceBridges.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/SelfReferenceBridges.lean\",\n      \"sha256\": \"f53be048e4d0f94425dbe47b8eb2461edd1e2ab84333c318054507edb99516d2\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/SelfReferenceBridges.lean (218 lines, 10147 bytes): 10 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ReflexiveLink\",\n    \"VerifiedLink\",\n    \"LinkedAt\",\n    \"ReportTotal\",\n    \"linked_report_available\",\n    \"deterministic_link_fiber_constancy\",\n    \"FiberConstant\",\n    \"partial_factor_iff\",\n    \"later_realization_iff\",\n    \"later_target_accessible_iff\",\n    \"StabilityAvailable\",\n    \"stability_available_iff_total\",\n    \"ReportEventsPreserved\",\n    \"StabilitySuccess\",\n    \"stability_success_iff_total_preserved\",\n    \"ComparisonAvailable\",\n    \"ComparisonSuccess\",\n    \"comparison_success_iff\",\n    \"later_collision_obstruction\",\n    \"successful_linked_report_exists_iff\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/SelfReferenceBridges.lean",
+          "sha256": "f53be048e4d0f94425dbe47b8eb2461edd1e2ab84333c318054507edb99516d2"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SelfReferenceBridges.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/SelfReferenceBridges.lean",
+            "sha256": "f53be048e4d0f94425dbe47b8eb2461edd1e2ab84333c318054507edb99516d2"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/SelfReferenceBridges.lean (218 lines, 10147 bytes): 10 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ReflexiveLink",
+          "VerifiedLink",
+          "LinkedAt",
+          "ReportTotal",
+          "linked_report_available",
+          "deterministic_link_fiber_constancy",
+          "FiberConstant",
+          "partial_factor_iff",
+          "later_realization_iff",
+          "later_target_accessible_iff",
+          "StabilityAvailable",
+          "stability_available_iff_total",
+          "ReportEventsPreserved",
+          "StabilitySuccess",
+          "stability_success_iff_total_preserved",
+          "ComparisonAvailable",
+          "ComparisonSuccess",
+          "comparison_success_iff",
+          "later_collision_obstruction",
+          "successful_linked_report_exists_iff"
+        ]
+      },
+      "sha256": "5bb184741525723442c8c461f5fc7d0e2590f10bd009528934a6be1656fa769a"
     }
   ],
-  "current_contract": "d5e42116a8de0b537cfdc39be7fa55dc7a273413c18b4068d06d20dcc4bffb2e",
-  "current_scoring": "fec324872bebd95aef7ca218988529e75f183cc9ae54b6b25c6796e292ffffc1",
+  "current_contract": "5bb184741525723442c8c461f5fc7d0e2590f10bd009528934a6be1656fa769a",
+  "current_scoring": "53a6e8fd1507f7f8f0121e2004a58f72bcb969b27497e26238a9b15dcfacafdd",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -157,6 +210,56 @@
         "score_token": null
       },
       "sha256": "fec324872bebd95aef7ca218988529e75f183cc9ae54b6b25c6796e292ffffc1"
+    },
+    {
+      "bytes": 1045,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/SelfReferenceBridges.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/SelfReferenceBridges.lean\",\n    \"sha256\": \"f53be048e4d0f94425dbe47b8eb2461edd1e2ab84333c318054507edb99516d2\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/SelfReferenceBridges.lean\",\n      \"sha256\": \"f53be048e4d0f94425dbe47b8eb2461edd1e2ab84333c318054507edb99516d2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 9,\n    \"line_count\": 218,\n    \"size_bytes\": 10147,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 10\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/SelfReferenceBridges.lean",
+          "sha256": "f53be048e4d0f94425dbe47b8eb2461edd1e2ab84333c318054507edb99516d2"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/SelfReferenceBridges.lean",
+            "sha256": "f53be048e4d0f94425dbe47b8eb2461edd1e2ab84333c318054507edb99516d2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 9,
+          "line_count": 218,
+          "size_bytes": 10147,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 10
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "53a6e8fd1507f7f8f0121e2004a58f72bcb969b27497e26238a9b15dcfacafdd"
     }
   ]
 }

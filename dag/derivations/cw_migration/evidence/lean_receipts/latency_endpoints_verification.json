@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/CognitiveWarfare/Source/LatencyEndpoints.lean",
+  "source": "fm/lean/Math/CognitiveWarfare/Source/LatencyEndpoints.lean",
   "source_sha256": "5dcc1ce4b4120b9cf4c4dfc40eac016e09af8cafa7310caa184b151ca066b05d",
   "direct_imports": {},
   "import_closure": {},

@@ -23,7 +23,7 @@
 use checks_g07::lean_mutation::{StatementMutation, Suite};
 
 const SUITE: Suite = Suite {
-    source: "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+    source: "fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
     mutant_file: "LocalTomographyTensorMutant.lean",
     namespace_end: "end WitnessedDifference.LocalTomographyTensor",
     decl_keywords: &["theorem", "def", "abbrev", "example", "instance", "structure", "private def"],

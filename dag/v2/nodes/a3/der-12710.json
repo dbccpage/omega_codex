@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/FiniteGravityObstructions.lean",
+      "file": "fm/lean/Math/WitnessedDifference/FiniteGravityObstructions.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FiniteGravityObstructions",
       "receipt_path": "dag/derivations/03_finite_obstruction/gravity/evidence/finite_gravity_obstructions_lean.json",
@@ -101,8 +101,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/FiniteGravityObstructions.lean, booked on OWE-10700 and OWE-10707: (1) checks 4D integer box-frame fold transport foldTurn4 around four-cell flat hinges vs three-cell quarter-turn hinges; (2) constructs the Gibbons-Hawking-York boundary counterterm -(8n + 4) making every slab zone of the open n x n x n block stationary (addressing OWE-10701 part b while keeping part a Schlafli open); (3) discharges OWE-10704 by showing positive integer length rescaling leaves stationarity invariant and selects no gravitational unit; (4) discharges OWE-10705 by deriving the sourced zone law zoneTotal hs z = J z and the metric-stiffness dichotomy separating fixed-angle box Regge from discrete Einstein equations; (5) discharges OWE-10708 by checking multi-step closed-loop transport conjugacy and onsite-potential invariance.",
-  "statement_sha256": "740214494986e3c6351ab5ec82e7787e74d88370ca34ba3e13ddc3941ce64548",
+  "statement": "In fm/lean/Math/WitnessedDifference/FiniteGravityObstructions.lean, booked on OWE-10700 and OWE-10707: (1) checks 4D integer box-frame fold transport foldTurn4 around four-cell flat hinges vs three-cell quarter-turn hinges; (2) constructs the Gibbons-Hawking-York boundary counterterm -(8n + 4) making every slab zone of the open n x n x n block stationary (addressing OWE-10701 part b while keeping part a Schlafli open); (3) discharges OWE-10704 by showing positive integer length rescaling leaves stationarity invariant and selects no gravitational unit; (4) discharges OWE-10705 by deriving the sourced zone law zoneTotal hs z = J z and the metric-stiffness dichotomy separating fixed-angle box Regge from discrete Einstein equations; (5) discharges OWE-10708 by checking multi-step closed-loop transport conjugacy and onsite-potential invariance.",
+  "statement_sha256": "15331fded61423a8a0bb57c455b4868afd108a3701b1981c20ec880f2b3c27ec",
   "status_detail": "DERIVED_CONDITIONALLY",
   "subjects": [
     {

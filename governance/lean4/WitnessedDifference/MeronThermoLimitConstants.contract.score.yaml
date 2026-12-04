@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/MeronThermoLimitConstants.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/MeronThermoLimitConstants.lean",
+      "path": "fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean",
       "sha256": "8435c4fba7c37197de00f5b21651ab25aa30c7fcfb3ca656a31083332575c2e1"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/MeronThermoLimitConstants.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/MeronThermoLimitConstants.lean",
+        "path": "fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean",
         "sha256": "8435c4fba7c37197de00f5b21651ab25aa30c7fcfb3ca656a31083332575c2e1"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/MeronThermoLimitConstants.lean (80 lines, 3434 bytes): 18 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean (80 lines, 3434 bytes): 18 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -96,10 +96,61 @@
         ]
       },
       "sha256": "fb19de7b7eadae6c08e29bdfb47faf3322743fafc5bf54a19dce295490b9591e"
+    },
+    {
+      "bytes": 1524,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean\",\n    \"sha256\": \"8435c4fba7c37197de00f5b21651ab25aa30c7fcfb3ca656a31083332575c2e1\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/MeronThermoLimitConstants.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean\",\n      \"sha256\": \"8435c4fba7c37197de00f5b21651ab25aa30c7fcfb3ca656a31083332575c2e1\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean (80 lines, 3434 bytes): 18 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"connected_series_converges\",\n    \"s1_denominator\",\n    \"s1_kotecky_preiss\",\n    \"m1_numerator\",\n    \"g_series_converges\",\n    \"sg_denominator\",\n    \"sg_kotecky_preiss\",\n    \"mg_numerator\",\n    \"mf_value\",\n    \"g_value\",\n    \"theta_star_window\",\n    \"theta_star_small\",\n    \"zero_mode_radius\",\n    \"lift_constant\",\n    \"lift_ratio\",\n    \"positivity_factor\",\n    \"positivity_window_double\",\n    \"positivity_window_in_disk\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean",
+          "sha256": "8435c4fba7c37197de00f5b21651ab25aa30c7fcfb3ca656a31083332575c2e1"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/MeronThermoLimitConstants.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean",
+            "sha256": "8435c4fba7c37197de00f5b21651ab25aa30c7fcfb3ca656a31083332575c2e1"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean (80 lines, 3434 bytes): 18 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "connected_series_converges",
+          "s1_denominator",
+          "s1_kotecky_preiss",
+          "m1_numerator",
+          "g_series_converges",
+          "sg_denominator",
+          "sg_kotecky_preiss",
+          "mg_numerator",
+          "mf_value",
+          "g_value",
+          "theta_star_window",
+          "theta_star_small",
+          "zero_mode_radius",
+          "lift_constant",
+          "lift_ratio",
+          "positivity_factor",
+          "positivity_window_double",
+          "positivity_window_in_disk"
+        ]
+      },
+      "sha256": "8d8eb08272d75f097791609805db59ac824f67a4915a65e2c26509ab45b2c8ad"
     }
   ],
-  "current_contract": "fb19de7b7eadae6c08e29bdfb47faf3322743fafc5bf54a19dce295490b9591e",
-  "current_scoring": "a801d979279477f72dca61bfdb1e453f7b915371357509f139959c05347e5092",
+  "current_contract": "8d8eb08272d75f097791609805db59ac824f67a4915a65e2c26509ab45b2c8ad",
+  "current_scoring": "48d6231666b87a29296e7eac5eeb07144be11ec9f5202ab5ab0a0295b1f18c98",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -153,6 +204,56 @@
         "score_token": null
       },
       "sha256": "a801d979279477f72dca61bfdb1e453f7b915371357509f139959c05347e5092"
+    },
+    {
+      "bytes": 1063,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean\",\n    \"sha256\": \"8435c4fba7c37197de00f5b21651ab25aa30c7fcfb3ca656a31083332575c2e1\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean\",\n      \"sha256\": \"8435c4fba7c37197de00f5b21651ab25aa30c7fcfb3ca656a31083332575c2e1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 80,\n    \"size_bytes\": 3434,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 18\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean",
+          "sha256": "8435c4fba7c37197de00f5b21651ab25aa30c7fcfb3ca656a31083332575c2e1"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean",
+            "sha256": "8435c4fba7c37197de00f5b21651ab25aa30c7fcfb3ca656a31083332575c2e1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 80,
+          "size_bytes": 3434,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 18
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "48d6231666b87a29296e7eac5eeb07144be11ec9f5202ab5ab0a0295b1f18c98"
     }
   ]
 }

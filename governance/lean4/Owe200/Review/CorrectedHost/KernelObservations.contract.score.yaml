@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Owe200/Review/CorrectedHost/KernelObservations.lean",
+  "artifact": "fm/lean/Owe200/Review/CorrectedHost/KernelObservations.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Owe200/Review/CorrectedHost/KernelObservations.lean",
+      "path": "fm/lean/Owe200/Review/CorrectedHost/KernelObservations.lean",
       "sha256": "d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d",
       "language": "Lean 4"
     },
@@ -19,7 +19,7 @@
       "observes"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Owe200/Review/CorrectedHost/KernelObservations.lean at sha256 d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d.",
+      "Source identity and static declaration census bound to fm/lean/Owe200/Review/CorrectedHost/KernelObservations.lean at sha256 d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -28,13 +28,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Owe200/Review/CorrectedHost/KernelObservations.lean",
+        "path": "fm/lean/Owe200/Review/CorrectedHost/KernelObservations.lean",
         "sha256": "d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d"
       }
     ]
   },
-  "current_contract": "59000e27abc4ffb77efbbbfef6fe3404f57ea76599ab47e8bb7d6378739cd3ae",
-  "current_scoring": "2dbc2b0149ad8e639c5b700e40901360516f48e5dd1e54a0c5ece682dd2e1e05",
+  "current_contract": "69ae046646c7a5b59d483015a06694db4ba548716742d1dce6e9c6759be0e4b5",
+  "current_scoring": "1af5513fed581a378dd6c40bef4395c5376038d769eaeba4ec9b34e4df237b72",
   "contract_history": [
     {
       "sha256": "1d8db54b9faf88b3efa443af371097f8f9834bcb7cd9dbdba57da36c84082015",
@@ -113,6 +113,45 @@
       "original_paths": [
         "lean4/Owe200/Review/CorrectedHost/KernelObservations.lean"
       ]
+    },
+    {
+      "bytes": 1223,
+      "original_paths": [
+        "fm/lean/Owe200/Review/CorrectedHost/KernelObservations.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Owe200/Review/CorrectedHost/KernelObservations.lean\",\n    \"sha256\": \"d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Owe200:Review:CorrectedHost:KernelObservations\",\n  \"symbols\": [\n    \"Binding\",\n    \"inScope\",\n    \"typehood\",\n    \"checksAt\",\n    \"observes\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Owe200/Review/CorrectedHost/KernelObservations.lean at sha256 d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Owe200/Review/CorrectedHost/KernelObservations.lean\",\n      \"sha256\": \"d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Owe200/Review/CorrectedHost/KernelObservations.lean",
+          "sha256": "d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Owe200:Review:CorrectedHost:KernelObservations",
+        "symbols": [
+          "Binding",
+          "inScope",
+          "typehood",
+          "checksAt",
+          "observes"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Owe200/Review/CorrectedHost/KernelObservations.lean at sha256 d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Owe200/Review/CorrectedHost/KernelObservations.lean",
+            "sha256": "d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d"
+          }
+        ]
+      },
+      "sha256": "69ae046646c7a5b59d483015a06694db4ba548716742d1dce6e9c6759be0e4b5"
     }
   ],
   "scoring_history": [
@@ -217,6 +256,57 @@
       "original_paths": [
         "lean4/Owe200/Review/CorrectedHost/KernelObservations.lean"
       ]
+    },
+    {
+      "bytes": 1200,
+      "original_paths": [
+        "fm/lean/Owe200/Review/CorrectedHost/KernelObservations.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Owe200/Review/CorrectedHost/KernelObservations.lean\",\n    \"sha256\": \"d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 101,\n    \"size_bytes\": 4707,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 5\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Owe200/Review/CorrectedHost/KernelObservations.lean\",\n      \"sha256\": \"d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Owe200/Review/CorrectedHost/KernelObservations.lean",
+          "sha256": "d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 101,
+          "size_bytes": 4707,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 5
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Owe200/Review/CorrectedHost/KernelObservations.lean",
+            "sha256": "d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d"
+          }
+        ]
+      },
+      "sha256": "1af5513fed581a378dd6c40bef4395c5376038d769eaeba4ec9b34e4df237b72"
     }
   ]
 }

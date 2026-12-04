@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/Simplicial3complexCayleyEvolution.lean",
+  "artifact": "fm/lean/Math/Tfqm/Simplicial3complexCayleyEvolution.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/Simplicial3complexCayleyEvolution.lean",
+      "path": "fm/lean/Math/Tfqm/Simplicial3complexCayleyEvolution.lean",
       "sha256": "11cfc1fffd53818e86943ccd872a0f994a3ae1d9652977a4b4f5894d49439e96",
       "language": "Lean 4"
     },
@@ -43,7 +43,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/Simplicial3complexCayleyEvolution.lean at sha256 11cfc1fffd53818e86943ccd872a0f994a3ae1d9652977a4b4f5894d49439e96.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/Simplicial3complexCayleyEvolution.lean at sha256 11cfc1fffd53818e86943ccd872a0f994a3ae1d9652977a4b4f5894d49439e96.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -52,7 +52,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/Simplicial3complexCayleyEvolution.lean",
+        "path": "fm/lean/Math/Tfqm/Simplicial3complexCayleyEvolution.lean",
         "sha256": "11cfc1fffd53818e86943ccd872a0f994a3ae1d9652977a4b4f5894d49439e96"
       }
     ]
@@ -265,10 +265,73 @@
       "original_paths": [
         "lean4/Tfqm/Simplicial3complexCayleyEvolution.lean"
       ]
+    },
+    {
+      "bytes": 1789,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/Simplicial3complexCayleyEvolution.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/Simplicial3complexCayleyEvolution.lean\",\n    \"sha256\": \"11cfc1fffd53818e86943ccd872a0f994a3ae1d9652977a4b4f5894d49439e96\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Simplicial3complexCayleyEvolution\",\n  \"symbols\": [\n    \"tetrahedron_euler_characteristic\",\n    \"TetChain1\",\n    \"zeroTet1\",\n    \"addTet1\",\n    \"subTet1\",\n    \"TetChain2\",\n    \"TetChain3\",\n    \"tet_d2\",\n    \"tet_chain1_zero_ext\",\n    \"tet_d3\",\n    \"tet_d2_comp_d3_nilpotent\",\n    \"tet_d2_boundary_cancellation\",\n    \"octahedron_euler_characteristic\",\n    \"OctChain1\",\n    \"zeroOct1\",\n    \"addOct1\",\n    \"OctChain2\",\n    \"oct_d2\",\n    \"oct_d2_boundary_cancellation\",\n    \"Cayley2\",\n    \"cayley_step\",\n    \"check_cayley_diag\",\n    \"check_cayley_off_diag\",\n    \"cayley_isometry_w0\",\n    \"cayley_isometry_w1\",\n    \"cayley_isometry_w2\",\n    \"cayley_isometry_w_neg1\",\n    \"cayley_isometry_w_neg2\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/Simplicial3complexCayleyEvolution.lean at sha256 11cfc1fffd53818e86943ccd872a0f994a3ae1d9652977a4b4f5894d49439e96.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/Simplicial3complexCayleyEvolution.lean\",\n      \"sha256\": \"11cfc1fffd53818e86943ccd872a0f994a3ae1d9652977a4b4f5894d49439e96\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/Simplicial3complexCayleyEvolution.lean",
+          "sha256": "11cfc1fffd53818e86943ccd872a0f994a3ae1d9652977a4b4f5894d49439e96",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Simplicial3complexCayleyEvolution",
+        "symbols": [
+          "tetrahedron_euler_characteristic",
+          "TetChain1",
+          "zeroTet1",
+          "addTet1",
+          "subTet1",
+          "TetChain2",
+          "TetChain3",
+          "tet_d2",
+          "tet_chain1_zero_ext",
+          "tet_d3",
+          "tet_d2_comp_d3_nilpotent",
+          "tet_d2_boundary_cancellation",
+          "octahedron_euler_characteristic",
+          "OctChain1",
+          "zeroOct1",
+          "addOct1",
+          "OctChain2",
+          "oct_d2",
+          "oct_d2_boundary_cancellation",
+          "Cayley2",
+          "cayley_step",
+          "check_cayley_diag",
+          "check_cayley_off_diag",
+          "cayley_isometry_w0",
+          "cayley_isometry_w1",
+          "cayley_isometry_w2",
+          "cayley_isometry_w_neg1",
+          "cayley_isometry_w_neg2",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/Simplicial3complexCayleyEvolution.lean at sha256 11cfc1fffd53818e86943ccd872a0f994a3ae1d9652977a4b4f5894d49439e96.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/Simplicial3complexCayleyEvolution.lean",
+            "sha256": "11cfc1fffd53818e86943ccd872a0f994a3ae1d9652977a4b4f5894d49439e96"
+          }
+        ]
+      },
+      "sha256": "e6b23678f45792bfb612587587695b72d4e5a35a6f2179e22dd2dbb1e6374c6f"
     }
   ],
-  "current_contract": "f8f1c880ac4eef31d1d37131247f95ce032c92a6b35b729b2ade04d1de19a7a1",
-  "current_scoring": "5c3a6c8b4b104d3611c01cfdd6eb0aab6a07824bb13b8c62bc9ed85ac4dcf416",
+  "current_contract": "e6b23678f45792bfb612587587695b72d4e5a35a6f2179e22dd2dbb1e6374c6f",
+  "current_scoring": "d4cf84283bcfc40c12169978282def40b631540acd6a9f38edbee68e70bd77fa",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -484,6 +547,57 @@
       "original_paths": [
         "lean4/Tfqm/Simplicial3complexCayleyEvolution.lean"
       ]
+    },
+    {
+      "bytes": 1196,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/Simplicial3complexCayleyEvolution.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/Simplicial3complexCayleyEvolution.lean\",\n    \"sha256\": \"11cfc1fffd53818e86943ccd872a0f994a3ae1d9652977a4b4f5894d49439e96\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 173,\n    \"size_bytes\": 4526,\n    \"theorem_count\": 11,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 29\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/Simplicial3complexCayleyEvolution.lean\",\n      \"sha256\": \"11cfc1fffd53818e86943ccd872a0f994a3ae1d9652977a4b4f5894d49439e96\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/Simplicial3complexCayleyEvolution.lean",
+          "sha256": "11cfc1fffd53818e86943ccd872a0f994a3ae1d9652977a4b4f5894d49439e96",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 173,
+          "size_bytes": 4526,
+          "theorem_count": 11,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 29
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/Simplicial3complexCayleyEvolution.lean",
+            "sha256": "11cfc1fffd53818e86943ccd872a0f994a3ae1d9652977a4b4f5894d49439e96"
+          }
+        ]
+      },
+      "sha256": "d4cf84283bcfc40c12169978282def40b631540acd6a9f38edbee68e70bd77fa"
     }
   ]
 }

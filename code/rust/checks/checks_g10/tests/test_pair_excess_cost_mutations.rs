@@ -11,7 +11,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/WitnessedDifference/PairExcessCost.lean"],
+    sources: &["fm/lean/WitnessedDifference/PairExcessCost.lean"],
     mutant_file: "PairExcessCostMutant.lean",
     lake_build: Some("WitnessedDifference.PairExcessCost"),
     timeout: Timeout::None,

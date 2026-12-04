@@ -38,8 +38,8 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm030_ungraded_overcount_witness`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm030_ungraded_overcount_witness`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `code/rust/src/qm/campaigns/discrete_walk.rs::trace_of_square`

@@ -51,9 +51,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - check: `cd lean4 && lake build   # the library that contains dag/derivations/evidence/results/PG-GEN-REWRITING-COMMUTATION/runs/20261019T215447Z_staged/inputs/the_symbol_game/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/001_genesis_ongoing_h3v7n5qf/lean4/Second/Rename.lean`
 - counts toward the grade: yes
 
-### Lean: `lean4/ComputationC2Step3NotWordStep.lean`
+### Lean: `fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean`
 
-- file: [lean4/ComputationC2Step3NotWordStep.lean](../../../../../../lean4/ComputationC2Step3NotWordStep.lean)
+- file: [fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean](../../../../../../lean4/ComputationC2Step3NotWordStep.lean)
 - sha256 (`bytes`): `5e2c7f853af31126192456d4a3105df7e19805dcef3eae4394e58507fcf48560`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_comp-c2-step3-not-word-step_lean_replay.json (ComputationC2Step3NotWordStep), receipt dag/derivations/evidence/lean_receipts/pr_367_review_replay.json (ComputationC2Step3NotWordStep), record TFQ-1290
 - replay: `verified`

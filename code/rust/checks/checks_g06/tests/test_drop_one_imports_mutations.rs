@@ -29,7 +29,7 @@ fn table() -> MutationSet {
 #[test]
 fn test_table_is_the_python_table() {
     let t = table();
-    assert_eq!(t.source, "lean4/WitnessedDifference/DropOneImports.lean");
+    assert_eq!(t.source, "fm/lean/Math/WitnessedDifference/DropOneImports.lean");
     assert_eq!(t.end_marker, "end WitnessedDifference.DropOneImports");
     assert_eq!(t.mutant_file, "DropOneImportsMutant.lean");
     assert_eq!(

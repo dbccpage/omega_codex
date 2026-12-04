@@ -19,7 +19,7 @@
       {
         "module": "BfCocycleObstruction",
         "dag_node": "FSP-BF-2GROUP-SIGN-CLAIM",
-        "source": "lean4/BfCocycleObstruction.lean",
+        "source": "fm/lean/Math/Algebra/BfCocycleObstruction.lean",
         "sha256": "0712dd42cc8b6cb9a67184f6759604bc93eed8d5d46a50a725cdb87a2a5e15b0",
         "sha256_after_build": "0712dd42cc8b6cb9a67184f6759604bc93eed8d5d46a50a725cdb87a2a5e15b0",
         "source_unchanged_during_build": true,
@@ -118,7 +118,7 @@
       "lakefile": "name = \"campaign_replay\"\nversion = \"0.1.0\"\n[[lean_lib]]\nname = \"BfCocycleObstruction\"\n",
       "lean_toolchain": "leanprover/lean4:v4.35.0\n",
       "source_copy": {
-        "from": "lean4/BfCocycleObstruction.lean",
+        "from": "fm/lean/Math/Algebra/BfCocycleObstruction.lean",
         "to": "BfCocycleObstruction.lean",
         "sha256": "882c2767c327fb2be146c2069898bea71eac43e6c1adf5b61c044475feb4eddc"
       }

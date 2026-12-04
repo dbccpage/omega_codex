@@ -9,7 +9,7 @@ Verifies:
    - `code/rust/src/engine/engine_general_relativity/src/discrete_spacetime.rs` (`DiscreteSpacetime::euler_characteristic`, `AUTHORITY_FENCE`)
    - `code/rust/src/engine/engine_general_relativity/src/einstein_hilbert_action.rs` (`EinsteinHilbertAction::try_from_regge`, `AUTHORITY_FENCE`)
    - `code/rust/src/engine/engine_general_relativity/src/exact_regge/action.rs` (`rational_regge_proxy`, `flat_einstein_hilbert`, `flat_chart_admitted`, `defect_bound_holds`)
-   - `lean4/FiniteQFTAndGravity.lean` (`gr_deflection_twice_newton`, `mercury_per_orbit_arcsec`, `null_probe_traceless`)
+   - `fm/lean/FiniteQFTAndGravity.lean` (`gr_deflection_twice_newton`, `mercury_per_orbit_arcsec`, `null_probe_traceless`)
 2. Exact rational 4D Regge proxy evaluation on the orthogonal pentatope (`orthogonal_pentatope`):
    - 5 vertices in Q^4: v0=(0,0,0,0), v1=(1,0,0,0), v2=(0,1,0,0), v3=(0,0,1,0), v4=(0,0,0,1)
    - 10 triangular hinges: 6 right triangles with A_h^2 = 1/4, 4 equilateral base triangles with A_h^2 = 3/4
@@ -211,7 +211,7 @@ def run_all_checks() -> dict:
         "q1_fourth_power_nontrivial_unlike_gf2_plaquette",
     )
 
-    # 8. Exact rational GR textbook identities in lean4/FiniteQFTAndGravity.lean (pi-free, sqrt-free)
+    # 8. Exact rational GR textbook identities in fm/lean/FiniteQFTAndGravity.lean (pi-free, sqrt-free)
     for gm_num in range(1, 6):
         for c_num in range(1, 4):
             for b_num in range(1, 4):

@@ -34,23 +34,23 @@ Cross-segment U(1) selector Layers 1-3 finite algebra (conjugation involution, s
 
 ### Lean 4 Theorems
 - `lean4/U1SelectorBoundary.lean::selector_not_free`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_u1_selector_layers_and_ring_iso`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_u1_selector_split_real_zero_divisors_and_cayley_unit_circle`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_and_l1_u1_selector_frob_exclusions_and_gaussian_ring_injectivity`
-- `lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step1`
-- `lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step2`
-- `lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step3`
-- `lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step4`
-- `lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step5`
-- `lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step6`
-- `lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step7`
-- `lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step8`
-- `lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.norms`
-- `lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.solutions_iff`
-- `lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.eight_distinct`
-- `lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.eight`
-- `lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.earlier_ne_one`
-- `lean4/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.not_axis`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_u1_selector_layers_and_ring_iso`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_u1_selector_split_real_zero_divisors_and_cayley_unit_circle`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_and_l1_u1_selector_frob_exclusions_and_gaussian_ring_injectivity`
+- `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step1`
+- `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step2`
+- `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step3`
+- `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step4`
+- `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step5`
+- `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step6`
+- `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step7`
+- `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step8`
+- `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.norms`
+- `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.solutions_iff`
+- `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.eight_distinct`
+- `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.eight`
+- `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.earlier_ne_one`
+- `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.not_axis`
 
 ### Rust Certifiers
 - `external:sha256:ddaee3d0d77722244a6451750ca1e5acf7a57b4f02e75ecec70e810976d57d9e`
@@ -73,7 +73,7 @@ Cross-segment U(1) selector Layers 1-3 finite algebra (conjugation involution, s
 
 - **Cited Sources**:
   - `external:sha256:ee8e39c10a0f428eec9ee784dadd1e19d791ccd38d73ad173f62abcdd1bdb3b6#C10`
-  - `lean4/L1U1SelectorOtherSegment.lean`
+  - `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean`
   - `dag/derivations/08_l1_to_l2/checks/l1-u1-selector-other-segment.py`
   - `dag/derivations/independent/l1-u1-selector-other-segment.md`
   - `dag/derivations/evidence/lean_receipts/pr435_review_lean_replay.json`

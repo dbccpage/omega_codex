@@ -96,7 +96,7 @@
       "title": "A nonquadratic Gaussian-rational frame function",
       "statement": "On nonzero vectors of \u211a(i)\u00b3 take f(v) = (1 + s\u2083(v))/3. The signed residual sums to zero on orthogonal triples and takes values \u22121, 0, 1, giving a nonnegative weight-one frame function. Its nine tomography values determine the candidate Hermitian form, and the residual differs on a further ray. The recorded Lean 4.35.0 build checks both nonnegativity with frame normalization and failure of every Hermitian quadratic representation.",
       "method": "recorded_lean",
-      "source": "lean4/BornGaussianTomographyReduction.lean",
+      "source": "fm/lean/BornGaussianTomographyReduction.lean",
       "source_sha256": "745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a",
       "receipt": "dag/derivations/integration/ready_intake_25/qi3_lean_replay.json",
       "receipt_sha256": "1405ac5deb39a9733df9e2a2b2950a985f6e9b2943b47ac670c46ff689c07bff",
@@ -176,7 +176,7 @@
         "one_locus",
         "square_tapes"
       ],
-      "source": "lean4/Reasoning/ReadyFollowup.lean",
+      "source": "fm/lean/Math/Reasoning/ReadyFollowup.lean",
       "receipt": "dag/derivations/integration/ready_intake_25/ReadyFollowup.json",
       "evidence_description": "Native Lean. [ReadyFollowup.lean](../../../../lean4/Reasoning/ReadyFollowup.lean) \u00b7 [ReadyFollowup.json](ReadyFollowup.json)"
     },
@@ -325,7 +325,7 @@
       "declarations": [
         "token_verdict"
       ],
-      "source": "lean4/Reasoning/ReadyFollowup.lean",
+      "source": "fm/lean/Math/Reasoning/ReadyFollowup.lean",
       "receipt": "dag/derivations/integration/ready_intake_25/ReadyFollowup.json",
       "evidence_description": "Native Lean. [ReadyFollowup.lean](../../../../lean4/Reasoning/ReadyFollowup.lean) \u00b7 [ReadyFollowup.json](ReadyFollowup.json)"
     },
@@ -346,7 +346,7 @@
         "sum_ones",
         "divides_total"
       ],
-      "source": "lean4/Reasoning/ReadyFollowup.lean",
+      "source": "fm/lean/Math/Reasoning/ReadyFollowup.lean",
       "receipt": "dag/derivations/integration/ready_intake_25/ReadyFollowup.json",
       "evidence_description": "Native Lean. [ReadyFollowup.lean](../../../../lean4/Reasoning/ReadyFollowup.lean) \u00b7 [ReadyFollowup.json](ReadyFollowup.json)"
     },

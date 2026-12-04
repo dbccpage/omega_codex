@@ -318,7 +318,7 @@
         "matches": true
       },
       {
-        "path": "lean4/WitnessedDifference/LggrICarrierKernel.lean",
+        "path": "fm/lean/WitnessedDifference/LggrICarrierKernel.lean",
         "status": "added",
         "blob": "990406df4f248e53b423d7821d1c1c3ac799b988",
         "tree_blob": "990406df4f248e53b423d7821d1c1c3ac799b988",
@@ -353,7 +353,7 @@
     "source_blob_count": 25,
     "source_blob_checks": [
       {
-        "path": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+        "path": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean",
         "mode": "raw",
         "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
         "git_blob": "5db6939dd37a872c14a017bdc67f56adaccff80d",
@@ -521,7 +521,7 @@
         "matches": true
       },
       {
-        "path": "lean4/WitnessedDifference/LggrILocalQuotient.lean",
+        "path": "fm/lean/WitnessedDifference/LggrILocalQuotient.lean",
         "mode": "lf",
         "sha256": "711e93d765365600fb8cf50c9bf2c3cb20add9343b22d93f5cf952a6864c3da5",
         "git_blob": "1d88ac1955643f4a584c5ae0c7d6edc53aee90e6",
@@ -537,7 +537,7 @@
         "matches": true
       },
       {
-        "path": "lean4/ZeroEquivalence.lean",
+        "path": "fm/lean/Studies/ZeroEquivalence.lean",
         "mode": "lf",
         "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
         "git_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd",

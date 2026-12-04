@@ -21,7 +21,7 @@
     },
     "reuse": {
       "node": "TFQ-0617",
-      "source": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "source": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
       "source_sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
       "source_unchanged": true,
       "referenced_Q_declarations": [
@@ -72,10 +72,10 @@
       "bound_files": [
         "code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs",
         "dag/derivations/09_information/der_9124/evidence/lean.json",
-        "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
-        "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
-        "lean4/WitnessedDifference/DaggerObserverPairing.lean",
-        "lean4/WitnessedDifference/FiniteHermitianization.lean"
+        "fm/lean/AdditiveTensorCompletion.lean",
+        "fm/lean/ConstructiveRationalHost.lean",
+        "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean",
+        "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean"
       ],
       "scope": "The gated receipt binds its six named Rust/Lean files and import closure. The numerical receipt separately binds the oracle, table, toolchain and custody inputs; neither covers every workspace file."
     },

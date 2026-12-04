@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/CochainCurvatureReggeDeficit.lean",
+  "artifact": "fm/lean/Math/Tfqm/CochainCurvatureReggeDeficit.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/CochainCurvatureReggeDeficit.lean",
+      "path": "fm/lean/Math/Tfqm/CochainCurvatureReggeDeficit.lean",
       "sha256": "4f016aa3613d63a851c91b4773ded3a9ae9296a103ccb758f2a91ce54bae24d1",
       "language": "Lean 4"
     },
@@ -45,7 +45,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/CochainCurvatureReggeDeficit.lean at sha256 4f016aa3613d63a851c91b4773ded3a9ae9296a103ccb758f2a91ce54bae24d1.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/CochainCurvatureReggeDeficit.lean at sha256 4f016aa3613d63a851c91b4773ded3a9ae9296a103ccb758f2a91ce54bae24d1.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -54,7 +54,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/CochainCurvatureReggeDeficit.lean",
+        "path": "fm/lean/Math/Tfqm/CochainCurvatureReggeDeficit.lean",
         "sha256": "4f016aa3613d63a851c91b4773ded3a9ae9296a103ccb758f2a91ce54bae24d1"
       }
     ]
@@ -281,10 +281,75 @@
       "original_paths": [
         "lean4/Tfqm/CochainCurvatureReggeDeficit.lean"
       ]
+    },
+    {
+      "bytes": 2105,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/CochainCurvatureReggeDeficit.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/CochainCurvatureReggeDeficit.lean\",\n    \"sha256\": \"4f016aa3613d63a851c91b4773ded3a9ae9296a103ccb758f2a91ce54bae24d1\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:CochainCurvatureReggeDeficit\",\n  \"symbols\": [\n    \"Cochain0\",\n    \"Cochain1\",\n    \"Cochain2\",\n    \"d0\",\n    \"add1\",\n    \"smul1\",\n    \"smul2\",\n    \"d1\",\n    \"bianchiCycleSum\",\n    \"zeroCochain1\",\n    \"zeroCochain2\",\n    \"cochain_curvature_of_coboundary_zero\",\n    \"cochain_curvature_gauge_invariant\",\n    \"cochain_curvature_linear_scaling\",\n    \"tetrahedral_bianchi_identity\",\n    \"reggeVertexDeficit\",\n    \"equilateralVertexDeficit\",\n    \"singleEdgeCochain1\",\n    \"obl_r03_scaling_dichotomy_cochain_vs_regge\",\n    \"obl_r03_flat_hinge_with_arbitrary_cochain_curvature\",\n    \"obl_r03_zero_cochain_curvature_with_positive_regge_deficit\",\n    \"obl_r03_gauss_bonnet_vs_bianchi_sum_contrast\",\n    \"effectiveLightSpeed\",\n    \"discreteMinkowskiInterval\",\n    \"obl_r01_any_light_cone_slope_by_spacing_calibration\",\n    \"obl_r01_spacing_calibration_injective\",\n    \"obl_r01_causal_character_depends_on_uncalibrated_spacing\",\n    \"manhattanSteps\",\n    \"euclideanSqRadius\",\n    \"obl_r01_manhattan_vs_euclidean_light_cone_anisotropy\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/CochainCurvatureReggeDeficit.lean at sha256 4f016aa3613d63a851c91b4773ded3a9ae9296a103ccb758f2a91ce54bae24d1.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/CochainCurvatureReggeDeficit.lean\",\n      \"sha256\": \"4f016aa3613d63a851c91b4773ded3a9ae9296a103ccb758f2a91ce54bae24d1\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/CochainCurvatureReggeDeficit.lean",
+          "sha256": "4f016aa3613d63a851c91b4773ded3a9ae9296a103ccb758f2a91ce54bae24d1",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:CochainCurvatureReggeDeficit",
+        "symbols": [
+          "Cochain0",
+          "Cochain1",
+          "Cochain2",
+          "d0",
+          "add1",
+          "smul1",
+          "smul2",
+          "d1",
+          "bianchiCycleSum",
+          "zeroCochain1",
+          "zeroCochain2",
+          "cochain_curvature_of_coboundary_zero",
+          "cochain_curvature_gauge_invariant",
+          "cochain_curvature_linear_scaling",
+          "tetrahedral_bianchi_identity",
+          "reggeVertexDeficit",
+          "equilateralVertexDeficit",
+          "singleEdgeCochain1",
+          "obl_r03_scaling_dichotomy_cochain_vs_regge",
+          "obl_r03_flat_hinge_with_arbitrary_cochain_curvature",
+          "obl_r03_zero_cochain_curvature_with_positive_regge_deficit",
+          "obl_r03_gauss_bonnet_vs_bianchi_sum_contrast",
+          "effectiveLightSpeed",
+          "discreteMinkowskiInterval",
+          "obl_r01_any_light_cone_slope_by_spacing_calibration",
+          "obl_r01_spacing_calibration_injective",
+          "obl_r01_causal_character_depends_on_uncalibrated_spacing",
+          "manhattanSteps",
+          "euclideanSqRadius",
+          "obl_r01_manhattan_vs_euclidean_light_cone_anisotropy",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/CochainCurvatureReggeDeficit.lean at sha256 4f016aa3613d63a851c91b4773ded3a9ae9296a103ccb758f2a91ce54bae24d1.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/CochainCurvatureReggeDeficit.lean",
+            "sha256": "4f016aa3613d63a851c91b4773ded3a9ae9296a103ccb758f2a91ce54bae24d1"
+          }
+        ]
+      },
+      "sha256": "e56f53c22335245bba90e85337c524ed0290f6393fba2d34a303536c160f130a"
     }
   ],
-  "current_contract": "d06c60db34c0ba507dff12ab68f669ef8643d352c1383f7788720baad463fbf0",
-  "current_scoring": "10f44b5589f7ad6b0b7be780d22df86c0793734ac2b81ba1abcd7ebd19237577",
+  "current_contract": "e56f53c22335245bba90e85337c524ed0290f6393fba2d34a303536c160f130a",
+  "current_scoring": "73505388e7e11562227507bd515afc92de22894be01def654b647df6e4b9f1cf",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0090-registration": "a885a10fe4346ab065ba8ec12043eabe1ecb4626d3e15521fbc630306d2b12db",
@@ -539,6 +604,57 @@
       "original_paths": [
         "lean4/Tfqm/CochainCurvatureReggeDeficit.lean"
       ]
+    },
+    {
+      "bytes": 1187,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/CochainCurvatureReggeDeficit.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/CochainCurvatureReggeDeficit.lean\",\n    \"sha256\": \"4f016aa3613d63a851c91b4773ded3a9ae9296a103ccb758f2a91ce54bae24d1\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 329,\n    \"size_bytes\": 16281,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 31\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/CochainCurvatureReggeDeficit.lean\",\n      \"sha256\": \"4f016aa3613d63a851c91b4773ded3a9ae9296a103ccb758f2a91ce54bae24d1\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/CochainCurvatureReggeDeficit.lean",
+          "sha256": "4f016aa3613d63a851c91b4773ded3a9ae9296a103ccb758f2a91ce54bae24d1",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 329,
+          "size_bytes": 16281,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 31
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/CochainCurvatureReggeDeficit.lean",
+            "sha256": "4f016aa3613d63a851c91b4773ded3a9ae9296a103ccb758f2a91ce54bae24d1"
+          }
+        ]
+      },
+      "sha256": "73505388e7e11562227507bd515afc92de22894be01def654b647df6e4b9f1cf"
     }
   ]
 }

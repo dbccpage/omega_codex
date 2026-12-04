@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/KitaevSectorBlock.lean`
+### Lean: `fm/lean/Math/FermionSign/KitaevSectorBlock.lean`
 
-- file: [lean4/KitaevSectorBlock.lean](../../../../../../lean4/KitaevSectorBlock.lean)
+- file: [fm/lean/Math/FermionSign/KitaevSectorBlock.lean](../../../../../../lean4/KitaevSectorBlock.lean)
 - sha256 (`bytes`): `5de45b17a7ae6cf93a2455172086d10e846b1f2ea0ed9d69ea973f79daa6abcf`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-kitaev-honeycomb-solution_lean_replay.json (KitaevSectorBlock), receipt dag/derivations/evidence/lean_receipts/pr_378_round2_replay.json (KitaevSectorBlock), record TFQ-1207
 - replay: `verified`

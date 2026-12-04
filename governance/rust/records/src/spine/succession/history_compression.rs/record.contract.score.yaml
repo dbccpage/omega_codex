@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-31 (WDP-GENERATIVE-HISTORY-COMPRESSION). Lean module mirrored on finite instances: `lean4/WitnessedDifference/GenerativeHistoryCompression.lean` (`Path.nil_comp`, `Path.comp_nil`, `Path.co...",
+    "purpose": "DER-31 (WDP-GENERATIVE-HISTORY-COMPRESSION). Lean module mirrored on finite instances: `fm/lean/GenerativeHistoryCompression.lean` (`Path.nil_comp`, `Path.comp_nil`, `Path.co...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "Transitions",
@@ -87,9 +87,56 @@
         ]
       },
       "sha256": "5d3d37c8b4c2295aedb21c61436da67387d4a197273ba88fca5b28ba02c458ff"
+    },
+    {
+      "bytes": 1498,
+      "original_paths": [
+        "code/rust/src/spine/succession/history_compression.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/history_compression.rs\",\n    \"sha256\": \"1e776f382c9fd206fa6bfeab2e2e840106cf0a450cce2d881931fe9ad215f476\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-history_compression.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-31 (WDP-GENERATIVE-HISTORY-COMPRESSION). Lean module mirrored on finite instances: `fm/lean/GenerativeHistoryCompression.lean` (`Path.nil_comp`, `Path.comp_nil`, `Path.co...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Transitions\",\n    \"Path\",\n    \"Interpretation\",\n    \"replay\",\n    \"target\",\n    \"comp\",\n    \"paths\",\n    \"vertex_boundary\",\n    \"context_eq_bounded\",\n    \"fold\",\n    \"laws_hold\",\n    \"system\",\n    \"parity_of_event_one\",\n    \"first_event\",\n    \"free_path_category_laws_and_replay\",\n    \"fold_is_functorial\",\n    \"bounded_context_equivalence_is_a_congruence_and_compresses\",\n    \"vertex_boundary_telescopes_and_parallel_paths_agree\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/history_compression.rs",
+          "sha256": "1e776f382c9fd206fa6bfeab2e2e840106cf0a450cce2d881931fe9ad215f476"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-history_compression.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-31 (WDP-GENERATIVE-HISTORY-COMPRESSION). Lean module mirrored on finite instances: `fm/lean/GenerativeHistoryCompression.lean` (`Path.nil_comp`, `Path.comp_nil`, `Path.co...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Transitions",
+          "Path",
+          "Interpretation",
+          "replay",
+          "target",
+          "comp",
+          "paths",
+          "vertex_boundary",
+          "context_eq_bounded",
+          "fold",
+          "laws_hold",
+          "system",
+          "parity_of_event_one",
+          "first_event",
+          "free_path_category_laws_and_replay",
+          "fold_is_functorial",
+          "bounded_context_equivalence_is_a_congruence_and_compresses",
+          "vertex_boundary_telescopes_and_parallel_paths_agree"
+        ]
+      },
+      "sha256": "102873cbf610984c56004a3f787d3e2e28ae1517faf98055d24693f4523bedd2"
     }
   ],
-  "current_contract": "5d3d37c8b4c2295aedb21c61436da67387d4a197273ba88fca5b28ba02c458ff",
+  "current_contract": "102873cbf610984c56004a3f787d3e2e28ae1517faf98055d24693f4523bedd2",
   "current_scoring": "845c1eb3c315d8e93ae7ebd7d04af43fb2cf7fe2da1bba1b59592ba5ade2d05d",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

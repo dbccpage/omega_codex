@@ -3,7 +3,7 @@
     {
       "content_sha256": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean",
+      "path": "fm/lean/Math/CategoryTheory/SlotSelection.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16486. Recovered claim (medium value): A context is determined by its skeleton and index (Context.unique_at_index, Tree.select_unique_complete). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean (sha256 9c89c489c62a), Context.unique_at_index, Tree.select_unique_complete. A check exists (woland/SlotSelection.lean:Tree.select_unique_complete) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "e57b21f1ba0373037e8387f90a59d9320a919b5f6fa6304be28c51d2a0db6b6c",
+  "statement": "Discharged by DER-16486. Recovered claim (medium value): A context is determined by its skeleton and index (Context.unique_at_index, Tree.select_unique_complete). Read in fm/lean/Math/CategoryTheory/SlotSelection.lean (sha256 9c89c489c62a), Context.unique_at_index, Tree.select_unique_complete. A check exists (woland/SlotSelection.lean:Tree.select_unique_complete) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8a7fd286af6d93e384af0b73e4340ba7577dd7b1ba7f7626ce29fe160342fa46",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

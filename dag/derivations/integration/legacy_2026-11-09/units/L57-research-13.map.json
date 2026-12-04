@@ -15,7 +15,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega DER-15 already proves the one-object iff over obs : α → β, σ : α → α."
@@ -32,7 +32,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:rt07_carrier_fixed_point_insufficient_fin3"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:rt07_carrier_fixed_point_insufficient_fin3"
    },
    "verdict": "DUPLICATE",
    "reason": "Same countermodel shape already in Omega on Fin 3; blind-observer case is trivial."
@@ -82,7 +82,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:faithful_network_descent_forces_trivial_loops (loop of two only)"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:faithful_network_descent_forces_trivial_loops (loop of two only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Gives Omega the holonomy form of DER-15; Omega only has a two-map loop lemma."
@@ -151,7 +151,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:holonomy_gauge_invariant"
+    "ref": "fm/lean/AmplitudeBridge.lean:holonomy_gauge_invariant"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Pure-phase obstruction as a section criterion; Omega has gauge invariance of holonomy, not the iff."
@@ -219,7 +219,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CountingCost.lean:counting_cost_forced"
+    "ref": "fm/lean/CountingCost.lean:counting_cost_forced"
    },
    "verdict": "REFERENCE",
    "reason": "Same additivity-forces-sum pattern as DER-76; only the two-axiom necessity countermodels are new."
@@ -269,7 +269,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean (holonomy invariance under marked gauge)"
+    "ref": "fm/lean/WitnessedDifference/MarkedGaugeTransport.lean (holonomy invariance under marked gauge)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Short corollary that belongs with the criterion module; Omega's gauge invariance is Int-cochain only."
@@ -286,7 +286,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean"
+    "ref": "fm/lean/Math/WitnessedDifference/RefinementFactorization.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Correct but bookkeeping-heavy; cite unless the criterion slice needs refinement."
@@ -320,7 +320,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:selection_is_possible_naturality_is_not"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:selection_is_possible_naturality_is_not"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already has the Bool counterpart obstruction; the bridge is to a sealed 19L57G1 statement."
@@ -370,7 +370,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DyadicCompactOpen.lean (dyadic circle only)"
+    "ref": "fm/lean/Math/WitnessedDifference/DyadicCompactOpen.lean (dyadic circle only)"
    },
    "verdict": "REFERENCE",
    "reason": "This is Q/Z built by hand; Omega has dyadic and rational-circle pieces; integrate only if a phase receiver is needed."
@@ -485,7 +485,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GuardedScheduleTopology.lean:startsFirst_perm (permutation of schedules, not state-guarded cells)"
+    "ref": "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean:startsFirst_perm (permutation of schedules, not state-guarded cells)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "State-dependent trace equivalence over a deterministic step; reconstruct generically, not over sealed PState."
@@ -551,7 +551,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:exact_is_closed, nonzero_pairing_not_exact; lean4/WitnessedDifference/Succession.lean:exact_duration_path_independent"
+    "ref": "fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean:exact_is_closed, nonzero_pairing_not_exact; fm/lean/WitnessedDifference/Succession.lean:exact_duration_path_independent"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has the abstract chain-window versions; the cell-invariance of closed costs on a step system is new."
@@ -601,7 +601,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverDescent.lean (kernel-inclusion descent, DER-43)"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverDescent.lean (kernel-inclusion descent, DER-43)"
    },
    "verdict": "REFERENCE",
    "reason": "Instance of Omega's generic descent criterion on the sealed state; no new general content."
@@ -681,7 +681,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+    "fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean",
     "docs/wdp_natural_section_holonomy_verification.json",
     "dag node DER-86 (extends DER-15)"
    ],
@@ -708,7 +708,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+    "fm/lean/Math/WitnessedDifference/ChordSquareRepairPrice.lean",
     "scripts or code check for Z_N survey N<=4"
    ],
    "dag_attach": [
@@ -758,7 +758,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/CancellationCertificate.lean"
+    "fm/lean/Math/WitnessedDifference/CancellationCertificate.lean"
    ],
    "dag_attach": [
     "DER-71",

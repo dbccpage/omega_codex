@@ -15,7 +15,7 @@
   },
   "verified_lean_modules": [
     {
-      "path": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+      "path": "fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean",
       "sha256": "5b23352e5bd2a3569bdc50ebb1a181bdc528c4e4e71b535de08f4fb7b5c72269",
       "command": "lake build WitnessedDifference.MetricInducedReggeHolonomy",
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json",

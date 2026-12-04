@@ -35,18 +35,18 @@ imported; no channel class defined on the finite host
 
 ### Lean 4 Theorems
 - `lean4/CollapseDilations.lean::four_reversible_dilations_of_collapse`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries`
-- `lean4/CptpClassImport.lean::collapse_both_false`
-- `lean4/CptpClassImport.lean::collapse_labels_agree`
-- `lean4/CptpClassImport.lean::collapse_no_two_sided_inverse`
-- `lean4/CptpClassImport.lean::collapseMass_coords`
-- `lean4/CptpClassImport.lean::collapseMass_preserves_sum`
-- `lean4/CptpClassImport.lean::collapseMass_nonneg`
-- `lean4/CptpClassImport.lean::collapseMass_two_three`
-- `lean4/CptpClassImport.lean::prepared_is_false`
-- `lean4/CptpClassImport.lean::four_maps_pairwise_unequal`
-- `lean4/CptpClassImport.lean::four_named_are_dilations`
-- `lean4/CptpClassImport.lean::every_dilation_agrees`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries`
+- `fm/lean/Math/QuantumInfo/CptpClassImport.lean::collapse_both_false`
+- `fm/lean/Math/QuantumInfo/CptpClassImport.lean::collapse_labels_agree`
+- `fm/lean/Math/QuantumInfo/CptpClassImport.lean::collapse_no_two_sided_inverse`
+- `fm/lean/Math/QuantumInfo/CptpClassImport.lean::collapseMass_coords`
+- `fm/lean/Math/QuantumInfo/CptpClassImport.lean::collapseMass_preserves_sum`
+- `fm/lean/Math/QuantumInfo/CptpClassImport.lean::collapseMass_nonneg`
+- `fm/lean/Math/QuantumInfo/CptpClassImport.lean::collapseMass_two_three`
+- `fm/lean/Math/QuantumInfo/CptpClassImport.lean::prepared_is_false`
+- `fm/lean/Math/QuantumInfo/CptpClassImport.lean::four_maps_pairwise_unequal`
+- `fm/lean/Math/QuantumInfo/CptpClassImport.lean::four_named_are_dilations`
+- `fm/lean/Math/QuantumInfo/CptpClassImport.lean::every_dilation_agrees`
 
 ### Rust Certifiers
 - `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness`

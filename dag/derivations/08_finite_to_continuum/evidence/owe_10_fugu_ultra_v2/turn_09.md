@@ -5,7 +5,7 @@ I choose **realization of every compatible thread by the actual states**, and te
 **Source paths supplied:**
 
 - Original CODA material: `atlas/archive/070_witnessed_difference_programme/docs/`
-- Related formalization: `lean4/WitnessedDifference/DyadicPresentation.lean`
+- Related formalization: `fm/lean/WitnessedDifference/DyadicPresentation.lean`
 
 I could not open the checkout at revision `447152ae177badf34cf890346231051eee4df7b0`. The exact archive filename, Lean declaration name, and source lines are therefore **unverified**. What I inspected was exactly the supplied PC-1 statement:
 

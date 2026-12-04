@@ -6,7 +6,7 @@ This work reduces duplicate mathematical development. It does not create a new D
 
 ## Verified recovery: B1 and D1
 
-The original arithmetic source leaf already exists, byte-identically, as `lean4/WitnessedDifference/LggrIFiveTraceSource.lean`. No source copy or replacement implementation is needed.
+The original arithmetic source leaf already exists, byte-identically, as `fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean`. No source copy or replacement implementation is needed.
 
 [BooleanRecovery.lean](../../../../lean4/DerivationSources/N09Information/LggrSemanticRecovery/BooleanRecovery.lean) imports that exact source and DER-162. It proves the sole representation bridge: Boolean integer multiplication in the source equals the canonical conjunction-based local verdict. It then recovers the original B1 and D1 statements using **lggr_triple_delta** and **delta_trichotomy**, not the source proofs. Lean prints the resulting proof terms and verifies all four checked declarations without axioms. The explicit (true,true,false) counterexample establishes realizable premises.
 

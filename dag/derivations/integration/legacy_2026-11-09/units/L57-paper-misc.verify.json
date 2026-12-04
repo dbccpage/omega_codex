@@ -26,8 +26,8 @@
   {
    "id": "L57-paper-misc/interpreter-I1-notes-diagonal-scope",
    "field": "omega_counterpart",
-   "old": "lean4/InternalMetatheory.lean:tower_persists (DER-17)",
-   "new": "lean4/InternalMetatheory.lean:tower_persists (DER-17; pointwise form at genesis/.note 0 via diagEvent)",
+   "old": "fm/lean/Studies/InternalMetatheory.lean:tower_persists (DER-17)",
+   "new": "fm/lean/Studies/InternalMetatheory.lean:tower_persists (DER-17; pointwise form at genesis/.note 0 via diagEvent)",
    "evidence": "Omega states ev c genesis (.note 0) != diagEvent ...; legacy states exists f, f != ev c. Omega form is pointwise and implies legacy; same notes-length diagonal."
   }
  ],

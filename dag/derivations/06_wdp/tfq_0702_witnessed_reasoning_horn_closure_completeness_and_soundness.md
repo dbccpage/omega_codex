@@ -51,7 +51,7 @@ Soundness and completeness of forward Horn-clause derivability relative to least
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.WitnessedReasoning`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.WitnessedReasoning` (`lean4/WitnessedDifference/WitnessedReasoning.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`.
+Establish and check the invariant declarations in `WitnessedDifference.WitnessedReasoning` (`fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.WitnessedReasoning` (`15` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py` within the declared finite discrete model.
@@ -65,7 +65,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Witnessed
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WitnessedReasoning`
-- **Source File**: `lean4/WitnessedDifference/WitnessedReasoning.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_witnessed_reasoning_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

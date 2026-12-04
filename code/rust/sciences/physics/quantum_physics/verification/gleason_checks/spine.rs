@@ -1,5 +1,5 @@
 //! Phase 5 receipt: the 8-stage continuum derivation spine of
-//! `lean4/ContinuumDerivationSpine.lean`, the TFQ-0307 bridge and the five-node synthesis.
+//! `fm/lean/Studies/ContinuumDerivationSpine.lean`, the TFQ-0307 bridge and the five-node synthesis.
 //!
 //! AuthorityEffect: None. Each stage checks a fixed finite instance of its identity or bound in
 //! exact arithmetic. The synthesis also checks that the Lean text names its three Stage 10
@@ -13,7 +13,7 @@ use sha2::{Digest, Sha256};
 use std::path::Path;
 
 /// The Lean module this receipt describes.
-pub const LEAN_MODULE: &str = "lean4/ContinuumDerivationSpine.lean";
+pub const LEAN_MODULE: &str = "fm/lean/Studies/ContinuumDerivationSpine.lean";
 
 /// The Stage 10 theorems the Lean module must state and print axioms for.
 pub const STAGE10_DECLS: [&str; 3] = [

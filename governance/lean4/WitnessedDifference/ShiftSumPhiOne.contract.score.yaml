@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/ShiftSumPhiOne.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/ShiftSumPhiOne.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/ShiftSumPhiOne.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ShiftSumPhiOne.lean",
       "sha256": "616cb2d8851330b64a7188dc933dc854383e462d7959f637af4e38b53f0cf041"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ShiftSumPhiOne.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/ShiftSumPhiOne.lean",
+        "path": "fm/lean/Math/WitnessedDifference/ShiftSumPhiOne.lean",
         "sha256": "616cb2d8851330b64a7188dc933dc854383e462d7959f637af4e38b53f0cf041"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/ShiftSumPhiOne.lean (315 lines, 14927 bytes): 21 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/ShiftSumPhiOne.lean (315 lines, 14927 bytes): 21 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -118,10 +118,72 @@
         ]
       },
       "sha256": "1f3b34909c9b3117c1e6d8591d316a68d088e2714519256f720995ca82a3376c"
+    },
+    {
+      "bytes": 1668,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ShiftSumPhiOne.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ShiftSumPhiOne.lean\",\n    \"sha256\": \"616cb2d8851330b64a7188dc933dc854383e462d7959f637af4e38b53f0cf041\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ShiftSumPhiOne.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ShiftSumPhiOne.lean\",\n      \"sha256\": \"616cb2d8851330b64a7188dc933dc854383e462d7959f637af4e38b53f0cf041\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/ShiftSumPhiOne.lean (315 lines, 14927 bytes): 21 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"upper\",\n    \"rowSum_mono\",\n    \"upper_congr\",\n    \"upper_mono\",\n    \"upper_add\",\n    \"gridSum_succ\",\n    \"gridSum_split\",\n    \"phi1\",\n    \"loopSum\",\n    \"twoWaySum\",\n    \"shiftSum_doubled\",\n    \"loopSum_antisymmetric\",\n    \"shiftSum_antisymmetric\",\n    \"cost3_antisymmetric_iff\",\n    \"minimisers_agree\",\n    \"shiftSum_ge_twoWay\",\n    \"pair_floor_attained\",\n    \"tri\",\n    \"phiPath\",\n    \"phi1_K3_unfold\",\n    \"phi1_K3_least\",\n    \"path_vs_complete\",\n    \"triState\",\n    \"triState_table_fin\",\n    \"triState_table\",\n    \"triState_antisymmetric_fin\",\n    \"tri_cost\",\n    \"swapState\",\n    \"swapState_least_gap\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ShiftSumPhiOne.lean",
+          "sha256": "616cb2d8851330b64a7188dc933dc854383e462d7959f637af4e38b53f0cf041"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ShiftSumPhiOne.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ShiftSumPhiOne.lean",
+            "sha256": "616cb2d8851330b64a7188dc933dc854383e462d7959f637af4e38b53f0cf041"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/ShiftSumPhiOne.lean (315 lines, 14927 bytes): 21 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "upper",
+          "rowSum_mono",
+          "upper_congr",
+          "upper_mono",
+          "upper_add",
+          "gridSum_succ",
+          "gridSum_split",
+          "phi1",
+          "loopSum",
+          "twoWaySum",
+          "shiftSum_doubled",
+          "loopSum_antisymmetric",
+          "shiftSum_antisymmetric",
+          "cost3_antisymmetric_iff",
+          "minimisers_agree",
+          "shiftSum_ge_twoWay",
+          "pair_floor_attained",
+          "tri",
+          "phiPath",
+          "phi1_K3_unfold",
+          "phi1_K3_least",
+          "path_vs_complete",
+          "triState",
+          "triState_table_fin",
+          "triState_table",
+          "triState_antisymmetric_fin",
+          "tri_cost",
+          "swapState",
+          "swapState_least_gap"
+        ]
+      },
+      "sha256": "57dcc0a7761775aabb06719c4f37f586673c83eef8f481c35282333f48010f73"
     }
   ],
-  "current_contract": "1f3b34909c9b3117c1e6d8591d316a68d088e2714519256f720995ca82a3376c",
-  "current_scoring": "c2f834fd101f63ec23b04d2e97c1bc97e66cff1954a99a49bec921d40ad31c7f",
+  "current_contract": "57dcc0a7761775aabb06719c4f37f586673c83eef8f481c35282333f48010f73",
+  "current_scoring": "4b042a08cac6a55af84100a5fb17ad4b74ae2a6eec0e016ee9852fc668d363bf",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -175,6 +237,56 @@
         "score_token": null
       },
       "sha256": "c2f834fd101f63ec23b04d2e97c1bc97e66cff1954a99a49bec921d40ad31c7f"
+    },
+    {
+      "bytes": 1043,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ShiftSumPhiOne.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ShiftSumPhiOne.lean\",\n    \"sha256\": \"616cb2d8851330b64a7188dc933dc854383e462d7959f637af4e38b53f0cf041\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ShiftSumPhiOne.lean\",\n      \"sha256\": \"616cb2d8851330b64a7188dc933dc854383e462d7959f637af4e38b53f0cf041\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 8,\n    \"line_count\": 315,\n    \"size_bytes\": 14927,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 21\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ShiftSumPhiOne.lean",
+          "sha256": "616cb2d8851330b64a7188dc933dc854383e462d7959f637af4e38b53f0cf041"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ShiftSumPhiOne.lean",
+            "sha256": "616cb2d8851330b64a7188dc933dc854383e462d7959f637af4e38b53f0cf041"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 8,
+          "line_count": 315,
+          "size_bytes": 14927,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 21
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "4b042a08cac6a55af84100a5fb17ad4b74ae2a6eec0e016ee9852fc668d363bf"
     }
   ]
 }

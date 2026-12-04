@@ -13,7 +13,7 @@
       {
         "module": "CptpClassImport",
         "dag_node": "GP-IMPORT-CPTP-CLASS",
-        "source": "lean4/CptpClassImport.lean",
+        "source": "fm/lean/Math/QuantumInfo/CptpClassImport.lean",
         "sha256": "41e95e8f13e33696903397f4e7c50947122e33119eb7aa0a56189f4273cba409",
         "sha256_after_build": "41e95e8f13e33696903397f4e7c50947122e33119eb7aa0a56189f4273cba409",
         "source_unchanged_during_build": true,

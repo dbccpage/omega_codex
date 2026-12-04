@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/PairedCycleRepair.lean",
+      "file": "fm/lean/Math/WitnessedDifference/PairedCycleRepair.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PairedCycleRepair",
       "receipt_path": "dag/derivations/06_wdp/paired_cycle_repair/evidence/lean.json",

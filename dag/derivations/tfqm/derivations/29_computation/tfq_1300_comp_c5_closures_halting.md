@@ -32,11 +32,11 @@ reaches_fwd and reach_bwd are inductions on the closure using step_fwd and step_
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisCompTM.lean::reaches_fwd`
-- `lean4/GenesisCompTM.lean::reach_bwd`
-- `lean4/GenesisCompTM.lean::halts_iff`
-- `lean4/GenesisCompTM.lean::Halts`
-- `lean4/GenesisCompTM.lean::Irreducible`
+- `fm/lean/Studies/GenesisCompTM.lean::reaches_fwd`
+- `fm/lean/Studies/GenesisCompTM.lean::reach_bwd`
+- `fm/lean/Studies/GenesisCompTM.lean::halts_iff`
+- `fm/lean/Studies/GenesisCompTM.lean::Halts`
+- `fm/lean/Studies/GenesisCompTM.lean::Irreducible`
 
 ### Rust Certifiers
 - *none*
@@ -60,4 +60,4 @@ reaches_fwd and reach_bwd are inductions on the closure using step_fwd and step_
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:101-112`
-  - `lean4/GenesisCompTM.lean:390-440`
+  - `fm/lean/Studies/GenesisCompTM.lean:390-440`

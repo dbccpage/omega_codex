@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/ObserverResolution.lean",
+  "source": "fm/lean/ObserverResolution.lean",
   "source_sha256": "3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35",
   "direct_imports": {},
   "import_closure": {},

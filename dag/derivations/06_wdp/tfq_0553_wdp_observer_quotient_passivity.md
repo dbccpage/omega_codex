@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `536cfc9c-2b86-5241-a593-0c544f3e71b4`  
 > **Parent Derivation(s)**: TFQ-0552  
-> **Lean 4 Correspondence**: `WitnessedDifference.ObserverResolution` (`lean4/WitnessedDifference/ObserverResolution.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.ObserverResolution` (`fm/lean/Math/WitnessedDifference/ObserverResolution.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch10_layered_observer.py` (`evaluate_ch10`)  
 
 ---
@@ -60,7 +60,7 @@ Bound observer resolving power by grammar size without assuming infinite precisi
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ObserverResolution`
-- **Source File**: `lean4/WitnessedDifference/ObserverResolution.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ObserverResolution.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.ObserverResolution.grammar_resolution_bound`

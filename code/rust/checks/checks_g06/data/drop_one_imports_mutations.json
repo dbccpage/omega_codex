@@ -1,6 +1,6 @@
 {
  "description": "Statement mutations of DropOneImports that must fail to compile, and a refutation of each mutated statement of kind refute. Converted from tests/test_drop_one_imports_mutations.py (MUTATIONS, REFUTATIONS), order kept.",
- "source": "lean4/WitnessedDifference/DropOneImports.lean",
+ "source": "fm/lean/Math/WitnessedDifference/DropOneImports.lean",
  "end_marker": "end WitnessedDifference.DropOneImports",
  "mutant_file": "DropOneImportsMutant.lean",
  "declaration_prefixes": [

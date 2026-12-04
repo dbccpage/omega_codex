@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/BoostComposition.lean",
+  "artifact": "fm/lean/Math/Tfqm/BoostComposition.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/BoostComposition.lean",
+      "path": "fm/lean/Math/Tfqm/BoostComposition.lean",
       "sha256": "4c2020baec17e3782ed4fa3c89d087c7b7672a582d6b59410f7c1134d3cdc1d3",
       "language": "Lean 4"
     },
@@ -51,7 +51,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/BoostComposition.lean at sha256 4c2020baec17e3782ed4fa3c89d087c7b7672a582d6b59410f7c1134d3cdc1d3.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/BoostComposition.lean at sha256 4c2020baec17e3782ed4fa3c89d087c7b7672a582d6b59410f7c1134d3cdc1d3.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -60,7 +60,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/BoostComposition.lean",
+        "path": "fm/lean/Math/Tfqm/BoostComposition.lean",
         "sha256": "4c2020baec17e3782ed4fa3c89d087c7b7672a582d6b59410f7c1134d3cdc1d3"
       }
     ]
@@ -245,10 +245,81 @@
       "original_paths": [
         "lean4/Tfqm/BoostComposition.lean"
       ]
+    },
+    {
+      "bytes": 1978,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/BoostComposition.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/BoostComposition.lean\",\n    \"sha256\": \"4c2020baec17e3782ed4fa3c89d087c7b7672a582d6b59410f7c1134d3cdc1d3\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:BoostComposition\",\n  \"symbols\": [\n    \"Coord3\",\n    \"Matrix3Int\",\n    \"mkMat3\",\n    \"id3\",\n    \"mul3\",\n    \"transpose3\",\n    \"tr3\",\n    \"det3\",\n    \"isSymmetric3\",\n    \"eta3\",\n    \"preservesEta3\",\n    \"boostNumeratorMat1\",\n    \"boostNumeratorMat2\",\n    \"compositionNumeratorMat\",\n    \"boost1_is_symmetric\",\n    \"boost2_is_symmetric\",\n    \"composition_equals_product\",\n    \"composition_not_symmetric\",\n    \"composition_trace\",\n    \"composition_preserves_eta\",\n    \"rotationNumeratorMat\",\n    \"polarBoostNumeratorMat\",\n    \"polar_boost_is_symmetric\",\n    \"polar_boost_preserves_eta\",\n    \"rotation_preserves_eta\",\n    \"polar_reconstruction\",\n    \"comb1\",\n    \"comb2\",\n    \"polar_rotation_uniqueness\",\n    \"frozenPairCosineNumerator\",\n    \"frozenPairCosineDenominator\",\n    \"frozen_pair_cosine_values\",\n    \"inNivenExceptionalSet\",\n    \"frozen_pair_not_in_niven_set\",\n    \"NivenHypothesis\",\n    \"frozen_pair_rotation_infinite_order\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/BoostComposition.lean at sha256 4c2020baec17e3782ed4fa3c89d087c7b7672a582d6b59410f7c1134d3cdc1d3.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/BoostComposition.lean\",\n      \"sha256\": \"4c2020baec17e3782ed4fa3c89d087c7b7672a582d6b59410f7c1134d3cdc1d3\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/BoostComposition.lean",
+          "sha256": "4c2020baec17e3782ed4fa3c89d087c7b7672a582d6b59410f7c1134d3cdc1d3",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:BoostComposition",
+        "symbols": [
+          "Coord3",
+          "Matrix3Int",
+          "mkMat3",
+          "id3",
+          "mul3",
+          "transpose3",
+          "tr3",
+          "det3",
+          "isSymmetric3",
+          "eta3",
+          "preservesEta3",
+          "boostNumeratorMat1",
+          "boostNumeratorMat2",
+          "compositionNumeratorMat",
+          "boost1_is_symmetric",
+          "boost2_is_symmetric",
+          "composition_equals_product",
+          "composition_not_symmetric",
+          "composition_trace",
+          "composition_preserves_eta",
+          "rotationNumeratorMat",
+          "polarBoostNumeratorMat",
+          "polar_boost_is_symmetric",
+          "polar_boost_preserves_eta",
+          "rotation_preserves_eta",
+          "polar_reconstruction",
+          "comb1",
+          "comb2",
+          "polar_rotation_uniqueness",
+          "frozenPairCosineNumerator",
+          "frozenPairCosineDenominator",
+          "frozen_pair_cosine_values",
+          "inNivenExceptionalSet",
+          "frozen_pair_not_in_niven_set",
+          "NivenHypothesis",
+          "frozen_pair_rotation_infinite_order",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/BoostComposition.lean at sha256 4c2020baec17e3782ed4fa3c89d087c7b7672a582d6b59410f7c1134d3cdc1d3.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/BoostComposition.lean",
+            "sha256": "4c2020baec17e3782ed4fa3c89d087c7b7672a582d6b59410f7c1134d3cdc1d3"
+          }
+        ]
+      },
+      "sha256": "bf160b4e22ff6aea158adcfc135fd18229b070ac8b471a78d8e6e320b071e61b"
     }
   ],
-  "current_contract": "bd1bda6b6310b66a683d4b59c85e7e0bde0330c21c69d6fdf8c20584efbbc544",
-  "current_scoring": "84f01ba5333c637be248b73bb0c1466f7c781e237e39b5ba98dec96ac19d64bf",
+  "current_contract": "bf160b4e22ff6aea158adcfc135fd18229b070ac8b471a78d8e6e320b071e61b",
+  "current_scoring": "aeb1bbe8e8439c11fd18423d5bea29d4bd62e699b390661a228293372d1cf6f1",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -405,6 +476,57 @@
       "original_paths": [
         "lean4/Tfqm/BoostComposition.lean"
       ]
+    },
+    {
+      "bytes": 1162,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/BoostComposition.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/BoostComposition.lean\",\n    \"sha256\": \"4c2020baec17e3782ed4fa3c89d087c7b7672a582d6b59410f7c1134d3cdc1d3\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 210,\n    \"size_bytes\": 6538,\n    \"theorem_count\": 16,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 37\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/BoostComposition.lean\",\n      \"sha256\": \"4c2020baec17e3782ed4fa3c89d087c7b7672a582d6b59410f7c1134d3cdc1d3\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/BoostComposition.lean",
+          "sha256": "4c2020baec17e3782ed4fa3c89d087c7b7672a582d6b59410f7c1134d3cdc1d3",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 210,
+          "size_bytes": 6538,
+          "theorem_count": 16,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 37
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/BoostComposition.lean",
+            "sha256": "4c2020baec17e3782ed4fa3c89d087c7b7672a582d6b59410f7c1134d3cdc1d3"
+          }
+        ]
+      },
+      "sha256": "aeb1bbe8e8439c11fd18423d5bea29d4bd62e699b390661a228293372d1cf6f1"
     }
   ]
 }

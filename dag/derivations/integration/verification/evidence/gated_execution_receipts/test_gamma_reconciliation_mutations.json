@@ -31,8 +31,8 @@
     "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean": "6ffeef96e72866c5bde5572982e93311399544fa8e0c50c9384d098518667467",
     "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean": "f63a9ff37014509ef1a04244863e4323a6f0e1b359c8fd32622f3bc8bc0d7793",
     "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c",
-    "lean4/WitnessedDifference/ComponentRepair.lean": "423eda7c134a0896f5c0d76279ca46d7757aa4f10f3bfe702467876dc37cf315",
-    "lean4/WitnessedDifference/GammaReconciliation.lean": "5de2e42d273187da9a9396895bfe4519680bcb8577645858fff81d60094603be",
+    "fm/lean/Math/WitnessedDifference/ComponentRepair.lean": "423eda7c134a0896f5c0d76279ca46d7757aa4f10f3bfe702467876dc37cf315",
+    "fm/lean/Math/WitnessedDifference/GammaReconciliation.lean": "5de2e42d273187da9a9396895bfe4519680bcb8577645858fff81d60094603be",
     "tests/test_gamma_reconciliation_mutations.py": "f982584f65a840ea39e8ccdbd91ba910fbdcf03cb89e2241a72dff5c04dd3e1b"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

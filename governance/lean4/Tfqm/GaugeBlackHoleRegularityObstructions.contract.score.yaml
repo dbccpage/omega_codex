@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GaugeBlackHoleRegularityObstructions.lean",
+  "artifact": "fm/lean/ProofChecks/Tfqm/GaugeBlackHoleRegularityObstructions.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GaugeBlackHoleRegularityObstructions.lean",
+      "path": "fm/lean/ProofChecks/Tfqm/GaugeBlackHoleRegularityObstructions.lean",
       "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39",
       "language": "Lean 4"
     },
@@ -54,7 +54,7 @@
       "zero_density_ratio_not_minus_one"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GaugeBlackHoleRegularityObstructions.lean at sha256 041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeBlackHoleRegularityObstructions.lean at sha256 041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -63,7 +63,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GaugeBlackHoleRegularityObstructions.lean",
+        "path": "fm/lean/ProofChecks/Tfqm/GaugeBlackHoleRegularityObstructions.lean",
         "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39"
       }
     ]
@@ -380,10 +380,84 @@
       "original_paths": [
         "lean4/Tfqm/GaugeBlackHoleRegularityObstructions.lean"
       ]
+    },
+    {
+      "bytes": 2429,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeBlackHoleRegularityObstructions.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeBlackHoleRegularityObstructions.lean\",\n    \"sha256\": \"041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GaugeBlackHoleRegularityObstructions\",\n  \"symbols\": [\n    \"oscillation\",\n    \"expansionSquared\",\n    \"oscillation_at_zero\",\n    \"expansion_normalization\",\n    \"table_normalization_counterexample\",\n    \"oscillation_derivative\",\n    \"oscillation_positive\",\n    \"quoted_Hubble_intervals_disjoint\",\n    \"quoted_Hubble_combined_variance_ratios\",\n    \"printed_density_fractions_normalized\",\n    \"entropy_term_upper\",\n    \"finite_entropy_bound\",\n    \"existing_entropy_bound\",\n    \"area_level_relation\",\n    \"logarithmic_count_sublinear\",\n    \"claimed_area_leading_ratio\",\n    \"proposedPage\",\n    \"proposedPage_endpoints\",\n    \"proposedPage_reflection\",\n    \"proposedPage_odd_two_peaks\",\n    \"tensor_count_exceeds_initial\",\n    \"productProjector\",\n    \"productProjector_marginal\",\n    \"productProjector_normalized\",\n    \"productProjector_idempotent\",\n    \"pureSpectrum\",\n    \"product_spectrum_entropy_zero\",\n    \"product_state_not_proposed_Page\",\n    \"erase\",\n    \"erasure_Kraus_completeness\",\n    \"erase_two_distinct_pure_inputs\",\n    \"erase_not_injective\",\n    \"scaledZeta\",\n    \"scaledZeta_derivative\",\n    \"logdet_scale_shift\",\n    \"nonzero_kernel_scale_dependence\",\n    \"zero_kernel_scale_independence\",\n    \"unconstrained_zero_mode_integral_diverges\",\n    \"vacuum_equation_of_state\",\n    \"zero_density_ratio_not_minus_one\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeBlackHoleRegularityObstructions.lean at sha256 041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeBlackHoleRegularityObstructions.lean\",\n      \"sha256\": \"041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeBlackHoleRegularityObstructions.lean",
+          "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GaugeBlackHoleRegularityObstructions",
+        "symbols": [
+          "oscillation",
+          "expansionSquared",
+          "oscillation_at_zero",
+          "expansion_normalization",
+          "table_normalization_counterexample",
+          "oscillation_derivative",
+          "oscillation_positive",
+          "quoted_Hubble_intervals_disjoint",
+          "quoted_Hubble_combined_variance_ratios",
+          "printed_density_fractions_normalized",
+          "entropy_term_upper",
+          "finite_entropy_bound",
+          "existing_entropy_bound",
+          "area_level_relation",
+          "logarithmic_count_sublinear",
+          "claimed_area_leading_ratio",
+          "proposedPage",
+          "proposedPage_endpoints",
+          "proposedPage_reflection",
+          "proposedPage_odd_two_peaks",
+          "tensor_count_exceeds_initial",
+          "productProjector",
+          "productProjector_marginal",
+          "productProjector_normalized",
+          "productProjector_idempotent",
+          "pureSpectrum",
+          "product_spectrum_entropy_zero",
+          "product_state_not_proposed_Page",
+          "erase",
+          "erasure_Kraus_completeness",
+          "erase_two_distinct_pure_inputs",
+          "erase_not_injective",
+          "scaledZeta",
+          "scaledZeta_derivative",
+          "logdet_scale_shift",
+          "nonzero_kernel_scale_dependence",
+          "zero_kernel_scale_independence",
+          "unconstrained_zero_mode_integral_diverges",
+          "vacuum_equation_of_state",
+          "zero_density_ratio_not_minus_one"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeBlackHoleRegularityObstructions.lean at sha256 041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeBlackHoleRegularityObstructions.lean",
+            "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39"
+          }
+        ]
+      },
+      "sha256": "f5dcb0857e9a5067406ee24f269f5895462cd6ef4a2375e9ac5906eec132734c"
     }
   ],
-  "current_contract": "f23c28476c3cd80243b417235abe7e1309fe0ef2d85ddd9e69f7ab60e674426e",
-  "current_scoring": "dbe27a685affdb0db8a9c90e80ebe35af06718624910eab5d815e99076076a76",
+  "current_contract": "f5dcb0857e9a5067406ee24f269f5895462cd6ef4a2375e9ac5906eec132734c",
+  "current_scoring": "4a9421a3d9e6888de29d8dd9461eccdb1fb19aa27db2077c2b705a184d543319",
   "history_order": "Append order; earlier records preserved.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -613,6 +687,57 @@
       "original_paths": [
         "lean4/Tfqm/GaugeBlackHoleRegularityObstructions.lean"
       ]
+    },
+    {
+      "bytes": 1217,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeBlackHoleRegularityObstructions.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeBlackHoleRegularityObstructions.lean\",\n    \"sha256\": \"041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 293,\n    \"size_bytes\": 13255,\n    \"theorem_count\": 33,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 40\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeBlackHoleRegularityObstructions.lean\",\n      \"sha256\": \"041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeBlackHoleRegularityObstructions.lean",
+          "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 293,
+          "size_bytes": 13255,
+          "theorem_count": 33,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 40
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeBlackHoleRegularityObstructions.lean",
+            "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39"
+          }
+        ]
+      },
+      "sha256": "4a9421a3d9e6888de29d8dd9461eccdb1fb19aa27db2077c2b705a184d543319"
     }
   ]
 }

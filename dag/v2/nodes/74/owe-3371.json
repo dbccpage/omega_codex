@@ -3,7 +3,7 @@
     {
       "content_sha256": "eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean",
+      "path": "fm/lean/Math/CategoryTheory/Regression.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16454. Recovered claim (medium value): A pseudonatural transformation with comparison = true exists and is not strict (nonidentity_transformation_comparisons_are_not_strict) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean (sha256 eb10852868d3), lines 63-74. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "eeb6b630e483776335b618aaed25435fde89f07ee2892cb33d300178fd5b3ef3",
+  "statement": "Discharged by DER-16454. Recovered claim (medium value): A pseudonatural transformation with comparison = true exists and is not strict (nonidentity_transformation_comparisons_are_not_strict) Read in fm/lean/Math/CategoryTheory/Regression.lean (sha256 eb10852868d3), lines 63-74. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c383929d37f85ec99c1864933af8a91d4467deadb3e182dc7faa7d46921b195d",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

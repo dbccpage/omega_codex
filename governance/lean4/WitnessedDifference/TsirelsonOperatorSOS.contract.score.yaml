@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/TsirelsonOperatorSOS.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/TsirelsonOperatorSOS.lean",
+      "path": "fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean",
       "sha256": "ae639f39bdfb01786a0fcb24d41b7979872b4eb0c6a945ad81f2273bce6f04f8"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/TsirelsonOperatorSOS.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/TsirelsonOperatorSOS.lean",
+        "path": "fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean",
         "sha256": "ae639f39bdfb01786a0fcb24d41b7979872b4eb0c6a945ad81f2273bce6f04f8"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/TsirelsonOperatorSOS.lean (1209 lines, 60970 bytes): 102 theorems/lemmas, 78 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean (1209 lines, 60970 bytes): 102 theorems/lemmas, 78 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "750fecf341cb39571ff8a9c35546fa4095d98b9574383f89feb9253b9f3ee95d"
+    },
+    {
+      "bytes": 2218,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean\",\n    \"sha256\": \"ae639f39bdfb01786a0fcb24d41b7979872b4eb0c6a945ad81f2273bce6f04f8\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/TsirelsonOperatorSOS.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean\",\n      \"sha256\": \"ae639f39bdfb01786a0fcb24d41b7979872b4eb0c6a945ad81f2273bce6f04f8\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean (1209 lines, 60970 bytes): 102 theorems/lemmas, 78 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"StarRingLaws\",\n    \"add_zero\",\n    \"add_neg_cancel\",\n    \"neg_add_cancel_left\",\n    \"add_neg_cancel_left\",\n    \"add_left_comm\",\n    \"neg_eq_of_add_eq_zero\",\n    \"neg_neg\",\n    \"neg_add\",\n    \"add_right_cancel\",\n    \"mul_zero\",\n    \"zero_mul\",\n    \"neg_mul\",\n    \"mul_neg\",\n    \"star_zero\",\n    \"star_neg\",\n    \"addAssoc\",\n    \"addComm\",\n    \"par_atoms\",\n    \"cancel_pair\",\n    \"mid_swap\",\n    \"par_involutions\",\n    \"sum_diff\",\n    \"diff_sum\",\n    \"chsh\",\n    \"comm\",\n    \"landau_identity\",\n    \"pair_comm\",\n    \"sosP\",\n    \"sosP'\",\n    \"sosQ\",\n    \"sosQ'\",\n    \"sosCert\",\n    \"chsh_sos_eight\",\n    \"star_chsh\",\n    \"star_sos_words\",\n    \"tsirelson_sos\",\n    \"sqrtV1\",\n    \"sqrtV2\",\n    \"sqrt2_square\",\n    \"chsh_sqrt2_sos\",\n    \"nsmul\",\n    \"nsmul_mul\",\n    \"mul_nsmul\",\n    \"star_nsmul\",\n    \"IntState\",\n    \"map_zero\",\n    \"map_neg\",\n    \"map_nsmul\",\n    \"one_nonneg\",\n    \"nsmul_sq\",\n    \"nsmul_cross\",\n    \"quad_minus\",\n    \"quad_plus\",\n    \"quad_int\",\n    \"cauchy_schwarz\",\n    \"map_eight\",\n    \"tsirelson_state_square\",\n    \"tsirelson_state_value\",\n    \"pr_value_refused\",\n    \"Mat2\",\n    \"add_a\",\n    \"add_b\",\n    \"add_c\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean",
+          "sha256": "ae639f39bdfb01786a0fcb24d41b7979872b4eb0c6a945ad81f2273bce6f04f8"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/TsirelsonOperatorSOS.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean",
+            "sha256": "ae639f39bdfb01786a0fcb24d41b7979872b4eb0c6a945ad81f2273bce6f04f8"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean (1209 lines, 60970 bytes): 102 theorems/lemmas, 78 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "StarRingLaws",
+          "add_zero",
+          "add_neg_cancel",
+          "neg_add_cancel_left",
+          "add_neg_cancel_left",
+          "add_left_comm",
+          "neg_eq_of_add_eq_zero",
+          "neg_neg",
+          "neg_add",
+          "add_right_cancel",
+          "mul_zero",
+          "zero_mul",
+          "neg_mul",
+          "mul_neg",
+          "star_zero",
+          "star_neg",
+          "addAssoc",
+          "addComm",
+          "par_atoms",
+          "cancel_pair",
+          "mid_swap",
+          "par_involutions",
+          "sum_diff",
+          "diff_sum",
+          "chsh",
+          "comm",
+          "landau_identity",
+          "pair_comm",
+          "sosP",
+          "sosP'",
+          "sosQ",
+          "sosQ'",
+          "sosCert",
+          "chsh_sos_eight",
+          "star_chsh",
+          "star_sos_words",
+          "tsirelson_sos",
+          "sqrtV1",
+          "sqrtV2",
+          "sqrt2_square",
+          "chsh_sqrt2_sos",
+          "nsmul",
+          "nsmul_mul",
+          "mul_nsmul",
+          "star_nsmul",
+          "IntState",
+          "map_zero",
+          "map_neg",
+          "map_nsmul",
+          "one_nonneg",
+          "nsmul_sq",
+          "nsmul_cross",
+          "quad_minus",
+          "quad_plus",
+          "quad_int",
+          "cauchy_schwarz",
+          "map_eight",
+          "tsirelson_state_square",
+          "tsirelson_state_value",
+          "pr_value_refused",
+          "Mat2",
+          "add_a",
+          "add_b",
+          "add_c"
+        ]
+      },
+      "sha256": "3dbd40fb313e191c35f8004fcae3ad5c5120f3eb5ebb093b72e362ae11373446"
     }
   ],
-  "current_contract": "750fecf341cb39571ff8a9c35546fa4095d98b9574383f89feb9253b9f3ee95d",
-  "current_scoring": "27c87ededc07246d8c48cd14bc668ea8eadf5f178bcda0bee04323659cf61d93",
+  "current_contract": "3dbd40fb313e191c35f8004fcae3ad5c5120f3eb5ebb093b72e362ae11373446",
+  "current_scoring": "38c014516b516d8d2bd198d5bedeca2facb85003582166467911e8e94246a4b2",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "27c87ededc07246d8c48cd14bc668ea8eadf5f178bcda0bee04323659cf61d93"
+    },
+    {
+      "bytes": 1058,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean\",\n    \"sha256\": \"ae639f39bdfb01786a0fcb24d41b7979872b4eb0c6a945ad81f2273bce6f04f8\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean\",\n      \"sha256\": \"ae639f39bdfb01786a0fcb24d41b7979872b4eb0c6a945ad81f2273bce6f04f8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 78,\n    \"line_count\": 1209,\n    \"size_bytes\": 60970,\n    \"sorry_count\": 0,\n    \"struct_count\": 4,\n    \"theorem_count\": 102\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean",
+          "sha256": "ae639f39bdfb01786a0fcb24d41b7979872b4eb0c6a945ad81f2273bce6f04f8"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean",
+            "sha256": "ae639f39bdfb01786a0fcb24d41b7979872b4eb0c6a945ad81f2273bce6f04f8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 78,
+          "line_count": 1209,
+          "size_bytes": 60970,
+          "sorry_count": 0,
+          "struct_count": 4,
+          "theorem_count": 102
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "38c014516b516d8d2bd198d5bedeca2facb85003582166467911e8e94246a4b2"
     }
   ]
 }

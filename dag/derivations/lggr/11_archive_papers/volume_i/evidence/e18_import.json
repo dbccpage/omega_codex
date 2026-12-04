@@ -310,7 +310,7 @@
         "matches": true
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIGlobalFailure.lean",
         "status": "added",
         "blob": "cb249e752d20308234ec5b3933b032ba22178073",
         "tree_blob": "cb249e752d20308234ec5b3933b032ba22178073",
@@ -345,7 +345,7 @@
     "source_blob_count": 33,
     "source_blob_checks": [
       {
-        "path": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+        "path": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean",
         "mode": "raw",
         "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
         "git_blob": "5db6939dd37a872c14a017bdc67f56adaccff80d",
@@ -521,7 +521,7 @@
         "matches": true
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
         "mode": "lf",
         "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
         "git_blob": "5b2c74b834c12bae5bc0deef4583c1423c5f8241",
@@ -529,7 +529,7 @@
         "matches": true
       },
       {
-        "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+        "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
         "mode": "lf",
         "sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
         "git_blob": "ba95e0ae48c9b133bee2ec884ef27a5d72e5fae7",
@@ -537,7 +537,7 @@
         "matches": true
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIZeroGate.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIZeroGate.lean",
         "mode": "lf",
         "sha256": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
         "git_blob": "111ad10e601c7db660dbfd0b167e8b2bd648c78d",
@@ -577,7 +577,7 @@
         "matches": true
       },
       {
-        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "mode": "lf",
         "sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
         "git_blob": "a612efe5fb9f423d639cfdef57da96ff2e238238",

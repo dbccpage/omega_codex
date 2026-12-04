@@ -2,7 +2,7 @@
 
 Pin: `github.com/dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`.
 
-Lean: `lean4/WitnessedDifference/H3DischargeThird.lean`, namespace `WitnessedDifference.H3DischargeThird`.
+Lean: `fm/lean/Math/WitnessedDifference/H3DischargeThird.lean`, namespace `WitnessedDifference.H3DischargeThird`.
 Rust: `code/rust/checks/checks_g10/src/h3_discharge_third.rs` (`discharge_third`), test `code/rust/checks/checks_g10/tests/h3_discharge_third.rs`.
 
 Carrier: `List Nat` for marks, left cons as the step. No `Equiv.Perm`. The up-to-writing clause witnessed here is that carrier, not a rewriting of an arbitrary state.
@@ -15,7 +15,7 @@ Lower bound. Task: tell whether a later list of marks is a left-append reach of 
 
 - witness: `up_to_writing`, `up_to_writing_reach`, `later_only_when_inside`
 - status: witnessed
-- source paths: `paper/third/claim_ledger.md` D12; `lean4/Third/Rename.lean` (`reach2_iff_some_writing`, not restated); `lean4/WitnessedDifference/H3DischargeThird.lean`
+- source paths: `paper/third/claim_ledger.md` D12; `lean4/Third/Rename.lean` (`reach2_iff_some_writing`, not restated); `fm/lean/Math/WitnessedDifference/H3DischargeThird.lean`
 
 The witnessed reading is left append of the list itself. A general embedding that rewrites names is not in this file.
 

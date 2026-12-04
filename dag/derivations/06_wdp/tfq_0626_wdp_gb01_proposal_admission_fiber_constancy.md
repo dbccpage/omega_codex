@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `5c7523dc-dc6a-5ef4-a4f9-a1179a6b05eb`  
 > **Parent Derivation(s)**: TFQ-0625  
-> **Lean 4 Correspondence**: `WitnessedDifference.ProposalAdmissionBridge` (`lean4/WitnessedDifference/ProposalAdmissionBridge.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.ProposalAdmissionBridge` (`fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/proposal_admission.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ProposalAdmissionBridge`
-- **Source File**: `lean4/WitnessedDifference/ProposalAdmissionBridge.lean`
+- **Source File**: `fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.ProposalAdmissionBridge.factorization_iff_fiber_constancy`

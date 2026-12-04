@@ -31,12 +31,12 @@ backlog_bounded_iff is an iff over the rationals with hypothesis 0 <= q0; the ot
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/QcRepairQueue.lean::backlog_bounded_iff`
-- `lean4/QcRepairQueue.lean::no_bounded_backlog_if_unit_gain`
-- `lean4/QcRepairQueue.lean::fresh_supply_threshold`
-- `lean4/QcRepairQueue.lean::no_supply_linear_growth`
-- `lean4/QcRepairQueue.lean::backlog_linear`
-- `lean4/QcRepairQueue.lean::backlog_le_initial`
+- `fm/lean/Math/Computation/QcRepairQueue.lean::backlog_bounded_iff`
+- `fm/lean/Math/Computation/QcRepairQueue.lean::no_bounded_backlog_if_unit_gain`
+- `fm/lean/Math/Computation/QcRepairQueue.lean::fresh_supply_threshold`
+- `fm/lean/Math/Computation/QcRepairQueue.lean::no_supply_linear_growth`
+- `fm/lean/Math/Computation/QcRepairQueue.lean::backlog_linear`
+- `fm/lean/Math/Computation/QcRepairQueue.lean::backlog_le_initial`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/qc_self_obstruction.rs::backlog`

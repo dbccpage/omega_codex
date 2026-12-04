@@ -61,7 +61,7 @@ Oriented incidence boundary matrices on the elementary triangle, establishing d1
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.GenesisIncidence`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.GenesisIncidence` (`lean4/WitnessedDifference/GenesisIncidence.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`.
+Establish and check the invariant declarations in `WitnessedDifference.GenesisIncidence` (`fm/lean/Math/WitnessedDifference/GenesisIncidence.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.GenesisIncidence` (`24` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py` within the declared finite discrete model.
@@ -75,7 +75,7 @@ Establish and check the invariant declarations in `WitnessedDifference.GenesisIn
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.GenesisIncidence`
-- **Source File**: `lean4/WitnessedDifference/GenesisIncidence.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/GenesisIncidence.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_genesis_incidence_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

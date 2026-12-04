@@ -10,7 +10,7 @@
 
 use checks_g09::lean_mutation::{Harness, Mutation};
 
-const HARNESS: Harness = Harness { suffix: REGRESSION_FIXTURES, ..Harness::new("lean4/PricedObservation.lean", "PricedObservationMutant.lean") };
+const HARNESS: Harness = Harness { suffix: REGRESSION_FIXTURES, ..Harness::new("fm/lean/Math/InformationTheory/PricedObservation.lean", "PricedObservationMutant.lean") };
 
 // Independent boundary cases for the exported Bellman choices. A finite zero-cost
 // problem still needs an action; resolved and infeasible rows must have none.

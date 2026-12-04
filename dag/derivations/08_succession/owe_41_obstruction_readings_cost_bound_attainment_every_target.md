@@ -51,7 +51,7 @@ into `Reach17`; where attainment is used before discharge it is an unpriced hypo
 
 ## §3. Partial Results Already Carried
 
-In `lean4/WitnessedDifference/ObstructionReadings.lean` (DER-95):
+In `fm/lean/WitnessedDifference/ObstructionReadings.lean` (DER-95):
 
 - lower bound for every reached state: `cost_lower_bound_A : Reach17 givenA t n -> costA t <= n + 3`
   and `cost_lower_bound_B : Reach17 givenB t n -> costB t <= n + 4`;
@@ -71,7 +71,7 @@ sequence on `St` lists (not through a base step), or a carried counterexample ta
 
 See §8: on the list carrier the `givenA` half of the stated shape has a counterexample target,
 and that refutation is checked in Lean (`owe41_counterexample`,
-`lean4/WitnessedDifference/Owe41Counterexample.lean`). The second discharge route the node names
+`fm/lean/WitnessedDifference/Owe41Counterexample.lean`). The second discharge route the node names
 (a carried counterexample target) therefore applies to the original formulation. What remains
 open is a corrected statement. Candidate replacements, neither of which is discharged or settled
 here:
@@ -120,7 +120,7 @@ WitnessedDifference.ObstructionReadings, for every state g with LoopFree g, WF g
 g.b = 0 or g.b = 1, show that there is n with Reach17 givenA g n and n + 3 = costA g (and the
 same for givenB with 4 and costB)."
 
-Lean check. The module `lean4/WitnessedDifference/Owe41Counterexample.lean`
+Lean check. The module `fm/lean/WitnessedDifference/Owe41Counterexample.lean`
 (`WitnessedDifference.Owe41Counterexample`, importing `WitnessedDifference.ObstructionReadings`)
 states
 
@@ -152,5 +152,5 @@ statement of OWE-41 carries no hypothesis on the listing of `g`. The candidate r
 between them is for the lead to decide, and neither is discharged. The node stays OWED.
 
 The Lean names cited in this paper were all checked against the source files
-`lean4/WitnessedDifference/ObstructionReadings.lean` and
-`lean4/WitnessedDifference/Owe41Counterexample.lean`.
+`fm/lean/WitnessedDifference/ObstructionReadings.lean` and
+`fm/lean/WitnessedDifference/Owe41Counterexample.lean`.

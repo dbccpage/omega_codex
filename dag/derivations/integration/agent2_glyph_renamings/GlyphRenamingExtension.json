@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/GlyphRenamingExtension.lean",
+  "source": "fm/lean/Math/Reasoning/GlyphRenamingExtension.lean",
   "source_sha256": "90bca5d1f4c692206a950d5c0459d3fc4bb34bfad1ef196cf2369bd44c2f9e16",
   "direct_imports": {},
   "import_closure": {},

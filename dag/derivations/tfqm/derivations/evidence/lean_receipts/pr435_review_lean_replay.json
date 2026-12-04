@@ -12,7 +12,7 @@
       {
         "module": "L1U1SelectorOtherSegment",
         "dag_node": "L1-U1-SELECTOR-OTHER-SEGMENT",
-        "source": "lean4/L1U1SelectorOtherSegment.lean",
+        "source": "fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean",
         "sha256": "e9c220887eccbca20473d823ab81b5b7d329c5439e190a65b43723e902f9a430",
         "exit_code": 0,
         "admission_scan_passed": true,

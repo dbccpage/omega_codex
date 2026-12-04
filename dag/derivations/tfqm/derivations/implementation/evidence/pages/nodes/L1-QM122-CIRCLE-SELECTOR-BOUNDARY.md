@@ -45,9 +45,9 @@ U1SelectorBoundary / HilbertWalkCircle; headers: candidate; sign group excluded 
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/GaussianMatrixRecoveryLift.lean`
+### Lean: `fm/lean/Studies/GaussianMatrixRecoveryLift.lean`
 
-- file: [lean4/GaussianMatrixRecoveryLift.lean](../../../../../../lean4/GaussianMatrixRecoveryLift.lean)
+- file: [fm/lean/Studies/GaussianMatrixRecoveryLift.lean](../../../../../../lean4/GaussianMatrixRecoveryLift.lean)
 - sha256 (`bytes`): `813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34`
 - cited in: node.lean, record TFQ-0312 (shared)
 - replay: `verified`

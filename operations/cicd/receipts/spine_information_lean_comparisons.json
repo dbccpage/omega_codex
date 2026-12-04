@@ -50,7 +50,7 @@
     "test": "information::lggr_five_trace::tests::b2_exact_lean_rust_comparison",
     "diagnostic": "no such file or directory",
     "requested_oracle": "dag/derivations/09_information/der_364/evidence/FiveTraceOracle.lean",
-    "repaired_oracle": "lean4/DerivationSources/N09Information/Der364/Evidence/FiveTraceOracle.lean",
+    "repaired_oracle": "fm/lean/ProofChecks/DerivationSources/N09Information/Der364/Evidence/FiveTraceOracle.lean",
     "oracle_git_blob": "ff4aae8abdf5c35027fe8fbba0870cbfc0073d7e"
   },
   "cases": [

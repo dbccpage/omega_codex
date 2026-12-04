@@ -129,7 +129,7 @@ fn paper003_fixtures_recompute() {
 #[test]
 fn paper003_axioms_and_node_ids() {
     harness::check_module(
-        "lean4/CognitiveWarfare/Paper003Bell.lean",
+        "fm/lean/Math/CognitiveWarfare/Paper003Bell.lean",
         "CognitiveWarfare.Paper003Bell",
         "Paper003Bell",
         27,

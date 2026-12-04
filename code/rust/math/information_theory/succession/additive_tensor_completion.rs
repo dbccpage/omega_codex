@@ -2,7 +2,7 @@
 //! TFQ-0648 (PGW-WDP-SC01-ADDITIVE-TENSOR).
 //!
 //! Lean module mirrored on finite instances:
-//! `lean4/WitnessedDifference/AdditiveTensorCompletion.lean` (`CommMonoid.interchange`,
+//! `fm/lean/AdditiveTensorCompletion.lean` (`CommMonoid.interchange`,
 //! `evalList_append`, `alternativeEq_*`, `alternative_add_*`, `alternativeLift_zero/unit/add`,
 //! `signedEq_*`, `evalSigned_add_pair`, `evalSigned_neg_pair`, `signed_*` group laws,
 //! `alternativeToSigned_zero/unit/add`, `signed_is_difference`, `signedLift_zero/unit/add/neg`,

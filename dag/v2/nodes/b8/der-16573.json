@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/ValidTimelikeJunction.lean",
+      "file": "fm/lean/WitnessedDifference/ValidTimelikeJunction.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ValidTimelikeJunction",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_valid_timelike_junction_verification.json",

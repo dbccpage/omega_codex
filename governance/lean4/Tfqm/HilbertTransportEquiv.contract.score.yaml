@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/HilbertTransportEquiv.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/HilbertTransportEquiv.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/HilbertTransportEquiv.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/HilbertTransportEquiv.lean",
       "sha256": "72a20ffed0c1cb486808a3424aeffd46ae01d2ea715d3ce2d58f05ba4a27055a",
       "language": "Lean 4"
     },
@@ -24,7 +24,7 @@
       "exists_transportedFiniteField_complex_mub_family"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/HilbertTransportEquiv.lean at sha256 72a20ffed0c1cb486808a3424aeffd46ae01d2ea715d3ce2d58f05ba4a27055a.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/HilbertTransportEquiv.lean at sha256 72a20ffed0c1cb486808a3424aeffd46ae01d2ea715d3ce2d58f05ba4a27055a.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -33,7 +33,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/HilbertTransportEquiv.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/HilbertTransportEquiv.lean",
         "sha256": "72a20ffed0c1cb486808a3424aeffd46ae01d2ea715d3ce2d58f05ba4a27055a"
       }
     ]
@@ -164,10 +164,54 @@
       "original_paths": [
         "lean4/Tfqm/HilbertTransportEquiv.lean"
       ]
+    },
+    {
+      "bytes": 1549,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/HilbertTransportEquiv.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/HilbertTransportEquiv.lean\",\n    \"sha256\": \"72a20ffed0c1cb486808a3424aeffd46ae01d2ea715d3ce2d58f05ba4a27055a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:HilbertTransportEquiv\",\n  \"symbols\": [\n    \"transportVector\",\n    \"finiteHilbertInner_transportVector\",\n    \"finiteHilbertInner_transportVector_zeroRel\",\n    \"finiteHilbertInner_transportVector_normSq\",\n    \"transportedFiniteFieldMubVector\",\n    \"transportedFiniteFieldMub_basis_count\",\n    \"transportedFiniteFieldMub_same_basis_inner\",\n    \"transportedFiniteFieldMub_cross_basis_unbiased\",\n    \"transportedFiniteField_complex_mub_family\",\n    \"exists_transportedFiniteField_complex_mub_family\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/HilbertTransportEquiv.lean at sha256 72a20ffed0c1cb486808a3424aeffd46ae01d2ea715d3ce2d58f05ba4a27055a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/HilbertTransportEquiv.lean\",\n      \"sha256\": \"72a20ffed0c1cb486808a3424aeffd46ae01d2ea715d3ce2d58f05ba4a27055a\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/HilbertTransportEquiv.lean",
+          "sha256": "72a20ffed0c1cb486808a3424aeffd46ae01d2ea715d3ce2d58f05ba4a27055a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:HilbertTransportEquiv",
+        "symbols": [
+          "transportVector",
+          "finiteHilbertInner_transportVector",
+          "finiteHilbertInner_transportVector_zeroRel",
+          "finiteHilbertInner_transportVector_normSq",
+          "transportedFiniteFieldMubVector",
+          "transportedFiniteFieldMub_basis_count",
+          "transportedFiniteFieldMub_same_basis_inner",
+          "transportedFiniteFieldMub_cross_basis_unbiased",
+          "transportedFiniteField_complex_mub_family",
+          "exists_transportedFiniteField_complex_mub_family"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/HilbertTransportEquiv.lean at sha256 72a20ffed0c1cb486808a3424aeffd46ae01d2ea715d3ce2d58f05ba4a27055a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/HilbertTransportEquiv.lean",
+            "sha256": "72a20ffed0c1cb486808a3424aeffd46ae01d2ea715d3ce2d58f05ba4a27055a"
+          }
+        ]
+      },
+      "sha256": "89abe6af983242f36b6164698984db3c4fa508089be69203b7ffaedb159551a3"
     }
   ],
-  "current_contract": "af3ca95396842d5bb1addad88cdd21861964c32f6c71e9ec755c44f25984f4ec",
-  "current_scoring": "a514f9fa84bfdbb7b7419930dbb67d6b77622f5501a4fcac11de8fe0f26d51e5",
+  "current_contract": "89abe6af983242f36b6164698984db3c4fa508089be69203b7ffaedb159551a3",
+  "current_scoring": "de48400d7433ae814f8fa44ec67f6c26ddce49742cdbf4b124ff4f5ee327b7e2",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -324,6 +368,57 @@
       "original_paths": [
         "lean4/Tfqm/HilbertTransportEquiv.lean"
       ]
+    },
+    {
+      "bytes": 1179,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/HilbertTransportEquiv.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/HilbertTransportEquiv.lean\",\n    \"sha256\": \"72a20ffed0c1cb486808a3424aeffd46ae01d2ea715d3ce2d58f05ba4a27055a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 137,\n    \"size_bytes\": 6506,\n    \"theorem_count\": 8,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 10\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/HilbertTransportEquiv.lean\",\n      \"sha256\": \"72a20ffed0c1cb486808a3424aeffd46ae01d2ea715d3ce2d58f05ba4a27055a\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/HilbertTransportEquiv.lean",
+          "sha256": "72a20ffed0c1cb486808a3424aeffd46ae01d2ea715d3ce2d58f05ba4a27055a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 137,
+          "size_bytes": 6506,
+          "theorem_count": 8,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 10
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/HilbertTransportEquiv.lean",
+            "sha256": "72a20ffed0c1cb486808a3424aeffd46ae01d2ea715d3ce2d58f05ba4a27055a"
+          }
+        ]
+      },
+      "sha256": "de48400d7433ae814f8fa44ec67f6c26ddce49742cdbf4b124ff4f5ee327b7e2"
     }
   ]
 }

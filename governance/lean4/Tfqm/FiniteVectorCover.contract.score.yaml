@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/FiniteVectorCover.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/FiniteVectorCover.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/FiniteVectorCover.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/FiniteVectorCover.lean",
       "sha256": "60f62a4c4cfc3030625a2867ec0ec04315f01868eba88c561d6ac97500b5fcfc",
       "language": "Lean 4"
     },
@@ -23,7 +23,7 @@
       "no_mu_vector_of_family_cover"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/FiniteVectorCover.lean at sha256 60f62a4c4cfc3030625a2867ec0ec04315f01868eba88c561d6ac97500b5fcfc.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/FiniteVectorCover.lean at sha256 60f62a4c4cfc3030625a2867ec0ec04315f01868eba88c561d6ac97500b5fcfc.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -32,7 +32,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/FiniteVectorCover.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/FiniteVectorCover.lean",
         "sha256": "60f62a4c4cfc3030625a2867ec0ec04315f01868eba88c561d6ac97500b5fcfc"
       }
     ]
@@ -161,10 +161,53 @@
       "original_paths": [
         "lean4/Tfqm/FiniteVectorCover.lean"
       ]
+    },
+    {
+      "bytes": 1359,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/FiniteVectorCover.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/FiniteVectorCover.lean\",\n    \"sha256\": \"60f62a4c4cfc3030625a2867ec0ec04315f01868eba88c561d6ac97500b5fcfc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:FiniteVectorCover\",\n  \"symbols\": [\n    \"curvatureMass\",\n    \"curvatureMass_nonneg\",\n    \"curvatureMass_eq_zero_iff\",\n    \"no_mu_vector_in_cover\",\n    \"no_mu_vector_of_cover\",\n    \"no_fourth_mu_vector_T0_of_cover\",\n    \"single_patch_cover_fires\",\n    \"no_mu_vector_in_family_cover\",\n    \"no_mu_vector_of_family_cover\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/FiniteVectorCover.lean at sha256 60f62a4c4cfc3030625a2867ec0ec04315f01868eba88c561d6ac97500b5fcfc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/FiniteVectorCover.lean\",\n      \"sha256\": \"60f62a4c4cfc3030625a2867ec0ec04315f01868eba88c561d6ac97500b5fcfc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/FiniteVectorCover.lean",
+          "sha256": "60f62a4c4cfc3030625a2867ec0ec04315f01868eba88c561d6ac97500b5fcfc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:FiniteVectorCover",
+        "symbols": [
+          "curvatureMass",
+          "curvatureMass_nonneg",
+          "curvatureMass_eq_zero_iff",
+          "no_mu_vector_in_cover",
+          "no_mu_vector_of_cover",
+          "no_fourth_mu_vector_T0_of_cover",
+          "single_patch_cover_fires",
+          "no_mu_vector_in_family_cover",
+          "no_mu_vector_of_family_cover"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/FiniteVectorCover.lean at sha256 60f62a4c4cfc3030625a2867ec0ec04315f01868eba88c561d6ac97500b5fcfc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/FiniteVectorCover.lean",
+            "sha256": "60f62a4c4cfc3030625a2867ec0ec04315f01868eba88c561d6ac97500b5fcfc"
+          }
+        ]
+      },
+      "sha256": "d0b07d626920e106565f846711d8d5ea69fa34d8a4d4c4f133c8c214af8cc82e"
     }
   ],
-  "current_contract": "6e746699b1e218b21574671d9857ae55072e3b35a0ca1d19afdd243486d2dacf",
-  "current_scoring": "63acf38ae0e4858b0ef67789d7cedb913d5fc7ed42b0ee39e925bd7f8435a6d5",
+  "current_contract": "d0b07d626920e106565f846711d8d5ea69fa34d8a4d4c4f133c8c214af8cc82e",
+  "current_scoring": "6102ef15f790c1b1366ae47c6ed9940dcb30b6993c065c24f2efa5622e5b18a6",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -321,6 +364,57 @@
       "original_paths": [
         "lean4/Tfqm/FiniteVectorCover.lean"
       ]
+    },
+    {
+      "bytes": 1171,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/FiniteVectorCover.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/FiniteVectorCover.lean\",\n    \"sha256\": \"60f62a4c4cfc3030625a2867ec0ec04315f01868eba88c561d6ac97500b5fcfc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 189,\n    \"size_bytes\": 10608,\n    \"theorem_count\": 8,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 9\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/FiniteVectorCover.lean\",\n      \"sha256\": \"60f62a4c4cfc3030625a2867ec0ec04315f01868eba88c561d6ac97500b5fcfc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/FiniteVectorCover.lean",
+          "sha256": "60f62a4c4cfc3030625a2867ec0ec04315f01868eba88c561d6ac97500b5fcfc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 189,
+          "size_bytes": 10608,
+          "theorem_count": 8,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 9
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/FiniteVectorCover.lean",
+            "sha256": "60f62a4c4cfc3030625a2867ec0ec04315f01868eba88c561d6ac97500b5fcfc"
+          }
+        ]
+      },
+      "sha256": "6102ef15f790c1b1366ae47c6ed9940dcb30b6993c065c24f2efa5622e5b18a6"
     }
   ]
 }

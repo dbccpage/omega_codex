@@ -21,7 +21,7 @@
       {
         "module": "FermionSignU1WilsonAction",
         "dag_node": "FSP-U1-WILSON-ACTION",
-        "source": "lean4/FermionSignU1WilsonAction.lean",
+        "source": "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean",
         "sha256": "32237d8b78a0e9602f1c161ab5cf769668891f4fbce58c6d426e632c998f9327",
         "exit_code": 0,
         "admission_scan_passed": true,

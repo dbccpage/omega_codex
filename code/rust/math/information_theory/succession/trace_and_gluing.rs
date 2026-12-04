@@ -1,6 +1,6 @@
 //! DER-16040 (`TRACE-AND-GLUING`).
 //!
-//! Finite census of `lean4/WitnessedDifference/TraceAndGluing.lean`.
+//! Finite census of `fm/lean/WitnessedDifference/TraceAndGluing.lean`.
 //! The Lean file is not changed. `unrestricted_gluing_of_choice`,
 //! `forget_transport`, `classFamily_local`, `gluing_selects_classes`,
 //! and `unrestricted_gluing_implies_em` stay there. This census does not

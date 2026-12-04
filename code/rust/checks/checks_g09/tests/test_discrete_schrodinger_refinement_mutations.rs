@@ -1,4 +1,4 @@
-//! Statement mutations for `lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean`
+//! Statement mutations for `fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean`
 //! (`DER-15000`, `DER-15001`, `DER-15002`) that must fail to compile.
 //!
 //! Each mutation drops a required hypothesis or alters a theorem conclusion so that the
@@ -19,7 +19,7 @@
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
 
 const REFINEMENT_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+    "fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
     "DiscreteSchrodingerRefinementMutant.lean",
 );
 

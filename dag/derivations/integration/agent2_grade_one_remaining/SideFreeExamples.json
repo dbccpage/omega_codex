@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/SideFreeExamples.lean",
+  "source": "fm/lean/Math/Reasoning/SideFreeExamples.lean",
   "source_sha256": "369f5bc3d87eece146835e1890c20d2ce6659c09222ca49ebbec0e3547c72b87",
   "direct_imports": {},
   "import_closure": {},

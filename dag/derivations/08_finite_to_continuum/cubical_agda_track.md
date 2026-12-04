@@ -11,7 +11,7 @@ Run the [two Agda checks](../../../fm/agda/README.md#check) against the pinned l
 ### Why
 
 Rung 6 of the Codex spine asks for a univalence statement for finite presentations.
-`lean4/WitnessedDifference/PresentationIdentity.lean` (DER-701) states it in truncated form:
+`fm/lean/Math/WitnessedDifference/PresentationIdentity.lean` (DER-701) states it in truncated form:
 isomorphic presentations are equal in the quotient by isomorphism, and every reading that
 respects isomorphism factors through that quotient. It also shows where Lean stops: a Lean
 equality has at most one proof, so only at a presentation whose sole automorphism is the

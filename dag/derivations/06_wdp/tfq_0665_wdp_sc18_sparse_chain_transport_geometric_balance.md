@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `969d439a-e488-57e2-a96a-b43fa063f1cb`  
 > **Parent Derivation(s)**: TFQ-0664  
-> **Lean 4 Correspondence**: `WitnessedDifference.SparseChainTransportBounds` (`lean4/WitnessedDifference/SparseChainTransportBounds.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.SparseChainTransportBounds` (`fm/lean/Math/WitnessedDifference/SparseChainTransportBounds.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/sparse_chain.py`  
 
 ---
@@ -60,7 +60,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.SparseChainTransportBounds`
-- **Source File**: `lean4/WitnessedDifference/SparseChainTransportBounds.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/SparseChainTransportBounds.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.SparseChainTransportBounds.geometricSum_balance`

@@ -1,7 +1,7 @@
 # The middle sum for the quadratic cost (where action first appears, slice 5)
 
 Node DER-347. Lean module `WitnessedDifference.QuadraticPathSum`
-(`lean4/WitnessedDifference/QuadraticPathSum.lean`, 18 theorems, receipt
+(`fm/lean/Math/WitnessedDifference/QuadraticPathSum.lean`, 18 theorems, receipt
 `dag/derivations/08_succession/lean_receipts/wdp_quadratic_path_sum_verification.json`). Rust mirror
 `code/rust/src/spine/succession/quadratic_path_sum.rs`. Spine rung 3 (Succession).
 

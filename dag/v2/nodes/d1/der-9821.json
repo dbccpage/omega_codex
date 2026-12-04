@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CheapPhases/SymplecticPresentation.lean",
+      "file": "fm/lean/Math/CheapPhases/SymplecticPresentation.lean",
       "kind": "lean_decl",
       "module": "CheapPhases.SymplecticPresentation",
       "receipt_path": "dag/derivations/10_finite_qm_core/cheap_phases/symplectic_presentation/evidence/lean.json",
@@ -76,8 +76,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/CheapPhases/SymplecticPresentation.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). Each of the 24 classes of DER-9820 conjugates X and Z to signed Paulis; the induced F2 map is one of the 6 symplectic 2x2 matrices, each hit by exactly 4 classes, the classes of I, X, Y, Z act trivially, and the map with signs is faithful (24 = 4 x 6). For two registers the dense 4x4 matrices of V and P on each register and the controlled sign conjugate the Pauli generators to the stated F2 columns; exactly 720 of the 65536 F2 4x4 matrices reproduce the form on every basis pair i < j, and the form is alternating and symmetric on the 16 vectors, so these 720 are exactly the symplectic matrices (the count cuts a branch at the first failing pair), and the five images generate all 720 (36 without the controlled sign). Known results (the Clifford group mod Paulis is Sp(2n, F2)); no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
-  "statement_sha256": "ee2e4fbfdc39e21646f424dd2af97df00216948ce0fc92554e2e85c4ee6a9ac6",
+  "statement": "In fm/lean/Math/CheapPhases/SymplecticPresentation.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). Each of the 24 classes of DER-9820 conjugates X and Z to signed Paulis; the induced F2 map is one of the 6 symplectic 2x2 matrices, each hit by exactly 4 classes, the classes of I, X, Y, Z act trivially, and the map with signs is faithful (24 = 4 x 6). For two registers the dense 4x4 matrices of V and P on each register and the controlled sign conjugate the Pauli generators to the stated F2 columns; exactly 720 of the 65536 F2 4x4 matrices reproduce the form on every basis pair i < j, and the form is alternating and symmetric on the 16 vectors, so these 720 are exactly the symplectic matrices (the count cuts a branch at the first failing pair), and the five images generate all 720 (36 without the controlled sign). Known results (the Clifford group mod Paulis is Sp(2n, F2)); no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
+  "statement_sha256": "b1d266a8305e3c5ab1802cefb2dbe77d94d850b1100e30ac6f00ade8a2e0d034",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/CognitiveWarfare/DeficiencyLp.lean",
+  "source": "fm/lean/Math/CognitiveWarfare/DeficiencyLp.lean",
   "source_sha256": "26fba40b4d76345bfcf0a349762d4508914fa4296dc1488ec5dcabe8aa36d326",
   "direct_imports": {},
   "import_closure": {},

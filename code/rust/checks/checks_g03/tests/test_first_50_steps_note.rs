@@ -14,7 +14,7 @@ use std::sync::OnceLock;
 
 const NOTE: &str = "dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md";
 const NODE: &str = "DER-333";
-const MODULE_FILE: &str = "lean4/WitnessedDifference/Beginning.lean";
+const MODULE_FILE: &str = "fm/lean/WitnessedDifference/Beginning.lean";
 const RECEIPT: &str = "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_beginning_verification.json";
 
 const TAGS: [&str; 4] = ["ADMIT", "FORCED", "TIE", "PRICED"];
@@ -46,16 +46,16 @@ const NOT_DECLARATIONS: [(&str, &str); 12] = [
     ("V", "variable of the note: the place sort"),
     ("X", "variable of the note: a carrier"),
     ("o", "variable of the note: a token"),
-    ("Occurred", "structure field of DER-86 (lean4/OccurrenceLadder.lean)"),
-    ("require", "event of DER-92 (lean4/RequirementChannel.lean)"),
+    ("Occurred", "structure field of DER-86 (fm/lean/Studies/OccurrenceLadder.lean)"),
+    ("require", "event of DER-92 (fm/lean/Studies/RequirementChannel.lean)"),
     ("oriented_boundary", "folder of the Genesis repository"),
     ("two_arises", "name withdrawn in Genesis, cited as withdrawn (header of Breaking.lean)"),
     ("b163f83", "commit of main, not a name"),
 ];
 /// Where a word of NOT_DECLARATIONS is said to live in a repository file, that file.
 const SAID_TO_OCCUR_IN: [(&str, &str); 3] = [
-    ("Occurred", "lean4/OccurrenceLadder.lean"),
-    ("require", "lean4/RequirementChannel.lean"),
+    ("Occurred", "fm/lean/Studies/OccurrenceLadder.lean"),
+    ("require", "fm/lean/Studies/RequirementChannel.lean"),
     ("two_arises", "atlas/archive/020_finite_obstruction_calculus/030_genesis/lean4/Derivation/Breaking.lean"),
 ];
 /// Lean names the note cites from the Genesis repository that this repository does not hold.
@@ -497,7 +497,7 @@ fn header_numbers_match_the_receipt() {
     assert!(note().text.contains(&sentence), "{sentence}");
     // The source note records the registration path at the time of the review.
     let registration =
-        format!("registered as {NODE} (`lean4/WitnessedDifference/Beginning.lean`, page `docs/wdp_beginning.md`)");
+        format!("registered as {NODE} (`fm/lean/WitnessedDifference/Beginning.lean`, page `docs/wdp_beginning.md`)");
     assert!(note().text.contains(&registration));
     assert!(Source::repo().is_file("dag/derivations/06_wdp/notes/wdp_beginning.md"));
 }

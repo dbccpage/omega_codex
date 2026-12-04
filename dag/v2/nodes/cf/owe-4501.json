@@ -3,7 +3,7 @@
     {
       "content_sha256": "63847acd16dfff482a97d97ff4734e14537d8546fa852828ef7e9d7d5f611554",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Monoidal.lean",
+      "path": "fm/lean/Math/CategoryTheory/Monoidal.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24501. Recovered claim (low value): Composite of isomorphisms is an isomorphism (Iso.trans) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Monoidal.lean (sha256 63847acd16df), lines 47-61. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "302fca4e0687c839988acecfcabca142a230e3808d1c07b079f4bc67e7da0602",
+  "statement": "Discharged by DER-24501. Recovered claim (low value): Composite of isomorphisms is an isomorphism (Iso.trans) Read in fm/lean/Math/CategoryTheory/Monoidal.lean (sha256 63847acd16df), lines 47-61. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3045dd93b68d81635c52839fcf0a9ec6d406e807aff7e113991e3c8557bbccc3",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

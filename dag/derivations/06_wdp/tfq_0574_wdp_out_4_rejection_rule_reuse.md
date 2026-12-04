@@ -32,7 +32,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `PROVED_LEAN`  
 > **UUID**: `73f577f7-8e45-5bc1-86f3-d97bb42aa7a2`  
 > **Parent Derivation(s)**: TFQ-0573  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch3` (`lean4/WitnessedDifference/WdpBatch3.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch3` (`fm/lean/WitnessedDifference/WdpBatch3.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/rejection_and_compression.py` (`evaluate_rejection_rule_reuse`)  
 
 ---
@@ -63,8 +63,8 @@ State exact coverage condition for filter reuse and characterize the task-change
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch3`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch3.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch3Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch3.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch3Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch3.reuse_decode_encode2`

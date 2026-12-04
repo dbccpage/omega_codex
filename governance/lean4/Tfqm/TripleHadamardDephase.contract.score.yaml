@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/TripleHadamardDephase.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/TripleHadamardDephase.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/TripleHadamardDephase.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/TripleHadamardDephase.lean",
       "sha256": "ba8f8f9434e9f157aa03a3d01b2417e3c40b6907dee1197e8d57c554b41ede1b",
       "language": "Lean 4"
     },
@@ -23,7 +23,7 @@
       "psiVal_rightPhase"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/TripleHadamardDephase.lean at sha256 ba8f8f9434e9f157aa03a3d01b2417e3c40b6907dee1197e8d57c554b41ede1b.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/TripleHadamardDephase.lean at sha256 ba8f8f9434e9f157aa03a3d01b2417e3c40b6907dee1197e8d57c554b41ede1b.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -32,7 +32,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/TripleHadamardDephase.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/TripleHadamardDephase.lean",
         "sha256": "ba8f8f9434e9f157aa03a3d01b2417e3c40b6907dee1197e8d57c554b41ede1b"
       }
     ]
@@ -161,10 +161,53 @@
       "original_paths": [
         "lean4/Tfqm/TripleHadamardDephase.lean"
       ]
+    },
+    {
+      "bytes": 1322,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/TripleHadamardDephase.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/TripleHadamardDephase.lean\",\n    \"sha256\": \"ba8f8f9434e9f157aa03a3d01b2417e3c40b6907dee1197e8d57c554b41ede1b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:TripleHadamardDephase\",\n  \"symbols\": [\n    \"no_four_mub_of_psiVal_pos_on_orbit_reps\",\n    \"phase_norm_one\",\n    \"diagU\",\n    \"coe_mul_diagU\",\n    \"rightPhase\",\n    \"toFlat_rightPhase\",\n    \"overlap_rightPhase\",\n    \"basisDeviation_rightPhase\",\n    \"psiVal_rightPhase\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/TripleHadamardDephase.lean at sha256 ba8f8f9434e9f157aa03a3d01b2417e3c40b6907dee1197e8d57c554b41ede1b.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/TripleHadamardDephase.lean\",\n      \"sha256\": \"ba8f8f9434e9f157aa03a3d01b2417e3c40b6907dee1197e8d57c554b41ede1b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/TripleHadamardDephase.lean",
+          "sha256": "ba8f8f9434e9f157aa03a3d01b2417e3c40b6907dee1197e8d57c554b41ede1b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:TripleHadamardDephase",
+        "symbols": [
+          "no_four_mub_of_psiVal_pos_on_orbit_reps",
+          "phase_norm_one",
+          "diagU",
+          "coe_mul_diagU",
+          "rightPhase",
+          "toFlat_rightPhase",
+          "overlap_rightPhase",
+          "basisDeviation_rightPhase",
+          "psiVal_rightPhase"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/TripleHadamardDephase.lean at sha256 ba8f8f9434e9f157aa03a3d01b2417e3c40b6907dee1197e8d57c554b41ede1b.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/TripleHadamardDephase.lean",
+            "sha256": "ba8f8f9434e9f157aa03a3d01b2417e3c40b6907dee1197e8d57c554b41ede1b"
+          }
+        ]
+      },
+      "sha256": "42ecc56412ab34892c8eeb5d20928f6dd846c54ac56e8ba66a0561b5d9645646"
     }
   ],
-  "current_contract": "9c6785b6dcd23bb8d5b2804a37a1319c7a846c4ae212b95f2d8c275acc9089ff",
-  "current_scoring": "c1c6c07fa9b176bdf32c55a060e02ca5a84a5d3db1709506172c1abf637fb206",
+  "current_contract": "42ecc56412ab34892c8eeb5d20928f6dd846c54ac56e8ba66a0561b5d9645646",
+  "current_scoring": "9575635508d440f8e643d1d1b38f0e3a77de90dc6025579ff2cc5d2d3157e252",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -321,6 +364,57 @@
       "original_paths": [
         "lean4/Tfqm/TripleHadamardDephase.lean"
       ]
+    },
+    {
+      "bytes": 1178,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/TripleHadamardDephase.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/TripleHadamardDephase.lean\",\n    \"sha256\": \"ba8f8f9434e9f157aa03a3d01b2417e3c40b6907dee1197e8d57c554b41ede1b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 162,\n    \"size_bytes\": 8118,\n    \"theorem_count\": 7,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 9\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/TripleHadamardDephase.lean\",\n      \"sha256\": \"ba8f8f9434e9f157aa03a3d01b2417e3c40b6907dee1197e8d57c554b41ede1b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/TripleHadamardDephase.lean",
+          "sha256": "ba8f8f9434e9f157aa03a3d01b2417e3c40b6907dee1197e8d57c554b41ede1b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 162,
+          "size_bytes": 8118,
+          "theorem_count": 7,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 9
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/TripleHadamardDephase.lean",
+            "sha256": "ba8f8f9434e9f157aa03a3d01b2417e3c40b6907dee1197e8d57c554b41ede1b"
+          }
+        ]
+      },
+      "sha256": "9575635508d440f8e643d1d1b38f0e3a77de90dc6025579ff2cc5d2d3157e252"
     }
   ]
 }

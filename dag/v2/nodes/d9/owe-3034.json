@@ -3,7 +3,7 @@
     {
       "content_sha256": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean",
+      "path": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16320. Recovered claim (high value): Nested splice associativity: splicing into a spliced slot equals splicing the composite (splice_nested), with nested coordinate maps natural and surjective. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean (sha256 1ce2525f6400), splice_nested, nested_coordinate. A check exists (woland/ExplicitGraftLaws.lean:splice_nested) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "4926b3ae37a442101cc94d7f6e57205de03d4e38a91f29422239a3f243208eea",
+  "statement": "Discharged by DER-16320. Recovered claim (high value): Nested splice associativity: splicing into a spliced slot equals splicing the composite (splice_nested), with nested coordinate maps natural and surjective. Read in fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean (sha256 1ce2525f6400), splice_nested, nested_coordinate. A check exists (woland/ExplicitGraftLaws.lean:splice_nested) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9dd60f7bf0eca51469c19f395d45d37d4f2eb803ea72ee4f0a896909e18d3a46",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

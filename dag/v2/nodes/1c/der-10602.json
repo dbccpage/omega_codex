@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/Source/ProofKnowledgeObligations.lean",
+      "file": "fm/lean/CognitiveWarfare/Source/ProofKnowledgeObligations.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ProofKnowledgeObligations",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/proof_knowledge_obligations_verification.json",

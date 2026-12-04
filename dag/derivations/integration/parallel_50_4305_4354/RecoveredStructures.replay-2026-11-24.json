@@ -1,9 +1,9 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/RecoveredStructures.lean",
+  "source": "fm/lean/Reasoning/RecoveredStructures.lean",
   "source_sha256": "94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30",
   "direct_imports": {
-    "lean4/Reasoning/QuotientFactors.lean": "d7ceb5913e2b41d8ec4bc183d68875a8788bd41e44e76060a75b98265b8eed47",
+    "fm/lean/ProofChecks/Reasoning/QuotientFactors.lean": "d7ceb5913e2b41d8ec4bc183d68875a8788bd41e44e76060a75b98265b8eed47",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Counting.lean": "66cb3367a331c062fc1b456a05abcb84a58975058764d7a7afbc7e937779b98a",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Ext.lean": "a076e389830ec4442d9b9aae8965e7f33cba75cc0de66e08381cb53e27bd205a",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/FormTransport.lean": "00129c45c7d99ff85c739efb174a03ee8c56e6aa1d1f455898570d43bc29525f",
@@ -12,18 +12,18 @@
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ResidualClosure.lean": "ed8dc6b74af7f70a57899e1e9cfb6de7462ba6bcfba3f35fb3fdabeaeb568342",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/RuleBridge.lean": "7c0a1c1eb7298e42051fdf8def344269097d2f24c9de3fc9d35bf8df8e2615f1",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/AntimorphicInvolution.lean": "f9cc8da1bf683a91dbf7c7b3db23f0bc08cd49b3d170c06a701ed4381d769400",
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970",
+    "fm/lean/Math/Computability/ConfluenceFlip.lean": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Demo3ProtocolInvariants.lean": "47f9674935d46d567d3ccc5b760f2f25fe775fe6a57f2ff64efae9de32d301d2",
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Linear.lean": "97c308cfdd71e145fe15617787cebbf5cac780048d9c5be64828c1f87b4ad373",
+    "fm/lean/Math/Algebra/ExactRat/Linear.lean": "97c308cfdd71e145fe15617787cebbf5cac780048d9c5be64828c1f87b4ad373",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Expressivity.lean": "cb6ea864c35aed2c0d74f99255b41d210761ed8618a0316e57d8589a873c6117"
   },
   "import_closure": {
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/AntimorphicInvolution.lean": "f9cc8da1bf683a91dbf7c7b3db23f0bc08cd49b3d170c06a701ed4381d769400",
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970",
+    "fm/lean/Math/Computability/ConfluenceFlip.lean": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Demo3ProtocolInvariants.lean": "47f9674935d46d567d3ccc5b760f2f25fe775fe6a57f2ff64efae9de32d301d2",
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Basic.lean": "0589343819d4cef8a4e6f73e3446337e7169d52868382582152aa112d10abd27",
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Laws.lean": "f2a045283f58a01b2ff134fc7f87e53be04e04feac09a991942448fe7a76427c",
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Linear.lean": "97c308cfdd71e145fe15617787cebbf5cac780048d9c5be64828c1f87b4ad373",
+    "fm/lean/Math/Algebra/ExactRat/Basic.lean": "0589343819d4cef8a4e6f73e3446337e7169d52868382582152aa112d10abd27",
+    "fm/lean/Math/Algebra/ExactRat/Laws.lean": "f2a045283f58a01b2ff134fc7f87e53be04e04feac09a991942448fe7a76427c",
+    "fm/lean/Math/Algebra/ExactRat/Linear.lean": "97c308cfdd71e145fe15617787cebbf5cac780048d9c5be64828c1f87b4ad373",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Expressivity.lean": "cb6ea864c35aed2c0d74f99255b41d210761ed8618a0316e57d8589a873c6117",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean": "bcd7c7f9bbc6a0786fcdc504a6d8efce2dc1bafe0eaac44767dd2ef16a80c019",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Bridge.lean": "3519b757605bf025fcf513c0970de4fe9eb5b16c4977f574254ff0924c482055",
@@ -55,8 +55,8 @@
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ResidualClosure.lean": "ed8dc6b74af7f70a57899e1e9cfb6de7462ba6bcfba3f35fb3fdabeaeb568342",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/RuleBridge.lean": "7c0a1c1eb7298e42051fdf8def344269097d2f24c9de3fc9d35bf8df8e2615f1",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/TransitionTransport.lean": "b59a82fb9dd98539339a41ec2707446c6a47ce9f91745d27c4b5cca9380872ff",
-    "lean4/LGGR/PrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
-    "lean4/Reasoning/QuotientFactors.lean": "d7ceb5913e2b41d8ec4bc183d68875a8788bd41e44e76060a75b98265b8eed47"
+    "fm/lean/LGGRPrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
+    "fm/lean/ProofChecks/Reasoning/QuotientFactors.lean": "d7ceb5913e2b41d8ec4bc183d68875a8788bd41e44e76060a75b98265b8eed47"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

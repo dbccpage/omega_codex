@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/LggrIZeroGate.lean",
+  "artifact": "fm/lean/WitnessedDifference/LggrIZeroGate.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/LggrIZeroGate.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIZeroGate.lean",
       "sha256": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrIZeroGate.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/LggrIZeroGate.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIZeroGate.lean",
         "sha256": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/LggrIZeroGate.lean (106 lines, 4196 bytes): 13 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/LggrIZeroGate.lean (106 lines, 4196 bytes): 13 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -94,10 +94,60 @@
         ]
       },
       "sha256": "03e77dc6340b6b428b5beb0a04c1275649ce624a302067e6f430f8e0b3458636"
+    },
+    {
+      "bytes": 1523,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/LggrIZeroGate.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/LggrIZeroGate.lean\",\n    \"sha256\": \"3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/LggrIZeroGate.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/LggrIZeroGate.lean\",\n      \"sha256\": \"3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/LggrIZeroGate.lean (106 lines, 4196 bytes): 13 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"isEGDTriple\",\n    \"egdCount\",\n    \"allZDR\",\n    \"cancellationSamples\",\n    \"source_nonzero\",\n    \"source_egd_count\",\n    \"source_all_zdr\",\n    \"source_zero_gate_from_omega\",\n    \"egd_false_iff_zdr_true\",\n    \"egd_true_iff_zdr_false\",\n    \"egd_count_zero_iff_all_zdr\",\n    \"cancellation_sample_zero_delta_but_positive_egd\",\n    \"zero_mean_delta_does_not_force_zero_egd\",\n    \"E6_egd_zero_iff_all_zdr\",\n    \"all_zdr_bool_iff\",\n    \"empty_list_gate\",\n    \"cancellation_is_not_all_zdr\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/LggrIZeroGate.lean",
+          "sha256": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrIZeroGate.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/LggrIZeroGate.lean",
+            "sha256": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/LggrIZeroGate.lean (106 lines, 4196 bytes): 13 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "isEGDTriple",
+          "egdCount",
+          "allZDR",
+          "cancellationSamples",
+          "source_nonzero",
+          "source_egd_count",
+          "source_all_zdr",
+          "source_zero_gate_from_omega",
+          "egd_false_iff_zdr_true",
+          "egd_true_iff_zdr_false",
+          "egd_count_zero_iff_all_zdr",
+          "cancellation_sample_zero_delta_but_positive_egd",
+          "zero_mean_delta_does_not_force_zero_egd",
+          "E6_egd_zero_iff_all_zdr",
+          "all_zdr_bool_iff",
+          "empty_list_gate",
+          "cancellation_is_not_all_zdr"
+        ]
+      },
+      "sha256": "ef7341261b9a3adfca5a5c62f31d1dc0742c227592045da38341106bc8698302"
     }
   ],
-  "current_contract": "03e77dc6340b6b428b5beb0a04c1275649ce624a302067e6f430f8e0b3458636",
-  "current_scoring": "e99dd1108cf67400ed46500d166109268fa6e7dff8ec638f748ab95c35211683",
+  "current_contract": "ef7341261b9a3adfca5a5c62f31d1dc0742c227592045da38341106bc8698302",
+  "current_scoring": "a7ee2e587dbbe662bb492b04d59d2b24b8e8c23d5255dab737497ce21acb6d73",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -151,6 +201,56 @@
         "score_token": null
       },
       "sha256": "e99dd1108cf67400ed46500d166109268fa6e7dff8ec638f748ab95c35211683"
+    },
+    {
+      "bytes": 1030,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/LggrIZeroGate.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/LggrIZeroGate.lean\",\n    \"sha256\": \"3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/LggrIZeroGate.lean\",\n      \"sha256\": \"3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 4,\n    \"line_count\": 106,\n    \"size_bytes\": 4196,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 13\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/LggrIZeroGate.lean",
+          "sha256": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/LggrIZeroGate.lean",
+            "sha256": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 4,
+          "line_count": 106,
+          "size_bytes": 4196,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 13
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "a7ee2e587dbbe662bb492b04d59d2b24b8e8c23d5255dab737497ce21acb6d73"
     }
   ]
 }

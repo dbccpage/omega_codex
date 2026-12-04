@@ -31,19 +31,19 @@ threshold_region_iff is an iff between a positive p(0) with GoesToZero and AmpBo
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/QcConcatenation.lean::concv_eq_amp`
-- `lean4/QcConcatenation.lean::threshold_region_iff`
-- `lean4/QcConcatenation.lean::region_empty_iff`
-- `lean4/QcConcatenation.lean::ampBounded_of_bounded`
-- `lean4/QcConcatenation.lean::bounded_overhead_goesToZero`
-- `lean4/QcConcatenation.lean::ampBounded_of_geom`
-- `lean4/QcConcatenation.lean::ampBounded_poly`
-- `lean4/QcConcatenation.lean::ampBounded_of_sizes`
-- `lean4/QcConcatenation.lean::blockExp_le`
-- `lean4/QcConcatenation.lean::dexp_not_ampBounded`
-- `lean4/QcConcatenation.lean::dexp_region_empty`
-- `lean4/QcConcatenation.lean::sizes_not_ampBounded`
-- `lean4/QcConcatenation.lean::amp_dexp_sq`
+- `fm/lean/Math/Computation/QcConcatenation.lean::concv_eq_amp`
+- `fm/lean/Math/Computation/QcConcatenation.lean::threshold_region_iff`
+- `fm/lean/Math/Computation/QcConcatenation.lean::region_empty_iff`
+- `fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_of_bounded`
+- `fm/lean/Math/Computation/QcConcatenation.lean::bounded_overhead_goesToZero`
+- `fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_of_geom`
+- `fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_poly`
+- `fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_of_sizes`
+- `fm/lean/Math/Computation/QcConcatenation.lean::blockExp_le`
+- `fm/lean/Math/Computation/QcConcatenation.lean::dexp_not_ampBounded`
+- `fm/lean/Math/Computation/QcConcatenation.lean::dexp_region_empty`
+- `fm/lean/Math/Computation/QcConcatenation.lean::sizes_not_ampBounded`
+- `fm/lean/Math/Computation/QcConcatenation.lean::amp_dexp_sq`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/qc_self_obstruction.rs::amp`

@@ -4,7 +4,7 @@
     "checks/independent/check_tfq_1050_fqcd_wilson_dirac_gamma5_hermiticity.py": {
       "role": "Exact finite Wilson verification application with named result ownership, validated case collection, independent matrix integration, and typed CLI failure semantics",
       "profile": "Exact",
-      "origin": "lean4/FermionSignWilsonDiracGamma5.lean",
+      "origin": "fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean",
       "cost": "Fixed 110 obligations: 92 chiral/link/onsite and 18 determinant/matrix cases. The imported support admits bounded exact rationals, fixed 8x8 determinants and one finite four-spin/two-color operator; there is no external input or unbounded search.",
       "groups": [
         {

@@ -1,7 +1,7 @@
 //! DER-11020. The balanced (harmonic) residual of an edge claim against the least L1 residual.
 //!
 //! Lean module mirrored: `WitnessedDifference.HarmonicResidualL1`
-//! (`lean4/WitnessedDifference/HarmonicResidualL1.lean`): `triResidual`, `TriBalanced`,
+//! (`fm/lean/HarmonicResidualL1.lean`): `triResidual`, `TriBalanced`,
 //! `triCost`, `twoResidual`, `TwoBalanced`, `twoCost`, `tri_balanced_unique`,
 //! `tri_lower_bound`, `tri_harmonic_is_l1_minimal`, `two_balanced_unique`, `two_lower_bound`,
 //! `two_attained`, `two_harmonic_not_l1_minimal`, `two_no_balanced_minimiser`.

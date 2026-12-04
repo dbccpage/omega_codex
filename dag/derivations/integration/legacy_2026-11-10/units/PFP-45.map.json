@@ -51,7 +51,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment (k=1, 3-cycle only)"
+    "ref": "fm/lean/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment (k=1, 3-cycle only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has only the single odd triangle; switching-invariance of walk parity and additivity over disjoint walks are new."
@@ -116,7 +116,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_exact_2cochain_iff_bianchi_zero"
+    "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_exact_2cochain_iff_bianchi_zero"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the b2=1 hollow-tetrahedron instance (DER-55); the general statement is linear algebra."
@@ -133,7 +133,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_weak_duality, hollow_tet_l1_strong_duality"
+    "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_weak_duality, hollow_tet_l1_strong_duality"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as DER-55 primal-dual L1 on the hollow tetrahedron (unit weights)."
@@ -150,7 +150,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch2.lean:rp2_column_sum_even, rp2_no_integral_repair_for_single_triangle"
+    "ref": "fm/lean/Math/WitnessedDifference/WdpBatch2.lean:rp2_column_sum_even, rp2_no_integral_repair_for_single_triangle"
    },
    "verdict": "DUPLICATE",
    "reason": "Same RP2 mod-2 certificate as TFQ-0549; the general mod-m soundness is a one-line pairing argument."
@@ -234,7 +234,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment"
+    "ref": "fm/lean/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment"
    },
    "verdict": "REFERENCE",
    "reason": "Quantum restatement of a finite unsatisfiable constraint already shown in Omega; no new structure."
@@ -267,7 +267,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:logical_z1_weight (L=3 logical, weight 3 upper bound only)"
+    "ref": "fm/lean/Math/WitnessedDifference/ToricSyndromeCorrespondence.lean:logical_z1_weight (L=3 logical, weight 3 upper bound only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Five-qubit d=3 needs only 105 weight<=2 Paulis: decide-sized lower bound Omega lacks; 94 tests pass."
@@ -399,7 +399,7 @@
    ],
    "kind": "doc_ledger",
    "target_paths": [
-    "lean4/WitnessedDifference/WdpBatch2.lean (docstring only)",
+    "fm/lean/Math/WitnessedDifference/WdpBatch2.lean (docstring only)",
     "dag/derivations/06_wdp/tfq_0549_wdp_degree_k_torsion_balance.md"
    ],
    "dag_attach": [

@@ -7,7 +7,7 @@ spine_rung: 4
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.FamilyKnowledge"
-lean_file: "lean4/WitnessedDifference/FamilyKnowledge.lean"
+lean_file: "fm/lean/FamilyKnowledge.lean"
 receipt: "dag/derivations/09_information/evidence/lean_receipts/wdp_family_knowledge_verification.json"
 parents:
   - "OWE-01"
@@ -66,7 +66,7 @@ Step 7 (negative fixtures). `empty_family_exceeds_constant`: `Exceeds [0, 1] [] 
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.FamilyKnowledge` in `lean4/WitnessedDifference/FamilyKnowledge.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_family_knowledge_verification.json`: the receipt records 60 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 34; none: 16; propext: 10. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.FamilyKnowledge` in `fm/lean/FamilyKnowledge.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_family_knowledge_verification.json`: the receipt records 60 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 34; none: 16; propext: 10. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 60 theorems of the receipt are bound to this node.
 
@@ -127,7 +127,7 @@ Edges:
 
 ## §5. Source Provenance and Differences from the Source
 
-Recorded in the node: a core-only reconstruction, with no import, of 19L57G1 at revision `217130a` (`217130a61a1c591d42f746f7508ffa27b6f7b03b` in the module header), `research/actor_institution/lean/ResearchActorInstitution/{Institution,Chain,Policy}.lean` and `research/institution_forces/lean/ResearchInstitutionForces/Ballot.lean`. Consulted source, also at 19L57G1 revision `217130a61a1c591d42f746f7508ffa27b6f7b03b` (the single revision named in the module header): `research/two_theorems/lean/ResearchTwoTheorems/Institution.lean`, declarations `Knows`, `information`, `knows_iff_determined`, `information_lt_of_not_knows`, `information_append_of_knows`, `knows_mono`, `knows_comp`, `known_extension_inert`, on which the four files above build. It is listed in the module header of `lean4/WitnessedDifference/FamilyKnowledge.lean`; the DAG statement does not list it. These are the declarations consulted, not a list of what is carried: `known_extension_inert` is carried only as the case `M = [q]` of `aggregates_inert_knows`.
+Recorded in the node: a core-only reconstruction, with no import, of 19L57G1 at revision `217130a` (`217130a61a1c591d42f746f7508ffa27b6f7b03b` in the module header), `research/actor_institution/lean/ResearchActorInstitution/{Institution,Chain,Policy}.lean` and `research/institution_forces/lean/ResearchInstitutionForces/Ballot.lean`. Consulted source, also at 19L57G1 revision `217130a61a1c591d42f746f7508ffa27b6f7b03b` (the single revision named in the module header): `research/two_theorems/lean/ResearchTwoTheorems/Institution.lean`, declarations `Knows`, `information`, `knows_iff_determined`, `information_lt_of_not_knows`, `information_append_of_knows`, `knows_mono`, `knows_comp`, `known_extension_inert`, on which the four files above build. It is listed in the module header of `fm/lean/FamilyKnowledge.lean`; the DAG statement does not list it. These are the declarations consulted, not a list of what is carried: `known_extension_inert` is carried only as the case `M = [q]` of `aggregates_inert_knows`.
 
 Differences from the source, as recorded: derivation scripts rewritten from the statements (statements, tables and decided fixtures follow the source closely; the header estimates that about a quarter of code lines coincide with a source line); `Knows` is defined by determination and linked to factoring, where the source defines it by factoring; `information` uses a local deduplication count in place of the sealed `classCount`; `aggregate_hides_exceeding` states equal partitions, not equal sealed presentations; residuals are a relation; `information_without_determination` states `= 2` where the source states `2 ≤`.
 

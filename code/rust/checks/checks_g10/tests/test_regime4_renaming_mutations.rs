@@ -11,7 +11,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/Regime4Renaming.lean"],
+    sources: &["fm/lean/Studies/Regime4Renaming.lean"],
     mutant_file: "Regime4RenamingMutant.lean",
     lake_build: None,
     timeout: Timeout::None,

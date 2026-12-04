@@ -4,9 +4,9 @@
  "corrections": [
   {"id": "PFP-23/zero-defect-iff-exact", "field": "verdict", "old": "DUPLICATE", "new": "SKIP",
    "evidence": "zero_defect_iff_exact is pointwise (d0 c e - W e = 0) <-> (d0 c e = W e), a sub_eq_zero rewrite; isPhi_zero_iff is a Phi-minimum criterion on a scalar Int carrier. Not the same statement."},
-  {"id": "PFP-23/zero-defect-iff-exact", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_zero_iff", "new": "none (trivial; PFP-17/incidence-column-sum is REFERENCE)",
+  {"id": "PFP-23/zero-defect-iff-exact", "field": "omega_counterpart", "old": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_zero_iff", "new": "none (trivial; PFP-17/incidence-column-sum is REFERENCE)",
    "evidence": "TotalUnimodularity.lean:73-83 proves only Int.eq_of_sub_eq_zero / Int.sub_eq_zero_of_eq per edge."},
-  {"id": "PFP-23/sn-tower-identity-types", "field": "omega_counterpart", "old": "lean4/PrimitiveDifference.lean:irrefl_witness_ne,no_invariant_unary_separator; lean4/ZeroEquivalence.lean:zeroRel_equivalence", "new": "add lean4/TorsorAndOperations.lean:D2_preserve_iff_id,subsingleton_image_no_irrefl_witness; lean4/ZeroEquivalence.lean:classOf_eq_iff_zeroRel",
+  {"id": "PFP-23/sn-tower-identity-types", "field": "omega_counterpart", "old": "fm/lean/PrimitiveDifference.lean:irrefl_witness_ne,no_invariant_unary_separator; fm/lean/Studies/ZeroEquivalence.lean:zeroRel_equivalence", "new": "add fm/lean/TorsorAndOperations.lean:D2_preserve_iff_id,subsingleton_image_no_irrefl_witness; fm/lean/Studies/ZeroEquivalence.lean:classOf_eq_iff_zeroRel",
    "evidence": "oriented_rigid and no_witness_on_subsingleton are covered by TorsorAndOperations (as PFP-17 cites), not by PrimitiveDifference. Verdict DUPLICATE stands."},
   {"id": "PFP-23/sparse-landing-3cycle", "field": "statement", "old": "... admissions: weights (1,w1,w2) chosen", "new": "weights fixed at (1,2,2) (uniform (1,1,1) for tie); w1,w2 are gauge-direction coordinates of (-(w1+w2),w1,w2), not weights",
    "evidence": "SparseLanding.lean:52-105: nsp_e0_asymmetric hard-codes 2|w1|+2|w2|; landing_* use 1|r0|+2|r1|+2|r2| on r0+r1+r2=1."},

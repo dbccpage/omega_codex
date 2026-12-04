@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/GammaReconciliation.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/GammaReconciliation.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/GammaReconciliation.lean",
+      "path": "fm/lean/Math/WitnessedDifference/GammaReconciliation.lean",
       "sha256": "5de2e42d273187da9a9396895bfe4519680bcb8577645858fff81d60094603be"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/GammaReconciliation.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/GammaReconciliation.lean",
+        "path": "fm/lean/Math/WitnessedDifference/GammaReconciliation.lean",
         "sha256": "5de2e42d273187da9a9396895bfe4519680bcb8577645858fff81d60094603be"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/GammaReconciliation.lean (1171 lines, 62708 bytes): 76 theorems/lemmas, 43 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/GammaReconciliation.lean (1171 lines, 62708 bytes): 76 theorems/lemmas, 43 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "56d866d45f56fda8539cefd3fd72fc4da1b8daac02530a84602d0827a29003b3"
+    },
+    {
+      "bytes": 2439,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/GammaReconciliation.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/GammaReconciliation.lean\",\n    \"sha256\": \"5de2e42d273187da9a9396895bfe4519680bcb8577645858fff81d60094603be\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/GammaReconciliation.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/GammaReconciliation.lean\",\n      \"sha256\": \"5de2e42d273187da9a9396895bfe4519680bcb8577645858fff81d60094603be\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/GammaReconciliation.lean (1171 lines, 62708 bytes): 76 theorems/lemmas, 43 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"mulVec\",\n    \"mulVecT\",\n    \"matMul\",\n    \"finSum_zero\",\n    \"finSum_mul_left\",\n    \"finSum_mul_right\",\n    \"finSum_neg\",\n    \"finSum_comm\",\n    \"natAbs_finSum_le\",\n    \"finSum_pos_of_pos_at\",\n    \"dotProduct_comm\",\n    \"dotProduct_add_right\",\n    \"dotProduct_smul_right\",\n    \"dotProduct_zero_right\",\n    \"dotProduct_mulVecT\",\n    \"mulVec_zero\",\n    \"mulVec_add\",\n    \"mulVec_neg\",\n    \"mulVec_sub\",\n    \"mulVec_mulVec\",\n    \"rawGamma\",\n    \"repairedGamma\",\n    \"sgnW\",\n    \"signOf\",\n    \"VertexExtension\",\n    \"sgnW_box\",\n    \"dotProduct_sgnW_signOf\",\n    \"quotient_dual_bound\",\n    \"vertex_table_sufficiency\",\n    \"vertex_table_raw_eq_quot\",\n    \"farkas_value_gap\",\n    \"farkas_excludes_extension\",\n    \"zero_test_gap\",\n    \"zero_tests_agree_iff\",\n    \"raw_descent\",\n    \"quotient_descent\",\n    \"colD\",\n    \"dupA\",\n    \"oppA\",\n    \"unitW\",\n    \"w23\",\n    \"vec1\",\n    \"vec2\",\n    \"sgn2\",\n    \"eq_sgn2\",\n    \"dup_raw\",\n    \"dup_quot\",\n    \"dup_weighted\",\n    \"dup_farkas_gap\",\n    \"dup_no_vertex_table\",\n    \"dup_mixed_vertex_extends\",\n    \"oppTable\",\n    \"opp_table_complete\",\n    \"opp_raw_eq_quot\",\n    \"sufficiency_needs_box\",\n    \"sufficiency_needs_annihilation\",\n    \"idD\",\n    \"oneW\",\n    \"identity_zero_test_gap\",\n    \"identity_no_raw_descent\",\n    \"identity_quotient_descent\",\n    \"colSumW\",\n    \"ofNat_natAbs_eq_qabs\",\n    \"weightedL1_mulVec_le\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/GammaReconciliation.lean",
+          "sha256": "5de2e42d273187da9a9396895bfe4519680bcb8577645858fff81d60094603be"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/GammaReconciliation.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/GammaReconciliation.lean",
+            "sha256": "5de2e42d273187da9a9396895bfe4519680bcb8577645858fff81d60094603be"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/GammaReconciliation.lean (1171 lines, 62708 bytes): 76 theorems/lemmas, 43 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "mulVec",
+          "mulVecT",
+          "matMul",
+          "finSum_zero",
+          "finSum_mul_left",
+          "finSum_mul_right",
+          "finSum_neg",
+          "finSum_comm",
+          "natAbs_finSum_le",
+          "finSum_pos_of_pos_at",
+          "dotProduct_comm",
+          "dotProduct_add_right",
+          "dotProduct_smul_right",
+          "dotProduct_zero_right",
+          "dotProduct_mulVecT",
+          "mulVec_zero",
+          "mulVec_add",
+          "mulVec_neg",
+          "mulVec_sub",
+          "mulVec_mulVec",
+          "rawGamma",
+          "repairedGamma",
+          "sgnW",
+          "signOf",
+          "VertexExtension",
+          "sgnW_box",
+          "dotProduct_sgnW_signOf",
+          "quotient_dual_bound",
+          "vertex_table_sufficiency",
+          "vertex_table_raw_eq_quot",
+          "farkas_value_gap",
+          "farkas_excludes_extension",
+          "zero_test_gap",
+          "zero_tests_agree_iff",
+          "raw_descent",
+          "quotient_descent",
+          "colD",
+          "dupA",
+          "oppA",
+          "unitW",
+          "w23",
+          "vec1",
+          "vec2",
+          "sgn2",
+          "eq_sgn2",
+          "dup_raw",
+          "dup_quot",
+          "dup_weighted",
+          "dup_farkas_gap",
+          "dup_no_vertex_table",
+          "dup_mixed_vertex_extends",
+          "oppTable",
+          "opp_table_complete",
+          "opp_raw_eq_quot",
+          "sufficiency_needs_box",
+          "sufficiency_needs_annihilation",
+          "idD",
+          "oneW",
+          "identity_zero_test_gap",
+          "identity_no_raw_descent",
+          "identity_quotient_descent",
+          "colSumW",
+          "ofNat_natAbs_eq_qabs",
+          "weightedL1_mulVec_le"
+        ]
+      },
+      "sha256": "899cf1fa886a5722016c1fb00b0f199673854a1233458ac8c04fe8d535c9b16e"
     }
   ],
-  "current_contract": "56d866d45f56fda8539cefd3fd72fc4da1b8daac02530a84602d0827a29003b3",
-  "current_scoring": "dd4f01adc21e8b010bbc6f7b0940b3b93f3681ad3f7bc90b403bd5079f01dc91",
+  "current_contract": "899cf1fa886a5722016c1fb00b0f199673854a1233458ac8c04fe8d535c9b16e",
+  "current_scoring": "77a34a51a36e0ba20e0a478c3383f78f8112008aa95cc9b0272eafb517546d62",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "dd4f01adc21e8b010bbc6f7b0940b3b93f3681ad3f7bc90b403bd5079f01dc91"
+    },
+    {
+      "bytes": 1055,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/GammaReconciliation.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/GammaReconciliation.lean\",\n    \"sha256\": \"5de2e42d273187da9a9396895bfe4519680bcb8577645858fff81d60094603be\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/GammaReconciliation.lean\",\n      \"sha256\": \"5de2e42d273187da9a9396895bfe4519680bcb8577645858fff81d60094603be\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 43,\n    \"line_count\": 1171,\n    \"size_bytes\": 62708,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 76\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/GammaReconciliation.lean",
+          "sha256": "5de2e42d273187da9a9396895bfe4519680bcb8577645858fff81d60094603be"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/GammaReconciliation.lean",
+            "sha256": "5de2e42d273187da9a9396895bfe4519680bcb8577645858fff81d60094603be"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 43,
+          "line_count": 1171,
+          "size_bytes": 62708,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 76
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "77a34a51a36e0ba20e0a478c3383f78f8112008aa95cc9b0272eafb517546d62"
     }
   ]
 }

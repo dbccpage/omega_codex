@@ -7,7 +7,7 @@ use std::{env, fs, path::Path, process::Command, time::Duration};
 
 const DIR: &str = "dag/derivations/09_information/f2_minimum_polynomial";
 const LEAN_DIR: &str = "lean4/DerivationSources/N09Information/F2MinimumPolynomial";
-const SOURCE: &str = "lean4/WitnessedDifference/F2/MinimumPolynomial.lean";
+const SOURCE: &str = "fm/lean/Math/WitnessedDifference/F2/MinimumPolynomial.lean";
 const MODULE: &str = "F2MinimumPolynomial";
 const THEOREMS: &[&str] = &[
     "local_min_deriv_zero",

@@ -27,7 +27,7 @@
 use checks_g07::lean_mutation::{StatementMutation, Suite};
 
 const SUITE: Suite = Suite {
-    source: "lean4/WitnessedDifference/TsirelsonOperatorSOS.lean",
+    source: "fm/lean/Math/WitnessedDifference/TsirelsonOperatorSOS.lean",
     mutant_file: "TsirelsonOperatorSOSMutant.lean",
     namespace_end: "end WitnessedDifference.TsirelsonOperatorSOS",
     decl_keywords: &["theorem", "def", "abbrev", "example", "instance", "structure", "class", "@[reducible] def"],

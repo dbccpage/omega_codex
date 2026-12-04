@@ -57,7 +57,7 @@ const TABLE: &[Mutation] = &[
 fn harness() -> Harness {
     Harness {
         timeout: true,
-        ..Harness::new("lean4/WitnessedDifference/PowerChartSelector.lean", "PowerChartSelectorMutant.lean")
+        ..Harness::new("fm/lean/Math/WitnessedDifference/PowerChartSelector.lean", "PowerChartSelectorMutant.lean")
     }
 }
 

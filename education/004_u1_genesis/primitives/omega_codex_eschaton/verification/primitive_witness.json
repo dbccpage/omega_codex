@@ -11,7 +11,7 @@
       "lake",
       "env",
       "lean",
-      "lean4/OmegaCodexEschaton/PrimitiveWitness.lean"
+      "fm/lean/OmegaCodexEschaton/PrimitiveWitness.lean"
     ]
   ],
   "exit_codes": [
@@ -19,9 +19,9 @@
     0
   ],
   "sources_sha256_lf": {
-    "lean4/OmegaCodexEschaton/PrimitiveWitness.lean": "5a6cd8798ecc6562a7ef2e73c197425b355bab45d661b3da7facb9bd6bb73aa3",
-    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
-    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+    "fm/lean/OmegaCodexEschaton/PrimitiveWitness.lean": "5a6cd8798ecc6562a7ef2e73c197425b355bab45d661b3da7facb9bd6bb73aa3",
+    "fm/lean/Studies/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+    "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
   },
   "lakefile_sha256_lf": "17caf9ee2c2cc160a963776c9bb80da44b38566c19ad2b94f80c189fb1e32ef4",
   "compiler_output": [

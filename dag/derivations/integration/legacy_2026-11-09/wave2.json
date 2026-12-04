@@ -4,7 +4,7 @@
   "title": "Obstruction readings: M1/M2, refuse vs perform, renaming, two cost measures",
   "depends_on": "S01, S02",
   "targets": [
-   "lean4/WitnessedDifference/ObstructionReadings.lean"
+   "fm/lean/WitnessedDifference/ObstructionReadings.lean"
   ],
   "unit_slices": [
    {
@@ -90,7 +90,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/PointedRelation.lean:self_loop_countermodel (related self-loop; different statement)"
+     "ref": "fm/lean/Math/WitnessedDifference/PointedRelation.lean:self_loop_countermodel (related self-loop; different statement)"
     }
    },
    {
@@ -282,7 +282,7 @@
   "title": "Refusal-memory and guard-bypass countermodels",
   "depends_on": "S11",
   "targets": [
-   "lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean"
+   "fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean"
   ],
   "unit_slices": [
    {
@@ -312,7 +312,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/RetentionAndRefusal.lean (DER-09 five-mode refusal; no memory/override mode)"
+     "ref": "fm/lean/RetentionAndRefusal.lean (DER-09 five-mode refusal; no memory/override mode)"
     }
    },
    {
@@ -372,7 +372,7 @@
   "title": "Seed-23 cost = n + L1 obstruction distance (carrier translation to Phi_1 stays OWED); seed-22 swap/rename",
   "depends_on": "S02",
   "targets": [
-   "lean4/WitnessedDifference/GaugeCostDistance.lean"
+   "fm/lean/WitnessedDifference/GaugeCostDistance.lean"
   ],
   "unit_slices": [
    {
@@ -482,7 +482,7 @@
   "title": "Triangle blindness and cone deciding sets",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/TriangleBlindness.lean"
+   "fm/lean/Math/WitnessedDifference/TriangleBlindness.lean"
   ],
   "unit_slices": [
    {
@@ -530,7 +530,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient (normal at root = cone around sum when antisymmetric)"
+     "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient (normal at root = cone around sum when antisymmetric)"
     }
    }
   ],
@@ -547,7 +547,7 @@
   "title": "Ninth/seventh pair change cost = size; two-relation additivity",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/TwoRelationChangeCost.lean"
+   "fm/lean/WitnessedDifference/TwoRelationChangeCost.lean"
   ],
   "unit_slices": [
    {
@@ -635,7 +635,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum (aggregate Totals, l=0 shadow only)"
+     "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum (aggregate Totals, l=0 shadow only)"
     }
    },
    {
@@ -692,7 +692,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential"
+     "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:potential"
     }
    },
    {
@@ -731,7 +731,7 @@
   "title": "Coloured capacity bound and G1 exclusion (with collision-existence lemma)",
   "depends_on": "-",
   "targets": [
-   "lean4/LocalStrategyCapacity.lean"
+   "fm/lean/LocalStrategyCapacity.lean"
   ],
   "unit_slices": [
    {
@@ -759,7 +759,7 @@
      "DER-26"
     ],
     "depends_on_omega": [
-     "lean4/ProfilePreorderAndGenerator.lean"
+     "fm/lean/Studies/ProfilePreorderAndGenerator.lean"
     ],
     "est_decls": 18
    },
@@ -773,8 +773,8 @@
      "OWE-13"
     ],
     "depends_on_omega": [
-     "lean4/ProfilePreorderAndGenerator.lean",
-     "lean4/WitnessedDifference/FiniteDistinction.lean"
+     "fm/lean/Studies/ProfilePreorderAndGenerator.lean",
+     "fm/lean/FiniteDistinction.lean"
     ],
     "est_decls": 14
    },
@@ -805,7 +805,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/ProfilePreorderAndGenerator.lean:depth_d_obstruction,multi_round_memory_capacity_lower_bound (DER-26, uncoloured / 2^k form)"
+     "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:depth_d_obstruction,multi_round_memory_capacity_lower_bound (DER-26, uncoloured / 2^k form)"
     }
    },
    {
@@ -845,7 +845,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/ProfilePreorderAndGenerator.lean:pigeonhole_inj_le (DER-26)"
+     "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:pigeonhole_inj_le (DER-26)"
     }
    },
    {
@@ -912,7 +912,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/ProfilePreorderAndGenerator.lean:multi_round_memory_collision_of_lt_pow2"
+     "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:multi_round_memory_collision_of_lt_pow2"
     }
    },
    {
@@ -940,7 +940,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/ProfilePreorderAndGenerator.lean:pigeonhole_inj_le; BridgeObligationReductions 2^k memory bound (DER-26); ObserverResolution.pigeonhole_resolution_limit"
+     "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean:pigeonhole_inj_le; BridgeObligationReductions 2^k memory bound (DER-26); ObserverResolution.pigeonhole_resolution_limit"
     }
    },
    {
@@ -953,7 +953,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/MinimalSeparation.lean:collapsed4_of_no_insts"
+     "ref": "fm/lean/Studies/MinimalSeparation.lean:collapsed4_of_no_insts"
     }
    }
   ],
@@ -985,7 +985,7 @@
   "title": "Family knowledge: exceeds_iff, correspondence, ballot",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/FamilyKnowledge.lean"
+   "fm/lean/FamilyKnowledge.lean"
   ],
   "unit_slices": [
    {
@@ -1010,7 +1010,7 @@
      "DER-69"
     ],
     "depends_on_omega": [
-     "lean4/RetentionAndRefusal.lean"
+     "fm/lean/RetentionAndRefusal.lean"
     ],
     "est_decls": 30
    },
@@ -1022,7 +1022,7 @@
      "DER-43"
     ],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/ObserverResolution.lean"
+     "fm/lean/Math/WitnessedDifference/ObserverResolution.lean"
     ],
     "est_decls": 9
    }
@@ -1038,7 +1038,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/MinimalSeparation.lean:classCount4_strict_mono_of_witness, strict_refinement_classCount4_inc (DER-24, partial, Regime4 carrier)"
+     "ref": "fm/lean/Studies/MinimalSeparation.lean:classCount4_strict_mono_of_witness, strict_refinement_classCount4_inc (DER-24, partial, Regime4 carrier)"
     }
    },
    {
@@ -1122,7 +1122,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/RetentionAndRefusal.lean:FactorsOn (definition only; no family/exceeds result)"
+     "ref": "fm/lean/RetentionAndRefusal.lean:FactorsOn (definition only; no family/exceeds result)"
     }
    },
    {
@@ -1231,7 +1231,7 @@
   "title": "Pointed initiality: unique maps from d2",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/PointedInitiality.lean"
+   "fm/lean/PointedInitiality.lean"
   ],
   "unit_slices": [
    {
@@ -1242,7 +1242,7 @@
      "DER-02"
     ],
     "depends_on_omega": [
-     "lean4/TorsorAndOperations.lean"
+     "fm/lean/TorsorAndOperations.lean"
     ],
     "est_decls": 10
    },
@@ -1255,7 +1255,7 @@
      "DER-02"
     ],
     "depends_on_omega": [
-     "lean4/TorsorAndOperations.lean"
+     "fm/lean/TorsorAndOperations.lean"
     ],
     "est_decls": 10
    }
@@ -1271,7 +1271,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/TorsorAndOperations.lean:D2_initial_pointed"
+     "ref": "fm/lean/TorsorAndOperations.lean:D2_initial_pointed"
     }
    },
    {
@@ -1320,7 +1320,7 @@
   "title": "Nine readings matrix (Bl cells stay OPEN)",
   "depends_on": "S04",
   "targets": [
-   "lean4/WitnessedDifference/NineReadings.lean"
+   "fm/lean/WitnessedDifference/NineReadings.lean"
   ],
   "unit_slices": [
    {
@@ -1332,8 +1332,8 @@
      "TFQ-0537"
     ],
     "depends_on_omega": [
-     "lean4/PrimitiveDifference.lean",
-     "lean4/WitnessedDifference/PointedRelation.lean"
+     "fm/lean/PrimitiveDifference.lean",
+     "fm/lean/Math/WitnessedDifference/PointedRelation.lean"
     ],
     "est_decls": 30
    }
@@ -1351,7 +1351,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/PointedRelation.lean:pointed_relation_independence"
+     "ref": "fm/lean/Math/WitnessedDifference/PointedRelation.lean:pointed_relation_independence"
     }
    },
    {
@@ -1394,7 +1394,7 @@
   "title": "Rule-coverage blindness and Regime4 rival",
   "depends_on": "-",
   "targets": [
-   "lean4/RuleCoverageBlindness.lean"
+   "fm/lean/Studies/RuleCoverageBlindness.lean"
   ],
   "unit_slices": [
    {
@@ -1423,7 +1423,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/MinimalSeparation.lean:separableWithRules_implies_separable4 (rules only erase separations; no bit-level blindness lemma)"
+     "ref": "fm/lean/Studies/MinimalSeparation.lean:separableWithRules_implies_separable4 (rules only erase separations; no bit-level blindness lemma)"
     }
    },
    {
@@ -1436,7 +1436,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/MinimalSeparation.lean:separableWithRules_implies_separable4 (converse not refuted in Omega)"
+     "ref": "fm/lean/Studies/MinimalSeparation.lean:separableWithRules_implies_separable4 (converse not refuted in Omega)"
     }
    },
    {
@@ -1466,7 +1466,7 @@
   "title": "Regime4 renaming, Iso4 symm/trans, collapse4/separable4 transport",
   "depends_on": "-",
   "targets": [
-   "lean4/Regime4Renaming.lean"
+   "fm/lean/Studies/Regime4Renaming.lean"
   ],
   "unit_slices": [
    {
@@ -1478,7 +1478,7 @@
      "DER-15"
     ],
     "depends_on_omega": [
-     "lean4/MinimalSeparation.lean"
+     "fm/lean/Studies/MinimalSeparation.lean"
     ],
     "est_decls": 16
    }
@@ -1521,7 +1521,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/MinimalSeparation.lean:Iso4"
+     "ref": "fm/lean/Studies/MinimalSeparation.lean:Iso4"
     }
    }
   ],
@@ -1538,7 +1538,7 @@
   "title": "RungRegime wf/wfCtx and sealed-style Iso",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/RungIso.lean"
+   "fm/lean/WitnessedDifference/RungIso.lean"
   ],
   "unit_slices": [
    {
@@ -1594,7 +1594,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/MinimalSeparation.lean:Iso4"
+     "ref": "fm/lean/Studies/MinimalSeparation.lean:Iso4"
     }
    },
    {
@@ -1608,7 +1608,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:size_iso"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:size_iso"
     }
    },
    {
@@ -1622,7 +1622,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung8_element_count_across_iso_and_clean_stutter"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung8_element_count_across_iso_and_clean_stutter"
     }
    },
    {
@@ -1635,7 +1635,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung8_element_count_across_iso_and_clean_stutter"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung8_element_count_across_iso_and_clean_stutter"
     }
    },
    {
@@ -1663,7 +1663,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch10.lean:uniform_stake_transports_demand_pair"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:uniform_stake_transports_demand_pair"
     }
    },
    {
@@ -1687,7 +1687,7 @@
     "admissions": [],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch9.lean:replay_supplies_no_op (all-supply lists only)"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:replay_supplies_no_op (all-supply lists only)"
     }
    },
    {
@@ -1716,7 +1716,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:exhausted_iff_not_distinguishes"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:exhausted_iff_not_distinguishes"
     }
    },
    {
@@ -1731,7 +1731,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:uniform_rule_exhausts_form"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:uniform_rule_exhausts_form"
     }
    },
    {
@@ -1746,7 +1746,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung10_exhaustion_and_responder_move_witness"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung10_exhaustion_and_responder_move_witness"
     }
    }
   ],
@@ -1773,8 +1773,8 @@
   "title": "Fix WdpBatch9.primaryObservable (E2/E7/E9) and WdpBatch12.ruleObsCount (E8/E9); re-receipt",
   "depends_on": "S09 (merged)",
   "targets": [
-   "lean4/WitnessedDifference/WdpBatch9.lean",
-   "lean4/WitnessedDifference/WdpBatch12.lean",
+   "fm/lean/WitnessedDifference/WdpBatch9.lean",
+   "fm/lean/WitnessedDifference/WdpBatch12.lean",
    "research/reviews/<date>-wdpbatch9-12-observable-corrections.md"
   ],
   "unit_slices": [],
@@ -1787,7 +1787,7 @@
   "title": "Discrete Noether ladder (finite Int identity only)",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/DiscreteNoetherLadder.lean"
+   "fm/lean/Math/WitnessedDifference/DiscreteNoetherLadder.lean"
   ],
   "unit_slices": [
    {
@@ -1844,7 +1844,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:discrete_noether_charge_conserved (continuity toy only)"
+     "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:discrete_noether_charge_conserved (continuity toy only)"
     }
    },
    {
@@ -1884,7 +1884,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/GuardedScheduleTopology.lean:rank_increases_on_path (analogous path induction)"
+     "ref": "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean:rank_increases_on_path (analogous path induction)"
     }
    },
    {
@@ -1912,7 +1912,7 @@
   "title": "Generic diagFlip",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/DiagonalFlip.lean"
+   "fm/lean/Math/WitnessedDifference/DiagonalFlip.lean"
   ],
   "unit_slices": [
    {
@@ -1924,7 +1924,7 @@
      "IMG-10"
     ],
     "depends_on_omega": [
-     "lean4/InternalMetatheory.lean"
+     "fm/lean/Studies/InternalMetatheory.lean"
     ],
     "est_decls": 8
    }
@@ -1940,7 +1940,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/InternalMetatheory.lean:diagonal_non_exhaustion (Bool only); lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:self_hosting_diagonal_obstruction (Nat->Nat->Bool)"
+     "ref": "fm/lean/Studies/InternalMetatheory.lean:diagonal_non_exhaustion (Bool only); fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:self_hosting_diagonal_obstruction (Nat->Nat->Bool)"
     }
    },
    {
@@ -1982,7 +1982,7 @@
   "title": "Seat-redundancy robustness",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/ObserverRedundancy.lean"
+   "fm/lean/Math/WitnessedDifference/ObserverRedundancy.lean"
   ],
   "unit_slices": [
    {
@@ -1995,8 +1995,8 @@
      "TFQ-0553"
     ],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/ObserverResolution.lean",
-     "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean"
+     "fm/lean/Math/WitnessedDifference/ObserverResolution.lean",
+     "fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean"
     ],
     "est_decls": 22
    }
@@ -2013,7 +2013,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:faithful_completion_iff_joint_fiber_constancy"
+     "ref": "fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean:faithful_completion_iff_joint_fiber_constancy"
     }
    },
    {
@@ -2072,7 +2072,7 @@
   "title": "Observer visibility, core-only",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/ObserverVisibility.lean"
+   "fm/lean/Math/WitnessedDifference/ObserverVisibility.lean"
   ],
   "unit_slices": [
    {
@@ -2190,7 +2190,7 @@
   "title": "Invariant-readout multiplicity <= N/2+1 (standalone node, not IMG-03 progress)",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/PhaseMultiplicity.lean"
+   "fm/lean/Math/WitnessedDifference/PhaseMultiplicity.lean"
   ],
   "unit_slices": [
    {
@@ -2256,7 +2256,7 @@
     ],
     "omega": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (Z[i] carrier, no such witnesses)"
+     "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean (Z[i] carrier, no such witnesses)"
     }
    },
    {
@@ -2292,7 +2292,7 @@
   "title": "Horn soundness transfer",
   "depends_on": "-",
   "targets": [
-   "lean4/HornSoundnessTransfer.lean"
+   "fm/lean/Math/Logic/HornSoundnessTransfer.lean"
   ],
   "unit_slices": [
    {
@@ -2406,7 +2406,7 @@
   "title": "Finite commutator trace, all n",
   "depends_on": "-",
   "targets": [
-   "lean4/WitnessedDifference/FiniteCommutatorTrace.lean"
+   "fm/lean/Math/WitnessedDifference/FiniteCommutatorTrace.lean"
   ],
   "unit_slices": [
    {

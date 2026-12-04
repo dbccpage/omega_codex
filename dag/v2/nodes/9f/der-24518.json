@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/FiniteFixturesA.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/GradeOne/FiniteFixturesA.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.FiniteFixturesA",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesA.replay-2026-11-24.json",

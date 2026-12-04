@@ -15,7 +15,7 @@
       "receipt": "dag/derivations/evidence/chsh_norm_admission/verification.json",
       "receipt_sha256": "9cb92155414e233b6c4098df3b5f0eb5638d939bfe6a8f9269ac3f50a19bff84",
       "sources": {
-        "lean4/CHSHNormAdmission.lean": "lean4/CHSHNormAdmission.lean"
+        "fm/lean/CHSHNormAdmission.lean": "fm/lean/CHSHNormAdmission.lean"
       }
     },
     "bell": {

@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "Statistical error independence vs shared upstream failure and custody-log lineage (`DER-13004`, `OWE-11001`). Mirrors `lean4/Reasoning/JointErrorLineage.lean`: - exact `2 x 2` joint error dist...",
+    "purpose": "Statistical error independence vs shared upstream failure and custody-log lineage (`DER-13004`, `OWE-11001`). Mirrors `fm/lean/Reasoning/JointErrorLineage.lean`: - exact `2 x 2` joint error dist...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "rat_frac",
@@ -81,9 +81,53 @@
         ]
       },
       "sha256": "bea2081d62efa5a0dbdeb4ab8932af98a928bdcec902209ab21be37564eaf74d"
+    },
+    {
+      "bytes": 1414,
+      "original_paths": [
+        "code/rust/src/spine/information/joint_error_lineage.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/joint_error_lineage.rs\",\n    \"sha256\": \"58b91b1733d50f451432ce5d5ef8480741daacf3df9b052720eb35ccfdcbeaad\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-joint_error_lineage.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Statistical error independence vs shared upstream failure and custody-log lineage (`DER-13004`, `OWE-11001`). Mirrors `fm/lean/Reasoning/JointErrorLineage.lean`: - exact `2 x 2` joint error dist...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"rat_frac\",\n    \"JointErrorTable\",\n    \"product_dist\",\n    \"shared_upstream_dist\",\n    \"effective_pair_witness_count\",\n    \"CustodyEvent\",\n    \"actual_lineage\",\n    \"lineage_matches_log\",\n    \"custody_verified_witness_count\",\n    \"is_valid\",\n    \"err_a\",\n    \"err_b\",\n    \"err_ab\",\n    \"covariance\",\n    \"is_stat_independent\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/joint_error_lineage.rs",
+          "sha256": "58b91b1733d50f451432ce5d5ef8480741daacf3df9b052720eb35ccfdcbeaad"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-joint_error_lineage.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Statistical error independence vs shared upstream failure and custody-log lineage (`DER-13004`, `OWE-11001`). Mirrors `fm/lean/Reasoning/JointErrorLineage.lean`: - exact `2 x 2` joint error dist...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "rat_frac",
+          "JointErrorTable",
+          "product_dist",
+          "shared_upstream_dist",
+          "effective_pair_witness_count",
+          "CustodyEvent",
+          "actual_lineage",
+          "lineage_matches_log",
+          "custody_verified_witness_count",
+          "is_valid",
+          "err_a",
+          "err_b",
+          "err_ab",
+          "covariance",
+          "is_stat_independent"
+        ]
+      },
+      "sha256": "b133823dbe1b6074b0b6619986b8adebefb76a76a1663ea7553abfbb2863f1c6"
     }
   ],
-  "current_contract": "bea2081d62efa5a0dbdeb4ab8932af98a928bdcec902209ab21be37564eaf74d",
+  "current_contract": "b133823dbe1b6074b0b6619986b8adebefb76a76a1663ea7553abfbb2863f1c6",
   "current_scoring": "a7c7e2e584be5012ec3a15dc8fa6560b571543f98b6e2c2f84f2b94fc938bbb0",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

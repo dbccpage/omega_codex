@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/CechToHolonomyBridge.lean",
+      "file": "fm/lean/WitnessedDifference/CechToHolonomyBridge.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.CechToHolonomyBridge",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cech_to_holonomy_bridge_verification.json",

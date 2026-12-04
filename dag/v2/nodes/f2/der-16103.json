@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/CliqueSplit.lean",
+      "file": "fm/lean/Math/WitnessedDifference/CliqueSplit.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.CliqueSplit",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16103.json",

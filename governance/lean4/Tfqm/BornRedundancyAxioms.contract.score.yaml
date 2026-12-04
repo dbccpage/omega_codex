@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/BornRedundancyAxioms.lean",
+  "artifact": "fm/lean/Math/Tfqm/BornRedundancyAxioms.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/BornRedundancyAxioms.lean",
+      "path": "fm/lean/Math/Tfqm/BornRedundancyAxioms.lean",
       "sha256": "d3fc3e802b070143b4c039c81ae000c777024672b9ce5118689b2ed4e4c1c1af",
       "language": "Lean 4"
     },
@@ -16,7 +16,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/BornRedundancyAxioms.lean at sha256 d3fc3e802b070143b4c039c81ae000c777024672b9ce5118689b2ed4e4c1c1af.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/BornRedundancyAxioms.lean at sha256 d3fc3e802b070143b4c039c81ae000c777024672b9ce5118689b2ed4e4c1c1af.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -25,7 +25,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/BornRedundancyAxioms.lean",
+        "path": "fm/lean/Math/Tfqm/BornRedundancyAxioms.lean",
         "sha256": "d3fc3e802b070143b4c039c81ae000c777024672b9ce5118689b2ed4e4c1c1af"
       }
     ]
@@ -140,10 +140,46 @@
       "original_paths": [
         "lean4/Tfqm/BornRedundancyAxioms.lean"
       ]
+    },
+    {
+      "bytes": 1131,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/BornRedundancyAxioms.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/BornRedundancyAxioms.lean\",\n    \"sha256\": \"d3fc3e802b070143b4c039c81ae000c777024672b9ce5118689b2ed4e4c1c1af\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:BornRedundancyAxioms\",\n  \"symbols\": [\n    \"two_outcome_ray_redundancy\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/BornRedundancyAxioms.lean at sha256 d3fc3e802b070143b4c039c81ae000c777024672b9ce5118689b2ed4e4c1c1af.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/BornRedundancyAxioms.lean\",\n      \"sha256\": \"d3fc3e802b070143b4c039c81ae000c777024672b9ce5118689b2ed4e4c1c1af\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/BornRedundancyAxioms.lean",
+          "sha256": "d3fc3e802b070143b4c039c81ae000c777024672b9ce5118689b2ed4e4c1c1af",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:BornRedundancyAxioms",
+        "symbols": [
+          "two_outcome_ray_redundancy",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/BornRedundancyAxioms.lean at sha256 d3fc3e802b070143b4c039c81ae000c777024672b9ce5118689b2ed4e4c1c1af.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/BornRedundancyAxioms.lean",
+            "sha256": "d3fc3e802b070143b4c039c81ae000c777024672b9ce5118689b2ed4e4c1c1af"
+          }
+        ]
+      },
+      "sha256": "121d04563263da013774e4f0831d57ac5eccd335d867c9ecd8057c24a3d79e6b"
     }
   ],
-  "current_contract": "efc249651df32177dae77cf01b525d9dd7246fc4175b10c9b1e35c4a7d7bf18f",
-  "current_scoring": "adae6a6aad63fddc6a28cd5dbcb91d87108b207311c15fa9c0284e81b0ff2d9a",
+  "current_contract": "121d04563263da013774e4f0831d57ac5eccd335d867c9ecd8057c24a3d79e6b",
+  "current_scoring": "3119f1252c1b79f9b8c5f01718705210a30141f799dceea9c367c4c47e57debf",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -300,6 +336,57 @@
       "original_paths": [
         "lean4/Tfqm/BornRedundancyAxioms.lean"
       ]
+    },
+    {
+      "bytes": 1166,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/BornRedundancyAxioms.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/BornRedundancyAxioms.lean\",\n    \"sha256\": \"d3fc3e802b070143b4c039c81ae000c777024672b9ce5118689b2ed4e4c1c1af\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 21,\n    \"size_bytes\": 825,\n    \"theorem_count\": 1,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 2\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/BornRedundancyAxioms.lean\",\n      \"sha256\": \"d3fc3e802b070143b4c039c81ae000c777024672b9ce5118689b2ed4e4c1c1af\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/BornRedundancyAxioms.lean",
+          "sha256": "d3fc3e802b070143b4c039c81ae000c777024672b9ce5118689b2ed4e4c1c1af",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 21,
+          "size_bytes": 825,
+          "theorem_count": 1,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 2
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/BornRedundancyAxioms.lean",
+            "sha256": "d3fc3e802b070143b4c039c81ae000c777024672b9ce5118689b2ed4e4c1c1af"
+          }
+        ]
+      },
+      "sha256": "3119f1252c1b79f9b8c5f01718705210a30141f799dceea9c367c4c47e57debf"
     }
   ]
 }

@@ -10,7 +10,7 @@
 
 use checks_g09::lean_mutation::{Harness, Mutation};
 
-const HARNESS: Harness = Harness::new("lean4/WitnessedDifference/TseitinParity.lean", "TseitinParityMutant.lean");
+const HARNESS: Harness = Harness::new("fm/lean/Math/WitnessedDifference/TseitinParity.lean", "TseitinParityMutant.lean");
 
 /// label, text to replace, replacement
 const MUTATIONS: &[Mutation] = &[

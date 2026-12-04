@@ -46,9 +46,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/CHSHNormAdmission.lean`
+### Lean: `fm/lean/CHSHNormAdmission.lean`
 
-- file: [lean4/CHSHNormAdmission.lean](../../../../../../lean4/CHSHNormAdmission.lean)
+- file: [fm/lean/CHSHNormAdmission.lean](../../../../../../lean4/CHSHNormAdmission.lean)
 - sha256 (`bytes`): `d6cad9923f21d57a20dd0ef7216df1c4199e255e52ae50997e8a4953974b1700`
 - cited in: node.lean, node.source, record TFQ-2621
 - replay: `verified`

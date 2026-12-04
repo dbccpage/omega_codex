@@ -28,9 +28,9 @@ Because Site never appears in the authorization predicate, the theorem is the sp
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.physical_separation_neither_needed_nor_sufficient_for_toy_authorization`
-- `lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_can_authorize`
-- `lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_cannot_authorize`
+- `fm/lean/Authorization/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.physical_separation_neither_needed_nor_sufficient_for_toy_authorization`
+- `fm/lean/Authorization/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_can_authorize`
+- `fm/lean/Authorization/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_cannot_authorize`
 
 ### Rust Certifiers
 - *none*
@@ -52,7 +52,7 @@ Because Site never appears in the authorization predicate, the theorem is the sp
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/Externality.lean:67-71`
-  - `lean4/AuthIncompleteness/Externality.lean:92-95`
-  - `lean4/AuthIncompleteness/Externality.lean:99-105`
+  - `fm/lean/Authorization/AuthIncompleteness/Externality.lean:67-71`
+  - `fm/lean/Authorization/AuthIncompleteness/Externality.lean:92-95`
+  - `fm/lean/Authorization/AuthIncompleteness/Externality.lean:99-105`
   - `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:81-81`

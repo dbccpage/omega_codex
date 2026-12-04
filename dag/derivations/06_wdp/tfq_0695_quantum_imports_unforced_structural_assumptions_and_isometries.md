@@ -50,7 +50,7 @@ Explicit separation between integer permutation isometries supported by discrete
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.QuantumImports`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.QuantumImports` (`lean4/WitnessedDifference/QuantumImports.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch18_quantum_audit.py`.
+Establish and check the invariant declarations in `WitnessedDifference.QuantumImports` (`fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch18_quantum_audit.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.QuantumImports` (`13` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch18_quantum_audit.py` within the declared finite discrete model.
@@ -64,7 +64,7 @@ Establish and check the invariant declarations in `WitnessedDifference.QuantumIm
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.QuantumImports`
-- **Source File**: `lean4/WitnessedDifference/QuantumImports.lean`
+- **Source File**: `fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_quantum_imports_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

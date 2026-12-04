@@ -6,7 +6,7 @@ DER-9300 already records the finite readings on the eleventh, twelfth, and thirt
 
 Gap clauses:
 
-- The registered witness is `quotient_pairs` in `lean4/WitnessedDifference/H3DischargeThirteenth.lean`. It separates `0 r 1` from `0 s 1` after the coarser sum. `rSide` is multiplicity 1 with `r` at `(0, 1)` and 0 with `s`. `sSide` is the exchange. They are not equal as pairs, and their coarser images are equal. `lean4/WitnessedDifference/H3AccountThirteenth.lean` is not a DAG node and not a Lake root. The statement here is the pair half of the quotient.
+- The registered witness is `quotient_pairs` in `fm/lean/WitnessedDifference/H3DischargeThirteenth.lean`. It separates `0 r 1` from `0 s 1` after the coarser sum. `rSide` is multiplicity 1 with `r` at `(0, 1)` and 0 with `s`. `sSide` is the exchange. They are not equal as pairs, and their coarser images are equal. `fm/lean/WitnessedDifference/H3AccountThirteenth.lean` is not a DAG node and not a Lake root. The statement here is the pair half of the quotient.
 - The ninth-state quotient had no live home. Witness: that module, and `code/rust/checks/checks_g10/src/h3_discharge_thirteenth.rs`. `canonicalNinth` is the lesser term-swap of the coarser sum. Both states meet at `⟨0, 0, 1, 0⟩`. The Rust check uses the same tables and the same writing `[0, 0, 1, 0]`. The test call is `code/rust/checks/checks_g10/tests/h3_discharge_thirteenth.rs`.
 
 `coarse_swap` records that exchanging the relations keeps the coarser sum on this carrier. Source of that fact: pin `lean4/Thirteenth/Rename.lean` `coarse_swap`. `Cell4.ext` is the cell-wise equality used there.

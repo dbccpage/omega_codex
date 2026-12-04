@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/FiniteTableWitnesses.lean",
+  "source": "fm/lean/Math/Reasoning/FiniteTableWitnesses.lean",
   "source_sha256": "8eb6ee301c724d3e560544cc6f4d3eaf014ccc5176989ddbfb285302b1213fa1",
   "direct_imports": {},
   "import_closure": {},

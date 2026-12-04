@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/TrotterCharPoly.lean",
+      "file": "fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.TrotterCharPoly",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_trotter_char_poly_verification.json",
@@ -131,8 +131,8 @@
   ],
   "revision": 4,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/TrotterCharPoly.lean, establishes cyclic permutation invariance of the trace, quadratic trace invariant, determinant, and full characteristic polynomial of 3x3 integer/ring matrix products (including Trotter-ordered operator words), shows transpose reversal invariance comparing forward and reversed update words, and exhibits non-cyclic word-order pairs where trace and characteristic polynomial split.",
-  "statement_sha256": "b61e8e4f58f285fea1e988417382c9ea74ee065af8c5c79804c470168c41077f",
+  "statement": "In fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean, establishes cyclic permutation invariance of the trace, quadratic trace invariant, determinant, and full characteristic polynomial of 3x3 integer/ring matrix products (including Trotter-ordered operator words), shows transpose reversal invariance comparing forward and reversed update words, and exhibits non-cyclic word-order pairs where trace and characteristic polynomial split.",
+  "statement_sha256": "9a0a4721edefcd287408fca66b9da63fd7cf5f22d0c351722d866624386e3bfe",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

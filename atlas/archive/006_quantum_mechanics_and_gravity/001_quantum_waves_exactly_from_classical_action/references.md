@@ -29,11 +29,11 @@ Every omega_codex link on this page points at commit `4b8b0eaaf21a5e259bf1400652
 
 | File | SHA-256 |
 | --- | --- |
-| [`lean4/WitnessedDifference/DiscreteFisher.lean`](https://github.com/dbccpage/omega_codex/blob/4b8b0eaaf21a5e259bf140065264485a9bd4fc98/lean4/WitnessedDifference/DiscreteFisher.lean) | `4d95a4c374cf61ade34773dccaf277a58f780d78c9a4bf72461a828a3094780a` |
+| [`fm/lean/Math/WitnessedDifference/DiscreteFisher.lean`](https://github.com/dbccpage/omega_codex/blob/4b8b0eaaf21a5e259bf140065264485a9bd4fc98/lean4/WitnessedDifference/DiscreteFisher.lean) | `4d95a4c374cf61ade34773dccaf277a58f780d78c9a4bf72461a828a3094780a` |
 | [`docs/wdp_discrete_fisher_verification.json`](https://github.com/dbccpage/omega_codex/blob/4b8b0eaaf21a5e259bf140065264485a9bd4fc98/docs/wdp_discrete_fisher_verification.json) (theorem receipt: 26 theorems, Lean 4.33.0) | `73b0bad72b52631b8bd4fdcbf698fa0e15971a4649910d0fff57e2532763c393` |
 | [`scripts/check_discrete_fisher.py`](https://github.com/dbccpage/omega_codex/blob/4b8b0eaaf21a5e259bf140065264485a9bd4fc98/scripts/check_discrete_fisher.py) | `84982e67bd56d997578f1c685ee2aa0606ae0f3c84f97848e3a54e68fbc21620` |
 | [`docs/wdp_discrete_fisher.md`](https://github.com/dbccpage/omega_codex/blob/4b8b0eaaf21a5e259bf140065264485a9bd4fc98/docs/wdp_discrete_fisher.md) | `5c81778ef864ba02430ef6a15a487ce8be709d6cfd380201dde5c22d19f570af` |
-| [`lean4/WitnessedDifference/LeibnizianGraph.lean`](https://github.com/dbccpage/omega_codex/blob/4b8b0eaaf21a5e259bf140065264485a9bd4fc98/lean4/WitnessedDifference/LeibnizianGraph.lean) | `5d015a8eb62a022b4c09a2a421c9ba74c4c503319e44fe34eacfe08c1ca22ae8` |
+| [`fm/lean/Math/WitnessedDifference/LeibnizianGraph.lean`](https://github.com/dbccpage/omega_codex/blob/4b8b0eaaf21a5e259bf140065264485a9bd4fc98/lean4/WitnessedDifference/LeibnizianGraph.lean) | `5d015a8eb62a022b4c09a2a421c9ba74c4c503319e44fe34eacfe08c1ca22ae8` |
 | [`docs/wdp_leibnizian_graph_verification.json`](https://github.com/dbccpage/omega_codex/blob/4b8b0eaaf21a5e259bf140065264485a9bd4fc98/docs/wdp_leibnizian_graph_verification.json) (theorem receipt) | `8054820861e4ddf1515a861fea346134e03878cf22cae9c6c9ecee9fac612b20` |
 
 The receipt records the SHA-256 of the Lean source it checked, and that value equals the first row.

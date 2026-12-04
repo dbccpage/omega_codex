@@ -9,7 +9,7 @@
 
 use checks_g09::lean_mutation::{Harness, Mutation};
 
-const HARNESS: Harness = Harness::new("lean4/WitnessedDifference/ScopedAuthorization.lean", "ScopedAuthorizationMutant.lean");
+const HARNESS: Harness = Harness::new("fm/lean/WitnessedDifference/ScopedAuthorization.lean", "ScopedAuthorizationMutant.lean");
 
 /// label, text to replace, replacement
 const MUTATIONS: &[Mutation] = &[

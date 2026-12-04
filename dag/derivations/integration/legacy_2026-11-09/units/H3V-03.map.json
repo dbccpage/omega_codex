@@ -331,7 +331,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:Step"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:Step"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega's AdmissionCount is the aggregate (n,r,s,l) shadow only; its docstring disclaims pair-level enabled predicates"
@@ -373,7 +373,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:every_step_potential_upper"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:every_step_potential_upper"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has only the upper bound at aggregate level; exact +-1 and parity at pair level are new"
@@ -394,7 +394,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Pair-level strengthening of Omega's aggregate minimum; aggregate one is a corollary via projection"
@@ -499,7 +499,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:every_run_mass_monotone"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean:every_run_mass_monotone"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Aggregate version exists in Omega; pair-level follows from the projection, port as corollary not reproof"
@@ -694,7 +694,7 @@
    ],
    "omega_counterpart": {
     "kind": "doc",
-    "ref": "lean4/WitnessedDifference/AdmissionCount.lean docstring: 'SET and DROP are outside this model'"
+    "ref": "fm/lean/WitnessedDifference/AdmissionCount.lean docstring: 'SET and DROP are outside this model'"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Reading-dependence of reachability; belongs in DAG node admissions list"
@@ -738,7 +738,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/FeedbackRecordCost.lean",
+    "fm/lean/WitnessedDifference/FeedbackRecordCost.lean",
     "docs/wdp_feedback_record_cost_verification.json",
     "dag node DER-86 (pair-level refinement of DER-70)"
    ],
@@ -763,7 +763,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/FeedbackRecordReach.lean",
+    "fm/lean/WitnessedDifference/FeedbackRecordReach.lean",
     "docs/wdp_feedback_record_reach_verification.json"
    ],
    "dag_attach": [

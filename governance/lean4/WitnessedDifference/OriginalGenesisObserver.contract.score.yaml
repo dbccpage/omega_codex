@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/OriginalGenesisObserver.lean",
+  "artifact": "fm/lean/WitnessedDifference/OriginalGenesisObserver.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/OriginalGenesisObserver.lean",
+      "path": "fm/lean/WitnessedDifference/OriginalGenesisObserver.lean",
       "sha256": "14c5fdc06377d5bcde041163fb2f623a1b08a5a8da6eeb05ae585af5923f0b76"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/OriginalGenesisObserver.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/OriginalGenesisObserver.lean",
+        "path": "fm/lean/WitnessedDifference/OriginalGenesisObserver.lean",
         "sha256": "14c5fdc06377d5bcde041163fb2f623a1b08a5a8da6eeb05ae585af5923f0b76"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/OriginalGenesisObserver.lean (352 lines, 16163 bytes): 18 theorems/lemmas, 13 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/OriginalGenesisObserver.lean (352 lines, 16163 bytes): 18 theorems/lemmas, 13 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -128,10 +128,77 @@
         ]
       },
       "sha256": "e9784275ff7694d1206bd92a80b126f9eef8ba2075581027f80e32f6d6e43c1b"
+    },
+    {
+      "bytes": 2169,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/OriginalGenesisObserver.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/OriginalGenesisObserver.lean\",\n    \"sha256\": \"14c5fdc06377d5bcde041163fb2f623a1b08a5a8da6eeb05ae585af5923f0b76\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/OriginalGenesisObserver.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/OriginalGenesisObserver.lean\",\n      \"sha256\": \"14c5fdc06377d5bcde041163fb2f623a1b08a5a8da6eeb05ae585af5923f0b76\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/OriginalGenesisObserver.lean (352 lines, 16163 bytes): 18 theorems/lemmas, 13 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"GenesisTerm\",\n    \"Observer\",\n    \"historyUpdate\",\n    \"history_update_empty\",\n    \"history_update_append\",\n    \"history_update_snoc\",\n    \"history_extension_unique\",\n    \"reached\",\n    \"historyProfile\",\n    \"TypedLayers\",\n    \"adaptOriginal\",\n    \"originalFields\",\n    \"original_adapter_recovers_exact_source_fields\",\n    \"original_adapter_preserves_all_histories\",\n    \"original_adapter_does_not_invent_missing_layers\",\n    \"reachedSetoid\",\n    \"Reachable\",\n    \"reachPresentation\",\n    \"reach_presentation_onto\",\n    \"StateContextCompatible\",\n    \"unique_reachable_context_adapter_iff\",\n    \"O1Criterion\",\n    \"O2Criterion\",\n    \"grammar_terminal_replacement_preserves_O1_O2\",\n    \"full_six_classification_independence_fails\",\n    \"parityObserver\",\n    \"parity_observer_satisfies_O1\",\n    \"identity_context_parity_observer_not_O2\",\n    \"forgottenHistoryContext\",\n    \"total_context_need_not_descend_to_reachable_memory\",\n    \"forgotten_history_context_satisfies_O2\",\n    \"constant_profile_refutes_O1\",\n    \"identity_updates_refute_O1\",\n    \"input_independent_updates_can_satisfy_O1\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/OriginalGenesisObserver.lean",
+          "sha256": "14c5fdc06377d5bcde041163fb2f623a1b08a5a8da6eeb05ae585af5923f0b76"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/OriginalGenesisObserver.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/OriginalGenesisObserver.lean",
+            "sha256": "14c5fdc06377d5bcde041163fb2f623a1b08a5a8da6eeb05ae585af5923f0b76"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/OriginalGenesisObserver.lean (352 lines, 16163 bytes): 18 theorems/lemmas, 13 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "GenesisTerm",
+          "Observer",
+          "historyUpdate",
+          "history_update_empty",
+          "history_update_append",
+          "history_update_snoc",
+          "history_extension_unique",
+          "reached",
+          "historyProfile",
+          "TypedLayers",
+          "adaptOriginal",
+          "originalFields",
+          "original_adapter_recovers_exact_source_fields",
+          "original_adapter_preserves_all_histories",
+          "original_adapter_does_not_invent_missing_layers",
+          "reachedSetoid",
+          "Reachable",
+          "reachPresentation",
+          "reach_presentation_onto",
+          "StateContextCompatible",
+          "unique_reachable_context_adapter_iff",
+          "O1Criterion",
+          "O2Criterion",
+          "grammar_terminal_replacement_preserves_O1_O2",
+          "full_six_classification_independence_fails",
+          "parityObserver",
+          "parity_observer_satisfies_O1",
+          "identity_context_parity_observer_not_O2",
+          "forgottenHistoryContext",
+          "total_context_need_not_descend_to_reachable_memory",
+          "forgotten_history_context_satisfies_O2",
+          "constant_profile_refutes_O1",
+          "identity_updates_refute_O1",
+          "input_independent_updates_can_satisfy_O1"
+        ]
+      },
+      "sha256": "be22b733ea9ecf0618f363ec15179c19fb3f1d9e7a055c74e0632b29a2be2b8d"
     }
   ],
-  "current_contract": "e9784275ff7694d1206bd92a80b126f9eef8ba2075581027f80e32f6d6e43c1b",
-  "current_scoring": "56e77c5b1d459335b64250d760fe548fb74459fbb360b4a590aa42f45d46a92a",
+  "current_contract": "be22b733ea9ecf0618f363ec15179c19fb3f1d9e7a055c74e0632b29a2be2b8d",
+  "current_scoring": "fab024f8bb018debe159956570b48d4c08de061c636a8ee4e56eaff33328da02",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -185,6 +252,56 @@
         "score_token": null
       },
       "sha256": "56e77c5b1d459335b64250d760fe548fb74459fbb360b4a590aa42f45d46a92a"
+    },
+    {
+      "bytes": 1052,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/OriginalGenesisObserver.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/OriginalGenesisObserver.lean\",\n    \"sha256\": \"14c5fdc06377d5bcde041163fb2f623a1b08a5a8da6eeb05ae585af5923f0b76\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/OriginalGenesisObserver.lean\",\n      \"sha256\": \"14c5fdc06377d5bcde041163fb2f623a1b08a5a8da6eeb05ae585af5923f0b76\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 13,\n    \"line_count\": 352,\n    \"size_bytes\": 16163,\n    \"sorry_count\": 0,\n    \"struct_count\": 3,\n    \"theorem_count\": 18\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/OriginalGenesisObserver.lean",
+          "sha256": "14c5fdc06377d5bcde041163fb2f623a1b08a5a8da6eeb05ae585af5923f0b76"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/OriginalGenesisObserver.lean",
+            "sha256": "14c5fdc06377d5bcde041163fb2f623a1b08a5a8da6eeb05ae585af5923f0b76"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 13,
+          "line_count": 352,
+          "size_bytes": 16163,
+          "sorry_count": 0,
+          "struct_count": 3,
+          "theorem_count": 18
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "fab024f8bb018debe159956570b48d4c08de061c636a8ee4e56eaff33328da02"
     }
   ]
 }

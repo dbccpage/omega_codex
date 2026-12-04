@@ -1,7 +1,7 @@
 //! DER-11030. Linear pieces of the least L1 repair cost.
 //!
 //! Lean module mirrored: `WitnessedDifference.RepairPieces`
-//! (`lean4/WitnessedDifference/RepairPieces.lean`): `dot`, `sumAbs`, `signs`, `signOf`,
+//! (`fm/lean/Math/WitnessedDifference/RepairPieces.lean`): `dot`, `sumAbs`, `signs`, `signOf`,
 //! `sumAbs_is_max_of_sign_pieces`, `sign_piece_needed`, `tern`, `net`, `conserved`, `pieces`, and
 //! the fixture counts `tri_pieces`, `theta_pieces`, `diamond_pieces`, `eight_pieces`, `k4_pieces`.
 //!

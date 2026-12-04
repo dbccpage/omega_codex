@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-23 (SLICE-IX-SUPPLIED-GENERATOR-TRACE-AND-RADIUS-PROFILE-COLLISION). Lean module mirrored on finite instances: `lean4/ProfilePreorderAndGenerator.lean`, the generator sections (`stepM_lowe...",
+    "purpose": "DER-23 (SLICE-IX-SUPPLIED-GENERATOR-TRACE-AND-RADIUS-PROFILE-COLLISION). Lean module mirrored on finite instances: `fm/lean/Studies/ProfilePreorderAndGenerator.lean`, the generator sections (`stepM_lowe...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "MItem",
@@ -87,9 +87,56 @@
         ]
       },
       "sha256": "5d3ffcf1c2296c129f2c90e6f57bfd559747ac48dc1b9560d19b8bcebc72d24c"
+    },
+    {
+      "bytes": 1528,
+      "original_paths": [
+        "code/rust/src/spine/succession/generator_trace.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/generator_trace.rs\",\n    \"sha256\": \"e37219a756d315d8906530371826f9c2392b3cc56b0c62092d267ef29299ae48\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-generator_trace.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-23 (SLICE-IX-SUPPLIED-GENERATOR-TRACE-AND-RADIUS-PROFILE-COLLISION). Lean module mirrored on finite instances: `fm/lean/Studies/ProfilePreorderAndGenerator.lean`, the generator sections (`stepM_lowe...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MItem\",\n    \"MState\",\n    \"step_m\",\n    \"PState\",\n    \"step_refl\",\n    \"refl_state\",\n    \"Profile1\",\n    \"profile1\",\n    \"profile2\",\n    \"ball\",\n    \"profile_d\",\n    \"swap12\",\n    \"two_step_closure_and_one_step_lower_bound\",\n    \"reflective_chain_shape\",\n    \"depth_one_collisions_are_exactly_the_middle_pairs\",\n    \"finite_marks_are_outrun\",\n    \"depth_two_fixtures_and_radius_profiles\",\n    \"radius_d_collision_for_deep_interior_vertices\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/generator_trace.rs",
+          "sha256": "e37219a756d315d8906530371826f9c2392b3cc56b0c62092d267ef29299ae48"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-generator_trace.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-23 (SLICE-IX-SUPPLIED-GENERATOR-TRACE-AND-RADIUS-PROFILE-COLLISION). Lean module mirrored on finite instances: `fm/lean/Studies/ProfilePreorderAndGenerator.lean`, the generator sections (`stepM_lowe...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MItem",
+          "MState",
+          "step_m",
+          "PState",
+          "step_refl",
+          "refl_state",
+          "Profile1",
+          "profile1",
+          "profile2",
+          "ball",
+          "profile_d",
+          "swap12",
+          "two_step_closure_and_one_step_lower_bound",
+          "reflective_chain_shape",
+          "depth_one_collisions_are_exactly_the_middle_pairs",
+          "finite_marks_are_outrun",
+          "depth_two_fixtures_and_radius_profiles",
+          "radius_d_collision_for_deep_interior_vertices"
+        ]
+      },
+      "sha256": "4a35a18a9fd178b02d67c021baa396a8c1201630de8a9e70e27dcbf1ac7a40cd"
     }
   ],
-  "current_contract": "5d3ffcf1c2296c129f2c90e6f57bfd559747ac48dc1b9560d19b8bcebc72d24c",
+  "current_contract": "4a35a18a9fd178b02d67c021baa396a8c1201630de8a9e70e27dcbf1ac7a40cd",
   "current_scoring": "4eabdd757d13bd849d043938d89972327649dc1d41596e8e6a9c279e26f460d1",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

@@ -4,7 +4,7 @@ Milestone 3 (L1 to L2), next to [DER-12300](der_12300_power_chart_selector.md). 
 Source: an external model run (ChatGPT GPT-6 Astra Pro, 2026-11-18), rewritten here and checked
 in Lean; the source's own Lean was a statement sketch only.
 
-- Lean: [`lean4/WitnessedDifference/MixingClassification.lean`](../../../lean4/WitnessedDifference/MixingClassification.lean), 43 theorems, core only, no imports, axioms within `propext` and `Quot.sound`.
+- Lean: [`fm/lean/MixingClassification.lean`](../../../lean4/WitnessedDifference/MixingClassification.lean), 43 theorems, core only, no imports, axioms within `propext` and `Quot.sound`.
 - Receipt: [`lean_receipts/wdp_mixing_classification_verification.json`](evidence/lean_receipts/wdp_mixing_classification_verification.json).
 - Rust: [`mixing_classification.rs`](../../../code/rust/src/spine/information/mixing_classification.rs); checks [`test_mixing_classification.rs`](../../../code/rust/checks/checks_g07/tests/test_mixing_classification.rs) and 8 statement mutations in [`test_mixing_classification_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_mixing_classification_mutations.rs).
 

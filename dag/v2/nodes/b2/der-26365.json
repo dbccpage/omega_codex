@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeTwo/Colourings.lean",
+      "file": "fm/lean/Math/Reasoning/GradeTwo/Colourings.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.Colourings",
       "receipt_path": "dag/derivations/integration/grade2_agent4/Colourings.replay-2026-11-24.json",

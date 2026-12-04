@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `CONDITIONAL`  
 > **UUID**: `e9c07c57-ad2e-591b-9c5f-34c327144059`  
 > **Parent Derivation(s)**: TFQ-0542  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch4` (`lean4/WitnessedDifference/WdpBatch4.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch4` (`fm/lean/WitnessedDifference/WdpBatch4.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/obstruction.py` (`exact_quotient_l1`)  
 
 ---
@@ -62,8 +62,8 @@ Establish shift invariance and certified zero duality gap for weighted quotient 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch4`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch4.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch4Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch4.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch4Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch4.weighted_residual_shift_invariant`

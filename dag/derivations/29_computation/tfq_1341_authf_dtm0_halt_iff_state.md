@@ -28,8 +28,8 @@ Both theorems unfold the definitions: halted is by construction the halt-state t
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt`
-- `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt`
+- `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt`
+- `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt`
 
 ### Rust Certifiers
 - *none*
@@ -51,5 +51,5 @@ Both theorems unfold the definitions: halted is by construction the halt-state t
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `lean4/AuthIncompleteness/DirectTM.lean:206-214`
-  - `lean4/AuthIncompleteness/DirectTM.lean:218-227`
+  - `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:206-214`
+  - `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:218-227`

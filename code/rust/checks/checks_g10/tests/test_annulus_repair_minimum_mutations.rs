@@ -11,7 +11,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/WitnessedDifference/AnnulusRepairMinimum.lean"],
+    sources: &["fm/lean/Math/WitnessedDifference/AnnulusRepairMinimum.lean"],
     mutant_file: "AnnulusRepairMinimumMutant.lean",
     lake_build: None,
     timeout: Timeout::None,

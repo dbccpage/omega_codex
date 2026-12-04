@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/IncidenceLabelExchange.lean",
+      "file": "fm/lean/Math/Combinatorics/IncidenceLabelExchange.lean",
       "kind": "lean_decl",
       "module": "IncidenceLabelExchange",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/incidence_label_exchange_verification.json",
@@ -83,8 +83,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/IncidenceLabelExchange.lean (section 6 of dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md; formal distinctions only, none an operational specification or a performed witnessing). An end exchange assigns to each incidence an involution of the two end labels. The generated identification keeps each local pair apart exactly when the renamed links do (no_local_collapse_iff_renamed). A completion exists for the links exactly when one exists for the renamed links (completion_invariant). Admissions: S0_lean_core_host, and the two-pole model of DER-9140. Not claimed: a selected end, an intrinsic orientation, or any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3978.",
-  "statement_sha256": "23a6aff8d89594e13961f4b63aa215adfe7cadb688674ca808aadd166b634119",
+  "statement": "In fm/lean/Math/Combinatorics/IncidenceLabelExchange.lean (section 6 of dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md; formal distinctions only, none an operational specification or a performed witnessing). An end exchange assigns to each incidence an involution of the two end labels. The generated identification keeps each local pair apart exactly when the renamed links do (no_local_collapse_iff_renamed). A completion exists for the links exactly when one exists for the renamed links (completion_invariant). Admissions: S0_lean_core_host, and the two-pole model of DER-9140. Not claimed: a selected end, an intrinsic orientation, or any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3978.",
+  "statement_sha256": "f839fc7a610ab0221144887531143563fb76df86b4276ed6c16e5db104d7f1b4",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

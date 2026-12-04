@@ -36,21 +36,21 @@ Cited ReggePachnerWdw.lean::pachner_move_topological_invariance does not exist; 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/FiniteGroupPachner.lean::FiniteGroupPachner.face_is_in_a_facet`
-- `lean4/FiniteGroupPachner.lean::FiniteGroupPachner.local_facets_have_five_vertices`
-- `lean4/FiniteGroupPachner.lean::FiniteGroupPachner.facet_counts`
-- `lean4/FiniteGroupPachner.lean::FiniteGroupPachner.one_boundary_skeleton`
-- `lean4/FiniteGroupPachner.lean::FiniteGroupPachner.two_boundary_skeleton`
-- `lean4/FiniteGroupPachner.lean::FiniteGroupPachner.three_boundary_skeleton`
-- `lean4/FiniteGroupPachner.lean::FiniteGroupPachner.nonflat_boundary_has_no_extension`
-- `lean4/FiniteGroupPachner.lean::FiniteGroupPachner.oneFillingEquiv`
-- `lean4/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_one_five`
-- `lean4/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_two_four`
-- `lean4/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_three_three`
-- `lean4/FiniteGroupPachner.lean::FiniteGroupPachner.glued_one_five`
-- `lean4/FiniteGroupPachner.lean::FiniteGroupPachner.glued_two_four`
-- `lean4/FiniteGroupPachner.lean::FiniteGroupPachner.glued_three_three`
-- `lean4/FiniteGroupPachner.lean::FiniteGroupPachner.unnormalized_one_five_iff`
+- `fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.face_is_in_a_facet`
+- `fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.local_facets_have_five_vertices`
+- `fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.facet_counts`
+- `fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.one_boundary_skeleton`
+- `fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.two_boundary_skeleton`
+- `fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.three_boundary_skeleton`
+- `fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.nonflat_boundary_has_no_extension`
+- `fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.oneFillingEquiv`
+- `fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_one_five`
+- `fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_two_four`
+- `fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_three_three`
+- `fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.glued_one_five`
+- `fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.glued_two_four`
+- `fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.glued_three_three`
+- `fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.unnormalized_one_five_iff`
 
 ### Rust Certifiers
 - *none*

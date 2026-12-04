@@ -66,8 +66,8 @@
         }
       ],
       "current_omega_comparison": [
-        "lean4/WitnessedDifference/Obstruction.lean: repair quotient Q1, descended kappa and zero-charge H1; not a complete Hodge-split certificate.",
-        "lean4/WitnessedDifference/HigherSimplicialCohomology.lean: named finite simplex exactness and duality examples."
+        "fm/lean/Math/WitnessedDifference/Obstruction.lean: repair quotient Q1, descended kappa and zero-charge H1; not a complete Hodge-split certificate.",
+        "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean: named finite simplex exactness and duality examples."
       ],
       "checks_required_before_adaptation": [
         "Bind actual d0,d1 and rational Gram matrices.",
@@ -141,7 +141,7 @@
         }
       ],
       "current_omega_comparison": [
-        "lean4/WitnessedDifference/HigherSimplicialCohomology.lean: explicit tetrahedron, octahedron, hollow tetrahedron and pentachoron results already exist; do not present those as a new import."
+        "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean: explicit tetrahedron, octahedron, hollow tetrahedron and pentachoron results already exist; do not present those as a new import."
       ],
       "checks_required_before_adaptation": [
         "Pin supported dimension and orientation convention.",
@@ -184,7 +184,7 @@
       ],
       "current_omega_comparison": [
         "AGENTS.md and CONTRIBUTING.md: current scope, review and evidence rules.",
-        "lean4/WitnessedDifference/WitnessedReasoning.lean: supplied theories, derivation soundness and checked traces already formalize a separate logical task."
+        "fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean: supplied theories, derivation soundness and checked traces already formalize a separate logical task."
       ],
       "checks_required_before_adaptation": [
         "Prefer semantic scope checks over an unqualified verb blacklist.",
@@ -238,8 +238,8 @@
         }
       ],
       "current_omega_comparison": [
-        "lean4/WitnessedDifference/RootGaugeNormalization.lean: current integer-table gauge normalization already proves idempotence and equality of normal forms iff gradient difference.",
-        "lean4/WitnessedDifference/Obstruction.lean: current repair quotient and closure map provide the appropriate comparison pattern; they are not the GF(2) matrix-gauge theorem."
+        "fm/lean/WitnessedDifference/RootGaugeNormalization.lean: current integer-table gauge normalization already proves idempotence and equality of normal forms iff gradient difference.",
+        "fm/lean/Math/WitnessedDifference/Obstruction.lean: current repair quotient and closure map provide the appropriate comparison pattern; they are not the GF(2) matrix-gauge theorem."
       ],
       "checks_required_before_adaptation": [
         "Specify a root/forest rule and connected-component gauge freedom.",
@@ -293,7 +293,7 @@
         }
       ],
       "current_omega_comparison": [
-        "lean4/WitnessedDifference/WdpBatch6.lean contains source-located meron syndrome adapters, but those are not this general weighted involution cancellation gate.",
+        "fm/lean/WitnessedDifference/WdpBatch6.lean contains source-located meron syndrome adapters, but those are not this general weighted involution cancellation gate.",
         "Existing WDP finite-history and thermodynamic-limit source names do not certify this checker."
       ],
       "checks_required_before_adaptation": [
@@ -336,8 +336,8 @@
         }
       ],
       "current_omega_comparison": [
-        "lean4/WitnessedDifference/Obstruction.lean: current Q1/kappa/exact-sequence source supplies repair and closure distinctions.",
-        "lean4/WitnessedDifference/CochainTransport.lean: repair_transport requires additivity and a commuting square; retraction_reflects_repair requires explicit retraction."
+        "fm/lean/Math/WitnessedDifference/Obstruction.lean: current Q1/kappa/exact-sequence source supplies repair and closure distinctions.",
+        "fm/lean/Math/WitnessedDifference/CochainTransport.lean: repair_transport requires additivity and a commuting square; retraction_reflects_repair requires explicit retraction."
       ],
       "checks_required_before_adaptation": [
         "State the carrier and compute the concrete defect from actual evidence.",
@@ -424,8 +424,8 @@
         }
       ],
       "current_omega_comparison": [
-        "lean4/WitnessedDifference/Obstruction.lean: current repair/closure structure is reusable.",
-        "lean4/WitnessedDifference/HigherSimplicialCohomology.lean: finite constructive exactness examples already exist.",
+        "fm/lean/Math/WitnessedDifference/Obstruction.lean: current repair/closure structure is reusable.",
+        "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean: finite constructive exactness examples already exist.",
         "Current AdmissionReplay target and checked-trace machinery should be inspected before creating another replay pipeline."
       ],
       "checks_required_before_adaptation": [
@@ -515,8 +515,8 @@
         }
       ],
       "current_omega_comparison": [
-        "lean4/WitnessedDifference/CochainTransport.lean: structural transport requires explicit commutation hypotheses.",
-        "lean4/WitnessedDifference/BehavioralQuotient.lean: a task-respecting quotient must preserve the declared readout and action, not merely field hashes."
+        "fm/lean/Math/WitnessedDifference/CochainTransport.lean: structural transport requires explicit commutation hypotheses.",
+        "fm/lean/BehavioralQuotient.lean: a task-respecting quotient must preserve the declared readout and action, not merely field hashes."
       ],
       "checks_required_before_adaptation": [
         "Declare protected readouts and actual source/target actions.",
@@ -551,7 +551,7 @@
       "linked_implementation_reviews": [],
       "existing_omega_copies": [],
       "current_omega_comparison": [
-        "lean4/WitnessedDifference/WitnessedReasoning.lean already separates derivability under a supplied theory and soundness of checked traces; it is not an arithmetic evaluator."
+        "fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean already separates derivability under a supplied theory and soundness of checked traces; it is not an arithmetic evaluator."
       ],
       "checks_required_before_adaptation": [
         "Specify finite domains or an explicitly partial arithmetic evaluator.",

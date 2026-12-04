@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/RationalLorentzBoost.lean",
+      "file": "fm/lean/Math/WitnessedDifference/RationalLorentzBoost.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.RationalLorentzBoost",
       "receipt_path": "dag/derivations/11_registered_modules/rational_lorentz_boost/evidence/lean.json",
@@ -62,8 +62,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/RationalLorentzBoost.lean (imports FiniteHermitianization (TFQ-0617) for the constructive rational quotient; c = 1). For rational a and b with a^2 - b^2 = 1 supplied as a hypothesis, the map (t, x) to (a t - b x, a x - b t) preserves t^2 - x^2 for every rational displacement (boost_preserves_interval); with a = 5/4 and b = 3/4 the map ((5t - 3x)/4, (5x - 3t)/4) preserves it (three_fifths_boost_preserves_interval). A Rust check covers 169 exact rational displacements and compares the elapsed time of a direct and a two-leg history in both frames under the declared ideal clock law. The calibrated Lorentzian interval and the clock law are physical inputs, not derived here.",
-  "statement_sha256": "a76d2fe1beafd5ffddf1b73b47c475067f50f93c6021c44680366520fbf13359",
+  "statement": "In fm/lean/Math/WitnessedDifference/RationalLorentzBoost.lean (imports FiniteHermitianization (TFQ-0617) for the constructive rational quotient; c = 1). For rational a and b with a^2 - b^2 = 1 supplied as a hypothesis, the map (t, x) to (a t - b x, a x - b t) preserves t^2 - x^2 for every rational displacement (boost_preserves_interval); with a = 5/4 and b = 3/4 the map ((5t - 3x)/4, (5x - 3t)/4) preserves it (three_fifths_boost_preserves_interval). A Rust check covers 169 exact rational displacements and compares the elapsed time of a direct and a two-leg history in both frames under the declared ideal clock law. The calibrated Lorentzian interval and the clock law are physical inputs, not derived here.",
+  "statement_sha256": "91ad8a7c1ef2095c97b8a3343ed41462dbb588a1f1d882a6a8fb2697e5bc81a6",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

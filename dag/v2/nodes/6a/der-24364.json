@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/CochainArithmetic.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/GradeOne/CochainArithmetic.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.CochainArithmetic",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/CochainArithmetic.replay-2026-11-24.json",

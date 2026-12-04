@@ -1147,7 +1147,7 @@
       "repo": "theory_of_finite_quantum_mechanics",
       "component": "CHSH Lean and Rust check",
       "paths": [
-        "lean4/CHSHNormAdmission.lean",
+        "fm/lean/CHSHNormAdmission.lean",
         "code/rust/src/chsh_norm_admission"
       ],
       "metrics": {
@@ -1171,7 +1171,7 @@
       "source": {
         "repo": "theory_of_finite_quantum_mechanics",
         "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-        "path": "lean4/CHSHNormAdmission.lean",
+        "path": "fm/lean/CHSHNormAdmission.lean",
         "blob": "f6dfe37043bf9db5b4d9266558b9d9cc87432c79",
         "first_nonblank": 1,
         "configured_anchor_found": true

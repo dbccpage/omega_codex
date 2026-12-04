@@ -16,7 +16,7 @@
   "family": "histories",
   "files": {
     "lean": {
-      "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/Histories.lean",
+      "path": "fm/lean/WitnessedDifference/LggrRecovery/Batch01/Histories.lean",
       "sha256": "73070a18a3b1f369363439c24b7c61fa3652bef6761bf0ec3d2b70e481a160bd"
     },
     "rust": {

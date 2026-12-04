@@ -53,7 +53,7 @@
       "id": "NF-02",
       "title": "Specify quotient readout descent before canonical representative choice",
       "approval_required_before_implementation": true,
-      "sources": ["lean4/ZeroEquivalence.lean", "lean4/MirrorNonIdentification.lean", "contracts/nf.epistemic.odnf.yaml", "contracts/nf.derivation.obnf.yaml"],
+      "sources": ["fm/lean/Studies/ZeroEquivalence.lean", "fm/lean/MirrorNonIdentification.lean", "contracts/nf.epistemic.odnf.yaml", "contracts/nf.derivation.obnf.yaml"],
       "assumptions": ["A carrier, equivalence relation and readout map are supplied.", "A readout descends exactly when it is constant on equivalence classes; observer structure is not derived from an inscription."],
       "intended_result": "A candidate readout-descent contract precisely reusing existing checked theorems; add no duplicate theorem or stronger witnessing claim.",
       "checks": ["Match every proposed contract clause to the actual existing theorem statement and axiom receipt.", "Include a descending readout and a separating readout counterexample.", "State the difference between an equivalence class, a chosen representative and a performed observation."],

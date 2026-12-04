@@ -3,7 +3,7 @@
     {
       "content_sha256": "43bbd574a2d674e3f7938943da4fd1f0f04a87a003a2560776c4fafaf930b471",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Purity.lean",
+      "path": "fm/lean/Math/QuantumInfo/C750Purity.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16433. Recovered claim (medium value): For a pure term list (single weight D, all others 0) sum_j w_j a_j = D*b, hence G = 0, and a pure system has an identically zero log-prime form (sum_weighted_exps_of_pure, gamma_num_of_pure, gamma_vanishing_of_pure, purity_dichotomy_vanishing) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Purity.lean (sha256 43bbd574a2d6), lines 18-95. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "7b278dddf4951de80cab9131a13d329dde681b4c455fed877581d4065eaefab1",
+  "statement": "Discharged by DER-16433. Recovered claim (medium value): For a pure term list (single weight D, all others 0) sum_j w_j a_j = D*b, hence G = 0, and a pure system has an identically zero log-prime form (sum_weighted_exps_of_pure, gamma_num_of_pure, gamma_vanishing_of_pure, purity_dichotomy_vanishing) Read in fm/lean/Math/QuantumInfo/C750Purity.lean (sha256 43bbd574a2d6), lines 18-95. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "bd458413321dead7dd63a3597ca29350c0f9739c2dcb258832aa718e4ccf8076",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

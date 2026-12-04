@@ -3,7 +3,7 @@
     {
       "content_sha256": "75ad6846183c5bdcb6c319a7aa9b78b6ca47609093312ac26ffd6615eb697735",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SideReduction.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SideReduction.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16465. Recovered claim (medium value): The reduced density matrix of the state with table [[1/2,1/2],[1/2,-1/2]] is I/2: trace 1, nonnegative, exact. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SideReduction.lean (sha256 75ad6846183c), pos_reduced_exact, pos_trace_one. A check exists (level_engine/SideReduction.lean:pos_reduced_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "f60b4843200deaf645b81757e931a572f63c8c03ee8dbee7b826ab8476b52e99",
+  "statement": "Discharged by DER-16465. Recovered claim (medium value): The reduced density matrix of the state with table [[1/2,1/2],[1/2,-1/2]] is I/2: trace 1, nonnegative, exact. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SideReduction.lean (sha256 75ad6846183c), pos_reduced_exact, pos_trace_one. A check exists (level_engine/SideReduction.lean:pos_reduced_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a7dc484e263463f195a23dccaf60720981ea833d13cf70c953971a53cfe028f1",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `1a981b8f-3ef3-598a-a289-765fa01cf3a9`  
 > **Parent Derivation(s)**: TFQ-0650  
-> **Lean 4 Correspondence**: `WitnessedDifference.CertifiedPreservers` (`lean4/WitnessedDifference/CertifiedPreservers.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.CertifiedPreservers` (`fm/lean/Math/WitnessedDifference/CertifiedPreservers.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/certified_preservers.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.CertifiedPreservers`
-- **Source File**: `lean4/WitnessedDifference/CertifiedPreservers.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/CertifiedPreservers.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.CertifiedPreservers.form_positive`

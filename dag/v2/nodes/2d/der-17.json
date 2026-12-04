@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/InternalMetatheory.lean",
+      "file": "fm/lean/Studies/InternalMetatheory.lean",
       "kind": "lean_decl",
       "module": "InternalMetatheory",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
@@ -27,7 +27,7 @@
     {
       "content_sha256": "c97f371acd2242aff863aca5659ca4cd703902809c853f6c78f278c131ee2b6d",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "path": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
       "role": "secondary_lean_source"
     },
     {

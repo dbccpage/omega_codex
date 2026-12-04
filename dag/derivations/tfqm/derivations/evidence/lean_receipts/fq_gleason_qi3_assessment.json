@@ -31,7 +31,7 @@
   "reviewed_artifacts": [
     {
       "artifact": {
-        "path": "lean4/BornGaussianRationalNoColouring.lean",
+        "path": "fm/lean/BornGaussianRationalNoColouring.lean",
         "sha256": "fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778",
         "language": "Lean 4"
       },
@@ -167,7 +167,7 @@
     },
     {
       "artifact": {
-        "path": "lean4/BornGaussianTomographyReduction.lean",
+        "path": "fm/lean/BornGaussianTomographyReduction.lean",
         "sha256": "745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a",
         "language": "Lean 4"
       },

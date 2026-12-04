@@ -52,7 +52,7 @@ const TABLE: &[Mutation] = &[
 fn harness() -> Harness {
     Harness {
         timeout: true,
-        ..Harness::new("lean4/WitnessedDifference/DisjointAdditiveGauge.lean", "DisjointAdditiveGaugeMutant.lean")
+        ..Harness::new("fm/lean/Math/WitnessedDifference/DisjointAdditiveGauge.lean", "DisjointAdditiveGaugeMutant.lean")
     }
 }
 

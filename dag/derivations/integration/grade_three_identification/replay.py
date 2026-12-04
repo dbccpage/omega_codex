@@ -13,7 +13,7 @@ PIN = "217130a61a1c591d42f746f7508ffa27b6f7b03b"
 FULL = "research/identification_dual/receipts/full/identification_dual_full.json.gz"
 SHA = "ce6254c38fd5bf7613ed21d9b876fef17e57f433ff1aba53e499dc3d71090f4b"
 HERE = Path(__file__).resolve().parent
-LEAN = HERE.parents[3] / "lean4/Reasoning/GradeThree/Identification.lean"
+LEAN = HERE.parents[3] / "fm/lean/ProofChecks/Reasoning/GradeThree/Identification.lean"
 GENESES = [f"g{i:02d}" for i in range(19)]
 MEASURES = ["mu1", "mu2"]
 

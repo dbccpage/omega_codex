@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient"
+    "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient"
    },
    "verdict": "REFERENCE",
    "reason": "Omega has exactness via tree normal form on Table V (one value per ordered pair); the checker is the fixed-potential special case."
@@ -50,7 +50,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:normal_preserves_loops"
+    "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean:normal_preserves_loops"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Diagonal of Table V is related but multigraph loops and orientation sign belong in the same small multigraph module."
@@ -329,7 +329,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy"
    },
    "verdict": "DUPLICATE",
    "reason": "Exactly Omega's sector_trichotomy; lift-authorisation rule is operational."
@@ -362,7 +362,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:weighted_l1_weak_duality_triangle"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch4.lean:weighted_l1_weak_duality_triangle"
    },
    "verdict": "DUPLICATE",
    "reason": "Weak duality is in Omega (and PFP-52/wf11-wf44-dual-certificates); the README states the zero-gap equality, see errors."
@@ -427,7 +427,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:reentry_budget_bound"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean:reentry_budget_bound"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-24/reentry-composition-and-budget."

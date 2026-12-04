@@ -45,9 +45,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/QcConcatenation.lean`
+### Lean: `fm/lean/Math/Computation/QcConcatenation.lean`
 
-- file: [lean4/QcConcatenation.lean](../../../../../../lean4/QcConcatenation.lean)
+- file: [fm/lean/Math/Computation/QcConcatenation.lean](../../../../../../lean4/QcConcatenation.lean)
 - sha256 (`bytes`): `5fea043a891ddf38414c7d169710a95f54e3f28b7b94fc11bd96ecef69541c63`
 - cited in: node.lean, record TFQ-1315
 - replay: `verified`
@@ -60,9 +60,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/QcRepairQueue.lean`
+### Lean: `fm/lean/Math/Computation/QcRepairQueue.lean`
 
-- file: [lean4/QcRepairQueue.lean](../../../../../../lean4/QcRepairQueue.lean)
+- file: [fm/lean/Math/Computation/QcRepairQueue.lean](../../../../../../lean4/QcRepairQueue.lean)
 - sha256 (`bytes`): `8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267`
 - cited in: node.lean, record TFQ-1315
 - replay: `verified`

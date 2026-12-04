@@ -11,7 +11,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/PrimitivePassage.lean";
+const SOURCE: &str = "fm/lean/WitnessedDifference/PrimitivePassage.lean";
 const STEM: &str = "PrimitivePassage";
 
 /// (label, original text, mutated text)

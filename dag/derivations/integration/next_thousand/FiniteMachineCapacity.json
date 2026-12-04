@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/FiniteMachineCapacity.lean",
+  "source": "fm/lean/Math/Reasoning/FiniteMachineCapacity.lean",
   "source_sha256": "cd8e62611314d19c11dd79fab27f8e548cf7387d42f447b1ac2f160ca98d26da",
   "direct_imports": {},
   "import_closure": {},

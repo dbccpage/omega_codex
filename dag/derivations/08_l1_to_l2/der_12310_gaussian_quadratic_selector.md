@@ -2,7 +2,7 @@
 
 ## Source and Scope
 
-- Lean module: `lean4/WitnessedDifference/GaussianQuadraticSelector.lean` (`WitnessedDifference.GaussianQuadraticSelector`, receipt `dag/derivations/06_wdp/evidence/lean_receipts/wdp_gaussian_quadratic_selector_verification.json`).
+- Lean module: `fm/lean/Math/WitnessedDifference/GaussianQuadraticSelector.lean` (`WitnessedDifference.GaussianQuadraticSelector`, receipt `dag/derivations/06_wdp/evidence/lean_receipts/wdp_gaussian_quadratic_selector_verification.json`).
 - Rust kernel and check: `code/rust/src/spine/information/gaussian_quadratic_selector.rs`, `code/rust/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs`.
 
 ## Results Checked on Terms

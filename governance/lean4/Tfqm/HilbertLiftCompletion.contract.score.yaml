@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/HilbertLiftCompletion.lean",
+  "artifact": "fm/lean/Math/Tfqm/HilbertLiftCompletion.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/HilbertLiftCompletion.lean",
+      "path": "fm/lean/Math/Tfqm/HilbertLiftCompletion.lean",
       "sha256": "2e188609f0a08148273e9ad7e6a0f931d0799b626df9872c7f26bda4c6dde106",
       "language": "Lean 4"
     },
@@ -66,7 +66,7 @@
       "controlled_completion"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/HilbertLiftCompletion.lean at sha256 2e188609f0a08148273e9ad7e6a0f931d0799b626df9872c7f26bda4c6dde106.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/HilbertLiftCompletion.lean at sha256 2e188609f0a08148273e9ad7e6a0f931d0799b626df9872c7f26bda4c6dde106.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -75,7 +75,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/HilbertLiftCompletion.lean",
+        "path": "fm/lean/Math/Tfqm/HilbertLiftCompletion.lean",
         "sha256": "2e188609f0a08148273e9ad7e6a0f931d0799b626df9872c7f26bda4c6dde106"
       }
     ]
@@ -364,10 +364,96 @@
       "original_paths": [
         "lean4/Tfqm/HilbertLiftCompletion.lean"
       ]
+    },
+    {
+      "bytes": 2319,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/HilbertLiftCompletion.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/HilbertLiftCompletion.lean\",\n    \"sha256\": \"2e188609f0a08148273e9ad7e6a0f931d0799b626df9872c7f26bda4c6dde106\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:HilbertLiftCompletion\",\n  \"symbols\": [\n    \"PreH\",\n    \"preInner\",\n    \"preInner_eq_sum\",\n    \"preInner_conj_symm\",\n    \"preInner_add_left\",\n    \"preInner_smul_left\",\n    \"re_conj_mul_self\",\n    \"re_preInner_self\",\n    \"re_preInner_self_nonneg\",\n    \"preInner_self_eq_zero\",\n    \"instCorePreH\",\n    \"instNormedAddCommGroupPreH\",\n    \"instInnerProductSpacePreH\",\n    \"inner_def\",\n    \"HilbertLiftSpace\",\n    \"hilbertLiftSpace_complete\",\n    \"hilbertLiftSpace_innerProductSpace\",\n    \"castSeq\",\n    \"support_castSeq_subset\",\n    \"castSeq_sub\",\n    \"castSeq_add\",\n    \"castSeq_smul\",\n    \"castSeq_injective\",\n    \"inner_castSeq\",\n    \"norm_castSeq_sq\",\n    \"lift\",\n    \"liftFin\",\n    \"liftFin_pad\",\n    \"inner_lift\",\n    \"inner_liftFin\",\n    \"norm_lift_sq\",\n    \"lift_sub\",\n    \"lift_add\",\n    \"lift_smul\",\n    \"dist_lift_sq\",\n    \"lift_injective\",\n    \"liftFin_injective\",\n    \"lt_of_sq_lt\",\n    \"cauchySeq_lift_iff\",\n    \"tendsto_lift_iff\",\n    \"exists_limit_of_isCauchyL2\",\n    \"limit_unique\",\n    \"isCauchyL2_of_tendsto\",\n    \"tendsto_lift_of_tendsToL2\",\n    \"norm_sq_eq_sum_real\",\n    \"denseRange_castSeq_real\",\n    \"denseRange_lift_real\",\n    \"exists_exact_tendsto\",\n    \"ext_of_lift\",\n    \"exists_not_mem_range_lift\",\n    \"lift_not_surjective\",\n    \"controlled_completion\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/HilbertLiftCompletion.lean at sha256 2e188609f0a08148273e9ad7e6a0f931d0799b626df9872c7f26bda4c6dde106.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/HilbertLiftCompletion.lean\",\n      \"sha256\": \"2e188609f0a08148273e9ad7e6a0f931d0799b626df9872c7f26bda4c6dde106\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/HilbertLiftCompletion.lean",
+          "sha256": "2e188609f0a08148273e9ad7e6a0f931d0799b626df9872c7f26bda4c6dde106",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:HilbertLiftCompletion",
+        "symbols": [
+          "PreH",
+          "preInner",
+          "preInner_eq_sum",
+          "preInner_conj_symm",
+          "preInner_add_left",
+          "preInner_smul_left",
+          "re_conj_mul_self",
+          "re_preInner_self",
+          "re_preInner_self_nonneg",
+          "preInner_self_eq_zero",
+          "instCorePreH",
+          "instNormedAddCommGroupPreH",
+          "instInnerProductSpacePreH",
+          "inner_def",
+          "HilbertLiftSpace",
+          "hilbertLiftSpace_complete",
+          "hilbertLiftSpace_innerProductSpace",
+          "castSeq",
+          "support_castSeq_subset",
+          "castSeq_sub",
+          "castSeq_add",
+          "castSeq_smul",
+          "castSeq_injective",
+          "inner_castSeq",
+          "norm_castSeq_sq",
+          "lift",
+          "liftFin",
+          "liftFin_pad",
+          "inner_lift",
+          "inner_liftFin",
+          "norm_lift_sq",
+          "lift_sub",
+          "lift_add",
+          "lift_smul",
+          "dist_lift_sq",
+          "lift_injective",
+          "liftFin_injective",
+          "lt_of_sq_lt",
+          "cauchySeq_lift_iff",
+          "tendsto_lift_iff",
+          "exists_limit_of_isCauchyL2",
+          "limit_unique",
+          "isCauchyL2_of_tendsto",
+          "tendsto_lift_of_tendsToL2",
+          "norm_sq_eq_sum_real",
+          "denseRange_castSeq_real",
+          "denseRange_lift_real",
+          "exists_exact_tendsto",
+          "ext_of_lift",
+          "exists_not_mem_range_lift",
+          "lift_not_surjective",
+          "controlled_completion"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/HilbertLiftCompletion.lean at sha256 2e188609f0a08148273e9ad7e6a0f931d0799b626df9872c7f26bda4c6dde106.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/HilbertLiftCompletion.lean",
+            "sha256": "2e188609f0a08148273e9ad7e6a0f931d0799b626df9872c7f26bda4c6dde106"
+          }
+        ]
+      },
+      "sha256": "346c60fc3e5f711becd76b7b37d1dd0b8c7ba97ce7c4cbc42722231d0a9344f7"
     }
   ],
-  "current_contract": "1314e708cb826ebbdfe065d15f4d0332e0f00fc8c90c13a2aa33584fd9fa0f3d",
-  "current_scoring": "4c5ca08d5bb42491f3532a9054e880d80ac4ef7400099636fb338c2288e56fd5",
+  "current_contract": "346c60fc3e5f711becd76b7b37d1dd0b8c7ba97ce7c4cbc42722231d0a9344f7",
+  "current_scoring": "6448846c546bcdb15c38eb96dd7071e312f2a72076008e45c47e0facbd1849df",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "lean4/HilbertLiftCompletion.lean.contract.yaml": "dfcafe8eb8d4c32d2cb6271f91727ca12e3dc9f7c18276cf17bbf534ae3beb6a",
@@ -576,6 +662,57 @@
       "original_paths": [
         "lean4/Tfqm/HilbertLiftCompletion.lean"
       ]
+    },
+    {
+      "bytes": 1173,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/HilbertLiftCompletion.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/HilbertLiftCompletion.lean\",\n    \"sha256\": \"2e188609f0a08148273e9ad7e6a0f931d0799b626df9872c7f26bda4c6dde106\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 437,\n    \"size_bytes\": 19932,\n    \"theorem_count\": 43,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 52\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/HilbertLiftCompletion.lean\",\n      \"sha256\": \"2e188609f0a08148273e9ad7e6a0f931d0799b626df9872c7f26bda4c6dde106\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/HilbertLiftCompletion.lean",
+          "sha256": "2e188609f0a08148273e9ad7e6a0f931d0799b626df9872c7f26bda4c6dde106",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 437,
+          "size_bytes": 19932,
+          "theorem_count": 43,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 52
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/HilbertLiftCompletion.lean",
+            "sha256": "2e188609f0a08148273e9ad7e6a0f931d0799b626df9872c7f26bda4c6dde106"
+          }
+        ]
+      },
+      "sha256": "6448846c546bcdb15c38eb96dd7071e312f2a72076008e45c47e0facbd1849df"
     }
   ]
 }

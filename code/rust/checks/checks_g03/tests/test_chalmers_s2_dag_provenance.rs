@@ -142,11 +142,11 @@ fn derives_edge_requires_consumed_declaration_not_mere_import() -> Result<(), St
 
     // Positive control against real Lean modules for DER-16574.
     let src = Source::repo();
-    let target = src.read_text("lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean")?;
-    let fh = src.read_text("lean4/WitnessedDifference/FiniteHermitianization.lean")?;
-    let cms = src.read_text("lean4/WitnessedDifference/CayleyMengerSchlafli.lean")?;
-    let fgo = src.read_text("lean4/WitnessedDifference/FiniteGravityObstructions.lean")?;
-    let ncs = src.read_text("lean4/WitnessedDifference/NonabelianCurvatureShadow.lean")?;
+    let target = src.read_text("fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean")?;
+    let fh = src.read_text("fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean")?;
+    let cms = src.read_text("fm/lean/CayleyMengerSchlafli.lean")?;
+    let fgo = src.read_text("fm/lean/Math/WitnessedDifference/FiniteGravityObstructions.lean")?;
+    let ncs = src.read_text("fm/lean/Math/WitnessedDifference/NonabelianCurvatureShadow.lean")?;
 
     assert!(
         !consumed_external_decls(&fh, &target).is_empty(),

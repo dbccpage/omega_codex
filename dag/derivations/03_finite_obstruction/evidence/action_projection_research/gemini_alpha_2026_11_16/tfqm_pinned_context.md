@@ -1,7 +1,7 @@
 # Exact TFQM source at the document-cited revision
 
 
-## 5938a7b5790900f4282162386898efcaea62b5b3:lean4/CHSHNormAdmission.lean
+## 5938a7b5790900f4282162386898efcaea62b5b3:fm/lean/CHSHNormAdmission.lean
 SHA256 d6cad9923f21d57a20dd0ef7216df1c4199e255e52ae50997e8a4953974b1700
 
 import Mathlib.Analysis.InnerProductSpace.OfNorm
@@ -2283,7 +2283,7 @@ Different positive Gram matrices on the same coordinate module do not by themsel
 
 ## 4. Evidence and unfinished questions
 
-The formal interface and inequalities live in `lean4/CHSHNormAdmission.lean`, namespace `CHSHNormAdmission`. Independent exact arithmetic controls live in the Rust crate `code/rust/src/chsh_norm_admission` (tests in `tests/replay.rs`). Fresh compilation, theorem/axiom results, hashes and negative controls are recorded in `evidence/chsh_norm_admission/verification.json`; the DAG-validation comparison is separate. The new Lean module compiled successfully without warnings. Its 100 theorem anchors report only `propext`, `Classical.choice` and `Quot.sound`; the general inequalities need no finite-dimension hypothesis. The replay driver is `evidence/chsh_norm_admission/verify.py`. `PROVED_LEAN` refers to its explicitly conditional statements and coordinate witnesses; the admitted premises remain visible.
+The formal interface and inequalities live in `fm/lean/CHSHNormAdmission.lean`, namespace `CHSHNormAdmission`. Independent exact arithmetic controls live in the Rust crate `code/rust/src/chsh_norm_admission` (tests in `tests/replay.rs`). Fresh compilation, theorem/axiom results, hashes and negative controls are recorded in `evidence/chsh_norm_admission/verification.json`; the DAG-validation comparison is separate. The new Lean module compiled successfully without warnings. Its 100 theorem anchors report only `propext`, `Classical.choice` and `Quot.sound`; the general inequalities need no finite-dimension hypothesis. The replay driver is `evidence/chsh_norm_admission/verify.py`. `PROVED_LEAN` refers to its explicitly conditional statements and coordinate witnesses; the admitted premises remain visible.
 
 The existing sector-form uniqueness theorem remains conditional on quadratic readout shape, sector additivity and transitive sector symmetry. The new comparison does not derive these premises, tensor composition or the Born readout from upstream assumptions. It also leaves `L1-R-INNER-PRODUCT-GAP` and `DS-QM073-BELL-THEOREM-OBSTRUCTED` open.
 

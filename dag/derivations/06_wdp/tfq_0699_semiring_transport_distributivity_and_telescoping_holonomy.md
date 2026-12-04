@@ -42,7 +42,7 @@ Right-distributivity of finite sums and telescoping triviality of coboundary hol
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.SemiringTransport`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.SemiringTransport` (`lean4/WitnessedDifference/SemiringTransport.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/cochains.py`.
+Establish and check the invariant declarations in `WitnessedDifference.SemiringTransport` (`fm/lean/Math/WitnessedDifference/SemiringTransport.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/cochains.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.SemiringTransport` (`5` checked declaration(s)) and the executable checks in `code/python/src/wdp/cochains.py` within the declared finite discrete model.
@@ -56,7 +56,7 @@ Establish and check the invariant declarations in `WitnessedDifference.SemiringT
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.SemiringTransport`
-- **Source File**: `lean4/WitnessedDifference/SemiringTransport.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/SemiringTransport.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_semiring_transport_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

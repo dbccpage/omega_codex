@@ -22,8 +22,8 @@
     "experiments/chalmers/docs/qualia_three_way_verdict.md": "2513c872bf77222ac9b9c4a8cc1b824a9625712ebc78521fe51d3c4442dd4a5e",
     "experiments/chalmers/code/python/verify_capstone_recertification.py": "3352a1bcb4dd1720c7adf4f52a4c8bef2684f9e43aec71375aee0dfc06166668",
     "experiments/chalmers/reviews/Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md": "a734341dc767ad1a24b4018c815983f74f2d4c8e2aced50be3380438aac8311e",
-    "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean": "5b23352e5bd2a3569bdc50ebb1a181bdc528c4e4e71b535de08f4fb7b5c72269",
-    "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean": "34bd3beb02101abbe0882885fcd55e55273fecb71b99169f17c1d80d5f089ebe",
+    "fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean": "5b23352e5bd2a3569bdc50ebb1a181bdc528c4e4e71b535de08f4fb7b5c72269",
+    "fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean": "34bd3beb02101abbe0882885fcd55e55273fecb71b99169f17c1d80d5f089ebe",
     "experiments/chalmers/lean4/review/JointConstraintResidual.lean": "b0ed3e0be7d89d020354d531149a7ff6d6ce11d3f4923263dfbed89d6c2ee49b",
     "experiments/chalmers/lean4/review/CausalPresheafReadout.lean": "5ddccd07431520c0e2aebed6c7335d33816925b3696d95b36ca08bdade574de7",
     "experiments/chalmers/lean4/review/ForkCNonCircularIndependence.lean": "bb0484d6b59aea75ac8b9d4d7feaf1331ee803753ab166d38961980e110b7d4b"

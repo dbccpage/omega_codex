@@ -15,7 +15,7 @@ children: []
 ledger_rows:
   - "N03"
 lean_module: "WitnessedDifference.HornAbovePointConverse"
-lean_file: "lean4/WitnessedDifference/HornAbovePointConverse.lean"
+lean_file: "fm/lean/Math/WitnessedDifference/HornAbovePointConverse.lean"
 receipt: "dag/derivations/06_wdp/evidence/lean_receipts/wdp_horn_above_point_converse_verification.json"
 lean_theorems:
   - "bool_pair_search"
@@ -55,14 +55,14 @@ Node `DER-403` (`HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER`), proposed bucket `DER
 
 - **Result kind**: DERIVED.
 - **Layer of the claim**: formal distinction. No operational specification and no performed witnessing is stated.
-- **Source**: New statements, core only, over the grammar of `lean4/HornSoundnessTransfer.lean` (DER-112). No legacy Lean is reconstructed; the legacy source of DER-112 names carriers without decidable identity as an unclosed residual.
+- **Source**: New statements, core only, over the grammar of `fm/lean/Math/Logic/HornSoundnessTransfer.lean` (DER-112). No legacy Lean is reconstructed; the legacy source of DER-112 names carriers without decidable identity as an unclosed residual.
 - **Owed node addressed**: OWE-45, by its first discharge route: a core-only Lean theorem of the stated shape with no instance.
 
 ### 1.2 Statement proposed for the DAG
 
 Statement as registered in `dag/derivation_dag.json`:
 
-> In lean4/WitnessedDifference/HornAbovePointConverse.lean (formal distinction only, about the two-variable Horn grammar of DER-112): for every clause set phi with TransfersAbovePoint phi, every carrier alpha : Type with no DecidableEq argument, and every relation r on alpha with Holds r phi, the clause r x x -> x = y holds on r (transfers_above_point_imp_entails_forces_singleton); hence TransfersAbovePoint phi is equivalent to: on every type every model satisfies that clause (transfers_above_point_iff_entails_forces_singleton). The case split on x = y is replaced by a decidable search in the grammar: a Boolean table on Bool kept below the pullback of r along false to x, true to y is not a model, so some clause is violated at some pair (exists_violation); the head is falsum (absurd), the identity atom off the diagonal (x = y), or a relation atom that adds one entry (one_round); four entries bound the search (falseCount_upd_lt, search_ends). DERIVED; nothing about grammars with more variables, other atoms or carriers in other universes.
+> In fm/lean/Math/WitnessedDifference/HornAbovePointConverse.lean (formal distinction only, about the two-variable Horn grammar of DER-112): for every clause set phi with TransfersAbovePoint phi, every carrier alpha : Type with no DecidableEq argument, and every relation r on alpha with Holds r phi, the clause r x x -> x = y holds on r (transfers_above_point_imp_entails_forces_singleton); hence TransfersAbovePoint phi is equivalent to: on every type every model satisfies that clause (transfers_above_point_iff_entails_forces_singleton). The case split on x = y is replaced by a decidable search in the grammar: a Boolean table on Bool kept below the pullback of r along false to x, true to y is not a model, so some clause is violated at some pair (exists_violation); the head is falsum (absurd), the identity atom off the diagonal (x = y), or a relation atom that adds one entry (one_round); four entries bound the search (falseCount_upd_lt, search_ends). DERIVED; nothing about grammars with more variables, other atoms or carriers in other universes.
 
 ### 1.3 What is supplied
 
@@ -105,7 +105,7 @@ Supplied in the statements themselves, without a catalog key:
 
 ### 2.1 Module and receipt
 
-- **Module**: `WitnessedDifference.HornAbovePointConverse`, file `lean4/WitnessedDifference/HornAbovePointConverse.lean`.
+- **Module**: `WitnessedDifference.HornAbovePointConverse`, file `fm/lean/Math/WitnessedDifference/HornAbovePointConverse.lean`.
 - **Imports**: `HornSoundnessTransfer`. No Mathlib.
 - **Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_horn_above_point_converse_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`. Generated and then checked with `--verify-receipt` on 2026-11-12.
 - **Source hash in the receipt**: `d00042bdb982f89ce76a894aecce027b638b397dbd4a4828cde24404260f0e45` (equal to the SHA-256 of the file when this paper was written).

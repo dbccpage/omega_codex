@@ -1,6 +1,6 @@
 //! Exact finite-field Gauss-sum norm and odd-characteristic complete MUB checks.
 //!
-//! Mirrors `lean4/PhaseKernels/FiniteFieldGaussNorm.lean` (Slice 1 port of GRH's
+//! Mirrors `fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean` (Slice 1 port of GRH's
 //! `GaussSumModulusOfLattice.gauss_abs`, checking the Gram identities in `OWE-3003`,
 //! discharging `OWE-3127`, and covering
 //! the prime-power / linear-character portion of `OWE-3123`).

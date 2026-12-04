@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "file": "lean4/Reasoning/GradeThree/ThirdPartyCensus.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/GradeThree/ThirdPartyCensus.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeThree.ThirdPartyCensus",
       "receipt_path": "dag/derivations/integration/grade_two_native_follow_up/third_party/ThirdPartyCensus.json",

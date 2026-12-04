@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean",
+  "artifact": "fm/lean/SmallMatrixFixtures.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean",
+      "path": "fm/lean/SmallMatrixFixtures.lean",
       "sha256": "8f979a9854c07a597cb01444f7bb0f6f4b0ab482dbdbcb7d8cd167c4a2a1e701"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/SmallMatrixFixtures.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean",
+        "path": "fm/lean/SmallMatrixFixtures.lean",
         "sha256": "8f979a9854c07a597cb01444f7bb0f6f4b0ab482dbdbcb7d8cd167c4a2a1e701"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean (158 lines, 6284 bytes): 10 theorems/lemmas, 30 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/SmallMatrixFixtures.lean (158 lines, 6284 bytes): 10 theorems/lemmas, 30 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -142,10 +142,84 @@
         ]
       },
       "sha256": "89a3c85346c462a82c5e2dfbfae26499ac61d6c7d2d3f4168479a948b8a7c6e1"
+    },
+    {
+      "bytes": 1703,
+      "original_paths": [
+        "fm/lean/SmallMatrixFixtures.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/SmallMatrixFixtures.lean\",\n    \"sha256\": \"8f979a9854c07a597cb01444f7bb0f6f4b0ab482dbdbcb7d8cd167c4a2a1e701\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeOne/SmallMatrixFixtures.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/SmallMatrixFixtures.lean\",\n      \"sha256\": \"8f979a9854c07a597cb01444f7bb0f6f4b0ab482dbdbcb7d8cd167c4a2a1e701\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/SmallMatrixFixtures.lean (158 lines, 6284 bytes): 10 theorems/lemmas, 30 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"M\",\n    \"mul\",\n    \"massOne\",\n    \"signed_inverse\",\n    \"ternary\",\n    \"matrices\",\n    \"sameSum\",\n    \"two_partitions\",\n    \"freeCells\",\n    \"diagonal_constraints\",\n    \"diagonal_blocks\",\n    \"boolMul\",\n    \"swap_has_no_root\",\n    \"inconsistent_left_witness\",\n    \"transpose_choi_negative\",\n    \"rank_without_complex\",\n    \"Vec3\",\n    \"neg3\",\n    \"add3\",\n    \"cross3\",\n    \"badBracket\",\n    \"jacobi\",\n    \"basis3\",\n    \"validTable\",\n    \"structure_constants\",\n    \"V3\",\n    \"V2\",\n    \"scale3\",\n    \"minus3\",\n    \"dot3\",\n    \"unit0\",\n    \"unit1\",\n    \"unit2\",\n    \"permCols\",\n    \"multCell\",\n    \"SmithWitness\",\n    \"smithWitness\",\n    \"detCols\",\n    \"ternaryEntry\",\n    \"smithOK\",\n    \"smith_grid\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/SmallMatrixFixtures.lean",
+          "sha256": "8f979a9854c07a597cb01444f7bb0f6f4b0ab482dbdbcb7d8cd167c4a2a1e701"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/SmallMatrixFixtures.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/SmallMatrixFixtures.lean",
+            "sha256": "8f979a9854c07a597cb01444f7bb0f6f4b0ab482dbdbcb7d8cd167c4a2a1e701"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/SmallMatrixFixtures.lean (158 lines, 6284 bytes): 10 theorems/lemmas, 30 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "M",
+          "mul",
+          "massOne",
+          "signed_inverse",
+          "ternary",
+          "matrices",
+          "sameSum",
+          "two_partitions",
+          "freeCells",
+          "diagonal_constraints",
+          "diagonal_blocks",
+          "boolMul",
+          "swap_has_no_root",
+          "inconsistent_left_witness",
+          "transpose_choi_negative",
+          "rank_without_complex",
+          "Vec3",
+          "neg3",
+          "add3",
+          "cross3",
+          "badBracket",
+          "jacobi",
+          "basis3",
+          "validTable",
+          "structure_constants",
+          "V3",
+          "V2",
+          "scale3",
+          "minus3",
+          "dot3",
+          "unit0",
+          "unit1",
+          "unit2",
+          "permCols",
+          "multCell",
+          "SmithWitness",
+          "smithWitness",
+          "detCols",
+          "ternaryEntry",
+          "smithOK",
+          "smith_grid"
+        ]
+      },
+      "sha256": "45c9441d744d6579d8048ea975d2a5f2f188a4ca75962c9d5c36b36835176252"
     }
   ],
-  "current_contract": "89a3c85346c462a82c5e2dfbfae26499ac61d6c7d2d3f4168479a948b8a7c6e1",
-  "current_scoring": "e7decdc41f5dda1e385e1a499776ac9dcc159b4f2f7efdc4d18d1d577f877c01",
+  "current_contract": "45c9441d744d6579d8048ea975d2a5f2f188a4ca75962c9d5c36b36835176252",
+  "current_scoring": "4d1a2e9c49ab268b87cbaf85a00f65a8428871916192e4e88f44132cce5a4f68",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -199,6 +273,56 @@
         "score_token": null
       },
       "sha256": "e7decdc41f5dda1e385e1a499776ac9dcc159b4f2f7efdc4d18d1d577f877c01"
+    },
+    {
+      "bytes": 1003,
+      "original_paths": [
+        "fm/lean/SmallMatrixFixtures.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/SmallMatrixFixtures.lean\",\n    \"sha256\": \"8f979a9854c07a597cb01444f7bb0f6f4b0ab482dbdbcb7d8cd167c4a2a1e701\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/SmallMatrixFixtures.lean\",\n      \"sha256\": \"8f979a9854c07a597cb01444f7bb0f6f4b0ab482dbdbcb7d8cd167c4a2a1e701\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 30,\n    \"line_count\": 158,\n    \"size_bytes\": 6284,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 10\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/SmallMatrixFixtures.lean",
+          "sha256": "8f979a9854c07a597cb01444f7bb0f6f4b0ab482dbdbcb7d8cd167c4a2a1e701"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/SmallMatrixFixtures.lean",
+            "sha256": "8f979a9854c07a597cb01444f7bb0f6f4b0ab482dbdbcb7d8cd167c4a2a1e701"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 30,
+          "line_count": 158,
+          "size_bytes": 6284,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 10
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "4d1a2e9c49ab268b87cbaf85a00f65a8428871916192e4e88f44132cce5a4f68"
     }
   ]
 }

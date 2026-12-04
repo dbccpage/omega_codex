@@ -7,7 +7,7 @@ spine_rung: 4
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "ReportGroundedImprovement"
-lean_file: "lean4/ReportGroundedImprovement.lean"
+lean_file: "fm/lean/Math/Order/ReportGroundedImprovement.lean"
 receipt: "dag/derivations/09_information/evidence/lean_receipts/report_grounded_improvement_verification.json"
 parents:
   - "OWE-01"
@@ -55,7 +55,7 @@ Step 7 (negative fixture). `grounding_necessary`: the five conjuncts described i
 
 ## §3. Lean Correspondence
 
-Module `ReportGroundedImprovement` in `lean4/ReportGroundedImprovement.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/report_grounded_improvement_verification.json`: the receipt records 14 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 14. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `ReportGroundedImprovement` in `fm/lean/Math/Order/ReportGroundedImprovement.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/report_grounded_improvement_verification.json`: the receipt records 14 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 14. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 14 theorems of the receipt are bound to this node.
 

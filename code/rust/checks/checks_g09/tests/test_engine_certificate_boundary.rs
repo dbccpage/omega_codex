@@ -6,7 +6,7 @@ use omega_codex_kernels::spine::information::engine_obstruction_gate::{
 };
 
 const HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/EngineCertificateBoundary.lean",
+    "fm/lean/WitnessedDifference/EngineCertificateBoundary.lean",
     "EngineCertificateBoundaryMutant.lean",
 );
 

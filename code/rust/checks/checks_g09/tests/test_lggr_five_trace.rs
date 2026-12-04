@@ -7,7 +7,7 @@ use codex_check_common::{repo_root, sha256_hex};
 const HARNESS: Harness = Harness {
     prebuild: Some("WitnessedDifference.LggrIFiveTrace"),
     ..Harness::new(
-        "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+        "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTrace.lean",
         "LggrFiveTraceMutant.lean",
     )
 };

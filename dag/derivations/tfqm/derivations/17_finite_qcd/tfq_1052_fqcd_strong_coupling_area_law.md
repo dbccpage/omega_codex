@@ -36,10 +36,10 @@ Lean establishes geometric bound consequences for abstract expectation structure
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.abelian_strong_coupling_area_law`
-- `lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.center_protected_3d_strong_coupling_area_law`
-- `lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.finite_group_2d_character_decimation_area_law`
-- `lean4/FQCD/StrongCouplingAreaLaw.lean::FQCD.klarner_lattice_animal_geometric_sum`
+- `fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.abelian_strong_coupling_area_law`
+- `fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.center_protected_3d_strong_coupling_area_law`
+- `fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.finite_group_2d_character_decimation_area_law`
+- `fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.klarner_lattice_animal_geometric_sum`
 
 ### Rust Certifiers
 - `code/rust/src/fqcd/strong_coupling_area_law.rs`

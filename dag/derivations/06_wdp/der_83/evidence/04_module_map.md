@@ -7,9 +7,9 @@ Status: blueprint; counts are planned from the Phase 3 sources (`seam_slices.md`
 
 | Module | Path | Imports | Slices | Planned theorem count | Receipt | DAG node |
 |---|---|---|---|---|---|---|
-| `OmegaCodex.Core` | `lean4/OmegaCodex/Core.lean` | none | S1, S2, S3, S6, list-form dual bound, B1 (one sector) | 62 | `dag/derivations/06_wdp/lean_receipts/omega_codex_core_verification.json` | DER-83 |
-| `OmegaCodex.Recovery` | `lean4/OmegaCodex/Recovery.lean` | `OmegaCodex.Core` | S4, S7 | 31 | `dag/derivations/06_wdp/lean_receipts/omega_codex_recovery_verification.json` | DER-84 |
-| `OmegaCodex.Bridge` | `lean4/OmegaCodex/Bridge.lean` | `OmegaCodex.Recovery`, `WitnessedDifference.GaussianIntQuantumReadout`, `WitnessedDifference.DaggerObserverPairing` | S5, S8, B1, B2, B3 | 29 | `dag/derivations/06_wdp/lean_receipts/omega_codex_bridge_verification.json` | DER-85 |
+| `OmegaCodex.Core` | `fm/lean/OmegaCodex/Core.lean` | none | S1, S2, S3, S6, list-form dual bound, B1 (one sector) | 62 | `dag/derivations/06_wdp/lean_receipts/omega_codex_core_verification.json` | DER-83 |
+| `OmegaCodex.Recovery` | `fm/lean/Math/OmegaCodex/Recovery.lean` | `OmegaCodex.Core` | S4, S7 | 31 | `dag/derivations/06_wdp/lean_receipts/omega_codex_recovery_verification.json` | DER-84 |
+| `OmegaCodex.Bridge` | `fm/lean/Math/OmegaCodex/Bridge.lean` | `OmegaCodex.Recovery`, `WitnessedDifference.GaussianIntQuantumReadout`, `WitnessedDifference.DaggerObserverPairing` | S5, S8, B1, B2, B3 | 29 | `dag/derivations/06_wdp/lean_receipts/omega_codex_bridge_verification.json` | DER-85 |
 
 Planned totals: 122 new theorems; 1276 + 122 = 1398 theorems across 54 + 3 = 57 modules (Derived from the planned sources; receipts decide). Review repairs after c38a5ff add 23 (Core 9, Recovery 3, Bridge 11): 145 theorems in the three modules, 1421 across the 57.
 

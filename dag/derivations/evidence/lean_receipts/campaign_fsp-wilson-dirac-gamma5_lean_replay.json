@@ -21,7 +21,7 @@
       {
         "module": "FermionSignWilsonDiracGamma5",
         "dag_node": "FSP-WILSON-DIRAC-GAMMA5",
-        "source": "lean4/FermionSignWilsonDiracGamma5.lean",
+        "source": "fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean",
         "sha256": "ff846e497a572038d084022f188dfb1ec05affba46ff2c8c652a2c4f1cd3664e",
         "exit_code": 0,
         "admission_scan_passed": true,

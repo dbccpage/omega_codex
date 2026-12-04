@@ -38,7 +38,7 @@ const TABLE: &[Mutation] = &[
 ];
 
 fn harness() -> Harness {
-    Harness { timeout: true, ..Harness::new("lean4/BlackHoles/HappyMincut.lean", "HappyMincutMutant.lean") }
+    Harness { timeout: true, ..Harness::new("fm/lean/HappyMincut.lean", "HappyMincutMutant.lean") }
 }
 
 #[test]

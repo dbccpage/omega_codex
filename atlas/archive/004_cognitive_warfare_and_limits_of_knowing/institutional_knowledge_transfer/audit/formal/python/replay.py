@@ -430,8 +430,8 @@ def audit_editions(base, env, lean, artifacts, fixture_imports):
     demand(decl in current_axioms and all(x in {"propext", "Quot.sound"} for x in current_axioms[decl]), decl)
     example_source = (DARK / "lean4/ObserverCompletionModel.lean").as_posix()
     checked_hash(ROOT / edition_path(example_source), history["sources_sha256"][example_source])
-    for mod in ["lean4/CognitiveWarfare/ObserverCompletion.lean","lean4/CognitiveWarfare/BenchmarkWarrant.lean",
-                "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean"]:
+    for mod in ["fm/lean/Math/CognitiveWarfare/ObserverCompletion.lean","fm/lean/Math/CognitiveWarfare/BenchmarkWarrant.lean",
+                "fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean"]:
         checked_hash(ROOT / mod, history["sources_sha256"][mod])
     scoring = {}
     for short in ["rsi_unanchored_self_score_improves_while_adequacy_degrades", "rsi_self_trace_indistinguishable_from_adequate_update"]:

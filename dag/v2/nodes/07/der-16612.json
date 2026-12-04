@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/FiniteMachineCapacity.lean",
+      "file": "fm/lean/Math/Reasoning/FiniteMachineCapacity.lean",
       "kind": "lean_decl",
       "module": "Reasoning.FiniteMachineCapacity",
       "receipt_path": "dag/derivations/integration/next_thousand/FiniteMachineCapacity.json",

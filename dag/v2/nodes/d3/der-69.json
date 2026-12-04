@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/FunctionalClassification.lean",
+      "file": "fm/lean/Math/WitnessedDifference/FunctionalClassification.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FunctionalClassification",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_functional_classification_verification.json",

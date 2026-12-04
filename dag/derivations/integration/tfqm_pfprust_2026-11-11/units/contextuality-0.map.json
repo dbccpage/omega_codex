@@ -23,7 +23,7 @@
    "best_copy": "TFQM:code/rust/src/finite_probability/bell_separator_extension.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:chsh_le_two_of_noncontextual, chsh_deterministic_le, noncontextual_iff_global_table; lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:bell_chsh_deterministic_bound",
+    "ref": "fm/lean/EmpiricalModel.lean:chsh_le_two_of_noncontextual, chsh_deterministic_le, noncontextual_iff_global_table; lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:bell_chsh_deterministic_bound",
     "gap": "Omega has only the easy direction: a mixture of deterministic tables satisfies CHSH <= 2. chsh_le_two_of_noncontextual covers only a 2-term mixture of one CHSH expression. noncontextual_iff_global_table is the tautology S<=2 <-> not 2<S. Missing: all 8 facets, the converse (facets <= 2 implies a global extension), and the explicit gluing construction."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -68,7 +68,7 @@
    "best_copy": "TFQM:code/rust/src/sheaf_theory/empirical_presheaf/lp.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean:weak_duality_of_box_cocycle, dotProduct_le_weightedL1 (DER-115); lean4/WitnessedDifference/EmpiricalRepair.lean:weak_duality",
+    "ref": "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean:weak_duality_of_box_cocycle, dotProduct_le_weightedL1 (DER-115); fm/lean/EmpiricalRepair.lean:weak_duality",
     "gap": "The generic weak-duality lemmas exist. Missing are the affine offset z for the simplex constraint, and the instance pipeline from an empirical scenario to generators. There is no general-scenario L1 defect checker in scripts."
    },
    "verdict": "INTEGRATE_CHECK",
@@ -89,7 +89,7 @@
    "best_copy": "TFQM:code/rust/src/sheaf_theory/empirical_presheaf/model.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/CfNegativeMassFixtures.lean:packing_weak_duality, packing_optimum_of_certificate, PackingOptimum (DER-164)",
+    "ref": "fm/lean/Math/WitnessedDifference/CfNegativeMassFixtures.lean:packing_weak_duality, packing_optimum_of_certificate, PackingOptimum (DER-164)",
     "gap": "The general lemma exists and is instantiated only on the 3-party 64-cell p* and Q_{5/8}. There is no 2x2 noisy-PR instance and no general-scenario Python generator of incidence plus receipts (scripts/check_cf_negative_mass.py is fixture-specific)."
    },
    "verdict": "INTEGRATE_CHECK",
@@ -110,7 +110,7 @@
    "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2503_ops_ncf_lhv_equivalence.md",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/CfNegativeMassFixtures.lean:packing_weak_duality; atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/claim_ledger.md",
+    "ref": "fm/lean/Math/WitnessedDifference/CfNegativeMassFixtures.lean:packing_weak_duality; atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/claim_ledger.md",
     "gap": "The Omega ledger records the claim, and the packing LP exists in Lean, but the equivalence is not a Lean theorem."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -133,7 +133,7 @@
    "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2504_ops_strong_contextuality_ncf_zero.md",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:prBox_stronglyContextual; lean4/WitnessedDifference/CfNegativeMassFixtures.lean",
+    "ref": "fm/lean/EmpiricalModel.lean:prBox_stronglyContextual; fm/lean/Math/WitnessedDifference/CfNegativeMassFixtures.lean",
     "gap": "Omega has strong contextuality only for the PR box (one decided instance). There is no general strong-iff-NCF0 theorem."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -154,7 +154,7 @@
    "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2505_ops_noisy_pr_ncf.md",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/CfNegativeMassFixtures.lean:PackingOptimum",
+    "ref": "fm/lean/Math/WitnessedDifference/CfNegativeMassFixtures.lean:PackingOptimum",
     "gap": "No 2-party noisy PR instance exists. DER-164 has only 3-party fixtures."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -175,7 +175,7 @@
    "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2506_ops_maximal_cover_descent.md",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ObserverDescent.lean:constrained_glue_iff_union_admissible, glued_report_unique, sheaf_iff_existence_and_separated (DER-43)",
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverDescent.lean:constrained_glue_iff_union_admissible, glued_report_unique, sheaf_iff_existence_and_separated (DER-43)",
     "gap": "The generic glue and uniqueness lemmas exist. The specialisation to supports of an empirical model, giving S(M) = G(e), is missing."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -196,7 +196,7 @@
    "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2507_ops_arc_cover_nge_witness.md",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ObserverDescent.lean (equality-constraint countermodel)",
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverDescent.lean (equality-constraint countermodel)",
     "gap": "Omega's countermodel is for a different constraint. There is no arc-cover instance."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -261,7 +261,7 @@
    "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2510_ops_zero_cocycle_blind.md",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:prBox_stronglyContextual",
+    "ref": "fm/lean/EmpiricalModel.lean:prBox_stronglyContextual",
     "gap": "Omega has the PR box facts, but not the statement that delta0 PR = 0."
    },
    "verdict": "INTEGRATE_DOC",
@@ -282,7 +282,7 @@
    "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2511_ops_parity_cycle_descent_ncf.md",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/SignedGraphBalance.lean:cycle_parity_iff, cycle_gauge_iff_xor (DER-155)",
+    "ref": "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean:cycle_parity_iff, cycle_gauge_iff_xor (DER-155)",
     "gap": "The |G| clause is covered for all n by cycle_parity_iff. The arc-cover and NCF clauses are missing."
    },
    "verdict": "INTEGRATE_CHECK",
@@ -412,7 +412,7 @@
    "best_copy": "TFQM:code/rust/src/finite_probability/cech_f2.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ContextParityCertificates.lean:parity_certificate_sound (DER-116); lean4/WitnessedDifference/SignedGraphBalance.lean:cycle_parity_iff (DER-155)",
+    "ref": "fm/lean/ContextParityCertificates.lean:parity_certificate_sound (DER-116); fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean:cycle_parity_iff (DER-155)",
     "gap": "The pairing obstruction is the F2 form of DER-116's even-degree parity certificate. Omega has no F2 rank or elimination decision for general degree-two covers, and no check that emits it."
    },
    "verdict": "INTEGRATE_CHECK",
@@ -456,7 +456,7 @@
    "best_copy": "TFQM:code/rust/src/finite_probability/marginal_compatibility.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean (CHSH no-signalling marginals)",
+    "ref": "fm/lean/EmpiricalModel.lean (CHSH no-signalling marginals)",
     "gap": "Only the CHSH scenario. The general version is the delta0 e = 0 lemma in contextuality-0/cech-coboundary."
    },
    "verdict": "DUPLICATE",
@@ -521,7 +521,7 @@
    "best_copy": "TFQM:code/rust/src/finite_probability/cabello_obstruction.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ContextParityCertificates.lean:parity_certificate_sound, double_count_degree (DER-116); lean4/WitnessedDifference/CabelloParity.lean:cabello_valuation_obstruction (DER-94)",
+    "ref": "fm/lean/ContextParityCertificates.lean:parity_certificate_sound, double_count_degree (DER-116); fm/lean/Math/WitnessedDifference/CabelloParity.lean:cabello_valuation_obstruction (DER-94)",
     "gap": "DER-116 is the d = 2 case: all degrees even and N odd. The gcd-d generalisation is missing."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -544,7 +544,7 @@
    "best_copy": "TFQM:code/rust/src/finite_probability/cabello_certificates.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/CabelloParity.lean (DER-94)",
+    "ref": "fm/lean/Math/WitnessedDifference/CabelloParity.lean (DER-94)",
     "gap": "DER-94 is the Nat-valuation parity obstruction only, and it says explicitly that it is not Gleason-type. There is no frame-function polytope or vertex census."
    },
    "verdict": "INTEGRATE_CHECK",
@@ -587,7 +587,7 @@
    "best_copy": "TFQM:code/rust/src/finite_probability/complex_selection.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:composite_dimension_multiplicativity_selects_d_eq_two",
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:composite_dimension_multiplicativity_selects_d_eq_two",
     "gap": "Omega proves it only for n = m = 2. The general identity for all n, m is missing."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -716,7 +716,7 @@
    "best_copy": "TFQM:code/rust/src/finite_probability/pfp_realification_j.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/WdpBatch8.lean:realify2x2_mul_and_transpose_hom, realify2x2_trace_and_hermitian_balance",
+    "ref": "fm/lean/WitnessedDifference/WdpBatch8.lean:realify2x2_mul_and_transpose_hom, realify2x2_trace_and_hermitian_balance",
     "gap": "Omega has only the scalar (1x1 complex to 2x2 real) case. The matrix-block realification and the centralizer lemma are missing."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -759,7 +759,7 @@
    "best_copy": "TFQM:code/rust/src/finite_probability/pfp_u1_selector_segment.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/RationalUnitaryReachability.lean (uses phase 3/5 + 4i/5)",
+    "ref": "fm/lean/Math/WitnessedDifference/RationalUnitaryReachability.lean (uses phase 3/5 + 4i/5)",
     "gap": "The phase is used but there is no torsion or infinite-order theorem anywhere in Omega Lean."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -804,7 +804,7 @@
    "best_copy": "TFQM:code/rust/src/finite_probability/classical_instrument.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ClassicalPackage.lean:Instrument, isKernel_mul (TFQ-0687)",
+    "ref": "fm/lean/Math/WitnessedDifference/ClassicalPackage.lean:Instrument, isKernel_mul (TFQ-0687)",
     "gap": "Omega has only 2x2 Mat2Q kernels and Bool-outcome instruments. The general n-ary forget law and the adaptive countermodel are missing."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -826,7 +826,7 @@
    "best_copy": "TFQM:code/rust/src/finite_probability/classical_instrument.rs",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:prBox_stronglyContextual, chsh_prBox; lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:pr_box_chsh_parameter, pr_box_non_lhv",
+    "ref": "fm/lean/EmpiricalModel.lean:prBox_stronglyContextual, chsh_prBox; lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:pr_box_chsh_parameter, pr_box_non_lhv",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -891,7 +891,7 @@
    "best_copy": "TFQM:code/rust/src/finite_probability/markov_chain.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/FiniteRouting.lean:fixed_point_stationary; lean4/WitnessedDifference/ClassicalPackage.lean (TFQ-0687)",
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteRouting.lean:fixed_point_stationary; fm/lean/Math/WitnessedDifference/ClassicalPackage.lean (TFQ-0687)",
     "gap": "There are no periods, classes or tree theorem in Omega."
    },
    "verdict": "REFERENCE",
@@ -914,7 +914,7 @@
    "best_copy": "PFP:code/rust/core_finite_probability/src/signed_representation.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ClassicalPackage.lean:signed_cancellation_fixture_rejected (TFQ-0687); lean4/WitnessedDifference/ClassicalCorner.lean (TFQ-0686); CfNegativeMassFixtures nmin (DER-164)",
+    "ref": "fm/lean/Math/WitnessedDifference/ClassicalPackage.lean:signed_cancellation_fixture_rejected (TFQ-0687); fm/lean/Math/WitnessedDifference/ClassicalCorner.lean (TFQ-0686); CfNegativeMassFixtures nmin (DER-164)",
     "gap": "Omega has single fixtures and the negative-mass LP. The general descent criterion (lumpability plus positivity iff classical quotient) is missing."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -937,7 +937,7 @@
    "best_copy": "TFQM:code/rust/src/finite_probability/stochastic_map.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ClassicalPackage.lean:isKernel_mul, mixture_of_functions; ClassicalCorner.lean",
+    "ref": "fm/lean/Math/WitnessedDifference/ClassicalPackage.lean:isKernel_mul, mixture_of_functions; ClassicalCorner.lean",
     "gap": "Omega has only 2x2 kernels."
    },
    "verdict": "REFERENCE",
@@ -959,7 +959,7 @@
    "best_copy": "PFP:code/rust/core_measurement/src/affine_calibration.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/Measurement.lean:CalibrationChain (TFQ-0590)",
+    "ref": "fm/lean/WitnessedDifference/Measurement.lean:CalibrationChain (TFQ-0590)",
     "gap": "Omega's CalibrationChain is structural only. Quantitative error propagation is missing."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -980,7 +980,7 @@
    "best_copy": "PFP:code/rust/core_measurement/src/finite_chain_clock.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/Succession.lean:exact_duration_path_independent",
+    "ref": "fm/lean/WitnessedDifference/Succession.lean:exact_duration_path_independent",
     "gap": "Omega has exact path independence only. Budgeted interval bounds and coarsening stability are missing."
    },
    "verdict": "INTEGRATE_LEAN",

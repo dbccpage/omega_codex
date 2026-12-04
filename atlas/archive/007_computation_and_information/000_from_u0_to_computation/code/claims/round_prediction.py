@@ -16,7 +16,7 @@ PDF = "sources/google_cogentic/fictitious_play_convergence/Fictitious_Play_Conve
 CORE = ["lean4/Computation/Rewriting.lean", "lean4/Computation/TuringRewriting.lean"]
 
 
-LEGACY = "lean4/GenesisCompTM.lean"
+LEGACY = "fm/lean/Studies/GenesisCompTM.lean"
 
 
 GAME = "code/FictitiousPlay.lean"

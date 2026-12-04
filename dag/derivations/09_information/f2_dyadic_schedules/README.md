@@ -1,4 +1,4 @@
-> Moved: `DyadicSchedules.lean` now lives at [lean4/WitnessedDifference/F2/DyadicSchedules.lean](../../../../lean4/WitnessedDifference/F2/DyadicSchedules.lean) (module `WitnessedDifference.F2.DyadicSchedules`, a `WitnessedDifference` Lake root).
+> Moved: `DyadicSchedules.lean` now lives at [fm/lean/Math/WitnessedDifference/F2/DyadicSchedules.lean](../../../../lean4/WitnessedDifference/F2/DyadicSchedules.lean) (module `WitnessedDifference.F2.DyadicSchedules`, a `WitnessedDifference` Lake root).
 
 # F2: cofinal dyadic schedules and quantitative rational convergence
 

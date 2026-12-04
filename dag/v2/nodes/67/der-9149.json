@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/ReceiptAdmission.lean",
+      "file": "fm/lean/WitnessedDifference/ReceiptAdmission.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ReceiptAdmission",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_admission_verification.replay-2026-11-24.json",

@@ -7,7 +7,7 @@
   "preserved_files": [
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
-      "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+      "destination": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean",
       "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
       "bytes": 2223
     },
@@ -96,19 +96,19 @@
   ],
   "remote_source_matches": [
     {
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "sha256_lf": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
       "remote_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
     },
     {
-      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
       "sha256_lf": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
       "remote_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
     }
   ],
   "checked_inputs": [
     {
-      "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
       "sha256_lf": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e"
     },
     {

@@ -82,7 +82,7 @@
           "DS-QM120-MERMIN-PERES-F2-OBSTRUCTION": "PROVED_LEAN",
           "FQ-CONTEXTUALITY-CECH-F2": "PROVED_LEAN"
         },
-        "source": "lean4/ContextualityObstruction.lean",
+        "source": "fm/lean/Math/Algebra/ContextualityObstruction.lean",
         "sha256": "712a6a817e5b6991910e8e6ed1a394997262e62b71fc89908426866e60773627",
         "sha256_after_build": "712a6a817e5b6991910e8e6ed1a394997262e62b71fc89908426866e60773627",
         "source_unchanged_during_build": true,
@@ -393,7 +393,7 @@
           "PG-WDP-PROTECTED-QUESTIONS": "PROVED_LEAN",
           "PG-WDP-QUOTIENT-EXACT-SEQUENCE": "PROVED_LEAN"
         },
-        "source": "lean4/DerivationDagQMClosure.lean",
+        "source": "fm/lean/DerivationDagQMClosure.lean",
         "sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
         "sha256_after_build": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
         "source_unchanged_during_build": true,
@@ -1206,7 +1206,7 @@
           "FQ-TRACE-ZERO-DUALITY-K23": "COMPUTATIONALLY_CHECKED",
           "GP-GAP-EXACT-DUALITY": "COMPUTATIONALLY_CHECKED"
         },
-        "source": "lean4/DualWitness.lean",
+        "source": "fm/lean/Math/QuantumInfo/DualWitness.lean",
         "sha256": "a2ae9441b216285da098b6f68407b5d3aaf3373a97d99e130fce8703fb720688",
         "sha256_after_build": "a2ae9441b216285da098b6f68407b5d3aaf3373a97d99e130fce8703fb720688",
         "source_unchanged_during_build": true,
@@ -1466,7 +1466,7 @@
         "dag_node_statuses": {
           "DS-QM070-PRODUCT-NONFACTORIZATION": "PROVED_LEAN"
         },
-        "source": "lean4/TensorCompositionBoundary.lean",
+        "source": "fm/lean/Math/Tensor/TensorCompositionBoundary.lean",
         "sha256": "b2b24902375274d46ea58020d2f83ffad245f5b3eefa5a152d1366ac9f47b9e4",
         "sha256_after_build": "b2b24902375274d46ea58020d2f83ffad245f5b3eefa5a152d1366ac9f47b9e4",
         "source_unchanged_during_build": true,
@@ -1667,7 +1667,7 @@
         "dag_node_statuses": {
           "DS-QM061-L1-CANNOT-COMPUTE-INTERFERENCE": "PROVED_LEAN"
         },
-        "source": "lean4/InterferenceDeficit.lean",
+        "source": "fm/lean/Math/QuantumInfo/InterferenceDeficit.lean",
         "sha256": "bdbcd7f2fc6acc5ed136b1e089fa22f27051eff8ee6f98cb54786f7ba629cb3f",
         "sha256_after_build": "bdbcd7f2fc6acc5ed136b1e089fa22f27051eff8ee6f98cb54786f7ba629cb3f",
         "source_unchanged_during_build": true,
@@ -1789,7 +1789,7 @@
         "dag_node_statuses": {
           "DS-QM074-NO-SIGNALING-MARGINAL": "PROVED_LEAN"
         },
-        "source": "lean4/NoSignalling.lean",
+        "source": "fm/lean/Math/QuantumInfo/NoSignalling.lean",
         "sha256": "8ed77c83d7025f24c76b0e38bd24d7eaa86f5a6569ef414a0321bad6efb182b2",
         "sha256_after_build": "8ed77c83d7025f24c76b0e38bd24d7eaa86f5a6569ef414a0321bad6efb182b2",
         "source_unchanged_during_build": true,
@@ -1879,7 +1879,7 @@
         "dag_node_statuses": {
           "FQ-WEYL-FINITE-SCHRODINGER-IRREDUCIBILITY": "PROVED_LEAN"
         },
-        "source": "lean4/WeylCommutant.lean",
+        "source": "fm/lean/Math/LinearAlgebra/WeylCommutant.lean",
         "sha256": "c83b1a430883d0f0eb2d7c6bc37e0f6cfda80f2aa71fd7901d5a565cbebb4185",
         "sha256_after_build": "c83b1a430883d0f0eb2d7c6bc37e0f6cfda80f2aa71fd7901d5a565cbebb4185",
         "source_unchanged_during_build": true,

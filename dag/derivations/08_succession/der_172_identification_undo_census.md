@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "6_WDP_CANONICAL_REPLAY_AND_BRIDGE"
 lean_module: "WitnessedDifference.IdentificationUndo"
-lean_file: "lean4/WitnessedDifference/IdentificationUndo.lean"
+lean_file: "fm/lean/WitnessedDifference/IdentificationUndo.lean"
 receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_identification_undo_verification.json"
 parents:
   - "DER-146"
@@ -80,7 +80,7 @@ Negative cases recorded in the node: the criterion "both terms bare" disagrees o
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.IdentificationUndo` in `lean4/WitnessedDifference/IdentificationUndo.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_identification_undo_verification.json`: 33 theorems, axiom tally Quot.sound, propext: 25; none: 6; propext: 2. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.IdentificationUndo` in `fm/lean/WitnessedDifference/IdentificationUndo.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_identification_undo_verification.json`: 33 theorems, axiom tally Quot.sound, propext: 25; none: 6; propext: 2. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 This node binds 11 of the 33 theorems of that receipt (the module belongs to another node; see the edges). Every name below was checked against a `theorem` declaration in the source file:
 
@@ -119,7 +119,7 @@ The script is `scripts/check_identification_undo_census.py` with its test
 ## §7. Discrepancies
 
 None between the node's Lean bindings and the source: the eleven bound names exist in
-`lean4/WitnessedDifference/IdentificationUndo.lean` with the statements used above.
+`fm/lean/WitnessedDifference/IdentificationUndo.lean` with the statements used above.
 
 Carried over from DER-146: the node cites `outcomes_exclusive_nl_cl` and `outcomes_exclusive_cl_un`
 for "exactly one outcome". Those two theorems cover two of the three pairs of outcomes; the pair

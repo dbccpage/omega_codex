@@ -79,7 +79,7 @@ const TABLE: &[Mutation] = &[
 ];
 
 fn harness() -> Harness {
-    Harness { timeout: true, ..Harness::new("lean4/OmegaCodex/ReadoutDescent.lean", "ReadoutDescentMutant.lean") }
+    Harness { timeout: true, ..Harness::new("fm/lean/Math/OmegaCodex/ReadoutDescent.lean", "ReadoutDescentMutant.lean") }
 }
 
 #[test]

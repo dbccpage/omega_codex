@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/PrimitiveSpineSummary.lean",
+  "artifact": "fm/lean/Tfqm/PrimitiveSpineSummary.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/PrimitiveSpineSummary.lean",
+      "path": "fm/lean/Tfqm/PrimitiveSpineSummary.lean",
       "sha256": "cd31f84adeadf61de5a7b1a3f51ae677db93b2f3002f0f7d17c16dad61a0d8df",
       "language": "Lean 4"
     },
@@ -35,7 +35,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/PrimitiveSpineSummary.lean at sha256 cd31f84adeadf61de5a7b1a3f51ae677db93b2f3002f0f7d17c16dad61a0d8df.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/PrimitiveSpineSummary.lean at sha256 cd31f84adeadf61de5a7b1a3f51ae677db93b2f3002f0f7d17c16dad61a0d8df.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -44,7 +44,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/PrimitiveSpineSummary.lean",
+        "path": "fm/lean/Tfqm/PrimitiveSpineSummary.lean",
         "sha256": "cd31f84adeadf61de5a7b1a3f51ae677db93b2f3002f0f7d17c16dad61a0d8df"
       }
     ]
@@ -241,10 +241,65 @@
       "original_paths": [
         "lean4/Tfqm/PrimitiveSpineSummary.lean"
       ]
+    },
+    {
+      "bytes": 2049,
+      "original_paths": [
+        "fm/lean/Tfqm/PrimitiveSpineSummary.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/PrimitiveSpineSummary.lean\",\n    \"sha256\": \"cd31f84adeadf61de5a7b1a3f51ae677db93b2f3002f0f7d17c16dad61a0d8df\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:PrimitiveSpineSummary\",\n  \"symbols\": [\n    \"SpineSummary\",\n    \"SpineSummaryWithCertificate\",\n    \"spine_delta_descends_iff_congruent\",\n    \"spine_delta_no_factor_of_not_congruent\",\n    \"spine_delta_no_factor_of_zeroRel_ne\",\n    \"spine_invariant_descends_iff_congruent\",\n    \"spine_raw_phi_noncongruent_blocks_classifier\",\n    \"spine_admissible_repair_certificate_implies_exact\",\n    \"spine_repair_boundary_blocks_noRule\",\n    \"spine_repair_boundary_repaired_iff\",\n    \"spine_terminal_packet_exact_without_certificate_not_repaired\",\n    \"spine_packet_not_ready_iff_repaired_without_certificate\",\n    \"spine_lift_requires_replay_reduction_closure\",\n    \"spine_lift_missing_source_blocks\",\n    \"spine_lift_missing_new_carrier_blocks\",\n    \"spine_lift_certificate_implies_licensed_candidate\",\n    \"spine_lift_certificate_requires_replay_reduction_closure\",\n    \"summary_terminal_status_matches\",\n    \"summaryWithCertificate_implies_exact\",\n    \"summaryWithCertificate_implies_admissible_witnessed_exact\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/PrimitiveSpineSummary.lean at sha256 cd31f84adeadf61de5a7b1a3f51ae677db93b2f3002f0f7d17c16dad61a0d8df.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/PrimitiveSpineSummary.lean\",\n      \"sha256\": \"cd31f84adeadf61de5a7b1a3f51ae677db93b2f3002f0f7d17c16dad61a0d8df\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/PrimitiveSpineSummary.lean",
+          "sha256": "cd31f84adeadf61de5a7b1a3f51ae677db93b2f3002f0f7d17c16dad61a0d8df",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:PrimitiveSpineSummary",
+        "symbols": [
+          "SpineSummary",
+          "SpineSummaryWithCertificate",
+          "spine_delta_descends_iff_congruent",
+          "spine_delta_no_factor_of_not_congruent",
+          "spine_delta_no_factor_of_zeroRel_ne",
+          "spine_invariant_descends_iff_congruent",
+          "spine_raw_phi_noncongruent_blocks_classifier",
+          "spine_admissible_repair_certificate_implies_exact",
+          "spine_repair_boundary_blocks_noRule",
+          "spine_repair_boundary_repaired_iff",
+          "spine_terminal_packet_exact_without_certificate_not_repaired",
+          "spine_packet_not_ready_iff_repaired_without_certificate",
+          "spine_lift_requires_replay_reduction_closure",
+          "spine_lift_missing_source_blocks",
+          "spine_lift_missing_new_carrier_blocks",
+          "spine_lift_certificate_implies_licensed_candidate",
+          "spine_lift_certificate_requires_replay_reduction_closure",
+          "summary_terminal_status_matches",
+          "summaryWithCertificate_implies_exact",
+          "summaryWithCertificate_implies_admissible_witnessed_exact",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/PrimitiveSpineSummary.lean at sha256 cd31f84adeadf61de5a7b1a3f51ae677db93b2f3002f0f7d17c16dad61a0d8df.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/PrimitiveSpineSummary.lean",
+            "sha256": "cd31f84adeadf61de5a7b1a3f51ae677db93b2f3002f0f7d17c16dad61a0d8df"
+          }
+        ]
+      },
+      "sha256": "668b490b33a74fa7f8f9cd1ed7ce8aa7dd7cd9caff566eb35ab733af03803706"
     }
   ],
-  "current_contract": "a0ef0e2fa79dc3c871fd4ba80de14752b778f681d91ee2b9f30d9391ae5450c9",
-  "current_scoring": "1681aa481fc83ca6ac06000adb4b0adcf457f50e259afc99a2df0cd29c2ce0f5",
+  "current_contract": "668b490b33a74fa7f8f9cd1ed7ce8aa7dd7cd9caff566eb35ab733af03803706",
+  "current_scoring": "47667c6db526cc18fbbaaf928ff797e1ccd94ba54ba720a2f5b03816752cd3bd",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -460,6 +515,57 @@
       "original_paths": [
         "lean4/Tfqm/PrimitiveSpineSummary.lean"
       ]
+    },
+    {
+      "bytes": 1162,
+      "original_paths": [
+        "fm/lean/Tfqm/PrimitiveSpineSummary.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/PrimitiveSpineSummary.lean\",\n    \"sha256\": \"cd31f84adeadf61de5a7b1a3f51ae677db93b2f3002f0f7d17c16dad61a0d8df\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 208,\n    \"size_bytes\": 8820,\n    \"theorem_count\": 18,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 21\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/PrimitiveSpineSummary.lean\",\n      \"sha256\": \"cd31f84adeadf61de5a7b1a3f51ae677db93b2f3002f0f7d17c16dad61a0d8df\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/PrimitiveSpineSummary.lean",
+          "sha256": "cd31f84adeadf61de5a7b1a3f51ae677db93b2f3002f0f7d17c16dad61a0d8df",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 208,
+          "size_bytes": 8820,
+          "theorem_count": 18,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 21
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/PrimitiveSpineSummary.lean",
+            "sha256": "cd31f84adeadf61de5a7b1a3f51ae677db93b2f3002f0f7d17c16dad61a0d8df"
+          }
+        ]
+      },
+      "sha256": "47667c6db526cc18fbbaaf928ff797e1ccd94ba54ba720a2f5b03816752cd3bd"
     }
   ]
 }

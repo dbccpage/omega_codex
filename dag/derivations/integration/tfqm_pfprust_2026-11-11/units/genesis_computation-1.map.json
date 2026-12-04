@@ -16,14 +16,14 @@
    "sources": [
     "TFQM:dag/derivations/08_l1_to_l2/tfq_0302_phase_averaged_shadow_under_declared_phases.md:12",
     "TFQM:dag/derivations/08_l1_to_l2/tfq_0302_phase_averaged_shadow_under_declared_phases.md:78",
-    "TFQM:lean4/DerivationDagQMClosure.lean:600",
+    "TFQM:fm/lean/DerivationDagQMClosure.lean:600",
     "PFP:code/rust/core_quantum_physics/src/phase_averaged_shadow.rs:72",
     "PFP:code/rust/core_quantum_physics/src/phase_averaged_shadow.rs:128"
    ],
    "best_copy": "PFP:code/rust/core_quantum_physics/src/phase_averaged_shadow.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/InvolutionCancellation.lean:signed_sum_zero (tool only)",
+    "ref": "fm/lean/Math/WitnessedDifference/InvolutionCancellation.lean:signed_sum_zero (tool only)",
     "gap": "Omega has no dephasing / phase-average statement (no hit for dephas or phase averag in lean4, scripts or the DAG); InvolutionCancellation gives sign-reversing cancellation that could prove the cross-term vanishing but states nothing about phase averages."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -40,17 +40,17 @@
    "seen": "Read the Lean statements of L1SectorSymmetry.lean (Mathlib Matrix over Q, Equiv.Perm, Set of permutations); eq_smul_one and the two countermodels are stated as described. Not built here.",
    "sources": [
     "TFQM:dag/derivations/08_l1_to_l2/tfq_1001_l1_imp_sector_symmetry_law.md:13",
-    "TFQM:lean4/L1SectorSymmetry.lean:163",
-    "TFQM:lean4/L1SectorSymmetry.lean:242",
-    "TFQM:lean4/L1SectorSymmetry.lean:357",
+    "TFQM:fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean:163",
+    "TFQM:fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean:242",
+    "TFQM:fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean:357",
     "TFQM:lean4/SectorFormUniqueness.lean",
     "TFQM:code/python/src/qm/inner_product_uniqueness.py",
     "TFQM:code/rust/src/qm/inner_product_uniqueness.rs"
    ],
-   "best_copy": "TFQM:lean4/L1SectorSymmetry.lean",
+   "best_copy": "TFQM:fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "DER-82 lean4/WitnessedDifference/TwoMoves.lean:polar_is_the_readout",
+    "ref": "DER-82 fm/lean/Math/WitnessedDifference/TwoMoves.lean:polar_is_the_readout",
     "gap": "DER-82 gives uniqueness of the polarised readout on the integer carrier under its own admissions (OWE-14..16); no permutation-invariance / transitive-orbit statement or diag(1,2), diag(1,1,2) countermodels exist on main."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -74,7 +74,7 @@
    "best_copy": "TFQM:lean4/U1SelectorSegment.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/CertifiedPreservers.lean:phase, phase_has_unit_norm, phase_counterexample; lean4/WitnessedDifference/RationalUnitaryReachability.lean:gaussian_norm_iff_two_rational_squares",
+    "ref": "fm/lean/Math/WitnessedDifference/CertifiedPreservers.lean:phase, phase_has_unit_norm, phase_counterexample; fm/lean/Math/WitnessedDifference/RationalUnitaryReachability.lean:gaussian_norm_iff_two_rational_squares",
     "gap": "Omega has the rational Cayley parametrisation of the circle and the 3/5+4/5 i phase, but no torsion classification (no theorem that the only roots of unity in Q(i) are mu_4)."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -91,10 +91,10 @@
    "seen": "Read L1U1SelectorOtherSegment.lean in full: core Lean, no imports, Nat encoding with pad 252 for subtraction, every theorem by decide on Fin 7 or closed terms. Exact and honest; the note states the Nat-subtraction caveat.",
    "sources": [
     "TFQM:dag/derivations/08_l1_to_l2/tfq_1003_l1_u1_selector_other_segment.md:13",
-    "TFQM:lean4/L1U1SelectorOtherSegment.lean:9",
-    "TFQM:lean4/L1U1SelectorOtherSegment.lean:42"
+    "TFQM:fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean:9",
+    "TFQM:fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean:42"
    ],
-   "best_copy": "TFQM:lean4/L1U1SelectorOtherSegment.lean",
+   "best_copy": "TFQM:fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean",
    "omega_counterpart": {
     "kind": "none",
     "ref": "",
@@ -114,14 +114,14 @@
    "seen": "Read GleasonImport.lean in full (61 lines, core, all decide): twoLabelsBelowThree is 2 < 3, dimensionExtraFails is not (3 <= 2), the disagreement is a relabelling of the same weights.",
    "sources": [
     "TFQM:dag/derivations/08_l1_to_l2/tfq_1031_gp_import_gleason.md:13",
-    "TFQM:lean4/GleasonImport.lean:36",
-    "TFQM:lean4/GleasonImport.lean:49",
+    "TFQM:fm/lean/ProofChecks/GleasonImport.lean:36",
+    "TFQM:fm/lean/ProofChecks/GleasonImport.lean:49",
     "TFQM:checks/independent/gp-import-gleason.py"
    ],
-   "best_copy": "TFQM:lean4/GleasonImport.lean",
+   "best_copy": "TFQM:fm/lean/ProofChecks/GleasonImport.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/QuantumImports.lean:import4_unforced",
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean:import4_unforced",
     "gap": "Omega records Gleason continuity as unforced via a quartic readout; the substantive finite Gleason countermodel is slice T09 (p-adic frame function on Q^3), not this file."
    },
    "verdict": "SKIP",
@@ -146,7 +146,7 @@
    "best_copy": "TFQM:lean4/TensorProductImport.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/QuantumImports.lean:import5_unforced; lean4/WitnessedDifference/Composition.lean:dumpRight_not_recoverable",
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean:import5_unforced; fm/lean/Math/WitnessedDifference/Composition.lean:dumpRight_not_recoverable",
     "gap": "Omega's import5 is the direct-sum split/join round trip and its dumpRight is a different map (projection p.1, not locally recoverable); the bilinear-plus-Kronecker uniqueness and the bilinear collapsed-tag rival are absent."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -163,15 +163,15 @@
    "seen": "Read CptpClassImport.lean statements (core, no imports, 251 lines): CollapseDilation structure, the four named maps dFF, dFT, dTF, dTT, every_dilation_agrees by case split on two output bits. CollapseDilations.lean (imports HWKernel, ReversibilityGate) states the same pair of facts.",
    "sources": [
     "TFQM:dag/derivations/08_l1_to_l2/tfq_1033_gp_import_cptp_class.md:13",
-    "TFQM:lean4/CptpClassImport.lean:88",
-    "TFQM:lean4/CptpClassImport.lean:218",
+    "TFQM:fm/lean/Math/QuantumInfo/CptpClassImport.lean:88",
+    "TFQM:fm/lean/Math/QuantumInfo/CptpClassImport.lean:218",
     "TFQM:lean4/CollapseDilations.lean:197",
     "TFQM:checks/independent/gp-import-cptp-class.py"
    ],
-   "best_copy": "TFQM:lean4/CptpClassImport.lean",
+   "best_copy": "TFQM:fm/lean/Math/QuantumInfo/CptpClassImport.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/QuantumImports.lean:import6_unforced",
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean:import6_unforced",
     "gap": "Omega only shows no same-basis isometry sends both basis vectors to basis0; the reversible-dilation census (exactly four under ancilla-false) is absent."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -188,13 +188,13 @@
    "seen": "Read ContinuousTimeImport.lean:12 (core).",
    "sources": [
     "TFQM:dag/derivations/08_l1_to_l2/tfq_1034_gp_import_continuous_time.md:13",
-    "TFQM:lean4/ContinuousTimeImport.lean:12",
-    "TFQM:lean4/ContinuousDynamicsFork.lean"
+    "TFQM:fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean:12",
+    "TFQM:fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean"
    ],
-   "best_copy": "TFQM:lean4/ContinuousTimeImport.lean",
+   "best_copy": "TFQM:fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/QuantumImports.lean:import7_unforced",
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean:import7_unforced",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -211,12 +211,12 @@
    "seen": "Read ContinuousTimeImport.lean:54-88 (core, simp and decide).",
    "sources": [
     "TFQM:dag/derivations/08_l1_to_l2/tfq_1034_gp_import_continuous_time.md:13",
-    "TFQM:lean4/ContinuousTimeImport.lean:54",
-    "TFQM:lean4/ContinuousTimeImport.lean:63",
-    "TFQM:lean4/ContinuousTimeImport.lean:85",
+    "TFQM:fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean:54",
+    "TFQM:fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean:63",
+    "TFQM:fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean:85",
     "TFQM:checks/independent/gp-import-continuous-time.py"
    ],
-   "best_copy": "TFQM:lean4/ContinuousTimeImport.lean",
+   "best_copy": "TFQM:fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean",
    "omega_counterpart": {
     "kind": "none",
     "ref": "",
@@ -236,13 +236,13 @@
    "seen": "Read the statement layer of TransitionProbability.lean; FiniteWignerTheorem.lean (914 lines) and its kernel import Mathlib (Matrix inverse, ZMod, Rat lemmas, field_simp). Not built.",
    "sources": [
     "TFQM:dag/derivations/08_l1_to_l2/tfq_1047_l1_imp_transition_probability_law.md:13",
-    "TFQM:lean4/FiniteWignerTheorem.lean",
-    "TFQM:lean4/FiniteWignerSimilarity.lean",
-    "TFQM:lean4/TransitionProbability.lean",
+    "TFQM:fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean",
+    "TFQM:fm/lean/Math/LinearAlgebra/FiniteWignerSimilarity.lean",
+    "TFQM:fm/lean/Math/QuantumInfo/TransitionProbability.lean",
     "TFQM:code/rust/src/qm/finite_wigner.rs",
     "TFQM:code/python/src/qm/finite_wigner.py"
    ],
-   "best_copy": "TFQM:lean4/FiniteWignerTheorem.lean",
+   "best_copy": "TFQM:fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean",
    "omega_counterpart": {
     "kind": "none",
     "ref": "",
@@ -262,12 +262,12 @@
    "seen": "Read the statements insufficient_operational_package and insufficient_lattice_package (TransitionProbability.lean:290, 488); the values 9/10, 1/10, 1/2, 1/5 are from the note's abstract; the Lean imports the Mathlib Wigner kernel. Not run.",
    "sources": [
     "TFQM:dag/derivations/08_l1_to_l2/tfq_1047_l1_imp_transition_probability_law.md:13",
-    "TFQM:lean4/TransitionProbability.lean:290",
-    "TFQM:lean4/TransitionProbability.lean:488",
+    "TFQM:fm/lean/Math/QuantumInfo/TransitionProbability.lean:290",
+    "TFQM:fm/lean/Math/QuantumInfo/TransitionProbability.lean:488",
     "TFQM:checks/independent/l1-imp-transition-probability-law.py",
     "TFQM:code/rust/src/qm/finite_wigner.rs"
    ],
-   "best_copy": "TFQM:lean4/TransitionProbability.lean",
+   "best_copy": "TFQM:fm/lean/Math/QuantumInfo/TransitionProbability.lean",
    "omega_counterpart": {
     "kind": "none",
     "ref": "",
@@ -287,9 +287,9 @@
    "seen": "Read the paper in full; the per-step records are mapped below. Omega DER-182, 184, 186, 187, 188 are core-only reconstructions of GenesisComputation.lean, GenesisCompTM.lean and GenesisCompUniv.lean (stated in their node statements); the Mathlib universal machine is OWE-55, the supply OWE-56, the output form OWE-57.",
    "sources": [
     "TFQM:dag/derivations/29_computation/genesis_to_universal_computation.md:41",
-    "TFQM:lean4/GenesisComputation.lean",
-    "TFQM:lean4/GenesisCompTM.lean",
-    "TFQM:lean4/GenesisCompUniv.lean"
+    "TFQM:fm/lean/Studies/GenesisComputation.lean",
+    "TFQM:fm/lean/Studies/GenesisCompTM.lean",
+    "TFQM:fm/lean/Studies/GenesisCompUniv.lean"
    ],
    "best_copy": "TFQM:dag/derivations/29_computation/genesis_to_universal_computation.md",
    "omega_counterpart": {
@@ -337,10 +337,10 @@
     "TFQM:code/rust/src/wdp/genesis_tm.rs",
     "TFQM:code/python/src/qm/genesis_tm.py"
    ],
-   "best_copy": "TFQM:lean4/GenesisComputation.lean",
+   "best_copy": "TFQM:fm/lean/Studies/GenesisComputation.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/MinimalSeparation.lean:phiMultiHole4, phiMultiHole4_strict",
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:phiMultiHole4, phiMultiHole4_strict",
     "gap": "Omega has the formula (n+1)^k - n^k as a price function, not as a count of enumerated contexts; DER-186 says the context counts are not carried."
    },
    "verdict": "REFERENCE",
@@ -382,7 +382,7 @@
    "sources": [
     "TFQM:dag/derivations/29_computation/quantum_computation_self_obstruction.md:144"
    ],
-   "best_copy": "TFQM:lean4/QcRepairQueue.lean",
+   "best_copy": "TFQM:fm/lean/Math/Computation/QcRepairQueue.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "lean4/Computation/FaultToleranceRecurrences.lean:rounds_le_budget, budget_exhausted; OWE-56",
@@ -424,9 +424,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1284_comp_c1_canonical_separated_alphabet.md:14",
-    "TFQM:lean4/GenesisComputation.lean"
+    "TFQM:fm/lean/Studies/GenesisComputation.lean"
    ],
-   "best_copy": "TFQM:lean4/GenesisComputation.lean",
+   "best_copy": "TFQM:fm/lean/Studies/GenesisComputation.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-186 lean4/Computation/WordRewriting.lean:canonicalRegime_pairwise, canonicalRegime_four_pairwise_decide, two_data_without_forms_collapsed, unarySep_iff, pairwiseSeparated_iff",
@@ -446,9 +446,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1287_comp_c2_letter_rename_commutes.md:14",
-    "TFQM:lean4/GenesisComputation.lean"
+    "TFQM:fm/lean/Studies/GenesisComputation.lean"
    ],
-   "best_copy": "TFQM:lean4/GenesisComputation.lean",
+   "best_copy": "TFQM:fm/lean/Studies/GenesisComputation.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-186 lean4/Computation/WordRewriting.lean:Step.map_step, Reach.map_reach, Step.exists_step_of_map, Reach.of_map, of_map_needs_injective",
@@ -468,9 +468,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1288_comp_c2_one_hole_contexts.md:14",
-    "TFQM:lean4/GenesisComputation.lean"
+    "TFQM:fm/lean/Studies/GenesisComputation.lean"
    ],
-   "best_copy": "TFQM:lean4/GenesisComputation.lean",
+   "best_copy": "TFQM:fm/lean/Studies/GenesisComputation.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-186 lean4/Computation/WordRewriting.lean:oneHole_iff_split, ofSplit_injective, plug1_ofSplit, holes_ofSplit, plug1_ofSplit_context",
@@ -490,9 +490,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1291_comp_c3_bounded_reach_decidable.md:14",
-    "TFQM:lean4/GenesisComputation.lean"
+    "TFQM:fm/lean/Studies/GenesisComputation.lean"
    ],
-   "best_copy": "TFQM:lean4/GenesisComputation.lean",
+   "best_copy": "TFQM:fm/lean/Studies/GenesisComputation.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-186 lean4/Computation/WordRewriting.lean:decideReachB_iff, length_wordsLE, powSum_eq_sum, mem_succList, wordsLE_nodup",
@@ -512,9 +512,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1292_comp_c3_verdict_sound.md:14",
-    "TFQM:lean4/GenesisComputation.lean"
+    "TFQM:fm/lean/Studies/GenesisComputation.lean"
    ],
-   "best_copy": "TFQM:lean4/GenesisComputation.lean",
+   "best_copy": "TFQM:fm/lean/Studies/GenesisComputation.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-186 lean4/Computation/WordRewriting.lean:verdict_reachable_sound, verdict_unreachable_sound, verdict_boundExceeded_witness, closed_reach, reach_iff_reachB_of_closed, Reach.exists_bound",
@@ -534,9 +534,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1294_comp_c3_runner_needs_blanks.md:14",
-    "TFQM:lean4/GenesisCompTM.lean"
+    "TFQM:fm/lean/Studies/GenesisCompTM.lean"
    ],
-   "best_copy": "TFQM:lean4/GenesisCompTM.lean",
+   "best_copy": "TFQM:fm/lean/Studies/GenesisCompTM.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-187 lean4/Computation/TuringRewriting.lean:runner_unbounded, runner_step, runner_not_reachBounded, runner_never_halts; DER-186 WordRewriting.lean:not_closed_of_unbounded, closed_bounds_reach",
@@ -556,9 +556,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1296_comp_c4_stepe_uncapped.md:14",
-    "TFQM:lean4/GenesisComputation.lean"
+    "TFQM:fm/lean/Studies/GenesisComputation.lean"
    ],
-   "best_copy": "TFQM:lean4/GenesisComputation.lean",
+   "best_copy": "TFQM:fm/lean/Studies/GenesisComputation.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-186 lean4/Computation/WordRewriting.lean:replay_admitDatum_replicate, genesis_unbounded_admission, stepE_data_mono, replayE_data_mono",
@@ -578,9 +578,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1299_comp_c5_tm0_step_simulation.md:14",
-    "TFQM:lean4/GenesisCompTM.lean"
+    "TFQM:fm/lean/Studies/GenesisCompTM.lean"
    ],
-   "best_copy": "TFQM:lean4/GenesisCompTM.lean",
+   "best_copy": "TFQM:fm/lean/Studies/GenesisCompTM.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-187 lean4/Computation/TuringRewriting.lean:step_fwd, step_bwd, rep_exists, rep_unique, split_st, cfgWord_injective, word_step_deterministic",
@@ -600,9 +600,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1300_comp_c5_closures_halting.md:14",
-    "TFQM:lean4/GenesisCompTM.lean"
+    "TFQM:fm/lean/Studies/GenesisCompTM.lean"
    ],
-   "best_copy": "TFQM:lean4/GenesisCompTM.lean",
+   "best_copy": "TFQM:fm/lean/Studies/GenesisCompTM.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-187 lean4/Computation/TuringRewriting.lean:reaches_fwd, reach_bwd, halts_iff, irreducible_iff_halted",
@@ -622,9 +622,9 @@
    "seen": "Note read in full; the proof is an application of Mathlib's exists_code; existence only.",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1303_comp_c6_eval_has_a_code.md:14",
-    "TFQM:lean4/GenesisCompUniv.lean"
+    "TFQM:fm/lean/Studies/GenesisCompUniv.lean"
    ],
-   "best_copy": "TFQM:lean4/GenesisCompUniv.lean",
+   "best_copy": "TFQM:fm/lean/Studies/GenesisCompUniv.lean",
    "omega_counterpart": {
     "kind": "node",
     "ref": "OWE-55",
@@ -644,9 +644,9 @@
    "seen": "Note read in full.",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1305_comp_c6_tm0_halting_equivalence.md:14",
-    "TFQM:lean4/GenesisCompUniv.lean"
+    "TFQM:fm/lean/Studies/GenesisCompUniv.lean"
    ],
-   "best_copy": "TFQM:lean4/GenesisCompUniv.lean",
+   "best_copy": "TFQM:fm/lean/Studies/GenesisCompUniv.lean",
    "omega_counterpart": {
     "kind": "node",
     "ref": "OWE-55, OWE-57",
@@ -666,9 +666,9 @@
    "seen": "Note read in full; a two-line reduction to Mathlib's halting problem.",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1308_comp_c7_machine_halting_undecidable.md:14",
-    "TFQM:lean4/GenesisCompUniv.lean"
+    "TFQM:fm/lean/Studies/GenesisCompUniv.lean"
    ],
-   "best_copy": "TFQM:lean4/GenesisCompUniv.lean",
+   "best_copy": "TFQM:fm/lean/Studies/GenesisCompUniv.lean",
    "omega_counterpart": {
     "kind": "partial",
     "ref": "DER-188 lean4/Computation/DiagonalHalting.lean:pair_halting_no_allowed_decider, self_halting_no_allowed_decider; OWE-55",
@@ -688,9 +688,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1309_comp_c7_nf_reach_undecidable.md:14",
-    "TFQM:lean4/GenesisCompUniv.lean"
+    "TFQM:fm/lean/Studies/GenesisCompUniv.lean"
    ],
-   "best_copy": "TFQM:lean4/GenesisCompUniv.lean",
+   "best_copy": "TFQM:fm/lean/Studies/GenesisCompUniv.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-188 lean4/Computation/DiagonalHalting.lean:nfReach_no_allowed_decider, nfReach_undecidable_of_fixed_interpreter",
@@ -710,9 +710,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1312_comp_c8_binary_coding.md:14",
-    "TFQM:lean4/GenesisComputation.lean"
+    "TFQM:fm/lean/Studies/GenesisComputation.lean"
    ],
-   "best_copy": "TFQM:lean4/GenesisComputation.lean",
+   "best_copy": "TFQM:fm/lean/Studies/GenesisComputation.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-184 lean4/Computation/BinaryCoding.lean:decWord_encWord, encWord_injective, encWord_append, encWord_marks_injective, code_exists_iff",
@@ -732,9 +732,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1316_qcv_net_rate_backlog_dichotomy.md:14",
-    "TFQM:lean4/QcRepairQueue.lean"
+    "TFQM:fm/lean/Math/Computation/QcRepairQueue.lean"
    ],
-   "best_copy": "TFQM:lean4/QcRepairQueue.lean",
+   "best_copy": "TFQM:fm/lean/Math/Computation/QcRepairQueue.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-194 lean4/Computation/FaultToleranceRecurrences.lean:backlog_bounded_iff, no_bounded_backlog_if_unit_gain, supply_bounded_iff, no_supply_linear_growth, backlog_linear",
@@ -754,9 +754,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1317_qcv_repair_needed_but_costly.md:14",
-    "TFQM:lean4/QcConcatenation.lean"
+    "TFQM:fm/lean/Math/Computation/QcConcatenation.lean"
    ],
-   "best_copy": "TFQM:lean4/QcConcatenation.lean",
+   "best_copy": "TFQM:fm/lean/Math/Computation/QcConcatenation.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-194 lean4/Computation/FaultToleranceRecurrences.lean:lin_closed, lin_not_tendsToZero, pairCount_mono, threshold_decreases_with_repair",
@@ -776,9 +776,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1319_qcv_concatenation_threshold_dichotomy.md:14",
-    "TFQM:lean4/QcConcatenation.lean"
+    "TFQM:fm/lean/Math/Computation/QcConcatenation.lean"
    ],
-   "best_copy": "TFQM:lean4/QcConcatenation.lean",
+   "best_copy": "TFQM:fm/lean/Math/Computation/QcConcatenation.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-194 lean4/Computation/FaultToleranceRecurrences.lean:conc_closed, sub_bound, sub_half_bound, fixed_point, super_bound, super_diverges, threshold_trichotomy, tendsToZero_iff_below_threshold",
@@ -798,9 +798,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1320_qcv_overhead_growth_criterion.md:14",
-    "TFQM:lean4/QcConcatenation.lean"
+    "TFQM:fm/lean/Math/Computation/QcConcatenation.lean"
    ],
-   "best_copy": "TFQM:lean4/QcConcatenation.lean",
+   "best_copy": "TFQM:fm/lean/Math/Computation/QcConcatenation.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-194 lean4/Computation/FaultToleranceRecurrences.lean:concv_eq_amp, threshold_region_iff, region_empty_iff, ampBounded_of_bounded, ampBounded_of_geom, ampBounded_poly, dexp_not_ampBounded, dexp_region_empty",
@@ -821,15 +821,15 @@
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1320_qcv_overhead_growth_criterion.md:14",
     "TFQM:dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md:14",
-    "TFQM:lean4/QcConcatenation.lean:515",
-    "TFQM:lean4/QcConcatenation.lean:533",
-    "TFQM:lean4/QcConcatenation.lean:586",
-    "TFQM:lean4/QcSelfObstruction.lean:60",
-    "TFQM:lean4/QcSelfObstruction.lean:102",
+    "TFQM:fm/lean/Math/Computation/QcConcatenation.lean:515",
+    "TFQM:fm/lean/Math/Computation/QcConcatenation.lean:533",
+    "TFQM:fm/lean/Math/Computation/QcConcatenation.lean:586",
+    "TFQM:fm/lean/Studies/QcSelfObstruction.lean:60",
+    "TFQM:fm/lean/Studies/QcSelfObstruction.lean:102",
     "TFQM:code/python/src/qm/qc_self_obstruction.py",
     "TFQM:code/rust/src/qm/campaigns/qc_self_obstruction.rs:276"
    ],
-   "best_copy": "TFQM:lean4/QcConcatenation.lean",
+   "best_copy": "TFQM:fm/lean/Math/Computation/QcConcatenation.lean",
    "omega_counterpart": {
     "kind": "partial",
     "ref": "DER-194 lean4/Computation/FaultToleranceRecurrences.lean (header 'Not carried' list)",
@@ -849,9 +849,9 @@
    "seen": "Read the note and the QcEntropySink.lean imports (Mathlib Real pointwise, CStarAlgebra.Matrix, UnitaryGroup).",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1322_qcv_noisy_history_trace_distance_decay.md:14",
-    "TFQM:lean4/QcEntropySink.lean"
+    "TFQM:fm/lean/Math/QuantumInfo/QcEntropySink.lean"
    ],
-   "best_copy": "TFQM:lean4/QcEntropySink.lean",
+   "best_copy": "TFQM:fm/lean/Math/QuantumInfo/QcEntropySink.lean",
    "omega_counterpart": {
     "kind": "node",
     "ref": "OWE-61",
@@ -872,13 +872,13 @@
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1323_qcv_qubit_bloch_decay_exact.md:14",
     "TFQM:dag/derivations/29_computation/tfq_1322_qcv_noisy_history_trace_distance_decay.md:14",
-    "TFQM:lean4/QcEntropySink.lean:237",
-    "TFQM:lean4/QcEntropySink.lean:309",
-    "TFQM:lean4/QcEntropySink.lean:350",
+    "TFQM:fm/lean/Math/QuantumInfo/QcEntropySink.lean:237",
+    "TFQM:fm/lean/Math/QuantumInfo/QcEntropySink.lean:309",
+    "TFQM:fm/lean/Math/QuantumInfo/QcEntropySink.lean:350",
     "TFQM:code/rust/src/qm/campaigns/qc_self_obstruction.rs:443",
     "TFQM:code/python/src/qm/qc_self_obstruction.py"
    ],
-   "best_copy": "TFQM:lean4/QcEntropySink.lean",
+   "best_copy": "TFQM:fm/lean/Math/QuantumInfo/QcEntropySink.lean",
    "omega_counterpart": {
     "kind": "node",
     "ref": "OWE-61",
@@ -898,10 +898,10 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md:14",
-    "TFQM:lean4/QcSelfObstruction.lean",
-    "TFQM:lean4/NoisyComputationViabilityCertificate.lean"
+    "TFQM:fm/lean/Studies/QcSelfObstruction.lean",
+    "TFQM:fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean"
    ],
-   "best_copy": "TFQM:lean4/QcSelfObstruction.lean",
+   "best_copy": "TFQM:fm/lean/Studies/QcSelfObstruction.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-194 lean4/Computation/FaultToleranceRecurrences.lean:conditional_viability, conditional_viability_instance, level_error_le",
@@ -921,9 +921,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md:14",
-    "TFQM:lean4/QcSelfObstruction.lean"
+    "TFQM:fm/lean/Studies/QcSelfObstruction.lean"
    ],
-   "best_copy": "TFQM:lean4/QcSelfObstruction.lean",
+   "best_copy": "TFQM:fm/lean/Studies/QcSelfObstruction.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-194 lean4/Computation/FaultToleranceRecurrences.lean:model_viable_iff, not_viable_without_supply, not_viable_unit_gain, not_viable_dexp_profile, level_error_ge",
@@ -945,7 +945,7 @@
     "TFQM:dag/derivations/29_computation/tfq_1332_auth_dtm1_token_code_roundtrip.md:14",
     "TFQM:papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean"
    ],
-   "best_copy": "TFQM:lean4/AuthIncompleteness/TokenCode.lean",
+   "best_copy": "TFQM:fm/lean/Authorization/AuthIncompleteness/TokenCode.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-190 lean4/Computation/AuthorizationMachines.lean:decodeMachine_encodeMachine, decodeRules_encodeRules, empty_machine_code_is_rejected, truncated_rule_code_is_rejected, invalid_symbol_tag_is_rejected, invalid_move_tag_is_rejected",
@@ -967,7 +967,7 @@
     "TFQM:dag/derivations/29_computation/tfq_1334_auth_g5a_class_relative_transport.md:14",
     "TFQM:papers/foundations/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean"
    ],
-   "best_copy": "TFQM:lean4/AuthIncompleteness/GlobalLift.lean",
+   "best_copy": "TFQM:fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-188 lean4/Computation/DiagonalHalting.lean:total_decider_pullback, no_decider_transport, transport_needs_closure_fixture, transport_needs_iff_fixture",
@@ -989,7 +989,7 @@
     "TFQM:dag/derivations/29_computation/tfq_1335_auth_g5c_terminalization_consequence.md:14",
     "TFQM:papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean"
    ],
-   "best_copy": "TFQM:lean4/AuthIncompleteness/Terminal.lean",
+   "best_copy": "TFQM:fm/lean/Authorization/AuthIncompleteness/Terminal.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-189 lean4/Computation/AuthorizationBoundary.lean:acceptance_bit_decides_of_sound_complete, no_total_decider_blocks_sound_complete_authorization, closed_two_sided_terminalization_is_acceptance_complete, no_total_decider_blocks_closed_two_sided_terminalization, finite_closed_terminalizer_remains_possible",
@@ -1009,9 +1009,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md:14",
-    "TFQM:lean4/AuthIncompleteness/TokenCode.lean"
+    "TFQM:fm/lean/Authorization/AuthIncompleteness/TokenCode.lean"
    ],
-   "best_copy": "TFQM:lean4/AuthIncompleteness/TokenCode.lean",
+   "best_copy": "TFQM:fm/lean/Authorization/AuthIncompleteness/TokenCode.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-190 lean4/Computation/AuthorizationMachines.lean:decodeMachine_encodeMachine, decodeTapeSymbol_encodeTapeSymbol, decodeMove_encodeMove, decodeRules_encodeRules",
@@ -1031,9 +1031,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md:14",
-    "TFQM:lean4/AuthIncompleteness/GlobalLift.lean"
+    "TFQM:fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean"
    ],
-   "best_copy": "TFQM:lean4/AuthIncompleteness/GlobalLift.lean",
+   "best_copy": "TFQM:fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-188 lean4/Computation/DiagonalHalting.lean:total_decider_pullback, no_decider_transport",
@@ -1053,9 +1053,9 @@
    "seen": "Note read in full; the note itself says the repository build does not replay this file.",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md:14",
-    "TFQM:lean4/AuthIncompleteness/MathlibBridge.lean"
+    "TFQM:fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean"
    ],
-   "best_copy": "TFQM:lean4/AuthIncompleteness/MathlibBridge.lean",
+   "best_copy": "TFQM:fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean",
    "omega_counterpart": {
     "kind": "partial",
     "ref": "DER-188 (computable_closed_under_computable_reduction and halting_transport_instance not carried); OWE-55",
@@ -1075,9 +1075,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md:14",
-    "TFQM:lean4/AuthIncompleteness/Terminal.lean"
+    "TFQM:fm/lean/Authorization/AuthIncompleteness/Terminal.lean"
    ],
-   "best_copy": "TFQM:lean4/AuthIncompleteness/Terminal.lean",
+   "best_copy": "TFQM:fm/lean/Authorization/AuthIncompleteness/Terminal.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-189 lean4/Computation/AuthorizationBoundary.lean:acceptance_bit_true_iff, acceptance_bit_decides_of_sound_complete, no_total_decider_blocks_sound_complete_authorization",
@@ -1097,9 +1097,9 @@
    "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
    "sources": [
     "TFQM:dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md:14",
-    "TFQM:lean4/AuthIncompleteness/Terminal.lean"
+    "TFQM:fm/lean/Authorization/AuthIncompleteness/Terminal.lean"
    ],
-   "best_copy": "TFQM:lean4/AuthIncompleteness/Terminal.lean",
+   "best_copy": "TFQM:fm/lean/Authorization/AuthIncompleteness/Terminal.lean",
    "omega_counterpart": {
     "kind": "lean_decl",
     "ref": "DER-189 lean4/Computation/AuthorizationBoundary.lean:closed_two_sided_terminalization_is_acceptance_complete, no_total_decider_blocks_closed_two_sided_terminalization",
@@ -1450,7 +1450,7 @@
    "result_ids": [
     "genesis_computation-1/auth-token-code-roundtrip"
    ],
-   "twin": "TFQM:lean4/AuthIncompleteness/TokenCode.lean",
+   "twin": "TFQM:fm/lean/Authorization/AuthIncompleteness/TokenCode.lean",
    "reading_note": "read in full"
   },
   {
@@ -1460,7 +1460,7 @@
    "result_ids": [
     "genesis_computation-1/auth-class-relative-transport"
    ],
-   "twin": "TFQM:lean4/AuthIncompleteness/GlobalLift.lean",
+   "twin": "TFQM:fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean",
    "reading_note": "read in full"
   },
   {
@@ -1470,7 +1470,7 @@
    "result_ids": [
     "genesis_computation-1/auth-terminalization-consequence"
    ],
-   "twin": "TFQM:lean4/AuthIncompleteness/Terminal.lean",
+   "twin": "TFQM:fm/lean/Authorization/AuthIncompleteness/Terminal.lean",
    "reading_note": "read in full"
   },
   {

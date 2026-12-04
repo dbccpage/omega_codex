@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean",
+  "artifact": "fm/lean/ProofChecks/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean",
       "sha256": "05748446dcb87c31a6b97638587b2bd9375e0c0378ab9720117abf5e1bfb3b8e",
       "language": "Lean 4"
     },
@@ -17,7 +17,7 @@
       "gateNames"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean at sha256 05748446dcb87c31a6b97638587b2bd9375e0c0378ab9720117abf5e1bfb3b8e.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean at sha256 05748446dcb87c31a6b97638587b2bd9375e0c0378ab9720117abf5e1bfb3b8e.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -26,13 +26,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean",
+        "path": "fm/lean/ProofChecks/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean",
         "sha256": "05748446dcb87c31a6b97638587b2bd9375e0c0378ab9720117abf5e1bfb3b8e"
       }
     ]
   },
-  "current_contract": "1d65ce86a6109d2699bf32e94923c5a65d19c2c11df6aa8109518003d082a674",
-  "current_scoring": "1b5fc466f23f51c82a5f7b5e1fab1c0a2a364e851d34586bb30a3cf62b150148",
+  "current_contract": "ce0b0822bc72eec274c7008173dfa7284b9ee55335eda8331ea5a1f0c65afd22",
+  "current_scoring": "6c1b34dd0b8968afacb3073cc95ee8de323b43223afe59fa25af2e5beb90808b",
   "contract_history": [
     {
       "sha256": "d141e297a8efd6000200097d7a7f09545c529f6bc062e7a41a4fd836cbe202ca",
@@ -107,6 +107,43 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean"
       ]
+    },
+    {
+      "bytes": 1354,
+      "original_paths": [
+        "fm/lean/ProofChecks/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean\",\n    \"sha256\": \"05748446dcb87c31a6b97638587b2bd9375e0c0378ab9720117abf5e1bfb3b8e\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:ConstructiveRationalGates:RationalGatesAudit\",\n  \"symbols\": [\n    \"auditGate\",\n    \"worksheetAssignment\",\n    \"gateNames\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean at sha256 05748446dcb87c31a6b97638587b2bd9375e0c0378ab9720117abf5e1bfb3b8e.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean\",\n      \"sha256\": \"05748446dcb87c31a6b97638587b2bd9375e0c0378ab9720117abf5e1bfb3b8e\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean",
+          "sha256": "05748446dcb87c31a6b97638587b2bd9375e0c0378ab9720117abf5e1bfb3b8e",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:ConstructiveRationalGates:RationalGatesAudit",
+        "symbols": [
+          "auditGate",
+          "worksheetAssignment",
+          "gateNames"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean at sha256 05748446dcb87c31a6b97638587b2bd9375e0c0378ab9720117abf5e1bfb3b8e.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean",
+            "sha256": "05748446dcb87c31a6b97638587b2bd9375e0c0378ab9720117abf5e1bfb3b8e"
+          }
+        ]
+      },
+      "sha256": "ce0b0822bc72eec274c7008173dfa7284b9ee55335eda8331ea5a1f0c65afd22"
     }
   ],
   "scoring_history": [
@@ -211,6 +248,57 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean"
       ]
+    },
+    {
+      "bytes": 1280,
+      "original_paths": [
+        "fm/lean/ProofChecks/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean\",\n    \"sha256\": \"05748446dcb87c31a6b97638587b2bd9375e0c0378ab9720117abf5e1bfb3b8e\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 115,\n    \"size_bytes\": 5452,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 3\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean\",\n      \"sha256\": \"05748446dcb87c31a6b97638587b2bd9375e0c0378ab9720117abf5e1bfb3b8e\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean",
+          "sha256": "05748446dcb87c31a6b97638587b2bd9375e0c0378ab9720117abf5e1bfb3b8e",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 115,
+          "size_bytes": 5452,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 3
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/DerivationSources/Integration/ConstructiveRationalGates/RationalGatesAudit.lean",
+            "sha256": "05748446dcb87c31a6b97638587b2bd9375e0c0378ab9720117abf5e1bfb3b8e"
+          }
+        ]
+      },
+      "sha256": "6c1b34dd0b8968afacb3073cc95ee8de323b43223afe59fa25af2e5beb90808b"
     }
   ]
 }

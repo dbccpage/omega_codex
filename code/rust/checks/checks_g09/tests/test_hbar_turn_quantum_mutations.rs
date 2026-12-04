@@ -34,7 +34,7 @@ const TABLE: &[Mutation] = &[
 ];
 
 fn harness() -> Harness {
-    Harness { timeout: true, ..Harness::new("lean4/PhaseKernels/HbarTurnQuantum.lean", "HbarTurnQuantumMutant.lean") }
+    Harness { timeout: true, ..Harness::new("fm/lean/Math/PhaseKernels/HbarTurnQuantum.lean", "HbarTurnQuantumMutant.lean") }
 }
 
 #[test]

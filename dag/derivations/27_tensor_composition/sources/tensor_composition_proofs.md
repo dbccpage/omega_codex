@@ -77,10 +77,10 @@ that a real linear process is fixed by its values on all product inputs and prod
 hence by a finite calibration table.
 
 Lean: `lean4/TensorTomography.lean::product_span`, `lean4/TensorTomography.lean::pairing_nondegenerate`,
-`lean4/TensorCoordinates.lean::tomographicEquiv`, `lean4/TensorCoordinates.lean::tomographicEquiv_prepare`,
-`lean4/TensorCoordinates.lean::tomographicEquiv_test`, `lean4/TensorCoordinates.lean::tomographicEquiv_unique`,
-`lean4/TensorCoordinates.lean::product_calibration`, `lean4/TensorCoordinates.lean::finite_frame_calibration`,
-`lean4/TensorComposition.lean::unit_test_is_trace`, for arbitrary finite local index types. Lean uses
+`fm/lean/TensorCoordinates.lean::tomographicEquiv`, `fm/lean/TensorCoordinates.lean::tomographicEquiv_prepare`,
+`fm/lean/TensorCoordinates.lean::tomographicEquiv_test`, `fm/lean/TensorCoordinates.lean::tomographicEquiv_unique`,
+`fm/lean/TensorCoordinates.lean::product_calibration`, `fm/lean/TensorCoordinates.lean::finite_frame_calibration`,
+`fm/lean/TensorComposition.lean::unit_test_is_trace`, for arbitrary finite local index types. Lean uses
 an arbitrary local basis. The explicit projector basis and the SEP/BP inclusions above are not
 in Lean.
 
@@ -150,9 +150,9 @@ other through their maps $J$. Only one coherent interaction is assumed. The avai
 global unitaries is not assumed. The calibration is a table of $n^4m^4$ exact probabilities, and
 the classical truth table of $C$ is not enough (§4.1).
 
-Lean: `lean4/TensorSchmidt.lean::exists_schmidt_bases`, `lean4/TensorReachability.lean::exists_schmidt_coefficients`,
-`lean4/TensorReachability.lean::schmidt_reachability`, `lean4/TensorOperationalCone.lean::controlled_shift_selects_positive`,
-`lean4/TensorComposition.lean::quantum_state_cone`, `lean4/TensorComposition.lean::unit_test_is_trace`.
+Lean: `lean4/TensorSchmidt.lean::exists_schmidt_bases`, `fm/lean/TensorReachability.lean::exists_schmidt_coefficients`,
+`fm/lean/TensorReachability.lean::schmidt_reachability`, `fm/lean/TensorOperationalCone.lean::controlled_shift_selects_positive`,
+`fm/lean/TensorComposition.lean::quantum_state_cone`, `fm/lean/TensorComposition.lean::unit_test_is_trace`.
 Lean constructs rectangular Schmidt bases, the local unitaries and the modular shift.
 
 ---
@@ -183,10 +183,10 @@ inclusion. Saturation gives the other. $\square$
 Saturation is a separate no-restriction premise. It does not follow from the state cone or from
 §3.2.
 
-Lean: `lean4/TensorEffectOrder.lean::binary_iff_bounds`, `lean4/TensorEffectOrder.lean::binary_iff_interval`,
-`lean4/TensorEffectOrder.lean::binary_iff_normalized`, `lean4/TensorMeasurements.lean::effectRepresentation`,
-`lean4/TensorMeasurements.lean::effectRepresentation_unit`, `lean4/TensorMeasurements.lean::effectRepresentation_product`,
-`lean4/TensorMeasurements.lean::validEffect_iff_binary`, `lean4/TensorMeasurements.lean::available_effects_eq_interval`.
+Lean: `fm/lean/TensorEffectOrder.lean::binary_iff_bounds`, `fm/lean/TensorEffectOrder.lean::binary_iff_interval`,
+`fm/lean/TensorEffectOrder.lean::binary_iff_normalized`, `fm/lean/TensorMeasurements.lean::effectRepresentation`,
+`fm/lean/TensorMeasurements.lean::effectRepresentation_unit`, `fm/lean/TensorMeasurements.lean::effectRepresentation_product`,
+`fm/lean/TensorMeasurements.lean::validEffect_iff_binary`, `fm/lean/TensorMeasurements.lean::available_effects_eq_interval`.
 
 ### 3.2 The generated effect cone is PSD
 
@@ -209,8 +209,8 @@ of PSD. $\square$
 Equality of the hull with PSD does not say which elements of $[0,I]$ are individually available.
 That is §3.1 with saturation.
 
-Lean: `lean4/TensorEffectOrder.lean::positive_iff_pairing`, `lean4/TensorEffectOrder.lean::positive_ray_binary`,
-`lean4/TensorEffectCone.lean::effect_cone_eq_positive`, `lean4/TensorMeasurements.lean::operational_effect_cone`.
+Lean: `fm/lean/TensorEffectOrder.lean::positive_iff_pairing`, `fm/lean/TensorEffectOrder.lean::positive_ray_binary`,
+`fm/lean/TensorEffectCone.lean::effect_cone_eq_positive`, `fm/lean/TensorMeasurements.lean::operational_effect_cone`.
 
 ### 3.3 Finite tests are POVMs
 
@@ -230,8 +230,8 @@ The two saturation premises are independent requirements, and both are stated. T
 statement combines §2.2 with §§3.1–3.3. Instruments, post-measurement states and channels are
 not classified.
 
-Lean: `lean4/TensorMeasurements.lean::povm_binary`, `lean4/TensorMeasurements.lean::test_povm_of_sound`,
-`lean4/TensorMeasurements.lean::test_iff_povm`, `lean4/TensorMeasurements.lean::quantum_measurements`.
+Lean: `fm/lean/TensorMeasurements.lean::povm_binary`, `fm/lean/TensorMeasurements.lean::test_povm_of_sound`,
+`fm/lean/TensorMeasurements.lean::test_iff_povm`, `fm/lean/TensorMeasurements.lean::quantum_measurements`.
 
 ---
 

@@ -28,7 +28,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `33121e43-8366-5ef7-8e64-692c97750bbb`  
 > **Parent Derivation(s)**: TFQ-0554  
-> **Lean 4 Correspondence**: `WitnessedDifference.FiniteDerivations` (`lean4/WitnessedDifference/FiniteDerivations.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.FiniteDerivations` (`fm/lean/ProofChecks/WitnessedDifference/FiniteDerivations.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch22_synthesis_calculus.py` (`evaluate_ch22`)  
 
 ---
@@ -59,7 +59,7 @@ Demonstrate end-to-end tripartite closure across all 22 chapters.
 
 ### 2.1 Lean 4 Module
 - **Module**: `AdmissionReplay`
-- **Source File**: `lean4/AdmissionReplay.lean`
+- **Source File**: `fm/lean/Studies/AdmissionReplay.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `OmegaCodex.AdmissionReplay.rooted_accepted_history`

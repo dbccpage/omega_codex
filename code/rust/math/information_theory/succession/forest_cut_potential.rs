@@ -1,6 +1,6 @@
 //! DER-16204 (`FORESTCUTPOTENTIAL`).
 //!
-//! Finite census of `lean4/WitnessedDifference/ForestCutPotential.lean`.
+//! Finite census of `fm/lean/Math/WitnessedDifference/ForestCutPotential.lean`.
 //! The Lean file is not changed. `potential`, `integer_exact`, and
 //! `rational_exact` stay there. This census does not range over every forest
 //! or every weighting.

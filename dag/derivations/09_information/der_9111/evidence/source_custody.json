@@ -7,7 +7,7 @@
   "preserved_files": [
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
-      "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+      "destination": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean",
       "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
       "bytes": 2223
     },
@@ -155,20 +155,20 @@
   ],
   "remote_source_matches": [
     {
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "sha256_lf": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
       "remote_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
     }
   ],
   "bridge_source_matches": [
     {
-      "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
       "sha256_lf": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
       "remote_commit": "34548d1240cf423b2f55c46d8d5bf4655145e087",
       "pr": "https://github.com/dbccpage/omega_codex/pull/144"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
       "sha256_lf": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
       "remote_commit": "34548d1240cf423b2f55c46d8d5bf4655145e087",
       "pr": "https://github.com/dbccpage/omega_codex/pull/144"
@@ -186,7 +186,7 @@
       "pr": "https://github.com/dbccpage/omega_codex/pull/144"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrIZeroGate.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIZeroGate.lean",
       "sha256_lf": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
       "remote_commit": "34548d1240cf423b2f55c46d8d5bf4655145e087",
       "pr": "https://github.com/dbccpage/omega_codex/pull/144"
@@ -200,7 +200,7 @@
   ],
   "checked_inputs": [
     {
-      "path": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIDecomposition.lean",
       "sha256_lf": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902"
     },
     {

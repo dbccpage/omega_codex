@@ -75,7 +75,7 @@ In lean/OmegaCodex/Recovery.lean, over stagings S -> Int with pointwise operatio
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `OmegaCodex.Recovery`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `OmegaCodex.Recovery` (`lean4/OmegaCodex/Recovery.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`.
+Establish and check the invariant declarations in `OmegaCodex.Recovery` (`fm/lean/Math/OmegaCodex/Recovery.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `OmegaCodex.Recovery` (`31` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch22_synthesis_calculus.py` within the declared finite discrete model.
@@ -89,7 +89,7 @@ Establish and check the invariant declarations in `OmegaCodex.Recovery` (`lean4/
 
 ### 2.1 Lean 4 Module
 - **Module**: `OmegaCodex.Recovery`
-- **Source File**: `lean4/OmegaCodex/Recovery.lean`
+- **Source File**: `fm/lean/Math/OmegaCodex/Recovery.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_recovery_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

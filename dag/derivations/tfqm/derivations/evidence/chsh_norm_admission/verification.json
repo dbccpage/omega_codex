@@ -1445,7 +1445,7 @@
     }
   },
   "source_sha256": {
-    "lean4/CHSHNormAdmission.lean": "d6cad9923f21d57a20dd0ef7216df1c4199e255e52ae50997e8a4953974b1700",
+    "fm/lean/CHSHNormAdmission.lean": "d6cad9923f21d57a20dd0ef7216df1c4199e255e52ae50997e8a4953974b1700",
     "code/python/src/qm/chsh_norm_admission.py": "f1d9da742fb6ab2546591ce694fc3351e6d80a29e000bcdcfdae2fadc7329758",
     "evidence/chsh_norm_admission/verify.py": "7d35c7773b115a8c4658f8bdaf832c262d1e01f82f8d17d058a13bc5ea8afe32",
     "code/python/tests/test_chsh_norm_admission.py": "26410d7036d25989c7d96de9e4baca3e6ed0438bea9ea0566153b31ebff6b446",

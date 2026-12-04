@@ -128,7 +128,7 @@ Sources, specs and acceptance checks are in `waveA.json`. A07 adds a theorem wit
 | B02 | Observer coverage bound and blind-mode countermodels | – | WitnessedDifference/ObserverCoverage.lean |
 | B03 | Adaptive query budget, depth 2 vs 3 | – | WitnessedDifference/AdaptiveQueryBudget.lean |
 | B04 | Greatest sound report-only acceptor; k-pair error floor | – | WitnessedDifference/FiberMinimaxAcceptor.lean |
-| B05 | Report-grounded improvement plus charged horizon | – | lean4/ReportGroundedImprovement.lean |
+| B05 | Report-grounded improvement plus charged horizon | – | fm/lean/Math/Order/ReportGroundedImprovement.lean |
 | B06 | Harary balance plus n-cycle parity and F₂ triangle minimum | – | WitnessedDifference/SignedGraphBalance.lean |
 | B07 | Sign-reversing involution cancellation (total and partial) | – | WitnessedDifference/InvolutionCancellation.lean |
 | B08 | Detector admission Lemmas A–C (Nat n only; t=5/2 stays prose) | – | WitnessedDifference/DetectorAdmissionLemmas.lean |

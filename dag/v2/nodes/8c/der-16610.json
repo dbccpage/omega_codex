@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/RegisterCorollaries.lean",
+      "file": "fm/lean/Math/Reasoning/RegisterCorollaries.lean",
       "kind": "lean_decl",
       "module": "Reasoning.RegisterCorollaries",
       "receipt_path": "dag/derivations/integration/next_thousand/RegisterCorollaries.json",

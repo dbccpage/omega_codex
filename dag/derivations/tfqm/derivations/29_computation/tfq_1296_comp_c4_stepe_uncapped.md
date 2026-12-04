@@ -31,10 +31,10 @@ replay_admitDatum_replicate is by induction on k using that replayE of a cons is
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisComputation.lean::replay_admitDatum_replicate`
-- `lean4/GenesisComputation.lean::genesis_unbounded_admission`
-- `lean4/GenesisComputation.lean::stepE_data_mono`
-- `lean4/GenesisComputation.lean::stepE`
+- `fm/lean/Studies/GenesisComputation.lean::replay_admitDatum_replicate`
+- `fm/lean/Studies/GenesisComputation.lean::genesis_unbounded_admission`
+- `fm/lean/Studies/GenesisComputation.lean::stepE_data_mono`
+- `fm/lean/Studies/GenesisComputation.lean::stepE`
 
 ### Rust Certifiers
 - `code/rust/src/wdp/genesis_tm.rs::step_e`
@@ -58,4 +58,4 @@ replay_admitDatum_replicate is by induction on k using that replayE of a cons is
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:92-99`
-  - `lean4/GenesisComputation.lean:861-889`
+  - `fm/lean/Studies/GenesisComputation.lean:861-889`

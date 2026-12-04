@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:interpStep, quiescentB, obstructedB (definitions only; theorem absent)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:interpStep, quiescentB, obstructedB (definitions only; theorem absent)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has the exact World/interpStep/genesis; this one-guard verdict reading is not stated there and is the base of V2-V11."
@@ -33,7 +33,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:diagonal_non_exhaustion, tower_persists (diagonal form, not verdict form)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:diagonal_non_exhaustion, tower_persists (diagonal form, not verdict form)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Verdict-level, one-guard witness strengthens DER-17 diagonal non-exhaustion; small decide-based proof on Omega World."
@@ -49,7 +49,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:support_determines (contrapositive source)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:support_determines (contrapositive source)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Short corollary of Omega support_determines; ties DER-16 support to DER-17 interpreter separation."
@@ -66,7 +66,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:interp_describe (self-description only)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:interp_describe (self-description only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Fixes the meaning of the uncoded none by two stated laws instead of a free choice; must carry V3a admission explicitly."
@@ -99,7 +99,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:Irrefl (definition only; no Cotrans/apartness in Omega lean4)"
+    "ref": "fm/lean/PrimitiveDifference.lean:Irrefl (definition only; no Cotrans/apartness in Omega lean4)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "A derived, not declared, apartness on the boundary carrier; Omega has only Irrefl and evalOpt."
@@ -132,7 +132,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:irrefl_witness_ne (generic Irrefl lemma only)"
+    "ref": "fm/lean/PrimitiveDifference.lean:irrefl_witness_ne (generic Irrefl lemma only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Structural obstruction (collapse) stated as a changed accessible verdict; pairs with vsep-apartness."
@@ -148,7 +148,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:guard_independence_six_countermodels (probe-level, not quiescence-level)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:guard_independence_six_countermodels (probe-level, not quiescence-level)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Shows separation is behavioural not nominal; contrasts with Omega probe uniqueness (DER-16) where dedup is probe-visible."
@@ -178,7 +178,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:interp_describe (kernel case only)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:interp_describe (kernel case only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Every separation certificate names a deciding guard; clean structural lemma over Omega interpStep."
@@ -518,7 +518,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/RetentionAndRefusal.lean:nonreify_data_preserved_on_dup, silent_eq_metaMarker (DER-09)"
+    "ref": "fm/lean/RetentionAndRefusal.lean:nonreify_data_preserved_on_dup, silent_eq_metaMarker (DER-09)"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega DER-09 already proves refusal leaves data state unchanged with real step semantics; this version is tautological."
@@ -556,7 +556,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/InterpreterVerdict.lean",
+    "fm/lean/Studies/InterpreterVerdict.lean",
     "docs/interpreter_verdict_verification.json",
     "dag: new DER node extending DER-17 (+ admission entry for Interprets/Quotes laws)"
    ],
@@ -581,7 +581,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/InterpreterVerdict.lean (section) or lean4/InterpreterVerdictWF.lean"
+    "fm/lean/Studies/InterpreterVerdict.lean (section) or lean4/InterpreterVerdictWF.lean"
    ],
    "dag_attach": [
     "DER-17"

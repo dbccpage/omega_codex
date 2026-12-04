@@ -33,7 +33,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `COMPUTATIONAL_CONTROL`  
 > **UUID**: `4d1a57cd-1d47-594f-9462-b64f8e6aedaa`  
 > **Parent Derivation(s)**: TFQ-0580, TFQ-1027  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch4` (`lean4/WitnessedDifference/WdpBatch4.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch4` (`fm/lean/WitnessedDifference/WdpBatch4.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/quantum_foundations.py` (`pythagorean_phase_unit`)  
 
 ---
@@ -64,8 +64,8 @@ Establish unit norm, infinite cyclic order, and phase-invariance of quadratic re
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch4`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch4.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch4Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch4.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch4Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch4.pythagorean_phase_unit_norm`

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/QuantumImports.lean",
+      "file": "fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.QuantumImports",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_quantum_imports_verification.json",

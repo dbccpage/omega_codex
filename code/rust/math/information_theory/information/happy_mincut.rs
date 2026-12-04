@@ -1,6 +1,6 @@
 //! DER-12801. Entropy versus minimal cut on one finite HaPPY patch.
 //!
-//! Lean module mirrored: `BlackHoles.HappyMincut` (`lean4/BlackHoles/HappyMincut.lean`,
+//! Lean module mirrored: `BlackHoles.HappyMincut` (`fm/lean/HappyMincut.lean`,
 //! moved from TFQM `lean4/FrontierHappyMincut.lean` at `theory_of_finite_quantum_mechanics@d289fd1`):
 //! `boundaryGens20`, `intervalEntropy`, `intervalMincut`, and the two `decide` theorems.
 //!

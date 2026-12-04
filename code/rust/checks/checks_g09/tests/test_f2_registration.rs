@@ -7,7 +7,7 @@ use serde_json::{json, Value};
 use std::collections::BTreeSet;
 
 const DIR: &str = "dag/derivations/09_information/f2_interval_registration";
-const SOURCE: &str = "lean4/WitnessedDifference/F2/IntervalDomain.lean";
+const SOURCE: &str = "fm/lean/Math/WitnessedDifference/F2/IntervalDomain.lean";
 const MODULE: &str = "WitnessedDifference.F2.IntervalDomain";
 const H: Harness = Harness {
     prebuild: Some("WitnessedDifference.ActivationScore"),

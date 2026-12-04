@@ -33,7 +33,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `OPEN_OBLIGATION`  
 > **UUID**: `0e1431f4-8386-5b19-bd8d-4ce1f323a574`  
 > **Parent Derivation(s)**: TFQ-0390  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch4` (`lean4/WitnessedDifference/WdpBatch4.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch4` (`fm/lean/WitnessedDifference/WdpBatch4.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/sameness_and_refinement.py` (`triangle_circulation`)  
 
 ---
@@ -64,8 +64,8 @@ Establish implication hierarchy and excess preservation laws across Genesis same
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch4`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch4.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch4Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch4.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch4Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch4.same22_implies_same23`

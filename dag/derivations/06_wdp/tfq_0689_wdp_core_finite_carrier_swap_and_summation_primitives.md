@@ -45,7 +45,7 @@ Core finite-carrier involutions, distinctness witnesses, and integer summation p
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.Core`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.Core` (`lean4/WitnessedDifference/Core.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/core.py`.
+Establish and check the invariant declarations in `WitnessedDifference.Core` (`fm/lean/Core.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/core.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.Core` (`6` checked declaration(s)) and the executable checks in `code/python/src/wdp/core.py` within the declared finite discrete model.
@@ -59,7 +59,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Core` (`l
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Core`
-- **Source File**: `lean4/WitnessedDifference/Core.lean`
+- **Source File**: `fm/lean/Core.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_core_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

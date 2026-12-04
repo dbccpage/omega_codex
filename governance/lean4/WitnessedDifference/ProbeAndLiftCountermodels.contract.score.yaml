@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/ProbeAndLiftCountermodels.lean",
+  "artifact": "fm/lean/WitnessedDifference/ProbeAndLiftCountermodels.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/ProbeAndLiftCountermodels.lean",
+      "path": "fm/lean/WitnessedDifference/ProbeAndLiftCountermodels.lean",
       "sha256": "ec2ddd0fc8ea5923efc2718a358320e447289e465d9a22ab42907f673af28327"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ProbeAndLiftCountermodels.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/ProbeAndLiftCountermodels.lean",
+        "path": "fm/lean/WitnessedDifference/ProbeAndLiftCountermodels.lean",
         "sha256": "ec2ddd0fc8ea5923efc2718a358320e447289e465d9a22ab42907f673af28327"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/ProbeAndLiftCountermodels.lean (298 lines, 15473 bytes): 20 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/ProbeAndLiftCountermodels.lean (298 lines, 15473 bytes): 20 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -116,10 +116,71 @@
         ]
       },
       "sha256": "7ac28d3bb781a90d13a79de1849b64125dbcc12ac2e108d2f1ecb0b2571c33be"
+    },
+    {
+      "bytes": 2038,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/ProbeAndLiftCountermodels.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/ProbeAndLiftCountermodels.lean\",\n    \"sha256\": \"ec2ddd0fc8ea5923efc2718a358320e447289e465d9a22ab42907f673af28327\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ProbeAndLiftCountermodels.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/ProbeAndLiftCountermodels.lean\",\n      \"sha256\": \"ec2ddd0fc8ea5923efc2718a358320e447289e465d9a22ab42907f673af28327\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/ProbeAndLiftCountermodels.lean (298 lines, 15473 bytes): 20 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"split\",\n    \"split_commutes_with_maps\",\n    \"visible_flip_iff_one_shared_setting\",\n    \"two_step_return_excludes_directed_handoff\",\n    \"split_lift_over_primitive_pair\",\n    \"split_uses_supported_cover_edges\",\n    \"split_matches_original_trace\",\n    \"probe\",\n    \"oppositeProbe\",\n    \"rail_reflection_transports_readings\",\n    \"rail_has_distinct_starts_and_anchor\",\n    \"each_probe_can_read_any_pattern\",\n    \"Reading\",\n    \"position\",\n    \"readingAt\",\n    \"covers_rail\",\n    \"rail_unique_glue_iff_agreement\",\n    \"same_triple_iff_constant\",\n    \"rail_cannot_show_three_endpoints\",\n    \"shared_endpoint_iff_starts_avoid_zero_addresses\",\n    \"one_mark_cannot_supply_joint_endpoint\",\n    \"readings_determine_board_iff_cover\",\n    \"ten_determining_readings_force_writes\",\n    \"sixRoles\",\n    \"six_determined_with_no_joint_endpoint\",\n    \"handoff_and_readout_vary_independently\",\n    \"railReflection\",\n    \"rail_natural_section_without_joint_endpoint\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/ProbeAndLiftCountermodels.lean",
+          "sha256": "ec2ddd0fc8ea5923efc2718a358320e447289e465d9a22ab42907f673af28327"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ProbeAndLiftCountermodels.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/ProbeAndLiftCountermodels.lean",
+            "sha256": "ec2ddd0fc8ea5923efc2718a358320e447289e465d9a22ab42907f673af28327"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/ProbeAndLiftCountermodels.lean (298 lines, 15473 bytes): 20 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "split",
+          "split_commutes_with_maps",
+          "visible_flip_iff_one_shared_setting",
+          "two_step_return_excludes_directed_handoff",
+          "split_lift_over_primitive_pair",
+          "split_uses_supported_cover_edges",
+          "split_matches_original_trace",
+          "probe",
+          "oppositeProbe",
+          "rail_reflection_transports_readings",
+          "rail_has_distinct_starts_and_anchor",
+          "each_probe_can_read_any_pattern",
+          "Reading",
+          "position",
+          "readingAt",
+          "covers_rail",
+          "rail_unique_glue_iff_agreement",
+          "same_triple_iff_constant",
+          "rail_cannot_show_three_endpoints",
+          "shared_endpoint_iff_starts_avoid_zero_addresses",
+          "one_mark_cannot_supply_joint_endpoint",
+          "readings_determine_board_iff_cover",
+          "ten_determining_readings_force_writes",
+          "sixRoles",
+          "six_determined_with_no_joint_endpoint",
+          "handoff_and_readout_vary_independently",
+          "railReflection",
+          "rail_natural_section_without_joint_endpoint"
+        ]
+      },
+      "sha256": "f89c7c1e16958cdf3cdaa7d8fafeb8eec436341891ec35d9a29ee33022e74b36"
     }
   ],
-  "current_contract": "7ac28d3bb781a90d13a79de1849b64125dbcc12ac2e108d2f1ecb0b2571c33be",
-  "current_scoring": "605da1e18704403fee240cec69dde5b3a792eb01f1d7811d6cfb5bdacd6818d3",
+  "current_contract": "f89c7c1e16958cdf3cdaa7d8fafeb8eec436341891ec35d9a29ee33022e74b36",
+  "current_scoring": "79f78bcc20ee5297f8ffd29d823cb55943bd13df8f486c51bd8e7b99cc10b440",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -173,6 +234,56 @@
         "score_token": null
       },
       "sha256": "605da1e18704403fee240cec69dde5b3a792eb01f1d7811d6cfb5bdacd6818d3"
+    },
+    {
+      "bytes": 1055,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/ProbeAndLiftCountermodels.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/ProbeAndLiftCountermodels.lean\",\n    \"sha256\": \"ec2ddd0fc8ea5923efc2718a358320e447289e465d9a22ab42907f673af28327\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/ProbeAndLiftCountermodels.lean\",\n      \"sha256\": \"ec2ddd0fc8ea5923efc2718a358320e447289e465d9a22ab42907f673af28327\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 8,\n    \"line_count\": 298,\n    \"size_bytes\": 15473,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 20\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/ProbeAndLiftCountermodels.lean",
+          "sha256": "ec2ddd0fc8ea5923efc2718a358320e447289e465d9a22ab42907f673af28327"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/ProbeAndLiftCountermodels.lean",
+            "sha256": "ec2ddd0fc8ea5923efc2718a358320e447289e465d9a22ab42907f673af28327"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 8,
+          "line_count": 298,
+          "size_bytes": 15473,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 20
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "79f78bcc20ee5297f8ffd29d823cb55943bd13df8f486c51bd8e7b99cc10b440"
     }
   ]
 }

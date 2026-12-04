@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/TwoRelationChangeCost.lean",
+  "artifact": "fm/lean/WitnessedDifference/TwoRelationChangeCost.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/TwoRelationChangeCost.lean",
+      "path": "fm/lean/WitnessedDifference/TwoRelationChangeCost.lean",
       "sha256": "776a2627208212b6a6b8bfe5c46efa38b5945d570143f90848418a50138b4588"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/TwoRelationChangeCost.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/TwoRelationChangeCost.lean",
+        "path": "fm/lean/WitnessedDifference/TwoRelationChangeCost.lean",
         "sha256": "776a2627208212b6a6b8bfe5c46efa38b5945d570143f90848418a50138b4588"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/TwoRelationChangeCost.lean (549 lines, 27558 bytes): 39 theorems/lemmas, 5 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/TwoRelationChangeCost.lean (549 lines, 27558 bytes): 39 theorems/lemmas, 5 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -152,10 +152,89 @@
         ]
       },
       "sha256": "0cd3444cd552391e8f43eed9cc32210c6cc7c7c7ea285e5be2700cbc9f9735e7"
+    },
+    {
+      "bytes": 2107,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/TwoRelationChangeCost.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/TwoRelationChangeCost.lean\",\n    \"sha256\": \"776a2627208212b6a6b8bfe5c46efa38b5945d570143f90848418a50138b4588\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/TwoRelationChangeCost.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/TwoRelationChangeCost.lean\",\n      \"sha256\": \"776a2627208212b6a6b8bfe5c46efa38b5945d570143f90848418a50138b4588\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/TwoRelationChangeCost.lean (549 lines, 27558 bytes): 39 theorems/lemmas, 5 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"addStep_size\",\n    \"addReach_size\",\n    \"addReach_iff_size\",\n    \"step_parity\",\n    \"reach_parity\",\n    \"IsMin\",\n    \"isMin_unique\",\n    \"addReach_state\",\n    \"size_le_length\",\n    \"fewest_changes_size\",\n    \"shortest_attained_by_additions\",\n    \"shortest_are_additions\",\n    \"result_iff\",\n    \"isOn\",\n    \"StepOn\",\n    \"ReachOn\",\n    \"StepOn.step\",\n    \"ReachOn.reach\",\n    \"ReachOn.trans\",\n    \"ReachOn.single\",\n    \"part\",\n    \"total\",\n    \"part_wf\",\n    \"part_isOn\",\n    \"total_rs\",\n    \"size_split\",\n    \"size_parts\",\n    \"reachOn_terms\",\n    \"reachOn_atoms\",\n    \"part_fewest_changes\",\n    \"part_minimum_same_with_and_without_restriction\",\n    \"cost_adds_up\",\n    \"cost_not_sum_of_parts\",\n    \"reachOn_clear\",\n    \"reachOn_collapse\",\n    \"reachOn_grow\",\n    \"reach_exact_iff\",\n    \"reach_decided_by_part\",\n    \"badState\",\n    \"nonwf_not_a_result\",\n    \"one_term_costs_not_sum\",\n    \"non_shortest_uses_removal\",\n    \"exact_vs_result\",\n    \"restricted_step_class_is_smaller\",\n    \"reachOn_isOn_atoms\",\n    \"reach_exact_needs_hp\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/TwoRelationChangeCost.lean",
+          "sha256": "776a2627208212b6a6b8bfe5c46efa38b5945d570143f90848418a50138b4588"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/TwoRelationChangeCost.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/TwoRelationChangeCost.lean",
+            "sha256": "776a2627208212b6a6b8bfe5c46efa38b5945d570143f90848418a50138b4588"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/TwoRelationChangeCost.lean (549 lines, 27558 bytes): 39 theorems/lemmas, 5 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "addStep_size",
+          "addReach_size",
+          "addReach_iff_size",
+          "step_parity",
+          "reach_parity",
+          "IsMin",
+          "isMin_unique",
+          "addReach_state",
+          "size_le_length",
+          "fewest_changes_size",
+          "shortest_attained_by_additions",
+          "shortest_are_additions",
+          "result_iff",
+          "isOn",
+          "StepOn",
+          "ReachOn",
+          "StepOn.step",
+          "ReachOn.reach",
+          "ReachOn.trans",
+          "ReachOn.single",
+          "part",
+          "total",
+          "part_wf",
+          "part_isOn",
+          "total_rs",
+          "size_split",
+          "size_parts",
+          "reachOn_terms",
+          "reachOn_atoms",
+          "part_fewest_changes",
+          "part_minimum_same_with_and_without_restriction",
+          "cost_adds_up",
+          "cost_not_sum_of_parts",
+          "reachOn_clear",
+          "reachOn_collapse",
+          "reachOn_grow",
+          "reach_exact_iff",
+          "reach_decided_by_part",
+          "badState",
+          "nonwf_not_a_result",
+          "one_term_costs_not_sum",
+          "non_shortest_uses_removal",
+          "exact_vs_result",
+          "restricted_step_class_is_smaller",
+          "reachOn_isOn_atoms",
+          "reach_exact_needs_hp"
+        ]
+      },
+      "sha256": "5f9dbfad63c34b0ac7ff0110ce8957fd03d42c951248e0621f3230add7d8fb0f"
     }
   ],
-  "current_contract": "0cd3444cd552391e8f43eed9cc32210c6cc7c7c7ea285e5be2700cbc9f9735e7",
-  "current_scoring": "dac0582f00cd860374e99dd2b044f4da10036987fb3d5bc39391833c03e4d488",
+  "current_contract": "5f9dbfad63c34b0ac7ff0110ce8957fd03d42c951248e0621f3230add7d8fb0f",
+  "current_scoring": "5662e8b0cb4c72d459528df4041c7a59c4502947888504530c1233f65ea59a59",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -209,6 +288,56 @@
         "score_token": null
       },
       "sha256": "dac0582f00cd860374e99dd2b044f4da10036987fb3d5bc39391833c03e4d488"
+    },
+    {
+      "bytes": 1047,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/TwoRelationChangeCost.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/TwoRelationChangeCost.lean\",\n    \"sha256\": \"776a2627208212b6a6b8bfe5c46efa38b5945d570143f90848418a50138b4588\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/TwoRelationChangeCost.lean\",\n      \"sha256\": \"776a2627208212b6a6b8bfe5c46efa38b5945d570143f90848418a50138b4588\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 5,\n    \"line_count\": 549,\n    \"size_bytes\": 27558,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 39\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/TwoRelationChangeCost.lean",
+          "sha256": "776a2627208212b6a6b8bfe5c46efa38b5945d570143f90848418a50138b4588"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/TwoRelationChangeCost.lean",
+            "sha256": "776a2627208212b6a6b8bfe5c46efa38b5945d570143f90848418a50138b4588"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 5,
+          "line_count": 549,
+          "size_bytes": 27558,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 39
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "5662e8b0cb4c72d459528df4041c7a59c4502947888504530c1233f65ea59a59"
     }
   ]
 }

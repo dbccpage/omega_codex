@@ -16,7 +16,7 @@
   "family": "contextual",
   "files": {
     "lean": {
-      "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
+      "path": "fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
       "sha256": "4b9eeaf08a00086e308cb888c022faa8c6a7aa8984817b65fc72398159815631"
     },
     "rust": {

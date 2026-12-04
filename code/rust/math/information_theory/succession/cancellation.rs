@@ -2,14 +2,14 @@
 //! (PFP-SIGN-REVERSING-INVOLUTION-CANCELLATION-SURVIVORS).
 //!
 //! Lean modules mirrored on finite instances:
-//! * `lean4/WitnessedDifference/CancellationCertificate.lean`: `cnt_append`,
+//! * `fm/lean/Math/WitnessedDifference/CancellationCertificate.lean`: `cnt_append`,
 //!   `cnt_pairBlock_balanced`, `cnt_del`, `findNeg_some`, `findNeg_none`,
 //!   `certificate_dominated`, `step_dominated`, `step_rearr`, `descent_pos`,
 //!   `dominated_certificate_pos`, `dominated_certificate_neg`, `certificate_iff_dominated`,
 //!   `wedge_total`, `refusal_total`, `wedge_no_certificate`, `refusal_no_certificate`,
 //!   `control_certificate`, `control_has_certificate`, `signless_certificate_trivial`,
 //!   `single_sign_needed`, `pos_not_neg`, `neg_not_pos`.
-//! * `lean4/WitnessedDifference/InvolutionCancellation.lean`: `sumL_append`, `sumL_neg`,
+//! * `fm/lean/Math/WitnessedDifference/InvolutionCancellation.lean`: `sumL_append`, `sumL_neg`,
 //!   `sgn_not`, `sign_reversing_not_fixed`, `signed_sum_zero`, `signed_sum_survivors`,
 //!   `pairing_gate_sound`, `pns_verified`, `pns_identity_refused`, `pns_survivors`,
 //!   `needs_closed`, `needs_weight`, `needs_sign_reversal`, `needs_nodup`,

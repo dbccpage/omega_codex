@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/GradeOne/CutFactorization.lean",
+  "source": "fm/lean/ProofChecks/Reasoning/GradeOne/CutFactorization.lean",
   "source_sha256": "af859746404f1e0c88d4a864c87e1ce9793e92be99f478df33c7e0aef88e4514",
   "direct_imports": {
     "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02530DiagonalShortcutRefusal.lean": "d576c11933fa90bd6ea4677648973590848d65d4d2482b7ac80af0c6ad58caa4"

@@ -5,7 +5,7 @@
   "sources": [
     {
       "label": "Lean proof for the Boolean triangle",
-      "path": "lean4/WitnessedDifference/LocalCompatibility.lean",
+      "path": "fm/lean/LocalCompatibility.lean",
       "start_line": 163,
       "end_line": 175,
       "sha256": "0bb63f9a93dd4816ef127ccb017161adda0691f93b034f4affebd627a99ce782"

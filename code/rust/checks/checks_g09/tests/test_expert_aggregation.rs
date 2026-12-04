@@ -234,7 +234,7 @@ const H: Harness = Harness {
     prebuild: Some("WitnessedDifference.ExpertAggregation"),
     timeout: true,
     ..Harness::new(
-        "lean4/WitnessedDifference/ExpertAggregation.lean",
+        "fm/lean/WitnessedDifference/ExpertAggregation.lean",
         "ExpertMutant.lean",
     )
 };

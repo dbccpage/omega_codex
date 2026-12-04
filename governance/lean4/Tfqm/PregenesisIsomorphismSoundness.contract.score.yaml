@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/PregenesisIsomorphismSoundness.lean",
+  "artifact": "fm/lean/ProofChecks/Tfqm/PregenesisIsomorphismSoundness.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/PregenesisIsomorphismSoundness.lean",
+      "path": "fm/lean/ProofChecks/Tfqm/PregenesisIsomorphismSoundness.lean",
       "sha256": "0a7746fe915e4c36af9af95683c1155804f19a4287682731f226aac7b794e2d0",
       "language": "Lean 4"
     },
@@ -27,7 +27,7 @@
       "pgwIsoMixed"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/PregenesisIsomorphismSoundness.lean at sha256 0a7746fe915e4c36af9af95683c1155804f19a4287682731f226aac7b794e2d0.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/PregenesisIsomorphismSoundness.lean at sha256 0a7746fe915e4c36af9af95683c1155804f19a4287682731f226aac7b794e2d0.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -36,7 +36,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/PregenesisIsomorphismSoundness.lean",
+        "path": "fm/lean/ProofChecks/Tfqm/PregenesisIsomorphismSoundness.lean",
         "sha256": "0a7746fe915e4c36af9af95683c1155804f19a4287682731f226aac7b794e2d0"
       }
     ]
@@ -231,10 +231,57 @@
       "original_paths": [
         "lean4/Tfqm/PregenesisIsomorphismSoundness.lean"
       ]
+    },
+    {
+      "bytes": 1400,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/PregenesisIsomorphismSoundness.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/PregenesisIsomorphismSoundness.lean\",\n    \"sha256\": \"0a7746fe915e4c36af9af95683c1155804f19a4287682731f226aac7b794e2d0\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:PregenesisIsomorphismSoundness\",\n  \"symbols\": [\n    \"PgwIsoColor\",\n    \"pgwIsoSwap\",\n    \"pgwIsoBit\",\n    \"pgwIsoSer\",\n    \"pgwIsoKey\",\n    \"pgwIsoUniverse\",\n    \"pgwIsoSwapInvolutive\",\n    \"pgwIsoKeysOfFour\",\n    \"pgwIsoKeySwap\",\n    \"pgwIsoKeyIff\",\n    \"pgwIsoConstants\",\n    \"pgwIsoFour\",\n    \"pgwIsoMixed\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/PregenesisIsomorphismSoundness.lean at sha256 0a7746fe915e4c36af9af95683c1155804f19a4287682731f226aac7b794e2d0.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/PregenesisIsomorphismSoundness.lean\",\n      \"sha256\": \"0a7746fe915e4c36af9af95683c1155804f19a4287682731f226aac7b794e2d0\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/PregenesisIsomorphismSoundness.lean",
+          "sha256": "0a7746fe915e4c36af9af95683c1155804f19a4287682731f226aac7b794e2d0",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:PregenesisIsomorphismSoundness",
+        "symbols": [
+          "PgwIsoColor",
+          "pgwIsoSwap",
+          "pgwIsoBit",
+          "pgwIsoSer",
+          "pgwIsoKey",
+          "pgwIsoUniverse",
+          "pgwIsoSwapInvolutive",
+          "pgwIsoKeysOfFour",
+          "pgwIsoKeySwap",
+          "pgwIsoKeyIff",
+          "pgwIsoConstants",
+          "pgwIsoFour",
+          "pgwIsoMixed"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/PregenesisIsomorphismSoundness.lean at sha256 0a7746fe915e4c36af9af95683c1155804f19a4287682731f226aac7b794e2d0.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/PregenesisIsomorphismSoundness.lean",
+            "sha256": "0a7746fe915e4c36af9af95683c1155804f19a4287682731f226aac7b794e2d0"
+          }
+        ]
+      },
+      "sha256": "337fd9c999f9e29963240a2323912879cdaf3bac172de037fc04f5931e1a5c3c"
     }
   ],
-  "current_contract": "431363411008b798d51638722b8137cb415d96b6d0c98110e7787819c47c1421",
-  "current_scoring": "c167a3cd4b67e7ca3ea3325bef807f6e9f922897c763a3897e536a9268cbbca4",
+  "current_contract": "337fd9c999f9e29963240a2323912879cdaf3bac172de037fc04f5931e1a5c3c",
+  "current_scoring": "9ffbe27df84889a0d4084f69c6dc5d74e9358cfc3173a6ed955325490181bc3c",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -452,6 +499,57 @@
       "original_paths": [
         "lean4/Tfqm/PregenesisIsomorphismSoundness.lean"
       ]
+    },
+    {
+      "bytes": 1202,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/PregenesisIsomorphismSoundness.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/PregenesisIsomorphismSoundness.lean\",\n    \"sha256\": \"0a7746fe915e4c36af9af95683c1155804f19a4287682731f226aac7b794e2d0\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 67,\n    \"size_bytes\": 2082,\n    \"theorem_count\": 7,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 13\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/PregenesisIsomorphismSoundness.lean\",\n      \"sha256\": \"0a7746fe915e4c36af9af95683c1155804f19a4287682731f226aac7b794e2d0\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/PregenesisIsomorphismSoundness.lean",
+          "sha256": "0a7746fe915e4c36af9af95683c1155804f19a4287682731f226aac7b794e2d0",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 67,
+          "size_bytes": 2082,
+          "theorem_count": 7,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 13
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/PregenesisIsomorphismSoundness.lean",
+            "sha256": "0a7746fe915e4c36af9af95683c1155804f19a4287682731f226aac7b794e2d0"
+          }
+        ]
+      },
+      "sha256": "9ffbe27df84889a0d4084f69c6dc5d74e9358cfc3173a6ed955325490181bc3c"
     }
   ]
 }

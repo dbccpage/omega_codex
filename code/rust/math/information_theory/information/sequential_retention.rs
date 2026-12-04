@@ -2,7 +2,7 @@
 //! a second report.
 //!
 //! Lean module mirrored: `WitnessedDifference.SequentialRetention`
-//! (`lean4/WitnessedDifference/SequentialRetention.lean`): `JointlyDetermined`, `Adequate`,
+//! (`fm/lean/Math/WitnessedDifference/SequentialRetention.lean`): `JointlyDetermined`, `Adequate`,
 //! `Conflict`, `Proper`, `adequate_iff_proper`, `jointlyDetermined_iff_no_loop`,
 //! `identity_adequate_iff`, `adequate_jointlyDetermined`, `adequate_of_factor`, `lookup`,
 //! `lookup_decodes`, `adequate_of_decoder`, `adequate_iff_decoder`, `one_shot`, and the

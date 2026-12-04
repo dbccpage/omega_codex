@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/CycleRepairWeightBlocks.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/CycleRepairWeightBlocks.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/CycleRepairWeightBlocks.lean",
+      "path": "fm/lean/Math/WitnessedDifference/CycleRepairWeightBlocks.lean",
       "sha256": "2043628ef35d73d160eedb7365f36cf7b4f4cd986c008deb49fe74e953b47463"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CycleRepairWeightBlocks.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/CycleRepairWeightBlocks.lean",
+        "path": "fm/lean/Math/WitnessedDifference/CycleRepairWeightBlocks.lean",
         "sha256": "2043628ef35d73d160eedb7365f36cf7b4f4cd986c008deb49fe74e953b47463"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/CycleRepairWeightBlocks.lean (156 lines, 6656 bytes): 10 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/CycleRepairWeightBlocks.lean (156 lines, 6656 bytes): 10 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -100,10 +100,63 @@
         ]
       },
       "sha256": "3bdc4abc8598990d4dbb2a023eba1c5259da6a6c08d9f179c971d473f9c28a22"
+    },
+    {
+      "bytes": 1532,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/CycleRepairWeightBlocks.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/CycleRepairWeightBlocks.lean\",\n    \"sha256\": \"2043628ef35d73d160eedb7365f36cf7b4f4cd986c008deb49fe74e953b47463\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/CycleRepairWeightBlocks.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/CycleRepairWeightBlocks.lean\",\n      \"sha256\": \"2043628ef35d73d160eedb7365f36cf7b4f4cd986c008deb49fe74e953b47463\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/CycleRepairWeightBlocks.lean (156 lines, 6656 bytes): 10 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Sector\",\n    \"weight\",\n    \"localCost\",\n    \"weight_as_int\",\n    \"local_bound\",\n    \"local_attains\",\n    \"Vertex\",\n    \"restrict\",\n    \"commonPotential\",\n    \"weights\",\n    \"totalCost\",\n    \"common_potential_attains_each\",\n    \"sum_le\",\n    \"simultaneous_minimum\",\n    \"shifted\",\n    \"weights_gauge_invariant\",\n    \"lift_realizes_joint_minimum\",\n    \"parallelCycle\",\n    \"parallel_cost\",\n    \"two_shared_vertices_can_raise_the_minimum\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/CycleRepairWeightBlocks.lean",
+          "sha256": "2043628ef35d73d160eedb7365f36cf7b4f4cd986c008deb49fe74e953b47463"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CycleRepairWeightBlocks.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/CycleRepairWeightBlocks.lean",
+            "sha256": "2043628ef35d73d160eedb7365f36cf7b4f4cd986c008deb49fe74e953b47463"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/CycleRepairWeightBlocks.lean (156 lines, 6656 bytes): 10 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Sector",
+          "weight",
+          "localCost",
+          "weight_as_int",
+          "local_bound",
+          "local_attains",
+          "Vertex",
+          "restrict",
+          "commonPotential",
+          "weights",
+          "totalCost",
+          "common_potential_attains_each",
+          "sum_le",
+          "simultaneous_minimum",
+          "shifted",
+          "weights_gauge_invariant",
+          "lift_realizes_joint_minimum",
+          "parallelCycle",
+          "parallel_cost",
+          "two_shared_vertices_can_raise_the_minimum"
+        ]
+      },
+      "sha256": "5ef3a0f7f30272b5d21e2bc31dcba7549527fcb6431c8248ec59646211518ae5"
     }
   ],
-  "current_contract": "3bdc4abc8598990d4dbb2a023eba1c5259da6a6c08d9f179c971d473f9c28a22",
-  "current_scoring": "cb8da24d6c6340df4394116ed8cd9c43aab600b55ed05f7a0adc265663ef95f3",
+  "current_contract": "5ef3a0f7f30272b5d21e2bc31dcba7549527fcb6431c8248ec59646211518ae5",
+  "current_scoring": "0fc943bced5a05bc4122fdda1652a00b73ccd2d9440bb0c68e845e00aebdf547",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -157,6 +210,56 @@
         "score_token": null
       },
       "sha256": "cb8da24d6c6340df4394116ed8cd9c43aab600b55ed05f7a0adc265663ef95f3"
+    },
+    {
+      "bytes": 1060,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/CycleRepairWeightBlocks.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/CycleRepairWeightBlocks.lean\",\n    \"sha256\": \"2043628ef35d73d160eedb7365f36cf7b4f4cd986c008deb49fe74e953b47463\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/CycleRepairWeightBlocks.lean\",\n      \"sha256\": \"2043628ef35d73d160eedb7365f36cf7b4f4cd986c008deb49fe74e953b47463\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 9,\n    \"line_count\": 156,\n    \"size_bytes\": 6656,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 10\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/CycleRepairWeightBlocks.lean",
+          "sha256": "2043628ef35d73d160eedb7365f36cf7b4f4cd986c008deb49fe74e953b47463"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/CycleRepairWeightBlocks.lean",
+            "sha256": "2043628ef35d73d160eedb7365f36cf7b4f4cd986c008deb49fe74e953b47463"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 9,
+          "line_count": 156,
+          "size_bytes": 6656,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 10
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "0fc943bced5a05bc4122fdda1652a00b73ccd2d9440bb0c68e845e00aebdf547"
     }
   ]
 }

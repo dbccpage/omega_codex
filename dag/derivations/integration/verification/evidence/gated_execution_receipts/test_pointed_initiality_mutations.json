@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_pointed_initiality_verification.json": "dc8a0a9ef9eed010438da97b778bdc77ebee348a3b08bf29ecd9632501d2983a",
-    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+    "fm/lean/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
     "tests/test_pointed_initiality_mutations.py": "336ef51382048cc061785f94c568c5f0bd8f54f12f7d0136d362072c1380ce53"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

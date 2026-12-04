@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+      "file": "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrIKernelComposition",
       "receipt_path": "dag/derivations/09_information/der_9101/evidence/lean.json",
@@ -93,13 +93,13 @@
     {
       "content_sha256": "f94e6d27a437d8875b9e03dde78d8533c8d20e2fa4230a95ed9ef20f0063cf04",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/LggrProposalRecovery/ProposalRecovery.lean",
+      "path": "fm/lean/Studies/N09Information/LggrProposalRecovery/ProposalRecovery.lean",
       "role": "document_reference"
     },
     {
       "content_sha256": "b98629dab87aefbd269d780831820b17e0224430b9977bbd6533339a8366efee",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/N09Information/LggrProposalRecovery/Oracle.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/N09Information/LggrProposalRecovery/Oracle.lean",
       "role": "document_reference"
     }
   ],

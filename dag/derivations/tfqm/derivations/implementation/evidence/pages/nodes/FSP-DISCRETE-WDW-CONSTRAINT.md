@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/ConstraintKernelProjector.lean`
+### Lean: `fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean`
 
-- file: [lean4/ConstraintKernelProjector.lean](../../../../../../lean4/ConstraintKernelProjector.lean)
+- file: [fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean](../../../../../../lean4/ConstraintKernelProjector.lean)
 - sha256 (`bytes`): `daaa910962480e0e1fd97c617f31826c9994bda13618c6e195abee5b7ad3c31f`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-discrete-wdw-constraint_lean_replay.json (ConstraintKernelProjector), record TFQ-1213
 - replay: `verified`

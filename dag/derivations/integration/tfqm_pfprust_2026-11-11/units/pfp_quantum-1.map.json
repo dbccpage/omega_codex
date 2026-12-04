@@ -29,7 +29,7 @@
    "best_copy": "PFP:ops/engine/crates_rs/core_quantum_physics/src/exact_channel.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:choi_transpose_negative, choi_transpose_tp, leading_minor_trap; lean4/WitnessedDifference/QuantumImports.lean:import6_unforced (docstring: no Stinespring dilation is constructed)",
+    "ref": "fm/lean/ComponentQuantum.lean:choi_transpose_negative, choi_transpose_tp, leading_minor_trap; fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean:import6_unforced (docstring: no Stinespring dilation is constructed)",
     "gap": "Omega has only integer toy witnesses (the SWAP Choi negative vector, a leading-minor trap). No Kraus TP check, Choi PSD test, Choi-to-Kraus factorisation, Kraus-rank or Stinespring construction exists on main (grep for Stinespring/Choi/Kraus over lean4 and scripts)."
    },
    "verdict": "INTEGRATE_CHECK",
@@ -51,7 +51,7 @@
    "best_copy": "PFP:ops/engine/crates_rs/core_quantum_physics/src/exact_channel.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:kraus_h_orthogonal, three_copies_complete, mod_three_descent (DP-8)",
+    "ref": "fm/lean/ComponentQuantum.lean:kraus_h_orthogonal, three_copies_complete, mod_three_descent (DP-8)",
     "gap": "Omega has the realified 4x4 integer H with H^T H = 3I, three copies complete, and mod_three_descent (3(a^2+b^2) = d^2 forces zero), i.e. the obstruction half. Missing: the Q(i) statement and the positive two-operator split."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -100,7 +100,7 @@
    "best_copy": "PFP:ops/engine/crates_rs/core_quantum_physics/src/exact_channel.rs",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:choi_transpose_negative, choi_transpose_tp",
+    "ref": "fm/lean/ComponentQuantum.lean:choi_transpose_negative, choi_transpose_tp",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -121,7 +121,7 @@
    "best_copy": "PFP:ops/engine/crates_rs/core_quantum_physics/src/exact_channel.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/WdpBatch8.lean:realify2x2_mul_and_transpose_hom; WdpBatch10.lean:composite_dimension_multiplicativity_selects_d_eq_two",
+    "ref": "fm/lean/WitnessedDifference/WdpBatch8.lean:realify2x2_mul_and_transpose_hom; WdpBatch10.lean:composite_dimension_multiplicativity_selects_d_eq_two",
     "gap": "Omega has realification of 2x2 Gaussian matrices and the composite dimension identity; the 8-vs-16 count is a corollary."
    },
    "verdict": "REFERENCE",
@@ -143,7 +143,7 @@
    "best_copy": "PFP:ops/engine/crates_rs/core_quantum_physics/src/density_matrix.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (DER-62: Parseval, Bell non-factorisation)",
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean (DER-62: Parseval, Bell non-factorisation)",
     "gap": "No density-matrix type with PSD/partial trace on main."
    },
    "verdict": "INTEGRATE_CHECK",
@@ -437,7 +437,7 @@
    "best_copy": "PFP:code/rust/core_quantum_physics/src/quantum_import_finite_maps.rs",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Interference.lean:sorkin_I2_cross, sorkin_I3_biadditive; twin qm_rust_dag-0/sorkin-polynomial-readout-i3",
+    "ref": "fm/lean/Math/WitnessedDifference/Interference.lean:sorkin_I2_cross, sorkin_I3_biadditive; twin qm_rust_dag-0/sorkin-polynomial-readout-i3",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -458,7 +458,7 @@
    "best_copy": "PFP:code/rust/core_quantum_physics/src/quantum_import_finite_maps.rs",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ContextParityCertificates.lean:mermin_peres_no_assignment (DER-116)",
+    "ref": "fm/lean/ContextParityCertificates.lean:mermin_peres_no_assignment (DER-116)",
     "gap": ""
    },
    "verdict": "DUPLICATE",
@@ -608,7 +608,7 @@
    "best_copy": "PFP:code/rust/core_quantum_physics/src/quantum_import_finite_maps/foundational_derivation_closure.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "twins qm_python-0/derivation-closure-literals, qm_rust_dag-1/five-import-proxy-matrix (SKIP); lean4/WitnessedDifference/QuantumImports.lean import1..8_unforced",
+    "ref": "twins qm_python-0/derivation-closure-literals, qm_rust_dag-1/five-import-proxy-matrix (SKIP); fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean import1..8_unforced",
     "gap": ""
    },
    "verdict": "SKIP",
@@ -693,7 +693,7 @@
    "best_copy": "PFP:code/rust/core_quantum_physics/src/regge_gravity_ghz_chern_finite_maps.rs",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ContextParityCertificates.lean:ghz_no_sign_assignment (DER-116)",
+    "ref": "fm/lean/ContextParityCertificates.lean:ghz_no_sign_assignment (DER-116)",
     "gap": ""
    },
    "verdict": "SKIP",
@@ -742,7 +742,7 @@
    "best_copy": "PFP:code/rust/tests/core_quantum_physics/boundary/mermin_peres_parity_obstruction.rs",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ContextParityCertificates.lean:mermin_peres_no_assignment, parity_certificate_sound (DER-116)",
+    "ref": "fm/lean/ContextParityCertificates.lean:mermin_peres_no_assignment, parity_certificate_sound (DER-116)",
     "gap": "The 'H^1 depends on the declared d1' and Q-vs-F2 odd-triangle remarks are twins of contextuality-0/cech-f2-parity-decision (T14)."
    },
    "verdict": "DUPLICATE",
@@ -788,7 +788,7 @@
    "best_copy": "PFP:code/rust/tests/core_quantum_physics/representation/spinor_structure_admission.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/RationalUnitaryReachability.lean:ray_reachable_iff_gaussian_norm; twin fermion_lie-0/spinor-norm-rational-lift (INTEGRATE_CHECK NEW:su2-so3-cover)",
+    "ref": "fm/lean/Math/WitnessedDifference/RationalUnitaryReachability.lean:ray_reachable_iff_gaussian_norm; twin fermion_lie-0/spinor-norm-rational-lift (INTEGRATE_CHECK NEW:su2-so3-cover)",
     "gap": ""
    },
    "verdict": "INTEGRATE_CHECK",
@@ -833,7 +833,7 @@
    "best_copy": "PFP:code/rust/core_quantum_physics/src/tomography.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:mub2_three_bases (DER-62, d = 2); twin qm_python-0/qutrit-mubs-and-wigner (T13)",
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:mub2_three_bases (DER-62, d = 2); twin qm_python-0/qutrit-mubs-and-wigner (T13)",
     "gap": "d = 3 and d = 4 inversion are not on main."
    },
    "verdict": "INTEGRATE_CHECK",
@@ -930,7 +930,7 @@
    "best_copy": "PFP:code/rust/core_quantum_physics/src/trace_distance_quotient.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/CycleL1Minimum.lean:cycle_minimum (scalar single cycle); lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean (DER-115)",
+    "ref": "fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean:cycle_minimum (scalar single cycle); lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean (DER-115)",
     "gap": "Omega has the scalar l1 quotient on one cycle and scalar LP certificates; no operator quotient and no repair-space distinction."
    },
    "verdict": "INTEGRATE_CHECK",
@@ -952,7 +952,7 @@
    "best_copy": "PFP:code/rust/core_quantum_physics/src/trace_distance_quotient.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/CycleL1Minimum.lean:cycle_minimum, cycle_attained",
+    "ref": "fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean:cycle_minimum, cycle_attained",
     "gap": "Scalar version on main; matrix version needs a sign certificate."
    },
    "verdict": "INTEGRATE_CHECK",
@@ -1082,7 +1082,7 @@
    "best_copy": "PFP:code/rust/core_quantum_physics/src/composition_quantum_bound.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:sos_identity (integer 4x4 instance F0^2 + F1^2 = 4I - 2(ZZ + XX)); ReconstructionClassification.lean (rational CHSH 14/5; docstring says the general Tsirelson bound is not mechanized); twin qm_rust_dag-0/tsirelson-sos-identity (INTEGRATE_LEAN T07)",
+    "ref": "fm/lean/ComponentQuantum.lean:sos_identity (integer 4x4 instance F0^2 + F1^2 = 4I - 2(ZZ + XX)); ReconstructionClassification.lean (rational CHSH 14/5; docstring says the general Tsirelson bound is not mechanized); twin qm_rust_dag-0/tsirelson-sos-identity (INTEGRATE_LEAN T07)",
     "gap": "Main has only the fixed-matrix SOS; the abstract identity in any *-algebra with commuting tensor legs is missing."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -1169,7 +1169,7 @@
    "best_copy": "PFP:code/rust/tests/core_quantum_physics/states_channels_exact_tests.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:bell_state_nonfactorizable (DER-62)",
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:bell_state_nonfactorizable (DER-62)",
     "gap": ""
    },
    "verdict": "REFERENCE",
@@ -1324,7 +1324,7 @@
    "best_copy": "PFP:code/rust/tests/core_quantum_physics/dynamics/hamiltonian_generator_admission.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/RationalUnitaryReachability.lean:pythagoreanPhase_unit_norm; twin fermion_lie-0/cayley-rational-chart (INTEGRATE_LEAN NEW:cayley-rational-chart)",
+    "ref": "fm/lean/Math/WitnessedDifference/RationalUnitaryReachability.lean:pythagoreanPhase_unit_norm; twin fermion_lie-0/cayley-rational-chart (INTEGRATE_LEAN NEW:cayley-rational-chart)",
     "gap": ""
    },
    "verdict": "REFERENCE",
@@ -1392,7 +1392,7 @@
    "best_copy": "PFP:code/rust/tests/core_quantum_physics/synthesis/unitary_dynamics_import_boundary.rs",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ClassicalCorner.lean:reversible_iff_permutation (TFQ-0686, 2x2)",
+    "ref": "fm/lean/Math/WitnessedDifference/ClassicalCorner.lean:reversible_iff_permutation (TFQ-0686, 2x2)",
     "gap": "Main has the 2x2 statement; the census is a finite extension."
    },
    "verdict": "DUPLICATE",
@@ -1503,7 +1503,7 @@
    "best_copy": "PFP:code/rust/tests/core_quantum_physics/finite_bell_extension.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:chsh_le_two_of_noncontextual; twin contextuality-0/fine-converse-2x2 (INTEGRATE_LEAN T14)",
+    "ref": "fm/lean/EmpiricalModel.lean:chsh_le_two_of_noncontextual; twin contextuality-0/fine-converse-2x2 (INTEGRATE_LEAN T14)",
     "gap": ""
    },
    "verdict": "INTEGRATE_LEAN",
@@ -1550,7 +1550,7 @@
    "best_copy": "PFP:code/rust/tests/core_quantum_physics/foundations/quantum_carrier_primitive_difference.rs",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/CycleL1Minimum.lean:cycle_minimum; DER-195 RelativeHolonomyBridge",
+    "ref": "fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean:cycle_minimum; DER-195 RelativeHolonomyBridge",
     "gap": "Gauge covariance parts are C-NONAB."
    },
    "verdict": "DUPLICATE",
@@ -1572,7 +1572,7 @@
    "best_copy": "PFP:code/rust/tests/core_quantum_physics/foundations/state_effect_pairing_audit.rs",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/QuantumImports.lean:noncomm_witness, diagonal_commutes (per twin genesis_computation-0/matrix-packet-imports-pairing)",
+    "ref": "fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean:noncomm_witness, diagonal_commutes (per twin genesis_computation-0/matrix-packet-imports-pairing)",
     "gap": ""
    },
    "verdict": "DUPLICATE",

@@ -8,13 +8,13 @@
   "lean_replay": {
     "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
     "mathlib_source_sha": null,
-    "command": "lean lean4/ComputationC8MinimalityFence.lean",
+    "command": "lean fm/lean/ProofChecks/ComputationC8MinimalityFence.lean",
     "cwd": ".",
     "results": [
       {
         "module": "ComputationC8MinimalityFence",
         "dag_node": "COMP-C8-MINIMALITY-FENCE",
-        "source": "lean4/ComputationC8MinimalityFence.lean",
+        "source": "fm/lean/ProofChecks/ComputationC8MinimalityFence.lean",
         "sha256": "25c0d482ab5ec38503c85ce2d0e04d0bee0638fb31e31c2f8006a6e228d400eb",
         "sha256_after_build": "25c0d482ab5ec38503c85ce2d0e04d0bee0638fb31e31c2f8006a6e228d400eb",
         "source_unchanged_during_build": true,

@@ -81,7 +81,7 @@ Among the 16 binary relations on Bool, 4 are irreflexive (empty, D2, D2rev, S2Bo
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `TorsorAndOperations`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `TorsorAndOperations` (`lean4/TorsorAndOperations.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_and_sn.py`.
+Establish and check the invariant declarations in `TorsorAndOperations` (`fm/lean/TorsorAndOperations.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_and_sn.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `TorsorAndOperations` (`27` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_and_sn.py` within the declared finite discrete model.
@@ -95,7 +95,7 @@ Establish and check the invariant declarations in `TorsorAndOperations` (`lean4/
 
 ### 2.1 Lean 4 Module
 - **Module**: `TorsorAndOperations`
-- **Source File**: `lean4/TorsorAndOperations.lean`
+- **Source File**: `fm/lean/TorsorAndOperations.lean`
 - **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

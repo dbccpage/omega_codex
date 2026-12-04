@@ -108,7 +108,7 @@ Built with `leanprover/lean4:v4.33.0` (`lakefile.toml`, zero external dependenci
 | `ExactRat.lean`, `RestrictionContractivity.lean`, `LossCocycle.lean`, `LorentzNormObstruction.lean`, `NonlinearL1Bound.lean`, `GramSchurCompleteness.lean`, `PhaseClosureCounterexample.lean` | Finite §5 extension lemmas: exact rational helpers (`ExactRat.Q`), restriction contractivity, coarse-loss cocycle identity, Lorentzian norm sign obstruction, nonlinear $\ell^1$ bounds, Schur complement Gram checks, and the $(1,1,1)$ at $2\pi/3$ phase-closure counterexample. |
 | `AxiomAudit.lean` | Master `#print axioms` audit of the `GR002.*` modules (Core Lean axioms only; this map does not restate a declaration count). |
 
-*(Root files `lean4/*.lean` mirror/import the `GR002.*` library targets declared in `lakefile.toml`. Parallel M2 targets for `GR002` cover `ReggeFiniteAction`, `RaveraDfmCartanRegge`, `HorizonReportFibre`, `ObserverRefinementAndLGGR`, and comparison-map `WittenSpectralPairing`; root `lean4/ReggeWdwCore.lean` remains quarantined/excluded.)*
+*(Root files `lean4/*.lean` mirror/import the `GR002.*` library targets declared in `lakefile.toml`. Parallel M2 targets for `GR002` cover `ReggeFiniteAction`, `RaveraDfmCartanRegge`, `HorizonReportFibre`, `ObserverRefinementAndLGGR`, and comparison-map `WittenSpectralPairing`; root `fm/lean/Studies/ReggeWdwCore.lean` remains quarantined/excluded.)*
 
 ---
 

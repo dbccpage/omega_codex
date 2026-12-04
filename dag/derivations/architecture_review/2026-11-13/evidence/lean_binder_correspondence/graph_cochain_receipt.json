@@ -57,7 +57,7 @@
             "sha256": "8054820861e4ddf1515a861fea346134e03878cf22cae9c6c9ecee9fac612b20"
           }
         ],
-        "lean": "lean4/WitnessedDifference/LeibnizianGraph.lean",
+        "lean": "fm/lean/Math/WitnessedDifference/LeibnizianGraph.lean",
         "rust_checks": [
           {
             "repo": "omega_codex",
@@ -90,7 +90,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/LeibnizianGraph.lean",
+          "path": "fm/lean/Math/WitnessedDifference/LeibnizianGraph.lean",
           "aliases": 1,
           "blob": "6cb86f79c7c55cda39b317584afb8c4e0d91f9e1",
           "name": "IsAut.inv",
@@ -225,7 +225,7 @@
         {
           "repo": "theory_of_finite_quantum_mechanics",
           "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-          "path": "lean4/VarietyGraph.lean",
+          "path": "fm/lean/Math/Combinatorics/VarietyGraph.lean",
           "aliases": 1,
           "blob": "cdd989f3c397e5606d7279f62f49ec2b9b44d662",
           "name": "isAut_symm",
@@ -276,7 +276,7 @@
             "sha256": "c9fcda87cbebb93566620674db439de9c58dd58a737f2a6424b9b82f7e58949a"
           }
         ],
-        "lean": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean",
+        "lean": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean",
         "rust_checks": [
           {
             "repo": "omega_codex",
@@ -315,7 +315,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean",
+          "path": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean",
           "aliases": 1,
           "blob": "dd61ab57e7f1e40fcd1142c604b71ede52df8344",
           "name": "cochain_curvature_gauge_invariant",
@@ -400,7 +400,7 @@
             "sha256": "8054820861e4ddf1515a861fea346134e03878cf22cae9c6c9ecee9fac612b20"
           }
         ],
-        "lean": "lean4/WitnessedDifference/LeibnizianGraph.lean",
+        "lean": "fm/lean/Math/WitnessedDifference/LeibnizianGraph.lean",
         "rust_checks": [
           {
             "repo": "omega_codex",
@@ -433,7 +433,7 @@
         {
           "repo": "omega_codex",
           "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-          "path": "lean4/WitnessedDifference/LeibnizianGraph.lean",
+          "path": "fm/lean/Math/WitnessedDifference/LeibnizianGraph.lean",
           "aliases": 1,
           "blob": "6cb86f79c7c55cda39b317584afb8c4e0d91f9e1",
           "name": "within_zero",
@@ -568,7 +568,7 @@
         {
           "repo": "theory_of_finite_quantum_mechanics",
           "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-          "path": "lean4/VarietyGraph.lean",
+          "path": "fm/lean/Math/Combinatorics/VarietyGraph.lean",
           "aliases": 1,
           "blob": "cdd989f3c397e5606d7279f62f49ec2b9b44d662",
           "name": "within_zero",
@@ -599,7 +599,7 @@
       {
         "repo": "omega_codex",
         "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-        "path": "lean4/WitnessedDifference/LeibnizianGraph.lean",
+        "path": "fm/lean/Math/WitnessedDifference/LeibnizianGraph.lean",
         "module": "PinnedCodexGraph",
         "sha256": "5d015a8eb62a022b4c09a2a421c9ba74c4c503319e44fe34eacfe08c1ca22ae8",
         "compiled_sha256": "5d015a8eb62a022b4c09a2a421c9ba74c4c503319e44fe34eacfe08c1ca22ae8",
@@ -610,7 +610,7 @@
       {
         "repo": "theory_of_finite_quantum_mechanics",
         "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-        "path": "lean4/VarietyGraph.lean",
+        "path": "fm/lean/Math/Combinatorics/VarietyGraph.lean",
         "module": "PinnedTfqGraph",
         "sha256": "a491bd9efe92bd22812d2a2a3e3e1d862818637c5dcc43753cdb058de4c720bc",
         "compiled_sha256": "1ce1ff9913813ba3c87014c4f3d98dd4f3e467a687d8d7386445f944fd2a31f0",
@@ -621,7 +621,7 @@
       {
         "repo": "omega_codex",
         "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
-        "path": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean",
+        "path": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean",
         "module": "PinnedCodexFace",
         "sha256": "9eab0d71d8b3c2363763718a2c07d19d455005019222fe686375b725079eef10",
         "compiled_sha256": "9eab0d71d8b3c2363763718a2c07d19d455005019222fe686375b725079eef10",

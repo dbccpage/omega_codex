@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/PromptBoundaries.lean",
+  "artifact": "fm/lean/Tfqm/PromptBoundaries.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/PromptBoundaries.lean",
+      "path": "fm/lean/Tfqm/PromptBoundaries.lean",
       "sha256": "6a92b7ccf79730dfbba8fd8f8cc7b02cc47345c45afb945d865caed084a034e8",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "tensor_no_dump_action"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/PromptBoundaries.lean at sha256 6a92b7ccf79730dfbba8fd8f8cc7b02cc47345c45afb945d865caed084a034e8.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/PromptBoundaries.lean at sha256 6a92b7ccf79730dfbba8fd8f8cc7b02cc47345c45afb945d865caed084a034e8.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,7 +83,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/PromptBoundaries.lean",
+        "path": "fm/lean/Tfqm/PromptBoundaries.lean",
         "sha256": "6a92b7ccf79730dfbba8fd8f8cc7b02cc47345c45afb945d865caed084a034e8"
       }
     ]
@@ -318,10 +318,104 @@
       "original_paths": [
         "lean4/Tfqm/PromptBoundaries.lean"
       ]
+    },
+    {
+      "bytes": 2480,
+      "original_paths": [
+        "fm/lean/Tfqm/PromptBoundaries.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/PromptBoundaries.lean\",\n    \"sha256\": \"6a92b7ccf79730dfbba8fd8f8cc7b02cc47345c45afb945d865caed084a034e8\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:PromptBoundaries\",\n  \"symbols\": [\n    \"relativeMinimum\",\n    \"registry_scope\",\n    \"registry_conjunction\",\n    \"uniqueness_odd_cycle\",\n    \"spectator_recovery\",\n    \"cochain_telescope\",\n    \"cochain_gauge_pairing\",\n    \"survivalGate\",\n    \"survival_is_conditional\",\n    \"survival_missing_seal\",\n    \"relative_orthogonal\",\n    \"relative_off_bound\",\n    \"threshold_queue\",\n    \"threshold_gate\",\n    \"syndrome_distance\",\n    \"weight3\",\n    \"syndrome_repetition3\",\n    \"syndrome_silent_logical\",\n    \"packet_fields_are_not_validation\",\n    \"packet_zero_missing\",\n    \"q8mul\",\n    \"q8inv\",\n    \"q8_associative\",\n    \"q8_identity_inverse\",\n    \"q8_pure_gauge\",\n    \"q8_commutator\",\n    \"parity_no_global\",\n    \"mpParity\",\n    \"mpSelected\",\n    \"droppedWitness\",\n    \"parity_every_drop\",\n    \"born_pair_normalization\",\n    \"born_norm_rotation\",\n    \"born_quartic_divergence\",\n    \"synthesis_hom\",\n    \"synthesis_nonfaithful\",\n    \"synthesis_nonfull\",\n    \"cascade_mass_gap\",\n    \"cascade_cross\",\n    \"Mat2.mul\",\n    \"Mat2.add\",\n    \"Mat2.transpose\",\n    \"Mat2.det\",\n    \"Mat2.trace\",\n    \"Mat2.quad\",\n    \"majorana_clifford\",\n    \"majorana_scaled_braid\",\n    \"busch_roundtrip\",\n    \"busch_finite_probes_not_psd\",\n    \"choi_eigenvalue_interval\",\n    \"choi_trace\",\n    \"Proxy\",\n    \"proxyFor\",\n    \"proxyAdmits\",\n    \"proxy_separation\",\n    \"proxy_three_rays_incomplete\",\n    \"maps_completed_square\",\n    \"maps_polynomial_bound\",\n    \"maps_virial\",\n    \"tensor_no_dump_action\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/PromptBoundaries.lean at sha256 6a92b7ccf79730dfbba8fd8f8cc7b02cc47345c45afb945d865caed084a034e8.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/PromptBoundaries.lean\",\n      \"sha256\": \"6a92b7ccf79730dfbba8fd8f8cc7b02cc47345c45afb945d865caed084a034e8\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/PromptBoundaries.lean",
+          "sha256": "6a92b7ccf79730dfbba8fd8f8cc7b02cc47345c45afb945d865caed084a034e8",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:PromptBoundaries",
+        "symbols": [
+          "relativeMinimum",
+          "registry_scope",
+          "registry_conjunction",
+          "uniqueness_odd_cycle",
+          "spectator_recovery",
+          "cochain_telescope",
+          "cochain_gauge_pairing",
+          "survivalGate",
+          "survival_is_conditional",
+          "survival_missing_seal",
+          "relative_orthogonal",
+          "relative_off_bound",
+          "threshold_queue",
+          "threshold_gate",
+          "syndrome_distance",
+          "weight3",
+          "syndrome_repetition3",
+          "syndrome_silent_logical",
+          "packet_fields_are_not_validation",
+          "packet_zero_missing",
+          "q8mul",
+          "q8inv",
+          "q8_associative",
+          "q8_identity_inverse",
+          "q8_pure_gauge",
+          "q8_commutator",
+          "parity_no_global",
+          "mpParity",
+          "mpSelected",
+          "droppedWitness",
+          "parity_every_drop",
+          "born_pair_normalization",
+          "born_norm_rotation",
+          "born_quartic_divergence",
+          "synthesis_hom",
+          "synthesis_nonfaithful",
+          "synthesis_nonfull",
+          "cascade_mass_gap",
+          "cascade_cross",
+          "Mat2.mul",
+          "Mat2.add",
+          "Mat2.transpose",
+          "Mat2.det",
+          "Mat2.trace",
+          "Mat2.quad",
+          "majorana_clifford",
+          "majorana_scaled_braid",
+          "busch_roundtrip",
+          "busch_finite_probes_not_psd",
+          "choi_eigenvalue_interval",
+          "choi_trace",
+          "Proxy",
+          "proxyFor",
+          "proxyAdmits",
+          "proxy_separation",
+          "proxy_three_rays_incomplete",
+          "maps_completed_square",
+          "maps_polynomial_bound",
+          "maps_virial",
+          "tensor_no_dump_action"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/PromptBoundaries.lean at sha256 6a92b7ccf79730dfbba8fd8f8cc7b02cc47345c45afb945d865caed084a034e8.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/PromptBoundaries.lean",
+            "sha256": "6a92b7ccf79730dfbba8fd8f8cc7b02cc47345c45afb945d865caed084a034e8"
+          }
+        ]
+      },
+      "sha256": "702f661354d1dd571771b7ba42990f2c192295b5c41d819a244132c875f760a2"
     }
   ],
-  "current_contract": "4c6a09beaa032500e755bfa3fb94eb38f2f70c776a0ee66f8b2ee0253c8b5b4d",
-  "current_scoring": "77ae9e0f4ddc0cc1aeccce47aa83cd8921f8281d32e50d8d6c1e6e9c17920a7c",
+  "current_contract": "702f661354d1dd571771b7ba42990f2c192295b5c41d819a244132c875f760a2",
+  "current_scoring": "78b5155ce239352a334e40e6a05920193b8711312cced82dc87ffe90a662b143",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -478,6 +572,57 @@
       "original_paths": [
         "lean4/Tfqm/PromptBoundaries.lean"
       ]
+    },
+    {
+      "bytes": 1153,
+      "original_paths": [
+        "fm/lean/Tfqm/PromptBoundaries.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/PromptBoundaries.lean\",\n    \"sha256\": \"6a92b7ccf79730dfbba8fd8f8cc7b02cc47345c45afb945d865caed084a034e8\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 310,\n    \"size_bytes\": 13872,\n    \"theorem_count\": 47,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 64\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/PromptBoundaries.lean\",\n      \"sha256\": \"6a92b7ccf79730dfbba8fd8f8cc7b02cc47345c45afb945d865caed084a034e8\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/PromptBoundaries.lean",
+          "sha256": "6a92b7ccf79730dfbba8fd8f8cc7b02cc47345c45afb945d865caed084a034e8",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 310,
+          "size_bytes": 13872,
+          "theorem_count": 47,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 64
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/PromptBoundaries.lean",
+            "sha256": "6a92b7ccf79730dfbba8fd8f8cc7b02cc47345c45afb945d865caed084a034e8"
+          }
+        ]
+      },
+      "sha256": "78b5155ce239352a334e40e6a05920193b8711312cced82dc87ffe90a662b143"
     }
   ]
 }

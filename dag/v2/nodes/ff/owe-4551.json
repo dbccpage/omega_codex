@@ -3,7 +3,7 @@
     {
       "content_sha256": "c19b44ebc34e99eae57a5fdaa5172a29dff1cf9466928ed14ac89f8adadf3dfb",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean",
+      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24551. Recovered claim (low value): Attributed graph morphisms form a category (comp_identity, identity_comp, comp_assoc) and injective morphisms are left-cancellable. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), comp_assoc, injective_left_cancel. A check exists (woland/ConcreteHintDPO.lean:comp_assoc) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "5b09ad96b71ed8533d021c667bb62f05d5fe474d10b8214810da0a8df79c008b",
+  "statement": "Discharged by DER-24551. Recovered claim (low value): Attributed graph morphisms form a category (comp_identity, identity_comp, comp_assoc) and injective morphisms are left-cancellable. Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), comp_assoc, injective_left_cancel. A check exists (woland/ConcreteHintDPO.lean:comp_assoc) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b9bfedad91387e47b5f2fc189c8eb76c6e7babe36335e11fea0c8d505cd3a8bf",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

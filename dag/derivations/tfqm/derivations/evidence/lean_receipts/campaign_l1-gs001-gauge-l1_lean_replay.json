@@ -4,7 +4,7 @@
   "checked_at": "2026-10-26",
   "source_base": "f49b3c3b96fa82ebb0adf905d8aa9ca1a0fdbc99",
   "result": "Narrowed to two integer coordinates. Signed permutations leave |x|+|y| unchanged, the aggregate is edge-additive and absolutely homogeneous, the eight images of (1, 2) are distinct, equal weights are exactly the swap-invariant ones, weights 1 and 2 separate the axes by 1 and 2, and squared length 25 splits into aggregates 7 and 5. The 2026-10-26 lake build of L1SignedPermutationGauge exited 0. Printed axioms are only propext and Quot.sound. The node stays OPEN.",
-  "proof_boundary": "This receipt records that lean4/L1SignedPermutationGauge.lean type-checks and which axioms its print-axioms lines report. The recorded facts are the two-coordinate signed-permutation shadow. A faithful edge-additive maximal bounded-linear symmetry on a general gauge presentation is not derived. The node stays OPEN.",
+  "proof_boundary": "This receipt records that fm/lean/Math/Analysis/L1SignedPermutationGauge.lean type-checks and which axioms its print-axioms lines report. The recorded facts are the two-coordinate signed-permutation shadow. A faithful edge-additive maximal bounded-linear symmetry on a general gauge presentation is not derived. The node stays OPEN.",
   "lean_replay": {
     "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
     "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
@@ -23,7 +23,7 @@
       {
         "module": "L1SignedPermutationGauge",
         "dag_node": "L1-GS001-GAUGE-L1",
-        "source": "lean4/L1SignedPermutationGauge.lean",
+        "source": "fm/lean/Math/Analysis/L1SignedPermutationGauge.lean",
         "sha256": "e4a66a1f3bbbeab211980d213bcfb68daf75ed2a9927e690730c4bb448a2ba65",
         "sha256_after_build": "e4a66a1f3bbbeab211980d213bcfb68daf75ed2a9927e690730c4bb448a2ba65",
         "source_unchanged_during_build": true,

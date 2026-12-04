@@ -25,8 +25,8 @@ Set S=sum_j delta(E_j1)E_1j. Leibniz on E_ab E_j1 shows [S,E_ab]=delta(E_ab). Ad
 
 [Combined source and derivation](dynamics_hamilton_noether.md#algebraic-hamiltonian).
 Finite-shadow multi-tier witnesses (continuum regularity and topology remain supplied):
-- Lean 4: `lean4/FiniteQM.lean::FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge`
-- Lean 4: `lean4/FiniteQM.lean::FiniteQM.weyl_heisenberg_finite_trace_obstruction`
+- Lean 4: `fm/lean/FiniteQM.lean::FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge`
+- Lean 4: `fm/lean/FiniteQM.lean::FiniteQM.weyl_heisenberg_finite_trace_obstruction`
 - Rust: `code/rust/src/qm/campaigns/heisenberg_unique.rs::check_schroedinger_representation_law`
 - Rust: `code/rust/src/qm/dag_witnesses.rs::verify_tranche3_emergence_dynamics_heisenberg_and_qec_witness`
 - Python: `code/rust/src/finite_probability/dynamics_exact.rs::evaluate`

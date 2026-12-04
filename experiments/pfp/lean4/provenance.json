@@ -70,9 +70,9 @@
   ],
   "files": [
     {
-      "path": "lean4/PrimitiveDifference.lean",
+      "path": "fm/lean/PrimitiveDifference.lean",
       "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
-      "source_path": "lean4/PrimitiveDifference.lean",
+      "source_path": "fm/lean/PrimitiveDifference.lean",
       "byte_identical_to_source": true,
       "role": "import of ShadowBoundary",
       "score_token": "L3D",
@@ -84,7 +84,7 @@
         "G5": "C"
       },
       "pfp_binding": "code/rust/core_homotopy_type_theory/src/primitive_difference.rs",
-      "pfp_binding_evidence": "Line 14 names `lean4/PrimitiveDifference.lean` as the crate's Lean anchor, and code/rust/governance/contracts/contract_canonical_definitions/rust/primitive_difference.yaml line 31 names the same file. That YAML (line 33) still describes the source build (lib MssnSnTower, Lean v4.34.0); here the lib is SymbolGameKernel on v4.35.0. The module also holds localGreenGlobalRed_* theorems; it is copied as the import of ShadowBoundary, not as an LGGR home.",
+      "pfp_binding_evidence": "Line 14 names `fm/lean/PrimitiveDifference.lean` as the crate's Lean anchor, and code/rust/governance/contracts/contract_canonical_definitions/rust/primitive_difference.yaml line 31 names the same file. That YAML (line 33) still describes the source build (lib MssnSnTower, Lean v4.34.0); here the lib is SymbolGameKernel on v4.35.0. The module also holds localGreenGlobalRed_* theorems; it is copied as the import of ShadowBoundary, not as an LGGR home.",
       "source_status": "kept in the_symbol_game as a working copy: MssnSnTower root; imported by ShadowBoundary; theorem names bound by the TSG Rust contract PD-L0..PD-L3"
     },
     {

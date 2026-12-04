@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/SimplicialAreaLawPageCurve.lean",
+  "artifact": "fm/lean/Math/Tfqm/SimplicialAreaLawPageCurve.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/SimplicialAreaLawPageCurve.lean",
+      "path": "fm/lean/Math/Tfqm/SimplicialAreaLawPageCurve.lean",
       "sha256": "a19393204af3d6e411cfd09d30a84e9bde7d63bd4d171cbdac07100f8da567ec",
       "language": "Lean 4"
     },
@@ -35,7 +35,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/SimplicialAreaLawPageCurve.lean at sha256 a19393204af3d6e411cfd09d30a84e9bde7d63bd4d171cbdac07100f8da567ec.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/SimplicialAreaLawPageCurve.lean at sha256 a19393204af3d6e411cfd09d30a84e9bde7d63bd4d171cbdac07100f8da567ec.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -44,7 +44,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/SimplicialAreaLawPageCurve.lean",
+        "path": "fm/lean/Math/Tfqm/SimplicialAreaLawPageCurve.lean",
         "sha256": "a19393204af3d6e411cfd09d30a84e9bde7d63bd4d171cbdac07100f8da567ec"
       }
     ]
@@ -241,10 +241,65 @@
       "original_paths": [
         "lean4/Tfqm/SimplicialAreaLawPageCurve.lean"
       ]
+    },
+    {
+      "bytes": 1734,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/SimplicialAreaLawPageCurve.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/SimplicialAreaLawPageCurve.lean\",\n    \"sha256\": \"a19393204af3d6e411cfd09d30a84e9bde7d63bd4d171cbdac07100f8da567ec\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:SimplicialAreaLawPageCurve\",\n  \"symbols\": [\n    \"boundary_area\",\n    \"boundary_area_even\",\n    \"gluing_reduces_boundary\",\n    \"bulk_microstates\",\n    \"boundary_microstates\",\n    \"interior_matching_projection\",\n    \"holographic_bulk_invariance\",\n    \"schmidt_rank_bound\",\n    \"schmidt_rank_subsystem_symmetry\",\n    \"schmidt_rank_ceiling_min\",\n    \"page_entropy_4x\",\n    \"page_curve_subsystem_symmetry\",\n    \"page_curve_initial_zero\",\n    \"page_curve_terminal_unitarity\",\n    \"early_phase_bound\",\n    \"late_phase_bound\",\n    \"page_peak_achieved\",\n    \"page_entropy_le_half_total\",\n    \"cayley_retardation_monotonic\",\n    \"cayley_slowdown_at_positive_defect\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/SimplicialAreaLawPageCurve.lean at sha256 a19393204af3d6e411cfd09d30a84e9bde7d63bd4d171cbdac07100f8da567ec.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/SimplicialAreaLawPageCurve.lean\",\n      \"sha256\": \"a19393204af3d6e411cfd09d30a84e9bde7d63bd4d171cbdac07100f8da567ec\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/SimplicialAreaLawPageCurve.lean",
+          "sha256": "a19393204af3d6e411cfd09d30a84e9bde7d63bd4d171cbdac07100f8da567ec",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:SimplicialAreaLawPageCurve",
+        "symbols": [
+          "boundary_area",
+          "boundary_area_even",
+          "gluing_reduces_boundary",
+          "bulk_microstates",
+          "boundary_microstates",
+          "interior_matching_projection",
+          "holographic_bulk_invariance",
+          "schmidt_rank_bound",
+          "schmidt_rank_subsystem_symmetry",
+          "schmidt_rank_ceiling_min",
+          "page_entropy_4x",
+          "page_curve_subsystem_symmetry",
+          "page_curve_initial_zero",
+          "page_curve_terminal_unitarity",
+          "early_phase_bound",
+          "late_phase_bound",
+          "page_peak_achieved",
+          "page_entropy_le_half_total",
+          "cayley_retardation_monotonic",
+          "cayley_slowdown_at_positive_defect",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/SimplicialAreaLawPageCurve.lean at sha256 a19393204af3d6e411cfd09d30a84e9bde7d63bd4d171cbdac07100f8da567ec.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/SimplicialAreaLawPageCurve.lean",
+            "sha256": "a19393204af3d6e411cfd09d30a84e9bde7d63bd4d171cbdac07100f8da567ec"
+          }
+        ]
+      },
+      "sha256": "e8380d0391f9b834837f9698e291f789190a05f715e7fd4ea89d4a094187e12f"
     }
   ],
-  "current_contract": "78b1ced589dfb229637c04962ffbf5e066dcacdb9b3219d02cf1ee2c4756a14a",
-  "current_scoring": "372a6177f55e85c1308058a959eb060468a34e387e47e29ce816581ea7b1bfab",
+  "current_contract": "e8380d0391f9b834837f9698e291f789190a05f715e7fd4ea89d4a094187e12f",
+  "current_scoring": "0ddb042c3b842fe3949786d530d24f494598112dc97e928028d30f04ce96e54a",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -460,6 +515,57 @@
       "original_paths": [
         "lean4/Tfqm/SimplicialAreaLawPageCurve.lean"
       ]
+    },
+    {
+      "bytes": 1182,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/SimplicialAreaLawPageCurve.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/SimplicialAreaLawPageCurve.lean\",\n    \"sha256\": \"a19393204af3d6e411cfd09d30a84e9bde7d63bd4d171cbdac07100f8da567ec\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 165,\n    \"size_bytes\": 5596,\n    \"theorem_count\": 15,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 21\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/SimplicialAreaLawPageCurve.lean\",\n      \"sha256\": \"a19393204af3d6e411cfd09d30a84e9bde7d63bd4d171cbdac07100f8da567ec\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/SimplicialAreaLawPageCurve.lean",
+          "sha256": "a19393204af3d6e411cfd09d30a84e9bde7d63bd4d171cbdac07100f8da567ec",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 165,
+          "size_bytes": 5596,
+          "theorem_count": 15,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 21
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/SimplicialAreaLawPageCurve.lean",
+            "sha256": "a19393204af3d6e411cfd09d30a84e9bde7d63bd4d171cbdac07100f8da567ec"
+          }
+        ]
+      },
+      "sha256": "0ddb042c3b842fe3949786d530d24f494598112dc97e928028d30f04ce96e54a"
     }
   ]
 }

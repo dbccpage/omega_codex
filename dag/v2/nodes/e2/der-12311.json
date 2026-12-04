@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/GaussianQuadraticSelector.lean",
+      "file": "fm/lean/Math/WitnessedDifference/GaussianQuadraticSelector.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.GaussianQuadraticSelector",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_gaussian_quadratic_selector_verification.json",
@@ -68,8 +68,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/GaussianQuadraticSelector.lean, establishes that under the four-sector cyclic discrete Fourier mixer c4Mix on Z[i]^4, separable anchored nonnegative nontrivial weight-keeping holds iff c = 4 and all four sector readouts equal A (m^2 + n^2) with A > 0 (cyclic_c4_forces_isotropic), because c4Mix embeds the quarter turn i inside its odd frequency rows.",
-  "statement_sha256": "70072b2a62976b0f362e439cecf1b0d53d4f01f1814b3398894d8fc7635a2f6e",
+  "statement": "In fm/lean/Math/WitnessedDifference/GaussianQuadraticSelector.lean, establishes that under the four-sector cyclic discrete Fourier mixer c4Mix on Z[i]^4, separable anchored nonnegative nontrivial weight-keeping holds iff c = 4 and all four sector readouts equal A (m^2 + n^2) with A > 0 (cyclic_c4_forces_isotropic), because c4Mix embeds the quarter turn i inside its odd frequency rows.",
+  "statement_sha256": "305decf9c1e2e9fa0db2be10dd097c7bcdfa34eb538d6ab81a55a9323f106952",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

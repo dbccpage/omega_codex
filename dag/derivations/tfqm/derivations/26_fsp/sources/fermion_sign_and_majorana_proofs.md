@@ -58,9 +58,9 @@ switching invariant. The normal form depends on the labelled graph and the chose
 not a canonical form under graph isomorphism or under many-body basis changes, and nothing here
 bears on sampling cost.
 
-Lean: `lean4/SwitchingNormalForm.lean::normal_sound`, `lean4/SwitchingNormalForm.lean::same_class_iff`,
-`lean4/SwitchingNormalForm.lean::numChord_identity`, `lean4/SwitchingNormalForm.lean::normalForms_length`,
-`lean4/SwitchingNormalForm.lean::normalForms_nodup`, `lean4/SwitchingNormalForm.lean::mem_normalForms_iff`.
+Lean: `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::normal_sound`, `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::same_class_iff`,
+`fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::numChord_identity`, `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::normalForms_length`,
+`fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::normalForms_nodup`, `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::mem_normalForms_iff`.
 The development is in core Lean 4 without `Classical.choice`. The forest is given as a witness with
 a depth function. `normalForms` lists the $2^{\text{chords}}$ normal forms without duplicates.
 
@@ -81,9 +81,9 @@ This is the sign identity alone. Using it to drop meron sectors from a partition
 requires every configuration in a flip orbit to have the same weight magnitude, and requires
 observables to be orbit compatible. Those are separate hypotheses on the model.
 
-Lean: `lean4/MeronCharacter.lean::meron_orbit_cancels`,
-`lean4/MeronCharacter.lean::zero_meron_orbit_positive` and
-`lean4/MeronCharacter.lean::compression_preserves_partition`, by induction on the
+Lean: `fm/lean/Math/FermionSign/MeronCharacter.lean::meron_orbit_cancels`,
+`fm/lean/Math/FermionSign/MeronCharacter.lean::zero_meron_orbit_positive` and
+`fm/lean/Math/FermionSign/MeronCharacter.lean::compression_preserves_partition`, by induction on the
 flag list with the orbit built by doubling, which is the same factorization.
 
 ### 1.3 Sign-reversing involutions
@@ -140,13 +140,13 @@ Because links are functions of ordered vertex pairs, for $L\le2$ the two paralle
 neighbours coincide. Nothing is claimed about a fermion sign, a continuum limit, reflection
 positivity, a transfer matrix or a non-abelian action.
 
-Lean: `lean4/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.fsp_u1_wilson_action`
+Lean: `fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.fsp_u1_wilson_action`
 states (i) and the first part of (ii) for any vertex type and finite path family;
-`lean4/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.loopHolonomy_gaugeAct`,
-`lean4/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_eq_zero_iff`,
-`lean4/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_nonneg_needs_beta`,
-`lean4/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.hypercubicWilson_gauge_invariant`,
-`lean4/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.hypercubicWilson_nonneg`.
+`fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.loopHolonomy_gaugeAct`,
+`fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_eq_zero_iff`,
+`fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_nonneg_needs_beta`,
+`fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.hypercubicWilson_gauge_invariant`,
+`fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.hypercubicWilson_nonneg`.
 
 ### 1.5 Flat-connection counts under the 4D Pachner moves
 
@@ -184,15 +184,15 @@ and $|G|$. The raw counts agree only when $G$ is trivial, which is why the norma
 needed. Summing over a finite family of exterior configurations, with the same number of outside
 vertices on both sides, preserves the equality term by term.
 
-Lean: `lean4/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_one_five`,
-`lean4/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_two_four`,
-`lean4/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_three_three`,
-`lean4/FiniteGroupPachner.lean::FiniteGroupPachner.nonflat_boundary_has_no_extension`,
-`lean4/FiniteGroupPachner.lean::FiniteGroupPachner.oneFillingEquiv`,
-`lean4/FiniteGroupPachner.lean::FiniteGroupPachner.unnormalized_one_five_iff`,
-`lean4/FiniteGroupPachner.lean::FiniteGroupPachner.glued_one_five`,
-`lean4/FiniteGroupPachner.lean::FiniteGroupPachner.glued_two_four`,
-`lean4/FiniteGroupPachner.lean::FiniteGroupPachner.glued_three_three`.
+Lean: `fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_one_five`,
+`fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_two_four`,
+`fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.pachner_three_three`,
+`fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.nonflat_boundary_has_no_extension`,
+`fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.oneFillingEquiv`,
+`fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.unnormalized_one_five_iff`,
+`fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.glued_one_five`,
+`fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.glued_two_four`,
+`fm/lean/Math/Algebra/FiniteGroupPachner.lean::FiniteGroupPachner.glued_three_three`.
 Lean checks the three canonical local complexes directly, by constructing the fillings and counting
 them. It does not contain the general ball argument above, a gluing or PL-homeomorphism library, or
 twisted (Dijkgraaf–Witten, Crane–Yetter) weights.

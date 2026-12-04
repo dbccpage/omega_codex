@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
+  "source": "fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
   "source_sha256": "a588104dfe49d05744cb3c1bdca09b7d434b09ff4202fd1224b289c0c34adfa5",
   "direct_imports": {},
   "import_closure": {},

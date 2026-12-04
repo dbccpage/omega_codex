@@ -33,13 +33,13 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Formalization
-- [`lean4/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_monomial_intensity_descent`](../../../lean4/FiniteHilbertBoundary.lean)
-- [`lean4/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_two_nonzero_cross_term_obstruction`](../../../lean4/FiniteHilbertBoundary.lean)
-- [`lean4/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.dim3_projective_readout_non_descent`](../../../lean4/FiniteHilbertBoundary.lean)
-- [`lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_add`](../../../lean4/GaussianMatrixRecoveryLift.lean)
-- [`lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_mul`](../../../lean4/GaussianMatrixRecoveryLift.lean)
-- [`lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_conj`](../../../lean4/GaussianMatrixRecoveryLift.lean)
-- [`lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_normSq`](../../../lean4/GaussianMatrixRecoveryLift.lean)
+- [`fm/lean/Studies/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_monomial_intensity_descent`](../../../lean4/FiniteHilbertBoundary.lean)
+- [`fm/lean/Studies/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_two_nonzero_cross_term_obstruction`](../../../lean4/FiniteHilbertBoundary.lean)
+- [`fm/lean/Studies/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.dim3_projective_readout_non_descent`](../../../lean4/FiniteHilbertBoundary.lean)
+- [`fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_add`](../../../lean4/GaussianMatrixRecoveryLift.lean)
+- [`fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_mul`](../../../lean4/GaussianMatrixRecoveryLift.lean)
+- [`fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_conj`](../../../lean4/GaussianMatrixRecoveryLift.lean)
+- [`fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_normSq`](../../../lean4/GaussianMatrixRecoveryLift.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `absent: no local rust twin located for external:sha256:a2c0d7450948662c89ffb80f0ebcfa02f1f013179a207d3d24db3421e81e84c6`

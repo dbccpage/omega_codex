@@ -61,9 +61,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/FiniteQM.lean`
+### Lean: `fm/lean/FiniteQM.lean`
 
-- file: [lean4/FiniteQM.lean](../../../../../../lean4/FiniteQM.lean)
+- file: [fm/lean/FiniteQM.lean](../../../../../../lean4/FiniteQM.lean)
 - sha256 (`bytes`): `597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726`
 - cited in: node.lean, record TFQ-1017
 - replay: `verified`

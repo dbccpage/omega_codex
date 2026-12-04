@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `9b952bc6-6197-5302-8cca-d31ffe4dcace`  
 > **Parent Derivation(s)**: TFQ-0617  
-> **Lean 4 Correspondence**: `WitnessedDifference.ProjectiveFrameRigidity` (`lean4/WitnessedDifference/ProjectiveFrameRigidity.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.ProjectiveFrameRigidity` (`fm/lean/Math/WitnessedDifference/ProjectiveFrameRigidity.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/quantum_supplements/frame_rigidity.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ProjectiveFrameRigidity`
-- **Source File**: `lean4/WitnessedDifference/ProjectiveFrameRigidity.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ProjectiveFrameRigidity.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.ProjectiveFrameRigidity.frame_scalars_equal`

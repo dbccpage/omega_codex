@@ -1,6 +1,6 @@
 """Majorana basis blades and the single-fermion-mode CAR identity.
 
-Origin: lean4/FiniteQM.lean theorem car_clifford_nilpotency_and_occupation_projector.
+Origin: fm/lean/FiniteQM.lean theorem car_clifford_nilpotency_and_occupation_projector.
 The annihilation matrix is [[0, 1], [0, 0]] and its transpose is creation.
 Claim: urn:omega:fqm:majorana:car-nilpotency-witness:v1
 AuthorityEffect: None

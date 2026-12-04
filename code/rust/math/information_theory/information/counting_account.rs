@@ -3,7 +3,7 @@
 //! and the order-8 symmetry obstruction.
 //!
 //! Lean modules mirrored:
-//! * `OmegaCodex.Core` (`lean4/OmegaCodex/Core.lean`, DER-83): `iabs`, `vadd`, `vsub`,
+//! * `OmegaCodex.Core` (`fm/lean/OmegaCodex/Core.lean`, DER-83): `iabs`, `vadd`, `vsub`,
 //!   `vsmul`, `weightedCount`, `counting_cost_forced`, `sector_bound`,
 //!   `pairingOn_le_costOn`, `countCost`, `pairing`, `ProbeBound`, `chsh`, `prob4`,
 //!   `pairing_le_countCost`, `pr_correlators`, `pr_account_reaches_four`,

@@ -170,7 +170,7 @@ fn missing_artifact_files_fail_closed() {
 #[test]
 fn wrong_existing_lean_file_fails_closed() {
     refused(
-        |d| artifacts(d, "DER-01").set("lean_file", J::s("lean4/InternalMetatheory.lean")),
+        |d| artifacts(d, "DER-01").set("lean_file", J::s("fm/lean/Studies/InternalMetatheory.lean")),
         "Lean source/receipt binding mismatch",
     );
 }
@@ -363,7 +363,7 @@ fn interval_registration_binds_transitive_imports() {
     let data = canonical();
     let src = Source::repo();
     let receipt_path = "dag/derivations/09_information/f2_interval_registration/evidence/lean.json";
-    let transitive = "lean4/WitnessedDifference/ConstructiveOrderedField.lean";
+    let transitive = "fm/lean/ConstructiveOrderedField.lean";
     assert!(validate_dag_data(&data, &src, Options::default()).unwrap().valid);
     let mut receipt = J::parse(&src.read_text(receipt_path).unwrap()).unwrap();
     if let Some(J::Obj(entries)) = receipt.get_mut("import_closure") {
@@ -391,7 +391,7 @@ fn agent4_grade_one_rows_link_to_their_registered_proofs() {
     let source = Source::repo();
     let folder = "dag/derivations/integration/grade_one_agent_4";
     let table = source.read_text(&format!("{folder}/results.tsv")).unwrap();
-    let matches = source.read_text("lean4/DerivationSources/Integration/GradeOneAgent4/Matches.lean").unwrap();
+    let matches = source.read_text("fm/lean/ProofChecks/DerivationSources/Integration/GradeOneAgent4/Matches.lean").unwrap();
     let data = canonical();
     let nodes: BTreeMap<_, _> = data.g("nodes").items().iter()
         .map(|n| (n.g("id").as_str().unwrap(), n)).collect();

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/DisjointMatrix.lean",
+      "file": "fm/lean/Math/WitnessedDifference/DisjointMatrix.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.DisjointMatrix",
       "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/DisjointMatrix.json",

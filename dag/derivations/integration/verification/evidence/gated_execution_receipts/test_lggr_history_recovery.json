@@ -33,8 +33,8 @@
   "bound_sha256": {
     "code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs": "84d655554b20686a1cc0555849bc80bfc5b0e0020fc3cc2323efd33af5fe7201",
     "dag/derivations/08_succession/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json": "5aead55f5c97f5d53af149bc0c7158ad95665f3a063d175be0da0bc00b3f9d1e",
-    "lean4/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
-    "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c"
+    "fm/lean/Math/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
+    "fm/lean/Math/WitnessedDifference/PrefixEndpointAdmissibility.lean": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

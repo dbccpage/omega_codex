@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/MomentPositivityObligation.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/MomentPositivityObligation.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/MomentPositivityObligation.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/MomentPositivityObligation.lean",
       "sha256": "2e30aeed4fb8b3bf7b2ac1a7d033d7ddca6d3f038918499779b27757420c1632",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "dotRatVec_self_nonneg"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/MomentPositivityObligation.lean at sha256 2e30aeed4fb8b3bf7b2ac1a7d033d7ddca6d3f038918499779b27757420c1632.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/MomentPositivityObligation.lean at sha256 2e30aeed4fb8b3bf7b2ac1a7d033d7ddca6d3f038918499779b27757420c1632.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,7 +83,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/MomentPositivityObligation.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/MomentPositivityObligation.lean",
         "sha256": "2e30aeed4fb8b3bf7b2ac1a7d033d7ddca6d3f038918499779b27757420c1632"
       }
     ]
@@ -362,10 +362,104 @@
       "original_paths": [
         "lean4/Tfqm/MomentPositivityObligation.lean"
       ]
+    },
+    {
+      "bytes": 2755,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/MomentPositivityObligation.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/MomentPositivityObligation.lean\",\n    \"sha256\": \"2e30aeed4fb8b3bf7b2ac1a7d033d7ddca6d3f038918499779b27757420c1632\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:MomentPositivityObligation\",\n  \"symbols\": [\n    \"ExactRat\",\n    \"zero\",\n    \"one\",\n    \"nonneg\",\n    \"lt_zero\",\n    \"mul\",\n    \"add\",\n    \"nonneg_not_lt_zero\",\n    \"mul_nonneg\",\n    \"mul_self_nonneg\",\n    \"add_nonneg\",\n    \"simplifyZero\",\n    \"simplifyZero_zero\",\n    \"simplifyZero_nonneg\",\n    \"sumExactRat\",\n    \"sumExactRat_nonneg\",\n    \"sumExactRat_num_zero\",\n    \"ProjectorGen\",\n    \"Word\",\n    \"Word.deg\",\n    \"Word.concat\",\n    \"Word.inv\",\n    \"ProjectorParameters\",\n    \"PseudoExpectation\",\n    \"TruncatedTestSpace\",\n    \"momentMatrixEntry\",\n    \"ExactRat.toRat\",\n    \"rationalMomentMatrix\",\n    \"MomentPrincipalEmbedding\",\n    \"rationalMomentMatrix_principal_submatrix\",\n    \"rationalMomentMatrix_rank_mono\",\n    \"CompleteWordTestSpace\",\n    \"completeWordTestSpace_pos\",\n    \"rationalMomentMatrix_empty_diagonal\",\n    \"FlatMomentRankCondition\",\n    \"momentQuadForm\",\n    \"MomentPositivityOnSpace\",\n    \"FactoredDualWitness\",\n    \"dualWitnessTraceInner\",\n    \"dual_witness_trace_nonneg_of_moment_positivity\",\n    \"certified_candidate_refutation\",\n    \"PhysicalProjectorRealization\",\n    \"actWord\",\n    \"stateVectorFromWord\",\n    \"physicalTestVector\",\n    \"RealizesPseudoExpectation\",\n    \"physical_realization_is_moment_positive\",\n    \"no_physical_realization_of_refuted_candidate\",\n    \"UniversalPhysicalProjectorExclusion\",\n    \"zeroActionInterfaceModel\",\n    \"projector_interface_nonempty\",\n    \"not_universal_interface_exclusion\",\n    \"ArchimedeanPositivstellensatzCertificate\",\n    \"RankLoopClosure\",\n    \"FlatExtensionRankGap\",\n    \"flat_extension_obstructed_of_rank_gap\",\n    \"no_rank_loop_closure_of_rank_gap\",\n    \"RatVec\",\n    \"dotRatVec\",\n    \"dotRatVec_self_nonneg\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/MomentPositivityObligation.lean at sha256 2e30aeed4fb8b3bf7b2ac1a7d033d7ddca6d3f038918499779b27757420c1632.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/MomentPositivityObligation.lean\",\n      \"sha256\": \"2e30aeed4fb8b3bf7b2ac1a7d033d7ddca6d3f038918499779b27757420c1632\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/MomentPositivityObligation.lean",
+          "sha256": "2e30aeed4fb8b3bf7b2ac1a7d033d7ddca6d3f038918499779b27757420c1632",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:MomentPositivityObligation",
+        "symbols": [
+          "ExactRat",
+          "zero",
+          "one",
+          "nonneg",
+          "lt_zero",
+          "mul",
+          "add",
+          "nonneg_not_lt_zero",
+          "mul_nonneg",
+          "mul_self_nonneg",
+          "add_nonneg",
+          "simplifyZero",
+          "simplifyZero_zero",
+          "simplifyZero_nonneg",
+          "sumExactRat",
+          "sumExactRat_nonneg",
+          "sumExactRat_num_zero",
+          "ProjectorGen",
+          "Word",
+          "Word.deg",
+          "Word.concat",
+          "Word.inv",
+          "ProjectorParameters",
+          "PseudoExpectation",
+          "TruncatedTestSpace",
+          "momentMatrixEntry",
+          "ExactRat.toRat",
+          "rationalMomentMatrix",
+          "MomentPrincipalEmbedding",
+          "rationalMomentMatrix_principal_submatrix",
+          "rationalMomentMatrix_rank_mono",
+          "CompleteWordTestSpace",
+          "completeWordTestSpace_pos",
+          "rationalMomentMatrix_empty_diagonal",
+          "FlatMomentRankCondition",
+          "momentQuadForm",
+          "MomentPositivityOnSpace",
+          "FactoredDualWitness",
+          "dualWitnessTraceInner",
+          "dual_witness_trace_nonneg_of_moment_positivity",
+          "certified_candidate_refutation",
+          "PhysicalProjectorRealization",
+          "actWord",
+          "stateVectorFromWord",
+          "physicalTestVector",
+          "RealizesPseudoExpectation",
+          "physical_realization_is_moment_positive",
+          "no_physical_realization_of_refuted_candidate",
+          "UniversalPhysicalProjectorExclusion",
+          "zeroActionInterfaceModel",
+          "projector_interface_nonempty",
+          "not_universal_interface_exclusion",
+          "ArchimedeanPositivstellensatzCertificate",
+          "RankLoopClosure",
+          "FlatExtensionRankGap",
+          "flat_extension_obstructed_of_rank_gap",
+          "no_rank_loop_closure_of_rank_gap",
+          "RatVec",
+          "dotRatVec",
+          "dotRatVec_self_nonneg"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/MomentPositivityObligation.lean at sha256 2e30aeed4fb8b3bf7b2ac1a7d033d7ddca6d3f038918499779b27757420c1632.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/MomentPositivityObligation.lean",
+            "sha256": "2e30aeed4fb8b3bf7b2ac1a7d033d7ddca6d3f038918499779b27757420c1632"
+          }
+        ]
+      },
+      "sha256": "cc8a892336eab66b2b0af2888ce042065f853e48cf4756b186d2941d980f965d"
     }
   ],
-  "current_contract": "e23ea71cc136b0388db77885214cf24ef52aede02cab0a00e714aa68cccc6300",
-  "current_scoring": "26fffb496c9a8a72141e857cf5fc247f0f6e2d41337866b3d07a2f9714e1aa58",
+  "current_contract": "cc8a892336eab66b2b0af2888ce042065f853e48cf4756b186d2941d980f965d",
+  "current_scoring": "46385e262d82b61b89b991a376a0946539bb52e6925350c166af7ba5a231642c",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -581,6 +675,57 @@
       "original_paths": [
         "lean4/Tfqm/MomentPositivityObligation.lean"
       ]
+    },
+    {
+      "bytes": 1191,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/MomentPositivityObligation.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/MomentPositivityObligation.lean\",\n    \"sha256\": \"2e30aeed4fb8b3bf7b2ac1a7d033d7ddca6d3f038918499779b27757420c1632\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 826,\n    \"size_bytes\": 38120,\n    \"theorem_count\": 36,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 83\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/MomentPositivityObligation.lean\",\n      \"sha256\": \"2e30aeed4fb8b3bf7b2ac1a7d033d7ddca6d3f038918499779b27757420c1632\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/MomentPositivityObligation.lean",
+          "sha256": "2e30aeed4fb8b3bf7b2ac1a7d033d7ddca6d3f038918499779b27757420c1632",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 826,
+          "size_bytes": 38120,
+          "theorem_count": 36,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 83
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/MomentPositivityObligation.lean",
+            "sha256": "2e30aeed4fb8b3bf7b2ac1a7d033d7ddca6d3f038918499779b27757420c1632"
+          }
+        ]
+      },
+      "sha256": "46385e262d82b61b89b991a376a0946539bb52e6925350c166af7ba5a231642c"
     }
   ]
 }

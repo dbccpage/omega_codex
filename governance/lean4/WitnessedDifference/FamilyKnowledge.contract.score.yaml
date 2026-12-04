@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/FamilyKnowledge.lean",
+  "artifact": "fm/lean/FamilyKnowledge.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/FamilyKnowledge.lean",
+      "path": "fm/lean/FamilyKnowledge.lean",
       "sha256": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FamilyKnowledge.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/FamilyKnowledge.lean",
+        "path": "fm/lean/FamilyKnowledge.lean",
         "sha256": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/FamilyKnowledge.lean (817 lines, 40917 bytes): 60 theorems/lemmas, 21 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/FamilyKnowledge.lean (817 lines, 40917 bytes): 60 theorems/lemmas, 21 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "1c61ad54285fa13c4145157272589a0ab9813a8868f9f85729685f0e1b2b3cd0"
+    },
+    {
+      "bytes": 2477,
+      "original_paths": [
+        "fm/lean/FamilyKnowledge.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/FamilyKnowledge.lean\",\n    \"sha256\": \"b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/FamilyKnowledge.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/FamilyKnowledge.lean\",\n      \"sha256\": \"b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/FamilyKnowledge.lean (817 lines, 40917 bytes): 60 theorems/lemmas, 21 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sig\",\n    \"SigEq\",\n    \"FactorsOn\",\n    \"Knows\",\n    \"Exceeds\",\n    \"sigEq_iff_sig\",\n    \"factors_of_determined\",\n    \"knows_iff_factorsOn\",\n    \"knows_member\",\n    \"knows_mono\",\n    \"knows_comp\",\n    \"same_partition_knows\",\n    \"not_knows_iff_witness\",\n    \"dd\",\n    \"mem_dd\",\n    \"nodup_dd\",\n    \"del\",\n    \"mem_del_of_ne\",\n    \"length_del_of_mem\",\n    \"nodup_length_le\",\n    \"valueCount\",\n    \"information\",\n    \"valueCount_le\",\n    \"valueCount_lt\",\n    \"information_le_carrier\",\n    \"information_le_of_sigEq\",\n    \"information_mono\",\n    \"information_congr_mem\",\n    \"sig_append\",\n    \"information_append_of_knows\",\n    \"information_lt_of_not_knows\",\n    \"knows_iff_information_eq\",\n    \"sigEq_single\",\n    \"exists_separator_of_not_sigEq\",\n    \"not_knows_single_iff\",\n    \"exceeds_iff\",\n    \"exceeds_nil_iff\",\n    \"empty_family_exceeds_constant\",\n    \"exceeds_pair\",\n    \"exceeds_member_count\",\n    \"exceeds_three_data\",\n    \"no_exceeding_on_two_points\",\n    \"no_exceeding_single_member\",\n    \"p1\",\n    \"p2\",\n    \"q3\",\n    \"exceeds_three_two\",\n    \"exceeds_three_two_resolution\",\n    \"exceeds_minimum\",\n    \"swap01\",\n    \"correspondence_matters\",\n    \"knows_rename\",\n    \"knows_rename_needs_inverse\",\n    \"parity\",\n    \"half\",\n    \"sigEq_append_of_known\",\n    \"aggregates_inert_knows\",\n    \"aggregates_inert\",\n    \"unknown_member_adds\",\n    \"essential_iff\",\n    \"duplicate_inert\",\n    \"aggregate_hides_exceeding\",\n    \"consensus_after_loss\",\n    \"information_without_determination\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/FamilyKnowledge.lean",
+          "sha256": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FamilyKnowledge.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/FamilyKnowledge.lean",
+            "sha256": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/FamilyKnowledge.lean (817 lines, 40917 bytes): 60 theorems/lemmas, 21 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sig",
+          "SigEq",
+          "FactorsOn",
+          "Knows",
+          "Exceeds",
+          "sigEq_iff_sig",
+          "factors_of_determined",
+          "knows_iff_factorsOn",
+          "knows_member",
+          "knows_mono",
+          "knows_comp",
+          "same_partition_knows",
+          "not_knows_iff_witness",
+          "dd",
+          "mem_dd",
+          "nodup_dd",
+          "del",
+          "mem_del_of_ne",
+          "length_del_of_mem",
+          "nodup_length_le",
+          "valueCount",
+          "information",
+          "valueCount_le",
+          "valueCount_lt",
+          "information_le_carrier",
+          "information_le_of_sigEq",
+          "information_mono",
+          "information_congr_mem",
+          "sig_append",
+          "information_append_of_knows",
+          "information_lt_of_not_knows",
+          "knows_iff_information_eq",
+          "sigEq_single",
+          "exists_separator_of_not_sigEq",
+          "not_knows_single_iff",
+          "exceeds_iff",
+          "exceeds_nil_iff",
+          "empty_family_exceeds_constant",
+          "exceeds_pair",
+          "exceeds_member_count",
+          "exceeds_three_data",
+          "no_exceeding_on_two_points",
+          "no_exceeding_single_member",
+          "p1",
+          "p2",
+          "q3",
+          "exceeds_three_two",
+          "exceeds_three_two_resolution",
+          "exceeds_minimum",
+          "swap01",
+          "correspondence_matters",
+          "knows_rename",
+          "knows_rename_needs_inverse",
+          "parity",
+          "half",
+          "sigEq_append_of_known",
+          "aggregates_inert_knows",
+          "aggregates_inert",
+          "unknown_member_adds",
+          "essential_iff",
+          "duplicate_inert",
+          "aggregate_hides_exceeding",
+          "consensus_after_loss",
+          "information_without_determination"
+        ]
+      },
+      "sha256": "d295d5b5c5b2ade83fe7e1314d45abf89bb6cbf68e1565c7a5d4de94a53a0dcb"
     }
   ],
-  "current_contract": "1c61ad54285fa13c4145157272589a0ab9813a8868f9f85729685f0e1b2b3cd0",
-  "current_scoring": "fc663e1db1a33cf6b2a51fd26c192f3753eeff78eb89cba05c80ffca7297b0a1",
+  "current_contract": "d295d5b5c5b2ade83fe7e1314d45abf89bb6cbf68e1565c7a5d4de94a53a0dcb",
+  "current_scoring": "42a2f4a5e9ff20d162c01d66d144cabf8f7396ad5752afb89c3f2fec0a6330bc",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "fc663e1db1a33cf6b2a51fd26c192f3753eeff78eb89cba05c80ffca7297b0a1"
+    },
+    {
+      "bytes": 996,
+      "original_paths": [
+        "fm/lean/FamilyKnowledge.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/FamilyKnowledge.lean\",\n    \"sha256\": \"b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/FamilyKnowledge.lean\",\n      \"sha256\": \"b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 21,\n    \"line_count\": 817,\n    \"size_bytes\": 40917,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 60\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/FamilyKnowledge.lean",
+          "sha256": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/FamilyKnowledge.lean",
+            "sha256": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 21,
+          "line_count": 817,
+          "size_bytes": 40917,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 60
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "42a2f4a5e9ff20d162c01d66d144cabf8f7396ad5752afb89c3f2fec0a6330bc"
     }
   ]
 }

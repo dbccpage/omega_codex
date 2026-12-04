@@ -28,7 +28,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `54d26d44-c897-58ab-8645-9c3326bf7ace`  
 > **Parent Derivation(s)**: TFQ-0590  
-> **Lean 4 Correspondence**: `WitnessedDifference.SelfReferenceBridges` (`lean4/WitnessedDifference/SelfReferenceBridges.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.SelfReferenceBridges` (`fm/lean/WitnessedDifference/SelfReferenceBridges.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch14_self_reference.py` (`evaluate_ch14`)  
 
 ---
@@ -59,7 +59,7 @@ Formalize the architectural limit of self-observation without invoking transcend
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.Observer`
-- **Source File**: `lean4/WitnessedDifference/Observer.lean`
+- **Source File**: `fm/lean/WitnessedDifference/Observer.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.presentation_blind_spot`

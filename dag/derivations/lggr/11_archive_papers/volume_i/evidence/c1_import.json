@@ -223,7 +223,7 @@
         "status": "modified"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+        "path": "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean",
         "sha": "8f62a596a877e7e85b9ee10b07fe309913f303e2",
         "status": "added"
       },

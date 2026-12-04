@@ -3,7 +3,7 @@
     {
       "content_sha256": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean",
+      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16430. Recovered claim (medium value): The constant-pass detector is total but admits no adequacy certificate; full eight-clause fidelity does not supply one; finite Bool witness of the separation (constant_pass_detector_not_adequate, eight_clause_fidelity_does_not_certify_constant_detector, finite_bool_fidelity_adequacy_separation) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean (sha256 7aafb24c0876), lines 194-255. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "66b3915b54aa89cbff76e266867323a21b7805c93d43f1dddf1947f77a96d8d6",
+  "statement": "Discharged by DER-16430. Recovered claim (medium value): The constant-pass detector is total but admits no adequacy certificate; full eight-clause fidelity does not supply one; finite Bool witness of the separation (constant_pass_detector_not_adequate, eight_clause_fidelity_does_not_certify_constant_detector, finite_bool_fidelity_adequacy_separation) Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean (sha256 7aafb24c0876), lines 194-255. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "dca2b6ebf0be993ec4fef27c8e0fbc8eec0c885dc1de9c8b935e28d026161112",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

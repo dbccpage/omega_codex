@@ -1,4 +1,4 @@
-//! Statement mutations on `lean4/WitnessedDifference/LorentzSprinklingObstruction.lean`
+//! Statement mutations on `fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean`
 //! (`DER-15030`, `DER-15031`, `DER-15032`, `DER-15033`) that must fail to compile.
 //!
 //! Each mutation drops a required hypothesis or replaces a verified constant with a
@@ -12,7 +12,7 @@
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
 
 const LORENTZ_SPRINKLING_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean",
+    "fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean",
     "LorentzSprinklingObstructionMutant.lean",
 );
 

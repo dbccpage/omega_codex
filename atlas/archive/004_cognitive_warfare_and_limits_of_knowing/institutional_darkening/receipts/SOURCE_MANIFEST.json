@@ -197,91 +197,91 @@
       "bytes": 4605
     },
     {
-      "canonical_path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "canonical_path": "fm/lean/CognitiveWarfare/Papers009to014.lean",
       "snapshot_path": "00_sources/omega_codex_snapshots/lean4/CognitiveWarfare/Papers009to014.lean",
       "git_blob_sha": "162dffb2719dd70fc7135d1d22e6f772d34434a6",
       "snapshot_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
       "bytes": 23329
     },
     {
-      "canonical_path": "lean4/CognitiveWarfare/GuardedQuery.lean",
+      "canonical_path": "fm/lean/CognitiveWarfare/GuardedQuery.lean",
       "snapshot_path": "00_sources/omega_codex_snapshots/lean4/CognitiveWarfare/GuardedQuery.lean",
       "git_blob_sha": "e1fec2ac9e62f50b49054f1c494382edb89df175",
       "snapshot_sha256": "4e60167b20b08206ebd3dba547f9531e3171a8bd2283fadf2cc173f79fb6fb9c",
       "bytes": 13743
     },
     {
-      "canonical_path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
+      "canonical_path": "fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean",
       "snapshot_path": "00_sources/omega_codex_snapshots/lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
       "git_blob_sha": "8e39d181e73c06062e6882597819d2a70f3ccad3",
       "snapshot_sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
       "bytes": 3863
     },
     {
-      "canonical_path": "lean4/CognitiveWarfare/Source/Institution.lean",
+      "canonical_path": "fm/lean/CognitiveWarfare/Source/Institution.lean",
       "snapshot_path": "00_sources/omega_codex_snapshots/lean4/CognitiveWarfare/Source/Institution.lean",
       "git_blob_sha": "0b370cf27ce9b15cf517af8aebbfeed47e066686",
       "snapshot_sha256": "a69a8eb9caa12a5426d9c1c824d352c1d2c5f663d166cb1bd9796c31fe45f291",
       "bytes": 2044
     },
     {
-      "canonical_path": "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean",
+      "canonical_path": "fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean",
       "snapshot_path": "00_sources/omega_codex_snapshots/lean4/CognitiveWarfare/Source/AdaptiveQueries.lean",
       "git_blob_sha": "80ab095df756a5ad1bca778f741028f955e38f25",
       "snapshot_sha256": "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930",
       "bytes": 16220
     },
     {
-      "canonical_path": "lean4/CognitiveWarfare/Source/InquiryBoundary.lean",
+      "canonical_path": "fm/lean/CognitiveWarfare/Source/InquiryBoundary.lean",
       "snapshot_path": "00_sources/omega_codex_snapshots/lean4/CognitiveWarfare/Source/InquiryBoundary.lean",
       "git_blob_sha": "550535a33df3b69451b6f690eee1d33ec390b4ce",
       "snapshot_sha256": "a228781e46e8c528be7bd8dcfead06fea5476fb049c1b51061ed9944e29c624b",
       "bytes": 4394
     },
     {
-      "canonical_path": "lean4/CognitiveWarfare/Source/CheckedArchive.lean",
+      "canonical_path": "fm/lean/Math/CognitiveWarfare/Source/CheckedArchive.lean",
       "snapshot_path": "00_sources/omega_codex_snapshots/lean4/CognitiveWarfare/Source/CheckedArchive.lean",
       "git_blob_sha": "8e57742f4db9afa6acd6db33dcc0051af1db56e6",
       "snapshot_sha256": "cf8805c689efa6a03e279cb78839f415512ddd420779bff1415a9ff8af06deab",
       "bytes": 2798
     },
     {
-      "canonical_path": "lean4/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean",
+      "canonical_path": "fm/lean/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean",
       "snapshot_path": "00_sources/omega_codex_snapshots/lean4/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean",
       "git_blob_sha": "906bcecd559030907e983b8b96449580e3323332",
       "snapshot_sha256": "4e95b3748236571ffabde8347ff38c898d730dc0a536c96b5280a8d89ab6d6e1",
       "bytes": 7635
     },
     {
-      "canonical_path": "lean4/Reasoning/ClaimTerms.lean",
+      "canonical_path": "fm/lean/Reasoning/ClaimTerms.lean",
       "snapshot_path": "00_sources/omega_codex_snapshots/lean4/Reasoning/ClaimTerms.lean",
       "git_blob_sha": "350c7b0119f2991b1e72761ef06db7e4cb0cf911",
       "snapshot_sha256": "1dd0f077557fa4b83ebbf0fee86999f205a03435adc59269f3a7f6cbb9e7cf4f",
       "bytes": 9811
     },
     {
-      "canonical_path": "lean4/Reasoning/ObservationIdentity.lean",
+      "canonical_path": "fm/lean/ObservationIdentity.lean",
       "snapshot_path": "00_sources/omega_codex_snapshots/lean4/Reasoning/ObservationIdentity.lean",
       "git_blob_sha": "8a4c4cd27bd621dc8ec304c5084df3a0ddd493cd",
       "snapshot_sha256": "65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc",
       "bytes": 7228
     },
     {
-      "canonical_path": "lean4/Reasoning/ReportDescent.lean",
+      "canonical_path": "fm/lean/ReportDescent.lean",
       "snapshot_path": "00_sources/omega_codex_snapshots/lean4/Reasoning/ReportDescent.lean",
       "git_blob_sha": "773f8b00a4cd932ee553417813e27f6931365e7e",
       "snapshot_sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
       "bytes": 9628
     },
     {
-      "canonical_path": "lean4/Reasoning/ReportClosure.lean",
+      "canonical_path": "fm/lean/Math/Reasoning/ReportClosure.lean",
       "snapshot_path": "00_sources/omega_codex_snapshots/lean4/Reasoning/ReportClosure.lean",
       "git_blob_sha": "23b6ff4c19567f3d54fc10718cb6e5a0306a94d8",
       "snapshot_sha256": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
       "bytes": 10463
     },
     {
-      "canonical_path": "lean4/Reasoning/SummarySufficiency.lean",
+      "canonical_path": "fm/lean/SummarySufficiency.lean",
       "snapshot_path": "00_sources/omega_codex_snapshots/lean4/Reasoning/SummarySufficiency.lean",
       "git_blob_sha": "b894a2d8f781ce4d09ca70f39b967ed88af1d8e4",
       "snapshot_sha256": "1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e",

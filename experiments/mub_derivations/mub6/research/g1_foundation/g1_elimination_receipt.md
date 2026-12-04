@@ -8,7 +8,7 @@ Firewall Line: `stated region only; mints no authority`
 Concrete dephasing, encoding, and selected branch identities are available. Family classification and the concrete global-cover bridge remain open obligations. Target C3 provides a conditional foundation for the MUB(6) research program.
 
 The result is formalized across two tightly coupled Lean 4 modules:
-1. `MUB.MasterClassification` (in `lean4/MasterClassification.lean`):
+1. `MUB.MasterClassification` (in `fm/lean/Studies/MasterClassification.lean`):
    - Formalizes the 5 certified moduli components: `FourierDita`, `SzollosiDeltoid`, `KarlssonVolume`, `TaoConfluence`, and `HaagerupIsolated`.
    - Proves `master_classification_theorem`: Every matrix $H$ with `IsCH6 H` is constructively Hadamard-equivalent to a dephased matrix routing to either a regular corner chart ($P_{\text{corner}} \ne 0$) or a singular Segre cusp ($P_{\text{corner}} = 0$).
    - Proves `comprehensive_moduli_exhaustiveness`: Every $6 \times 6$ complex Hadamard matrix routes to a certified moduli component with zero lost solutions.

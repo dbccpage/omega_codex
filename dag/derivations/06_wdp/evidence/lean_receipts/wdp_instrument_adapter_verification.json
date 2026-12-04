@@ -1,14 +1,14 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/InstrumentAdapter.lean",
+  "source": "fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean",
   "source_sha256": "154fb4a156e27a741551e6417dc8d96984b160c232dfd376fbbaa3e3e63361c4",
   "direct_imports": {
-    "lean4/WitnessedDifference/AmplitudeBridge.lean": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
-    "lean4/WitnessedDifference/EmpiricalModel.lean": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4"
+    "fm/lean/AmplitudeBridge.lean": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
+    "fm/lean/EmpiricalModel.lean": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4"
   },
   "import_closure": {
-    "lean4/WitnessedDifference/AmplitudeBridge.lean": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
-    "lean4/WitnessedDifference/EmpiricalModel.lean": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4"
+    "fm/lean/AmplitudeBridge.lean": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
+    "fm/lean/EmpiricalModel.lean": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

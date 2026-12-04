@@ -43,14 +43,14 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-32` (`WDP-GENESIS-CONSTRUCTION-LITERAL-ROOT`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/GenesisConstruction.lean, establishes that every accepted multi-event replay trace yields a typed transition history Path (accepted_replay_has_typed_history), replay commutes across appended event lists and characterizes step refusal vs. exact terminal state (replay_commutes, replay_refusal_iff, replay_exact_result_iff), and the literal root construction over LiteralGenesis replays supplyEvents to rootState with exact event preservation of the initial mark '<>' (rootedHistory_events, literal_supply_replay, literal_root_construction).
+In fm/lean/WitnessedDifference/GenesisConstruction.lean, establishes that every accepted multi-event replay trace yields a typed transition history Path (accepted_replay_has_typed_history), replay commutes across appended event lists and characterizes step refusal vs. exact terminal state (replay_commutes, replay_refusal_iff, replay_exact_result_iff), and the literal root construction over LiteralGenesis replays supplyEvents to rootState with exact event preservation of the initial mark '<>' (rootedHistory_events, literal_supply_replay, literal_root_construction).
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `M3_step_history_dynamics`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.GenesisConstruction`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.GenesisConstruction` (`lean4/WitnessedDifference/GenesisConstruction.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/genesis_construction.py`.
+Establish and check the invariant declarations in `WitnessedDifference.GenesisConstruction` (`fm/lean/WitnessedDifference/GenesisConstruction.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_bridges/genesis_construction.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.GenesisConstruction` (`7` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_bridges/genesis_construction.py` within the declared finite discrete model.
@@ -64,7 +64,7 @@ Establish and check the invariant declarations in `WitnessedDifference.GenesisCo
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.GenesisConstruction`
-- **Source File**: `lean4/WitnessedDifference/GenesisConstruction.lean`
+- **Source File**: `fm/lean/WitnessedDifference/GenesisConstruction.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_genesis_construction_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

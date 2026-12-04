@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/LggrRecovery/Batch01/HostRule.lean",
+      "file": "fm/lean/WitnessedDifference/LggrRecovery/Batch01/HostRule.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrRecovery.Batch01.HostRule",
       "receipt_path": "dag/derivations/integration/lggr_recovery_batch_01/host_rule/evidence/execution/lean_receipt.json",
@@ -65,8 +65,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/LggrRecovery/Batch01/HostRule.lean (LGGR-C32 to LGGR-C34 on a finite hypothesis list; no imports). The host accepts when every survivor passes, rejects when every survivor fails and defers on a mix. When the true hypothesis is in the declared space and the observations are its own predictions, accept never lands on a failing system and reject never on a passing one (host_sound_in_model); for the witness space with predictions [[1],[0]], verdicts [true, false] and observation (0, 1) the host accepts a failing system (host_false_accept_out_of_model); for a nonempty survivor list the verdict pairs vanish exactly when the verdict is resolved (verdict_pairs_zero_iff_resolved); filter helpers filter_false_of_nil, filter_nil_of_false. An empty survivor list is a model mismatch, not a resolved verdict.",
-  "statement_sha256": "a57eed20a3dd7770abd77b0c54c55a255401f7db9e726976321d97bdb7c03b58",
+  "statement": "In fm/lean/WitnessedDifference/LggrRecovery/Batch01/HostRule.lean (LGGR-C32 to LGGR-C34 on a finite hypothesis list; no imports). The host accepts when every survivor passes, rejects when every survivor fails and defers on a mix. When the true hypothesis is in the declared space and the observations are its own predictions, accept never lands on a failing system and reject never on a passing one (host_sound_in_model); for the witness space with predictions [[1],[0]], verdicts [true, false] and observation (0, 1) the host accepts a failing system (host_false_accept_out_of_model); for a nonempty survivor list the verdict pairs vanish exactly when the verdict is resolved (verdict_pairs_zero_iff_resolved); filter helpers filter_false_of_nil, filter_nil_of_false. An empty survivor list is a model mismatch, not a resolved verdict.",
+  "statement_sha256": "ac7f4edb373801b0419397bd2d3e782ac609a5654e04d8694d42a6b3d0bcf2d6",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

@@ -3,7 +3,7 @@
 //! replenishment protocol, and the simplified guarded HWorld.
 //!
 //! These are executable finite models written to match the definitions in
-//! lean4/AdmissionReplay.lean and RetentionAndRefusal.lean by reading; nothing here checks
+//! fm/lean/Studies/AdmissionReplay.lean and RetentionAndRefusal.lean by reading; nothing here checks
 //! that correspondence. The tests in tests/test_owe12_cost_replay.rs compare the models
 //! with each other on finite sweeps.
 

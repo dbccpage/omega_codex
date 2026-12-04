@@ -3,7 +3,7 @@
     {
       "content_sha256": "5c47d30f3c47b96fb4bb30d9535013bbcd76e9ef82a4abbefc2c9c80a45aba0d",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/ReadingFClasses.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ReadingFClasses.lean",
       "role": "secondary_lean_source"
     },
     {

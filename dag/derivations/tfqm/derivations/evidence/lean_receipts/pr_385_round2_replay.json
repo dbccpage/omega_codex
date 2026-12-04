@@ -20,7 +20,7 @@
       {
         "module": "NoisyComputationViabilityCertificate",
         "dag_node": "QCV-CONDITIONAL-VIABILITY-CERTIFICATE",
-        "source": "lean4/NoisyComputationViabilityCertificate.lean",
+        "source": "fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean",
         "sha256": "c0f47e8463293305237215d3e00fd785fdc1f2716cad5fe43e636f01ee67398e",
         "sha256_after_build": "c0f47e8463293305237215d3e00fd785fdc1f2716cad5fe43e636f01ee67398e",
         "source_unchanged_during_build": true,
@@ -92,13 +92,13 @@
     "lean_toolchain": "leanprover/lean4:v4.35.0\n"
   },
   "local_dependencies": {
-    "lean4/GenesisCompTM.lean": "5e02374ea98ced960a8d3deef1dd84f1b0d053ef00b268d66804af665e2dfe5c",
-    "lean4/GenesisCompUniv.lean": "966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3",
-    "lean4/GenesisComputation.lean": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994",
-    "lean4/QcConcatenation.lean": "5fea043a891ddf38414c7d169710a95f54e3f28b7b94fc11bd96ecef69541c63",
-    "lean4/QcEntropySink.lean": "361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2",
-    "lean4/QcRepairQueue.lean": "8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267",
-    "lean4/QcSelfObstruction.lean": "be7f59c979614e015b49da0d9b4e233e5166f39b91a0c6de61d3e51659209a83"
+    "fm/lean/Studies/GenesisCompTM.lean": "5e02374ea98ced960a8d3deef1dd84f1b0d053ef00b268d66804af665e2dfe5c",
+    "fm/lean/Studies/GenesisCompUniv.lean": "966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3",
+    "fm/lean/Studies/GenesisComputation.lean": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994",
+    "fm/lean/Math/Computation/QcConcatenation.lean": "5fea043a891ddf38414c7d169710a95f54e3f28b7b94fc11bd96ecef69541c63",
+    "fm/lean/Math/QuantumInfo/QcEntropySink.lean": "361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2",
+    "fm/lean/Math/Computation/QcRepairQueue.lean": "8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267",
+    "fm/lean/Studies/QcSelfObstruction.lean": "be7f59c979614e015b49da0d9b4e233e5166f39b91a0c6de61d3e51659209a83"
   },
   "dependency_manifest": {
     "version": "1.3.0",

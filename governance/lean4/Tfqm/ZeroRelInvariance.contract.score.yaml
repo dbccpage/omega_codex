@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/ZeroRelInvariance.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/ZeroRelInvariance.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/ZeroRelInvariance.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/ZeroRelInvariance.lean",
       "sha256": "97961842228484f2f69654817fc3a5925d57f887d3b00f62e0af4be5b417a84c",
       "language": "Lean 4"
     },
@@ -49,7 +49,7 @@
       "zerorel_system_affine_invariant"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/ZeroRelInvariance.lean at sha256 97961842228484f2f69654817fc3a5925d57f887d3b00f62e0af4be5b417a84c.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/ZeroRelInvariance.lean at sha256 97961842228484f2f69654817fc3a5925d57f887d3b00f62e0af4be5b417a84c.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -58,7 +58,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/ZeroRelInvariance.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/ZeroRelInvariance.lean",
         "sha256": "97961842228484f2f69654817fc3a5925d57f887d3b00f62e0af4be5b417a84c"
       }
     ]
@@ -239,10 +239,79 @@
       "original_paths": [
         "lean4/Tfqm/ZeroRelInvariance.lean"
       ]
+    },
+    {
+      "bytes": 2193,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/ZeroRelInvariance.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/ZeroRelInvariance.lean\",\n    \"sha256\": \"97961842228484f2f69654817fc3a5925d57f887d3b00f62e0af4be5b417a84c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ZeroRelInvariance\",\n  \"symbols\": [\n    \"ZeroRel\",\n    \"has_fourth_basis_iff_zerorel\",\n    \"PhaseShift\",\n    \"mu_pres_both\",\n    \"PhaseShift.inverse\",\n    \"zerorel_global_phase_candidate\",\n    \"shiftTriple\",\n    \"zerorel_global_phase_triple\",\n    \"zerorel_global_phase_both\",\n    \"has_fourth_basis_global_phase_invariant\",\n    \"AffinePhaseEquivalence\",\n    \"transformTripleAffine\",\n    \"zerorel_affine_phase_invariant\",\n    \"has_fourth_basis_affine_phase_forward\",\n    \"has_fourth_basis_affine_phase_backward\",\n    \"has_fourth_basis_affine_phase_invariant\",\n    \"AffinePhaseEquivalence.uniformGlobal\",\n    \"zerorel_uniform_global_phase_invariant\",\n    \"has_fourth_basis_uniform_global_phase_invariant\",\n    \"AffinePhaseEquivTriple\",\n    \"affine_phase_equiv_preserves_has_fourth_basis\",\n    \"transport_invariance_of_affine_phase_orbit\",\n    \"HVec\",\n    \"transition_prob_one_sixth\",\n    \"VectorPhaseAction\",\n    \"ConcreteBasis\",\n    \"BasisPhaseMap\",\n    \"applyBasisPhase\",\n    \"ConcreteTriple\",\n    \"ZeroRelEq\",\n    \"ZeroRelSystem\",\n    \"AffinePhaseConfig\",\n    \"transformTriple\",\n    \"zerorel_eq_affine_invariant\",\n    \"zerorel_system_affine_invariant\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/ZeroRelInvariance.lean at sha256 97961842228484f2f69654817fc3a5925d57f887d3b00f62e0af4be5b417a84c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/ZeroRelInvariance.lean\",\n      \"sha256\": \"97961842228484f2f69654817fc3a5925d57f887d3b00f62e0af4be5b417a84c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/ZeroRelInvariance.lean",
+          "sha256": "97961842228484f2f69654817fc3a5925d57f887d3b00f62e0af4be5b417a84c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ZeroRelInvariance",
+        "symbols": [
+          "ZeroRel",
+          "has_fourth_basis_iff_zerorel",
+          "PhaseShift",
+          "mu_pres_both",
+          "PhaseShift.inverse",
+          "zerorel_global_phase_candidate",
+          "shiftTriple",
+          "zerorel_global_phase_triple",
+          "zerorel_global_phase_both",
+          "has_fourth_basis_global_phase_invariant",
+          "AffinePhaseEquivalence",
+          "transformTripleAffine",
+          "zerorel_affine_phase_invariant",
+          "has_fourth_basis_affine_phase_forward",
+          "has_fourth_basis_affine_phase_backward",
+          "has_fourth_basis_affine_phase_invariant",
+          "AffinePhaseEquivalence.uniformGlobal",
+          "zerorel_uniform_global_phase_invariant",
+          "has_fourth_basis_uniform_global_phase_invariant",
+          "AffinePhaseEquivTriple",
+          "affine_phase_equiv_preserves_has_fourth_basis",
+          "transport_invariance_of_affine_phase_orbit",
+          "HVec",
+          "transition_prob_one_sixth",
+          "VectorPhaseAction",
+          "ConcreteBasis",
+          "BasisPhaseMap",
+          "applyBasisPhase",
+          "ConcreteTriple",
+          "ZeroRelEq",
+          "ZeroRelSystem",
+          "AffinePhaseConfig",
+          "transformTriple",
+          "zerorel_eq_affine_invariant",
+          "zerorel_system_affine_invariant"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/ZeroRelInvariance.lean at sha256 97961842228484f2f69654817fc3a5925d57f887d3b00f62e0af4be5b417a84c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/ZeroRelInvariance.lean",
+            "sha256": "97961842228484f2f69654817fc3a5925d57f887d3b00f62e0af4be5b417a84c"
+          }
+        ]
+      },
+      "sha256": "11418be89e86ce65ba8d51766544ac0058aee39de017aef060805a75d83aad9c"
     }
   ],
-  "current_contract": "fee1997f7185e9733bbf2ab69367925e24056e68ad80cc123112b8e8a9b038bb",
-  "current_scoring": "6b1af6d4061a0dab31d339d3dbfd2612343f3921f35475c9846894ff8e8e83b1",
+  "current_contract": "11418be89e86ce65ba8d51766544ac0058aee39de017aef060805a75d83aad9c",
+  "current_scoring": "69c6b56b3b364c9b6613b380add784d4feaccc4ded4631201d3700cdc62f81cd",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -399,6 +468,57 @@
       "original_paths": [
         "lean4/Tfqm/ZeroRelInvariance.lean"
       ]
+    },
+    {
+      "bytes": 1173,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/ZeroRelInvariance.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/ZeroRelInvariance.lean\",\n    \"sha256\": \"97961842228484f2f69654817fc3a5925d57f887d3b00f62e0af4be5b417a84c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 470,\n    \"size_bytes\": 19830,\n    \"theorem_count\": 16,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 35\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/ZeroRelInvariance.lean\",\n      \"sha256\": \"97961842228484f2f69654817fc3a5925d57f887d3b00f62e0af4be5b417a84c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/ZeroRelInvariance.lean",
+          "sha256": "97961842228484f2f69654817fc3a5925d57f887d3b00f62e0af4be5b417a84c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 470,
+          "size_bytes": 19830,
+          "theorem_count": 16,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 35
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/ZeroRelInvariance.lean",
+            "sha256": "97961842228484f2f69654817fc3a5925d57f887d3b00f62e0af4be5b417a84c"
+          }
+        ]
+      },
+      "sha256": "69c6b56b3b364c9b6613b380add784d4feaccc4ded4631201d3700cdc62f81cd"
     }
   ]
 }

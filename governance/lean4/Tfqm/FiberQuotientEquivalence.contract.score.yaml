@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/FiberQuotientEquivalence.lean",
+  "artifact": "fm/lean/Math/Tfqm/FiberQuotientEquivalence.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/FiberQuotientEquivalence.lean",
+      "path": "fm/lean/Math/Tfqm/FiberQuotientEquivalence.lean",
       "sha256": "e927604a07d3b2e7dc692361fd3932dd39337782ee0adba9829ba4c717b1053f",
       "language": "Lean 4"
     },
@@ -37,7 +37,7 @@
       "i_not_recovered_from_toQ"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/FiberQuotientEquivalence.lean at sha256 e927604a07d3b2e7dc692361fd3932dd39337782ee0adba9829ba4c717b1053f.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FiberQuotientEquivalence.lean at sha256 e927604a07d3b2e7dc692361fd3932dd39337782ee0adba9829ba4c717b1053f.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -46,7 +46,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/FiberQuotientEquivalence.lean",
+        "path": "fm/lean/Math/Tfqm/FiberQuotientEquivalence.lean",
         "sha256": "e927604a07d3b2e7dc692361fd3932dd39337782ee0adba9829ba4c717b1053f"
       }
     ]
@@ -247,10 +247,67 @@
       "original_paths": [
         "lean4/Tfqm/FiberQuotientEquivalence.lean"
       ]
+    },
+    {
+      "bytes": 1611,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FiberQuotientEquivalence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FiberQuotientEquivalence.lean\",\n    \"sha256\": \"e927604a07d3b2e7dc692361fd3932dd39337782ee0adba9829ba4c717b1053f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:FiberQuotientEquivalence\",\n  \"symbols\": [\n    \"fiberSetoid\",\n    \"quotient_eq_iff_report_eq\",\n    \"toM\",\n    \"toM_classOf\",\n    \"toQ\",\n    \"toM_toQ\",\n    \"toQ_toM\",\n    \"fstBool\",\n    \"sectionFalse\",\n    \"boolSplit\",\n    \"witness_classes_agree\",\n    \"witness_toM\",\n    \"witness_toQ\",\n    \"witness_both_laws\",\n    \"constFalse\",\n    \"constFalse_not_surjective\",\n    \"unit_fiber_quotient_subsingleton\",\n    \"no_equiv_to_bool\",\n    \"sectionTrue\",\n    \"boolSplitTrue\",\n    \"sections_themselves_differ\",\n    \"two_sections_same_class\",\n    \"i_not_recovered_from_toQ\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/FiberQuotientEquivalence.lean at sha256 e927604a07d3b2e7dc692361fd3932dd39337782ee0adba9829ba4c717b1053f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FiberQuotientEquivalence.lean\",\n      \"sha256\": \"e927604a07d3b2e7dc692361fd3932dd39337782ee0adba9829ba4c717b1053f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FiberQuotientEquivalence.lean",
+          "sha256": "e927604a07d3b2e7dc692361fd3932dd39337782ee0adba9829ba4c717b1053f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:FiberQuotientEquivalence",
+        "symbols": [
+          "fiberSetoid",
+          "quotient_eq_iff_report_eq",
+          "toM",
+          "toM_classOf",
+          "toQ",
+          "toM_toQ",
+          "toQ_toM",
+          "fstBool",
+          "sectionFalse",
+          "boolSplit",
+          "witness_classes_agree",
+          "witness_toM",
+          "witness_toQ",
+          "witness_both_laws",
+          "constFalse",
+          "constFalse_not_surjective",
+          "unit_fiber_quotient_subsingleton",
+          "no_equiv_to_bool",
+          "sectionTrue",
+          "boolSplitTrue",
+          "sections_themselves_differ",
+          "two_sections_same_class",
+          "i_not_recovered_from_toQ"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FiberQuotientEquivalence.lean at sha256 e927604a07d3b2e7dc692361fd3932dd39337782ee0adba9829ba4c717b1053f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FiberQuotientEquivalence.lean",
+            "sha256": "e927604a07d3b2e7dc692361fd3932dd39337782ee0adba9829ba4c717b1053f"
+          }
+        ]
+      },
+      "sha256": "f7b023a2c42ff7d15b58f7be2afaa29f9e2da2fdf14252933f97b04328d9fc2d"
     }
   ],
-  "current_contract": "1236d6182bab65b1e2737aa6c523a78a97929bac5490f4b13276707e406aec0f",
-  "current_scoring": "290b1528499ac9fa2ceb8960db15f94ee1d1c7ad3a2551edbbdf2b5099d33b66",
+  "current_contract": "f7b023a2c42ff7d15b58f7be2afaa29f9e2da2fdf14252933f97b04328d9fc2d",
+  "current_scoring": "6df4db6650222d8ca8af02eda9efb3a8c6270fe805e6310f93d95ca71c8b0817",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -466,6 +523,57 @@
       "original_paths": [
         "lean4/Tfqm/FiberQuotientEquivalence.lean"
       ]
+    },
+    {
+      "bytes": 1178,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FiberQuotientEquivalence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FiberQuotientEquivalence.lean\",\n    \"sha256\": \"e927604a07d3b2e7dc692361fd3932dd39337782ee0adba9829ba4c717b1053f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 201,\n    \"size_bytes\": 6241,\n    \"theorem_count\": 14,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 23\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FiberQuotientEquivalence.lean\",\n      \"sha256\": \"e927604a07d3b2e7dc692361fd3932dd39337782ee0adba9829ba4c717b1053f\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FiberQuotientEquivalence.lean",
+          "sha256": "e927604a07d3b2e7dc692361fd3932dd39337782ee0adba9829ba4c717b1053f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 201,
+          "size_bytes": 6241,
+          "theorem_count": 14,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 23
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FiberQuotientEquivalence.lean",
+            "sha256": "e927604a07d3b2e7dc692361fd3932dd39337782ee0adba9829ba4c717b1053f"
+          }
+        ]
+      },
+      "sha256": "6df4db6650222d8ca8af02eda9efb3a8c6270fe805e6310f93d95ca71c8b0817"
     }
   ]
 }

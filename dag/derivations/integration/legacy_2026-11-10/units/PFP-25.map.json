@@ -48,7 +48,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_zero_iff"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_zero_iff"
    },
    "verdict": "DUPLICATE",
    "reason": "As PFP-16/cost-ge-phi-exactness."
@@ -64,7 +64,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_shift"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_shift"
    },
    "verdict": "DUPLICATE",
    "reason": "As PFP-16/phi-coboundary-invariance; replacement vs repair is PFP-16/report-replacement-changes-question."
@@ -80,7 +80,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound; lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean:DualWitnessCertificateCore"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound; lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean:DualWitnessCertificateCore"
    },
    "verdict": "DUPLICATE",
    "reason": "As PFP-16/weak-duality-certificate."
@@ -97,7 +97,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (fixture-level); lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained (unweighted)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (fixture-level); fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained (unweighted)"
    },
    "verdict": "REFERENCE",
    "reason": "Rechecked by hand here. Slice already proposed as PFP-17 'Weighted directed-cycle L1 minimum and unique landing'."
@@ -162,7 +162,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment (one instance only)"
+    "ref": "fm/lean/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment (one instance only)"
    },
    "verdict": "REFERENCE",
    "reason": "Slice already proposed as PFP-16 'Signed-graph Z2 balance'; registry L57-research-06/ec-z2-path-gauge is the Bool-parity analogue."
@@ -192,7 +192,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean:ite_pair_cancel (analogue)"
+    "ref": "fm/lean/GeneralBoundaryCancellation.lean:ite_pair_cancel (analogue)"
    },
    "verdict": "REFERENCE",
    "reason": "As PFP-16/involution-cancellation-certificate."
@@ -306,7 +306,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:cycle_circulation_gauge_invariance; lean4/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant"
+    "ref": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:cycle_circulation_gauge_invariance; fm/lean/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant"
    },
    "verdict": "DUPLICATE",
    "reason": "Rechecked here; integer and rational triangle gauge invariance already in Omega."
@@ -322,7 +322,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WitnessedReasoning.lean:learned_rule_conservative (positive direction only), inert_seed_derives_nothing"
+    "ref": "fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean:learned_rule_conservative (positive direction only), inert_seed_derives_nothing"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "The negative companion of learned_rule_conservative is a 3-decl countermodel; PFP-17 rated it doc only."
@@ -386,7 +386,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:no_self_authorization; lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
+    "ref": "fm/lean/WitnessedDifference/FoundationalBridges.lean:no_self_authorization; fm/lean/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already states non-authority with real content; the Level15 forms add nothing."
@@ -402,7 +402,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority (trigger is not licence, analogue)"
+    "ref": "fm/lean/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority (trigger is not licence, analogue)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Trigger is not licence is a one-line ledger fact; the Lean is a budget-0 premise unfolding, no new structure."
@@ -418,7 +418,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:d1SignedCycInt_residual_invariant"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:d1SignedCycInt_residual_invariant"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Report replacement passing as repair; cycle-sum invariance under section updates is the formal reason it must refuse."
@@ -483,7 +483,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:holonomy_gauge_invariant (phase, abelian); lean4/ProjectionObstruction/Curvature/SU2Curvature.lean:gauge_conjugation_re (trace only)"
+    "ref": "fm/lean/AmplitudeBridge.lean:holonomy_gauge_invariant (phase, abelian); lean4/ProjectionObstruction/Curvature/SU2Curvature.lean:gauge_conjugation_re (trace only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega's holonomy invariance is abelian or trace-level; the nonabelian conjugation law over a path list is missing and core-provable."
@@ -564,7 +564,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:soundness_does_not_give_coverage"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean:soundness_does_not_give_coverage"
    },
    "verdict": "REFERENCE",
    "reason": "Certificate-not-label discipline; operational."
@@ -580,7 +580,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:soundness_does_not_give_coverage"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean:soundness_does_not_give_coverage"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Ledger row: a pass rule met by a trivial answer measures nothing; trivial-baseline replay is the needed control."
@@ -654,13 +654,13 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/WitnessedReasoning.lean (append) or lean4/WitnessedDifference/ConservativityCountermodel.lean"
+    "fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean (append) or lean4/WitnessedDifference/ConservativityCountermodel.lean"
    ],
    "dag_attach": [
     "DER-16"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/WitnessedReasoning.lean"
+    "fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean"
    ],
    "est_decls": 3,
    "value": "medium",

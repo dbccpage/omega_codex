@@ -1,9 +1,9 @@
 //! TFQ-0689 (WDP-CORE-FINITE-CARRIER-PRIMITIVES) and TFQ-0693 (WDP-CORE-HISTORY-DECOMPOSITION).
 //!
 //! Lean modules mirrored on finite instances:
-//! * `lean4/WitnessedDifference/Core.lean`: `swapCore_swapCore`, `exists_ne`, `sumUniv_div`,
+//! * `fm/lean/Core.lean`: `swapCore_swapCore`, `exists_ne`, `sumUniv_div`,
 //!   `count_div_nonneg`, `div_self`, `List.sum_append`.
-//! * `lean4/WitnessedDifference/History.lean`: `decomposeAt_reconstruct`,
+//! * `fm/lean/Math/WitnessedDifference/History.lean`: `decomposeAt_reconstruct`,
 //!   `historyWeight_append`.
 //!
 //! Legacy source: new, no legacy source (written from the Lean statements).

@@ -4,7 +4,7 @@
   "checked_at": "2026-10-25",
   "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
   "result": "Narrowed to one blank-cell writer and a constant evaluator. The 2026-10-25 lake build of ComputationC6Tm0OutputFormOpen exited 0. Printed axioms are empty, inside propext, Classical.choice, and Quot.sound. The node stays OPEN.",
-  "proof_boundary": "This receipt records that lean4/ComputationC6Tm0OutputFormOpen.lean type-checks against the sealed kernel. The recorded case is writeHalt of a blank cell and evalConst. No tape of M0 and no membership in Code.eval is in the theorem statements. The node stays OPEN.",
+  "proof_boundary": "This receipt records that fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean type-checks against the sealed kernel. The recorded case is writeHalt of a blank cell and evalConst. No tape of M0 and no membership in Code.eval is in the theorem statements. The node stays OPEN.",
   "lean_replay": {
     "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
     "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
@@ -25,7 +25,7 @@
       {
         "module": "ComputationC6Tm0OutputFormOpen",
         "dag_node": "COMP-C6-TM0-OUTPUT-FORM-OPEN",
-        "source": "lean4/ComputationC6Tm0OutputFormOpen.lean",
+        "source": "fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean",
         "sha256": "df403415af32c9a579466ea33a6aa790896381efbbe521322eb020f74e0d3fc5",
         "sha256_after_build": "df403415af32c9a579466ea33a6aa790896381efbbe521322eb020f74e0d3fc5",
         "source_unchanged_during_build": true,

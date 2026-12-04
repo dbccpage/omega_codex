@@ -3,7 +3,7 @@
     {
       "content_sha256": "e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16462. Recovered claim (medium value): With X:=U and Y:=U, the observed difference P(Y|X=1)-P(Y|X=0)=1 while the do-difference is 0; a cyclic model is rejected. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean (sha256 e92e39fd798f), pos_observed_exact, pos_forced_exact. A check exists (level_engine/ForcedDifferences.lean:pos_forced_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "e1189454a96255db9fb9236cf03d25dd7a4ba102bf7755ef7f5befa8f9bb6b97",
+  "statement": "Discharged by DER-16462. Recovered claim (medium value): With X:=U and Y:=U, the observed difference P(Y|X=1)-P(Y|X=0)=1 while the do-difference is 0; a cyclic model is rejected. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean (sha256 e92e39fd798f), pos_observed_exact, pos_forced_exact. A check exists (level_engine/ForcedDifferences.lean:pos_forced_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "47efe38f217ae72a4c90c95f2096048d2755048009c0be308dc9ec0c17cfdae6",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

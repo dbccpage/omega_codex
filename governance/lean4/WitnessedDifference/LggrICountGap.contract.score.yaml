@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/LggrICountGap.lean",
+  "artifact": "fm/lean/WitnessedDifference/LggrICountGap.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
       "sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrICountGap.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+        "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
         "sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/LggrICountGap.lean (74 lines, 2967 bytes): 9 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/LggrICountGap.lean (74 lines, 2967 bytes): 9 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -90,10 +90,58 @@
         ]
       },
       "sha256": "bc701199b1153e6a5625ba9533bb42545d7545eb46451f1db9fcc4884e1dadd8"
+    },
+    {
+      "bytes": 1410,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/LggrICountGap.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/LggrICountGap.lean\",\n    \"sha256\": \"e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/LggrICountGap.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/LggrICountGap.lean\",\n      \"sha256\": \"e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/LggrICountGap.lean (74 lines, 2967 bytes): 9 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"isLocalGreenTriple\",\n    \"isGlobalGreenTriple\",\n    \"localPassCount\",\n    \"globalPassCount\",\n    \"deltaSum\",\n    \"source_local\",\n    \"source_global\",\n    \"source_delta\",\n    \"source_local_count\",\n    \"source_global_count\",\n    \"source_delta_sum\",\n    \"E2_count_gap_eq_delta_sum\",\n    \"empty_sample_counts\",\n    \"twoLocalGreenGlobalRed\",\n    \"negative_count_gap_retained\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
+          "sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrICountGap.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
+            "sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/LggrICountGap.lean (74 lines, 2967 bytes): 9 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "isLocalGreenTriple",
+          "isGlobalGreenTriple",
+          "localPassCount",
+          "globalPassCount",
+          "deltaSum",
+          "source_local",
+          "source_global",
+          "source_delta",
+          "source_local_count",
+          "source_global_count",
+          "source_delta_sum",
+          "E2_count_gap_eq_delta_sum",
+          "empty_sample_counts",
+          "twoLocalGreenGlobalRed",
+          "negative_count_gap_retained"
+        ]
+      },
+      "sha256": "0a31442d95a0c4058f39edafb0d0107358dbb9c6fa6bc244a83c7e4fb243bc8f"
     }
   ],
-  "current_contract": "bc701199b1153e6a5625ba9533bb42545d7545eb46451f1db9fcc4884e1dadd8",
-  "current_scoring": "e5643063e32be28a9a5f02fa42808326819e90eae11e5365e00f2967f3c5936b",
+  "current_contract": "0a31442d95a0c4058f39edafb0d0107358dbb9c6fa6bc244a83c7e4fb243bc8f",
+  "current_scoring": "9a3882f0aa05966a7814622c37b2a06eb2a81911774679781e3034a5d276686d",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -147,6 +195,56 @@
         "score_token": null
       },
       "sha256": "e5643063e32be28a9a5f02fa42808326819e90eae11e5365e00f2967f3c5936b"
+    },
+    {
+      "bytes": 1028,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/LggrICountGap.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/LggrICountGap.lean\",\n    \"sha256\": \"e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/LggrICountGap.lean\",\n      \"sha256\": \"e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 6,\n    \"line_count\": 74,\n    \"size_bytes\": 2967,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 9\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
+          "sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
+            "sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 6,
+          "line_count": 74,
+          "size_bytes": 2967,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 9
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "9a3882f0aa05966a7814622c37b2a06eb2a81911774679781e3034a5d276686d"
     }
   ]
 }

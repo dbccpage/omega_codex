@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `PROVED_LEAN`  
 > **UUID**: `ef47fc84-c860-5afe-8129-c0e53414e010`  
 > **Parent Derivation(s)**: TFQ-0571  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch3` (`lean4/WitnessedDifference/WdpBatch3.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch3` (`fm/lean/WitnessedDifference/WdpBatch3.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/observer_completion.py` (`verify_realizable_observation_8state`)  
 
 ---
@@ -60,8 +60,8 @@ Certify exact cost bounds $15/4 < 4 < 6$ and fiber uniqueness on realizable obse
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch3`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch3.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch3Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch3.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch3Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch3.obs_decoder_unique_on_nonempty`

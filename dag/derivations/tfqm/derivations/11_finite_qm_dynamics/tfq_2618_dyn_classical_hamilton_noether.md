@@ -25,7 +25,7 @@ Area preservation gives u_q+v_p=0, hence alpha=u dp-v dq is closed. Exactness on
 
 [Combined source and derivation](dynamics_hamilton_noether.md#classical-hamilton-and-noether).
 Finite-shadow multi-tier witnesses (continuum regularity and topology remain supplied):
-- Lean 4: `lean4/FiniteQM.lean::FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation`
+- Lean 4: `fm/lean/FiniteQM.lean::FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation`
 - Rust: `code/rust/src/qm/campaigns/discrete_dynamics.rs::verify`
 - Rust: `code/rust/src/qm/dag_witnesses.rs::verify_ds_qm_dynamics_structure_and_majorana_witness`
 - Python: `code/rust/src/finite_probability/dynamics_exact.rs::evaluate`

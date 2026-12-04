@@ -109,67 +109,67 @@
       "sha256": "50de9c2e320bd1bac73a7e7dc4d6acca8c871c01f323101edba0163e88cf277e"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+      "path": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTrace.lean",
       "bytes": 3684,
       "sha256": "75f4bc5a84595f745b5933b40b6cfca13db9532afc1d749acdf299feadb96bf0"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+      "path": "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean",
       "bytes": 14462,
       "sha256": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIEvaluatorResidual.lean",
       "bytes": 12336,
       "sha256": "7a31e714b03803b9a88d433e7abdcc10340221c994a9cbf6a80752f43db33ca3"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIFullResidual.lean",
       "bytes": 12973,
       "sha256": "c8ae7eb0c61405c6ca4f96d316e356c134ace3632b67115c44e058e7ad0f3820"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrICancellation.lean",
+      "path": "fm/lean/ProofChecks/WitnessedDifference/LggrICancellation.lean",
       "bytes": 1679,
       "sha256": "4f1391c037b6ce1f2858bcda1ca515c89433fb249b3e703ac07af99faf5f386b"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
       "bytes": 9495,
       "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
       "bytes": 2967,
       "sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+      "path": "fm/lean/WitnessedDifference/LggrILocalDashboard.lean",
       "bytes": 5194,
       "sha256": "930a24cf46ee3622a7467dd650467301c5101510c17cb4768601f70aa8261c92"
     },
     {
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "bytes": 32024,
       "sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
     },
     {
-      "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ProductOfExperts.lean",
       "bytes": 14299,
       "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrINgdExposure.lean",
+      "path": "fm/lean/WitnessedDifference/LggrINgdExposure.lean",
       "bytes": 3272,
       "sha256": "7fcc1552e4e8b855364e3e5c6493cdfb3adbd45f6fdfb9085443c797699a6c67"
     },
     {
-      "path": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIGlobalFailure.lean",
       "bytes": 4902,
       "sha256": "9768ce8628eec9b30471632226bc1d82868d7986e1d9a2529b2418bf6270faed"
     },
     {
-      "path": "lean4/WitnessedDifference/ExpertAggregation.lean",
+      "path": "fm/lean/WitnessedDifference/ExpertAggregation.lean",
       "bytes": 7731,
       "sha256": "cf767dd72d4a8b7f2224cfc3efedd18292b5a6f5ca53553d5f82007e3985416e"
     },

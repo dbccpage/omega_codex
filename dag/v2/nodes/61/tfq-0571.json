@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/WdpBatch2.lean",
+      "file": "fm/lean/Math/WitnessedDifference/WdpBatch2.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch2",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch2_verification.json",
@@ -121,8 +121,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/WdpBatch2.lean, observer completion is stated over a supplied package of natural-number dimensions (CompletionDimensionPackage: dimK, dimKB, dimRK, dimRKB, dimKL, dimRKL and row count m, with inclusion hypotheses and the rank bounds dimRK - dimRKL <= m and dimK - dimKL <= m); no subspace is constructed. Under those hypotheses: raw soundness dimRKL = 0 gives dimRK <= m (raw_completion_lower_bound); quotient soundness dimKL <= dimKB gives dimK - dimKB <= m (quotient_completion_lower_bound); dimKL + dimRKB <= dimKB gives the joint lower bound dimK - dimKB + dimRKB <= m (sharp_joint_completion_lower_bound); and sharp_joint_gap_identity computes the gap between the separate and joint bounds. For an observer O_0 on R cap B_1, sharp_observer_completion_formula_gen_wdp_70 takes dimRB1K <= dimRB1, the rank bound dimRB1 - dimRB1K <= m and the attainment hypothesis m = dimRB1 - dimRB1K, and returns m = dim(R cap B_1) - dim((R cap B_1) cap ker O_0); it assumes attainment and does not establish that an optimal completion exists. The earlier formula dim(R + B_1) - dim((R cap B_1) cap ker O_0) is unsupported (discrepancy_record).",
-  "statement_sha256": "bce52738a08fa751f6151e730b31d937e67416962a2cdadaf77efbf80c15be8d",
+  "statement": "In fm/lean/Math/WitnessedDifference/WdpBatch2.lean, observer completion is stated over a supplied package of natural-number dimensions (CompletionDimensionPackage: dimK, dimKB, dimRK, dimRKB, dimKL, dimRKL and row count m, with inclusion hypotheses and the rank bounds dimRK - dimRKL <= m and dimK - dimKL <= m); no subspace is constructed. Under those hypotheses: raw soundness dimRKL = 0 gives dimRK <= m (raw_completion_lower_bound); quotient soundness dimKL <= dimKB gives dimK - dimKB <= m (quotient_completion_lower_bound); dimKL + dimRKB <= dimKB gives the joint lower bound dimK - dimKB + dimRKB <= m (sharp_joint_completion_lower_bound); and sharp_joint_gap_identity computes the gap between the separate and joint bounds. For an observer O_0 on R cap B_1, sharp_observer_completion_formula_gen_wdp_70 takes dimRB1K <= dimRB1, the rank bound dimRB1 - dimRB1K <= m and the attainment hypothesis m = dimRB1 - dimRB1K, and returns m = dim(R cap B_1) - dim((R cap B_1) cap ker O_0); it assumes attainment and does not establish that an optimal completion exists. The earlier formula dim(R + B_1) - dim((R cap B_1) cap ker O_0) is unsupported (discrepancy_record).",
+  "statement_sha256": "6ab16d6045dbeb694afa931d317633f90ec23fe0ee0f62768da548ddbdd0f009",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

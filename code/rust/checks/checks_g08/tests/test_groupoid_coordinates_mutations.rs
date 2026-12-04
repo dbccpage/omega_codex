@@ -20,7 +20,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/GroupoidCoordinates.lean";
+const SOURCE: &str = "fm/lean/Math/WitnessedDifference/GroupoidCoordinates.lean";
 const STEM: &str = "GroupoidCoordinates";
 
 /// (label, original text, mutated text, declaration of the first error, kind)

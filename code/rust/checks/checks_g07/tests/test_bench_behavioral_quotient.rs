@@ -477,9 +477,9 @@ fn watched_hyp_b1_report_and_witnessed_package_composition_lean_anchors() {
     assert_eq!(report["summary"]["all_controls_passed"].as_bool(), Some(true));
 
     let lean_src = std::fs::read_to_string(
-        root.join("lean4/OmegaCodex/WitnessedPackageComposition.lean"),
+        root.join("fm/lean/OmegaCodex/WitnessedPackageComposition.lean"),
     )
-    .expect("read lean4/OmegaCodex/WitnessedPackageComposition.lean");
+    .expect("read fm/lean/OmegaCodex/WitnessedPackageComposition.lean");
     let lean_code = strip_lean_comments(&lean_src);
     assert!(!contains_lean_anchor(&lean_code, "sorry"), "WitnessedPackageComposition.lean must be sorry-free");
     assert!(!contains_lean_anchor(&lean_code, "admit"), "WitnessedPackageComposition.lean must be admit-free");

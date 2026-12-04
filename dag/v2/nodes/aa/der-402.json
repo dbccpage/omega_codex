@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/PointingExtraction.lean",
+      "file": "fm/lean/Math/WitnessedDifference/PointingExtraction.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PointingExtraction",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_pointing_extraction_verification.json",
@@ -99,8 +99,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/PointingExtraction.lean (formal distinction only): a relation is single-edge when it relates exactly one ordered pair of distinct points (SingleEdge, a proposition); such a relation is irreflexive and its pair is unique (singleEdge_irrefl, singleEdge_pair_unique). PointingExtraction (on every carrier, a function from single-edge relations to a related ordered pair) is equivalent to UniqueChoice (a total single-valued relation between two types is the graph of a function) (pointingExtraction_iff_uniqueChoice), and UniqueChoice gives UniqueChoiceBool (uniqueChoice_bool). Nothing is paid when the relation comes from a quiver with one occurrence, whose relation relates exactly the pair of its two end values (one_occurrence_pointing, one_occurrence_singleEdge_iff), or from a Boolean table on a carrier with a supplied enumeration, where a search returns the pair (firstEdge_finds, firstEdge_is_pointing). PRICED; the pointing is not produced as data from a proposition-valued single-edge relation; no statement that unique choice lacks a derivation in the host.",
-  "statement_sha256": "7998248a989ac84a801c097bc3522f9808e6a1ba6765ddeb100dc29708c4e701",
+  "statement": "In fm/lean/Math/WitnessedDifference/PointingExtraction.lean (formal distinction only): a relation is single-edge when it relates exactly one ordered pair of distinct points (SingleEdge, a proposition); such a relation is irreflexive and its pair is unique (singleEdge_irrefl, singleEdge_pair_unique). PointingExtraction (on every carrier, a function from single-edge relations to a related ordered pair) is equivalent to UniqueChoice (a total single-valued relation between two types is the graph of a function) (pointingExtraction_iff_uniqueChoice), and UniqueChoice gives UniqueChoiceBool (uniqueChoice_bool). Nothing is paid when the relation comes from a quiver with one occurrence, whose relation relates exactly the pair of its two end values (one_occurrence_pointing, one_occurrence_singleEdge_iff), or from a Boolean table on a carrier with a supplied enumeration, where a search returns the pair (firstEdge_finds, firstEdge_is_pointing). PRICED; the pointing is not produced as data from a proposition-valued single-edge relation; no statement that unique choice lacks a derivation in the host.",
+  "statement_sha256": "2d917778d31aedcf4244c8dab25e4a6615cef410cc974bc12622b026d432eb2b",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

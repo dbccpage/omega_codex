@@ -54,7 +54,7 @@ a decision of `Undone` for each pair of states.
 
 ## §3. Partial Results Already Carried
 
-In `lean4/WitnessedDifference/IdentificationUndo.lean` (DER-146):
+In `fm/lean/WitnessedDifference/IdentificationUndo.lean` (DER-146):
 
 - the three cases: `addition_nothing_left`; `removal_clearable` (asserted atom, well-formed
   state); `identify_clearable_iff` and `identify_uncleared_iff` (distinct terms in range);

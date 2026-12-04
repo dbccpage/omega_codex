@@ -192,7 +192,7 @@ Independent paper reference:
 
 Core-only Lean evidence:
 
-- `lean4/WitnessedDifference/ObserverDescent.lean` proves the general abstract
+- `fm/lean/Math/WitnessedDifference/ObserverDescent.lean` proves the general abstract
   sheaf iff existence-and-separated criterion, pointwise union restriction,
   uniqueness, constrained existence iff union admissibility, and compatibility
   plus nonexistence for the Boolean equality countermodel.
@@ -208,7 +208,7 @@ Scoped production commands (run sequentially):
 cargo +stable test -p omega_category_theory --lib finite_report_descent::tests --offline -j 2
 cargo +stable test -p omega_wdp --lib observer_site::tests --offline -j 2
 python -m pytest -o addopts='' code/unit_tests/test_finite_observer_descent.py -q
-lean lean4/WitnessedDifference/ObserverDescent.lean
+lean fm/lean/Math/WitnessedDifference/ObserverDescent.lean
 ```
 
 Commands use the existing workspace Cargo manifest and pinned task toolchains.

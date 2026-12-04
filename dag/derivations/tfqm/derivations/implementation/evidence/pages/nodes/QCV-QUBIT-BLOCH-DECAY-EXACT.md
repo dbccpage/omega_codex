@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/QcEntropySink.lean`
+### Lean: `fm/lean/Math/QuantumInfo/QcEntropySink.lean`
 
-- file: [lean4/QcEntropySink.lean](../../../../../../lean4/QcEntropySink.lean)
+- file: [fm/lean/Math/QuantumInfo/QcEntropySink.lean](../../../../../../lean4/QcEntropySink.lean)
 - sha256 (`bytes`): `361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2`
 - cited in: node.lean, record TFQ-1323
 - replay: `verified`

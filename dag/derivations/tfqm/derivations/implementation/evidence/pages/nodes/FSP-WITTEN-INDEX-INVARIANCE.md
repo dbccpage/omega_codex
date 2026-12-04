@@ -51,9 +51,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - check: `cd lean4 && lake build   # the library that contains atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean`
 - counts toward the grade: yes
 
-### Lean: `lean4/WittenPairing.lean`
+### Lean: `fm/lean/Math/MathematicalPhysics/WittenPairing.lean`
 
-- file: [lean4/WittenPairing.lean](../../../../../../lean4/WittenPairing.lean)
+- file: [fm/lean/Math/MathematicalPhysics/WittenPairing.lean](../../../../../../lean4/WittenPairing.lean)
 - sha256 (`bytes`): `8aecc85288c5e6f0822b0d7c6afbf2c4f796b380868005dc362a2ef8ee7e9d7d`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-witten-index-invariance_lean_replay.json (WittenPairing), receipt dag/derivations/evidence/lean_receipts/pr_376_round2_replay.json (WittenPairing), record TFQ-1206
 - replay: `verified`

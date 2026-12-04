@@ -4,7 +4,7 @@
   "title": "Identification obstruction criterion",
   "kind": "lean_module",
   "targets": [
-   "lean4/WitnessedDifference/IdentificationObstruction.lean",
+   "fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean",
    "docs/wdp_identification_obstruction_verification.json"
   ],
   "sources": [
@@ -29,7 +29,7 @@
   "title": "Pair-level exact change minimum n + sum|excess| (seed 22)",
   "kind": "lean_module",
   "targets": [
-   "lean4/WitnessedDifference/PairExcessCost.lean",
+   "fm/lean/WitnessedDifference/PairExcessCost.lean",
    "docs/wdp_pair_excess_cost_verification.json"
   ],
   "sources": [
@@ -57,7 +57,7 @@
   "title": "Constructive Newman lemma and normal-form quotient",
   "kind": "lean_module",
   "targets": [
-   "lean4/WitnessedDifference/LocalToGlobalConfluence.lean",
+   "fm/lean/LocalToGlobalConfluence.lean",
    "docs/wdp_local_to_global_confluence_verification.json"
   ],
   "sources": [
@@ -82,7 +82,7 @@
   "title": "Logical prices of observer-apartness schemas (WLEM, DNE)",
   "kind": "lean_module",
   "targets": [
-   "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+   "fm/lean/ApartnessSchemaPrices.lean",
    "docs/wdp_apartness_schema_prices_verification.json"
   ],
   "sources": [
@@ -109,7 +109,7 @@
   "title": "Signed boundary cancellation in every dimension",
   "kind": "lean_module",
   "targets": [
-   "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean",
+   "fm/lean/GeneralBoundaryCancellation.lean",
    "docs/wdp_general_boundary_cancellation_verification.json"
   ],
   "sources": [
@@ -134,7 +134,7 @@
   "title": "Requirement channel on InternalMetatheory.World",
   "kind": "lean_module",
   "targets": [
-   "lean4/RequirementChannel.lean",
+   "fm/lean/Studies/RequirementChannel.lean",
    "docs/requirement_channel_verification.json"
   ],
   "sources": [
@@ -161,7 +161,7 @@
   "title": "Regime4 admission acyclicity and instance retention",
   "kind": "lean_module",
   "targets": [
-   "lean4/AdmissionAcyclicity.lean",
+   "fm/lean/Studies/AdmissionAcyclicity.lean",
    "docs/admission_acyclicity_verification.json"
   ],
   "sources": [
@@ -191,7 +191,7 @@
   "title": "Cabello 18-ray Kochen-Specker parity obstruction",
   "kind": "lean_module",
   "targets": [
-   "lean4/WitnessedDifference/CabelloParity.lean",
+   "fm/lean/Math/WitnessedDifference/CabelloParity.lean",
    "docs/wdp_cabello_parity_verification.json"
   ],
   "sources": [

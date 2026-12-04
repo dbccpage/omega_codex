@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24249. Recovered claim (low value): sequential_sum_value: successful left-to-right checked accumulation equals the mathematical sum, bounded below 2^64; empty count/sum zero, empty min None, returned min is a least distinct key Read in dag/derivations/integration/omega_products_2026-11-13/s3/README.md (sha256 b5511fceeb17), Actual proof boundary. A check exists (lean4/AutoP/AutoPFinite/Semantics.lean:sequential_sum_value) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "9f544ecd817785f7e2ddf2634f8ce111035eb7f7cff3f0e42652676389403388",
+  "statement": "Discharged by DER-24249. Recovered claim (low value): sequential_sum_value: successful left-to-right checked accumulation equals the mathematical sum, bounded below 2^64; empty count/sum zero, empty min None, returned min is a least distinct key Read in dag/derivations/integration/omega_products_2026-11-13/s3/README.md (sha256 b5511fceeb17), Actual proof boundary. A check exists (fm/lean/AutoP/AutoPFinite/Semantics.lean:sequential_sum_value) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8c8086a0b9e18eaf84f4810e2be8d360bf19abe72428e8ce5f3b497d63fa50c3",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

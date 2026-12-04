@@ -27,7 +27,7 @@
    },
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:composite_dimension_multiplicativity_selects_d_eq_two (dimension count only)",
+    "ref": "fm/lean/WitnessedDifference/WdpBatch10.lean:composite_dimension_multiplicativity_selects_d_eq_two (dimension count only)",
     "gap": "No rebit witness pair in Omega; it is assigned to T11 via the module result."
    },
    "verdict": "REFERENCE",
@@ -308,7 +308,7 @@
    },
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean:trace_commutator, trace_scalar (DER-113)",
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteCommutatorTrace.lean:trace_commutator, trace_scalar (DER-113)",
     "gap": "Commutant dimension count is not in Omega; mapped as REFERENCE T13."
    },
    "verdict": "REFERENCE",
@@ -337,7 +337,7 @@
    },
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/CfNegativeMassFixtures.lean:packing_weak_duality, packing_optimum_of_certificate (DER-164)",
+    "ref": "fm/lean/Math/WitnessedDifference/CfNegativeMassFixtures.lean:packing_weak_duality, packing_optimum_of_certificate (DER-164)",
     "gap": "General strong/logical contextuality decision is not in Omega; fraction LP is."
    },
    "verdict": "REFERENCE",
@@ -418,7 +418,7 @@
    },
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (DER-62, d=2 MUB)",
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean (DER-62, d=2 MUB)",
     "gap": "No Wootters-Fields inversion in Omega."
    },
    "verdict": "REFERENCE",
@@ -499,7 +499,7 @@
    },
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:commutation_quotient_dimension, logical_z1_weight (L=3)",
+    "ref": "fm/lean/Math/WitnessedDifference/ToricSyndromeCorrespondence.lean:commutation_quotient_dimension, logical_z1_weight (L=3)",
     "gap": "General min(r,c) distance and the topological entropy are not in Omega."
    },
    "verdict": "REFERENCE",
@@ -526,7 +526,7 @@
    },
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "DER-115 DualWitness.GeneralCertificate; lean4/WitnessedDifference/CycleL1Minimum.lean; TFQ-0605/TFQ-0544",
+    "ref": "DER-115 DualWitness.GeneralCertificate; fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean; TFQ-0605/TFQ-0544",
     "gap": "Operator-valued quotient is not in Omega; scalar L1 duality is."
    },
    "verdict": "REFERENCE",
@@ -692,7 +692,7 @@
    },
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (DER-62 d=2 MUB overlaps)",
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean (DER-62 d=2 MUB overlaps)",
     "gap": "No 2-design identity or purity formula in Omega."
    },
    "verdict": "REFERENCE",
@@ -719,7 +719,7 @@
    },
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/InvolutionCancellation.lean:signed_sum_zero, two_minus_one_minus_one_no_pairing",
+    "ref": "fm/lean/Math/WitnessedDifference/InvolutionCancellation.lean:signed_sum_zero, two_minus_one_minus_one_no_pairing",
     "gap": "Omega has the integer analogue (zero sum without a pairing, [2,-1,-1]); not the cyclotomic p-gon."
    },
    "verdict": "REFERENCE",
@@ -746,7 +746,7 @@
    },
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/RationalUnitaryReachability.lean:gaussian_norm_iff_two_rational_squares (lift obstruction)",
+    "ref": "fm/lean/Math/WitnessedDifference/RationalUnitaryReachability.lean:gaussian_norm_iff_two_rational_squares (lift obstruction)",
     "gap": "Row-sparsity descent is mapped (NEW:phase-blind-descent-kernels) but not on main."
    },
    "verdict": "REFERENCE",
@@ -802,7 +802,7 @@
    },
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (d=2 only)",
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean (d=2 only)",
     "gap": "Odd-prime MUBs are T13 work."
    },
    "verdict": "REFERENCE",
@@ -941,7 +941,7 @@
    },
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:xz_anticommutation (DER-62)",
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:xz_anticommutation (DER-62)",
     "gap": "Irreducibility for general prime d is T13 work."
    },
    "verdict": "REFERENCE",
@@ -1051,7 +1051,7 @@
    },
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/RationalUnitaryReachability.lean:pythagoreanRotation",
+    "ref": "fm/lean/Math/WitnessedDifference/RationalUnitaryReachability.lean:pythagoreanRotation",
     "gap": "General finite-order criterion is NEW:rational-finite-order."
    },
    "verdict": "REFERENCE",
@@ -1255,7 +1255,7 @@
    },
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:TransportCertificate",
+    "ref": "fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean:TransportCertificate",
     "gap": "Omega accepts a supplied contraction; it has no permutohedral complex."
    },
    "verdict": "REFERENCE",
@@ -1284,7 +1284,7 @@
    },
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:TransportCertificate",
+    "ref": "fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean:TransportCertificate",
     "gap": "No permutohedral complex in Omega."
    },
    "verdict": "REFERENCE",

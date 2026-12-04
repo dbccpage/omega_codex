@@ -28,8 +28,8 @@ For a finite comparison, record the candidate models, capability tasks and scope
 ## Carried evidence and source audit
 
 - The Rust desk uses a private, in-process seal. A paid archive read binds the docket, issuance digest, and returned value before the desk can retain it. A retry checks docket correspondence and, when supplied, the protected issuance pin. The paid read remains usable with zero new credit and no archive row on the retry. Tests cover erasure, changed pin, cross-docket reuse, and external construction. The process owns the desk and supplies the protected root for authenticated runs. Serialized or cross-process transport falls outside these terms.
-- [DER-13010](../../../../dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md) now cites the actual descent theorem, checker characterization, and Hadamard counterexample in `lean4/Reasoning/SummarySufficiency.lean`.
-- [SourceAudit.lean](lean4/SourceAudit.lean) reproduces logged and unlogged self-blocking in published `editions/0.2/lean4/SuppressionEdition.lean`. The guarded `lean4/CognitiveWarfare/SuppressionCorrection.lean` classifier refuses self-blocking and gives no payload. It agrees with the source-bound `lean4/CognitiveWarfare/Papers009to014.lean` classifier when the two voices differ. Use the guarded module for the distinct-voice terms. The published edition and its cited baseline remain available for exact replay.
+- [DER-13010](../../../../dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md) now cites the actual descent theorem, checker characterization, and Hadamard counterexample in `fm/lean/SummarySufficiency.lean`.
+- [SourceAudit.lean](lean4/SourceAudit.lean) reproduces logged and unlogged self-blocking in published `editions/0.2/lean4/SuppressionEdition.lean`. The guarded `fm/lean/CognitiveWarfare/SuppressionCorrection.lean` classifier refuses self-blocking and gives no payload. It agrees with the source-bound `fm/lean/CognitiveWarfare/Papers009to014.lean` classifier when the two voices differ. Use the guarded module for the distinct-voice terms. The published edition and its cited baseline remain available for exact replay.
 - The same audit proves `!colludingReport i w = w` against the published `lean/InstitutionalCorrection.lean`. The false-consensus result compares reports directly with the world bit. Complementing each report recovers the bit.
 
 ## Replay
@@ -53,12 +53,12 @@ New-Item -ItemType Directory -Path "$out/Reasoning","$out/CognitiveWarfare" | Ou
 $env:LEAN_PATH = $out
 $paper = 'atlas/archive/004_cognitive_warfare_and_limits_of_knowing/120_institutions_shared_warrant_and_suppression_of_correction'
 $jobs = @(
-  @('lean4/Reasoning/SummarySufficiency.lean','Reasoning/SummarySufficiency'),
-  @('lean4/CognitiveWarfare/Papers009to014.lean','CognitiveWarfare/Papers009to014'),
-  @('lean4/CognitiveWarfare/SuppressionCorrection.lean','CognitiveWarfare/SuppressionCorrection'),
+  @('fm/lean/SummarySufficiency.lean','Reasoning/SummarySufficiency'),
+  @('fm/lean/CognitiveWarfare/Papers009to014.lean','CognitiveWarfare/Papers009to014'),
+  @('fm/lean/CognitiveWarfare/SuppressionCorrection.lean','CognitiveWarfare/SuppressionCorrection'),
   @("$paper/lean/InstitutionalCorrection.lean",'InstitutionalCorrection'),
   @("$paper/editions/0.2/lean4/SuppressionEdition.lean",'SuppressionEdition'),
-  @('lean4/CognitiveWarfare/CapabilityAdequacy.lean','CognitiveWarfare/CapabilityAdequacy'),
+  @('fm/lean/CognitiveWarfare/CapabilityAdequacy.lean','CognitiveWarfare/CapabilityAdequacy'),
   @('experiments/institutional_dark_age/lean4/SourceAudit.lean','SourceAudit')
 )
 foreach ($job in $jobs) {

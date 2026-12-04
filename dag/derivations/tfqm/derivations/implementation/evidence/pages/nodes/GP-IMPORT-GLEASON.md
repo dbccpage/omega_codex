@@ -46,9 +46,9 @@ imported (OracleNeeded firewall, GTOC-8)
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/GleasonImport.lean`
+### Lean: `fm/lean/ProofChecks/GleasonImport.lean`
 
-- file: [lean4/GleasonImport.lean](../../../../../../lean4/GleasonImport.lean)
+- file: [fm/lean/ProofChecks/GleasonImport.lean](../../../../../../lean4/GleasonImport.lean)
 - sha256 (`bytes`): `1780f3c3039fcf145a0e05c4521be94eca2db8f76c4f0f588507efd776a9655a`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_gp-import-gleason_lean_replay.json (GleasonImport), record TFQ-1031
 - replay: `verified`

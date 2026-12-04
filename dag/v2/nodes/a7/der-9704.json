@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/F2/CompatibilityProbe.lean",
+      "file": "fm/lean/WitnessedDifference/F2/CompatibilityProbe.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.F2.CompatibilityProbe",
       "receipt_path": "dag/derivations/09_information/f2_real_host_audit/evidence/lean.json",
@@ -49,8 +49,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/F2/CompatibilityProbe.lean (scoped audit fixture of the F2 real-host audit; imports ActivationScore (DER-9126); no constructed real host). For a host given by native point and maximum predicates, the native derivative at a point is equivalent to the increment form of the F2 interface (point_iff_increment) and the native local maximum is equivalent to the increment form of the relative maximum (max_iff_increment); the product rule and the interior balance C'(a)(1 - D(a)) = C(a)D'(a) then hold in the native vocabulary (native_product_rule, native_interior_condition), and the coordinate adapter packages these equivalences (coordinateAdapter). The audit found no compatible constructed real host in the audited sources; OWE-204 stays owed.",
-  "statement_sha256": "f1e607d2786be1bb4a1ccc91b594891f11596684f05d4713bbd71bb6ac60a240",
+  "statement": "In fm/lean/WitnessedDifference/F2/CompatibilityProbe.lean (scoped audit fixture of the F2 real-host audit; imports ActivationScore (DER-9126); no constructed real host). For a host given by native point and maximum predicates, the native derivative at a point is equivalent to the increment form of the F2 interface (point_iff_increment) and the native local maximum is equivalent to the increment form of the relative maximum (max_iff_increment); the product rule and the interior balance C'(a)(1 - D(a)) = C(a)D'(a) then hold in the native vocabulary (native_product_rule, native_interior_condition), and the coordinate adapter packages these equivalences (coordinateAdapter). The audit found no compatible constructed real host in the audited sources; OWE-204 stays owed.",
+  "statement_sha256": "fe80d3f4b5ff0a0bf484f7133ff56b879fdfe76a688c023f9f31c207082f9015",
   "status_detail": "LEAN4_VERIFIED",
   "subjects": [
     {

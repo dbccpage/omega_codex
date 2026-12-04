@@ -3,7 +3,7 @@
     {
       "content_sha256": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean",
+      "path": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16471. Recovered claim (medium value): Permutation splice has left and right units (splice_left_unit, splice_right_unit). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ExplicitGraftLaws.lean (sha256 1ce2525f6400), splice_left_unit, splice_right_unit. A check exists (woland/ExplicitGraftLaws.lean:splice_left_unit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "b1fb81e4870b54b6501b028685c691dda1573b2431af750fdb58db52d0c1621a",
+  "statement": "Discharged by DER-16471. Recovered claim (medium value): Permutation splice has left and right units (splice_left_unit, splice_right_unit). Read in fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean (sha256 1ce2525f6400), splice_left_unit, splice_right_unit. A check exists (woland/ExplicitGraftLaws.lean:splice_left_unit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "abcb76ae55e727b8ecfc15fe34fa81404eef050ec06cc54cc33e5252c729981c",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

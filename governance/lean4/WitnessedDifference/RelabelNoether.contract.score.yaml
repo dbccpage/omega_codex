@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/RelabelNoether.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/RelabelNoether.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/RelabelNoether.lean",
+      "path": "fm/lean/Math/WitnessedDifference/RelabelNoether.lean",
       "sha256": "86da31e15762badb764446d620a5308a74c3ff97efff19fee8c22ae762c81bb0"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/RelabelNoether.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/RelabelNoether.lean",
+        "path": "fm/lean/Math/WitnessedDifference/RelabelNoether.lean",
         "sha256": "86da31e15762badb764446d620a5308a74c3ff97efff19fee8c22ae762c81bb0"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/RelabelNoether.lean (164 lines, 7153 bytes): 10 theorems/lemmas, 5 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/RelabelNoether.lean (164 lines, 7153 bytes): 10 theorems/lemmas, 5 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -92,10 +92,59 @@
         ]
       },
       "sha256": "5660ae8d83d7b7dd70ae175c7e7979662c83c166e6c320443bb0ddefd8820829"
+    },
+    {
+      "bytes": 1400,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/RelabelNoether.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/RelabelNoether.lean\",\n    \"sha256\": \"86da31e15762badb764446d620a5308a74c3ff97efff19fee8c22ae762c81bb0\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/RelabelNoether.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/RelabelNoether.lean\",\n      \"sha256\": \"86da31e15762badb764446d620a5308a74c3ff97efff19fee8c22ae762c81bb0\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/RelabelNoether.lean (164 lines, 7153 bytes): 10 theorems/lemmas, 5 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Symmetry\",\n    \"twoStepCost\",\n    \"charge\",\n    \"StationaryAt\",\n    \"relabel\",\n    \"action_kept\",\n    \"keep_inverse\",\n    \"odd_variation\",\n    \"stationary_iff_charge_kept\",\n    \"charge_conserved\",\n    \"involution_charge_zero\",\n    \"quad\",\n    \"shift_symmetry\",\n    \"quad_charge\",\n    \"quad_stationary_has_equal_steps\",\n    \"needs_symmetry\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/RelabelNoether.lean",
+          "sha256": "86da31e15762badb764446d620a5308a74c3ff97efff19fee8c22ae762c81bb0"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/RelabelNoether.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/RelabelNoether.lean",
+            "sha256": "86da31e15762badb764446d620a5308a74c3ff97efff19fee8c22ae762c81bb0"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/RelabelNoether.lean (164 lines, 7153 bytes): 10 theorems/lemmas, 5 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Symmetry",
+          "twoStepCost",
+          "charge",
+          "StationaryAt",
+          "relabel",
+          "action_kept",
+          "keep_inverse",
+          "odd_variation",
+          "stationary_iff_charge_kept",
+          "charge_conserved",
+          "involution_charge_zero",
+          "quad",
+          "shift_symmetry",
+          "quad_charge",
+          "quad_stationary_has_equal_steps",
+          "needs_symmetry"
+        ]
+      },
+      "sha256": "937e4a036283dc758d34598ae759181b2a4ac7777d47564bcc20d7c8b1a09389"
     }
   ],
-  "current_contract": "5660ae8d83d7b7dd70ae175c7e7979662c83c166e6c320443bb0ddefd8820829",
-  "current_scoring": "e9911ff24b587926f2c0f1fb5ad24d8e4b7d15bf6e918aa66b4bab20b3dfcfb5",
+  "current_contract": "937e4a036283dc758d34598ae759181b2a4ac7777d47564bcc20d7c8b1a09389",
+  "current_scoring": "1fcdd292acd7ce2dbd20039fd26c656b4e1c30ef1a748e1199d02ea7516a2b94",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -149,6 +198,56 @@
         "score_token": null
       },
       "sha256": "e9911ff24b587926f2c0f1fb5ad24d8e4b7d15bf6e918aa66b4bab20b3dfcfb5"
+    },
+    {
+      "bytes": 1042,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/RelabelNoether.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/RelabelNoether.lean\",\n    \"sha256\": \"86da31e15762badb764446d620a5308a74c3ff97efff19fee8c22ae762c81bb0\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/RelabelNoether.lean\",\n      \"sha256\": \"86da31e15762badb764446d620a5308a74c3ff97efff19fee8c22ae762c81bb0\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 5,\n    \"line_count\": 164,\n    \"size_bytes\": 7153,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 10\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/RelabelNoether.lean",
+          "sha256": "86da31e15762badb764446d620a5308a74c3ff97efff19fee8c22ae762c81bb0"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/RelabelNoether.lean",
+            "sha256": "86da31e15762badb764446d620a5308a74c3ff97efff19fee8c22ae762c81bb0"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 5,
+          "line_count": 164,
+          "size_bytes": 7153,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 10
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "1fcdd292acd7ce2dbd20039fd26c656b4e1c30ef1a748e1199d02ea7516a2b94"
     }
   ]
 }

@@ -7,7 +7,7 @@
   "preserved_files": [
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
-      "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+      "destination": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean",
       "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
       "bytes": 2223
     },
@@ -49,7 +49,7 @@
   ],
   "checked_inputs": [
     {
-      "path": "lean4/WitnessedDifference/LggrICancellation.lean",
+      "path": "fm/lean/ProofChecks/WitnessedDifference/LggrICancellation.lean",
       "sha256_lf": "4f1391c037b6ce1f2858bcda1ca515c89433fb249b3e703ac07af99faf5f386b"
     },
     {

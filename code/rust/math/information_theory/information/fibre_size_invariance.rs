@@ -1,6 +1,6 @@
 //! Report-fibre size invariance under reversible hidden steps and non-reversible merge growth (`DER-12802`, `OWE-10800`).
 //!
-//! Mirrors `lean4/BlackHoles/FibreSizeInvariance.lean`:
+//! Mirrors `fm/lean/Math/BlackHoles/FibreSizeInvariance.lean`:
 //! - for any duplication-free state list `states`, visible readout `r`, hidden bijection `pi`,
 //!   and visible relabelling bijection `tau`, every report fibre keeps its exact cardinality:
 //!   `fibre_size(tau . r . pi^-1, tau(y)) == fibre_size(r, y)`, keeping total collision pairs,

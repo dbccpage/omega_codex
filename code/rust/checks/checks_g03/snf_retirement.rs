@@ -277,7 +277,7 @@ pub fn closing_sentence(id: &str) -> &'static str {
         "OWE-7115" => "equal_history_replay gives identical replay for equal event lists from a common state. Discharged by DER-16203.",
         "OWE-7109" => "irrefl_witness_ne and irrefl_iff_soundness give distinct endpoints for every witnessed pair of an irreflexive relation and the converse pairwise criterion. Discharged by DER-01.",
         "OWE-7300" | "OWE-7309" => {
-            "DER-91 states the list-cell form of boundary-of-boundary cancellation in lean4/WitnessedDifference/GeneralBoundaryCancellation.lean; the contract statement stays open here until it is matched to that theorem."
+            "DER-91 states the list-cell form of boundary-of-boundary cancellation in fm/lean/GeneralBoundaryCancellation.lean; the contract statement stays open here until it is matched to that theorem."
         }
         _ => NO_LEAN,
     }

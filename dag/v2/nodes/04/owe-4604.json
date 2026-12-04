@@ -3,7 +3,7 @@
     {
       "content_sha256": "525ed2de5d841e32e5e68fbeba4aa2449603b60de6c61b7c02bf99472da098fa",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cGeneralCertificate.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/L1cGeneralCertificate.lean",
       "role": "document_reference"
     },
     {
@@ -40,8 +40,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "DER-24604. With u=[1] and v=[], zip addition gives [] of length 0 while u has length 1. Recovered claim (low value): Length of a vector sum equals operand length (helper) Read in lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cGeneralCertificate.lean (sha256 525ed2de5d84), vec_add_length. A check exists (l1_native_cohomology/l1c_general_certificate.lean:vec_add_length) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "c091f482d19d250e3c4197430157678f8e86a61507f7c8b807c7aa16faa20dc4",
+  "statement": "DER-24604. With u=[1] and v=[], zip addition gives [] of length 0 while u has length 1. Recovered claim (low value): Length of a vector sum equals operand length (helper) Read in fm/lean/Math/AlgebraicTopology/L1cGeneralCertificate.lean (sha256 525ed2de5d84), vec_add_length. A check exists (l1_native_cohomology/l1c_general_certificate.lean:vec_add_length) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "29a7095d8d4c7b47ee04db5c67eae4c93c9a4ddc2cc98d3460aa54058a1b6191",
   "status_detail": "PRICED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -237,21 +237,21 @@
   },
   "preservation": {
     "original_h_lean_and_receipt_files": {
-      "lean4/WitnessedDifference/FiniteCorrespondenceGate.lean": "44c5f1002333dbb269c3a08e7f944f4455a9438258727ef3588ce7c54d1c6ad7",
+      "fm/lean/WitnessedDifference/FiniteCorrespondenceGate.lean": "44c5f1002333dbb269c3a08e7f944f4455a9438258727ef3588ce7c54d1c6ad7",
       "dag/derivations/08_spine/lean_receipts/wdp_finite_correspondence_gate_verification.json": "cfbd0f6cd092349bd507c7c43f0ae66254d4202fff8d9c205cf3a51c86a09311",
-      "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean": "e7d8e3a7b759057049bbaea97a427423810e7c7db6d0d02a4f97d5d6a41e2e8e",
+      "fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean": "e7d8e3a7b759057049bbaea97a427423810e7c7db6d0d02a4f97d5d6a41e2e8e",
       "dag/derivations/08_spine/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json": "79b9072cbac78cc8ee06c3fc644342afc7a6c7c0098297f51d02d35419e5173f",
-      "lean4/WitnessedDifference/CayleyMengerSchlafli.lean": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737",
+      "fm/lean/CayleyMengerSchlafli.lean": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737",
       "dag/derivations/08_spine/lean_receipts/wdp_cayley_menger_schlafli_verification.json": "bbe4265895be5e39c983b66c20701420cf5dabc32d41c434f6814ab4b41e7891",
-      "lean4/WitnessedDifference/CurvatureRefinement.lean": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900",
+      "fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900",
       "dag/derivations/08_spine/lean_receipts/wdp_curvature_refinement_verification.json": "840bd9584731f144a324c9466c0fdac7dfba03a552e9c2d5ad1566610cc2b896",
-      "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean": "c1bb13e47f80a94d29681bc703c0d54fefb8ab093cf888c54d44343bbd1ef75a",
+      "fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean": "c1bb13e47f80a94d29681bc703c0d54fefb8ab093cf888c54d44343bbd1ef75a",
       "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json": "8957286fb53233a7c06254d39c5158f68b3fdfd62e1b1576ef9109dd69476283",
-      "lean4/WitnessedDifference/ResidueRefinement.lean": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08",
+      "fm/lean/WitnessedDifference/ResidueRefinement.lean": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08",
       "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json": "9b54a30f68dedc40deb1f27d08ddc12151f64709112973da02405ca389ebf8e2",
-      "lean4/BlackHoles/HappyThreeReadings.lean": "40985534f0be7be5c6ae175dbf10db2f91ddd3ea60ea68d866b45400a336f408",
+      "fm/lean/BlackHoles/HappyThreeReadings.lean": "40985534f0be7be5c6ae175dbf10db2f91ddd3ea60ea68d866b45400a336f408",
       "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json": "9e9c50b8d196af3e039a82f6b897f599902ac6d052e8e295b6e3f85882805a6c",
-      "lean4/WitnessedDifference/EngineObstructionGate.lean": "7ba6d32ea1f77bf257a32f17a892f692f446e40e9367f335795f5437e635df6d",
+      "fm/lean/WitnessedDifference/EngineObstructionGate.lean": "7ba6d32ea1f77bf257a32f17a892f692f446e40e9367f335795f5437e635df6d",
       "dag/derivations/08_spine/lean_receipts/wdp_engine_obstruction_gate_verification.json": "dd94a1bc74751f01f914a7312f7dc7a2eabde0e654e5bb9b6fe2c525283aa5f4"
     },
     "original_h_base": "b381b3499cc818bb23add4ed9c2cee9e34e3a144",
@@ -296,7 +296,7 @@
     "code/rust/src/spine/information/engine_obstruction_gate.rs": "a4def0979d0824a59a267d3a1da4f900402b2b38b25d67a0b28dce60a1e204a1",
     "code/rust/tests/m1_starting_point_audit.rs": "142ad25ab1762ee6764f087ec941a054175b91c47bc7a2a0fc74fa16fc5a2cd8",
     "lakefile.toml": "843949152f8fbd50794d0703a1d1fa14d1e7f8e12d77cb0ffc3154279a757e85",
-    "lean4/WitnessedDifference/EngineCertificateBoundary.lean": "aa39c6b5a6741e19e21ecc016a3d528d23e5d0e693e164101528309e1ead2f05"
+    "fm/lean/WitnessedDifference/EngineCertificateBoundary.lean": "aa39c6b5a6741e19e21ecc016a3d528d23e5d0e693e164101528309e1ead2f05"
   },
   "current_workspace_artifact_sha256": {
     "operations/cicd/receipts/hypothesis_h_review/.gitattributes": "befc8aaea3a0ab96bb9e950ecc6f632f3b64d7d39c62e5c9eecb9408b2bcf321",

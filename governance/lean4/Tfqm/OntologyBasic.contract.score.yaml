@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/OntologyBasic.lean",
+  "artifact": "fm/lean/Tfqm/OntologyBasic.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/OntologyBasic.lean",
+      "path": "fm/lean/Tfqm/OntologyBasic.lean",
       "sha256": "48bb649697505be0b962c6dc823e93aaa3985a5de46aa55fe38ee9986f9c67ae",
       "language": "Lean 4"
     },
@@ -44,7 +44,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/OntologyBasic.lean at sha256 48bb649697505be0b962c6dc823e93aaa3985a5de46aa55fe38ee9986f9c67ae.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/OntologyBasic.lean at sha256 48bb649697505be0b962c6dc823e93aaa3985a5de46aa55fe38ee9986f9c67ae.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -53,7 +53,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/OntologyBasic.lean",
+        "path": "fm/lean/Tfqm/OntologyBasic.lean",
         "sha256": "48bb649697505be0b962c6dc823e93aaa3985a5de46aa55fe38ee9986f9c67ae"
       }
     ]
@@ -268,10 +268,74 @@
       "original_paths": [
         "lean4/Tfqm/OntologyBasic.lean"
       ]
+    },
+    {
+      "bytes": 2007,
+      "original_paths": [
+        "fm/lean/Tfqm/OntologyBasic.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/OntologyBasic.lean\",\n    \"sha256\": \"48bb649697505be0b962c6dc823e93aaa3985a5de46aa55fe38ee9986f9c67ae\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:OntologyBasic\",\n  \"symbols\": [\n    \"PrimitiveDifference\",\n    \"Structure\",\n    \"Real0\",\n    \"TerminalStatus\",\n    \"TerminalStatus.Authoritative\",\n    \"TerminalStatus.TypedRefusal\",\n    \"ClaimPacket\",\n    \"ClaimPacket.DescendsToReal0\",\n    \"ClaimPacket.Terminalized\",\n    \"ClaimPacket.HasAuthority\",\n    \"ValidatedClaimPacket\",\n    \"TruthPacket\",\n    \"TruthPacket.toValidatedClaimPacket\",\n    \"OntologyAxiomSet\",\n    \"primitiveDifferenceReal\",\n    \"structureReal\",\n    \"defaultOntologyAxioms\",\n    \"ValidatedClaimPacket.ofRefusal\",\n    \"ValidatedClaimPacket.ofPrimitiveDifference\",\n    \"ValidatedClaimPacket.ofStructure\",\n    \"no_authority_without_descent\",\n    \"authoritative_status_is_not_enough\",\n    \"terminalized_without_descent_is_refusal\",\n    \"truth_packet_has_authority\",\n    \"truth_packet_descends_to_structure\",\n    \"truth_packet_descends_to_real0\",\n    \"typed_refusal_is_terminalized\",\n    \"primitive_difference_descent_terminalized\",\n    \"structure_descent_terminalized\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/OntologyBasic.lean at sha256 48bb649697505be0b962c6dc823e93aaa3985a5de46aa55fe38ee9986f9c67ae.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/OntologyBasic.lean\",\n      \"sha256\": \"48bb649697505be0b962c6dc823e93aaa3985a5de46aa55fe38ee9986f9c67ae\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/OntologyBasic.lean",
+          "sha256": "48bb649697505be0b962c6dc823e93aaa3985a5de46aa55fe38ee9986f9c67ae",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:OntologyBasic",
+        "symbols": [
+          "PrimitiveDifference",
+          "Structure",
+          "Real0",
+          "TerminalStatus",
+          "TerminalStatus.Authoritative",
+          "TerminalStatus.TypedRefusal",
+          "ClaimPacket",
+          "ClaimPacket.DescendsToReal0",
+          "ClaimPacket.Terminalized",
+          "ClaimPacket.HasAuthority",
+          "ValidatedClaimPacket",
+          "TruthPacket",
+          "TruthPacket.toValidatedClaimPacket",
+          "OntologyAxiomSet",
+          "primitiveDifferenceReal",
+          "structureReal",
+          "defaultOntologyAxioms",
+          "ValidatedClaimPacket.ofRefusal",
+          "ValidatedClaimPacket.ofPrimitiveDifference",
+          "ValidatedClaimPacket.ofStructure",
+          "no_authority_without_descent",
+          "authoritative_status_is_not_enough",
+          "terminalized_without_descent_is_refusal",
+          "truth_packet_has_authority",
+          "truth_packet_descends_to_structure",
+          "truth_packet_descends_to_real0",
+          "typed_refusal_is_terminalized",
+          "primitive_difference_descent_terminalized",
+          "structure_descent_terminalized",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/OntologyBasic.lean at sha256 48bb649697505be0b962c6dc823e93aaa3985a5de46aa55fe38ee9986f9c67ae.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/OntologyBasic.lean",
+            "sha256": "48bb649697505be0b962c6dc823e93aaa3985a5de46aa55fe38ee9986f9c67ae"
+          }
+        ]
+      },
+      "sha256": "7f12d1cf183ea05d4a7a1127ce6f6346d98a81b424fedef5012e455d4712626d"
     }
   ],
-  "current_contract": "a354abce1447435e031b77654bc7ca7cd952d7c0c322b53b2f1193465a1222e8",
-  "current_scoring": "66c39d676479edd9643ed07ffa72455d59f3e9500d3672e28287a9d5fec0a5eb",
+  "current_contract": "7f12d1cf183ea05d4a7a1127ce6f6346d98a81b424fedef5012e455d4712626d",
+  "current_scoring": "de9f65e627795771cc9c2a0a7bc64b18a93c567a8a47cec2411b172423964ff8",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -487,6 +551,57 @@
       "original_paths": [
         "lean4/Tfqm/OntologyBasic.lean"
       ]
+    },
+    {
+      "bytes": 1145,
+      "original_paths": [
+        "fm/lean/Tfqm/OntologyBasic.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/OntologyBasic.lean\",\n    \"sha256\": \"48bb649697505be0b962c6dc823e93aaa3985a5de46aa55fe38ee9986f9c67ae\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 205,\n    \"size_bytes\": 6359,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 30\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/OntologyBasic.lean\",\n      \"sha256\": \"48bb649697505be0b962c6dc823e93aaa3985a5de46aa55fe38ee9986f9c67ae\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/OntologyBasic.lean",
+          "sha256": "48bb649697505be0b962c6dc823e93aaa3985a5de46aa55fe38ee9986f9c67ae",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 205,
+          "size_bytes": 6359,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 30
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/OntologyBasic.lean",
+            "sha256": "48bb649697505be0b962c6dc823e93aaa3985a5de46aa55fe38ee9986f9c67ae"
+          }
+        ]
+      },
+      "sha256": "de9f65e627795771cc9c2a0a7bc64b18a93c567a8a47cec2411b172423964ff8"
     }
   ]
 }

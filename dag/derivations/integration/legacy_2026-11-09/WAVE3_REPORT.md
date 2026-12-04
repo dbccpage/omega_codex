@@ -159,7 +159,7 @@ Commands, as run (first lines of each step):
 
 ### S18. WitnessedDifference.ProbeAcquisition (DER-122): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/ProbeAcquisition.lean`, `docs/wdp_probe_acquisition_verification.json`, `tests/test_probe_acquisition_mutations.py`. Layer: operational specification. Imports: `WitnessedDifference.FamilyKnowledge`.
+- Files: `fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean`, `docs/wdp_probe_acquisition_verification.json`, `tests/test_probe_acquisition_mutations.py`. Layer: operational specification. Imports: `WitnessedDifference.FamilyKnowledge`.
 - Theorems: 32. Axioms seen: 4 none, 10 {propext}, 18 {propext, Quot.sound}. Mutants: 12, all fail to compile. Copy share against the legacy files: 91 of 396 (23.0 percent) of all lines, 30 of 267 (11.2 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-00/acquisition-cost-exact`: CARRIED (`no_acquisition_below_bound`, `complete_table_acquires`, `acquisition_cost_exact`). Lower bound over every protocol and rule plus complete-table sufficiency; evaluator is a verdict function, not the legacy view list.
@@ -189,7 +189,7 @@ Commands, as run (first lines of each step):
 
 ### S19. WitnessedDifference.ScopedAuthorization (DER-123): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/ScopedAuthorization.lean`, `docs/wdp_scoped_authorization_verification.json`, `tests/test_scoped_authorization_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.FamilyKnowledge`.
+- Files: `fm/lean/WitnessedDifference/ScopedAuthorization.lean`, `docs/wdp_scoped_authorization_verification.json`, `tests/test_scoped_authorization_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.FamilyKnowledge`.
 - Theorems: 35. Axioms seen: 13 none, 10 {propext}, 12 {propext, Quot.sound}. Mutants: 22, all fail to compile. Copy share against the legacy files: 65 of 243 (26.7 percent) of all lines, 23 of 172 (13.4 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-00/assert-demur-policy`: PARTIAL (`respond_assert_iff`, `respond_demur_iff`, `demur_carries_witness`). policy and witnessed demurral carried; residual_answerable is imported from FamilyKnowledge, not restated
@@ -219,7 +219,7 @@ Commands, as run (first lines of each step):
 
 ### S32. WitnessedDifference.Regime4Uncollapse (DER-124): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/Regime4Uncollapse.lean`, `docs/wdp_regime4_uncollapse_verification.json`, `tests/test_regime4_uncollapse_mutations.py`. Layer: formal distinction. Imports: `Regime4Renaming`.
+- Files: `fm/lean/WitnessedDifference/Regime4Uncollapse.lean`, `docs/wdp_regime4_uncollapse_verification.json`, `tests/test_regime4_uncollapse_mutations.py`. Layer: formal distinction. Imports: `Regime4Renaming`.
 - Theorems: 49. Axioms seen: 3 none, 9 {propext}, 37 {propext, Quot.sound}. Mutants: 22, all fail to compile. Copy share against the legacy files: 50 of 503 (9.9 percent) of all lines, 8 of 345 (2.3 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-24/unc-only-by-mention`: CARRIED (`uncollapse_item_only_by_mention`, `uncollapse_delta_only_by_mention`, `uncollapse_item_only_by_new_mention`, `uncollapse_item_iff_new_mention`, `mention_not_sufficient`, `delta_mentions_not_sufficient`, `one_instance_separates_iff_mentions`, `wf_range_clause_needed`, `wf_form_clause_needed`). Restated on Regime4 with a local Wf4 admission; strengthened to an exact criterion for one item (new instance mentioning d or d'); mention-not-sufficient fixture is re-admission of a present instance because Regime4 has no rules; TFQ-0631 cited, one-instance bridge derived.
@@ -253,7 +253,7 @@ Commands, as run (first lines of each step):
 
 ### S33. WitnessedDifference.PathDependentCost (DER-125): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/PathDependentCost.lean`, `docs/wdp_path_dependent_cost_verification.json`, `tests/test_path_dependent_cost_mutations.py`. Layer: formal distinction. Imports: none.
+- Files: `fm/lean/Math/WitnessedDifference/PathDependentCost.lean`, `docs/wdp_path_dependent_cost_verification.json`, `tests/test_path_dependent_cost_mutations.py`. Layer: formal distinction. Imports: none.
 - Theorems: 35. Axioms seen: 17 none, 6 {propext}, 12 {propext, Quot.sound}. Mutants: 24, all fail to compile. Copy share against the legacy files: 46 of 280 (16.4 percent) of all lines, 10 of 184 (5.4 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-15/additive-cost-is-edge-weighting`: CARRIED (`additive_empty_zero`, `additive_eq_edgeSum`, `edgeSum_additive`). Int-valued costs, one-item action supplied; act_append helper.
@@ -291,7 +291,7 @@ Commands, as run (first lines of each step):
 
 ### S36. WitnessedDifference.PrefixThreads (DER-126): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/PrefixThreads.lean`, `docs/wdp_prefix_threads_verification.json`, `tests/test_prefix_threads_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.ObserverResolution`.
+- Files: `fm/lean/Math/WitnessedDifference/PrefixThreads.lean`, `docs/wdp_prefix_threads_verification.json`, `tests/test_prefix_threads_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.ObserverResolution`.
 - Theorems: 43. Axioms seen: 10 none, 1 {propext}, 32 {propext, Quot.sound}. Mutants: 15, all fail to compile. Copy share against the legacy files: 37 of 315 (11.7 percent) of all lines, 5 of 204 (2.5 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-03/prefix-threads-are-sequences`: CARRIED (`toSeq_ofSeq`, `ofSeq_toSeq`, `toSeq_injective`, `ofSeq_injective`). Thread c as compatible families of Fin n -> Fin c under the forget-last bond; ofSeq and toSeq are mutually inverse.
@@ -329,7 +329,7 @@ Commands, as run (first lines of each step):
 
 ### S37. WitnessedDifference.SimulationCycleCollapse (DER-127): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/SimulationCycleCollapse.lean`, `docs/wdp_simulation_cycle_collapse_verification.json`, `tests/test_simulation_cycle_collapse_mutations.py`. Layer: structural obstruction. Imports: `InternalMetatheory`.
+- Files: `fm/lean/Math/WitnessedDifference/SimulationCycleCollapse.lean`, `docs/wdp_simulation_cycle_collapse_verification.json`, `tests/test_simulation_cycle_collapse_mutations.py`. Layer: structural obstruction. Imports: `InternalMetatheory`.
 - Theorems: 41. Axioms seen: 32 none, 6 {propext}, 3 {propext, Quot.sound}. Mutants: 23, all fail to compile. Copy share against the legacy files: 60 of 312 (19.2 percent) of all lines, 31 of 238 (13.0 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-04/sim-compose-replay`: CARRIED (`run_trHist`, `comp_trHist`, `replay_obs`). Sim, composition (comp_trHist) and the replay plus observation square, on total steps and a supplied observation map; Sim.comp itself is a definition.
@@ -360,7 +360,7 @@ Commands, as run (first lines of each step):
 
 ### S38. WitnessedDifference.FootprintCommutation (DER-128): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/FootprintCommutation.lean`, `docs/wdp_footprint_commutation_verification.json`, `tests/test_footprint_commutation_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.GuardedHistoryCoherence`.
+- Files: `fm/lean/Math/WitnessedDifference/FootprintCommutation.lean`, `docs/wdp_footprint_commutation_verification.json`, `tests/test_footprint_commutation_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.GuardedHistoryCoherence`.
 - Theorems: 52. Axioms seen: 40 none, 6 {propext}, 6 {propext, Quot.sound}. Mutants: 25, all fail to compile. Copy share against the legacy files: 29 of 351 (8.3 percent) of all lines, 12 of 244 (4.9 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-03/footprint-disjoint-commutes`: CARRIED (`disjoint_commutes`, `guarded_pair_commutes`, `footprint_swap_preserves_run`). Commutation derived from supplied disjoint footprints, then fed to commuting_swap_preserves_run through an Option-valued guarded step.
@@ -388,7 +388,7 @@ Commands, as run (first lines of each step):
 
 ### S39. WitnessedDifference.CancellationCertificate (DER-129): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/CancellationCertificate.lean`, `docs/wdp_cancellation_certificate_verification.json`, `tests/test_cancellation_certificate_mutations.py`. Layer: structural obstruction. Imports: none.
+- Files: `fm/lean/Math/WitnessedDifference/CancellationCertificate.lean`, `docs/wdp_cancellation_certificate_verification.json`, `tests/test_cancellation_certificate_mutations.py`. Layer: structural obstruction. Imports: none.
 - Theorems: 28. Axioms seen: 3 none, 25 {propext, Quot.sound}. Mutants: 18, all fail to compile. Copy share against the legacy files: 36 of 268 (13.4 percent) of all lines, 3 of 151 (2.0 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-13/sign-repair-iff`: CARRIED (`certificate_dominated`, `dominated_certificate_pos`, `dominated_certificate_neg`, `certificate_iff_dominated`, `wedge_total`, `wedge_no_certificate`, `control_certificate`). Both directions on List Int with own count, delete and rearrangement relation; the non-positive side is derived from the non-negative side by negating the list.
@@ -417,7 +417,7 @@ Commands, as run (first lines of each step):
 
 ### S40a. WitnessedDifference.FamilyClosureNaturality (DER-130): VERIFIED
 
-- Files: `lean4/WitnessedDifference/FamilyClosureNaturality.lean`, `docs/wdp_family_closure_naturality_verification.json`, `tests/test_family_closure_naturality_mutations.py`. Layer: formal distinction. Imports: none.
+- Files: `fm/lean/FamilyClosureNaturality.lean`, `docs/wdp_family_closure_naturality_verification.json`, `tests/test_family_closure_naturality_mutations.py`. Layer: formal distinction. Imports: none.
 - Theorems: 28. Axioms seen: 28 none. Mutants: 23, all fail to compile. Copy share against the legacy files: 23 of 265 (8.7 percent) of all lines, 7 of 198 (3.5 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-02/cf-bundle-laws`: CARRIED (`mapPair_nil`, `mapPair_comp`, `mapPair_inv`). identity, concatenation and word-then-reversal on mapPair only, not PresIso record equality
@@ -443,7 +443,7 @@ Commands, as run (first lines of each step):
 
 ### S40b. WitnessedDifference.FamilyEmbedding (DER-131): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/FamilyEmbedding.lean`, `docs/wdp_family_embedding_verification.json`, `tests/test_family_embedding_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.FamilyClosureNaturality`.
+- Files: `fm/lean/Math/WitnessedDifference/FamilyEmbedding.lean`, `docs/wdp_family_embedding_verification.json`, `tests/test_family_embedding_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.FamilyClosureNaturality`.
 - Theorems: 13. Axioms seen: 13 none. Mutants: 13, all fail to compile. Copy share against the legacy files: 18 of 78 (23.1 percent) of all lines, 7 of 47 (14.9 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-06/fe-natural-section-iff-embed`: CARRIED (`natural_section_iff_embed`). same section both ways; recast built by subst
@@ -467,7 +467,7 @@ Commands, as run (first lines of each step):
 
 ### S40c. WitnessedDifference.NaturalSectionHolonomy (DER-132): VERIFIED
 
-- Files: `lean4/WitnessedDifference/NaturalSectionHolonomy.lean`, `docs/wdp_natural_section_holonomy_verification.json`, `tests/test_natural_section_holonomy_mutations.py`. Layer: structural obstruction. Imports: `WitnessedDifference.FamilyClosureNaturality`.
+- Files: `fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean`, `docs/wdp_natural_section_holonomy_verification.json`, `tests/test_natural_section_holonomy_mutations.py`. Layer: structural obstruction. Imports: `WitnessedDifference.FamilyClosureNaturality`.
 - Theorems: 49. Axioms seen: 31 none, 18 {propext}. Mutants: 21, all fail to compile. Copy share against the legacy files: 76 of 458 (16.6 percent) of all lines, 22 of 346 (6.4 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-13/walk-transport-bijection`: CARRIED (`transport_append`, `transport_reverse_transport`, `reverse_transport_transport`, `transport_of_natural`). walks of declared arrows, reverse walk undoes transport both ways, natural section carried to itself; Walk.bij packages the bijection.
@@ -500,7 +500,7 @@ Commands, as run (first lines of each step):
 
 ### S40d. WitnessedDifference.ChordSquareRepairPrice (DER-133): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/ChordSquareRepairPrice.lean`, `docs/wdp_chord_square_repair_price_verification.json`, `tests/test_chord_square_repair_price_mutations.py`. Layer: structural obstruction. Imports: `WitnessedDifference.NaturalSectionHolonomy`.
+- Files: `fm/lean/Math/WitnessedDifference/ChordSquareRepairPrice.lean`, `docs/wdp_chord_square_repair_price_verification.json`, `tests/test_chord_square_repair_price_mutations.py`. Layer: structural obstruction. Imports: `WitnessedDifference.NaturalSectionHolonomy`.
 - Theorems: 53. Axioms seen: 30 none, 14 {propext}, 9 {propext, Quot.sound}. Mutants: 16, all fail to compile. Copy share against the legacy files: 52 of 533 (9.8 percent) of all lines, 12 of 361 (3.3 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-13/chord-square-faces-flat`: CARRIED (`outer_flux_eq_sum`, `section_iff_faces_flat`, `outer_zero_but_obstructed`, `ctr_identity_has_section`, `z3_outer_zero_obstructed`). outer flux is the composite of face fluxes without commutativity, section iff both faces flat, outer-blind countermodel with a Z_3 instance; fill_transfers is not carried separately.
@@ -527,7 +527,7 @@ Commands, as run (first lines of each step):
 
 ### S41. WitnessedDifference.RungRoundCounts (DER-134): VERIFIED
 
-- Files: `lean4/WitnessedDifference/RungRoundCounts.lean`, `docs/wdp_rung_round_counts_verification.json`, `tests/test_rung_round_counts_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.RungIso`.
+- Files: `fm/lean/WitnessedDifference/RungRoundCounts.lean`, `docs/wdp_rung_round_counts_verification.json`, `tests/test_rung_round_counts_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.RungIso`.
 - Theorems: 51. Axioms seen: 1 none, 10 {propext}, 40 {propext, Quot.sound}. Mutants: 22, all fail to compile. Copy share against the legacy files: 118 of 909 (13.0 percent) of all lines, 24 of 619 (3.9 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-18/history-counts`: CARRIED (`growths_counted`, `rest_counted`, `growths_rest_from_regimes`, `changes_eq_growths_add_rest`, `elems_eq_base_add_changes`, `changingCount_eq_changes`, `tally_append`, `still_of_no_changes`). growth/rest split on RungRegime histories; replay split cited as RungIso.replay_append; unsplit law kept as a helper.
@@ -553,7 +553,7 @@ Commands, as run (first lines of each step):
 
 ### S42. WitnessedDifference.GenesisIsoTransport (DER-135): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/GenesisIsoTransport.lean`, `docs/wdp_genesis_iso_transport_verification.json`, `tests/test_genesis_iso_transport_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.RungIso`.
+- Files: `fm/lean/WitnessedDifference/GenesisIsoTransport.lean`, `docs/wdp_genesis_iso_transport_verification.json`, `tests/test_genesis_iso_transport_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.RungIso`.
 - Theorems: 34. Axioms seen: 1 none, 17 {propext}, 16 {propext, Quot.sound}. Mutants: 29, all fail to compile. Copy share against the legacy files: 24 of 212 (11.3 percent) of all lines, 4 of 135 (3.0 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-19/eng-orbit-carried`: CARRIED (`oneOrbit_iso`, `reqMember_iso`, `oneOrbit_symm`, `oneOrbit_trans`, `oneOrbit_refl`). OneOrbit and ReqMember carried forward and back by every Iso at admitted data; separability and collapse cited from RungIso.separable_iso and collapsed_iso; isoTrans is RungIso.Iso.trans.
@@ -580,7 +580,7 @@ Commands, as run (first lines of each step):
 
 ### S43. WitnessedDifference.StakeDemandInertia (DER-136): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/StakeDemandInertia.lean`, `docs/wdp_stake_demand_inertia_verification.json`, `tests/test_stake_demand_inertia_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.RungIso`.
+- Files: `fm/lean/WitnessedDifference/StakeDemandInertia.lean`, `docs/wdp_stake_demand_inertia_verification.json`, `tests/test_stake_demand_inertia_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.RungIso`.
 - Theorems: 27. Axioms seen: 1 none, 9 {propext}, 17 {propext, Quot.sound}. Mutants: 22, all fail to compile. Copy share against the legacy files: 25 of 365 (6.8 percent) of all lines, 2 of 230 (0.9 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-20/demand-only-via-label`: CARRIED (`demand_depends_only_on_label`, `label_locality_instance`). Locality carried on RungIso.Demand; demand_needs_label is RungIso.demand_label_ne_free, cited.
@@ -608,7 +608,7 @@ Commands, as run (first lines of each step):
 
 ### S44. WitnessedDifference.TwoNessFloor (DER-137): VERIFIED
 
-- Files: `lean4/WitnessedDifference/TwoNessFloor.lean`, `docs/wdp_two_ness_floor_verification.json`, `tests/test_two_ness_floor_mutations.py`. Layer: structural obstruction. Imports: `WitnessedDifference.RungIso`.
+- Files: `fm/lean/WitnessedDifference/TwoNessFloor.lean`, `docs/wdp_two_ness_floor_verification.json`, `tests/test_two_ness_floor_mutations.py`. Layer: structural obstruction. Imports: `WitnessedDifference.RungIso`.
 - Theorems: 36. Axioms seen: 5 {propext}, 31 {propext, Quot.sound}. Mutants: 27, all fail to compile. Copy share against the legacy files: 63 of 310 (20.3 percent) of all lines, 23 of 226 (10.2 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-20/holdstwo-parts`: CARRIED (`holdsTwo_parts`, `step_parts_le`, `replay_parts_le`, `step_formInst_le`, `replay_formInst_le`). Three-component count, distinct from the five-component stepRung_elems_le; no wf hypothesis.
@@ -636,7 +636,7 @@ Commands, as run (first lines of each step):
 
 ### S45. WitnessedDifference.SeparationNeedsMention (DER-138): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/SeparationNeedsMention.lean`, `docs/wdp_separation_needs_mention_verification.json`, `tests/test_separation_needs_mention_mutations.py`. Layer: structural obstruction. Imports: `WitnessedDifference.RungIso`.
+- Files: `fm/lean/WitnessedDifference/SeparationNeedsMention.lean`, `docs/wdp_separation_needs_mention_verification.json`, `tests/test_separation_needs_mention_mutations.py`. Layer: structural obstruction. Imports: `WitnessedDifference.RungIso`.
 - Theorems: 17. Axioms seen: 1 none, 2 {propext}, 14 {propext, Quot.sound}. Mutants: 16, all fail to compile. Copy share against the legacy files: 57 of 293 (19.5 percent) of all lines, 23 of 216 (10.6 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-20/separation-needs-mention`: CARRIED (`separation_needs_mention`, `collapse_needs_mention_or_rule`, `moved_pairs_meet_mentions`, `derivable_inst_unmentioned`, `separable_inst_unmentioned`, `collapsed_inst_unmentioned`, `separation_needs_wf`, `collapse_needs_rule`). Main result from a wf base; reverse direction needs no wf but an or-rule clause; both clauses shown needed by fixtures.
@@ -658,7 +658,7 @@ Commands, as run (first lines of each step):
 
 ### S46. WitnessedDifference.RungSuccessionCount (DER-139): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/RungSuccessionCount.lean`, `docs/wdp_rung_succession_count_verification.json`, `tests/test_rung_succession_count_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.RungRoundCounts`.
+- Files: `fm/lean/WitnessedDifference/RungSuccessionCount.lean`, `docs/wdp_rung_succession_count_verification.json`, `tests/test_rung_succession_count_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.RungRoundCounts`.
 - Theorems: 17. Axioms seen: 7 {propext}, 10 {propext, Quot.sound}. Mutants: 15, all fail to compile. Copy share against the legacy files: 24 of 139 (17.3 percent) of all lines, 4 of 93 (4.3 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-21/succ-changes-counted`: DUPLICATE_CITED (`changingCount_eq_size_diff`, `changes_eq_size_sub`). The exact law is RungRoundCounts.elems_eq_base_add_changes (S41 helper), cited; here only its Option form and subtraction form are added.
@@ -682,7 +682,7 @@ Commands, as run (first lines of each step):
 
 ### S47. WitnessedDifference.BinaryVisibility (DER-140): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/BinaryVisibility.lean`, `docs/wdp_binary_visibility_verification.json`, `tests/test_binary_visibility_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.RungIso`.
+- Files: `fm/lean/Math/WitnessedDifference/BinaryVisibility.lean`, `docs/wdp_binary_visibility_verification.json`, `tests/test_binary_visibility_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.RungIso`.
 - Theorems: 24. Axioms seen: 1 none, 2 {propext}, 21 {propext, Quot.sound}. Mutants: 21, all fail to compile. Copy share against the legacy files: 30 of 146 (20.5 percent) against the legacy with identifiers mechanically renamed (4.1 percent unrenamed) of all lines, 27 of 126 (21.4 percent) against the renamed legacy (4.8 percent unrenamed) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-21/st-separable-iff-visible`: CARRIED (`wfCtx_binary`, `separable_iff_visible`, `collapsed_iff_not_visible`, `visible_iff_rows_columns`, `unary_form_not_visible`, `ternary_form_not_visible`, `visible_needs_admitted`). Carried on RungRegime with RungIso wf, wfCtx, separable, collapsed; negative fixtures show the arity and admitted-data hypotheses needed.
@@ -705,7 +705,7 @@ Commands, as run (first lines of each step):
 
 ### S48. WitnessedDifference.RungAutomorphismMeet (DER-141): VERIFIED
 
-- Files: `lean4/WitnessedDifference/RungAutomorphismMeet.lean`, `docs/wdp_rung_automorphism_meet_verification.json`, `tests/test_rung_automorphism_meet_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.GenesisIsoTransport`.
+- Files: `fm/lean/WitnessedDifference/RungAutomorphismMeet.lean`, `docs/wdp_rung_automorphism_meet_verification.json`, `tests/test_rung_automorphism_meet_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.GenesisIsoTransport`.
 - Theorems: 67. Axioms seen: 5 none, 27 {propext}, 35 {propext, Quot.sound}. Mutants: 33, all fail to compile. Copy share against the legacy files: 46 of 854 (5.4 percent) of all lines, 21 of 624 (3.4 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-21/sym-automorphism-def`: DUPLICATE_CITED. An automorphism is RungIso.Iso r r; Iso, Iso.refl and sortPair are cited from RungIso (the legacy IsoKernel is a verbatim copy of the sealed Iso). Nothing is redefined.
@@ -737,7 +737,7 @@ Commands, as run (first lines of each step):
 
 ### S49a. WitnessedDifference.LawfulDiagonal (DER-142): VERIFIED
 
-- Files: `lean4/WitnessedDifference/LawfulDiagonal.lean`, `docs/wdp_lawful_diagonal_verification.json`, `tests/test_lawful_diagonal_mutations.py`. Layer: structural obstruction. Imports: `InternalMetatheory`.
+- Files: `fm/lean/WitnessedDifference/LawfulDiagonal.lean`, `docs/wdp_lawful_diagonal_verification.json`, `tests/test_lawful_diagonal_mutations.py`. Layer: structural obstruction. Imports: `InternalMetatheory`.
 - Theorems: 13. Axioms seen: 2 {propext}, 11 {propext, Quot.sound}. Mutants: 11, all fail to compile. Copy share against the legacy files: 18 of 91 (19.8 percent) of all lines, 10 of 72 (13.9 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-24/operational-diagonal`: CARRIED (`tower_persists_operational`, `opDiag_escapes`, `diagEvent_supp_agrees_with_step`). Support-visible strengthening of tower_persists; the requested diagEvent lemma states only that the DER-17 diagonal event agrees with step in supp at (genesis, note 0); it makes no claim about the codes.
@@ -759,7 +759,7 @@ Commands, as run (first lines of each step):
 
 ### S49b. InterpreterVerdict (DER-143): PLAUSIBLE
 
-- Files: `lean4/InterpreterVerdict.lean`, `docs/interpreter_verdict_verification.json`, `tests/test_interpreter_verdict_mutations.py`. Layer: structural obstruction. Imports: `InternalMetatheory`, `PrimitiveDifference`, `WitnessedDifference.LawfulDiagonal`.
+- Files: `fm/lean/Studies/InterpreterVerdict.lean`, `docs/interpreter_verdict_verification.json`, `tests/test_interpreter_verdict_mutations.py`. Layer: structural obstruction. Imports: `InternalMetatheory`, `PrimitiveDifference`, `WitnessedDifference.LawfulDiagonal`.
 - Theorems: 46. Axioms seen: 5 none, 41 {propext, Quot.sound}. Mutants: 30, all fail to compile. Copy share against the legacy files: 58 of 305 (19.0 percent) of all lines, 26 of 223 (11.7 percent) of long lines.
 - Theorems carried, by spec result:
   - `L57-research-10/quiescent-reads-guard`: CARRIED (`quiescent_reads_guard`, `obstructed_reads_guard`). Verdict at (genesis, require 0 0) equals the guardRequire bit; obstruction is its negation.
@@ -796,7 +796,7 @@ Commands, as run (first lines of each step):
 
 ### H01. WitnessedDifference.FeedbackRecordCost (DER-144): VERIFIED
 
-- Files: `lean4/WitnessedDifference/FeedbackRecordCost.lean`, `docs/wdp_feedback_record_cost_verification.json`, `tests/test_feedback_record_cost_mutations.py`. Layer: operational specification. Imports: `WitnessedDifference.TwoRelationChangeCost`.
+- Files: `fm/lean/WitnessedDifference/FeedbackRecordCost.lean`, `docs/wdp_feedback_record_cost_verification.json`, `tests/test_feedback_record_cost_mutations.py`. Layer: operational specification. Imports: `WitnessedDifference.TwoRelationChangeCost`.
 - Theorems: 56. Axioms seen: 16 none, 8 {propext}, 32 {propext, Quot.sound}. Mutants: 22, all fail to compile. Copy share against the legacy files: 85 of 434 (19.6 percent) of all lines, 25 of 309 (8.1 percent) of long lines.
 - Theorems carried, by spec result:
   - `H3V-03/16-rst-step16`: CARRIED (`step16_wf`, `reach16_wf`, `result16_iff`). RSt, Step16 with five kinds, Reach16, WF, empty16 are definitions on the core carrier St with a list record; well-formedness is kept by every change.
@@ -835,7 +835,7 @@ Commands, as run (first lines of each step):
 
 ### H02. WitnessedDifference.FeedbackRecordReach (DER-145): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/FeedbackRecordReach.lean`, `docs/wdp_feedback_record_reach_verification.json`, `tests/test_feedback_record_reach_mutations.py`. Layer: operational specification. Imports: `WitnessedDifference.FeedbackRecordCost`.
+- Files: `fm/lean/WitnessedDifference/FeedbackRecordReach.lean`, `docs/wdp_feedback_record_reach_verification.json`, `tests/test_feedback_record_reach_mutations.py`. Layer: operational specification. Imports: `WitnessedDifference.FeedbackRecordCost`.
 - Theorems: 31. Axioms seen: 7 none, 4 {propext}, 20 {propext, Quot.sound}. Mutants: 17, all fail to compile. Copy share against the legacy files: 14 of 188 (7.4 percent) of all lines, 3 of 129 (2.3 percent) of long lines.
 - Theorems carried, by spec result:
   - `H3V-03/16-mass-monotone`: DUPLICATE_CITED (`no_run_ara16_to_oneTerm16`). step16_mass_le and reach16_mass_le are already in FeedbackRecordCost and are cited, not restated; AdmissionCount.every_run_mass_monotone is the aggregate analogue (not imported); the mass is used for the one-way fixture.
@@ -859,7 +859,7 @@ Commands, as run (first lines of each step):
 
 ### H03. WitnessedDifference.IdentificationUndo (DER-146): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/IdentificationUndo.lean`, `docs/wdp_identification_undo_verification.json`, `tests/test_identification_undo_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.TwoRelationChangeCost`.
+- Files: `fm/lean/WitnessedDifference/IdentificationUndo.lean`, `docs/wdp_identification_undo_verification.json`, `tests/test_identification_undo_mutations.py`. Layer: formal distinction. Imports: `WitnessedDifference.TwoRelationChangeCost`.
 - Theorems: 33. Axioms seen: 6 none, 2 {propext}, 25 {propext, Quot.sound}. Mutants: 19, all fail to compile. Copy share against the legacy files: 18 of 357 (5.0 percent) of all lines, 0 of 212 (0.0 percent) of long lines.
 - Theorems carried, by spec result:
   - `H3V-02/tenth-leftover-classification`: PARTIAL (`addition_nothing_left`, `removal_clearable`, `removal_needs_wf`, `identify_clearable_iff`, `identify_uncleared_iff`, `outcomes_exclusive_nl_cl`, `outcomes_exclusive_cl_un`, `removal_only_clearable`). Three outcomes carried as a relation (Leftover.holds) under reading C-L1, with pairwise exclusivity; totality needs excluded middle on Undone, outside the allowed axioms, so it is not stated.
@@ -889,7 +889,7 @@ Commands, as run (first lines of each step):
 
 ### H04. WitnessedDifference.CarryingMapObstruction (DER-147): VERIFIED
 
-- Files: `lean4/WitnessedDifference/CarryingMapObstruction.lean`, `docs/wdp_carrying_map_obstruction_verification.json`, `tests/test_carrying_map_obstruction_mutations.py`. Layer: structural obstruction. Imports: `WitnessedDifference.IdentificationObstruction`.
+- Files: `fm/lean/WitnessedDifference/CarryingMapObstruction.lean`, `docs/wdp_carrying_map_obstruction_verification.json`, `tests/test_carrying_map_obstruction_mutations.py`. Layer: structural obstruction. Imports: `WitnessedDifference.IdentificationObstruction`.
 - Theorems: 25. Axioms seen: 4 none, 21 {propext, Quot.sound}. Mutants: 17, all fail to compile. Copy share against the legacy files: 33 of 247 (13.4 percent) of all lines, 11 of 169 (6.5 percent) of long lines.
 - Theorems carried, by spec result:
   - `H3V-00/second-carrying-map`: CARRIED (`Step3.carries`, `Reach.carries`). Every change and every sequence of changes without removal has a carrying map (terms, assertions, names); restated on lists.
@@ -921,7 +921,7 @@ Commands, as run (first lines of each step):
 
 ### H05. WitnessedDifference.FilledMarkCost (DER-148): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/FilledMarkCost.lean`, `docs/wdp_filled_mark_cost_verification.json`, `tests/test_filled_mark_cost_mutations.py`. Layer: operational specification. Imports: `WitnessedDifference.GaugeCostDistance`.
+- Files: `fm/lean/WitnessedDifference/FilledMarkCost.lean`, `docs/wdp_filled_mark_cost_verification.json`, `tests/test_filled_mark_cost_mutations.py`. Layer: operational specification. Imports: `WitnessedDifference.GaugeCostDistance`.
 - Theorems: 103. Axioms seen: 15 none, 17 {propext}, 71 {propext, Quot.sound}. Mutants: 28, all fail to compile. Copy share against the legacy files: 291 of 1229 (23.7 percent) of all lines, 60 of 741 (8.1 percent) of long lines.
 - Theorems carried, by spec result:
   - `H3V-05/24-filled-balance-told`: CARRIED (`told_iff`, `told_not_nothing`, `told_congr`, `never_told_of_loops_zero`). Told from nothing iff some filled loop has nonzero excess, via WdpBatch4.TermBalances24; balance invariance is cited (WdpBatch4.same24_balances_iff), not restated, and told_congr is the present-terms version.
@@ -956,7 +956,7 @@ Commands, as run (first lines of each step):
 
 ### H06. WitnessedDifference.AdditiveReachContainment (DER-149): PLAUSIBLE
 
-- Files: `lean4/WitnessedDifference/AdditiveReachContainment.lean`, `docs/wdp_additive_reach_containment_verification.json`, `tests/test_additive_reach_containment_mutations.py`. Layer: formal distinction. Imports: `InternalMetatheory`.
+- Files: `fm/lean/Math/WitnessedDifference/AdditiveReachContainment.lean`, `docs/wdp_additive_reach_containment_verification.json`, `tests/test_additive_reach_containment_mutations.py`. Layer: formal distinction. Imports: `InternalMetatheory`.
 - Theorems: 84. Axioms seen: 25 none, 2 {propext}, 57 {propext, Quot.sound}. Mutants: 34, all fail to compile. Copy share against the legacy files: 113 of 1011 (11.2 percent) of all lines, 3 of 564 (0.5 percent) of long lines.
 - Theorems carried, by spec result:
   - `H3V-00/third-reach-iff-contains`: PARTIAL (`reach_iff_contains`, `reach_of_contains`, `exact_length`). Both directions carried on a bounded function carrier; the up to writing iff some embedding clause is NOT_CARRIED (no renaming notion).

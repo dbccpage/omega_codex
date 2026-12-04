@@ -34,7 +34,7 @@ supply_growth is an omega argument per round and an induction on n; it uses the 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisComputation.lean::supply_growth`
+- `fm/lean/Studies/GenesisComputation.lean::supply_growth`
 
 ### Rust Certifiers
 - *none*
@@ -57,4 +57,4 @@ supply_growth is an omega argument per round and an induction on n; it uses the 
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:92-99`
-  - `lean4/GenesisComputation.lean:883-893`
+  - `fm/lean/Studies/GenesisComputation.lean:883-893`

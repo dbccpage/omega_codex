@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/TowerTopologicalCompletion.lean",
+  "artifact": "fm/lean/Tfqm/TowerTopologicalCompletion.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/TowerTopologicalCompletion.lean",
+      "path": "fm/lean/Tfqm/TowerTopologicalCompletion.lean",
       "sha256": "49c915cef2b65daa31ec9d0be0076416dc62d3a18d337ae028079c0636cf33dc",
       "language": "Lean 4"
     },
@@ -33,7 +33,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/TowerTopologicalCompletion.lean at sha256 49c915cef2b65daa31ec9d0be0076416dc62d3a18d337ae028079c0636cf33dc.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/TowerTopologicalCompletion.lean at sha256 49c915cef2b65daa31ec9d0be0076416dc62d3a18d337ae028079c0636cf33dc.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -42,7 +42,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/TowerTopologicalCompletion.lean",
+        "path": "fm/lean/Tfqm/TowerTopologicalCompletion.lean",
         "sha256": "49c915cef2b65daa31ec9d0be0076416dc62d3a18d337ae028079c0636cf33dc"
       }
     ]
@@ -235,10 +235,63 @@
       "original_paths": [
         "lean4/Tfqm/TowerTopologicalCompletion.lean"
       ]
+    },
+    {
+      "bytes": 1753,
+      "original_paths": [
+        "fm/lean/Tfqm/TowerTopologicalCompletion.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TowerTopologicalCompletion.lean\",\n    \"sha256\": \"49c915cef2b65daa31ec9d0be0076416dc62d3a18d337ae028079c0636cf33dc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:TowerTopologicalCompletion\",\n  \"symbols\": [\n    \"LimitTopology\",\n    \"algebraic_colimit_ne_norm_completion\",\n    \"tracial_moment_label_ne_norm_completion\",\n    \"moment_ne_quantum_metric\",\n    \"bound_numerator_le_dim\",\n    \"bound_cross_products_increase\",\n    \"fuzzy_sphere_dim_steps\",\n    \"fuzzyCommutatorNum\",\n    \"fuzzyCommutatorDen\",\n    \"two_over_d_bounds_commutator\",\n    \"casimir_below_one\",\n    \"ConvergenceVerdict\",\n    \"declared_rank1_moment_verdict\",\n    \"declared_moment_and_norm_verdicts_differ\",\n    \"CompletionFamily\",\n    \"declared_algebraic_and_archimedean_labels_differ\",\n    \"declared_archimedean_and_padic_labels_differ\",\n    \"declared_algebraic_and_padic_labels_differ\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/TowerTopologicalCompletion.lean at sha256 49c915cef2b65daa31ec9d0be0076416dc62d3a18d337ae028079c0636cf33dc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TowerTopologicalCompletion.lean\",\n      \"sha256\": \"49c915cef2b65daa31ec9d0be0076416dc62d3a18d337ae028079c0636cf33dc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TowerTopologicalCompletion.lean",
+          "sha256": "49c915cef2b65daa31ec9d0be0076416dc62d3a18d337ae028079c0636cf33dc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:TowerTopologicalCompletion",
+        "symbols": [
+          "LimitTopology",
+          "algebraic_colimit_ne_norm_completion",
+          "tracial_moment_label_ne_norm_completion",
+          "moment_ne_quantum_metric",
+          "bound_numerator_le_dim",
+          "bound_cross_products_increase",
+          "fuzzy_sphere_dim_steps",
+          "fuzzyCommutatorNum",
+          "fuzzyCommutatorDen",
+          "two_over_d_bounds_commutator",
+          "casimir_below_one",
+          "ConvergenceVerdict",
+          "declared_rank1_moment_verdict",
+          "declared_moment_and_norm_verdicts_differ",
+          "CompletionFamily",
+          "declared_algebraic_and_archimedean_labels_differ",
+          "declared_archimedean_and_padic_labels_differ",
+          "declared_algebraic_and_padic_labels_differ",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/TowerTopologicalCompletion.lean at sha256 49c915cef2b65daa31ec9d0be0076416dc62d3a18d337ae028079c0636cf33dc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TowerTopologicalCompletion.lean",
+            "sha256": "49c915cef2b65daa31ec9d0be0076416dc62d3a18d337ae028079c0636cf33dc"
+          }
+        ]
+      },
+      "sha256": "8e7abc6ebc8f31107ab46d05d328e0288e06ad06796c7713bf1eee332b468630"
     }
   ],
-  "current_contract": "18a9ada087caa5b96cc40696ad8be89627e4643c7241fb52b6fac3188a9acd50",
-  "current_scoring": "585db9e11747afc27a58048e4f02362d2aaec80f6348e28b2966703fd365383e",
+  "current_contract": "8e7abc6ebc8f31107ab46d05d328e0288e06ad06796c7713bf1eee332b468630",
+  "current_scoring": "bf3fb2ea608e4b0e71a18fad0f4216b75a10449cba991c4a5b45e31741ba95ba",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -454,6 +507,57 @@
       "original_paths": [
         "lean4/Tfqm/TowerTopologicalCompletion.lean"
       ]
+    },
+    {
+      "bytes": 1172,
+      "original_paths": [
+        "fm/lean/Tfqm/TowerTopologicalCompletion.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TowerTopologicalCompletion.lean\",\n    \"sha256\": \"49c915cef2b65daa31ec9d0be0076416dc62d3a18d337ae028079c0636cf33dc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 114,\n    \"size_bytes\": 3962,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 19\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TowerTopologicalCompletion.lean\",\n      \"sha256\": \"49c915cef2b65daa31ec9d0be0076416dc62d3a18d337ae028079c0636cf33dc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TowerTopologicalCompletion.lean",
+          "sha256": "49c915cef2b65daa31ec9d0be0076416dc62d3a18d337ae028079c0636cf33dc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 114,
+          "size_bytes": 3962,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 19
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TowerTopologicalCompletion.lean",
+            "sha256": "49c915cef2b65daa31ec9d0be0076416dc62d3a18d337ae028079c0636cf33dc"
+          }
+        ]
+      },
+      "sha256": "bf3fb2ea608e4b0e71a18fad0f4216b75a10449cba991c4a5b45e31741ba95ba"
     }
   ]
 }

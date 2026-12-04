@@ -4,7 +4,7 @@
   "checked_at": "2026-10-26",
   "source_base": "f49b3c3b96fa82ebb0adf905d8aa9ca1a0fdbc99",
   "result": "Narrowed to Nat scaling of a coordinate sum and of a sum of squares, plus the numerals 7, 25, 49, 14, 100, and 50. The 2026-10-26 lake build of L1ReplicaScale exited 0. Printed axioms are empty or propext, inside propext, Classical.choice, and Quot.sound. The node stays OPEN.",
-  "proof_boundary": "This receipt records that lean4/L1ReplicaScale.lean type-checks against the sealed kernel. The recorded identities are c * a + c * b = c * (a + b) and (c * a) * (c * a) + (c * b) * (c * b) = (c * c) * (a * a + b * b), with the sample numerals above. A derivation that l1 appears from replica extensivity, and a reading that l2 is excluded, are not in the theorem statements. The node stays OPEN.",
+  "proof_boundary": "This receipt records that fm/lean/Math/Analysis/L1ReplicaScale.lean type-checks against the sealed kernel. The recorded identities are c * a + c * b = c * (a + b) and (c * a) * (c * a) + (c * b) * (c * b) = (c * c) * (a * a + b * b), with the sample numerals above. A derivation that l1 appears from replica extensivity, and a reading that l2 is excluded, are not in the theorem statements. The node stays OPEN.",
   "lean_replay": {
     "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
     "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
@@ -25,7 +25,7 @@
       {
         "module": "L1ReplicaScale",
         "dag_node": "L1-WDP-CH08-C01-REPLICA-L1",
-        "source": "lean4/L1ReplicaScale.lean",
+        "source": "fm/lean/Math/Analysis/L1ReplicaScale.lean",
         "sha256": "1fc7062da653143a4f5b81116a49b532bcf8ee20efd72950f74bd5bdf0d79b82",
         "sha256_after_build": "1fc7062da653143a4f5b81116a49b532bcf8ee20efd72950f74bd5bdf0d79b82",
         "source_unchanged_during_build": true,

@@ -52,7 +52,7 @@ const TABLE: &[Mutation] = &[
 fn harness() -> Harness {
     Harness {
         timeout: true,
-        ..Harness::new("lean4/WitnessedDifference/InnerSeparability.lean", "InnerSeparabilityMutant.lean")
+        ..Harness::new("fm/lean/Math/WitnessedDifference/InnerSeparability.lean", "InnerSeparabilityMutant.lean")
     }
 }
 

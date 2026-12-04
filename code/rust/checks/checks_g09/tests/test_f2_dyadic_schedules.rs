@@ -7,7 +7,7 @@ use std::{process::Command, sync::Once, time::Duration};
 
 const DIR: &str = "dag/derivations/09_information/f2_dyadic_schedules";
 const H: Harness = Harness::new(
-    "lean4/WitnessedDifference/F2/DyadicSchedules.lean",
+    "fm/lean/Math/WitnessedDifference/F2/DyadicSchedules.lean",
     "DyadicSchedulesMutant.lean",
 );
 const MUTANTS: &[Mutation] = &[
@@ -104,7 +104,7 @@ const MUTANTS: &[Mutation] = &[
 ];
 
 const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v22/f2_dyadic_schedules.json";
-const ORACLE_SOURCE: &str = "lean4/DerivationSources/N09Information/F2DyadicSchedules/OracleSuffix.lean";
+const ORACLE_SOURCE: &str = "fm/lean/ProofChecks/DerivationSources/N09Information/F2DyadicSchedules/OracleSuffix.lean";
 
 fn oracle_source(root: &std::path::Path) -> Result<String, String> {
     lggr_custody::read_verified_input(root, REPLAY_MANIFEST, ORACLE_SOURCE)
@@ -199,9 +199,9 @@ fn source_custody_and_anchors() {
         "code/rust/checks/checks_g09/textscan.rs",
         "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
         "code/rust/checks/common/lib.rs",
-        "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",
+        "fm/lean/Math/WitnessedDifference/F2/FundamentalCalculus.lean",
         "dag/derivations/09_information/f2_fundamental_calculus/sources.json",
-        "lean4/WitnessedDifference/F2/IntervalDomain.lean",
+        "fm/lean/Math/WitnessedDifference/F2/IntervalDomain.lean",
         "lean-toolchain",
         "dag/derivation_layout.tsv",
         "code/rust/math/directory_moves.tsv",
@@ -231,7 +231,7 @@ fn source_custody_and_anchors() {
     ] {
         expected.insert(format!("{DIR}/{name}"));
     }
-    expected.insert("lean4/WitnessedDifference/F2/DyadicSchedules.lean".to_owned());
+    expected.insert("fm/lean/Math/WitnessedDifference/F2/DyadicSchedules.lean".to_owned());
     let inputs = m["inputs"].as_array().unwrap();
     let actual: std::collections::BTreeSet<_> = inputs
         .iter()

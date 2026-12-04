@@ -7,7 +7,7 @@ status: "DERIVED"
 status_detail: "LEAN4_VERIFIED_RUST_FINITE_CHECKS"
 placeholder: "R3-EXIT"
 lean_module: "WitnessedDifference.SuccessionNaturals"
-lean_file: "lean4/WitnessedDifference/SuccessionNaturals.lean"
+lean_file: "fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean"
 receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_succession_naturals_verification.json"
 rust_module: "code/rust/src/spine/succession/naturals.rs"
 parents:
@@ -77,7 +77,7 @@ Two consequences. First, the law is not a further admission once the step is giv
 
 ## §2. Lean Correspondence
 
-Module `WitnessedDifference.SuccessionNaturals` in `lean4/WitnessedDifference/SuccessionNaturals.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_succession_naturals_verification.json`: 79 theorems, axiom tally none: 67; propext: 9; propext, Quot.sound: 3. No `Classical.choice`, no `sorry`, no Mathlib. Direct import: `WitnessedDifference.Succession`.
+Module `WitnessedDifference.SuccessionNaturals` in `fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_succession_naturals_verification.json`: 79 theorems, axiom tally none: 67; propext: 9; propext, Quot.sound: 3. No `Classical.choice`, no `sorry`, no Mathlib. Direct import: `WitnessedDifference.Succession`.
 
 Main statements (DERIVED):
 

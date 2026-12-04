@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/Z2Associator.lean",
+  "source": "fm/lean/Math/WitnessedDifference/Z2Associator.lean",
   "source_sha256": "a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108",
   "direct_imports": {},
   "import_closure": {},

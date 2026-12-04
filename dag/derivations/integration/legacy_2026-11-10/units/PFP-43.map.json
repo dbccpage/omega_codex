@@ -15,7 +15,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization; Descent.lean:function_descends_iff_fiber_constant"
+    "ref": "fm/lean/Math/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization; Descent.lean:function_descends_iff_fiber_constant"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-04/enc-shadow-collision-cluster; Omega states it without the PrimitiveDifference wrapper."
@@ -32,7 +32,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization"
+    "ref": "fm/lean/Math/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization"
    },
    "verdict": "DUPLICATE",
    "reason": "Instance of the separated-fiber refutation at a String-record carrier."
@@ -48,7 +48,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean:collapsed_bool_identity_does_not_factor"
+    "ref": "fm/lean/Math/WitnessedDifference/RefinementFactorization.lean:collapsed_bool_identity_does_not_factor"
    },
    "verdict": "SKIP",
    "reason": "Each is collapsed_bool_identity_does_not_factor under a new name; the zeta/RH names carry no zeta content."
@@ -64,7 +64,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean:RespectsKernel (no antitone lemma)"
+    "ref": "fm/lean/Math/WitnessedDifference/RefinementFactorization.lean:RespectsKernel (no antitone lemma)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Same as claim H3V-02/eleventh-coarser-antitone (INTEGRATE_LEAN, still absent in Omega); this gives the factor-level form in 2 decls."
@@ -78,7 +78,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:SameKernel,observer_same_kernel_equivalence"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean:SameKernel,observer_same_kernel_equivalence"
    },
    "verdict": "REFERENCE",
    "reason": "Corollary of Omega's kernel order plus function_descends_iff_fiber_constant; adds no new content."
@@ -94,7 +94,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:KernelLe (no two-stage encoding law)"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean:KernelLe (no two-stage encoding law)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Two-stage encoding safety is not stated in Omega (PFP-04 deferred it here); small, core-only, 3 decls."
@@ -108,7 +108,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:FiberConstant"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:FiberConstant"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Natural companion of the composition law: encoded-target fiber constancy equals target fiber constancy under image injectivity."
@@ -122,7 +122,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:joint_report_kernel_iff"
+    "ref": "fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean:joint_report_kernel_iff"
    },
    "verdict": "DUPLICATE",
    "reason": "Joint-report kernel intersection (DER-59) is the same statement; cf. PFP-04/enc-augmented-joint-separation."
@@ -138,7 +138,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:faithful_completion_iff_joint_fiber_constancy; Descent.lean:obstruction_empty_iff_fiber_constant"
+    "ref": "fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean:faithful_completion_iff_joint_fiber_constancy; Descent.lean:obstruction_empty_iff_fiber_constant"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as PFP-04/enc-augmented-joint-separation; Omega's obstruction_empty_iff_fiber_constant applied to the pair report."
@@ -152,7 +152,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
    },
    "verdict": "DUPLICATE",
    "reason": "Post-processing of the report cannot restore a decision; the contrapositive form adds nothing (cf. L57-research-24/x300-dpi-distinctions)."
@@ -166,7 +166,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:joint_report_preserves_permission"
+    "ref": "fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean:joint_report_preserves_permission"
    },
    "verdict": "DUPLICATE",
    "reason": "Identical to joint_report_preserves_permission."
@@ -176,13 +176,13 @@
    "statement": "PrimitiveDifference.lean (OmegaCore namespace): zeroRel quotient, deltaFactor/invariantFactor exist iff congruence, pair LGGR obstruction, Int renamings.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "lean4/PrimitiveDifference.lean",
+   "source": "fm/lean/PrimitiveDifference.lean",
    "admissions": [
     "copied byte for byte from the_symbol_game@0a5567c9a"
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ZeroEquivalence.lean:deltaFactor_exists_iff_deltaCongruent,localGreenGlobalRed_pair_obstruction"
+    "ref": "fm/lean/Studies/ZeroEquivalence.lean:deltaFactor_exists_iff_deltaCongruent,localGreenGlobalRed_pair_obstruction"
    },
    "verdict": "DUPLICATE",
    "reason": "Already mapped as LGGR-03/pd-quotient-kernel, pd-pair-lggr-obstruction, pd-setoid-mod-variants."
@@ -391,7 +391,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop"
    },
    "verdict": "REFERENCE",
    "reason": "Port of the Paper 005 governor already mapped as PFP-00/governor-non-increase-policy and PFP-23/cut-completeness."
@@ -424,7 +424,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle only)"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle only)"
    },
    "verdict": "REFERENCE",
    "reason": "Same statement as PFP-16/directed-cycle-minimum (INTEGRATE_LEAN there)."
@@ -440,7 +440,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global"
+    "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global"
    },
    "verdict": "DUPLICATE",
    "reason": "Local-green global-red triangle, already in Omega (cf. PFP-02/lggr-refusal-gate)."
@@ -456,7 +456,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:tri_d1_d0"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:tri_d1_d0"
    },
    "verdict": "SKIP",
    "reason": "d1 d0 = 0 check is in Omega; the Phi1 label is a misnomer (see errors)."
@@ -472,7 +472,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RejectionReuse.lean (TFQ-0574, TFQ-0696)"
+    "ref": "fm/lean/WitnessedDifference/RejectionReuse.lean (TFQ-0574, TFQ-0696)"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's RejectionReuse module and TFQ-0574/0696 already prove image-inclusion transfer and pullback soundness."

@@ -7,7 +7,7 @@
   {"id": "PFP-51/scalar-integer-vs-rational-lift", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
    "evidence": "rp2_no_integral_repair_for_single_triangle is on the 15-edge RP2 complex (boundary sum even), not the scalar map 2:Z->Z. Same 2-torsion phenomenon, different carrier."},
   {"id": "PFP-51/interference-plus-minus", "field": "omega_counterpart", "old": "ClassicalCorner.lean:hadamard_separates_fibre; GaussianIntQuantumReadout.lean:unitary_and_scaled_hadamard_certificates",
-   "new": "lean4/WitnessedDifference/ClassicalCorner.lean:pythagorean_rotation_separates_fibre",
+   "new": "fm/lean/Math/WitnessedDifference/ClassicalCorner.lean:pythagorean_rotation_separates_fibre",
    "evidence": "hadamard_separates_fibre only says readout2(1+i,1-i) != (4,0). pythagorean_rotation_separates_fibre: (1,1),(1,-1) equal square readouts, separated after rotation. That is the same claim."},
   {"id": "PFP-51/lp-certificate-nonunique", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
    "evidence": "certificate_optimality is abstract: min over Int gauges with weak_duality supplied as a field of DualWitnessCertificateCore. No rational LP (x>=0, Ax<=b) and no nonuniqueness. Cite only."}

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean",
+  "artifact": "fm/lean/Math/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean",
+      "path": "fm/lean/Math/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean",
       "sha256": "f557d307376807719681e66b46f88d23eb7ac08e1ad02a42b233b1e16fda3081",
       "language": "Lean 4"
     },
@@ -45,7 +45,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean at sha256 f557d307376807719681e66b46f88d23eb7ac08e1ad02a42b233b1e16fda3081.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean at sha256 f557d307376807719681e66b46f88d23eb7ac08e1ad02a42b233b1e16fda3081.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -54,7 +54,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean",
+        "path": "fm/lean/Math/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean",
         "sha256": "f557d307376807719681e66b46f88d23eb7ac08e1ad02a42b233b1e16fda3081"
       }
     ]
@@ -271,10 +271,75 @@
       "original_paths": [
         "lean4/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean"
       ]
+    },
+    {
+      "bytes": 1725,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean\",\n    \"sha256\": \"f557d307376807719681e66b46f88d23eb7ac08e1ad02a42b233b1e16fda3081\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:CliffordPauliConjugationAndTGateOrbit\",\n  \"symbols\": [\n    \"GaussInt\",\n    \"gz\",\n    \"gone\",\n    \"gi\",\n    \"gadd\",\n    \"gsub\",\n    \"gneg\",\n    \"gmul\",\n    \"gconj\",\n    \"Mat2\",\n    \"mat_mul\",\n    \"mat_adj\",\n    \"mat_smul\",\n    \"mat_add\",\n    \"mat_I\",\n    \"mat_X\",\n    \"mat_Y\",\n    \"mat_Z\",\n    \"mat_H\",\n    \"mat_S\",\n    \"hadamard_squared\",\n    \"hadamard_conjugates_X_to_Z\",\n    \"hadamard_conjugates_Z_to_X\",\n    \"hadamard_conjugates_Y_to_neg_Y\",\n    \"phase_fourth_is_I\",\n    \"phase_conjugates_X_to_Y\",\n    \"phase_conjugates_Y_to_neg_X\",\n    \"phase_conjugates_Z_to_Z\",\n    \"mat_X_plus_Y\",\n    \"t_gate_escapes_pauli\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean at sha256 f557d307376807719681e66b46f88d23eb7ac08e1ad02a42b233b1e16fda3081.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean\",\n      \"sha256\": \"f557d307376807719681e66b46f88d23eb7ac08e1ad02a42b233b1e16fda3081\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean",
+          "sha256": "f557d307376807719681e66b46f88d23eb7ac08e1ad02a42b233b1e16fda3081",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:CliffordPauliConjugationAndTGateOrbit",
+        "symbols": [
+          "GaussInt",
+          "gz",
+          "gone",
+          "gi",
+          "gadd",
+          "gsub",
+          "gneg",
+          "gmul",
+          "gconj",
+          "Mat2",
+          "mat_mul",
+          "mat_adj",
+          "mat_smul",
+          "mat_add",
+          "mat_I",
+          "mat_X",
+          "mat_Y",
+          "mat_Z",
+          "mat_H",
+          "mat_S",
+          "hadamard_squared",
+          "hadamard_conjugates_X_to_Z",
+          "hadamard_conjugates_Z_to_X",
+          "hadamard_conjugates_Y_to_neg_Y",
+          "phase_fourth_is_I",
+          "phase_conjugates_X_to_Y",
+          "phase_conjugates_Y_to_neg_X",
+          "phase_conjugates_Z_to_Z",
+          "mat_X_plus_Y",
+          "t_gate_escapes_pauli",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean at sha256 f557d307376807719681e66b46f88d23eb7ac08e1ad02a42b233b1e16fda3081.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean",
+            "sha256": "f557d307376807719681e66b46f88d23eb7ac08e1ad02a42b233b1e16fda3081"
+          }
+        ]
+      },
+      "sha256": "7f72737854262a62824f02491a5b92d9f118d78f1918a26e01a916d0ba04c93d"
     }
   ],
-  "current_contract": "2d2314631a9140a5b2d7effaae1396f2dfa3db1e4a3b8a2e4b61d28574de8949",
-  "current_scoring": "a7f87b34c60f4035da8e85045f436bf24514eb982a8f702537bc8e5cf69bd423",
+  "current_contract": "7f72737854262a62824f02491a5b92d9f118d78f1918a26e01a916d0ba04c93d",
+  "current_scoring": "67fd9ed9fb8f93e6ff238ef03f63f0cb0841e9d01a102e2ecc3406eba84fb291",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -490,6 +555,57 @@
       "original_paths": [
         "lean4/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean"
       ]
+    },
+    {
+      "bytes": 1203,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean\",\n    \"sha256\": \"f557d307376807719681e66b46f88d23eb7ac08e1ad02a42b233b1e16fda3081\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 121,\n    \"size_bytes\": 3711,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 31\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean\",\n      \"sha256\": \"f557d307376807719681e66b46f88d23eb7ac08e1ad02a42b233b1e16fda3081\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean",
+          "sha256": "f557d307376807719681e66b46f88d23eb7ac08e1ad02a42b233b1e16fda3081",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 121,
+          "size_bytes": 3711,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 31
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/CliffordPauliConjugationAndTGateOrbit.lean",
+            "sha256": "f557d307376807719681e66b46f88d23eb7ac08e1ad02a42b233b1e16fda3081"
+          }
+        ]
+      },
+      "sha256": "67fd9ed9fb8f93e6ff238ef03f63f0cb0841e9d01a102e2ecc3406eba84fb291"
     }
   ]
 }

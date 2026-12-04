@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/LGGR/PrimitiveDifference.lean",
+  "artifact": "fm/lean/LGGRPrimitiveDifference.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/LGGR/PrimitiveDifference.lean",
+      "path": "fm/lean/LGGRPrimitiveDifference.lean",
       "sha256": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
       "language": "Lean 4"
     },
@@ -123,7 +123,7 @@
       "diff_cocycle"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/LGGR/PrimitiveDifference.lean at sha256 3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b.",
+      "Source identity and static declaration census bound to fm/lean/LGGRPrimitiveDifference.lean at sha256 3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -132,13 +132,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/LGGR/PrimitiveDifference.lean",
+        "path": "fm/lean/LGGRPrimitiveDifference.lean",
         "sha256": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b"
       }
     ]
   },
-  "current_contract": "0f18ae8eb0f3cad1bcbf36af814a8f778f937308c5b39ec1615247002a2b1b28",
-  "current_scoring": "9e72842443439571fdc7cfab2701b87afa9a9754502f6d7b102338a8a23b2838",
+  "current_contract": "b25932e2f2566445f77911f439c0af8f95b018ec139f0deacdac3c8e7bfd41f6",
+  "current_scoring": "e87aecd789c36a4a89cba1401266bc96f8f078db577fa188a9613f6287d19728",
   "contract_history": [
     {
       "sha256": "0f18ae8eb0f3cad1bcbf36af814a8f778f937308c5b39ec1615247002a2b1b28",
@@ -282,6 +282,149 @@
       "original_paths": [
         "lean4/LGGR/PrimitiveDifference.lean"
       ]
+    },
+    {
+      "bytes": 5318,
+      "original_paths": [
+        "fm/lean/LGGRPrimitiveDifference.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/LGGRPrimitiveDifference.lean\",\n    \"sha256\": \"3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:LGGR:PrimitiveDifference\",\n  \"symbols\": [\n    \"PrimitiveDifference\",\n    \"ZeroRel\",\n    \"zeroRel_refl\",\n    \"zeroRel_symm\",\n    \"zeroRel_trans\",\n    \"zeroRel_equivalence\",\n    \"zeroSetoid\",\n    \"ResidualQuotient\",\n    \"classOf\",\n    \"classOf_eq_of_zero\",\n    \"classOf_eq_iff_zeroRel\",\n    \"DeltaCongruent\",\n    \"deltaFactor\",\n    \"deltaFactor_classOf_classOf\",\n    \"deltaFactor_requires_congruence\",\n    \"deltaFactor_exists_iff_deltaCongruent\",\n    \"deltaFactor_unique\",\n    \"deltaFactor_no_factor_of_not_deltaCongruent\",\n    \"deltaFactor_no_factor_of_zeroRel_ne\",\n    \"DeltaCongruentMod\",\n    \"deltaFactorMod\",\n    \"deltaFactorMod_classOf_classOf\",\n    \"deltaFactorMod_requires_congruence\",\n    \"deltaFactorMod_exists_iff_deltaCongruentMod\",\n    \"deltaFactorMod_no_factor_of_not_deltaCongruentMod\",\n    \"deltaFactorMod_no_factor_of_zeroRel_not_rel\",\n    \"quotientMapOfSetoidImp\",\n    \"quotientMapOfSetoidImp_mk\",\n    \"deltaCongruentMod_of_setoid_imp\",\n    \"deltaFactorMod_exists_of_setoid_imp\",\n    \"boolAllZeroNonconstant\",\n    \"boolAllZeroNonconstant_not_deltaCongruent\",\n    \"boolAllZeroNonconstant_no_factorization\",\n    \"InvariantCongruent\",\n    \"invariantFactor\",\n    \"invariantFactor_classOf\",\n    \"invariantFactor_unique\",\n    \"invariantFactor_requires_congruence\",\n    \"invariantFactor_exists_iff_invariantCongruent\",\n    \"invariantFactor_no_factor_of_not_invariant\",\n    \"invariantFactor_no_factor_of_zeroRel_ne\",\n    \"invariantCongruent_pair_iff\",\n    \"invariantFactor_pair_exists_iff\",\n    \"invariantFactor_pair_exists_iff_component_factors\",\n    \"invariantPair_no_factor_of_left_not_invariant\",\n    \"invariantPair_no_factor_of_right_not_invariant\",\n    \"not_invariantCongruent_of_zeroRel_ne\",\n    \"localGreenGlobalRed_pair_obstruction\",\n    \"localGreenGlobalRed_pair_obstruction_of_witness\",\n    \"localGreenGlobalRed_pair_witness_and_obstruction\",\n    \"contextFingerprintPD\",\n    \"contextLocal\",\n    \"contextGlobal\",\n    \"contextFingerprint_invariant\",\n    \"context_witness_zero_related\",\n    \"context_global_differs\",\n    \"localGreenGlobalRed_context_obstruction_of_witness\",\n    \"InvariantCongruentMod\",\n    \"invariantFactorMod\",\n    \"invariantFactorMod_classOf\",\n    \"invariantFactorMod_requires_congruence\",\n    \"invariantFactorMod_exists_iff_invariantCongruentMod\",\n    \"invariantFactorMod_no_factor_of_not_invariantCongruentMod\",\n    \"invariantFactorMod_no_factor_of_zeroRel_not_rel\",\n    \"invariantCongruentMod_of_setoid_imp\",\n    \"invariantFactorMod_exists_of_setoid_imp\",\n    \"productSetoid\",\n    \"invariantCongruentMod_pair_iff\",\n    \"invariantFactorMod_pair_exists_iff\",\n    \"invariantFactorMod_pair_exists_iff_component_factors\",\n    \"invariantPairMod_no_factor_of_left_not_invariantCongruentMod\",\n    \"invariantPairMod_no_factor_of_right_not_invariantCongruentMod\",\n    \"localGreenGlobalRed_pair_mod_obstruction\",\n    \"localGreenGlobalRed_pair_mod_obstruction_of_witness\",\n    \"boolAllZeroNonconstant_classifier_not_invariantCongruent\",\n    \"boolAllZeroNonconstant_no_invariant_factorization\",\n    \"QuotientCompatiblePrimitiveDifference\",\n    \"PointedPrimitiveDifference\",\n    \"zeroClass\",\n    \"IsZeroClass\",\n    \"interferencePrimitiveDifference\",\n    \"interferencePrimitiveDifference_eq\",\n    \"interference_nonzero_of_delta_nonzero\",\n    \"productDefectPrimitiveDifference\",\n    \"product_defect_nonzero_of_nonfactor\",\n    \"contextualityPrimitiveDifference\",\n    \"contextuality_nonzero_of_parity_failure\",\n    \"cptpTraceNormPrimitiveDifference\",\n    \"cptp_trace_norm_nonzero_of_residual\",\n    \"holonomyCurvaturePrimitiveDifference\",\n    \"holonomy_curvature_nonzero_of_nonabelian\",\n    \"authorityNonPromotionPrimitiveDifference\",\n    \"authority_non_promotion_nonzero_of_unsealed\",\n    \"gellMannDecoherencePrimitiveDifference\",\n    \"gellMannDecoherencePrimitiveDifference_eq_offdiagonal\",\n    \"gellMannDecoherencePrimitiveDifference_eq_zero_iff\",\n    \"gellMannDecoherencePrimitiveDifference_ne_zero_iff\",\n    \"decoherence_nonzero_of_offdiagonal\",\n    \"decoherence_nonzero_of_offdiagonal_weight\",\n    \"thresholdRepairCapacityPrimitiveDifference\",\n    \"threshold_repair_nonzero_of_unabsorbed\",\n    \"classicalLimitPrimitiveDifference\",\n    \"classical_limit_nonzero_of_unprojected\",\n    \"diff\",\n    \"isSame\",\n    \"diff_self\",\n    \"same_iff_eq\",\n    \"diff_antisymm\",\n    \"diff_cocycle\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/LGGRPrimitiveDifference.lean at sha256 3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/LGGRPrimitiveDifference.lean\",\n      \"sha256\": \"3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/LGGRPrimitiveDifference.lean",
+          "sha256": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:LGGR:PrimitiveDifference",
+        "symbols": [
+          "PrimitiveDifference",
+          "ZeroRel",
+          "zeroRel_refl",
+          "zeroRel_symm",
+          "zeroRel_trans",
+          "zeroRel_equivalence",
+          "zeroSetoid",
+          "ResidualQuotient",
+          "classOf",
+          "classOf_eq_of_zero",
+          "classOf_eq_iff_zeroRel",
+          "DeltaCongruent",
+          "deltaFactor",
+          "deltaFactor_classOf_classOf",
+          "deltaFactor_requires_congruence",
+          "deltaFactor_exists_iff_deltaCongruent",
+          "deltaFactor_unique",
+          "deltaFactor_no_factor_of_not_deltaCongruent",
+          "deltaFactor_no_factor_of_zeroRel_ne",
+          "DeltaCongruentMod",
+          "deltaFactorMod",
+          "deltaFactorMod_classOf_classOf",
+          "deltaFactorMod_requires_congruence",
+          "deltaFactorMod_exists_iff_deltaCongruentMod",
+          "deltaFactorMod_no_factor_of_not_deltaCongruentMod",
+          "deltaFactorMod_no_factor_of_zeroRel_not_rel",
+          "quotientMapOfSetoidImp",
+          "quotientMapOfSetoidImp_mk",
+          "deltaCongruentMod_of_setoid_imp",
+          "deltaFactorMod_exists_of_setoid_imp",
+          "boolAllZeroNonconstant",
+          "boolAllZeroNonconstant_not_deltaCongruent",
+          "boolAllZeroNonconstant_no_factorization",
+          "InvariantCongruent",
+          "invariantFactor",
+          "invariantFactor_classOf",
+          "invariantFactor_unique",
+          "invariantFactor_requires_congruence",
+          "invariantFactor_exists_iff_invariantCongruent",
+          "invariantFactor_no_factor_of_not_invariant",
+          "invariantFactor_no_factor_of_zeroRel_ne",
+          "invariantCongruent_pair_iff",
+          "invariantFactor_pair_exists_iff",
+          "invariantFactor_pair_exists_iff_component_factors",
+          "invariantPair_no_factor_of_left_not_invariant",
+          "invariantPair_no_factor_of_right_not_invariant",
+          "not_invariantCongruent_of_zeroRel_ne",
+          "localGreenGlobalRed_pair_obstruction",
+          "localGreenGlobalRed_pair_obstruction_of_witness",
+          "localGreenGlobalRed_pair_witness_and_obstruction",
+          "contextFingerprintPD",
+          "contextLocal",
+          "contextGlobal",
+          "contextFingerprint_invariant",
+          "context_witness_zero_related",
+          "context_global_differs",
+          "localGreenGlobalRed_context_obstruction_of_witness",
+          "InvariantCongruentMod",
+          "invariantFactorMod",
+          "invariantFactorMod_classOf",
+          "invariantFactorMod_requires_congruence",
+          "invariantFactorMod_exists_iff_invariantCongruentMod",
+          "invariantFactorMod_no_factor_of_not_invariantCongruentMod",
+          "invariantFactorMod_no_factor_of_zeroRel_not_rel",
+          "invariantCongruentMod_of_setoid_imp",
+          "invariantFactorMod_exists_of_setoid_imp",
+          "productSetoid",
+          "invariantCongruentMod_pair_iff",
+          "invariantFactorMod_pair_exists_iff",
+          "invariantFactorMod_pair_exists_iff_component_factors",
+          "invariantPairMod_no_factor_of_left_not_invariantCongruentMod",
+          "invariantPairMod_no_factor_of_right_not_invariantCongruentMod",
+          "localGreenGlobalRed_pair_mod_obstruction",
+          "localGreenGlobalRed_pair_mod_obstruction_of_witness",
+          "boolAllZeroNonconstant_classifier_not_invariantCongruent",
+          "boolAllZeroNonconstant_no_invariant_factorization",
+          "QuotientCompatiblePrimitiveDifference",
+          "PointedPrimitiveDifference",
+          "zeroClass",
+          "IsZeroClass",
+          "interferencePrimitiveDifference",
+          "interferencePrimitiveDifference_eq",
+          "interference_nonzero_of_delta_nonzero",
+          "productDefectPrimitiveDifference",
+          "product_defect_nonzero_of_nonfactor",
+          "contextualityPrimitiveDifference",
+          "contextuality_nonzero_of_parity_failure",
+          "cptpTraceNormPrimitiveDifference",
+          "cptp_trace_norm_nonzero_of_residual",
+          "holonomyCurvaturePrimitiveDifference",
+          "holonomy_curvature_nonzero_of_nonabelian",
+          "authorityNonPromotionPrimitiveDifference",
+          "authority_non_promotion_nonzero_of_unsealed",
+          "gellMannDecoherencePrimitiveDifference",
+          "gellMannDecoherencePrimitiveDifference_eq_offdiagonal",
+          "gellMannDecoherencePrimitiveDifference_eq_zero_iff",
+          "gellMannDecoherencePrimitiveDifference_ne_zero_iff",
+          "decoherence_nonzero_of_offdiagonal",
+          "decoherence_nonzero_of_offdiagonal_weight",
+          "thresholdRepairCapacityPrimitiveDifference",
+          "threshold_repair_nonzero_of_unabsorbed",
+          "classicalLimitPrimitiveDifference",
+          "classical_limit_nonzero_of_unprojected",
+          "diff",
+          "isSame",
+          "diff_self",
+          "same_iff_eq",
+          "diff_antisymm",
+          "diff_cocycle"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/LGGRPrimitiveDifference.lean at sha256 3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/LGGRPrimitiveDifference.lean",
+            "sha256": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b"
+          }
+        ]
+      },
+      "sha256": "b25932e2f2566445f77911f439c0af8f95b018ec139f0deacdac3c8e7bfd41f6"
     }
   ],
   "scoring_history": [
@@ -335,6 +478,57 @@
       "original_paths": [
         "lean4/LGGR/PrimitiveDifference.lean"
       ]
+    },
+    {
+      "bytes": 1159,
+      "original_paths": [
+        "fm/lean/LGGRPrimitiveDifference.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/LGGRPrimitiveDifference.lean\",\n    \"sha256\": \"3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1039,\n    \"size_bytes\": 40103,\n    \"theorem_count\": 75,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 109\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/LGGRPrimitiveDifference.lean\",\n      \"sha256\": \"3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/LGGRPrimitiveDifference.lean",
+          "sha256": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1039,
+          "size_bytes": 40103,
+          "theorem_count": 75,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 109
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/LGGRPrimitiveDifference.lean",
+            "sha256": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b"
+          }
+        ]
+      },
+      "sha256": "e87aecd789c36a4a89cba1401266bc96f8f078db577fa188a9613f6287d19728"
     }
   ]
 }

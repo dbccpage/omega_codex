@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/Gluing.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/Gluing.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/Gluing.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/Gluing.lean",
       "sha256": "bc1f160caa99139792dfb8b769a913dd1f713fdc5012ce66ab697895b5ac5b73",
       "language": "Lean 4"
     },
@@ -57,7 +57,7 @@
       "no_four_mub6_of_no_triple_extension"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/Gluing.lean at sha256 bc1f160caa99139792dfb8b769a913dd1f713fdc5012ce66ab697895b5ac5b73.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/Gluing.lean at sha256 bc1f160caa99139792dfb8b769a913dd1f713fdc5012ce66ab697895b5ac5b73.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -66,7 +66,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/Gluing.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/Gluing.lean",
         "sha256": "bc1f160caa99139792dfb8b769a913dd1f713fdc5012ce66ab697895b5ac5b73"
       }
     ]
@@ -263,10 +263,87 @@
       "original_paths": [
         "lean4/Tfqm/Gluing.lean"
       ]
+    },
+    {
+      "bytes": 2036,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/Gluing.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/Gluing.lean\",\n    \"sha256\": \"bc1f160caa99139792dfb8b769a913dd1f713fdc5012ce66ab697895b5ac5b73\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Gluing\",\n  \"symbols\": [\n    \"Basis\",\n    \"is_mutually_unbiased\",\n    \"PairwiseMU\",\n    \"CompleteMUB6\",\n    \"NoCompleteMUB6\",\n    \"FourMUB6\",\n    \"NoFourMUB6\",\n    \"fin4_to_fin7\",\n    \"fin4_to_fin7_injective\",\n    \"no_complete_mub6_of_no_four_mub6\",\n    \"MUTriple\",\n    \"HasFourthBasis\",\n    \"Vector6\",\n    \"basis_vector\",\n    \"is_mu_vector_to_basis\",\n    \"BasisVectorMUContract\",\n    \"IsMUVectorToTriple\",\n    \"vector_of_fourth_basis\",\n    \"r4_basis_gluing_bridge\",\n    \"InConfig\",\n    \"InConfig4\",\n    \"TripleClass\",\n    \"belongs_to_class\",\n    \"CoveredClasses\",\n    \"G1\",\n    \"G2\",\n    \"G3\",\n    \"gluing_assembly\",\n    \"candidate_fourth\",\n    \"candidate_fourth_distinct\",\n    \"g3_theorem\",\n    \"gluing_reduction_G1_G2\",\n    \"WallCertified\",\n    \"TransportInvariance\",\n    \"g2_of_wall_and_transport\",\n    \"candidate_fourth_fin4\",\n    \"candidate_fourth_fin4_distinct\",\n    \"G3_Quad\",\n    \"g3_quad_theorem\",\n    \"G1_Quad\",\n    \"gluing_assembly_quad\",\n    \"gluing_reduction_G1_G2_quad\",\n    \"no_four_mub6_of_no_triple_extension\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/Gluing.lean at sha256 bc1f160caa99139792dfb8b769a913dd1f713fdc5012ce66ab697895b5ac5b73.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/Gluing.lean\",\n      \"sha256\": \"bc1f160caa99139792dfb8b769a913dd1f713fdc5012ce66ab697895b5ac5b73\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/Gluing.lean",
+          "sha256": "bc1f160caa99139792dfb8b769a913dd1f713fdc5012ce66ab697895b5ac5b73",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Gluing",
+        "symbols": [
+          "Basis",
+          "is_mutually_unbiased",
+          "PairwiseMU",
+          "CompleteMUB6",
+          "NoCompleteMUB6",
+          "FourMUB6",
+          "NoFourMUB6",
+          "fin4_to_fin7",
+          "fin4_to_fin7_injective",
+          "no_complete_mub6_of_no_four_mub6",
+          "MUTriple",
+          "HasFourthBasis",
+          "Vector6",
+          "basis_vector",
+          "is_mu_vector_to_basis",
+          "BasisVectorMUContract",
+          "IsMUVectorToTriple",
+          "vector_of_fourth_basis",
+          "r4_basis_gluing_bridge",
+          "InConfig",
+          "InConfig4",
+          "TripleClass",
+          "belongs_to_class",
+          "CoveredClasses",
+          "G1",
+          "G2",
+          "G3",
+          "gluing_assembly",
+          "candidate_fourth",
+          "candidate_fourth_distinct",
+          "g3_theorem",
+          "gluing_reduction_G1_G2",
+          "WallCertified",
+          "TransportInvariance",
+          "g2_of_wall_and_transport",
+          "candidate_fourth_fin4",
+          "candidate_fourth_fin4_distinct",
+          "G3_Quad",
+          "g3_quad_theorem",
+          "G1_Quad",
+          "gluing_assembly_quad",
+          "gluing_reduction_G1_G2_quad",
+          "no_four_mub6_of_no_triple_extension"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/Gluing.lean at sha256 bc1f160caa99139792dfb8b769a913dd1f713fdc5012ce66ab697895b5ac5b73.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/Gluing.lean",
+            "sha256": "bc1f160caa99139792dfb8b769a913dd1f713fdc5012ce66ab697895b5ac5b73"
+          }
+        ]
+      },
+      "sha256": "81c4e8af6ac628a3a0fd93b56252f27ee753db869c0b0b561cba009bf9355f67"
     }
   ],
-  "current_contract": "7601e5379dd5c919bfece3976317f3c488c8ac43eefec9ca87b1e70f703325c6",
-  "current_scoring": "5d175cf0893598007b36cb99fc40bf7489ca033df4f949c7fd780c01d86ce9d1",
+  "current_contract": "81c4e8af6ac628a3a0fd93b56252f27ee753db869c0b0b561cba009bf9355f67",
+  "current_scoring": "a35eb438ea18703b0d4b3af2f4e7be712ead66861b2b45624416aa8e2e0cda39",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -423,6 +500,57 @@
       "original_paths": [
         "lean4/Tfqm/Gluing.lean"
       ]
+    },
+    {
+      "bytes": 1151,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/Gluing.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/Gluing.lean\",\n    \"sha256\": \"bc1f160caa99139792dfb8b769a913dd1f713fdc5012ce66ab697895b5ac5b73\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 425,\n    \"size_bytes\": 17891,\n    \"theorem_count\": 14,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 43\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/Gluing.lean\",\n      \"sha256\": \"bc1f160caa99139792dfb8b769a913dd1f713fdc5012ce66ab697895b5ac5b73\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/Gluing.lean",
+          "sha256": "bc1f160caa99139792dfb8b769a913dd1f713fdc5012ce66ab697895b5ac5b73",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 425,
+          "size_bytes": 17891,
+          "theorem_count": 14,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 43
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/Gluing.lean",
+            "sha256": "bc1f160caa99139792dfb8b769a913dd1f713fdc5012ce66ab697895b5ac5b73"
+          }
+        ]
+      },
+      "sha256": "a35eb438ea18703b0d4b3af2f4e7be712ead66861b2b45624416aa8e2e0cda39"
     }
   ]
 }

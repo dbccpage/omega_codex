@@ -111,7 +111,7 @@ low or medium effort) rather than an essay.
 
 Example (TFQ-0028, `ladder.py --node TFQ-0028 --dry-run` prints it): header
 `@PFP/1 task=TFQ-0028 stage=P0 attempt=plan in=db80dfbf guided=yes`, then the statement, the bottleneck, the
-assumptions, the `@SRC` lines (`lean4/FiniteQM.lean::FiniteQM.qcd_beta0_asymptotic_freedom_window theorem | ...`)
+assumptions, the `@SRC` lines (`fm/lean/FiniteQM.lean::FiniteQM.qcd_beta0_asymptotic_freedom_window theorem | ...`)
 and `@FILL`. Lean, Rust and Python declarations are indexed with the pattern of `dag/pfp/generate_prompts.py`
 (Lean: namespace-aware; Rust: `fn|struct|enum|trait|type|const|static|mod`; Python: `ast`).
 

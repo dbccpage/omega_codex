@@ -399,7 +399,7 @@
           "status": "ARCHIVED_MODULE_RECEIPTS_HASH_MATCHED",
           "receipt": "derivations/foundation_evidence.json",
           "module_keys": [
-            "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean"
+            "fm/lean/Research/UnnamedStructure/C2/UnnamedStructure.lean"
           ],
           "scope": "The comparison of byte positions identifies one extra Boolean answer only for a bound, named two-occupant scope.",
           "local_goal_status": "open"
@@ -533,9 +533,9 @@
           "status": "ARCHIVED_MODULE_RECEIPTS_HASH_MATCHED",
           "receipt": "derivations/foundation_evidence.json",
           "module_keys": [
-            "lean4/PrimitiveDifference.lean",
-            "lean4/WitnessedDifference/PointedInitiality.lean",
-            "lean4/WitnessedDifference/NineReadings.lean"
+            "fm/lean/PrimitiveDifference.lean",
+            "fm/lean/PointedInitiality.lean",
+            "fm/lean/WitnessedDifference/NineReadings.lean"
           ],
           "scope": "The contradiction follows by substituting equality into the supplied edge. Pointing a relation designates its endpoints and constrains its morphisms.",
           "local_goal_status": "open"
@@ -704,10 +704,10 @@
           "status": "ARCHIVED_MODULE_RECEIPTS_HASH_MATCHED",
           "receipt": "derivations/foundation_evidence.json",
           "module_keys": [
-            "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
-            "lean4/WitnessedDifference/PointedInitiality.lean",
-            "lean4/WitnessedDifference/Beginning.lean",
-            "lean4/WitnessedDifference/PointingExtraction.lean"
+            "fm/lean/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+            "fm/lean/PointedInitiality.lean",
+            "fm/lean/WitnessedDifference/Beginning.lean",
+            "fm/lean/Math/WitnessedDifference/PointingExtraction.lean"
           ],
           "scope": "The C2 equivalences are scoped to their specified presentations. The one-edge pointed Boolean object is initial among relations and maps that preserve both designated endpoints.",
           "local_goal_status": "open"
@@ -924,9 +924,9 @@
           "status": "ARCHIVED_MODULE_RECEIPTS_HASH_MATCHED",
           "receipt": "derivations/foundation_evidence.json",
           "module_keys": [
-            "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
-            "lean4/Research/UnnamedStructure/C6/Rebuild.lean",
-            "lean4/Research/UnnamedStructure/C6/OrientationPrice.lean",
+            "fm/lean/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+            "fm/lean/Research/UnnamedStructure/C6/Rebuild.lean",
+            "fm/lean/Research/UnnamedStructure/C6/OrientationPrice.lean",
             "lean4/Computation/BooleFromDifference.lean"
           ],
           "scope": "C6 identifies the logical cost of the given orientation. The Agda construction instead traverses supplied paths in Set and computes a two-case answer.",
@@ -7116,7 +7116,7 @@
           "status": "ARCHIVED_MODULE_RECEIPTS_HASH_MATCHED",
           "receipt": "derivations/foundation_evidence.json",
           "module_keys": [
-            "lean4/WitnessedDifference/NineReadings.lean",
+            "fm/lean/WitnessedDifference/NineReadings.lean",
             "lean4/Computation/Rewriting.lean"
           ],
           "scope": "NineReadings quantifies over compositions of declared unary operations. Rewriting tests whether a word has a successor under a supplied rule relation.",

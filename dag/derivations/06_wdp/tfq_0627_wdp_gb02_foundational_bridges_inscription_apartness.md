@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `b347f204-a320-5854-8e1c-78b47692ef9e`  
 > **Parent Derivation(s)**: TFQ-0626  
-> **Lean 4 Correspondence**: `WitnessedDifference.FoundationalBridges` (`lean4/WitnessedDifference/FoundationalBridges.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.FoundationalBridges` (`fm/lean/WitnessedDifference/FoundationalBridges.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/foundational_bridges.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.FoundationalBridges`
-- **Source File**: `lean4/WitnessedDifference/FoundationalBridges.lean`
+- **Source File**: `fm/lean/WitnessedDifference/FoundationalBridges.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.FoundationalBridges.inscription_distinct_marks_apart`

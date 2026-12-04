@@ -352,12 +352,12 @@
       "git_blob": "c41bfa2f144e578064a6e58cbe3584531e010e87"
     },
     {
-      "path": "lean4/WitnessedDifference/SingleCrossing.lean",
+      "path": "fm/lean/Math/WitnessedDifference/SingleCrossing.lean",
       "sha256": "eb8e6f56bb8f7f2904adc90feab337ae6bf03c8eebacb6f0cf0765fe55eb8a2e",
       "git_blob": "101a2e6724ad1c194abd6c0d49bd492a976a7bd4"
     },
     {
-      "path": "lean4/WitnessedDifference/ActivationScore.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ActivationScore.lean",
       "sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
       "git_blob": "b681e0c055c07bf4bd3494c32d4f6e760268e5b7"
     },

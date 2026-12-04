@@ -12,7 +12,7 @@
     },
     {
       "label": "Scope of the Lean rational checks",
-      "path": "lean4/WitnessedDifference/TrotterCharPoly.lean",
+      "path": "fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean",
       "start_line": 1,
       "end_line": 17,
       "sha256": "81c3376af11eca130e706463bb040e441d5c850ab83dafc7b3d347853c13a0d2"

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/BudgetAndCountEvidence.lean",
+  "artifact": "fm/lean/Reasoning/BudgetAndCountEvidence.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/BudgetAndCountEvidence.lean",
+      "path": "fm/lean/Reasoning/BudgetAndCountEvidence.lean",
       "sha256": "173df17f71fef93992cf5f6eea4efc7e29e2d03718ac8e230cbc32fdcba4c4ca"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/BudgetAndCountEvidence.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/BudgetAndCountEvidence.lean",
+        "path": "fm/lean/Reasoning/BudgetAndCountEvidence.lean",
         "sha256": "173df17f71fef93992cf5f6eea4efc7e29e2d03718ac8e230cbc32fdcba4c4ca"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/BudgetAndCountEvidence.lean (87 lines, 3702 bytes): 10 theorems/lemmas, 9 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Reasoning/BudgetAndCountEvidence.lean (87 lines, 3702 bytes): 10 theorems/lemmas, 9 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -98,10 +98,62 @@
         ]
       },
       "sha256": "daf57f6dd6cec6eeafa7edc45538074ae259903dd05ed38e8779d09683f598a0"
+    },
+    {
+      "bytes": 1378,
+      "original_paths": [
+        "fm/lean/Reasoning/BudgetAndCountEvidence.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Reasoning/BudgetAndCountEvidence.lean\",\n    \"sha256\": \"173df17f71fef93992cf5f6eea4efc7e29e2d03718ac8e230cbc32fdcba4c4ca\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/BudgetAndCountEvidence.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Reasoning/BudgetAndCountEvidence.lean\",\n      \"sha256\": \"173df17f71fef93992cf5f6eea4efc7e29e2d03718ac8e230cbc32fdcba4c4ca\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Reasoning/BudgetAndCountEvidence.lean (87 lines, 3702 bytes): 10 theorems/lemmas, 9 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"queues\",\n    \"total_budget\",\n    \"bounded_budget\",\n    \"bits\",\n    \"witnessCount\",\n    \"indexed_steps\",\n    \"ternaryRows\",\n    \"half_turn\",\n    \"choose\",\n    \"tail\",\n    \"sign_tails\",\n    \"twoTerm\",\n    \"roundCount\",\n    \"small_rounds\",\n    \"bernoulli_cutoff\",\n    \"game\",\n    \"alternation_changes_value\",\n    \"fin11_square\",\n    \"uart_time\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Reasoning/BudgetAndCountEvidence.lean",
+          "sha256": "173df17f71fef93992cf5f6eea4efc7e29e2d03718ac8e230cbc32fdcba4c4ca"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/BudgetAndCountEvidence.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Reasoning/BudgetAndCountEvidence.lean",
+            "sha256": "173df17f71fef93992cf5f6eea4efc7e29e2d03718ac8e230cbc32fdcba4c4ca"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Reasoning/BudgetAndCountEvidence.lean (87 lines, 3702 bytes): 10 theorems/lemmas, 9 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "queues",
+          "total_budget",
+          "bounded_budget",
+          "bits",
+          "witnessCount",
+          "indexed_steps",
+          "ternaryRows",
+          "half_turn",
+          "choose",
+          "tail",
+          "sign_tails",
+          "twoTerm",
+          "roundCount",
+          "small_rounds",
+          "bernoulli_cutoff",
+          "game",
+          "alternation_changes_value",
+          "fin11_square",
+          "uart_time"
+        ]
+      },
+      "sha256": "1c9e529b9c15df2a5946340838e454435e6d7cd1548a524c7c7d50b491efaf2e"
     }
   ],
-  "current_contract": "daf57f6dd6cec6eeafa7edc45538074ae259903dd05ed38e8779d09683f598a0",
-  "current_scoring": "8b8e311fefe8b4f37c557daf16c7b475900d50381ffd09eda570acf7943862bd",
+  "current_contract": "1c9e529b9c15df2a5946340838e454435e6d7cd1548a524c7c7d50b491efaf2e",
+  "current_scoring": "fca5c0a33975663b80dba1e8d765c920cf1a54ea16cf30a701eaa984ee96a52d",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -155,6 +207,56 @@
         "score_token": null
       },
       "sha256": "8b8e311fefe8b4f37c557daf16c7b475900d50381ffd09eda570acf7943862bd"
+    },
+    {
+      "bytes": 1027,
+      "original_paths": [
+        "fm/lean/Reasoning/BudgetAndCountEvidence.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Reasoning/BudgetAndCountEvidence.lean\",\n    \"sha256\": \"173df17f71fef93992cf5f6eea4efc7e29e2d03718ac8e230cbc32fdcba4c4ca\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Reasoning/BudgetAndCountEvidence.lean\",\n      \"sha256\": \"173df17f71fef93992cf5f6eea4efc7e29e2d03718ac8e230cbc32fdcba4c4ca\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 9,\n    \"line_count\": 87,\n    \"size_bytes\": 3702,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 10\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Reasoning/BudgetAndCountEvidence.lean",
+          "sha256": "173df17f71fef93992cf5f6eea4efc7e29e2d03718ac8e230cbc32fdcba4c4ca"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Reasoning/BudgetAndCountEvidence.lean",
+            "sha256": "173df17f71fef93992cf5f6eea4efc7e29e2d03718ac8e230cbc32fdcba4c4ca"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 9,
+          "line_count": 87,
+          "size_bytes": 3702,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 10
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "fca5c0a33975663b80dba1e8d765c920cf1a54ea16cf30a701eaa984ee96a52d"
     }
   ]
 }

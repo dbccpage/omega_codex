@@ -3,7 +3,7 @@
     {
       "content_sha256": "2db5ed1fcd3e5e8c314383e24d4261dedd8ac26c7e29fcc7180e8acdf7efbfe9",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/DGCategory.lean",
+      "path": "fm/lean/Math/CategoryTheory/DGCategory.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24486. Recovered claim (low value): Homotopic closed morphisms have equal H0 projections (h0_homotopy_invariant, from the assumed h0_homotopy_sound field) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/DGCategory.lean (sha256 2db5ed1fcd3e), lines 245-249. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "dd4ab28615e08980fbf84a58b6ce6135eeed92bb8c9aca0a0dbce01963a868ec",
+  "statement": "Discharged by DER-24486. Recovered claim (low value): Homotopic closed morphisms have equal H0 projections (h0_homotopy_invariant, from the assumed h0_homotopy_sound field) Read in fm/lean/Math/CategoryTheory/DGCategory.lean (sha256 2db5ed1fcd3e), lines 245-249. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2e5430380481886a3a51dbd6778630100ef45da11f31b203abfb2a0467ac4064",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

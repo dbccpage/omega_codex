@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GaugeRightActionEquivariance.lean",
+  "artifact": "fm/lean/ProofChecks/Tfqm/GaugeRightActionEquivariance.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GaugeRightActionEquivariance.lean",
+      "path": "fm/lean/ProofChecks/Tfqm/GaugeRightActionEquivariance.lean",
       "sha256": "ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396",
       "language": "Lean 4"
     },
@@ -22,7 +22,7 @@
       "corrected_adjoint_identity"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GaugeRightActionEquivariance.lean at sha256 ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeRightActionEquivariance.lean at sha256 ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -31,7 +31,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GaugeRightActionEquivariance.lean",
+        "path": "fm/lean/ProofChecks/Tfqm/GaugeRightActionEquivariance.lean",
         "sha256": "ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396"
       }
     ]
@@ -208,10 +208,52 @@
       "original_paths": [
         "lean4/Tfqm/GaugeRightActionEquivariance.lean"
       ]
+    },
+    {
+      "bytes": 1289,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeRightActionEquivariance.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeRightActionEquivariance.lean\",\n    \"sha256\": \"ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GaugeRightActionEquivariance\",\n  \"symbols\": [\n    \"M\",\n    \"g\",\n    \"gInv\",\n    \"xi\",\n    \"inverse_products\",\n    \"invertibleWitness\",\n    \"printed_inverse_adjoint_fails\",\n    \"corrected_adjoint_identity\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeRightActionEquivariance.lean at sha256 ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeRightActionEquivariance.lean\",\n      \"sha256\": \"ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeRightActionEquivariance.lean",
+          "sha256": "ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GaugeRightActionEquivariance",
+        "symbols": [
+          "M",
+          "g",
+          "gInv",
+          "xi",
+          "inverse_products",
+          "invertibleWitness",
+          "printed_inverse_adjoint_fails",
+          "corrected_adjoint_identity"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeRightActionEquivariance.lean at sha256 ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeRightActionEquivariance.lean",
+            "sha256": "ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396"
+          }
+        ]
+      },
+      "sha256": "90a7c912860bdcf26ec2e3e2fc09cd00ad0bb3ebd93160ee9bf171219b469f52"
     }
   ],
-  "current_contract": "0d45db89080029c151b8c1be72774f5dcedbea22093f1131cd740de4ccdfb8ad",
-  "current_scoring": "df59bee9e84a0bcac547036dbf88a9e5f41b2b27d1152a45e2fd951113bc36d3",
+  "current_contract": "90a7c912860bdcf26ec2e3e2fc09cd00ad0bb3ebd93160ee9bf171219b469f52",
+  "current_scoring": "1262a18a905a856ddc3e20b28f0f50f96052f93ae6245e88978483d3868585d4",
   "history_order": "Append order; first review record.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -433,6 +475,57 @@
       "original_paths": [
         "lean4/Tfqm/GaugeRightActionEquivariance.lean"
       ]
+    },
+    {
+      "bytes": 1197,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeRightActionEquivariance.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeRightActionEquivariance.lean\",\n    \"sha256\": \"ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 48,\n    \"size_bytes\": 1739,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 8\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeRightActionEquivariance.lean\",\n      \"sha256\": \"ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeRightActionEquivariance.lean",
+          "sha256": "ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 48,
+          "size_bytes": 1739,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 8
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeRightActionEquivariance.lean",
+            "sha256": "ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396"
+          }
+        ]
+      },
+      "sha256": "1262a18a905a856ddc3e20b28f0f50f96052f93ae6245e88978483d3868585d4"
     }
   ]
 }

@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `8101ad41-2c77-5743-be01-d5b631109218`  
 > **Parent Derivation(s)**: TFQ-0676  
-> **Lean 4 Correspondence**: `WitnessedDifference.ContextReflection` (`lean4/WitnessedDifference/ContextReflection.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.ContextReflection` (`fm/lean/Math/WitnessedDifference/ContextReflection.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/context_reflection.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ContextReflection`
-- **Source File**: `lean4/WitnessedDifference/ContextReflection.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ContextReflection.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.ContextReflection.identity_left`

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/FiniteProductObligations.lean",
+      "file": "fm/lean/Reasoning/FiniteProductObligations.lean",
       "kind": "lean_decl",
       "module": "Reasoning.FiniteProductObligations",
       "receipt_path": "dag/derivations/integration/agent3_grade_one/FiniteProductObligations.replay-2026-11-24.json",
@@ -18,7 +18,7 @@
     {
       "content_sha256": "f6f029f73f9ab6ad9d2c51aaf07339dae9e433c0a7cc25ba431dabae5ede6af9",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "path": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
       "role": "secondary_lean_source"
     },
     {
@@ -30,7 +30,7 @@
     {
       "content_sha256": "28018b9f003757ad2f1bee6c34def44e383575103e032d665038a8d4c7c30bc8",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean",
+      "path": "fm/lean/Math/Computability/Diagonalization.lean",
       "role": "document_reference"
     },
     {

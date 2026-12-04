@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Owe200/Review/RecordProjection/PackedTranslation.lean",
+  "artifact": "fm/lean/Math/Owe200/Review/RecordProjection/PackedTranslation.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Owe200/Review/RecordProjection/PackedTranslation.lean",
+      "path": "fm/lean/Math/Owe200/Review/RecordProjection/PackedTranslation.lean",
       "sha256": "5730bae68d10990b835d765a25f541e675797c2dc9663501d7fd935ed77efbda",
       "language": "Lean 4"
     },
@@ -57,7 +57,7 @@
       "element_substitution"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Owe200/Review/RecordProjection/PackedTranslation.lean at sha256 5730bae68d10990b835d765a25f541e675797c2dc9663501d7fd935ed77efbda.",
+      "Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/RecordProjection/PackedTranslation.lean at sha256 5730bae68d10990b835d765a25f541e675797c2dc9663501d7fd935ed77efbda.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -66,13 +66,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Owe200/Review/RecordProjection/PackedTranslation.lean",
+        "path": "fm/lean/Math/Owe200/Review/RecordProjection/PackedTranslation.lean",
         "sha256": "5730bae68d10990b835d765a25f541e675797c2dc9663501d7fd935ed77efbda"
       }
     ]
   },
-  "current_contract": "ca2262d3a33528c4229960db7d1ee0b1e4633034fa6d0f3781581faea8370acb",
-  "current_scoring": "ca7f356eb063717647d562f50fb6fda6d6cfadbc47bdad6c2e8e2c35356fce37",
+  "current_contract": "7249da1f2056e0edd02c13e1e5c7e960a882f5d5e5ff168482a2da110759d590",
+  "current_scoring": "590904364aa94de023145dbd8d9866e20815503b0f991f1af0c1ca032fcb3c9f",
   "contract_history": [
     {
       "sha256": "98d2ccda2550cd94e2e66f7f0ece6640862dfc9b0023948be4c1e11c0a8fe8ca",
@@ -227,6 +227,83 @@
       "original_paths": [
         "lean4/Owe200/Review/RecordProjection/PackedTranslation.lean"
       ]
+    },
+    {
+      "bytes": 1961,
+      "original_paths": [
+        "fm/lean/Math/Owe200/Review/RecordProjection/PackedTranslation.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Owe200/Review/RecordProjection/PackedTranslation.lean\",\n    \"sha256\": \"5730bae68d10990b835d765a25f541e675797c2dc9663501d7fd935ed77efbda\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Owe200:Review:RecordProjection:PackedTranslation\",\n  \"symbols\": [\n    \"one\",\n    \"two\",\n    \"small\",\n    \"box\",\n    \"ctor\",\n    \"pack\",\n    \"ctorType\",\n    \"motiveType\",\n    \"branchType\",\n    \"recType\",\n    \"elim\",\n    \"carrierMotive\",\n    \"carrierBranch\",\n    \"carrier\",\n    \"elementMotive\",\n    \"elementBranch\",\n    \"element\",\n    \"Constructors\",\n    \"Signature\",\n    \"box_type\",\n    \"small_type\",\n    \"ctor_type\",\n    \"pack_congr\",\n    \"pack_type\",\n    \"rec_type\",\n    \"elim_congr\",\n    \"Iota\",\n    \"fields\",\n    \"fieldDomain\",\n    \"fieldA\",\n    \"fieldX\",\n    \"carrier_motive_type\",\n    \"carrier_motive_beta\",\n    \"carrier_branch_type\",\n    \"carrier_congr\",\n    \"carrier_iota\",\n    \"element_motive_type\",\n    \"element_motive_beta\",\n    \"element_branch_type\",\n    \"element_congr\",\n    \"element_iota\",\n    \"carrier_substitution\",\n    \"element_substitution\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/RecordProjection/PackedTranslation.lean at sha256 5730bae68d10990b835d765a25f541e675797c2dc9663501d7fd935ed77efbda.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Owe200/Review/RecordProjection/PackedTranslation.lean\",\n      \"sha256\": \"5730bae68d10990b835d765a25f541e675797c2dc9663501d7fd935ed77efbda\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Owe200/Review/RecordProjection/PackedTranslation.lean",
+          "sha256": "5730bae68d10990b835d765a25f541e675797c2dc9663501d7fd935ed77efbda",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Owe200:Review:RecordProjection:PackedTranslation",
+        "symbols": [
+          "one",
+          "two",
+          "small",
+          "box",
+          "ctor",
+          "pack",
+          "ctorType",
+          "motiveType",
+          "branchType",
+          "recType",
+          "elim",
+          "carrierMotive",
+          "carrierBranch",
+          "carrier",
+          "elementMotive",
+          "elementBranch",
+          "element",
+          "Constructors",
+          "Signature",
+          "box_type",
+          "small_type",
+          "ctor_type",
+          "pack_congr",
+          "pack_type",
+          "rec_type",
+          "elim_congr",
+          "Iota",
+          "fields",
+          "fieldDomain",
+          "fieldA",
+          "fieldX",
+          "carrier_motive_type",
+          "carrier_motive_beta",
+          "carrier_branch_type",
+          "carrier_congr",
+          "carrier_iota",
+          "element_motive_type",
+          "element_motive_beta",
+          "element_branch_type",
+          "element_congr",
+          "element_iota",
+          "carrier_substitution",
+          "element_substitution"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/RecordProjection/PackedTranslation.lean at sha256 5730bae68d10990b835d765a25f541e675797c2dc9663501d7fd935ed77efbda.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Owe200/Review/RecordProjection/PackedTranslation.lean",
+            "sha256": "5730bae68d10990b835d765a25f541e675797c2dc9663501d7fd935ed77efbda"
+          }
+        ]
+      },
+      "sha256": "7249da1f2056e0edd02c13e1e5c7e960a882f5d5e5ff168482a2da110759d590"
     }
   ],
   "scoring_history": [
@@ -331,6 +408,57 @@
       "original_paths": [
         "lean4/Owe200/Review/RecordProjection/PackedTranslation.lean"
       ]
+    },
+    {
+      "bytes": 1216,
+      "original_paths": [
+        "fm/lean/Math/Owe200/Review/RecordProjection/PackedTranslation.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Owe200/Review/RecordProjection/PackedTranslation.lean\",\n    \"sha256\": \"5730bae68d10990b835d765a25f541e675797c2dc9663501d7fd935ed77efbda\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 182,\n    \"size_bytes\": 9547,\n    \"theorem_count\": 22,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 43\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Owe200/Review/RecordProjection/PackedTranslation.lean\",\n      \"sha256\": \"5730bae68d10990b835d765a25f541e675797c2dc9663501d7fd935ed77efbda\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Owe200/Review/RecordProjection/PackedTranslation.lean",
+          "sha256": "5730bae68d10990b835d765a25f541e675797c2dc9663501d7fd935ed77efbda",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 182,
+          "size_bytes": 9547,
+          "theorem_count": 22,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 43
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Owe200/Review/RecordProjection/PackedTranslation.lean",
+            "sha256": "5730bae68d10990b835d765a25f541e675797c2dc9663501d7fd935ed77efbda"
+          }
+        ]
+      },
+      "sha256": "590904364aa94de023145dbd8d9866e20815503b0f991f1af0c1ca032fcb3c9f"
     }
   ]
 }

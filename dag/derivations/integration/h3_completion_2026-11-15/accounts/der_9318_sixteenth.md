@@ -1,6 +1,6 @@
 # DER-9318
 
-Finite potential on the four one-term states for the sixteenth seed. The Lean module is `lean4/WitnessedDifference/H3DischargeSixteenth.lean`. The Rust source is `code/rust/checks/checks_g10/src/h3_discharge_sixteenth.rs`. The Rust test is `code/rust/checks/checks_g10/tests/h3_discharge_sixteenth.rs`.
+Finite potential on the four one-term states for the sixteenth seed. The Lean module is `fm/lean/WitnessedDifference/H3DischargeSixteenth.lean`. The Rust source is `code/rust/checks/checks_g10/src/h3_discharge_sixteenth.rs`. The Rust test is `code/rust/checks/checks_g10/tests/h3_discharge_sixteenth.rs`.
 
 The four states are empty, term, loop, and pair. Potential is at most 2. The fragment has 4 results and 16 recorded pairs. Identification keeps the r count, the s count, and the recorded pairs, and drops one term.
 

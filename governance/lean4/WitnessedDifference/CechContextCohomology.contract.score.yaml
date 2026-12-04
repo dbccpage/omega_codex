@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/CechContextCohomology.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/CechContextCohomology.lean",
+      "path": "fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
       "sha256": "b3c219bebb6150117099e80d1bb3fed37db7cac286d56b3cc40097e651d352d4"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CechContextCohomology.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/CechContextCohomology.lean",
+        "path": "fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
         "sha256": "b3c219bebb6150117099e80d1bb3fed37db7cac286d56b3cc40097e651d352d4"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/CechContextCohomology.lean (740 lines, 32306 bytes): 46 theorems/lemmas, 31 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/CechContextCohomology.lean (740 lines, 32306 bytes): 46 theorems/lemmas, 31 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "70fb2b57c5fdc551455ee732172f39565493f216dc21188a5fe8a0625065fe1c"
+    },
+    {
+      "bytes": 2659,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/CechContextCohomology.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/CechContextCohomology.lean\",\n    \"sha256\": \"b3c219bebb6150117099e80d1bb3fed37db7cac286d56b3cc40097e651d352d4\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/CechContextCohomology.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/CechContextCohomology.lean\",\n      \"sha256\": \"b3c219bebb6150117099e80d1bb3fed37db7cac286d56b3cc40097e651d352d4\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/CechContextCohomology.lean (740 lines, 32306 bytes): 46 theorems/lemmas, 31 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"finAllZ2\",\n    \"finAllZ2_eq_true_iff\",\n    \"listXorMap\",\n    \"xor_four_rearrange\",\n    \"xor_cancel_middle\",\n    \"xor_eq_false_iff\",\n    \"listXorMap_false\",\n    \"listXorMap_xor\",\n    \"Z2CochainSystem\",\n    \"mkIncidenceSystem\",\n    \"Z2Cohomologous\",\n    \"z2Cohomologous_refl\",\n    \"z2Cohomologous_symm\",\n    \"z2Cohomologous_trans\",\n    \"z2CohomSetoid\",\n    \"H1Z2\",\n    \"classZ2\",\n    \"zeroClassZ2\",\n    \"addClassZ2\",\n    \"addClassZ2_assoc\",\n    \"addClassZ2_comm\",\n    \"zeroClassZ2_add\",\n    \"self_addClassZ2_eq_zero\",\n    \"glues_iff_class_zero\",\n    \"finXor\",\n    \"finXor_false\",\n    \"finXor_xor\",\n    \"parityEval\",\n    \"parityEval_false\",\n    \"parityEval_xor\",\n    \"basisVar\",\n    \"truncVars\",\n    \"truncVars_zero_of_le\",\n    \"fin_beq_self_z2\",\n    \"truncVars_eq_of_lt\",\n    \"truncVars_full\",\n    \"parityFunctional_vanishes_of_basis\",\n    \"parityFunctionalClass\",\n    \"parityFunctional_vanishes_on_coboundary\",\n    \"mpInc\",\n    \"mpSys\",\n    \"mpTarget\",\n    \"mpEvenTarget\",\n    \"merminPeres_local_sections_inhabited\",\n    \"merminPeres_basis_parity_zero\",\n    \"merminPeres_class_nonzero\",\n    \"merminPeres_no_global_section\",\n    \"mpEvenControlVal\",\n    \"merminPeres_evenControl_glues_and_class_zero\",\n    \"ghzInc\",\n    \"ghzSys\",\n    \"ghzTarget\",\n    \"ghzFlippedTarget\",\n    \"sgn_mul3_iff_xor\",\n    \"ghz_local_sections_inhabited\",\n    \"ghz_basis_parity_zero\",\n    \"ghz_class_nonzero\",\n    \"ghz_no_global_section\",\n    \"ghzFlippedControlVal\",\n    \"ghz_flippedControl_glues_and_class_zero\",\n    \"speckerInc\",\n    \"speckerSys\",\n    \"speckerTarget\",\n    \"speckerAllOddTarget\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
+          "sha256": "b3c219bebb6150117099e80d1bb3fed37db7cac286d56b3cc40097e651d352d4"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CechContextCohomology.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
+            "sha256": "b3c219bebb6150117099e80d1bb3fed37db7cac286d56b3cc40097e651d352d4"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/CechContextCohomology.lean (740 lines, 32306 bytes): 46 theorems/lemmas, 31 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "finAllZ2",
+          "finAllZ2_eq_true_iff",
+          "listXorMap",
+          "xor_four_rearrange",
+          "xor_cancel_middle",
+          "xor_eq_false_iff",
+          "listXorMap_false",
+          "listXorMap_xor",
+          "Z2CochainSystem",
+          "mkIncidenceSystem",
+          "Z2Cohomologous",
+          "z2Cohomologous_refl",
+          "z2Cohomologous_symm",
+          "z2Cohomologous_trans",
+          "z2CohomSetoid",
+          "H1Z2",
+          "classZ2",
+          "zeroClassZ2",
+          "addClassZ2",
+          "addClassZ2_assoc",
+          "addClassZ2_comm",
+          "zeroClassZ2_add",
+          "self_addClassZ2_eq_zero",
+          "glues_iff_class_zero",
+          "finXor",
+          "finXor_false",
+          "finXor_xor",
+          "parityEval",
+          "parityEval_false",
+          "parityEval_xor",
+          "basisVar",
+          "truncVars",
+          "truncVars_zero_of_le",
+          "fin_beq_self_z2",
+          "truncVars_eq_of_lt",
+          "truncVars_full",
+          "parityFunctional_vanishes_of_basis",
+          "parityFunctionalClass",
+          "parityFunctional_vanishes_on_coboundary",
+          "mpInc",
+          "mpSys",
+          "mpTarget",
+          "mpEvenTarget",
+          "merminPeres_local_sections_inhabited",
+          "merminPeres_basis_parity_zero",
+          "merminPeres_class_nonzero",
+          "merminPeres_no_global_section",
+          "mpEvenControlVal",
+          "merminPeres_evenControl_glues_and_class_zero",
+          "ghzInc",
+          "ghzSys",
+          "ghzTarget",
+          "ghzFlippedTarget",
+          "sgn_mul3_iff_xor",
+          "ghz_local_sections_inhabited",
+          "ghz_basis_parity_zero",
+          "ghz_class_nonzero",
+          "ghz_no_global_section",
+          "ghzFlippedControlVal",
+          "ghz_flippedControl_glues_and_class_zero",
+          "speckerInc",
+          "speckerSys",
+          "speckerTarget",
+          "speckerAllOddTarget"
+        ]
+      },
+      "sha256": "b640e558b8249f3856454d70d5c1f33d9a8bd6c91abca053acbaa694d2f4b575"
     }
   ],
-  "current_contract": "70fb2b57c5fdc551455ee732172f39565493f216dc21188a5fe8a0625065fe1c",
-  "current_scoring": "dd55b8855982aa83c8013175223dfc217329b5e2172eff8e258f297fdd23563b",
+  "current_contract": "b640e558b8249f3856454d70d5c1f33d9a8bd6c91abca053acbaa694d2f4b575",
+  "current_scoring": "842999187c8735d69fffb3c6bdee375fabf50701bb0cdbe3c26c887cd1f28593",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "dd55b8855982aa83c8013175223dfc217329b5e2172eff8e258f297fdd23563b"
+    },
+    {
+      "bytes": 1058,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/CechContextCohomology.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/CechContextCohomology.lean\",\n    \"sha256\": \"b3c219bebb6150117099e80d1bb3fed37db7cac286d56b3cc40097e651d352d4\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/CechContextCohomology.lean\",\n      \"sha256\": \"b3c219bebb6150117099e80d1bb3fed37db7cac286d56b3cc40097e651d352d4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 31,\n    \"line_count\": 740,\n    \"size_bytes\": 32306,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 46\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
+          "sha256": "b3c219bebb6150117099e80d1bb3fed37db7cac286d56b3cc40097e651d352d4"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
+            "sha256": "b3c219bebb6150117099e80d1bb3fed37db7cac286d56b3cc40097e651d352d4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 31,
+          "line_count": 740,
+          "size_bytes": 32306,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 46
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "842999187c8735d69fffb3c6bdee375fabf50701bb0cdbe3c26c887cd1f28593"
     }
   ]
 }

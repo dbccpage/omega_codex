@@ -43,9 +43,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/MajoranaCliffordParity.lean`
+### Lean: `fm/lean/Math/FermionSign/MajoranaCliffordParity.lean`
 
-- file: [lean4/MajoranaCliffordParity.lean](../../../../../../lean4/MajoranaCliffordParity.lean)
+- file: [fm/lean/Math/FermionSign/MajoranaCliffordParity.lean](../../../../../../lean4/MajoranaCliffordParity.lean)
 - sha256 (`bytes`): `fc18f654b974824154b0f93102d48073b0c6a2b2e2141b94280a4b05b0a69f04`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-majorana-clifford-parity_lean_replay.json (MajoranaCliffordParity), record TFQ-1186
 - replay: `verified`

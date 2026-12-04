@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/HilbertLiftFiniteTower.lean",
+  "artifact": "fm/lean/Math/Tfqm/HilbertLiftFiniteTower.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/HilbertLiftFiniteTower.lean",
+      "path": "fm/lean/Math/Tfqm/HilbertLiftFiniteTower.lean",
       "sha256": "3b4e86865b4a0e63724cb7ca0b876479f3ac0a9d3364a030d6cc8d2de560e341",
       "language": "Lean 4"
     },
@@ -58,7 +58,7 @@
       "finInner_trunc_le"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/HilbertLiftFiniteTower.lean at sha256 3b4e86865b4a0e63724cb7ca0b876479f3ac0a9d3364a030d6cc8d2de560e341.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/HilbertLiftFiniteTower.lean at sha256 3b4e86865b4a0e63724cb7ca0b876479f3ac0a9d3364a030d6cc8d2de560e341.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -67,7 +67,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/HilbertLiftFiniteTower.lean",
+        "path": "fm/lean/Math/Tfqm/HilbertLiftFiniteTower.lean",
         "sha256": "3b4e86865b4a0e63724cb7ca0b876479f3ac0a9d3364a030d6cc8d2de560e341"
       }
     ]
@@ -337,10 +337,88 @@
       "original_paths": [
         "lean4/Tfqm/HilbertLiftFiniteTower.lean"
       ]
+    },
+    {
+      "bytes": 1957,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/HilbertLiftFiniteTower.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/HilbertLiftFiniteTower.lean\",\n    \"sha256\": \"3b4e86865b4a0e63724cb7ca0b876479f3ac0a9d3364a030d6cc8d2de560e341\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:HilbertLiftFiniteTower\",\n  \"symbols\": [\n    \"FinCarrier\",\n    \"finInner\",\n    \"ext\",\n    \"ext_of_lt\",\n    \"ext_of_le\",\n    \"ext_fin\",\n    \"pad\",\n    \"pad_apply\",\n    \"pad_refl\",\n    \"ext_pad\",\n    \"pad_trans\",\n    \"pad_add\",\n    \"pad_smul\",\n    \"pad_injective\",\n    \"Carrier\",\n    \"qinner\",\n    \"qinner_eq_sum\",\n    \"qinner_comm\",\n    \"qinner_add_left\",\n    \"qinner_sub_left\",\n    \"qinner_smul_left\",\n    \"qinner_add_right\",\n    \"qinner_sub_right\",\n    \"qinner_smul_right\",\n    \"qinner_self_nonneg\",\n    \"mul_self_apply_le_qinner_self\",\n    \"qinner_self_eq_zero_iff\",\n    \"qinner_sq_le\",\n    \"two_mul_qinner_le\",\n    \"ofFin\",\n    \"support_ofFin_subset\",\n    \"ofFin_pad\",\n    \"ofFin_injective\",\n    \"ofFin_add\",\n    \"ofFin_smul\",\n    \"qinner_ofFin\",\n    \"finInner_pad\",\n    \"finInner_self_nonneg\",\n    \"finInner_sq_le\",\n    \"trunc\",\n    \"trunc_ofFin\",\n    \"ofFin_trunc\",\n    \"exhaustion\",\n    \"finInner_trunc_le\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/HilbertLiftFiniteTower.lean at sha256 3b4e86865b4a0e63724cb7ca0b876479f3ac0a9d3364a030d6cc8d2de560e341.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/HilbertLiftFiniteTower.lean\",\n      \"sha256\": \"3b4e86865b4a0e63724cb7ca0b876479f3ac0a9d3364a030d6cc8d2de560e341\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/HilbertLiftFiniteTower.lean",
+          "sha256": "3b4e86865b4a0e63724cb7ca0b876479f3ac0a9d3364a030d6cc8d2de560e341",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:HilbertLiftFiniteTower",
+        "symbols": [
+          "FinCarrier",
+          "finInner",
+          "ext",
+          "ext_of_lt",
+          "ext_of_le",
+          "ext_fin",
+          "pad",
+          "pad_apply",
+          "pad_refl",
+          "ext_pad",
+          "pad_trans",
+          "pad_add",
+          "pad_smul",
+          "pad_injective",
+          "Carrier",
+          "qinner",
+          "qinner_eq_sum",
+          "qinner_comm",
+          "qinner_add_left",
+          "qinner_sub_left",
+          "qinner_smul_left",
+          "qinner_add_right",
+          "qinner_sub_right",
+          "qinner_smul_right",
+          "qinner_self_nonneg",
+          "mul_self_apply_le_qinner_self",
+          "qinner_self_eq_zero_iff",
+          "qinner_sq_le",
+          "two_mul_qinner_le",
+          "ofFin",
+          "support_ofFin_subset",
+          "ofFin_pad",
+          "ofFin_injective",
+          "ofFin_add",
+          "ofFin_smul",
+          "qinner_ofFin",
+          "finInner_pad",
+          "finInner_self_nonneg",
+          "finInner_sq_le",
+          "trunc",
+          "trunc_ofFin",
+          "ofFin_trunc",
+          "exhaustion",
+          "finInner_trunc_le"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/HilbertLiftFiniteTower.lean at sha256 3b4e86865b4a0e63724cb7ca0b876479f3ac0a9d3364a030d6cc8d2de560e341.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/HilbertLiftFiniteTower.lean",
+            "sha256": "3b4e86865b4a0e63724cb7ca0b876479f3ac0a9d3364a030d6cc8d2de560e341"
+          }
+        ]
+      },
+      "sha256": "97bd6232cb0b68e231827a72c6001939788698c904efce2acee189ee6d255ba9"
     }
   ],
-  "current_contract": "52ccff33d97d9f9c00f4b1e77623d7da900bb844269640290ec267484bfa33ca",
-  "current_scoring": "9e39845d5b5cce13cfbef4360a41ed7f5efcaad38ec1e6aa68c625eacc69130c",
+  "current_contract": "97bd6232cb0b68e231827a72c6001939788698c904efce2acee189ee6d255ba9",
+  "current_scoring": "fd19737be383ab8487bd1c066a29fbe414a874a10693fc590fbbac035bfe9431",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "lean4/HilbertLiftFiniteTower.lean.contract.yaml": "61015846de7451be7da8d9bb4988237adf3181a1678b72f1cfb6d3daa7fb7939",
@@ -549,6 +627,57 @@
       "original_paths": [
         "lean4/Tfqm/HilbertLiftFiniteTower.lean"
       ]
+    },
+    {
+      "bytes": 1175,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/HilbertLiftFiniteTower.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/HilbertLiftFiniteTower.lean\",\n    \"sha256\": \"3b4e86865b4a0e63724cb7ca0b876479f3ac0a9d3364a030d6cc8d2de560e341\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 308,\n    \"size_bytes\": 13149,\n    \"theorem_count\": 36,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 44\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/HilbertLiftFiniteTower.lean\",\n      \"sha256\": \"3b4e86865b4a0e63724cb7ca0b876479f3ac0a9d3364a030d6cc8d2de560e341\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/HilbertLiftFiniteTower.lean",
+          "sha256": "3b4e86865b4a0e63724cb7ca0b876479f3ac0a9d3364a030d6cc8d2de560e341",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 308,
+          "size_bytes": 13149,
+          "theorem_count": 36,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 44
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/HilbertLiftFiniteTower.lean",
+            "sha256": "3b4e86865b4a0e63724cb7ca0b876479f3ac0a9d3364a030d6cc8d2de560e341"
+          }
+        ]
+      },
+      "sha256": "fd19737be383ab8487bd1c066a29fbe414a874a10693fc590fbbac035bfe9431"
     }
   ]
 }

@@ -11,7 +11,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/ContextualFractionCertificates.lean";
+const SOURCE: &str = "fm/lean/Math/WitnessedDifference/ContextualFractionCertificates.lean";
 const STEM: &str = "ContextualFractionCertificates";
 
 /// (label, original text, mutated text)

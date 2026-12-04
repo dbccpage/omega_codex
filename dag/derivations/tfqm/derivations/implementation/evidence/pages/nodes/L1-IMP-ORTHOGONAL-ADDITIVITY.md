@@ -46,9 +46,9 @@ Sector additivity over disjoint supports gives off-diagonal pair-sum cancellatio
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/BornPairingBoundary.lean`
+### Lean: `fm/lean/Studies/BornPairingBoundary.lean`
 
-- file: [lean4/BornPairingBoundary.lean](../../../../../../lean4/BornPairingBoundary.lean)
+- file: [fm/lean/Studies/BornPairingBoundary.lean](../../../../../../lean4/BornPairingBoundary.lean)
 - sha256 (`bytes`): `1a25c045a339b3b72e372dec8ea59683a40558820e302ab6f44bd0d8b518ee29`
 - cited in: node.lean
 - replay: `verified`
@@ -61,9 +61,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean
 - replay: `verified`
@@ -76,9 +76,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/FiniteQM.lean`
+### Lean: `fm/lean/FiniteQM.lean`
 
-- file: [lean4/FiniteQM.lean](../../../../../../lean4/FiniteQM.lean)
+- file: [fm/lean/FiniteQM.lean](../../../../../../lean4/FiniteQM.lean)
 - sha256 (`bytes`): `597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726`
 - cited in: record TFQ-0299
 - replay: `verified`
@@ -114,9 +114,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/L1OrthogonalAdditivity.lean`
+### Lean: `fm/lean/Math/LinearAlgebra/L1OrthogonalAdditivity.lean`
 
-- file: [lean4/L1OrthogonalAdditivity.lean](../../../../../../lean4/L1OrthogonalAdditivity.lean)
+- file: [fm/lean/Math/LinearAlgebra/L1OrthogonalAdditivity.lean](../../../../../../lean4/L1OrthogonalAdditivity.lean)
 - sha256 (`bytes`): `d1efcb6a16253d9069632c564b0c5afdb7490adb5f5d6262a80653394e1f7555`
 - cited in: node.lean, node.source, receipt dag/derivations/evidence/lean_receipts/campaign_l1-imp-orthogonal-additivity_lean_replay.json (L1OrthogonalAdditivity), receipt dag/derivations/evidence/lean_receipts/pr440_review_lean_replay.json (L1OrthogonalAdditivity)
 - replay: `verified`
@@ -135,9 +135,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/SectorFormHermitian.lean`
+### Lean: `fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean`
 
-- file: [lean4/SectorFormHermitian.lean](../../../../../../lean4/SectorFormHermitian.lean)
+- file: [fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean](../../../../../../lean4/SectorFormHermitian.lean)
 - sha256 (`bytes`): `0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1`
 - cited in: node.lean
 - replay: `verified`

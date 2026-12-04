@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "Four-run tally ladder gluing joint, `1/sqrt(2)` incommensurability, and retention attenuation (`DER-11101`). Mirrors `lean4/WitnessedDifference/TallyLadderFourRun.lean`: - exact rational contr...",
+    "purpose": "Four-run tally ladder gluing joint, `1/sqrt(2)` incommensurability, and retention attenuation (`DER-11101`). Mirrors `fm/lean/Math/WitnessedDifference/TallyLadderFourRun.lean`: - exact rational contr...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "rat_i64",
@@ -67,9 +67,46 @@
         ]
       },
       "sha256": "d89393fa06ff13b2b7f3955c955345bfed48a073b8ef75e6cfd1294789b32379"
+    },
+    {
+      "bytes": 1290,
+      "original_paths": [
+        "code/rust/src/spine/information/tally_ladder_four_run.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/tally_ladder_four_run.rs\",\n    \"sha256\": \"92f895d6d079310a475e2b5bed0fcbed152087a0cae05f0f3c22f72ce226978c\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-tally_ladder_four_run.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Four-run tally ladder gluing joint, `1/sqrt(2)` incommensurability, and retention attenuation (`DER-11101`). Mirrors `fm/lean/Math/WitnessedDifference/TallyLadderFourRun.lean`: - exact rational contr...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"rat_i64\",\n    \"rat_frac\",\n    \"ladder_cap\",\n    \"four_run_step_energy\",\n    \"four_run_gluing_residual\",\n    \"check_no_rational_sq_half\",\n    \"retention_step\",\n    \"check_retention_trajectory\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/tally_ladder_four_run.rs",
+          "sha256": "92f895d6d079310a475e2b5bed0fcbed152087a0cae05f0f3c22f72ce226978c"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-tally_ladder_four_run.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Four-run tally ladder gluing joint, `1/sqrt(2)` incommensurability, and retention attenuation (`DER-11101`). Mirrors `fm/lean/Math/WitnessedDifference/TallyLadderFourRun.lean`: - exact rational contr...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "rat_i64",
+          "rat_frac",
+          "ladder_cap",
+          "four_run_step_energy",
+          "four_run_gluing_residual",
+          "check_no_rational_sq_half",
+          "retention_step",
+          "check_retention_trajectory"
+        ]
+      },
+      "sha256": "bad9d74872de5e566771dd1191b8026681eb0caa2a2beb8a58e543328a762b44"
     }
   ],
-  "current_contract": "d89393fa06ff13b2b7f3955c955345bfed48a073b8ef75e6cfd1294789b32379",
+  "current_contract": "bad9d74872de5e566771dd1191b8026681eb0caa2a2beb8a58e543328a762b44",
   "current_scoring": "870e750bc80350ec46220922558795137ecb703792edb2f745fd6f2c255da11e",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

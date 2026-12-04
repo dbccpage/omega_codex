@@ -1,28 +1,28 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/GradeTwo/SourceResults.lean",
+  "source": "fm/lean/Reasoning/GradeTwo/SourceResults.lean",
   "source_sha256": "d67e374f84104e7c31ed7ce76dcbdc8c434aefa1896da73e47fea7520a4ac843",
   "direct_imports": {
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/DendroidalSet.lean": "f64ff0ca87c216ee8c1f3d43470c827fae69688b1feeba37ced8fff3cd9ec945",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean": "59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/IsolatedRoots.lean": "5e7516e4adcbd1f3f97ebaac4feed559a31eccaec801fcefe84d341d278ae1b8",
-    "lean4/WitnessedDifference/LocalToGlobalConfluence.lean": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e"
+    "fm/lean/LocalToGlobalConfluence.lean": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e"
   },
   "import_closure": {
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat.lean": "1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf",
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Basic.lean": "0589343819d4cef8a4e6f73e3446337e7169d52868382582152aa112d10abd27",
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Laws.lean": "f2a045283f58a01b2ff134fc7f87e53be04e04feac09a991942448fe7a76427c",
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Linear.lean": "97c308cfdd71e145fe15617787cebbf5cac780048d9c5be64828c1f87b4ad373",
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Poly.lean": "26721952f7165470a23590b9e824b6bdc361170ea0fb920e23fa576dd2781432",
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Bicategory.lean": "d4fbee0e7ce6288cfbde7042569ebd06401e4cb9200885ebe20017ae607b8a62",
+    "fm/lean/Math/Algebra/ExactRat.lean": "1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf",
+    "fm/lean/Math/Algebra/ExactRat/Basic.lean": "0589343819d4cef8a4e6f73e3446337e7169d52868382582152aa112d10abd27",
+    "fm/lean/Math/Algebra/ExactRat/Laws.lean": "f2a045283f58a01b2ff134fc7f87e53be04e04feac09a991942448fe7a76427c",
+    "fm/lean/Math/Algebra/ExactRat/Linear.lean": "97c308cfdd71e145fe15617787cebbf5cac780048d9c5be64828c1f87b4ad373",
+    "fm/lean/Math/Algebra/ExactRat/Poly.lean": "26721952f7165470a23590b9e824b6bdc361170ea0fb920e23fa576dd2781432",
+    "fm/lean/Math/CategoryTheory/Bicategory.lean": "d4fbee0e7ce6288cfbde7042569ebd06401e4cb9200885ebe20017ae607b8a62",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/DendroidalSet.lean": "f64ff0ca87c216ee8c1f3d43470c827fae69688b1feeba37ced8fff3cd9ec945",
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Monoidal.lean": "63847acd16dfff482a97d97ff4734e14537d8546fa852828ef7e9d7d5f611554",
+    "fm/lean/Math/CategoryTheory/Monoidal.lean": "63847acd16dfff482a97d97ff4734e14537d8546fa852828ef7e9d7d5f611554",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/OperadicNerve.lean": "3d3f19d8d9295fa59e89481ca295dfee5c084067083a6d9859717d4a35aec8b0",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean": "e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7",
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/TwoCategory.lean": "670e4493baa6345a265ec54a489e096b6839d070a773c7c16e8d120811fbc271",
+    "fm/lean/Math/CategoryTheory/TwoCategory.lean": "670e4493baa6345a265ec54a489e096b6839d070a773c7c16e8d120811fbc271",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/IsolatedRoots.lean": "5e7516e4adcbd1f3f97ebaac4feed559a31eccaec801fcefe84d341d278ae1b8",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean": "59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766",
-    "lean4/WitnessedDifference/LocalToGlobalConfluence.lean": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e"
+    "fm/lean/LocalToGlobalConfluence.lean": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

@@ -1,5 +1,5 @@
 //! Exact rational and integer parity oracle for Path 3 (`DER-16576`),
-//! mirroring `lean4/WitnessedDifference/CechToHolonomyBridge.lean`.
+//! mirroring `fm/lean/WitnessedDifference/CechToHolonomyBridge.lean`.
 //!
 //! Covers:
 //! - Sector A: `C5` 5-qubit cycle-graph vs maximally mixed `180`-entry `q_{<= 2}`

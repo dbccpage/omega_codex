@@ -3,7 +3,7 @@
     {
       "content_sha256": "43bbd574a2d674e3f7938943da4fd1f0f04a87a003a2560776c4fafaf930b471",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Purity.lean",
+      "path": "fm/lean/Math/QuantumInfo/C750Purity.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24404. Recovered claim (low value): A mixed-system witness (term with G != 0) gives a nonvanishing form (gamma_nonvanishing_of_mixed) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Purity.lean (sha256 43bbd574a2d6), lines 97-104. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "4296645ac9933245327d54a8f3b8e3251972f9b3b257889084759686c5147a40",
+  "statement": "Discharged by DER-24404. Recovered claim (low value): A mixed-system witness (term with G != 0) gives a nonvanishing form (gamma_nonvanishing_of_mixed) Read in fm/lean/Math/QuantumInfo/C750Purity.lean (sha256 43bbd574a2d6), lines 97-104. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "96999400dc559e48f4b524fc2e75144a296f6c90eaa61d4f27823c5525dd63fe",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

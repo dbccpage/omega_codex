@@ -65,7 +65,7 @@ fn proved_rows_name_lean_theorems_that_exist() {
 fn the_seat_cover_module_is_a_lean_root_and_carries_no_escape() {
     let lakefile = std::fs::read_to_string(repo_path("lakefile.toml")).unwrap();
     assert!(lakefile.contains("\"WitnessedDifference.SeatCoverGluing\","));
-    let source = std::fs::read_to_string(repo_path("lean4/WitnessedDifference/SeatCoverGluing.lean")).unwrap();
+    let source = std::fs::read_to_string(repo_path("fm/lean/WitnessedDifference/SeatCoverGluing.lean")).unwrap();
     let banned: Vec<&str> = ["sorry", "admit", "axiom", "unsafe", "partial", "native_decide"]
         .into_iter()
         .filter(|w| source.split(|c: char| !(c.is_alphanumeric() || c == '_')).any(|t| t == *w))

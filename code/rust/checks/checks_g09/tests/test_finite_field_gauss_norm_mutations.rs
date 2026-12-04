@@ -46,7 +46,7 @@ fn harness() -> Harness {
     Harness {
         timeout: true,
         ..Harness::new(
-            "lean4/PhaseKernels/FiniteFieldGaussNorm.lean",
+            "fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean",
             "FiniteFieldGaussNormMutant.lean",
         )
     }

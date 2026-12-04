@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Difference.lean:Cochain.triangle_d1_d0; lean4/WitnessedDifference/DiscreteGaussBonnet.lean:cochain_curvature_of_coboundary_zero"
+    "ref": "fm/lean/WitnessedDifference/Difference.lean:Cochain.triangle_d1_d0; fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:cochain_curvature_of_coboundary_zero"
    },
    "verdict": "REFERENCE",
    "reason": "Square analogue of Omega's triangle/tetrahedron d1 d0 = 0; a 4-term omega telescope with no new structure."
@@ -34,7 +34,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:kappa_well_defined (d1_d0 hypothesis)"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:kappa_well_defined (d1_d0 hypothesis)"
    },
    "verdict": "SKIP",
    "reason": "Restates a supplied hypothesis; Omega already carries d1 o d0 = 0 as an explicit hypothesis."
@@ -51,7 +51,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact; lean4/WitnessedDifference/MarkedGaugeTransport.lean:nonzero_cycle_forbids_gradient"
+    "ref": "fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact; fm/lean/WitnessedDifference/MarkedGaugeTransport.lean:nonzero_cycle_forbids_gradient"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has the general cycle-pairing version and the triangle gradient version."
@@ -69,7 +69,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy (ActiveClosureFailure)"
+    "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy (ActiveClosureFailure)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "The cochain is not closed on its own 2-cell, so it is Omega's ActiveClosureFailure sector, not a cohomology class; record that classification."
@@ -100,7 +100,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:tetrahedron_euler_characteristic,hollow_tet_monopole_nonexact_witness"
+    "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:tetrahedron_euler_characteristic,hollow_tet_monopole_nonexact_witness"
    },
    "verdict": "REFERENCE",
    "reason": "Generic linear algebra on textbook complexes; Omega already has hollow-tetrahedron H^2 and Euler checks."
@@ -184,7 +184,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:evalOpt_typed_refusal_and_embedding; lean4/RetentionAndRefusal.lean"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:evalOpt_typed_refusal_and_embedding; fm/lean/RetentionAndRefusal.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Operational specification of a supplied solver step; Omega already has typed refusal results."
@@ -238,7 +238,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:History, history_keeps_separation"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:History, history_keeps_separation"
    },
    "verdict": "REFERENCE",
    "reason": "Defined over the sealed 19L57G1 carrier; Omega's Regime4 History already gives separation retention along histories."
@@ -254,7 +254,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:accepted_iff_history,replay_eq_applyDelta"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:accepted_iff_history,replay_eq_applyDelta"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has replay/history equivalence for Regime4 (DER-33)."
@@ -270,7 +270,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean:Path.comp_assoc,transitionEvents_comp"
+    "ref": "fm/lean/GenerativeHistoryCompression.lean:Path.comp_assoc,transitionEvents_comp"
    },
    "verdict": "DUPLICATE",
    "reason": "Path composition/splitting is generic and already in DER-31; no liveness content."
@@ -287,7 +287,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:separable4_perm_invariant"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:separable4_perm_invariant"
    },
    "verdict": "REFERENCE",
    "reason": "Omega has permutation invariance of separability (DER-06); minimum transport is a small extension, lower priority."
@@ -304,7 +304,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:R2F4"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:R2F4"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Notes that the F reading's declared target is a convention, not an orbit-selected demand; one line on DER-07/R2F4."
@@ -337,7 +337,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:fresh_response_has_history; lean4/MinimalSeparation.lean:collapsed4_fresh_form_iff"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:fresh_response_has_history; fm/lean/Studies/MinimalSeparation.lean:collapsed4_fresh_form_iff"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega proves the fresh unary delta replays but not that it is a valid separating response at every distinct pair in context."
@@ -355,7 +355,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:cost1_insufficient_general (first conjunct only)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:cost1_insufficient_general (first conjunct only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Shows a minimum is relative to task, comparison class and cost measure; Omega has only the bare half."
@@ -523,7 +523,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean:Path.comp_assoc,replay_transitionEvents,transitionEvents_comp"
+    "ref": "fm/lean/GenerativeHistoryCompression.lean:Path.comp_assoc,replay_transitionEvents,transitionEvents_comp"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's free path category over a TransitionSystem covers composition and event replay (DER-31)."
@@ -556,7 +556,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:Transport"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean:Transport"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega's Transport is witness-level; replay-square simulation with cycle obstruction is new."
@@ -623,7 +623,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:accepted_iff_history"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:accepted_iff_history"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Reconstruct as Regime4/applyItem4 keep-or-grow plus acyclicity of Omega's History; the acyclicity is not in Omega."
@@ -742,7 +742,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/AdmissionReplay.lean (append section) or lean4/AdmissionAcyclicity.lean"
+    "fm/lean/Studies/AdmissionReplay.lean (append section) or fm/lean/Studies/AdmissionAcyclicity.lean"
    ],
    "dag_attach": [
     "DER-33"

@@ -51,7 +51,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RationalPhaseBoundary.lean (comment only: Q/Z arithmetic owned elsewhere; no reduced-form theorem)"
+    "ref": "fm/lean/Math/WitnessedDifference/RationalPhaseBoundary.lean (comment only: Q/Z arithmetic owned elsewhere; no reduced-form theorem)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega names Q/Z phases but proves no reduced-representative existence/uniqueness; needed by fresh totals."
@@ -348,7 +348,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverResolution.lean and FaithfulRepresentation.lean (faithful observer transport)"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean and FaithfulRepresentation.lean (faithful observer transport)"
    },
    "verdict": "SKIP",
    "reason": "Standard simulation-morphism bookkeeping; Omega already has faithful observer/representation transport."
@@ -447,7 +447,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:not_injective_fin_of_lt"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean:not_injective_fin_of_lt"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the general Fin n -> Fin m, m<n pigeonhole."

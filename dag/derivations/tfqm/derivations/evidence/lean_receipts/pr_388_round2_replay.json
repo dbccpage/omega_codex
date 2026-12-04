@@ -20,7 +20,7 @@
       {
         "module": "L1MinkowskiSquareExpansion",
         "dag_node": "L1-QM020-THM2B-MINKOWSKI",
-        "source": "lean4/L1MinkowskiSquareExpansion.lean",
+        "source": "fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean",
         "sha256": "b273845ba9ac549d0874c53cf6cf526446cebbd24624f6bba6a37d98697e65ed",
         "sha256_after_build": "b273845ba9ac549d0874c53cf6cf526446cebbd24624f6bba6a37d98697e65ed",
         "source_unchanged_during_build": true,

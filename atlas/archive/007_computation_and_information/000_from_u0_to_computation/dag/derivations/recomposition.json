@@ -219,10 +219,10 @@
           "receipt": {
             "path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch4_verification.json",
             "sha256": "96a92c0b235060f2c54c86f4d9ca52b921fb5a18ae3994777f148bc6b8d6de6d",
-            "source": "lean4/WitnessedDifference/WdpBatch4.lean",
+            "source": "fm/lean/WitnessedDifference/WdpBatch4.lean",
             "source_sha256": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380",
             "import_closure": {
-              "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+              "fm/lean/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
             },
             "declarations_checked": 33,
             "axioms": [
@@ -266,10 +266,10 @@
           "receipt": {
             "path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch8_verification.json",
             "sha256": "a1e300f8a1c4e54323f30eda495ab7bdc32cd81ea547a6314c958a3e19f554df",
-            "source": "lean4/WitnessedDifference/WdpBatch8.lean",
+            "source": "fm/lean/WitnessedDifference/WdpBatch8.lean",
             "source_sha256": "89ad84fa8533034199c972967603c6f1e9c96f52162dd7abf1d74e5147aa8fa0",
             "import_closure": {
-              "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+              "fm/lean/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
             },
             "declarations_checked": 11,
             "axioms": [

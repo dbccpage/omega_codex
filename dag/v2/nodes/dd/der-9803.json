@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/BookedPhase/Compare.lean",
+      "file": "fm/lean/Math/BookedPhase/Compare.lean",
       "kind": "lean_decl",
       "module": "BookedPhase.Compare",
       "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/compare/evidence/lean.json",
@@ -83,8 +83,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/BookedPhase/Compare.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Compare.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.AQEval (DER-9801).) On Clifford+CCZ phase presentations, coordinate booking of a prefix certifies AQ exactly when the prefix meets every cubic term (ccz_class_iff), a hitting set of the cubic monomials; fixtures show the stabilizer-type 2^k count is not tight, booking size and width are incomparable, and booking does not see support constraints. The hitting-set view of branching on non-Clifford variables is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
-  "statement_sha256": "fd6f3bb08aca1eba1e9e1dbb393c4d9a2a12abe12b66d1ed48808b9e4df7c3a3",
+  "statement": "In fm/lean/Math/BookedPhase/Compare.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Compare.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.AQEval (DER-9801).) On Clifford+CCZ phase presentations, coordinate booking of a prefix certifies AQ exactly when the prefix meets every cubic term (ccz_class_iff), a hitting set of the cubic monomials; fixtures show the stabilizer-type 2^k count is not tight, booking size and width are incomparable, and booking does not see support constraints. The hitting-set view of branching on non-Clifford variables is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "790af202d7ac81da605dc7c1574dc18da8f3957ff26c29c03fca2aad1a13ccfb",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

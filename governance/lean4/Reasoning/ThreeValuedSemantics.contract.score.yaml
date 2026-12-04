@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/ThreeValuedSemantics.lean",
+  "artifact": "fm/lean/Math/Reasoning/ThreeValuedSemantics.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/ThreeValuedSemantics.lean",
+      "path": "fm/lean/Math/Reasoning/ThreeValuedSemantics.lean",
       "sha256": "374ccf5c4071203cd947584930b999ed0dd8f1275fea25783360a149d07f0083"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/ThreeValuedSemantics.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/ThreeValuedSemantics.lean",
+        "path": "fm/lean/Math/Reasoning/ThreeValuedSemantics.lean",
         "sha256": "374ccf5c4071203cd947584930b999ed0dd8f1275fea25783360a149d07f0083"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/ThreeValuedSemantics.lean (409 lines, 14763 bytes): 31 theorems/lemmas, 21 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/Reasoning/ThreeValuedSemantics.lean (409 lines, 14763 bytes): 31 theorems/lemmas, 21 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -176,10 +176,101 @@
         ]
       },
       "sha256": "e66e47f8f87e627df4c66eb7b620b174917197e8b999f239946d1b4ea4a00645"
+    },
+    {
+      "bytes": 2490,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/ThreeValuedSemantics.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/ThreeValuedSemantics.lean\",\n    \"sha256\": \"374ccf5c4071203cd947584930b999ed0dd8f1275fea25783360a149d07f0083\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/ThreeValuedSemantics.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/ThreeValuedSemantics.lean\",\n      \"sha256\": \"374ccf5c4071203cd947584930b999ed0dd8f1275fea25783360a149d07f0083\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/Reasoning/ThreeValuedSemantics.lean (409 lines, 14763 bytes): 31 theorems/lemmas, 21 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"TruthVal\",\n    \"le\",\n    \"leBool\",\n    \"meet\",\n    \"join\",\n    \"imp\",\n    \"neg\",\n    \"truth_val_le_refl\",\n    \"truth_val_le_trans\",\n    \"truth_val_le_antisymm\",\n    \"truth_val_meet_comm\",\n    \"truth_val_meet_assoc\",\n    \"truth_val_join_comm\",\n    \"truth_val_join_assoc\",\n    \"heyting_imp_self\",\n    \"heyting_modus_ponens\",\n    \"heyting_neg_refusal\",\n    \"constructive_non_contradiction\",\n    \"constructive_lem_fails\",\n    \"Term\",\n    \"evalTerm\",\n    \"Formula\",\n    \"formulaSize\",\n    \"RelModel\",\n    \"extendAssign\",\n    \"foldMeetDom\",\n    \"foldJoinDom\",\n    \"evalFormula\",\n    \"Satisfies\",\n    \"meet_eq_one_iff\",\n    \"join_eq_one_of_left\",\n    \"join_eq_one_of_right\",\n    \"neg_eq_one_iff\",\n    \"satisfaction_compositional_conj\",\n    \"satisfaction_compositional_disj\",\n    \"satisfaction_compositional_neg\",\n    \"satisfaction_modus_ponens\",\n    \"satisfaction_refuses_contradiction\",\n    \"Iso\",\n    \"iso_data_inj\",\n    \"renameTerm\",\n    \"transportAssign\",\n    \"translation_commutes_term\",\n    \"renameFormula\",\n    \"extendAssign_comm_transport\",\n    \"foldMeetDom_comm_transport\",\n    \"foldJoinDom_comm_transport\",\n    \"translation_commutes_formula\",\n    \"translation_commutes_satisfaction\",\n    \"AtomicIntervention\",\n    \"applyAtomic\",\n    \"InterventionSeq\",\n    \"applySeq\",\n    \"intervention_apply_empty\",\n    \"Discriminates\",\n    \"HasEmpiricalReferenceAt\",\n    \"intervention_discriminates_reference\",\n    \"empty_intervention_cannot_discriminate\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/ThreeValuedSemantics.lean",
+          "sha256": "374ccf5c4071203cd947584930b999ed0dd8f1275fea25783360a149d07f0083"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/ThreeValuedSemantics.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/ThreeValuedSemantics.lean",
+            "sha256": "374ccf5c4071203cd947584930b999ed0dd8f1275fea25783360a149d07f0083"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/Reasoning/ThreeValuedSemantics.lean (409 lines, 14763 bytes): 31 theorems/lemmas, 21 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "TruthVal",
+          "le",
+          "leBool",
+          "meet",
+          "join",
+          "imp",
+          "neg",
+          "truth_val_le_refl",
+          "truth_val_le_trans",
+          "truth_val_le_antisymm",
+          "truth_val_meet_comm",
+          "truth_val_meet_assoc",
+          "truth_val_join_comm",
+          "truth_val_join_assoc",
+          "heyting_imp_self",
+          "heyting_modus_ponens",
+          "heyting_neg_refusal",
+          "constructive_non_contradiction",
+          "constructive_lem_fails",
+          "Term",
+          "evalTerm",
+          "Formula",
+          "formulaSize",
+          "RelModel",
+          "extendAssign",
+          "foldMeetDom",
+          "foldJoinDom",
+          "evalFormula",
+          "Satisfies",
+          "meet_eq_one_iff",
+          "join_eq_one_of_left",
+          "join_eq_one_of_right",
+          "neg_eq_one_iff",
+          "satisfaction_compositional_conj",
+          "satisfaction_compositional_disj",
+          "satisfaction_compositional_neg",
+          "satisfaction_modus_ponens",
+          "satisfaction_refuses_contradiction",
+          "Iso",
+          "iso_data_inj",
+          "renameTerm",
+          "transportAssign",
+          "translation_commutes_term",
+          "renameFormula",
+          "extendAssign_comm_transport",
+          "foldMeetDom_comm_transport",
+          "foldJoinDom_comm_transport",
+          "translation_commutes_formula",
+          "translation_commutes_satisfaction",
+          "AtomicIntervention",
+          "applyAtomic",
+          "InterventionSeq",
+          "applySeq",
+          "intervention_apply_empty",
+          "Discriminates",
+          "HasEmpiricalReferenceAt",
+          "intervention_discriminates_reference",
+          "empty_intervention_cannot_discriminate"
+        ]
+      },
+      "sha256": "db694b39f9cb52fcd5f1ebafb02183412d849f24ea32fe1e3b7df03a4c5df568"
     }
   ],
-  "current_contract": "e66e47f8f87e627df4c66eb7b620b174917197e8b999f239946d1b4ea4a00645",
-  "current_scoring": "be4146653485510604d7629de4baacfaa4a25b21d5836fd06e6bc520798d3830",
+  "current_contract": "db694b39f9cb52fcd5f1ebafb02183412d849f24ea32fe1e3b7df03a4c5df568",
+  "current_scoring": "d262346a0ecbaa7615c7638fa016ba8d20897681a96247101e32d7b3c94abd87",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -233,6 +324,56 @@
         "score_token": null
       },
       "sha256": "be4146653485510604d7629de4baacfaa4a25b21d5836fd06e6bc520798d3830"
+    },
+    {
+      "bytes": 1036,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/ThreeValuedSemantics.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/ThreeValuedSemantics.lean\",\n    \"sha256\": \"374ccf5c4071203cd947584930b999ed0dd8f1275fea25783360a149d07f0083\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/ThreeValuedSemantics.lean\",\n      \"sha256\": \"374ccf5c4071203cd947584930b999ed0dd8f1275fea25783360a149d07f0083\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 21,\n    \"line_count\": 409,\n    \"size_bytes\": 14763,\n    \"sorry_count\": 0,\n    \"struct_count\": 6,\n    \"theorem_count\": 31\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/ThreeValuedSemantics.lean",
+          "sha256": "374ccf5c4071203cd947584930b999ed0dd8f1275fea25783360a149d07f0083"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/ThreeValuedSemantics.lean",
+            "sha256": "374ccf5c4071203cd947584930b999ed0dd8f1275fea25783360a149d07f0083"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 21,
+          "line_count": 409,
+          "size_bytes": 14763,
+          "sorry_count": 0,
+          "struct_count": 6,
+          "theorem_count": 31
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "d262346a0ecbaa7615c7638fa016ba8d20897681a96247101e32d7b3c94abd87"
     }
   ]
 }

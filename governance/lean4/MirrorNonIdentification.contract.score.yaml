@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/MirrorNonIdentification.lean",
+  "artifact": "fm/lean/MirrorNonIdentification.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/MirrorNonIdentification.lean",
+      "path": "fm/lean/MirrorNonIdentification.lean",
       "sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
       "language": "Lean 4"
     },
@@ -44,7 +44,7 @@
       "target_answer_has_no_preferred_presentation"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/MirrorNonIdentification.lean at sha256 a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5.",
+      "Source identity and static declaration census bound to fm/lean/MirrorNonIdentification.lean at sha256 a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -53,13 +53,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/MirrorNonIdentification.lean",
+        "path": "fm/lean/MirrorNonIdentification.lean",
         "sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5"
       }
     ]
   },
-  "current_contract": "83e4c223545443753bca793f042619b7d869c2b5564050863ed8e7ca2e88232b",
-  "current_scoring": "ed22e201a762aa38f8c8b1b94e7cac8625e7c71ebd93147945d08d5a8651e756",
+  "current_contract": "730c0ee9021ddd7000c0b2fe1189dd5c68b5de207bb138e609b8a76fec0a108b",
+  "current_scoring": "4374cba97b9ebebfb251313b78c1d21e3027fbbfe7e3d4b60e22425e1113394c",
   "contract_history": [
     {
       "sha256": "83e4c223545443753bca793f042619b7d869c2b5564050863ed8e7ca2e88232b",
@@ -124,6 +124,70 @@
       "original_paths": [
         "lean4/MirrorNonIdentification.lean"
       ]
+    },
+    {
+      "bytes": 1910,
+      "original_paths": [
+        "fm/lean/MirrorNonIdentification.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/MirrorNonIdentification.lean\",\n    \"sha256\": \"a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:MirrorNonIdentification\",\n  \"symbols\": [\n    \"Model\",\n    \"Referent\",\n    \"projection\",\n    \"one_referent_assignment\",\n    \"two_referent_assignment\",\n    \"identityAnswer\",\n    \"identity_answer_correct\",\n    \"accessible\",\n    \"Observation\",\n    \"observe\",\n    \"same_accessible_relation\",\n    \"accessible_swap_invariant\",\n    \"identical_observations\",\n    \"different_identity_answers\",\n    \"observation_only_outputs_agree\",\n    \"mirror_non_identification\",\n    \"presentation_difference_does_not_descend\",\n    \"Decodes\",\n    \"FiberConstant\",\n    \"decoding_requires_fiber_constancy\",\n    \"fiber_constant_iff_separates\",\n    \"decoder\",\n    \"decoder_correct_of_separates\",\n    \"decodes_iff_fiber_constant\",\n    \"enhanced\",\n    \"enhancement_separates_iff\",\n    \"extra_observation_completion\",\n    \"constant_extra_fails\",\n    \"target_bit_extra_suffices\",\n    \"target_answer_has_no_preferred_presentation\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/MirrorNonIdentification.lean at sha256 a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/MirrorNonIdentification.lean\",\n      \"sha256\": \"a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/MirrorNonIdentification.lean",
+          "sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:MirrorNonIdentification",
+        "symbols": [
+          "Model",
+          "Referent",
+          "projection",
+          "one_referent_assignment",
+          "two_referent_assignment",
+          "identityAnswer",
+          "identity_answer_correct",
+          "accessible",
+          "Observation",
+          "observe",
+          "same_accessible_relation",
+          "accessible_swap_invariant",
+          "identical_observations",
+          "different_identity_answers",
+          "observation_only_outputs_agree",
+          "mirror_non_identification",
+          "presentation_difference_does_not_descend",
+          "Decodes",
+          "FiberConstant",
+          "decoding_requires_fiber_constancy",
+          "fiber_constant_iff_separates",
+          "decoder",
+          "decoder_correct_of_separates",
+          "decodes_iff_fiber_constant",
+          "enhanced",
+          "enhancement_separates_iff",
+          "extra_observation_completion",
+          "constant_extra_fails",
+          "target_bit_extra_suffices",
+          "target_answer_has_no_preferred_presentation"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/MirrorNonIdentification.lean at sha256 a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/MirrorNonIdentification.lean",
+            "sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5"
+          }
+        ]
+      },
+      "sha256": "730c0ee9021ddd7000c0b2fe1189dd5c68b5de207bb138e609b8a76fec0a108b"
     }
   ],
   "scoring_history": [
@@ -177,6 +241,57 @@
       "original_paths": [
         "lean4/MirrorNonIdentification.lean"
       ]
+    },
+    {
+      "bytes": 1156,
+      "original_paths": [
+        "fm/lean/MirrorNonIdentification.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/MirrorNonIdentification.lean\",\n    \"sha256\": \"a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 178,\n    \"size_bytes\": 6492,\n    \"theorem_count\": 19,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 30\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/MirrorNonIdentification.lean\",\n      \"sha256\": \"a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/MirrorNonIdentification.lean",
+          "sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 178,
+          "size_bytes": 6492,
+          "theorem_count": 19,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 30
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/MirrorNonIdentification.lean",
+            "sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5"
+          }
+        ]
+      },
+      "sha256": "4374cba97b9ebebfb251313b78c1d21e3027fbbfe7e3d4b60e22425e1113394c"
     }
   ]
 }

@@ -1,9 +1,9 @@
 //! Statement mutations across the four Stage 7 Lean modules (`DER-14700`, `DER-14701`,
 //! `DER-14702`, `DER-14703`) that must fail to compile:
-//! - `lean4/WitnessedDifference/ConeIntervalCalibration.lean`
-//! - `lean4/WitnessedDifference/NonabelianCurvatureShadow.lean`
-//! - `lean4/WitnessedDifference/ScalarWalkStepCohomology.lean`
-//! - `lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean`
+//! - `fm/lean/Math/WitnessedDifference/ConeIntervalCalibration.lean`
+//! - `fm/lean/Math/WitnessedDifference/NonabelianCurvatureShadow.lean`
+//! - `fm/lean/Math/WitnessedDifference/ScalarWalkStepCohomology.lean`
+//! - `fm/lean/DyadicThreadTopologyPrices.lean`
 //!
 //! Each mutation drops a required hypothesis or alters a theorem conclusion so that the
 //! mutated statement becomes false. All four unmutated modules are compiled first as
@@ -15,22 +15,22 @@
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
 
 const CONE_INTERVAL_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+    "fm/lean/Math/WitnessedDifference/ConeIntervalCalibration.lean",
     "ConeIntervalCalibrationMutant.lean",
 );
 
 const NONABELIAN_SHADOW_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+    "fm/lean/Math/WitnessedDifference/NonabelianCurvatureShadow.lean",
     "NonabelianCurvatureShadowMutant.lean",
 );
 
 const SCALAR_SPINOR_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/ScalarWalkStepCohomology.lean",
+    "fm/lean/Math/WitnessedDifference/ScalarWalkStepCohomology.lean",
     "ScalarWalkStepCohomologyMutant.lean",
 );
 
 const DYADIC_THREAD_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
+    "fm/lean/DyadicThreadTopologyPrices.lean",
     "DyadicThreadTopologyPricesMutant.lean",
 );
 

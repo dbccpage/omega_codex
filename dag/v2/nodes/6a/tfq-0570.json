@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/WdpBatch6.lean",
+      "file": "fm/lean/WitnessedDifference/WdpBatch6.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch6",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch6_verification.json",

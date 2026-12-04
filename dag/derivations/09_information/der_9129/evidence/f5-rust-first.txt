@@ -9,7 +9,7 @@ ok
 test exact_source_input_types_and_validation_order ... ok
 
 thread 'false_lean_variants_rejected_after_successful_control' (31004) panicked at checks\checks_g09\src\lean_mutation.rs:142:9:
-reversed_mass: anchor occurs 2 times in lean4/WitnessedDifference/ExpertAggregation.lean
+reversed_mass: anchor occurs 2 times in fm/lean/WitnessedDifference/ExpertAggregation.lean
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 test false_lean_variants_rejected_after_successful_control ... FAILED
 test published_examples_and_opposite_error_pressures ... ok

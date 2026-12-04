@@ -25,7 +25,7 @@
   ],
   "source_reuse": {
     "source": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean",
-    "target": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+    "target": "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean",
     "start_marker": "/-- Explicit type-level",
     "end_marker": "/-- Flat Cartesian",
     "active_end_marker": "/-- An independently supplied",
@@ -44,7 +44,7 @@
   ],
   "checked_inputs": [
     {
-      "path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+      "path": "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean",
       "sha256_lf": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9"
     },
     {

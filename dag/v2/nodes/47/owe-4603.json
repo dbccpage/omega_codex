@@ -3,7 +3,7 @@
     {
       "content_sha256": "525ed2de5d841e32e5e68fbeba4aa2449603b60de6c61b7c02bf99472da098fa",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cGeneralCertificate.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/L1cGeneralCertificate.lean",
       "role": "document_reference"
     },
     {
@@ -40,8 +40,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "DER-24603. With z=u=[1] and v=[], truncating addition and dot product give 0 on the left and 1 on the right. Equal vector lengths would exclude the witness. Recovered claim (low value): Dot product distributes over vector addition (helper) Read in lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cGeneralCertificate.lean (sha256 525ed2de5d84), dot_vec_add. A check exists (l1_native_cohomology/l1c_general_certificate.lean:dot_vec_add) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "6f419535d32b68a6408210ec2e4014ea3b59b130df1f948d88f4b21058db1000",
+  "statement": "DER-24603. With z=u=[1] and v=[], truncating addition and dot product give 0 on the left and 1 on the right. Equal vector lengths would exclude the witness. Recovered claim (low value): Dot product distributes over vector addition (helper) Read in fm/lean/Math/AlgebraicTopology/L1cGeneralCertificate.lean (sha256 525ed2de5d84), dot_vec_add. A check exists (l1_native_cohomology/l1c_general_certificate.lean:dot_vec_add) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "484bb12ecd679b91cb859a25332b5747b84449f967f215070c3ce82ccfa83b52",
   "status_detail": "PRICED_PROOF_OBLIGATION",
   "subjects": [
     {

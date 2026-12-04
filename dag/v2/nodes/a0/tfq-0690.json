@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/EmpiricalModel.lean",
+      "file": "fm/lean/EmpiricalModel.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.EmpiricalModel",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_empirical_model_verification.json",

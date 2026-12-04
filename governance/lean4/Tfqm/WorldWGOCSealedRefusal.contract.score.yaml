@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/WorldWGOCSealedRefusal.lean",
+  "artifact": "fm/lean/Tfqm/WorldWGOCSealedRefusal.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/WorldWGOCSealedRefusal.lean",
+      "path": "fm/lean/Tfqm/WorldWGOCSealedRefusal.lean",
       "sha256": "bde1dbf03395e38439ae14c1999f71c6722a44b48bbce11aec4c3bcf93df1c68",
       "language": "Lean 4"
     },
@@ -38,7 +38,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/WorldWGOCSealedRefusal.lean at sha256 bde1dbf03395e38439ae14c1999f71c6722a44b48bbce11aec4c3bcf93df1c68.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/WorldWGOCSealedRefusal.lean at sha256 bde1dbf03395e38439ae14c1999f71c6722a44b48bbce11aec4c3bcf93df1c68.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -47,7 +47,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/WorldWGOCSealedRefusal.lean",
+        "path": "fm/lean/Tfqm/WorldWGOCSealedRefusal.lean",
         "sha256": "bde1dbf03395e38439ae14c1999f71c6722a44b48bbce11aec4c3bcf93df1c68"
       }
     ]
@@ -250,10 +250,68 @@
       "original_paths": [
         "lean4/Tfqm/WorldWGOCSealedRefusal.lean"
       ]
+    },
+    {
+      "bytes": 1882,
+      "original_paths": [
+        "fm/lean/Tfqm/WorldWGOCSealedRefusal.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WorldWGOCSealedRefusal.lean\",\n    \"sha256\": \"bde1dbf03395e38439ae14c1999f71c6722a44b48bbce11aec4c3bcf93df1c68\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:WorldWGOCSealedRefusal\",\n  \"symbols\": [\n    \"RecFullDependency\",\n    \"dependencyId\",\n    \"dependency_id_injective\",\n    \"LocalPremiseAudit\",\n    \"exactFixtureAudit\",\n    \"premiseClaim\",\n    \"PremiseFlagAsserted\",\n    \"SealedRecFullSurface\",\n    \"exact_fixture_refuses_each_dependency\",\n    \"exact_fixture_not_sealed\",\n    \"LocalPackage\",\n    \"exactLocalPackage\",\n    \"exact_local_package_roundtrip\",\n    \"package_preserves_premise_claim\",\n    \"exact_local_package_refuses_each_dependency\",\n    \"exact_local_package_not_sealed\",\n    \"WGOCSealedEntryPremises\",\n    \"exact_local_package_refuses_wgoc_sealed_entry\",\n    \"exact_local_package_rec_full_promotion_false\",\n    \"exact_local_package_primitive_difference_promotion_false\",\n    \"exact_local_package_authority_none\",\n    \"FiniteWGOCSealedRefusal\",\n    \"finiteWGOCSealedRefusal\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/WorldWGOCSealedRefusal.lean at sha256 bde1dbf03395e38439ae14c1999f71c6722a44b48bbce11aec4c3bcf93df1c68.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WorldWGOCSealedRefusal.lean\",\n      \"sha256\": \"bde1dbf03395e38439ae14c1999f71c6722a44b48bbce11aec4c3bcf93df1c68\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WorldWGOCSealedRefusal.lean",
+          "sha256": "bde1dbf03395e38439ae14c1999f71c6722a44b48bbce11aec4c3bcf93df1c68",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:WorldWGOCSealedRefusal",
+        "symbols": [
+          "RecFullDependency",
+          "dependencyId",
+          "dependency_id_injective",
+          "LocalPremiseAudit",
+          "exactFixtureAudit",
+          "premiseClaim",
+          "PremiseFlagAsserted",
+          "SealedRecFullSurface",
+          "exact_fixture_refuses_each_dependency",
+          "exact_fixture_not_sealed",
+          "LocalPackage",
+          "exactLocalPackage",
+          "exact_local_package_roundtrip",
+          "package_preserves_premise_claim",
+          "exact_local_package_refuses_each_dependency",
+          "exact_local_package_not_sealed",
+          "WGOCSealedEntryPremises",
+          "exact_local_package_refuses_wgoc_sealed_entry",
+          "exact_local_package_rec_full_promotion_false",
+          "exact_local_package_primitive_difference_promotion_false",
+          "exact_local_package_authority_none",
+          "FiniteWGOCSealedRefusal",
+          "finiteWGOCSealedRefusal",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/WorldWGOCSealedRefusal.lean at sha256 bde1dbf03395e38439ae14c1999f71c6722a44b48bbce11aec4c3bcf93df1c68.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WorldWGOCSealedRefusal.lean",
+            "sha256": "bde1dbf03395e38439ae14c1999f71c6722a44b48bbce11aec4c3bcf93df1c68"
+          }
+        ]
+      },
+      "sha256": "e0f42ed6dbaf38c7258494dbfcd6f308a0839b424f54fa7f68bf244c7c43c3f0"
     }
   ],
-  "current_contract": "f4120c1d1c146e93c5be123af417e99f491c6cfab6a812533612f9b28ab269cf",
-  "current_scoring": "c9b1d5d9be049f6c854f4232dc5348e3c8e4bc8df964dcf3aa233d5460f5f089",
+  "current_contract": "e0f42ed6dbaf38c7258494dbfcd6f308a0839b424f54fa7f68bf244c7c43c3f0",
+  "current_scoring": "6b5914a4f8bb1c464d94516b47dd9ea2dfa2742ea2e757e07e1bc47d6ac9c29e",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -469,6 +527,57 @@
       "original_paths": [
         "lean4/Tfqm/WorldWGOCSealedRefusal.lean"
       ]
+    },
+    {
+      "bytes": 1164,
+      "original_paths": [
+        "fm/lean/Tfqm/WorldWGOCSealedRefusal.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WorldWGOCSealedRefusal.lean\",\n    \"sha256\": \"bde1dbf03395e38439ae14c1999f71c6722a44b48bbce11aec4c3bcf93df1c68\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 210,\n    \"size_bytes\": 7670,\n    \"theorem_count\": 11,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 24\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WorldWGOCSealedRefusal.lean\",\n      \"sha256\": \"bde1dbf03395e38439ae14c1999f71c6722a44b48bbce11aec4c3bcf93df1c68\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WorldWGOCSealedRefusal.lean",
+          "sha256": "bde1dbf03395e38439ae14c1999f71c6722a44b48bbce11aec4c3bcf93df1c68",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 210,
+          "size_bytes": 7670,
+          "theorem_count": 11,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 24
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WorldWGOCSealedRefusal.lean",
+            "sha256": "bde1dbf03395e38439ae14c1999f71c6722a44b48bbce11aec4c3bcf93df1c68"
+          }
+        ]
+      },
+      "sha256": "6b5914a4f8bb1c464d94516b47dd9ea2dfa2742ea2e757e07e1bc47d6ac9c29e"
     }
   ]
 }

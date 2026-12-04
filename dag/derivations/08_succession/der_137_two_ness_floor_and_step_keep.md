@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "6_WDP_CANONICAL_REPLAY_AND_BRIDGE"
 lean_module: "WitnessedDifference.TwoNessFloor"
-lean_file: "lean4/WitnessedDifference/TwoNessFloor.lean"
+lean_file: "fm/lean/WitnessedDifference/TwoNessFloor.lean"
 receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_two_ness_floor_verification.json"
 parents:
   - "DER-106"
@@ -98,7 +98,7 @@ while `HoldsTwo` fails).
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.TwoNessFloor` in `lean4/WitnessedDifference/TwoNessFloor.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_two_ness_floor_verification.json`: 36 theorems, axiom tally Quot.sound, propext: 31; propext: 5. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.TwoNessFloor` in `fm/lean/WitnessedDifference/TwoNessFloor.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_two_ness_floor_verification.json`: 36 theorems, axiom tally Quot.sound, propext: 31; propext: 5. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 All 36 theorems of the receipt are bound to this node. Every name below was checked against a `theorem` declaration in the source file:
 

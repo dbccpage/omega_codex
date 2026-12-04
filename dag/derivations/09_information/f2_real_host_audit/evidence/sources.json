@@ -15,27 +15,27 @@
       "sha256_lf": "5d756095a6182b36249389628859e715ec266a935bd9047d5d755ac90cb6761a"
     },
     {
-      "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "path": "fm/lean/ConstructiveOrderedField.lean",
       "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
       "sha256_lf": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
     },
     {
-      "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "path": "fm/lean/ConstructiveRationalHost.lean",
       "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
       "sha256_lf": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
     },
     {
-      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
       "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
       "sha256_lf": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
     },
     {
-      "path": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "path": "fm/lean/Math/WitnessedDifference/LocalCalculus.lean",
       "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2",
       "sha256_lf": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
     },
     {
-      "path": "lean4/WitnessedDifference/ActivationScore.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ActivationScore.lean",
       "sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
       "sha256_lf": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09"
     },
@@ -95,7 +95,7 @@
       "sha256_lf": "cfb691db67c03e695bb848cd5d94947bb614fac0782619c86e4ac5a96235e91d"
     },
     {
-      "path": "lean4/WitnessedDifference/F2/CompatibilityProbe.lean",
+      "path": "fm/lean/WitnessedDifference/F2/CompatibilityProbe.lean",
       "sha256": "a37593537750c7cbd552be6180dbd2a0fdea9387782d9a74918b5a32468dd724",
       "sha256_lf": "a37593537750c7cbd552be6180dbd2a0fdea9387782d9a74918b5a32468dd724"
     },

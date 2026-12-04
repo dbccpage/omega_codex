@@ -19,7 +19,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 **Claim label: OWED (OPEN_PROOF_OBLIGATION).** Labels used in this paper: DERIVED (a Lean statement checked in core Lean 4.33 under propext and Quot.sound, in the stated model), CONDITIONAL (checked, with a premise that is an owed node), IMPORTED (a literature result that is cited and not carried), OPEN (no answer is claimed), READING (an interpretation with no theorem).
 
-A rule `R : Tr → Eval` on the carrier of DER-122 (`lean4/WitnessedDifference/ProbeAcquisition.lean`), computed from the transcript alone, such that
+A rule `R : Tr → Eval` on the carrier of DER-122 (`fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean`), computed from the transcript alone, such that
 
     for every n and every transcript T with Fixes n T, and every actor p with Consistent T p:  Sharp n (R T) p.
 
@@ -77,4 +77,4 @@ Recorded in the node: 19L57G1 at revision `217130a`, `research/actor_institution
 
 ## §7. Discrepancies between the DAG Text and the Lean
 
-None found. The node cites `acquires_implies_fixes`, `empty_transcript_fixes_nothing` and `complete_table_acquires`; all three are declared in `lean4/WitnessedDifference/ProbeAcquisition.lean` with the statements quoted above.
+None found. The node cites `acquires_implies_fixes`, `empty_transcript_fixes_nothing` and `complete_table_acquires`; all three are declared in `fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean` with the statements quoted above.

@@ -6,27 +6,27 @@
       "profile": "Exact",
       "origins": [
         {
-          "path": "lean4/ComputationC2Step3NotWordStep.lean",
+          "path": "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean",
           "sha256": "5e2c7f853af31126192456d4a3105df7e19805dcef3eae4394e58507fcf48560"
         },
         {
-          "path": "lean4/ComputationC3NoFixedBound.lean",
+          "path": "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean",
           "sha256": "3976a6960ee7650cdbb431214f8b8585dbdc9443bc924c7f2d6e4a2d6b78be12"
         },
         {
-          "path": "lean4/ComputationC6Tm0OutputFormOpen.lean",
+          "path": "fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean",
           "sha256": "df403415af32c9a579466ea33a6aa790896381efbbe521322eb020f74e0d3fc5"
         },
         {
-          "path": "lean4/ComputationC7EncodedInstanceReduction.lean",
+          "path": "fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean",
           "sha256": "c7a37ac4d24f1a178f6ae1ae0811456eae15ca35a69ac6ea35b3dd263962f284"
         },
         {
-          "path": "lean4/ComputationC7FixedTargetOpen.lean",
+          "path": "fm/lean/ProofChecks/ComputationC7FixedTargetOpen.lean",
           "sha256": "35f492eef55f3248c60df305f6ce55e0803625af848fc4a4caa196a667e2afe0"
         },
         {
-          "path": "lean4/ComputationC8MinimalityFence.lean",
+          "path": "fm/lean/ProofChecks/ComputationC8MinimalityFence.lean",
           "sha256": "25c0d482ab5ec38503c85ce2d0e04d0bee0638fb31e31c2f8006a6e228d400eb"
         }
       ],

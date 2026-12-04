@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/FiniteGluingExamples.lean",
+  "source": "fm/lean/Math/Reasoning/FiniteGluingExamples.lean",
   "source_sha256": "556ff50e7de713a17c360abe40fc1cc36ed9f9275965bd41b2e03537d825ac8a",
   "direct_imports": {},
   "import_closure": {},

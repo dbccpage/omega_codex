@@ -3,7 +3,7 @@
     {
       "content_sha256": "9dcc2a4e73620c8946b309e3a862f33f13a7f1f32c640afe0fa7bca19db4cc93",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
+      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16492. Recovered claim (medium value): If lggr holds (locally colour-consistent but jointly inconsistent), some related pair has equal colours and different verdicts (lggr_has_global_split). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean (sha256 9dcc2a4e7362), lggr_has_global_split. A check exists (pfp papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:lggr_has_global_split) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "89f71ed14825b0c141dec5b04519930c040fff26595885c48bca259bf6848009",
+  "statement": "Discharged by DER-16492. Recovered claim (medium value): If lggr holds (locally colour-consistent but jointly inconsistent), some related pair has equal colours and different verdicts (lggr_has_global_split). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean (sha256 9dcc2a4e7362), lggr_has_global_split. A check exists (pfp papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:lggr_has_global_split) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f139b6c34a7c2d01ef60ae16911b035367e99c2cdbd0d7098e20144987707ab1",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

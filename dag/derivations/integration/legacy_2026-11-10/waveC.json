@@ -320,7 +320,7 @@
   "priority": "high",
   "depends_on": "none; build on NaturalSectionHolonomy.Walk (DER-132) if it fits, otherwise self-contained",
   "targets": [
-   "lean4/WitnessedDifference/WalkTransportCovariance.lean"
+   "fm/lean/Math/WitnessedDifference/WalkTransportCovariance.lean"
   ],
   "dedupe": "DER-132 has transport_append and reverse laws but no regauging covariance; check first that the statement is not a one-line corollary of transport_of_natural, and if it is, cite it and drop the slice.",
   "unit_slices": [
@@ -331,7 +331,7 @@
     "goal": "Prove for transports t: arrow -> (L -> L) and a change g with two-sided inverses that the regauged walk composite is g_first^-1 then composite then g_last; add a one-end-change countermodel on Fin 3.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/WalkTransportCovariance.lean",
+     "fm/lean/Math/WitnessedDifference/WalkTransportCovariance.lean",
      "docs/walk_transport_covariance_verification.json",
      "dag node DER-95 (proposed)"
     ],
@@ -350,14 +350,14 @@
     "goal": "Core-Lean lemma: for permutation transports on Fin n, regauging each link as g_src^-1 t g_tgt sends a walk composite c to g_first^-1 c g_last, by induction on the walk. Same slice as PFP-31.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/WalkTransportCovariance.lean",
+     "fm/lean/Math/WitnessedDifference/WalkTransportCovariance.lean",
      "docs/walk_transport_covariance_verification.json"
     ],
     "dag_attach": [
      "DER-15"
     ],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/AmplitudeBridge.lean"
+     "fm/lean/AmplitudeBridge.lean"
     ],
     "est_decls": 8,
     "value": "medium"
@@ -474,7 +474,7 @@
   "priority": "high",
   "depends_on": "none",
   "targets": [
-   "lean4/WitnessedDifference/DiscreteHodgeSplit.lean"
+   "fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean"
   ],
   "dedupe": "No Hodge, Laplacian or harmonic orthogonality on main (grep). Inner product is an admission; Q fixtures are scaled to Int.",
   "unit_slices": [
@@ -509,7 +509,7 @@
      "DER-51"
     ],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/Obstruction.lean"
+     "fm/lean/Math/WitnessedDifference/Obstruction.lean"
     ],
     "est_decls": 8,
     "value": "medium"
@@ -547,7 +547,7 @@
      "DER-91"
     ],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean"
+     "fm/lean/GeneralBoundaryCancellation.lean"
     ],
     "est_decls": 10,
     "value": "high"
@@ -569,7 +569,7 @@
      "TFQ-0692"
     ],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/GenesisIncidence.lean (optional, for the triangle conventions)"
+     "fm/lean/Math/WitnessedDifference/GenesisIncidence.lean (optional, for the triangle conventions)"
     ],
     "est_decls": 12,
     "value": "medium"
@@ -628,7 +628,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Obstruction.lean:tri_d1_d0"
+     "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:tri_d1_d0"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
@@ -719,7 +719,7 @@
     ],
     "omega_counterpart": {
      "kind": "dag_node",
-     "ref": "TFQ-0546 (exact sequence H1->Q1); lean4/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle"
+     "ref": "TFQ-0546 (exact sequence H1->Q1); fm/lean/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -736,7 +736,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -776,7 +776,7 @@
   "priority": "high",
   "depends_on": "none (reuse EmpiricalModel TFQ-0690, EmpiricalRepair)",
   "targets": [
-   "lean4/WitnessedDifference/ChshRepairFloor.lean"
+   "fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean"
   ],
   "dedupe": "TFQ-0690 has the algebraic CHSH separation only; no total-variation floor. Nat weights over a common denominator D.",
   "unit_slices": [
@@ -817,7 +817,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:isGlobalSection_iff (4-weight CHSH normalisation only)"
+     "ref": "fm/lean/EmpiricalModel.lean:isGlobalSection_iff (4-weight CHSH normalisation only)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -835,7 +835,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ToleranceAdapter.lean:l1_repair (Dist4 marginal repair, different object)"
+     "ref": "fm/lean/Math/WitnessedDifference/ToleranceAdapter.lean:l1_repair (Dist4 marginal repair, different object)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -894,7 +894,7 @@
   "priority": "high",
   "depends_on": "B18 (DER-164) packing_weak_duality and nmin_weak_duality; B01 (DER-150)",
   "targets": [
-   "lean4/WitnessedDifference/ContextualFractionCertificates.lean"
+   "fm/lean/Math/WitnessedDifference/ContextualFractionCertificates.lean"
   ],
   "dedupe": "DER-164 decides the p*/Q58 tables; this slice states the general (m-1)N packing bound and reuses DER-164's lemmas for the table bounds (WAVEB_REPORT section 8 item 3). CF is never defined as a sup.",
   "unit_slices": [
@@ -1149,7 +1149,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:weak_duality (equality-form Ax=b only)"
+     "ref": "fm/lean/EmpiricalRepair.lean:weak_duality (equality-form Ax=b only)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -1243,7 +1243,7 @@
     ],
     "dag_attach": [],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/ObserverResolution.lean",
+     "fm/lean/Math/WitnessedDifference/ObserverResolution.lean",
      "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean"
     ],
     "est_decls": 8,
@@ -1361,7 +1361,7 @@
   "priority": "high",
   "depends_on": "B12 (TFQ-0549 WdpBatch2), B15 check",
   "targets": [
-   "lean4/WitnessedDifference/TorsionPairingCertificate.lean"
+   "fm/lean/Math/WitnessedDifference/TorsionPairingCertificate.lean"
   ],
   "dedupe": "WAVEB_REPORT section 8 item 2; not on main (only the RP^2 instance in WdpBatch2 and the Python check B15). New statement, no unit slice: sources are WdpBatch2, Cochain.nonzero_pairing_not_boundary and B15's script.",
   "unit_slices": [],
@@ -1374,7 +1374,7 @@
   "priority": "medium",
   "depends_on": "C08; ToricSyndromeCorrespondence (TFQ-0622), WdpBatch2",
   "targets": [
-   "lean4/WitnessedDifference/ToricCodeSmallSurfaces.lean"
+   "fm/lean/Math/WitnessedDifference/ToricCodeSmallSurfaces.lean"
   ],
   "dedupe": "ToricSyndromeCorrespondence is the L=3 periodic lattice only. General k = dim H^1 stays a Python claim.",
   "unit_slices": [
@@ -1416,7 +1416,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:face_rank"
+     "ref": "fm/lean/Math/WitnessedDifference/ToricSyndromeCorrespondence.lean:face_rank"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -1451,7 +1451,7 @@
     "admissions": [
      "F2 coefficients"
     ],
-    "omega_counterpart": "lean_decl: lean4/WitnessedDifference/WdpBatch2.lean:rp2Delta0Table, rp2Delta1Table, rp2_column_sum_even",
+    "omega_counterpart": "lean_decl: fm/lean/Math/WitnessedDifference/WdpBatch2.lean:rp2Delta0Table, rp2Delta1Table, rp2_column_sum_even",
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
      {
@@ -1470,7 +1470,7 @@
      "connected graph",
      "Z2 gauge group"
     ],
-    "omega_counterpart": "lean4/WitnessedDifference/WdpBatch6.lean:toric_star_syndrome_sum_zero; lean4/WitnessedDifference/WdpBatch2.lean:gauss_law_necessary_zero_sum",
+    "omega_counterpart": "fm/lean/WitnessedDifference/WdpBatch6.lean:toric_star_syndrome_sum_zero; fm/lean/Math/WitnessedDifference/WdpBatch2.lean:gauss_law_necessary_zero_sum",
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
      {
@@ -1494,7 +1494,7 @@
   "priority": "high",
   "depends_on": "none",
   "targets": [
-   "lean4/WitnessedDifference/Z2Associator.lean"
+   "fm/lean/Math/WitnessedDifference/Z2Associator.lean"
   ],
   "dedupe": "No associator or pentagon on main (grep); only the archival anomalon copy.",
   "unit_slices": [
@@ -1590,7 +1590,7 @@
   "priority": "medium",
   "depends_on": "none (FiniteHermitianization.Q; new lemmas in the new file, FiniteHermitianization unchanged)",
   "targets": [
-   "lean4/WitnessedDifference/ForwardDifferenceCertificates.lean"
+   "fm/lean/Math/WitnessedDifference/ForwardDifferenceCertificates.lean"
   ],
   "dedupe": "No forward-difference material on main. FiniteToContinuum.EnclosureAlgebra works over Int with cleared denominators and does not cover it.",
   "unit_slices": [
@@ -1637,7 +1637,7 @@
     ],
     "dag_attach": [],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/FiniteHermitianization.lean"
+     "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean"
     ],
     "est_decls": 22,
     "value": "high"
@@ -1653,7 +1653,7 @@
     ],
     "dag_attach": [],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/FiniteHermitianization.lean"
+     "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean"
     ],
     "est_decls": 10,
     "value": "medium"
@@ -1843,7 +1843,7 @@
   "priority": "high",
   "depends_on": "none (beside GuardedScheduleTopology DER-57, TFQ-0641)",
   "targets": [
-   "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean"
+   "fm/lean/Math/WitnessedDifference/PrefixEndpointAdmissibility.lean"
   ],
   "dedupe": "PrefixThreads (wave 3) is about prefix threads of sequences; GuardedScheduleTopology PrefixSafe is a supply count. Neither states prefix vs endpoint bounds.",
   "unit_slices": [
@@ -1854,7 +1854,7 @@
     "goal": "Core-only module: PrefixBounded ⇒ EndpointBounded on List Int, strictness on [0,1,2,1], prefix-breach monotonicity under append, (0,1,2) step-vs-endpoint and unsigned-report collision countermodels.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+     "fm/lean/Math/WitnessedDifference/PrefixEndpointAdmissibility.lean",
      "docs/prefix_endpoint_admissibility_verification.json",
      "dag: new DER node (layer 4_LOCAL_GLOBAL_AND_L1_GEOMETRY)"
     ],
@@ -1863,7 +1863,7 @@
      "DER-13"
     ],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/ComponentReports.lean"
+     "fm/lean/Math/WitnessedDifference/ComponentReports.lean"
     ],
     "est_decls": 10,
     "value": "high"
@@ -1985,7 +1985,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/GuardedScheduleTopology.lean:PrefixSafe (supply-count prefix safety, different predicate)"
+     "ref": "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean:PrefixSafe (supply-count prefix safety, different predicate)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2001,7 +2001,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WitnessedReasoning.lean:report_collision"
+     "ref": "fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean:report_collision"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2033,7 +2033,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/CochainTransport.lean:retraction_reflects_repair"
+     "ref": "fm/lean/Math/WitnessedDifference/CochainTransport.lean:retraction_reflects_repair"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2075,7 +2075,7 @@
   "priority": "high",
   "depends_on": "ProfilePreorderAndGenerator.pigeonhole_inj_le (root module), DER-184 BinaryCoding",
   "targets": [
-   "lean4/SideRecordMinimum.lean (root lean_lib)"
+   "fm/lean/Math/InformationTheory/SideRecordMinimum.lean (root lean_lib)"
   ],
   "dedupe": "DER-184 states the exact width of an injective letter code; the side-record bound (report plus side bits) and the decodable-encoding count are not on main. Cite DER-184 and RetentionAndRefusal.decodeFin.",
   "unit_slices": [
@@ -2154,7 +2154,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:joint_report_equality_iff, factorization_iff_fiber_constancy"
+     "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:joint_report_equality_iff, factorization_iff_fiber_constancy"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -2171,7 +2171,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/MinimalSeparation.lean:classCount4_le (partial, Regime4 carrier only)"
+     "ref": "fm/lean/Studies/MinimalSeparation.lean:classCount4_le (partial, Regime4 carrier only)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2181,7 +2181,7 @@
    {
     "ref": "CW-02#1",
     "keep": true,
-    "note": "Prop 3 is PROSE_PROOF + 216 Python cases (IK-05); new proof, not port. pigeonhole_inj_le is in lean4/ProfilePreorderAndGenerator.lean (top-level). ObserverResolution dep unjustified. State codebook cost excluded."
+    "note": "Prop 3 is PROSE_PROOF + 216 Python cases (IK-05); new proof, not port. pigeonhole_inj_le is in fm/lean/Studies/ProfilePreorderAndGenerator.lean (top-level). ObserverResolution dep unjustified. State codebook cost excluded."
    },
    {
     "ref": "PFP-26#1",
@@ -2215,8 +2215,8 @@
      "DER-39"
     ],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/BehavioralQuotient.lean",
-     "lean4/WitnessedDifference/ObserverResolution.lean"
+     "fm/lean/BehavioralQuotient.lean",
+     "fm/lean/Math/WitnessedDifference/ObserverResolution.lean"
     ],
     "est_decls": 10,
     "value": "high"
@@ -2235,7 +2235,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:unequal_classes_have_distinguishing_word (converse only; no state-count bound)"
+     "ref": "fm/lean/BehavioralQuotient.lean:unequal_classes_have_distinguishing_word (converse only; no state-count bound)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2400,7 +2400,7 @@
   "priority": "medium",
   "depends_on": "none",
   "targets": [
-   "lean4/WitnessedDifference/MinkowskiRepair.lean"
+   "fm/lean/Math/WitnessedDifference/MinkowskiRepair.lean"
   ],
   "dedupe": "DiscreteGaussBonnet mentions Minkowski in another sense. Legacy file has 63 theorems; carry the headline identities (about 19) and record what is left.",
   "unit_slices": [
@@ -2411,7 +2411,7 @@
     "goal": "Port MinkowskiRepair (diag and skew lines; l1, squared-l2, linf infima and attainment sets over Rat) to Omega core Lean 4.33, with the (1,-1) repair-mass-2 instance.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/MinkowskiRepair.lean",
+     "fm/lean/Math/WitnessedDifference/MinkowskiRepair.lean",
      "docs/wdp_minkowski_repair_verification.json"
     ],
     "dag_attach": [
@@ -2489,7 +2489,7 @@
   "priority": "medium",
   "depends_on": "none (DaggerObserverPairing is the 2-coordinate precursor)",
   "targets": [
-   "lean4/WitnessedDifference/AdjointProbing.lean"
+   "fm/lean/Math/WitnessedDifference/AdjointProbing.lean"
   ],
   "dedupe": "DaggerObserverPairing and ObserverResolution have Gram material on 2 coordinates only.",
   "unit_slices": [
@@ -2500,7 +2500,7 @@
     "goal": "Port LGGRVI Core.lean (vsum, dot, gram_kernel_iff, centered_directional_identity, sign_cube_recovers) to Lean 4.33 core; drop the tautological GramSystem.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/AdjointProbing.lean",
+     "fm/lean/Math/WitnessedDifference/AdjointProbing.lean",
      "docs/wdp_adjoint_probing_verification.json"
     ],
     "dag_attach": [
@@ -2522,7 +2522,7 @@
      "Rat entries",
      "Fin-indexed vsum"
     ],
-    "omega_counterpart": "lean_decl partial: lean4/WitnessedDifference/DaggerObserverPairing.lean:observerPairing_self_zero_iff_kernel (2-coord Int observer); verdict stays INTEGRATE_LEAN",
+    "omega_counterpart": "lean_decl partial: fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean:observerPairing_self_zero_iff_kernel (2-coord Int observer); verdict stays INTEGRATE_LEAN",
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
      {
@@ -2564,7 +2564,7 @@
   "priority": "high",
   "depends_on": "none (GenesisIncidence, GuardedChainTransport.nonzero_pairing_not_exact)",
   "targets": [
-   "lean4/WitnessedDifference/DetectorCarrierCollapse.lean"
+   "fm/lean/Math/WitnessedDifference/DetectorCarrierCollapse.lean"
   ],
   "dedupe": "Forest exactness: check DER-192 forestRP and DER-64 MarkedGaugeTransport first and import them if they already give it; the multigraph digon and the K4 basis dependence are not on main.",
   "unit_slices": [
@@ -2575,7 +2575,7 @@
     "goal": "On a path/forest carrier every edge cochain is d0 of prefix-sum potentials (verdict always Exact); on a 3-cycle a (d,-d,0) defect is exact; a single nonzero defect edge on a triangle is not.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/DetectorCarrierCollapse.lean",
+     "fm/lean/Math/WitnessedDifference/DetectorCarrierCollapse.lean",
      "docs/detector_carrier_collapse_verification.json"
     ],
     "dag_attach": [
@@ -2596,7 +2596,7 @@
     "goal": "Prove that on a finite directed graph, a 1-cochain equal to d on every in-edge of a sink v and 0 elsewhere is d0(d*delta_v). Pair it with the forest-collapse and single-edge triangle facts as one module.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/DetectorCarrierCollapse.lean (PFP-27 slice)",
+     "fm/lean/Math/WitnessedDifference/DetectorCarrierCollapse.lean (PFP-27 slice)",
      "docs/detector_carrier_collapse_verification.json"
     ],
     "dag_attach": [
@@ -2643,7 +2643,7 @@
      "TFQ-0632"
     ],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/RootGaugeNormalization.lean"
+     "fm/lean/WitnessedDifference/RootGaugeNormalization.lean"
     ],
     "est_decls": 5,
     "value": "medium"
@@ -2661,7 +2661,7 @@
      "pi pinned by SHA-256 (paper 033 TraceValidator)",
      "n=300 per family, seed from lock commit"
     ],
-    "omega_counterpart": "partial: lean4/WitnessedDifference/RationalPhaseBoundary.lean:path_coboundary_telescopes (2-step path only); registry L57-research-13/forest-generator-iff (INTEGRATE_LEAN, pending)",
+    "omega_counterpart": "partial: fm/lean/Math/WitnessedDifference/RationalPhaseBoundary.lean:path_coboundary_telescopes (2-step path only); registry L57-research-13/forest-generator-iff (INTEGRATE_LEAN, pending)",
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
      {
@@ -2710,7 +2710,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0 (single defect on a triangle is not exact)"
+     "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0 (single defect on a triangle is not exact)"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -2747,7 +2747,7 @@
      "carrier chosen by the extractor",
      "rerun here: D0 green on 40/40 for M1-M4, H1, H3-H6"
     ],
-    "omega_counterpart": "partial: lean4/WitnessedDifference/RationalPhaseBoundary.lean:path_coboundary_telescopes (2-step path); registry L57-research-13/forest-generator-iff (pending). Verdict stays INTEGRATE_LEAN",
+    "omega_counterpart": "partial: fm/lean/Math/WitnessedDifference/RationalPhaseBoundary.lean:path_coboundary_telescopes (2-step path); registry L57-research-13/forest-generator-iff (pending). Verdict stays INTEGRATE_LEAN",
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
      {
@@ -2766,7 +2766,7 @@
      "multigraph with two parallel edges",
      "Fraction weights"
     ],
-    "omega_counterpart": "lean_decl lean4/WitnessedDifference/GuardedChainTransport.lean:Cochain.nonzero_pairing_not_exact",
+    "omega_counterpart": "lean_decl fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean:Cochain.nonzero_pairing_not_exact",
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": [
      {
@@ -2790,7 +2790,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:normal_preserves_loops"
+     "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean:normal_preserves_loops"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": [
@@ -2817,7 +2817,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient"
+     "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -2833,7 +2833,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient, finite_obstruction_certificate_complete (zero case)"
+     "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient, finite_obstruction_certificate_complete (zero case)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -2884,7 +2884,7 @@
   "priority": "high",
   "depends_on": "none (BalancePreservingEdits, DER-51, DER-71)",
   "targets": [
-   "lean4/WitnessedDifference/ZeroObstructionWithoutFidelity.lean"
+   "fm/lean/WitnessedDifference/ZeroObstructionWithoutFidelity.lean"
   ],
   "dedupe": "Not on main. The triangle model must not claim to reproduce PFP's K4 governor.",
   "unit_slices": [
@@ -2944,7 +2944,7 @@
   "priority": "medium",
   "depends_on": "none (beside Obstruction.dual_certificate_lower_bound; cite CertifiedPreservers.cauchy_schwarz)",
   "targets": [
-   "lean4/WitnessedDifference/ForcedSignSlackness.lean"
+   "fm/lean/Math/WitnessedDifference/ForcedSignSlackness.lean"
   ],
   "dedupe": "Obstruction.dual_certificate_lower_bound gives the bound, not the forced sign. Legacy proofs use grind and Classical.choice: re-prove.",
   "unit_slices": [
@@ -2964,7 +2964,7 @@
      "TFQ-0548"
     ],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/Obstruction.lean"
+     "fm/lean/Math/WitnessedDifference/Obstruction.lean"
     ],
     "est_decls": 10,
     "value": "medium"
@@ -2999,7 +2999,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/CertifiedPreservers.lean:cauchy_schwarz"
+     "ref": "fm/lean/Math/WitnessedDifference/CertifiedPreservers.lean:cauchy_schwarz"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -3052,7 +3052,7 @@
   "priority": "stretch",
   "depends_on": "HigherSimplicialCohomology",
   "targets": [
-   "lean4/WitnessedDifference/HollowSphereDualities.lean"
+   "fm/lean/Math/WitnessedDifference/HollowSphereDualities.lean"
   ],
   "dedupe": "HigherSimplicialCohomology stops at the hollow tetrahedron.",
   "unit_slices": [
@@ -3063,14 +3063,14 @@
     "goal": "Extend HigherSimplicialCohomology: on the boundary of the 4-simplex, Phi3([H]) = |<H,W>| with W=(1,-1,1,-1,1); weak duality, attainment, and the H=(1/5,...) fixture scaled to Int.",
     "kind": "lean_module",
     "target_paths": [
-     "lean4/WitnessedDifference/HigherSimplicialCohomology.lean (append) or PentachoronDuality.lean"
+     "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean (append) or PentachoronDuality.lean"
     ],
     "dag_attach": [
      "DER-55",
      "IMG-01"
     ],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/HigherSimplicialCohomology.lean"
+     "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean"
     ],
     "est_decls": 5,
     "value": "medium"
@@ -3109,7 +3109,7 @@
      "DER-55"
     ],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/HigherSimplicialCohomology.lean"
+     "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean"
     ],
     "est_decls": 8,
     "value": "low"
@@ -3148,7 +3148,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality, pentachoron_3cocycle_exact_iff"
+     "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality, pentachoron_3cocycle_exact_iff"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -3185,7 +3185,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_weak_duality, hollow_tet_l1_strong_duality (degree-2 analogue on S^2)"
+     "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_weak_duality, hollow_tet_l1_strong_duality (degree-2 analogue on S^2)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -3237,7 +3237,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_exact_2cochain_iff_bianchi_zero"
+     "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_exact_2cochain_iff_bianchi_zero"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": [
@@ -3259,7 +3259,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_weak_duality, hollow_tet_l1_strong_duality"
+     "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_weak_duality, hollow_tet_l1_strong_duality"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": [
@@ -3299,7 +3299,7 @@
   "priority": "stretch",
   "depends_on": "B01 (DER-150), B10 (DER-159), B18 (DER-164)",
   "targets": [
-   "lean4/WitnessedDifference/RationalRepairMinima.lean"
+   "fm/lean/Math/WitnessedDifference/RationalRepairMinima.lean"
   ],
   "dedupe": "WAVEB_REPORT section 8 item 4. Rational data only; no real-valued claim.",
   "unit_slices": [],
@@ -3312,7 +3312,7 @@
   "priority": "stretch",
   "depends_on": "B04 (DER-153)",
   "targets": [
-   "lean4/WitnessedDifference/DecoderMinimax.lean"
+   "fm/lean/Math/WitnessedDifference/DecoderMinimax.lean"
   ],
   "dedupe": "WAVEB_REPORT section 8 item 5; DER-153 has the per-fibre attainment only.",
   "unit_slices": [],

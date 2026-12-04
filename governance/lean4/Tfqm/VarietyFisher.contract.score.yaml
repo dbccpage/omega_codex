@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/VarietyFisher.lean",
+  "artifact": "fm/lean/Math/Tfqm/VarietyFisher.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/VarietyFisher.lean",
+      "path": "fm/lean/Math/Tfqm/VarietyFisher.lean",
       "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6",
       "language": "Lean 4"
     },
@@ -28,7 +28,7 @@
       "fisher_variation_is_bohm_potential"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/VarietyFisher.lean at sha256 61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/VarietyFisher.lean at sha256 61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -37,7 +37,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/VarietyFisher.lean",
+        "path": "fm/lean/Math/Tfqm/VarietyFisher.lean",
         "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
       }
     ]
@@ -488,10 +488,58 @@
       "original_paths": [
         "lean4/Tfqm/VarietyFisher.lean"
       ]
+    },
+    {
+      "bytes": 1380,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/VarietyFisher.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/VarietyFisher.lean\",\n    \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:VarietyFisher\",\n  \"symbols\": [\n    \"derivation_one\",\n    \"derivation_two\",\n    \"derivation_inv\",\n    \"fisherEL\",\n    \"fisher_el_eq_q\",\n    \"fisherEL2\",\n    \"fisherEL3\",\n    \"fisher_el_eq_q2\",\n    \"fisher_el_eq_q3\",\n    \"wave_exact_with_q\",\n    \"wave_exact_with_q3\",\n    \"residual_is_minus_q\",\n    \"residual_is_minus_q3\",\n    \"fisher_variation_is_bohm_potential\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/VarietyFisher.lean at sha256 61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/VarietyFisher.lean\",\n      \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/VarietyFisher.lean",
+          "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:VarietyFisher",
+        "symbols": [
+          "derivation_one",
+          "derivation_two",
+          "derivation_inv",
+          "fisherEL",
+          "fisher_el_eq_q",
+          "fisherEL2",
+          "fisherEL3",
+          "fisher_el_eq_q2",
+          "fisher_el_eq_q3",
+          "wave_exact_with_q",
+          "wave_exact_with_q3",
+          "residual_is_minus_q",
+          "residual_is_minus_q3",
+          "fisher_variation_is_bohm_potential"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/VarietyFisher.lean at sha256 61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/VarietyFisher.lean",
+            "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+          }
+        ]
+      },
+      "sha256": "e770531e8563fa67eda631b50c7f4f43c55089deaf3fd2c28e16cf9f764a57f1"
     }
   ],
-  "current_contract": "e091a037d9177a08a2d9b2b0982611ce19e7b2ec0addb922e1ec367f3b644842",
-  "current_scoring": "687113175ba1bd712b7a2134e54cc5273d313bc8b049ec0cd2251fab990352e5",
+  "current_contract": "e770531e8563fa67eda631b50c7f4f43c55089deaf3fd2c28e16cf9f764a57f1",
+  "current_scoring": "022e6705a8fe52a37b2d248cc3f82bbf1bdd3be673267528d7c4bc443c37c4a9",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -955,6 +1003,57 @@
       "original_paths": [
         "lean4/Tfqm/VarietyFisher.lean"
       ]
+    },
+    {
+      "bytes": 1157,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/VarietyFisher.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/VarietyFisher.lean\",\n    \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 207,\n    \"size_bytes\": 11136,\n    \"theorem_count\": 11,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 14\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/VarietyFisher.lean\",\n      \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/VarietyFisher.lean",
+          "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 207,
+          "size_bytes": 11136,
+          "theorem_count": 11,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 14
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/VarietyFisher.lean",
+            "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+          }
+        ]
+      },
+      "sha256": "022e6705a8fe52a37b2d248cc3f82bbf1bdd3be673267528d7c4bc443c37c4a9"
     }
   ]
 }

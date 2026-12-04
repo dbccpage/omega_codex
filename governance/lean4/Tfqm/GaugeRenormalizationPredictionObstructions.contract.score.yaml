@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GaugeRenormalizationPredictionObstructions.lean",
+  "artifact": "fm/lean/ProofChecks/Tfqm/GaugeRenormalizationPredictionObstructions.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GaugeRenormalizationPredictionObstructions.lean",
+      "path": "fm/lean/ProofChecks/Tfqm/GaugeRenormalizationPredictionObstructions.lean",
       "sha256": "825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8",
       "language": "Lean 4"
     },
@@ -45,7 +45,7 @@
       "supplied_muon_comparisons"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GaugeRenormalizationPredictionObstructions.lean at sha256 825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeRenormalizationPredictionObstructions.lean at sha256 825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -54,7 +54,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GaugeRenormalizationPredictionObstructions.lean",
+        "path": "fm/lean/ProofChecks/Tfqm/GaugeRenormalizationPredictionObstructions.lean",
         "sha256": "825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8"
       }
     ]
@@ -325,10 +325,75 @@
       "original_paths": [
         "lean4/Tfqm/GaugeRenormalizationPredictionObstructions.lean"
       ]
+    },
+    {
+      "bytes": 2178,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeRenormalizationPredictionObstructions.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeRenormalizationPredictionObstructions.lean\",\n    \"sha256\": \"825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GaugeRenormalizationPredictionObstructions\",\n  \"symbols\": [\n    \"circle_second_derivative\",\n    \"positive_circle_modes_have_gap\",\n    \"positive_circle_spectrum_unbounded\",\n    \"square_derivative\",\n    \"square_finite_difference\",\n    \"finite_difference_not_derivative\",\n    \"beta_coordinate_chain_rule\",\n    \"unnormalized_scalar_trace\",\n    \"scalar_trace_can_change_beta\",\n    \"printedHopfForm\",\n    \"printed_hopf_vertical_normalization\",\n    \"quoted_planck_time_ratio\",\n    \"orthogonality_after_operator_not_kernel\",\n    \"candidateQGT\",\n    \"candidate_qgt_hermitian\",\n    \"candidate_qgt_quadratic\",\n    \"candidate_qgt_negative_witness\",\n    \"tableAcceleration\",\n    \"tableLength\",\n    \"tableDuration\",\n    \"phaseValues\",\n    \"steeringValues\",\n    \"polarizationValues\",\n    \"phase_table_rounding\",\n    \"steering_table_rounding\",\n    \"polarization_table_rounding\",\n    \"corrected_neutrino_comparison\",\n    \"quoted_electron_uncertainty_inflation\",\n    \"electron_literal_point_offset\",\n    \"electron_rounding_lower_offset\",\n    \"supplied_muon_comparisons\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeRenormalizationPredictionObstructions.lean at sha256 825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeRenormalizationPredictionObstructions.lean\",\n      \"sha256\": \"825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeRenormalizationPredictionObstructions.lean",
+          "sha256": "825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GaugeRenormalizationPredictionObstructions",
+        "symbols": [
+          "circle_second_derivative",
+          "positive_circle_modes_have_gap",
+          "positive_circle_spectrum_unbounded",
+          "square_derivative",
+          "square_finite_difference",
+          "finite_difference_not_derivative",
+          "beta_coordinate_chain_rule",
+          "unnormalized_scalar_trace",
+          "scalar_trace_can_change_beta",
+          "printedHopfForm",
+          "printed_hopf_vertical_normalization",
+          "quoted_planck_time_ratio",
+          "orthogonality_after_operator_not_kernel",
+          "candidateQGT",
+          "candidate_qgt_hermitian",
+          "candidate_qgt_quadratic",
+          "candidate_qgt_negative_witness",
+          "tableAcceleration",
+          "tableLength",
+          "tableDuration",
+          "phaseValues",
+          "steeringValues",
+          "polarizationValues",
+          "phase_table_rounding",
+          "steering_table_rounding",
+          "polarization_table_rounding",
+          "corrected_neutrino_comparison",
+          "quoted_electron_uncertainty_inflation",
+          "electron_literal_point_offset",
+          "electron_rounding_lower_offset",
+          "supplied_muon_comparisons"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/GaugeRenormalizationPredictionObstructions.lean at sha256 825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeRenormalizationPredictionObstructions.lean",
+            "sha256": "825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8"
+          }
+        ]
+      },
+      "sha256": "9c29c27abe805124868ad2180555bc309b2030d713f1371467387f4f8c673b44"
     }
   ],
-  "current_contract": "6d020d3a777f4c91c4d5a2a0fd42a4c1ab80af8c01495d4e8261fc2ea97f7001",
-  "current_scoring": "8bff2de9b2bfdff398d885d55bc56853fa5ac6c1ef602653beb51d97c223b7b1",
+  "current_contract": "9c29c27abe805124868ad2180555bc309b2030d713f1371467387f4f8c673b44",
+  "current_scoring": "095db3d27f9636cf1026a75329140c72e9e3797684f90829289e688a543923b2",
   "history_order": "Append order; earlier records preserved.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -554,6 +619,57 @@
       "original_paths": [
         "lean4/Tfqm/GaugeRenormalizationPredictionObstructions.lean"
       ]
+    },
+    {
+      "bytes": 1228,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/GaugeRenormalizationPredictionObstructions.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeRenormalizationPredictionObstructions.lean\",\n    \"sha256\": \"825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 220,\n    \"size_bytes\": 9961,\n    \"theorem_count\": 23,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 31\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/GaugeRenormalizationPredictionObstructions.lean\",\n      \"sha256\": \"825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/GaugeRenormalizationPredictionObstructions.lean",
+          "sha256": "825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 220,
+          "size_bytes": 9961,
+          "theorem_count": 23,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 31
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/GaugeRenormalizationPredictionObstructions.lean",
+            "sha256": "825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8"
+          }
+        ]
+      },
+      "sha256": "095db3d27f9636cf1026a75329140c72e9e3797684f90829289e688a543923b2"
     }
   ]
 }

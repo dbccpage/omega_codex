@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/Reasoning/QueueTerms.lean",
+      "file": "fm/lean/Math/Reasoning/QueueTerms.lean",
       "kind": "lean_decl",
       "module": "Reasoning.QueueTerms",
       "receipt_path": "dag/derivations/integration/ready_intake_100/evidence/QueueTerms.json",

@@ -6,7 +6,7 @@ use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
     prebuild: Some("WitnessedDifference.LggrIKernelComposition"),
     ..Harness::new(
-        "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+        "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean",
         "LggrC1Mutant.lean",
     )
 };

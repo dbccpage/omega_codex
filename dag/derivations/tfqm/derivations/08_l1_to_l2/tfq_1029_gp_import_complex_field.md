@@ -33,11 +33,11 @@ imported / lost on this host (GaussInt is not a field); conditional selection of
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/ComplexFieldImport.lean::onePlusI_mul_coords`
-- `lean4/ComplexFieldImport.lean::onePlusI_not_unit`
-- `lean4/ComplexFieldImport.lean::fib_conjugate_transpose`
-- `lean4/ComplexFieldImport.lean::fib_mulVec`
-- `lean4/ComplexFieldImport.lean::fib_no_gauss_eigenpair`
+- `fm/lean/Math/Algebra/ComplexFieldImport.lean::onePlusI_mul_coords`
+- `fm/lean/Math/Algebra/ComplexFieldImport.lean::onePlusI_not_unit`
+- `fm/lean/Math/Algebra/ComplexFieldImport.lean::fib_conjugate_transpose`
+- `fm/lean/Math/Algebra/ComplexFieldImport.lean::fib_mulVec`
+- `fm/lean/Math/Algebra/ComplexFieldImport.lean::fib_no_gauss_eigenpair`
 
 ### Rust Certifiers
 - `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness`

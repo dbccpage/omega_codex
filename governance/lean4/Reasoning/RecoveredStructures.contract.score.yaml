@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/RecoveredStructures.lean",
+  "artifact": "fm/lean/Reasoning/RecoveredStructures.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/RecoveredStructures.lean",
+      "path": "fm/lean/Reasoning/RecoveredStructures.lean",
       "sha256": "94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/RecoveredStructures.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/RecoveredStructures.lean",
+        "path": "fm/lean/Reasoning/RecoveredStructures.lean",
         "sha256": "94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/RecoveredStructures.lean (404 lines, 15040 bytes): 107 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Reasoning/RecoveredStructures.lean (404 lines, 15040 bytes): 107 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -188,10 +188,107 @@
         ]
       },
       "sha256": "29e050b52f3015a16f26dabf08f174b2af6feb515de1cc7e6c88d4bd7d15f0a8"
+    },
+    {
+      "bytes": 3245,
+      "original_paths": [
+        "fm/lean/Reasoning/RecoveredStructures.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Reasoning/RecoveredStructures.lean\",\n    \"sha256\": \"94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/RecoveredStructures.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Reasoning/RecoveredStructures.lean\",\n      \"sha256\": \"94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Reasoning/RecoveredStructures.lean (404 lines, 15040 bytes): 107 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"gellMannDecoherencePrimitiveDifference_eq_offdiagonal\",\n    \"gellMannDecoherencePrimitiveDifference_eq_zero_iff\",\n    \"gellMannDecoherencePrimitiveDifference_ne_zero_iff\",\n    \"interferencePrimitiveDifference_eq\",\n    \"interference_nonzero_of_delta_nonzero\",\n    \"product_defect_nonzero_of_nonfactor\",\n    \"cptp_trace_norm_nonzero_of_residual\",\n    \"authority_non_promotion_nonzero_of_unsealed\",\n    \"threshold_repair_nonzero_of_unabsorbed\",\n    \"holonomy_curvature_nonzero_of_nonabelian\",\n    \"classical_limit_nonzero_of_unprojected\",\n    \"contextuality_nonzero_of_parity_failure\",\n    \"deltaCongruentMod_of_setoid_imp\",\n    \"deltaFactorMod_exists_of_setoid_imp\",\n    \"boolAllZeroNonconstant_not_deltaCongruent\",\n    \"boolAllZeroNonconstant_no_factorization\",\n    \"boolAllZeroNonconstant_no_invariant_factorization\",\n    \"invariantFactorMod_exists_iff_invariantCongruentMod\",\n    \"invariantCongruentMod_of_setoid_imp\",\n    \"invariantFactorMod_exists_of_setoid_imp\",\n    \"invariantFactorMod_pair_exists_iff_component_factors\",\n    \"localGreenGlobalRed_pair_mod_obstruction\",\n    \"localGreenGlobalRed_pair_mod_obstruction_of_witness\",\n    \"R2L_wf\",\n    \"R2F_wf\",\n    \"index_le_strict_mono\",\n    \"index_le_of_strict\",\n    \"strict_bounded_length\",\n    \"no_supply_round_bound\",\n    \"applyDelta_ext\",\n    \"derivable_ext\",\n    \"wfCtx_ext\",\n    \"collapsed_ext\",\n    \"separable_ext\",\n    \"renameForms_gf\",\n    \"renameForms_arity\",\n    \"collapsed_congr\",\n    \"extension_retract_replay\",\n    \"retract_section\",\n    \"identity_iso_of_components\",\n    \"mapReq_eq_sortPair\",\n    \"sortPair_map_sortPair\",\n    \"factorization_preserves_invariance\",\n    \"applyDelta_dropRules\",\n    \"applyDelta_rules_mono\",\n    \"renameRegimeR_inv_pair\",\n    \"stepE_impose_rename\",\n    \"validCount_rename\",\n    \"respond_reqs_ordered\",\n    \"applyDelta_reqs\",\n    \"mapItem_length\",\n    \"formAritySum_map\",\n    \"edge_involution_law\",\n    \"path_concatenation_contravariant_nil\",\n    \"starStep_from_nf\",\n    \"step_r_mut_branch1\",\n    \"step_r_mut_branch2\",\n    \"ac_is_nf_mut\",\n    \"confluence_flip_diamond\",\n    \"toy_hash_has_collision\",\n    \"fuel_strictly_decreases\",\n    \"trace_fuel_accounting\",\n    \"execution_bounded_by_fuel\",\n    \"valid_trace_step_index\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Reasoning/RecoveredStructures.lean",
+          "sha256": "94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/RecoveredStructures.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Reasoning/RecoveredStructures.lean",
+            "sha256": "94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Reasoning/RecoveredStructures.lean (404 lines, 15040 bytes): 107 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "gellMannDecoherencePrimitiveDifference_eq_offdiagonal",
+          "gellMannDecoherencePrimitiveDifference_eq_zero_iff",
+          "gellMannDecoherencePrimitiveDifference_ne_zero_iff",
+          "interferencePrimitiveDifference_eq",
+          "interference_nonzero_of_delta_nonzero",
+          "product_defect_nonzero_of_nonfactor",
+          "cptp_trace_norm_nonzero_of_residual",
+          "authority_non_promotion_nonzero_of_unsealed",
+          "threshold_repair_nonzero_of_unabsorbed",
+          "holonomy_curvature_nonzero_of_nonabelian",
+          "classical_limit_nonzero_of_unprojected",
+          "contextuality_nonzero_of_parity_failure",
+          "deltaCongruentMod_of_setoid_imp",
+          "deltaFactorMod_exists_of_setoid_imp",
+          "boolAllZeroNonconstant_not_deltaCongruent",
+          "boolAllZeroNonconstant_no_factorization",
+          "boolAllZeroNonconstant_no_invariant_factorization",
+          "invariantFactorMod_exists_iff_invariantCongruentMod",
+          "invariantCongruentMod_of_setoid_imp",
+          "invariantFactorMod_exists_of_setoid_imp",
+          "invariantFactorMod_pair_exists_iff_component_factors",
+          "localGreenGlobalRed_pair_mod_obstruction",
+          "localGreenGlobalRed_pair_mod_obstruction_of_witness",
+          "R2L_wf",
+          "R2F_wf",
+          "index_le_strict_mono",
+          "index_le_of_strict",
+          "strict_bounded_length",
+          "no_supply_round_bound",
+          "applyDelta_ext",
+          "derivable_ext",
+          "wfCtx_ext",
+          "collapsed_ext",
+          "separable_ext",
+          "renameForms_gf",
+          "renameForms_arity",
+          "collapsed_congr",
+          "extension_retract_replay",
+          "retract_section",
+          "identity_iso_of_components",
+          "mapReq_eq_sortPair",
+          "sortPair_map_sortPair",
+          "factorization_preserves_invariance",
+          "applyDelta_dropRules",
+          "applyDelta_rules_mono",
+          "renameRegimeR_inv_pair",
+          "stepE_impose_rename",
+          "validCount_rename",
+          "respond_reqs_ordered",
+          "applyDelta_reqs",
+          "mapItem_length",
+          "formAritySum_map",
+          "edge_involution_law",
+          "path_concatenation_contravariant_nil",
+          "starStep_from_nf",
+          "step_r_mut_branch1",
+          "step_r_mut_branch2",
+          "ac_is_nf_mut",
+          "confluence_flip_diamond",
+          "toy_hash_has_collision",
+          "fuel_strictly_decreases",
+          "trace_fuel_accounting",
+          "execution_bounded_by_fuel",
+          "valid_trace_step_index"
+        ]
+      },
+      "sha256": "7389bd5e9a888bfa5f7792a4a09e87c4a4ad185a6c7eb8ad11842b5ab0fbf387"
     }
   ],
-  "current_contract": "29e050b52f3015a16f26dabf08f174b2af6feb515de1cc7e6c88d4bd7d15f0a8",
-  "current_scoring": "e7efdbaaf095814d8e62280297e00ebc70ea7a82d37b977a68f91479b363e1d9",
+  "current_contract": "7389bd5e9a888bfa5f7792a4a09e87c4a4ad185a6c7eb8ad11842b5ab0fbf387",
+  "current_scoring": "ce9d3251043d1f96c81ae7d2d7892b03d9977db8c50a7381db7532ad91de59a4",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -245,6 +342,56 @@
         "score_token": null
       },
       "sha256": "e7efdbaaf095814d8e62280297e00ebc70ea7a82d37b977a68f91479b363e1d9"
+    },
+    {
+      "bytes": 1024,
+      "original_paths": [
+        "fm/lean/Reasoning/RecoveredStructures.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Reasoning/RecoveredStructures.lean\",\n    \"sha256\": \"94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Reasoning/RecoveredStructures.lean\",\n      \"sha256\": \"94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 404,\n    \"size_bytes\": 15040,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 107\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Reasoning/RecoveredStructures.lean",
+          "sha256": "94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Reasoning/RecoveredStructures.lean",
+            "sha256": "94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 404,
+          "size_bytes": 15040,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 107
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "ce9d3251043d1f96c81ae7d2d7892b03d9977db8c50a7381db7532ad91de59a4"
     }
   ]
 }

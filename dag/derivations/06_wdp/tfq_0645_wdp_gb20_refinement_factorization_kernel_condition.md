@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `f15674e0-e711-52a1-ae9e-7710cc1e504d`  
 > **Parent Derivation(s)**: TFQ-0644  
-> **Lean 4 Correspondence**: `WitnessedDifference.RefinementFactorization` (`lean4/WitnessedDifference/RefinementFactorization.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.RefinementFactorization` (`fm/lean/Math/WitnessedDifference/RefinementFactorization.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/refinement_factorization.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.RefinementFactorization`
-- **Source File**: `lean4/WitnessedDifference/RefinementFactorization.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/RefinementFactorization.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.RefinementFactorization.factorization_requires_kernel`

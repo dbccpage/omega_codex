@@ -46,7 +46,7 @@
         {
           "kind": "local_disk",
           "role": "review_evidence",
-          "path": "lean4/PhaseKernels/PointSourceCurvature.lean",
+          "path": "fm/lean/Math/PhaseKernels/PointSourceCurvature.lean",
           "content_sha256": "627b2eb51467e992d96edecadbd9337aedb99c7d4c1e8db420e95590063fab08"
         },
         {
@@ -99,7 +99,7 @@
         {
           "kind": "local_disk",
           "role": "review_evidence",
-          "path": "lean4/PhaseKernels/PointSourceCurvature.lean",
+          "path": "fm/lean/Math/PhaseKernels/PointSourceCurvature.lean",
           "content_sha256": "627b2eb51467e992d96edecadbd9337aedb99c7d4c1e8db420e95590063fab08"
         },
         {
@@ -152,7 +152,7 @@
         {
           "kind": "local_disk",
           "role": "review_evidence",
-          "path": "lean4/PhaseKernels/PointSourceCurvature.lean",
+          "path": "fm/lean/Math/PhaseKernels/PointSourceCurvature.lean",
           "content_sha256": "627b2eb51467e992d96edecadbd9337aedb99c7d4c1e8db420e95590063fab08"
         },
         {

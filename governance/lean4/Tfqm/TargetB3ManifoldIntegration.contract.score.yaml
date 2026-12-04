@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/TargetB3ManifoldIntegration.lean",
+  "artifact": "fm/lean/Tfqm/TargetB3ManifoldIntegration.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/TargetB3ManifoldIntegration.lean",
+      "path": "fm/lean/Tfqm/TargetB3ManifoldIntegration.lean",
       "sha256": "e13887fe99db6dc98c0c60070c164a5700c9a900f058b7cf8d06035ca62ec1af",
       "language": "Lean 4"
     },
@@ -48,7 +48,7 @@
       "target_b3_comprehensive_integration"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/TargetB3ManifoldIntegration.lean at sha256 e13887fe99db6dc98c0c60070c164a5700c9a900f058b7cf8d06035ca62ec1af.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/TargetB3ManifoldIntegration.lean at sha256 e13887fe99db6dc98c0c60070c164a5700c9a900f058b7cf8d06035ca62ec1af.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -57,7 +57,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/TargetB3ManifoldIntegration.lean",
+        "path": "fm/lean/Tfqm/TargetB3ManifoldIntegration.lean",
         "sha256": "e13887fe99db6dc98c0c60070c164a5700c9a900f058b7cf8d06035ca62ec1af"
       }
     ]
@@ -280,10 +280,78 @@
       "original_paths": [
         "lean4/Tfqm/TargetB3ManifoldIntegration.lean"
       ]
+    },
+    {
+      "bytes": 2323,
+      "original_paths": [
+        "fm/lean/Tfqm/TargetB3ManifoldIntegration.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TargetB3ManifoldIntegration.lean\",\n    \"sha256\": \"e13887fe99db6dc98c0c60070c164a5700c9a900f058b7cf8d06035ca62ec1af\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:TargetB3ManifoldIntegration\",\n  \"symbols\": [\n    \"circulation_threshold\",\n    \"min_curvature_margin\",\n    \"circulation_threshold_pos\",\n    \"min_curvature_margin_pos\",\n    \"circulation_threshold_eq\",\n    \"min_curvature_margin_eq\",\n    \"DiscretePartitionCell\",\n    \"chartToCellId\",\n    \"cellForPoint\",\n    \"CellCurvatureMarginPos\",\n    \"cellCurvatureMarginPos_cellForPoint\",\n    \"discretePartitionCells\",\n    \"all_discrete_cells_positive\",\n    \"discrete_cell_count\",\n    \"GeneratingLoop6\",\n    \"canonicalGeneratingLoop\",\n    \"LoopCirculationPos\",\n    \"loopCirculationPos_canonical\",\n    \"master_unified_moduli_obstruction_both\",\n    \"master_unified_moduli_obstruction\",\n    \"CombinatorialBasisGluingBridge\",\n    \"CombinatorialBasisGluingBridge.mk\",\n    \"CombinatorialBasisGluingBridge.toGlobalCoverBridge\",\n    \"ModuliCoveringClosure\",\n    \"canonicalModuliCoveringClosure\",\n    \"discrete_margin_implies_pointwise_non_extendibility\",\n    \"holonomy_obstruction_precludes_global_section\",\n    \"continuous_chaining_obstruction_discharged\",\n    \"closure_to_grand_synthesis_tripod\",\n    \"moduli_closure_pointwise_non_extendibility\",\n    \"moduli_closure_to_no_complete_mub6\",\n    \"moduli_point_sentry_branchA\",\n    \"target_b3_master_synthesis\",\n    \"target_b3_comprehensive_integration\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/TargetB3ManifoldIntegration.lean at sha256 e13887fe99db6dc98c0c60070c164a5700c9a900f058b7cf8d06035ca62ec1af.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TargetB3ManifoldIntegration.lean\",\n      \"sha256\": \"e13887fe99db6dc98c0c60070c164a5700c9a900f058b7cf8d06035ca62ec1af\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TargetB3ManifoldIntegration.lean",
+          "sha256": "e13887fe99db6dc98c0c60070c164a5700c9a900f058b7cf8d06035ca62ec1af",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:TargetB3ManifoldIntegration",
+        "symbols": [
+          "circulation_threshold",
+          "min_curvature_margin",
+          "circulation_threshold_pos",
+          "min_curvature_margin_pos",
+          "circulation_threshold_eq",
+          "min_curvature_margin_eq",
+          "DiscretePartitionCell",
+          "chartToCellId",
+          "cellForPoint",
+          "CellCurvatureMarginPos",
+          "cellCurvatureMarginPos_cellForPoint",
+          "discretePartitionCells",
+          "all_discrete_cells_positive",
+          "discrete_cell_count",
+          "GeneratingLoop6",
+          "canonicalGeneratingLoop",
+          "LoopCirculationPos",
+          "loopCirculationPos_canonical",
+          "master_unified_moduli_obstruction_both",
+          "master_unified_moduli_obstruction",
+          "CombinatorialBasisGluingBridge",
+          "CombinatorialBasisGluingBridge.mk",
+          "CombinatorialBasisGluingBridge.toGlobalCoverBridge",
+          "ModuliCoveringClosure",
+          "canonicalModuliCoveringClosure",
+          "discrete_margin_implies_pointwise_non_extendibility",
+          "holonomy_obstruction_precludes_global_section",
+          "continuous_chaining_obstruction_discharged",
+          "closure_to_grand_synthesis_tripod",
+          "moduli_closure_pointwise_non_extendibility",
+          "moduli_closure_to_no_complete_mub6",
+          "moduli_point_sentry_branchA",
+          "target_b3_master_synthesis",
+          "target_b3_comprehensive_integration"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/TargetB3ManifoldIntegration.lean at sha256 e13887fe99db6dc98c0c60070c164a5700c9a900f058b7cf8d06035ca62ec1af.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TargetB3ManifoldIntegration.lean",
+            "sha256": "e13887fe99db6dc98c0c60070c164a5700c9a900f058b7cf8d06035ca62ec1af"
+          }
+        ]
+      },
+      "sha256": "7c3edec1f05e05b7f00bd5714b3381823cbde031f9935ac69df7098dda1de993"
     }
   ],
-  "current_contract": "c3a44ecf6c617e33dda53cf36a886fd69c1b140f437ab86e188f36d35d5f92fb",
-  "current_scoring": "aa83e25960eb812de32eb9391e942951452cab56a86b09b14f44b37842f42da1",
+  "current_contract": "7c3edec1f05e05b7f00bd5714b3381823cbde031f9935ac69df7098dda1de993",
+  "current_scoring": "4c63f58d1990a683209e54bdfd06deca3175c2e8705070b6103154c63d0bd385",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -499,6 +567,57 @@
       "original_paths": [
         "lean4/Tfqm/TargetB3ManifoldIntegration.lean"
       ]
+    },
+    {
+      "bytes": 1175,
+      "original_paths": [
+        "fm/lean/Tfqm/TargetB3ManifoldIntegration.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/TargetB3ManifoldIntegration.lean\",\n    \"sha256\": \"e13887fe99db6dc98c0c60070c164a5700c9a900f058b7cf8d06035ca62ec1af\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 478,\n    \"size_bytes\": 22354,\n    \"theorem_count\": 22,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 34\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/TargetB3ManifoldIntegration.lean\",\n      \"sha256\": \"e13887fe99db6dc98c0c60070c164a5700c9a900f058b7cf8d06035ca62ec1af\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/TargetB3ManifoldIntegration.lean",
+          "sha256": "e13887fe99db6dc98c0c60070c164a5700c9a900f058b7cf8d06035ca62ec1af",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 478,
+          "size_bytes": 22354,
+          "theorem_count": 22,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 34
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/TargetB3ManifoldIntegration.lean",
+            "sha256": "e13887fe99db6dc98c0c60070c164a5700c9a900f058b7cf8d06035ca62ec1af"
+          }
+        ]
+      },
+      "sha256": "4c63f58d1990a683209e54bdfd06deca3175c2e8705070b6103154c63d0bd385"
     }
   ]
 }

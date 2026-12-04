@@ -55,10 +55,10 @@ $\square$
 
 So $n$ marks can be admitted and told apart at the cost of $n-1$ forms and $n-1$ instances.
 
-Lean: `lean4/GenesisComputation.lean::canonicalRegime_pairwise`,
-`lean4/GenesisComputation.lean::two_marks_without_forms_collapsed`,
-`lean4/GenesisComputation.lean::unarySep_iff`,
-`lean4/GenesisComputation.lean::pairwiseSeparated_iff`.
+Lean: `fm/lean/Studies/GenesisComputation.lean::canonicalRegime_pairwise`,
+`fm/lean/Studies/GenesisComputation.lean::two_marks_without_forms_collapsed`,
+`fm/lean/Studies/GenesisComputation.lean::unarySep_iff`,
+`fm/lean/Studies/GenesisComputation.lean::pairwiseSeparated_iff`.
 
 ### 1.2 Renaming letters commutes with rewriting
 
@@ -74,10 +74,10 @@ $f(w)=u'\,f(l)\,v'$ then, cutting $w$ at the positions $|u'|$ and $|u'|+|l|$, $w
 $f(u)=u'$, $f(l_0)=f(l)$ and $f(v)=v'$; injectivity of $f$ on letters gives $l_0=l$, and the
 result of the step is $f(u\,r\,v)$. Induct along the reach. $\square$
 
-Lean: `lean4/GenesisComputation.lean::Step.map`, `lean4/GenesisComputation.lean::Reach.map`,
-`lean4/GenesisComputation.lean::Reach.of_map`,
-`lean4/GenesisComputation.lean::Step.exists_of_map`,
-`lean4/GenesisComputation.lean::Reach.exists_of_map`.
+Lean: `fm/lean/Studies/GenesisComputation.lean::Step.map`, `fm/lean/Studies/GenesisComputation.lean::Reach.map`,
+`fm/lean/Studies/GenesisComputation.lean::Reach.of_map`,
+`fm/lean/Studies/GenesisComputation.lean::Step.exists_of_map`,
+`fm/lean/Studies/GenesisComputation.lean::Reach.exists_of_map`.
 
 ### 1.3 One-hole contexts are word contexts
 
@@ -91,11 +91,11 @@ with $|u|+|v|=a-1$, for $a\ge1$; there are none at arity zero.
 *Proof.* Cut the tuple at its unique hole. Two such decompositions of one tuple have the hole at
 the same position, so the prefixes and suffixes agree. Plugging replaces the hole. $\square$
 
-Lean: `lean4/GenesisComputation.lean::oneHole_iff_split`,
-`lean4/GenesisComputation.lean::ofSplit_injective`,
-`lean4/GenesisComputation.lean::plug1_ofSplit`,
-`lean4/GenesisComputation.lean::holes_ofSplit`,
-`lean4/GenesisComputation.lean::plug1_ofSplit_eq_plug`.
+Lean: `fm/lean/Studies/GenesisComputation.lean::oneHole_iff_split`,
+`fm/lean/Studies/GenesisComputation.lean::ofSplit_injective`,
+`fm/lean/Studies/GenesisComputation.lean::plug1_ofSplit`,
+`fm/lean/Studies/GenesisComputation.lean::holes_ofSplit`,
+`fm/lean/Studies/GenesisComputation.lean::plug1_ofSplit_eq_plug`.
 
 ### 1.4 Bounded reach is decidable, and the three-valued verdict is sound
 
@@ -121,19 +121,19 @@ If the set is closed, induction along any reach shows that it never leaves the s
 outside it is not reachable. If it is not closed, the failure of closure is the witness. (4) Take
 $L$ the largest length along the path. $\square$
 
-Lean: `lean4/GenesisComputation.lean::reachB_iff`,
-`lean4/GenesisComputation.lean::decideReachB_iff`,
-`lean4/GenesisComputation.lean::card_wordsLE`,
-`lean4/GenesisComputation.lean::mem_succList`,
-`lean4/GenesisComputation.lean::reachSet_card_le`,
-`lean4/GenesisComputation.lean::rtg_iff_mem_reachN_card`,
-`lean4/GenesisComputation.lean::verdict_reachable_sound`,
-`lean4/GenesisComputation.lean::verdict_unreachable_sound`,
-`lean4/GenesisComputation.lean::verdict_boundExceeded_witness`,
-`lean4/GenesisComputation.lean::closed_reach`,
-`lean4/GenesisComputation.lean::reach_iff_reachB_of_closed`,
-`lean4/GenesisComputation.lean::Reach.exists_bound`,
-`lean4/GenesisComputation.lean::ReachB.reach`.
+Lean: `fm/lean/Studies/GenesisComputation.lean::reachB_iff`,
+`fm/lean/Studies/GenesisComputation.lean::decideReachB_iff`,
+`fm/lean/Studies/GenesisComputation.lean::card_wordsLE`,
+`fm/lean/Studies/GenesisComputation.lean::mem_succList`,
+`fm/lean/Studies/GenesisComputation.lean::reachSet_card_le`,
+`fm/lean/Studies/GenesisComputation.lean::rtg_iff_mem_reachN_card`,
+`fm/lean/Studies/GenesisComputation.lean::verdict_reachable_sound`,
+`fm/lean/Studies/GenesisComputation.lean::verdict_unreachable_sound`,
+`fm/lean/Studies/GenesisComputation.lean::verdict_boundExceeded_witness`,
+`fm/lean/Studies/GenesisComputation.lean::closed_reach`,
+`fm/lean/Studies/GenesisComputation.lean::reach_iff_reachB_of_closed`,
+`fm/lean/Studies/GenesisComputation.lean::Reach.exists_bound`,
+`fm/lean/Studies/GenesisComputation.lean::ReachB.reach`.
 
 ### 1.5 A machine that needs unboundedly many blanks
 
@@ -152,11 +152,11 @@ So a finite bound cannot certify the absence of every as-yet unreached target fo
 Each reachable target is found at some finite bound; covering the whole run requires unbounded
 blank supply and bounds.
 
-Lean: `lean4/GenesisCompTM.lean::runner_unbounded`, `lean4/GenesisCompTM.lean::runner_step`,
-`lean4/GenesisCompTM.lean::runner_not_closed`,
-`lean4/GenesisCompTM.lean::runner_unboundedSupply`,
-`lean4/GenesisComputation.lean::not_closed_of_unbounded`,
-`lean4/GenesisComputation.lean::closed_bounds_reach`.
+Lean: `fm/lean/Studies/GenesisCompTM.lean::runner_unbounded`, `fm/lean/Studies/GenesisCompTM.lean::runner_step`,
+`fm/lean/Studies/GenesisCompTM.lean::runner_not_closed`,
+`fm/lean/Studies/GenesisCompTM.lean::runner_unboundedSupply`,
+`fm/lean/Studies/GenesisComputation.lean::not_closed_of_unbounded`,
+`fm/lean/Studies/GenesisComputation.lean::closed_bounds_reach`.
 
 ### 1.6 Rewriting simulates TM0 machines
 
@@ -195,14 +195,14 @@ is irreducible exactly when no rule applies, which by (2) is exactly when $M(q,a
 which is halting. (4) Count the four kinds of marks; there are finitely many triples
 $(q,a,c)$. $\square$
 
-Lean: `lean4/GenesisCompTM.lean::step_fwd`, `lean4/GenesisCompTM.lean::step_bwd`,
-`lean4/GenesisCompTM.lean::rep_exists`, `lean4/GenesisCompTM.lean::rep_unique`,
-`lean4/GenesisCompTM.lean::Rules`, `lean4/GenesisCompTM.lean::cfgWord`,
-`lean4/GenesisCompTM.lean::split_st`, `lean4/GenesisCompTM.lean::reaches_fwd`,
-`lean4/GenesisCompTM.lean::reach_bwd`, `lean4/GenesisCompTM.lean::halts_iff`,
-`lean4/GenesisCompTM.lean::Halts`, `lean4/GenesisCompTM.lean::Irreducible`,
-`lean4/GenesisCompTM.lean::card_sym`, `lean4/GenesisCompTM.lean::ruleList`,
-`lean4/GenesisCompTM.lean::mem_ruleList`, `lean4/GenesisCompTM.lean::reach_ruleList_iff`.
+Lean: `fm/lean/Studies/GenesisCompTM.lean::step_fwd`, `fm/lean/Studies/GenesisCompTM.lean::step_bwd`,
+`fm/lean/Studies/GenesisCompTM.lean::rep_exists`, `fm/lean/Studies/GenesisCompTM.lean::rep_unique`,
+`fm/lean/Studies/GenesisCompTM.lean::Rules`, `fm/lean/Studies/GenesisCompTM.lean::cfgWord`,
+`fm/lean/Studies/GenesisCompTM.lean::split_st`, `fm/lean/Studies/GenesisCompTM.lean::reaches_fwd`,
+`fm/lean/Studies/GenesisCompTM.lean::reach_bwd`, `fm/lean/Studies/GenesisCompTM.lean::halts_iff`,
+`fm/lean/Studies/GenesisCompTM.lean::Halts`, `fm/lean/Studies/GenesisCompTM.lean::Irreducible`,
+`fm/lean/Studies/GenesisCompTM.lean::card_sym`, `fm/lean/Studies/GenesisCompTM.lean::ruleList`,
+`fm/lean/Studies/GenesisCompTM.lean::mem_ruleList`, `fm/lean/Studies/GenesisCompTM.lean::reach_ruleList_iff`.
 
 ### 1.7 One machine for every program, with finitely many marks
 
@@ -236,15 +236,15 @@ lie in this set. $\square$
 So a single finite alphabet of marks, admitted and separated as in §1.1, carries a universal
 computation.
 
-Lean: `lean4/GenesisCompUniv.lean::univFun_partrec`, `lean4/GenesisCompUniv.lean::universal_code`,
-`lean4/GenesisCompUniv.lean::univCode_exists`, `lean4/GenesisCompUniv.lean::univCode_eval`,
-`lean4/GenesisCompUniv.lean::tm2_computes_eval`, `lean4/GenesisCompUniv.lean::dom_chain`,
-`lean4/GenesisCompUniv.lean::halts_iff_dom`, `lean4/GenesisCompUniv.lean::halts_iff_eval_dom`,
-`lean4/GenesisCompUniv.lean::trCfg_init_gen`, `lean4/GenesisCompUniv.lean::initCfg0`,
-`lean4/GenesisCompUniv.lean::used_marks_finite`,
-`lean4/GenesisCompUniv.lean::used_state_marks_finite`, `lean4/GenesisCompUniv.lean::card_G1`,
-`lean4/GenesisCompUniv.lean::step_closed`, `lean4/GenesisCompUniv.lean::init_mem`,
-`lean4/GenesisCompUniv.lean::markSet`.
+Lean: `fm/lean/Studies/GenesisCompUniv.lean::univFun_partrec`, `fm/lean/Studies/GenesisCompUniv.lean::universal_code`,
+`fm/lean/Studies/GenesisCompUniv.lean::univCode_exists`, `fm/lean/Studies/GenesisCompUniv.lean::univCode_eval`,
+`fm/lean/Studies/GenesisCompUniv.lean::tm2_computes_eval`, `fm/lean/Studies/GenesisCompUniv.lean::dom_chain`,
+`fm/lean/Studies/GenesisCompUniv.lean::halts_iff_dom`, `fm/lean/Studies/GenesisCompUniv.lean::halts_iff_eval_dom`,
+`fm/lean/Studies/GenesisCompUniv.lean::trCfg_init_gen`, `fm/lean/Studies/GenesisCompUniv.lean::initCfg0`,
+`fm/lean/Studies/GenesisCompUniv.lean::used_marks_finite`,
+`fm/lean/Studies/GenesisCompUniv.lean::used_state_marks_finite`, `fm/lean/Studies/GenesisCompUniv.lean::card_G1`,
+`fm/lean/Studies/GenesisCompUniv.lean::step_closed`, `fm/lean/Studies/GenesisCompUniv.lean::init_mem`,
+`fm/lean/Studies/GenesisCompUniv.lean::markSet`.
 
 ### 1.8 Halting and normal-form reach are undecidable
 
@@ -261,11 +261,11 @@ configuration, so by §1.6(3) the second predicate equals the first. As a predic
 $x$ it is "$u$ halts on $x$"; if that were computable, composing with the computable map
 $c\mapsto\langle\ulcorner c\urcorner,n\rangle$ would decide the first. $\square$
 
-Lean: `lean4/GenesisCompUniv.lean::halting_not_computable`,
-`lean4/GenesisCompUniv.lean::reach_irreducible_iff`,
-`lean4/GenesisCompUniv.lean::reach_irreducible_not_computable`,
-`lean4/GenesisCompUniv.lean::nfReach_iff`, `lean4/GenesisCompUniv.lean::nfReach_not_computable`,
-`lean4/GenesisCompUniv.lean::startWord_rep`.
+Lean: `fm/lean/Studies/GenesisCompUniv.lean::halting_not_computable`,
+`fm/lean/Studies/GenesisCompUniv.lean::reach_irreducible_iff`,
+`fm/lean/Studies/GenesisCompUniv.lean::reach_irreducible_not_computable`,
+`fm/lean/Studies/GenesisCompUniv.lean::nfReach_iff`, `fm/lean/Studies/GenesisCompUniv.lean::nfReach_not_computable`,
+`fm/lean/Studies/GenesisCompUniv.lean::startWord_rep`.
 
 ### 1.9 Two marks suffice for coding
 
@@ -281,12 +281,12 @@ concatenation is the concatenation of codes by definition. The decoder cuts the 
 of $w$ and reads each one, which inverts the encoder; a map with a left inverse is injective.
 Replacing $0,1$ by two marks is a letter bijection (§1.2). $\square$
 
-Lean: `lean4/GenesisComputation.lean::decode_encode`,
-`lean4/GenesisComputation.lean::encodeWord_injective`,
-`lean4/GenesisComputation.lean::encodeMarks_injective`,
-`lean4/GenesisComputation.lean::encodeMarks_append`,
-`lean4/GenesisComputation.lean::decodeMarks_encodeMarks`,
-`lean4/GenesisComputation.lean::bits_injective`.
+Lean: `fm/lean/Studies/GenesisComputation.lean::decode_encode`,
+`fm/lean/Studies/GenesisComputation.lean::encodeWord_injective`,
+`fm/lean/Studies/GenesisComputation.lean::encodeMarks_injective`,
+`fm/lean/Studies/GenesisComputation.lean::encodeMarks_append`,
+`fm/lean/Studies/GenesisComputation.lean::decodeMarks_encodeMarks`,
+`fm/lean/Studies/GenesisComputation.lean::bits_injective`.
 
 ### 1.10 Admission is uncapped and supply drives growth
 
@@ -301,10 +301,10 @@ $d_n\le s_n$ makes the subtraction exact, so $s_{n+1}=s_n+(b_n-d_n)\ge s_n+1$. $
 
 The births $b_n$ are an input of the recurrence; nothing here produces them.
 
-Lean: `lean4/GenesisComputation.lean::replay_admitDatum_replicate`,
-`lean4/GenesisComputation.lean::genesis_unbounded_admission`,
-`lean4/GenesisComputation.lean::stepE_data_mono`, `lean4/GenesisComputation.lean::stepE`,
-`lean4/GenesisComputation.lean::supply_growth`.
+Lean: `fm/lean/Studies/GenesisComputation.lean::replay_admitDatum_replicate`,
+`fm/lean/Studies/GenesisComputation.lean::genesis_unbounded_admission`,
+`fm/lean/Studies/GenesisComputation.lean::stepE_data_mono`, `fm/lean/Studies/GenesisComputation.lean::stepE`,
+`fm/lean/Studies/GenesisComputation.lean::supply_growth`.
 
 ### 1.11 Executed-transition cost on the multi-tape TM0 model
 
@@ -364,11 +364,11 @@ If $\delta>0$, the maximum is never truncated from $q_0\ge0$, so $q_t=q_0+t\delt
 condition $\delta\le0$ is $\lambda\le(1-g)\mu$. For $g\ge1$ the right side is $\le0<\lambda$. For
 $g<1$ divide by $(1-g)\kappa>0$. For $\mu=0$, $\delta=\lambda>0$. $\square$
 
-Lean: `lean4/QcRepairQueue.lean::backlog_bounded_iff`,
-`lean4/QcRepairQueue.lean::no_bounded_backlog_if_unit_gain`,
-`lean4/QcRepairQueue.lean::fresh_supply_threshold`,
-`lean4/QcRepairQueue.lean::no_supply_linear_growth`,
-`lean4/QcRepairQueue.lean::backlog_linear`, `lean4/QcRepairQueue.lean::backlog_le_initial`.
+Lean: `fm/lean/Math/Computation/QcRepairQueue.lean::backlog_bounded_iff`,
+`fm/lean/Math/Computation/QcRepairQueue.lean::no_bounded_backlog_if_unit_gain`,
+`fm/lean/Math/Computation/QcRepairQueue.lean::fresh_supply_threshold`,
+`fm/lean/Math/Computation/QcRepairQueue.lean::no_supply_linear_growth`,
+`fm/lean/Math/Computation/QcRepairQueue.lean::backlog_linear`, `fm/lean/Math/Computation/QcRepairQueue.lean::backlog_le_initial`.
 
 ### 2.2 Linear recurrences and the cost of repair
 
@@ -385,9 +385,9 @@ Thus the exact linear recurrence does not suppress a positive initial value; an 
 this form alone does not establish the behavior of actual errors. Increasing the number of
 fault locations weakly lowers this certified threshold.
 
-Lean: `lean4/QcConcatenation.lean::lin_not_goesToZero`, `lean4/QcConcatenation.lean::lin_closed`,
-`lean4/QcConcatenation.lean::pairCount_mono`,
-`lean4/QcConcatenation.lean::threshold_decreases_with_repair`.
+Lean: `fm/lean/Math/Computation/QcConcatenation.lean::lin_not_goesToZero`, `fm/lean/Math/Computation/QcConcatenation.lean::lin_closed`,
+`fm/lean/Math/Computation/QcConcatenation.lean::pairCount_mono`,
+`fm/lean/Math/Computation/QcConcatenation.lean::threshold_decreases_with_repair`.
 
 ### 2.3 The concatenation threshold
 
@@ -406,12 +406,12 @@ Hence $p_k\to0$ if and only if $p_0<1/c$.
 $0\le r<1$ give $r^{2^k}\le r^{k+1}\to0$; for $r\le1/2$, $r^{2^k}\le(1/2)^{2^k}$. (2) is the fixed
 point. (3) is Bernoulli's inequality $(1+x)^m\ge1+mx$ with $x=r-1>0$. $\square$
 
-Lean: `lean4/QcConcatenation.lean::conc_closed`, `lean4/QcConcatenation.lean::conc_eq_div`,
-`lean4/QcConcatenation.lean::threshold_trichotomy`,
-`lean4/QcConcatenation.lean::goesToZero_iff_below_threshold`,
-`lean4/QcConcatenation.lean::sub_bound`, `lean4/QcConcatenation.lean::sub_half_bound`,
-`lean4/QcConcatenation.lean::super_bound`, `lean4/QcConcatenation.lean::super_diverges`,
-`lean4/QcConcatenation.lean::fixed_point`.
+Lean: `fm/lean/Math/Computation/QcConcatenation.lean::conc_closed`, `fm/lean/Math/Computation/QcConcatenation.lean::conc_eq_div`,
+`fm/lean/Math/Computation/QcConcatenation.lean::threshold_trichotomy`,
+`fm/lean/Math/Computation/QcConcatenation.lean::goesToZero_iff_below_threshold`,
+`fm/lean/Math/Computation/QcConcatenation.lean::sub_bound`, `fm/lean/Math/Computation/QcConcatenation.lean::sub_half_bound`,
+`fm/lean/Math/Computation/QcConcatenation.lean::super_bound`, `fm/lean/Math/Computation/QcConcatenation.lean::super_diverges`,
+`fm/lean/Math/Computation/QcConcatenation.lean::fixed_point`.
 
 ### 2.4 Level-dependent overhead
 
@@ -444,16 +444,16 @@ $(\alpha A_k)^2=(\alpha^2\beta^k)^{2^k}$, so $A_k^{1/2^k}$ grows like $\beta^{k/
 bounds it; larger $c_k$ give larger $A_k$. The block-size case reduces to it since
 $\beta^{N_k}\ge\beta^{2^k}$. $\square$
 
-Lean: `lean4/QcConcatenation.lean::concv_eq_amp`,
-`lean4/QcConcatenation.lean::threshold_region_iff`,
-`lean4/QcConcatenation.lean::region_empty_iff`,
-`lean4/QcConcatenation.lean::ampBounded_of_bounded`,
-`lean4/QcConcatenation.lean::bounded_overhead_goesToZero`,
-`lean4/QcConcatenation.lean::ampBounded_of_geom`, `lean4/QcConcatenation.lean::ampBounded_poly`,
-`lean4/QcConcatenation.lean::ampBounded_of_sizes`, `lean4/QcConcatenation.lean::blockExp_le`,
-`lean4/QcConcatenation.lean::dexp_not_ampBounded`,
-`lean4/QcConcatenation.lean::dexp_region_empty`,
-`lean4/QcConcatenation.lean::sizes_not_ampBounded`, `lean4/QcConcatenation.lean::amp_dexp_sq`.
+Lean: `fm/lean/Math/Computation/QcConcatenation.lean::concv_eq_amp`,
+`fm/lean/Math/Computation/QcConcatenation.lean::threshold_region_iff`,
+`fm/lean/Math/Computation/QcConcatenation.lean::region_empty_iff`,
+`fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_of_bounded`,
+`fm/lean/Math/Computation/QcConcatenation.lean::bounded_overhead_goesToZero`,
+`fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_of_geom`, `fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_poly`,
+`fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_of_sizes`, `fm/lean/Math/Computation/QcConcatenation.lean::blockExp_le`,
+`fm/lean/Math/Computation/QcConcatenation.lean::dexp_not_ampBounded`,
+`fm/lean/Math/Computation/QcConcatenation.lean::dexp_region_empty`,
+`fm/lean/Math/Computation/QcConcatenation.lean::sizes_not_ampBounded`, `fm/lean/Math/Computation/QcConcatenation.lean::amp_dexp_sq`.
 
 ### 2.5 Viability needs every requirement
 
@@ -470,11 +470,11 @@ $p_0>0$ does not tend to zero.
 equality from $p_0$, because squaring is monotone on non-negative numbers; by §2.4 $p'_k$ does
 not tend to zero, so neither does $p_k$. $\square$
 
-Lean: `lean4/QcSelfObstruction.lean::model_viable_iff`,
-`lean4/QcSelfObstruction.lean::not_viable_without_supply`,
-`lean4/QcSelfObstruction.lean::not_viable_unit_gain`,
-`lean4/QcSelfObstruction.lean::not_viable_dexp_profile`,
-`lean4/QcSelfObstruction.lean::level_error_ge`.
+Lean: `fm/lean/Studies/QcSelfObstruction.lean::model_viable_iff`,
+`fm/lean/Studies/QcSelfObstruction.lean::not_viable_without_supply`,
+`fm/lean/Studies/QcSelfObstruction.lean::not_viable_unit_gain`,
+`fm/lean/Studies/QcSelfObstruction.lean::not_viable_dexp_profile`,
+`fm/lean/Studies/QcSelfObstruction.lean::level_error_ge`.
 
 ### 2.6 Noisy histories contract the trace distance exactly
 
@@ -498,11 +498,11 @@ $(1+pt)(1-p)^t\le(1+p)^t(1-p)^t=(1-p^2)^t\le1$ by Bernoulli's inequality. $\squa
 For $0<p\le1$ and $\delta>0$, $(1-p)^t\le\delta$ once $t\ge(1/\delta-1)/p$: noise erases the record of the initial state at
 a rate fixed by $p$, whatever the unitaries.
 
-Lean: `lean4/QcEntropySink.lean::tn`, `lean4/QcEntropySink.lean::tn_smul`,
-`lean4/QcEntropySink.lean::tn_conj`, `lean4/QcEntropySink.lean::pairingSet_bddAbove`,
-`lean4/QcEntropySink.lean::depol_dist`, `lean4/QcEntropySink.lean::noisyStep_dist`,
-`lean4/QcEntropySink.lean::run_dist`, `lean4/QcEntropySink.lean::run_dist_le`,
-`lean4/QcEntropySink.lean::decay_le_inv`, `lean4/QcEntropySink.lean::decay_below`.
+Lean: `fm/lean/Math/QuantumInfo/QcEntropySink.lean::tn`, `fm/lean/Math/QuantumInfo/QcEntropySink.lean::tn_smul`,
+`fm/lean/Math/QuantumInfo/QcEntropySink.lean::tn_conj`, `fm/lean/Math/QuantumInfo/QcEntropySink.lean::pairingSet_bddAbove`,
+`fm/lean/Math/QuantumInfo/QcEntropySink.lean::depol_dist`, `fm/lean/Math/QuantumInfo/QcEntropySink.lean::noisyStep_dist`,
+`fm/lean/Math/QuantumInfo/QcEntropySink.lean::run_dist`, `fm/lean/Math/QuantumInfo/QcEntropySink.lean::run_dist_le`,
+`fm/lean/Math/QuantumInfo/QcEntropySink.lean::decay_le_inv`, `fm/lean/Math/QuantumInfo/QcEntropySink.lean::decay_below`.
 
 ### 2.7 The qubit case on Bloch vectors
 
@@ -519,9 +519,9 @@ Pauli matrices square to $I$ and anticommute pairwise, so the cross terms of $(v
 cancel. The difference of the states is $\tfrac12(r-s)\cdot\vec\sigma$, a Hermitian matrix whose
 square is $\tfrac14|r-s|^2I$, so its eigenvalues are $\pm|r-s|/2$. $\square$
 
-Lean: `lean4/QcEntropySink.lean::sqDist_runB`, `lean4/QcEntropySink.lean::sqDist_runB_le`,
-`lean4/QcEntropySink.lean::sqDist_stepB`, `lean4/QcEntropySink.lean::rot_dot`,
-`lean4/QcEntropySink.lean::blochMat_sq`.
+Lean: `fm/lean/Math/QuantumInfo/QcEntropySink.lean::sqDist_runB`, `fm/lean/Math/QuantumInfo/QcEntropySink.lean::sqDist_runB_le`,
+`fm/lean/Math/QuantumInfo/QcEntropySink.lean::sqDist_stepB`, `fm/lean/Math/QuantumInfo/QcEntropySink.lean::rot_dot`,
+`fm/lean/Math/QuantumInfo/QcEntropySink.lean::blochMat_sq`.
 
 ## 3. Authorization
 
@@ -548,18 +548,18 @@ class on both sides and $m$ computable, the closure hypothesis holds, and for th
 \mathrm{valid}(m(x))\iff h(x)$, and it is allowed. Computable functions are closed under
 composition, and the halting predicate has no computable decider (Mathlib). $\square$
 
-Lean: `lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.Decides`,
-`lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider`,
-`lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ValidityReduction`,
-`lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ClosedUnderReduction`,
-`lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider`,
-`lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer`,
+Lean: `fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.Decides`,
+`fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider`,
+`fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ValidityReduction`,
+`fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ClosedUnderReduction`,
+`fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider`,
+`fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer`,
 `papers/foundations/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer`,
 `papers/foundations/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider`,
-`lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_has_no_computable_decider`,
-`lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.computable_closed_under_computable_reduction`,
-`lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.no_computable_authorizer_of_computable_reduction`,
-`lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_transport_instance`.
+`fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_has_no_computable_decider`,
+`fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.computable_closed_under_computable_reduction`,
+`fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.no_computable_authorizer_of_computable_reduction`,
+`fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_transport_instance`.
 
 ### 3.2 Terminal verdicts
 
@@ -583,14 +583,14 @@ rejected (rejection-soundness) and not unresolved (closure), so it is authorized
 The fixture shows that the obstruction in (3) comes from the absence of an allowed decider, not
 from the three-valued format.
 
-Lean: `lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_true_iff`,
-`lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete`,
-`lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization`,
-`lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete`,
-`lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization`,
-`lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible`,
-`lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize`,
-`lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity`,
+Lean: `fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_true_iff`,
+`fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete`,
+`fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization`,
+`fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete`,
+`fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization`,
+`fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible`,
+`fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize`,
+`fm/lean/Authorization/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity`,
 `papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete`,
 `papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization`,
 `papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible`.
@@ -621,20 +621,20 @@ validity through itself. The adapter claim in (3) is an evaluation of the two ad
 So in these models physical separation of sites is neither needed nor sufficient: what matters is
 whether the report separates proposals of different validity.
 
-Lean: `lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_splits_validity`,
-`lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_blocks_authorization`,
-`lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.complete_receipt_decides_toy_contract`,
-`lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.physical_separation_neither_needed_nor_sufficient_for_toy_authorization`,
-`lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_can_authorize`,
-`lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_cannot_authorize`,
-`lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider`,
-`lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider`,
-`lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters`,
-`lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.shared_halt_control_splits_content_contract`,
-`lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract`,
-`lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_admits_marked_cell_decider`,
-`lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract`,
-`lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider`.
+Lean: `fm/lean/Authorization/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_splits_validity`,
+`fm/lean/Authorization/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_blocks_authorization`,
+`fm/lean/Authorization/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.complete_receipt_decides_toy_contract`,
+`fm/lean/Authorization/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.physical_separation_neither_needed_nor_sufficient_for_toy_authorization`,
+`fm/lean/Authorization/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_can_authorize`,
+`fm/lean/Authorization/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_cannot_authorize`,
+`fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider`,
+`fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider`,
+`fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters`,
+`fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.shared_halt_control_splits_content_contract`,
+`fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract`,
+`fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_admits_marked_cell_decider`,
+`fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract`,
+`fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider`.
 
 ### 3.4 Finite fixtures
 
@@ -661,17 +661,17 @@ submission with the bound one and returns *replayed* only in the equal branch. $
 Items (1) and (2) say that the syntax (a halt, a verified replay, a primitive difference) is
 compatible with more than one policy, so the policy is an additional declaration.
 
-Lean: `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.syntactic_halt_does_not_select_direct_machine_policy`,
-`lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy`,
-`lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.terminal_policy_is_not_selected_by_verification`,
-`lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.primitive_interface_has_distinct_authorization_extensions`,
-`lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_validity`,
-`lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_policy`,
-`lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract`,
-`lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace`,
-`lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract`,
-`lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replayed_status_requires_bound_submission`,
-`lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay`.
+Lean: `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.syntactic_halt_does_not_select_direct_machine_policy`,
+`fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy`,
+`fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.terminal_policy_is_not_selected_by_verification`,
+`fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.primitive_interface_has_distinct_authorization_extensions`,
+`fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_validity`,
+`fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_policy`,
+`fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract`,
+`fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace`,
+`fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract`,
+`fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replayed_status_requires_bound_submission`,
+`fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay`.
 
 ### 3.5 The direct machine model and its token code
 
@@ -691,12 +691,12 @@ induction on the rule list gives $\mathrm{decode}(\mathrm{encode}(\mathit{rules}
 and prefixing the halt token gives the machine. The four rejections are evaluations on the
 fixtures $[\,]$, $[0,0,0,1]$, $[0,0,2,1,0,0]$ and $[0,0,0,1,0,3]$. $\square$
 
-Lean: `lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt`,
-`lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt`,
-`lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine`,
-`lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules`,
-`lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeTapeSymbol_encodeTapeSymbol`,
-`lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMove_encodeMove`,
+Lean: `fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt`,
+`fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt`,
+`fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine`,
+`fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules`,
+`fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeTapeSymbol_encodeTapeSymbol`,
+`fm/lean/Authorization/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMove_encodeMove`,
 `papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine`,
 `papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected`,
 `papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected`,

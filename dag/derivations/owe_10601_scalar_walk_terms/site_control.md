@@ -34,5 +34,5 @@ The unchanged return has Z = 1. The wrong upper row gives the same value of Z as
 Under the pinned Lean 4.33.0 toolchain all twelve printed results use only `propext` and `Quot.sound`. The checker reduces the rational entries in the table exactly.
 
 ```sh
-lake env lean lean4/WitnessedDifference/WalkSiteControl.lean
+lake env lean fm/lean/Math/WitnessedDifference/WalkSiteControl.lean
 ```

@@ -171,7 +171,7 @@
    In a three-slit interference setup with slit amplitudes $a, b, c \in \mathbb{Q}$, the Sorkin third-order inclusion-exclusion combination for a readout functional $R$ is:
    $$I_3(R)(a,b,c) = R(a+b+c) - R(a+b) - R(a+c) - R(b+c) + R(a) + R(b) + R(c)$$
    For any symmetric degree-4 polynomial readout $F_{(c_2, q_4, r_4)}(x,y,z) = c_2 P_2 + q_4 P_4 + r_4 P_{22}$, why does quantum mechanics select the quadratic Born rule $(c_2, q_4, r_4) = (1, 0, 0)$?
-2. **Lean 4 Proof ([lean4/FiniteQM.lean](../../lean4/FiniteQM.lean#L64-L81))**:
+2. **Lean 4 Proof ([fm/lean/FiniteQM.lean](../../lean4/FiniteQM.lean#L64-L81))**:
    - Lines `#L54-L62` define `sorkinI3` and `oneDimC2Q4Readout c2 q4 x = c2 * x^2 + q4 * x^4`.
    - Theorem `sym_deg4_sorkin_i3_at_unit_triple` (`#L64-L67`) evaluates `sorkinI3 (oneDimC2Q4Readout c2 q4) 1 1 1 = 36 * q4` by `ring`. Thus $I_3 = 0$ on $(1,1,1)$ forces $q_4 = 0$.
    - Theorem `quadratic_readout_selected_in_sym_deg4_class` (`#L70-L81`) combines:
@@ -188,7 +188,7 @@
 
 1. **Mathematical Statement**:
    In continuum quantum mechanics, $[a, a^\dagger] = I$ and $[X, P] = i\hbar I$. In any finite dimension $N \ge 1$, why can no pair of matrices $A, B \in M_N(K)$ satisfy $[A, B] = I_N$, and how does the harmonic oscillator ladder behave under finite Fock truncation $N_{\text{cut}} = 4$?
-2. **Lean 4 Proofs ([lean4/FiniteQM.lean](../../lean4/FiniteQM.lean#L861-L874) and [#L1330-L1354](../../lean4/FiniteQM.lean#L1330-L1354))**:
+2. **Lean 4 Proofs ([fm/lean/FiniteQM.lean](../../lean4/FiniteQM.lean#L861-L874) and [#L1330-L1354](../../lean4/FiniteQM.lean#L1330-L1354))**:
    - `weyl_heisenberg_finite_trace_obstruction` (`#L861-L874`) establishes that the commutator trace vanishes identically while the rank-1 boundary correction $(N-1) \cdot 1 + (1 - N) = 0$ restores trace zero.
    - `harmonic_oscillator_truncated_fock_ladder_and_boundary_defect` (`#L1330-L1354`) formalizes $E_n = n + 1/2$ on $n \in \{0,1,2,3\}$, verifies interior level spacing $E_{n+1} - E_n = 1$, and establishes the truncated commutator diagonal $[a_4, a_4^\dagger]_{nn} = 1$ for $n < 3$ and $1 - 4 = -3$ at $n = 3$, with total trace $1 + 1 + 1 + (-3) = 0$.
 3. **Rust Implementation ([code/rust/src/qm/textbook_problems.rs](../../code/rust/src/quantum_physics/src/textbook_problems.rs#L178-L208))**:
@@ -200,7 +200,7 @@
 
 1. **Mathematical Statement**:
    Can a two-qubit state and local observables with strictly rational matrix entries in $\mathbb{Q}$ violate the classical Bell-CHSH bound $|S| \le 2$, and what is the minimal cyclotomic field $\mathbb{Q}(\zeta_n)$ that attains Tsirelson's bound $S = 2\sqrt{2}$?
-2. **Lean 4 Proofs ([lean4/QuantumCorrelation.lean](../../lean4/QuantumCorrelation.lean#L10-L208))**:
+2. **Lean 4 Proofs ([fm/lean/Math/QuantumInfo/QuantumCorrelation.lean](../../lean4/QuantumCorrelation.lean#L10-L208))**:
    - `classical_chsh_bound` (`#L10-L35`) case-splits over $a_0, a_1, b_0, b_1 \in \{-1, +1\}$ (`SpinVal`) to show $|S_{\text{classical}}| \le 2$.
    - `q1_violates_classical_bound` (`#L179-L208`) uses Pythagorean rational observables $Z$ and $\frac{3}{5}Z + \frac{4}{5}X$ on $|\Phi^+\rangle$ to achieve $S = 14/5 = 2.8 > 2$ over $\mathbb{Q}$.
    - `no_gaussian_int_sq_two` (`#L95-L165`) and `q2_tsirelson_attainment` (`#L43-L93`) show that $\sqrt{2} \notin \mathbb{Q}(i)$ (conductor 4) while conductor 8 ($\mathbb{Q}(\zeta_8)$, where $\zeta_8 + \zeta_8^{-1} = \sqrt{2}$) attains $S^2 = 8$.
@@ -215,7 +215,7 @@
    On an $N=3$ interior grid with Dirichlet boundary conditions $\psi_0 = \psi_4 = 0$, the discrete negative second-derivative operator is the tridiagonal matrix
    $$L_3 = \begin{pmatrix} 2 & -1 & 0 \\ -1 & 2 & -1 \\ 0 & -1 & 2 \end{pmatrix}$$
    with eigenvalues $\lambda_k = 2 - 2\cos(k\pi/4) \in \{2-\sqrt{2}, 2, 2+\sqrt{2}\}$ and mode vectors $v^{(1)} = (1, \sqrt{2}, 1)$, $v^{(2)} = (1, 0, -1)$, $v^{(3)} = (1, -\sqrt{2}, 1)$.
-2. **Lean 4 Proof ([lean4/FiniteQM.lean](../../lean4/FiniteQM.lean#L1289-L1325))**:
+2. **Lean 4 Proof ([fm/lean/FiniteQM.lean](../../lean4/FiniteQM.lean#L1289-L1325))**:
    - `dirichlet_square_well_laplacian_and_sturm_nodes` (`#L1289-L1325`) shows in this model in exact rational arithmetic:
      - $\mathrm{Tr}(L_3) = 2 + 2 + 2 = 6$,
      - $\det(L_3) = 2(4 - 1) - (-1)(-2) = 4$,
@@ -234,7 +234,7 @@
    - **2-Filter Block**: A spin-$1/2$ beam prepared in $|+z\rangle = (1, 0)^T$ entering a $|-z\rangle = (0, 1)^T$ analyzer has transmission probability $|\langle -z|+z\rangle|^2 = 0$.
    - **3-Filter Quantum Regeneration**: Inserting an intermediate $|+x\rangle = \frac{1}{\sqrt{2}}(1, 1)^T$ filter yields transmission probability $|\langle -z|+x\rangle|^2 |\langle +x|+z\rangle|^2 = \frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4} \ne 0$.
    - **Exact Rational Rabi Precession**: Stepping $-i H \tau = -i \tau X$ via the Cayley unitary $U(\tau) = (I - i\tau X)(I + i\tau X)^{-1}$ at $\tau = 1/2$ maps $|+z\rangle \mapsto \left(\frac{3}{5}, -\frac{4}{5}i\right)^T$, giving $P_{\text{surv}} = \frac{9}{25}$ and $P_{\text{flip}} = \frac{16}{25}$ with $P_{\text{surv}} + P_{\text{flip}} = 1$.
-2. **Lean 4 Proof ([lean4/FiniteQM.lean](../../lean4/FiniteQM.lean#L1384-L1404))**:
+2. **Lean 4 Proof ([fm/lean/FiniteQM.lean](../../lean4/FiniteQM.lean#L1384-L1404))**:
    - `stern_gerlach_three_filter_regeneration_and_rabi_cayley_step` (`#L1384-L1404`) shows in this model the two-filter orthogonality $(1 \cdot 0 + 0 \cdot 1)^2 = 0$, the three-filter regeneration $(1/2) \cdot (1/2) = 1/4$, and the Cayley Rabi probabilities $p_{\text{surv}}(1/2) = 9/25$, $p_{\text{flip}}(1/2) = 16/25$, and $p_{\text{surv}}(\tau) + p_{\text{flip}}(\tau) = 1$ for all $\tau \in \mathbb{Q}$.
 3. **Rust Implementation ([code/rust/src/qm/textbook_problems.rs](../../code/rust/src/quantum_physics/src/textbook_problems.rs#L242-L273))**:
    - `solve_q61_stern_gerlach_and_rabi` evaluates the exact 2-filter, 3-filter, and Cayley Rabi probabilities over `Rational`.

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/SparseLandingGeneral.lean",
+  "artifact": "fm/lean/Math/MUB/Tfqm/SparseLandingGeneral.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/SparseLandingGeneral.lean",
+      "path": "fm/lean/Math/MUB/Tfqm/SparseLandingGeneral.lean",
       "sha256": "17c3a08aaec22a64cfd27a94269e2d130a0948142137f88da08db1be5e02aab5",
       "language": "Lean 4"
     },
@@ -23,7 +23,7 @@
       "dirDeriv_pos"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/SparseLandingGeneral.lean at sha256 17c3a08aaec22a64cfd27a94269e2d130a0948142137f88da08db1be5e02aab5.",
+      "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/SparseLandingGeneral.lean at sha256 17c3a08aaec22a64cfd27a94269e2d130a0948142137f88da08db1be5e02aab5.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -32,7 +32,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/SparseLandingGeneral.lean",
+        "path": "fm/lean/Math/MUB/Tfqm/SparseLandingGeneral.lean",
         "sha256": "17c3a08aaec22a64cfd27a94269e2d130a0948142137f88da08db1be5e02aab5"
       }
     ]
@@ -161,10 +161,53 @@
       "original_paths": [
         "lean4/Tfqm/SparseLandingGeneral.lean"
       ]
+    },
+    {
+      "bytes": 1233,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/SparseLandingGeneral.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/SparseLandingGeneral.lean\",\n    \"sha256\": \"17c3a08aaec22a64cfd27a94269e2d130a0948142137f88da08db1be5e02aab5\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:SparseLandingGeneral\",\n  \"symbols\": [\n    \"iabs\",\n    \"Coord\",\n    \"termD\",\n    \"termM\",\n    \"term_le\",\n    \"dirDeriv\",\n    \"nspMargin\",\n    \"margin_le_dirDeriv\",\n    \"dirDeriv_pos\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/SparseLandingGeneral.lean at sha256 17c3a08aaec22a64cfd27a94269e2d130a0948142137f88da08db1be5e02aab5.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/SparseLandingGeneral.lean\",\n      \"sha256\": \"17c3a08aaec22a64cfd27a94269e2d130a0948142137f88da08db1be5e02aab5\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/SparseLandingGeneral.lean",
+          "sha256": "17c3a08aaec22a64cfd27a94269e2d130a0948142137f88da08db1be5e02aab5",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:SparseLandingGeneral",
+        "symbols": [
+          "iabs",
+          "Coord",
+          "termD",
+          "termM",
+          "term_le",
+          "dirDeriv",
+          "nspMargin",
+          "margin_le_dirDeriv",
+          "dirDeriv_pos"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/MUB/Tfqm/SparseLandingGeneral.lean at sha256 17c3a08aaec22a64cfd27a94269e2d130a0948142137f88da08db1be5e02aab5.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/SparseLandingGeneral.lean",
+            "sha256": "17c3a08aaec22a64cfd27a94269e2d130a0948142137f88da08db1be5e02aab5"
+          }
+        ]
+      },
+      "sha256": "0536f705a7b2ff7224fbc6a7e6265b132216b74551c0f0e7b79885ede2d280b0"
     }
   ],
-  "current_contract": "d8ce8be80b89764ab3cfae218c667fb02a9c59247406c2c0323cc647c62a577a",
-  "current_scoring": "70904a14a947708f4e120b974c4cbadf8a016faf03144662b41b65b651bb4578",
+  "current_contract": "0536f705a7b2ff7224fbc6a7e6265b132216b74551c0f0e7b79885ede2d280b0",
+  "current_scoring": "9bd8a269e18876cca4f44ce4bc15d7f93d1959c4562f174df483a65f9db9b3c7",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -321,6 +364,57 @@
       "original_paths": [
         "lean4/Tfqm/SparseLandingGeneral.lean"
       ]
+    },
+    {
+      "bytes": 1175,
+      "original_paths": [
+        "fm/lean/Math/MUB/Tfqm/SparseLandingGeneral.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/MUB/Tfqm/SparseLandingGeneral.lean\",\n    \"sha256\": \"17c3a08aaec22a64cfd27a94269e2d130a0948142137f88da08db1be5e02aab5\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 92,\n    \"size_bytes\": 4124,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 9\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/MUB/Tfqm/SparseLandingGeneral.lean\",\n      \"sha256\": \"17c3a08aaec22a64cfd27a94269e2d130a0948142137f88da08db1be5e02aab5\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/MUB/Tfqm/SparseLandingGeneral.lean",
+          "sha256": "17c3a08aaec22a64cfd27a94269e2d130a0948142137f88da08db1be5e02aab5",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 92,
+          "size_bytes": 4124,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 9
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/MUB/Tfqm/SparseLandingGeneral.lean",
+            "sha256": "17c3a08aaec22a64cfd27a94269e2d130a0948142137f88da08db1be5e02aab5"
+          }
+        ]
+      },
+      "sha256": "9bd8a269e18876cca4f44ce4bc15d7f93d1959c4562f174df483a65f9db9b3c7"
     }
   ]
 }

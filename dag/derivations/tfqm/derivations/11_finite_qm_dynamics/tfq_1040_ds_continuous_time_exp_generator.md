@@ -32,9 +32,9 @@ The one-parameter family T(t) = exp(tH), the generator H = log T, and a continuu
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/ContinuousDynamicsFork.lean::continuous_dynamics_fork`
+- `fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean::continuous_dynamics_fork`
 - `lean4/DiscreteDynamicsStone.lean::stone_discrete_generator_ambiguity`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels`
 - `lean4/ContinuousTimeExpGenerator.lean::ContinuousTimeExpGenerator.toggleImages`
 - `lean4/ContinuousTimeExpGenerator.lean::ContinuousTimeExpGenerator.noToggleSquare`
 - `lean4/ContinuousTimeExpGenerator.lean::ContinuousTimeExpGenerator.gAddCoords`

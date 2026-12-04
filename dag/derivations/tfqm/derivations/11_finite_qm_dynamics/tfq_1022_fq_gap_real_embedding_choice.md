@@ -28,10 +28,10 @@ H060 2D pure-state Gram total positivity under every real embedding vs conductor
 
 ### Lean 4 Theorems
 - `lean4/EmbeddingRelativity.lean::pure_state_totally_positive_2d`
-- `lean4/FiniteQM.lean::galois_conjugate_negativity_vs_sos_total_positivity`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_stone_aliasing_and_real_embedding_conjugate`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_real_embedding_conductor5_mixed_witness_sign_flip`
-- `lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_embedding_relativity_and_entropy_baker_dichotomy_closure`
+- `fm/lean/FiniteQM.lean::galois_conjugate_negativity_vs_sos_total_positivity`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_stone_aliasing_and_real_embedding_conjugate`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_real_embedding_conductor5_mixed_witness_sign_flip`
+- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_embedding_relativity_and_entropy_baker_dichotomy_closure`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/embedding_relativity.rs::run_block_03_verification`

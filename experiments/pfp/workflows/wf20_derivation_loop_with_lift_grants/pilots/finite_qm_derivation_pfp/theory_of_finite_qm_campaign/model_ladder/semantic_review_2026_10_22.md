@@ -131,7 +131,7 @@ The 20 worst verified entries across the accepted runs are quoted below (with `e
 - **Run:** `TFQ-0025/20261021T035611Z_ladder` (`a0-1`)
 - **Entry `[861]` (`relation` `r_creutz_area`):** `"For any beta_tilde ≠ 0 and integers R,T ≥ 1, the Creutz ratio computed from area law Wilson loops equals beta_tilde ^ (R * T)."`
 - **Entry `[862]` (`relation` `r_creutz_perim`):** `"For any beta_tilde ≠ 0 and integers R,T ≥ 1, the Creutz ratio computed from perimeter law Wilson loops equals beta_tilde ^ (2 * (R + T))."`
-- **Cited declaration (`lean4/FiniteQM.lean::FiniteQM.wilson_creutz_ratio_area_vs_perimeter`, line 268):**
+- **Cited declaration (`fm/lean/FiniteQM.lean::FiniteQM.wilson_creutz_ratio_area_vs_perimeter`, line 268):**
   ```lean
   theorem wilson_creutz_ratio_area_vs_perimeter (b : Rat) (hb : b ≠ 0) :
       let w_area (r t : Nat) : Rat := b ^ (r * t)
@@ -146,7 +146,7 @@ The 20 worst verified entries across the accepted runs are quoted below (with `e
 - **Run:** `TFQ-0038/20261021T161800Z_ladder` (`a0-2`)
 - **Node statement:** *"weyl_heisenberg_finite_trace_obstruction checks on 2x2 and 3x3 rational matrices that Tr(AB - BA) is 0 while Tr(I_2) is 2 and Tr(I_3) is 3, so AB - BA cannot equal the identity..."*
 - **Entry (`generator` `weyl_heisenberg_finite_trace_obstruction`):** `(Matrix, Matrix) -> Trace [arity=2, carrier=Q]`
-- **Cited declaration (`lean4/FiniteQM.lean::FiniteQM.weyl_heisenberg_finite_trace_obstruction`, line 403):**
+- **Cited declaration (`fm/lean/FiniteQM.lean::FiniteQM.weyl_heisenberg_finite_trace_obstruction`, line 403):**
   ```lean
   theorem weyl_heisenberg_finite_trace_obstruction
       (a00 a01 a10 a11 b00 b01 b10 b11 : Rat) : ...

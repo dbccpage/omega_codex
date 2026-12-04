@@ -3,7 +3,7 @@
   "remote_main": "58aa45962e5264e775331ad79a5df28dd221219a",
   "reused_modules_on_main": [
     {
-      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
       "remote_blob": "a612efe5fb9f423d639cfdef57da96ff2e238238",
       "local_head_blob": "a612efe5fb9f423d639cfdef57da96ff2e238238",
       "head_matches": true,
@@ -11,7 +11,7 @@
       "working_matches_head": true
     },
     {
-      "path": "lean4/WitnessedDifference/LggrICancellation.lean",
+      "path": "fm/lean/ProofChecks/WitnessedDifference/LggrICancellation.lean",
       "remote_blob": "d222e335015f748652d1496ec2df502393f381e2",
       "local_head_blob": "d222e335015f748652d1496ec2df502393f381e2",
       "head_matches": true,
@@ -19,7 +19,7 @@
       "working_matches_head": true
     },
     {
-      "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
       "remote_blob": "ba95e0ae48c9b133bee2ec884ef27a5d72e5fae7",
       "local_head_blob": "ba95e0ae48c9b133bee2ec884ef27a5d72e5fae7",
       "head_matches": true,
@@ -27,7 +27,7 @@
       "working_matches_head": true
     },
     {
-      "path": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIEvaluatorResidual.lean",
       "remote_blob": "6b425e0365d5303cba491cb774b2c8ec202727c5",
       "local_head_blob": "6b425e0365d5303cba491cb774b2c8ec202727c5",
       "head_matches": true,
@@ -35,7 +35,7 @@
       "working_matches_head": true
     },
     {
-      "path": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+      "path": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTrace.lean",
       "remote_blob": "8afa176873b5210eb9766fd8bf2dcb130344e560",
       "local_head_blob": "8afa176873b5210eb9766fd8bf2dcb130344e560",
       "head_matches": true,
@@ -43,7 +43,7 @@
       "working_matches_head": true
     },
     {
-      "path": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIFullResidual.lean",
       "remote_blob": "69390b0c8d79b15f69efd19c0ea4d4421af01432",
       "local_head_blob": "69390b0c8d79b15f69efd19c0ea4d4421af01432",
       "head_matches": true,
@@ -51,7 +51,7 @@
       "working_matches_head": true
     },
     {
-      "path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+      "path": "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean",
       "remote_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2",
       "local_head_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2",
       "head_matches": true,
@@ -59,7 +59,7 @@
       "working_matches_head": true
     },
     {
-      "path": "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+      "path": "fm/lean/WitnessedDifference/LggrILocalDashboard.lean",
       "remote_blob": "2bf3d5979f84e97f821ef7eaef71a170fca32dee",
       "local_head_blob": "2bf3d5979f84e97f821ef7eaef71a170fca32dee",
       "head_matches": true,
@@ -67,7 +67,7 @@
       "working_matches_head": true
     },
     {
-      "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
       "remote_blob": "5b2c74b834c12bae5bc0deef4583c1423c5f8241",
       "local_head_blob": "5b2c74b834c12bae5bc0deef4583c1423c5f8241",
       "head_matches": true,
@@ -98,85 +98,85 @@
     "matching_active_producer_paths": [],
     "proof_blobs": [
       {
-        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "sha": "a612efe5fb9f423d639cfdef57da96ff2e238238"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrICancellation.lean",
+        "path": "fm/lean/ProofChecks/WitnessedDifference/LggrICancellation.lean",
         "sha": "d222e335015f748652d1496ec2df502393f381e2"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+        "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
         "sha": "ba95e0ae48c9b133bee2ec884ef27a5d72e5fae7"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIEvaluatorResidual.lean",
         "sha": "6b425e0365d5303cba491cb774b2c8ec202727c5"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+        "path": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTrace.lean",
         "sha": "8afa176873b5210eb9766fd8bf2dcb130344e560"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIFullResidual.lean",
         "sha": "69390b0c8d79b15f69efd19c0ea4d4421af01432"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+        "path": "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean",
         "sha": "8f62a596a877e7e85b9ee10b07fe309913f303e2"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+        "path": "fm/lean/WitnessedDifference/LggrILocalDashboard.lean",
         "sha": "2bf3d5979f84e97f821ef7eaef71a170fca32dee"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
         "sha": "5b2c74b834c12bae5bc0deef4583c1423c5f8241"
       }
     ],
     "proof_matches": [
       {
-        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "path": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
         "remote_blob": "a612efe5fb9f423d639cfdef57da96ff2e238238",
         "local_blob": "a612efe5fb9f423d639cfdef57da96ff2e238238"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrICancellation.lean",
+        "path": "fm/lean/ProofChecks/WitnessedDifference/LggrICancellation.lean",
         "remote_blob": "d222e335015f748652d1496ec2df502393f381e2",
         "local_blob": "d222e335015f748652d1496ec2df502393f381e2"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+        "path": "fm/lean/WitnessedDifference/LggrICountGap.lean",
         "remote_blob": "ba95e0ae48c9b133bee2ec884ef27a5d72e5fae7",
         "local_blob": "ba95e0ae48c9b133bee2ec884ef27a5d72e5fae7"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIEvaluatorResidual.lean",
         "remote_blob": "6b425e0365d5303cba491cb774b2c8ec202727c5",
         "local_blob": "6b425e0365d5303cba491cb774b2c8ec202727c5"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+        "path": "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTrace.lean",
         "remote_blob": "8afa176873b5210eb9766fd8bf2dcb130344e560",
         "local_blob": "8afa176873b5210eb9766fd8bf2dcb130344e560"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIFullResidual.lean",
         "remote_blob": "69390b0c8d79b15f69efd19c0ea4d4421af01432",
         "local_blob": "69390b0c8d79b15f69efd19c0ea4d4421af01432"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+        "path": "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean",
         "remote_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2",
         "local_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+        "path": "fm/lean/WitnessedDifference/LggrILocalDashboard.lean",
         "remote_blob": "2bf3d5979f84e97f821ef7eaef71a170fca32dee",
         "local_blob": "2bf3d5979f84e97f821ef7eaef71a170fca32dee"
       },
       {
-        "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "path": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
         "remote_blob": "5b2c74b834c12bae5bc0deef4583c1423c5f8241",
         "local_blob": "5b2c74b834c12bae5bc0deef4583c1423c5f8241"
       }

@@ -49,7 +49,7 @@ See also: `DS-QM072-QUBIT-SUPERPOSITION-OBSTRUCTED`, `DS-QM060-SUPERPOSITION-QUO
 
 ## Sources
 
-- Repository: `lean4/Entanglement.lean`
+- Repository: `fm/lean/Math/QuantumInfo/Entanglement.lean`
 - Repository: `lean4/FrontierNoCloning.lean`
 - Repository: `dag/derivations/evidence/lean_receipts/frontier_targets_lean_replay.json`
 

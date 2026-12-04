@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `9a374f9c-07cb-5fc1-85e1-d86febe51570`  
 > **Parent Derivation(s)**: TFQ-0630  
-> **Lean 4 Correspondence**: `WitnessedDifference.PrimitiveContextFloor` (`lean4/WitnessedDifference/PrimitiveContextFloor.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.PrimitiveContextFloor` (`fm/lean/WitnessedDifference/PrimitiveContextFloor.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/context_floor.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.PrimitiveContextFloor`
-- **Source File**: `lean4/WitnessedDifference/PrimitiveContextFloor.lean`
+- **Source File**: `fm/lean/WitnessedDifference/PrimitiveContextFloor.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.PrimitiveContextFloor.mask_plugs_to_tuple`

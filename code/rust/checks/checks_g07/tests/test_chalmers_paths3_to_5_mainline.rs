@@ -1,9 +1,9 @@
 //! Exact zero-float mainline integration replay for Chalmers Unification Paths 3–5:
-//! - Path 3 (`DER-16576`): `lean4/WitnessedDifference/CechToHolonomyBridge.lean` +
+//! - Path 3 (`DER-16576`): `fm/lean/WitnessedDifference/CechToHolonomyBridge.lean` +
 //!   `omega_codex_kernels::spine::information::cech_to_holonomy_bridge`.
-//! - Path 4 (`DER-16577`): `lean4/WitnessedDifference/DyadicEncounterHandover.lean` +
+//! - Path 4 (`DER-16577`): `fm/lean/WitnessedDifference/DyadicEncounterHandover.lean` +
 //!   `omega_codex_kernels::spine::information::dyadic_encounter_handover`.
-//! - Path 5 (`DER-16578`): `lean4/WitnessedDifference/ReggeRenormalizationGate.lean` +
+//! - Path 5 (`DER-16578`): `fm/lean/WitnessedDifference/ReggeRenormalizationGate.lean` +
 //!   `omega_codex_kernels::spine::information::regge_renormalization_gate` +
 //!   `omega_general_relativity::exact_regge::refinement::freudenthal_refine_16`.
 //!
@@ -167,7 +167,7 @@ fn signed_volume_4_exact(simplex: &[[BigRational; 4]; 5]) -> BigRational {
 #[test]
 fn path3_to_5_lean_hygiene_and_declarations_hold() {
     verify_core_only_lean_file(
-        "lean4/WitnessedDifference/ChalmersCoreBridge.lean",
+        "fm/lean/WitnessedDifference/ChalmersCoreBridge.lean",
         &[
             "s3_group_and_conjugacy_laws",
             "core_mRefl_108_transition_count",
@@ -180,7 +180,7 @@ fn path3_to_5_lean_hygiene_and_declarations_hold() {
         ],
     );
     verify_core_only_lean_file(
-        "lean4/WitnessedDifference/CechToHolonomyBridge.lean",
+        "fm/lean/WitnessedDifference/CechToHolonomyBridge.lean",
         &[
             "c5_equal_reports",
             "c5_parity_class_nonzero",
@@ -194,7 +194,7 @@ fn path3_to_5_lean_hygiene_and_declarations_hold() {
         ],
     );
     verify_core_only_lean_file(
-        "lean4/WitnessedDifference/DyadicEncounterHandover.lean",
+        "fm/lean/WitnessedDifference/DyadicEncounterHandover.lean",
         &[
             "dyadic_public_insufficiency",
             "dyadic_sealed_descends_and_needs_two_bits",
@@ -207,7 +207,7 @@ fn path3_to_5_lean_hygiene_and_declarations_hold() {
         ],
     );
     verify_core_only_lean_file(
-        "lean4/WitnessedDifference/ReggeRenormalizationGate.lean",
+        "fm/lean/WitnessedDifference/ReggeRenormalizationGate.lean",
         &[
             "m6_renorm_uv_regulator",
             "hostile_drop_shape_regularity_refinement_dichotomy",

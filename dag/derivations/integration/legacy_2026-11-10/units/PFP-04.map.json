@@ -99,7 +99,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Difference.lean:PrimitiveDifference (field apart : left ≠ right)"
+    "ref": "fm/lean/WitnessedDifference/Difference.lean:PrimitiveDifference (field apart : left ≠ right)"
    },
    "verdict": "DUPLICATE",
    "reason": "Same structure as Omega PrimitiveDifference; the theorem is immediate from the field."
@@ -115,7 +115,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Difference.lean:triangle_d1_d0"
+    "ref": "fm/lean/WitnessedDifference/Difference.lean:triangle_d1_d0"
    },
    "verdict": "SKIP",
    "reason": "Tautology (instantiation of its hypothesis); Omega proves d1∘d0=0 for concrete complexes instead."
@@ -149,7 +149,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant; lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained"
+    "ref": "fm/lean/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant; fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained"
    },
    "verdict": "REFERENCE",
    "reason": "Phi1=|circulation| on the unit triangle and gauge invariance are Omega results (see PFP-00/unit-triangle-phi1-equals-abs-circ); the governor is pedagogy."
@@ -213,7 +213,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:weak_duality"
+    "ref": "fm/lean/EmpiricalRepair.lean:weak_duality"
    },
    "verdict": "REFERENCE",
    "reason": "Arithmetic correct; an instance of Omega's general LP weak duality."
@@ -262,7 +262,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
    },
    "verdict": "DUPLICATE",
    "reason": "Instance of equal-report/opposite-decision no-decoder (TFQ-0626) with report = adjacent transition."
@@ -278,7 +278,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority (TFQ-0589)"
+    "ref": "fm/lean/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority (TFQ-0589)"
    },
    "verdict": "REFERENCE",
    "reason": "Self-described trivial; Omega already separates acceptance from authority."
@@ -310,7 +310,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/PrimitiveContextFloor.lean:one_instance_separates_iff_touches (DER-46)"
+    "ref": "fm/lean/WitnessedDifference/PrimitiveContextFloor.lean:one_instance_separates_iff_touches (DER-46)"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Non-uniqueness of a separating extension is a useful ledger remark under DER-46; no comparison class/cost stated, so no minimum claim."
@@ -326,7 +326,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant; RefinementFactorization.lean:separated_fiber_refutes_factorization; ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
+    "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant; RefinementFactorization.lean:separated_fiber_refutes_factorization; ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
    },
    "verdict": "DUPLICATE",
    "reason": "Same as claim L57-textbook-04/presentation-relativity and L57-research-24/x300-dpi-distinctions counterparts."
@@ -342,7 +342,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:faithful_completion_iff_joint_fiber_constancy, joint_report_kernel_iff"
+    "ref": "fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean:faithful_completion_iff_joint_fiber_constancy, joint_report_kernel_iff"
    },
    "verdict": "DUPLICATE",
    "reason": "Joint-report fiber constancy is DER-59 content."
@@ -358,7 +358,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:KernelLe (kernel order; no image-injectivity composition theorem)"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean:KernelLe (kernel order; no image-injectivity composition theorem)"
    },
    "verdict": "REFERENCE",
    "reason": "Possibly new to Omega, but the Lean source is PFP-43's; decide there, not from these cards."
@@ -407,7 +407,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:missing_terminalizer_countermodel"
+    "ref": "fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean:missing_terminalizer_countermodel"
    },
    "verdict": "REFERENCE",
    "reason": "Table-order facts about a specific runtime; no Omega obligation; Lean binding unverifiable at this commit."
@@ -423,7 +423,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:soundness_does_not_give_coverage, scan_sound (DER-41)"
+    "ref": "fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean:soundness_does_not_give_coverage, scan_sound (DER-41)"
    },
    "verdict": "REFERENCE",
    "reason": "Conjunction-of-sound-clauses is trivial logic; decidable-not-sound is already DER-41's soundness/coverage split."

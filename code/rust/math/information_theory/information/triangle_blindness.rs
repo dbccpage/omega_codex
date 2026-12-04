@@ -1,7 +1,7 @@
 //! DER-98. Triangle blindness of integer tables and cone deciding sets.
 //!
 //! Lean module mirrored: `WitnessedDifference.TriangleBlindness`
-//! (`lean4/WitnessedDifference/TriangleBlindness.lean`): `twoWay`, `around`, `Blind`,
+//! (`fm/lean/Math/WitnessedDifference/TriangleBlindness.lean`): `twoWay`, `around`, `Blind`,
 //! `Nothing`, `nothing_iff_gradient`, `blind_three_iff`, `blind_three_not_nothing`,
 //! `arc_not_blind`, `one_way_not_blind`, `blind_four`, `blind_four_not_nothing`,
 //! `blind_four_conclusion_not_blind`, `blind_five`, `blind_loops_not_nothing`,

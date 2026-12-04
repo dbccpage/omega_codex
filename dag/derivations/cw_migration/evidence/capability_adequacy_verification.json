@@ -1,12 +1,12 @@
 {
   "verified": true,
-  "source": "lean4/CognitiveWarfare/CapabilityAdequacy.lean",
+  "source": "fm/lean/CognitiveWarfare/CapabilityAdequacy.lean",
   "source_sha256": "d6a72e441714151f1555133235c53038e8a15a77778ad67f1b44fc155b84efee",
   "direct_imports": {
-    "lean4/Reasoning/SummarySufficiency.lean": "1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e"
+    "fm/lean/SummarySufficiency.lean": "1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e"
   },
   "import_closure": {
-    "lean4/Reasoning/SummarySufficiency.lean": "1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e"
+    "fm/lean/SummarySufficiency.lean": "1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

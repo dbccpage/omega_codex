@@ -11,7 +11,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/WitnessedDifference/ObserverVisibility.lean"],
+    sources: &["fm/lean/Math/WitnessedDifference/ObserverVisibility.lean"],
     mutant_file: "ObserverVisibilityMutant.lean",
     lake_build: None,
     timeout: Timeout::None,

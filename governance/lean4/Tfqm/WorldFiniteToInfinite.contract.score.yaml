@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/WorldFiniteToInfinite.lean",
+  "artifact": "fm/lean/Tfqm/WorldFiniteToInfinite.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/WorldFiniteToInfinite.lean",
+      "path": "fm/lean/Tfqm/WorldFiniteToInfinite.lean",
       "sha256": "1b708ad5854b443e3c1104b146ea36454dfe2a89dbe0041abeedbc997683ba75",
       "language": "Lean 4"
     },
@@ -64,7 +64,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/WorldFiniteToInfinite.lean at sha256 1b708ad5854b443e3c1104b146ea36454dfe2a89dbe0041abeedbc997683ba75.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/WorldFiniteToInfinite.lean at sha256 1b708ad5854b443e3c1104b146ea36454dfe2a89dbe0041abeedbc997683ba75.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -73,7 +73,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/WorldFiniteToInfinite.lean",
+        "path": "fm/lean/Tfqm/WorldFiniteToInfinite.lean",
         "sha256": "1b708ad5854b443e3c1104b146ea36454dfe2a89dbe0041abeedbc997683ba75"
       }
     ]
@@ -328,10 +328,94 @@
       "original_paths": [
         "lean4/Tfqm/WorldFiniteToInfinite.lean"
       ]
+    },
+    {
+      "bytes": 2287,
+      "original_paths": [
+        "fm/lean/Tfqm/WorldFiniteToInfinite.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WorldFiniteToInfinite.lean\",\n    \"sha256\": \"1b708ad5854b443e3c1104b146ea36454dfe2a89dbe0041abeedbc997683ba75\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:WorldFiniteToInfinite\",\n  \"symbols\": [\n    \"Q11AuthorityEffect\",\n    \"Atom16\",\n    \"atomIndex\",\n    \"Window\",\n    \"windowRank\",\n    \"windowCapacity\",\n    \"WindowLE\",\n    \"prefixContains\",\n    \"indicator\",\n    \"countAtoms\",\n    \"prefix_cardinality\",\n    \"prefix_conservative\",\n    \"final_prefix_covers\",\n    \"PrefixPresentation\",\n    \"geometricPrefix\",\n    \"observerPrice\",\n    \"observerError\",\n    \"price_plus_error\",\n    \"ProperSuccessor\",\n    \"geometric_error_halves\",\n    \"geometric_capacity_doubles\",\n    \"Precision\",\n    \"tolerance\",\n    \"modulus\",\n    \"absDiff\",\n    \"finite_error_modulus\",\n    \"finite_cauchy_modulus\",\n    \"half_modulus_is_nontrivial\",\n    \"Polarity\",\n    \"Point32\",\n    \"balancedMid\",\n    \"sparseMid\",\n    \"fullCarrier\",\n    \"countPolarity\",\n    \"pointCount\",\n    \"signalCount\",\n    \"balanced_mid_cardinality\",\n    \"sparse_mid_cardinality\",\n    \"balanced_mid_signal_count\",\n    \"sparse_mid_signal_count\",\n    \"full_carrier_cardinality\",\n    \"full_carrier_signal_count\",\n    \"balanced_mid_embeds_full\",\n    \"sparse_mid_embeds_full\",\n    \"balanced_sparse_observer_dependence\",\n    \"FiniteExhaustionDependenceWitness\",\n    \"finiteExhaustionDependenceWitness\",\n    \"FiniteToInfiniteSlice\",\n    \"finiteToInfiniteSlice\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/WorldFiniteToInfinite.lean at sha256 1b708ad5854b443e3c1104b146ea36454dfe2a89dbe0041abeedbc997683ba75.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WorldFiniteToInfinite.lean\",\n      \"sha256\": \"1b708ad5854b443e3c1104b146ea36454dfe2a89dbe0041abeedbc997683ba75\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WorldFiniteToInfinite.lean",
+          "sha256": "1b708ad5854b443e3c1104b146ea36454dfe2a89dbe0041abeedbc997683ba75",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:WorldFiniteToInfinite",
+        "symbols": [
+          "Q11AuthorityEffect",
+          "Atom16",
+          "atomIndex",
+          "Window",
+          "windowRank",
+          "windowCapacity",
+          "WindowLE",
+          "prefixContains",
+          "indicator",
+          "countAtoms",
+          "prefix_cardinality",
+          "prefix_conservative",
+          "final_prefix_covers",
+          "PrefixPresentation",
+          "geometricPrefix",
+          "observerPrice",
+          "observerError",
+          "price_plus_error",
+          "ProperSuccessor",
+          "geometric_error_halves",
+          "geometric_capacity_doubles",
+          "Precision",
+          "tolerance",
+          "modulus",
+          "absDiff",
+          "finite_error_modulus",
+          "finite_cauchy_modulus",
+          "half_modulus_is_nontrivial",
+          "Polarity",
+          "Point32",
+          "balancedMid",
+          "sparseMid",
+          "fullCarrier",
+          "countPolarity",
+          "pointCount",
+          "signalCount",
+          "balanced_mid_cardinality",
+          "sparse_mid_cardinality",
+          "balanced_mid_signal_count",
+          "sparse_mid_signal_count",
+          "full_carrier_cardinality",
+          "full_carrier_signal_count",
+          "balanced_mid_embeds_full",
+          "sparse_mid_embeds_full",
+          "balanced_sparse_observer_dependence",
+          "FiniteExhaustionDependenceWitness",
+          "finiteExhaustionDependenceWitness",
+          "FiniteToInfiniteSlice",
+          "finiteToInfiniteSlice",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/WorldFiniteToInfinite.lean at sha256 1b708ad5854b443e3c1104b146ea36454dfe2a89dbe0041abeedbc997683ba75.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WorldFiniteToInfinite.lean",
+            "sha256": "1b708ad5854b443e3c1104b146ea36454dfe2a89dbe0041abeedbc997683ba75"
+          }
+        ]
+      },
+      "sha256": "2745f1a4d7fa5cb58604b99bf8f9a91594aace60282d54a1edcc4d14f27431d4"
     }
   ],
-  "current_contract": "b1c74079830dfdf2affa717412d3814178f8971151d61e60b5342a0331c78c26",
-  "current_scoring": "a5af85a34844e519a8423cb2a5afa46d6bc49ad5f83f7638caebee5892c879d0",
+  "current_contract": "2745f1a4d7fa5cb58604b99bf8f9a91594aace60282d54a1edcc4d14f27431d4",
+  "current_scoring": "a611511c3d13ee4e747d843e5ea3ef3a88ebad040085cf3d8a1b1ead1c059053",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -547,6 +631,57 @@
       "original_paths": [
         "lean4/Tfqm/WorldFiniteToInfinite.lean"
       ]
+    },
+    {
+      "bytes": 1163,
+      "original_paths": [
+        "fm/lean/Tfqm/WorldFiniteToInfinite.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WorldFiniteToInfinite.lean\",\n    \"sha256\": \"1b708ad5854b443e3c1104b146ea36454dfe2a89dbe0041abeedbc997683ba75\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 382,\n    \"size_bytes\": 12296,\n    \"theorem_count\": 18,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 50\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WorldFiniteToInfinite.lean\",\n      \"sha256\": \"1b708ad5854b443e3c1104b146ea36454dfe2a89dbe0041abeedbc997683ba75\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WorldFiniteToInfinite.lean",
+          "sha256": "1b708ad5854b443e3c1104b146ea36454dfe2a89dbe0041abeedbc997683ba75",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 382,
+          "size_bytes": 12296,
+          "theorem_count": 18,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 50
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WorldFiniteToInfinite.lean",
+            "sha256": "1b708ad5854b443e3c1104b146ea36454dfe2a89dbe0041abeedbc997683ba75"
+          }
+        ]
+      },
+      "sha256": "a611511c3d13ee4e747d843e5ea3ef3a88ebad040085cf3d8a1b1ead1c059053"
     }
   ]
 }

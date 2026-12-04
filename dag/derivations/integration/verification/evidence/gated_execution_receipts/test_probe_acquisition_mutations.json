@@ -28,8 +28,8 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_probe_acquisition_verification.json": "cbc29b916a1f1be6bba98e8017d4b1685cd94bb0124b632423a5f1d9e40577a3",
-    "lean4/WitnessedDifference/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
-    "lean4/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7",
+    "fm/lean/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
+    "fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7",
     "tests/test_probe_acquisition_mutations.py": "edb1b15bfb6100917c0abeb0eb187feed7bf7048858f8fac75a038de997ebb48"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

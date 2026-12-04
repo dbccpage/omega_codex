@@ -3,7 +3,7 @@
     {
       "content_sha256": "670e4493baa6345a265ec54a489e096b6839d070a773c7c16e8d120811fbc271",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/TwoCategory.lean",
+      "path": "fm/lean/Math/CategoryTheory/TwoCategory.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16455. Recovered claim (medium value): In a strict 2-category, whiskering exchange (f ◁ β) ≫ (α ▷ g') = (α ▷ g) ≫ (f' ◁ β) follows from the interchange law (Strict2Category.whisker_exchange). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/TwoCategory.lean (sha256 670e4493baa6), theorem Strict2Category.whisker_exchange. A check exists (higher_category_theory/TwoCategory.lean:Strict2Category.whisker_exchange) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "4582703a010ab61c216d65f96b7951e26d9fd853cbb857ce4bce6ea3b809fd08",
+  "statement": "Discharged by DER-16455. Recovered claim (medium value): In a strict 2-category, whiskering exchange (f ◁ β) ≫ (α ▷ g') = (α ▷ g) ≫ (f' ◁ β) follows from the interchange law (Strict2Category.whisker_exchange). Read in fm/lean/Math/CategoryTheory/TwoCategory.lean (sha256 670e4493baa6), theorem Strict2Category.whisker_exchange. A check exists (higher_category_theory/TwoCategory.lean:Strict2Category.whisker_exchange) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4c39880df61c2691129a89831e17dd4353d902af217fd0d2ba36e50e9b4d4da7",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

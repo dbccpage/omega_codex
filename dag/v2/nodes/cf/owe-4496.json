@@ -3,7 +3,7 @@
     {
       "content_sha256": "1da9a426a8285ad612f032f69a4ea567608575da76f661d98875cb915069c18c",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/HigherNaturalTransformation.lean",
+      "path": "fm/lean/Math/CategoryTheory/HigherNaturalTransformation.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24496. Recovered claim (low value): Identity modification satisfies the modification axiom (Modification.id) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/HigherNaturalTransformation.lean (sha256 1da9a426a828), lines 110-121. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "934b77c4e072e0092c05d47a1691643cf491ffc2559e37452db0057da638026d",
+  "statement": "Discharged by DER-24496. Recovered claim (low value): Identity modification satisfies the modification axiom (Modification.id) Read in fm/lean/Math/CategoryTheory/HigherNaturalTransformation.lean (sha256 1da9a426a828), lines 110-121. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ecd9ce17973a9d5bb4a5e88e520de1a4e5e7dded085d65604a7e92266d7c6c80",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/JointErrorLineage.lean",
+      "file": "fm/lean/Reasoning/JointErrorLineage.lean",
       "kind": "lean_decl",
       "module": "Reasoning.JointErrorLineage",
       "receipt_path": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_joint_error_lineage_verification.json",

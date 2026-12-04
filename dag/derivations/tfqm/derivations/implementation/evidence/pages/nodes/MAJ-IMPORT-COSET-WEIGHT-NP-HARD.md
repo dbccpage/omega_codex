@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/MajoranaCosetWeightImport.lean`
+### Lean: `fm/lean/ProofChecks/MajoranaCosetWeightImport.lean`
 
-- file: [lean4/MajoranaCosetWeightImport.lean](../../../../../../lean4/MajoranaCosetWeightImport.lean)
+- file: [fm/lean/ProofChecks/MajoranaCosetWeightImport.lean](../../../../../../lean4/MajoranaCosetWeightImport.lean)
 - sha256 (`bytes`): `4e3261fbe2ccdee609984f50074beb6d596465041a272c528ae4c7d3640918b8`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_maj-import-coset-weight-np-hard_lean_replay.json (MajoranaCosetWeightImport), record TFQ-1157
 - replay: `verified`

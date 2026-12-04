@@ -2,7 +2,7 @@
 
 ## Source and Scope
 
-- Lean module: `lean4/WitnessedDifference/TallyLadderFourRun.lean` (`WitnessedDifference.TallyLadderFourRun`, receipt `dag/derivations/03_finite_obstruction/tally_ladder/evidence/four_run_lean.json`).
+- Lean module: `fm/lean/Math/WitnessedDifference/TallyLadderFourRun.lean` (`WitnessedDifference.TallyLadderFourRun`, receipt `dag/derivations/03_finite_obstruction/tally_ladder/evidence/four_run_lean.json`).
 - Rust kernel and check: `code/rust/src/spine/information/tally_ladder_four_run.rs`, `code/rust/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs`.
 
 ## Results Checked on Terms

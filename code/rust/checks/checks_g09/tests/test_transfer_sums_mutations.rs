@@ -44,7 +44,7 @@ const TABLE: &[Mutation] = &[
 ];
 
 fn harness() -> Harness {
-    Harness { timeout: true, ..Harness::new("lean4/PhaseKernels/TransferSums.lean", "TransferSumsMutant.lean") }
+    Harness { timeout: true, ..Harness::new("fm/lean/Math/PhaseKernels/TransferSums.lean", "TransferSumsMutant.lean") }
 }
 
 #[test]

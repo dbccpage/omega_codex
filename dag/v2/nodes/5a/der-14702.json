@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/ScalarWalkStepCohomology.lean",
+      "file": "fm/lean/Math/WitnessedDifference/ScalarWalkStepCohomology.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ScalarWalkStepCohomology",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_scalar_walk_step_cohomology_verification.json",
@@ -113,8 +113,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/ScalarWalkStepCohomology.lean (formal step-graph cycle-rank obstruction and two-component Gaussian-rational walk construction; imports WitnessedDifference.ScalarWalkNoMixing and WitnessedDifference.GraphTallyCohomology; dependencies within propext and Quot.sound): combines ScalarWalkNoMixing.no_mixing (scalar_unitary_walk_single_branch) with Stage 5 spanning-forest cohomology on detShiftGraph p hp T d : Graph ((T + 1) * p) (T * p) to establish compCount = p isolated chains (detShiftGraph_compCount), k = 0 chords, and vanishing H1Class for every link tally of any 1-component norm-preserving walk on Z/p for p >= 5 (detShiftGraph_all_h1_zero, detShiftGraph_every_tally_exact); and constructs spinorWalk over TwoCompState := Int -> G x G with Pythagorean rational coin [[3/5, 4/5], [-4/5, 3/5]] satisfying pythCoin_preserves_norm, spinorWalk_periodic, two-sided unitarity (spinorWalk_left_unitary, spinorWalk_right_unitary), nontrivial mixing onto two sites on Z/p for p >= 5 (spinorWalk_nontrivial_mixing, spinorWalk_two_step_recombines), and nonzero Stage 5 H1Class on spinorDiamondGraph (spinorDiamond_compCount, spinorDiamond_nonzero_h1), retiring declared_scalar_walk_terms on OWE-10601 as NEEDED DER-14702. Integer-only Rust replay evaluates step-graph H^1 ranks across p in {5, 7, 11} and T = 1..=4 (b1 = 0 scalar vs b1 > 0 spinor), Hadamard weight 2^T, and Pythagorean scale 25^T.",
-  "statement_sha256": "2f43fd259b6c138b165925799e5842cb5c69d64480723c4783f333c7b8b0516b",
+  "statement": "In fm/lean/Math/WitnessedDifference/ScalarWalkStepCohomology.lean (formal step-graph cycle-rank obstruction and two-component Gaussian-rational walk construction; imports WitnessedDifference.ScalarWalkNoMixing and WitnessedDifference.GraphTallyCohomology; dependencies within propext and Quot.sound): combines ScalarWalkNoMixing.no_mixing (scalar_unitary_walk_single_branch) with Stage 5 spanning-forest cohomology on detShiftGraph p hp T d : Graph ((T + 1) * p) (T * p) to establish compCount = p isolated chains (detShiftGraph_compCount), k = 0 chords, and vanishing H1Class for every link tally of any 1-component norm-preserving walk on Z/p for p >= 5 (detShiftGraph_all_h1_zero, detShiftGraph_every_tally_exact); and constructs spinorWalk over TwoCompState := Int -> G x G with Pythagorean rational coin [[3/5, 4/5], [-4/5, 3/5]] satisfying pythCoin_preserves_norm, spinorWalk_periodic, two-sided unitarity (spinorWalk_left_unitary, spinorWalk_right_unitary), nontrivial mixing onto two sites on Z/p for p >= 5 (spinorWalk_nontrivial_mixing, spinorWalk_two_step_recombines), and nonzero Stage 5 H1Class on spinorDiamondGraph (spinorDiamond_compCount, spinorDiamond_nonzero_h1), retiring declared_scalar_walk_terms on OWE-10601 as NEEDED DER-14702. Integer-only Rust replay evaluates step-graph H^1 ranks across p in {5, 7, 11} and T = 1..=4 (b1 = 0 scalar vs b1 > 0 spinor), Hadamard weight 2^T, and Pythagorean scale 25^T.",
+  "statement_sha256": "b030f0bf9e5877ecb28de8c378d7d36d1934adabef5c612b4f7968fe15083e36",
   "status_detail": "DERIVED_CONDITIONALLY",
   "subjects": [
     {

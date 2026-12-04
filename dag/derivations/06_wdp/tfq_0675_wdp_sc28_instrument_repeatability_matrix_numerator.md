@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `52f8b93e-295b-51aa-8c01-4840a6e4d08a`  
 > **Parent Derivation(s)**: TFQ-0674  
-> **Lean 4 Correspondence**: `WitnessedDifference.InstrumentRepeatability` (`lean4/WitnessedDifference/InstrumentRepeatability.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.InstrumentRepeatability` (`fm/lean/Math/WitnessedDifference/InstrumentRepeatability.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/instrument_repeatability.py`  
 
 ---
@@ -60,7 +60,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.InstrumentRepeatability`
-- **Source File**: `lean4/WitnessedDifference/InstrumentRepeatability.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/InstrumentRepeatability.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.InstrumentRepeatability.normNumerator_eq_zero_iff`

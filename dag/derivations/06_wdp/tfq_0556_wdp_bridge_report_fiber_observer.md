@@ -32,7 +32,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `CONDITIONAL`  
 > **UUID**: `5bab811b-025d-5577-bf50-db44169260a1`  
 > **Parent Derivation(s)**: TFQ-0554  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch4` (`lean4/WitnessedDifference/WdpBatch4.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch4` (`fm/lean/WitnessedDifference/WdpBatch4.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/observer_completion.py` (`is_fiber_constant`)  
 
 ---
@@ -63,8 +63,8 @@ Characterize fiber constancy criterion for report decoders and establish mutual 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch4`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch4.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch4Rep.lean`
+- **Source File**: `fm/lean/WitnessedDifference/WdpBatch4.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch4Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch4.report_quotient_decoder_iff`

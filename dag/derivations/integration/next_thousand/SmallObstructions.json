@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/SmallObstructions.lean",
+  "source": "fm/lean/Math/Reasoning/SmallObstructions.lean",
   "source_sha256": "9008c152178190c1069f345e7c7acb9ad19506214eff506db285642ea4ee8ae6",
   "direct_imports": {},
   "import_closure": {},

@@ -72,14 +72,14 @@ Corrections:
    and `occurrence_not_decodable`. Those names belong to a Library file (`PreWitnessLadder`)
    that is not in this repository. The registered statements are `W_is_truncation`,
    `no_readout_uniform_criterion` and `occurrence_not_decodable_from_W_Q` in
-   `lean4/OccurrenceLadder.lean` (DER-86). ASS-05 is a ledger entry of the source repository
+   `fm/lean/Studies/OccurrenceLadder.lean` (DER-86). ASS-05 is a ledger entry of the source repository
    19L57G1 and is not carried here.
 6. `WIR_PRIMITIVE_PROMPT.md`, E7, places the Genesis `Breaking.lean` results "in
    LocalGlobalObstruction". That module carries only the selector statement in a specialised
    form (`natural_section_exists_iff_fixed_pair`). The sentence "a fixed-point-free
    involution on three points does not exist" was in no module of this repository when the
    prompt was written. It is `no_free_three_involution` in
-   `lean4/WitnessedDifference/ExchangeSignCharacter.lean` (DER-330) since PR #52. The
+   `fm/lean/Math/WitnessedDifference/ExchangeSignCharacter.lean` (DER-330) since PR #52. The
    two-cycle, no-inhabitance and no-single-orbit statements are in the atlas copy of
    Genesis only (`atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Breaking.lean`).
    The answer uses E7 once, for a bound, and no Lean statement of the check file depends on it.

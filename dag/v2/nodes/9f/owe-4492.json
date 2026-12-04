@@ -3,7 +3,7 @@
     {
       "content_sha256": "4a411cc41b32f12f333e451895bfc8aea861d3cf5dda9b8e1563235b8f9c37d9",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/DerivedCategory.lean",
+      "path": "fm/lean/Math/CategoryTheory/DerivedCategory.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24492. Recovered claim (low value): Chain maps compose (compChainMap) and identity is a chain map (idChainMap) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/DerivedCategory.lean (sha256 4a411cc41b32), lines 33-50. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "b11f69e6529c9b3de056ad38ddeefef782fcfc751bec4b9c8965bee7e02983a4",
+  "statement": "Discharged by DER-24492. Recovered claim (low value): Chain maps compose (compChainMap) and identity is a chain map (idChainMap) Read in fm/lean/Math/CategoryTheory/DerivedCategory.lean (sha256 4a411cc41b32), lines 33-50. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f3186620c3e06764b4c28c47c2dcf8ea01f51a6736cc69b6505d10a2fd94ffac",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -1,8 +1,8 @@
 //! Statement mutations across the three Stage 1 Lean modules (`DER-14100`, `DER-14101`,
 //! `DER-14102`) that must fail to compile:
-//! - `lean4/WitnessedDifference/LeftTailMinimality.lean`
-//! - `lean4/WitnessedDifference/FormerTwonessBoundary.lean`
-//! - `lean4/WitnessedDifference/ChoicePrinciplePrices.lean`
+//! - `fm/lean/WitnessedDifference/LeftTailMinimality.lean`
+//! - `fm/lean/Math/WitnessedDifference/FormerTwonessBoundary.lean`
+//! - `fm/lean/Math/WitnessedDifference/ChoicePrinciplePrices.lean`
 //!
 //! Each mutation drops a required term/hypothesis or alters a theorem conclusion so that the
 //! mutated statement becomes false. All three unmutated modules are compiled first as controls,
@@ -13,17 +13,17 @@
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
 
 const MINIMALITY_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/LeftTailMinimality.lean",
+    "fm/lean/WitnessedDifference/LeftTailMinimality.lean",
     "LeftTailMinimalityMutant.lean",
 );
 
 const FORMERS_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/FormerTwonessBoundary.lean",
+    "fm/lean/Math/WitnessedDifference/FormerTwonessBoundary.lean",
     "FormerTwonessBoundaryMutant.lean",
 );
 
 const CHOICE_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+    "fm/lean/Math/WitnessedDifference/ChoicePrinciplePrices.lean",
     "ChoicePrinciplePricesMutant.lean",
 );
 

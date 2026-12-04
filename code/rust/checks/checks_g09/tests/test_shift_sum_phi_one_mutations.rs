@@ -55,7 +55,7 @@ const TABLE: &[Mutation] = &[
 ];
 
 fn harness() -> Harness {
-    Harness { timeout: true, ..Harness::new("lean4/WitnessedDifference/ShiftSumPhiOne.lean", "ShiftSumPhiOneMutant.lean") }
+    Harness { timeout: true, ..Harness::new("fm/lean/Math/WitnessedDifference/ShiftSumPhiOne.lean", "ShiftSumPhiOneMutant.lean") }
 }
 
 #[test]

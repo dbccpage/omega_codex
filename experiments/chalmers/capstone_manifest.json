@@ -91,7 +91,7 @@
     },
     {
       "id": "ADAPTER-SPINOR-BACKREACTION",
-      "from": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean::Shared1P3SimplicialLoop",
+      "from": "fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean::Shared1P3SimplicialLoop",
       "to": "Regge-plus-matter action & interior hinge variation",
       "gap": "No Regge-plus-matter variation or participant/GHZ reconstruction from the shared lSq variables yet (redesigned Slice 4 S4b / OWE-10711 / OWE-10710).",
       "target_gates": [
@@ -186,7 +186,7 @@
   "promoted_mainline_nodes": [
     {
       "id": "DER-16570",
-      "lean_file": "lean4/Reasoning/EncounterClocks.lean",
+      "lean_file": "fm/lean/Math/Reasoning/EncounterClocks.lean",
       "receipt": "dag/derivations/integration/encounter_and_replay/evidence/EncounterClocks.json",
       "rust_test": null,
       "capstone_gates": [
@@ -196,7 +196,7 @@
     },
     {
       "id": "DER-16571",
-      "lean_file": "lean4/Reasoning/EncounterTestimony.lean",
+      "lean_file": "fm/lean/Math/Reasoning/EncounterTestimony.lean",
       "receipt": "dag/derivations/integration/encounter_and_replay/evidence/EncounterTestimony.json",
       "rust_test": null,
       "capstone_gates": [
@@ -206,7 +206,7 @@
     },
     {
       "id": "DER-16573",
-      "lean_file": "lean4/WitnessedDifference/ValidTimelikeJunction.lean",
+      "lean_file": "fm/lean/WitnessedDifference/ValidTimelikeJunction.lean",
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_valid_timelike_junction_verification.json",
       "rust_test": "code/rust/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs",
       "capstone_gates": [
@@ -216,7 +216,7 @@
     },
     {
       "id": "DER-16574",
-      "lean_file": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+      "lean_file": "fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean",
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json",
       "rust_test": "code/rust/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs",
       "capstone_gates": [
@@ -226,7 +226,7 @@
     },
     {
       "id": "DER-16575",
-      "lean_file": "lean4/WitnessedDifference/ChalmersCoreBridge.lean",
+      "lean_file": "fm/lean/WitnessedDifference/ChalmersCoreBridge.lean",
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_chalmers_core_bridge_verification.json",
       "rust_test": "code/rust/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
       "capstone_gates": [
@@ -237,7 +237,7 @@
     },
     {
       "id": "DER-16576",
-      "lean_file": "lean4/WitnessedDifference/CechToHolonomyBridge.lean",
+      "lean_file": "fm/lean/WitnessedDifference/CechToHolonomyBridge.lean",
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cech_to_holonomy_bridge_verification.json",
       "rust_test": "code/rust/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
       "capstone_gates": [
@@ -247,7 +247,7 @@
     },
     {
       "id": "DER-16577",
-      "lean_file": "lean4/WitnessedDifference/DyadicEncounterHandover.lean",
+      "lean_file": "fm/lean/WitnessedDifference/DyadicEncounterHandover.lean",
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_encounter_handover_verification.json",
       "rust_test": "code/rust/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
       "capstone_gates": [
@@ -258,7 +258,7 @@
     },
     {
       "id": "DER-16578",
-      "lean_file": "lean4/WitnessedDifference/ReggeRenormalizationGate.lean",
+      "lean_file": "fm/lean/WitnessedDifference/ReggeRenormalizationGate.lean",
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_regge_renormalization_gate_verification.json",
       "rust_test": "code/rust/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
       "capstone_gates": [
@@ -267,7 +267,7 @@
     },
     {
       "id": "DER-16579",
-      "lean_file": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+      "lean_file": "fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json",
       "rust_test": "code/rust/checks/checks_g07/tests/test_chalmers_s3_joint_lorentzian_spinor.rs",
       "capstone_gates": [
@@ -280,7 +280,7 @@
     {
       "path": "experiments/chalmers/lean4/review/JointLorentzianCausalSpinor.lean",
       "status": "PRESERVED_PROTOTYPE_PROMOTED_AS_DER_16579",
-      "mainline_owner": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+      "mainline_owner": "fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
       "scope_note": "EUCLIDEAN So4Q dot4 covariance, nonzero-leading-minor domain, proper_image also matched by 4-row classical table."
     },
     {

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/RationalRepairMinima.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/RationalRepairMinima.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/RationalRepairMinima.lean",
+      "path": "fm/lean/Math/WitnessedDifference/RationalRepairMinima.lean",
       "sha256": "1588cd2cf3233d7b38fe2c937e4cf25152c7b0fe3f4bb8cf9a7f8704e88bb3b0"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/RationalRepairMinima.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/RationalRepairMinima.lean",
+        "path": "fm/lean/Math/WitnessedDifference/RationalRepairMinima.lean",
         "sha256": "1588cd2cf3233d7b38fe2c937e4cf25152c7b0fe3f4bb8cf9a7f8704e88bb3b0"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/RationalRepairMinima.lean (549 lines, 29473 bytes): 43 theorems/lemmas, 9 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/RationalRepairMinima.lean (549 lines, 29473 bytes): 43 theorems/lemmas, 9 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -164,10 +164,95 @@
         ]
       },
       "sha256": "7137856c6e9eb3ec94c5989abae7e3415e315adbd9ab5cb55abaee650c0db9d5"
+    },
+    {
+      "bytes": 2565,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/RationalRepairMinima.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/RationalRepairMinima.lean\",\n    \"sha256\": \"1588cd2cf3233d7b38fe2c937e4cf25152c7b0fe3f4bb8cf9a7f8704e88bb3b0\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/RationalRepairMinima.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/RationalRepairMinima.lean\",\n      \"sha256\": \"1588cd2cf3233d7b38fe2c937e4cf25152c7b0fe3f4bb8cf9a7f8704e88bb3b0\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/RationalRepairMinima.lean (549 lines, 29473 bytes): 43 theorems/lemmas, 9 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"qabs_mul_nonneg\",\n    \"sumOver_mul\",\n    \"sumOver_congr\",\n    \"finSum_mul\",\n    \"natAbs_mul_nonneg\",\n    \"weightedL1_scale\",\n    \"scaledResidual\",\n    \"RationalMinimum\",\n    \"scaled_dual_pairing\",\n    \"d0_scale\",\n    \"scaled_lower_bound\",\n    \"scaled_rescale\",\n    \"cost_well_defined\",\n    \"scaled_at_int\",\n    \"annulus_rational_minimum\",\n    \"rational_minimum_unique\",\n    \"annulus_rational_minimum_not_eight\",\n    \"half_primal_attains\",\n    \"half_indicator_attains\",\n    \"thirdIndicator0\",\n    \"third_indicator_above\",\n    \"scaled_at_int_needs_nonneg\",\n    \"scaleSys\",\n    \"Homogeneous\",\n    \"RationalOptimum\",\n    \"scaled_dualObjective\",\n    \"scaled_weak_duality\",\n    \"sys_scaled_rescale\",\n    \"sys_cost_well_defined\",\n    \"sys_scaled_at_int\",\n    \"scaleSys_one_primal\",\n    \"rational_optimum_of_certificate\",\n    \"rational_optimum_unique\",\n    \"triangle_homogeneous\",\n    \"diamond_homogeneous\",\n    \"overlap_homogeneous\",\n    \"intSys_homogeneous\",\n    \"triangle_rational_lower_bound\",\n    \"triangleSumGauge\",\n    \"triangle_sum_gauge_gap\",\n    \"triangle_rational_optimum\",\n    \"triangle_rational_optimum_needs_sum_nonneg\",\n    \"diamond_rational_optimum\",\n    \"overlap_rational_optimum\",\n    \"integrality_half_gauge_exact\",\n    \"integrality_rational_optimum\",\n    \"integrality_gap_rational_vs_int\",\n    \"scaledIntegralityCertificate\",\n    \"scaled_integrality_certificate_exists\",\n    \"affineSys\",\n    \"sys_scaled_at_int_needs_homogeneous\",\n    \"sys_scaled_at_int_needs_nonneg\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/RationalRepairMinima.lean",
+          "sha256": "1588cd2cf3233d7b38fe2c937e4cf25152c7b0fe3f4bb8cf9a7f8704e88bb3b0"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/RationalRepairMinima.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/RationalRepairMinima.lean",
+            "sha256": "1588cd2cf3233d7b38fe2c937e4cf25152c7b0fe3f4bb8cf9a7f8704e88bb3b0"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/RationalRepairMinima.lean (549 lines, 29473 bytes): 43 theorems/lemmas, 9 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "qabs_mul_nonneg",
+          "sumOver_mul",
+          "sumOver_congr",
+          "finSum_mul",
+          "natAbs_mul_nonneg",
+          "weightedL1_scale",
+          "scaledResidual",
+          "RationalMinimum",
+          "scaled_dual_pairing",
+          "d0_scale",
+          "scaled_lower_bound",
+          "scaled_rescale",
+          "cost_well_defined",
+          "scaled_at_int",
+          "annulus_rational_minimum",
+          "rational_minimum_unique",
+          "annulus_rational_minimum_not_eight",
+          "half_primal_attains",
+          "half_indicator_attains",
+          "thirdIndicator0",
+          "third_indicator_above",
+          "scaled_at_int_needs_nonneg",
+          "scaleSys",
+          "Homogeneous",
+          "RationalOptimum",
+          "scaled_dualObjective",
+          "scaled_weak_duality",
+          "sys_scaled_rescale",
+          "sys_cost_well_defined",
+          "sys_scaled_at_int",
+          "scaleSys_one_primal",
+          "rational_optimum_of_certificate",
+          "rational_optimum_unique",
+          "triangle_homogeneous",
+          "diamond_homogeneous",
+          "overlap_homogeneous",
+          "intSys_homogeneous",
+          "triangle_rational_lower_bound",
+          "triangleSumGauge",
+          "triangle_sum_gauge_gap",
+          "triangle_rational_optimum",
+          "triangle_rational_optimum_needs_sum_nonneg",
+          "diamond_rational_optimum",
+          "overlap_rational_optimum",
+          "integrality_half_gauge_exact",
+          "integrality_rational_optimum",
+          "integrality_gap_rational_vs_int",
+          "scaledIntegralityCertificate",
+          "scaled_integrality_certificate_exists",
+          "affineSys",
+          "sys_scaled_at_int_needs_homogeneous",
+          "sys_scaled_at_int_needs_nonneg"
+        ]
+      },
+      "sha256": "f667ea12a55b1626914f1c57c6e732e261b94ec1fb406babe40c900b832192ee"
     }
   ],
-  "current_contract": "7137856c6e9eb3ec94c5989abae7e3415e315adbd9ab5cb55abaee650c0db9d5",
-  "current_scoring": "36763b70fa3ec2ddd13a54d405ef27473544b016ee319329a048696aaadda371",
+  "current_contract": "f667ea12a55b1626914f1c57c6e732e261b94ec1fb406babe40c900b832192ee",
+  "current_scoring": "5aa4919ab36c4bea4e06c5e5cecc2dcac11a13dc507ccf408f950636b7758107",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -221,6 +306,56 @@
         "score_token": null
       },
       "sha256": "36763b70fa3ec2ddd13a54d405ef27473544b016ee319329a048696aaadda371"
+    },
+    {
+      "bytes": 1055,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/RationalRepairMinima.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/RationalRepairMinima.lean\",\n    \"sha256\": \"1588cd2cf3233d7b38fe2c937e4cf25152c7b0fe3f4bb8cf9a7f8704e88bb3b0\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/RationalRepairMinima.lean\",\n      \"sha256\": \"1588cd2cf3233d7b38fe2c937e4cf25152c7b0fe3f4bb8cf9a7f8704e88bb3b0\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 9,\n    \"line_count\": 549,\n    \"size_bytes\": 29473,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 43\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/RationalRepairMinima.lean",
+          "sha256": "1588cd2cf3233d7b38fe2c937e4cf25152c7b0fe3f4bb8cf9a7f8704e88bb3b0"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/RationalRepairMinima.lean",
+            "sha256": "1588cd2cf3233d7b38fe2c937e4cf25152c7b0fe3f4bb8cf9a7f8704e88bb3b0"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 9,
+          "line_count": 549,
+          "size_bytes": 29473,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 43
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "5aa4919ab36c4bea4e06c5e5cecc2dcac11a13dc507ccf408f950636b7758107"
     }
   ]
 }

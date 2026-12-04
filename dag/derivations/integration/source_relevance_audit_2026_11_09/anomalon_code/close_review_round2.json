@@ -194,7 +194,7 @@
       ],
       "omega_overlap": [
         {
-          "path": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "path": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
           "lines": [
             106,
             120
@@ -259,7 +259,7 @@
       ],
       "omega_overlap": [
         {
-          "path": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "path": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
           "lines": [
             17,
             22
@@ -267,7 +267,7 @@
           "fact": "Same column-potential normal formula, over Int rather than BigRational."
         },
         {
-          "path": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "path": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
           "lines": [
             59,
             90
@@ -475,7 +475,7 @@
       ],
       "omega_overlap": [
         {
-          "path": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean",
+          "path": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean",
           "fact": "Existing repository discusses bounded torsion examples; no Smith implementation was found by the scoped filename/symbol searches in current lean4/scripts/code/python/src. This is not a full repository absence claim."
         }
       ],
@@ -634,7 +634,7 @@
       ],
       "omega_overlap": [
         {
-          "path": "lean4/PrimitiveDifference.lean",
+          "path": "fm/lean/PrimitiveDifference.lean",
           "lines": [
             16,
             30
@@ -642,7 +642,7 @@
           "fact": "Already proves irreflexivity implies distinct witnessed endpoints and its exact universal characterization."
         },
         {
-          "path": "lean4/ZeroEquivalence.lean",
+          "path": "fm/lean/Studies/ZeroEquivalence.lean",
           "lines": [
             88,
             121
@@ -650,7 +650,7 @@
           "fact": "Already proves unary descent iff fiber congruence and no-factor collision obstruction."
         },
         {
-          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "path": "fm/lean/Math/WitnessedDifference/Obstruction.lean",
           "lines": [
             272,
             338
@@ -658,7 +658,7 @@
           "fact": "Already contains integer triangle d1*d0 cancellation and explicit dual/residual obstruction results."
         },
         {
-          "path": "lean4/WitnessedDifference/CochainTransport.lean",
+          "path": "fm/lean/Math/WitnessedDifference/CochainTransport.lean",
           "lines": [
             6,
             36
@@ -746,7 +746,7 @@
       ],
       "omega_overlap": [
         {
-          "path": "lean4/ZeroEquivalence.lean",
+          "path": "fm/lean/Studies/ZeroEquivalence.lean",
           "lines": [
             101,
             121
@@ -754,7 +754,7 @@
           "fact": "Existing generic collision/descent theorem can host the max example."
         },
         {
-          "path": "lean4/WitnessedDifference/BehavioralQuotient.lean",
+          "path": "fm/lean/BehavioralQuotient.lean",
           "lines": [
             28,
             70

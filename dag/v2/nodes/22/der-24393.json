@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/TerminalRouting.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/GradeOne/TerminalRouting.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.TerminalRouting",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TerminalRouting.replay-2026-11-24.json",
@@ -30,7 +30,7 @@
     {
       "content_sha256": "5a0141cdb36fedd5a1815c40c8b4ce00edd93f26a552c58d99e83b6d0c772626",
       "kind": "local_disk",
-      "path": "lean4/Reasoning/GradeOne/TerminalPolicy.lean",
+      "path": "fm/lean/Reasoning/GradeOne/TerminalPolicy.lean",
       "role": "document_reference"
     }
   ],

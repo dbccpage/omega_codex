@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/Research/UnnamedStructure/C5/Reflective.lean",
+      "file": "fm/lean/Research/UnnamedStructure/C5/Reflective.lean",
       "kind": "lean_decl",
       "module": "Research.UnnamedStructure.C5.Reflective",
       "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_Reflective.replay-2026-11-24.json",

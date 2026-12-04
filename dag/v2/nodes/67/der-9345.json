@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/H3SeedBaseSecond.lean",
+      "file": "fm/lean/WitnessedDifference/H3SeedBaseSecond.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3SeedBaseSecond",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_base_second.compat-4.33.json",

@@ -262,7 +262,7 @@ try {
     Write-Output "PASS $mutants research theorems and false-statement controls, plus $($c1.Count) named C1 falsity certificates"
 
     if ($ChoiceComparison) {
-        $source = Join-Path $repo 'lean4/Owe200/ChoiceComparison.lean'
+        $source = Join-Path $repo 'fm/lean/Math/Owe200/ChoiceComparison.lean'
         $result = Invoke-Lean @("--root=$repo", $source)
         $expected = Get-Content -LiteralPath (Join-Path $repo 'dag/derivations/01_pregenesis/owe_200/evidence/ChoiceComparison.axioms.txt') -Encoding UTF8
         if ($result.Exit -ne 0 -or ($result.Lines -join "`n") -cne ($expected -join "`n")) {

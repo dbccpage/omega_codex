@@ -1,6 +1,6 @@
 //! DER-23 (SLICE-IX-SUPPLIED-GENERATOR-TRACE-AND-RADIUS-PROFILE-COLLISION).
 //!
-//! Lean module mirrored on finite instances: `lean4/ProfilePreorderAndGenerator.lean`, the
+//! Lean module mirrored on finite instances: `fm/lean/Studies/ProfilePreorderAndGenerator.lean`, the
 //! generator sections (`stepM_lower_bound_two_steps`, `min_witnessed_route_closes`,
 //! `reflective_chain_growth`, `reflective_chain_is_initial_segment`,
 //! `reflective_chain_successor_relation`, `reflective_chain_irreflexive_facts`,

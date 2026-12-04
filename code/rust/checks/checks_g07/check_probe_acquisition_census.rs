@@ -35,7 +35,7 @@
 //! "exactly N, N < n" families; the statement for every n; anything about probe grammars
 //! other than pair-equality probes.
 //!
-//! Omega Lean module: lean4/WitnessedDifference/ProbeAcquisition.lean (node DER-122). The
+//! Omega Lean module: fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean (node DER-122). The
 //! module states Sharp evaluators over actors Nat -> Nat; here the actor is its induced
 //! partition and acquisition is the module's Fixes reading. The values n(n-1)/2 agree
 //! numerically with acquisition_cost_exact, and the n = N = 2 value 0 with

@@ -20,7 +20,7 @@
       {
         "module": "WittenPairing",
         "dag_node": "FSP-WITTEN-INDEX-INVARIANCE",
-        "source": "lean4/WittenPairing.lean",
+        "source": "fm/lean/Math/MathematicalPhysics/WittenPairing.lean",
         "sha256": "8aecc85288c5e6f0822b0d7c6afbf2c4f796b380868005dc362a2ef8ee7e9d7d",
         "sha256_after_build": "8aecc85288c5e6f0822b0d7c6afbf2c4f796b380868005dc362a2ef8ee7e9d7d",
         "source_unchanged_during_build": true,

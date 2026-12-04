@@ -32,16 +32,16 @@ The pattern has a name in this project: **local green, global red**. Every small
 
 | Plain statement | Status | Where |
 |---|---|---|
-| Three windows on corners 0, 1, 2 (two of them "equal", one "different"), each satisfiable and each agreeing on its shared corner, but no assignment of the three satisfies all. This is the odd-ring parity twist | PROVED: `three_window_frustrated_parity_obstruction`; also `twisted_triangle_pairwise_solvable_no_global` | `lean4/WitnessedDifference/LocalCompatibility.lean`; `lean4/LocalGlobalObstruction.lean` |
-| The untwisted triangle glues, uniquely | PROVED: `untwisted_triangle_glues_uniquely` | `lean4/LocalGlobalObstruction.lean` (DER-15) |
-| For a list of labels around a ring of any length n, a colouring with the right differences exists exactly when the xor (parity) of the labels is false | PROVED: `cycle_parity_iff`, `cycle_gauge_iff_xor` | `lean4/WitnessedDifference/SignedGraphBalance.lean` (DER-155) |
+| Three windows on corners 0, 1, 2 (two of them "equal", one "different"), each satisfiable and each agreeing on its shared corner, but no assignment of the three satisfies all. This is the odd-ring parity twist | PROVED: `three_window_frustrated_parity_obstruction`; also `twisted_triangle_pairwise_solvable_no_global` | `fm/lean/LocalCompatibility.lean`; `fm/lean/Math/Algebra/LocalGlobalObstruction.lean` |
+| The untwisted triangle glues, uniquely | PROVED: `untwisted_triangle_glues_uniquely` | `fm/lean/Math/Algebra/LocalGlobalObstruction.lean` (DER-15) |
+| For a list of labels around a ring of any length n, a colouring with the right differences exists exactly when the xor (parity) of the labels is false | PROVED: `cycle_parity_iff`, `cycle_gauge_iff_xor` | `fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean` (DER-155) |
 | An all-odd triangle has no gauge; a 4-cycle has a one-bit tag (two colours) | PROVED: `odd_triangle_no_gauge`; `c4_one_bit` | DER-155; `lean4/Computation/TagColouring.lean` (DER-192) |
 | A single odd closed walk rules out every gauge, and if every closed walk is even a gauge exists (under the named admission RootPaths) | PROVED: `odd_closed_walk_no_gauge`, `gauge_iff_even_closed` | DER-155 |
-| The height field "all three steps up 1" on the triangle is not the difference field of any heights | PROVED: `oq02_vortex_not_in_im_d0` | `lean4/LocalGlobalObstruction.lean` |
-| Relabelling by a height field changes the loop leftover not at all | PROVED: `d1SignedCycInt_residual_invariant`; `cochain_curvature_gauge_invariant` | `lean4/LocalGlobalObstruction.lean`; `lean4/WitnessedDifference/DiscreteGaussBonnet.lean` |
-| Every edge within its tolerance, yet loop leftover nonzero (and at most the sum of tolerances) | PROVED: `local_green_global_red`, `holonomy_bound` | DER-121, `lean4/WitnessedDifference/ToleranceHolonomyBound.lean` |
+| The height field "all three steps up 1" on the triangle is not the difference field of any heights | PROVED: `oq02_vortex_not_in_im_d0` | `fm/lean/Math/Algebra/LocalGlobalObstruction.lean` |
+| Relabelling by a height field changes the loop leftover not at all | PROVED: `d1SignedCycInt_residual_invariant`; `cochain_curvature_gauge_invariant` | `fm/lean/Math/Algebra/LocalGlobalObstruction.lean`; `fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean` |
+| Every edge within its tolerance, yet loop leftover nonzero (and at most the sum of tolerances) | PROVED: `local_green_global_red`, `holonomy_bound` | DER-121, `fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean` |
 | Three parallel edges with phases in sixths of a turn: the minimum repair cost and the "intensity" both factor through the relative holonomy | PROVED: `min_cost_factors_through_relHol6`, `intensity_factors_through_relHol6` | DER-195 |
-| DER-195 as the node states it: the minimum cost does not determine the intensity (data: triples (0,0,2) and (0,1,2), cost 2 both, intensities 3 and 4); at order 6 the cost is a function of the intensity; at order 24 it is not (pair (0,0,8), (0,3,9): intensity 3 both, costs 8 and 9). The lift-by-lift reading from DER-173 is refused as a Lean statement | PROVED: `intensity_does_not_factor_through_min_cost`, `min_cost_factors_through_intensity_order6`, `min_cost_does_not_factor_through_intensity_order24`, `fixed_lift_minima_differ` | `lean4/WitnessedDifference/RelativeHolonomyBridge.lean` |
+| DER-195 as the node states it: the minimum cost does not determine the intensity (data: triples (0,0,2) and (0,1,2), cost 2 both, intensities 3 and 4); at order 6 the cost is a function of the intensity; at order 24 it is not (pair (0,0,8), (0,3,9): intensity 3 both, costs 8 and 9). The lift-by-lift reading from DER-173 is refused as a Lean statement | PROVED: `intensity_does_not_factor_through_min_cost`, `min_cost_factors_through_intensity_order6`, `min_cost_does_not_factor_through_intensity_order24`, `fixed_lift_minima_differ` | `fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean` |
 | That `x^8 - x^4 + 1` is the 24th cyclotomic polynomial; graphs other than three parallel edges; a map between the amplitude pairs and the integer claims | OWED (written in the DER-195 node as open) | DER-195 |
 | The six-volume "Local Green, Global Red" series (evaluator defects, 2-adic example) | NOT YET IN THE REPOSITORY as new proofs; archival copies with their own Lean | `atlas/archive/040_lggr/`; reconstruction listed in DER-162, DER-163 |
 
@@ -80,13 +80,13 @@ The square with a supplied mask of editable edges is [DER-342](../../../../atlas
 
 ## Where this lives
 
-- [lean4/LocalGlobalObstruction.lean](../../../../lean4/LocalGlobalObstruction.lean)
-- [lean4/WitnessedDifference/LocalCompatibility.lean](../../../../lean4/WitnessedDifference/LocalCompatibility.lean)
-- [lean4/WitnessedDifference/Obstruction.lean](../../../../lean4/WitnessedDifference/Obstruction.lean)
-- [lean4/WitnessedDifference/SignedGraphBalance.lean](../../../../lean4/WitnessedDifference/SignedGraphBalance.lean)
-- [lean4/WitnessedDifference/ToleranceHolonomyBound.lean](../../../../lean4/WitnessedDifference/ToleranceHolonomyBound.lean)
-- [lean4/WitnessedDifference/RelativeHolonomyBridge.lean](../../../../lean4/WitnessedDifference/RelativeHolonomyBridge.lean)
-- [lean4/WitnessedDifference/DiscreteGaussBonnet.lean](../../../../lean4/WitnessedDifference/DiscreteGaussBonnet.lean)
+- [fm/lean/Math/Algebra/LocalGlobalObstruction.lean](../../../../lean4/LocalGlobalObstruction.lean)
+- [fm/lean/LocalCompatibility.lean](../../../../lean4/WitnessedDifference/LocalCompatibility.lean)
+- [fm/lean/Math/WitnessedDifference/Obstruction.lean](../../../../lean4/WitnessedDifference/Obstruction.lean)
+- [fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean](../../../../lean4/WitnessedDifference/SignedGraphBalance.lean)
+- [fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean](../../../../lean4/WitnessedDifference/ToleranceHolonomyBound.lean)
+- [fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean](../../../../lean4/WitnessedDifference/RelativeHolonomyBridge.lean)
+- [fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean](../../../../lean4/WitnessedDifference/DiscreteGaussBonnet.lean)
 - [docs/wdp_relative_holonomy_bridge.md](../../../../dag/derivations/06_wdp/notes/wdp_relative_holonomy_bridge.md)
 - [docs/wdp_relative_phase_witness.md](../../../../dag/derivations/06_wdp/notes/wdp_relative_phase_witness.md)
 - [Archived Local Green, Global Red papers](../../../../atlas/archive/005_local_green_global_red_lggr/README.md)

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/Source/LatencyEndpoints.lean",
+      "file": "fm/lean/Math/CognitiveWarfare/Source/LatencyEndpoints.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.LatencyEndpoints",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/latency_endpoints_verification.compat-4.33.json",

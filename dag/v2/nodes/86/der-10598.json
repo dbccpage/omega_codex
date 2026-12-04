@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/CognitiveWarfare/Source/WholeFiberAcceptance.lean",
+      "file": "fm/lean/Math/CognitiveWarfare/Source/WholeFiberAcceptance.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.WholeFiberAcceptance",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/whole_fiber_acceptance_verification.json",

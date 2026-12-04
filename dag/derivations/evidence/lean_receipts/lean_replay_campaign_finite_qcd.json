@@ -36,7 +36,7 @@
           "TFQ-0035": "COMPUTATIONALLY_CHECKED",
           "TFQ-0197": "COMPUTATIONALLY_CHECKED"
         },
-        "source": "lean4/FiniteQFTAndGravity.lean",
+        "source": "fm/lean/FiniteQFTAndGravity.lean",
         "sha256": "74e9ff5ac26167de3efcf46a7ce29be7c9fac106d6fe3b61a848f75ce28610d1",
         "sha256_after_build": "74e9ff5ac26167de3efcf46a7ce29be7c9fac106d6fe3b61a848f75ce28610d1",
         "source_unchanged_during_build": true,
@@ -130,7 +130,7 @@
           "DYN-CLASSICAL-HAMILTON-NOETHER": "CONDITIONAL",
           "DYN-ALGEBRAIC-HAMILTON": "CONDITIONAL"
         },
-        "source": "lean4/FiniteQM.lean",
+        "source": "fm/lean/FiniteQM.lean",
         "sha256": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
         "sha256_after_build": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
         "source_unchanged_during_build": true,

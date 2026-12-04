@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/WeylCcrResidual.lean",
+  "artifact": "fm/lean/Tfqm/WeylCcrResidual.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/WeylCcrResidual.lean",
+      "path": "fm/lean/Tfqm/WeylCcrResidual.lean",
       "sha256": "4ac0f1692a22ed74c01c270a089198330c610829be9f20f9d4280eb97122db07",
       "language": "Lean 4"
     },
@@ -70,7 +70,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/WeylCcrResidual.lean at sha256 4ac0f1692a22ed74c01c270a089198330c610829be9f20f9d4280eb97122db07.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/WeylCcrResidual.lean at sha256 4ac0f1692a22ed74c01c270a089198330c610829be9f20f9d4280eb97122db07.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -79,7 +79,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/WeylCcrResidual.lean",
+        "path": "fm/lean/Tfqm/WeylCcrResidual.lean",
         "sha256": "4ac0f1692a22ed74c01c270a089198330c610829be9f20f9d4280eb97122db07"
       }
     ]
@@ -346,10 +346,100 @@
       "original_paths": [
         "lean4/Tfqm/WeylCcrResidual.lean"
       ]
+    },
+    {
+      "bytes": 1975,
+      "original_paths": [
+        "fm/lean/Tfqm/WeylCcrResidual.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WeylCcrResidual.lean\",\n    \"sha256\": \"4ac0f1692a22ed74c01c270a089198330c610829be9f20f9d4280eb97122db07\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:WeylCcrResidual\",\n  \"symbols\": [\n    \"Mat2\",\n    \"tr2\",\n    \"mul2\",\n    \"sub2\",\n    \"smul2\",\n    \"comm2\",\n    \"eye2\",\n    \"tr_mul_comm2\",\n    \"tr_comm2_vanishes\",\n    \"tr_smul_eye2\",\n    \"ccr_obstruction_d2\",\n    \"Mat3\",\n    \"tr3\",\n    \"mul3\",\n    \"sub3\",\n    \"smul3\",\n    \"comm3\",\n    \"eye3\",\n    \"tr_mul_comm3\",\n    \"tr_comm3_vanishes\",\n    \"tr_smul_eye3\",\n    \"ccr_obstruction_d3\",\n    \"Mat2Z2\",\n    \"badd\",\n    \"bmul\",\n    \"mul2Z2\",\n    \"comm2Z2\",\n    \"eye2Z2\",\n    \"P_char2\",\n    \"Q_char2\",\n    \"char2_ccr_countermodel\",\n    \"X_shift2\",\n    \"Z_clock2\",\n    \"x_order_2\",\n    \"z_order_2\",\n    \"weyl_relation_d2\",\n    \"Eisenstein\",\n    \"ez\",\n    \"eone\",\n    \"eomega\",\n    \"eomega2\",\n    \"eadd\",\n    \"esub\",\n    \"emul\",\n    \"Mat3E\",\n    \"mul3E\",\n    \"smul3E\",\n    \"eye3E\",\n    \"X_shift3\",\n    \"Z_clock3\",\n    \"x_order_3\",\n    \"z_order_3\",\n    \"weyl_relation_d3\",\n    \"finite_differentiation_refusal\",\n    \"refuse_finite_differentiation_to_ccr\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/WeylCcrResidual.lean at sha256 4ac0f1692a22ed74c01c270a089198330c610829be9f20f9d4280eb97122db07.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WeylCcrResidual.lean\",\n      \"sha256\": \"4ac0f1692a22ed74c01c270a089198330c610829be9f20f9d4280eb97122db07\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WeylCcrResidual.lean",
+          "sha256": "4ac0f1692a22ed74c01c270a089198330c610829be9f20f9d4280eb97122db07",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:WeylCcrResidual",
+        "symbols": [
+          "Mat2",
+          "tr2",
+          "mul2",
+          "sub2",
+          "smul2",
+          "comm2",
+          "eye2",
+          "tr_mul_comm2",
+          "tr_comm2_vanishes",
+          "tr_smul_eye2",
+          "ccr_obstruction_d2",
+          "Mat3",
+          "tr3",
+          "mul3",
+          "sub3",
+          "smul3",
+          "comm3",
+          "eye3",
+          "tr_mul_comm3",
+          "tr_comm3_vanishes",
+          "tr_smul_eye3",
+          "ccr_obstruction_d3",
+          "Mat2Z2",
+          "badd",
+          "bmul",
+          "mul2Z2",
+          "comm2Z2",
+          "eye2Z2",
+          "P_char2",
+          "Q_char2",
+          "char2_ccr_countermodel",
+          "X_shift2",
+          "Z_clock2",
+          "x_order_2",
+          "z_order_2",
+          "weyl_relation_d2",
+          "Eisenstein",
+          "ez",
+          "eone",
+          "eomega",
+          "eomega2",
+          "eadd",
+          "esub",
+          "emul",
+          "Mat3E",
+          "mul3E",
+          "smul3E",
+          "eye3E",
+          "X_shift3",
+          "Z_clock3",
+          "x_order_3",
+          "z_order_3",
+          "weyl_relation_d3",
+          "finite_differentiation_refusal",
+          "refuse_finite_differentiation_to_ccr",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/WeylCcrResidual.lean at sha256 4ac0f1692a22ed74c01c270a089198330c610829be9f20f9d4280eb97122db07.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WeylCcrResidual.lean",
+            "sha256": "4ac0f1692a22ed74c01c270a089198330c610829be9f20f9d4280eb97122db07"
+          }
+        ]
+      },
+      "sha256": "6bacfd9a91a34660825464184f65138539d50045a8e8115c6ddacea516d236cd"
     }
   ],
-  "current_contract": "7e950a43aa94fa65a750ee86c73d8b3814750491852cd58b17f7d372532e41be",
-  "current_scoring": "411d2fe507a1cc373dfaaa40d8a1c3d563293e067cc2549141672e92fd2627d3",
+  "current_contract": "6bacfd9a91a34660825464184f65138539d50045a8e8115c6ddacea516d236cd",
+  "current_scoring": "364c659d441e332c04c235b270bc8d093826aba6b141925cf4d87065f0aab80d",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -565,6 +655,57 @@
       "original_paths": [
         "lean4/Tfqm/WeylCcrResidual.lean"
       ]
+    },
+    {
+      "bytes": 1150,
+      "original_paths": [
+        "fm/lean/Tfqm/WeylCcrResidual.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WeylCcrResidual.lean\",\n    \"sha256\": \"4ac0f1692a22ed74c01c270a089198330c610829be9f20f9d4280eb97122db07\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 280,\n    \"size_bytes\": 8173,\n    \"theorem_count\": 16,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 56\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WeylCcrResidual.lean\",\n      \"sha256\": \"4ac0f1692a22ed74c01c270a089198330c610829be9f20f9d4280eb97122db07\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WeylCcrResidual.lean",
+          "sha256": "4ac0f1692a22ed74c01c270a089198330c610829be9f20f9d4280eb97122db07",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 280,
+          "size_bytes": 8173,
+          "theorem_count": 16,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 56
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WeylCcrResidual.lean",
+            "sha256": "4ac0f1692a22ed74c01c270a089198330c610829be9f20f9d4280eb97122db07"
+          }
+        ]
+      },
+      "sha256": "364c659d441e332c04c235b270bc8d093826aba6b141925cf4d87065f0aab80d"
     }
   ]
 }

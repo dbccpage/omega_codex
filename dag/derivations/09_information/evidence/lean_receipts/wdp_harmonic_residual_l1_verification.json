@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
+  "source": "fm/lean/HarmonicResidualL1.lean",
   "source_sha256": "e73d93f0d0f0eab4bf24fb5dd5f6368ea35c6798225639bf209dc3562fa8fa01",
   "direct_imports": {},
   "import_closure": {},

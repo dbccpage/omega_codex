@@ -13,7 +13,7 @@
       {
         "module": "ContinuumHilbertImport",
         "dag_node": "GP-IMPORT-CONTINUUM-HILBERT",
-        "source": "lean4/ContinuumHilbertImport.lean",
+        "source": "fm/lean/ProofChecks/ContinuumHilbertImport.lean",
         "sha256": "9e7afdeacea7f90b7280915b655a20aff4e66ea6ef902a2f8f91b66f883c1989",
         "sha256_after_build": "9e7afdeacea7f90b7280915b655a20aff4e66ea6ef902a2f8f91b66f883c1989",
         "source_unchanged_during_build": true,

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/IntegralRefinementC3C6.lean",
+  "artifact": "fm/lean/Tfqm/IntegralRefinementC3C6.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/IntegralRefinementC3C6.lean",
+      "path": "fm/lean/Tfqm/IntegralRefinementC3C6.lean",
       "sha256": "4623f141c934ad2d27a8ad9d1917983c50161793785d1100fe31d6e55a045ecc",
       "language": "Lean 4"
     },
@@ -55,7 +55,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/IntegralRefinementC3C6.lean at sha256 4623f141c934ad2d27a8ad9d1917983c50161793785d1100fe31d6e55a045ecc.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/IntegralRefinementC3C6.lean at sha256 4623f141c934ad2d27a8ad9d1917983c50161793785d1100fe31d6e55a045ecc.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -64,7 +64,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/IntegralRefinementC3C6.lean",
+        "path": "fm/lean/Tfqm/IntegralRefinementC3C6.lean",
         "sha256": "4623f141c934ad2d27a8ad9d1917983c50161793785d1100fe31d6e55a045ecc"
       }
     ]
@@ -257,10 +257,85 @@
       "original_paths": [
         "lean4/Tfqm/IntegralRefinementC3C6.lean"
       ]
+    },
+    {
+      "bytes": 2147,
+      "original_paths": [
+        "fm/lean/Tfqm/IntegralRefinementC3C6.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/IntegralRefinementC3C6.lean\",\n    \"sha256\": \"4623f141c934ad2d27a8ad9d1917983c50161793785d1100fe31d6e55a045ecc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:IntegralRefinementC3C6\",\n  \"symbols\": [\n    \"Z3\",\n    \"Z6\",\n    \"d0C3\",\n    \"d0C6\",\n    \"charge3\",\n    \"charge6\",\n    \"add3\",\n    \"sub3\",\n    \"add6\",\n    \"scale3\",\n    \"d0C3_charge_zero\",\n    \"d0C6_charge_zero\",\n    \"charge3_invariant_under_repair\",\n    \"charge6_invariant_under_repair\",\n    \"beta3\",\n    \"primitiveRepresentative\",\n    \"reductionPotential\",\n    \"classReductionPotential\",\n    \"InD0C3Image\",\n    \"primitive_representative_has_charge_one\",\n    \"beta3_reduces_to_three_times_primitive\",\n    \"beta3_charge_is_three\",\n    \"integral_class_reduction\",\n    \"same_charge_iff_difference_in_d0_image\",\n    \"blockConstantPotential\",\n    \"blockLastRefine\",\n    \"block_last_refinement_commutes_with_d0\",\n    \"block_last_refinement_preserves_charge\",\n    \"refined_beta3_charge_is_three\",\n    \"naiveDuplicate\",\n    \"naive_duplication_doubles_charge\",\n    \"naively_duplicated_beta3_charge_is_six\",\n    \"EvidenceStage\",\n    \"StageEvidence\",\n    \"registeredEvidence\",\n    \"evidenceRecorded\",\n    \"AuthorityEffect\",\n    \"ScopeBoundary\",\n    \"scopeBoundary\",\n    \"scope_boundary_summarizes_registry\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/IntegralRefinementC3C6.lean at sha256 4623f141c934ad2d27a8ad9d1917983c50161793785d1100fe31d6e55a045ecc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/IntegralRefinementC3C6.lean\",\n      \"sha256\": \"4623f141c934ad2d27a8ad9d1917983c50161793785d1100fe31d6e55a045ecc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/IntegralRefinementC3C6.lean",
+          "sha256": "4623f141c934ad2d27a8ad9d1917983c50161793785d1100fe31d6e55a045ecc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:IntegralRefinementC3C6",
+        "symbols": [
+          "Z3",
+          "Z6",
+          "d0C3",
+          "d0C6",
+          "charge3",
+          "charge6",
+          "add3",
+          "sub3",
+          "add6",
+          "scale3",
+          "d0C3_charge_zero",
+          "d0C6_charge_zero",
+          "charge3_invariant_under_repair",
+          "charge6_invariant_under_repair",
+          "beta3",
+          "primitiveRepresentative",
+          "reductionPotential",
+          "classReductionPotential",
+          "InD0C3Image",
+          "primitive_representative_has_charge_one",
+          "beta3_reduces_to_three_times_primitive",
+          "beta3_charge_is_three",
+          "integral_class_reduction",
+          "same_charge_iff_difference_in_d0_image",
+          "blockConstantPotential",
+          "blockLastRefine",
+          "block_last_refinement_commutes_with_d0",
+          "block_last_refinement_preserves_charge",
+          "refined_beta3_charge_is_three",
+          "naiveDuplicate",
+          "naive_duplication_doubles_charge",
+          "naively_duplicated_beta3_charge_is_six",
+          "EvidenceStage",
+          "StageEvidence",
+          "registeredEvidence",
+          "evidenceRecorded",
+          "AuthorityEffect",
+          "ScopeBoundary",
+          "scopeBoundary",
+          "scope_boundary_summarizes_registry",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/IntegralRefinementC3C6.lean at sha256 4623f141c934ad2d27a8ad9d1917983c50161793785d1100fe31d6e55a045ecc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/IntegralRefinementC3C6.lean",
+            "sha256": "4623f141c934ad2d27a8ad9d1917983c50161793785d1100fe31d6e55a045ecc"
+          }
+        ]
+      },
+      "sha256": "eeb16aeb564c39e5182a0f4f19a766e80d950ec5d2def32e71e4d3b37100220c"
     }
   ],
-  "current_contract": "693774e34b9ec69d7cf8887c513fc01096f3853e85a705b48c9939e1db33f855",
-  "current_scoring": "98c56ea8bc63f644a238ef762dd8bea89bf206e3ea715d1c0f9aa78b3e75925a",
+  "current_contract": "eeb16aeb564c39e5182a0f4f19a766e80d950ec5d2def32e71e4d3b37100220c",
+  "current_scoring": "f8075dedcda3d358915d799b9bf9ed846aa0a9fc4ca1e39aff284e94f80a8bed",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -417,6 +492,57 @@
       "original_paths": [
         "lean4/Tfqm/IntegralRefinementC3C6.lean"
       ]
+    },
+    {
+      "bytes": 1164,
+      "original_paths": [
+        "fm/lean/Tfqm/IntegralRefinementC3C6.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/IntegralRefinementC3C6.lean\",\n    \"sha256\": \"4623f141c934ad2d27a8ad9d1917983c50161793785d1100fe31d6e55a045ecc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 298,\n    \"size_bytes\": 9983,\n    \"theorem_count\": 15,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 41\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/IntegralRefinementC3C6.lean\",\n      \"sha256\": \"4623f141c934ad2d27a8ad9d1917983c50161793785d1100fe31d6e55a045ecc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/IntegralRefinementC3C6.lean",
+          "sha256": "4623f141c934ad2d27a8ad9d1917983c50161793785d1100fe31d6e55a045ecc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 298,
+          "size_bytes": 9983,
+          "theorem_count": 15,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 41
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/IntegralRefinementC3C6.lean",
+            "sha256": "4623f141c934ad2d27a8ad9d1917983c50161793785d1100fe31d6e55a045ecc"
+          }
+        ]
+      },
+      "sha256": "f8075dedcda3d358915d799b9bf9ed846aa0a9fc4ca1e39aff284e94f80a8bed"
     }
   ]
 }

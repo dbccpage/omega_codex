@@ -221,7 +221,7 @@
       "claim": "PrimitiveDifference proves quotient factorization exactly when the supplied operation or invariant respects the supplied zero-equivalence relation, and explicitly exhibits failure without congruence.",
       "evidence": [
         {
-          "path": "lean4/PrimitiveDifference.lean",
+          "path": "fm/lean/PrimitiveDifference.lean",
           "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
           "lines": [
             13,
@@ -230,7 +230,7 @@
           "kind": "source"
         },
         {
-          "path": "lean4/PrimitiveDifference.lean",
+          "path": "fm/lean/PrimitiveDifference.lean",
           "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
           "lines": [
             67,
@@ -239,7 +239,7 @@
           "kind": "source"
         },
         {
-          "path": "lean4/PrimitiveDifference.lean",
+          "path": "fm/lean/PrimitiveDifference.lean",
           "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
           "lines": [
             265,
@@ -248,7 +248,7 @@
           "kind": "source"
         },
         {
-          "path": "lean4/PrimitiveDifference.lean",
+          "path": "fm/lean/PrimitiveDifference.lean",
           "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
           "lines": [
             297,
@@ -257,7 +257,7 @@
           "kind": "source"
         },
         {
-          "path": "lean4/PrimitiveDifference.lean",
+          "path": "fm/lean/PrimitiveDifference.lean",
           "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
           "lines": [
             532,
@@ -1177,7 +1177,7 @@
       "bytes": 1750
     },
     {
-      "path": "lean4/PrimitiveDifference.lean",
+      "path": "fm/lean/PrimitiveDifference.lean",
       "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
       "full_source_read": true,
       "assessment": "Full 787-line read. PrimitiveDifference assumes reflexive/symmetric/transitive zero relation; quotient and unary/binary factorization iff congruence, uniqueness, product/mod-setoid compatibility and coarsening follow. Bool all-zero/nonconstant delta explicitly refutes automatic factorization. Context fingerprint discards context by definition. Pointed zero and congruence are additional structure. No primitive ontology or runtime checker is derived; quotient results use Quot.sound (some also propext).",

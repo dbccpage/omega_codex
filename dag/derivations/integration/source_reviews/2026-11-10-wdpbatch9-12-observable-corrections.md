@@ -24,7 +24,7 @@ All three agree on this table:
 
 ## Defect 1: `WdpBatch9.primaryObservable`
 
-File: `lean4/WitnessedDifference/WdpBatch9.lean`.
+File: `fm/lean/WitnessedDifference/WdpBatch9.lean`.
 
 Before: `E7 => classCount`, `E9 => profileEquality`. Both disagree with the source (E7 reads O2, profile emptiness; E9 reads O5, class count). `E2 => profileEmptiness` was already right. PLAN.md section 4 and the S25 line of the wave-2 plan say "misassigns E2, E7 and E9"; the source check finds E7 and E9 only. The E2 mention comes from the unit note that E2 and E7 read the same observable, so one of the two entries had to be wrong; it was E7.
 
@@ -39,7 +39,7 @@ These are finite facts about a declared menu. They do not derive any invariance,
 
 ## Defect 2: `WdpBatch12.ruleObsCount`
 
-File: `lean4/WitnessedDifference/WdpBatch12.lean`.
+File: `fm/lean/WitnessedDifference/WdpBatch12.lean`.
 
 Before: a separate table giving E6, E8 and E9 two observables each. The source gives E8 `[o6]` and E9 `[o5]`; only E6 reads two.
 

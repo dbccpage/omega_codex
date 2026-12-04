@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean",
+      "file": "fm/lean/GeneralBoundaryCancellation.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.GeneralBoundaryCancellation",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_general_boundary_cancellation_verification.json",
@@ -43,7 +43,7 @@
     {
       "content_sha256": "83839058f58818e1c1f1027d9e5565c13cd5a5e26d68fc7049415becbcf7d9ca",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "path": "fm/lean/OmegaCodexEschaton/BoundaryWeights.lean",
       "role": "secondary_lean_source"
     },
     {
@@ -123,8 +123,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/GeneralBoundaryCancellation.lean: states the list-level chain identity coeffN tau (pushN (bdN sigma)) = 0 for every sigma, tau : List Nat (d2_zero_unrestricted), with the declared alternating sign sgn i = (-1)^i over Int and facets sigma.eraseIdx i. The argument is the deletion-order pairing: for a < b the ordered pairs (b, a) and (a, b - 1) give the same codimension-two list (eraseIdx_swap) with opposite signs (sgn_cancel), and the triangular reindexing is exact (tri_transpose, coeff_rect, dterm_cancel). No well-formedness hypothesis appears. Negative fixtures, decided: the signless composite on [0, 1, 2] has coefficient 2 at each vertex and on [0, 1, 2, 3] coefficient 2 at [0, 1], while the signed composite is 0 (signless_countermodel, signless_countermodel_dim3), so the vanishing rests on the declared signs; the pseudo-cell [0, 0, 1] still cancels at [0] and [1] while positions 0 and 1 give the same facet and the slot [0] collects 4 ordered terms against 2 for [0, 1, 2] (illformed_countermodel). This is the general case of LocalGlobalObstruction.boundary_cancellation_tet_signed (DER-13). It is a chain identity only: it states no cochain exactness beyond d o d = 0 on list chains and does not discharge IMG-01 (non-abelian presheaf cohomology stays IMAGINED).",
-  "statement_sha256": "c74164371d565fe7fb9846c87d535924ea780688c0a3480c87bc78208f956430",
+  "statement": "In fm/lean/GeneralBoundaryCancellation.lean: states the list-level chain identity coeffN tau (pushN (bdN sigma)) = 0 for every sigma, tau : List Nat (d2_zero_unrestricted), with the declared alternating sign sgn i = (-1)^i over Int and facets sigma.eraseIdx i. The argument is the deletion-order pairing: for a < b the ordered pairs (b, a) and (a, b - 1) give the same codimension-two list (eraseIdx_swap) with opposite signs (sgn_cancel), and the triangular reindexing is exact (tri_transpose, coeff_rect, dterm_cancel). No well-formedness hypothesis appears. Negative fixtures, decided: the signless composite on [0, 1, 2] has coefficient 2 at each vertex and on [0, 1, 2, 3] coefficient 2 at [0, 1], while the signed composite is 0 (signless_countermodel, signless_countermodel_dim3), so the vanishing rests on the declared signs; the pseudo-cell [0, 0, 1] still cancels at [0] and [1] while positions 0 and 1 give the same facet and the slot [0] collects 4 ordered terms against 2 for [0, 1, 2] (illformed_countermodel). This is the general case of LocalGlobalObstruction.boundary_cancellation_tet_signed (DER-13). It is a chain identity only: it states no cochain exactness beyond d o d = 0 on list chains and does not discharge IMG-01 (non-abelian presheaf cohomology stays IMAGINED).",
+  "statement_sha256": "d24c06f6d1c61b77862c080ead15517296641f54f82dd957343f082d95735938",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

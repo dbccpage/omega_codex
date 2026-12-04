@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/ExchangeLinearForest.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/ExchangeLinearForest.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/ExchangeLinearForest.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ExchangeLinearForest.lean",
       "sha256": "32af5737718a7f76c8f24a0293633f95729787dd22ff125b3b7530ff29da18b9"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ExchangeLinearForest.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/ExchangeLinearForest.lean",
+        "path": "fm/lean/Math/WitnessedDifference/ExchangeLinearForest.lean",
         "sha256": "32af5737718a7f76c8f24a0293633f95729787dd22ff125b3b7530ff29da18b9"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/ExchangeLinearForest.lean (334 lines, 14377 bytes): 17 theorems/lemmas, 12 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/ExchangeLinearForest.lean (334 lines, 14377 bytes): 17 theorems/lemmas, 12 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -122,10 +122,74 @@
         ]
       },
       "sha256": "79bb7e0a651dd544446a39a5ce153f02829521a878bd72943f3987a9ddd8ff7b"
+    },
+    {
+      "bytes": 1636,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ExchangeLinearForest.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ExchangeLinearForest.lean\",\n    \"sha256\": \"32af5737718a7f76c8f24a0293633f95729787dd22ff125b3b7530ff29da18b9\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ExchangeLinearForest.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ExchangeLinearForest.lean\",\n      \"sha256\": \"32af5737718a7f76c8f24a0293633f95729787dd22ff125b3b7530ff29da18b9\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/ExchangeLinearForest.lean (334 lines, 14377 bytes): 17 theorems/lemmas, 12 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Graph\",\n    \"Site\",\n    \"Config\",\n    \"basis\",\n    \"sign\",\n    \"entry\",\n    \"Rephasable\",\n    \"LinearForest\",\n    \"Stable\",\n    \"edge_ne\",\n    \"orient\",\n    \"ordered_basis\",\n    \"hop_entry\",\n    \"sign_transport\",\n    \"stable_of_rephasable\",\n    \"rephasable_of_stable\",\n    \"predOf\",\n    \"rank\",\n    \"unique_in\",\n    \"unique_out\",\n    \"pred_spec\",\n    \"add_vote\",\n    \"advances\",\n    \"chartFuel\",\n    \"chart\",\n    \"chart_step\",\n    \"chart_cases\",\n    \"chart_injective\",\n    \"forest_of_stable\",\n    \"stable_of_forest\",\n    \"exchange_iff_linear_forest\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ExchangeLinearForest.lean",
+          "sha256": "32af5737718a7f76c8f24a0293633f95729787dd22ff125b3b7530ff29da18b9"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ExchangeLinearForest.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ExchangeLinearForest.lean",
+            "sha256": "32af5737718a7f76c8f24a0293633f95729787dd22ff125b3b7530ff29da18b9"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/ExchangeLinearForest.lean (334 lines, 14377 bytes): 17 theorems/lemmas, 12 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Graph",
+          "Site",
+          "Config",
+          "basis",
+          "sign",
+          "entry",
+          "Rephasable",
+          "LinearForest",
+          "Stable",
+          "edge_ne",
+          "orient",
+          "ordered_basis",
+          "hop_entry",
+          "sign_transport",
+          "stable_of_rephasable",
+          "rephasable_of_stable",
+          "predOf",
+          "rank",
+          "unique_in",
+          "unique_out",
+          "pred_spec",
+          "add_vote",
+          "advances",
+          "chartFuel",
+          "chart",
+          "chart_step",
+          "chart_cases",
+          "chart_injective",
+          "forest_of_stable",
+          "stable_of_forest",
+          "exchange_iff_linear_forest"
+        ]
+      },
+      "sha256": "0a870e716ecd6ffca27e5fca9319c288d0d626cd6efa21aae7da841083c9d435"
     }
   ],
-  "current_contract": "79bb7e0a651dd544446a39a5ce153f02829521a878bd72943f3987a9ddd8ff7b",
-  "current_scoring": "faccf86fed247cf16be97ff1b813371b02f53fffae7e5c070468a7d5f8523017",
+  "current_contract": "0a870e716ecd6ffca27e5fca9319c288d0d626cd6efa21aae7da841083c9d435",
+  "current_scoring": "bb8ae4f2ec13cc0859b017d7e66f29b0f441fdae8ba8398600021a053bc243d1",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -179,6 +243,56 @@
         "score_token": null
       },
       "sha256": "faccf86fed247cf16be97ff1b813371b02f53fffae7e5c070468a7d5f8523017"
+    },
+    {
+      "bytes": 1056,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/ExchangeLinearForest.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/ExchangeLinearForest.lean\",\n    \"sha256\": \"32af5737718a7f76c8f24a0293633f95729787dd22ff125b3b7530ff29da18b9\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/ExchangeLinearForest.lean\",\n      \"sha256\": \"32af5737718a7f76c8f24a0293633f95729787dd22ff125b3b7530ff29da18b9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 12,\n    \"line_count\": 334,\n    \"size_bytes\": 14377,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 17\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/ExchangeLinearForest.lean",
+          "sha256": "32af5737718a7f76c8f24a0293633f95729787dd22ff125b3b7530ff29da18b9"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/ExchangeLinearForest.lean",
+            "sha256": "32af5737718a7f76c8f24a0293633f95729787dd22ff125b3b7530ff29da18b9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 12,
+          "line_count": 334,
+          "size_bytes": 14377,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 17
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "bb8ae4f2ec13cc0859b017d7e66f29b0f441fdae8ba8398600021a053bc243d1"
     }
   ]
 }

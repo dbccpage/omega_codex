@@ -8157,21 +8157,21 @@
       {
         "repo": "omega_codex",
         "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-        "path": "lean4/WitnessedDifference/Core.lean",
+        "path": "fm/lean/Core.lean",
         "blob": "5ded33da6fa0340f04df055e8e0ef429368ad9ac",
         "sha256": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
       },
       {
         "repo": "omega_codex",
         "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-        "path": "lean4/WitnessedDifference/WdpBatch3.lean",
+        "path": "fm/lean/WitnessedDifference/WdpBatch3.lean",
         "blob": "f3bd209e7631f3eb14c866a92b8fd92ff1911c27",
         "sha256": "66a624574fcf88645e5c9820576f801c027c42ee3396aa93e72c22b718837d7e"
       },
       {
         "repo": "theory_of_finite_quantum_mechanics",
         "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-        "path": "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean",
+        "path": "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean",
         "blob": "7fd6ba0d858215c2f7f38b55ed806536c847c74c",
         "sha256": "36e37dc59bf0c0e635a7cd1ca4a2fa654d02685865541602535c9acbd605f4bd"
       },
@@ -8252,7 +8252,7 @@
       "codex_theorem": {
         "repo": "omega_codex",
         "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
-        "path": "lean4/WitnessedDifference/WdpBatch3.lean",
+        "path": "fm/lean/WitnessedDifference/WdpBatch3.lean",
         "line": 400
       },
       "tfq_theorem": {

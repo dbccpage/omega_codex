@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "Spine rung 6, identity of presentations: an exhaustive census over small finite presentations, matched to `lean4/WitnessedDifference/PresentationIdentity.lean` (DER-700, DER-701). A finite pre...",
+    "purpose": "Spine rung 6, identity of presentations: an exhaustive census over small finite presentations, matched to `fm/lean/Math/WitnessedDifference/PresentationIdentity.lean` (DER-700, DER-701). A finite pre...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "MAX_READOUTS",
@@ -115,9 +115,70 @@
         ]
       },
       "sha256": "55884d4bc9560007ed8d3c83e7dd3b7737d3bce972658169822c7a041b802d38"
+    },
+    {
+      "bytes": 1895,
+      "original_paths": [
+        "code/rust/src/spine/identity.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/identity.rs\",\n    \"sha256\": \"486bca2d7cfb8106a7d46b501ae17c28ff290ac2e831b01e1bb3324e9d2da5eb\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-identity.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Spine rung 6, identity of presentations: an exhaustive census over small finite presentations, matched to `fm/lean/Math/WitnessedDifference/PresentationIdentity.lean` (DER-700, DER-701). A finite pre...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_READOUTS\",\n    \"FinPres\",\n    \"is_permutation\",\n    \"permutations\",\n    \"compose\",\n    \"inverse\",\n    \"all_presentations\",\n    \"xor_obs\",\n    \"Census\",\n    \"census\",\n    \"new\",\n    \"well_formed\",\n    \"d\",\n    \"is_zero\",\n    \"lawful\",\n    \"image\",\n    \"image_unchecked\",\n    \"is_iso\",\n    \"automorphisms\",\n    \"canonical\",\n    \"find_iso\",\n    \"go\",\n    \"xor_obs_has_two_automorphisms_not_both_from_host_equality\",\n    \"readout_free_off_the_image\",\n    \"census_small_bounds\",\n    \"collapsing_readout_map_is_refused\",\n    \"duplicate_wrong_length_and_out_of_range_maps_are_refused\",\n    \"malformed_presentations_are_refused_without_panic\",\n    \"valid_identity_and_nontrivial_automorphism_still_accepted\",\n    \"rigid_presentations_exist_and_so_do_symmetric_ones\",\n    \"negative_a_non_iso_pair_is_refused\",\n    \"negative_unlawful_table_is_excluded\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/identity.rs",
+          "sha256": "486bca2d7cfb8106a7d46b501ae17c28ff290ac2e831b01e1bb3324e9d2da5eb"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-identity.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Spine rung 6, identity of presentations: an exhaustive census over small finite presentations, matched to `fm/lean/Math/WitnessedDifference/PresentationIdentity.lean` (DER-700, DER-701). A finite pre...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_READOUTS",
+          "FinPres",
+          "is_permutation",
+          "permutations",
+          "compose",
+          "inverse",
+          "all_presentations",
+          "xor_obs",
+          "Census",
+          "census",
+          "new",
+          "well_formed",
+          "d",
+          "is_zero",
+          "lawful",
+          "image",
+          "image_unchecked",
+          "is_iso",
+          "automorphisms",
+          "canonical",
+          "find_iso",
+          "go",
+          "xor_obs_has_two_automorphisms_not_both_from_host_equality",
+          "readout_free_off_the_image",
+          "census_small_bounds",
+          "collapsing_readout_map_is_refused",
+          "duplicate_wrong_length_and_out_of_range_maps_are_refused",
+          "malformed_presentations_are_refused_without_panic",
+          "valid_identity_and_nontrivial_automorphism_still_accepted",
+          "rigid_presentations_exist_and_so_do_symmetric_ones",
+          "negative_a_non_iso_pair_is_refused",
+          "negative_unlawful_table_is_excluded"
+        ]
+      },
+      "sha256": "79a322a16f6aa590176b852e4546e862f396fe8e42bc8f199e3b358c9049aa7b"
     }
   ],
-  "current_contract": "55884d4bc9560007ed8d3c83e7dd3b7737d3bce972658169822c7a041b802d38",
+  "current_contract": "79a322a16f6aa590176b852e4546e862f396fe8e42bc8f199e3b358c9049aa7b",
   "current_scoring": "eb9c540215a2554d78bd042f2885e965cb1dde7eb9c7346062cbfc06bd77eb28",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

@@ -32,7 +32,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `fc8b1e23-1c12-5169-8c8b-add23e87e57c`  
 > **Parent Derivation(s)**: TFQ-0622  
-> **Lean 4 Correspondence**: `WitnessedDifference.RationalUnitaryReachability` (`lean4/WitnessedDifference/RationalUnitaryReachability.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.RationalUnitaryReachability` (`fm/lean/Math/WitnessedDifference/RationalUnitaryReachability.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/quantum_supplements/unitary_reach.py`  
 
 ---
@@ -63,7 +63,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.RationalUnitaryReachability`
-- **Source File**: `lean4/WitnessedDifference/RationalUnitaryReachability.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/RationalUnitaryReachability.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.RationalUnitaryReachability.equal_norm_unitary`

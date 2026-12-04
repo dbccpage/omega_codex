@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GlobalGaugeChaining.lean",
+  "artifact": "fm/lean/Tfqm/GlobalGaugeChaining.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GlobalGaugeChaining.lean",
+      "path": "fm/lean/Tfqm/GlobalGaugeChaining.lean",
       "sha256": "b6b51683f6fc0d21e2ae4b07a89b34b12d1b75fcda23e4ca0194a946dddabfee",
       "language": "Lean 4"
     },
@@ -21,7 +21,7 @@
       "global_gauge_chaining_obstruction_of_sdp_certificate"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GlobalGaugeChaining.lean at sha256 b6b51683f6fc0d21e2ae4b07a89b34b12d1b75fcda23e4ca0194a946dddabfee.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/GlobalGaugeChaining.lean at sha256 b6b51683f6fc0d21e2ae4b07a89b34b12d1b75fcda23e4ca0194a946dddabfee.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -30,7 +30,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GlobalGaugeChaining.lean",
+        "path": "fm/lean/Tfqm/GlobalGaugeChaining.lean",
         "sha256": "b6b51683f6fc0d21e2ae4b07a89b34b12d1b75fcda23e4ca0194a946dddabfee"
       }
     ]
@@ -155,10 +155,51 @@
       "original_paths": [
         "lean4/Tfqm/GlobalGaugeChaining.lean"
       ]
+    },
+    {
+      "bytes": 1296,
+      "original_paths": [
+        "fm/lean/Tfqm/GlobalGaugeChaining.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/GlobalGaugeChaining.lean\",\n    \"sha256\": \"b6b51683f6fc0d21e2ae4b07a89b34b12d1b75fcda23e4ca0194a946dddabfee\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GlobalGaugeChaining\",\n  \"symbols\": [\n    \"GaugeEquivTriple\",\n    \"gauge_equiv_preserves_has_fourth_basis\",\n    \"non_dita_count_le_one\",\n    \"choose\",\n    \"choose_five_three\",\n    \"global_gauge_chaining_obstruction\",\n    \"global_gauge_chaining_obstruction_of_sdp_certificate\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/GlobalGaugeChaining.lean at sha256 b6b51683f6fc0d21e2ae4b07a89b34b12d1b75fcda23e4ca0194a946dddabfee.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/GlobalGaugeChaining.lean\",\n      \"sha256\": \"b6b51683f6fc0d21e2ae4b07a89b34b12d1b75fcda23e4ca0194a946dddabfee\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/GlobalGaugeChaining.lean",
+          "sha256": "b6b51683f6fc0d21e2ae4b07a89b34b12d1b75fcda23e4ca0194a946dddabfee",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GlobalGaugeChaining",
+        "symbols": [
+          "GaugeEquivTriple",
+          "gauge_equiv_preserves_has_fourth_basis",
+          "non_dita_count_le_one",
+          "choose",
+          "choose_five_three",
+          "global_gauge_chaining_obstruction",
+          "global_gauge_chaining_obstruction_of_sdp_certificate"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/GlobalGaugeChaining.lean at sha256 b6b51683f6fc0d21e2ae4b07a89b34b12d1b75fcda23e4ca0194a946dddabfee.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/GlobalGaugeChaining.lean",
+            "sha256": "b6b51683f6fc0d21e2ae4b07a89b34b12d1b75fcda23e4ca0194a946dddabfee"
+          }
+        ]
+      },
+      "sha256": "305fa76aac32919a8e38e7b0343a0cf5597bca9d873b5eecc7a7df94a1e7c969"
     }
   ],
-  "current_contract": "04fa3e6216de1f6478b70a75684e6c4c97671c0104fb65166f0ebe89b30787f1",
-  "current_scoring": "b2cf15b0f0450c4915ff15555ae0007da90fe06a38ccd6f9c161d5cc815336d5",
+  "current_contract": "305fa76aac32919a8e38e7b0343a0cf5597bca9d873b5eecc7a7df94a1e7c969",
+  "current_scoring": "02f385feceb19390950e3544d02cae67c3969b56027bf03651d989f2e8b00b9e",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -315,6 +356,57 @@
       "original_paths": [
         "lean4/Tfqm/GlobalGaugeChaining.lean"
       ]
+    },
+    {
+      "bytes": 1155,
+      "original_paths": [
+        "fm/lean/Tfqm/GlobalGaugeChaining.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/GlobalGaugeChaining.lean\",\n    \"sha256\": \"b6b51683f6fc0d21e2ae4b07a89b34b12d1b75fcda23e4ca0194a946dddabfee\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 67,\n    \"size_bytes\": 2653,\n    \"theorem_count\": 5,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 7\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/GlobalGaugeChaining.lean\",\n      \"sha256\": \"b6b51683f6fc0d21e2ae4b07a89b34b12d1b75fcda23e4ca0194a946dddabfee\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/GlobalGaugeChaining.lean",
+          "sha256": "b6b51683f6fc0d21e2ae4b07a89b34b12d1b75fcda23e4ca0194a946dddabfee",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 67,
+          "size_bytes": 2653,
+          "theorem_count": 5,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 7
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/GlobalGaugeChaining.lean",
+            "sha256": "b6b51683f6fc0d21e2ae4b07a89b34b12d1b75fcda23e4ca0194a946dddabfee"
+          }
+        ]
+      },
+      "sha256": "02f385feceb19390950e3544d02cae67c3969b56027bf03651d989f2e8b00b9e"
     }
   ]
 }

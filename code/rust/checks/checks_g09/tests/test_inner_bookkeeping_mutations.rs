@@ -50,7 +50,7 @@ fn harness() -> Harness {
     Harness {
         timeout: true,
         ..Harness::new(
-            "lean4/WitnessedDifference/InnerBookkeeping.lean",
+            "fm/lean/Math/WitnessedDifference/InnerBookkeeping.lean",
             "InnerBookkeepingMutant.lean",
         )
     }

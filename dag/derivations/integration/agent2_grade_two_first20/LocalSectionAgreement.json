@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/LocalSectionAgreement.lean",
+  "source": "fm/lean/Math/Reasoning/LocalSectionAgreement.lean",
   "source_sha256": "27997c1cbc84cf1dc402db0dfb05fa2eddf2216d3e4af6b174fb2cd222af28cc",
   "direct_imports": {},
   "import_closure": {},

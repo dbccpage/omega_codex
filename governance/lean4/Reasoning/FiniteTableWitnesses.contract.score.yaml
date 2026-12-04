@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Reasoning/FiniteTableWitnesses.lean",
+  "artifact": "fm/lean/Math/Reasoning/FiniteTableWitnesses.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/Reasoning/FiniteTableWitnesses.lean",
+      "path": "fm/lean/Math/Reasoning/FiniteTableWitnesses.lean",
       "sha256": "8eb6ee301c724d3e560544cc6f4d3eaf014ccc5176989ddbfb285302b1213fa1"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:Reasoning/FiniteTableWitnesses.lean",
     "evidence": [
       {
-        "path": "lean4/Reasoning/FiniteTableWitnesses.lean",
+        "path": "fm/lean/Math/Reasoning/FiniteTableWitnesses.lean",
         "sha256": "8eb6ee301c724d3e560544cc6f4d3eaf014ccc5176989ddbfb285302b1213fa1"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/Reasoning/FiniteTableWitnesses.lean (100 lines, 4570 bytes): 9 theorems/lemmas, 19 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/Reasoning/FiniteTableWitnesses.lean (100 lines, 4570 bytes): 9 theorems/lemmas, 19 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -116,10 +116,71 @@
         ]
       },
       "sha256": "e933d9268c69386b33107202427b518981dc4c354c77b1886fbb9526278df19c"
+    },
+    {
+      "bytes": 1516,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/FiniteTableWitnesses.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/FiniteTableWitnesses.lean\",\n    \"sha256\": \"8eb6ee301c724d3e560544cc6f4d3eaf014ccc5176989ddbfb285302b1213fa1\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/FiniteTableWitnesses.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/FiniteTableWitnesses.lean\",\n      \"sha256\": \"8eb6ee301c724d3e560544cc6f4d3eaf014ccc5176989ddbfb285302b1213fa1\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/Reasoning/FiniteTableWitnesses.lean (100 lines, 4570 bytes): 9 theorems/lemmas, 19 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"bits\",\n    \"support\",\n    \"leftArc\",\n    \"rightArc\",\n    \"families\",\n    \"lifts\",\n    \"arc_cover\",\n    \"pr\",\n    \"pr_obstruction\",\n    \"coords\",\n    \"vectors\",\n    \"weights\",\n    \"mixed\",\n    \"mixed_weights\",\n    \"no_common_scalar\",\n    \"triples\",\n    \"defect\",\n    \"zeros\",\n    \"zeroWords\",\n    \"fibres_and_words\",\n    \"packet\",\n    \"accepted\",\n    \"signed_packets\",\n    \"partitions\",\n    \"pairedApart\",\n    \"local_exclusions\",\n    \"trivial_hom\",\n    \"failed_comparison\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/FiniteTableWitnesses.lean",
+          "sha256": "8eb6ee301c724d3e560544cc6f4d3eaf014ccc5176989ddbfb285302b1213fa1"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/FiniteTableWitnesses.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/FiniteTableWitnesses.lean",
+            "sha256": "8eb6ee301c724d3e560544cc6f4d3eaf014ccc5176989ddbfb285302b1213fa1"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/Reasoning/FiniteTableWitnesses.lean (100 lines, 4570 bytes): 9 theorems/lemmas, 19 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "bits",
+          "support",
+          "leftArc",
+          "rightArc",
+          "families",
+          "lifts",
+          "arc_cover",
+          "pr",
+          "pr_obstruction",
+          "coords",
+          "vectors",
+          "weights",
+          "mixed",
+          "mixed_weights",
+          "no_common_scalar",
+          "triples",
+          "defect",
+          "zeros",
+          "zeroWords",
+          "fibres_and_words",
+          "packet",
+          "accepted",
+          "signed_packets",
+          "partitions",
+          "pairedApart",
+          "local_exclusions",
+          "trivial_hom",
+          "failed_comparison"
+        ]
+      },
+      "sha256": "7c8f407c09d1166db17c79839fe8f2f6cbe76bfba54945b4ffa38a256c186260"
     }
   ],
-  "current_contract": "e933d9268c69386b33107202427b518981dc4c354c77b1886fbb9526278df19c",
-  "current_scoring": "b67d4614a48605364649f9ed2022500c3a6a5f77e43a652a0dc5fc0e841e80b4",
+  "current_contract": "7c8f407c09d1166db17c79839fe8f2f6cbe76bfba54945b4ffa38a256c186260",
+  "current_scoring": "a5676c9cfc350b304e809a8f917e950299a3b1281ad6bfce6d33489b794bc19b",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -173,6 +234,56 @@
         "score_token": null
       },
       "sha256": "b67d4614a48605364649f9ed2022500c3a6a5f77e43a652a0dc5fc0e841e80b4"
+    },
+    {
+      "bytes": 1034,
+      "original_paths": [
+        "fm/lean/Math/Reasoning/FiniteTableWitnesses.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/Reasoning/FiniteTableWitnesses.lean\",\n    \"sha256\": \"8eb6ee301c724d3e560544cc6f4d3eaf014ccc5176989ddbfb285302b1213fa1\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Reasoning/FiniteTableWitnesses.lean\",\n      \"sha256\": \"8eb6ee301c724d3e560544cc6f4d3eaf014ccc5176989ddbfb285302b1213fa1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 19,\n    \"line_count\": 100,\n    \"size_bytes\": 4570,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 9\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/Reasoning/FiniteTableWitnesses.lean",
+          "sha256": "8eb6ee301c724d3e560544cc6f4d3eaf014ccc5176989ddbfb285302b1213fa1"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Reasoning/FiniteTableWitnesses.lean",
+            "sha256": "8eb6ee301c724d3e560544cc6f4d3eaf014ccc5176989ddbfb285302b1213fa1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 19,
+          "line_count": 100,
+          "size_bytes": 4570,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 9
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "a5676c9cfc350b304e809a8f917e950299a3b1281ad6bfce6d33489b794bc19b"
     }
   ]
 }

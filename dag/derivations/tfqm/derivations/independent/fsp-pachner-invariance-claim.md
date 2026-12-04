@@ -142,7 +142,7 @@ here. None is part of the revised node statement.
 
 ## Replay and independent computation
 
-`lean4/FiniteGroupPachner.lean` is a non-default Lake target. The
+`fm/lean/Math/Algebra/FiniteGroupPachner.lean` is a non-default Lake target. The
 replay receipt is
 `dag/derivations/evidence/lean_receipts/campaign_fsp-pachner-invariance-claim_lean_replay.json`.
 It records Lean 4.35.0, the pinned Mathlib source, source digests before and

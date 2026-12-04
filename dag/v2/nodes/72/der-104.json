@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/RuleCoverageBlindness.lean",
+      "file": "fm/lean/Studies/RuleCoverageBlindness.lean",
       "kind": "lean_decl",
       "module": "RuleCoverageBlindness",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/rule_coverage_blindness_verification.json",
@@ -92,8 +92,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/RuleCoverageBlindness.lean: (core-only reconstruction of 19L57G1@217130a:research/limit_and_observer/lean/LimitObserver.lean; formal distinction): states that a context whose form is in the rule list identifies every pair of data under derivableWithRules, that full form coverage removes all rule-separation (covered_context_identifies, full_coverage_no_rule_separation), and that the converse of separableWithRules_implies_separable4 is false, with the explicit regime coveredRegime = (2 data, forms [1], insts [(0,[0])]) where separable4 holds for (0,1) and the rule list [0] separates no pair (countermodel_explicit, covered_separable4, covered_not_rule_separated, rule_separation_converse_false). Negative fixtures: no_rules_separates and uncovered_rule_still_separates (empty or non-covering rule list still separates). Bool-level facts, labelled as not regime results: sealedDerivable c a = c || a is blind where covered and reads admission where uncovered, the admission-only rival separates where sealed identifies and agrees where coverage is absent, behaviour determines separation, and the 16 enumerated truth tables give exactly 4 behaviours with 4 preimages each (decide). Differences from the source: the regime-level statements have no legacy counterpart; the Bool-level readout (coverage, admission) is a chosen abstraction. OPEN: a characterisation of all separable4-but-not-rule-separated triples is not given; no minimum is claimed.",
-  "statement_sha256": "3a17b17e29eb009bfa73a985d356ee4b92d23097a6c3b7f4ff933e8220460c2e",
+  "statement": "In fm/lean/Studies/RuleCoverageBlindness.lean: (core-only reconstruction of 19L57G1@217130a:research/limit_and_observer/lean/LimitObserver.lean; formal distinction): states that a context whose form is in the rule list identifies every pair of data under derivableWithRules, that full form coverage removes all rule-separation (covered_context_identifies, full_coverage_no_rule_separation), and that the converse of separableWithRules_implies_separable4 is false, with the explicit regime coveredRegime = (2 data, forms [1], insts [(0,[0])]) where separable4 holds for (0,1) and the rule list [0] separates no pair (countermodel_explicit, covered_separable4, covered_not_rule_separated, rule_separation_converse_false). Negative fixtures: no_rules_separates and uncovered_rule_still_separates (empty or non-covering rule list still separates). Bool-level facts, labelled as not regime results: sealedDerivable c a = c || a is blind where covered and reads admission where uncovered, the admission-only rival separates where sealed identifies and agrees where coverage is absent, behaviour determines separation, and the 16 enumerated truth tables give exactly 4 behaviours with 4 preimages each (decide). Differences from the source: the regime-level statements have no legacy counterpart; the Bool-level readout (coverage, admission) is a chosen abstraction. OPEN: a characterisation of all separable4-but-not-rule-separated triples is not given; no minimum is claimed.",
+  "statement_sha256": "5ad1a93896dc060d65f120aa8e3595b0eabbc64e0d9b9add5ee8dbea86622141",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

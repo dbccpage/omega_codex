@@ -11,7 +11,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/WitnessedDifference/PointedInitiality.lean"],
+    sources: &["fm/lean/PointedInitiality.lean"],
     mutant_file: "PointedInitialityMutant.lean",
     lake_build: None,
     timeout: Timeout::None,

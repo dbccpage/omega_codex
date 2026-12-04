@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_cancellation_certificate_verification.json": "ca861b2d0e979fd5693aa29950363acf8cb89895cf31508f158dec44a0706f4f",
-    "lean4/WitnessedDifference/CancellationCertificate.lean": "bf67cc25962f2f10754f553ea5676ccf16fba36363e9b532c71524535bdf9ae8",
+    "fm/lean/Math/WitnessedDifference/CancellationCertificate.lean": "bf67cc25962f2f10754f553ea5676ccf16fba36363e9b532c71524535bdf9ae8",
     "tests/test_cancellation_certificate_mutations.py": "1bc26d9c30e8a77bbd3ec788b41836e706b932df960e3bbc43620615b6aeec85"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

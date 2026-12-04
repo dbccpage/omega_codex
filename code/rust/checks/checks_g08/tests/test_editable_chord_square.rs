@@ -235,7 +235,7 @@ fn all_assignments_and_authorities() {
 #[test]
 #[ignore = "requires the scoped Lean build and lake on PATH"]
 fn lean_classifier_matches_direct_baseline() {
-    let text = run_lean_census("lean4/EditableChordSquareCensus.lean");
+    let text = run_lean_census("fm/lean/ProofChecks/EditableChordSquareCensus.lean");
     let mut rows = text.lines();
     for assignment_bits in 0..=ALL_EDGES {
         let assignment = apply_edits(&[0; ARROWS.len()], assignment_bits);
@@ -267,7 +267,7 @@ fn run_lean_census(script: &str) -> String {
 #[test]
 #[ignore = "requires the scoped Lean build and lake on PATH"]
 fn lean_hidden_chord_minima_match_direct_baseline() {
-    let text = run_lean_census("lean4/HiddenChordSquareCensus.lean");
+    let text = run_lean_census("fm/lean/ProofChecks/HiddenChordSquareCensus.lean");
     let mut rows = text.lines();
     for visible in 0..CHORD {
         for editable in 0..=ALL_EDGES {
@@ -569,7 +569,7 @@ fn priced_policy_ignores_cheaper_nonseparating_read() {
 #[test]
 #[ignore = "requires the scoped Lean build and lake on PATH"]
 fn lean_priced_hidden_chord_matches_adaptive_search() {
-    let text = run_lean_census("lean4/PricedHiddenChordSquareCensus.lean");
+    let text = run_lean_census("fm/lean/ProofChecks/PricedHiddenChordSquareCensus.lean");
     let mut rows = text.lines();
     let assignments = hidden_chord_completions(1);
     let minima =

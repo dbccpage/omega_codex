@@ -33,11 +33,11 @@
       "sha256": "e4ea0052090da1e07aec52990af27fb5e2fb7a6ce408a362c69f62c90441abc5"
     },
     {
-      "path": "lean4/WitnessedDifference/SingleCrossing.lean",
+      "path": "fm/lean/Math/WitnessedDifference/SingleCrossing.lean",
       "sha256": "eb8e6f56bb8f7f2904adc90feab337ae6bf03c8eebacb6f0cf0765fe55eb8a2e"
     },
     {
-      "path": "lean4/WitnessedDifference/ActivationScore.lean",
+      "path": "fm/lean/Math/WitnessedDifference/ActivationScore.lean",
       "sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09"
     },
     {

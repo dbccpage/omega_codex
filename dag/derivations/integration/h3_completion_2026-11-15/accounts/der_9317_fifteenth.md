@@ -1,6 +1,6 @@
 # DER-9317
 
-Finite tagged admission for the fifteenth seed. The Lean module is `lean4/WitnessedDifference/H3DischargeFifteenth.lean`. The Rust source is `code/rust/checks/checks_g10/src/h3_discharge_fifteenth.rs`. The Rust test is `code/rust/checks/checks_g10/tests/h3_discharge_fifteenth.rs`.
+Finite tagged admission for the fifteenth seed. The Lean module is `fm/lean/WitnessedDifference/H3DischargeFifteenth.lean`. The Rust source is `code/rust/checks/checks_g10/src/h3_discharge_fifteenth.rs`. The Rust test is `code/rust/checks/checks_g10/tests/h3_discharge_fifteenth.rs`.
 
 Two acts, add-term then record, reach the admitted one-term tag. Each single act misses that tag. On one concrete state, swapping the two marks leaves the admitted flag unchanged. The rename home is `admission_swap`, `admission_swap_admitted`, and `Step15.swap`. This admission bit is not the aggregate `AdmissionCount`.
 

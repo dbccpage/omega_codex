@@ -31,12 +31,12 @@ reachB_iff identifies ReachB with membership in reachSet = reachN with card(word
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisComputation.lean::reachB_iff`
-- `lean4/GenesisComputation.lean::decideReachB_iff`
-- `lean4/GenesisComputation.lean::card_wordsLE`
-- `lean4/GenesisComputation.lean::mem_succList`
-- `lean4/GenesisComputation.lean::reachSet_card_le`
-- `lean4/GenesisComputation.lean::rtg_iff_mem_reachN_card`
+- `fm/lean/Studies/GenesisComputation.lean::reachB_iff`
+- `fm/lean/Studies/GenesisComputation.lean::decideReachB_iff`
+- `fm/lean/Studies/GenesisComputation.lean::card_wordsLE`
+- `fm/lean/Studies/GenesisComputation.lean::mem_succList`
+- `fm/lean/Studies/GenesisComputation.lean::reachSet_card_le`
+- `fm/lean/Studies/GenesisComputation.lean::rtg_iff_mem_reachN_card`
 
 ### Rust Certifiers
 - `code/rust/src/wdp/genesis_tm.rs::reach_set_bounded`
@@ -63,4 +63,4 @@ reachB_iff identifies ReachB with membership in reachSet = reachN with card(word
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:78-90`
-  - `lean4/GenesisComputation.lean:678-708`
+  - `fm/lean/Studies/GenesisComputation.lean:678-708`

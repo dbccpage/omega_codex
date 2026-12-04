@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/SideFreeExamples.lean",
+      "file": "fm/lean/Math/Reasoning/SideFreeExamples.lean",
       "kind": "lean_decl",
       "module": "Reasoning.SideFreeExamples",
       "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/SideFreeExamples.json",

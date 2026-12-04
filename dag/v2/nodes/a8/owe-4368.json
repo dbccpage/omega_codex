@@ -3,7 +3,7 @@
     {
       "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/NormalFormsCore.lean",
+      "path": "fm/lean/Math/Computability/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24368. Recovered claim (low value): BQNF routing: zero defect -> Preserve; exact defect -> Repair; MIN/MAX deletion routes Repair unless the deleted extremum has no nonempty priority-queue cochain, then Recompute (bqnf_*, *_deletion_* theorems) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/NormalFormsCore.lean (sha256 41d66f85238b), lines 112-179. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "1caa752e3231aaab2a1ef57ad439154a8743d0ccc43e85837bb031ec9a12af29",
+  "statement": "Discharged by DER-24368. Recovered claim (low value): BQNF routing: zero defect -> Preserve; exact defect -> Repair; MIN/MAX deletion routes Repair unless the deleted extremum has no nonempty priority-queue cochain, then Recompute (bqnf_*, *_deletion_* theorems) Read in fm/lean/Math/Computability/NormalFormsCore.lean (sha256 41d66f85238b), lines 112-179. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "36a1546e81d36b035c07e111f55e49db96ae3558fd0f9e7fa64d348cfea64aed",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

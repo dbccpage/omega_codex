@@ -703,7 +703,7 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     for path in [
         "code/rust/checks/checks_g07/**", "code/rust/checks/checks_g09/**", "code/rust/checks/common/**",
         "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml",
-        "lean4/WitnessedDifference/DiscreteFisher.lean",
+        "fm/lean/Math/WitnessedDifference/DiscreteFisher.lean",
     ] {
         assert!(fisher_paths.iter().any(|watched| watched == path), "unwatched Fisher input: {path}");
     }
@@ -738,7 +738,7 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
         list_of(autop, "run").join(" "),
         "cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored"
     );
-    for path in ["code/rust/autop/autop_s1/**", "lean4/AutoP/AutoPHiddenChordCensus.lean", "lean4/PricedObservation.lean", "lean-toolchain", "lakefile.toml", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv"] {
+    for path in ["code/rust/autop/autop_s1/**", "fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean", "fm/lean/Math/InformationTheory/PricedObservation.lean", "lean-toolchain", "lakefile.toml", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv"] {
         assert!(list_of(autop, "paths").contains(&path.to_string()), "unwatched S1 dependency: {path}");
     }
     let s2 = by_id("autop_s2");

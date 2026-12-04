@@ -4,7 +4,7 @@ Status: AI-drafted, awaiting human review.
 
 AuthorityEffect: None.
 
-The node `FSP-QCD-CHEMICAL-POTENTIAL-DET` (`TFQ-1201`) remains `IMPORTED_ASSUMPTION` (`Narrowed`), while its finite algebraic core—the general $\gamma_5$-chemical-potential intertwining identity $\Gamma_5 D(\mu) \Gamma_5 = D(-\mu^*)^\dagger$ and determinant conjugation law $(\det D(\mu))^* = \det D(-\mu^*)$, its specialization to real chemical potential $\mu \in \mathbb{R}$, $\mu = 0$, and purely imaginary $\mu = i \mu_I$, the Hasenfratz–Karsch and Kogut–Susskind staggered operator identities, the explicit $SU(3)$ clock link $U = \operatorname{diag}(i, i, -1) \in SU(3)$ with $\operatorname{Im}\operatorname{Tr}(U) = 2 \neq 0$, the exact $6 \times 6$ chiral $SU(3)$ Dirac determinant witness $\det D_{\text{SU3}}(2) = \frac{63}{8} - 27 i \notin \mathbb{R}$ and $\det D_{\text{SU3}}(1/2) = \frac{63}{8} + 27 i$, and the diagonal $SU(2)$ reality contrast—is formalized in `lean4/FermionSignQcdChemicalPotentialDet.lean` and checked in `dag/derivations/26_fsp/checks/fsp-qcd-chemical-potential-det.py`.
+The node `FSP-QCD-CHEMICAL-POTENTIAL-DET` (`TFQ-1201`) remains `IMPORTED_ASSUMPTION` (`Narrowed`), while its finite algebraic core—the general $\gamma_5$-chemical-potential intertwining identity $\Gamma_5 D(\mu) \Gamma_5 = D(-\mu^*)^\dagger$ and determinant conjugation law $(\det D(\mu))^* = \det D(-\mu^*)$, its specialization to real chemical potential $\mu \in \mathbb{R}$, $\mu = 0$, and purely imaginary $\mu = i \mu_I$, the Hasenfratz–Karsch and Kogut–Susskind staggered operator identities, the explicit $SU(3)$ clock link $U = \operatorname{diag}(i, i, -1) \in SU(3)$ with $\operatorname{Im}\operatorname{Tr}(U) = 2 \neq 0$, the exact $6 \times 6$ chiral $SU(3)$ Dirac determinant witness $\det D_{\text{SU3}}(2) = \frac{63}{8} - 27 i \notin \mathbb{R}$ and $\det D_{\text{SU3}}(1/2) = \frac{63}{8} + 27 i$, and the diagonal $SU(2)$ reality contrast—is formalized in `fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean` and checked in `dag/derivations/26_fsp/checks/fsp-qcd-chemical-potential-det.py`.
 
 ## Setting
 
@@ -24,7 +24,7 @@ The node `FSP-QCD-CHEMICAL-POTENTIAL-DET` (`TFQ-1201`) remains `IMPORTED_ASSUMPT
      so $\operatorname{Im}\det D_{\text{SU3}}(2) = -27 \neq 0$ and $\det D_{\text{SU3}}(2) \neq \det D_{\text{SU3}}(1/2)$.
    - By contrast, for any diagonal $SU(2)$ link $\operatorname{diag}(u, u^*)$ with $u u^* = 1$ and any real fugacity $r \in \mathbb{R}$, $\det(I_2 - r\,\operatorname{diag}(u, u^*)) = 1 - r(u + u^*) + r^2$ has zero imaginary part.
 
-## Lean 4 Declarations (`lean4/FermionSignQcdChemicalPotentialDet.lean`)
+## Lean 4 Declarations (`fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean`)
 
 Built via `cd lean4 && lake build FermionSignQcdChemicalPotentialDet` using only standard axioms (`propext`, `Classical.choice`, `Quot.sound`):
 - `FermionSignQcdChemicalPotentialDet.det_conj_by_involution`

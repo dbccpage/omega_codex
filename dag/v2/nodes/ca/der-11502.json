@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/PhaseKernels/QuadraticCycle.lean",
+      "file": "fm/lean/Math/PhaseKernels/QuadraticCycle.lean",
       "kind": "lean_decl",
       "module": "PhaseKernels.QuadraticCycle",
       "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/quadratic_cycle/evidence/lean.json",
@@ -103,8 +103,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/PhaseKernels/QuadraticCycle.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext and Quot.sound). For an odd prime p (IsPrime) and p not dividing a, with the eigenphase e of mode k given by p dividing 4 a e + t k^2: mode k is in step with mode 0 after t ticks exactly when p divides t k^2 (realign_iff); for p not dividing k, exactly when p divides t (mode_period); all modes at once exactly when p divides t (all_modes_period), so no 0 < t < p works (least_period), and a sets the phases, not the period. Shift eigenvectors are exactly the multiples f(0) lam^x of the waves lam^x with lam^p = 1, when f(0) cancels (eigen_is_wave, eigen_root, wave_is_eigen). Decided on the kernel itself: K^t is a scalar at t = p and at no 0 < t < p for p = 3, 5 (every a) and p = 7 (a = 1, 3, 6), and at no t up to 2p for a = p at p = 3, 5, nor up to 8 for a = 1 at p = 2 (p3_a1 to p2_a1_never). So p is the projective period: K^p = G(a)^p I, not I, and U = K / G(a) has period p. Rust: the least scalar power is p for p up to 13 and every a; no scalar power for a a multiple of p (to t = p + 1) or at p = 2; plane waves are eigenvectors with eigenvalue z^e G(a), 4 a e + k^2 = 0 mod p; every lam with coefficients in [-2, 2] and lam^p = 1 is a power of z (p = 3, 5, 7); G G* = p and K^p = G(a)^p I for p up to 11 (p = 3: K^3 = (-3 - 6 z) I); with a linear term b the mode -2b stays in step with mode 0. Known results; no novelty is claimed. Four statement mutations fail to compile.",
-  "statement_sha256": "f7517fc08393e91bc3cd5c8776200b6c1f00df1779eb0eaf16734d74788385d7",
+  "statement": "In fm/lean/Math/PhaseKernels/QuadraticCycle.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext and Quot.sound). For an odd prime p (IsPrime) and p not dividing a, with the eigenphase e of mode k given by p dividing 4 a e + t k^2: mode k is in step with mode 0 after t ticks exactly when p divides t k^2 (realign_iff); for p not dividing k, exactly when p divides t (mode_period); all modes at once exactly when p divides t (all_modes_period), so no 0 < t < p works (least_period), and a sets the phases, not the period. Shift eigenvectors are exactly the multiples f(0) lam^x of the waves lam^x with lam^p = 1, when f(0) cancels (eigen_is_wave, eigen_root, wave_is_eigen). Decided on the kernel itself: K^t is a scalar at t = p and at no 0 < t < p for p = 3, 5 (every a) and p = 7 (a = 1, 3, 6), and at no t up to 2p for a = p at p = 3, 5, nor up to 8 for a = 1 at p = 2 (p3_a1 to p2_a1_never). So p is the projective period: K^p = G(a)^p I, not I, and U = K / G(a) has period p. Rust: the least scalar power is p for p up to 13 and every a; no scalar power for a a multiple of p (to t = p + 1) or at p = 2; plane waves are eigenvectors with eigenvalue z^e G(a), 4 a e + k^2 = 0 mod p; every lam with coefficients in [-2, 2] and lam^p = 1 is a power of z (p = 3, 5, 7); G G* = p and K^p = G(a)^p I for p up to 11 (p = 3: K^3 = (-3 - 6 z) I); with a linear term b the mode -2b stays in step with mode 0. Known results; no novelty is claimed. Four statement mutations fail to compile.",
+  "statement_sha256": "53d62ad6e0bf79870bc2dc5f36934ff92a2c843b9a34083c46030bc00412fa31",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/BooleanDiagonal.lean",
+  "source": "fm/lean/Math/Reasoning/BooleanDiagonal.lean",
   "source_sha256": "7faee27cc897a64847d5573a95fd820eb87f1b7f0d2d5b1840ecab6371dbf1e9",
   "direct_imports": {},
   "import_closure": {},

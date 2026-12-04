@@ -3,7 +3,7 @@
     {
       "content_sha256": "fe147ec793879e0bf097800d07a051cdf11e9e71fe416810963090fad387a978",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT02QuotientNorm.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/L1cT02QuotientNorm.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24616. Recovered claim (low value): Triangle inequality helper for absolute values on Int Read in lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT02QuotientNorm.lean (sha256 803737d35748), triangle. A check exists (l1_native_cohomology/l1c_t02_quotient_norm.lean:triangle) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "d6091d00c7edd86a73d66725ca9182401a7a58d7926a3c35d0cd892a1c704401",
+  "statement": "Discharged by DER-24616. Recovered claim (low value): Triangle inequality helper for absolute values on Int Read in fm/lean/Math/AlgebraicTopology/L1cT02QuotientNorm.lean (sha256 803737d35748), triangle. A check exists (l1_native_cohomology/l1c_t02_quotient_norm.lean:triangle) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6e912e2d25b79221e66a3263c18108ecb48f491b51c3f37d7deb855851e125f3",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -376,7 +376,7 @@
       "statement": "Finite statement over Q(i), checked in Lean 4 in the following narrowed form. Take the qubit with the six Pauli eigenstates as rays. (a) The explicit measure-and-prepare maps cloneZ, cloneX and cloneY (rho to the mixture of the two basis clones with weights Tr(P rho)) send each of |0>,|1>; |+>,|->; |+i>,|-i> to its own clone rho tensor rho; cloneZ is shown trace-preserving. (b) The exact relation |0><0|+|1><1| = |+><+|+|-><-| holds in Herm(2), and the difference of the two clone sums has entry -1/2 on |00><11| and |11><00|, so no additive map (hence no linear map) clones all four of |0>,|1>,|+>,|->. (c) The exact squared overlaps of the six states are 1 (equal), 0 (antipodal) or 1/2 (otherwise); for a rational x in [0,1], x <= x^2 forces x in {0,1}; and an exhaustive count over the 64 subsets of the six states shows that exactly 10 subsets are pairwise equal-or-orthogonal (the empty set, 6 singletons and 3 antipodal pairs) and that the maximal such subsets are the three antipodal pairs. In Lean \"cloneable subset\" in (c) is defined as pairwise equal-or-orthogonal.",
       "source": [
         "dag/derivations/30_constructor_theory/tfq_2009_ct_qubit_no_cloning_finite_target.md",
-        "lean4/Entanglement.lean",
+        "fm/lean/Math/QuantumInfo/Entanglement.lean",
         "lean4/FrontierNoCloning.lean",
         "dag/derivations/evidence/lean_receipts/frontier_targets_lean_replay.json"
       ],
@@ -465,8 +465,8 @@
         "dag/derivations/30_constructor_theory/tfq_2012_ct_marletto_vedral_2017_source.md",
         "external:arXiv:1707.06036",
         "external:arXiv:1707.06050",
-        "lean4/Entanglement.lean",
-        "lean4/DualWitness.lean"
+        "fm/lean/Math/QuantumInfo/Entanglement.lean",
+        "fm/lean/Math/QuantumInfo/DualWitness.lean"
       ],
       "lean": [],
       "rust": [],
@@ -530,8 +530,8 @@
       "statement": "Finite statement over Q(i), checked in Lean 4 for (a) to (c); (d) is not proved. For u in Q(i) (the Lean proofs of (a) and (b) do not use |u|=1), the two-qubit vector psi_u = (1,1,1,u)/2 has coefficient matrix M_u = [[1,1],[1,u]]/2 of determinant (u-1)/4. (a) psi_u is a product vector if and only if u=1. (b) The squared concurrence, defined as 4|det M|^2, equals |u-1|^2/4 for M_u; for u=(3+4i)/5, where |u|=1, it equals 1/5. (c) For all 2x2 matrices A and B over Q(i), det(A M B^T) = det(A) det(M) det(B), so det M = 0 implies det(A M B^T) = 0: local operations cannot raise a product vector to Schmidt rank 2; and diag(1,1,1,u) applied to the product vector (1,1,1,1)/2 gives psi_u. The physical inference from such entanglement to a non-classical mediator is imported, not part of this target.",
       "source": [
         "dag/derivations/30_constructor_theory/tfq_2014_ct_entangling_phase_finite_target.md",
-        "lean4/Entanglement.lean",
-        "lean4/DualWitness.lean",
+        "fm/lean/Math/QuantumInfo/Entanglement.lean",
+        "fm/lean/Math/QuantumInfo/DualWitness.lean",
         "lean4/FrontierEntanglingPhase.lean",
         "dag/derivations/evidence/lean_receipts/frontier_targets_lean_replay.json"
       ],
@@ -2117,7 +2117,7 @@
       ],
       "output": "CQFT-NO-SIGNALLING-PRODUCT-LEAN",
       "status": "RECORD_PARENT",
-      "mechanism": "Reading-order link to the no-signalling node whose Lean files are lean4/NoSignalling.lean and lean4/Entanglement.lean. No derivation from that node is asserted.",
+      "mechanism": "Reading-order link to the no-signalling node whose Lean files are fm/lean/Math/QuantumInfo/NoSignalling.lean and lean4/Entanglement.lean. No derivation from that node is asserted.",
       "source": [
         "dag/derivations/31_causal_qft/tfq_2101_cqft_no_signalling_product_lean.md"
       ]
@@ -2982,7 +2982,7 @@
       ],
       "f004_refs": [
         "dag/derivations/30_constructor_theory/tfq_2009_ct_qubit_no_cloning_finite_target.md",
-        "lean4/Entanglement.lean"
+        "fm/lean/Math/QuantumInfo/Entanglement.lean"
       ],
       "id": "TFQ-2009",
       "lean4": [],
@@ -3052,8 +3052,8 @@
       ],
       "f004_refs": [
         "dag/derivations/30_constructor_theory/tfq_2012_ct_marletto_vedral_2017_source.md",
-        "lean4/Entanglement.lean",
-        "lean4/DualWitness.lean"
+        "fm/lean/Math/QuantumInfo/Entanglement.lean",
+        "fm/lean/Math/QuantumInfo/DualWitness.lean"
       ],
       "id": "TFQ-2012",
       "lean4": [],
@@ -3100,8 +3100,8 @@
       ],
       "f004_refs": [
         "dag/derivations/30_constructor_theory/tfq_2014_ct_entangling_phase_finite_target.md",
-        "lean4/Entanglement.lean",
-        "lean4/DualWitness.lean"
+        "fm/lean/Math/QuantumInfo/Entanglement.lean",
+        "fm/lean/Math/QuantumInfo/DualWitness.lean"
       ],
       "id": "TFQ-2014",
       "lean4": [],
@@ -4510,7 +4510,7 @@
       ],
       "target": "",
       "connections": [
-        "DS-QM071-ENTANGLEMENT-WITNESS-SOUNDNESS is a proved soundness statement for separating functionals relative to a declared finite product family; its Lean files are lean4/Entanglement.lean and lean4/DualWitness.lean."
+        "DS-QM071-ENTANGLEMENT-WITNESS-SOUNDNESS is a proved soundness statement for separating functionals relative to a declared finite product family; its Lean files are fm/lean/Math/QuantumInfo/Entanglement.lean and lean4/DualWitness.lean."
       ],
       "non_claims": [
         "The repository has no gravity model and makes no claim about whether gravity is quantum."

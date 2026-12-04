@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "6_WDP_CANONICAL_REPLAY_AND_BRIDGE"
 lean_module: "WitnessedDifference.StakeDemandInertia"
-lean_file: "lean4/WitnessedDifference/StakeDemandInertia.lean"
+lean_file: "fm/lean/WitnessedDifference/StakeDemandInertia.lean"
 receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_stake_demand_inertia_verification.json"
 parents:
   - "DER-106"
@@ -90,7 +90,7 @@ needed).
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.StakeDemandInertia` in `lean4/WitnessedDifference/StakeDemandInertia.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_stake_demand_inertia_verification.json`: 27 theorems, axiom tally Quot.sound, propext: 17; none: 1; propext: 9. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.StakeDemandInertia` in `fm/lean/WitnessedDifference/StakeDemandInertia.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_stake_demand_inertia_verification.json`: 27 theorems, axiom tally Quot.sound, propext: 17; none: 1; propext: 9. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 All 27 theorems of the receipt are bound to this node. Every name below was checked against a `theorem` declaration in the source file:
 

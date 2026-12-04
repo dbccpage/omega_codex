@@ -128,7 +128,7 @@ Observed during this wave and not changed (outside the listed scope):
 
 ### A01: `WitnessedDifference.CycleL1Minimum` (DER-114)
 
-- File `lean4/WitnessedDifference/CycleL1Minimum.lean`, receipt `docs/wdp_cycle_l1_minimum_verification.json`, mutation test `tests/test_cycle_l1_minimum_mutations.py`. Copy share against the legacy text: 5.3%.
+- File `fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean`, receipt `docs/wdp_cycle_l1_minimum_verification.json`, mutation test `tests/test_cycle_l1_minimum_mutations.py`. Copy share against the legacy text: 5.3%.
 - Legacy sources: `PFP@8050c66:papers/pfp/004_pfp_native_verification_and_evidence_custody/lean4/SparseLanding.lean`; `PFP@8050c66:papers/pfp/004_pfp_native_verification_and_evidence_custody/lean4/SparseLandingGeneral.lean`; `PFP@8050c66:papers/pfp/004_pfp_native_verification_and_evidence_custody/docs/completion_supplement.md`; `PFP@8050c66:papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 2`; `PFP@8050c66:education/004_oepfp/math/10_finite_qm_certificate_scope.md:Worked example`; `PFP@8050c66:education/004_oepfp/curriculum/scenes/scene1_symbol_game_state_machine.py:269`; `PFP@8050c66:wiki/Rewriting-PFP-Graph-Prompts.md:Prompt 3-4`.
 - Layer `4_LOCAL_GLOBAL_AND_L1_GEOMETRY`, code `PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE`. Edges in: DER-51 (derives), DER-50 (extends_to), DER-14 (extends_to).
 - Theorems carried: 43. Main statements: `cobd_sum_zero`, `cycle_lower_bound`, `cycle_attained`, `cycle_minimum`, `cycle_unit_minimum`, `cycle_unique_residual`, `margin_le_dirDeriv`, `c4_minimum`.
@@ -156,7 +156,7 @@ Observed during this wave and not changed (outside the listed scope):
 
 ### A03: `WitnessedDifference.ContextParityCertificates` (DER-116)
 
-- File `lean4/WitnessedDifference/ContextParityCertificates.lean`, receipt `docs/wdp_context_parity_certificates_verification.json`, mutation test `tests/test_context_parity_certificates_mutations.py`. Copy share against the legacy text: 9%.
+- File `fm/lean/ContextParityCertificates.lean`, receipt `docs/wdp_context_parity_certificates_verification.json`, mutation test `tests/test_context_parity_certificates_mutations.py`. Copy share against the legacy text: 9%.
 - Legacy sources: `PFP@8050c66:workflows/tasks/certified_challenges/c027_kochen_specker_contextuality/judge_packet/checkers/exact_checker.py:verify_exact`; `PFP@8050c66:workflows/tasks/certified_challenges/c027_kochen_specker_contextuality/CHALLENGE.md:section 9`; `PFP@8050c66:ops/lean4/quantum_mechanics/DerivationDagQMClosure.lean:ds_qm120_mermin_peres_f2_no_global_section`; `PFP@8050c66:operads/tests/fixtures/prompt_hierarchy/p_qm_230_ghz_mermin_paradox.binding.yaml`; `LGGR@0b026fa:lean4/LggrVIII.lean:mermin_peres_magic_square_parity_obstruction`; `LGGR@0b026fa:lean4/LggrVIII.lean:pairwise_compatible_three_cycle_contextual_obstruction`.
 - Layer `3_FINITE_OBSTRUCTION_AND_GAUGE`, code `WDP-CONTEXT-PARITY-CERTIFICATES-GENERIC`. Edges in: DER-94 (extends_to), TFQ-0690 (extends_to).
 - Theorems carried: 25. Main statements: `sum_flatten`, `double_count_degree`, `total_even`, `parity_certificate_sound`, `even_contexts_of_odd_size`, `no_odd_size_certificate`, `mermin_peres_no_assignment`, `ghz_no_sign_assignment`, `specker_no_global_table`.
@@ -170,7 +170,7 @@ Observed during this wave and not changed (outside the listed scope):
 
 ### A04: `WitnessedDifference.ActionSufficiency` (DER-117)
 
-- File `lean4/WitnessedDifference/ActionSufficiency.lean`, receipt `docs/wdp_action_sufficiency_verification.json`, mutation test `tests/test_action_sufficiency_mutations.py`. Copy share against the legacy text: 2%.
+- File `fm/lean/Math/WitnessedDifference/ActionSufficiency.lean`, receipt `docs/wdp_action_sufficiency_verification.json`, mutation test `tests/test_action_sufficiency_mutations.py`. Copy share against the legacy text: 2%.
 - Legacy sources: `CW@15df75f:lean4/Finite.lean:policy_iff_fibers`; `CW@15df75f:documentation/programme/research_core.md:sections 3-5`; `CW@15df75f:documentation/programme/claims.md:ACT-04,ACT-05,ACT-06`; `CW@15df75f:fixtures/institution.json`; `CW@15df75f:witnessed_decisions/demo.py:main`.
 - Layer `3_POST_SEAL_SEPARATION_AND_RETENTION`, code `CW-ACTION-SUFFICIENCY-HELLY2-ACT1-ID11`. Edges in: TFQ-0626 (derives), DER-11 (extends_to), DER-52 (extends_to).
 - Theorems carried: 25. Main statements: `policy_iff_fibers`, `policy_iff_fibers_complete`, `query_policy_iff_fiberConstant`, `act_min_cost`, `identify_min_cost`, `allTrees_complete`.
@@ -184,7 +184,7 @@ Observed during this wave and not changed (outside the listed scope):
 
 ### A05: `WitnessedDifference.UniversalImageDescent` (DER-118)
 
-- File `lean4/WitnessedDifference/UniversalImageDescent.lean`, receipt `docs/wdp_universal_image_descent_verification.json`, mutation test `tests/test_universal_image_descent_mutations.py`. Copy share against the legacy text: 1.2%.
+- File `fm/lean/Math/WitnessedDifference/UniversalImageDescent.lean`, receipt `docs/wdp_universal_image_descent_verification.json`, mutation test `tests/test_universal_image_descent_mutations.py`. Copy share against the legacy text: 1.2%.
 - Legacy sources: `LGGR@0b026fa:papers/100_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean:lawvere_adjunction,descent_soundness,descent_maximality,exact_preservation_iff_fiber_constant,descent_composition,descent_conjunction`; `PFP@8050c66:papers/non_pfp/012_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean (mirror)`.
 - Layer `6_WDP_CANONICAL_CHAPTER`, code `WDP-ALL-ALONG-IMAGE-ADJUNCTION`. Edges in: DER-43 (extends_to), TFQ-0626 (extends_to), TFQ-0660 (extends_to).
 - Theorems carried: 12. Main statements: `allAlong_adjunction`, `allAlong_greatest_sound`, `allAlong_exact_iff`, `propFiberConstant_iff_descent`, `allAlong_comp`, `allAlong_and`.
@@ -198,7 +198,7 @@ Observed during this wave and not changed (outside the listed scope):
 
 ### A06: `WitnessedDifference.RepresentativeCalibration` (DER-119)
 
-- File `lean4/WitnessedDifference/RepresentativeCalibration.lean`, receipt `docs/wdp_representative_calibration_verification.json`, mutation test `tests/test_representative_calibration_mutations.py`. Copy share against the legacy text: 6.3%.
+- File `fm/lean/Math/WitnessedDifference/RepresentativeCalibration.lean`, receipt `docs/wdp_representative_calibration_verification.json`, mutation test `tests/test_representative_calibration_mutations.py`. Copy share against the legacy text: 6.3%.
 - Legacy sources: `LGGR@0b026fa:papers/190_authority_firewall_and_verification_limits/lean4/Calibration.lean:calibration_from_representatives,representatives_from_calibration,sharpness`; `PFP@8050c66:papers/non_pfp/011_authority_firewall_and_verification_limits/lean4/Calibration.lean (mirror)`; `PFP@8050c66:workflows/wf41_detector_adequacy_and_two_signal_admission/README.md`.
 - Layer `6_WDP_CANONICAL_REPLAY_AND_BRIDGE`, code `LGGR-REPRESENTATIVE-CALIBRATION-MINIMUM-PROBES`. Edges in: DER-69 (extends_to), TFQ-0589 (extends_to).
 - Theorems carried: 28. Main statements: `calibration_complete`, `calibration_converse`, `sharpness`, `valid_iff_meets`, `meets_length`, `heads_meets`, `heads_length`, `min_probes`.
@@ -226,7 +226,7 @@ Observed during this wave and not changed (outside the listed scope):
 
 ### A08: `WitnessedDifference.ToleranceHolonomyBound` (DER-121)
 
-- File `lean4/WitnessedDifference/ToleranceHolonomyBound.lean`, receipt `docs/wdp_tolerance_holonomy_bound_verification.json`, mutation test `tests/test_tolerance_holonomy_bound_mutations.py`. Copy share against the legacy text: 4.5%.
+- File `fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean`, receipt `docs/wdp_tolerance_holonomy_bound_verification.json`, mutation test `tests/test_tolerance_holonomy_bound_mutations.py`. Copy share against the legacy text: 4.5%.
 - Legacy sources: `LGGR@0b026fa:papers/090_representation_abundance_is_not_physical_authority/lean4/Representation.lean:cycle_defect_bound,sharp_cycle_attains`; `LGGR@0b026fa:papers/090_representation_abundance_is_not_physical_authority/representation_abundance_is_not_physical_authority.md:Theorem 3.2`; `LGGR@0b026fa:papers/090_representation_abundance_is_not_physical_authority/code/tests/test_representation_abundance.py:test_false_green`; `PFP@8050c66:papers/non_pfp/015_representation_abundance_is_not_physical_authority (byte-identical mirror)`.
 - Layer `4_LOCAL_GLOBAL_AND_L1_GEOMETRY`, code `LGGR-TOLERANCE-SUM-HOLONOMY-BOUND-LOCAL-GREEN-GLOBAL-RED`. Edges in: DER-15 (extends_to), DER-50 (extends_to).
 - Theorems carried: 18. Main statements: `holonomy_bound`, `sharp_field_attains`, `local_green_global_red`, `two_green_fields_differ`.

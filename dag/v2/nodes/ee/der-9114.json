@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "lean4/WitnessedDifference/LggrIDefectMoments.lean",
+      "file": "fm/lean/WitnessedDifference/LggrIDefectMoments.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrIDefectMoments",
       "receipt_path": "dag/derivations/09_information/der_9114/evidence/lean.json",

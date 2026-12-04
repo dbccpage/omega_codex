@@ -24,7 +24,7 @@
       {
         "module": "ThresholdTheoremImport",
         "dag_node": "QCV-IMPORT-THRESHOLD-THEOREM",
-        "source": "lean4/ThresholdTheoremImport.lean",
+        "source": "fm/lean/ProofChecks/ThresholdTheoremImport.lean",
         "sha256": "b16952fa7f055afcb4f8ec5be0274cae786415c914beb9191640686be1567f0c",
         "sha256_after_build": "b16952fa7f055afcb4f8ec5be0274cae786415c914beb9191640686be1567f0c",
         "source_unchanged_during_build": true,

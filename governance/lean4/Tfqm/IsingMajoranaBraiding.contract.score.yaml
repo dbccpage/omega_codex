@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/IsingMajoranaBraiding.lean",
+  "artifact": "fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/IsingMajoranaBraiding.lean",
+      "path": "fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean",
       "sha256": "2e3d89024f4dfdde655d380e8c79e147226a0bfd1a7aa78fe306770620bb9511",
       "language": "Lean 4"
     },
@@ -27,7 +27,7 @@
       "magic_defect_mass_positive"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/IsingMajoranaBraiding.lean at sha256 2e3d89024f4dfdde655d380e8c79e147226a0bfd1a7aa78fe306770620bb9511.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean at sha256 2e3d89024f4dfdde655d380e8c79e147226a0bfd1a7aa78fe306770620bb9511.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -36,7 +36,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/IsingMajoranaBraiding.lean",
+        "path": "fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean",
         "sha256": "2e3d89024f4dfdde655d380e8c79e147226a0bfd1a7aa78fe306770620bb9511"
       }
     ]
@@ -173,10 +173,57 @@
       "original_paths": [
         "lean4/Tfqm/IsingMajoranaBraiding.lean"
       ]
+    },
+    {
+      "bytes": 1512,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean\",\n    \"sha256\": \"2e3d89024f4dfdde655d380e8c79e147226a0bfd1a7aa78fe306770620bb9511\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:IsingMajoranaBraiding\",\n  \"symbols\": [\n    \"PauliBasis\",\n    \"QuantumStateSector\",\n    \"blochL1NormScaled\",\n    \"wignerNegativityScaled\",\n    \"nonStabilizerCurvatureScaled\",\n    \"stabilizer_sector_wigner_nonnegative\",\n    \"stabilizer_sector_cochain_closed\",\n    \"stabilizer_octahedron_boundary\",\n    \"magic_state_punctures_octahedron\",\n    \"magic_state_wigner_negative\",\n    \"magic_state_curvature_positive\",\n    \"totalMagicDefectMass\",\n    \"magic_defect_mass_positive\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean at sha256 2e3d89024f4dfdde655d380e8c79e147226a0bfd1a7aa78fe306770620bb9511.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean\",\n      \"sha256\": \"2e3d89024f4dfdde655d380e8c79e147226a0bfd1a7aa78fe306770620bb9511\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean",
+          "sha256": "2e3d89024f4dfdde655d380e8c79e147226a0bfd1a7aa78fe306770620bb9511",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:IsingMajoranaBraiding",
+        "symbols": [
+          "PauliBasis",
+          "QuantumStateSector",
+          "blochL1NormScaled",
+          "wignerNegativityScaled",
+          "nonStabilizerCurvatureScaled",
+          "stabilizer_sector_wigner_nonnegative",
+          "stabilizer_sector_cochain_closed",
+          "stabilizer_octahedron_boundary",
+          "magic_state_punctures_octahedron",
+          "magic_state_wigner_negative",
+          "magic_state_curvature_positive",
+          "totalMagicDefectMass",
+          "magic_defect_mass_positive"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean at sha256 2e3d89024f4dfdde655d380e8c79e147226a0bfd1a7aa78fe306770620bb9511.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean",
+            "sha256": "2e3d89024f4dfdde655d380e8c79e147226a0bfd1a7aa78fe306770620bb9511"
+          }
+        ]
+      },
+      "sha256": "d63a9acc43b825ef9c942cc439e9a86e5307e9cd69db293ccbcfa6d89a49b9e0"
     }
   ],
-  "current_contract": "28f8cde9fe72b6f72832e34facc63d54656d659321467dc755b84d97efec6294",
-  "current_scoring": "181eabe5656baa67a6428ce845a811724ceac5741b08ec295adf00ece5c916de",
+  "current_contract": "d63a9acc43b825ef9c942cc439e9a86e5307e9cd69db293ccbcfa6d89a49b9e0",
+  "current_scoring": "b80b452164f61235d9063f8ef94ac97aca7c95085e73f264afb4bd62c843a409",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -333,6 +380,57 @@
       "original_paths": [
         "lean4/Tfqm/IsingMajoranaBraiding.lean"
       ]
+    },
+    {
+      "bytes": 1170,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean\",\n    \"sha256\": \"2e3d89024f4dfdde655d380e8c79e147226a0bfd1a7aa78fe306770620bb9511\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 64,\n    \"size_bytes\": 1890,\n    \"theorem_count\": 7,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 13\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean\",\n      \"sha256\": \"2e3d89024f4dfdde655d380e8c79e147226a0bfd1a7aa78fe306770620bb9511\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean",
+          "sha256": "2e3d89024f4dfdde655d380e8c79e147226a0bfd1a7aa78fe306770620bb9511",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 64,
+          "size_bytes": 1890,
+          "theorem_count": 7,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 13
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean",
+            "sha256": "2e3d89024f4dfdde655d380e8c79e147226a0bfd1a7aa78fe306770620bb9511"
+          }
+        ]
+      },
+      "sha256": "b80b452164f61235d9063f8ef94ac97aca7c95085e73f264afb4bd62c843a409"
     }
   ]
 }

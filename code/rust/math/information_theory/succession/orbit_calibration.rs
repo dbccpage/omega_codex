@@ -1,6 +1,6 @@
 //! DER-16215 (`ORBITCALIBRATION`).
 //!
-//! Finite census of `lean4/WitnessedDifference/OrbitCalibration.lean`.
+//! Finite census of `fm/lean/Math/WitnessedDifference/OrbitCalibration.lean`.
 //! The Lean file is not changed. `calibrated_scale` is not this node.
 //! `apply` is `DisjointMatrix.applyM`, the same product as
 //! `disjoint_matrix::apply`. This census does not build a second product.

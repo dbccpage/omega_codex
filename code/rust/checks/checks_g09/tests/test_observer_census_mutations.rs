@@ -52,7 +52,7 @@ const TABLE: &[Mutation] = &[
 fn harness() -> Harness {
     Harness {
         timeout: true,
-        ..Harness::new("lean4/WitnessedDifference/ObserverCensus.lean", "ObserverCensusMutant.lean")
+        ..Harness::new("fm/lean/Math/WitnessedDifference/ObserverCensus.lean", "ObserverCensusMutant.lean")
     }
 }
 

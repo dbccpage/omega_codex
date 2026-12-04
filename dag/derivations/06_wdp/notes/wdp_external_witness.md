@@ -1,6 +1,6 @@
 # The external witness: a road tried and shown unnecessary for the floor
 
-Module: `lean4/WitnessedDifference/ExternalWitness.lean`, DAG node DER-337. The admission it
+Module: `fm/lean/Math/WitnessedDifference/ExternalWitness.lean`, DAG node DER-337. The admission it
 tests, and the open question it raises, are recorded as OWE-117.
 Receipt: `dag/derivations/integration/evidence/lean_receipts/wdp_external_witness_verification.json` (32 theorems; 26 use no axiom, 3 use
 `propext` only, 3 use `Quot.sound` only; no `Classical.choice`). The only import is DER-102
@@ -79,7 +79,7 @@ The source gives two versions of two abbreviations. They are pinned, not combine
    asserted licence has no injection of its carrier into `Bool` (`two_points_excluded`).
    That excludes two-point carriers from the stronger class. It does not touch DER-102:
    `d2` is still initial among pointed witnessed relations (`exclusion_not_loss`; compare
-   `D2_initial_pointed` in `lean4/TorsorAndOperations.lean`, from the legacy
+   `D2_initial_pointed` in `fm/lean/TorsorAndOperations.lean`, from the legacy
    `PrimDiff.lean`).
 5. **Inside the licensed classes only.** These are different classes from DER-102's and say
    nothing about `d2` there.

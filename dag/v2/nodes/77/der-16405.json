@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/PresentationObligations.lean",
+      "file": "fm/lean/Reasoning/PresentationObligations.lean",
       "kind": "lean_decl",
       "module": "Reasoning.PresentationObligations",
       "receipt_path": "dag/derivations/integration/shortlist_44/evidence/source_layout/PresentationObligations.json",
@@ -18,13 +18,13 @@
     {
       "content_sha256": "769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
       "role": "secondary_lean_source"
     },
     {
       "content_sha256": "f1bce87d8fee2eeed1275cadce2f38720b6f0f1bb3469f8e24b2b16c452636a6",
       "kind": "local_disk",
-      "path": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "path": "fm/lean/OmegaCodexEschaton/ClosureContinuation.lean",
       "role": "secondary_lean_source"
     },
     {

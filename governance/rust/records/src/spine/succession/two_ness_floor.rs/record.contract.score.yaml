@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-137 (L57-TWO-NESS-FLOOR-AND-STEP-KEEP). Lean module mirrored on finite instances: `lean4/WitnessedDifference/TwoNessFloor.lean` (`holdsTwo_parts`, `step_counts_le`, `replay_parts_le`, `rep...",
+    "purpose": "DER-137 (L57-TWO-NESS-FLOOR-AND-STEP-KEEP). Lean module mirrored on finite instances: `fm/lean/WitnessedDifference/TwoNessFloor.lean` (`holdsTwo_parts`, `step_counts_le`, `replay_parts_le`, `rep...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "RungCtx",
@@ -89,9 +89,57 @@
         ]
       },
       "sha256": "8e44f8762a8d89c1c4c043abbb52cdabf6e449a7eac1a247a1f90f89e2652713"
+    },
+    {
+      "bytes": 1547,
+      "original_paths": [
+        "code/rust/src/spine/succession/two_ness_floor.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/two_ness_floor.rs\",\n    \"sha256\": \"d54699f1c941b6b5d1f7d170acc63f9f29d44fe80aa0f4ccbeefea432035a465\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-two_ness_floor.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-137 (L57-TWO-NESS-FLOOR-AND-STEP-KEEP). Lean module mirrored on finite instances: `fm/lean/WitnessedDifference/TwoNessFloor.lean` (`holdsTwo_parts`, `step_counts_le`, `replay_parts_le`, `rep...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"RungCtx\",\n    \"derivable\",\n    \"plug\",\n    \"wf_contexts\",\n    \"separable\",\n    \"holds_two\",\n    \"reps\",\n    \"parts\",\n    \"form_inst\",\n    \"two_point\",\n    \"two_ness_from_empty4\",\n    \"two_ness_from_r2l2\",\n    \"alphabet\",\n    \"histories\",\n    \"floor_of_four_events_is_attained_and_not_undercut\",\n    \"floor_of_two_events_from_the_two_given_bases\",\n    \"keeping_and_losing_two_ness_along_a_step\",\n    \"representative_lists\",\n    \"separable_halves_of_the_reading_fixtures\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/two_ness_floor.rs",
+          "sha256": "d54699f1c941b6b5d1f7d170acc63f9f29d44fe80aa0f4ccbeefea432035a465"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-two_ness_floor.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-137 (L57-TWO-NESS-FLOOR-AND-STEP-KEEP). Lean module mirrored on finite instances: `fm/lean/WitnessedDifference/TwoNessFloor.lean` (`holdsTwo_parts`, `step_counts_le`, `replay_parts_le`, `rep...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "RungCtx",
+          "derivable",
+          "plug",
+          "wf_contexts",
+          "separable",
+          "holds_two",
+          "reps",
+          "parts",
+          "form_inst",
+          "two_point",
+          "two_ness_from_empty4",
+          "two_ness_from_r2l2",
+          "alphabet",
+          "histories",
+          "floor_of_four_events_is_attained_and_not_undercut",
+          "floor_of_two_events_from_the_two_given_bases",
+          "keeping_and_losing_two_ness_along_a_step",
+          "representative_lists",
+          "separable_halves_of_the_reading_fixtures"
+        ]
+      },
+      "sha256": "c7c524d927feedd10c73ca11d4f25b2add39f4363d58e1394020c9b80e63fbb9"
     }
   ],
-  "current_contract": "8e44f8762a8d89c1c4c043abbb52cdabf6e449a7eac1a247a1f90f89e2652713",
+  "current_contract": "c7c524d927feedd10c73ca11d4f25b2add39f4363d58e1394020c9b80e63fbb9",
   "current_scoring": "e2ab9b7f7f93a2e89c4c302080a9cc5da7d6ada8f56c8afae321bdf9e828f983",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

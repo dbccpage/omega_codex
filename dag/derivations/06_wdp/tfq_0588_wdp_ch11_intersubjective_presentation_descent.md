@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `b0561dbe-9604-5315-9093-f5466bc7725a`  
 > **Parent Derivation(s)**: TFQ-0553  
-> **Lean 4 Correspondence**: `WitnessedDifference.FiniteRouting` (`lean4/WitnessedDifference/FiniteRouting.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.FiniteRouting` (`fm/lean/Math/WitnessedDifference/FiniteRouting.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/chapters/ch11_intersubjective_descent.py` (`evaluate_ch11`)  
 
 ---
@@ -60,7 +60,7 @@ Demonstrate that local overlap consistency does not ensure global section existe
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.LocalCompatibility`
-- **Source File**: `lean4/WitnessedDifference/LocalCompatibility.lean`
+- **Source File**: `fm/lean/LocalCompatibility.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.LocalCompatibility.local_section_compatibility_necessary`

@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/Owe200/Review/CoreSoundness/ClassicalSets.lean",
+  "artifact": "fm/lean/Math/Owe200/Review/CoreSoundness/ClassicalSets.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Owe200/Review/CoreSoundness/ClassicalSets.lean",
+      "path": "fm/lean/Math/Owe200/Review/CoreSoundness/ClassicalSets.lean",
       "sha256": "e0a8406d62db2e93ae11fc1abbc2e0e73d124fe514fab6be7d0d671615b6fc06",
       "language": "Lean 4"
     },
@@ -18,7 +18,7 @@
       "empty_declarations"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Owe200/Review/CoreSoundness/ClassicalSets.lean at sha256 e0a8406d62db2e93ae11fc1abbc2e0e73d124fe514fab6be7d0d671615b6fc06.",
+      "Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/CoreSoundness/ClassicalSets.lean at sha256 e0a8406d62db2e93ae11fc1abbc2e0e73d124fe514fab6be7d0d671615b6fc06.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -27,13 +27,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Owe200/Review/CoreSoundness/ClassicalSets.lean",
+        "path": "fm/lean/Math/Owe200/Review/CoreSoundness/ClassicalSets.lean",
         "sha256": "e0a8406d62db2e93ae11fc1abbc2e0e73d124fe514fab6be7d0d671615b6fc06"
       }
     ]
   },
-  "current_contract": "4fea10d80fbe551feca34e92f322327fcbe1aa9dd6219c7e8016e52d3c1cd4ad",
-  "current_scoring": "f9c8433d41fb50634e455e6ca9de474de976fb4a10b3b4f4286eed524c0010ed",
+  "current_contract": "4fbfde58d1bcac5d451d85e4cd4975ef97f6c17750aaf8139a80ec26f99b08fa",
+  "current_scoring": "c97b473b1b28ac50ee013cc3501b70b54172dc4acf7e801587c933e047280cd1",
   "contract_history": [
     {
       "sha256": "3684bf99adc31b967b041a1f1afed276e290f21b017a9233e3aa50e9b9d23e85",
@@ -110,6 +110,44 @@
       "original_paths": [
         "lean4/Owe200/Review/CoreSoundness/ClassicalSets.lean"
       ]
+    },
+    {
+      "bytes": 1220,
+      "original_paths": [
+        "fm/lean/Math/Owe200/Review/CoreSoundness/ClassicalSets.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Owe200/Review/CoreSoundness/ClassicalSets.lean\",\n    \"sha256\": \"e0a8406d62db2e93ae11fc1abbc2e0e73d124fe514fab6be7d0d671615b6fc06\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Owe200:Review:CoreSoundness:ClassicalSets\",\n  \"symbols\": [\n    \"operations\",\n    \"laws\",\n    \"equality_in_sets\",\n    \"empty_declarations\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/CoreSoundness/ClassicalSets.lean at sha256 e0a8406d62db2e93ae11fc1abbc2e0e73d124fe514fab6be7d0d671615b6fc06.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Owe200/Review/CoreSoundness/ClassicalSets.lean\",\n      \"sha256\": \"e0a8406d62db2e93ae11fc1abbc2e0e73d124fe514fab6be7d0d671615b6fc06\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Owe200/Review/CoreSoundness/ClassicalSets.lean",
+          "sha256": "e0a8406d62db2e93ae11fc1abbc2e0e73d124fe514fab6be7d0d671615b6fc06",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Owe200:Review:CoreSoundness:ClassicalSets",
+        "symbols": [
+          "operations",
+          "laws",
+          "equality_in_sets",
+          "empty_declarations"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Owe200/Review/CoreSoundness/ClassicalSets.lean at sha256 e0a8406d62db2e93ae11fc1abbc2e0e73d124fe514fab6be7d0d671615b6fc06.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Owe200/Review/CoreSoundness/ClassicalSets.lean",
+            "sha256": "e0a8406d62db2e93ae11fc1abbc2e0e73d124fe514fab6be7d0d671615b6fc06"
+          }
+        ]
+      },
+      "sha256": "4fbfde58d1bcac5d451d85e4cd4975ef97f6c17750aaf8139a80ec26f99b08fa"
     }
   ],
   "scoring_history": [
@@ -214,6 +252,57 @@
       "original_paths": [
         "lean4/Owe200/Review/CoreSoundness/ClassicalSets.lean"
       ]
+    },
+    {
+      "bytes": 1199,
+      "original_paths": [
+        "fm/lean/Math/Owe200/Review/CoreSoundness/ClassicalSets.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Owe200/Review/CoreSoundness/ClassicalSets.lean\",\n    \"sha256\": \"e0a8406d62db2e93ae11fc1abbc2e0e73d124fe514fab6be7d0d671615b6fc06\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 44,\n    \"size_bytes\": 1705,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 4\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Owe200/Review/CoreSoundness/ClassicalSets.lean\",\n      \"sha256\": \"e0a8406d62db2e93ae11fc1abbc2e0e73d124fe514fab6be7d0d671615b6fc06\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Owe200/Review/CoreSoundness/ClassicalSets.lean",
+          "sha256": "e0a8406d62db2e93ae11fc1abbc2e0e73d124fe514fab6be7d0d671615b6fc06",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 44,
+          "size_bytes": 1705,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 4
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Owe200/Review/CoreSoundness/ClassicalSets.lean",
+            "sha256": "e0a8406d62db2e93ae11fc1abbc2e0e73d124fe514fab6be7d0d671615b6fc06"
+          }
+        ]
+      },
+      "sha256": "c97b473b1b28ac50ee013cc3501b70b54172dc4acf7e801587c933e047280cd1"
     }
   ]
 }

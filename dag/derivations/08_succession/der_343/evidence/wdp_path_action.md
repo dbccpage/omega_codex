@@ -1,7 +1,7 @@
 # Pairing, additive action and phase on finite paths (where action first appears, slices 1 to 3)
 
 Node DER-343. Lean module `WitnessedDifference.PathAction`
-(`lean4/WitnessedDifference/PathAction.lean`, 29 theorems, receipt
+(`fm/lean/Math/WitnessedDifference/PathAction.lean`, 29 theorems, receipt
 `dag/derivations/08_succession/lean_receipts/wdp_path_action_verification.json`). Rust mirror
 `code/rust/src/spine/succession/path_action.rs`. Spine rung 3 (Succession).
 

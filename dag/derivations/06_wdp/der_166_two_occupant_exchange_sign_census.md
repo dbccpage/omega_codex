@@ -21,7 +21,7 @@ ledger_rows:
   - "OQ-02"
   - "RT-04"
 lean_module: "WitnessedDifference.SignedGraphBalance"
-lean_file: "lean4/WitnessedDifference/SignedGraphBalance.lean"
+lean_file: "fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean"
 receipt: "dag/derivations/06_wdp/evidence/lean_receipts/wdp_signed_graph_balance_verification.json"
 lean_theorems:
   - "odd_closed_walk_no_gauge"
@@ -110,7 +110,7 @@ No physical reading is attached: the census is about sign tables of a declared f
 
 ### 2.1 Module and receipt
 
-- **Module**: `WitnessedDifference.SignedGraphBalance`, file `lean4/WitnessedDifference/SignedGraphBalance.lean`.
+- **Module**: `WitnessedDifference.SignedGraphBalance`, file `fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean`.
 - **Imports**: none (Lean core only). No Mathlib.
 - **Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_signed_graph_balance_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9` (equal to the SHA-256 of the file when this paper was written).

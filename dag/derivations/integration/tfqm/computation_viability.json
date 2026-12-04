@@ -46,9 +46,9 @@
         "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
       ],
       "lean": [
-        "lean4/QcRepairQueue.lean::backlog",
-        "lean4/QcRepairQueue.lean::drift",
-        "lean4/QcConcatenation.lean::pairCount"
+        "fm/lean/Math/Computation/QcRepairQueue.lean::backlog",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::drift",
+        "fm/lean/Math/Computation/QcConcatenation.lean::pairCount"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::backlog",
@@ -84,12 +84,12 @@
         "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
       ],
       "lean": [
-        "lean4/QcRepairQueue.lean::backlog_bounded_iff",
-        "lean4/QcRepairQueue.lean::no_bounded_backlog_if_unit_gain",
-        "lean4/QcRepairQueue.lean::fresh_supply_threshold",
-        "lean4/QcRepairQueue.lean::no_supply_linear_growth",
-        "lean4/QcRepairQueue.lean::backlog_linear",
-        "lean4/QcRepairQueue.lean::backlog_le_initial"
+        "fm/lean/Math/Computation/QcRepairQueue.lean::backlog_bounded_iff",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::no_bounded_backlog_if_unit_gain",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::fresh_supply_threshold",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::no_supply_linear_growth",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::backlog_linear",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::backlog_le_initial"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::backlog",
@@ -120,10 +120,10 @@
         "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
       ],
       "lean": [
-        "lean4/QcConcatenation.lean::lin_not_goesToZero",
-        "lean4/QcConcatenation.lean::lin_closed",
-        "lean4/QcConcatenation.lean::pairCount_mono",
-        "lean4/QcConcatenation.lean::threshold_decreases_with_repair"
+        "fm/lean/Math/Computation/QcConcatenation.lean::lin_not_goesToZero",
+        "fm/lean/Math/Computation/QcConcatenation.lean::lin_closed",
+        "fm/lean/Math/Computation/QcConcatenation.lean::pairCount_mono",
+        "fm/lean/Math/Computation/QcConcatenation.lean::threshold_decreases_with_repair"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::linear_level",
@@ -149,15 +149,15 @@
         "dag/derivations/29_computation/quantum_computation_self_obstruction.md"
       ],
       "lean": [
-        "lean4/ThresholdTheoremImport.lean::t_spec",
-        "lean4/ThresholdTheoremImport.lean::step_zero",
-        "lean4/ThresholdTheoremImport.lean::step_one",
-        "lean4/ThresholdTheoremImport.lean::step_two",
-        "lean4/ThresholdTheoremImport.lean::step_eight",
-        "lean4/ThresholdTheoremImport.lean::orbit_three",
-        "lean4/ThresholdTheoremImport.lean::mul_eight",
-        "lean4/ThresholdTheoremImport.lean::scale_zero",
-        "lean4/ThresholdTheoremImport.lean::scale_one"
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::t_spec",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::step_zero",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::step_one",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::step_two",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::step_eight",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::orbit_three",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::mul_eight",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::scale_zero",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::scale_one"
       ],
       "rust": [],
       "imported_structure": [
@@ -187,15 +187,15 @@
         "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
       ],
       "lean": [
-        "lean4/QcConcatenation.lean::conc_closed",
-        "lean4/QcConcatenation.lean::conc_eq_div",
-        "lean4/QcConcatenation.lean::threshold_trichotomy",
-        "lean4/QcConcatenation.lean::goesToZero_iff_below_threshold",
-        "lean4/QcConcatenation.lean::sub_bound",
-        "lean4/QcConcatenation.lean::sub_half_bound",
-        "lean4/QcConcatenation.lean::super_bound",
-        "lean4/QcConcatenation.lean::super_diverges",
-        "lean4/QcConcatenation.lean::fixed_point"
+        "fm/lean/Math/Computation/QcConcatenation.lean::conc_closed",
+        "fm/lean/Math/Computation/QcConcatenation.lean::conc_eq_div",
+        "fm/lean/Math/Computation/QcConcatenation.lean::threshold_trichotomy",
+        "fm/lean/Math/Computation/QcConcatenation.lean::goesToZero_iff_below_threshold",
+        "fm/lean/Math/Computation/QcConcatenation.lean::sub_bound",
+        "fm/lean/Math/Computation/QcConcatenation.lean::sub_half_bound",
+        "fm/lean/Math/Computation/QcConcatenation.lean::super_bound",
+        "fm/lean/Math/Computation/QcConcatenation.lean::super_diverges",
+        "fm/lean/Math/Computation/QcConcatenation.lean::fixed_point"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::conc",
@@ -226,19 +226,19 @@
         "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
       ],
       "lean": [
-        "lean4/QcConcatenation.lean::concv_eq_amp",
-        "lean4/QcConcatenation.lean::threshold_region_iff",
-        "lean4/QcConcatenation.lean::region_empty_iff",
-        "lean4/QcConcatenation.lean::ampBounded_of_bounded",
-        "lean4/QcConcatenation.lean::bounded_overhead_goesToZero",
-        "lean4/QcConcatenation.lean::ampBounded_of_geom",
-        "lean4/QcConcatenation.lean::ampBounded_poly",
-        "lean4/QcConcatenation.lean::ampBounded_of_sizes",
-        "lean4/QcConcatenation.lean::blockExp_le",
-        "lean4/QcConcatenation.lean::dexp_not_ampBounded",
-        "lean4/QcConcatenation.lean::dexp_region_empty",
-        "lean4/QcConcatenation.lean::sizes_not_ampBounded",
-        "lean4/QcConcatenation.lean::amp_dexp_sq"
+        "fm/lean/Math/Computation/QcConcatenation.lean::concv_eq_amp",
+        "fm/lean/Math/Computation/QcConcatenation.lean::threshold_region_iff",
+        "fm/lean/Math/Computation/QcConcatenation.lean::region_empty_iff",
+        "fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_of_bounded",
+        "fm/lean/Math/Computation/QcConcatenation.lean::bounded_overhead_goesToZero",
+        "fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_of_geom",
+        "fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_poly",
+        "fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_of_sizes",
+        "fm/lean/Math/Computation/QcConcatenation.lean::blockExp_le",
+        "fm/lean/Math/Computation/QcConcatenation.lean::dexp_not_ampBounded",
+        "fm/lean/Math/Computation/QcConcatenation.lean::dexp_region_empty",
+        "fm/lean/Math/Computation/QcConcatenation.lean::sizes_not_ampBounded",
+        "fm/lean/Math/Computation/QcConcatenation.lean::amp_dexp_sq"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::amp",
@@ -273,25 +273,25 @@
         "dag/derivations/29_computation/quantum_computation_self_obstruction.md"
       ],
       "lean": [
-        "lean4/NoisyReversibleLimitsImport.lean::u_zero",
-        "lean4/NoisyReversibleLimitsImport.lean::v_zero",
-        "lean4/NoisyReversibleLimitsImport.lean::w_zero",
-        "lean4/NoisyReversibleLimitsImport.lean::u_step",
-        "lean4/NoisyReversibleLimitsImport.lean::v_step",
-        "lean4/NoisyReversibleLimitsImport.lean::w_step",
-        "lean4/NoisyReversibleLimitsImport.lean::u1",
-        "lean4/NoisyReversibleLimitsImport.lean::v1",
-        "lean4/NoisyReversibleLimitsImport.lean::u2",
-        "lean4/NoisyReversibleLimitsImport.lean::v2",
-        "lean4/NoisyReversibleLimitsImport.lean::u3",
-        "lean4/NoisyReversibleLimitsImport.lean::v3",
-        "lean4/NoisyReversibleLimitsImport.lean::below1",
-        "lean4/NoisyReversibleLimitsImport.lean::below2",
-        "lean4/NoisyReversibleLimitsImport.lean::below3",
-        "lean4/NoisyReversibleLimitsImport.lean::w0_u",
-        "lean4/NoisyReversibleLimitsImport.lean::w1",
-        "lean4/NoisyReversibleLimitsImport.lean::w2",
-        "lean4/NoisyReversibleLimitsImport.lean::w3"
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::u_zero",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::v_zero",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w_zero",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::u_step",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::v_step",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w_step",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::u1",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::v1",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::u2",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::v2",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::u3",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::v3",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::below1",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::below2",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::below3",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w0_u",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w1",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w2",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w3"
       ],
       "rust": [],
       "imported_structure": [
@@ -317,16 +317,16 @@
         "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
       ],
       "lean": [
-        "lean4/QcEntropySink.lean::tn",
-        "lean4/QcEntropySink.lean::tn_smul",
-        "lean4/QcEntropySink.lean::tn_conj",
-        "lean4/QcEntropySink.lean::pairingSet_bddAbove",
-        "lean4/QcEntropySink.lean::depol_dist",
-        "lean4/QcEntropySink.lean::noisyStep_dist",
-        "lean4/QcEntropySink.lean::run_dist",
-        "lean4/QcEntropySink.lean::run_dist_le",
-        "lean4/QcEntropySink.lean::decay_le_inv",
-        "lean4/QcEntropySink.lean::decay_below"
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::tn",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::tn_smul",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::tn_conj",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::pairingSet_bddAbove",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::depol_dist",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::noisyStep_dist",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::run_dist",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::run_dist_le",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::decay_le_inv",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::decay_below"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::decay_le_inv_holds",
@@ -361,11 +361,11 @@
         "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
       ],
       "lean": [
-        "lean4/QcEntropySink.lean::sqDist_runB",
-        "lean4/QcEntropySink.lean::sqDist_runB_le",
-        "lean4/QcEntropySink.lean::sqDist_stepB",
-        "lean4/QcEntropySink.lean::rot_dot",
-        "lean4/QcEntropySink.lean::blochMat_sq"
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::sqDist_runB",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::sqDist_runB_le",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::sqDist_stepB",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::rot_dot",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::blochMat_sq"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::bloch_step",
@@ -395,16 +395,16 @@
         "dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md",
         "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
         "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
-        "lean4/NoisyComputationViabilityCertificate.lean"
+        "fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean"
       ],
       "lean": [
-        "lean4/QcSelfObstruction.lean::conditional_viability",
-        "lean4/QcSelfObstruction.lean::conditional_viability_explicit",
-        "lean4/QcSelfObstruction.lean::conditional_viability_instance",
-        "lean4/QcSelfObstruction.lean::level_error_le",
-        "lean4/QcSelfObstruction.lean::explicit_level",
-        "lean4/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_nonneg_initial",
-        "lean4/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_explicit_level"
+        "fm/lean/Studies/QcSelfObstruction.lean::conditional_viability",
+        "fm/lean/Studies/QcSelfObstruction.lean::conditional_viability_explicit",
+        "fm/lean/Studies/QcSelfObstruction.lean::conditional_viability_instance",
+        "fm/lean/Studies/QcSelfObstruction.lean::level_error_le",
+        "fm/lean/Studies/QcSelfObstruction.lean::explicit_level",
+        "fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_nonneg_initial",
+        "fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_explicit_level"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::viability_report",
@@ -439,11 +439,11 @@
         "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
       ],
       "lean": [
-        "lean4/QcSelfObstruction.lean::model_viable_iff",
-        "lean4/QcSelfObstruction.lean::not_viable_without_supply",
-        "lean4/QcSelfObstruction.lean::not_viable_unit_gain",
-        "lean4/QcSelfObstruction.lean::not_viable_dexp_profile",
-        "lean4/QcSelfObstruction.lean::level_error_ge"
+        "fm/lean/Studies/QcSelfObstruction.lean::model_viable_iff",
+        "fm/lean/Studies/QcSelfObstruction.lean::not_viable_without_supply",
+        "fm/lean/Studies/QcSelfObstruction.lean::not_viable_unit_gain",
+        "fm/lean/Studies/QcSelfObstruction.lean::not_viable_dexp_profile",
+        "fm/lean/Studies/QcSelfObstruction.lean::level_error_ge"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::viability_report"
@@ -494,8 +494,8 @@
         "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
       ],
       "lean": [
-        "lean4/QcRepairQueue.lean::rounds_le_budget",
-        "lean4/QcRepairQueue.lean::budget_exhausted"
+        "fm/lean/Math/Computation/QcRepairQueue.lean::rounds_le_budget",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::budget_exhausted"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::rounds_upper_bound"
@@ -555,9 +555,9 @@
       ],
       "id": "TFQ-1315",
       "lean4": [
-        "lean4/QcRepairQueue.lean::backlog",
-        "lean4/QcRepairQueue.lean::drift",
-        "lean4/QcConcatenation.lean::pairCount"
+        "fm/lean/Math/Computation/QcRepairQueue.lean::backlog",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::drift",
+        "fm/lean/Math/Computation/QcConcatenation.lean::pairCount"
       ],
       "local_id": "QCV-SELF-OBSTRUCTION-MODEL",
       "name": "Finite model of per-step residual with repair that generates residual of its own",
@@ -590,12 +590,12 @@
       ],
       "id": "TFQ-1316",
       "lean4": [
-        "lean4/QcRepairQueue.lean::backlog_bounded_iff",
-        "lean4/QcRepairQueue.lean::no_bounded_backlog_if_unit_gain",
-        "lean4/QcRepairQueue.lean::fresh_supply_threshold",
-        "lean4/QcRepairQueue.lean::no_supply_linear_growth",
-        "lean4/QcRepairQueue.lean::backlog_linear",
-        "lean4/QcRepairQueue.lean::backlog_le_initial"
+        "fm/lean/Math/Computation/QcRepairQueue.lean::backlog_bounded_iff",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::no_bounded_backlog_if_unit_gain",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::fresh_supply_threshold",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::no_supply_linear_growth",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::backlog_linear",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::backlog_le_initial"
       ],
       "local_id": "QCV-NET-RATE-BACKLOG-DICHOTOMY",
       "name": "Backlog is bounded exactly when the net repair rate covers generation; unit-gain repair never bounds it",
@@ -630,10 +630,10 @@
       ],
       "id": "TFQ-1317",
       "lean4": [
-        "lean4/QcConcatenation.lean::lin_not_goesToZero",
-        "lean4/QcConcatenation.lean::lin_closed",
-        "lean4/QcConcatenation.lean::pairCount_mono",
-        "lean4/QcConcatenation.lean::threshold_decreases_with_repair"
+        "fm/lean/Math/Computation/QcConcatenation.lean::lin_not_goesToZero",
+        "fm/lean/Math/Computation/QcConcatenation.lean::lin_closed",
+        "fm/lean/Math/Computation/QcConcatenation.lean::pairCount_mono",
+        "fm/lean/Math/Computation/QcConcatenation.lean::threshold_decreases_with_repair"
       ],
       "local_id": "QCV-REPAIR-NEEDED-BUT-COSTLY",
       "name": "Without a squaring repair step the error never contracts, and added repair locations lower the certified threshold",
@@ -665,15 +665,15 @@
       ],
       "id": "TFQ-1318",
       "lean4": [
-        "lean4/ThresholdTheoremImport.lean::t_spec",
-        "lean4/ThresholdTheoremImport.lean::step_zero",
-        "lean4/ThresholdTheoremImport.lean::step_one",
-        "lean4/ThresholdTheoremImport.lean::step_two",
-        "lean4/ThresholdTheoremImport.lean::step_eight",
-        "lean4/ThresholdTheoremImport.lean::orbit_three",
-        "lean4/ThresholdTheoremImport.lean::mul_eight",
-        "lean4/ThresholdTheoremImport.lean::scale_zero",
-        "lean4/ThresholdTheoremImport.lean::scale_one"
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::t_spec",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::step_zero",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::step_one",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::step_two",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::step_eight",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::orbit_three",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::mul_eight",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::scale_zero",
+        "fm/lean/ProofChecks/ThresholdTheoremImport.lean::scale_one"
       ],
       "local_id": "QCV-IMPORT-THRESHOLD-THEOREM",
       "name": "Threshold theorem for concatenated codes (literature)",
@@ -702,15 +702,15 @@
       ],
       "id": "TFQ-1319",
       "lean4": [
-        "lean4/QcConcatenation.lean::conc_closed",
-        "lean4/QcConcatenation.lean::conc_eq_div",
-        "lean4/QcConcatenation.lean::threshold_trichotomy",
-        "lean4/QcConcatenation.lean::goesToZero_iff_below_threshold",
-        "lean4/QcConcatenation.lean::sub_bound",
-        "lean4/QcConcatenation.lean::sub_half_bound",
-        "lean4/QcConcatenation.lean::super_bound",
-        "lean4/QcConcatenation.lean::super_diverges",
-        "lean4/QcConcatenation.lean::fixed_point"
+        "fm/lean/Math/Computation/QcConcatenation.lean::conc_closed",
+        "fm/lean/Math/Computation/QcConcatenation.lean::conc_eq_div",
+        "fm/lean/Math/Computation/QcConcatenation.lean::threshold_trichotomy",
+        "fm/lean/Math/Computation/QcConcatenation.lean::goesToZero_iff_below_threshold",
+        "fm/lean/Math/Computation/QcConcatenation.lean::sub_bound",
+        "fm/lean/Math/Computation/QcConcatenation.lean::sub_half_bound",
+        "fm/lean/Math/Computation/QcConcatenation.lean::super_bound",
+        "fm/lean/Math/Computation/QcConcatenation.lean::super_diverges",
+        "fm/lean/Math/Computation/QcConcatenation.lean::fixed_point"
       ],
       "local_id": "QCV-CONCATENATION-THRESHOLD-DICHOTOMY",
       "name": "Concatenation recurrence p(k+1) = c*p(k)^2: exact closed form and threshold dichotomy over the rationals",
@@ -751,19 +751,19 @@
       ],
       "id": "TFQ-1320",
       "lean4": [
-        "lean4/QcConcatenation.lean::concv_eq_amp",
-        "lean4/QcConcatenation.lean::threshold_region_iff",
-        "lean4/QcConcatenation.lean::region_empty_iff",
-        "lean4/QcConcatenation.lean::ampBounded_of_bounded",
-        "lean4/QcConcatenation.lean::bounded_overhead_goesToZero",
-        "lean4/QcConcatenation.lean::ampBounded_of_geom",
-        "lean4/QcConcatenation.lean::ampBounded_poly",
-        "lean4/QcConcatenation.lean::ampBounded_of_sizes",
-        "lean4/QcConcatenation.lean::blockExp_le",
-        "lean4/QcConcatenation.lean::dexp_not_ampBounded",
-        "lean4/QcConcatenation.lean::dexp_region_empty",
-        "lean4/QcConcatenation.lean::sizes_not_ampBounded",
-        "lean4/QcConcatenation.lean::amp_dexp_sq"
+        "fm/lean/Math/Computation/QcConcatenation.lean::concv_eq_amp",
+        "fm/lean/Math/Computation/QcConcatenation.lean::threshold_region_iff",
+        "fm/lean/Math/Computation/QcConcatenation.lean::region_empty_iff",
+        "fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_of_bounded",
+        "fm/lean/Math/Computation/QcConcatenation.lean::bounded_overhead_goesToZero",
+        "fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_of_geom",
+        "fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_poly",
+        "fm/lean/Math/Computation/QcConcatenation.lean::ampBounded_of_sizes",
+        "fm/lean/Math/Computation/QcConcatenation.lean::blockExp_le",
+        "fm/lean/Math/Computation/QcConcatenation.lean::dexp_not_ampBounded",
+        "fm/lean/Math/Computation/QcConcatenation.lean::dexp_region_empty",
+        "fm/lean/Math/Computation/QcConcatenation.lean::sizes_not_ampBounded",
+        "fm/lean/Math/Computation/QcConcatenation.lean::amp_dexp_sq"
       ],
       "local_id": "QCV-OVERHEAD-GROWTH-CRITERION",
       "name": "Exact criterion on a level-dependent overhead for the existence of a threshold region",
@@ -807,25 +807,25 @@
       ],
       "id": "TFQ-1321",
       "lean4": [
-        "lean4/NoisyReversibleLimitsImport.lean::u_zero",
-        "lean4/NoisyReversibleLimitsImport.lean::v_zero",
-        "lean4/NoisyReversibleLimitsImport.lean::w_zero",
-        "lean4/NoisyReversibleLimitsImport.lean::u_step",
-        "lean4/NoisyReversibleLimitsImport.lean::v_step",
-        "lean4/NoisyReversibleLimitsImport.lean::w_step",
-        "lean4/NoisyReversibleLimitsImport.lean::u1",
-        "lean4/NoisyReversibleLimitsImport.lean::v1",
-        "lean4/NoisyReversibleLimitsImport.lean::u2",
-        "lean4/NoisyReversibleLimitsImport.lean::v2",
-        "lean4/NoisyReversibleLimitsImport.lean::u3",
-        "lean4/NoisyReversibleLimitsImport.lean::v3",
-        "lean4/NoisyReversibleLimitsImport.lean::below1",
-        "lean4/NoisyReversibleLimitsImport.lean::below2",
-        "lean4/NoisyReversibleLimitsImport.lean::below3",
-        "lean4/NoisyReversibleLimitsImport.lean::w0_u",
-        "lean4/NoisyReversibleLimitsImport.lean::w1",
-        "lean4/NoisyReversibleLimitsImport.lean::w2",
-        "lean4/NoisyReversibleLimitsImport.lean::w3"
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::u_zero",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::v_zero",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w_zero",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::u_step",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::v_step",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w_step",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::u1",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::v1",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::u2",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::v2",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::u3",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::v3",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::below1",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::below2",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::below3",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w0_u",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w1",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w2",
+        "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean::w3"
       ],
       "local_id": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
       "name": "Limitations of noisy reversible computation without fresh bits (literature)",
@@ -854,16 +854,16 @@
       ],
       "id": "TFQ-1322",
       "lean4": [
-        "lean4/QcEntropySink.lean::tn",
-        "lean4/QcEntropySink.lean::tn_smul",
-        "lean4/QcEntropySink.lean::tn_conj",
-        "lean4/QcEntropySink.lean::pairingSet_bddAbove",
-        "lean4/QcEntropySink.lean::depol_dist",
-        "lean4/QcEntropySink.lean::noisyStep_dist",
-        "lean4/QcEntropySink.lean::run_dist",
-        "lean4/QcEntropySink.lean::run_dist_le",
-        "lean4/QcEntropySink.lean::decay_le_inv",
-        "lean4/QcEntropySink.lean::decay_below"
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::tn",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::tn_smul",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::tn_conj",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::pairingSet_bddAbove",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::depol_dist",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::noisyStep_dist",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::run_dist",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::run_dist_le",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::decay_le_inv",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::decay_below"
       ],
       "local_id": "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY",
       "name": "Trace distance of two noisy unitary histories without fresh resources decays by the product of one minus the noise rates",
@@ -900,11 +900,11 @@
       ],
       "id": "TFQ-1323",
       "lean4": [
-        "lean4/QcEntropySink.lean::sqDist_runB",
-        "lean4/QcEntropySink.lean::sqDist_runB_le",
-        "lean4/QcEntropySink.lean::sqDist_stepB",
-        "lean4/QcEntropySink.lean::rot_dot",
-        "lean4/QcEntropySink.lean::blochMat_sq"
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::sqDist_runB",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::sqDist_runB_le",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::sqDist_stepB",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::rot_dot",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean::blochMat_sq"
       ],
       "local_id": "QCV-QUBIT-BLOCH-DECAY-EXACT",
       "name": "Exact qubit form: squared Bloch distance of two noisy histories contracts by the product of squared factors",
@@ -940,17 +940,17 @@
         "dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md",
         "dag/derivations/29_computation/quantum_computation_self_obstruction.md:123-136",
         "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt:51-55",
-        "lean4/NoisyComputationViabilityCertificate.lean:9-35"
+        "fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean:9-35"
       ],
       "id": "TFQ-1324",
       "lean4": [
-        "lean4/QcSelfObstruction.lean::conditional_viability",
-        "lean4/QcSelfObstruction.lean::conditional_viability_explicit",
-        "lean4/QcSelfObstruction.lean::conditional_viability_instance",
-        "lean4/QcSelfObstruction.lean::level_error_le",
-        "lean4/QcSelfObstruction.lean::explicit_level",
-        "lean4/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_nonneg_initial",
-        "lean4/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_explicit_level"
+        "fm/lean/Studies/QcSelfObstruction.lean::conditional_viability",
+        "fm/lean/Studies/QcSelfObstruction.lean::conditional_viability_explicit",
+        "fm/lean/Studies/QcSelfObstruction.lean::conditional_viability_instance",
+        "fm/lean/Studies/QcSelfObstruction.lean::level_error_le",
+        "fm/lean/Studies/QcSelfObstruction.lean::explicit_level",
+        "fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_nonneg_initial",
+        "fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_explicit_level"
       ],
       "local_id": "QCV-CONDITIONAL-VIABILITY-CERTIFICATE",
       "name": "Conditional viability: explicit logical failure bound under fresh supply, net-efficient repair and bounded overhead",
@@ -984,11 +984,11 @@
       ],
       "id": "TFQ-1325",
       "lean4": [
-        "lean4/QcSelfObstruction.lean::model_viable_iff",
-        "lean4/QcSelfObstruction.lean::not_viable_without_supply",
-        "lean4/QcSelfObstruction.lean::not_viable_unit_gain",
-        "lean4/QcSelfObstruction.lean::not_viable_dexp_profile",
-        "lean4/QcSelfObstruction.lean::level_error_ge"
+        "fm/lean/Studies/QcSelfObstruction.lean::model_viable_iff",
+        "fm/lean/Studies/QcSelfObstruction.lean::not_viable_without_supply",
+        "fm/lean/Studies/QcSelfObstruction.lean::not_viable_unit_gain",
+        "fm/lean/Studies/QcSelfObstruction.lean::not_viable_dexp_profile",
+        "fm/lean/Studies/QcSelfObstruction.lean::level_error_ge"
       ],
       "local_id": "QCV-VIABILITY-NEEDS-ALL-REQUIREMENTS",
       "name": "Inside the model, viability holds exactly when the fresh supply reaches threshold and the overhead means are bounded",
@@ -1044,8 +1044,8 @@
       ],
       "id": "TFQ-1327",
       "lean4": [
-        "lean4/QcRepairQueue.lean::rounds_le_budget",
-        "lean4/QcRepairQueue.lean::budget_exhausted"
+        "fm/lean/Math/Computation/QcRepairQueue.lean::rounds_le_budget",
+        "fm/lean/Math/Computation/QcRepairQueue.lean::budget_exhausted"
       ],
       "local_id": "QCV-FRESH-MARK-SUPPLY-BRIDGE",
       "name": "Shared structure with the Turing-completeness branch: unbounded computation needs an unbounded supply of fresh distinguished marks",
@@ -1316,7 +1316,7 @@
   },
   "lean": [
     {
-      "file": "lean4/QcRepairQueue.lean",
+      "file": "fm/lean/Math/Computation/QcRepairQueue.lean",
       "blob": "b8cd952f17fe57fed8cd7315bcc683062436f388",
       "sha256": "8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267",
       "companion": "lean4/QcRepairQueue.contract.score.yaml",
@@ -1455,7 +1455,7 @@
       "local_imports": []
     },
     {
-      "file": "lean4/QcConcatenation.lean",
+      "file": "fm/lean/Math/Computation/QcConcatenation.lean",
       "blob": "103a54a3b991688d276f3aa4be697173f109bda1",
       "sha256": "5fea043a891ddf38414c7d169710a95f54e3f28b7b94fc11bd96ecef69541c63",
       "companion": "lean4/QcConcatenation.contract.score.yaml",
@@ -1815,7 +1815,7 @@
       "local_imports": []
     },
     {
-      "file": "lean4/ThresholdTheoremImport.lean",
+      "file": "fm/lean/ProofChecks/ThresholdTheoremImport.lean",
       "blob": "623bb88746e9fd461d00a4534cf2b6366c3df80a",
       "sha256": "b16952fa7f055afcb4f8ec5be0274cae786415c914beb9191640686be1567f0c",
       "companion": "lean4/ThresholdTheoremImport.contract.score.yaml",
@@ -1906,7 +1906,7 @@
       "source_bound_replay": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-threshold-theorem_lean_replay.json"
     },
     {
-      "file": "lean4/NoisyReversibleLimitsImport.lean",
+      "file": "fm/lean/ProofChecks/NoisyReversibleLimitsImport.lean",
       "blob": "28979950a407ea59c12fc38dd142e4df2d0725bb",
       "sha256": "69c64b7f9f295d3ac3d68ed779b807f6fb393afeab4370b1d385e2b83b73024e",
       "companion": "lean4/NoisyReversibleLimitsImport.contract.score.yaml",
@@ -2087,7 +2087,7 @@
       "source_bound_replay": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json"
     },
     {
-      "file": "lean4/QcEntropySink.lean",
+      "file": "fm/lean/Math/QuantumInfo/QcEntropySink.lean",
       "blob": "5f24939b399dc8eb962e0ae06b810a9e4a788caa",
       "sha256": "361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2",
       "companion": "lean4/QcEntropySink.contract.score.yaml",
@@ -2291,7 +2291,7 @@
       "local_imports": []
     },
     {
-      "file": "lean4/QcSelfObstruction.lean",
+      "file": "fm/lean/Studies/QcSelfObstruction.lean",
       "blob": "b423011dc200477ef0dd8c3954db8e42f4eee799",
       "sha256": "be7f59c979614e015b49da0d9b4e233e5166f39b91a0c6de61d3e51659209a83",
       "companion": "lean4/QcSelfObstruction.contract.score.yaml",
@@ -2428,13 +2428,13 @@
         }
       ],
       "local_imports": [
-        "lean4/QcConcatenation.lean",
-        "lean4/QcRepairQueue.lean",
-        "lean4/QcEntropySink.lean"
+        "fm/lean/Math/Computation/QcConcatenation.lean",
+        "fm/lean/Math/Computation/QcRepairQueue.lean",
+        "fm/lean/Math/QuantumInfo/QcEntropySink.lean"
       ]
     },
     {
-      "file": "lean4/NoisyComputationViabilityCertificate.lean",
+      "file": "fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean",
       "blob": "85e4c7a61882813788ca8f9d18797c90a8d6aec9",
       "sha256": "c0f47e8463293305237215d3e00fd785fdc1f2716cad5fe43e636f01ee67398e",
       "companion": "lean4/NoisyComputationViabilityCertificate.contract.score.yaml",
@@ -2467,7 +2467,7 @@
         }
       ],
       "local_imports": [
-        "lean4/QcSelfObstruction.lean"
+        "fm/lean/Studies/QcSelfObstruction.lean"
       ],
       "source_bound_replay": "dag/derivations/evidence/lean_receipts/campaign_qcv-conditional-viability-certificate_lean_replay.json"
     }

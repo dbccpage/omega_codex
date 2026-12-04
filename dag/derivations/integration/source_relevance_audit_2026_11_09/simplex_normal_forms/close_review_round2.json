@@ -14,7 +14,7 @@
       "import_decision": "reference_only",
       "omega_comparison": [
         {
-          "file": "lean4/ZeroEquivalence.lean",
+          "file": "fm/lean/Studies/ZeroEquivalence.lean",
           "extent": "Targeted declaration-line search only: unary_descends_iff, unary_no_factor_of_witness, binary_descends_iff and nonzero_collision_violates_irrefl. Proof bodies not reviewed and no Lean build.",
           "relationship": "unary_descends_iff and unary_no_factor_of_witness already express map-fiber readout descent/obstruction without the legacy kernel's extra row and authority machinery."
         },
@@ -193,7 +193,7 @@
       "import_decision": "reference_only",
       "omega_comparison": [
         {
-          "file": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "file": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
           "extent": "Read lines 1-180, including normal_after_shift, normal_is_idempotent, equal_normal_iff_gradient_difference and finite obstruction criterion.",
           "relationship": "Omega already contains explicit canonicalizer idempotence/completeness for integer tables; neither that result nor this module supplies a generic Hodge decomposition or LP certificate by itself."
         }
@@ -323,7 +323,7 @@
           "relationship": "Already names meron involutive cancellation. Compare the exact finite carrier and four laws before proposing another contract."
         },
         {
-          "file": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "file": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
           "extent": "Read lines1-180.",
           "relationship": "An existing additive integer gauge normalization is present; it must not be conflated with finite signed-table involution or general fermion positivity. No claim these are equivalent."
         }

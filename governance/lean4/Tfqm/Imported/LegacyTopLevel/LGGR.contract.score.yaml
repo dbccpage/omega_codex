@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/Imported/LegacyTopLevel/LGGR.lean",
+  "artifact": "fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/Imported/LegacyTopLevel/LGGR.lean",
+      "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean",
       "sha256": "e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8",
       "language": "Lean 4"
     },
@@ -37,7 +37,7 @@
       "local_sheaf_consistency_does_not_prove_epk_equivalence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/Imported/LegacyTopLevel/LGGR.lean at sha256 e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean at sha256 e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -46,7 +46,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/Imported/LegacyTopLevel/LGGR.lean",
+        "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean",
         "sha256": "e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8"
       }
     ]
@@ -243,10 +243,67 @@
       "original_paths": [
         "lean4/Tfqm/Imported/LegacyTopLevel/LGGR.lean"
       ]
+    },
+    {
+      "bytes": 1997,
+      "original_paths": [
+        "fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean\",\n    \"sha256\": \"e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Imported:LegacyTopLevel:LGGR\",\n  \"symbols\": [\n    \"b2i\",\n    \"localProduct\",\n    \"deltaEval\",\n    \"local_green_global_red_counterexample\",\n    \"EvalTriple\",\n    \"allGreenTriple\",\n    \"lggrTriple\",\n    \"isGlobalGreenTriple\",\n    \"tripleEvaluatorDefect\",\n    \"localDashboardPrimitiveDifference\",\n    \"local_dashboard_zero_identifies_all_green_and_lggr\",\n    \"global_classifier_no_factor_through_local_dashboard_quotient\",\n    \"evaluator_defect_no_factor_through_local_dashboard_quotient\",\n    \"local_green_does_not_force_global_green\",\n    \"SheafEpkComparisonInput\",\n    \"SheafEpkComparisonStatus\",\n    \"sheafEpkComparisonStatus\",\n    \"local_sheaf_consistency_alone_blocks_epk_equivalence\",\n    \"minimal_lggr_delta\",\n    \"local_dashboard_zero_identifies_good_and_lggr\",\n    \"local_dashboard_quotient_cannot_carry_global_green\",\n    \"local_dashboard_quotient_cannot_carry_evaluator_defect\",\n    \"local_sheaf_consistency_does_not_prove_epk_equivalence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean at sha256 e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean\",\n      \"sha256\": \"e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean",
+          "sha256": "e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Imported:LegacyTopLevel:LGGR",
+        "symbols": [
+          "b2i",
+          "localProduct",
+          "deltaEval",
+          "local_green_global_red_counterexample",
+          "EvalTriple",
+          "allGreenTriple",
+          "lggrTriple",
+          "isGlobalGreenTriple",
+          "tripleEvaluatorDefect",
+          "localDashboardPrimitiveDifference",
+          "local_dashboard_zero_identifies_all_green_and_lggr",
+          "global_classifier_no_factor_through_local_dashboard_quotient",
+          "evaluator_defect_no_factor_through_local_dashboard_quotient",
+          "local_green_does_not_force_global_green",
+          "SheafEpkComparisonInput",
+          "SheafEpkComparisonStatus",
+          "sheafEpkComparisonStatus",
+          "local_sheaf_consistency_alone_blocks_epk_equivalence",
+          "minimal_lggr_delta",
+          "local_dashboard_zero_identifies_good_and_lggr",
+          "local_dashboard_quotient_cannot_carry_global_green",
+          "local_dashboard_quotient_cannot_carry_evaluator_defect",
+          "local_sheaf_consistency_does_not_prove_epk_equivalence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean at sha256 e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean",
+            "sha256": "e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8"
+          }
+        ]
+      },
+      "sha256": "30f590a639f87cced087f5f52616b175bd3425cdfc884b6cc953537ce0c1bc17"
     }
   ],
-  "current_contract": "4d2ce0b131a13184cf6f77906e3fa0a56edff1633a42bf131b78607164c2a8b1",
-  "current_scoring": "f0fe690d1d6b27a93491d5f3138ec6f41c74587b1d60bfd7ee13b08519aa0749",
+  "current_contract": "30f590a639f87cced087f5f52616b175bd3425cdfc884b6cc953537ce0c1bc17",
+  "current_scoring": "0b3121d3f252a144e8b9ba7bef1c30387e4750a3da8220c74c6423404ec8bc65",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -463,6 +520,57 @@
       "original_paths": [
         "lean4/Tfqm/Imported/LegacyTopLevel/LGGR.lean"
       ]
+    },
+    {
+      "bytes": 1176,
+      "original_paths": [
+        "fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean\",\n    \"sha256\": \"e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 223,\n    \"size_bytes\": 8547,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 23\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean\",\n      \"sha256\": \"e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean",
+          "sha256": "e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 223,
+          "size_bytes": 8547,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 23
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean",
+            "sha256": "e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8"
+          }
+        ]
+      },
+      "sha256": "0b3121d3f252a144e8b9ba7bef1c30387e4750a3da8220c74c6423404ec8bc65"
     }
   ]
 }

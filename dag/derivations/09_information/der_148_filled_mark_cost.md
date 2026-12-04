@@ -7,7 +7,7 @@ spine_rung: 4
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.FilledMarkCost"
-lean_file: "lean4/WitnessedDifference/FilledMarkCost.lean"
+lean_file: "fm/lean/WitnessedDifference/FilledMarkCost.lean"
 receipt: "dag/derivations/09_information/evidence/lean_receipts/wdp_filled_mark_cost_verification.json"
 parents:
   - "DER-97"
@@ -66,7 +66,7 @@ Step 7 (negative fixtures on hypotheses). `fill_needs_unfilled`: filling a fille
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.FilledMarkCost` in `lean4/WitnessedDifference/FilledMarkCost.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_filled_mark_cost_verification.json`: the receipt records 103 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 71; none: 15; propext: 17. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.FilledMarkCost` in `fm/lean/WitnessedDifference/FilledMarkCost.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_filled_mark_cost_verification.json`: the receipt records 103 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 71; none: 15; propext: 17. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 103 theorems of the receipt are bound to this node.
 

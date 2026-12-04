@@ -8,13 +8,13 @@
   "lean_replay": {
     "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
     "mathlib_source_sha": null,
-    "command": "lean lean4/ComputationC7FixedTargetOpen.lean",
+    "command": "lean fm/lean/ProofChecks/ComputationC7FixedTargetOpen.lean",
     "cwd": ".",
     "results": [
       {
         "module": "ComputationC7FixedTargetOpen",
         "dag_node": "COMP-C7-FIXED-TARGET-OPEN",
-        "source": "lean4/ComputationC7FixedTargetOpen.lean",
+        "source": "fm/lean/ProofChecks/ComputationC7FixedTargetOpen.lean",
         "sha256": "35f492eef55f3248c60df305f6ce55e0803625af848fc4a4caa196a667e2afe0",
         "sha256_after_build": "35f492eef55f3248c60df305f6ce55e0803625af848fc4a4caa196a667e2afe0",
         "source_unchanged_during_build": true,

@@ -214,7 +214,7 @@
         "DER-42"
       ],
       "sources": [
-        "lean4/WitnessedDifference/GuardedHistoryCoherence.lean",
+        "fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean",
         "code/rust/src/tfqm_import/wdp/genesis_guarded_history.rs"
       ],
       "derivation": "The Lean file proves that legal helper moves preserve runs and that local face moves preserve closed-cochain values. To deduce equality for arbitrary parallel paths requires a chain of such moves between the paths. The module header expressly assigns that simple-connectivity step to the written proof. This is an audit of the formal scope, not a disproof of the global paper theorem.",
@@ -623,7 +623,7 @@
         "TFQ-0579"
       ],
       "sources": [
-        "lean4/BornGaussianTomographyReduction.lean",
+        "fm/lean/BornGaussianTomographyReduction.lean",
         "dag/derivations/tfqm/derivations/10_finite_qm_core/pointwise_vs_uniform_note.md",
         "dag/derivations/integration/ready_intake_25/qi3_lean_replay.json"
       ],
@@ -770,7 +770,7 @@
       "sources": [
         "dag/derivations/integration/ready_intake_100/replay.py",
         "dag/derivations/tfqm/derivations/independent/fq-gleason-qi3-frame-functions.md",
-        "lean4/BornGaussianRationalNoColouring.lean"
+        "fm/lean/BornGaussianRationalNoColouring.lean"
       ],
       "derivation": "Take one primitive representative up to sign in the integer cube of radius two. Direct dot products give 49 rays, 138 orthogonal pairs and 26 internal orthogonal triples. Every orthogonal pair extends by its integer cross product, so any global assignment must satisfy the pair inequalities even when the third ray leaves the box. Exhaustive propagation and two-way branching in replay.py gives no solution with both constraint families. Each deletion control has a solution. Restriction of any Gaussian-rational assignment would yield a forbidden assignment on the same real rays.",
       "verification": "written derivation and independent finite enumeration"
@@ -794,7 +794,7 @@
         "DER-152"
       ],
       "sources": [
-        "lean4/Reasoning/QueueTerms.lean"
+        "fm/lean/Math/Reasoning/QueueTerms.lean"
       ],
       "derivation": "Take a nonempty compatible-model family and collect the truth values of admissibility of u. Its possible images are {false}, {true} and {false,true}. These are respectively excluded, established and unresolved. In the third case a compatible model witnessing true immediately refutes exclusion.",
       "formal_component": "disagreement_has_admissible_model",
@@ -807,7 +807,7 @@
         "DER-152"
       ],
       "sources": [
-        "lean4/Reasoning/QueueTerms.lean",
+        "fm/lean/Math/Reasoning/QueueTerms.lean",
         "dag/derivations/integration/ready_intake_100/QueueTerms.json"
       ],
       "derivation": "Suppose a successful plan of length at most h in the true model begins with u. Its remaining path is a continuation witness for u in that compatible model. This contradicts the pruning premise that every compatible model lacks any such continuation. The quantifier order is essential: different models can have different successful plans.",
@@ -833,7 +833,7 @@
         "DER-263"
       ],
       "sources": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "derivation": "The current native declaration ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation states the finite accounting directly. Complement mass is p+(tot−p)=tot. The listed sign choices give equal starting squares and distinct readout sums 2,−2,0. The two unit controls have squared norm one, while doubling the listed coordinate yields four. These are precisely the finite integer witnesses in the declaration. The older missing-registration observation no longer requires a duplicate theorem.",
       "verification": "written derivation"
@@ -845,8 +845,8 @@
         "DER-9154"
       ],
       "sources": [
-        "lean4/WitnessedDifference/BornNormalizationLaws.lean",
-        "lean4/BornRedundancy.lean",
+        "fm/lean/Math/WitnessedDifference/BornNormalizationLaws.lean",
+        "fm/lean/Math/QuantumInfo/BornRedundancy.lean",
         "dag/derivations/08_l1_to_l2/sources/qm_020_born_normalization_and_conditional_hilbert_lift.md"
       ],
       "derivation": "For nonnegative rational squared norms nᵢ with T=Σnᵢ>0, division by T gives unit sum and entries in [0,1]. It preserves zero, positivity, ordering and ties. Substituting nᵢ=wᵢ proves the lift redundancy pointwise. Scaling every entry by c>0 cancels; equal normalized profiles conversely imply proportional inputs by the ratio of totals, and a unit-sum profile normalizes to itself. BornNormalizationLaws supplies the finite-index normalization, support and order lemmas and BornRedundancy supplies the scalar-ray classification. Together these establish the paper’s rational certificate under the current repository names.",
@@ -859,7 +859,7 @@
         "DER-263"
       ],
       "sources": [
-        "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean"
+        "fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean"
       ],
       "derivation": "Put aᵢ=conj(uᵢ)ψᵢ. In the uniform average of |Σsᵢaᵢ|² over all 2ⁿ sign lists, diagonal terms appear 2ⁿ times. For each i≠j flip just sign i; this fixed-point-free involution pairs equal opposite off-diagonal terms. Thus the average is Σ|uᵢ|²|ψᵢ|², including n=0. The integer coefficient identity is already formalized as rademacher_sign_average; clearing denominators and adding the identities for real and imaginary parts gives the Gaussian-rational case.",
       "verification": "written derivation"
@@ -967,7 +967,7 @@
         "DER-20"
       ],
       "sources": [
-        "lean4/Reasoning/QueueTerms.lean",
+        "fm/lean/Math/Reasoning/QueueTerms.lean",
         "dag/derivations/integration/ready_intake_100/QueueTerms.json"
       ],
       "derivation": "Substitute d(a)=0 and d(p)=1 into 0≠1. Congruence now rules out a=p. Dropping the first equality lets a=p have common value 1; dropping the second lets them have common value 0. Dropping distinctness admits a singleton codomain and a singleton source with both names equal. Each deletion has a model falsifying both conclusions.",
@@ -1053,7 +1053,7 @@
         "DER-9140"
       ],
       "sources": [
-        "lean4/Reasoning/QueueTerms.lean"
+        "fm/lean/Math/Reasoning/QueueTerms.lean"
       ],
       "derivation": "Let σ permute endpoints by the selected local swaps. For each link (u,v), f(u)=f(v) iff (f∘σ⁻¹)(σu)=(f∘σ⁻¹)(σv). Paths of links transport term by term, hence equivalence classes correspond bijectively. Pullback has inverse composition with σ; it bijects the entire sets of admissible colourings. Existence, nonexistence, and universal or existential comparisons across colourings follow under the same relabeling.",
       "formal_component": "transport_link",
@@ -1066,7 +1066,7 @@
         "DER-9143"
       ],
       "sources": [
-        "lean4/Reasoning/QueueTerms.lean",
+        "fm/lean/Math/Reasoning/QueueTerms.lean",
         "dag/derivations/integration/ready_intake_100/QueueTerms.json"
       ],
       "derivation": "Let a≠b cover X. A fixed-point-free map must take a to b, since its only alternatives are a,b, and likewise b to a. Apply the cover to any x and substitute. Thus two such swaps agree at every x without a choice of ordering on the unordered pair.",
@@ -1080,7 +1080,7 @@
         "DER-9143"
       ],
       "sources": [
-        "lean4/Reasoning/QueueTerms.lean",
+        "fm/lean/Math/Reasoning/QueueTerms.lean",
         "dag/derivations/integration/ready_intake_100/QueueTerms.json"
       ],
       "derivation": "Given two covering points a,b and a proof a≠b, split the supplied alternatives x=a or x=b, then y=a or y=b. Equal cases give equality by substitution and the two mixed cases give inequality by the supplied proof or its symmetry. This constructs the proposition x=y ∨ x≠y from the cover, without installing decidable equality as data.",
@@ -1094,7 +1094,7 @@
         "DER-9140"
       ],
       "sources": [
-        "lean4/Reasoning/QueueTerms.lean"
+        "fm/lean/Math/Reasoning/QueueTerms.lean"
       ],
       "derivation": "Carry the declared endpoints, links and compared pair by the same bijection σ of local poles. Composition with its inverse sends every admissible reading to an admissible reading on the transported declaration and preserves its values on the compared endpoints. The inverse sends each witness back. Consequently the existence of a separating reading and agreement under all readings are preserved, including when the admissible family is empty.",
       "verification": "written derivation"
@@ -1412,7 +1412,7 @@
         "TFQ-0579"
       ],
       "sources": [
-        "lean4/BornGaussianTomographyReduction.lean",
+        "fm/lean/BornGaussianTomographyReduction.lean",
         "dag/derivations/tfqm/derivations/10_finite_qm_core/tfq_1055_fq_gleason_qi3_frame_functions.md",
         "dag/derivations/tfqm/derivations/10_finite_qm_core/tfq_1060_fq_born_qi3_continuum_completion.md"
       ],
@@ -1469,7 +1469,7 @@
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/majorana/test_phase_fiber_cocycle.py": "f06841d8426e23e35b60558cfe884488de3100fdc61807f9c85f395d377a88a3",
     "dag/derivations/tfqm/derivations/independent/fsp-bf-2group-sign-claim.md": "a9965286126ad0ebb367fd9fa5cfad0ffdeca345c810c1ed38f4341b98caf880",
     "code/rust/src/category_theory/src/finite_history_context.rs": "193ca9dd69cde535f256daac5d9dc6be93d36ebec495341aadf4faad882f37de",
-    "lean4/WitnessedDifference/GuardedHistoryCoherence.lean": "d8003ca39bb0202c68627faa8f723d6db1ba5ddaea96892afbf77daa3332f543",
+    "fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean": "d8003ca39bb0202c68627faa8f723d6db1ba5ddaea96892afbf77daa3332f543",
     "code/rust/src/tfqm_import/wdp/genesis_guarded_history.rs": "f99defea9e5fdde43c90e79c6b8105ed533cf145ee482812145ccd135a2617e4",
     "code/rust/src/tfqm_import/engine/engine_general_relativity/src/simplicial_dynamics.rs": "5b7438a6da37fad737298e8bf695962a8e97793ecd05ddfb6f131790b10ffb49",
     "dag/derivations/tfqm/derivations/14_finite_gauge/tfq_1051_fgauge_mednykh_2d_yang_mills.md": "7ee52ea77869297f0e50a78bc584c9246e1f7c71d3c348d47c74b6144701b845",
@@ -1513,7 +1513,7 @@
     "code/rust/src/tfqm_import/qm/born_hermitian_valuation.rs": "21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f",
     "dag/derivations/integration/ready_intake_100/replay.py": "9713ec787ce70fd74e319ce3c7ab6971b2bc4d33175bf8f7d8ddbea7187b139f",
     "dag/derivations/tfqm/derivations/10_finite_qm_core/pointwise_vs_uniform_note.md": "2205ed430915b0f634c8931a33cbb51e945183f205db37690a6922e06aa2facc",
-    "lean4/BornGaussianTomographyReduction.lean": "745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a",
+    "fm/lean/BornGaussianTomographyReduction.lean": "745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a",
     "dag/derivations/tfqm/derivations/10_finite_qm_core/sources/frame_function_finite_map.md": "aba29805fade27a9c23450b7d2eb0954c3dc807f617e95ee1b3003f19bba3d4e",
     "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md": "d09884c41be25356e977c0d20ba5f4f6439df40d36b0c77e85a323afd3176ac9",
     "dag/derivations/tfqm/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_proofs.md": "c950a5133b6dae7514fafe11b5a6b1416a6629287342810cedaab78ad250a2b7",
@@ -1528,15 +1528,15 @@
     "dag/derivations/tfqm/derivations/independent/fq-gap-born-uniqueness-gleason-rays.md": "2287aa13e9754b3d90aecfbdb7c94784891443f9004f4a277d29a080f3e32623",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/lean4/BornRationalRayObstruction.lean": "db82ac8f931e9f0d1c6870a141f3dac4e55f17d4feb437d0109df3ef51649ff0",
     "dag/derivations/tfqm/derivations/independent/fq-gleason-qi3-frame-functions.md": "56abd089475a6186dda579ec371f3626785fe54d102d7e87cf7e35d4cfe1e50b",
-    "lean4/BornGaussianRationalNoColouring.lean": "fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778",
+    "fm/lean/BornGaussianRationalNoColouring.lean": "fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778",
     "code/rust/src/functional/src/gamma_reconciliation.rs": "e52729d0bc68890d020567e7a39f3dcceacb1e890372c43caaab9ec28a10407a",
-    "lean4/Reasoning/QueueTerms.lean": "97e71f52aac5d2a02626cb1d3ea8bf0b55b67936fff563afb08a17e1abc4a825",
+    "fm/lean/Math/Reasoning/QueueTerms.lean": "97e71f52aac5d2a02626cb1d3ea8bf0b55b67936fff563afb08a17e1abc4a825",
     "dag/derivations/integration/ready_intake_100/QueueTerms.json": "1ef827c572ef86933dc381d01492464fb052adfa20fa94a2912b7190ec7b0f50",
     "dag/derivations/integration/legacy_2026-11-10/units/CW-05.map.json": "106a981b61105ec78a2ff448d484493aed00681134c2c28e6c1406f67d6562d5",
-    "lean4/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
-    "lean4/WitnessedDifference/BornNormalizationLaws.lean": "33d11e80ec4568641c0fedb446569014cb936087dbff7868e0e49bb927e5a43f",
-    "lean4/BornRedundancy.lean": "8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b",
-    "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean": "37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048",
+    "fm/lean/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+    "fm/lean/Math/WitnessedDifference/BornNormalizationLaws.lean": "33d11e80ec4568641c0fedb446569014cb936087dbff7868e0e49bb927e5a43f",
+    "fm/lean/Math/QuantumInfo/BornRedundancy.lean": "8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b",
+    "fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean": "37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048",
     "dag/derivations/08_l1_to_l2/sources/qm_020_born_normalization_and_conditional_hilbert_lift.md": "a04cb56831eabc3c3291e16f270b237e52bfe1e9c57bceded3f758b9dc0b1195",
     "dag/derivations/integration/legacy_2026-11-10/units/PFP-44.map.json": "7ae2da3c95f0e110fc50d20e78cb597270b560ab3e30414324f41d8f27d605c9",
     "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py": "0313bc57a09edcd901c3370f1be6a2ed43de691aefd461f30151ffbd21b9f621",

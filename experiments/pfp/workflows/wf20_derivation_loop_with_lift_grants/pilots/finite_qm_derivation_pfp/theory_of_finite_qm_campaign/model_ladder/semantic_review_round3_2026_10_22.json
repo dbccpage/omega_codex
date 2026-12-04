@@ -2116,13 +2116,13 @@
       "kind": "relation",
       "entry_id": "halting_no_decider",
       "claim": "No computable total Boolean decider exists for the halting predicate fun c => (Code.eval c n).Dom [hypotheses: fixed n : Nat]",
-      "cited_path": "lean4/AuthIncompleteness/MathlibBridge.lean",
+      "cited_path": "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean",
       "cited_decl": "AuthorizationIncompleteness.MathlibBridge.halting_has_no_computable_decider",
       "cited_decl_kind": "theorem",
       "cited_line": 32,
       "provenance_bucket": "9_fuzzy_src_match",
       "classification": "TANGENTIAL",
-      "reason": "Cites `lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_has_no_computable_decider` (the halting-problem bridge of `AUTHF-MATHLIB-HALTING-BRIDGE`) on `AUTHF-RICE-GODEL-OPEN`, an `OPEN` node stating that Rice's theorem and Goedel incompleteness are not formalized."
+      "reason": "Cites `fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_has_no_computable_decider` (the halting-problem bridge of `AUTHF-MATHLIB-HALTING-BRIDGE`) on `AUTHF-RICE-GODEL-OPEN`, an `OPEN` node stating that Rice's theorem and Goedel incompleteness are not formalized."
     },
     {
       "entry_index": 32,
@@ -2136,13 +2136,13 @@
       "kind": "lemma",
       "entry_id": "halting_transport_restated",
       "claim": "Transport of the halting no-decider fact through a computable reduction into an authorizer predicate, via the existing transport lemma [relation_to_target=auxiliary, evidence_status=declaration_exists_statement_consistent_ref_verified_not_lean_checked]",
-      "cited_path": "lean4/AuthIncompleteness/MathlibBridge.lean",
+      "cited_path": "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean",
       "cited_decl": "AuthorizationIncompleteness.MathlibBridge.no_computable_authorizer_of_computable_reduction",
       "cited_decl_kind": "theorem",
       "cited_line": 51,
       "provenance_bucket": "9_fuzzy_src_match",
       "classification": "TANGENTIAL",
-      "reason": "Cites `lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.no_computable_authorizer_of_computable_reduction` (the halting-problem bridge of `AUTHF-MATHLIB-HALTING-BRIDGE`) on `AUTHF-RICE-GODEL-OPEN`, an `OPEN` node stating that Rice's theorem and Goedel incompleteness are not formalized."
+      "reason": "Cites `fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.no_computable_authorizer_of_computable_reduction` (the halting-problem bridge of `AUTHF-MATHLIB-HALTING-BRIDGE`) on `AUTHF-RICE-GODEL-OPEN`, an `OPEN` node stating that Rice's theorem and Goedel incompleteness are not formalized."
     },
     {
       "entry_index": 33,
@@ -2156,13 +2156,13 @@
       "kind": "generator",
       "entry_id": "g_identity_convention",
       "claim": "() -> IdentityConvention [arity=0, carrier=IdentityConvention]",
-      "cited_path": "lean4/GenesisComputation.lean",
+      "cited_path": "fm/lean/Studies/GenesisComputation.lean",
       "cited_decl": "GenesisComputation.IdentityConvention",
       "cited_decl_kind": "inductive",
       "cited_line": 243,
       "provenance_bucket": "1_direct_node_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/GenesisComputation.lean::GenesisComputation.IdentityConvention`, a formal ingredient of `COMP-C1-IDENTITY-CONVENTION-INPUT`'s statement."
+      "reason": "Directly cites `fm/lean/Studies/GenesisComputation.lean::GenesisComputation.IdentityConvention`, a formal ingredient of `COMP-C1-IDENTITY-CONVENTION-INPUT`'s statement."
     },
     {
       "entry_index": 34,
@@ -2176,13 +2176,13 @@
       "kind": "relation",
       "entry_id": "R1",
       "claim": "On a pairwise separated regime, distinct marks i≠j below r.data are not collapsed. [hypotheses: PairwiseSeparated r, i < r.data, j < r.data, i ≠ j]",
-      "cited_path": "lean4/GenesisComputation.lean",
+      "cited_path": "fm/lean/Studies/GenesisComputation.lean",
       "cited_decl": "GenesisComputation.separated_marks_not_collapsed",
       "cited_decl_kind": "theorem",
       "cited_line": 250,
       "provenance_bucket": "1_direct_node_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/GenesisComputation.lean::GenesisComputation.separated_marks_not_collapsed`, a formal ingredient of `COMP-C1-IDENTITY-CONVENTION-INPUT`'s statement."
+      "reason": "Directly cites `fm/lean/Studies/GenesisComputation.lean::GenesisComputation.separated_marks_not_collapsed`, a formal ingredient of `COMP-C1-IDENTITY-CONVENTION-INPUT`'s statement."
     },
     {
       "entry_index": 35,
@@ -2196,13 +2196,13 @@
       "kind": "lemma",
       "entry_id": "L1",
       "claim": "Separated marks are not collapsed under either identity convention, so admitting blank, state and end marks as separated marks suffices without deriving the convention. [relation_to_target=auxiliary, evidence_status=declaration_exists_statement_consistent_ref_verified_not_lean_checked]",
-      "cited_path": "lean4/GenesisComputation.lean",
+      "cited_path": "fm/lean/Studies/GenesisComputation.lean",
       "cited_decl": "GenesisComputation.separated_marks_not_collapsed",
       "cited_decl_kind": "theorem",
       "cited_line": 250,
       "provenance_bucket": "1_direct_node_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/GenesisComputation.lean::GenesisComputation.separated_marks_not_collapsed`, a formal ingredient of `COMP-C1-IDENTITY-CONVENTION-INPUT`'s statement."
+      "reason": "Directly cites `fm/lean/Studies/GenesisComputation.lean::GenesisComputation.separated_marks_not_collapsed`, a formal ingredient of `COMP-C1-IDENTITY-CONVENTION-INPUT`'s statement."
     },
     {
       "entry_index": 36,
@@ -3236,13 +3236,13 @@
       "kind": "generator",
       "entry_id": "bell_phi_plus",
       "claim": "() -> BipartiteState2 [arity=0, carrier=BipartiteState2]",
-      "cited_path": "lean4/Entanglement.lean",
+      "cited_path": "fm/lean/Math/QuantumInfo/Entanglement.lean",
       "cited_decl": "Entanglement.bell_phi_plus",
       "cited_decl_kind": "def",
       "cited_line": 33,
       "provenance_bucket": "3_node_file_other_decl",
       "classification": "TANGENTIAL",
-      "reason": "Cites 2-qubit Schmidt-minor helper `lean4/Entanglement.lean::Entanglement.bell_phi_plus` on `CT-MARLETTO-VEDRAL-2017-SOURCE`, a bibliography `SOURCE_RECORD` node for Marletto-Vedral (2017) and Bose et al. (2017)."
+      "reason": "Cites 2-qubit Schmidt-minor helper `fm/lean/Math/QuantumInfo/Entanglement.lean::Entanglement.bell_phi_plus` on `CT-MARLETTO-VEDRAL-2017-SOURCE`, a bibliography `SOURCE_RECORD` node for Marletto-Vedral (2017) and Bose et al. (2017)."
     },
     {
       "entry_index": 88,
@@ -3256,13 +3256,13 @@
       "kind": "generator",
       "entry_id": "local_flip_b",
       "claim": "(BipartiteState2) -> BipartiteState2 [arity=1, carrier=BipartiteState2 (signature not given in @SRC; to verify)]",
-      "cited_path": "lean4/Entanglement.lean",
+      "cited_path": "fm/lean/Math/QuantumInfo/Entanglement.lean",
       "cited_decl": "Entanglement.local_flip_b",
       "cited_decl_kind": "def",
       "cited_line": 51,
       "provenance_bucket": "3_node_file_other_decl",
       "classification": "TANGENTIAL",
-      "reason": "Cites 2-qubit Schmidt-minor helper `lean4/Entanglement.lean::Entanglement.local_flip_b` on `CT-MARLETTO-VEDRAL-2017-SOURCE`, a bibliography `SOURCE_RECORD` node for Marletto-Vedral (2017) and Bose et al. (2017)."
+      "reason": "Cites 2-qubit Schmidt-minor helper `fm/lean/Math/QuantumInfo/Entanglement.lean::Entanglement.local_flip_b` on `CT-MARLETTO-VEDRAL-2017-SOURCE`, a bibliography `SOURCE_RECORD` node for Marletto-Vedral (2017) and Bose et al. (2017)."
     },
     {
       "entry_index": 89,
@@ -3276,13 +3276,13 @@
       "kind": "relation",
       "entry_id": "product_implies_zero_minor",
       "claim": "If a bipartite state is a product state then its schmidt_minor is 0 [hypotheses: is_product_state psi]",
-      "cited_path": "lean4/Entanglement.lean",
+      "cited_path": "fm/lean/Math/QuantumInfo/Entanglement.lean",
       "cited_decl": "Entanglement.product_state_minor_zero",
       "cited_decl_kind": "theorem",
       "cited_line": 21,
       "provenance_bucket": "3_node_file_other_decl",
       "classification": "TANGENTIAL",
-      "reason": "Cites 2-qubit Schmidt-minor helper `lean4/Entanglement.lean::Entanglement.product_state_minor_zero` on `CT-MARLETTO-VEDRAL-2017-SOURCE`, a bibliography `SOURCE_RECORD` node for Marletto-Vedral (2017) and Bose et al. (2017)."
+      "reason": "Cites 2-qubit Schmidt-minor helper `fm/lean/Math/QuantumInfo/Entanglement.lean::Entanglement.product_state_minor_zero` on `CT-MARLETTO-VEDRAL-2017-SOURCE`, a bibliography `SOURCE_RECORD` node for Marletto-Vedral (2017) and Bose et al. (2017)."
     },
     {
       "entry_index": 90,
@@ -3296,13 +3296,13 @@
       "kind": "relation",
       "entry_id": "bell_phi_plus_minor_one",
       "claim": "The Bell state bell_phi_plus has schmidt_minor equal to 1 [hypotheses: none]",
-      "cited_path": "lean4/Entanglement.lean",
+      "cited_path": "fm/lean/Math/QuantumInfo/Entanglement.lean",
       "cited_decl": "Entanglement.bell_phi_plus_minor_non_zero",
       "cited_decl_kind": "theorem",
       "cited_line": 36,
       "provenance_bucket": "3_node_file_other_decl",
       "classification": "TANGENTIAL",
-      "reason": "Cites 2-qubit Schmidt-minor helper `lean4/Entanglement.lean::Entanglement.bell_phi_plus_minor_non_zero` on `CT-MARLETTO-VEDRAL-2017-SOURCE`, a bibliography `SOURCE_RECORD` node for Marletto-Vedral (2017) and Bose et al. (2017)."
+      "reason": "Cites 2-qubit Schmidt-minor helper `fm/lean/Math/QuantumInfo/Entanglement.lean::Entanglement.bell_phi_plus_minor_non_zero` on `CT-MARLETTO-VEDRAL-2017-SOURCE`, a bibliography `SOURCE_RECORD` node for Marletto-Vedral (2017) and Bose et al. (2017)."
     },
     {
       "entry_index": 91,
@@ -3316,13 +3316,13 @@
       "kind": "lemma",
       "entry_id": "bell_not_product",
       "claim": "bell_phi_plus is not a product state, since product states have schmidt_minor 0 and bell_phi_plus has schmidt_minor 1 [relation_to_target=auxiliary, evidence_status=declaration_exists_statement_consistent_ref_verified_not_lean_checked]",
-      "cited_path": "lean4/Entanglement.lean",
+      "cited_path": "fm/lean/Math/QuantumInfo/Entanglement.lean",
       "cited_decl": "Entanglement.bell_state_is_entangled",
       "cited_decl_kind": "theorem",
       "cited_line": 40,
       "provenance_bucket": "3_node_file_other_decl",
       "classification": "TANGENTIAL",
-      "reason": "Cites 2-qubit Schmidt-minor helper `lean4/Entanglement.lean::Entanglement.bell_state_is_entangled` on `CT-MARLETTO-VEDRAL-2017-SOURCE`, a bibliography `SOURCE_RECORD` node for Marletto-Vedral (2017) and Bose et al. (2017)."
+      "reason": "Cites 2-qubit Schmidt-minor helper `fm/lean/Math/QuantumInfo/Entanglement.lean::Entanglement.bell_state_is_entangled` on `CT-MARLETTO-VEDRAL-2017-SOURCE`, a bibliography `SOURCE_RECORD` node for Marletto-Vedral (2017) and Bose et al. (2017)."
     },
     {
       "entry_index": 92,
@@ -4216,13 +4216,13 @@
       "kind": "relation",
       "entry_id": "R_entrywise_unit_fourierDita",
       "claim": "every entry of fourierDitaMatrix(a,b,c) has unit modulus [hypotheses: a, b, c are unit-modulus phases]",
-      "cited_path": "lean4/MasterClassification.lean",
+      "cited_path": "fm/lean/Studies/MasterClassification.lean",
       "cited_decl": "MUB.MasterClassification.fourierDitaMatrix_entrywiseUnit",
       "cited_decl_kind": "theorem",
       "cited_line": 604,
       "provenance_bucket": "3_node_file_other_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/MasterClassification.lean::MUB.MasterClassification.fourierDitaMatrix_entrywiseUnit`, a formal ingredient of `MUB6-FOURIER-DITA-FAMILY-CHM`'s statement."
+      "reason": "Directly cites `fm/lean/Studies/MasterClassification.lean::MUB.MasterClassification.fourierDitaMatrix_entrywiseUnit`, a formal ingredient of `MUB6-FOURIER-DITA-FAMILY-CHM`'s statement."
     },
     {
       "entry_index": 137,
@@ -4236,13 +4236,13 @@
       "kind": "lemma",
       "entry_id": "L_target_restatement",
       "claim": "For unit phases a, b, c, fourierDitaMatrix(a,b,c) has unit-modulus entries and H H* = 6I [relation_to_target=restates, evidence_status=declaration_exists_statement_consistent_ref_verified_not_lean_checked]",
-      "cited_path": "lean4/MasterClassification.lean",
+      "cited_path": "fm/lean/Studies/MasterClassification.lean",
       "cited_decl": "MUB.MasterClassification.fourierDitaMatrix_isCH6",
       "cited_decl_kind": "theorem",
       "cited_line": 705,
       "provenance_bucket": "1_direct_node_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/MasterClassification.lean::MUB.MasterClassification.fourierDitaMatrix_isCH6`, a formal ingredient of `MUB6-FOURIER-DITA-FAMILY-CHM`'s statement."
+      "reason": "Directly cites `fm/lean/Studies/MasterClassification.lean::MUB.MasterClassification.fourierDitaMatrix_isCH6`, a formal ingredient of `MUB6-FOURIER-DITA-FAMILY-CHM`'s statement."
     },
     {
       "entry_index": 138,
@@ -4396,13 +4396,13 @@
       "kind": "generator",
       "entry_id": "g_tao_omega",
       "claim": "() -> Complex [arity=0, carrier=C]",
-      "cited_path": "lean4/MasterClassification.lean",
+      "cited_path": "fm/lean/Studies/MasterClassification.lean",
       "cited_decl": "MUB.MasterClassification.tao_omega",
       "cited_decl_kind": "def",
       "cited_line": 130,
       "provenance_bucket": "1_direct_node_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/MasterClassification.lean::MUB.MasterClassification.tao_omega`, a formal ingredient of `MUB6-TAO-MATRIX-CHM`'s statement."
+      "reason": "Directly cites `fm/lean/Studies/MasterClassification.lean::MUB.MasterClassification.tao_omega`, a formal ingredient of `MUB6-TAO-MATRIX-CHM`'s statement."
     },
     {
       "entry_index": 146,
@@ -4416,13 +4416,13 @@
       "kind": "generator",
       "entry_id": "g_taoMatrix",
       "claim": "() -> Mat6C [arity=0, carrier=Matrix (Fin 6) (Fin 6) C]",
-      "cited_path": "lean4/MasterClassification.lean",
+      "cited_path": "fm/lean/Studies/MasterClassification.lean",
       "cited_decl": "MUB.MasterClassification.taoMatrix",
       "cited_decl_kind": "def",
       "cited_line": 133,
       "provenance_bucket": "1_direct_node_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/MasterClassification.lean::MUB.MasterClassification.taoMatrix`, a formal ingredient of `MUB6-TAO-MATRIX-CHM`'s statement."
+      "reason": "Directly cites `fm/lean/Studies/MasterClassification.lean::MUB.MasterClassification.taoMatrix`, a formal ingredient of `MUB6-TAO-MATRIX-CHM`'s statement."
     },
     {
       "entry_index": 147,
@@ -4436,13 +4436,13 @@
       "kind": "relation",
       "entry_id": "r_tao_unit_modulus",
       "claim": "taoMatrix has unit-modulus entries (EntrywiseUnit taoMatrix) [hypotheses: none]",
-      "cited_path": "lean4/MasterClassification.lean",
+      "cited_path": "fm/lean/Studies/MasterClassification.lean",
       "cited_decl": "MUB.MasterClassification.taoMatrix_entrywiseUnit",
       "cited_decl_kind": "theorem",
       "cited_line": 378,
       "provenance_bucket": "3_node_file_other_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/MasterClassification.lean::MUB.MasterClassification.taoMatrix_entrywiseUnit`, a formal ingredient of `MUB6-TAO-MATRIX-CHM`'s statement."
+      "reason": "Directly cites `fm/lean/Studies/MasterClassification.lean::MUB.MasterClassification.taoMatrix_entrywiseUnit`, a formal ingredient of `MUB6-TAO-MATRIX-CHM`'s statement."
     },
     {
       "entry_index": 148,
@@ -4456,13 +4456,13 @@
       "kind": "relation",
       "entry_id": "r_tao_unitary_scaled",
       "claim": "taoMatrix * conjTranspose taoMatrix = 6 • 1 [hypotheses: none]",
-      "cited_path": "lean4/MasterClassification.lean",
+      "cited_path": "fm/lean/Studies/MasterClassification.lean",
       "cited_decl": "MUB.MasterClassification.taoMatrix_mul_conjTranspose",
       "cited_decl_kind": "theorem",
       "cited_line": 384,
       "provenance_bucket": "3_node_file_other_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/MasterClassification.lean::MUB.MasterClassification.taoMatrix_mul_conjTranspose`, a formal ingredient of `MUB6-TAO-MATRIX-CHM`'s statement."
+      "reason": "Directly cites `fm/lean/Studies/MasterClassification.lean::MUB.MasterClassification.taoMatrix_mul_conjTranspose`, a formal ingredient of `MUB6-TAO-MATRIX-CHM`'s statement."
     },
     {
       "entry_index": 149,
@@ -4476,13 +4476,13 @@
       "kind": "lemma",
       "entry_id": "l_tao_entries_unit_and_unitary",
       "claim": "The Tao matrix S6 has unit-modulus entries and S6 S6* = 6I, as a conjunction of the two existing theorems. [relation_to_target=restates, evidence_status=declaration_exists_statement_consistent_ref_verified_not_lean_checked]",
-      "cited_path": "lean4/MasterClassification.lean",
+      "cited_path": "fm/lean/Studies/MasterClassification.lean",
       "cited_decl": "MUB.MasterClassification.taoMatrix_entrywiseUnit",
       "cited_decl_kind": "theorem",
       "cited_line": 378,
       "provenance_bucket": "3_node_file_other_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/MasterClassification.lean::MUB.MasterClassification.taoMatrix_entrywiseUnit`, a formal ingredient of `MUB6-TAO-MATRIX-CHM`'s statement."
+      "reason": "Directly cites `fm/lean/Studies/MasterClassification.lean::MUB.MasterClassification.taoMatrix_entrywiseUnit`, a formal ingredient of `MUB6-TAO-MATRIX-CHM`'s statement."
     },
     {
       "entry_index": 150,
@@ -4496,13 +4496,13 @@
       "kind": "generator",
       "entry_id": "g_empty_regime",
       "claim": "() -> Regime [arity=0, carrier=object-language regime (no admitted judgments)]",
-      "cited_path": "lean4/GenesisComputation.lean",
+      "cited_path": "fm/lean/Studies/GenesisComputation.lean",
       "cited_decl": "GenesisComputation.emptyRegime",
       "cited_decl_kind": "def",
       "cited_line": 117,
       "provenance_bucket": "8_known_pos_propagated_multi_hop",
       "classification": "TANGENTIAL",
-      "reason": "Cites `lean4/GenesisComputation.lean::GenesisComputation.emptyRegime` on `PGW-METATHEORY-OBJECT-LANGUAGE-SPLIT`, a methodological `DEFINITION` node."
+      "reason": "Cites `fm/lean/Studies/GenesisComputation.lean::GenesisComputation.emptyRegime` on `PGW-METATHEORY-OBJECT-LANGUAGE-SPLIT`, a methodological `DEFINITION` node."
     },
     {
       "entry_index": 151,
@@ -4516,13 +4516,13 @@
       "kind": "generator",
       "entry_id": "g_replay",
       "claim": "(Regime, EventList) -> State [arity=2, carrier=object-level state reached by replaying an event sequence under a regime]",
-      "cited_path": "lean4/GenesisComputation.lean",
+      "cited_path": "fm/lean/Studies/GenesisComputation.lean",
       "cited_decl": "GenesisComputation.GenesisCopy.replayE",
       "cited_decl_kind": "def",
       "cited_line": 107,
       "provenance_bucket": "8_known_pos_propagated_multi_hop",
       "classification": "TANGENTIAL",
-      "reason": "Cites `lean4/GenesisComputation.lean::GenesisComputation.GenesisCopy.replayE` on `PGW-METATHEORY-OBJECT-LANGUAGE-SPLIT`, a methodological `DEFINITION` node."
+      "reason": "Cites `fm/lean/Studies/GenesisComputation.lean::GenesisComputation.GenesisCopy.replayE` on `PGW-METATHEORY-OBJECT-LANGUAGE-SPLIT`, a methodological `DEFINITION` node."
     },
     {
       "entry_index": 152,
@@ -4536,13 +4536,13 @@
       "kind": "relation",
       "entry_id": "R_depol_dist",
       "claim": "tn(depol p rho - depol p sigma) = (1-p)*tn(rho - sigma) for equal-trace rho, sigma and p <= 1 [hypotheses: p <= 1, rho.trace = sigma.trace, Nonempty n]",
-      "cited_path": "lean4/QcEntropySink.lean",
+      "cited_path": "fm/lean/Math/QuantumInfo/QcEntropySink.lean",
       "cited_decl": "QcSelfObstruction.depol_dist",
       "cited_decl_kind": "theorem",
       "cited_line": 150,
       "provenance_bucket": "1_direct_node_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/QcEntropySink.lean::QcSelfObstruction.depol_dist`, a formal ingredient of `QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY`'s statement."
+      "reason": "Directly cites `fm/lean/Math/QuantumInfo/QcEntropySink.lean::QcSelfObstruction.depol_dist`, a formal ingredient of `QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY`'s statement."
     },
     {
       "entry_index": 153,
@@ -4556,13 +4556,13 @@
       "kind": "relation",
       "entry_id": "R_tn_conj",
       "claim": "tn(V*X*star V) = tn X for unitary V [hypotheses: V in Matrix.unitaryGroup n C]",
-      "cited_path": "lean4/QcEntropySink.lean",
+      "cited_path": "fm/lean/Math/QuantumInfo/QcEntropySink.lean",
       "cited_decl": "QcSelfObstruction.tn_conj",
       "cited_decl_kind": "theorem",
       "cited_line": 93,
       "provenance_bucket": "1_direct_node_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/QcEntropySink.lean::QcSelfObstruction.tn_conj`, a formal ingredient of `QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY`'s statement."
+      "reason": "Directly cites `fm/lean/Math/QuantumInfo/QcEntropySink.lean::QcSelfObstruction.tn_conj`, a formal ingredient of `QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY`'s statement."
     },
     {
       "entry_index": 154,
@@ -4576,13 +4576,13 @@
       "kind": "lemma",
       "entry_id": "L_depol_restate",
       "claim": "For equal-trace rho, sigma and p <= 1, tn(depol p rho - depol p sigma) = (1-p)*tn(rho - sigma) [relation_to_target=restates, evidence_status=declaration_exists_statement_consistent_ref_verified_not_lean_checked]",
-      "cited_path": "lean4/QcEntropySink.lean",
+      "cited_path": "fm/lean/Math/QuantumInfo/QcEntropySink.lean",
       "cited_decl": "QcSelfObstruction.depol_dist",
       "cited_decl_kind": "theorem",
       "cited_line": 150,
       "provenance_bucket": "1_direct_node_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/QcEntropySink.lean::QcSelfObstruction.depol_dist`, a formal ingredient of `QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY`'s statement."
+      "reason": "Directly cites `fm/lean/Math/QuantumInfo/QcEntropySink.lean::QcSelfObstruction.depol_dist`, a formal ingredient of `QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY`'s statement."
     },
     {
       "entry_index": 155,
@@ -4676,13 +4676,13 @@
       "kind": "relation",
       "entry_id": "R1",
       "claim": "The sum of the tensor product of fundamental generators equals the scalar 4/3 times the identity matrix. [hypotheses: three-dimensional fundamental carrier for SU(3)]",
-      "cited_path": "lean4/FiniteQM.lean",
+      "cited_path": "fm/lean/FiniteQM.lean",
       "cited_decl": "FiniteQM.su3_casimir_and_channel_identities",
       "cited_decl_kind": "theorem",
       "cited_line": 578,
       "provenance_bucket": "2_node_file_and_decl_in_deriv_md",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/FiniteQM.lean::FiniteQM.su3_casimir_and_channel_identities`, a real ingredient of `TFQ-0020`'s statement."
+      "reason": "Directly cites `fm/lean/FiniteQM.lean::FiniteQM.su3_casimir_and_channel_identities`, a real ingredient of `TFQ-0020`'s statement."
     },
     {
       "entry_index": 160,
@@ -4696,13 +4696,13 @@
       "kind": "relation",
       "entry_id": "R2",
       "claim": "The adjoint action sum yields 3 times the identity on the adjoint representation. [hypotheses: adjoint representation of SU(3)]",
-      "cited_path": "lean4/FiniteQM.lean",
+      "cited_path": "fm/lean/FiniteQM.lean",
       "cited_decl": "FiniteQM.su3_casimir_and_channel_identities",
       "cited_decl_kind": "theorem",
       "cited_line": 578,
       "provenance_bucket": "2_node_file_and_decl_in_deriv_md",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/FiniteQM.lean::FiniteQM.su3_casimir_and_channel_identities`, a real ingredient of `TFQ-0020`'s statement."
+      "reason": "Directly cites `fm/lean/FiniteQM.lean::FiniteQM.su3_casimir_and_channel_identities`, a real ingredient of `TFQ-0020`'s statement."
     },
     {
       "entry_index": 161,
@@ -4716,13 +4716,13 @@
       "kind": "lemma",
       "entry_id": "L1",
       "claim": "The Lean values C_F(3)=4/3 and C_A(3)=3 are the finite representation labels of the three-dimensional SU(3) carrier, not a completed color group. [relation_to_target=restates, evidence_status=declaration_exists_statement_consistent_ref_verified_not_lean_checked]",
-      "cited_path": "lean4/FiniteQM.lean",
+      "cited_path": "fm/lean/FiniteQM.lean",
       "cited_decl": "FiniteQM.su3_casimir_and_channel_identities",
       "cited_decl_kind": "theorem",
       "cited_line": 578,
       "provenance_bucket": "2_node_file_and_decl_in_deriv_md",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/FiniteQM.lean::FiniteQM.su3_casimir_and_channel_identities`, a real ingredient of `TFQ-0020`'s statement."
+      "reason": "Directly cites `fm/lean/FiniteQM.lean::FiniteQM.su3_casimir_and_channel_identities`, a real ingredient of `TFQ-0020`'s statement."
     },
     {
       "entry_index": 162,
@@ -4736,13 +4736,13 @@
       "kind": "relation",
       "entry_id": "rel_car_nilpotency",
       "claim": "c_ann * c_ann = 0 for the Jordan-Wigner annihilation operator on the finite Fock space [hypotheses: none beyond the finite Fock space model in FiniteQM]",
-      "cited_path": "lean4/FiniteQM.lean",
+      "cited_path": "fm/lean/FiniteQM.lean",
       "cited_decl": "FiniteQM.car_clifford_nilpotency_and_occupation_projector",
       "cited_decl_kind": "theorem",
       "cited_line": 1124,
       "provenance_bucket": "3_node_file_other_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/FiniteQM.lean::FiniteQM.car_clifford_nilpotency_and_occupation_projector`, a real ingredient of `TFQ-0037`'s statement."
+      "reason": "Directly cites `fm/lean/FiniteQM.lean::FiniteQM.car_clifford_nilpotency_and_occupation_projector`, a real ingredient of `TFQ-0037`'s statement."
     },
     {
       "entry_index": 163,
@@ -4756,13 +4756,13 @@
       "kind": "relation",
       "entry_id": "rel_slater_swap",
       "claim": "slater_same equals the negative of slater_same_swapped under exchange of the two rows [hypotheses: a,b,c,d : Rat]",
-      "cited_path": "lean4/FiniteQM.lean",
+      "cited_path": "fm/lean/FiniteQM.lean",
       "cited_decl": "FiniteQM.slater_determinant_pauli_exclusion_and_swap_antisymmetry",
       "cited_decl_kind": "theorem",
       "cited_line": 1108,
       "provenance_bucket": "2_node_file_and_decl_in_deriv_md",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/FiniteQM.lean::FiniteQM.slater_determinant_pauli_exclusion_and_swap_antisymmetry`, a real ingredient of `TFQ-0037`'s statement."
+      "reason": "Directly cites `fm/lean/FiniteQM.lean::FiniteQM.slater_determinant_pauli_exclusion_and_swap_antisymmetry`, a real ingredient of `TFQ-0037`'s statement."
     },
     {
       "entry_index": 164,
@@ -4776,13 +4776,13 @@
       "kind": "lemma",
       "entry_id": "lem_slater_swap_restates",
       "claim": "The same-orbital Slater combination is 0 and the fermion swap ratio is -1 on the two-row Rat model [relation_to_target=restates, evidence_status=declaration_exists_statement_consistent_ref_verified_not_lean_checked]",
-      "cited_path": "lean4/FiniteQM.lean",
+      "cited_path": "fm/lean/FiniteQM.lean",
       "cited_decl": "FiniteQM.slater_determinant_pauli_exclusion_and_swap_antisymmetry",
       "cited_decl_kind": "theorem",
       "cited_line": 1108,
       "provenance_bucket": "2_node_file_and_decl_in_deriv_md",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/FiniteQM.lean::FiniteQM.slater_determinant_pauli_exclusion_and_swap_antisymmetry`, a real ingredient of `TFQ-0037`'s statement."
+      "reason": "Directly cites `fm/lean/FiniteQM.lean::FiniteQM.slater_determinant_pauli_exclusion_and_swap_antisymmetry`, a real ingredient of `TFQ-0037`'s statement."
     },
     {
       "entry_index": 165,
@@ -4916,13 +4916,13 @@
       "kind": "generator",
       "entry_id": "deflectionFactor",
       "claim": "(Rat) -> Rat [arity=1, carrier=Rat]",
-      "cited_path": "lean4/FiniteQFTAndGravity.lean",
+      "cited_path": "fm/lean/FiniteQFTAndGravity.lean",
       "cited_decl": "FiniteQFTAndGravity.deflectionFactor",
       "cited_decl_kind": "abbrev",
       "cited_line": 297,
       "provenance_bucket": "3_node_file_other_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.deflectionFactor`, a real ingredient of `TFQ-0109`'s statement."
+      "reason": "Directly cites `fm/lean/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.deflectionFactor`, a real ingredient of `TFQ-0109`'s statement."
     },
     {
       "entry_index": 172,
@@ -4936,13 +4936,13 @@
       "kind": "generator",
       "entry_id": "newtonDeflection",
       "claim": "(Rat, Rat, Rat) -> Rat [arity=3, carrier=Rat]",
-      "cited_path": "lean4/FiniteQFTAndGravity.lean",
+      "cited_path": "fm/lean/FiniteQFTAndGravity.lean",
       "cited_decl": "FiniteQFTAndGravity.newtonDeflection",
       "cited_decl_kind": "abbrev",
       "cited_line": 307,
       "provenance_bucket": "3_node_file_other_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.newtonDeflection`, a real ingredient of `TFQ-0109`'s statement."
+      "reason": "Directly cites `fm/lean/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.newtonDeflection`, a real ingredient of `TFQ-0109`'s statement."
     },
     {
       "entry_index": 173,
@@ -4956,13 +4956,13 @@
       "kind": "generator",
       "entry_id": "grDeflection",
       "claim": "(Rat, Rat, Rat) -> Rat [arity=3, carrier=Rat]",
-      "cited_path": "lean4/FiniteQFTAndGravity.lean",
+      "cited_path": "fm/lean/FiniteQFTAndGravity.lean",
       "cited_decl": "FiniteQFTAndGravity.grDeflection",
       "cited_decl_kind": "abbrev",
       "cited_line": 309,
       "provenance_bucket": "3_node_file_other_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.grDeflection`, a real ingredient of `TFQ-0109`'s statement."
+      "reason": "Directly cites `fm/lean/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.grDeflection`, a real ingredient of `TFQ-0109`'s statement."
     },
     {
       "entry_index": 174,
@@ -4976,13 +4976,13 @@
       "kind": "relation",
       "entry_id": "gr_twice_newton",
       "claim": "grDeflection gm c b = 2 * newtonDeflection gm c b for nonzero c and b [hypotheses: c ≠ 0 and b ≠ 0]",
-      "cited_path": "lean4/FiniteQFTAndGravity.lean",
+      "cited_path": "fm/lean/FiniteQFTAndGravity.lean",
       "cited_decl": "FiniteQFTAndGravity.gr_deflection_twice_newton",
       "cited_decl_kind": "theorem",
       "cited_line": 311,
       "provenance_bucket": "3_node_file_other_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.gr_deflection_twice_newton`, a real ingredient of `TFQ-0109`'s statement."
+      "reason": "Directly cites `fm/lean/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.gr_deflection_twice_newton`, a real ingredient of `TFQ-0109`'s statement."
     },
     {
       "entry_index": 175,
@@ -4996,13 +4996,13 @@
       "kind": "relation",
       "entry_id": "deflection_factor_values",
       "claim": "deflectionFactor 1 = 1 ∧ deflectionFactor 0 = 1/2 ∧ deflectionFactor 1 = 2 * deflectionFactor 0 [hypotheses: none]",
-      "cited_path": "lean4/FiniteQFTAndGravity.lean",
+      "cited_path": "fm/lean/FiniteQFTAndGravity.lean",
       "cited_decl": "FiniteQFTAndGravity.deflection_factor_values",
       "cited_decl_kind": "theorem",
       "cited_line": 301,
       "provenance_bucket": "3_node_file_other_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.deflection_factor_values`, a real ingredient of `TFQ-0109`'s statement."
+      "reason": "Directly cites `fm/lean/FiniteQFTAndGravity.lean::FiniteQFTAndGravity.deflection_factor_values`, a real ingredient of `TFQ-0109`'s statement."
     },
     {
       "entry_index": 176,
@@ -5096,13 +5096,13 @@
       "kind": "relation",
       "entry_id": "rel_clock_recurrence_vs_kraus",
       "claim": "Finite clock Poincare recurrence versus Kraus decoherence identity over Rat, as stated in the cited theorem [hypotheses: none beyond the theorem's let-bound Rat data]",
-      "cited_path": "lean4/FiniteQM.lean",
+      "cited_path": "fm/lean/FiniteQM.lean",
       "cited_decl": "FiniteQM.finite_clock_poincare_recurrence_vs_kraus_decoherence",
       "cited_decl_kind": "theorem",
       "cited_line": 897,
       "provenance_bucket": "4_file_and_decl_in_deriv_md",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/FiniteQM.lean::FiniteQM.finite_clock_poincare_recurrence_vs_kraus_decoherence`, a real ingredient of `TFQ-0161`'s statement."
+      "reason": "Directly cites `fm/lean/FiniteQM.lean::FiniteQM.finite_clock_poincare_recurrence_vs_kraus_decoherence`, a real ingredient of `TFQ-0161`'s statement."
     },
     {
       "entry_index": 181,
@@ -5116,13 +5116,13 @@
       "kind": "relation",
       "entry_id": "rel_qutrit_stabilizer_vs_magic",
       "claim": "Qutrit stabilizer Wigner values are nonnegative while the magic state has a negative Wigner value [hypotheses: none beyond the theorem's let-bound Rat data]",
-      "cited_path": "lean4/FiniteQM.lean",
+      "cited_path": "fm/lean/FiniteQM.lean",
       "cited_decl": "FiniteQM.qutrit_stabilizer_wigner_nonnegative_vs_magic_negative",
       "cited_decl_kind": "theorem",
       "cited_line": 948,
       "provenance_bucket": "5_file_in_deriv_md_other_decl",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/FiniteQM.lean::FiniteQM.qutrit_stabilizer_wigner_nonnegative_vs_magic_negative`, a real ingredient of `TFQ-0161`'s statement."
+      "reason": "Directly cites `fm/lean/FiniteQM.lean::FiniteQM.qutrit_stabilizer_wigner_nonnegative_vs_magic_negative`, a real ingredient of `TFQ-0161`'s statement."
     },
     {
       "entry_index": 182,
@@ -5136,13 +5136,13 @@
       "kind": "lemma",
       "entry_id": "lem_weyl_trace_obstruction",
       "claim": "Weyl-Heisenberg finite trace obstruction: trace of the commutator is zero so [x,p]=iI is impossible in finite dimension, as proved in the cited theorem [relation_to_target=auxiliary, evidence_status=declaration_exists_statement_consistent_ref_verified_not_lean_checked]",
-      "cited_path": "lean4/FiniteQM.lean",
+      "cited_path": "fm/lean/FiniteQM.lean",
       "cited_decl": "FiniteQM.weyl_heisenberg_finite_trace_obstruction",
       "cited_decl_kind": "theorem",
       "cited_line": 861,
       "provenance_bucket": "4_file_and_decl_in_deriv_md",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/FiniteQM.lean::FiniteQM.weyl_heisenberg_finite_trace_obstruction`, a real ingredient of `TFQ-0161`'s statement."
+      "reason": "Directly cites `fm/lean/FiniteQM.lean::FiniteQM.weyl_heisenberg_finite_trace_obstruction`, a real ingredient of `TFQ-0161`'s statement."
     },
     {
       "entry_index": 183,
@@ -5156,13 +5156,13 @@
       "kind": "lemma",
       "entry_id": "lem_lorentz_non_unitary",
       "claim": "Lorentz boost over Rat is non-unitary in finite dimension for beta nonzero and 1-beta^2 nonzero [relation_to_target=auxiliary, evidence_status=declaration_exists_statement_consistent_ref_verified_not_lean_checked]",
-      "cited_path": "lean4/FiniteQM.lean",
+      "cited_path": "fm/lean/FiniteQM.lean",
       "cited_decl": "FiniteQM.lorentz_boost_non_unitary_in_finite_dim",
       "cited_decl_kind": "theorem",
       "cited_line": 875,
       "provenance_bucket": "4_file_and_decl_in_deriv_md",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/FiniteQM.lean::FiniteQM.lorentz_boost_non_unitary_in_finite_dim`, a real ingredient of `TFQ-0161`'s statement."
+      "reason": "Directly cites `fm/lean/FiniteQM.lean::FiniteQM.lorentz_boost_non_unitary_in_finite_dim`, a real ingredient of `TFQ-0161`'s statement."
     },
     {
       "entry_index": 184,
@@ -5176,13 +5176,13 @@
       "kind": "lemma",
       "entry_id": "lem_clock_kraus",
       "claim": "Finite clock Poincare recurrence versus Kraus decoherence identity [relation_to_target=auxiliary, evidence_status=declaration_exists_statement_consistent_ref_verified_not_lean_checked]",
-      "cited_path": "lean4/FiniteQM.lean",
+      "cited_path": "fm/lean/FiniteQM.lean",
       "cited_decl": "FiniteQM.finite_clock_poincare_recurrence_vs_kraus_decoherence",
       "cited_decl_kind": "theorem",
       "cited_line": 897,
       "provenance_bucket": "4_file_and_decl_in_deriv_md",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/FiniteQM.lean::FiniteQM.finite_clock_poincare_recurrence_vs_kraus_decoherence`, a real ingredient of `TFQ-0161`'s statement."
+      "reason": "Directly cites `fm/lean/FiniteQM.lean::FiniteQM.finite_clock_poincare_recurrence_vs_kraus_decoherence`, a real ingredient of `TFQ-0161`'s statement."
     },
     {
       "entry_index": 185,
@@ -5596,13 +5596,13 @@
       "kind": "generator",
       "entry_id": "G_residual_quotient",
       "claim": "(PrimitiveDifference) -> ResidualQuotientType [arity=1, carrier=PrimitiveDifference]",
-      "cited_path": "lean4/PrimitiveDifference.lean",
+      "cited_path": "fm/lean/PrimitiveDifference.lean",
       "cited_decl": "OmegaCore.PrimitiveDifference.ResidualQuotient",
       "cited_decl_kind": "def",
       "cited_line": 43,
       "provenance_bucket": "8_known_pos_propagated_multi_hop",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/PrimitiveDifference.lean::OmegaCore.PrimitiveDifference.ResidualQuotient`, a real ingredient of `TFQ-0396`'s statement."
+      "reason": "Directly cites `fm/lean/PrimitiveDifference.lean::OmegaCore.PrimitiveDifference.ResidualQuotient`, a real ingredient of `TFQ-0396`'s statement."
     },
     {
       "entry_index": 206,
@@ -5616,13 +5616,13 @@
       "kind": "generator",
       "entry_id": "G_quotient_map_setoid_imp",
       "claim": "(Setoid, Setoid, SetoidImplication) -> QuotientMap [arity=3, carrier=Setoid]",
-      "cited_path": "lean4/PrimitiveDifference.lean",
+      "cited_path": "fm/lean/PrimitiveDifference.lean",
       "cited_decl": "OmegaCore.PrimitiveDifference.quotientMapOfSetoidImp",
       "cited_decl_kind": "def",
       "cited_line": 215,
       "provenance_bucket": "8_known_pos_propagated_multi_hop",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/PrimitiveDifference.lean::OmegaCore.PrimitiveDifference.quotientMapOfSetoidImp`, a real ingredient of `TFQ-0396`'s statement."
+      "reason": "Directly cites `fm/lean/PrimitiveDifference.lean::OmegaCore.PrimitiveDifference.quotientMapOfSetoidImp`, a real ingredient of `TFQ-0396`'s statement."
     },
     {
       "entry_index": 207,
@@ -5636,13 +5636,13 @@
       "kind": "relation",
       "entry_id": "R_quotient_map_mk",
       "claim": "quotientMapOfSetoidImp S T hST (Quotient.mk S a) = Quotient.mk T a [hypotheses: S T are setoids with setoid implication hST]",
-      "cited_path": "lean4/PrimitiveDifference.lean",
+      "cited_path": "fm/lean/PrimitiveDifference.lean",
       "cited_decl": "OmegaCore.PrimitiveDifference.quotientMapOfSetoidImp_mk",
       "cited_decl_kind": "theorem",
       "cited_line": 224,
       "provenance_bucket": "8_known_pos_propagated_multi_hop",
       "classification": "SUPPORTS",
-      "reason": "Directly cites `lean4/PrimitiveDifference.lean::OmegaCore.PrimitiveDifference.quotientMapOfSetoidImp_mk`, a real ingredient of `TFQ-0396`'s statement."
+      "reason": "Directly cites `fm/lean/PrimitiveDifference.lean::OmegaCore.PrimitiveDifference.quotientMapOfSetoidImp_mk`, a real ingredient of `TFQ-0396`'s statement."
     },
     {
       "entry_index": 208,

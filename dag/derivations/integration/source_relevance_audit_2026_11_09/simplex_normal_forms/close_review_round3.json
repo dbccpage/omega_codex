@@ -72,7 +72,7 @@
       ],
       "omega_overlap": [
         {
-          "file": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "file": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
           "extent": "Lines1-180 read in round2.",
           "relationship": "Existing integer-table gauge result has a different task and carrier; this float sales-cache code supplies no missing implementation of that theorem."
         }
@@ -252,7 +252,7 @@
       ],
       "omega_overlap": [
         {
-          "file": "lean4/ZeroEquivalence.lean",
+          "file": "fm/lean/Studies/ZeroEquivalence.lean",
           "extent": "Descent/obstruction declaration lines inspected in round2; proof bodies not reviewed.",
           "relationship": "Existing mathematical descent predicates could specify a future checker, but do not imply that these SQL wrappers preserve their semantics."
         }
@@ -309,7 +309,7 @@
       ],
       "omega_overlap": [
         {
-          "file": "lean4/ZeroEquivalence.lean",
+          "file": "fm/lean/Studies/ZeroEquivalence.lean",
           "extent": "Descent/refinement declaration-line search in round2 only.",
           "relationship": "Omega already studies implication under explicit refinement and readout assumptions. A contract-ID reachability graph is not a substitute for those theorem statements."
         }
@@ -462,7 +462,7 @@
       ],
       "omega_overlap": [
         {
-          "file": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "file": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
           "extent": "Lines1-180 read in round2.",
           "relationship": "Existing exact gauge identities are available; a nilpotency test on one finite potential does not replace or extend those generic statements."
         }

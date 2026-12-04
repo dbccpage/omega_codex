@@ -1,7 +1,7 @@
 //! Binary for the check of the same name; the computation is in the library module
 //! `checks_g07::check_succession_naturals`.
 //!
-//! DAG id: DER-500. Lean mirrored: lean4/WitnessedDifference/SuccessionNaturals.lean
+//! DAG id: DER-500. Lean mirrored: fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean
 //! (`iter_bijective_iff`, `iter_unique`, `corr_bijective`, the `plus_*` laws,
 //! `plus_unique_law`, `nat_plus_iff`, the `boolRho` / `cycle` / `twoChain` / `loopSwap`
 //! countermodels, `count_unique`). A finite check, not a proof. Bounds: carriers of 1..4

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/BookedPhase/ChoiCCZ.lean",
+      "file": "fm/lean/Math/BookedPhase/ChoiCCZ.lean",
       "kind": "lean_decl",
       "module": "BookedPhase.ChoiCCZ",
       "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/choi_ccz/evidence/lean.json",
@@ -94,8 +94,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/BookedPhase/ChoiCCZ.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/ChoiCCZ.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Normalised (DER-9815).) The Choi construction extends to Clifford+CCZ circuits as one booked cubic evaluation (choiSumCCZ, choiEvalCCZ), giving decision procedures for map equivalence up to a scalar and, normalised, up to a global phase under the complex-scalar interpretation (projEquivCCZ_correct, projEquivCCZU_correct). Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
-  "statement_sha256": "67046eaa26f39194f0efc72c04a9b9407673c0029be3756ba0f88b1450f01a34",
+  "statement": "In fm/lean/Math/BookedPhase/ChoiCCZ.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/ChoiCCZ.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Normalised (DER-9815).) The Choi construction extends to Clifford+CCZ circuits as one booked cubic evaluation (choiSumCCZ, choiEvalCCZ), giving decision procedures for map equivalence up to a scalar and, normalised, up to a global phase under the complex-scalar interpretation (projEquivCCZ_correct, projEquivCCZU_correct). Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "38c5d1d78a710555a4571eed72d0cbcac36f6f6bd36d7d2f311bc1d64f6aa453",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

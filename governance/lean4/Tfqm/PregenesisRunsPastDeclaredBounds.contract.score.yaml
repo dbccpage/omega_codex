@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/PregenesisRunsPastDeclaredBounds.lean",
+  "artifact": "fm/lean/ProofChecks/Tfqm/PregenesisRunsPastDeclaredBounds.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/PregenesisRunsPastDeclaredBounds.lean",
+      "path": "fm/lean/ProofChecks/Tfqm/PregenesisRunsPastDeclaredBounds.lean",
       "sha256": "a8ca3ae2ff2c74e52d4ebdfbc8d625d47beb643a6fc0c6d0ace2cb589fd0b574",
       "language": "Lean 4"
     },
@@ -20,7 +20,7 @@
       "pgwBoundItemPast"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/PregenesisRunsPastDeclaredBounds.lean at sha256 a8ca3ae2ff2c74e52d4ebdfbc8d625d47beb643a6fc0c6d0ace2cb589fd0b574.",
+      "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/PregenesisRunsPastDeclaredBounds.lean at sha256 a8ca3ae2ff2c74e52d4ebdfbc8d625d47beb643a6fc0c6d0ace2cb589fd0b574.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -29,7 +29,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/PregenesisRunsPastDeclaredBounds.lean",
+        "path": "fm/lean/ProofChecks/Tfqm/PregenesisRunsPastDeclaredBounds.lean",
         "sha256": "a8ca3ae2ff2c74e52d4ebdfbc8d625d47beb643a6fc0c6d0ace2cb589fd0b574"
       }
     ]
@@ -196,10 +196,50 @@
       "original_paths": [
         "lean4/Tfqm/PregenesisRunsPastDeclaredBounds.lean"
       ]
+    },
+    {
+      "bytes": 1286,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/PregenesisRunsPastDeclaredBounds.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/PregenesisRunsPastDeclaredBounds.lean\",\n    \"sha256\": \"a8ca3ae2ff2c74e52d4ebdfbc8d625d47beb643a6fc0c6d0ace2cb589fd0b574\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:PregenesisRunsPastDeclaredBounds\",\n  \"symbols\": [\n    \"pgwBoundInside\",\n    \"pgwBoundOnLine\",\n    \"pgwBoundRoundPast\",\n    \"pgwBoundNodePast\",\n    \"pgwBoundDataFour\",\n    \"pgwBoundItemPast\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/PregenesisRunsPastDeclaredBounds.lean at sha256 a8ca3ae2ff2c74e52d4ebdfbc8d625d47beb643a6fc0c6d0ace2cb589fd0b574.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/PregenesisRunsPastDeclaredBounds.lean\",\n      \"sha256\": \"a8ca3ae2ff2c74e52d4ebdfbc8d625d47beb643a6fc0c6d0ace2cb589fd0b574\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/PregenesisRunsPastDeclaredBounds.lean",
+          "sha256": "a8ca3ae2ff2c74e52d4ebdfbc8d625d47beb643a6fc0c6d0ace2cb589fd0b574",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:PregenesisRunsPastDeclaredBounds",
+        "symbols": [
+          "pgwBoundInside",
+          "pgwBoundOnLine",
+          "pgwBoundRoundPast",
+          "pgwBoundNodePast",
+          "pgwBoundDataFour",
+          "pgwBoundItemPast"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/ProofChecks/Tfqm/PregenesisRunsPastDeclaredBounds.lean at sha256 a8ca3ae2ff2c74e52d4ebdfbc8d625d47beb643a6fc0c6d0ace2cb589fd0b574.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/PregenesisRunsPastDeclaredBounds.lean",
+            "sha256": "a8ca3ae2ff2c74e52d4ebdfbc8d625d47beb643a6fc0c6d0ace2cb589fd0b574"
+          }
+        ]
+      },
+      "sha256": "6e51e97b862010ae23950dcaad3d54ac3e1c6142e8a794781c9ee3c90e0e658a"
     }
   ],
-  "current_contract": "c5b02e1ba6bd4a9880cf863db89ca2dac8357c3aa6f5e93fb5a70111f3f35397",
-  "current_scoring": "e50348838f91d89a4033112d3fda4517908cb32dc305b26e9271c53cd48f510e",
+  "current_contract": "6e51e97b862010ae23950dcaad3d54ac3e1c6142e8a794781c9ee3c90e0e658a",
+  "current_scoring": "2db8ac09fed2192dbe9c5e6cd91572f7eeaf638dddf5a06e8f516639336b748d",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -417,6 +457,57 @@
       "original_paths": [
         "lean4/Tfqm/PregenesisRunsPastDeclaredBounds.lean"
       ]
+    },
+    {
+      "bytes": 1204,
+      "original_paths": [
+        "fm/lean/ProofChecks/Tfqm/PregenesisRunsPastDeclaredBounds.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/ProofChecks/Tfqm/PregenesisRunsPastDeclaredBounds.lean\",\n    \"sha256\": \"a8ca3ae2ff2c74e52d4ebdfbc8d625d47beb643a6fc0c6d0ace2cb589fd0b574\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 30,\n    \"size_bytes\": 951,\n    \"theorem_count\": 5,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 6\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/ProofChecks/Tfqm/PregenesisRunsPastDeclaredBounds.lean\",\n      \"sha256\": \"a8ca3ae2ff2c74e52d4ebdfbc8d625d47beb643a6fc0c6d0ace2cb589fd0b574\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/ProofChecks/Tfqm/PregenesisRunsPastDeclaredBounds.lean",
+          "sha256": "a8ca3ae2ff2c74e52d4ebdfbc8d625d47beb643a6fc0c6d0ace2cb589fd0b574",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 30,
+          "size_bytes": 951,
+          "theorem_count": 5,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 6
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/ProofChecks/Tfqm/PregenesisRunsPastDeclaredBounds.lean",
+            "sha256": "a8ca3ae2ff2c74e52d4ebdfbc8d625d47beb643a6fc0c6d0ace2cb589fd0b574"
+          }
+        ]
+      },
+      "sha256": "2db8ac09fed2192dbe9c5e6cd91572f7eeaf638dddf5a06e8f516639336b748d"
     }
   ]
 }

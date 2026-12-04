@@ -7,7 +7,7 @@
       {
         "module": "FQCD.StrongCouplingAreaLaw",
         "dag_node": "FQCD-STRONG-COUPLING-AREA-LAW",
-        "source": "lean4/FQCD/StrongCouplingAreaLaw.lean",
+        "source": "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean",
         "sha256": "9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b",
         "sha256_after_build": "9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b",
         "source_unchanged_during_build": true,
@@ -226,8 +226,8 @@
   "generated_at": "2026-11-08T22:00:24.641624+00:00",
   "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
   "source_pins": {
-    "lean4/FQCD/StrongCouplingAreaLaw.lean": "9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b",
-    "lean4/FermionSignWilsonDiracGamma5.lean": "ff846e497a572038d084022f188dfb1ec05affba46ff2c8c652a2c4f1cd3664e",
+    "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean": "9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b",
+    "fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean": "ff846e497a572038d084022f188dfb1ec05affba46ff2c8c652a2c4f1cd3664e",
     "lean4/lakefile.lean": "5bb0e4b1ea5eae29714a2db05447ca6c3911293b919b0136cc6adef0d9f95c74",
     "lean4/lake-manifest.json": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
     "lean4/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"

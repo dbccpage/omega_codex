@@ -3,9 +3,9 @@
  "source_note": "Copied from an earlier unpublished workspace. The original bytes are identified by original_sha256 and original_size; upstream paths are not published. Directory and namespace names were changed on 2026-10-27 (lean4/RENAMES.json).",
  "imported_on": "2026-10-22",
  "repointed_instead_of_imported": [
-  "lean4/ContinuousDynamicsFork.lean",
-  "lean4/DerivationDagQMClosure.lean",
-  "lean4/SwitchingNormalForm.lean"
+  "fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean",
+  "fm/lean/DerivationDagQMClosure.lean",
+  "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean"
  ],
  "files": [
   {
@@ -25,13 +25,13 @@
   {
    "original_sha256": "167995fc4b15e64d0b383d40798c44fa5bdb858ba1ff86cbb20fc7e0195e3d8c",
    "original_size": 57476,
-   "repo_path": "lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean",
+   "repo_path": "fm/lean/Math/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean",
    "repo_sha256": "07ccbbad40edfdf33388fed09c701273fb3ef1e3ce3ae4ab7557d038dd17a42a",
    "module": "Imported.CoordinateWiseAdditivity.gs003_coordinate_l1",
    "slug": "CoordinateWiseAdditivity",
    "cited_directly": true,
    "imports": [
-    "lean4/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean"
+    "fm/lean/Math/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean"
    ],
    "import_rewrites": [
     "import primitive_difference -> Imported.CoordinateWiseAdditivity.primitive_difference"
@@ -43,7 +43,7 @@
   {
    "original_sha256": "73b5b468e5f64a8bdfb778822536e732a01183de02947594b352ea2c6ba12a95",
    "original_size": 29426,
-   "repo_path": "lean4/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean",
+   "repo_path": "fm/lean/Math/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean",
    "repo_sha256": "a198bb80d509b5ebafdc9a91b5955e3d6012ffeb2b4d56be96a358a31e554b68",
    "module": "Imported.CoordinateWiseAdditivity.primitive_difference",
    "slug": "CoordinateWiseAdditivity",
@@ -3714,7 +3714,7 @@
   {
    "original_sha256": "f629eedc1ec343f72fa878b879fa67c430a58dfc9ebfa8483cb9d602139927b4",
    "original_size": 7949,
-   "repo_path": "lean4/Imported/L1ObstructionFramework/LpCochains.lean",
+   "repo_path": "fm/lean/Math/Imported/L1ObstructionFramework/LpCochains.lean",
    "repo_sha256": "f427a59ab5210a9c67144b5dc12bc249c46f1513715369014003a1708777b7f9",
    "module": "Imported.L1ObstructionFramework.lp_cochains",
    "slug": "L1ObstructionFramework",
@@ -3728,13 +3728,13 @@
   {
    "original_sha256": "34d3e3ecab98a8ac3028404987f8be52237bcbd5a1c1a5c0664f61252958e9a8",
    "original_size": 6005,
-   "repo_path": "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
+   "repo_path": "fm/lean/Math/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
    "repo_sha256": "f0364fa7b80f8bd494d99da2e9703461b1bf0b88d33e605e175c19fc58f325f7",
    "module": "Imported.L1ObstructionFramework.lp_general_certificate",
    "slug": "L1ObstructionFramework",
    "cited_directly": true,
    "imports": [
-    "lean4/Imported/L1ObstructionFramework/LpCochains.lean"
+    "fm/lean/Math/Imported/L1ObstructionFramework/LpCochains.lean"
    ],
    "import_rewrites": [
     "import lp_cochains -> Imported.L1ObstructionFramework.lp_cochains"
@@ -4136,7 +4136,7 @@
   {
    "original_sha256": "9ca84c00d9c887e0ffdf94945b6fcb312dc5a0929c2e6d9c4e1d4053d3df567e",
    "original_size": 4878,
-   "repo_path": "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean",
+   "repo_path": "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean",
    "repo_sha256": "36e37dc59bf0c0e635a7cd1ca4a2fa654d02685865541602535c9acbd605f4bd",
    "module": "Imported.WitnessedDifference.WitnessedDifference.Core",
    "slug": "WitnessedDifference",
@@ -4174,7 +4174,7 @@
    "slug": "WitnessedDifference",
    "cited_directly": true,
    "imports": [
-    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
    ],
    "import_rewrites": [
     "import WitnessedDifference.Core -> Imported.WitnessedDifference.WitnessedDifference.Core"
@@ -4192,7 +4192,7 @@
    "slug": "WitnessedDifference",
    "cited_directly": false,
    "imports": [
-    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
    ],
    "import_rewrites": [
     "import WitnessedDifference.Core -> Imported.WitnessedDifference.WitnessedDifference.Core"
@@ -4384,7 +4384,7 @@
    "slug": "WitnessedDifference",
    "cited_directly": true,
    "imports": [
-    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
    ],
    "import_rewrites": [
     "import WitnessedDifference.Core -> Imported.WitnessedDifference.WitnessedDifference.Core"
@@ -4402,7 +4402,7 @@
    "slug": "WitnessedDifference",
    "cited_directly": true,
    "imports": [
-    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
    ],
    "import_rewrites": [
     "import WitnessedDifference.Core -> Imported.WitnessedDifference.WitnessedDifference.Core"
@@ -4434,7 +4434,7 @@
    "slug": "WitnessedDifference",
    "cited_directly": true,
    "imports": [
-    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
    ],
    "import_rewrites": [
     "import WitnessedDifference.Core -> Imported.WitnessedDifference.WitnessedDifference.Core"
@@ -4466,7 +4466,7 @@
    "slug": "WitnessedDifference",
    "cited_directly": true,
    "imports": [
-    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
    ],
    "import_rewrites": [
     "import WitnessedDifference.Core -> Imported.WitnessedDifference.WitnessedDifference.Core"
@@ -4512,7 +4512,7 @@
    "slug": "WitnessedDifference",
    "cited_directly": true,
    "imports": [
-    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
    ],
    "import_rewrites": [
     "import WitnessedDifference.Core -> Imported.WitnessedDifference.WitnessedDifference.Core"
@@ -4530,7 +4530,7 @@
    "slug": "WitnessedDifference",
    "cited_directly": true,
    "imports": [
-    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
    ],
    "import_rewrites": [
     "import WitnessedDifference.Core -> Imported.WitnessedDifference.WitnessedDifference.Core"
@@ -4548,7 +4548,7 @@
    "slug": "WitnessedDifference",
    "cited_directly": true,
    "imports": [
-    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
    ],
    "import_rewrites": [
     "import WitnessedDifference.Core -> Imported.WitnessedDifference.WitnessedDifference.Core"
@@ -4728,7 +4728,7 @@
    "slug": "WitnessedDifference",
    "cited_directly": true,
    "imports": [
-    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean",
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean",
     "lean4/Imported/WitnessedDifference/WitnessedDifference/Difference.lean",
     "lean4/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean"
    ],
@@ -4750,7 +4750,7 @@
    "slug": "WitnessedDifference",
    "cited_directly": true,
    "imports": [
-    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
    ],
    "import_rewrites": [
     "import WitnessedDifference.Core -> Imported.WitnessedDifference.WitnessedDifference.Core"
@@ -4768,7 +4768,7 @@
    "slug": "WitnessedDifference",
    "cited_directly": true,
    "imports": [
-    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
    ],
    "import_rewrites": [
     "import WitnessedDifference.Core -> Imported.WitnessedDifference.WitnessedDifference.Core"
@@ -4780,13 +4780,13 @@
   {
    "original_sha256": "dcfbb2733e10b50e5582e2c8f7b3d9ce8220a199280cd4a2db35b573940f0b99",
    "original_size": 14406,
-   "repo_path": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.lean",
+   "repo_path": "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.lean",
    "repo_sha256": "f983d721a2d3f867b0d11957fbe9daa790da289b1d48f8fafe3ba8af996b9894",
    "module": "Imported.WitnessedDifference.WitnessedDifference.WdpBatch5",
    "slug": "WitnessedDifference",
    "cited_directly": true,
    "imports": [
-    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
    ],
    "import_rewrites": [
     "import WitnessedDifference.Core -> Imported.WitnessedDifference.WitnessedDifference.Core"
@@ -4804,7 +4804,7 @@
    "slug": "WitnessedDifference",
    "cited_directly": true,
    "imports": [
-    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
    ],
    "import_rewrites": [
     "import WitnessedDifference.Core -> Imported.WitnessedDifference.WitnessedDifference.Core"
@@ -4822,7 +4822,7 @@
    "slug": "WitnessedDifference",
    "cited_directly": true,
    "imports": [
-    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
    ],
    "import_rewrites": [
     "import WitnessedDifference.Core -> Imported.WitnessedDifference.WitnessedDifference.Core"
@@ -4834,13 +4834,13 @@
   {
    "original_sha256": "42063910b1edb4aa7f509fb0310b262235a7ce77dd5d2e3a5cf03556ecb175b1",
    "original_size": 11069,
-   "repo_path": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean",
+   "repo_path": "fm/lean/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean",
    "repo_sha256": "e84bd0c2fd2818f04754aab74635fc38a7564dd50587858d58de2ff60865983c",
    "module": "Imported.WitnessedDifference.WitnessedDifference.WdpBatch8",
    "slug": "WitnessedDifference",
    "cited_directly": true,
    "imports": [
-    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
    ],
    "import_rewrites": [
     "import WitnessedDifference.Core -> Imported.WitnessedDifference.WitnessedDifference.Core"

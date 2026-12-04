@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/GradeOne/CategoricalConstructions.lean",
+      "file": "fm/lean/Math/Reasoning/GradeOne/CategoricalConstructions.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.CategoricalConstructions",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/CategoricalConstructions.replay-2026-11-24.json",
@@ -24,7 +24,7 @@
     {
       "content_sha256": "63847acd16dfff482a97d97ff4734e14537d8546fa852828ef7e9d7d5f611554",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Monoidal.lean",
+      "path": "fm/lean/Math/CategoryTheory/Monoidal.lean",
       "role": "document_reference"
     }
   ],

@@ -65,7 +65,7 @@
       ],
       "omega_overlap": [
         {
-          "path": "lean4/ZeroEquivalence.lean",
+          "path": "fm/lean/Studies/ZeroEquivalence.lean",
           "lines": [
             88,
             121
@@ -73,7 +73,7 @@
           "fact": "Existing factorization iff congruence and collision obstruction supply the abstract descent criterion."
         },
         {
-          "path": "lean4/WitnessedDifference/ProtectedCharacterQuotient.lean",
+          "path": "fm/lean/Math/WitnessedDifference/ProtectedCharacterQuotient.lean",
           "lines": [
             17,
             46
@@ -172,7 +172,7 @@
       ],
       "omega_overlap": [
         {
-          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "path": "fm/lean/Math/WitnessedDifference/Obstruction.lean",
           "lines": [
             19,
             62
@@ -180,7 +180,7 @@
           "fact": "Already owns repair quotient and closure-charge descent under explicit chain-law hypotheses."
         },
         {
-          "path": "lean4/WitnessedDifference/CochainTransport.lean",
+          "path": "fm/lean/Math/WitnessedDifference/CochainTransport.lean",
           "lines": [
             6,
             49
@@ -188,7 +188,7 @@
           "fact": "Already proves repair transport/reflection and conditional homotopy agreement."
         },
         {
-          "path": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "path": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean",
           "lines": [
             71,
             104
@@ -269,7 +269,7 @@
           "fact": "Existing solver minimizes weighted L1 quotient distance; Hodge L2 decomposition is a different declared task, not a replacement."
         },
         {
-          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "path": "fm/lean/Math/WitnessedDifference/Obstruction.lean",
           "lines": [
             225,
             258
@@ -380,7 +380,7 @@
           "fact": "Existing L1 replay checks a different certificate; reuse its ownership pattern, not its norm semantics."
         },
         {
-          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "path": "fm/lean/Math/WitnessedDifference/Obstruction.lean",
           "fact": "Current formal quotient claims do not establish this complete Euclidean Hodge decomposition merely by analogy."
         },
         {
@@ -582,7 +582,7 @@
           "fact": "Already contains exact weighted-L1 quotient solving and independent primal/dual replay."
         },
         {
-          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "path": "fm/lean/Math/WitnessedDifference/Obstruction.lean",
           "lines": [
             225,
             258
@@ -590,7 +590,7 @@
           "fact": "Already gives generic weak-duality certificate lower bounds and matching-witness optimality."
         },
         {
-          "path": "lean4/ZeroEquivalence.lean",
+          "path": "fm/lean/Studies/ZeroEquivalence.lean",
           "lines": [
             198,
             216
@@ -937,7 +937,7 @@
       ],
       "omega_overlap": [
         {
-          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "path": "fm/lean/Math/WitnessedDifference/Obstruction.lean",
           "lines": [
             272,
             324

@@ -364,7 +364,7 @@ subsystems retain different checker and policy obligations.
 ## 8. Machine evidence
 
 - Lean source:
-  `lean4/WitnessedDifference/DaggerObserverPairing.lean`
+  `fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean`
 - Lean receipt:
   `lean4/dagger_observer_pairing_axioms.txt`
 - finite exact model and replay:

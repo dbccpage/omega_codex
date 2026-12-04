@@ -2,7 +2,7 @@
  "corrections": [
   {"id": "CW-01/panel-equiv-equivalence", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
    "evidence": "Omega InternalMetatheory.panel_equiv is PanelEquiv on panelSig over List (List View) and Nat indices; CW's is generic eval : Obs -> State -> Value. Different carrier; content is kernel-of-a-map."},
-  {"id": "CW-01/panel-equiv-equivalence", "field": "omega_counterpart", "old": "lean4/InternalMetatheory.lean:panel_equiv (DER-17)", "new": "lean4/InternalMetatheory.lean:panel_equiv (DER-17), specific View-panel instance only (analogue, not twin)",
+  {"id": "CW-01/panel-equiv-equivalence", "field": "omega_counterpart", "old": "fm/lean/Studies/InternalMetatheory.lean:panel_equiv (DER-17)", "new": "fm/lean/Studies/InternalMetatheory.lean:panel_equiv (DER-17), specific View-panel instance only (analogue, not twin)",
    "evidence": "Omega def PanelEquiv panel i j := panelSig panel i = panelSig panel j; no generic evaluator-panel equivalence."}
  ],
  "slice_notes": [

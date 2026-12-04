@@ -50,7 +50,7 @@ fn harness() -> Harness {
     Harness {
         timeout: true,
         ..Harness::new(
-            "lean4/WitnessedDifference/OperationalInnerSplitting.lean",
+            "fm/lean/Math/WitnessedDifference/OperationalInnerSplitting.lean",
             "OperationalInnerSplittingMutant.lean",
         )
     }

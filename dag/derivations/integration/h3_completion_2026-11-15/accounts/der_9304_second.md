@@ -10,7 +10,7 @@ Gap text: "Only-if carrying map and split monotonicity. The converse, the pair s
 
 ### Only-if carrying map
 
-The only-if direction is not a theorem of the registered module `WitnessedDifference.H3DischargeSecond`. `lean4/WitnessedDifference/H3SeedBaseSecond.lean` is not a DAG node and not a Lake root, so it is not a witness of this node.
+The only-if direction is not a theorem of the registered module `WitnessedDifference.H3DischargeSecond`. `fm/lean/WitnessedDifference/H3SeedBaseSecond.lean` is not a DAG node and not a Lake root, so it is not a witness of this node.
 
 - witness: none on the registered module
 - status: still-open
@@ -22,14 +22,14 @@ Already live outside this discharge. Not restated here.
 
 - witness: `WitnessedDifference.CarryingMapObstruction.split_mono`, `WitnessedDifference.CarryingMapObstruction.least_split_mono`
 - status: witnessed
-- source paths: `lean4/WitnessedDifference/CarryingMapObstruction.lean`, `lean4/Second/Step.lean`
+- source paths: `fm/lean/WitnessedDifference/CarryingMapObstruction.lean`, `lean4/Second/Step.lean`
 
 ### The converse
 
 On the arb edge `(0, 1)`: one swap of 0 and 1 is not a return, and the same swap again returns the edge.
 
 - witness: `WitnessedDifference.H3DischargeSecond.carrying_converse` (`one_rename_does_not_return`, `two_renames_return`)
-- note: that witness is the arb edge. The general merge case is not a theorem of this module. `lean4/WitnessedDifference/H3AccountSecond.lean` and `lean4/WitnessedDifference/H3SeedBaseSecond.lean` are not DAG nodes and not Lake roots.
+- note: that witness is the arb edge. The general merge case is not a theorem of this module. `fm/lean/WitnessedDifference/H3AccountSecond.lean` and `fm/lean/WitnessedDifference/H3SeedBaseSecond.lean` are not DAG nodes and not Lake roots.
 - status: witnessed for the arb edge `(0, 1)`
 - source paths: `lean4/Second/Carry.lean`
 
@@ -49,7 +49,7 @@ On one concrete state (terms 0 and 1, assertion `(0, 1)`), adding the reverse as
 - status: witnessed for that one state
 - source paths: `lean4/Second/Cost.lean`, `code/second/cost.py`
 
-Helper lemmas of `lean4/Second/Cost.lean` are not each restated. Not restated here: `Step3.size_le`, `Reach3.size_le`, `fewest_changes3_lower_A`, `fewest_changes3_lower_B`, `reach3_by_additions`, `additions_count`, `fewest_changes3_A`, `fewest_changes3_B`, `oneTerm_unreachable_A`, `oneTerm_unreachable_B`, `lostA_eq_zero_of_reach3`, `costA_eq_size_of_reach3`. `lean4/WitnessedDifference/H3SeedBaseSecond.lean` is not a DAG node and not a Lake root. Those statements are not witnesses of this node.
+Helper lemmas of `lean4/Second/Cost.lean` are not each restated. Not restated here: `Step3.size_le`, `Reach3.size_le`, `fewest_changes3_lower_A`, `fewest_changes3_lower_B`, `reach3_by_additions`, `additions_count`, `fewest_changes3_A`, `fewest_changes3_B`, `oneTerm_unreachable_A`, `oneTerm_unreachable_B`, `lostA_eq_zero_of_reach3`, `costA_eq_size_of_reach3`. `fm/lean/WitnessedDifference/H3SeedBaseSecond.lean` is not a DAG node and not a Lake root. Those statements are not witnesses of this node.
 
 - witness: none for a lemma-by-lemma restatement
 - status: still-open
@@ -86,7 +86,7 @@ Helper lemmas of `lean4/Second/Rename.lean` are not each restated. Not restated 
 
 ## Axioms
 
-Lean 4.33.0 on `lean4/WitnessedDifference/H3DischargeSecond.lean` exited 0. `#print axioms` for each theorem above: does not depend on any axioms. Those print lines were removed. The file ends at `end WitnessedDifference.H3DischargeSecond`.
+Lean 4.33.0 on `fm/lean/WitnessedDifference/H3DischargeSecond.lean` exited 0. `#print axioms` for each theorem above: does not depend on any axioms. Those print lines were removed. The file ends at `end WitnessedDifference.H3DischargeSecond`.
 
 ## full_recovery_honest
 

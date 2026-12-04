@@ -16,7 +16,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:regime4Measure_newDatum_lt (newDatum/newForm only; newInst case absent)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:regime4Measure_newDatum_lt (newDatum/newForm only; newInst case absent)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has strict-measure lemmas for two Item4 moves only; identity-or-increase for all moves incl. dedup newInst is new."
@@ -32,7 +32,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:strict_measure_no_return (needs strict step; not applicable to dedup identity steps)"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:strict_measure_no_return (needs strict step; not applicable to dedup identity steps)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Replay-level version over Regime4/applyDelta4 not in Omega."
@@ -115,7 +115,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:move_step_commutes"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:move_step_commutes"
    },
    "verdict": "SKIP",
    "reason": "Definitional; Omega already has the meaningful move/step commutation on Regime4."
@@ -199,7 +199,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean:Path.comp_assoc (with Path.nil_comp, Path.comp_nil)"
+    "ref": "fm/lean/GenerativeHistoryCompression.lean:Path.comp_assoc (with Path.nil_comp, Path.comp_nil)"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's free Path category on a Signature already proves the same laws."
@@ -216,7 +216,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:composed_cost"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:composed_cost"
    },
    "verdict": "DUPLICATE",
    "reason": "composed_cost proves additivity of event price along composed histories."
@@ -249,7 +249,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/AdmissionReplay.lean:endpoint_question; lean4/WitnessedDifference/ProposalAdmissionBridge.lean:replay_append"
+    "ref": "fm/lean/Studies/AdmissionReplay.lean:endpoint_question; fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:replay_append"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega has replay_append and endpoint-question preservation."
@@ -265,7 +265,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:BehavioralEq (behavioral_eq_observation, behavioral_eq_action, greatest_invariant_relation)"
+    "ref": "fm/lean/BehavioralQuotient.lean:BehavioralEq (behavioral_eq_observation, behavioral_eq_action, greatest_invariant_relation)"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega's BehavioralEq is the same relation with the stronger greatest-invariant characterization (DER-39)."
@@ -282,7 +282,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverDescent.lean:sheaf_iff_existence_and_separated; lean4/LocalGlobalObstruction.lean:equality_constraint_countermodel_no_global"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverDescent.lean:sheaf_iff_existence_and_separated; fm/lean/Math/Algebra/LocalGlobalObstruction.lean:equality_constraint_countermodel_no_global"
    },
    "verdict": "DUPLICATE",
    "reason": "Concrete instance of Omega's general descent/gluing results; research_map already cites it."
@@ -298,7 +298,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Symmetry.lean"
+    "ref": "fm/lean/Math/WitnessedDifference/Symmetry.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Trivial instance; Omega symmetry modules cover the general content."
@@ -350,7 +350,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/InternalMetatheory.lean:diagonal_non_exhaustion"
+    "ref": "fm/lean/Studies/InternalMetatheory.lean:diagonal_non_exhaustion"
    },
    "verdict": "DUPLICATE",
    "reason": "Same statement over arbitrary Code in Omega (DER-17)."
@@ -400,7 +400,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean (pigeonhole)"
+    "ref": "fm/lean/FiniteDistinction.lean (pigeonhole)"
    },
    "verdict": "SKIP",
    "reason": "Assumes the collision it concludes; Omega already has genuine pigeonhole lemmas."
@@ -451,7 +451,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProfilePreorderAndGenerator.lean (references radius_one_agrees_with_sealed_depth2; atlas Derivation/SeparationCapacity.lean)"
+    "ref": "fm/lean/Studies/ProfilePreorderAndGenerator.lean (references radius_one_agrees_with_sealed_depth2; atlas Derivation/SeparationCapacity.lean)"
    },
    "verdict": "DUPLICATE",
    "reason": "Already cited/used in Omega's ProfilePreorderAndGenerator (DER-23)."
@@ -497,7 +497,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/MinimalSeparation.lean:mu2_unique; atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Progress.lean:mark_progress"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:mu2_unique; atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Progress.lean:mark_progress"
    },
    "verdict": "DUPLICATE",
    "reason": "Every mathematical item restates sealed results already in Omega/atlas; GC-14 declaration list is the only distinct content."
@@ -547,7 +547,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/AdmissionAcyclicity.lean (or section in lean4/InternalMetatheory.lean)",
+    "lean4/WitnessedDifference/AdmissionAcyclicity.lean (or section in fm/lean/Studies/InternalMetatheory.lean)",
     "docs/admission_acyclicity_verification.json",
     "dag node DER-xx"
    ],
@@ -556,8 +556,8 @@
     "IMG-09"
    ],
    "depends_on_omega": [
-    "lean4/MinimalSeparation.lean (Regime4, applyItem4, applyDelta4, insertNew4)",
-    "lean4/InternalMetatheory.lean (regime4Measure)"
+    "fm/lean/Studies/MinimalSeparation.lean (Regime4, applyItem4, applyDelta4, insertNew4)",
+    "fm/lean/Studies/InternalMetatheory.lean (regime4Measure)"
    ],
    "est_decls": 6,
    "value": "high",

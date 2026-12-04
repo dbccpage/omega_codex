@@ -1,12 +1,12 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/CognitiveWarfare/PerceptionDivergence.lean",
+  "artifact": "fm/lean/CognitiveWarfare/PerceptionDivergence.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/CognitiveWarfare/PerceptionDivergence.lean",
+      "path": "fm/lean/CognitiveWarfare/PerceptionDivergence.lean",
       "sha256": "08ba9aebce942e3c885e30dfcfabae7026ad0e7396f0b01c54b8ccc9ace90e36",
       "language": "Lean 4"
     },
@@ -61,7 +61,7 @@
       "bhw_hides"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/CognitiveWarfare/PerceptionDivergence.lean at sha256 08ba9aebce942e3c885e30dfcfabae7026ad0e7396f0b01c54b8ccc9ace90e36.",
+      "Source identity and static declaration census bound to fm/lean/CognitiveWarfare/PerceptionDivergence.lean at sha256 08ba9aebce942e3c885e30dfcfabae7026ad0e7396f0b01c54b8ccc9ace90e36.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -70,13 +70,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/CognitiveWarfare/PerceptionDivergence.lean",
+        "path": "fm/lean/CognitiveWarfare/PerceptionDivergence.lean",
         "sha256": "08ba9aebce942e3c885e30dfcfabae7026ad0e7396f0b01c54b8ccc9ace90e36"
       }
     ]
   },
-  "current_contract": "7391997cea04b8fe413f26fb16642256c9fdda3fcdb5615e0dde3cf64bfb4a3f",
-  "current_scoring": "af9f4b0286a071f729c783212cbef11bcfc92656ddff92d1562ca9c2db0c8526",
+  "current_contract": "5c27a1f2d3ebe51c8d6ea707c0e5aca8c0e03d9e7e4384dcc77eb276b3c2ec53",
+  "current_scoring": "efa3a53799f1ab08802d9ce8104b54e5acfd0d4724f20c187b5dd2ca289933ae",
   "contract_history": [
     {
       "sha256": "7391997cea04b8fe413f26fb16642256c9fdda3fcdb5615e0dde3cf64bfb4a3f",
@@ -158,6 +158,87 @@
       "original_paths": [
         "lean4/CognitiveWarfare/PerceptionDivergence.lean"
       ]
+    },
+    {
+      "bytes": 1939,
+      "original_paths": [
+        "fm/lean/CognitiveWarfare/PerceptionDivergence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/CognitiveWarfare/PerceptionDivergence.lean\",\n    \"sha256\": \"08ba9aebce942e3c885e30dfcfabae7026ad0e7396f0b01c54b8ccc9ace90e36\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:CognitiveWarfare:PerceptionDivergence\",\n  \"symbols\": [\n    \"Sig\",\n    \"E\",\n    \"reclass\",\n    \"step\",\n    \"theta\",\n    \"flights\",\n    \"toSig\",\n    \"natMax\",\n    \"poolMax\",\n    \"topReport\",\n    \"gap\",\n    \"dist\",\n    \"step_mono\",\n    \"theta_mono\",\n    \"drift\",\n    \"gap_by_prefix\",\n    \"identity_channel\",\n    \"zero_forces_constant\",\n    \"challenger_gap\",\n    \"chain_residuals\",\n    \"no_drift_no_gap\",\n    \"gap_nonneg\",\n    \"local_green\",\n    \"global_red\",\n    \"top_always_zero\",\n    \"exp_spread\",\n    \"exp_attained\",\n    \"irreducible_two\",\n    \"collision_pair\",\n    \"unjustified_one\",\n    \"shade\",\n    \"biased_channel\",\n    \"enum_bounds\",\n    \"cycle_returns\",\n    \"kstep\",\n    \"kiter\",\n    \"cascade\",\n    \"kstep_mono\",\n    \"kstep_le\",\n    \"room\",\n    \"room_stalls\",\n    \"room_tips\",\n    \"falsification_gap\",\n    \"tipping_one\",\n    \"cascadeIndex\",\n    \"cascadeAction\",\n    \"bhw_hides\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/CognitiveWarfare/PerceptionDivergence.lean at sha256 08ba9aebce942e3c885e30dfcfabae7026ad0e7396f0b01c54b8ccc9ace90e36.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/CognitiveWarfare/PerceptionDivergence.lean\",\n      \"sha256\": \"08ba9aebce942e3c885e30dfcfabae7026ad0e7396f0b01c54b8ccc9ace90e36\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/CognitiveWarfare/PerceptionDivergence.lean",
+          "sha256": "08ba9aebce942e3c885e30dfcfabae7026ad0e7396f0b01c54b8ccc9ace90e36",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:PerceptionDivergence",
+        "symbols": [
+          "Sig",
+          "E",
+          "reclass",
+          "step",
+          "theta",
+          "flights",
+          "toSig",
+          "natMax",
+          "poolMax",
+          "topReport",
+          "gap",
+          "dist",
+          "step_mono",
+          "theta_mono",
+          "drift",
+          "gap_by_prefix",
+          "identity_channel",
+          "zero_forces_constant",
+          "challenger_gap",
+          "chain_residuals",
+          "no_drift_no_gap",
+          "gap_nonneg",
+          "local_green",
+          "global_red",
+          "top_always_zero",
+          "exp_spread",
+          "exp_attained",
+          "irreducible_two",
+          "collision_pair",
+          "unjustified_one",
+          "shade",
+          "biased_channel",
+          "enum_bounds",
+          "cycle_returns",
+          "kstep",
+          "kiter",
+          "cascade",
+          "kstep_mono",
+          "kstep_le",
+          "room",
+          "room_stalls",
+          "room_tips",
+          "falsification_gap",
+          "tipping_one",
+          "cascadeIndex",
+          "cascadeAction",
+          "bhw_hides"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/CognitiveWarfare/PerceptionDivergence.lean at sha256 08ba9aebce942e3c885e30dfcfabae7026ad0e7396f0b01c54b8ccc9ace90e36.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/CognitiveWarfare/PerceptionDivergence.lean",
+            "sha256": "08ba9aebce942e3c885e30dfcfabae7026ad0e7396f0b01c54b8ccc9ace90e36"
+          }
+        ]
+      },
+      "sha256": "5c27a1f2d3ebe51c8d6ea707c0e5aca8c0e03d9e7e4384dcc77eb276b3c2ec53"
     }
   ],
   "scoring_history": [
@@ -211,6 +292,57 @@
       "original_paths": [
         "lean4/CognitiveWarfare/PerceptionDivergence.lean"
       ]
+    },
+    {
+      "bytes": 1184,
+      "original_paths": [
+        "fm/lean/CognitiveWarfare/PerceptionDivergence.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/CognitiveWarfare/PerceptionDivergence.lean\",\n    \"sha256\": \"08ba9aebce942e3c885e30dfcfabae7026ad0e7396f0b01c54b8ccc9ace90e36\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 211,\n    \"size_bytes\": 6114,\n    \"theorem_count\": 28,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 47\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/CognitiveWarfare/PerceptionDivergence.lean\",\n      \"sha256\": \"08ba9aebce942e3c885e30dfcfabae7026ad0e7396f0b01c54b8ccc9ace90e36\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/CognitiveWarfare/PerceptionDivergence.lean",
+          "sha256": "08ba9aebce942e3c885e30dfcfabae7026ad0e7396f0b01c54b8ccc9ace90e36",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 211,
+          "size_bytes": 6114,
+          "theorem_count": 28,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 47
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/CognitiveWarfare/PerceptionDivergence.lean",
+            "sha256": "08ba9aebce942e3c885e30dfcfabae7026ad0e7396f0b01c54b8ccc9ace90e36"
+          }
+        ]
+      },
+      "sha256": "efa3a53799f1ab08802d9ce8104b54e5acfd0d4724f20c187b5dd2ca289933ae"
     }
   ]
 }

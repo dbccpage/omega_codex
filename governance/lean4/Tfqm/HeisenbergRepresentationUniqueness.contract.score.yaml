@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/HeisenbergRepresentationUniqueness.lean",
+  "artifact": "fm/lean/Tfqm/HeisenbergRepresentationUniqueness.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/HeisenbergRepresentationUniqueness.lean",
+      "path": "fm/lean/Tfqm/HeisenbergRepresentationUniqueness.lean",
       "sha256": "e6cd11cd7730741ff3fb088a06d07dd313d8e32f57bda8b14547c1389b898268",
       "language": "Lean 4"
     },
@@ -38,7 +38,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/HeisenbergRepresentationUniqueness.lean at sha256 e6cd11cd7730741ff3fb088a06d07dd313d8e32f57bda8b14547c1389b898268.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/HeisenbergRepresentationUniqueness.lean at sha256 e6cd11cd7730741ff3fb088a06d07dd313d8e32f57bda8b14547c1389b898268.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -47,7 +47,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/HeisenbergRepresentationUniqueness.lean",
+        "path": "fm/lean/Tfqm/HeisenbergRepresentationUniqueness.lean",
         "sha256": "e6cd11cd7730741ff3fb088a06d07dd313d8e32f57bda8b14547c1389b898268"
       }
     ]
@@ -250,10 +250,68 @@
       "original_paths": [
         "lean4/Tfqm/HeisenbergRepresentationUniqueness.lean"
       ]
+    },
+    {
+      "bytes": 1746,
+      "original_paths": [
+        "fm/lean/Tfqm/HeisenbergRepresentationUniqueness.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/HeisenbergRepresentationUniqueness.lean\",\n    \"sha256\": \"e6cd11cd7730741ff3fb088a06d07dd313d8e32f57bda8b14547c1389b898268\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:HeisenbergRepresentationUniqueness\",\n  \"symbols\": [\n    \"Heis3\",\n    \"inv2_3\",\n    \"omega3\",\n    \"mul_heis3\",\n    \"eye_heis3\",\n    \"is_central3\",\n    \"center_commutes_heis3\",\n    \"generator_commutation_heis3\",\n    \"heis3_sum_of_squares\",\n    \"heis5_sum_of_squares\",\n    \"heis7_sum_of_squares\",\n    \"heis11_sum_of_squares\",\n    \"CentralCharacterType\",\n    \"RepresentationCensus\",\n    \"census_for_character\",\n    \"declared_census_table_fields\",\n    \"ModulusClassificationStatus\",\n    \"classify_modulus\",\n    \"char2_is_separated\",\n    \"composite6_splits\",\n    \"modulus3_declared_census_input\",\n    \"modulus9_unclassified\",\n    \"falsification_degenerate_carrier\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/HeisenbergRepresentationUniqueness.lean at sha256 e6cd11cd7730741ff3fb088a06d07dd313d8e32f57bda8b14547c1389b898268.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/HeisenbergRepresentationUniqueness.lean\",\n      \"sha256\": \"e6cd11cd7730741ff3fb088a06d07dd313d8e32f57bda8b14547c1389b898268\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/HeisenbergRepresentationUniqueness.lean",
+          "sha256": "e6cd11cd7730741ff3fb088a06d07dd313d8e32f57bda8b14547c1389b898268",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:HeisenbergRepresentationUniqueness",
+        "symbols": [
+          "Heis3",
+          "inv2_3",
+          "omega3",
+          "mul_heis3",
+          "eye_heis3",
+          "is_central3",
+          "center_commutes_heis3",
+          "generator_commutation_heis3",
+          "heis3_sum_of_squares",
+          "heis5_sum_of_squares",
+          "heis7_sum_of_squares",
+          "heis11_sum_of_squares",
+          "CentralCharacterType",
+          "RepresentationCensus",
+          "census_for_character",
+          "declared_census_table_fields",
+          "ModulusClassificationStatus",
+          "classify_modulus",
+          "char2_is_separated",
+          "composite6_splits",
+          "modulus3_declared_census_input",
+          "modulus9_unclassified",
+          "falsification_degenerate_carrier",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/HeisenbergRepresentationUniqueness.lean at sha256 e6cd11cd7730741ff3fb088a06d07dd313d8e32f57bda8b14547c1389b898268.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/HeisenbergRepresentationUniqueness.lean",
+            "sha256": "e6cd11cd7730741ff3fb088a06d07dd313d8e32f57bda8b14547c1389b898268"
+          }
+        ]
+      },
+      "sha256": "4a412db3f4b6da4ca4ed069c1783cc8a1804a7c2383f2f25b19f4bb2c391c95b"
     }
   ],
-  "current_contract": "871e629b1e1c6ccdf17ec9d3ced2b9d8d73c30fd25eda100a3c48ac43d1662d5",
-  "current_scoring": "8b0f1da63aeab9a5cfe62bd4f05ca3562b298dcb51871d0bbe5ba8f7aa977976",
+  "current_contract": "4a412db3f4b6da4ca4ed069c1783cc8a1804a7c2383f2f25b19f4bb2c391c95b",
+  "current_scoring": "8e87e6a944dafdd421b7008822f6623a25dd0e2e7fb3fb6769fe27b5cffc120b",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -469,6 +527,57 @@
       "original_paths": [
         "lean4/Tfqm/HeisenbergRepresentationUniqueness.lean"
       ]
+    },
+    {
+      "bytes": 1188,
+      "original_paths": [
+        "fm/lean/Tfqm/HeisenbergRepresentationUniqueness.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/HeisenbergRepresentationUniqueness.lean\",\n    \"sha256\": \"e6cd11cd7730741ff3fb088a06d07dd313d8e32f57bda8b14547c1389b898268\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 134,\n    \"size_bytes\": 4395,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 24\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/HeisenbergRepresentationUniqueness.lean\",\n      \"sha256\": \"e6cd11cd7730741ff3fb088a06d07dd313d8e32f57bda8b14547c1389b898268\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/HeisenbergRepresentationUniqueness.lean",
+          "sha256": "e6cd11cd7730741ff3fb088a06d07dd313d8e32f57bda8b14547c1389b898268",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 134,
+          "size_bytes": 4395,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 24
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/HeisenbergRepresentationUniqueness.lean",
+            "sha256": "e6cd11cd7730741ff3fb088a06d07dd313d8e32f57bda8b14547c1389b898268"
+          }
+        ]
+      },
+      "sha256": "8e87e6a944dafdd421b7008822f6623a25dd0e2e7fb3fb6769fe27b5cffc120b"
     }
   ]
 }

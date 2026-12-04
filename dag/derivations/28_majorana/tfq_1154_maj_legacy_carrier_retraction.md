@@ -31,12 +31,12 @@ audit_legacy_carrier returns a literal dict {T: 0} for the legacy dimensions and
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.d0_id`
-- `lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.nilpotent`
-- `lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.all_cocycle`
-- `lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.all_exact`
-- `lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.no_closed`
-- `lean4/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.window_no_closed`
+- `fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.d0_id`
+- `fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.nilpotent`
+- `fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.all_cocycle`
+- `fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.all_exact`
+- `fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.no_closed`
+- `fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean::MajoranaLegacyCarrierRetraction.window_no_closed`
 - `atlas/archive/papers/core/majorana/lean4/MajoranaCore.lean::legacy_carrier_obstruction`
 
 ### Rust Certifiers

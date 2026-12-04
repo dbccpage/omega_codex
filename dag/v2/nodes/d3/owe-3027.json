@@ -3,7 +3,7 @@
     {
       "content_sha256": "4776257c850efd3a5f1b512630eb6001aab1716f280ffd4cd8fb24ee17414426",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RefinedSums.lean",
+      "path": "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RefinedSums.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16313. Recovered claim (high value): For every depth k>=1, |g(2^-k)| <= 1/2 (shown for all k via halving_bound), so |L_{2^k} - 1/3| <= (1/2)2^-k; constant 1/3 fails at k=1 and 49/100 at k=5. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RefinedSums.lean (sha256 4776257c850e), pos_every_depth, own_neg_*, near_sum_*. A check exists (level_engine/RefinedSums.lean:pos_every_depth) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "f30ca00230d68dbee6d8c88eb67774b588c0b6b59094d5b6cfc6cf7c605fe231",
+  "statement": "Discharged by DER-16313. Recovered claim (high value): For every depth k>=1, |g(2^-k)| <= 1/2 (shown for all k via halving_bound), so |L_{2^k} - 1/3| <= (1/2)2^-k; constant 1/3 fails at k=1 and 49/100 at k=5. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RefinedSums.lean (sha256 4776257c850e), pos_every_depth, own_neg_*, near_sum_*. A check exists (level_engine/RefinedSums.lean:pos_every_depth) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "691d203564be416cd6010c539f8f1c38c52bb74ddbe0a3e18e04b8e0e1754da1",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -10,7 +10,7 @@ The experiment supplies the rational Hamiltonian `H(q,p) = p²/(2m) + kq²/2`, a
 
 ```powershell
 lake build +WitnessedDifference.EnergySlopeExperiment:olean
-lake env lean lean4/WitnessedDifference/EnergySlopeExperiment.lean
+lake env lean fm/lean/ProofChecks/WitnessedDifference/EnergySlopeExperiment.lean
 cargo run --offline --locked --manifest-path code/rust/src/tools/energy_slope_harness/Cargo.toml
 ```
 

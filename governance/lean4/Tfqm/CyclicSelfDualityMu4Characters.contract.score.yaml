@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/CyclicSelfDualityMu4Characters.lean",
+  "artifact": "fm/lean/Math/Tfqm/CyclicSelfDualityMu4Characters.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/CyclicSelfDualityMu4Characters.lean",
+      "path": "fm/lean/Math/Tfqm/CyclicSelfDualityMu4Characters.lean",
       "sha256": "0b6ae7328c5403701cd2fe64855ac7607ae46ed2bab8e25ad2b6e7e900f93d9c",
       "language": "Lean 4"
     },
@@ -40,7 +40,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/CyclicSelfDualityMu4Characters.lean at sha256 0b6ae7328c5403701cd2fe64855ac7607ae46ed2bab8e25ad2b6e7e900f93d9c.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/CyclicSelfDualityMu4Characters.lean at sha256 0b6ae7328c5403701cd2fe64855ac7607ae46ed2bab8e25ad2b6e7e900f93d9c.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -49,7 +49,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/CyclicSelfDualityMu4Characters.lean",
+        "path": "fm/lean/Math/Tfqm/CyclicSelfDualityMu4Characters.lean",
         "sha256": "0b6ae7328c5403701cd2fe64855ac7607ae46ed2bab8e25ad2b6e7e900f93d9c"
       }
     ]
@@ -266,10 +266,70 @@
       "original_paths": [
         "lean4/Tfqm/CyclicSelfDualityMu4Characters.lean"
       ]
+    },
+    {
+      "bytes": 1826,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/CyclicSelfDualityMu4Characters.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/CyclicSelfDualityMu4Characters.lean\",\n    \"sha256\": \"0b6ae7328c5403701cd2fe64855ac7607ae46ed2bab8e25ad2b6e7e900f93d9c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:CyclicSelfDualityMu4Characters\",\n  \"symbols\": [\n    \"cyclicPairing\",\n    \"cyclicAdd\",\n    \"finite_cyclic_dual_cardinality\",\n    \"finite_cyclic_periodicity\",\n    \"z3_not_exponent_two_yet_torsion_three_fence\",\n    \"GaussRat\",\n    \"gaussZero\",\n    \"gaussOne\",\n    \"gaussAdd\",\n    \"gaussMul\",\n    \"gaussConj\",\n    \"gaussNormSq\",\n    \"mu4\",\n    \"chi4\",\n    \"chi4Inner\",\n    \"mu4_add_mod4_homomorphism\",\n    \"chi4_unit_gaussian_norm\",\n    \"z4_character_orthogonality_exact\",\n    \"z4_nontrivial_character_sum_zero\",\n    \"c4LoopHolonomy\",\n    \"signFiberIntensity\",\n    \"c4_cochain_syndrome_and_sign_fiber_gap_replay\",\n    \"normalizedHaarIntervalMass\",\n    \"haar_normalization_period_independence_fence\",\n    \"haar_period_calibration_injective\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/CyclicSelfDualityMu4Characters.lean at sha256 0b6ae7328c5403701cd2fe64855ac7607ae46ed2bab8e25ad2b6e7e900f93d9c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/CyclicSelfDualityMu4Characters.lean\",\n      \"sha256\": \"0b6ae7328c5403701cd2fe64855ac7607ae46ed2bab8e25ad2b6e7e900f93d9c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/CyclicSelfDualityMu4Characters.lean",
+          "sha256": "0b6ae7328c5403701cd2fe64855ac7607ae46ed2bab8e25ad2b6e7e900f93d9c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:CyclicSelfDualityMu4Characters",
+        "symbols": [
+          "cyclicPairing",
+          "cyclicAdd",
+          "finite_cyclic_dual_cardinality",
+          "finite_cyclic_periodicity",
+          "z3_not_exponent_two_yet_torsion_three_fence",
+          "GaussRat",
+          "gaussZero",
+          "gaussOne",
+          "gaussAdd",
+          "gaussMul",
+          "gaussConj",
+          "gaussNormSq",
+          "mu4",
+          "chi4",
+          "chi4Inner",
+          "mu4_add_mod4_homomorphism",
+          "chi4_unit_gaussian_norm",
+          "z4_character_orthogonality_exact",
+          "z4_nontrivial_character_sum_zero",
+          "c4LoopHolonomy",
+          "signFiberIntensity",
+          "c4_cochain_syndrome_and_sign_fiber_gap_replay",
+          "normalizedHaarIntervalMass",
+          "haar_normalization_period_independence_fence",
+          "haar_period_calibration_injective",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/CyclicSelfDualityMu4Characters.lean at sha256 0b6ae7328c5403701cd2fe64855ac7607ae46ed2bab8e25ad2b6e7e900f93d9c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/CyclicSelfDualityMu4Characters.lean",
+            "sha256": "0b6ae7328c5403701cd2fe64855ac7607ae46ed2bab8e25ad2b6e7e900f93d9c"
+          }
+        ]
+      },
+      "sha256": "27a80b6b2a12105c8caddde648467f4a6cbbbcf6d9da6ceea3a3bea2bcd61e57"
     }
   ],
-  "current_contract": "b40e0b15610af9db16b60eea30042bdeb54fa967edf6efd8c86b73150cef83b7",
-  "current_scoring": "68500fdf014e0b9e655f17337dcc5d7a2640073f557508d036837469a7b6ac91",
+  "current_contract": "27a80b6b2a12105c8caddde648467f4a6cbbbcf6d9da6ceea3a3bea2bcd61e57",
+  "current_scoring": "ceadc2bdd9d4bd29b5eecbb85ba406359a93e54dbdf8339032875ce1dab99438",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0117-registration": "c9b9f38b0092d931d9d7c6787eb4f5068607306008ab8fd73ff1c0f13ebe5103",
@@ -524,6 +584,57 @@
       "original_paths": [
         "lean4/Tfqm/CyclicSelfDualityMu4Characters.lean"
       ]
+    },
+    {
+      "bytes": 1191,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/CyclicSelfDualityMu4Characters.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/CyclicSelfDualityMu4Characters.lean\",\n    \"sha256\": \"0b6ae7328c5403701cd2fe64855ac7607ae46ed2bab8e25ad2b6e7e900f93d9c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 227,\n    \"size_bytes\": 11303,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 26\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/CyclicSelfDualityMu4Characters.lean\",\n      \"sha256\": \"0b6ae7328c5403701cd2fe64855ac7607ae46ed2bab8e25ad2b6e7e900f93d9c\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/CyclicSelfDualityMu4Characters.lean",
+          "sha256": "0b6ae7328c5403701cd2fe64855ac7607ae46ed2bab8e25ad2b6e7e900f93d9c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 227,
+          "size_bytes": 11303,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 26
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/CyclicSelfDualityMu4Characters.lean",
+            "sha256": "0b6ae7328c5403701cd2fe64855ac7607ae46ed2bab8e25ad2b6e7e900f93d9c"
+          }
+        ]
+      },
+      "sha256": "ceadc2bdd9d4bd29b5eecbb85ba406359a93e54dbdf8339032875ce1dab99438"
     }
   ]
 }

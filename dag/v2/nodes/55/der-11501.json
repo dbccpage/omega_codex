@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/PhaseKernels/GaussNorm.lean",
+      "file": "fm/lean/Math/PhaseKernels/GaussNorm.lean",
       "kind": "lean_decl",
       "module": "PhaseKernels.GaussNorm",
       "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/gauss_norm/evidence/lean.json",
@@ -89,8 +89,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/PhaseKernels/GaussNorm.lean (new; core only, axioms within propext and Quot.sound; imports PhaseKernels.QuadraticMassKeeping, DER-11500). On the terms of DER-11500, for c(d) = alpha d^2 + beta d + gamma with p not dividing alpha, G, the sum over x < p of z^(c(x)), and its partner G-, the sum over x < p of z^(-c(x)), satisfy G G- = p ones (gauss_norm). Route: expand the product into a double sum of z^(c(x) - c(y)), shift the inner sum by y (shift_invariant), exchange the sums (sum_comm), and apply row_orth to every nonzero shift and row_diag to shift 0 (sum_first). Read with conj z = z^(-1), so that G- = conj G, this is |G(alpha, beta)|^2 = p, the prime-field part of OWE-3123; that reading is a term. Fixture: the terms are met together by Z/7, z = 2, p = 3, where G G- = 3 by decide. Rust: G G- = p in Z[z] for every odd prime p up to 31, every alpha not 0 mod p and every beta, with Phi_p computed by exact division. Controls for each term: alpha = 0 gives p^2 or 0, p = 2 gives 0 (G = 1 + z = 0), and the composite modulus 9 with alpha = 3 gives G = 3 + 6 z^3 and the product 27. Checked in Rust only, for p up to 31 and not in Lean: the sign law g_p^2 = (-1)^((p-1)/2) p. The prime-power fields of OWE-3123 and the sign law for every p stay owed there. Known result (Gauss); no novelty is claimed. Four statement mutations fail to compile.",
-  "statement_sha256": "fbd7e5f878526e8417131c08094e3b516f941ad6d536592cc3e3d25048517c57",
+  "statement": "In fm/lean/Math/PhaseKernels/GaussNorm.lean (new; core only, axioms within propext and Quot.sound; imports PhaseKernels.QuadraticMassKeeping, DER-11500). On the terms of DER-11500, for c(d) = alpha d^2 + beta d + gamma with p not dividing alpha, G, the sum over x < p of z^(c(x)), and its partner G-, the sum over x < p of z^(-c(x)), satisfy G G- = p ones (gauss_norm). Route: expand the product into a double sum of z^(c(x) - c(y)), shift the inner sum by y (shift_invariant), exchange the sums (sum_comm), and apply row_orth to every nonzero shift and row_diag to shift 0 (sum_first). Read with conj z = z^(-1), so that G- = conj G, this is |G(alpha, beta)|^2 = p, the prime-field part of OWE-3123; that reading is a term. Fixture: the terms are met together by Z/7, z = 2, p = 3, where G G- = 3 by decide. Rust: G G- = p in Z[z] for every odd prime p up to 31, every alpha not 0 mod p and every beta, with Phi_p computed by exact division. Controls for each term: alpha = 0 gives p^2 or 0, p = 2 gives 0 (G = 1 + z = 0), and the composite modulus 9 with alpha = 3 gives G = 3 + 6 z^3 and the product 27. Checked in Rust only, for p up to 31 and not in Lean: the sign law g_p^2 = (-1)^((p-1)/2) p. The prime-power fields of OWE-3123 and the sign law for every p stay owed there. Known result (Gauss); no novelty is claimed. Four statement mutations fail to compile.",
+  "statement_sha256": "d568fcf6036d0550f04b90e90d6cf148357afd5adeb22d1d0598bcff5e9568f6",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

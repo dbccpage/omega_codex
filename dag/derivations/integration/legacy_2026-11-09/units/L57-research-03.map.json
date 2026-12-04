@@ -17,7 +17,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/DyadicPresentation.lean:restriction_composition (dyadic tower only; no thread/sequence bijection)"
+    "ref": "fm/lean/WitnessedDifference/DyadicPresentation.lean:restriction_composition (dyadic tower only; no thread/sequence bijection)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has dyadic restriction towers (DER-67) but no compatible-family = sequence theorem; small core-only file, feeds OWE-10."
@@ -111,7 +111,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:pigeonhole_resolution_limit"
+    "ref": "fm/lean/Math/WitnessedDifference/ObserverResolution.lean:pigeonhole_resolution_limit"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already proves pigeonhole for Fin n -> Fin m, m<n; reuse it rather than port pigeon."
@@ -128,7 +128,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/BridgeObligationReductions.lean:two_state_autonomous_orbit_exhausted_by_step_two (Bool only)"
+    "ref": "fm/lean/WitnessedDifference/BridgeObligationReductions.lean:two_state_autonomous_orbit_exhausted_by_step_two (Bool only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega has only the 2-state orbit case; the general rho-shape bound i+k<=n is new and generic (no Runner import)."
@@ -230,7 +230,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run"
+    "ref": "fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Tape totally orders independent events: record vs process distinction; record in DER-12/IMG-02 notes, code is machine-bound."
@@ -329,7 +329,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run (assumes commutation, does not derive it)"
+    "ref": "fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run (assumes commutation, does not derive it)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega swaps commuting events but never derives commutation from read/write footprints; generalise to an arbitrary locus index."
@@ -393,7 +393,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GuardedScheduleTopology.lean:rank_increases_on_path (analogous path induction)"
+    "ref": "fm/lean/Math/WitnessedDifference/GuardedScheduleTopology.lean:rank_increases_on_path (analogous path induction)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "One-line generic lemma; include in the Noether slice rather than separately."
@@ -445,7 +445,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:discrete_noether_charge_conserved (continuity toy only)"
+    "ref": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean:discrete_noether_charge_conserved (continuity toy only)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega's IMG-06 placeholder assumes continuity; this derives the charge from a symmetry: genuine discrete Noether theorem."
@@ -542,7 +542,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:normal_preserves_round_sums (Int analogue)"
+    "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean:normal_preserves_round_sums (Int analogue)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Z/2 version of Omega's Int gauge/round-sum lemmas; small and core-only, clarifies DER-15 twisted holonomy."
@@ -558,7 +558,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean:diagnostic_after_shift"
+    "ref": "fm/lean/WitnessedDifference/MarkedGaugeTransport.lean:diagnostic_after_shift"
    },
    "verdict": "DUPLICATE",
    "reason": "Gauge invariance of cycle holonomy is already in Omega over Int (diagnostic_after_shift, normal_preserves_round_sums); parity is a reduction."
@@ -657,7 +657,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean (fundamental cycle basis, DER-47)"
+    "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean (fundamental cycle basis, DER-47)"
    },
    "verdict": "REFERENCE",
    "reason": "Betti-1 count of a legacy graph; only meaningful with the movegraph tree; cite."
@@ -678,7 +678,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/DiscreteNoetherLadder.lean",
+    "fm/lean/Math/WitnessedDifference/DiscreteNoetherLadder.lean",
     "docs/discrete_noether_ladder_verification.json",
     "dag node: new DER for integer tier; IMG-06 narrowed to smooth tier"
    ],
@@ -708,7 +708,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/PrefixThreads.lean",
+    "fm/lean/Math/WitnessedDifference/PrefixThreads.lean",
     "docs/prefix_threads_verification.json",
     "OWE-10 note: topology declared, fork thread needs choice"
    ],
@@ -737,7 +737,7 @@
    ],
    "kind": "lean_module",
    "target_paths": [
-    "lean4/WitnessedDifference/FootprintCommutation.lean",
+    "fm/lean/Math/WitnessedDifference/FootprintCommutation.lean",
     "docs/footprint_commutation_verification.json"
    ],
    "dag_attach": [

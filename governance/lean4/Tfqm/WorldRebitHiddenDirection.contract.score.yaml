@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/WorldRebitHiddenDirection.lean",
+  "artifact": "fm/lean/Tfqm/WorldRebitHiddenDirection.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/WorldRebitHiddenDirection.lean",
+      "path": "fm/lean/Tfqm/WorldRebitHiddenDirection.lean",
       "sha256": "06cc0fdfa91fb16451f43e7dd90261051a65fae1b4ff157cebb73fb740f9c9ec",
       "language": "Lean 4"
     },
@@ -53,7 +53,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/WorldRebitHiddenDirection.lean at sha256 06cc0fdfa91fb16451f43e7dd90261051a65fae1b4ff157cebb73fb740f9c9ec.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/WorldRebitHiddenDirection.lean at sha256 06cc0fdfa91fb16451f43e7dd90261051a65fae1b4ff157cebb73fb740f9c9ec.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -62,7 +62,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/WorldRebitHiddenDirection.lean",
+        "path": "fm/lean/Tfqm/WorldRebitHiddenDirection.lean",
         "sha256": "06cc0fdfa91fb16451f43e7dd90261051a65fae1b4ff157cebb73fb740f9c9ec"
       }
     ]
@@ -295,10 +295,83 @@
       "original_paths": [
         "lean4/Tfqm/WorldRebitHiddenDirection.lean"
       ]
+    },
+    {
+      "bytes": 2011,
+      "original_paths": [
+        "fm/lean/Tfqm/WorldRebitHiddenDirection.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WorldRebitHiddenDirection.lean\",\n    \"sha256\": \"06cc0fdfa91fb16451f43e7dd90261051a65fae1b4ff157cebb73fb740f9c9ec\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:WorldRebitHiddenDirection\",\n  \"symbols\": [\n    \"Q9AuthorityEffect\",\n    \"RebitCoord\",\n    \"JointCoord\",\n    \"LocalSymBasis\",\n    \"Matrix2\",\n    \"Matrix4\",\n    \"leftCoord\",\n    \"rightCoord\",\n    \"jEntry\",\n    \"deltaEntry\",\n    \"localBasisEntry\",\n    \"productEntry\",\n    \"productMatrixEntry\",\n    \"Symmetric2\",\n    \"rowInner\",\n    \"frobeniusInner\",\n    \"identityEntry\",\n    \"matrixMulEntry\",\n    \"pPlusScaled\",\n    \"pMinusScaled\",\n    \"rhoPlusScaled\",\n    \"rhoMinusScaled\",\n    \"trace4\",\n    \"delta_symmetric\",\n    \"delta_nonzero\",\n    \"product_basis_invisible\",\n    \"all_symmetric_product_matrices_invisible\",\n    \"pPlus_scaled_idempotent\",\n    \"pMinus_scaled_idempotent\",\n    \"rho_scaled_unit_trace\",\n    \"rho_scaled_distinct\",\n    \"rho_product_statistics_equal\",\n    \"rho_all_symmetric_product_statistics_equal\",\n    \"rho_pPlus_scaled_separator\",\n    \"HiddenDirectionWitness\",\n    \"hiddenDirectionWitness\",\n    \"RhoPairWitness\",\n    \"rhoPairWitness\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/WorldRebitHiddenDirection.lean at sha256 06cc0fdfa91fb16451f43e7dd90261051a65fae1b4ff157cebb73fb740f9c9ec.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WorldRebitHiddenDirection.lean\",\n      \"sha256\": \"06cc0fdfa91fb16451f43e7dd90261051a65fae1b4ff157cebb73fb740f9c9ec\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WorldRebitHiddenDirection.lean",
+          "sha256": "06cc0fdfa91fb16451f43e7dd90261051a65fae1b4ff157cebb73fb740f9c9ec",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:WorldRebitHiddenDirection",
+        "symbols": [
+          "Q9AuthorityEffect",
+          "RebitCoord",
+          "JointCoord",
+          "LocalSymBasis",
+          "Matrix2",
+          "Matrix4",
+          "leftCoord",
+          "rightCoord",
+          "jEntry",
+          "deltaEntry",
+          "localBasisEntry",
+          "productEntry",
+          "productMatrixEntry",
+          "Symmetric2",
+          "rowInner",
+          "frobeniusInner",
+          "identityEntry",
+          "matrixMulEntry",
+          "pPlusScaled",
+          "pMinusScaled",
+          "rhoPlusScaled",
+          "rhoMinusScaled",
+          "trace4",
+          "delta_symmetric",
+          "delta_nonzero",
+          "product_basis_invisible",
+          "all_symmetric_product_matrices_invisible",
+          "pPlus_scaled_idempotent",
+          "pMinus_scaled_idempotent",
+          "rho_scaled_unit_trace",
+          "rho_scaled_distinct",
+          "rho_product_statistics_equal",
+          "rho_all_symmetric_product_statistics_equal",
+          "rho_pPlus_scaled_separator",
+          "HiddenDirectionWitness",
+          "hiddenDirectionWitness",
+          "RhoPairWitness",
+          "rhoPairWitness",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/WorldRebitHiddenDirection.lean at sha256 06cc0fdfa91fb16451f43e7dd90261051a65fae1b4ff157cebb73fb740f9c9ec.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WorldRebitHiddenDirection.lean",
+            "sha256": "06cc0fdfa91fb16451f43e7dd90261051a65fae1b4ff157cebb73fb740f9c9ec"
+          }
+        ]
+      },
+      "sha256": "a2836ddc4bcc31712cf86aaa6b9425243f7a513e4bb68396e74e459ef22ef438"
     }
   ],
-  "current_contract": "2963d27bc106b3c7846b5003fca1e9eb88a65a17b4c5d0c5c6c6abb103947e64",
-  "current_scoring": "67bbeed1ed0956375eae221a4d6443089262e6cf7c6fa3443328818a7be560d9",
+  "current_contract": "a2836ddc4bcc31712cf86aaa6b9425243f7a513e4bb68396e74e459ef22ef438",
+  "current_scoring": "f078c11ec4ab16dc9fc844a665131a1abc00d7df532f270e2b70478ee477fc2b",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -514,6 +587,57 @@
       "original_paths": [
         "lean4/Tfqm/WorldRebitHiddenDirection.lean"
       ]
+    },
+    {
+      "bytes": 1170,
+      "original_paths": [
+        "fm/lean/Tfqm/WorldRebitHiddenDirection.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/WorldRebitHiddenDirection.lean\",\n    \"sha256\": \"06cc0fdfa91fb16451f43e7dd90261051a65fae1b4ff157cebb73fb740f9c9ec\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 257,\n    \"size_bytes\": 9126,\n    \"theorem_count\": 11,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 39\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/WorldRebitHiddenDirection.lean\",\n      \"sha256\": \"06cc0fdfa91fb16451f43e7dd90261051a65fae1b4ff157cebb73fb740f9c9ec\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/WorldRebitHiddenDirection.lean",
+          "sha256": "06cc0fdfa91fb16451f43e7dd90261051a65fae1b4ff157cebb73fb740f9c9ec",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 257,
+          "size_bytes": 9126,
+          "theorem_count": 11,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 39
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/WorldRebitHiddenDirection.lean",
+            "sha256": "06cc0fdfa91fb16451f43e7dd90261051a65fae1b4ff157cebb73fb740f9c9ec"
+          }
+        ]
+      },
+      "sha256": "f078c11ec4ab16dc9fc844a665131a1abc00d7df532f270e2b70478ee477fc2b"
     }
   ]
 }

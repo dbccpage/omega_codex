@@ -1,6 +1,6 @@
 //! Bipartite no-signalling marginals, PR-box nonlocality, and signalling contrast (`DER-12611`).
 //!
-//! Mirrors `lean4/WitnessedDifference/NoSignallingCore.lean`:
+//! Mirrors `fm/lean/NoSignallingCore.lean`:
 //! - exact unnormalized integer weight tables `W(a, b | x, y)` (`a, b, x, y in {0, 1}`) with uniform
 //!   setting total `D > 0` (representing `P = W / D`);
 //! - Alice/Bob marginal independence (`NoSignalling`);

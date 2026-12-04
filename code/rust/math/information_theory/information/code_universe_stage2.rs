@@ -6,11 +6,11 @@
 //!
 //! Lean modules mirrored:
 //! - `WitnessedDifference.CodeUniverse`
-//!   (`lean4/WitnessedDifference/CodeUniverse.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/CodeUniverse.lean`)
 //! - `WitnessedDifference.WCodeSuccession`
-//!   (`lean4/WitnessedDifference/WCodeSuccession.lean`)
+//!   (`fm/lean/Math/WitnessedDifference/WCodeSuccession.lean`)
 //! - `WitnessedDifference.SuccessionTranslationTotals`
-//!   (`lean4/WitnessedDifference/SuccessionTranslationTotals.lean`)
+//!   (`fm/lean/WitnessedDifference/SuccessionTranslationTotals.lean`)
 //!
 //! Legacy source: none. Integers only where finite counts or state indices are
 //! checked, zero floats, 100% checked arithmetic and `try_from` conversions

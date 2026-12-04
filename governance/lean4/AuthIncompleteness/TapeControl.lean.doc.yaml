@@ -1,5 +1,5 @@
 schema_id: finite-qm.code-companion.v1
-subject: lean4/AuthIncompleteness/TapeControl.lean
+subject: fm/lean/Authorization/AuthIncompleteness/TapeControl.lean
 source_sha256: 88462fe7ef09d03d0250de9aaf91c0f43a86a17166a07e0bf3639981f3a584a8
 authority_effect: None
 purpose: Tiny tape-control model separating halt control, read tokens, content contract and policy.

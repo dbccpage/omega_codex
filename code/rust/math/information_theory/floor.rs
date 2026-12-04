@@ -32,7 +32,7 @@
 ///
 /// Shared carrier of every node mirrored in this file. It plays the part of
 /// `X -> X -> Prop` (or `Bool`-valued tables such as `Rel2` of
-/// `lean4/TorsorAndOperations.lean`, DER-03) on a finite carrier.
+/// `fm/lean/TorsorAndOperations.lean`, DER-03) on a finite carrier.
 #[derive(Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Debug)]
 pub struct Rel {
     n: usize,
@@ -87,7 +87,7 @@ impl Rel {
     }
 
     /// The least relation containing the pair `(a, b)`: `edge a b` of
-    /// `lean4/WitnessedDifference/PointingFloor.lean` (DER-331).
+    /// `fm/lean/Math/WitnessedDifference/PointingFloor.lean` (DER-331).
     pub fn edge(n: usize, a: usize, b: usize) -> Rel {
         Rel::from_pairs(n, &[(a, b)])
     }
@@ -161,7 +161,7 @@ impl Rel {
         Rel::new(self.n, self.bits | other.bits)
     }
 
-    /// `Image q R` of `lean4/WitnessedDifference/IdentificationObstruction.lean`
+    /// `Image q R` of `fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean`
     /// (DER-87): what is asserted on `{0, .., m-1}` after each point `x` is
     /// replaced by `q[x]`.
     pub fn image(&self, q: &[usize], m: usize) -> Rel {
@@ -207,7 +207,7 @@ pub fn is_injective(f: &[usize]) -> bool {
 }
 
 /// Pointed witnessed relation on a finite carrier: `PtdRel` of
-/// `lean4/WitnessedDifference/PointedInitiality.lean` (DER-102), also the
+/// `fm/lean/PointedInitiality.lean` (DER-102), also the
 /// `Setting` of NineReadings as used by DER-331 with its fields `ret`, `prot`
 /// and `Ops` dropped (they are `False` in every fixture mirrored here).
 ///
@@ -282,7 +282,7 @@ pub fn is_initial_up_to(p: &Ptd, bound: usize) -> bool {
     (1..=bound).all(|n| Ptd::all(n).iter().all(|t| homs(p, t).len() == 1))
 }
 
-/// DER-03, `lean4/TorsorAndOperations.lean`, section 5 (root-to-two-point
+/// DER-03, `fm/lean/TorsorAndOperations.lean`, section 5 (root-to-two-point
 /// carrier bounds, OQ-01 / RT-03) and section 6 (symmetry floor).
 ///
 /// Mirrored on finite carriers: all nine listed theorems. The six stated
@@ -300,17 +300,17 @@ pub mod der_03 {
         1 - x
     }
 
-    /// `D2` of `lean4/TorsorAndOperations.lean`: the single pair `false -> true`.
+    /// `D2` of `fm/lean/TorsorAndOperations.lean`: the single pair `false -> true`.
     pub fn d2() -> Rel {
         Rel::edge(2, 0, 1)
     }
 
-    /// `D2rev` of `lean4/TorsorAndOperations.lean`: the single pair `true -> false`.
+    /// `D2rev` of `fm/lean/TorsorAndOperations.lean`: the single pair `true -> false`.
     pub fn d2rev() -> Rel {
         Rel::edge(2, 1, 0)
     }
 
-    /// `S2Bool` of `lean4/TorsorAndOperations.lean`: both off-diagonal pairs.
+    /// `S2Bool` of `fm/lean/TorsorAndOperations.lean`: both off-diagonal pairs.
     pub fn s2bool() -> Rel {
         Rel::from_pairs(2, &[(0, 1), (1, 0)])
     }
@@ -405,12 +405,12 @@ pub mod der_03 {
         list.iter().map(|&x| act_r[x]).collect()
     }
 
-    /// `swap3` of `lean4/TorsorAndOperations.lean`: fixes `0`, exchanges `1` and `2`.
+    /// `swap3` of `fm/lean/TorsorAndOperations.lean`: fixes `0`, exchanges `1` and `2`.
     pub fn swap3() -> Vec<usize> {
         vec![0, 2, 1]
     }
 
-    /// `offer12` of `lean4/TorsorAndOperations.lean`: the two-element offer `{1, 2}`.
+    /// `offer12` of `fm/lean/TorsorAndOperations.lean`: the two-element offer `{1, 2}`.
     pub fn offer12() -> Vec<bool> {
         vec![false, true, true]
     }
@@ -434,7 +434,7 @@ pub mod der_03 {
 }
 
 /// DER-45 and TFQ-0630 (both name
-/// `lean4/WitnessedDifference/PrimitiveTermsFloor.lean`): the explicit
+/// `fm/lean/WitnessedDifference/PrimitiveTermsFloor.lean`): the explicit
 /// admission floor.
 ///
 /// Mirrored: all eight listed theorems. `endpoints_apart`,
@@ -547,7 +547,7 @@ pub mod primitive_terms_floor {
     }
 }
 
-/// TFQ-0537, `lean4/WitnessedDifference/PointedRelation.lean`: relatedness,
+/// TFQ-0537, `fm/lean/Math/WitnessedDifference/PointedRelation.lean`: relatedness,
 /// distinctness and irreflexivity of a pointed relation.
 ///
 /// Mirrored: all seven listed theorems, on finite carriers. The Lean
@@ -618,7 +618,7 @@ pub mod tfq_0537 {
     }
 }
 
-/// TFQ-0453, `lean4/WitnessedDifference/WdpBatch7.lean`. The node's own
+/// TFQ-0453, `fm/lean/WitnessedDifference/WdpBatch7.lean`. The node's own
 /// section is "minimal or initial refused" (`no_hom_from_self_loop_to_strict_clock`,
 /// `stuttered_adequate_process_not_state_minimal`); the DAG entry lists all
 /// ten theorems of the file and all ten are mirrored.
@@ -726,7 +726,7 @@ pub mod tfq_0453 {
     }
 }
 
-/// DER-86, `lean4/OccurrenceLadder.lean`: asserted, irreflexive,
+/// DER-86, `fm/lean/Studies/OccurrenceLadder.lean`: asserted, irreflexive,
 /// readout-separated, occurred and retained witnessing.
 ///
 /// Mirrored on finite carriers: sections 1 to 6 except the items below.
@@ -1084,7 +1084,7 @@ pub mod der_86 {
     }
 }
 
-/// DER-87, `lean4/WitnessedDifference/IdentificationObstruction.lean`: merged
+/// DER-87, `fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean`: merged
 /// ends, surviving loops and removal-only repair.
 ///
 /// Mirrored: all thirteen listed theorems on finite carriers. `Legal` is
@@ -1136,7 +1136,7 @@ pub mod der_87 {
     }
 }
 
-/// DER-102, `lean4/WitnessedDifference/PointedInitiality.lean`: unique maps
+/// DER-102, `fm/lean/PointedInitiality.lean`: unique maps
 /// from the oriented two-point witness.
 ///
 /// Mirrored: every listed theorem except `hom_ext`, in bounded form.
@@ -1221,7 +1221,7 @@ pub mod der_102 {
     }
 }
 
-/// DER-331, `lean4/WitnessedDifference/PointingFloor.lean`: the least
+/// DER-331, `fm/lean/Math/WitnessedDifference/PointingFloor.lean`: the least
 /// relation on a supplied pair, two independence pairs, and reading A from
 /// one occurrence token with unshared ends.
 ///
@@ -1436,7 +1436,7 @@ pub mod der_331 {
     }
 }
 
-/// DER-335, `lean4/WitnessedDifference/MorphismClasses.lean`: which of the 32
+/// DER-335, `fm/lean/Math/WitnessedDifference/MorphismClasses.lean`: which of the 32
 /// classes of maps leave a two-element pointed candidate with exactly one map
 /// into every object.
 ///
@@ -1642,7 +1642,7 @@ pub mod der_335 {
     }
 }
 
-/// DER-333, `lean4/WitnessedDifference/Beginning.lean`: the beginning as one
+/// DER-333, `fm/lean/WitnessedDifference/Beginning.lean`: the beginning as one
 /// occurrence with unglued ends.
 ///
 /// Mirrored: all thirty-five listed theorems on finite carriers, with these

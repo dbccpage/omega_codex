@@ -994,7 +994,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
+     "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -1011,7 +1011,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy; lean4/RetentionAndRefusal.lean:oq06_history_report_criterion_fin"
+     "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy; fm/lean/RetentionAndRefusal.lean:oq06_history_report_criterion_fin"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -1026,7 +1026,7 @@
      "mandate supplied by caller",
      "Admission record with two Bool fields"
     ],
-    "omega_counterpart": "lean4/WitnessedDifference/WdpBatch13.lean:o05_authorization_firewall_and_policy_enforcement_separation (closer analogue)",
+    "omega_counterpart": "fm/lean/WitnessedDifference/WdpBatch13.lean:o05_authorization_firewall_and_policy_enforcement_separation (closer analogue)",
     "verdict": "REFERENCE",
     "verifier_corrections": [
      {
@@ -1051,7 +1051,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
+     "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -1228,7 +1228,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WitnessedReasoning.lean:report_collision"
+     "ref": "fm/lean/Math/WitnessedDifference/WitnessedReasoning.lean:report_collision"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -1245,7 +1245,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:greatest_invariant_relation (DER-39, TFQ-0541)"
+     "ref": "fm/lean/BehavioralQuotient.lean:greatest_invariant_relation (DER-39, TFQ-0541)"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -1263,7 +1263,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:prBox_stronglyContextual (TFQ-0690)"
+     "ref": "fm/lean/EmpiricalModel.lean:prBox_stronglyContextual (TFQ-0690)"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -1281,7 +1281,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority; ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+     "ref": "fm/lean/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority; ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": [
@@ -1302,7 +1302,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Observer.lean:presentation_blind_spot (TFQ-0591)"
+     "ref": "fm/lean/WitnessedDifference/Observer.lean:presentation_blind_spot (TFQ-0591)"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -1387,7 +1387,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:weak_duality, matching_certificate_optimal (weak duality + certificate only)"
+     "ref": "fm/lean/EmpiricalRepair.lean:weak_duality, matching_certificate_optimal (weak duality + certificate only)"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -1422,7 +1422,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:bs_quad_bell, deterministic_chsh; ReconstructionClassification.lean notes Tsirelson not mechanised"
+     "ref": "fm/lean/ComponentQuantum.lean:bs_quad_bell, deterministic_chsh; ReconstructionClassification.lean notes Tsirelson not mechanised"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -1654,7 +1654,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
+     "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -1670,7 +1670,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/OccurrenceLadder.lean:constant_readout_witnesses_nothing"
+     "ref": "fm/lean/Studies/OccurrenceLadder.lean:constant_readout_witnesses_nothing"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -1687,7 +1687,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
+     "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -1704,7 +1704,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Obstruction.lean:tri_residual_lower_bound,tri_residual_at_witness"
+     "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:tri_residual_lower_bound,tri_residual_at_witness"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -1719,7 +1719,7 @@
      "four worlds",
      "stipulated action sets"
     ],
-    "omega_counterpart": "lean4/WitnessedDifference/ComponentReports.lean:refinement_converse_fails (x.1 report fails x.2 query; fine report succeeds); parity-of-two-bits part has no named Omega lemma",
+    "omega_counterpart": "fm/lean/Math/WitnessedDifference/ComponentReports.lean:refinement_converse_fails (x.1 report fails x.2 query; fine report succeeds); parity-of-two-bits part has no named Omega lemma",
     "verdict": "DUPLICATE",
     "verifier_corrections": [
      {
@@ -1739,7 +1739,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
+     "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -1756,7 +1756,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+     "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -1873,7 +1873,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
+     "ref": "fm/lean/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -2105,7 +2105,7 @@
    },
    {
     "id": "LGGR-03/pd-int-renamings",
-    "source": "LGGR@0b026fa:lean4/PrimitiveDifference.lean:interference_nonzero_of_delta_nonzero..classical_limit_nonzero_of_unprojected",
+    "source": "LGGR@0b026fa:fm/lean/PrimitiveDifference.lean:interference_nonzero_of_delta_nonzero..classical_limit_nonzero_of_unprojected",
     "kind": "audit",
     "status": "lean_proved",
     "statement": "interference/product/contextuality/cptp/holonomy/authority/decoherence/threshold/classical 'primitive differences' are Int subtractions; each nonzero lemma is x≠y → x−y≠0.",
@@ -2173,7 +2173,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:closed_cycle_coboundary_zero, cycle_circulation_gauge_invariance; lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy"
+     "ref": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:closed_cycle_coboundary_zero, cycle_circulation_gauge_invariance; fm/lean/Math/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -2207,7 +2207,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/RetentionAndRefusal.lean:rt10_decodeFin_order_and_default_invariant_on_image, rt10_decodeFin_off_image_eq_default"
+     "ref": "fm/lean/RetentionAndRefusal.lean:rt10_decodeFin_order_and_default_invariant_on_image, rt10_decodeFin_off_image_eq_default"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -2224,7 +2224,7 @@
     ],
     "omega_counterpart": {
      "kind": "doc",
-     "ref": "AGENTS.md (a minimum must state task, comparison class and cost measure); lean4/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
+     "ref": "AGENTS.md (a minimum must state task, comparison class and cost measure); fm/lean/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": [
@@ -2246,7 +2246,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:discrete_gauss_bonnet_triangulated_surface, platonic_triangulated_gauss_bonnet"
+     "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:discrete_gauss_bonnet_triangulated_surface, platonic_triangulated_gauss_bonnet"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -2276,7 +2276,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality,hollow_tet_exact_2cochain_iff_bianchi_zero"
+     "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality,hollow_tet_exact_2cochain_iff_bianchi_zero"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -2292,7 +2292,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy"
+     "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy"
     },
     "verdict": "SKIP",
     "verifier_corrections": []
@@ -2324,7 +2324,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:pentachoron_d3_comp_d2_zero,pentachoron_3cocycle_exact_iff"
+     "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:pentachoron_d3_comp_d2_zero,pentachoron_3cocycle_exact_iff"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": [
@@ -2360,7 +2360,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch13.lean:finite_history_sum_eq_ordered_trace"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch13.lean:finite_history_sum_eq_ordered_trace"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": [
@@ -2396,7 +2396,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy (RED soundness)"
+     "ref": "fm/lean/Math/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy (RED soundness)"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -2413,7 +2413,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global"
+     "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -2494,7 +2494,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/AdmissionReplay.lean:supply_empty"
+     "ref": "fm/lean/Studies/AdmissionReplay.lean:supply_empty"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -2526,7 +2526,7 @@
      "native compute_graph_phi1 solver",
      "rational carrier"
     ],
-    "omega_counterpart": "same + lean4/LocalGlobalObstruction.lean:rt04_cyclic_to_simplicial_intertwines",
+    "omega_counterpart": "same + fm/lean/Math/Algebra/LocalGlobalObstruction.lean:rt04_cyclic_to_simplicial_intertwines",
     "verdict": "DUPLICATE",
     "verifier_corrections": [
      {
@@ -2547,7 +2547,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global"
+     "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -2564,7 +2564,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/AdmissionReplay.lean:supply_empty, accepted_idle_not_refusal"
+     "ref": "fm/lean/Studies/AdmissionReplay.lean:supply_empty, accepted_idle_not_refusal"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": [
@@ -2586,7 +2586,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/AdmissionReplay.lean:same_endpoint_different_occurrences"
+     "ref": "fm/lean/Studies/AdmissionReplay.lean:same_endpoint_different_occurrences"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": [
@@ -2607,7 +2607,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant; RefinementFactorization.lean:separated_fiber_refutes_factorization; ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
+     "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant; RefinementFactorization.lean:separated_fiber_refutes_factorization; ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -2645,7 +2645,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
+     "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -2675,7 +2675,7 @@
     "admissions": [
      "observations g, f supplied, not derived"
     ],
-    "omega_counterpart": "lean4/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima; claim L57-textbook-04/mu1-not-unique",
+    "omega_counterpart": "fm/lean/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima; claim L57-textbook-04/mu1-not-unique",
     "verdict": "REFERENCE",
     "verifier_corrections": [
      {
@@ -2699,7 +2699,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Difference.lean:PrimitiveDifference (field apart : left ≠ right)"
+     "ref": "fm/lean/WitnessedDifference/Difference.lean:PrimitiveDifference (field apart : left ≠ right)"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -2715,7 +2715,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:missing_terminalizer_countermodel"
+     "ref": "fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean:missing_terminalizer_countermodel"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -2762,7 +2762,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:tetrahedral_bianchi_identity (abelian); lean4/ProjectionObstruction/Curvature/SU2Curvature.lean:non_abelian_witness"
+     "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:tetrahedral_bianchi_identity (abelian); lean4/ProjectionObstruction/Curvature/SU2Curvature.lean:non_abelian_witness"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -2804,7 +2804,7 @@
     "admissions": [
      "authority effect is a String literal set by the constructor"
     ],
-    "omega_counterpart": "lean4/WitnessedDifference/FoundationalBridges.lean:mathematical_receipt_zero_authority",
+    "omega_counterpart": "fm/lean/WitnessedDifference/FoundationalBridges.lean:mathematical_receipt_zero_authority",
     "verdict": "DUPLICATE",
     "verifier_corrections": [
      {
@@ -2822,7 +2822,7 @@
     "admissions": [
      "String-valued authority field"
     ],
-    "omega_counterpart": "lean4/WitnessedDifference/FoundationalBridges.lean:mathematical_receipt_zero_authority",
+    "omega_counterpart": "fm/lean/WitnessedDifference/FoundationalBridges.lean:mathematical_receipt_zero_authority",
     "verdict": "DUPLICATE",
     "verifier_corrections": [
      {
@@ -3061,7 +3061,7 @@
      "carrier, orientation and cochain supplied",
      "measurement done in adversary module outside unit"
     ],
-    "omega_counterpart": "DER-30 lean4/LocalGlobalObstruction.lean:triangle_int_exact_iff + d1SignedCycInt; DER-13 oq02_vortex_not_in_im_d0",
+    "omega_counterpart": "DER-30 fm/lean/Math/Algebra/LocalGlobalObstruction.lean:triangle_int_exact_iff + d1SignedCycInt; DER-13 oq02_vortex_not_in_im_d0",
     "verdict": "DUPLICATE",
     "verifier_corrections": [
      {
@@ -3102,7 +3102,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+     "ref": "fm/lean/Studies/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": [
@@ -3139,7 +3139,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_shift"
+     "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_shift"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -3155,7 +3155,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch4.lean:certified_primal_dual_optimality"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch4.lean:certified_primal_dual_optimality"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -3268,7 +3268,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/QuantumImports.lean (import ledger)"
+     "ref": "fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean (import ledger)"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -3301,7 +3301,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact (requires C.IsCycle z)"
+     "ref": "fm/lean/Math/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact (requires C.IsCycle z)"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -3438,7 +3438,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:BehavioralEq, behavioral_eq_observation, behavioral_eq_action, greatest_invariant_relation"
+     "ref": "fm/lean/BehavioralQuotient.lean:BehavioralEq, behavioral_eq_observation, behavioral_eq_action, greatest_invariant_relation"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -3455,7 +3455,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:no_self_authorization"
+     "ref": "fm/lean/WitnessedDifference/FoundationalBridges.lean:no_self_authorization"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -3472,7 +3472,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant; lean4/ZeroEquivalence.lean:unary_descends_iff, unary_no_factor_of_witness"
+     "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant; fm/lean/Studies/ZeroEquivalence.lean:unary_descends_iff, unary_no_factor_of_witness"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -3489,7 +3489,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+     "ref": "fm/lean/Studies/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": [
@@ -3544,7 +3544,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Obstruction.lean:closure_charge_le_opnorm_mul_phi"
+     "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:closure_charge_le_opnorm_mul_phi"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -3561,7 +3561,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
+     "ref": "fm/lean/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -3597,7 +3597,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
+     "ref": "fm/lean/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -3615,7 +3615,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_zero_iff"
+     "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_zero_iff"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": [
@@ -3640,7 +3640,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_shift"
+     "ref": "fm/lean/Math/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_shift"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": [
@@ -3666,7 +3666,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal"
+     "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -3683,7 +3683,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment"
+     "ref": "fm/lean/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -3701,7 +3701,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle, nonneg residuals only)"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle, nonneg residuals only)"
     },
     "verdict": "INTEGRATE_LEAN",
     "verifier_corrections": []
@@ -3848,7 +3848,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+     "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -3864,7 +3864,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/InternalMetatheory.lean (conservative panel retract, Section 2)"
+     "ref": "fm/lean/Studies/InternalMetatheory.lean (conservative panel retract, Section 2)"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -3963,7 +3963,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ObserverDescent.lean:glued_report_unique,equality_constraint_countermodel_no_global"
+     "ref": "fm/lean/Math/WitnessedDifference/ObserverDescent.lean:glued_report_unique,equality_constraint_countermodel_no_global"
     },
     "verdict": "SKIP",
     "verifier_corrections": [
@@ -3986,7 +3986,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean (hollow tetrahedron, boundary of 4-simplex only)"
+     "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean (hollow tetrahedron, boundary of 4-simplex only)"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -4021,7 +4021,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch8.lean:closed_baseline_reading_l_and_f_tree_census (TFQ-0449)"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch8.lean:closed_baseline_reading_l_and_f_tree_census (TFQ-0449)"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -4125,7 +4125,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch13.lean:wdp_meron_spacetime_finite_history_trace_and_sign_discrepancy"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch13.lean:wdp_meron_spacetime_finite_history_trace_and_sign_discrepancy"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -4406,7 +4406,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/GenesisIncidence.lean:filled_rational_betti (filled triangle analogue)"
+     "ref": "fm/lean/Math/WitnessedDifference/GenesisIncidence.lean:filled_rational_betti (filled triangle analogue)"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -4610,7 +4610,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/RetentionAndRefusal.lean:stepRefusal (refusal-mode retention, no storage model)"
+     "ref": "fm/lean/RetentionAndRefusal.lean:stepRefusal (refusal-mode retention, no storage model)"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -4771,7 +4771,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0 (single defect on a triangle is not exact)"
+     "ref": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0 (single defect on a triangle is not exact)"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -4899,7 +4899,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:matching_certificate_optimal (sound weak duality; judge bug is in code)"
+     "ref": "fm/lean/EmpiricalRepair.lean:matching_certificate_optimal (sound weak duality; judge bug is in code)"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -4948,7 +4948,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
+     "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5018,7 +5018,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:chsh_deterministic_le"
+     "ref": "fm/lean/EmpiricalModel.lean:chsh_deterministic_le"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": [
@@ -5041,7 +5041,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Composition.lean:noSignalling_right,noSignalling_left"
+     "ref": "fm/lean/Math/WitnessedDifference/Composition.lean:noSignalling_right,noSignalling_left"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -5059,7 +5059,7 @@
     ],
     "omega_counterpart": {
      "kind": "dag_node",
-     "ref": "TFQ-0619 / lean4/WitnessedDifference/FiniteStateEffectReadout.lean"
+     "ref": "TFQ-0619 / fm/lean/FiniteStateEffectReadout.lean"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5076,7 +5076,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ProjectiveFrameRigidity.lean (TFQ-0618 spectral resolution)"
+     "ref": "fm/lean/Math/WitnessedDifference/ProjectiveFrameRigidity.lean (TFQ-0618 spectral resolution)"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5091,7 +5091,7 @@
      "fixture data generated by tools/lean_gen.py from instance.json",
      "decide on literal fixtures only; no general statement"
     ],
-    "omega_counterpart": "lean4/WitnessedDifference/RationalUnitaryReachability.lean (GaussianRat gmul/gconj/gnorm, Unitary)",
+    "omega_counterpart": "fm/lean/Math/WitnessedDifference/RationalUnitaryReachability.lean (GaussianRat gmul/gconj/gnorm, Unitary)",
     "verdict": "DUPLICATE",
     "verifier_corrections": [
      {
@@ -5112,7 +5112,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/DaggerObserverPairing.lean"
+     "ref": "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5131,7 +5131,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:platonic_triangulated_gauss_bonnet"
+     "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:platonic_triangulated_gauss_bonnet"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -5148,7 +5148,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean (d2_zero_unrestricted port)"
+     "ref": "fm/lean/GeneralBoundaryCancellation.lean (d2_zero_unrestricted port)"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -5165,7 +5165,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean"
+     "ref": "fm/lean/GeneralBoundaryCancellation.lean"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5182,7 +5182,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle; research/recovered_sources/external_sources/anomalon/lean4/Level17HodgeDecomposition.lean"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle; research/recovered_sources/external_sources/anomalon/lean4/Level17HodgeDecomposition.lean"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5199,7 +5199,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean; DER-64"
+     "ref": "fm/lean/WitnessedDifference/MarkedGaugeTransport.lean; DER-64"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -5252,7 +5252,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction"
+     "ref": "fm/lean/LocalCompatibility.lean:three_window_frustrated_parity_obstruction"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": [
@@ -5277,7 +5277,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ObserverDescent.lean:constrained_glue_iff_union_admissible,glued_report_unique"
+     "ref": "fm/lean/Math/WitnessedDifference/ObserverDescent.lean:constrained_glue_iff_union_admissible,glued_report_unique"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -5294,7 +5294,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:dot,commutation_quotient_dimension"
+     "ref": "fm/lean/Math/WitnessedDifference/ToricSyndromeCorrespondence.lean:dot,commutation_quotient_dimension"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5311,7 +5311,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/TrotterCharPoly.lean; DER-49"
+     "ref": "fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean; DER-49"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5328,7 +5328,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Probability.lean:sum_normalizedMultiplicity; lean4/WitnessedDifference/ClassicalCorner.lean:IsStochastic"
+     "ref": "fm/lean/Math/WitnessedDifference/Probability.lean:sum_normalizedMultiplicity; fm/lean/Math/WitnessedDifference/ClassicalCorner.lean:IsStochastic"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5362,7 +5362,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch9.lean (primal-dual repair, DER-50)"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch9.lean (primal-dual repair, DER-50)"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5395,7 +5395,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Composition.lean; lean4/WitnessedDifference/PresentationCompletion.lean"
+     "ref": "fm/lean/Math/WitnessedDifference/Composition.lean; fm/lean/Math/WitnessedDifference/PresentationCompletion.lean"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5411,7 +5411,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/RelationalRetention.lean; lean4/WitnessedDifference/CochainTransport.lean:homotopy_agrees_on_closed_classes"
+     "ref": "fm/lean/Math/WitnessedDifference/RelationalRetention.lean; fm/lean/Math/WitnessedDifference/CochainTransport.lean:homotopy_agrees_on_closed_classes"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -5427,7 +5427,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Descent.lean:obstruction_empty_iff_fiber_constant"
+     "ref": "fm/lean/Math/WitnessedDifference/Descent.lean:obstruction_empty_iff_fiber_constant"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5443,7 +5443,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean:local_to_global_confluence; DER-89"
+     "ref": "fm/lean/LocalToGlobalConfluence.lean:local_to_global_confluence; DER-89"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5460,7 +5460,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean"
+     "ref": "fm/lean/GeneralBoundaryCancellation.lean"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5478,7 +5478,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/ExecutableReasoning.lean (Horn derivations, TFQ-0691)"
+     "ref": "fm/lean/Math/WitnessedDifference/ExecutableReasoning.lean (Horn derivations, TFQ-0691)"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5495,7 +5495,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/CertifiedProgress.lean (ranked termination, TFQ-0652)"
+     "ref": "fm/lean/Math/WitnessedDifference/CertifiedProgress.lean (ranked termination, TFQ-0652)"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5547,7 +5547,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/GenesisConstruction.lean:literal_supply_replay"
+     "ref": "fm/lean/WitnessedDifference/GenesisConstruction.lean:literal_supply_replay"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -5565,7 +5565,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5731,7 +5731,7 @@
     "admissions": [
      "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables"
     ],
-    "omega_counterpart": "lean_decl lean4/WitnessedDifference/ClassicalCorner.lean:IsStochastic (2x2 Mat2Q only)",
+    "omega_counterpart": "lean_decl fm/lean/Math/WitnessedDifference/ClassicalCorner.lean:IsStochastic (2x2 Mat2Q only)",
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": [
      {
@@ -6323,7 +6323,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Obstruction.lean:tri_d1_d0; FiniteProcessComposition.lean:unitary_mass_preserving"
+     "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:tri_d1_d0; FiniteProcessComposition.lean:unitary_mass_preserving"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -6632,7 +6632,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle (triangle harmonic cycle only)"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle (triangle harmonic cycle only)"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -6667,7 +6667,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:cochain_curvature_of_coboundary_zero (abelian pure gauge only)"
+     "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:cochain_curvature_of_coboundary_zero (abelian pure gauge only)"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -7162,7 +7162,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction; lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0"
+     "ref": "fm/lean/LocalCompatibility.lean:three_window_frustrated_parity_obstruction; fm/lean/Math/Algebra/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": [
@@ -7184,7 +7184,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch2.lean:rp2_no_integral_repair_for_single_triangle, rp2_delta1_double_right_inverse"
+     "ref": "fm/lean/Math/WitnessedDifference/WdpBatch2.lean:rp2_no_integral_repair_for_single_triangle, rp2_delta1_double_right_inverse"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": [
@@ -7204,7 +7204,7 @@
      "Born rule and Hadamard operator assumed",
      "Gaussian-rational amplitudes"
     ],
-    "omega_counterpart": "lean4/WitnessedDifference/ClassicalCorner.lean:pythagorean_rotation_separates_fibre",
+    "omega_counterpart": "fm/lean/Math/WitnessedDifference/ClassicalCorner.lean:pythagorean_rotation_separates_fibre",
     "verdict": "DUPLICATE",
     "verifier_corrections": [
      {
@@ -7225,7 +7225,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch3.lean:born_rule_nonselection_gen_wdp_65"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch3.lean:born_rule_nonselection_gen_wdp_65"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -7243,7 +7243,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/ZeroEquivalence.lean:unary_no_factor_of_witness; lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
+     "ref": "fm/lean/Studies/ZeroEquivalence.lean:unary_no_factor_of_witness; fm/lean/Math/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -7260,7 +7260,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:equilateralVertexDeficit, platonic_triangulated_gauss_bonnet"
+     "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:equilateralVertexDeficit, platonic_triangulated_gauss_bonnet"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -7333,7 +7333,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:tetrahedron_euler_characteristic, hollow_tet_monopole_nonexact_witness"
+     "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:tetrahedron_euler_characteristic, hollow_tet_monopole_nonexact_witness"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -7398,7 +7398,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Obstruction.lean:kappa_exact_sequence (DER-51); lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0 (DER-13)"
+     "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:kappa_exact_sequence (DER-51); fm/lean/Math/Algebra/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0 (DER-13)"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -7415,7 +7415,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound,matching_certificate_is_optimal (DER-51)"
+     "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound,matching_certificate_is_optimal (DER-51)"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": [
@@ -7602,7 +7602,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:reggeVertexDeficit (integer surrogate only)"
+     "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:reggeVertexDeficit (integer surrogate only)"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -7805,7 +7805,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/BalancePreservingEdits.lean:threeFaceCounter, three_faces_do_not_force_fourth"
+     "ref": "fm/lean/Math/WitnessedDifference/BalancePreservingEdits.lean:threeFaceCounter, three_faces_do_not_force_fourth"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -7822,7 +7822,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/FiniteConstraintRepresentation.lean:glue_global, unique_gluing; lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction"
+     "ref": "fm/lean/Math/WitnessedDifference/FiniteConstraintRepresentation.lean:glue_global, unique_gluing; fm/lean/LocalCompatibility.lean:three_window_frustrated_parity_obstruction"
     },
     "verdict": "DUPLICATE",
     "verifier_corrections": []
@@ -7853,7 +7853,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch7.lean:sealed_terminal_clauses_a_to_f_bundle (readingLMu1TiedClasses=3, readingFMu1Classes=5 as numerals)"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch7.lean:sealed_terminal_clauses_a_to_f_bundle (readingLMu1TiedClasses=3, readingFMu1Classes=5 as numerals)"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -8573,7 +8573,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung7_duration_under_changing_and_gap_countermodels"
+     "ref": "fm/lean/WitnessedDifference/WdpBatch11.lean:rung7_duration_under_changing_and_gap_countermodels"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -9103,7 +9103,7 @@
      "DER-53"
     ],
     "depends_on_omega": [
-     "lean4/WitnessedDifference/DiscreteGaussBonnet.lean"
+     "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean"
     ],
     "est_decls": 0,
     "value": "medium"
@@ -9427,7 +9427,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:obl_r03_zero_cochain_curvature_with_positive_regge_deficit (equilateral sixthTurn only)"
+     "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:obl_r03_zero_cochain_curvature_with_positive_regge_deficit (equilateral sixthTurn only)"
     },
     "verdict": "INTEGRATE_CHECK",
     "verifier_corrections": []
@@ -9445,7 +9445,7 @@
     ],
     "omega_counterpart": {
      "kind": "lean_decl",
-     "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean (star-tree normalisation on complete tables only)"
+     "ref": "fm/lean/WitnessedDifference/RootGaugeNormalization.lean (star-tree normalisation on complete tables only)"
     },
     "verdict": "INTEGRATE_CHECK",
     "verifier_corrections": []
@@ -9501,7 +9501,7 @@
     ],
     "omega_counterpart": {
      "kind": "dag_node",
-     "ref": "TFQ-0549 (lean4/WitnessedDifference/WdpBatch2.lean:rp2_no_integral_repair_for_single_triangle)"
+     "ref": "TFQ-0549 (fm/lean/Math/WitnessedDifference/WdpBatch2.lean:rp2_no_integral_repair_for_single_triangle)"
     },
     "verdict": "INTEGRATE_CHECK",
     "verifier_corrections": []

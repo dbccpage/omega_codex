@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/U1CauchyCircleCompletion.lean",
+  "artifact": "fm/lean/Math/Tfqm/U1CauchyCircleCompletion.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/U1CauchyCircleCompletion.lean",
+      "path": "fm/lean/Math/Tfqm/U1CauchyCircleCompletion.lean",
       "sha256": "6476774bab0fa2aacd047d6a9d730771ffcbc39ba988d7b68fe4d0df5c3066fb",
       "language": "Lean 4"
     },
@@ -60,7 +60,7 @@
       "regPhaseSeq_precompact_approx"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/U1CauchyCircleCompletion.lean at sha256 6476774bab0fa2aacd047d6a9d730771ffcbc39ba988d7b68fe4d0df5c3066fb.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/U1CauchyCircleCompletion.lean at sha256 6476774bab0fa2aacd047d6a9d730771ffcbc39ba988d7b68fe4d0df5c3066fb.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -69,7 +69,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/U1CauchyCircleCompletion.lean",
+        "path": "fm/lean/Math/Tfqm/U1CauchyCircleCompletion.lean",
         "sha256": "6476774bab0fa2aacd047d6a9d730771ffcbc39ba988d7b68fe4d0df5c3066fb"
       }
     ]
@@ -397,10 +397,90 @@
       "original_paths": [
         "lean4/Tfqm/U1CauchyCircleCompletion.lean"
       ]
+    },
+    {
+      "bytes": 1987,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/U1CauchyCircleCompletion.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/U1CauchyCircleCompletion.lean\",\n    \"sha256\": \"6476774bab0fa2aacd047d6a9d730771ffcbc39ba988d7b68fe4d0df5c3066fb\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:U1CauchyCircleCompletion\",\n  \"symbols\": [\n    \"QuadSqrt5\",\n    \"zero\",\n    \"one\",\n    \"ofRat\",\n    \"sqrt5\",\n    \"add\",\n    \"sub\",\n    \"neg\",\n    \"mul\",\n    \"add_assoc\",\n    \"add_comm\",\n    \"zero_add\",\n    \"add_zero\",\n    \"neg_add_cancel\",\n    \"mul_assoc\",\n    \"mul_comm\",\n    \"one_mul\",\n    \"mul_one\",\n    \"left_distrib\",\n    \"right_distrib\",\n    \"sqrt5_sq\",\n    \"norm_sq_mul\",\n    \"CircleQuadSqrt5\",\n    \"inv\",\n    \"u345Quad\",\n    \"wHalf\",\n    \"wHalf_sq_eq_u345\",\n    \"wHalf_not_rational\",\n    \"NestedPhaseInterval\",\n    \"nested_lo_mono_add\",\n    \"nested_hi_anti_add\",\n    \"nested_lo_le_hi_of_le\",\n    \"nested_cross_le\",\n    \"nested_dyadic_cauchy\",\n    \"RegPhaseSeq\",\n    \"unit_frac_nonneg\",\n    \"ofRatSeq\",\n    \"ofRatSeq_approx\",\n    \"negSeq\",\n    \"avgSeq\",\n    \"cauchyEquiv\",\n    \"cauchyEquiv_refl\",\n    \"cauchyEquiv_symm\",\n    \"cauchyEquiv_trans\",\n    \"finite_torsion_grid_covers_unit_interval\",\n    \"regPhaseSeq_precompact_approx\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/U1CauchyCircleCompletion.lean at sha256 6476774bab0fa2aacd047d6a9d730771ffcbc39ba988d7b68fe4d0df5c3066fb.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/U1CauchyCircleCompletion.lean\",\n      \"sha256\": \"6476774bab0fa2aacd047d6a9d730771ffcbc39ba988d7b68fe4d0df5c3066fb\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/U1CauchyCircleCompletion.lean",
+          "sha256": "6476774bab0fa2aacd047d6a9d730771ffcbc39ba988d7b68fe4d0df5c3066fb",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:U1CauchyCircleCompletion",
+        "symbols": [
+          "QuadSqrt5",
+          "zero",
+          "one",
+          "ofRat",
+          "sqrt5",
+          "add",
+          "sub",
+          "neg",
+          "mul",
+          "add_assoc",
+          "add_comm",
+          "zero_add",
+          "add_zero",
+          "neg_add_cancel",
+          "mul_assoc",
+          "mul_comm",
+          "one_mul",
+          "mul_one",
+          "left_distrib",
+          "right_distrib",
+          "sqrt5_sq",
+          "norm_sq_mul",
+          "CircleQuadSqrt5",
+          "inv",
+          "u345Quad",
+          "wHalf",
+          "wHalf_sq_eq_u345",
+          "wHalf_not_rational",
+          "NestedPhaseInterval",
+          "nested_lo_mono_add",
+          "nested_hi_anti_add",
+          "nested_lo_le_hi_of_le",
+          "nested_cross_le",
+          "nested_dyadic_cauchy",
+          "RegPhaseSeq",
+          "unit_frac_nonneg",
+          "ofRatSeq",
+          "ofRatSeq_approx",
+          "negSeq",
+          "avgSeq",
+          "cauchyEquiv",
+          "cauchyEquiv_refl",
+          "cauchyEquiv_symm",
+          "cauchyEquiv_trans",
+          "finite_torsion_grid_covers_unit_interval",
+          "regPhaseSeq_precompact_approx"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/U1CauchyCircleCompletion.lean at sha256 6476774bab0fa2aacd047d6a9d730771ffcbc39ba988d7b68fe4d0df5c3066fb.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/U1CauchyCircleCompletion.lean",
+            "sha256": "6476774bab0fa2aacd047d6a9d730771ffcbc39ba988d7b68fe4d0df5c3066fb"
+          }
+        ]
+      },
+      "sha256": "8d98606098a70d13cc155d0cbdd933fdb621f3937f7738092312fa7e6ee8cd53"
     }
   ],
-  "current_contract": "0d7a2f269a42fdf64da2bf6bc8bab6eb2b4b5995c02472c56ce20ce8517e0a11",
-  "current_scoring": "04692b8959b8cff27b56c6a833d36a192ceb6dca25687867b7917fdcfe240959",
+  "current_contract": "8d98606098a70d13cc155d0cbdd933fdb621f3937f7738092312fa7e6ee8cd53",
+  "current_scoring": "d7d9dce432e32b77c547a364596607a8544bb9e59873c1d008803b82e9de5601",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "lean4/U1CauchyCircleCompletion.lean.contract.yaml": "360cf530998ecc8c76c03e53569955b233a0d300a9d48d667a4b9368afcb36e3",
@@ -668,6 +748,57 @@
       "original_paths": [
         "lean4/Tfqm/U1CauchyCircleCompletion.lean"
       ]
+    },
+    {
+      "bytes": 1179,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/U1CauchyCircleCompletion.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/U1CauchyCircleCompletion.lean\",\n    \"sha256\": \"6476774bab0fa2aacd047d6a9d730771ffcbc39ba988d7b68fe4d0df5c3066fb\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 458,\n    \"size_bytes\": 20196,\n    \"theorem_count\": 27,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 46\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/U1CauchyCircleCompletion.lean\",\n      \"sha256\": \"6476774bab0fa2aacd047d6a9d730771ffcbc39ba988d7b68fe4d0df5c3066fb\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/U1CauchyCircleCompletion.lean",
+          "sha256": "6476774bab0fa2aacd047d6a9d730771ffcbc39ba988d7b68fe4d0df5c3066fb",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 458,
+          "size_bytes": 20196,
+          "theorem_count": 27,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 46
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/U1CauchyCircleCompletion.lean",
+            "sha256": "6476774bab0fa2aacd047d6a9d730771ffcbc39ba988d7b68fe4d0df5c3066fb"
+          }
+        ]
+      },
+      "sha256": "d7d9dce432e32b77c547a364596607a8544bb9e59873c1d008803b82e9de5601"
     }
   ]
 }

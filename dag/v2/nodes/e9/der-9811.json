@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/BookedPhase/Equiv.lean",
+      "file": "fm/lean/Math/BookedPhase/Equiv.lean",
       "kind": "lean_decl",
       "module": "BookedPhase.Equiv",
       "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/equiv/evidence/lean.json",
@@ -88,8 +88,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/BookedPhase/Equiv.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Equiv.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Invariance (DER-9810).) An equivalence test built from one evaluated inner product decides whether two AQ presentations agree at every point (equivAQ_correct), with CZ and support fixtures. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
-  "statement_sha256": "00fd73daa9872f76adddf4acc7539431255cca22e96e4620778eaccf7fc36dcf",
+  "statement": "In fm/lean/Math/BookedPhase/Equiv.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Equiv.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Invariance (DER-9810).) An equivalence test built from one evaluated inner product decides whether two AQ presentations agree at every point (equivAQ_correct), with CZ and support fixtures. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "e22eda3444bf566b02afba7c0e6996d751be90a258faedd4c1c002293e719da6",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

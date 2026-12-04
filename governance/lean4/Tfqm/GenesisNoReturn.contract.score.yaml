@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/GenesisNoReturn.lean",
+  "artifact": "fm/lean/Tfqm/GenesisNoReturn.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/GenesisNoReturn.lean",
+      "path": "fm/lean/Tfqm/GenesisNoReturn.lean",
       "sha256": "81b3ae2cc8bc285ce3ff5f1342edbb4a983f4af56d68c3758f4cdd4dd32c3a7b",
       "language": "Lean 4"
     },
@@ -53,7 +53,7 @@
       "two_switches_return"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/GenesisNoReturn.lean at sha256 81b3ae2cc8bc285ce3ff5f1342edbb4a983f4af56d68c3758f4cdd4dd32c3a7b.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/GenesisNoReturn.lean at sha256 81b3ae2cc8bc285ce3ff5f1342edbb4a983f4af56d68c3758f4cdd4dd32c3a7b.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -62,7 +62,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/GenesisNoReturn.lean",
+        "path": "fm/lean/Tfqm/GenesisNoReturn.lean",
         "sha256": "81b3ae2cc8bc285ce3ff5f1342edbb4a983f4af56d68c3758f4cdd4dd32c3a7b"
       }
     ]
@@ -408,10 +408,83 @@
       "original_paths": [
         "lean4/Tfqm/GenesisNoReturn.lean"
       ]
+    },
+    {
+      "bytes": 1959,
+      "original_paths": [
+        "fm/lean/Tfqm/GenesisNoReturn.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/GenesisNoReturn.lean\",\n    \"sha256\": \"81b3ae2cc8bc285ce3ff5f1342edbb4a983f4af56d68c3758f4cdd4dd32c3a7b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GenesisNoReturn\",\n  \"symbols\": [\n    \"ArrayRegime\",\n    \"decode\",\n    \"encode\",\n    \"decode_injective\",\n    \"arrayInsert\",\n    \"arrayInsert_toList\",\n    \"arrayStep\",\n    \"array_step_commutes\",\n    \"arrayReplay\",\n    \"array_replay_commutes\",\n    \"array_replay_exact\",\n    \"array_failure_exact\",\n    \"secondRegime\",\n    \"secondEvent\",\n    \"secondRegime_injective\",\n    \"second_step_commutes\",\n    \"potential\",\n    \"EngineState\",\n    \"EngineEvent\",\n    \"sourceState\",\n    \"sourceEvent\",\n    \"arrayEvent\",\n    \"sourceEvent_arrayEvent\",\n    \"arrayEvent_sourceEvent\",\n    \"arrayOfSource\",\n    \"sourceState_injective\",\n    \"engineStep\",\n    \"engine_step_commutes\",\n    \"engineReplay\",\n    \"engine_replay_commutes\",\n    \"engine_replay_exact\",\n    \"source_regime_injective\",\n    \"engine_replay_failure_exact\",\n    \"engine_replay_source\",\n    \"no_return\",\n    \"cycle_regime_const\",\n    \"cumulative_potential\",\n    \"strict_potential\",\n    \"two_switches_return\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/GenesisNoReturn.lean at sha256 81b3ae2cc8bc285ce3ff5f1342edbb4a983f4af56d68c3758f4cdd4dd32c3a7b.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/GenesisNoReturn.lean\",\n      \"sha256\": \"81b3ae2cc8bc285ce3ff5f1342edbb4a983f4af56d68c3758f4cdd4dd32c3a7b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/GenesisNoReturn.lean",
+          "sha256": "81b3ae2cc8bc285ce3ff5f1342edbb4a983f4af56d68c3758f4cdd4dd32c3a7b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GenesisNoReturn",
+        "symbols": [
+          "ArrayRegime",
+          "decode",
+          "encode",
+          "decode_injective",
+          "arrayInsert",
+          "arrayInsert_toList",
+          "arrayStep",
+          "array_step_commutes",
+          "arrayReplay",
+          "array_replay_commutes",
+          "array_replay_exact",
+          "array_failure_exact",
+          "secondRegime",
+          "secondEvent",
+          "secondRegime_injective",
+          "second_step_commutes",
+          "potential",
+          "EngineState",
+          "EngineEvent",
+          "sourceState",
+          "sourceEvent",
+          "arrayEvent",
+          "sourceEvent_arrayEvent",
+          "arrayEvent_sourceEvent",
+          "arrayOfSource",
+          "sourceState_injective",
+          "engineStep",
+          "engine_step_commutes",
+          "engineReplay",
+          "engine_replay_commutes",
+          "engine_replay_exact",
+          "source_regime_injective",
+          "engine_replay_failure_exact",
+          "engine_replay_source",
+          "no_return",
+          "cycle_regime_const",
+          "cumulative_potential",
+          "strict_potential",
+          "two_switches_return"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/GenesisNoReturn.lean at sha256 81b3ae2cc8bc285ce3ff5f1342edbb4a983f4af56d68c3758f4cdd4dd32c3a7b.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/GenesisNoReturn.lean",
+            "sha256": "81b3ae2cc8bc285ce3ff5f1342edbb4a983f4af56d68c3758f4cdd4dd32c3a7b"
+          }
+        ]
+      },
+      "sha256": "5767b777ba989339647e6a5ceac8c497bdfd6372cb76ed8fbd7ac75177193484"
     }
   ],
-  "current_contract": "d12c890a6f9d96f6758158ef7f177dde72d3a0e25465bc2789c9ef3595c76b16",
-  "current_scoring": "f6b00a72d9794b60ced6e63dfdffcaee39f80a9d9a7abac322511a7cb2d63ba8",
+  "current_contract": "5767b777ba989339647e6a5ceac8c497bdfd6372cb76ed8fbd7ac75177193484",
+  "current_scoring": "192dc539e4d69dcb160543d830b7a7b40934c7722385e75a9535ca21cb9f50c9",
   "legacy_paths": {
     "lean4/CampaignGenesisNoReturn.contract.score.yaml#campaign-pg-gen-no-return-contract": "8a601a9fa360cfd9afaf1bd8603a2e348ddacf9e5b72cc7d4f11521d482a7751",
     "lean4/CampaignGenesisNoReturn.contract.score.yaml#campaign-pg-gen-no-return-scoring": "5de34702613b92ad27910bbe7fc93fc2b81b87fca4ba4cda834a22f39be76aa8"
@@ -788,6 +861,57 @@
       "original_paths": [
         "lean4/Tfqm/GenesisNoReturn.lean"
       ]
+    },
+    {
+      "bytes": 1151,
+      "original_paths": [
+        "fm/lean/Tfqm/GenesisNoReturn.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/GenesisNoReturn.lean\",\n    \"sha256\": \"81b3ae2cc8bc285ce3ff5f1342edbb4a983f4af56d68c3758f4cdd4dd32c3a7b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 305,\n    \"size_bytes\": 13026,\n    \"theorem_count\": 22,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 39\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/GenesisNoReturn.lean\",\n      \"sha256\": \"81b3ae2cc8bc285ce3ff5f1342edbb4a983f4af56d68c3758f4cdd4dd32c3a7b\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/GenesisNoReturn.lean",
+          "sha256": "81b3ae2cc8bc285ce3ff5f1342edbb4a983f4af56d68c3758f4cdd4dd32c3a7b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 305,
+          "size_bytes": 13026,
+          "theorem_count": 22,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 39
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/GenesisNoReturn.lean",
+            "sha256": "81b3ae2cc8bc285ce3ff5f1342edbb4a983f4af56d68c3758f4cdd4dd32c3a7b"
+          }
+        ]
+      },
+      "sha256": "192dc539e4d69dcb160543d830b7a7b40934c7722385e75a9535ca21cb9f50c9"
     }
   ]
 }

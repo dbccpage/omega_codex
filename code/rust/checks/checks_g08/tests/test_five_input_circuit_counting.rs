@@ -2,7 +2,7 @@
 //!
 //! Task: verify exact counting bounds on well-formed `n`-input `s`-gate 2-input NAND circuits
 //! matching `fm/lean/Math/Computation/CircuitCounting.lean` and
-//! `lean4/OmegaCodex/WitnessedPackageComposition.lean`, and enumerate the exact set `F_{5, s}`
+//! `fm/lean/OmegaCodex/WitnessedPackageComposition.lean`, and enumerate the exact set `F_{5, s}`
 //! of 5-input Boolean truth tables realizable with at most `s <= 4` 2-input NAND gates.
 //!
 //! Cost measure: unordered canonical 32-row `u32` wire-table sets for `s = 0..=3`, followed by
@@ -183,17 +183,17 @@ fn enumerate_nand_realizable_up_to_4(n: usize) -> ([usize; 5], HashSet<u32>) {
 fn circuit_counting_lean_anchors_present_and_clean() {
     let root = workspace_root();
     let cc_path = root.join("fm/lean/Math/Computation/CircuitCounting.lean");
-    let wpc_path = root.join("lean4/OmegaCodex/WitnessedPackageComposition.lean");
+    let wpc_path = root.join("fm/lean/OmegaCodex/WitnessedPackageComposition.lean");
     let cc_src = std::fs::read_to_string(&cc_path).expect("read fm/lean/Math/Computation/CircuitCounting.lean");
     let wpc_src = std::fs::read_to_string(&wpc_path)
-        .expect("read lean4/OmegaCodex/WitnessedPackageComposition.lean");
+        .expect("read fm/lean/OmegaCodex/WitnessedPackageComposition.lean");
 
     let cc_code = strip_lean_comments(&cc_src);
     let wpc_code = strip_lean_comments(&wpc_src);
 
     for (label, code) in [
         ("fm/lean/Math/Computation/CircuitCounting.lean", &cc_code),
-        ("lean4/OmegaCodex/WitnessedPackageComposition.lean", &wpc_code),
+        ("fm/lean/OmegaCodex/WitnessedPackageComposition.lean", &wpc_code),
     ] {
         assert!(!contains_lean_anchor(code, "sorry"), "{label} contains sorry");
         assert!(!contains_lean_anchor(code, "admit"), "{label} contains admit");
@@ -224,7 +224,7 @@ fn circuit_counting_lean_anchors_present_and_clean() {
     ] {
         assert!(
             contains_lean_anchor(&wpc_code, anchor),
-            "lean4/OmegaCodex/WitnessedPackageComposition.lean missing `{anchor}`"
+            "fm/lean/OmegaCodex/WitnessedPackageComposition.lean missing `{anchor}`"
         );
     }
 }

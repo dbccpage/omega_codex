@@ -38,7 +38,7 @@ fn harness() -> Harness {
     Harness {
         timeout: true,
         ..Harness::new(
-            "lean4/PhaseKernels/PrimeGaussSignLaw.lean",
+            "fm/lean/Math/PhaseKernels/PrimeGaussSignLaw.lean",
             "PrimeGaussSignLawMutant.lean",
         )
     }

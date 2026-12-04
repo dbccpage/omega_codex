@@ -1,6 +1,6 @@
 //! DER-12800. Finite horizon: a reversible step whose report loses its fibre.
 //!
-//! Lean module mirrored: `BlackHoles.ReportFibre` (`lean4/BlackHoles/ReportFibre.lean`):
+//! Lean module mirrored: `BlackHoles.ReportFibre` (`fm/lean/Math/BlackHoles/ReportFibre.lean`):
 //! `ReadsBack` (here [`read_back`]), `readsBack_injective`, `reversible_injective`,
 //! `readBack_after_step_iff` (here [`after_step`] with [`read_back`]),
 //! `mass_keeping_not_injective` (here [`keeps_mass_on_box`], [`injective_on_box`]),

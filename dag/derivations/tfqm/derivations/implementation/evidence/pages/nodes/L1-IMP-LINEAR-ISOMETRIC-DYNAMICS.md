@@ -47,9 +47,9 @@ Finite exact Wigner theorem kernel-checked in dag/derivations/evidence/results/L
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `lean4/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/DerivationDagQMClosure.lean`
 
-- file: [lean4/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean
 - replay: `verified`
@@ -62,9 +62,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/FiniteWignerKernel.lean`
+### Lean: `fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean`
 
-- file: [lean4/FiniteWignerKernel.lean](../../../../../../lean4/FiniteWignerKernel.lean)
+- file: [fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean](../../../../../../lean4/FiniteWignerKernel.lean)
 - sha256 (`bytes`): `4a8cb01b2b211c84c8f0630d0a7716e75740731887e2ca9f8c400f3deb361814`
 - cited in: node.lean
 - replay: `verified`
@@ -81,9 +81,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/FiniteWignerSimilarity.lean`
+### Lean: `fm/lean/Math/LinearAlgebra/FiniteWignerSimilarity.lean`
 
-- file: [lean4/FiniteWignerSimilarity.lean](../../../../../../lean4/FiniteWignerSimilarity.lean)
+- file: [fm/lean/Math/LinearAlgebra/FiniteWignerSimilarity.lean](../../../../../../lean4/FiniteWignerSimilarity.lean)
 - sha256 (`bytes`): `1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e`
 - cited in: node.lean
 - replay: `verified`
@@ -103,9 +103,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/FiniteWignerTheorem.lean`
+### Lean: `fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean`
 
-- file: [lean4/FiniteWignerTheorem.lean](../../../../../../lean4/FiniteWignerTheorem.lean)
+- file: [fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean](../../../../../../lean4/FiniteWignerTheorem.lean)
 - sha256 (`bytes`): `77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527`
 - cited in: node.lean
 - replay: `verified`
@@ -139,9 +139,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `lean4/PermutationUnitary.lean`
+### Lean: `fm/lean/Math/LinearAlgebra/PermutationUnitary.lean`
 
-- file: [lean4/PermutationUnitary.lean](../../../../../../lean4/PermutationUnitary.lean)
+- file: [fm/lean/Math/LinearAlgebra/PermutationUnitary.lean](../../../../../../lean4/PermutationUnitary.lean)
 - sha256 (`bytes`): `7c4292b84dd988a7f220c8910579a0d6e4f8bf47fd2baf5ed66a49edf632c263`
 - cited in: node.lean
 - replay: `verified`
@@ -149,9 +149,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - check: `cd lean4 && lake build PermutationUnitary`
 - counts toward the grade: yes
 
-### Lean: `lean4/ReversibilityGate.lean`
+### Lean: `fm/lean/Math/LinearAlgebra/ReversibilityGate.lean`
 
-- file: [lean4/ReversibilityGate.lean](../../../../../../lean4/ReversibilityGate.lean)
+- file: [fm/lean/Math/LinearAlgebra/ReversibilityGate.lean](../../../../../../lean4/ReversibilityGate.lean)
 - sha256 (`bytes`): `2bfb9adde035f1c6480b5561afd988cfc9e3c60eed5ba3ae09c27f3d0a4aa677`
 - cited in: node.lean
 - replay: `verified`

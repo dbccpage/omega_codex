@@ -1,8 +1,8 @@
 {"unit": "PFP-15", "checked": 16,
  "corrections": [
   {"id": "PFP-15/c3-cycle-not-exact", "field": "omega_counterpart",
-   "old": "lean4/LocalGlobalObstruction.lean:d0CyclicInt,oq02_vortex_not_in_im_d0,oq02_signed_cyc_int_complex_holds; lean4/WitnessedDifference/GenesisIncidence.lean:cycle_rational_betti",
-   "new": "lean4/LocalGlobalObstruction.lean:d0CyclicInt,d1CyclicInt,rt04_cyclic_to_simplicial_intertwines,oq02_signed_cyc_int_complex_holds,oq02_vortex_not_in_im_d0",
+   "old": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:d0CyclicInt,oq02_vortex_not_in_im_d0,oq02_signed_cyc_int_complex_holds; fm/lean/Math/WitnessedDifference/GenesisIncidence.lean:cycle_rational_betti",
+   "new": "fm/lean/Math/Algebra/LocalGlobalObstruction.lean:d0CyclicInt,d1CyclicInt,rt04_cyclic_to_simplicial_intertwines,oq02_signed_cyc_int_complex_holds,oq02_vortex_not_in_im_d0",
    "evidence": "d0CyclicInt=applyD0, d1CyclicInt=d1Face exactly. vortex1=(1,1,1) is in simplicial coords; cyclic (1,1,1) non-exactness is a one-step corollary via cycToSimp, not a named decl."},
   {"id": "PFP-15/defect-trichotomy-classify", "field": "statement",
    "old": "classify(isExact,isClosed,defect): exact&closed -> vanishesAsGauge, unclosed -> activeIncoherence, closed&non-exact -> survivingPrimitiveDifference; verified by rfl on three inputs.",

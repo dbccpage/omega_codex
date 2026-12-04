@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `45decd49-4235-54ad-ad92-42e148b8f311`  
 > **Parent Derivation(s)**: TFQ-0546  
-> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch2` (`lean4/WitnessedDifference/WdpBatch2.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch2` (`fm/lean/Math/WitnessedDifference/WdpBatch2.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/obstruction.py` (`classify_signature`)  
 
 ---
@@ -62,8 +62,8 @@ e 0$.
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.WdpBatch2`
-- **Source File**: `lean4/WitnessedDifference/WdpBatch2.lean`
-- **Replay Receipt**: `lean4/WitnessedDifference/WdpBatch2Rep.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/WdpBatch2.lean`
+- **Replay Receipt**: `fm/lean/ProofChecks/WitnessedDifference/WdpBatch2Rep.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.WdpBatch2.diagnostic_trichotomy_exclusive_exhaustive`

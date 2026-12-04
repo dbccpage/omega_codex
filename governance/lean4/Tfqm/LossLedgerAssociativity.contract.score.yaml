@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/LossLedgerAssociativity.lean",
+  "artifact": "fm/lean/Tfqm/LossLedgerAssociativity.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/LossLedgerAssociativity.lean",
+      "path": "fm/lean/Tfqm/LossLedgerAssociativity.lean",
       "sha256": "ce3cc57ead3bfad507751151f7bc5519c8ba271fa57a83e7bee4603a55bd36f3",
       "language": "Lean 4"
     },
@@ -36,7 +36,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/LossLedgerAssociativity.lean at sha256 ce3cc57ead3bfad507751151f7bc5519c8ba271fa57a83e7bee4603a55bd36f3.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/LossLedgerAssociativity.lean at sha256 ce3cc57ead3bfad507751151f7bc5519c8ba271fa57a83e7bee4603a55bd36f3.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -45,7 +45,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/LossLedgerAssociativity.lean",
+        "path": "fm/lean/Tfqm/LossLedgerAssociativity.lean",
         "sha256": "ce3cc57ead3bfad507751151f7bc5519c8ba271fa57a83e7bee4603a55bd36f3"
       }
     ]
@@ -254,10 +254,66 @@
       "original_paths": [
         "lean4/Tfqm/LossLedgerAssociativity.lean"
       ]
+    },
+    {
+      "bytes": 1841,
+      "original_paths": [
+        "fm/lean/Tfqm/LossLedgerAssociativity.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/LossLedgerAssociativity.lean\",\n    \"sha256\": \"ce3cc57ead3bfad507751151f7bc5519c8ba271fa57a83e7bee4603a55bd36f3\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:LossLedgerAssociativity\",\n  \"symbols\": [\n    \"NatTransportCell\",\n    \"composeNatCell\",\n    \"idNatCell\",\n    \"nat_transport_cell_assoc\",\n    \"nat_transport_cell_unit_laws\",\n    \"nat_transport_loss_monotonicity_and_zero_iff\",\n    \"ulpAbsorbedAdd\",\n    \"dyadic_triple_exact_coincidence\",\n    \"gap_f002_s000_002_float_absorption_breaks_associativity\",\n    \"gap_f002_s000_002_nat_not_divisible_carrier_mismatch\",\n    \"simplexFaceCount\",\n    \"simplexTotalFaces\",\n    \"reggeHingeDim\",\n    \"symmetricTensorComponents\",\n    \"simplex_11d_combinatorial_skeleton_counts\",\n    \"simplex_11d_hinge_codimension_and_euler_characteristic\",\n    \"Frame2D\",\n    \"frameTrace\",\n    \"frameDet\",\n    \"transport_loss_ledger_discards_frame_rotation_fence\",\n    \"scalar_loss_ledger_underdetermines_11d_ricci_fence\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/LossLedgerAssociativity.lean at sha256 ce3cc57ead3bfad507751151f7bc5519c8ba271fa57a83e7bee4603a55bd36f3.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/LossLedgerAssociativity.lean\",\n      \"sha256\": \"ce3cc57ead3bfad507751151f7bc5519c8ba271fa57a83e7bee4603a55bd36f3\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/LossLedgerAssociativity.lean",
+          "sha256": "ce3cc57ead3bfad507751151f7bc5519c8ba271fa57a83e7bee4603a55bd36f3",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:LossLedgerAssociativity",
+        "symbols": [
+          "NatTransportCell",
+          "composeNatCell",
+          "idNatCell",
+          "nat_transport_cell_assoc",
+          "nat_transport_cell_unit_laws",
+          "nat_transport_loss_monotonicity_and_zero_iff",
+          "ulpAbsorbedAdd",
+          "dyadic_triple_exact_coincidence",
+          "gap_f002_s000_002_float_absorption_breaks_associativity",
+          "gap_f002_s000_002_nat_not_divisible_carrier_mismatch",
+          "simplexFaceCount",
+          "simplexTotalFaces",
+          "reggeHingeDim",
+          "symmetricTensorComponents",
+          "simplex_11d_combinatorial_skeleton_counts",
+          "simplex_11d_hinge_codimension_and_euler_characteristic",
+          "Frame2D",
+          "frameTrace",
+          "frameDet",
+          "transport_loss_ledger_discards_frame_rotation_fence",
+          "scalar_loss_ledger_underdetermines_11d_ricci_fence",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/LossLedgerAssociativity.lean at sha256 ce3cc57ead3bfad507751151f7bc5519c8ba271fa57a83e7bee4603a55bd36f3.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/LossLedgerAssociativity.lean",
+            "sha256": "ce3cc57ead3bfad507751151f7bc5519c8ba271fa57a83e7bee4603a55bd36f3"
+          }
+        ]
+      },
+      "sha256": "f4242126b6607674733f427ea7fa91cd0ce670489fcd1081a2438dea9f8e866f"
     }
   ],
-  "current_contract": "f84ee0f2aa550cc0b2d615df09af1b2ca814b0375166f5c4f6c9fa06c902ac5f",
-  "current_scoring": "1c2866979f8c0bda13b7c54cdd80458fd1c74a32e5616cf095f34917ab663d19",
+  "current_contract": "f4242126b6607674733f427ea7fa91cd0ce670489fcd1081a2438dea9f8e866f",
+  "current_scoring": "d4ef8c014fe4bd44364e6f54a9da6b2ca80ee6338253bf0c1d973d9760297df4",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0123-registration": "506fc7bb799799a55851e7e8413f21c57031f91d519500ee447abb60dd2126f2",
@@ -512,6 +568,57 @@
       "original_paths": [
         "lean4/Tfqm/LossLedgerAssociativity.lean"
       ]
+    },
+    {
+      "bytes": 1167,
+      "original_paths": [
+        "fm/lean/Tfqm/LossLedgerAssociativity.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/LossLedgerAssociativity.lean\",\n    \"sha256\": \"ce3cc57ead3bfad507751151f7bc5519c8ba271fa57a83e7bee4603a55bd36f3\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 252,\n    \"size_bytes\": 13333,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 22\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/LossLedgerAssociativity.lean\",\n      \"sha256\": \"ce3cc57ead3bfad507751151f7bc5519c8ba271fa57a83e7bee4603a55bd36f3\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/LossLedgerAssociativity.lean",
+          "sha256": "ce3cc57ead3bfad507751151f7bc5519c8ba271fa57a83e7bee4603a55bd36f3",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 252,
+          "size_bytes": 13333,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 22
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/LossLedgerAssociativity.lean",
+            "sha256": "ce3cc57ead3bfad507751151f7bc5519c8ba271fa57a83e7bee4603a55bd36f3"
+          }
+        ]
+      },
+      "sha256": "d4ef8c014fe4bd44364e6f54a9da6b2ca80ee6338253bf0c1d973d9760297df4"
     }
   ]
 }

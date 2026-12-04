@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/StandingDemands.lean",
+      "file": "fm/lean/Math/Reasoning/StandingDemands.lean",
       "kind": "lean_decl",
       "module": "Reasoning.StandingDemands",
       "receipt_path": "dag/derivations/integration/next_thousand/StandingDemands.json",

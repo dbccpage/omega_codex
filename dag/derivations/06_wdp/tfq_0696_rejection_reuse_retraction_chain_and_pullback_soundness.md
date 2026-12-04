@@ -67,7 +67,7 @@ Sound pullback reuse of rejection rules across sectioned coarse-to-fine carrier 
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.RejectionReuse`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.RejectionReuse` (`lean4/WitnessedDifference/RejectionReuse.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`.
+Establish and check the invariant declarations in `WitnessedDifference.RejectionReuse` (`fm/lean/WitnessedDifference/RejectionReuse.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.RejectionReuse` (`30` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py` within the declared finite discrete model.
@@ -81,7 +81,7 @@ Establish and check the invariant declarations in `WitnessedDifference.Rejection
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.RejectionReuse`
-- **Source File**: `lean4/WitnessedDifference/RejectionReuse.lean`
+- **Source File**: `fm/lean/WitnessedDifference/RejectionReuse.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_rejection_reuse_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

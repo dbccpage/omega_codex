@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "TFQ-0652 (PGW-WDP-SC05-CERTIFIED-PROGRESS) and TFQ-0654 (PGW-WDP-SC07-EXACT-PROGRESS). Lean modules mirrored on finite instances: * `lean4/WitnessedDifference/CertifiedProgress.lean`: `reach_t...",
+    "purpose": "TFQ-0652 (PGW-WDP-SC05-CERTIFIED-PROGRESS) and TFQ-0654 (PGW-WDP-SC07-EXACT-PROGRESS). Lean modules mirrored on finite instances: * `fm/lean/Math/WitnessedDifference/CertifiedProgress.lean`: `reach_t...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "Game",
@@ -101,9 +101,63 @@
         ]
       },
       "sha256": "3ffd4b204937c3a04318cf39744dc542bcdb580d629266f4510591f0d83ef231"
+    },
+    {
+      "bytes": 1668,
+      "original_paths": [
+        "code/rust/src/spine/succession/certified_progress.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/certified_progress.rs\",\n    \"sha256\": \"632b8a9c40043a901006f7047f4ffcd70d9d1355476519f23b82fef95911ce40\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-certified_progress.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"TFQ-0652 (PGW-WDP-SC05-CERTIFIED-PROGRESS) and TFQ-0654 (PGW-WDP-SC07-EXACT-PROGRESS). Lean modules mirrored on finite instances: * `fm/lean/Math/WitnessedDifference/CertifiedProgress.lean`: `reach_t...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Game\",\n    \"report_seed\",\n    \"n\",\n    \"actions\",\n    \"enabled\",\n    \"well_formed\",\n    \"reach\",\n    \"predecessor\",\n    \"winning\",\n    \"is_trap\",\n    \"rank\",\n    \"budget_reach\",\n    \"optimal_values\",\n    \"fiber_exact\",\n    \"quotient\",\n    \"compatible\",\n    \"refine_pairs\",\n    \"stabilize\",\n    \"fixture\",\n    \"family\",\n    \"fixture_winning_region_ranks_and_values\",\n    \"reach_laws_trap_laws_and_rank_certificate_on_a_family\",\n    \"budget_laws_and_exact_optimality_on_a_family\",\n    \"fiber_exact_quotient_preserves_every_budget\",\n    \"reported_refinement_is_fixed_and_coarsest\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/certified_progress.rs",
+          "sha256": "632b8a9c40043a901006f7047f4ffcd70d9d1355476519f23b82fef95911ce40"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-certified_progress.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "TFQ-0652 (PGW-WDP-SC05-CERTIFIED-PROGRESS) and TFQ-0654 (PGW-WDP-SC07-EXACT-PROGRESS). Lean modules mirrored on finite instances: * `fm/lean/Math/WitnessedDifference/CertifiedProgress.lean`: `reach_t...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Game",
+          "report_seed",
+          "n",
+          "actions",
+          "enabled",
+          "well_formed",
+          "reach",
+          "predecessor",
+          "winning",
+          "is_trap",
+          "rank",
+          "budget_reach",
+          "optimal_values",
+          "fiber_exact",
+          "quotient",
+          "compatible",
+          "refine_pairs",
+          "stabilize",
+          "fixture",
+          "family",
+          "fixture_winning_region_ranks_and_values",
+          "reach_laws_trap_laws_and_rank_certificate_on_a_family",
+          "budget_laws_and_exact_optimality_on_a_family",
+          "fiber_exact_quotient_preserves_every_budget",
+          "reported_refinement_is_fixed_and_coarsest"
+        ]
+      },
+      "sha256": "6052eaa8d928419d5e47d9aa7bb6b4815f179ce88955f380c24262fc764610b5"
     }
   ],
-  "current_contract": "3ffd4b204937c3a04318cf39744dc542bcdb580d629266f4510591f0d83ef231",
+  "current_contract": "6052eaa8d928419d5e47d9aa7bb6b4815f179ce88955f380c24262fc764610b5",
   "current_scoring": "ed8d88ce10760a3fc74ba090a87adb289e923dbdfc65f5bdfab34f96f653162b",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

@@ -46,7 +46,7 @@
    "best_copy": "TFQM:code/rust/src/general_relativity/exact_regge/manifold.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean (DER-55: f-vector and Euler characteristics of the 4-simplex and its boundary)",
+    "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean (DER-55: f-vector and Euler characteristics of the 4-simplex and its boundary)",
     "gap": "No glued multi-chart 4D complex or edge-length consistency; the single-simplex counts are on main."
    },
    "verdict": "REFERENCE",
@@ -118,7 +118,7 @@
    "best_copy": "PFP:code/rust/core_general_relativity/src/simplicial_dynamics.rs",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:tetrahedral_bianchi_identity (DER-53); lean4/WitnessedDifference/HigherSimplicialCohomology.lean (DER-55 pentachoron d3 d4 = 0); lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean:regge_bianchi_identity_unconditional (TFQ-0682)",
+    "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:tetrahedral_bianchi_identity (DER-53); fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean (DER-55 pentachoron d3 d4 = 0); lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean:regge_bianchi_identity_unconditional (TFQ-0682)",
     "gap": "Main has the scalar cochain identities; it has no bivector-valued face map and no closure statement."
    },
    "verdict": "INTEGRATE_LEAN",
@@ -278,7 +278,7 @@
     "TFQM:dag/derivations/14_finite_gauge/tfq_1051_fgauge_mednykh_2d_yang_mills.md:12",
     "TFQM:code/rust/tests/fqcd_strong_coupling_area_law_test.rs:407",
     "TFQM:code/rust/src/fqcd/strong_coupling_area_law.rs:725",
-    "TFQM:lean4/FQCD/StrongCouplingAreaLaw.lean:1474"
+    "TFQM:fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean:1474"
    ],
    "best_copy": "TFQM:dag/derivations/14_finite_gauge/tfq_1051_fgauge_mednykh_2d_yang_mills.md",
    "omega_counterpart": {
@@ -350,7 +350,7 @@
     "TFQM:dag/derivations/17_finite_qcd/tfq_1050_fqcd_wilson_dirac_gamma5_hermiticity.md:12",
     "TFQM:code/rust/tests/fqcd_strong_coupling_area_law_test.rs:418",
     "TFQM:code/rust/src/fqcd/strong_coupling_area_law.rs:785",
-    "TFQM:lean4/FermionSignWilsonDiracGamma5.lean"
+    "TFQM:fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean"
    ],
    "best_copy": "TFQM:dag/derivations/17_finite_qcd/tfq_1050_fqcd_wilson_dirac_gamma5_hermiticity.md",
    "omega_counterpart": {
@@ -399,7 +399,7 @@
    "best_copy": "TFQM:dag/derivations/14_finite_gauge/tfq_0053_each_language_must_carry_a_unit_gaussian_edge_connection_covariant_difference_vertex.md",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:holonomy_gauge_invariant, amp_gauge, walk_holonomy_gauge_invariant (TFQ-0615); DER-64 MarkedGaugeTransport",
+    "ref": "fm/lean/AmplitudeBridge.lean:holonomy_gauge_invariant, amp_gauge, walk_holonomy_gauge_invariant (TFQ-0615); DER-64 MarkedGaugeTransport",
     "gap": "Main's walk theorem uses connections that are integer powers of (3+4i)/5; arbitrary unit Gaussian edge phases and D_A are not stated."
    },
    "verdict": "REFERENCE",
@@ -420,7 +420,7 @@
    "best_copy": "TFQM:dag/derivations/14_finite_gauge/tfq_0055_each_language_must_carry_no_rational_homomorphism_supplies_the_missing_square_root.md",
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:exponentiation_obstruction (phaseU_no_square_root, phaseU_zpow_ne_one, no_rational_exponentiation); node TFQ-0615",
+    "ref": "fm/lean/AmplitudeBridge.lean:exponentiation_obstruction (phaseU_no_square_root, phaseU_zpow_ne_one, no_rational_exponentiation); node TFQ-0615",
     "gap": "none"
    },
    "verdict": "DUPLICATE",
@@ -575,7 +575,7 @@
    "best_copy": "TFQM:dag/derivations/15_finite_qed/tfq_0071_each_language_must_carry_hermitian_k_yields_a_unitary_cayley_s_on.md",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:cayley_orthogonality_general (DER-55, 2x2 integer Cayley step)",
+    "ref": "fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:cayley_orthogonality_general (DER-55, 2x2 integer Cayley step)",
     "gap": "No n x n Hermitian-to-unitary Cayley over Q(i)."
    },
    "verdict": "REFERENCE",
@@ -638,9 +638,9 @@
     "TFQM:dag/derivations/16_finite_electroweak/tfq_0079_each_language_must_carry_weyl_gamma5_square_and_trace_chiral_projector_algebra.md:12",
     "TFQM:dag/derivations/16_finite_electroweak/tfq_0081_each_language_must_carry_s_n_c_n_c_3_the_values_1_and_1_3.md:12",
     "TFQM:dag/derivations/16_finite_electroweak/tfq_0082_each_language_must_carry_the_octet_and_decuplet_relations_as_polynomial_identities.md:12",
-    "TFQM:lean4/FiniteQFTAndGravity.lean:19"
+    "TFQM:fm/lean/FiniteQFTAndGravity.lean:19"
    ],
-   "best_copy": "TFQM:lean4/FiniteQFTAndGravity.lean",
+   "best_copy": "TFQM:fm/lean/FiniteQFTAndGravity.lean",
    "omega_counterpart": {
     "kind": "none",
     "ref": "none",
@@ -687,7 +687,7 @@
    "best_copy": "TFQM:lean4/B2SemidirectDressing.lean",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:tetrahedral_bianchi_identity (DER-53) for the commutative b(bA) = 0 part",
+    "ref": "fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean:tetrahedral_bianchi_identity (DER-53) for the commutative b(bA) = 0 part",
     "gap": "No Borel factorisation or dressing on main."
    },
    "verdict": "REFERENCE",
@@ -729,9 +729,9 @@
    "sources": [
     "TFQM:dag/derivations/17_finite_qcd/tfq_0028_state_the_beta0_window_as_rational_arithmetic_and_repeat_the_map_s_withheld.md:12",
     "TFQM:dag/derivations/17_finite_qcd/tfq_0029_keep_1_302_as_a_ratio_of_rational_loop_coefficients.md:12",
-    "TFQM:lean4/FiniteQM.lean:614"
+    "TFQM:fm/lean/FiniteQM.lean:614"
    ],
-   "best_copy": "TFQM:lean4/FiniteQM.lean",
+   "best_copy": "TFQM:fm/lean/FiniteQM.lean",
    "omega_counterpart": {
     "kind": "none",
     "ref": "none",
@@ -752,7 +752,7 @@
    "sources": [
     "TFQM:dag/derivations/17_finite_qcd/tfq_0024_describe_the_creutz_rows_as_a_comparison_of_two_closed_formulae.md:12",
     "TFQM:dag/derivations/17_finite_qcd/sources/qcd_beta0_wilson_confinement_finite_map.md:27",
-    "TFQM:lean4/FiniteQM.lean:633"
+    "TFQM:fm/lean/FiniteQM.lean:633"
    ],
    "best_copy": "TFQM:dag/derivations/17_finite_qcd/tfq_0024_describe_the_creutz_rows_as_a_comparison_of_two_closed_formulae.md",
    "omega_counterpart": {
@@ -797,7 +797,7 @@
    "sources": [
     "TFQM:dag/derivations/17_finite_qcd/tfq_0036_report_the_rust_and_lean_k5_torsion_rank_not_the_opening_paragraph_s.md:12",
     "TFQM:dag/derivations/17_finite_qcd/pauli_spin_statistics_graph_finite_map.md:13",
-    "TFQM:lean4/FiniteQM.lean:1068"
+    "TFQM:fm/lean/FiniteQM.lean:1068"
    ],
    "best_copy": "TFQM:dag/derivations/17_finite_qcd/tfq_0036_report_the_rust_and_lean_k5_torsion_rank_not_the_opening_paragraph_s.md",
    "omega_counterpart": {
@@ -867,7 +867,7 @@
    "best_copy": "TFQM:dag/derivations/17_finite_qcd/tfq_0041_keep_the_z2_many_body_benchmark_off_the_su_3_wilson_claim.md",
    "omega_counterpart": {
     "kind": "partial",
-    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean",
+    "ref": "fm/lean/Math/WitnessedDifference/ToricSyndromeCorrespondence.lean",
     "gap": "Main has Z2 syndromes, not the Gauss-sector count."
    },
    "verdict": "REFERENCE",
@@ -1422,7 +1422,7 @@
   },
   {
    "source": "TFQM:dag/derivations/14_finite_gauge/tfq_1051_fgauge_mednykh_2d_yang_mills.md:19",
-   "claim": "No Lean, Rust or Python evidence exists in this checkout; cites lean4/FiniteGroupPachner.lean",
+   "claim": "No Lean, Rust or Python evidence exists in this checkout; cites fm/lean/Math/Algebra/FiniteGroupPachner.lean",
    "finding": "Rust literals and Mathlib Lean theorems naming Mednykh exist (StrongCouplingAreaLaw.lean:1234, 1474); the cited FiniteGroupPachner.lean is about facet skeletons, not the Mednykh count. The record is stale both ways."
   },
   {
@@ -1443,7 +1443,7 @@
   {
    "source": "TFQM:dag/derivations/16_finite_electroweak/tfq_0079_each_language_must_carry_weyl_gamma5_square_and_trace_chiral_projector_algebra.md:37",
    "claim": "Lean 4 Theorems: absent: not located (also TFQ-0081, TFQ-0082)",
-   "finding": "lean4/FiniteQFTAndGravity.lean (core-only, no imports) carries gamma5_squared, chiral_projectors, abj_factor_*, gmo_* ; the record is stale."
+   "finding": "fm/lean/FiniteQFTAndGravity.lean (core-only, no imports) carries gamma5_squared, chiral_projectors, abj_factor_*, gmo_* ; the record is stale."
   },
   {
    "source": "TFQM:dag/derivations/17_finite_qcd/sources/qcd_beta0_wilson_confinement_finite_map.md:27",

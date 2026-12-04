@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/BellFragmentGluing.lean",
+  "artifact": "fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/BellFragmentGluing.lean",
+      "path": "fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean",
       "sha256": "04c3daa41a0309be8d35ca27b68cd15dbe54cd02b1f8e46f5ee2762b0ac4def4"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/BellFragmentGluing.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/BellFragmentGluing.lean",
+        "path": "fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean",
         "sha256": "04c3daa41a0309be8d35ca27b68cd15dbe54cd02b1f8e46f5ee2762b0ac4def4"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/BellFragmentGluing.lean (148 lines, 6807 bytes): 9 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean (148 lines, 6807 bytes): 9 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -90,10 +90,58 @@
         ]
       },
       "sha256": "90de6def6c46018b57b5aafb343bf779d64783aab85793ea36ceb3bb421d7c71"
+    },
+    {
+      "bytes": 1397,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean\",\n    \"sha256\": \"04c3daa41a0309be8d35ca27b68cd15dbe54cd02b1f8e46f5ee2762b0ac4def4\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/BellFragmentGluing.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean\",\n      \"sha256\": \"04c3daa41a0309be8d35ca27b68cd15dbe54cd02b1f8e46f5ee2762b0ac4def4\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean (148 lines, 6807 bytes): 9 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"bb\",\n    \"glued\",\n    \"glued_report\",\n    \"glued_boundary\",\n    \"glued_nonneg_iff\",\n    \"boundary_bounds\",\n    \"boundary_preserving_joint\",\n    \"fragments_iff_boundary_preserving_joint\",\n    \"frag\",\n    \"frag_first_reports\",\n    \"frag_second_reports\",\n    \"marginalA0\",\n    \"marginalA1\",\n    \"cell\",\n    \"glued_marginals\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean",
+          "sha256": "04c3daa41a0309be8d35ca27b68cd15dbe54cd02b1f8e46f5ee2762b0ac4def4"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/BellFragmentGluing.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean",
+            "sha256": "04c3daa41a0309be8d35ca27b68cd15dbe54cd02b1f8e46f5ee2762b0ac4def4"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean (148 lines, 6807 bytes): 9 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "bb",
+          "glued",
+          "glued_report",
+          "glued_boundary",
+          "glued_nonneg_iff",
+          "boundary_bounds",
+          "boundary_preserving_joint",
+          "fragments_iff_boundary_preserving_joint",
+          "frag",
+          "frag_first_reports",
+          "frag_second_reports",
+          "marginalA0",
+          "marginalA1",
+          "cell",
+          "glued_marginals"
+        ]
+      },
+      "sha256": "a5bb37f1e1661afeca3f46f090be182576084aeb6749943a9179c8e38c24ce0d"
     }
   ],
-  "current_contract": "90de6def6c46018b57b5aafb343bf779d64783aab85793ea36ceb3bb421d7c71",
-  "current_scoring": "03c864b4297b61f9766378e503fa8a4c34b3fe1ebd09a15886c645d2a90db3be",
+  "current_contract": "a5bb37f1e1661afeca3f46f090be182576084aeb6749943a9179c8e38c24ce0d",
+  "current_scoring": "2e86c124c4906a380dd6fe7e9c41af4afb26570d6f38954272d572ebe884ba50",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -147,6 +195,56 @@
         "score_token": null
       },
       "sha256": "03c864b4297b61f9766378e503fa8a4c34b3fe1ebd09a15886c645d2a90db3be"
+    },
+    {
+      "bytes": 1049,
+      "original_paths": [
+        "fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean\",\n    \"sha256\": \"04c3daa41a0309be8d35ca27b68cd15dbe54cd02b1f8e46f5ee2762b0ac4def4\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean\",\n      \"sha256\": \"04c3daa41a0309be8d35ca27b68cd15dbe54cd02b1f8e46f5ee2762b0ac4def4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 6,\n    \"line_count\": 148,\n    \"size_bytes\": 6807,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 9\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean",
+          "sha256": "04c3daa41a0309be8d35ca27b68cd15dbe54cd02b1f8e46f5ee2762b0ac4def4"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean",
+            "sha256": "04c3daa41a0309be8d35ca27b68cd15dbe54cd02b1f8e46f5ee2762b0ac4def4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 6,
+          "line_count": 148,
+          "size_bytes": 6807,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 9
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "2e86c124c4906a380dd6fe7e9c41af4afb26570d6f38954272d572ebe884ba50"
     }
   ]
 }

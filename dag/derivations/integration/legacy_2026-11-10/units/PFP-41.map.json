@@ -34,7 +34,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:tri_d1_d0"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:tri_d1_d0"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the triangle chain law tri_d1_d0 (Int); the adjoint delta1 delta2 = 0 comes for free in the Hodge slice."
@@ -103,7 +103,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment"
+    "ref": "fm/lean/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega proves the frustrated 3-cycle has no joint assignment."
@@ -120,7 +120,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/PrimitiveDifference.lean:local_pair_does_not_force_irrefl; lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean:no_cut_on_subsingleton"
+    "ref": "fm/lean/PrimitiveDifference.lean:local_pair_does_not_force_irrefl; lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean:no_cut_on_subsingleton"
    },
    "verdict": "DUPLICATE",
    "reason": "Both halves are already Omega theorems (asserted does not force irreflexive; no cut on a subsingleton)."
@@ -220,7 +220,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:chsh_le_two_of_noncontextual, prBox_stronglyContextual, chsh_prBox"
+    "ref": "fm/lean/EmpiricalModel.lean:chsh_le_two_of_noncontextual, prBox_stronglyContextual, chsh_prBox"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already proves the classical CHSH bound for mixtures and PR-box strong contextuality."
@@ -236,7 +236,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
+    "ref": "fm/lean/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
    },
    "verdict": "DUPLICATE",
    "reason": "Same fiber no-decoder statement."
@@ -253,7 +253,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/RationalPhaseBoundary.lean:triangular_holonomy_gauge_invariant"
+    "ref": "fm/lean/Math/WitnessedDifference/RationalPhaseBoundary.lean:triangular_holonomy_gauge_invariant"
    },
    "verdict": "REFERENCE",
    "reason": "Checker-repair controls; the invariances are trivial for abelian groups and already covered in Omega."
@@ -285,7 +285,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/Obstruction.lean:tri_d1_d0 (triangle analogue)"
+    "ref": "fm/lean/Math/WitnessedDifference/Obstruction.lean:tri_d1_d0 (triangle analogue)"
    },
    "verdict": "REFERENCE",
    "reason": "Hand-verified fixture for a workflow; no new statement."
@@ -318,7 +318,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/WitnessedDifference/WdpBatch2.lean:rp2_delta1_delta0_zero; lean4/WitnessedDifference/HigherSimplicialCohomology.lean:tetrahedron_euler_characteristic"
+    "ref": "fm/lean/Math/WitnessedDifference/WdpBatch2.lean:rp2_delta1_delta0_zero; fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean:tetrahedron_euler_characteristic"
    },
    "verdict": "DUPLICATE",
    "reason": "Omega already has RP2 torsion and Euler facts (see PFP-28/tsnf-integral-homology)."
@@ -471,7 +471,7 @@
     "DER-51"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/Obstruction.lean"
+    "fm/lean/Math/WitnessedDifference/Obstruction.lean"
    ],
    "est_decls": 10,
    "value": "high",
@@ -492,7 +492,7 @@
     "DER-51"
    ],
    "depends_on_omega": [
-    "lean4/WitnessedDifference/Obstruction.lean"
+    "fm/lean/Math/WitnessedDifference/Obstruction.lean"
    ],
    "est_decls": 8,
    "value": "medium",

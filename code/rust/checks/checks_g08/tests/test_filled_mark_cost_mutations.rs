@@ -12,7 +12,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/FilledMarkCost.lean";
+const SOURCE: &str = "fm/lean/WitnessedDifference/FilledMarkCost.lean";
 const STEM: &str = "FilledMarkCost";
 
 /// (label, original text, mutated text)

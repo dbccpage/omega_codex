@@ -31,9 +31,9 @@ The two Lean theorems are decide on closed lists produced by allCtxs; the Rust a
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `lean4/GenesisComputation.lean::genesis_context_count_n2_a3`
-- `lean4/GenesisComputation.lean::genesis_one_hole_count_n2_a3`
-- `lean4/GenesisComputation.lean::allCtxs`
+- `fm/lean/Studies/GenesisComputation.lean::genesis_context_count_n2_a3`
+- `fm/lean/Studies/GenesisComputation.lean::genesis_one_hole_count_n2_a3`
+- `fm/lean/Studies/GenesisComputation.lean::allCtxs`
 
 ### Rust Certifiers
 - `code/rust/src/wdp/genesis_tm.rs::context_count_formula_and_one_hole_splits`
@@ -56,4 +56,4 @@ The two Lean theorems are decide on closed lists produced by allCtxs; the Rust a
 
 - **Cited Sources**:
   - `dag/derivations/29_computation/genesis_to_universal_computation.md:68-74`
-  - `lean4/GenesisComputation.lean:446-458`
+  - `fm/lean/Studies/GenesisComputation.lean:446-458`

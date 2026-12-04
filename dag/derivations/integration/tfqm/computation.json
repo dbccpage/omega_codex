@@ -324,10 +324,10 @@
         "dag/derivations/evidence/results/PG-GEN-SUPPLY-ERASURE/runs/20261019T215447Z_staged/inputs/the_symbol_game/omega_engine_education/documentation/001_oegen/primitives/lean4/SupplyErasure.lean"
       ],
       "lean": [
-        "lean4/GenesisComputation.lean::first_separation_replay",
-        "lean4/GenesisComputation.lean::first_separation_pairwise",
-        "lean4/GenesisComputation.lean::firstSeparationHistory",
-        "lean4/GenesisComputation.lean::Mark2.toDatum_bijective"
+        "fm/lean/Studies/GenesisComputation.lean::first_separation_replay",
+        "fm/lean/Studies/GenesisComputation.lean::first_separation_pairwise",
+        "fm/lean/Studies/GenesisComputation.lean::firstSeparationHistory",
+        "fm/lean/Studies/GenesisComputation.lean::Mark2.toDatum_bijective"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::replay_e",
@@ -359,14 +359,14 @@
       "source": [
         "dag/derivations/29_computation/tfq_1284_comp_c1_canonical_separated_alphabet.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ],
       "lean": [
-        "lean4/GenesisComputation.lean::canonicalRegime_pairwise",
-        "lean4/GenesisComputation.lean::canonicalRegime_four_pairwise_decide",
-        "lean4/GenesisComputation.lean::two_marks_without_forms_collapsed",
-        "lean4/GenesisComputation.lean::unarySep_iff",
-        "lean4/GenesisComputation.lean::pairwiseSeparated_iff"
+        "fm/lean/Studies/GenesisComputation.lean::canonicalRegime_pairwise",
+        "fm/lean/Studies/GenesisComputation.lean::canonicalRegime_four_pairwise_decide",
+        "fm/lean/Studies/GenesisComputation.lean::two_marks_without_forms_collapsed",
+        "fm/lean/Studies/GenesisComputation.lean::unarySep_iff",
+        "fm/lean/Studies/GenesisComputation.lean::pairwiseSeparated_iff"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::pairwise_separated",
@@ -398,8 +398,8 @@
         "dag/derivations/29_computation/genesis_to_universal_computation.md"
       ],
       "lean": [
-        "lean4/GenesisComputation.lean::separated_marks_not_collapsed",
-        "lean4/GenesisComputation.lean::IdentityConvention"
+        "fm/lean/Studies/GenesisComputation.lean::separated_marks_not_collapsed",
+        "fm/lean/Studies/GenesisComputation.lean::IdentityConvention"
       ],
       "rust": [],
       "imported_structure": [
@@ -425,15 +425,15 @@
       "source": [
         "dag/derivations/29_computation/tfq_1286_comp_c2_word_rewriting.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ],
       "lean": [
-        "lean4/GenesisComputation.lean::Step",
-        "lean4/GenesisComputation.lean::Reach",
-        "lean4/GenesisComputation.lean::Ctx.plug",
-        "lean4/GenesisComputation.lean::step_iff_plug",
-        "lean4/GenesisComputation.lean::Step.context",
-        "lean4/GenesisComputation.lean::Reach.context"
+        "fm/lean/Studies/GenesisComputation.lean::Step",
+        "fm/lean/Studies/GenesisComputation.lean::Reach",
+        "fm/lean/Studies/GenesisComputation.lean::Ctx.plug",
+        "fm/lean/Studies/GenesisComputation.lean::step_iff_plug",
+        "fm/lean/Studies/GenesisComputation.lean::Step.context",
+        "fm/lean/Studies/GenesisComputation.lean::Reach.context"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::Srs",
@@ -457,14 +457,14 @@
       "source": [
         "dag/derivations/29_computation/tfq_1287_comp_c2_letter_rename_commutes.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ],
       "lean": [
-        "lean4/GenesisComputation.lean::Step.map",
-        "lean4/GenesisComputation.lean::Reach.map",
-        "lean4/GenesisComputation.lean::Reach.of_map",
-        "lean4/GenesisComputation.lean::Step.exists_of_map",
-        "lean4/GenesisComputation.lean::Reach.exists_of_map"
+        "fm/lean/Studies/GenesisComputation.lean::Step.map",
+        "fm/lean/Studies/GenesisComputation.lean::Reach.map",
+        "fm/lean/Studies/GenesisComputation.lean::Reach.of_map",
+        "fm/lean/Studies/GenesisComputation.lean::Step.exists_of_map",
+        "fm/lean/Studies/GenesisComputation.lean::Reach.exists_of_map"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::map_marks",
@@ -491,14 +491,14 @@
       "source": [
         "dag/derivations/29_computation/tfq_1288_comp_c2_one_hole_contexts.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ],
       "lean": [
-        "lean4/GenesisComputation.lean::oneHole_iff_split",
-        "lean4/GenesisComputation.lean::ofSplit_injective",
-        "lean4/GenesisComputation.lean::plug1_ofSplit",
-        "lean4/GenesisComputation.lean::holes_ofSplit",
-        "lean4/GenesisComputation.lean::plug1_ofSplit_eq_plug"
+        "fm/lean/Studies/GenesisComputation.lean::oneHole_iff_split",
+        "fm/lean/Studies/GenesisComputation.lean::ofSplit_injective",
+        "fm/lean/Studies/GenesisComputation.lean::plug1_ofSplit",
+        "fm/lean/Studies/GenesisComputation.lean::holes_ofSplit",
+        "fm/lean/Studies/GenesisComputation.lean::plug1_ofSplit_eq_plug"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::contexts",
@@ -522,12 +522,12 @@
       "source": [
         "dag/derivations/29_computation/tfq_1289_comp_c2_context_counts_checked.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ],
       "lean": [
-        "lean4/GenesisComputation.lean::genesis_context_count_n2_a3",
-        "lean4/GenesisComputation.lean::genesis_one_hole_count_n2_a3",
-        "lean4/GenesisComputation.lean::allCtxs"
+        "fm/lean/Studies/GenesisComputation.lean::genesis_context_count_n2_a3",
+        "fm/lean/Studies/GenesisComputation.lean::genesis_one_hole_count_n2_a3",
+        "fm/lean/Studies/GenesisComputation.lean::allCtxs"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::context_count_formula_and_one_hole_splits"
@@ -553,11 +553,11 @@
         "dag/derivations/evidence/results/PG-GEN-REWRITING-COMMUTATION/runs/20261019T215447Z_staged/inputs/the_symbol_game/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/001_genesis_ongoing_h3v7n5qf/lean4/Second/Rename.lean"
       ],
       "lean": [
-        "lean4/ComputationC2Step3NotWordStep.lean::addTermWordStep",
-        "lean4/ComputationC2Step3NotWordStep.lean::addAssertionWordStep",
-        "lean4/ComputationC2Step3NotWordStep.lean::identifyWordStep",
-        "lean4/ComputationC2Step3NotWordStep.lean::merge01SendsBothToZero",
-        "lean4/ComputationC2Step3NotWordStep.lean::merge01FixesOther"
+        "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::addTermWordStep",
+        "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::addAssertionWordStep",
+        "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::identifyWordStep",
+        "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::merge01SendsBothToZero",
+        "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::merge01FixesOther"
       ],
       "rust": [],
       "imported_structure": [],
@@ -581,15 +581,15 @@
       "source": [
         "dag/derivations/29_computation/tfq_1291_comp_c3_bounded_reach_decidable.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ],
       "lean": [
-        "lean4/GenesisComputation.lean::reachB_iff",
-        "lean4/GenesisComputation.lean::decideReachB_iff",
-        "lean4/GenesisComputation.lean::card_wordsLE",
-        "lean4/GenesisComputation.lean::mem_succList",
-        "lean4/GenesisComputation.lean::reachSet_card_le",
-        "lean4/GenesisComputation.lean::rtg_iff_mem_reachN_card"
+        "fm/lean/Studies/GenesisComputation.lean::reachB_iff",
+        "fm/lean/Studies/GenesisComputation.lean::decideReachB_iff",
+        "fm/lean/Studies/GenesisComputation.lean::card_wordsLE",
+        "fm/lean/Studies/GenesisComputation.lean::mem_succList",
+        "fm/lean/Studies/GenesisComputation.lean::reachSet_card_le",
+        "fm/lean/Studies/GenesisComputation.lean::rtg_iff_mem_reachN_card"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::reach_set_bounded",
@@ -615,16 +615,16 @@
       "source": [
         "dag/derivations/29_computation/tfq_1292_comp_c3_verdict_sound.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ],
       "lean": [
-        "lean4/GenesisComputation.lean::verdict_reachable_sound",
-        "lean4/GenesisComputation.lean::verdict_unreachable_sound",
-        "lean4/GenesisComputation.lean::verdict_boundExceeded_witness",
-        "lean4/GenesisComputation.lean::closed_reach",
-        "lean4/GenesisComputation.lean::reach_iff_reachB_of_closed",
-        "lean4/GenesisComputation.lean::Reach.exists_bound",
-        "lean4/GenesisComputation.lean::ReachB.reach"
+        "fm/lean/Studies/GenesisComputation.lean::verdict_reachable_sound",
+        "fm/lean/Studies/GenesisComputation.lean::verdict_unreachable_sound",
+        "fm/lean/Studies/GenesisComputation.lean::verdict_boundExceeded_witness",
+        "fm/lean/Studies/GenesisComputation.lean::closed_reach",
+        "fm/lean/Studies/GenesisComputation.lean::reach_iff_reachB_of_closed",
+        "fm/lean/Studies/GenesisComputation.lean::Reach.exists_bound",
+        "fm/lean/Studies/GenesisComputation.lean::ReachB.reach"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::Verdict",
@@ -654,13 +654,13 @@
       "source": [
         "dag/derivations/29_computation/tfq_1293_comp_c3_context_decision_partial.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ],
       "lean": [
-        "lean4/GenesisComputation.lean::unarySep_iff",
-        "lean4/GenesisComputation.lean::pairwiseSeparated_iff",
-        "lean4/GenesisComputation.lean::two_marks_without_forms_collapsed",
-        "lean4/GenesisContextDecision.lean::GenesisContextDecision.collapseTest_correct"
+        "fm/lean/Studies/GenesisComputation.lean::unarySep_iff",
+        "fm/lean/Studies/GenesisComputation.lean::pairwiseSeparated_iff",
+        "fm/lean/Studies/GenesisComputation.lean::two_marks_without_forms_collapsed",
+        "fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.collapseTest_correct"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::unary_sep",
@@ -687,15 +687,15 @@
       "source": [
         "dag/derivations/29_computation/tfq_1294_comp_c3_runner_needs_blanks.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompTM.lean"
+        "fm/lean/Studies/GenesisCompTM.lean"
       ],
       "lean": [
-        "lean4/GenesisCompTM.lean::runner_unbounded",
-        "lean4/GenesisCompTM.lean::runner_step",
-        "lean4/GenesisCompTM.lean::runner_not_closed",
-        "lean4/GenesisCompTM.lean::runner_unboundedSupply",
-        "lean4/GenesisComputation.lean::not_closed_of_unbounded",
-        "lean4/GenesisComputation.lean::closed_bounds_reach"
+        "fm/lean/Studies/GenesisCompTM.lean::runner_unbounded",
+        "fm/lean/Studies/GenesisCompTM.lean::runner_step",
+        "fm/lean/Studies/GenesisCompTM.lean::runner_not_closed",
+        "fm/lean/Studies/GenesisCompTM.lean::runner_unboundedSupply",
+        "fm/lean/Studies/GenesisComputation.lean::not_closed_of_unbounded",
+        "fm/lean/Studies/GenesisComputation.lean::closed_bounds_reach"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::right_runner",
@@ -721,14 +721,14 @@
         "dag/derivations/29_computation/genesis_to_universal_computation.md"
       ],
       "lean": [
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.reach_eq",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.reaches_self",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.start_in",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.empty_in",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.long_len",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.long_out",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.not_long",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.not_empty"
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.reach_eq",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.reaches_self",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.start_in",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.empty_in",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.long_len",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.long_out",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.not_long",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.not_empty"
       ],
       "rust": [],
       "imported_structure": [],
@@ -749,13 +749,13 @@
       "source": [
         "dag/derivations/29_computation/tfq_1296_comp_c4_stepe_uncapped.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ],
       "lean": [
-        "lean4/GenesisComputation.lean::replay_admitDatum_replicate",
-        "lean4/GenesisComputation.lean::genesis_unbounded_admission",
-        "lean4/GenesisComputation.lean::stepE_data_mono",
-        "lean4/GenesisComputation.lean::stepE"
+        "fm/lean/Studies/GenesisComputation.lean::replay_admitDatum_replicate",
+        "fm/lean/Studies/GenesisComputation.lean::genesis_unbounded_admission",
+        "fm/lean/Studies/GenesisComputation.lean::stepE_data_mono",
+        "fm/lean/Studies/GenesisComputation.lean::stepE"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::step_e",
@@ -782,8 +782,8 @@
         "dag/derivations/02_genesis/tfq_0487_endogenous_demands_exogenous_payments.md"
       ],
       "lean": [
-        "lean4/GenesisComputation.lean::UnboundedSupply",
-        "lean4/GenesisComputation.lean::not_closed_of_unbounded"
+        "fm/lean/Studies/GenesisComputation.lean::UnboundedSupply",
+        "fm/lean/Studies/GenesisComputation.lean::not_closed_of_unbounded"
       ],
       "rust": [],
       "imported_structure": [
@@ -811,10 +811,10 @@
       "source": [
         "dag/derivations/29_computation/tfq_1298_comp_c4_supply_growth.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ],
       "lean": [
-        "lean4/GenesisComputation.lean::supply_growth"
+        "fm/lean/Studies/GenesisComputation.lean::supply_growth"
       ],
       "rust": [],
       "imported_structure": [],
@@ -838,16 +838,16 @@
       "source": [
         "dag/derivations/29_computation/tfq_1299_comp_c5_tm0_step_simulation.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompTM.lean"
+        "fm/lean/Studies/GenesisCompTM.lean"
       ],
       "lean": [
-        "lean4/GenesisCompTM.lean::step_fwd",
-        "lean4/GenesisCompTM.lean::step_bwd",
-        "lean4/GenesisCompTM.lean::rep_exists",
-        "lean4/GenesisCompTM.lean::rep_unique",
-        "lean4/GenesisCompTM.lean::Rules",
-        "lean4/GenesisCompTM.lean::cfgWord",
-        "lean4/GenesisCompTM.lean::split_st"
+        "fm/lean/Studies/GenesisCompTM.lean::step_fwd",
+        "fm/lean/Studies/GenesisCompTM.lean::step_bwd",
+        "fm/lean/Studies/GenesisCompTM.lean::rep_exists",
+        "fm/lean/Studies/GenesisCompTM.lean::rep_unique",
+        "fm/lean/Studies/GenesisCompTM.lean::Rules",
+        "fm/lean/Studies/GenesisCompTM.lean::cfgWord",
+        "fm/lean/Studies/GenesisCompTM.lean::split_st"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::rules_of",
@@ -880,14 +880,14 @@
       "source": [
         "dag/derivations/29_computation/tfq_1300_comp_c5_closures_halting.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompTM.lean"
+        "fm/lean/Studies/GenesisCompTM.lean"
       ],
       "lean": [
-        "lean4/GenesisCompTM.lean::reaches_fwd",
-        "lean4/GenesisCompTM.lean::reach_bwd",
-        "lean4/GenesisCompTM.lean::halts_iff",
-        "lean4/GenesisCompTM.lean::Halts",
-        "lean4/GenesisCompTM.lean::Irreducible"
+        "fm/lean/Studies/GenesisCompTM.lean::reaches_fwd",
+        "fm/lean/Studies/GenesisCompTM.lean::reach_bwd",
+        "fm/lean/Studies/GenesisCompTM.lean::halts_iff",
+        "fm/lean/Studies/GenesisCompTM.lean::Halts",
+        "fm/lean/Studies/GenesisCompTM.lean::Irreducible"
       ],
       "rust": [],
       "imported_structure": [],
@@ -912,14 +912,14 @@
       "source": [
         "dag/derivations/29_computation/tfq_1301_comp_c5_mark_budget_rule_list.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompTM.lean"
+        "fm/lean/Studies/GenesisCompTM.lean"
       ],
       "lean": [
-        "lean4/GenesisCompTM.lean::card_sym",
-        "lean4/GenesisCompTM.lean::ruleList",
-        "lean4/GenesisCompTM.lean::mem_ruleList",
-        "lean4/GenesisCompTM.lean::reach_ruleList_iff",
-        "lean4/GenesisComputation.lean::canonicalRegime_pairwise"
+        "fm/lean/Studies/GenesisCompTM.lean::card_sym",
+        "fm/lean/Studies/GenesisCompTM.lean::ruleList",
+        "fm/lean/Studies/GenesisCompTM.lean::mem_ruleList",
+        "fm/lean/Studies/GenesisCompTM.lean::reach_ruleList_iff",
+        "fm/lean/Studies/GenesisComputation.lean::canonicalRegime_pairwise"
       ],
       "rust": [],
       "imported_structure": [],
@@ -943,7 +943,7 @@
         "code/rust/src/wdp/genesis_tm.rs"
       ],
       "lean": [
-        "lean4/GenesisCompTM.lean::writeOne_halts"
+        "fm/lean/Studies/GenesisCompTM.lean::writeOne_halts"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::busy_beaver_2",
@@ -974,13 +974,13 @@
       "source": [
         "dag/derivations/29_computation/tfq_1303_comp_c6_eval_has_a_code.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompUniv.lean"
+        "fm/lean/Studies/GenesisCompUniv.lean"
       ],
       "lean": [
-        "lean4/GenesisCompUniv.lean::univFun_partrec",
-        "lean4/GenesisCompUniv.lean::universal_code",
-        "lean4/GenesisCompUniv.lean::univCode_exists",
-        "lean4/GenesisCompUniv.lean::univCode_eval"
+        "fm/lean/Studies/GenesisCompUniv.lean::univFun_partrec",
+        "fm/lean/Studies/GenesisCompUniv.lean::universal_code",
+        "fm/lean/Studies/GenesisCompUniv.lean::univCode_exists",
+        "fm/lean/Studies/GenesisCompUniv.lean::univCode_eval"
       ],
       "rust": [],
       "imported_structure": [
@@ -1004,10 +1004,10 @@
       "source": [
         "dag/derivations/29_computation/tfq_1304_comp_c6_tm2_output_form.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompUniv.lean"
+        "fm/lean/Studies/GenesisCompUniv.lean"
       ],
       "lean": [
-        "lean4/GenesisCompUniv.lean::tm2_computes_eval"
+        "fm/lean/Studies/GenesisCompUniv.lean::tm2_computes_eval"
       ],
       "rust": [],
       "imported_structure": [
@@ -1030,14 +1030,14 @@
       "source": [
         "dag/derivations/29_computation/tfq_1305_comp_c6_tm0_halting_equivalence.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompUniv.lean"
+        "fm/lean/Studies/GenesisCompUniv.lean"
       ],
       "lean": [
-        "lean4/GenesisCompUniv.lean::dom_chain",
-        "lean4/GenesisCompUniv.lean::halts_iff_dom",
-        "lean4/GenesisCompUniv.lean::halts_iff_eval_dom",
-        "lean4/GenesisCompUniv.lean::trCfg_init_gen",
-        "lean4/GenesisCompUniv.lean::initCfg0"
+        "fm/lean/Studies/GenesisCompUniv.lean::dom_chain",
+        "fm/lean/Studies/GenesisCompUniv.lean::halts_iff_dom",
+        "fm/lean/Studies/GenesisCompUniv.lean::halts_iff_eval_dom",
+        "fm/lean/Studies/GenesisCompUniv.lean::trCfg_init_gen",
+        "fm/lean/Studies/GenesisCompUniv.lean::initCfg0"
       ],
       "rust": [],
       "imported_structure": [
@@ -1062,15 +1062,15 @@
       "source": [
         "dag/derivations/29_computation/tfq_1306_comp_c6_finite_marks.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompUniv.lean"
+        "fm/lean/Studies/GenesisCompUniv.lean"
       ],
       "lean": [
-        "lean4/GenesisCompUniv.lean::used_marks_finite",
-        "lean4/GenesisCompUniv.lean::used_state_marks_finite",
-        "lean4/GenesisCompUniv.lean::card_G1",
-        "lean4/GenesisCompUniv.lean::step_closed",
-        "lean4/GenesisCompUniv.lean::init_mem",
-        "lean4/GenesisCompUniv.lean::markSet"
+        "fm/lean/Studies/GenesisCompUniv.lean::used_marks_finite",
+        "fm/lean/Studies/GenesisCompUniv.lean::used_state_marks_finite",
+        "fm/lean/Studies/GenesisCompUniv.lean::card_G1",
+        "fm/lean/Studies/GenesisCompUniv.lean::step_closed",
+        "fm/lean/Studies/GenesisCompUniv.lean::init_mem",
+        "fm/lean/Studies/GenesisCompUniv.lean::markSet"
       ],
       "rust": [],
       "imported_structure": [
@@ -1095,9 +1095,9 @@
         "dag/derivations/29_computation/genesis_to_universal_computation.md"
       ],
       "lean": [
-        "lean4/ComputationC6Tm0OutputFormOpen.lean::writeHaltFromBlank",
-        "lean4/ComputationC6Tm0OutputFormOpen.lean::evalConstReturns",
-        "lean4/ComputationC6Tm0OutputFormOpen.lean::constAgrees"
+        "fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean::writeHaltFromBlank",
+        "fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean::evalConstReturns",
+        "fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean::constAgrees"
       ],
       "rust": [],
       "imported_structure": [],
@@ -1122,10 +1122,10 @@
       "source": [
         "dag/derivations/29_computation/tfq_1308_comp_c7_machine_halting_undecidable.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompUniv.lean"
+        "fm/lean/Studies/GenesisCompUniv.lean"
       ],
       "lean": [
-        "lean4/GenesisCompUniv.lean::halting_not_computable"
+        "fm/lean/Studies/GenesisCompUniv.lean::halting_not_computable"
       ],
       "rust": [],
       "imported_structure": [
@@ -1151,14 +1151,14 @@
       "source": [
         "dag/derivations/29_computation/tfq_1309_comp_c7_nf_reach_undecidable.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompUniv.lean"
+        "fm/lean/Studies/GenesisCompUniv.lean"
       ],
       "lean": [
-        "lean4/GenesisCompUniv.lean::reach_irreducible_iff",
-        "lean4/GenesisCompUniv.lean::reach_irreducible_not_computable",
-        "lean4/GenesisCompUniv.lean::nfReach_iff",
-        "lean4/GenesisCompUniv.lean::nfReach_not_computable",
-        "lean4/GenesisCompUniv.lean::startWord_rep"
+        "fm/lean/Studies/GenesisCompUniv.lean::reach_irreducible_iff",
+        "fm/lean/Studies/GenesisCompUniv.lean::reach_irreducible_not_computable",
+        "fm/lean/Studies/GenesisCompUniv.lean::nfReach_iff",
+        "fm/lean/Studies/GenesisCompUniv.lean::nfReach_not_computable",
+        "fm/lean/Studies/GenesisCompUniv.lean::startWord_rep"
       ],
       "rust": [],
       "imported_structure": [
@@ -1189,12 +1189,12 @@
       "source": [
         "dag/derivations/29_computation/tfq_1310_comp_c7_encoded_instance_reduction.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompUniv.lean",
-        "lean4/ComputationC7EncodedInstanceReduction.lean"
+        "fm/lean/Studies/GenesisCompUniv.lean",
+        "fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean"
       ],
       "lean": [
-        "lean4/GenesisCompUniv.lean::reach_problem_not_computable",
-        "lean4/ComputationC7EncodedInstanceReduction.lean::ComputationC7EncodedInstanceReduction.encoded_instance_reduction"
+        "fm/lean/Studies/GenesisCompUniv.lean::reach_problem_not_computable",
+        "fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean::ComputationC7EncodedInstanceReduction.encoded_instance_reduction"
       ],
       "rust": [],
       "imported_structure": [
@@ -1219,8 +1219,8 @@
         "dag/derivations/29_computation/genesis_to_universal_computation.md"
       ],
       "lean": [
-        "lean4/ComputationC7FixedTargetOpen.lean::eraseOneToFixed",
-        "lean4/ComputationC7FixedTargetOpen.lean::eraseTwoToFixed"
+        "fm/lean/ProofChecks/ComputationC7FixedTargetOpen.lean::eraseOneToFixed",
+        "fm/lean/ProofChecks/ComputationC7FixedTargetOpen.lean::eraseTwoToFixed"
       ],
       "rust": [],
       "imported_structure": [],
@@ -1244,15 +1244,15 @@
       "source": [
         "dag/derivations/29_computation/tfq_1312_comp_c8_binary_coding.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ],
       "lean": [
-        "lean4/GenesisComputation.lean::decode_encode",
-        "lean4/GenesisComputation.lean::encodeWord_injective",
-        "lean4/GenesisComputation.lean::encodeMarks_injective",
-        "lean4/GenesisComputation.lean::encodeMarks_append",
-        "lean4/GenesisComputation.lean::decodeMarks_encodeMarks",
-        "lean4/GenesisComputation.lean::bits_injective"
+        "fm/lean/Studies/GenesisComputation.lean::decode_encode",
+        "fm/lean/Studies/GenesisComputation.lean::encodeWord_injective",
+        "fm/lean/Studies/GenesisComputation.lean::encodeMarks_injective",
+        "fm/lean/Studies/GenesisComputation.lean::encodeMarks_append",
+        "fm/lean/Studies/GenesisComputation.lean::decodeMarks_encodeMarks",
+        "fm/lean/Studies/GenesisComputation.lean::bits_injective"
       ],
       "rust": [
         "code/rust/src/wdp/genesis_tm.rs::encode_binary",
@@ -1284,8 +1284,8 @@
         "dag/derivations/29_computation/genesis_to_universal_computation.md"
       ],
       "lean": [
-        "lean4/ComputationC8MinimalityFence.lean::oneWordThenBlank",
-        "lean4/ComputationC8MinimalityFence.lean::blankDiffersFromMarks"
+        "fm/lean/ProofChecks/ComputationC8MinimalityFence.lean::oneWordThenBlank",
+        "fm/lean/ProofChecks/ComputationC8MinimalityFence.lean::blankDiffersFromMarks"
       ],
       "rust": [],
       "imported_structure": [],
@@ -1627,10 +1627,10 @@
       ],
       "id": "TFQ-1283",
       "lean4": [
-        "lean4/GenesisComputation.lean::first_separation_replay",
-        "lean4/GenesisComputation.lean::first_separation_pairwise",
-        "lean4/GenesisComputation.lean::firstSeparationHistory",
-        "lean4/GenesisComputation.lean::Mark2.toDatum_bijective"
+        "fm/lean/Studies/GenesisComputation.lean::first_separation_replay",
+        "fm/lean/Studies/GenesisComputation.lean::first_separation_pairwise",
+        "fm/lean/Studies/GenesisComputation.lean::firstSeparationHistory",
+        "fm/lean/Studies/GenesisComputation.lean::Mark2.toDatum_bijective"
       ],
       "local_id": "COMP-C1-FIRST-SEPARATION-REPLAY",
       "name": "First separation replay as the two-mark alphabet",
@@ -1657,15 +1657,15 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1284_comp_c1_canonical_separated_alphabet.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:56-66",
-        "lean4/GenesisComputation.lean:214-232"
+        "fm/lean/Studies/GenesisComputation.lean:214-232"
       ],
       "id": "TFQ-1284",
       "lean4": [
-        "lean4/GenesisComputation.lean::canonicalRegime_pairwise",
-        "lean4/GenesisComputation.lean::canonicalRegime_four_pairwise_decide",
-        "lean4/GenesisComputation.lean::two_marks_without_forms_collapsed",
-        "lean4/GenesisComputation.lean::unarySep_iff",
-        "lean4/GenesisComputation.lean::pairwiseSeparated_iff"
+        "fm/lean/Studies/GenesisComputation.lean::canonicalRegime_pairwise",
+        "fm/lean/Studies/GenesisComputation.lean::canonicalRegime_four_pairwise_decide",
+        "fm/lean/Studies/GenesisComputation.lean::two_marks_without_forms_collapsed",
+        "fm/lean/Studies/GenesisComputation.lean::unarySep_iff",
+        "fm/lean/Studies/GenesisComputation.lean::pairwiseSeparated_iff"
       ],
       "local_id": "COMP-C1-CANONICAL-SEPARATED-ALPHABET",
       "name": "Canonical regimes on n marks are pairwise separated",
@@ -1695,8 +1695,8 @@
       ],
       "id": "TFQ-1285",
       "lean4": [
-        "lean4/GenesisComputation.lean::separated_marks_not_collapsed",
-        "lean4/GenesisComputation.lean::IdentityConvention"
+        "fm/lean/Studies/GenesisComputation.lean::separated_marks_not_collapsed",
+        "fm/lean/Studies/GenesisComputation.lean::IdentityConvention"
       ],
       "local_id": "COMP-C1-IDENTITY-CONVENTION-INPUT",
       "name": "Identity convention is a declared input of the computation alphabet",
@@ -1719,16 +1719,16 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1286_comp_c2_word_rewriting.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:68-74",
-        "lean4/GenesisComputation.lean:267-271"
+        "fm/lean/Studies/GenesisComputation.lean:267-271"
       ],
       "id": "TFQ-1286",
       "lean4": [
-        "lean4/GenesisComputation.lean::Step",
-        "lean4/GenesisComputation.lean::Reach",
-        "lean4/GenesisComputation.lean::Ctx.plug",
-        "lean4/GenesisComputation.lean::step_iff_plug",
-        "lean4/GenesisComputation.lean::Step.context",
-        "lean4/GenesisComputation.lean::Reach.context"
+        "fm/lean/Studies/GenesisComputation.lean::Step",
+        "fm/lean/Studies/GenesisComputation.lean::Reach",
+        "fm/lean/Studies/GenesisComputation.lean::Ctx.plug",
+        "fm/lean/Studies/GenesisComputation.lean::step_iff_plug",
+        "fm/lean/Studies/GenesisComputation.lean::Step.context",
+        "fm/lean/Studies/GenesisComputation.lean::Reach.context"
       ],
       "local_id": "COMP-C2-WORD-REWRITING",
       "name": "Words and one-hole rewriting steps",
@@ -1754,15 +1754,15 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1287_comp_c2_letter_rename_commutes.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:68-74",
-        "lean4/GenesisComputation.lean:308-348"
+        "fm/lean/Studies/GenesisComputation.lean:308-348"
       ],
       "id": "TFQ-1287",
       "lean4": [
-        "lean4/GenesisComputation.lean::Step.map",
-        "lean4/GenesisComputation.lean::Reach.map",
-        "lean4/GenesisComputation.lean::Reach.of_map",
-        "lean4/GenesisComputation.lean::Step.exists_of_map",
-        "lean4/GenesisComputation.lean::Reach.exists_of_map"
+        "fm/lean/Studies/GenesisComputation.lean::Step.map",
+        "fm/lean/Studies/GenesisComputation.lean::Reach.map",
+        "fm/lean/Studies/GenesisComputation.lean::Reach.of_map",
+        "fm/lean/Studies/GenesisComputation.lean::Step.exists_of_map",
+        "fm/lean/Studies/GenesisComputation.lean::Reach.exists_of_map"
       ],
       "local_id": "COMP-C2-LETTER-RENAME-COMMUTES",
       "name": "Letter renaming commutes with word steps and reach",
@@ -1788,15 +1788,15 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1288_comp_c2_one_hole_contexts.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:68-74",
-        "lean4/GenesisComputation.lean:402-432"
+        "fm/lean/Studies/GenesisComputation.lean:402-432"
       ],
       "id": "TFQ-1288",
       "lean4": [
-        "lean4/GenesisComputation.lean::oneHole_iff_split",
-        "lean4/GenesisComputation.lean::ofSplit_injective",
-        "lean4/GenesisComputation.lean::plug1_ofSplit",
-        "lean4/GenesisComputation.lean::holes_ofSplit",
-        "lean4/GenesisComputation.lean::plug1_ofSplit_eq_plug"
+        "fm/lean/Studies/GenesisComputation.lean::oneHole_iff_split",
+        "fm/lean/Studies/GenesisComputation.lean::ofSplit_injective",
+        "fm/lean/Studies/GenesisComputation.lean::plug1_ofSplit",
+        "fm/lean/Studies/GenesisComputation.lean::holes_ofSplit",
+        "fm/lean/Studies/GenesisComputation.lean::plug1_ofSplit_eq_plug"
       ],
       "local_id": "COMP-C2-ONE-HOLE-CONTEXTS",
       "name": "One-hole Genesis contexts are the word contexts",
@@ -1822,13 +1822,13 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1289_comp_c2_context_counts_checked.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:68-74",
-        "lean4/GenesisComputation.lean:446-458"
+        "fm/lean/Studies/GenesisComputation.lean:446-458"
       ],
       "id": "TFQ-1289",
       "lean4": [
-        "lean4/GenesisComputation.lean::genesis_context_count_n2_a3",
-        "lean4/GenesisComputation.lean::genesis_one_hole_count_n2_a3",
-        "lean4/GenesisComputation.lean::allCtxs"
+        "fm/lean/Studies/GenesisComputation.lean::genesis_context_count_n2_a3",
+        "fm/lean/Studies/GenesisComputation.lean::genesis_one_hole_count_n2_a3",
+        "fm/lean/Studies/GenesisComputation.lean::allCtxs"
       ],
       "local_id": "COMP-C2-CONTEXT-COUNTS-CHECKED",
       "name": "Context counts for small data and arity checked by computation",
@@ -1857,11 +1857,11 @@
       ],
       "id": "TFQ-1290",
       "lean4": [
-        "lean4/ComputationC2Step3NotWordStep.lean::addTermWordStep",
-        "lean4/ComputationC2Step3NotWordStep.lean::addAssertionWordStep",
-        "lean4/ComputationC2Step3NotWordStep.lean::identifyWordStep",
-        "lean4/ComputationC2Step3NotWordStep.lean::merge01SendsBothToZero",
-        "lean4/ComputationC2Step3NotWordStep.lean::merge01FixesOther"
+        "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::addTermWordStep",
+        "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::addAssertionWordStep",
+        "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::identifyWordStep",
+        "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::merge01SendsBothToZero",
+        "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean::merge01FixesOther"
       ],
       "local_id": "COMP-C2-STEP3-NOT-WORD-STEP",
       "name": "Genesis Step3 is not shown to be a word rewriting step",
@@ -1884,16 +1884,16 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1291_comp_c3_bounded_reach_decidable.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:78-90",
-        "lean4/GenesisComputation.lean:678-708"
+        "fm/lean/Studies/GenesisComputation.lean:678-708"
       ],
       "id": "TFQ-1291",
       "lean4": [
-        "lean4/GenesisComputation.lean::reachB_iff",
-        "lean4/GenesisComputation.lean::decideReachB_iff",
-        "lean4/GenesisComputation.lean::card_wordsLE",
-        "lean4/GenesisComputation.lean::mem_succList",
-        "lean4/GenesisComputation.lean::reachSet_card_le",
-        "lean4/GenesisComputation.lean::rtg_iff_mem_reachN_card"
+        "fm/lean/Studies/GenesisComputation.lean::reachB_iff",
+        "fm/lean/Studies/GenesisComputation.lean::decideReachB_iff",
+        "fm/lean/Studies/GenesisComputation.lean::card_wordsLE",
+        "fm/lean/Studies/GenesisComputation.lean::mem_succList",
+        "fm/lean/Studies/GenesisComputation.lean::reachSet_card_le",
+        "fm/lean/Studies/GenesisComputation.lean::rtg_iff_mem_reachN_card"
       ],
       "local_id": "COMP-C3-BOUNDED-REACH-DECIDABLE",
       "name": "Bounded reachability is decidable on a finite configuration space",
@@ -1921,17 +1921,17 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1292_comp_c3_verdict_sound.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:78-90",
-        "lean4/GenesisComputation.lean:783-843"
+        "fm/lean/Studies/GenesisComputation.lean:783-843"
       ],
       "id": "TFQ-1292",
       "lean4": [
-        "lean4/GenesisComputation.lean::verdict_reachable_sound",
-        "lean4/GenesisComputation.lean::verdict_unreachable_sound",
-        "lean4/GenesisComputation.lean::verdict_boundExceeded_witness",
-        "lean4/GenesisComputation.lean::closed_reach",
-        "lean4/GenesisComputation.lean::reach_iff_reachB_of_closed",
-        "lean4/GenesisComputation.lean::Reach.exists_bound",
-        "lean4/GenesisComputation.lean::ReachB.reach"
+        "fm/lean/Studies/GenesisComputation.lean::verdict_reachable_sound",
+        "fm/lean/Studies/GenesisComputation.lean::verdict_unreachable_sound",
+        "fm/lean/Studies/GenesisComputation.lean::verdict_boundExceeded_witness",
+        "fm/lean/Studies/GenesisComputation.lean::closed_reach",
+        "fm/lean/Studies/GenesisComputation.lean::reach_iff_reachB_of_closed",
+        "fm/lean/Studies/GenesisComputation.lean::Reach.exists_bound",
+        "fm/lean/Studies/GenesisComputation.lean::ReachB.reach"
       ],
       "local_id": "COMP-C3-VERDICT-SOUND",
       "name": "The bounded verdict is sound for the unbounded relation",
@@ -1958,14 +1958,14 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1293_comp_c3_context_decision_partial.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:88-88",
-        "lean4/GenesisComputation.lean:127-155"
+        "fm/lean/Studies/GenesisComputation.lean:127-155"
       ],
       "id": "TFQ-1293",
       "lean4": [
-        "lean4/GenesisComputation.lean::unarySep_iff",
-        "lean4/GenesisComputation.lean::pairwiseSeparated_iff",
-        "lean4/GenesisComputation.lean::two_marks_without_forms_collapsed",
-        "lean4/GenesisContextDecision.lean::GenesisContextDecision.collapseTest_correct"
+        "fm/lean/Studies/GenesisComputation.lean::unarySep_iff",
+        "fm/lean/Studies/GenesisComputation.lean::pairwiseSeparated_iff",
+        "fm/lean/Studies/GenesisComputation.lean::two_marks_without_forms_collapsed",
+        "fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.collapseTest_correct"
       ],
       "local_id": "COMP-C3-CONTEXT-DECISION-PARTIAL",
       "name": "Unary collapse is decidable; TFQ-0497 stays open",
@@ -1991,16 +1991,16 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1294_comp_c3_runner_needs_blanks.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:90-90",
-        "lean4/GenesisCompTM.lean:448-468"
+        "fm/lean/Studies/GenesisCompTM.lean:448-468"
       ],
       "id": "TFQ-1294",
       "lean4": [
-        "lean4/GenesisCompTM.lean::runner_unbounded",
-        "lean4/GenesisCompTM.lean::runner_step",
-        "lean4/GenesisCompTM.lean::runner_not_closed",
-        "lean4/GenesisCompTM.lean::runner_unboundedSupply",
-        "lean4/GenesisComputation.lean::not_closed_of_unbounded",
-        "lean4/GenesisComputation.lean::closed_bounds_reach"
+        "fm/lean/Studies/GenesisCompTM.lean::runner_unbounded",
+        "fm/lean/Studies/GenesisCompTM.lean::runner_step",
+        "fm/lean/Studies/GenesisCompTM.lean::runner_not_closed",
+        "fm/lean/Studies/GenesisCompTM.lean::runner_unboundedSupply",
+        "fm/lean/Studies/GenesisComputation.lean::not_closed_of_unbounded",
+        "fm/lean/Studies/GenesisComputation.lean::closed_bounds_reach"
       ],
       "local_id": "COMP-C3-RUNNER-NEEDS-BLANKS",
       "name": "A right-running machine needs an unbounded supply of fresh blanks",
@@ -2029,14 +2029,14 @@
       ],
       "id": "TFQ-1295",
       "lean4": [
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.reach_eq",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.reaches_self",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.start_in",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.empty_in",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.long_len",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.long_out",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.not_long",
-        "lean4/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.not_empty"
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.reach_eq",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.reaches_self",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.start_in",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.empty_in",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.long_len",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.long_out",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.not_long",
+        "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean::ComputationC3NoFixedBound.not_empty"
       ],
       "local_id": "COMP-C3-NO-FIXED-BOUND",
       "name": "One-letter no-rule reachability at length bound 1",
@@ -2059,14 +2059,14 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1296_comp_c4_stepe_uncapped.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:92-99",
-        "lean4/GenesisComputation.lean:861-889"
+        "fm/lean/Studies/GenesisComputation.lean:861-889"
       ],
       "id": "TFQ-1296",
       "lean4": [
-        "lean4/GenesisComputation.lean::replay_admitDatum_replicate",
-        "lean4/GenesisComputation.lean::genesis_unbounded_admission",
-        "lean4/GenesisComputation.lean::stepE_data_mono",
-        "lean4/GenesisComputation.lean::stepE"
+        "fm/lean/Studies/GenesisComputation.lean::replay_admitDatum_replicate",
+        "fm/lean/Studies/GenesisComputation.lean::genesis_unbounded_admission",
+        "fm/lean/Studies/GenesisComputation.lean::stepE_data_mono",
+        "fm/lean/Studies/GenesisComputation.lean::stepE"
       ],
       "local_id": "COMP-C4-STEPE-UNCAPPED",
       "name": "Genesis stepE has no cap on admission",
@@ -2096,8 +2096,8 @@
       ],
       "id": "TFQ-1297",
       "lean4": [
-        "lean4/GenesisComputation.lean::UnboundedSupply",
-        "lean4/GenesisComputation.lean::not_closed_of_unbounded"
+        "fm/lean/Studies/GenesisComputation.lean::UnboundedSupply",
+        "fm/lean/Studies/GenesisComputation.lean::not_closed_of_unbounded"
       ],
       "local_id": "COMP-C4-UNBOUNDED-SUPPLY-IMPORT",
       "name": "Unbounded admission of fresh blank marks is a declared import",
@@ -2120,11 +2120,11 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1298_comp_c4_supply_growth.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:92-99",
-        "lean4/GenesisComputation.lean:883-893"
+        "fm/lean/Studies/GenesisComputation.lean:883-893"
       ],
       "id": "TFQ-1298",
       "lean4": [
-        "lean4/GenesisComputation.lean::supply_growth"
+        "fm/lean/Studies/GenesisComputation.lean::supply_growth"
       ],
       "local_id": "COMP-C4-SUPPLY-GROWTH",
       "name": "Supply growth under demand accounting",
@@ -2147,17 +2147,17 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1299_comp_c5_tm0_step_simulation.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:101-112",
-        "lean4/GenesisCompTM.lean:213-373"
+        "fm/lean/Studies/GenesisCompTM.lean:213-373"
       ],
       "id": "TFQ-1299",
       "lean4": [
-        "lean4/GenesisCompTM.lean::step_fwd",
-        "lean4/GenesisCompTM.lean::step_bwd",
-        "lean4/GenesisCompTM.lean::rep_exists",
-        "lean4/GenesisCompTM.lean::rep_unique",
-        "lean4/GenesisCompTM.lean::Rules",
-        "lean4/GenesisCompTM.lean::cfgWord",
-        "lean4/GenesisCompTM.lean::split_st"
+        "fm/lean/Studies/GenesisCompTM.lean::step_fwd",
+        "fm/lean/Studies/GenesisCompTM.lean::step_bwd",
+        "fm/lean/Studies/GenesisCompTM.lean::rep_exists",
+        "fm/lean/Studies/GenesisCompTM.lean::rep_unique",
+        "fm/lean/Studies/GenesisCompTM.lean::Rules",
+        "fm/lean/Studies/GenesisCompTM.lean::cfgWord",
+        "fm/lean/Studies/GenesisCompTM.lean::split_st"
       ],
       "local_id": "COMP-C5-TM0-STEP-SIMULATION",
       "name": "Turing machine steps are rewrite steps, in both directions",
@@ -2186,15 +2186,15 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1300_comp_c5_closures_halting.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:101-112",
-        "lean4/GenesisCompTM.lean:390-440"
+        "fm/lean/Studies/GenesisCompTM.lean:390-440"
       ],
       "id": "TFQ-1300",
       "lean4": [
-        "lean4/GenesisCompTM.lean::reaches_fwd",
-        "lean4/GenesisCompTM.lean::reach_bwd",
-        "lean4/GenesisCompTM.lean::halts_iff",
-        "lean4/GenesisCompTM.lean::Halts",
-        "lean4/GenesisCompTM.lean::Irreducible"
+        "fm/lean/Studies/GenesisCompTM.lean::reaches_fwd",
+        "fm/lean/Studies/GenesisCompTM.lean::reach_bwd",
+        "fm/lean/Studies/GenesisCompTM.lean::halts_iff",
+        "fm/lean/Studies/GenesisCompTM.lean::Halts",
+        "fm/lean/Studies/GenesisCompTM.lean::Irreducible"
       ],
       "local_id": "COMP-C5-CLOSURES-HALTING",
       "name": "Reach of represented words is Reaches of the machine, and halting is an irreducible word",
@@ -2217,15 +2217,15 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1301_comp_c5_mark_budget_rule_list.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:101-112",
-        "lean4/GenesisCompTM.lean:489-525"
+        "fm/lean/Studies/GenesisCompTM.lean:489-525"
       ],
       "id": "TFQ-1301",
       "lean4": [
-        "lean4/GenesisCompTM.lean::card_sym",
-        "lean4/GenesisCompTM.lean::ruleList",
-        "lean4/GenesisCompTM.lean::mem_ruleList",
-        "lean4/GenesisCompTM.lean::reach_ruleList_iff",
-        "lean4/GenesisComputation.lean::canonicalRegime_pairwise"
+        "fm/lean/Studies/GenesisCompTM.lean::card_sym",
+        "fm/lean/Studies/GenesisCompTM.lean::ruleList",
+        "fm/lean/Studies/GenesisCompTM.lean::mem_ruleList",
+        "fm/lean/Studies/GenesisCompTM.lean::reach_ruleList_iff",
+        "fm/lean/Studies/GenesisComputation.lean::canonicalRegime_pairwise"
       ],
       "local_id": "COMP-C5-MARK-BUDGET-RULE-LIST",
       "name": "Mark budget and finite rule list of an encoded machine",
@@ -2252,7 +2252,7 @@
       ],
       "id": "TFQ-1302",
       "lean4": [
-        "lean4/GenesisCompTM.lean::writeOne_halts"
+        "fm/lean/Studies/GenesisCompTM.lean::writeOne_halts"
       ],
       "local_id": "COMP-C5-SMALL-MACHINES-CHECKED",
       "name": "Small machines checked by exact computation",
@@ -2282,14 +2282,14 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1303_comp_c6_eval_has_a_code.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:114-127",
-        "lean4/GenesisCompUniv.lean:62-76"
+        "fm/lean/Studies/GenesisCompUniv.lean:62-76"
       ],
       "id": "TFQ-1303",
       "lean4": [
-        "lean4/GenesisCompUniv.lean::univFun_partrec",
-        "lean4/GenesisCompUniv.lean::universal_code",
-        "lean4/GenesisCompUniv.lean::univCode_exists",
-        "lean4/GenesisCompUniv.lean::univCode_eval"
+        "fm/lean/Studies/GenesisCompUniv.lean::univFun_partrec",
+        "fm/lean/Studies/GenesisCompUniv.lean::universal_code",
+        "fm/lean/Studies/GenesisCompUniv.lean::univCode_exists",
+        "fm/lean/Studies/GenesisCompUniv.lean::univCode_eval"
       ],
       "local_id": "COMP-C6-EVAL-HAS-A-CODE",
       "name": "One fixed code evaluates every code",
@@ -2312,11 +2312,11 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1304_comp_c6_tm2_output_form.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:114-127",
-        "lean4/GenesisCompUniv.lean:149-157"
+        "fm/lean/Studies/GenesisCompUniv.lean:149-157"
       ],
       "id": "TFQ-1304",
       "lean4": [
-        "lean4/GenesisCompUniv.lean::tm2_computes_eval"
+        "fm/lean/Studies/GenesisCompUniv.lean::tm2_computes_eval"
       ],
       "local_id": "COMP-C6-TM2-OUTPUT-FORM",
       "name": "The fixed TM2 machine computes Code.eval in output form",
@@ -2339,15 +2339,15 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1305_comp_c6_tm0_halting_equivalence.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:114-127",
-        "lean4/GenesisCompUniv.lean:157-187"
+        "fm/lean/Studies/GenesisCompUniv.lean:157-187"
       ],
       "id": "TFQ-1305",
       "lean4": [
-        "lean4/GenesisCompUniv.lean::dom_chain",
-        "lean4/GenesisCompUniv.lean::halts_iff_dom",
-        "lean4/GenesisCompUniv.lean::halts_iff_eval_dom",
-        "lean4/GenesisCompUniv.lean::trCfg_init_gen",
-        "lean4/GenesisCompUniv.lean::initCfg0"
+        "fm/lean/Studies/GenesisCompUniv.lean::dom_chain",
+        "fm/lean/Studies/GenesisCompUniv.lean::halts_iff_dom",
+        "fm/lean/Studies/GenesisCompUniv.lean::halts_iff_eval_dom",
+        "fm/lean/Studies/GenesisCompUniv.lean::trCfg_init_gen",
+        "fm/lean/Studies/GenesisCompUniv.lean::initCfg0"
       ],
       "local_id": "COMP-C6-TM0-HALTING-EQUIVALENCE",
       "name": "The fixed composite TM0 machine halts iff the evaluation halts",
@@ -2370,16 +2370,16 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1306_comp_c6_finite_marks.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:114-127",
-        "lean4/GenesisCompUniv.lean:250-262"
+        "fm/lean/Studies/GenesisCompUniv.lean:250-262"
       ],
       "id": "TFQ-1306",
       "lean4": [
-        "lean4/GenesisCompUniv.lean::used_marks_finite",
-        "lean4/GenesisCompUniv.lean::used_state_marks_finite",
-        "lean4/GenesisCompUniv.lean::card_G1",
-        "lean4/GenesisCompUniv.lean::step_closed",
-        "lean4/GenesisCompUniv.lean::init_mem",
-        "lean4/GenesisCompUniv.lean::markSet"
+        "fm/lean/Studies/GenesisCompUniv.lean::used_marks_finite",
+        "fm/lean/Studies/GenesisCompUniv.lean::used_state_marks_finite",
+        "fm/lean/Studies/GenesisCompUniv.lean::card_G1",
+        "fm/lean/Studies/GenesisCompUniv.lean::step_closed",
+        "fm/lean/Studies/GenesisCompUniv.lean::init_mem",
+        "fm/lean/Studies/GenesisCompUniv.lean::markSet"
       ],
       "local_id": "COMP-C6-FINITE-MARKS",
       "name": "The composite machine uses a finite set of marks",
@@ -2405,9 +2405,9 @@
       ],
       "id": "TFQ-1307",
       "lean4": [
-        "lean4/ComputationC6Tm0OutputFormOpen.lean::writeHaltFromBlank",
-        "lean4/ComputationC6Tm0OutputFormOpen.lean::evalConstReturns",
-        "lean4/ComputationC6Tm0OutputFormOpen.lean::constAgrees"
+        "fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean::writeHaltFromBlank",
+        "fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean::evalConstReturns",
+        "fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean::constAgrees"
       ],
       "local_id": "COMP-C6-TM0-OUTPUT-FORM-OPEN",
       "name": "Output form of the composite TM0 machine",
@@ -2430,11 +2430,11 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1308_comp_c7_machine_halting_undecidable.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:129-134",
-        "lean4/GenesisCompUniv.lean:189-197"
+        "fm/lean/Studies/GenesisCompUniv.lean:189-197"
       ],
       "id": "TFQ-1308",
       "lean4": [
-        "lean4/GenesisCompUniv.lean::halting_not_computable"
+        "fm/lean/Studies/GenesisCompUniv.lean::halting_not_computable"
       ],
       "local_id": "COMP-C7-MACHINE-HALTING-UNDECIDABLE",
       "name": "Halting of the fixed machine on the start family is not computable",
@@ -2457,16 +2457,16 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1309_comp_c7_nf_reach_undecidable.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:129-134",
-        "lean4/GenesisCompUniv.lean:207-221",
-        "lean4/GenesisCompUniv.lean:315-329"
+        "fm/lean/Studies/GenesisCompUniv.lean:207-221",
+        "fm/lean/Studies/GenesisCompUniv.lean:315-329"
       ],
       "id": "TFQ-1309",
       "lean4": [
-        "lean4/GenesisCompUniv.lean::reach_irreducible_iff",
-        "lean4/GenesisCompUniv.lean::reach_irreducible_not_computable",
-        "lean4/GenesisCompUniv.lean::nfReach_iff",
-        "lean4/GenesisCompUniv.lean::nfReach_not_computable",
-        "lean4/GenesisCompUniv.lean::startWord_rep"
+        "fm/lean/Studies/GenesisCompUniv.lean::reach_irreducible_iff",
+        "fm/lean/Studies/GenesisCompUniv.lean::reach_irreducible_not_computable",
+        "fm/lean/Studies/GenesisCompUniv.lean::nfReach_iff",
+        "fm/lean/Studies/GenesisCompUniv.lean::nfReach_not_computable",
+        "fm/lean/Studies/GenesisCompUniv.lean::startWord_rep"
       ],
       "local_id": "COMP-C7-NF-REACH-UNDECIDABLE",
       "name": "Normal-form reachability of the fixed regime is not computable",
@@ -2489,13 +2489,13 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1310_comp_c7_encoded_instance_reduction.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:129-134",
-        "lean4/GenesisCompUniv.lean:329-339",
-        "lean4/ComputationC7EncodedInstanceReduction.lean:13-17"
+        "fm/lean/Studies/GenesisCompUniv.lean:329-339",
+        "fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean:13-17"
       ],
       "id": "TFQ-1310",
       "lean4": [
-        "lean4/GenesisCompUniv.lean::reach_problem_not_computable",
-        "lean4/ComputationC7EncodedInstanceReduction.lean::ComputationC7EncodedInstanceReduction.encoded_instance_reduction"
+        "fm/lean/Studies/GenesisCompUniv.lean::reach_problem_not_computable",
+        "fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean::ComputationC7EncodedInstanceReduction.encoded_instance_reduction"
       ],
       "local_id": "COMP-C7-ENCODED-INSTANCE-REDUCTION",
       "name": "Reduction over encoded rewriting instances is conditional",
@@ -2521,8 +2521,8 @@
       ],
       "id": "TFQ-1311",
       "lean4": [
-        "lean4/ComputationC7FixedTargetOpen.lean::eraseOneToFixed",
-        "lean4/ComputationC7FixedTargetOpen.lean::eraseTwoToFixed"
+        "fm/lean/ProofChecks/ComputationC7FixedTargetOpen.lean::eraseOneToFixed",
+        "fm/lean/ProofChecks/ComputationC7FixedTargetOpen.lean::eraseTwoToFixed"
       ],
       "local_id": "COMP-C7-FIXED-TARGET-OPEN",
       "name": "Two erasing steps reach one fixed word",
@@ -2545,16 +2545,16 @@
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1312_comp_c8_binary_coding.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md:136-141",
-        "lean4/GenesisComputation.lean:1022-1030"
+        "fm/lean/Studies/GenesisComputation.lean:1022-1030"
       ],
       "id": "TFQ-1312",
       "lean4": [
-        "lean4/GenesisComputation.lean::decode_encode",
-        "lean4/GenesisComputation.lean::encodeWord_injective",
-        "lean4/GenesisComputation.lean::encodeMarks_injective",
-        "lean4/GenesisComputation.lean::encodeMarks_append",
-        "lean4/GenesisComputation.lean::decodeMarks_encodeMarks",
-        "lean4/GenesisComputation.lean::bits_injective"
+        "fm/lean/Studies/GenesisComputation.lean::decode_encode",
+        "fm/lean/Studies/GenesisComputation.lean::encodeWord_injective",
+        "fm/lean/Studies/GenesisComputation.lean::encodeMarks_injective",
+        "fm/lean/Studies/GenesisComputation.lean::encodeMarks_append",
+        "fm/lean/Studies/GenesisComputation.lean::decodeMarks_encodeMarks",
+        "fm/lean/Studies/GenesisComputation.lean::bits_injective"
       ],
       "local_id": "COMP-C8-BINARY-CODING",
       "name": "Injective binary coding of any finite alphabet with a decoder",
@@ -2585,8 +2585,8 @@
       ],
       "id": "TFQ-1313",
       "lean4": [
-        "lean4/ComputationC8MinimalityFence.lean::oneWordThenBlank",
-        "lean4/ComputationC8MinimalityFence.lean::blankDiffersFromMarks"
+        "fm/lean/ProofChecks/ComputationC8MinimalityFence.lean::oneWordThenBlank",
+        "fm/lean/ProofChecks/ComputationC8MinimalityFence.lean::blankDiffersFromMarks"
       ],
       "local_id": "COMP-C8-MINIMALITY-FENCE",
       "name": "One two-mark word followed by one blank cell",
@@ -2800,7 +2800,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1284_comp_c1_canonical_separated_alphabet.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ]
     },
     {
@@ -2829,7 +2829,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1286_comp_c2_word_rewriting.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ]
     },
     {
@@ -2844,7 +2844,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1287_comp_c2_letter_rename_commutes.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ]
     },
     {
@@ -2859,7 +2859,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1288_comp_c2_one_hole_contexts.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ]
     },
     {
@@ -2874,7 +2874,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1289_comp_c2_context_counts_checked.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ]
     },
     {
@@ -2904,7 +2904,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1291_comp_c3_bounded_reach_decidable.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ]
     },
     {
@@ -2918,7 +2918,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1292_comp_c3_verdict_sound.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ]
     },
     {
@@ -2933,7 +2933,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1293_comp_c3_context_decision_partial.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ]
     },
     {
@@ -2948,7 +2948,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1294_comp_c3_runner_needs_blanks.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompTM.lean"
+        "fm/lean/Studies/GenesisCompTM.lean"
       ]
     },
     {
@@ -2977,7 +2977,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1296_comp_c4_stepe_uncapped.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ]
     },
     {
@@ -3009,7 +3009,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1298_comp_c4_supply_growth.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ]
     },
     {
@@ -3024,7 +3024,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1299_comp_c5_tm0_step_simulation.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompTM.lean"
+        "fm/lean/Studies/GenesisCompTM.lean"
       ]
     },
     {
@@ -3038,7 +3038,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1300_comp_c5_closures_halting.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompTM.lean"
+        "fm/lean/Studies/GenesisCompTM.lean"
       ]
     },
     {
@@ -3053,7 +3053,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1301_comp_c5_mark_budget_rule_list.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompTM.lean"
+        "fm/lean/Studies/GenesisCompTM.lean"
       ]
     },
     {
@@ -3081,7 +3081,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1303_comp_c6_eval_has_a_code.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompUniv.lean"
+        "fm/lean/Studies/GenesisCompUniv.lean"
       ]
     },
     {
@@ -3095,7 +3095,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1304_comp_c6_tm2_output_form.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompUniv.lean"
+        "fm/lean/Studies/GenesisCompUniv.lean"
       ]
     },
     {
@@ -3110,7 +3110,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1305_comp_c6_tm0_halting_equivalence.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompUniv.lean"
+        "fm/lean/Studies/GenesisCompUniv.lean"
       ]
     },
     {
@@ -3124,7 +3124,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1306_comp_c6_finite_marks.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompUniv.lean"
+        "fm/lean/Studies/GenesisCompUniv.lean"
       ]
     },
     {
@@ -3151,7 +3151,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1308_comp_c7_machine_halting_undecidable.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompUniv.lean"
+        "fm/lean/Studies/GenesisCompUniv.lean"
       ]
     },
     {
@@ -3166,7 +3166,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1309_comp_c7_nf_reach_undecidable.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompUniv.lean"
+        "fm/lean/Studies/GenesisCompUniv.lean"
       ]
     },
     {
@@ -3180,7 +3180,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1310_comp_c7_encoded_instance_reduction.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisCompUniv.lean"
+        "fm/lean/Studies/GenesisCompUniv.lean"
       ]
     },
     {
@@ -3208,7 +3208,7 @@
       "source": [
         "dag/derivations/29_computation/tfq_1312_comp_c8_binary_coding.md",
         "dag/derivations/29_computation/genesis_to_universal_computation.md",
-        "lean4/GenesisComputation.lean"
+        "fm/lean/Studies/GenesisComputation.lean"
       ]
     },
     {
@@ -3512,56 +3512,56 @@
       "destination": "lean4/ComputationC2Step3NotWordStep.contract.score.yaml",
       "source_blob": "2fecb6646531f6fb1bb9404408d71761c819d5fc"
     },
-    "lean4/ComputationC2Step3NotWordStep.lean": {
-      "destination": "lean4/ComputationC2Step3NotWordStep.lean",
+    "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean": {
+      "destination": "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean",
       "source_blob": "5fb4b75002656fb9ca163b9aa0daf3b0573d6eab"
     },
     "lean4/ComputationC3NoFixedBound.contract.score.yaml": {
       "destination": "lean4/ComputationC3NoFixedBound.contract.score.yaml",
       "source_blob": "c9add2f59cf8e78c68f962e9ea65fec3556d6438"
     },
-    "lean4/ComputationC3NoFixedBound.lean": {
-      "destination": "lean4/ComputationC3NoFixedBound.lean",
+    "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean": {
+      "destination": "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean",
       "source_blob": "a0adff082b92b9473547b0aa960ab026fb5dd897"
     },
     "lean4/ComputationC6Tm0OutputFormOpen.contract.score.yaml": {
       "destination": "lean4/ComputationC6Tm0OutputFormOpen.contract.score.yaml",
       "source_blob": "0291f65bfecbb945d18d2940c6be0098a2464e36"
     },
-    "lean4/ComputationC6Tm0OutputFormOpen.lean": {
-      "destination": "lean4/ComputationC6Tm0OutputFormOpen.lean",
+    "fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean": {
+      "destination": "fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean",
       "source_blob": "4b2bffaf7e434a27bb8023bba15d1551713f1a64"
     },
     "lean4/ComputationC7EncodedInstanceReduction.contract.score.yaml": {
       "destination": "lean4/ComputationC7EncodedInstanceReduction.contract.score.yaml",
       "source_blob": "d2cd977f5ae15bc76464b80b3d42706a728c3b01"
     },
-    "lean4/ComputationC7EncodedInstanceReduction.lean": {
-      "destination": "lean4/ComputationC7EncodedInstanceReduction.lean",
+    "fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean": {
+      "destination": "fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean",
       "source_blob": "b825f619eb28a74d797c1f8e00edd41d2f8607ad"
     },
     "lean4/ComputationC7FixedTargetOpen.contract.score.yaml": {
       "destination": "lean4/ComputationC7FixedTargetOpen.contract.score.yaml",
       "source_blob": "9ae2e2ce05e807325b600eac95f31c04e55a5085"
     },
-    "lean4/ComputationC7FixedTargetOpen.lean": {
-      "destination": "lean4/ComputationC7FixedTargetOpen.lean",
+    "fm/lean/ProofChecks/ComputationC7FixedTargetOpen.lean": {
+      "destination": "fm/lean/ProofChecks/ComputationC7FixedTargetOpen.lean",
       "source_blob": "2c0bdae7986c558f834a5d4d3cf3d10f742e3558"
     },
     "lean4/ComputationC8MinimalityFence.contract.score.yaml": {
       "destination": "lean4/ComputationC8MinimalityFence.contract.score.yaml",
       "source_blob": "c40de7f83d777531be40dab114c637439165487e"
     },
-    "lean4/ComputationC8MinimalityFence.lean": {
-      "destination": "lean4/ComputationC8MinimalityFence.lean",
+    "fm/lean/ProofChecks/ComputationC8MinimalityFence.lean": {
+      "destination": "fm/lean/ProofChecks/ComputationC8MinimalityFence.lean",
       "source_blob": "083058232838ecdca202d5c3f2f10073538928cc"
     },
     "lean4/GenesisCompTM.contract.score.yaml": {
       "destination": "lean4/GenesisCompTM.contract.score.yaml",
       "source_blob": "97c56ee0ad49d61545e9cb938d63903ef4553a34"
     },
-    "lean4/GenesisCompTM.lean": {
-      "destination": "lean4/GenesisCompTM.lean",
+    "fm/lean/Studies/GenesisCompTM.lean": {
+      "destination": "fm/lean/Studies/GenesisCompTM.lean",
       "source_blob": "fc5fd5e79d50c5180c750785b3fd2eb8a28c3cda"
     },
     "lean4/GenesisCompTM.lean.doc.yaml": {
@@ -3572,8 +3572,8 @@
       "destination": "lean4/GenesisCompUniv.contract.score.yaml",
       "source_blob": "f03755d69b38ca3741e24a86e5d9aa7ea2c7d6af"
     },
-    "lean4/GenesisCompUniv.lean": {
-      "destination": "lean4/GenesisCompUniv.lean",
+    "fm/lean/Studies/GenesisCompUniv.lean": {
+      "destination": "fm/lean/Studies/GenesisCompUniv.lean",
       "source_blob": "72b8315ef0701287be69f2b84f85b367793f1aa8"
     },
     "lean4/GenesisCompUniv.lean.doc.yaml": {
@@ -3584,8 +3584,8 @@
       "destination": "lean4/GenesisComputation.contract.score.yaml",
       "source_blob": "c315261376558ed7f621852e90ad85ede7ba265e"
     },
-    "lean4/GenesisComputation.lean": {
-      "destination": "lean4/GenesisComputation.lean",
+    "fm/lean/Studies/GenesisComputation.lean": {
+      "destination": "fm/lean/Studies/GenesisComputation.lean",
       "source_blob": "4db07293c33752d64cac3b722d39e11eacc30f22"
     },
     "lean4/GenesisComputation.lean.doc.yaml": {
@@ -3596,8 +3596,8 @@
       "destination": "lean4/GenesisContextDecision.contract.score.yaml",
       "source_blob": "c7694c32ce25a9e37516ade33af39d7456ffebbc"
     },
-    "lean4/GenesisContextDecision.lean": {
-      "destination": "lean4/GenesisContextDecision.lean",
+    "fm/lean/Studies/GenesisContextDecision.lean": {
+      "destination": "fm/lean/Studies/GenesisContextDecision.lean",
       "source_blob": "c9e34a5256d91759c5eb1f818bf73a1fc6e4a44d"
     }
   },
@@ -3772,7 +3772,7 @@
     "receipts": [
       {
         "receipt": "dag/derivations/evidence/lean_receipts/campaign_comp-c2-step3-not-word-step_lean_replay.json",
-        "module": "lean4/ComputationC2Step3NotWordStep.lean",
+        "module": "fm/lean/ProofChecks/ComputationC2Step3NotWordStep.lean",
         "sha256": "5e2c7f853af31126192456d4a3105df7e19805dcef3eae4394e58507fcf48560",
         "axioms": {
           "addTermWordStep": [],
@@ -3786,7 +3786,7 @@
       },
       {
         "receipt": "dag/derivations/evidence/lean_receipts/campaign_comp-c3-no-fixed-bound_lean_replay.json",
-        "module": "lean4/ComputationC3NoFixedBound.lean",
+        "module": "fm/lean/Math/Computation/ComputationC3NoFixedBound.lean",
         "sha256": "3976a6960ee7650cdbb431214f8b8585dbdc9443bc924c7f2d6e4a2d6b78be12",
         "axioms": {
           "ComputationC3NoFixedBound.start": [
@@ -3826,7 +3826,7 @@
       },
       {
         "receipt": "dag/derivations/evidence/lean_receipts/campaign_comp-c6-tm0-output-form-open_lean_replay.json",
-        "module": "lean4/ComputationC6Tm0OutputFormOpen.lean",
+        "module": "fm/lean/ProofChecks/ComputationC6Tm0OutputFormOpen.lean",
         "sha256": "df403415af32c9a579466ea33a6aa790896381efbbe521322eb020f74e0d3fc5",
         "axioms": {
           "writeHaltFromBlank": [],
@@ -3836,7 +3836,7 @@
       },
       {
         "receipt": "dag/derivations/evidence/lean_receipts/campaign_comp-c7-encoded-instance-reduction_lean_replay.json",
-        "module": "lean4/ComputationC7EncodedInstanceReduction.lean",
+        "module": "fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean",
         "sha256": "c7a37ac4d24f1a178f6ae1ae0811456eae15ca35a69ac6ea35b3dd263962f284",
         "axioms": {
           "ComputationC7EncodedInstanceReduction.encoded_instance_reduction": [
@@ -3848,7 +3848,7 @@
       },
       {
         "receipt": "dag/derivations/evidence/lean_receipts/campaign_comp-c7-fixed-target-open_lean_replay.json",
-        "module": "lean4/ComputationC7FixedTargetOpen.lean",
+        "module": "fm/lean/ProofChecks/ComputationC7FixedTargetOpen.lean",
         "sha256": "35f492eef55f3248c60df305f6ce55e0803625af848fc4a4caa196a667e2afe0",
         "axioms": {
           "eraseOneToFixed": [],
@@ -3857,7 +3857,7 @@
       },
       {
         "receipt": "dag/derivations/evidence/lean_receipts/campaign_comp-c8-minimality-fence_lean_replay.json",
-        "module": "lean4/ComputationC8MinimalityFence.lean",
+        "module": "fm/lean/ProofChecks/ComputationC8MinimalityFence.lean",
         "sha256": "25c0d482ab5ec38503c85ce2d0e04d0bee0638fb31e31c2f8006a6e228d400eb",
         "axioms": {
           "ComputationC8MinimalityFence.oneWordThenBlank": [],
@@ -3866,7 +3866,7 @@
       },
       {
         "receipt": "dag/derivations/evidence/lean_receipts/campaign_pgw-context-decision-procedure_lean_replay.json",
-        "module": "lean4/GenesisContextDecision.lean",
+        "module": "fm/lean/Studies/GenesisContextDecision.lean",
         "sha256": "b7d4a08565d18dacd9f3d4f82aa953360601a80ed7ede33392b9d477622f81ed",
         "axioms": {
           "GenesisContextDecision.mem_options": [
@@ -3968,7 +3968,7 @@
       },
       {
         "receipt": "dag/derivations/evidence/lean_receipts/campaign_pgw-context-decision-procedure_lean_replay.json",
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994",
         "axioms": {
           "GenesisComputation.first_separation_replay": [
@@ -4157,14 +4157,14 @@
     "axiom_report": "dag/derivations/evidence/axiom_reports/genesis_to_universal_computation.axioms.txt",
     "reported_declarations": [
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.first_separation_replay",
         "axioms": [
           "propext"
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.first_separation_pairwise",
         "axioms": [
           "propext",
@@ -4172,7 +4172,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.canonicalRegime_pairwise",
         "axioms": [
           "propext",
@@ -4180,7 +4180,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.Mark2.toDatum_bijective",
         "axioms": [
           "propext",
@@ -4188,14 +4188,14 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.separated_marks_not_collapsed",
         "axioms": [
           "propext"
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.unarySep_iff",
         "axioms": [
           "propext",
@@ -4203,7 +4203,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.pairwiseSeparated_iff",
         "axioms": [
           "propext",
@@ -4211,7 +4211,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.canonicalRegime_four_pairwise_decide",
         "axioms": [
           "propext",
@@ -4219,7 +4219,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.two_marks_without_forms_collapsed",
         "axioms": [
           "propext",
@@ -4227,28 +4227,28 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.Step.context",
         "axioms": [
           "propext"
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.Reach.context",
         "axioms": [
           "propext"
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.Reach.map",
         "axioms": [
           "propext"
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.Reach.of_map",
         "axioms": [
           "propext",
@@ -4256,7 +4256,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.Step.exists_of_map",
         "axioms": [
           "propext",
@@ -4264,7 +4264,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.plug1_ofSplit",
         "axioms": [
           "propext",
@@ -4272,7 +4272,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.holes_ofSplit",
         "axioms": [
           "propext",
@@ -4281,7 +4281,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.oneHole_iff_split",
         "axioms": [
           "propext",
@@ -4290,28 +4290,28 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.ofSplit_injective",
         "axioms": [
           "propext"
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.genesis_context_count_n2_a3",
         "axioms": [
           "none"
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.genesis_one_hole_count_n2_a3",
         "axioms": [
           "none"
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.rtg_iff_mem_reachN_card",
         "axioms": [
           "propext",
@@ -4320,7 +4320,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.card_wordsLE",
         "axioms": [
           "propext",
@@ -4329,7 +4329,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.mem_succList",
         "axioms": [
           "propext",
@@ -4338,7 +4338,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.reachB_iff",
         "axioms": [
           "propext",
@@ -4347,7 +4347,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.decideReachB_iff",
         "axioms": [
           "propext",
@@ -4356,7 +4356,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.reachSet_card_le",
         "axioms": [
           "propext",
@@ -4365,7 +4365,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.ReachB.reach",
         "axioms": [
           "propext",
@@ -4374,7 +4374,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.Reach.exists_bound",
         "axioms": [
           "propext",
@@ -4383,7 +4383,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.reach_iff_reachB_of_closed",
         "axioms": [
           "propext",
@@ -4392,7 +4392,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.verdict_reachable_sound",
         "axioms": [
           "propext",
@@ -4401,7 +4401,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.verdict_unreachable_sound",
         "axioms": [
           "propext",
@@ -4410,7 +4410,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.verdict_boundExceeded_witness",
         "axioms": [
           "propext",
@@ -4419,7 +4419,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.not_closed_of_unbounded",
         "axioms": [
           "propext",
@@ -4428,7 +4428,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.closed_bounds_reach",
         "axioms": [
           "propext",
@@ -4437,21 +4437,21 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.replay_admitDatum_replicate",
         "axioms": [
           "propext"
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.genesis_unbounded_admission",
         "axioms": [
           "propext"
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.stepE_data_mono",
         "axioms": [
           "propext",
@@ -4460,7 +4460,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.supply_growth",
         "axioms": [
           "propext",
@@ -4468,7 +4468,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.decode_encode",
         "axioms": [
           "propext",
@@ -4477,7 +4477,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.encodeWord_injective",
         "axioms": [
           "propext",
@@ -4486,7 +4486,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.decodeMarks_encodeMarks",
         "axioms": [
           "propext",
@@ -4495,7 +4495,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.encodeMarks_injective",
         "axioms": [
           "propext",
@@ -4504,7 +4504,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisComputation.lean",
+        "module": "fm/lean/Studies/GenesisComputation.lean",
         "name": "GenesisComputation.encodeMarks_append",
         "axioms": [
           "propext",
@@ -4513,7 +4513,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompTM.lean",
+        "module": "fm/lean/Studies/GenesisCompTM.lean",
         "name": "GenesisComputation.TMEncoding.card_sym",
         "axioms": [
           "propext",
@@ -4522,7 +4522,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompTM.lean",
+        "module": "fm/lean/Studies/GenesisCompTM.lean",
         "name": "GenesisComputation.TMEncoding.rep_exists",
         "axioms": [
           "propext",
@@ -4531,7 +4531,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompTM.lean",
+        "module": "fm/lean/Studies/GenesisCompTM.lean",
         "name": "GenesisComputation.TMEncoding.rep_unique",
         "axioms": [
           "propext",
@@ -4540,7 +4540,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompTM.lean",
+        "module": "fm/lean/Studies/GenesisCompTM.lean",
         "name": "GenesisComputation.TMEncoding.step_fwd",
         "axioms": [
           "propext",
@@ -4549,7 +4549,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompTM.lean",
+        "module": "fm/lean/Studies/GenesisCompTM.lean",
         "name": "GenesisComputation.TMEncoding.step_bwd",
         "axioms": [
           "propext",
@@ -4558,7 +4558,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompTM.lean",
+        "module": "fm/lean/Studies/GenesisCompTM.lean",
         "name": "GenesisComputation.TMEncoding.reaches_fwd",
         "axioms": [
           "propext",
@@ -4567,7 +4567,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompTM.lean",
+        "module": "fm/lean/Studies/GenesisCompTM.lean",
         "name": "GenesisComputation.TMEncoding.reach_bwd",
         "axioms": [
           "propext",
@@ -4576,7 +4576,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompTM.lean",
+        "module": "fm/lean/Studies/GenesisCompTM.lean",
         "name": "GenesisComputation.TMEncoding.halts_iff",
         "axioms": [
           "propext",
@@ -4585,21 +4585,21 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompTM.lean",
+        "module": "fm/lean/Studies/GenesisCompTM.lean",
         "name": "GenesisComputation.TMEncoding.runnerWord_length",
         "axioms": [
           "propext"
         ]
       },
       {
-        "module": "lean4/GenesisCompTM.lean",
+        "module": "fm/lean/Studies/GenesisCompTM.lean",
         "name": "GenesisComputation.TMEncoding.runner_step",
         "axioms": [
           "propext"
         ]
       },
       {
-        "module": "lean4/GenesisCompTM.lean",
+        "module": "fm/lean/Studies/GenesisCompTM.lean",
         "name": "GenesisComputation.TMEncoding.runner_unbounded",
         "axioms": [
           "propext",
@@ -4607,7 +4607,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompTM.lean",
+        "module": "fm/lean/Studies/GenesisCompTM.lean",
         "name": "GenesisComputation.TMEncoding.mem_ruleList",
         "axioms": [
           "propext",
@@ -4616,7 +4616,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompTM.lean",
+        "module": "fm/lean/Studies/GenesisCompTM.lean",
         "name": "GenesisComputation.TMEncoding.reach_ruleList_iff",
         "axioms": [
           "propext",
@@ -4625,7 +4625,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompTM.lean",
+        "module": "fm/lean/Studies/GenesisCompTM.lean",
         "name": "GenesisComputation.TMEncoding.runner_unboundedSupply",
         "axioms": [
           "propext",
@@ -4634,7 +4634,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompTM.lean",
+        "module": "fm/lean/Studies/GenesisCompTM.lean",
         "name": "GenesisComputation.TMEncoding.runner_not_closed",
         "axioms": [
           "propext",
@@ -4643,7 +4643,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompTM.lean",
+        "module": "fm/lean/Studies/GenesisCompTM.lean",
         "name": "GenesisComputation.TMEncoding.writeOne_halts",
         "axioms": [
           "propext",
@@ -4652,7 +4652,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.univFun_partrec",
         "axioms": [
           "propext",
@@ -4661,7 +4661,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.universal_code",
         "axioms": [
           "propext",
@@ -4670,7 +4670,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.univCode_eval",
         "axioms": [
           "propext",
@@ -4679,7 +4679,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.trCfg_init_gen",
         "axioms": [
           "propext",
@@ -4688,7 +4688,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.dom_chain",
         "axioms": [
           "propext",
@@ -4697,7 +4697,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.tm2_computes_eval",
         "axioms": [
           "propext",
@@ -4706,7 +4706,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.halts_iff_dom",
         "axioms": [
           "propext",
@@ -4715,7 +4715,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.halts_iff_eval_dom",
         "axioms": [
           "propext",
@@ -4724,7 +4724,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.halting_not_computable",
         "axioms": [
           "propext",
@@ -4733,7 +4733,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.startWord_rep",
         "axioms": [
           "propext",
@@ -4742,7 +4742,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.reach_irreducible_iff",
         "axioms": [
           "propext",
@@ -4751,7 +4751,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.reach_irreducible_not_computable",
         "axioms": [
           "propext",
@@ -4760,7 +4760,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.state_closed",
         "axioms": [
           "propext",
@@ -4769,7 +4769,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.step_closed",
         "axioms": [
           "propext",
@@ -4778,7 +4778,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.init_mem",
         "axioms": [
           "propext",
@@ -4787,7 +4787,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.reaches_closed",
         "axioms": [
           "propext",
@@ -4796,7 +4796,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.used_state_marks_finite",
         "axioms": [
           "propext",
@@ -4805,7 +4805,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.nfReach_iff",
         "axioms": [
           "propext",
@@ -4814,7 +4814,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.nfReach_not_computable",
         "axioms": [
           "propext",
@@ -4823,7 +4823,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.reach_problem_not_computable",
         "axioms": [
           "propext",
@@ -4832,7 +4832,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.card_G1",
         "axioms": [
           "propext",
@@ -4841,7 +4841,7 @@
         ]
       },
       {
-        "module": "lean4/GenesisCompUniv.lean",
+        "module": "fm/lean/Studies/GenesisCompUniv.lean",
         "name": "GenesisComputation.Universal.used_marks_finite",
         "axioms": [
           "propext",

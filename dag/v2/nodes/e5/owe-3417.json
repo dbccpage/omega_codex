@@ -3,7 +3,7 @@
     {
       "content_sha256": "97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpStrictUniqueness.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16493. Recovered claim (medium value): On the gauge-fixed 3-cycle, two potentials with zero L2 coboundary difference are equal Read in lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpStrictUniqueness.lean (sha256 32fa7244ac18), gauge_fixed_l2_zero_difference. A check exists (l1_native_cohomology/l1c_lp_strict_uniqueness.lean:gauge_fixed_l2_zero_difference) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "79172c7ff65e1e304c3f9b36690fbd2f0e7c3a0188f3bfc355d53925af57bc21",
+  "statement": "Discharged by DER-16493. Recovered claim (medium value): On the gauge-fixed 3-cycle, two potentials with zero L2 coboundary difference are equal Read in fm/lean/Math/AlgebraicTopology/L1cLpStrictUniqueness.lean (sha256 32fa7244ac18), gauge_fixed_l2_zero_difference. A check exists (l1_native_cohomology/l1c_lp_strict_uniqueness.lean:gauge_fixed_l2_zero_difference) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "fc35fb60a76243dcf97e89b5c27403628ff21d32ba8a26bd63542af3c85a092e",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

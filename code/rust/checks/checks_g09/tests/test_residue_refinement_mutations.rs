@@ -1,4 +1,4 @@
-//! Statement mutations for `lean4/WitnessedDifference/ResidueRefinement.lean`
+//! Statement mutations for `fm/lean/WitnessedDifference/ResidueRefinement.lean`
 //! (`DER-15020`, `DER-15021`, `DER-15022`, Test 1c) that must fail to compile.
 //!
 //! Every mutation alters a theorem into a genuinely false mathematical statement:
@@ -14,7 +14,7 @@
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
 
 const RESIDUE_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/ResidueRefinement.lean",
+    "fm/lean/WitnessedDifference/ResidueRefinement.lean",
     "ResidueRefinementMutant.lean",
 );
 

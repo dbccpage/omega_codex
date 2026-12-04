@@ -12,7 +12,7 @@
 
 use checks_g09::lean_mutation::{Harness, Mutation};
 
-const HARNESS: Harness = Harness::new("lean4/WitnessedDifference/RungRoundCounts.lean", "RungRoundCountsMutant.lean");
+const HARNESS: Harness = Harness::new("fm/lean/WitnessedDifference/RungRoundCounts.lean", "RungRoundCountsMutant.lean");
 
 /// label, text to replace, replacement
 const MUTATIONS: &[Mutation] = &[

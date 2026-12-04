@@ -3,7 +3,7 @@
     {
       "content_sha256": "9dcc2a4e73620c8946b309e3a862f33f13a7f1f32c640afe0fa7bca19db4cc93",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
+      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24591. Recovered claim (low value): Counterfeit status: positive residual refuses (counterfeitRefusal if surfaced), zero residual follows the gate/witness ladder, unhalted is proposal. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean (sha256 9dcc2a4e7362), evalCounterfeit theorems. A check exists (pfp papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:residual_surface_counterfeit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "0e5801f3d5fdb717c4d9f095d94124d60d7ddb6f270241c8a24b36baabc89055",
+  "statement": "Discharged by DER-24591. Recovered claim (low value): Counterfeit status: positive residual refuses (counterfeitRefusal if surfaced), zero residual follows the gate/witness ladder, unhalted is proposal. Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean (sha256 9dcc2a4e7362), evalCounterfeit theorems. A check exists (pfp papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:residual_surface_counterfeit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ac6a40f28dcd1f24cbb75b11e228c09ad27eb8573815c8011553c37f3495ed5d",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

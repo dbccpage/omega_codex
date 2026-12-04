@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/ConcreteHintSteps.lean",
+      "file": "fm/lean/ProofChecks/Reasoning/ConcreteHintSteps.lean",
       "kind": "lean_decl",
       "module": "Reasoning.ConcreteHintSteps",
       "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/ConcreteHintSteps.json",

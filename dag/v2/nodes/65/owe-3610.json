@@ -34,8 +34,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16418. Recovered claim (medium value): For WF w with violB w (i,j), some repair lies in repairFamily w (i,j), or w is obstructed and augmentation [i] is licensed and satisfies (i,j); budget and license are each needed. Legacy source: lean4/Derivation/Represented.lean:represented_progress,progress_needs_budget,progress_needs_license,repairFamily_sound,repairFamily_complete. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/represented-progress; main carries only a special case or weaker form (lean4/WitnessedDifference/PrimitivePassage.lean:repairFamily,two_rule,repair_exhausted). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "5bd9300960b38a78daa8901da487226ee427b4b879dfa55eec2b0d1a0d70674f",
+  "statement": "Discharged by DER-16418. Recovered claim (medium value): For WF w with violB w (i,j), some repair lies in repairFamily w (i,j), or w is obstructed and augmentation [i] is licensed and satisfies (i,j); budget and license are each needed. Legacy source: lean4/Derivation/Represented.lean:represented_progress,progress_needs_budget,progress_needs_license,repairFamily_sound,repairFamily_complete. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/represented-progress; main carries only a special case or weaker form (fm/lean/WitnessedDifference/PrimitivePassage.lean:repairFamily,two_rule,repair_exhausted). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "02d03a78679e22763887e0f7c6e1ae6b6aa0da7b9ac4d2a37afbb537a024bc47",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

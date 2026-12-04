@@ -11,7 +11,7 @@
 use checks_g10::mutations::{self, Mutation, Suite, Timeout};
 
 static SUITE: Suite = Suite {
-    sources: &["lean4/WitnessedDifference/GeneralBoundaryCancellation.lean"],
+    sources: &["fm/lean/GeneralBoundaryCancellation.lean"],
     mutant_file: "GeneralBoundaryCancellationMutant.lean",
     lake_build: Some("WitnessedDifference.GeneralBoundaryCancellation"),
     timeout: Timeout::None,

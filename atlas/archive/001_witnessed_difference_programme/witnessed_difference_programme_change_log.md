@@ -2100,7 +2100,7 @@ module introduction and manuscript state the narrower scope.
 
 
 ### Mathematical & Formal Mechanization
-- **Formalized the 8 External Quantum Imports in Lean 4 (`lean4/WitnessedDifference/QuantumImports.lean`):**
+- **Formalized the 8 External Quantum Imports in Lean 4 (`fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean`):**
   Mechanized the exact boundary separating the discrete difference calculus from continuous quantum mechanics $M_n(\mathbb{C})$ against Paper 122 (`122_finite_hilbert_boundary_from_primitive_difference`):
   1. `discrete_difference_supports_integer_permutation_isometry`: Formally proved that discrete permutations $\sigma : Q_2 \simeq Q_2$ preserve total $\ell_1$ mass and the standard integer pairing $\langle u, v \rangle$.
   2. `import1_unforced` (Field $\mathbb{C}$): Proved $x^2 + 1 = 0$ has no integer solution; discrete difference operates over $\mathbb{Z}$, refusing uncountable Cauchy completion.
@@ -2113,7 +2113,7 @@ module introduction and manuscript state the narrower scope.
   9. `import8_unforced` (Continuous dual cone completion): Proved classical discrete states with unit sum are exclusively the two basis simplex vertices, without embedding into the continuous spectrahedral cone.
   10. `quantum_reconstruction_boundary`: Conjoined all 9 theorems into a single comprehensive boundary theorem.
 - **Axiom Discipline Verified:** All declarations compile with 0 placeholders (`sorry`/`admit`) and satisfy the foundational axiom whitelist `{propext, Classical.choice, Quot.sound}`; 5 of the 8 imports are completely axiom-free.
-- **Deposit Expansion:** Updated `EXPECTED_AXIOM_REPORTS = 57` in `verify_deposit.py`, captured fresh report in `lean4/axiom_report.txt`, and bound `lean4/WitnessedDifference/QuantumImports.lean` in `REQUIRED_FILES`.
+- **Deposit Expansion:** Updated `EXPECTED_AXIOM_REPORTS = 57` in `verify_deposit.py`, captured fresh report in `lean4/axiom_report.txt`, and bound `fm/lean/ProofChecks/WitnessedDifference/QuantumImports.lean` in `REQUIRED_FILES`.
 
 ## Unreleased consolidation — 2026-09-16
 
@@ -2294,7 +2294,7 @@ package.
   - Proved in Chapter 6 that noncircular succession from order-free retention is
     impossible without additional order data, via $\operatorname{Sym}(M)$-equivariance.
   - Mechanized constitutive order vs immediate succession separation on $M_3$ posets
-    in `lean4/WitnessedDifference/Succession.lean`
+    in `fm/lean/WitnessedDifference/Succession.lean`
     (`WitnessedDifference.chain_constitutive_order_separates_immediate_succession`)
     with clean standard axioms (`{propext, Classical.choice, Quot.sound}`).
 
@@ -2304,7 +2304,7 @@ package.
   - Mechanized finite path-sum right-distributivity (`WitnessedDifference.lsum_mul_right`),
     coboundary holonomy (`WitnessedDifference.coboundary_trivial_holonomy`), and kernel
     containment (`WitnessedDifference.im_d0_subset_ker_d1`) in
-    `lean4/WitnessedDifference/SemiringTransport.lean`.
+    `fm/lean/Math/WitnessedDifference/SemiringTransport.lean`.
 
 - **CH03-O01 / CH03-O02 (Retention):**
   - Formalized component-independence countermodels CM1–CM5 in Chapter 3 §3.6 and
@@ -2467,7 +2467,7 @@ five open Genesis obligations and existing publication identity remain unchanged
   - strict positivity on `0<θ<2θ_*`, with the bound `θ²/(16π²m²)` on `0<θ≤θ_*=2537/100281465600`.
 - Strict positivity on `2θ_*≤θ≤1/192` is open.
 - Added exact CAR checks in `code/meron_thermodynamic_limit/` with 29 tests. The bond-locality check covers every set of disjoint bond terms and sources, the support condition for both, evenness, the vanishing source mean, and that `K` is built from the bond terms. It rejects a nonlocal bond term, a parity-dressed source, an odd bond term and an extra term in `K`, each of which passes a weaker check. Mutations of the normalization, staggering, `P` scale and wrap sign each move an exact value.
-- Added `lean4/WitnessedDifference/MeronThermoLimitConstants.lean`, which holds rational constants only. It compiles standalone with no axioms (18 theorems) and is not in a build root.
+- Added `fm/lean/Math/WitnessedDifference/MeronThermoLimitConstants.lean`, which holds rational constants only. It compiles standalone with no axioms (18 theorems) and is not in a build root.
 - Review corrections, made before integration:
   - the embedding constant is `4L+4/(1−q)`, not `7L+2/(1−q)`, and needs `μ≥0`;
   - the lift covers the sign-erased (spin-periodic) ring too;

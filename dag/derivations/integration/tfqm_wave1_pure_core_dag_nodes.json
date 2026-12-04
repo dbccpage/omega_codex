@@ -33,7 +33,7 @@
       "target_stage_dir": "dag/derivations/07_l1_emergence",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -78,7 +78,7 @@
       "target_stage_dir": "dag/derivations/07_l1_emergence",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -125,7 +125,7 @@
       "disposition": "already_carried",
       "source_lean_artifacts": [
         "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean",
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -169,7 +169,7 @@
       "target_stage_dir": "dag/derivations/07_l1_emergence",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "lean4/L1SignedPermutationGauge.lean"
+        "fm/lean/Math/Analysis/L1SignedPermutationGauge.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -217,8 +217,8 @@
       "disposition": "already_carried",
       "source_lean_artifacts": [
         "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean",
-        "lean4/DerivationDagQMClosure.lean",
-        "lean4/L1ReplicaScale.lean"
+        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Math/Analysis/L1ReplicaScale.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -265,7 +265,7 @@
       "target_stage_dir": "dag/derivations/07_l1_emergence",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -312,7 +312,7 @@
       "target_stage_dir": "dag/derivations/07_l1_emergence",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -353,8 +353,8 @@
       "target_stage_dir": "dag/derivations/07_l1_emergence",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean",
-        "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean"
+        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Math/Imported/L1ObstructionFramework/LpGeneralCertificate.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -400,7 +400,7 @@
       "target_stage_dir": "dag/derivations/07_l1_emergence",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -444,7 +444,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/FiniteQM.lean"
+        "fm/lean/FiniteQM.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -458,7 +458,7 @@
       "proposed_target_bucket": "DERIVED",
       "proposed_target_rust_artifacts": [],
       "proposed_target_lean_artifacts": [
-        "DEFERRED:lean4/FiniteQM.lean"
+        "DEFERRED:fm/lean/FiniteQM.lean"
       ],
       "record_status": "source_record_present"
     },
@@ -484,7 +484,7 @@
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
         "lean4/EffectFrameBusch.lean",
-        "lean4/FiniteQM.lean"
+        "fm/lean/FiniteQM.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -499,7 +499,7 @@
       "proposed_target_rust_artifacts": [],
       "proposed_target_lean_artifacts": [
         "DEFERRED:lean4/EffectFrameBusch.lean",
-        "DEFERRED:lean4/FiniteQM.lean"
+        "DEFERRED:fm/lean/FiniteQM.lean"
       ],
       "record_status": "source_record_present"
     },
@@ -610,8 +610,8 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean",
-        "lean4/WeylCommutant.lean"
+        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Math/LinearAlgebra/WeylCommutant.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -654,7 +654,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean",
+        "fm/lean/DerivationDagQMClosure.lean",
         "lean4/HilbertWalkCircle.lean",
         "lean4/U1SelectorBoundary.lean"
       ],
@@ -742,8 +742,8 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/FiniteQFTAndGravity.lean",
-        "lean4/FiniteQM.lean"
+        "fm/lean/FiniteQFTAndGravity.lean",
+        "fm/lean/FiniteQM.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -764,8 +764,8 @@
       "proposed_target_bucket": "DERIVED",
       "proposed_target_rust_artifacts": [],
       "proposed_target_lean_artifacts": [
-        "DEFERRED:lean4/FiniteQFTAndGravity.lean",
-        "DEFERRED:lean4/FiniteQM.lean"
+        "DEFERRED:fm/lean/FiniteQFTAndGravity.lean",
+        "DEFERRED:fm/lean/FiniteQM.lean"
       ],
       "record_status": "source_reference_only"
     },
@@ -790,8 +790,8 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean",
-        "lean4/DualWitness.lean",
+        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Math/QuantumInfo/DualWitness.lean",
         "lean4/LggrFiniteResults.lean"
       ],
       "target_lean_artifacts": [],
@@ -835,7 +835,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -878,8 +878,8 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "lean4/BornPairingBoundary.lean",
-        "lean4/DerivationDagQMClosure.lean",
+        "fm/lean/Studies/BornPairingBoundary.lean",
+        "fm/lean/DerivationDagQMClosure.lean",
         "lean4/GleasonTheorem.lean"
       ],
       "target_lean_artifacts": [],
@@ -924,8 +924,8 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean",
-        "lean4/PhaseFiber.lean"
+        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Math/QuantumInfo/PhaseFiber.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -965,9 +965,9 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean",
-        "lean4/InterferenceDeficit.lean",
-        "lean4/InterferenceNonDescent.lean"
+        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Math/QuantumInfo/InterferenceDeficit.lean",
+        "fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -1007,7 +1007,7 @@
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
         "lean4/BuildabilitySetS.lean",
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -1045,7 +1045,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean",
+        "fm/lean/DerivationDagQMClosure.lean",
         "lean4/U1AngleAddition.lean",
         "lean4/U1SelectorBoundary.lean"
       ],
@@ -1090,7 +1090,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean",
+        "fm/lean/DerivationDagQMClosure.lean",
         "lean4/U1ResiduesOrderFour.lean",
         "lean4/U1TorsionExclusion.lean"
       ],
@@ -1133,7 +1133,7 @@
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
         "lean4/CoboundaryHolonomy.lean",
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1179,7 +1179,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -1219,8 +1219,8 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean",
-        "lean4/TensorCompositionBoundary.lean"
+        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Math/Tensor/TensorCompositionBoundary.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1262,9 +1262,9 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean",
-        "lean4/DualWitness.lean",
-        "lean4/Entanglement.lean"
+        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Math/QuantumInfo/DualWitness.lean",
+        "fm/lean/Math/QuantumInfo/Entanglement.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1307,7 +1307,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1350,8 +1350,8 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/ContextualityObstruction.lean",
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/Math/Algebra/ContextualityObstruction.lean",
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1395,7 +1395,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1438,9 +1438,9 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean",
-        "lean4/Entanglement.lean",
-        "lean4/NoSignalling.lean"
+        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Math/QuantumInfo/Entanglement.lean",
+        "fm/lean/Math/QuantumInfo/NoSignalling.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1483,8 +1483,8 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean",
-        "lean4/DualWitness.lean",
+        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Math/QuantumInfo/DualWitness.lean",
         "lean4/TraceZeroDuality.lean"
       ],
       "target_lean_artifacts": [],
@@ -1525,7 +1525,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1605,7 +1605,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1645,7 +1645,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean",
+        "fm/lean/DerivationDagQMClosure.lean",
         "lean4/HilbertWalkChannel.lean"
       ],
       "target_lean_artifacts": [],
@@ -1692,7 +1692,7 @@
       "source_lean_artifacts": [
         "lean4/CptpChannelsStinespring.lean",
         "lean4/CptpCompletePositivity.lean",
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1742,7 +1742,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -1777,7 +1777,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1818,7 +1818,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1861,7 +1861,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -1899,7 +1899,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1938,7 +1938,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1979,7 +1979,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -2020,7 +2020,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -2057,7 +2057,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -2108,7 +2108,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -2154,9 +2154,9 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/ContextualityObstruction.lean",
-        "lean4/DerivationDagQMClosure.lean",
-        "lean4/DualWitness.lean"
+        "fm/lean/Math/Algebra/ContextualityObstruction.lean",
+        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Math/QuantumInfo/DualWitness.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -2199,7 +2199,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -2242,8 +2242,8 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/BornPairingBoundary.lean",
-        "lean4/DerivationDagQMClosure.lean",
+        "fm/lean/Studies/BornPairingBoundary.lean",
+        "fm/lean/DerivationDagQMClosure.lean",
         "lean4/OperatorAlgebraShadow.lean"
       ],
       "target_lean_artifacts": [],
@@ -2290,7 +2290,7 @@
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
         "lean4/BornUniquenessIntegerSlice.lean",
-        "lean4/DerivationDagQMClosure.lean",
+        "fm/lean/DerivationDagQMClosure.lean",
         "lean4/GleasonTheorem.lean"
       ],
       "target_lean_artifacts": [],
@@ -2332,7 +2332,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "lean4/DerivationDagQMClosure.lean"
+        "fm/lean/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -3248,7 +3248,7 @@
       "disposition": "wave3_mathlib_decouple_to_derived",
       "source_lean_artifacts": [
         "atlas/archive/papers/core/majorana/lean4/MajoranaCore.lean",
-        "lean4/MajoranaLegacyCarrierRetraction.lean"
+        "fm/lean/Math/Algebra/MajoranaLegacyCarrierRetraction.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -3362,7 +3362,7 @@
       "target_stage_dir": "dag/derivations/30_majorana",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "lean4/MajoranaCosetWeightImport.lean"
+        "fm/lean/ProofChecks/MajoranaCosetWeightImport.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -3734,7 +3734,7 @@
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
         "atlas/archive/papers/core/majorana/lean4/MajoranaCore.lean",
-        "lean4/KitaevChainImport.lean"
+        "fm/lean/ProofChecks/KitaevChainImport.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -4108,7 +4108,7 @@
       "target_stage_dir": "dag/derivations/30_majorana",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "lean4/MajoranaOpenLindbladTransferEnvelope.lean"
+        "fm/lean/Math/Analysis/MajoranaOpenLindbladTransferEnvelope.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -4292,7 +4292,7 @@
       "target_stage_dir": "dag/derivations/30_majorana",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "lean4/MajoranaOpenEvidenceAdequacy.lean"
+        "fm/lean/Math/LinearAlgebra/MajoranaOpenEvidenceAdequacy.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],

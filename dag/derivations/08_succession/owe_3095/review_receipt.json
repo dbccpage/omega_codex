@@ -10,7 +10,7 @@
   },
   "toolchain": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "modules": {
-    "lean4/Owe3095/CalibratedChain.lean": {
+    "fm/lean/Math/Owe3095/CalibratedChain.lean": {
       "sha256": "520e60187a9831ed5751c9ae5446fac5f359ed4b7c47b64dc09c21cf65417cdb",
       "dependency_queries": {
         "CalibratedChain.telescope": [
@@ -45,7 +45,7 @@
         ]
       }
     },
-    "lean4/Owe3095/ClockCore.lean": {
+    "fm/lean/Math/Owe3095/ClockCore.lean": {
       "sha256": "7630c4493e3af08ec5316ced6d7dc73d975cf0b55980114aec1becdb020598ed",
       "dependency_queries": {
         "ClockCore.telescope": [],
@@ -56,7 +56,7 @@
         "ClockCore.common_discrepancy": []
       }
     },
-    "lean4/Owe3095/IndexedIntervals.lean": {
+    "fm/lean/Math/Owe3095/IndexedIntervals.lean": {
       "sha256": "7253c7525df7c79c827dc6cbd545824324e8ea46f2bf13327026f78ddff5b7f3",
       "dependency_queries": {
         "ClockCore.Trace.segment": [
@@ -96,7 +96,7 @@
         ]
       }
     },
-    "lean4/Owe3095/RationalAudit.lean": {
+    "fm/lean/ProofChecks/Owe3095/RationalAudit.lean": {
       "sha256": "41c9184834ca69a1286a9bfc6bab4c6e067583312949032cf1a6ca76be00d254",
       "dependency_queries": {
         "Rat.add": [

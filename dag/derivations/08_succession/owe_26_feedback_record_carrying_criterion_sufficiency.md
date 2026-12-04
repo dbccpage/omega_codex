@@ -54,7 +54,7 @@ Until this is discharged, any use of the criterion enters as a hypothesis on the
 
 ## §3. Partial Results Already Carried
 
-In `lean4/WitnessedDifference/FeedbackRecordCost.lean` (DER-144):
+In `fm/lean/WitnessedDifference/FeedbackRecordCost.lean` (DER-144):
 
 - `reach16_mass_le : Reach16 s t k -> s.mass <= t.mass`. The node is explicit that this follows
   from necessity of the criterion and is not that necessity: "reach implies a carrying map" and
@@ -62,7 +62,7 @@ In `lean4/WitnessedDifference/FeedbackRecordCost.lean` (DER-144):
 - The empty-source case: `reach16_by_additions : g.WF -> Reach16 empty16 g g.potential` and
   `result16_iff : (exists k, Reach16 empty16 g k) <-> g.WF`.
 
-In `lean4/WitnessedDifference/FeedbackRecordReach.lean` (DER-145): the one-way fixtures
+In `fm/lean/WitnessedDifference/FeedbackRecordReach.lean` (DER-145): the one-way fixtures
 (`one_way16`, `no_run_ara16_to_oneTerm16`) and the two-change cycles (`cycle2_term`,
 `cycle2_of_assertion`).
 

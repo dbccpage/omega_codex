@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Reasoning/ContextualInconsistency.lean",
+  "source": "fm/lean/Math/Reasoning/ContextualInconsistency.lean",
   "source_sha256": "f402cee9c0aa3aad988c9ce2feb040a7d3679401565bc94ab6249e9e36a5d918",
   "direct_imports": {},
   "import_closure": {},

@@ -1,12 +1,12 @@
 {
   "verified": true,
-  "source": "lean4/BlackHoles/FibreSizeInvariance.lean",
+  "source": "fm/lean/Math/BlackHoles/FibreSizeInvariance.lean",
   "source_sha256": "81086477173ae7611154ad373b494128f74f20fcf397c2a7fd31470af9f8e121",
   "direct_imports": {
-    "lean4/BlackHoles/ReportFibre.lean": "5c066873f06c7d72c471fcf6220d7d2e15e14aec925c7ad8174c77e987cf50ec"
+    "fm/lean/Math/BlackHoles/ReportFibre.lean": "5c066873f06c7d72c471fcf6220d7d2e15e14aec925c7ad8174c77e987cf50ec"
   },
   "import_closure": {
-    "lean4/BlackHoles/ReportFibre.lean": "5c066873f06c7d72c471fcf6220d7d2e15e14aec925c7ad8174c77e987cf50ec"
+    "fm/lean/Math/BlackHoles/ReportFibre.lean": "5c066873f06c7d72c471fcf6220d7d2e15e14aec925c7ad8174c77e987cf50ec"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

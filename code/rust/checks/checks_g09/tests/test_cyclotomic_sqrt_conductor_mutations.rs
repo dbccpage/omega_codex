@@ -38,7 +38,7 @@ fn harness() -> Harness {
     Harness {
         timeout: true,
         ..Harness::new(
-            "lean4/PhaseKernels/CyclotomicQuadraticSqrt.lean",
+            "fm/lean/Math/PhaseKernels/CyclotomicQuadraticSqrt.lean",
             "CyclotomicQuadraticSqrtMutant.lean",
         )
     }

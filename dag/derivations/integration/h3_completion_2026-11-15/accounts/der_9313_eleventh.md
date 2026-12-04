@@ -4,9 +4,9 @@ Discharge of the eleventh remainder. The finite readings already recorded for th
 
 Source pin: `github.com/dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`.
 
-Sources: `lean4/Eleventh/Rename.lean` (`determinesRel_swap`, `determines_swap`, `Step11.swap`); `paper/eleventh/paper.md` (a coarser writing writes together every pair the first writes together, and possibly more; letter renaming sends a writing to one class); `lean4/WitnessedDifference/Descent.lean` (read for a name of this seed; none found).
+Sources: `lean4/Eleventh/Rename.lean` (`determinesRel_swap`, `determines_swap`, `Step11.swap`); `paper/eleventh/paper.md` (a coarser writing writes together every pair the first writes together, and possibly more; letter renaming sends a writing to one class); `fm/lean/Math/WitnessedDifference/Descent.lean` (read for a name of this seed; none found).
 
-Lean: `lean4/WitnessedDifference/H3DischargeEleventh.lean`, namespace `WitnessedDifference.H3DischargeEleventh`.
+Lean: `fm/lean/WitnessedDifference/H3DischargeEleventh.lean`, namespace `WitnessedDifference.H3DischargeEleventh`.
 
 Rust: `code/rust/checks/checks_g10/src/h3_discharge_eleventh.rs`.
 

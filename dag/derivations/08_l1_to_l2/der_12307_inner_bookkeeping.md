@@ -2,7 +2,7 @@
 
 Milestone 3 (L1 to L2), sub-derivation 3.6 follow-up to [`DER-12306`](der_12306_gaussian_readout.md), testing which inner-pair symmetries or bookkeeping terms narrow the 3-parameter binary PSD family $q(m, n) = d m^2 + 2 e m n + f n^2$ to the isotropic norm readout $\alpha(|a|^2 + |b|^2)$.
 
-- Lean: [`lean4/WitnessedDifference/InnerBookkeeping.lean`](../../../lean4/WitnessedDifference/InnerBookkeeping.lean), 41 theorems, core only, dependencies within `propext` and `Quot.sound`, imports `WitnessedDifference.GaussianReadout` (`DER-12306`) and `WitnessedDifference.GaussianIntQuantumReadout` (`DER-62`).
+- Lean: [`fm/lean/Math/WitnessedDifference/InnerBookkeeping.lean`](../../../lean4/WitnessedDifference/InnerBookkeeping.lean), 41 theorems, core only, dependencies within `propext` and `Quot.sound`, imports `WitnessedDifference.GaussianReadout` (`DER-12306`) and `WitnessedDifference.GaussianIntQuantumReadout` (`DER-62`).
 - Receipt: [`lean_receipts/wdp_inner_bookkeeping_verification.json`](evidence/lean_receipts/wdp_inner_bookkeeping_verification.json).
 - Rust: [`inner_bookkeeping.rs`](../../../code/rust/src/spine/information/inner_bookkeeping.rs); checks [`test_inner_bookkeeping.rs`](../../../code/rust/checks/checks_g07/tests/test_inner_bookkeeping.rs) and 8 statement mutations in [`test_inner_bookkeeping_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_inner_bookkeeping_mutations.rs).
 

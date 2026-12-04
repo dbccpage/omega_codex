@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+  "source": "fm/lean/AdditiveTensorCompletion.lean",
   "source_sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
   "direct_imports": {},
   "import_closure": {},

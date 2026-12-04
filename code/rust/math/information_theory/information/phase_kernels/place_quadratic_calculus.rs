@@ -1,6 +1,6 @@
 //! DER-11511 (`OWE-9502`). General quadratic place-indexed cost calculus on `Z/p`.
 //!
-//! Mirrors `lean4/PhaseKernels/PlaceQuadraticCalculus.lean`:
+//! Mirrors `fm/lean/Math/PhaseKernels/PlaceQuadraticCalculus.lean`:
 //! Row `y` and column `x` carry the full degree-2 polynomial exponent
 //! `e(y, x) = alpha(y) x^2 + beta(y) x y + gamma(y) y^2 + delta(y) x + eps(y) y + zeta(y) - v(x) mod p`.
 //! Distinct rows pair to zero in `Z[z]` (`z` of exact odd prime order `p`) iff:

@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/MajoranaEvaluatorControls.lean",
+  "artifact": "fm/lean/Tfqm/MajoranaEvaluatorControls.lean",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/MajoranaEvaluatorControls.lean",
+      "path": "fm/lean/Tfqm/MajoranaEvaluatorControls.lean",
       "sha256": "86aa7b2f12dc9d350f03de915cc862b20fb28576e12565e93a02d94f663c9115",
       "language": "Lean 4"
     },
@@ -38,7 +38,7 @@
       "tfq0184_paper009_reflexivity_and_evaluator_scope_ledger_fence"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/MajoranaEvaluatorControls.lean at sha256 86aa7b2f12dc9d350f03de915cc862b20fb28576e12565e93a02d94f663c9115.",
+      "Source identity and static declaration census bound to fm/lean/Tfqm/MajoranaEvaluatorControls.lean at sha256 86aa7b2f12dc9d350f03de915cc862b20fb28576e12565e93a02d94f663c9115.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -47,7 +47,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/MajoranaEvaluatorControls.lean",
+        "path": "fm/lean/Tfqm/MajoranaEvaluatorControls.lean",
         "sha256": "86aa7b2f12dc9d350f03de915cc862b20fb28576e12565e93a02d94f663c9115"
       }
     ]
@@ -258,10 +258,68 @@
       "original_paths": [
         "lean4/Tfqm/MajoranaEvaluatorControls.lean"
       ]
+    },
+    {
+      "bytes": 2135,
+      "original_paths": [
+        "fm/lean/Tfqm/MajoranaEvaluatorControls.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/MajoranaEvaluatorControls.lean\",\n    \"sha256\": \"86aa7b2f12dc9d350f03de915cc862b20fb28576e12565e93a02d94f663c9115\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:MajoranaEvaluatorControls\",\n  \"symbols\": [\n    \"gaussian_elimination_exact_flop_count_vs_cubic_reflexivity_bound\",\n    \"computeDimH1\",\n    \"tetron_gf2_homology_requires_boundary_rank_difference_not_enum_rfl\",\n    \"kitaev_sweet_spot_boundary_isolation_and_ising_quantum_dimensions\",\n    \"fermion_parity_involutive_sector_splitting\",\n    \"binary_carrier_lp_norm_equals_hamming_weight\",\n    \"DeclarationKind\",\n    \"HomologyEvidenceClass\",\n    \"classifyPaper009Declaration\",\n    \"reflexivity_declaration_is_not_measured_tetron_homology_fence\",\n    \"F004MajoranaProgramStatus\",\n    \"NoiseSweepProgramRelation\",\n    \"f004MajoranaStatus\",\n    \"noiseSweepRelation\",\n    \"f004_realization_packet_gap_remains_open_and_separate_from_noise_sweeps_fence\",\n    \"CompanionControlRole\",\n    \"majoranaEvaluatorRole\",\n    \"majorana_evaluator_is_companion_control_not_gap_closure_fence\",\n    \"WdpHomologyCarrierScope\",\n    \"wdpCarrierScope\",\n    \"wdp_carrier_manifest_homology_conversion_fence\",\n    \"Tfq0184ScopeLedger\",\n    \"tfq0184RepoLedger\",\n    \"tfq0184_paper009_reflexivity_and_evaluator_scope_ledger_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Tfqm/MajoranaEvaluatorControls.lean at sha256 86aa7b2f12dc9d350f03de915cc862b20fb28576e12565e93a02d94f663c9115.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/MajoranaEvaluatorControls.lean\",\n      \"sha256\": \"86aa7b2f12dc9d350f03de915cc862b20fb28576e12565e93a02d94f663c9115\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/MajoranaEvaluatorControls.lean",
+          "sha256": "86aa7b2f12dc9d350f03de915cc862b20fb28576e12565e93a02d94f663c9115",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:MajoranaEvaluatorControls",
+        "symbols": [
+          "gaussian_elimination_exact_flop_count_vs_cubic_reflexivity_bound",
+          "computeDimH1",
+          "tetron_gf2_homology_requires_boundary_rank_difference_not_enum_rfl",
+          "kitaev_sweet_spot_boundary_isolation_and_ising_quantum_dimensions",
+          "fermion_parity_involutive_sector_splitting",
+          "binary_carrier_lp_norm_equals_hamming_weight",
+          "DeclarationKind",
+          "HomologyEvidenceClass",
+          "classifyPaper009Declaration",
+          "reflexivity_declaration_is_not_measured_tetron_homology_fence",
+          "F004MajoranaProgramStatus",
+          "NoiseSweepProgramRelation",
+          "f004MajoranaStatus",
+          "noiseSweepRelation",
+          "f004_realization_packet_gap_remains_open_and_separate_from_noise_sweeps_fence",
+          "CompanionControlRole",
+          "majoranaEvaluatorRole",
+          "majorana_evaluator_is_companion_control_not_gap_closure_fence",
+          "WdpHomologyCarrierScope",
+          "wdpCarrierScope",
+          "wdp_carrier_manifest_homology_conversion_fence",
+          "Tfq0184ScopeLedger",
+          "tfq0184RepoLedger",
+          "tfq0184_paper009_reflexivity_and_evaluator_scope_ledger_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Tfqm/MajoranaEvaluatorControls.lean at sha256 86aa7b2f12dc9d350f03de915cc862b20fb28576e12565e93a02d94f663c9115.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/MajoranaEvaluatorControls.lean",
+            "sha256": "86aa7b2f12dc9d350f03de915cc862b20fb28576e12565e93a02d94f663c9115"
+          }
+        ]
+      },
+      "sha256": "40edf60ee946b1672625de809f24f431c39c337c7f3808d31f3743df22a10a3d"
     }
   ],
-  "current_contract": "ede845f498428e1a41247ea10869fae3f573d003a5e43e3dbb1c6be5b60c70bb",
-  "current_scoring": "4dde8e261190d9655cc99b30521b89ab0112807192235f99fd2ff2ad4fa3259b",
+  "current_contract": "40edf60ee946b1672625de809f24f431c39c337c7f3808d31f3743df22a10a3d",
+  "current_scoring": "9c9478beec7c9b86e035b53eec133e3000cd9320aa442d106d7204e9d0ca395d",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "#merge-tfq-0184-registration": "033085999de51628b8d01535366d3db6490cc9f40d4fbf2c0926abb1ded8bb26",
@@ -516,6 +574,57 @@
       "original_paths": [
         "lean4/Tfqm/MajoranaEvaluatorControls.lean"
       ]
+    },
+    {
+      "bytes": 1171,
+      "original_paths": [
+        "fm/lean/Tfqm/MajoranaEvaluatorControls.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Tfqm/MajoranaEvaluatorControls.lean\",\n    \"sha256\": \"86aa7b2f12dc9d350f03de915cc862b20fb28576e12565e93a02d94f663c9115\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 242,\n    \"size_bytes\": 12657,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 24\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Tfqm/MajoranaEvaluatorControls.lean\",\n      \"sha256\": \"86aa7b2f12dc9d350f03de915cc862b20fb28576e12565e93a02d94f663c9115\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Tfqm/MajoranaEvaluatorControls.lean",
+          "sha256": "86aa7b2f12dc9d350f03de915cc862b20fb28576e12565e93a02d94f663c9115",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 242,
+          "size_bytes": 12657,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 24
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Tfqm/MajoranaEvaluatorControls.lean",
+            "sha256": "86aa7b2f12dc9d350f03de915cc862b20fb28576e12565e93a02d94f663c9115"
+          }
+        ]
+      },
+      "sha256": "9c9478beec7c9b86e035b53eec133e3000cd9320aa442d106d7204e9d0ca395d"
     }
   ]
 }

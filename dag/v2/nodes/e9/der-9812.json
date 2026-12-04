@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/BookedPhase/CircEquiv.lean",
+      "file": "fm/lean/Math/BookedPhase/CircEquiv.lean",
       "kind": "lean_decl",
       "module": "BookedPhase.CircEquiv",
       "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/circ_equiv/evidence/lean.json",
@@ -90,8 +90,8 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "In lean4/BookedPhase/CircEquiv.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/CircEquiv.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Equiv (DER-9811).) For Clifford circuits, equivCirc decides whether the two runs from the zero state agree at every output (equivCirc_correct), through an inner-product and distance identity over Z[i]. Stabilizer state comparison is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
-  "statement_sha256": "aac23b81522090d054e9f8309089dd737b20b4da38b26ca255c75f5ae119d5e0",
+  "statement": "In fm/lean/Math/BookedPhase/CircEquiv.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/CircEquiv.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Equiv (DER-9811).) For Clifford circuits, equivCirc decides whether the two runs from the zero state agree at every output (equivCirc_correct), through an inner-product and distance identity over Z[i]. Stabilizer state comparison is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "e49c97b516a67db7e37cabec112d446e541b5341813c2656df52cb6a9c3cc7fd",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

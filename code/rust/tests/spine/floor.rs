@@ -27,7 +27,7 @@ fn identity(n: usize) -> Vec<usize> {
 }
 
 // ---------------------------------------------------------------------------
-// DER-03  lean4/TorsorAndOperations.lean
+// DER-03  fm/lean/TorsorAndOperations.lean
 // ---------------------------------------------------------------------------
 
 #[test]
@@ -158,7 +158,7 @@ fn der_03_mutation_wrong_variants_fail() {
 }
 
 // ---------------------------------------------------------------------------
-// DER-45 and TFQ-0630  lean4/WitnessedDifference/PrimitiveTermsFloor.lean
+// DER-45 and TFQ-0630  fm/lean/WitnessedDifference/PrimitiveTermsFloor.lean
 // ---------------------------------------------------------------------------
 
 fn paf_endpoints_apart() {
@@ -322,7 +322,7 @@ fn tfq_0630_mutation_wrong_variants_fail() {
 }
 
 // ---------------------------------------------------------------------------
-// TFQ-0537  lean4/WitnessedDifference/PointedRelation.lean
+// TFQ-0537  fm/lean/Math/WitnessedDifference/PointedRelation.lean
 // ---------------------------------------------------------------------------
 
 #[test]
@@ -386,7 +386,7 @@ fn tfq_0537_mutation_irreflexivity_cannot_be_dropped() {
 }
 
 // ---------------------------------------------------------------------------
-// TFQ-0453  lean4/WitnessedDifference/WdpBatch7.lean
+// TFQ-0453  fm/lean/WitnessedDifference/WdpBatch7.lean
 // ---------------------------------------------------------------------------
 
 #[test]
@@ -522,7 +522,7 @@ fn tfq_0453_mutation_wrong_variants_fail() {
 }
 
 // ---------------------------------------------------------------------------
-// DER-86  lean4/OccurrenceLadder.lean
+// DER-86  fm/lean/Studies/OccurrenceLadder.lean
 // ---------------------------------------------------------------------------
 
 use der_86::{LogEvent, LogState, Receipt, ReceiptState};
@@ -1136,7 +1136,7 @@ fn der_86_mutation_wrong_variants_fail() {
 }
 
 // ---------------------------------------------------------------------------
-// DER-87  lean4/WitnessedDifference/IdentificationObstruction.lean
+// DER-87  fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean
 // ---------------------------------------------------------------------------
 
 #[test]
@@ -1307,7 +1307,7 @@ fn der_87_mutation_legality_hypothesis_is_used() {
 }
 
 // ---------------------------------------------------------------------------
-// DER-102  lean4/WitnessedDifference/PointedInitiality.lean
+// DER-102  fm/lean/PointedInitiality.lean
 // ---------------------------------------------------------------------------
 
 /// Bound of the comparison class in the initiality checks: carriers of 1..=3 points.
@@ -1515,7 +1515,7 @@ fn der_102_mutation_wrong_variants_fail() {
 }
 
 // ---------------------------------------------------------------------------
-// DER-331  lean4/WitnessedDifference/PointingFloor.lean
+// DER-331  fm/lean/Math/WitnessedDifference/PointingFloor.lean
 // ---------------------------------------------------------------------------
 
 use der_331::Quiver;
@@ -1905,7 +1905,7 @@ fn der_331_mutation_wrong_variants_fail() {
 }
 
 // ---------------------------------------------------------------------------
-// DER-335  lean4/WitnessedDifference/MorphismClasses.lean
+// DER-335  fm/lean/Math/WitnessedDifference/MorphismClasses.lean
 // ---------------------------------------------------------------------------
 
 use der_335::{MClass, Pointed};
@@ -2252,7 +2252,7 @@ fn der_335_mutation_wrong_variants_fail() {
 }
 
 // ---------------------------------------------------------------------------
-// DER-333  lean4/WitnessedDifference/Beginning.lean
+// DER-333  fm/lean/WitnessedDifference/Beginning.lean
 // ---------------------------------------------------------------------------
 
 /// Injective maps from `n` points into `m` points.

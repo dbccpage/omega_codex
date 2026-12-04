@@ -4,7 +4,7 @@
   "checked_at": "2026-10-23",
   "dag_node": "FSP-SU2-ADJOINT-REAL-DET",
   "record_id": "TFQ-1200",
-  "lean_file": "lean4/FermionSignSu2AdjointRealDet.lean",
+  "lean_file": "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean",
   "lean_file_sha256": "fd053c6d6ae3d9b6ea607650b6c98ac1861eb3160ea49bd5941bbbaff2a6bb15",
   "total_mutants": 6,
   "killed_mutants": 6,
@@ -53,6 +53,6 @@
       "diagnostic_excerpt": "Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    "
     }
   ],
-  "source": "lean4/FermionSignSu2AdjointRealDet.lean",
+  "source": "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean",
   "source_sha256": "fd053c6d6ae3d9b6ea607650b6c98ac1861eb3160ea49bd5941bbbaff2a6bb15"
 }

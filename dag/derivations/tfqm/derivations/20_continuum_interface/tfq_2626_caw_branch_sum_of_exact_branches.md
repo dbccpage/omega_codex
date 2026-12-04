@@ -18,10 +18,10 @@ residual_add, residual_sum, branch_sum_solves and branch_sum_solves_iff in Class
 
 Lean:
 
-- `lean4/ClassicalActionWave.lean::ClassicalActionWave.residual_add`
-- `lean4/ClassicalActionWave.lean::ClassicalActionWave.residual_sum`
-- `lean4/ClassicalActionWave.lean::ClassicalActionWave.branch_sum_solves`
-- `lean4/ClassicalActionWave.lean::ClassicalActionWave.branch_sum_solves_iff`
+- `fm/lean/Math/Analysis/ClassicalActionWave.lean::ClassicalActionWave.residual_add`
+- `fm/lean/Math/Analysis/ClassicalActionWave.lean::ClassicalActionWave.residual_sum`
+- `fm/lean/Math/Analysis/ClassicalActionWave.lean::ClassicalActionWave.branch_sum_solves`
+- `fm/lean/Math/Analysis/ClassicalActionWave.lean::ClassicalActionWave.branch_sum_solves_iff`
 
 Exact checks:
 

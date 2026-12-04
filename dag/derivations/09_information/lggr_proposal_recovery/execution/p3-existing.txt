@@ -34,17 +34,17 @@ test all_ordered_samples_match_source_counts_rates_and_failure_partition ... ok
 P3 custody: 139 declarations; 130 classified source tests; 45 changed-file controls rejected
 test source_inventory_and_execution_inputs_have_complete_custody ... ok
 ℹ [10/29] Replayed WitnessedDifference.LggrIFiveTraceSource
-info: lean4/WitnessedDifference/LggrIFiveTraceSource.lean:77:0: 'PaperAE004.local_green_global_red_counterexample' does not depend on any axioms
-info: lean4/WitnessedDifference/LggrIFiveTraceSource.lean:78:0: 'PaperAE004.deltaEval_range' does not depend on any axioms
-info: lean4/WitnessedDifference/LggrIFiveTraceSource.lean:79:0: 'PaperAE004.phone_identity_global_minus_local' does not depend on any axioms
+info: fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean:77:0: 'PaperAE004.local_green_global_red_counterexample' does not depend on any axioms
+info: fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean:78:0: 'PaperAE004.deltaEval_range' does not depend on any axioms
+info: fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean:79:0: 'PaperAE004.phone_identity_global_minus_local' does not depend on any axioms
 ℹ [18/29] Replayed WitnessedDifference.LggrIKernelComposition
-info: lean4/WitnessedDifference/LggrIKernelComposition.lean:321:0: 'WitnessedDifference.LggrIKernelComposition.C1_evaluated_kernel_composition' depends on axioms: [propext, Quot.sound]
-info: lean4/WitnessedDifference/LggrIKernelComposition.lean:322:0: 'WitnessedDifference.LggrIKernelComposition.Example.example_composition' depends on axioms: [propext, Quot.sound]
+info: fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean:321:0: 'WitnessedDifference.LggrIKernelComposition.C1_evaluated_kernel_composition' depends on axioms: [propext, Quot.sound]
+info: fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean:322:0: 'WitnessedDifference.LggrIKernelComposition.Example.example_composition' depends on axioms: [propext, Quot.sound]
 ℹ [19/29] Replayed WitnessedDifference.LggrIEvaluatorResidual
-info: lean4/WitnessedDifference/LggrIEvaluatorResidual.lean:93:0: 'WitnessedDifference.LggrIEvaluatorResidual.pointwise_residual' depends on axioms: [propext]
-info: lean4/WitnessedDifference/LggrIEvaluatorResidual.lean:216:0: 'WitnessedDifference.LggrIEvaluatorResidual.D2_defect_corrected_independent_kernel' depends on axioms: [propext,
+info: fm/lean/WitnessedDifference/LggrIEvaluatorResidual.lean:93:0: 'WitnessedDifference.LggrIEvaluatorResidual.pointwise_residual' depends on axioms: [propext]
+info: fm/lean/WitnessedDifference/LggrIEvaluatorResidual.lean:216:0: 'WitnessedDifference.LggrIEvaluatorResidual.D2_defect_corrected_independent_kernel' depends on axioms: [propext,
  Quot.sound]
-info: lean4/WitnessedDifference/LggrIEvaluatorResidual.lean:217:0: 'WitnessedDifference.LggrIEvaluatorResidual.D2_weighted_residual_over_carrier' depends on axioms: [propext, Quot.sound]
+info: fm/lean/WitnessedDifference/LggrIEvaluatorResidual.lean:217:0: 'WitnessedDifference.LggrIEvaluatorResidual.D2_weighted_residual_over_carrier' depends on axioms: [propext, Quot.sound]
 Build completed successfully (29 jobs).
 
 WitnessedDifference.LggrIFiveTrace.B2_exact_rates :

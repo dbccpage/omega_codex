@@ -1,6 +1,6 @@
 ✖ [9/9] Building WitnessedDifference.SingleCrossing (1.0s)
 trace: .> LEAN_PATH=C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\lib\lean c:\Users\a343o\source\repos\.elan\toolchains\leanprover--lean4---v4.33.0\bin\lean.exe C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\lean4\WitnessedDifference\SingleCrossing.lean -o C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\lib\lean\WitnessedDifference\SingleCrossing.olean -i C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\lib\lean\WitnessedDifference\SingleCrossing.ilean -c C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\ir\WitnessedDifference\SingleCrossing.c --setup C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\ir\WitnessedDifference\SingleCrossing.setup.json --json
-error: lean4/WitnessedDifference/SingleCrossing.lean:107:6: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+error: fm/lean/Math/WitnessedDifference/SingleCrossing.lean:107:6: Tactic `rewrite` failed: Did not find an occurrence of the pattern
   g (a + h)
 in the target expression
 error: build failed

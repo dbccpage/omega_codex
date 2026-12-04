@@ -3,7 +3,7 @@
     {
       "content_sha256": "28018b9f003757ad2f1bee6c34def44e383575103e032d665038a8d4c7c30bc8",
       "kind": "local_disk",
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean",
+      "path": "fm/lean/Math/Computability/Diagonalization.lean",
       "role": "document_reference"
     },
     {
@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24263. Recovered claim (low value): Choice-free pigeonhole: f mapping B+1 indices into values < B has a collision (via Nodup length bound on upto) Read in lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean (sha256 28018b9f0037), pigeonhole, line 156. A check exists (lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean:pigeonhole) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "8d494f3d551d7fcdd162803c6d584f7a61d92436b3678d081bdec6925258a357",
+  "statement": "Discharged by DER-24263. Recovered claim (low value): Choice-free pigeonhole: f mapping B+1 indices into values < B has a collision (via Nodup length bound on upto) Read in fm/lean/Math/Computability/Diagonalization.lean (sha256 28018b9f0037), pigeonhole, line 156. A check exists (fm/lean/Math/Computability/Diagonalization.lean:pigeonhole) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "72134001faa75b1fc7c9f16ce22f74f08332eaf2c0017a4656a1d3b162f2f633",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

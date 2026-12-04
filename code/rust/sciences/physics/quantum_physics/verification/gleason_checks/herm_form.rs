@@ -1,7 +1,7 @@
 //! Nine-parameter Hermitian forms on Q(i)^3 and 9-ray tomography.
 //!
 //! AuthorityEffect: None. Mirrors `HermForm3`, `quadRay` and `tomographyForm` in
-//! `lean4/BornGaussianTomographyReduction.lean`.
+//! `fm/lean/BornGaussianTomographyReduction.lean`.
 
 use crate::exact::{q0, qi, Q};
 use crate::gauss::GVec;

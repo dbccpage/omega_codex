@@ -46,14 +46,14 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-43` (`WDP-OBSERVER-DESCENT-KERNEL-FACTORS`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/ObserverDescent.lean, establishes the necessary and sufficient kernel-inclusion condition for an observer readout or update map to descend across a quotient projection, uniqueness of the factored quotient map via Quotient.ind, and explicit obstruction witnesses whenever two states in the same fiber produce distinct target observations.
+In fm/lean/Math/WitnessedDifference/ObserverDescent.lean, establishes the necessary and sufficient kernel-inclusion condition for an observer readout or update map to descend across a quotient projection, uniqueness of the factored quotient map via Quotient.ind, and explicit obstruction witnesses whenever two states in the same fiber produce distinct target observations.
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S4_retention_state_bit`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.ObserverDescent`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.ObserverDescent` (`lean4/WitnessedDifference/ObserverDescent.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/observer_descent.py`.
+Establish and check the invariant declarations in `WitnessedDifference.ObserverDescent` (`fm/lean/Math/WitnessedDifference/ObserverDescent.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/observer_descent.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `WitnessedDifference.ObserverDescent` (`6` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/observer_descent.py` within the declared finite discrete model.
@@ -67,7 +67,7 @@ Establish and check the invariant declarations in `WitnessedDifference.ObserverD
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ObserverDescent`
-- **Source File**: `lean4/WitnessedDifference/ObserverDescent.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ObserverDescent.lean`
 - **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_descent_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

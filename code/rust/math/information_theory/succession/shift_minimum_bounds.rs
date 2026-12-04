@@ -1,6 +1,6 @@
 //! DER-16206 (`SHIFTMINIMUMBOUNDS`).
 //!
-//! Finite census of `lean4/WitnessedDifference/ShiftMinimumBounds.lean`.
+//! Finite census of `fm/lean/Math/WitnessedDifference/ShiftMinimumBounds.lean`.
 //! The Lean file is not changed. `reverse_cost_le` and `minimum_bounds` stay
 //! there. This census does not range over every state and does not range over
 //! every integer potential. It does not claim that the potential box contains

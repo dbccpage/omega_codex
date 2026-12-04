@@ -36,12 +36,12 @@ const FERMAT_HARNESS: Harness = Harness::new(
 );
 
 const REPAIR_HARNESS: Harness = Harness::new(
-    "lean4/WitnessedDifference/IncrementalF2Repair.lean",
+    "fm/lean/Math/WitnessedDifference/IncrementalF2Repair.lean",
     "Wave2IncrementalF2RepairMutant.lean",
 );
 
 const PACKAGE_HARNESS: Harness = Harness::new(
-    "lean4/OmegaCodex/WitnessedPackageComposition.lean",
+    "fm/lean/OmegaCodex/WitnessedPackageComposition.lean",
     "Wave2WitnessedPackageCompositionMutant.lean",
 );
 

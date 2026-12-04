@@ -21,7 +21,7 @@
 
 use checks_g08::lean_mutation as lm;
 
-const SOURCE: &str = "lean4/WitnessedDifference/F2WitnessTrichotomy.lean";
+const SOURCE: &str = "fm/lean/Math/WitnessedDifference/F2WitnessTrichotomy.lean";
 const STEM: &str = "F2WitnessTrichotomy";
 
 /// (label, original text, mutated text, declaration of the first error, kind)

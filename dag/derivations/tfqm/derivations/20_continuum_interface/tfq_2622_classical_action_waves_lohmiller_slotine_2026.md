@@ -30,7 +30,7 @@ where $S$, $H$ and $C$ are twice the Schr√∂dinger residual, twice the Hamilton‚Ä
 
 The step that fails in the paper's proof is the claim that $\rho_j$ has no $x$-dependence: $\rho_j(x,t)$ is a field, the value of the transported density at the point $x$, and its spatial derivatives enter $\Delta\psi_j$.
 
-- **Witnessed (Lean):** the residual identity in one and three dimensions and the criterion, for an arbitrary commutative ring with derivations; `lean4/ClassicalActionWave.lean` (`residual_identity`, `residual_identity3`, `schrodinger_iff_amplitude_flat`, `schrodinger_iff_amplitude_harmonic3`, `residual_under_classical_equations`), Lean core only, axioms `propext`, `Classical.choice`, `Quot.sound`.
+- **Witnessed (Lean):** the residual identity in one and three dimensions and the criterion, for an arbitrary commutative ring with derivations; `fm/lean/Math/Analysis/ClassicalActionWave.lean` (`residual_identity`, `residual_identity3`, `schrodinger_iff_amplitude_flat`, `schrodinger_iff_amplitude_harmonic3`, `residual_under_classical_equations`), Lean core only, axioms `propext`, `Classical.choice`, `Quot.sound`.
 - **Witnessed (exact SymPy):** the same identity for arbitrary functions $a(x,t)$, $\varphi(x,t)$, $V(x,t)$; `dag/derivations/evidence/classical_action_wave/checks/classical_action_wave_check.py`.
 - **Supplied:** the ring and derivations; the phase factor is used only through $\partial E=(i/\hbar)(\partial\varphi)E$; constant isotropic mass.
 
@@ -106,8 +106,8 @@ The useful content is narrow and exact: the classical pair (action, transported 
 
 ## 5. Evidence
 
-- `lean4/ClassicalActionWave.lean`: nine theorems, Lean core only (no Mathlib), compiled with Lean 4.35.0; axiom audit in `dag/derivations/evidence/classical_action_wave/verification.json`.
+- `fm/lean/Math/Analysis/ClassicalActionWave.lean`: nine theorems, Lean core only (no Mathlib), compiled with Lean 4.35.0; axiom audit in `dag/derivations/evidence/classical_action_wave/verification.json`.
 - `dag/derivations/evidence/classical_action_wave/checks/classical_action_wave_check.py`: exact SymPy check, imports no repository code.
 - `dag/derivations/evidence/classical_action_wave/checks/gaussian_normalised_counterexample_check.py`: exact SymPy check of the Gaussian counterexample with the density of integral 1; imports no repository code; it is not part of `verify.py`, and its run is recorded in `dag/derivations/evidence/classical_action_wave/gaussian_normalised_counterexample_receipt.json` (script bytes, pinned check names, results).
 - `dag/derivations/evidence/classical_action_wave/verify.py`: replays both and writes the receipt.
-- Bell comparison: `lean4/CHSHNormAdmission.lean` (`deterministic_local_bound`, `positive_mixture_bound`, `l2_attainment`), node `FQ-CHSH-NORM-ADMISSION-COMPARISON`.
+- Bell comparison: `fm/lean/CHSHNormAdmission.lean` (`deterministic_local_bound`, `positive_mixture_bound`, `l2_attainment`), node `FQ-CHSH-NORM-ADMISSION-COMPARISON`.

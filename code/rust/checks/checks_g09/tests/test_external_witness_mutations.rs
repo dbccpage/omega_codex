@@ -12,7 +12,7 @@
 
 use checks_g09::lean_mutation::{Harness, Mutation};
 
-const HARNESS: Harness = Harness { timeout: true, ..Harness::new("lean4/WitnessedDifference/ExternalWitness.lean", "ExternalWitnessMutant.lean") };
+const HARNESS: Harness = Harness { timeout: true, ..Harness::new("fm/lean/Math/WitnessedDifference/ExternalWitness.lean", "ExternalWitnessMutant.lean") };
 
 /// label, text to replace, replacement
 const MUTATIONS: &[Mutation] = &[

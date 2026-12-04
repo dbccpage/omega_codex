@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/FrontierPosetNet.lean",
+  "artifact": "fm/lean/Math/Tfqm/FrontierPosetNet.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/FrontierPosetNet.lean",
+      "path": "fm/lean/Math/Tfqm/FrontierPosetNet.lean",
       "sha256": "85e14da33699f6d5fbf4735dca457545e04f0de0f6209e3301b77f695919fb6d",
       "language": "Lean 4"
     },
@@ -33,7 +33,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/FrontierPosetNet.lean at sha256 85e14da33699f6d5fbf4735dca457545e04f0de0f6209e3301b77f695919fb6d.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FrontierPosetNet.lean at sha256 85e14da33699f6d5fbf4735dca457545e04f0de0f6209e3301b77f695919fb6d.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -42,7 +42,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/FrontierPosetNet.lean",
+        "path": "fm/lean/Math/Tfqm/FrontierPosetNet.lean",
         "sha256": "85e14da33699f6d5fbf4735dca457545e04f0de0f6209e3301b77f695919fb6d"
       }
     ]
@@ -191,10 +191,63 @@
       "original_paths": [
         "lean4/Tfqm/FrontierPosetNet.lean"
       ]
+    },
+    {
+      "bytes": 1470,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FrontierPosetNet.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FrontierPosetNet.lean\",\n    \"sha256\": \"85e14da33699f6d5fbf4735dca457545e04f0de0f6209e3301b77f695919fb6d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:FrontierPosetNet\",\n  \"symbols\": [\n    \"LocalizedIn\",\n    \"mulSiteOp\",\n    \"isotony\",\n    \"disjoint_of_all_spacelike\",\n    \"locality_commute_of_spacelike\",\n    \"n_rel_bool\",\n    \"n_rel\",\n    \"posetN\",\n    \"n0\",\n    \"n1\",\n    \"n2\",\n    \"n3\",\n    \"posetN_spacelike_0_1\",\n    \"posetN_spacelike_1_0\",\n    \"posetN_spacelike_0_3\",\n    \"posetN_causal_1_3\",\n    \"posetN_not_spacelike_1_3\",\n    \"spacelike_not_transitive_on_posetN\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/FrontierPosetNet.lean at sha256 85e14da33699f6d5fbf4735dca457545e04f0de0f6209e3301b77f695919fb6d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FrontierPosetNet.lean\",\n      \"sha256\": \"85e14da33699f6d5fbf4735dca457545e04f0de0f6209e3301b77f695919fb6d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FrontierPosetNet.lean",
+          "sha256": "85e14da33699f6d5fbf4735dca457545e04f0de0f6209e3301b77f695919fb6d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:FrontierPosetNet",
+        "symbols": [
+          "LocalizedIn",
+          "mulSiteOp",
+          "isotony",
+          "disjoint_of_all_spacelike",
+          "locality_commute_of_spacelike",
+          "n_rel_bool",
+          "n_rel",
+          "posetN",
+          "n0",
+          "n1",
+          "n2",
+          "n3",
+          "posetN_spacelike_0_1",
+          "posetN_spacelike_1_0",
+          "posetN_spacelike_0_3",
+          "posetN_causal_1_3",
+          "posetN_not_spacelike_1_3",
+          "spacelike_not_transitive_on_posetN",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/FrontierPosetNet.lean at sha256 85e14da33699f6d5fbf4735dca457545e04f0de0f6209e3301b77f695919fb6d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FrontierPosetNet.lean",
+            "sha256": "85e14da33699f6d5fbf4735dca457545e04f0de0f6209e3301b77f695919fb6d"
+          }
+        ]
+      },
+      "sha256": "f50127a14ff15da1c9dafa951b114fd7176c03fb174464056c7028d026170e1e"
     }
   ],
-  "current_contract": "ae6ed6b0efc3deddadd7acc00517b8c82ff4a3060947bc0133b9832144a6ee22",
-  "current_scoring": "b65d7d9fcc6646fd8f77498c2fa1ae843b76dbb3768a3ef0e232c05303a56144",
+  "current_contract": "f50127a14ff15da1c9dafa951b114fd7176c03fb174464056c7028d026170e1e",
+  "current_scoring": "5bcbb5d9a5570f92667e02863d63606f19225a32b5525424a3839621175061ff",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -351,6 +404,57 @@
       "original_paths": [
         "lean4/Tfqm/FrontierPosetNet.lean"
       ]
+    },
+    {
+      "bytes": 1161,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/FrontierPosetNet.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/FrontierPosetNet.lean\",\n    \"sha256\": \"85e14da33699f6d5fbf4735dca457545e04f0de0f6209e3301b77f695919fb6d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 128,\n    \"size_bytes\": 5321,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 19\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/FrontierPosetNet.lean\",\n      \"sha256\": \"85e14da33699f6d5fbf4735dca457545e04f0de0f6209e3301b77f695919fb6d\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/FrontierPosetNet.lean",
+          "sha256": "85e14da33699f6d5fbf4735dca457545e04f0de0f6209e3301b77f695919fb6d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 128,
+          "size_bytes": 5321,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 19
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/FrontierPosetNet.lean",
+            "sha256": "85e14da33699f6d5fbf4735dca457545e04f0de0f6209e3301b77f695919fb6d"
+          }
+        ]
+      },
+      "sha256": "5bcbb5d9a5570f92667e02863d63606f19225a32b5525424a3839621175061ff"
     }
   ]
 }

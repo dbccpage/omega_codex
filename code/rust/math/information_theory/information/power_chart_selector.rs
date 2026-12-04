@@ -1,7 +1,7 @@
 //! DER-12300. Which power chart keeps weight under two-sector mixing.
 //!
 //! Lean module mirrored: `WitnessedDifference.PowerChartSelector`
-//! (`lean4/WitnessedDifference/PowerChartSelector.lean`): `absPow`, `G`, `KeepsWeightAt`,
+//! (`fm/lean/Math/WitnessedDifference/PowerChartSelector.lean`): `absPow`, `G`, `KeepsWeightAt`,
 //! `selector`, `keeping_forces_scale_two`, `zero_exponent_keeps`, `zero_weights_keep`,
 //! `swap_keeps`, `mix_not_onto`, `c4_parseval`, `c4_l1_not_scaled`.
 //!

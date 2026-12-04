@@ -21,7 +21,7 @@ states. Two questions are kept separate:
 
 ## §2. Statement
 
-Checked in `lean4/BlackHoles/ReportFibre.lean` (core only, no imports, axioms within propext
+Checked in `fm/lean/Math/BlackHoles/ReportFibre.lean` (core only, no imports, axioms within propext
 and Quot.sound; 18 theorems):
 
 | Theorem | Content |

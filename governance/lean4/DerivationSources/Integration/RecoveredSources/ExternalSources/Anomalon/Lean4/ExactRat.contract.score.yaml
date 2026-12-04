@@ -1,19 +1,19 @@
 {
   "schema_version": "tfqm.contract-score.v1",
   "AuthorityEffect": "None",
-  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat.lean",
+  "artifact": "fm/lean/Math/Algebra/ExactRat.lean",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat.lean",
+      "path": "fm/lean/Math/Algebra/ExactRat.lean",
       "sha256": "1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf",
       "language": "Lean 4"
     },
     "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ExactRat",
     "symbols": [],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat.lean at sha256 1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf.",
+      "Source identity and static declaration census bound to fm/lean/Math/Algebra/ExactRat.lean at sha256 1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -22,13 +22,13 @@
     ],
     "evidence": [
       {
-        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat.lean",
+        "path": "fm/lean/Math/Algebra/ExactRat.lean",
         "sha256": "1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf"
       }
     ]
   },
-  "current_contract": "30a448b6890398a8d53f2ec39bfcef376047f4de69d874eb9e088755dd8aa457",
-  "current_scoring": "117447b2e7cd4e4a641854c64d115478f52c12c005465951abae1514e264580f",
+  "current_contract": "e039ca7f1ea7687f6e1667af9156fb7eab906292571a701a988bd2be91ecf0e2",
+  "current_scoring": "ab7ed02951665e8ec1ebe0f935e86b914815bb89fcd60a0a12a60101ab1e463d",
   "contract_history": [
     {
       "sha256": "50918e87ca33790246ecc9b95ec9a8c798ac948e30f6bf4c283dc28eda4311aa",
@@ -95,6 +95,39 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat.lean"
       ]
+    },
+    {
+      "bytes": 1108,
+      "original_paths": [
+        "fm/lean/Math/Algebra/ExactRat.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Algebra/ExactRat.lean\",\n    \"sha256\": \"1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ExactRat\",\n  \"symbols\": [],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Algebra/ExactRat.lean at sha256 1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Algebra/ExactRat.lean\",\n      \"sha256\": \"1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Algebra/ExactRat.lean",
+          "sha256": "1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ExactRat",
+        "symbols": [],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Algebra/ExactRat.lean at sha256 1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Algebra/ExactRat.lean",
+            "sha256": "1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf"
+          }
+        ]
+      },
+      "sha256": "e039ca7f1ea7687f6e1667af9156fb7eab906292571a701a988bd2be91ecf0e2"
     }
   ],
   "scoring_history": [
@@ -199,6 +232,57 @@
       "original_paths": [
         "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat.lean"
       ]
+    },
+    {
+      "bytes": 1148,
+      "original_paths": [
+        "fm/lean/Math/Algebra/ExactRat.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Algebra/ExactRat.lean\",\n    \"sha256\": \"1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 13,\n    \"size_bytes\": 418,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 0\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Algebra/ExactRat.lean\",\n      \"sha256\": \"1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Algebra/ExactRat.lean",
+          "sha256": "1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 13,
+          "size_bytes": 418,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 0
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Algebra/ExactRat.lean",
+            "sha256": "1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf"
+          }
+        ]
+      },
+      "sha256": "ab7ed02951665e8ec1ebe0f935e86b914815bb89fcd60a0a12a60101ab1e463d"
     }
   ]
 }

@@ -67,52 +67,52 @@
       "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
     },
     {
-      "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "path": "fm/lean/AdditiveTensorCompletion.lean",
       "raw": false,
       "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
     },
     {
-      "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "path": "fm/lean/ConstructiveOrderedField.lean",
       "raw": false,
       "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
     },
     {
-      "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "path": "fm/lean/ConstructiveRationalHost.lean",
       "raw": false,
       "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
     },
     {
-      "path": "lean4/WitnessedDifference/Core.lean",
+      "path": "fm/lean/Core.lean",
       "raw": false,
       "sha256": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
     },
     {
-      "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "path": "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean",
       "raw": false,
       "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
     },
     {
-      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "path": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
       "raw": false,
       "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
     },
     {
-      "path": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "path": "fm/lean/Math/WitnessedDifference/LocalCalculus.lean",
       "raw": false,
       "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
     },
     {
-      "path": "lean4/WitnessedDifference/PathAction.lean",
+      "path": "fm/lean/Math/WitnessedDifference/PathAction.lean",
       "raw": false,
       "sha256": "d3ad10104b7fd291e82ede0f2494351109a897ca4670f3c7f24a7a3332a3ded3"
     },
     {
-      "path": "lean4/WitnessedDifference/PathSum.lean",
+      "path": "fm/lean/Math/WitnessedDifference/PathSum.lean",
       "raw": false,
       "sha256": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b"
     },
     {
-      "path": "lean4/WitnessedDifference/Succession.lean",
+      "path": "fm/lean/WitnessedDifference/Succession.lean",
       "raw": false,
       "sha256": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223"
     }

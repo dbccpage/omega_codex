@@ -31,7 +31,7 @@
       {
         "module": "MajoranaCliffordParity",
         "dag_node": "FSP-MAJORANA-CLIFFORD-PARITY",
-        "source": "lean4/MajoranaCliffordParity.lean",
+        "source": "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean",
         "sha256": "fc18f654b974824154b0f93102d48073b0c6a2b2e2141b94280a4b05b0a69f04",
         "exit_code": 0,
         "anchors": [

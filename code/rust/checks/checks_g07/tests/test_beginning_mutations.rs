@@ -37,7 +37,7 @@ use checks_g07::lean_mutation::{has_word, located};
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
 use std::collections::BTreeSet;
 
-const HARNESS: Harness = Harness::new("lean4/WitnessedDifference/Beginning.lean", "BeginningMutant.lean");
+const HARNESS: Harness = Harness::new("fm/lean/WitnessedDifference/Beginning.lean", "BeginningMutant.lean");
 const MUTANT_FILE: &str = "BeginningMutant.lean";
 
 /// label, text to replace, replacement

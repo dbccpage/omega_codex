@@ -145,7 +145,7 @@ cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g08 --test t
 
 The required `autop_s1` gate runs the suite with `--include-ignored`. Its Lean
 comparison first builds the scoped `AutoPHiddenChordCensus` target, then runs
-`lean4/AutoP/AutoPHiddenChordCensus.lean` with the pinned toolchain. It is ignored in a
+`fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean` with the pinned toolchain. It is ignored in a
 plain Rust-only run. The census is also a default `lake build` target. A circuit
 test reproduces all 512 digital netlist cases and checks the recorded artifact
 hashes; it performs no hardware measurement. The adapter reports existing Lean definitions on the finite

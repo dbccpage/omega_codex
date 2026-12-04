@@ -17,61 +17,61 @@
   },
   "source_blobs": {
     "lean4/AuthIncompleteness.contract.score.yaml": "9e9152a8928b22abd748dd14db85879f9f697fbf",
-    "lean4/AuthIncompleteness.lean": "7c7ffac52d51b329b117beebfdbdb95a94703279",
+    "fm/lean/Authorization/AuthIncompleteness.lean": "7c7ffac52d51b329b117beebfdbdb95a94703279",
     "lean4/AuthIncompleteness.lean.doc.yaml": "c9cef63120490ffe2d93e67d18ceada80c4b9aa9",
     "lean4/AuthIncompleteness/Core.contract.score.yaml": "22bf25d953d368b72a8c05778051b7b46bca8990",
-    "lean4/AuthIncompleteness/Core.lean": "40c615bf138f614228c137a86c9dcaea8185b5f5",
+    "fm/lean/Authorization/AuthIncompleteness/Core.lean": "40c615bf138f614228c137a86c9dcaea8185b5f5",
     "lean4/AuthIncompleteness/Core.lean.doc.yaml": "32a396fa5a65c552abd8328069dbe2844dd4c16f",
     "lean4/AuthIncompleteness/DirectTM.contract.score.yaml": "f95456a78d85cebd3ecc5334e247bc2ddcbe5b15",
-    "lean4/AuthIncompleteness/DirectTM.lean": "d4c5362a7ca74fa0b4ed8a89067a88e911efd3b2",
+    "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean": "d4c5362a7ca74fa0b4ed8a89067a88e911efd3b2",
     "lean4/AuthIncompleteness/DirectTM.lean.doc.yaml": "8e0fdf31623cea7e124dd2c0a5a857e7c2e230e7",
     "lean4/AuthIncompleteness/Externality.contract.score.yaml": "02d45e11ee0b326b17273a57eb1110d84a7dee22",
-    "lean4/AuthIncompleteness/Externality.lean": "ce3496b011e05da8c717b61de15499150805e7c2",
+    "fm/lean/Authorization/AuthIncompleteness/Externality.lean": "ce3496b011e05da8c717b61de15499150805e7c2",
     "lean4/AuthIncompleteness/Externality.lean.doc.yaml": "c90fca8415b9f3e927cc82ac8770eee3fdf2f074",
     "lean4/AuthIncompleteness/GlobalLift.contract.score.yaml": "d11fe9fdb50a8049be82201f09a4588bcb7d7eb5",
-    "lean4/AuthIncompleteness/GlobalLift.lean": "834b55d8eff0a71271cc2c15f2277a27572fd995",
+    "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean": "834b55d8eff0a71271cc2c15f2277a27572fd995",
     "lean4/AuthIncompleteness/GlobalLift.lean.doc.yaml": "a7bc9923b973fbb4d4a47b3d74fb79af395e04d1",
     "lean4/AuthIncompleteness/MathlibBridge.contract.score.yaml": "d683aac96238ea806d6817e4f99116a772296a1d",
-    "lean4/AuthIncompleteness/MathlibBridge.lean": "dbc6f56219a1915e9a662c41c7cbbc162c8a1500",
+    "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean": "dbc6f56219a1915e9a662c41c7cbbc162c8a1500",
     "lean4/AuthIncompleteness/MathlibBridge.lean.doc.yaml": "86473aacf8a215cbe71304bf2743e61be7ca0bc9",
     "lean4/AuthIncompleteness/PDBridge.contract.score.yaml": "5c85d1fab618a13cb658d090cf66d150e0946893",
-    "lean4/AuthIncompleteness/PDBridge.lean": "83a80b621f9648a0f1ed3f3f07320effff384c6b",
+    "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean": "83a80b621f9648a0f1ed3f3f07320effff384c6b",
     "lean4/AuthIncompleteness/PDBridge.lean.doc.yaml": "96fcd1c4f3bee3924aa9635e70bdc469c75ca94f",
     "lean4/AuthIncompleteness/PDModels.contract.score.yaml": "73c575ba70eb5de1709c8b0762959c047f8ef93d",
-    "lean4/AuthIncompleteness/PDModels.lean": "cadffb3d91b26264bc24729c07aa78b9db04c676",
+    "fm/lean/Authorization/AuthIncompleteness/PDModels.lean": "cadffb3d91b26264bc24729c07aa78b9db04c676",
     "lean4/AuthIncompleteness/PDModels.lean.doc.yaml": "3f47ca2d15bcd2c0a851d287b72ae1810a26baed",
     "lean4/AuthIncompleteness/Replay.contract.score.yaml": "ead4cc2a98fdb6682e680f9a267eeff77a05b926",
-    "lean4/AuthIncompleteness/Replay.lean": "c0cf0dce419af9e9110d48f3f0953bad120c3eec",
+    "fm/lean/Authorization/AuthIncompleteness/Replay.lean": "c0cf0dce419af9e9110d48f3f0953bad120c3eec",
     "lean4/AuthIncompleteness/Replay.lean.doc.yaml": "1d994ff6a2fc8d2054ad44a586c85396a5eeda4c",
     "lean4/AuthIncompleteness/TapeControl.contract.score.yaml": "15a173bc32b19e93d0941b06a7e4da3831e73d85",
-    "lean4/AuthIncompleteness/TapeControl.lean": "7542c675e5c3de6ed3f5a0b41f06fe9108990182",
+    "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean": "7542c675e5c3de6ed3f5a0b41f06fe9108990182",
     "lean4/AuthIncompleteness/TapeControl.lean.doc.yaml": "18ba18093bdd70ab318f67916517d7017cf037c5",
     "lean4/AuthIncompleteness/TapeTransition.contract.score.yaml": "97a1799ab2f5b2d5dd28682682a1c039b9e975ab",
-    "lean4/AuthIncompleteness/TapeTransition.lean": "9d5cc252dd4fa696ab0f7c38659c00c018e07807",
+    "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean": "9d5cc252dd4fa696ab0f7c38659c00c018e07807",
     "lean4/AuthIncompleteness/TapeTransition.lean.doc.yaml": "4e0080bb72e5f7df74400df61befb0e965f08190",
     "lean4/AuthIncompleteness/Terminal.contract.score.yaml": "48578e4e36ef3bdb602de90387f2c18d1be0748f",
-    "lean4/AuthIncompleteness/Terminal.lean": "800a6c5a4ab508d2f8f39a63331ec182ba0a9e7a",
+    "fm/lean/Authorization/AuthIncompleteness/Terminal.lean": "800a6c5a4ab508d2f8f39a63331ec182ba0a9e7a",
     "lean4/AuthIncompleteness/Terminal.lean.doc.yaml": "3c5172075b15625591dfdb68726c0f6ab7af93fa",
     "lean4/AuthIncompleteness/TokenCode.contract.score.yaml": "99642b42804b47585fca65b37e93aa0de49387b6",
-    "lean4/AuthIncompleteness/TokenCode.lean": "92f4e255e85dd500c267da5d6ddf9e7234ca3099",
+    "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean": "92f4e255e85dd500c267da5d6ddf9e7234ca3099",
     "lean4/AuthIncompleteness/TokenCode.lean.doc.yaml": "d7e628b00db28cd7acdc434ff8e47e7885ca8347",
     "lean4/Core.contract.score.yaml": "53fd269068e265d48f813134aad5ff5d2ea35596",
     "lean4/Core.lean": "d30611b2638812b9ccc35d9c4343ffeb6d63b3ac"
   },
   "doc_companion_sha256_checks": {
-    "lean4/AuthIncompleteness.lean": "upstream mismatch",
-    "lean4/AuthIncompleteness/Core.lean": "matches",
-    "lean4/AuthIncompleteness/DirectTM.lean": "matches",
-    "lean4/AuthIncompleteness/Externality.lean": "matches",
-    "lean4/AuthIncompleteness/GlobalLift.lean": "matches",
-    "lean4/AuthIncompleteness/MathlibBridge.lean": "matches",
-    "lean4/AuthIncompleteness/PDBridge.lean": "matches",
-    "lean4/AuthIncompleteness/PDModels.lean": "matches",
-    "lean4/AuthIncompleteness/Replay.lean": "matches",
-    "lean4/AuthIncompleteness/TapeControl.lean": "matches",
-    "lean4/AuthIncompleteness/TapeTransition.lean": "matches",
-    "lean4/AuthIncompleteness/Terminal.lean": "matches",
-    "lean4/AuthIncompleteness/TokenCode.lean": "matches"
+    "fm/lean/Authorization/AuthIncompleteness.lean": "upstream mismatch",
+    "fm/lean/Authorization/AuthIncompleteness/Core.lean": "matches",
+    "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean": "matches",
+    "fm/lean/Authorization/AuthIncompleteness/Externality.lean": "matches",
+    "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean": "matches",
+    "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean": "matches",
+    "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean": "matches",
+    "fm/lean/Authorization/AuthIncompleteness/PDModels.lean": "matches",
+    "fm/lean/Authorization/AuthIncompleteness/Replay.lean": "matches",
+    "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean": "matches",
+    "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean": "matches",
+    "fm/lean/Authorization/AuthIncompleteness/Terminal.lean": "matches",
+    "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean": "matches"
   },
   "source_theorems": [
     {
@@ -1158,67 +1158,67 @@
     "historical_match_revision": "01033518fe26f83c8298be8b1d4b353186d600c3"
   },
   "contract_source_bindings": {
-    "lean4/AuthIncompleteness.lean": {
+    "fm/lean/Authorization/AuthIncompleteness.lean": {
       "recorded": "6cb590a7295366a0974953d5be9706fe4976ddf9a6c03caa9d3b0db92f1de957",
       "actual": "6cb590a7295366a0974953d5be9706fe4976ddf9a6c03caa9d3b0db92f1de957",
       "match": true
     },
-    "lean4/AuthIncompleteness/Core.lean": {
+    "fm/lean/Authorization/AuthIncompleteness/Core.lean": {
       "recorded": "28aba23d3c11dfe5847c72fe8fac86f4041ee5e979776f5ce0e6b3d81fdc29ce",
       "actual": "28aba23d3c11dfe5847c72fe8fac86f4041ee5e979776f5ce0e6b3d81fdc29ce",
       "match": true
     },
-    "lean4/AuthIncompleteness/DirectTM.lean": {
+    "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean": {
       "recorded": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a",
       "actual": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a",
       "match": true
     },
-    "lean4/AuthIncompleteness/Externality.lean": {
+    "fm/lean/Authorization/AuthIncompleteness/Externality.lean": {
       "recorded": "dbd4af95185200d0b103354ef2282b29bf78ba4f3548a8bfcd76417f4328c90f",
       "actual": "dbd4af95185200d0b103354ef2282b29bf78ba4f3548a8bfcd76417f4328c90f",
       "match": true
     },
-    "lean4/AuthIncompleteness/GlobalLift.lean": {
+    "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean": {
       "recorded": "9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b",
       "actual": "9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b",
       "match": true
     },
-    "lean4/AuthIncompleteness/MathlibBridge.lean": {
+    "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean": {
       "recorded": "ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49",
       "actual": "ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49",
       "match": true
     },
-    "lean4/AuthIncompleteness/PDBridge.lean": {
+    "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean": {
       "recorded": "e37492d48fdbf1714b145d0c9face992934b84a7d0fbf1a799994f2450e1f8e7",
       "actual": "e37492d48fdbf1714b145d0c9face992934b84a7d0fbf1a799994f2450e1f8e7",
       "match": true
     },
-    "lean4/AuthIncompleteness/PDModels.lean": {
+    "fm/lean/Authorization/AuthIncompleteness/PDModels.lean": {
       "recorded": "6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d",
       "actual": "6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d",
       "match": true
     },
-    "lean4/AuthIncompleteness/Replay.lean": {
+    "fm/lean/Authorization/AuthIncompleteness/Replay.lean": {
       "recorded": "5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362",
       "actual": "5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362",
       "match": true
     },
-    "lean4/AuthIncompleteness/TapeControl.lean": {
+    "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean": {
       "recorded": "88462fe7ef09d03d0250de9aaf91c0f43a86a17166a07e0bf3639981f3a584a8",
       "actual": "88462fe7ef09d03d0250de9aaf91c0f43a86a17166a07e0bf3639981f3a584a8",
       "match": true
     },
-    "lean4/AuthIncompleteness/TapeTransition.lean": {
+    "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean": {
       "recorded": "107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd",
       "actual": "107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd",
       "match": true
     },
-    "lean4/AuthIncompleteness/Terminal.lean": {
+    "fm/lean/Authorization/AuthIncompleteness/Terminal.lean": {
       "recorded": "f1e83667ed1ece4713d348bcdf1e3b77f3b9a092b0ac766cbe9204d3cf9e2b99",
       "actual": "f1e83667ed1ece4713d348bcdf1e3b77f3b9a092b0ac766cbe9204d3cf9e2b99",
       "match": true
     },
-    "lean4/AuthIncompleteness/TokenCode.lean": {
+    "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean": {
       "recorded": "462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a",
       "actual": "462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a",
       "match": true

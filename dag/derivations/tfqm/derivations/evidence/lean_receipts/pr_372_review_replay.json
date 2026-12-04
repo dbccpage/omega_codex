@@ -8,13 +8,13 @@
   "lean_replay": {
     "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
     "mathlib_source_sha": null,
-    "command": "lean lean4/CarrierAdmissionGate.lean",
+    "command": "lean fm/lean/Studies/CarrierAdmissionGate.lean",
     "cwd": ".",
     "results": [
       {
         "module": "CarrierAdmissionGate",
         "dag_node": "AUTHF-CARRIER-ADMISSION-GATE",
-        "source": "lean4/CarrierAdmissionGate.lean",
+        "source": "fm/lean/Studies/CarrierAdmissionGate.lean",
         "sha256": "b46343a865ba097ebb45a6bbfe291846b510a69259bd4d98a5c5e64e39cc59be",
         "sha256_after_build": "b46343a865ba097ebb45a6bbfe291846b510a69259bd4d98a5c5e64e39cc59be",
         "source_unchanged_during_build": true,

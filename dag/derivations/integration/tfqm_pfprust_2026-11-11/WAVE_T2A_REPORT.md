@@ -53,7 +53,7 @@ Mutants follow the pattern of wave T1: each mutation test names the declaration 
 
 ## 5. Owed and not carried
 
-- **Owed, later ledger correction:** `lean4/WitnessedDifference/ReconstructionClassification.lean` line 3 says the general rational positivity and Tsirelson operator theorem is not mechanized there; that remains true of that module, and a later correction should point it at DER-257. No existing module is edited in this wave.
+- **Owed, later ledger correction:** `fm/lean/Math/WitnessedDifference/ReconstructionClassification.lean` line 3 says the general rational positivity and Tsirelson operator theorem is not mechanized there; that remains true of that module, and a later correction should point it at DER-257. No existing module is edited in this wave.
 - **Admissions:** the composite-pairing and frame-additivity readings stay with IMG-05 and IMG-04; DER-258, DER-259 and DER-263 extend to them and do not take those admissions, since a DERIVED node may depend only on OWED admissions.
 - T07: the operator order statement S^2 <= 8, rational and complex states, the conductor and deficit results (Python only), the matrix-unit classification, a StarRingLaws instance for Z[zeta_8].
 - T10: the family converse beyond CNOT, broadcasting, the 5/6 cloning fidelity, complete positivity of the measure-and-prepare maps.

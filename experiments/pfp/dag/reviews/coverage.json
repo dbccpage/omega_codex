@@ -86894,7 +86894,7 @@
       "review_disposition": "full_text_source_review_recorded"
     },
     {
-      "path": "lean4/PrimitiveDifference.lean",
+      "path": "fm/lean/PrimitiveDifference.lean",
       "sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
       "size_bytes": 29215,
       "structural_review": "dag/structural_review.json",

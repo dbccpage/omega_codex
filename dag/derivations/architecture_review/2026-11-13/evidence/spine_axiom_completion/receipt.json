@@ -53,7 +53,7 @@
         "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
         "compiled_sources": [
           {
-            "file": "lean4/PrimitiveDifference.lean",
+            "file": "fm/lean/PrimitiveDifference.lean",
             "mod": "PrimitiveDifference",
             "blob": "f566c8c2a9008fee9abb88d6762da123b569f8be",
             "sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
@@ -62,7 +62,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/WitnessedDifference/PointedInitiality.lean",
+            "file": "fm/lean/PointedInitiality.lean",
             "mod": "WitnessedDifference/PointedInitiality",
             "blob": "bef5c71d32de68c750777af74039049779e7886b",
             "sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
@@ -71,7 +71,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/AdmissionReplay.lean",
+            "file": "fm/lean/Studies/AdmissionReplay.lean",
             "mod": "AdmissionReplay",
             "blob": "68c87d877c43e63a86fb783b67fd2bdb5c4efb1f",
             "sha256": "f3e967ab5dc07316853f2dc7b2dc05fe8003a279e2e6c4a2e76e5124d7d53010",
@@ -83,7 +83,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/MinimalSeparation.lean",
+            "file": "fm/lean/Studies/MinimalSeparation.lean",
             "mod": "MinimalSeparation",
             "blob": "6f74e03533c177a039a93bcc5300a47460f388cf",
             "sha256": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
@@ -95,7 +95,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/TorsorAndOperations.lean",
+            "file": "fm/lean/TorsorAndOperations.lean",
             "mod": "TorsorAndOperations",
             "blob": "e030d59cceb34e5a6fb669d50e005318e537ada3",
             "sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
@@ -107,7 +107,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/MirrorNonIdentification.lean",
+            "file": "fm/lean/MirrorNonIdentification.lean",
             "mod": "MirrorNonIdentification",
             "blob": "3915e5deb157571d94f9b2141a35f7b29ec0d797",
             "sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
@@ -118,7 +118,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/ZeroEquivalence.lean",
+            "file": "fm/lean/Studies/ZeroEquivalence.lean",
             "mod": "ZeroEquivalence",
             "blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
             "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
@@ -129,7 +129,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/WitnessedDifference/GenesisConstruction.lean",
+            "file": "fm/lean/WitnessedDifference/GenesisConstruction.lean",
             "mod": "WitnessedDifference/GenesisConstruction",
             "blob": "46588ef5be1c1445e745d7b4e216059d120451d7",
             "sha256": "f1d9c3859de7ed4109600bb93ee59fa9cd3e1d1f2d9585183f8b4afa781a2904",
@@ -140,7 +140,7 @@
             "compile_output": "'WitnessedDifference.GenesisConstruction.accepted_replay_has_typed_history' depends on axioms: [propext]\n'WitnessedDifference.GenesisConstruction.replay_commutes' does not depend on any axioms\n'WitnessedDifference.GenesisConstruction.replay_refusal_iff' depends on axioms: [propext]\n'WitnessedDifference.GenesisConstruction.replay_exact_result_iff' depends on axioms: [propext]\n'WitnessedDifference.GenesisConstruction.rootedHistory_events' does not depend on any axioms\n'WitnessedDifference.GenesisConstruction.literal_supply_replay' does not depend on any axioms\n'WitnessedDifference.GenesisConstruction.literal_root_construction' depends on axioms: [propext]"
           },
           {
-            "file": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean",
+            "file": "fm/lean/GenerativeHistoryCompression.lean",
             "mod": "WitnessedDifference/GenerativeHistoryCompression",
             "blob": "2f877547dff4d1a3ca399a1d5ab94d03a59c2bc4",
             "sha256": "9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4",
@@ -149,7 +149,7 @@
             "compile_output": "'WitnessedDifference.GenerativeHistoryCompression.Path.comp_assoc' depends on axioms: [propext]\n'WitnessedDifference.GenerativeHistoryCompression.replay_transitionEvents' depends on axioms: [propext]\n'WitnessedDifference.GenerativeHistoryCompression.transitionEvents_comp' depends on axioms: [propext]\n'WitnessedDifference.GenerativeHistoryCompression.Path.fold_comp' does not depend on any axioms\n'WitnessedDifference.GenerativeHistoryCompression.Path.fold_unique' depends on axioms: [propext]\n'WitnessedDifference.GenerativeHistoryCompression.contextEq_prefix' depends on axioms: [propext]\n'WitnessedDifference.GenerativeHistoryCompression.contextEq_suffix' depends on axioms: [propext]\n'WitnessedDifference.GenerativeHistoryCompression.greatest_question_preserving_congruence' does not depend on any axioms\n'WitnessedDifference.GenerativeHistoryCompression.compressedComp' depends on axioms: [propext, Quot.sound]\n'WitnessedDifference.GenerativeHistoryCompression.compressed_left_identity' depends on axioms: [propext, Quot.sound]\n'WitnessedDifference.GenerativeHistoryCompression.compressed_right_identity' depends on axioms: [propext, Quot.sound]\n'WitnessedDifference.GenerativeHistoryCompression.compressed_associative' depends on axioms: [propext, Quot.sound]\n'WitnessedDifference.GenerativeHistoryCompression.contextEq_iff_equal_compressed_classes' depends on axioms: [propext,\n Quot.sound]\n'WitnessedDifference.GenerativeHistoryCompression.compressedAsk' depends on axioms: [propext]\n'WitnessedDifference.GenerativeHistoryCompression.Path.vertexBoundary_telescopes' depends on axioms: [propext,\n Quot.sound]\n'WitnessedDifference.GenerativeHistoryCompression.parallel_comparison_boundary_zero' depends on axioms: [propext,\n Quot.sound]"
           },
           {
-            "file": "lean4/WitnessedDifference/ComponentReports.lean",
+            "file": "fm/lean/Math/WitnessedDifference/ComponentReports.lean",
             "mod": "WitnessedDifference/ComponentReports",
             "blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
             "sha256": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
@@ -178,7 +178,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+            "file": "fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean",
             "mod": "WitnessedDifference/NaturalSectionHolonomy",
             "blob": "893289c14032f1fb5f6372564a01638bd42f1c3c",
             "sha256": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
@@ -189,7 +189,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+            "file": "fm/lean/FamilyClosureNaturality.lean",
             "mod": "WitnessedDifference/FamilyClosureNaturality",
             "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
             "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
@@ -198,7 +198,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/WitnessedDifference/ExternalWitness.lean",
+            "file": "fm/lean/Math/WitnessedDifference/ExternalWitness.lean",
             "mod": "WitnessedDifference/ExternalWitness",
             "blob": "1b0ea8edcdd84f21ebf63235f5fa7973e6117f34",
             "sha256": "dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781",
@@ -209,7 +209,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/WitnessedDifference/WitnessRoleAdapter.lean",
+            "file": "fm/lean/WitnessedDifference/WitnessRoleAdapter.lean",
             "mod": "WitnessedDifference/WitnessRoleAdapter",
             "blob": "efc682cd885ed84bf7f663324b508fdb15753115",
             "sha256": "986f83414c433102f076703c565d6281625aed75bec70ed0d4a0098aa4a40a87",
@@ -218,7 +218,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/PricedObservation.lean",
+            "file": "fm/lean/Math/InformationTheory/PricedObservation.lean",
             "mod": "PricedObservation",
             "blob": "ecdb573fac678fd4a6593341bddaf252083abeb3",
             "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d",
@@ -227,7 +227,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/WitnessedDifference/EditableChordSquare.lean",
+            "file": "fm/lean/Math/WitnessedDifference/EditableChordSquare.lean",
             "mod": "WitnessedDifference/EditableChordSquare",
             "blob": "d1c1fe6680c6a93a91205db13b254ac715132d40",
             "sha256": "0a7785cc9f3b3b3f2f1a4821f9790cb0fe2b7f3570f51b7a697e3ec4fe517b3b",
@@ -238,7 +238,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+            "file": "fm/lean/Math/WitnessedDifference/ChordSquareRepairPrice.lean",
             "mod": "WitnessedDifference/ChordSquareRepairPrice",
             "blob": "f383b3a405889bf39bb7ca67da92f8c5723a4b26",
             "sha256": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
@@ -260,7 +260,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/WitnessedDifference/HiddenChordSquare.lean",
+            "file": "fm/lean/Math/WitnessedDifference/HiddenChordSquare.lean",
             "mod": "WitnessedDifference/HiddenChordSquare",
             "blob": "641e255915e1dc941599076065951f01bbf1349b",
             "sha256": "9e77f974c33cab668767e136baa3383b212f268e435e30a50200c71b13d6a10e",
@@ -271,7 +271,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
+            "file": "fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean",
             "mod": "WitnessedDifference/PricedHiddenChordSquare",
             "blob": "792f7c13ab99b53c364d802cfa5b6de0c2877ff2",
             "sha256": "b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9",
@@ -283,7 +283,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/WitnessedDifference/PointingExtraction.lean",
+            "file": "fm/lean/Math/WitnessedDifference/PointingExtraction.lean",
             "mod": "WitnessedDifference/PointingExtraction",
             "blob": "f823122fe6d318a3cf0824a5e89c88dbf4b118a1",
             "sha256": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da",
@@ -294,7 +294,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/WitnessedDifference/LocatedCellPrices.lean",
+            "file": "fm/lean/Math/WitnessedDifference/LocatedCellPrices.lean",
             "mod": "WitnessedDifference/LocatedCellPrices",
             "blob": "d3b372ba25b7d32ec442e07a80715007917e95fb",
             "sha256": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
@@ -305,7 +305,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/WitnessedDifference/PointingFloor.lean",
+            "file": "fm/lean/Math/WitnessedDifference/PointingFloor.lean",
             "mod": "WitnessedDifference/PointingFloor",
             "blob": "35798c1ae1345cd1b8525478c86898b2ee4d0b5b",
             "sha256": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
@@ -317,7 +317,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/WitnessedDifference/NineReadings.lean",
+            "file": "fm/lean/WitnessedDifference/NineReadings.lean",
             "mod": "WitnessedDifference/NineReadings",
             "blob": "d30efd81554ac49322883574e21d37422ecb2b22",
             "sha256": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
@@ -328,7 +328,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+            "file": "fm/lean/ApartnessSchemaPrices.lean",
             "mod": "WitnessedDifference/ApartnessSchemaPrices",
             "blob": "dcbb07aea14e882d5fee928e30b04737a264efde",
             "sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
@@ -364,7 +364,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/WitnessedDifference/Core.lean",
+            "file": "fm/lean/Core.lean",
             "mod": "WitnessedDifference/Core",
             "blob": "5ded33da6fa0340f04df055e8e0ef429368ad9ac",
             "sha256": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
@@ -375,7 +375,7 @@
             "compile_output": ""
           },
           {
-            "file": "lean4/WitnessedDifference/Probability.lean",
+            "file": "fm/lean/Math/WitnessedDifference/Probability.lean",
             "mod": "WitnessedDifference/Probability",
             "blob": "adec92b2cf97bd81857dcf9fd62b512ba68c8c25",
             "sha256": "9627c54ef7e34c9fafc110ef2a3609dcb35ea9c6e02c46c31fe2b1d3729c161d",
@@ -390,7 +390,7 @@
           {
             "node": "PRIMITIVE_DIFFERENCE",
             "theorem": "OmegaCodex.PrimitiveDifference.irrefl_iff_soundness",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PrimitiveDifference.lean:24",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/PrimitiveDifference.lean:24",
             "source_blob": "f566c8c2a9008fee9abb88d6762da123b569f8be",
             "previous_axioms": [],
             "axioms": [],
@@ -401,7 +401,7 @@
           {
             "node": "PRIMITIVE_DIFFERENCE",
             "theorem": "OmegaCodex.PrimitiveDifference.local_pair_does_not_force_irrefl",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PrimitiveDifference.lean:45",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/PrimitiveDifference.lean:45",
             "source_blob": "f566c8c2a9008fee9abb88d6762da123b569f8be",
             "previous_axioms": [],
             "axioms": [],
@@ -412,7 +412,7 @@
           {
             "node": "POINTED_FLOOR",
             "theorem": "WitnessedDifference.PointedInitiality.d2_initial",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointedInitiality.lean:160",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/PointedInitiality.lean:160",
             "source_blob": "bef5c71d32de68c750777af74039049779e7886b",
             "previous_axioms": [
               "Quot.sound"
@@ -427,7 +427,7 @@
           {
             "node": "ADMISSION_REPLAY",
             "theorem": "OmegaCodex.AdmissionReplay.accepted_iff_history",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/AdmissionReplay.lean:34",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Studies/AdmissionReplay.lean:34",
             "source_blob": "68c87d877c43e63a86fb783b67fd2bdb5c4efb1f",
             "previous_axioms": [
               "propext"
@@ -442,7 +442,7 @@
           {
             "node": "ADMISSION_REPLAY",
             "theorem": "OmegaCodex.AdmissionReplay.refusal_iff_no_history",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/AdmissionReplay.lean:50",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Studies/AdmissionReplay.lean:50",
             "source_blob": "68c87d877c43e63a86fb783b67fd2bdb5c4efb1f",
             "previous_axioms": [
               "propext"
@@ -457,7 +457,7 @@
           {
             "node": "WDP_REPORT",
             "theorem": "WitnessedDifference.ComponentReports.decoder_exists_iff_fiber_constant",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:37",
             "source_blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
             "previous_axioms": [],
             "axioms": [],
@@ -468,7 +468,7 @@
           {
             "node": "WDP_REPORT",
             "theorem": "WitnessedDifference.ComponentReports.decoder_xor_collision",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:75",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:75",
             "source_blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
             "previous_axioms": [],
             "axioms": [],
@@ -479,7 +479,7 @@
           {
             "node": "WDP_REPORT",
             "theorem": "WitnessedDifference.ComponentReports.not_fiber_constant_iff_collision",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:57",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:57",
             "source_blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
             "previous_axioms": [],
             "axioms": [],
@@ -490,7 +490,7 @@
           {
             "node": "OBSERVERS",
             "theorem": "WitnessedDifference.ComponentReports.glue_exists_unique",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:188",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ComponentReports.lean:188",
             "source_blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
             "previous_axioms": [
               "Quot.sound"
@@ -522,7 +522,7 @@
           {
             "node": "OBSERVERS",
             "theorem": "WitnessedDifference.NaturalSectionHolonomy.squareFlip_no_natural_section",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/NaturalSectionHolonomy.lean:518",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean:518",
             "source_blob": "893289c14032f1fb5f6372564a01638bd42f1c3c",
             "previous_axioms": [],
             "axioms": [],
@@ -533,7 +533,7 @@
           {
             "node": "WITNESS_LICENCE",
             "theorem": "WitnessedDifference.ExternalWitness.licence_three_distinct",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:140",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ExternalWitness.lean:140",
             "source_blob": "1b0ea8edcdd84f21ebf63235f5fa7973e6117f34",
             "previous_axioms": [],
             "axioms": [],
@@ -544,7 +544,7 @@
           {
             "node": "WITNESS_LICENCE",
             "theorem": "WitnessedDifference.ExternalWitness.triad_initial",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:593",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ExternalWitness.lean:593",
             "source_blob": "1b0ea8edcdd84f21ebf63235f5fa7973e6117f34",
             "previous_axioms": [
               "Quot.sound"
@@ -559,7 +559,7 @@
           {
             "node": "WITNESS_LICENCE",
             "theorem": "WitnessedDifference.ExternalWitness.exclusion_not_loss",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:342",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/ExternalWitness.lean:342",
             "source_blob": "1b0ea8edcdd84f21ebf63235f5fa7973e6117f34",
             "previous_axioms": [
               "Quot.sound"
@@ -574,7 +574,7 @@
           {
             "node": "WITNESS_GATE",
             "theorem": "WitnessedDifference.WitnessRoleAdapter.cross_role_passes_gate_iff_declared",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/WitnessRoleAdapter.lean:27",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/WitnessedDifference/WitnessRoleAdapter.lean:27",
             "source_blob": "efc682cd885ed84bf7f663324b508fdb15753115",
             "previous_axioms": [
               "propext"
@@ -589,7 +589,7 @@
           {
             "node": "PRICED_OBSERVATION",
             "theorem": "OmegaCodex.PricedObservation.V_bellman",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PricedObservation.lean:697",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/InformationTheory/PricedObservation.lean:697",
             "source_blob": "ecdb573fac678fd4a6593341bddaf252083abeb3",
             "previous_axioms": [
               "propext",
@@ -606,7 +606,7 @@
           {
             "node": "PRICED_OBSERVATION",
             "theorem": "OmegaCodex.PricedObservation.adaptiveOpt_spec",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PricedObservation.lean:1116",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/InformationTheory/PricedObservation.lean:1116",
             "source_blob": "ecdb573fac678fd4a6593341bddaf252083abeb3",
             "previous_axioms": [
               "propext",
@@ -623,7 +623,7 @@
           {
             "node": "LGGR",
             "theorem": "WitnessedDifference.EditableChordSquare.local_false_green_iff",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/EditableChordSquare.lean:338",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/EditableChordSquare.lean:338",
             "source_blob": "d1c1fe6680c6a93a91205db13b254ac715132d40",
             "previous_axioms": [
               "propext",
@@ -651,7 +651,7 @@
           {
             "node": "HIDDEN_CHORD",
             "theorem": "WitnessedDifference.HiddenChordSquare.observation_resolves_iff",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/HiddenChordSquare.lean:92",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/HiddenChordSquare.lean:92",
             "source_blob": "641e255915e1dc941599076065951f01bbf1349b",
             "previous_axioms": [
               "propext",
@@ -668,7 +668,7 @@
           {
             "node": "HIDDEN_CHORD",
             "theorem": "WitnessedDifference.PricedHiddenChordSquare.cheapest_adaptive_policy",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:179",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean:179",
             "source_blob": "792f7c13ab99b53c364d802cfa5b6de0c2877ff2",
             "previous_axioms": [
               "propext",
@@ -685,7 +685,7 @@
           {
             "node": "HIDDEN_CHORD",
             "theorem": "WitnessedDifference.PricedHiddenChordSquare.adaptiveOpt_eq_cheapest",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:207",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean:207",
             "source_blob": "792f7c13ab99b53c364d802cfa5b6de0c2877ff2",
             "previous_axioms": [
               "propext",
@@ -702,7 +702,7 @@
           {
             "node": "POINTING_EXTRACTION",
             "theorem": "WitnessedDifference.PointingExtraction.pointingExtraction_iff_uniqueChoice",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointingExtraction.lean:138",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PointingExtraction.lean:138",
             "source_blob": "f823122fe6d318a3cf0824a5e89c88dbf4b118a1",
             "previous_axioms": [],
             "axioms": [],
@@ -713,7 +713,7 @@
           {
             "node": "POINTING_EXTRACTION",
             "theorem": "WitnessedDifference.PointingExtraction.one_occurrence_pointing",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointingExtraction.lean:146",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PointingExtraction.lean:146",
             "source_blob": "f823122fe6d318a3cf0824a5e89c88dbf4b118a1",
             "previous_axioms": [],
             "axioms": [],
@@ -724,7 +724,7 @@
           {
             "node": "POINTING_EXTRACTION",
             "theorem": "WitnessedDifference.PointingExtraction.firstEdge_is_pointing",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointingExtraction.lean:185",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/PointingExtraction.lean:185",
             "source_blob": "f823122fe6d318a3cf0824a5e89c88dbf4b118a1",
             "previous_axioms": [
               "propext",
@@ -938,7 +938,7 @@
           {
             "node": "WDP_MULTIPLICITY_NORMALIZATION",
             "theorem": "WitnessedDifference.sumUniv_div",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/Core.lean:128",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Core.lean:128",
             "source_blob": "5ded33da6fa0340f04df055e8e0ef429368ad9ac",
             "previous_axioms": [],
             "axioms": [],
@@ -949,7 +949,7 @@
           {
             "node": "WDP_MULTIPLICITY_NORMALIZATION",
             "theorem": "WitnessedDifference.Probability.sum_normalizedMultiplicity",
-            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/Probability.lean:30",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:fm/lean/Math/WitnessedDifference/Probability.lean:30",
             "source_blob": "adec92b2cf97bd81857dcf9fd62b512ba68c8c25",
             "previous_axioms": [],
             "axioms": [],

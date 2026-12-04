@@ -174,7 +174,7 @@ fn repo_root() -> PathBuf {
 
 #[test]
 fn module_names_the_four_absent_paths() {
-    let path = repo_root().join("lean4/WitnessedDifference/H3SeedTwentysecond.lean");
+    let path = repo_root().join("fm/lean/WitnessedDifference/H3SeedTwentysecond.lean");
     let text = std::fs::read_to_string(&path).unwrap_or_else(|e| panic!("{}: {e}", path.display()));
     let text = text.replace("\r\n", "\n");
     for needle in [

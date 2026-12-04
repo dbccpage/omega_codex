@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/ExecutableReasoning.lean",
+      "file": "fm/lean/Math/WitnessedDifference/ExecutableReasoning.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ExecutableReasoning",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_executable_reasoning_verification.json",

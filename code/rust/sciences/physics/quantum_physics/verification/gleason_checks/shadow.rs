@@ -2,7 +2,7 @@
 //!
 //! AuthorityEffect: None. Exact checks on a sample Hermitian form, fixed rays and fixed
 //! perturbations, plus the crosswalk from historical component names to the current Rust and
-//! Lean modules. The receipt records the sha256 of `lean4/GleasonContinuumShadow.lean`.
+//! Lean modules. The receipt records the sha256 of `fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean`.
 //!
 //! The receipt uses the signed Lean residual [`crate::padic::s3`]. The public [`s3`] and
 //! [`exotic_qi3`] functions here preserve the historical parity calculation for its callers.
@@ -20,7 +20,7 @@ use sha2::{Digest, Sha256};
 use std::path::Path;
 
 /// The Lean module whose hash the receipt records.
-pub const LEAN_MODULE: &str = "lean4/GleasonContinuumShadow.lean";
+pub const LEAN_MODULE: &str = "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean";
 
 /// The nine anchors in profile order: e1, e2, e3, e12, e13, e23, e12i, e13i, e23i.
 pub fn anchor_rays() -> [GVec; 9] {
@@ -130,7 +130,7 @@ const CROSSWALK: [Component; 8] = [
         component: "FOC",
         historical_name: "Finite Observation Complex / Presheaf",
         current_rust_modules: &["code/rust/src/engine/engine_wdp/src/coda/layer1_foc.rs", "code/rust/src/engine/engine_category_theory/src/finite_report_query.rs"],
-        current_lean_modules: &["lean4/LggrFiniteResults.lean", "lean4/BornGaussianFiniteModel.lean", "lean4/GleasonContinuumShadow.lean"],
+        current_lean_modules: &["lean4/LggrFiniteResults.lean", "fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean", "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean"],
         gleason_shadow_symbols: &["ObservationProfile", "stageRayProfile", "stageRefinement", "stageRefinement_stageRayProfile", "stageRefinement_trans"],
         dag_nodes: &["FOC-035", "TFQ-1055", "TFQ-1058"],
     },
@@ -138,7 +138,7 @@ const CROSSWALK: [Component; 8] = [
         component: "MUR",
         historical_name: "Minimal Universal / Observational Quotient Representation",
         current_rust_modules: &["code/rust/src/engine/engine_wdp/src/coda/layer2_mur.rs", "code/rust/src/engine/engine_category_theory/src/finite_report_query.rs"],
-        current_lean_modules: &["lean4/FiniteFunctionGtmur.lean", "lean4/FiniteFunctionGtmurReceipt.lean", "lean4/GleasonContinuumShadow.lean"],
+        current_lean_modules: &["lean4/FiniteFunctionGtmur.lean", "lean4/FiniteFunctionGtmurReceipt.lean", "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean"],
         gleason_shadow_symbols: &["FibreConstant", "FactorsThroughOnRange", "descendOnRange", "descendOnRange_spec", "descendOnRange_unique", "fibreConstant_iff_factorsThroughOnRange"],
         dag_nodes: &["MUR-001", "TFQ-1055"],
     },
@@ -146,7 +146,7 @@ const CROSSWALK: [Component; 8] = [
         component: "CS",
         historical_name: "Continuum Shadow Carrier & Realized Image",
         current_rust_modules: &["code/rust/src/engine/engine_wdp/src/coda/layer3_cs.rs", "code/rust/src/engine/engine_wdp/src/coda/q/coda_cs_adapter.rs", "code/rust/src/engine/engine_category_theory/src/finite_section_separation.rs"],
-        current_lean_modules: &["lean4/ScopeFirebreak.lean", "lean4/GleasonContinuumShadow.lean"],
+        current_lean_modules: &["lean4/ScopeFirebreak.lean", "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean"],
         gleason_shadow_symbols: &["FactorsThroughTotal", "factorsThroughOnRange_of_factorsThroughTotal", "extendFromRange_nonunique_outside_range", "nineRayProfile", "decodeNineRayProfile", "nineRayProfile_quadRay_tomographyForm", "nineRayProfile_quadRay_decode"],
         dag_nodes: &["CS-001", "TFQ-1055", "TFQ-1056"],
     },
@@ -154,7 +154,7 @@ const CROSSWALK: [Component; 8] = [
         component: "CS_Q",
         historical_name: "Quantitative Continuum Shadow & Pseudometric",
         current_rust_modules: &["code/rust/src/engine/engine_wdp/src/coda/layer4_cs_q.rs", "code/rust/src/engine/engine_wdp/src/coda/q/finite_shadow_exact.rs"],
-        current_lean_modules: &["lean4/AlgebraicGtmurLossLedgerContract.lean", "lean4/GleasonContinuumShadow.lean"],
+        current_lean_modules: &["lean4/AlgebraicGtmurLossLedgerContract.lean", "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean"],
         gleason_shadow_symbols: &["ApproxDecodes", "approxDecodes_query_diff_le", "approxDecodes_collision_bound", "approxDecodes_ne_of_gap_gt_two_eps", "profileL1Dist", "profileL1Dist_eq_zero_iff", "profileL1Dist_zero_not_eq_of_collision"],
         dag_nodes: &["CSQ-001", "TFQ-1055", "TFQ-1056"],
     },
@@ -162,7 +162,7 @@ const CROSSWALK: [Component; 8] = [
         component: "Q",
         historical_name: "Query Evaluation & Tomography Decoder",
         current_rust_modules: &["code/rust/src/engine/engine_wdp/src/coda/layer5_q.rs", "code/rust/src/engine/engine_wdp/src/coda/q/coda_stack.rs"],
-        current_lean_modules: &["lean4/BornGaussianTomographyReduction.lean", "lean4/GleasonContinuumShadow.lean"],
+        current_lean_modules: &["fm/lean/BornGaussianTomographyReduction.lean", "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean"],
         gleason_shadow_symbols: &["IsQuadraticRayFunction", "IsNormalizedQuadraticRayFunction", "quadratic_ray_eq_decodeNineRayProfile", "quadratic_fibreConstant_nineRayProfile", "s3_aliases_zero_on_witness_111", "exoticQi3_aliases_maximallyMixed_on_witness_111"],
         dag_nodes: &["Q-001", "TFQ-1055"],
     },
@@ -170,7 +170,7 @@ const CROSSWALK: [Component; 8] = [
         component: "A",
         historical_name: "Archimedean Stability & Quantitative Continuity Bridge",
         current_rust_modules: &["code/rust/src/engine/engine_wdp/src/coda/layer6_a.rs"],
-        current_lean_modules: &["lean4/GleasonGaussianBridge.lean", "lean4/GleasonContinuumShadow.lean"],
+        current_lean_modules: &["fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean", "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean"],
         gleason_shadow_symbols: &["NineRayClose", "tomography_diag_error_le", "tomography_offdiag_error_le", "tomography_coeffNorm_sub_le", "tomography_quadRay_error_le", "tomography_trace_error_le", "tomography_approx_nonneg_of_nineRayClose", "abs_Qc_le_coeffNorm_mul_nsq", "sq_Qc_sub_le", "sq_quadRay_sub_le"],
         dag_nodes: &["A-001", "TFQ-1056", "TFQ-1057"],
     },
@@ -178,7 +178,7 @@ const CROSSWALK: [Component; 8] = [
         component: "OR",
         historical_name: "Operator Representation & Density-Matrix Completion",
         current_rust_modules: &["code/rust/src/engine/engine_wdp/src/coda/layer7_or.rs"],
-        current_lean_modules: &["lean4/GleasonBornCompletion.lean", "lean4/GleasonContinuumShadow.lean"],
+        current_lean_modules: &["fm/lean/GleasonBornCompletion.lean", "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean"],
         gleason_shadow_symbols: &["toMatrix", "born_density_matrix_of_uniformlyRayContinuous", "rationalRayModulus", "quadRay_sub_lt_of_raySinSq_lt_modulus", "isUniformlyRayContinuous_quadRay_constructive"],
         dag_nodes: &["OR-001", "TFQ-1059", "TFQ-1060"],
     },
@@ -186,7 +186,7 @@ const CROSSWALK: [Component; 8] = [
         component: "FDA",
         historical_name: "Finite Directed Approximation & Error Accumulation",
         current_rust_modules: &["code/rust/src/engine/engine_wdp/src/coda/layer8_fda.rs", "code/rust/src/engine/engine_wdp/src/coda/layer9_coda_gtla.rs"],
-        current_lean_modules: &["lean4/BornGaussianFiniteModel.lean", "lean4/GleasonContinuumShadow.lean"],
+        current_lean_modules: &["fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean", "fm/lean/sciences/physics/quantum/GleasonContinuumShadow.lean"],
         gleason_shadow_symbols: &["FixedAnchorCertificateAt", "nineRayClose_trans", "tomography_quadRay_error_trans", "fibreConstant_mono_stage"],
         dag_nodes: &["FDA-001", "TFQ-1056", "TFQ-1057", "TFQ-1060"],
     },

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "file": "fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.DiscreteSchrodingerRefinement",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json",
@@ -79,8 +79,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean (Wave 1 Test 1a, claim_version v1; imports WitnessedDifference.ConstructiveRationalHost and WitnessedDifference.ConstructiveOrderedField; dependencies within propext and Quot.sound): certifies the linear-action geometric telescoping identity (q - 1) D = z^(s_0)(q^K - 1) (der15002_geometric_sum_identity) and unit-norm parallelogram identity |(q - 1) D|^2 + |q^K + 1|^2 = 4 (der15002_parallelogram_identity); derives the sufficient positive-gap cancellation upper bound |D / K|^2 <= 4 / (g K^2) whenever 0 < g <= |z^d - 1|^2 (der15002_explicit_gap_cancellation, controlled by K^2 g_K); and exhibits the first-quadrant quarter-turn countermodel family (z^K = i, N = 4 K, d = 1) where |z - 1|^2 <= 4 / K^2 yet |D / K|^2 >= 1/2 uniformly (der15002_first_quadrant_countermodel), constructively inhabited at K = 1 over Q (der15002_countermodel_k1_q) and K = 2 over Q(sqrt 2) (der15002_countermodel_k2_sqrt2). Removing a uniform positive gap permits noncancelling families without forcing noncancellation: the exact Q(i) shrinking-gap positive control K = m^2, q_m = (m^2 - 1)/(m^2 + 1) + i(2m)/(m^2 + 1) (g_m = 4/(m^2 + 1) -> 0) still satisfies |D/K|^2 <= (m^2 + 1)/m^4 <= 2/m^2 -> 0. OWE-120 item 3 (non-quadratic stationary phase) stays explicitly open. Exact BigRational and Sturm-interval Rust replay confirms fixed-gap cancellation up to K = 16, shrinking-gap Q(i) decay for m in {1, 2, 3, 4, 5, 8}, first-quadrant countermodels up to K = 16, and typed refusals on K = 0 and g <= 0.",
-  "statement_sha256": "b35ca1783bbd4f182817c50d007eae6b115e384d03879fb8baee5b6e8aec054b",
+  "statement": "In fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean (Wave 1 Test 1a, claim_version v1; imports WitnessedDifference.ConstructiveRationalHost and WitnessedDifference.ConstructiveOrderedField; dependencies within propext and Quot.sound): certifies the linear-action geometric telescoping identity (q - 1) D = z^(s_0)(q^K - 1) (der15002_geometric_sum_identity) and unit-norm parallelogram identity |(q - 1) D|^2 + |q^K + 1|^2 = 4 (der15002_parallelogram_identity); derives the sufficient positive-gap cancellation upper bound |D / K|^2 <= 4 / (g K^2) whenever 0 < g <= |z^d - 1|^2 (der15002_explicit_gap_cancellation, controlled by K^2 g_K); and exhibits the first-quadrant quarter-turn countermodel family (z^K = i, N = 4 K, d = 1) where |z - 1|^2 <= 4 / K^2 yet |D / K|^2 >= 1/2 uniformly (der15002_first_quadrant_countermodel), constructively inhabited at K = 1 over Q (der15002_countermodel_k1_q) and K = 2 over Q(sqrt 2) (der15002_countermodel_k2_sqrt2). Removing a uniform positive gap permits noncancelling families without forcing noncancellation: the exact Q(i) shrinking-gap positive control K = m^2, q_m = (m^2 - 1)/(m^2 + 1) + i(2m)/(m^2 + 1) (g_m = 4/(m^2 + 1) -> 0) still satisfies |D/K|^2 <= (m^2 + 1)/m^4 <= 2/m^2 -> 0. OWE-120 item 3 (non-quadratic stationary phase) stays explicitly open. Exact BigRational and Sturm-interval Rust replay confirms fixed-gap cancellation up to K = 16, shrinking-gap Q(i) decay for m in {1, 2, 3, 4, 5, 8}, first-quadrant countermodels up to K = 16, and typed refusals on K = 0 and g <= 0.",
+  "statement_sha256": "1b0ab8c316143d4b63b5728072998abc63534d6b233e7486cd5fad0edd9f1377",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

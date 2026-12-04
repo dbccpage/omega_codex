@@ -9,7 +9,7 @@ identification is a claim with listed terms that the parties check alike.
 
 | Piece | Where |
 |---|---|
-| Lean, 6 theorems, no imports | `lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean` |
+| Lean, 6 theorems, no imports | `fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean` |
 | Rust twin (typed refusals, key candidates) | `code/rust/src/cognitive_warfare/src/identity_across_presentations.rs` |
 | Rust tests (fixtures, 243 key tables, shape refusals) | `code/rust/src/cognitive_warfare/tests/identity_across_presentations.rs` |
 

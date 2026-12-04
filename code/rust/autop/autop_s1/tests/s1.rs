@@ -522,7 +522,7 @@ fn lean_census_agrees_with_independent_oracle_and_reads_including_zero_prices() 
         String::from_utf8_lossy(&build.stderr)
     );
     let output = std::process::Command::new("lake")
-        .args(["env", "lean", "--run", "lean4/AutoP/AutoPHiddenChordCensus.lean"])
+        .args(["env", "lean", "--run", "fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean"])
         .current_dir(repo)
         .output()
         .unwrap();

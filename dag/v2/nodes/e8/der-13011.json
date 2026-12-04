@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Reasoning/ContextualInconsistency.lean",
+      "file": "fm/lean/Math/Reasoning/ContextualInconsistency.lean",
       "kind": "lean_decl",
       "module": "Reasoning.ContextualInconsistency",
       "receipt_path": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_contextual_inconsistency_verification.json",
@@ -73,8 +73,8 @@
   ],
   "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/Reasoning/ContextualInconsistency.lean, formalizes finite multi-context claim books, shows global consistency implies pairwise and local consistency, and constructs the three-variable odd-XOR cycle book that is locally and pairwise satisfiable yet globally inconsistent across all eight assignments, requiring explicit obstruction refusal rather than silent overwrite.",
-  "statement_sha256": "3f4f87083ddab305ac8ddf8dfb979562398b8774884b17a28340f3b82aa28d26",
+  "statement": "In fm/lean/Math/Reasoning/ContextualInconsistency.lean, formalizes finite multi-context claim books, shows global consistency implies pairwise and local consistency, and constructs the three-variable odd-XOR cycle book that is locally and pairwise satisfiable yet globally inconsistent across all eight assignments, requiring explicit obstruction refusal rather than silent overwrite.",
+  "statement_sha256": "bef7348cef3652494e60735c0a42ac413ab8ae39c77f55393177b76369a33389",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {

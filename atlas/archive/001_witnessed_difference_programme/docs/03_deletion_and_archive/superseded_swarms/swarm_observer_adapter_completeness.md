@@ -125,7 +125,7 @@ construction of faithful semantic adapters.
 
 ## Formal verification
 
-`lean4/WitnessedDifference/ObserverAdapterCompleteness.lean` compiles standalone
+`fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean` compiles standalone
 under Lean 4.33.1 with exit code 0. It contains **27 theorem proofs** and a
 source-bound explicit declaration census in
 `lean4/observer_adapter_completeness_axioms.txt` covering **34** declarations

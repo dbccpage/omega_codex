@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/ReggeWdwCore.lean",
+  "artifact": "fm/lean/Studies/ReggeWdwCore.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/ReggeWdwCore.lean",
+      "path": "fm/lean/Studies/ReggeWdwCore.lean",
       "sha256": "82a1becb70e42d9f24eb8fc68b7b402d537c02bdd0731b905d56acf615e8e7dc",
       "language": "Lean 4"
     },
@@ -74,7 +74,7 @@
       "coupled_partition_weight_positive"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/ReggeWdwCore.lean at sha256 82a1becb70e42d9f24eb8fc68b7b402d537c02bdd0731b905d56acf615e8e7dc.",
+      "Source identity and static declaration census bound to fm/lean/Studies/ReggeWdwCore.lean at sha256 82a1becb70e42d9f24eb8fc68b7b402d537c02bdd0731b905d56acf615e8e7dc.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -83,7 +83,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/ReggeWdwCore.lean",
+        "path": "fm/lean/Studies/ReggeWdwCore.lean",
         "sha256": "82a1becb70e42d9f24eb8fc68b7b402d537c02bdd0731b905d56acf615e8e7dc"
       }
     ]
@@ -226,10 +226,104 @@
       "original_paths": [
         "lean4/ReggeWdwCore.lean"
       ]
+    },
+    {
+      "bytes": 3138,
+      "original_paths": [
+        "fm/lean/Studies/ReggeWdwCore.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Studies/ReggeWdwCore.lean\",\n    \"sha256\": \"82a1becb70e42d9f24eb8fc68b7b402d537c02bdd0731b905d56acf615e8e7dc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:ReggeWdwCore\",\n  \"symbols\": [\n    \"Edge\",\n    \"MetricAssignment\",\n    \"TriangleInequality\",\n    \"triangle_inequality_symmetric\",\n    \"DeficitAngle\",\n    \"SchlafliVanishing\",\n    \"schlafli_zero_variation\",\n    \"BqnfReggeDisposition\",\n    \"route_bqnf_regge\",\n    \"bqnf_exact_routes_to_repair\",\n    \"bqnf_closure_failure_routes_to_refusal\",\n    \"WdwHamiltonianOperator\",\n    \"TimelessGlobalState\",\n    \"WdwKernelCondition\",\n    \"PageWoottersConditionedState\",\n    \"page_wootters_evolution_step\",\n    \"QuantumContinuumSpacetimeObstruction\",\n    \"DiscreteRiemannComponent\",\n    \"IsAntisymmetric\",\n    \"discrete_riemann_antisymmetry\",\n    \"CyclicSumVanishes\",\n    \"discrete_first_bianchi_identity\",\n    \"BoneBoundaryClosure\",\n    \"discrete_second_bianchi_from_bone_closure\",\n    \"DiscreteEinsteinVacuumCondition\",\n    \"LorentzianSignature\",\n    \"CdtSimplexType\",\n    \"route_lorentzian_cdt_pachner\",\n    \"lorentzian_cdt_causal_move_routes_to_repair\",\n    \"lorentzian_cdt_topology_breach_routes_to_refusal\",\n    \"lorentzian_cdt_ctc_routes_to_refusal\",\n    \"CdtSandwichComplex\",\n    \"WickRotatedAction\",\n    \"IsPositiveStatisticalWeight\",\n    \"wick_rotation_positivity\",\n    \"DiscreteEinsteinGradient\",\n    \"IsClassicalDiscreteEinsteinSolution\",\n    \"stationary_phase_einstein_zero\",\n    \"DetailedBalanceSatisfied\",\n    \"metropolis_detailed_balance_ratio\",\n    \"SemiclassicalSuppression\",\n    \"semiclassical_variance_contraction\",\n    \"causal_foliation_filter_preserves_lorentzian_structure\",\n    \"ReturnProbabilityProfile\",\n    \"return_probability_at_zero\",\n    \"return_probability_nonnegative\",\n    \"SpectralDimensionMeasurement\",\n    \"DynamicalDimensionalReductionPredicate\",\n    \"dimensional_reduction_witness\",\n    \"spectral_dimension_scaling_relation\",\n    \"SpectralDimensionFiniteVolumeObstruction\",\n    \"SimplicialU1GaugeField\",\n    \"LocalGaugeTransformation\",\n    \"plaquette_flux\",\n    \"gauge_transform_edge\",\n    \"simplicial_u1_gauge_transformation_invariant\",\n    \"scalar_edge_dirichlet_energy\",\n    \"simplicial_scalar_dirichlet_nonnegative\",\n    \"CoupledBoltzmannWeightPositivityPredicate\",\n    \"coupled_partition_weight_positive\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Studies/ReggeWdwCore.lean at sha256 82a1becb70e42d9f24eb8fc68b7b402d537c02bdd0731b905d56acf615e8e7dc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Studies/ReggeWdwCore.lean\",\n      \"sha256\": \"82a1becb70e42d9f24eb8fc68b7b402d537c02bdd0731b905d56acf615e8e7dc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Studies/ReggeWdwCore.lean",
+          "sha256": "82a1becb70e42d9f24eb8fc68b7b402d537c02bdd0731b905d56acf615e8e7dc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:ReggeWdwCore",
+        "symbols": [
+          "Edge",
+          "MetricAssignment",
+          "TriangleInequality",
+          "triangle_inequality_symmetric",
+          "DeficitAngle",
+          "SchlafliVanishing",
+          "schlafli_zero_variation",
+          "BqnfReggeDisposition",
+          "route_bqnf_regge",
+          "bqnf_exact_routes_to_repair",
+          "bqnf_closure_failure_routes_to_refusal",
+          "WdwHamiltonianOperator",
+          "TimelessGlobalState",
+          "WdwKernelCondition",
+          "PageWoottersConditionedState",
+          "page_wootters_evolution_step",
+          "QuantumContinuumSpacetimeObstruction",
+          "DiscreteRiemannComponent",
+          "IsAntisymmetric",
+          "discrete_riemann_antisymmetry",
+          "CyclicSumVanishes",
+          "discrete_first_bianchi_identity",
+          "BoneBoundaryClosure",
+          "discrete_second_bianchi_from_bone_closure",
+          "DiscreteEinsteinVacuumCondition",
+          "LorentzianSignature",
+          "CdtSimplexType",
+          "route_lorentzian_cdt_pachner",
+          "lorentzian_cdt_causal_move_routes_to_repair",
+          "lorentzian_cdt_topology_breach_routes_to_refusal",
+          "lorentzian_cdt_ctc_routes_to_refusal",
+          "CdtSandwichComplex",
+          "WickRotatedAction",
+          "IsPositiveStatisticalWeight",
+          "wick_rotation_positivity",
+          "DiscreteEinsteinGradient",
+          "IsClassicalDiscreteEinsteinSolution",
+          "stationary_phase_einstein_zero",
+          "DetailedBalanceSatisfied",
+          "metropolis_detailed_balance_ratio",
+          "SemiclassicalSuppression",
+          "semiclassical_variance_contraction",
+          "causal_foliation_filter_preserves_lorentzian_structure",
+          "ReturnProbabilityProfile",
+          "return_probability_at_zero",
+          "return_probability_nonnegative",
+          "SpectralDimensionMeasurement",
+          "DynamicalDimensionalReductionPredicate",
+          "dimensional_reduction_witness",
+          "spectral_dimension_scaling_relation",
+          "SpectralDimensionFiniteVolumeObstruction",
+          "SimplicialU1GaugeField",
+          "LocalGaugeTransformation",
+          "plaquette_flux",
+          "gauge_transform_edge",
+          "simplicial_u1_gauge_transformation_invariant",
+          "scalar_edge_dirichlet_energy",
+          "simplicial_scalar_dirichlet_nonnegative",
+          "CoupledBoltzmannWeightPositivityPredicate",
+          "coupled_partition_weight_positive"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Studies/ReggeWdwCore.lean at sha256 82a1becb70e42d9f24eb8fc68b7b402d537c02bdd0731b905d56acf615e8e7dc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Studies/ReggeWdwCore.lean",
+            "sha256": "82a1becb70e42d9f24eb8fc68b7b402d537c02bdd0731b905d56acf615e8e7dc"
+          }
+        ]
+      },
+      "sha256": "3a0522371d299e86ded3570c224466b7d3d7c81426f136a2a1e880e7105243b6"
     }
   ],
-  "current_contract": "0c489296840d610bbe14a97a1b0569ef0d86b3eefbc6f8ac18336cad0d53b970",
-  "current_scoring": "e86ee5b7878dd68cf6f6ef35219437419f4444503ee990641d5824ba3a972391",
+  "current_contract": "3a0522371d299e86ded3570c224466b7d3d7c81426f136a2a1e880e7105243b6",
+  "current_scoring": "193e22622eb9339b5aaccc50768a1908dba155217a2335a7b14a7b88de3008dd",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -337,6 +431,57 @@
       "original_paths": [
         "lean4/ReggeWdwCore.lean"
       ]
+    },
+    {
+      "bytes": 1152,
+      "original_paths": [
+        "fm/lean/Studies/ReggeWdwCore.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Studies/ReggeWdwCore.lean\",\n    \"sha256\": \"82a1becb70e42d9f24eb8fc68b7b402d537c02bdd0731b905d56acf615e8e7dc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 557,\n    \"size_bytes\": 19071,\n    \"theorem_count\": 49,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 115\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Studies/ReggeWdwCore.lean\",\n      \"sha256\": \"82a1becb70e42d9f24eb8fc68b7b402d537c02bdd0731b905d56acf615e8e7dc\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Studies/ReggeWdwCore.lean",
+          "sha256": "82a1becb70e42d9f24eb8fc68b7b402d537c02bdd0731b905d56acf615e8e7dc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 557,
+          "size_bytes": 19071,
+          "theorem_count": 49,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 115
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Studies/ReggeWdwCore.lean",
+            "sha256": "82a1becb70e42d9f24eb8fc68b7b402d537c02bdd0731b905d56acf615e8e7dc"
+          }
+        ]
+      },
+      "sha256": "193e22622eb9339b5aaccc50768a1908dba155217a2335a7b14a7b88de3008dd"
     }
   ]
 }

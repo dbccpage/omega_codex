@@ -1,7 +1,7 @@
 //! DER-36 (WDP-RETENTION-CHOICES-AND-NONTRANSITIVE-TOLERANCE) and TFQ-0669
 //! (PGW-WDP-SC22-RETENTION-CHOICES).
 //!
-//! Lean module mirrored on finite instances: `lean4/WitnessedDifference/RetentionChoices.lean`
+//! Lean module mirrored on finite instances: `fm/lean/Math/WitnessedDifference/RetentionChoices.lean`
 //! (`every_packet_reassembles`, `independently_combined_projections`,
 //! `word_compatible_is_forward_compatible`, `greatest_forward_relation`,
 //! `word_compatible_reflexive`, `word_compatible_symmetric`,

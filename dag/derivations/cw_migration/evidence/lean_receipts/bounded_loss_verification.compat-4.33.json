@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/CognitiveWarfare/Source/BoundedLoss.lean",
+  "source": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
   "source_sha256": "1265980f185807c5d0396d6e8a9c50cd5bb94833c56531043fed7c2d968ee4f2",
   "direct_imports": {},
   "import_closure": {},

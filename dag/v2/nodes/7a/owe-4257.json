@@ -34,8 +34,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24257. Recovered claim (low value): AtpuC5Circuit.outer_eq: outer output equals XOR of the two face defects Read in dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md (sha256 7e301af9cfbc), outer_eq. A check exists (lean4/Atpu/AtpuC5Circuit.lean:outer_eq) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "7ed35b8e626c6882127390cb58fd0e936672de1b038e561ebc2ae19ebd8d42d9",
+  "statement": "Discharged by DER-24257. Recovered claim (low value): AtpuC5Circuit.outer_eq: outer output equals XOR of the two face defects Read in dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md (sha256 7e301af9cfbc), outer_eq. A check exists (fm/lean/Atpu/AtpuC5Circuit.lean:outer_eq) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3298ecbe957533146b87301a129fa8c071e9b1db6272c78687d4853012fd1a72",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

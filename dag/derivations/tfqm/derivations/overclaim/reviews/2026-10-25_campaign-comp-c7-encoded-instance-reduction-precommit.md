@@ -2,7 +2,7 @@
 
 Scope: branch derive/COMP-C7-ENCODED-INSTANCE-REDUCTION before the pull request, merge base c50dc1b47259. Reviewed against the statements as they stand in this worktree. Rule applied: PROVED_LEAN only if Lean declarations in the repository state the node's full statement and compile with only propext, Classical.choice and Quot.sound.
 
-Method: read the domain record in dag/fragments/unified_dag.json, the synced node in dag/derivation_dag.json, lean4/CampaignCompC7EncodedInstanceReduction.lean, and lean4/GenesisCompUniv.lean lines 300-334. Scanner: python -I -X utf8 scripts/overclaim_scan.py --changed-since origin/main --strict (HIGH 0, MEDIUM 0, LOW 3). The lake build of CampaignCompC7EncodedInstanceReduction exited 0 before this review and is recorded in the campaign receipt. This review pass did not run lake again.
+Method: read the domain record in dag/fragments/unified_dag.json, the synced node in dag/derivation_dag.json, lean4/CampaignCompC7EncodedInstanceReduction.lean, and fm/lean/Studies/GenesisCompUniv.lean lines 300-334. Scanner: python -I -X utf8 scripts/overclaim_scan.py --changed-since origin/main --strict (HIGH 0, MEDIUM 0, LOW 3). The lake build of CampaignCompC7EncodedInstanceReduction exited 0 before this review and is recorded in the campaign receipt. This review pass did not run lake again.
 
 Result: 1 node FULL, 0 NARROWED, 0 OVERCLAIM. This review raises nothing.
 
@@ -12,7 +12,7 @@ Corrections to the PR's own text:
 ## Per-node table
 | Node | Declarations that discharge it | Verdict | Reason |
 |---|---|---|---|
-| COMP-C7-ENCODED-INSTANCE-REDUCTION | encoded_instance_reduction (lean4/CampaignCompC7EncodedInstanceReduction.lean:11); reach_problem_not_computable (lean4/GenesisCompUniv.lean:329) | FULL | every atomic claim matched: Primcodable mark type -> the instance binder; Computable startWord -> the hypothesis hc; the word predicate for Rules M0 is not ComputablePred -> the conclusion type. Printed axioms of both declarations are propext, Classical.choice, and Quot.sound. |
+| COMP-C7-ENCODED-INSTANCE-REDUCTION | encoded_instance_reduction (lean4/CampaignCompC7EncodedInstanceReduction.lean:11); reach_problem_not_computable (fm/lean/Studies/GenesisCompUniv.lean:329) | FULL | every atomic claim matched: Primcodable mark type -> the instance binder; Computable startWord -> the hypothesis hc; the word predicate for Rules M0 is not ComputablePred -> the conclusion type. Printed axioms of both declarations are propext, Classical.choice, and Quot.sound. |
 
 ## Numbers recomputed
 | Where | Claimed | Recomputed (method) | Match |

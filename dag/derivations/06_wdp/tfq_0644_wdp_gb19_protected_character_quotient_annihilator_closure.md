@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `315ded07-99a0-52b5-b6bb-d51e50ba804f`  
 > **Parent Derivation(s)**: TFQ-0643  
-> **Lean 4 Correspondence**: `WitnessedDifference.ProtectedCharacterQuotient` (`lean4/WitnessedDifference/ProtectedCharacterQuotient.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.ProtectedCharacterQuotient` (`fm/lean/Math/WitnessedDifference/ProtectedCharacterQuotient.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/character_quotient.py`  
 
 ---
@@ -60,7 +60,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ProtectedCharacterQuotient`
-- **Source File**: `lean4/WitnessedDifference/ProtectedCharacterQuotient.lean`
+- **Source File**: `fm/lean/Math/WitnessedDifference/ProtectedCharacterQuotient.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.ProtectedCharacterQuotient.subgroup_le_doubleAnnihilator`

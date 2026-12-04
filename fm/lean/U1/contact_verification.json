@@ -67,7 +67,7 @@
       }
     },
     {
-      "path": "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
+      "path": "fm/lean/OmegaCodexEschaton/PrimitiveWitness.lean",
       "git_revision": "e8330182365631e8a07b30cfba5463dbd46d8bcb",
       "sha256": "5a6cd8798ecc6562a7ef2e73c197425b355bab45d661b3da7facb9bd6bb73aa3",
       "declarations_or_lines": {
@@ -76,7 +76,7 @@
       }
     },
     {
-      "path": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "path": "fm/lean/OmegaCodexEschaton/PointedOccurrence.lean",
       "git_revision": "e8330182365631e8a07b30cfba5463dbd46d8bcb",
       "sha256": "79638fafba3e35fad20b13532615e1373d3ffe84cfc50efcf8b19e777467125f",
       "declarations_or_lines": {

@@ -17,7 +17,7 @@
       "Companion binds exact repository-relative source path and live SHA-256 digest.",
       "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
     ],
-    "purpose": "DER-16213 (`DISJOINTMATRIX`). Finite census of `lean4/WitnessedDifference/DisjointMatrix.lean`. The Lean file is not changed. `calibrated_scale` stays there. This census does not range over ev...",
+    "purpose": "DER-16213 (`DISJOINTMATRIX`). Finite census of `fm/lean/Math/WitnessedDifference/DisjointMatrix.lean`. The Lean file is not changed. `calibrated_scale` stays there. This census does not range over ev...",
     "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "DIM_MAX",
@@ -123,9 +123,74 @@
         ]
       },
       "sha256": "7338a6bd919d622ec6d66ce57d015cd27304c45c8171b3826bf52620c5117ac3"
+    },
+    {
+      "bytes": 1885,
+      "original_paths": [
+        "code/rust/src/spine/succession/disjoint_matrix.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/disjoint_matrix.rs\",\n    \"sha256\": \"5e640a143788f8de70dcfbf07792c1cffa9adb2bd84a3efbef3aac596d1ff3dc\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-disjoint_matrix.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16213 (`DISJOINTMATRIX`). Finite census of `fm/lean/Math/WitnessedDifference/DisjointMatrix.lean`. The Lean file is not changed. `calibrated_scale` stays there. This census does not range over ev...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DIM_MAX\",\n    \"SHAPES\",\n    \"ROWS\",\n    \"SPARSE_ROWS\",\n    \"NOT_SPARSE_ROWS\",\n    \"COLUMN_FULL_ROWS\",\n    \"COLUMN_MISSING_ROWS\",\n    \"ENTRY_SLOTS\",\n    \"FIXED_MAX\",\n    \"FIXED_ROWS\",\n    \"ENTRY_DIGITS\",\n    \"MIXING\",\n    \"SCALED_AXES\",\n    \"MISSING_COLUMN\",\n    \"Census\",\n    \"entry_in_census\",\n    \"matrix_in_census\",\n    \"fixed_in_census\",\n    \"pair_obstruction_target\",\n    \"fixed_square_differs\",\n    \"matrix_from_code\",\n    \"census_vectors\",\n    \"apply\",\n    \"disjoint\",\n    \"sparse\",\n    \"two_nonzero_columns\",\n    \"basis_witness_splits\",\n    \"columns_nonzero\",\n    \"zero_column_collides\",\n    \"preserves_on_vectors\",\n    \"basis\",\n    \"lossless_on_vectors\",\n    \"disjoint_matrix_census\",\n    \"closed_form\",\n    \"disjoint_matrix_census_counts\",\n    \"disjoint_matrix_outside_rows_are_not_counted\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/disjoint_matrix.rs",
+          "sha256": "5e640a143788f8de70dcfbf07792c1cffa9adb2bd84a3efbef3aac596d1ff3dc"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-disjoint_matrix.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16213 (`DISJOINTMATRIX`). Finite census of `fm/lean/Math/WitnessedDifference/DisjointMatrix.lean`. The Lean file is not changed. `calibrated_scale` stays there. This census does not range over ev...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DIM_MAX",
+          "SHAPES",
+          "ROWS",
+          "SPARSE_ROWS",
+          "NOT_SPARSE_ROWS",
+          "COLUMN_FULL_ROWS",
+          "COLUMN_MISSING_ROWS",
+          "ENTRY_SLOTS",
+          "FIXED_MAX",
+          "FIXED_ROWS",
+          "ENTRY_DIGITS",
+          "MIXING",
+          "SCALED_AXES",
+          "MISSING_COLUMN",
+          "Census",
+          "entry_in_census",
+          "matrix_in_census",
+          "fixed_in_census",
+          "pair_obstruction_target",
+          "fixed_square_differs",
+          "matrix_from_code",
+          "census_vectors",
+          "apply",
+          "disjoint",
+          "sparse",
+          "two_nonzero_columns",
+          "basis_witness_splits",
+          "columns_nonzero",
+          "zero_column_collides",
+          "preserves_on_vectors",
+          "basis",
+          "lossless_on_vectors",
+          "disjoint_matrix_census",
+          "closed_form",
+          "disjoint_matrix_census_counts",
+          "disjoint_matrix_outside_rows_are_not_counted"
+        ]
+      },
+      "sha256": "9a451beaad9575857cfdb3b2ba9ea8177914c1b116cbc36efe57190ce3cb6736"
     }
   ],
-  "current_contract": "7338a6bd919d622ec6d66ce57d015cd27304c45c8171b3826bf52620c5117ac3",
+  "current_contract": "9a451beaad9575857cfdb3b2ba9ea8177914c1b116cbc36efe57190ce3cb6736",
   "current_scoring": "9750a85a62c116b4f0422180bbe9ee62eac971623d718b6ff8ba9265c0203284",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "schema_version": "tfqm.contract-score.v1",

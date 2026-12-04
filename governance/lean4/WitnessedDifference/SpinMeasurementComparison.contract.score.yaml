@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/WitnessedDifference/SpinMeasurementComparison.lean",
+  "artifact": "fm/lean/WitnessedDifference/SpinMeasurementComparison.lean",
   "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
   "contract": {
     "AuthorityEffect": "None",
     "artifact": {
       "language": "Lean 4",
-      "path": "lean4/WitnessedDifference/SpinMeasurementComparison.lean",
+      "path": "fm/lean/WitnessedDifference/SpinMeasurementComparison.lean",
       "sha256": "c724d4e491280e598207e791d935e04cf1a905e9d5e287643c2a4a8bcf9596b8"
     },
     "boundaries": [
@@ -15,12 +15,12 @@
     "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SpinMeasurementComparison.lean",
     "evidence": [
       {
-        "path": "lean4/WitnessedDifference/SpinMeasurementComparison.lean",
+        "path": "fm/lean/WitnessedDifference/SpinMeasurementComparison.lean",
         "sha256": "c724d4e491280e598207e791d935e04cf1a905e9d5e287643c2a4a8bcf9596b8"
       }
     ],
     "owned_invariants": [
-      "Static scan of lean4/WitnessedDifference/SpinMeasurementComparison.lean (284 lines, 11581 bytes): 16 theorems/lemmas, 16 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "Static scan of fm/lean/WitnessedDifference/SpinMeasurementComparison.lean (284 lines, 11581 bytes): 16 theorems/lemmas, 16 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
       "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
     ],
     "schema_id": "tfqm.source-contract.v1",
@@ -128,10 +128,77 @@
         ]
       },
       "sha256": "4e2e5f8a8498c5b1c8ff6b526f51e7848e4957d6e2d3b59e17f9260aaa0b89d6"
+    },
+    {
+      "bytes": 1890,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/SpinMeasurementComparison.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/SpinMeasurementComparison.lean\",\n    \"sha256\": \"c724d4e491280e598207e791d935e04cf1a905e9d5e287643c2a4a8bcf9596b8\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/SpinMeasurementComparison.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/SpinMeasurementComparison.lean\",\n      \"sha256\": \"c724d4e491280e598207e791d935e04cf1a905e9d5e287643c2a4a8bcf9596b8\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of fm/lean/WitnessedDifference/SpinMeasurementComparison.lean (284 lines, 11581 bytes): 16 theorems/lemmas, 16 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ordinarySumSquared\",\n    \"OrdinaryRepeatLaw\",\n    \"linear_has_ordinary_law\",\n    \"ordinary_law_iff_linear\",\n    \"incompatible_instruments\",\n    \"ordinary_panel_controls\",\n    \"SpinThreeComparison\",\n    \"spin_three_measurement\",\n    \"scope_of_spin_three_measurement\",\n    \"Edge\",\n    \"Edge.rev\",\n    \"detectSides\",\n    \"detect\",\n    \"detect_miss_iff\",\n    \"reverse_edge\",\n    \"crossingCount\",\n    \"finish\",\n    \"signedHit\",\n    \"sideValue\",\n    \"signedCount\",\n    \"signed_edge\",\n    \"signed_path\",\n    \"no_endpoint_crossing_count\",\n    \"Marking\",\n    \"siteMark\",\n    \"crossing\",\n    \"measured\",\n    \"measurement_reversal\",\n    \"calibrated_geometry_two_markings\",\n    \"equal_hit_reads_iff_spin\",\n    \"gainRead\",\n    \"localGain\",\n    \"calibrated_geometry_two_gains\",\n    \"transfer_halfspin_tests_gain\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/SpinMeasurementComparison.lean",
+          "sha256": "c724d4e491280e598207e791d935e04cf1a905e9d5e287643c2a4a8bcf9596b8"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SpinMeasurementComparison.lean",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/SpinMeasurementComparison.lean",
+            "sha256": "c724d4e491280e598207e791d935e04cf1a905e9d5e287643c2a4a8bcf9596b8"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of fm/lean/WitnessedDifference/SpinMeasurementComparison.lean (284 lines, 11581 bytes): 16 theorems/lemmas, 16 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ordinarySumSquared",
+          "OrdinaryRepeatLaw",
+          "linear_has_ordinary_law",
+          "ordinary_law_iff_linear",
+          "incompatible_instruments",
+          "ordinary_panel_controls",
+          "SpinThreeComparison",
+          "spin_three_measurement",
+          "scope_of_spin_three_measurement",
+          "Edge",
+          "Edge.rev",
+          "detectSides",
+          "detect",
+          "detect_miss_iff",
+          "reverse_edge",
+          "crossingCount",
+          "finish",
+          "signedHit",
+          "sideValue",
+          "signedCount",
+          "signed_edge",
+          "signed_path",
+          "no_endpoint_crossing_count",
+          "Marking",
+          "siteMark",
+          "crossing",
+          "measured",
+          "measurement_reversal",
+          "calibrated_geometry_two_markings",
+          "equal_hit_reads_iff_spin",
+          "gainRead",
+          "localGain",
+          "calibrated_geometry_two_gains",
+          "transfer_halfspin_tests_gain"
+        ]
+      },
+      "sha256": "10e0c7432dfd75fcdcf33dedfc06b272b9834f3fd30d2411882e17eec8b4b2cb"
     }
   ],
-  "current_contract": "4e2e5f8a8498c5b1c8ff6b526f51e7848e4957d6e2d3b59e17f9260aaa0b89d6",
-  "current_scoring": "83e61b09e970066625b73b3fc91fd7e862fc4c3ed6a1e58407db5f18c612a274",
+  "current_contract": "10e0c7432dfd75fcdcf33dedfc06b272b9834f3fd30d2411882e17eec8b4b2cb",
+  "current_scoring": "01e173f1bd64f807b1d777e4f32af364f5a52875d3eded09013fb6842bf75e9e",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -185,6 +252,56 @@
         "score_token": null
       },
       "sha256": "83e61b09e970066625b73b3fc91fd7e862fc4c3ed6a1e58407db5f18c612a274"
+    },
+    {
+      "bytes": 1056,
+      "original_paths": [
+        "fm/lean/WitnessedDifference/SpinMeasurementComparison.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"fm/lean/WitnessedDifference/SpinMeasurementComparison.lean\",\n    \"sha256\": \"c724d4e491280e598207e791d935e04cf1a905e9d5e287643c2a4a8bcf9596b8\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/WitnessedDifference/SpinMeasurementComparison.lean\",\n      \"sha256\": \"c724d4e491280e598207e791d935e04cf1a905e9d5e287643c2a4a8bcf9596b8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 16,\n    \"line_count\": 284,\n    \"size_bytes\": 11581,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 16\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "fm/lean/WitnessedDifference/SpinMeasurementComparison.lean",
+          "sha256": "c724d4e491280e598207e791d935e04cf1a905e9d5e287643c2a4a8bcf9596b8"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "fm/lean/WitnessedDifference/SpinMeasurementComparison.lean",
+            "sha256": "c724d4e491280e598207e791d935e04cf1a905e9d5e287643c2a4a8bcf9596b8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 16,
+          "line_count": 284,
+          "size_bytes": 11581,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 16
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "01e173f1bd64f807b1d777e4f32af364f5a52875d3eded09013fb6842bf75e9e"
     }
   ]
 }

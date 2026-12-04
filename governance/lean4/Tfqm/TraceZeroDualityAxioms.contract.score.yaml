@@ -1,12 +1,12 @@
 {
   "AuthorityEffect": "None",
-  "artifact": "lean4/Tfqm/TraceZeroDualityAxioms.lean",
+  "artifact": "fm/lean/Math/Tfqm/TraceZeroDualityAxioms.lean",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
     "schema_id": "tfqm.source-contract.v1",
     "AuthorityEffect": "None",
     "artifact": {
-      "path": "lean4/Tfqm/TraceZeroDualityAxioms.lean",
+      "path": "fm/lean/Math/Tfqm/TraceZeroDualityAxioms.lean",
       "sha256": "43f90520dccc58e5862676036607d36a3f1a11d18c246391b21bdae1b65a92f5",
       "language": "Lean 4"
     },
@@ -16,7 +16,7 @@
       "l5aProvenance"
     ],
     "owned_invariants": [
-      "Source identity and static declaration census bound to lean4/Tfqm/TraceZeroDualityAxioms.lean at sha256 43f90520dccc58e5862676036607d36a3f1a11d18c246391b21bdae1b65a92f5.",
+      "Source identity and static declaration census bound to fm/lean/Math/Tfqm/TraceZeroDualityAxioms.lean at sha256 43f90520dccc58e5862676036607d36a3f1a11d18c246391b21bdae1b65a92f5.",
       "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
     ],
     "boundaries": [
@@ -25,7 +25,7 @@
     ],
     "evidence": [
       {
-        "path": "lean4/Tfqm/TraceZeroDualityAxioms.lean",
+        "path": "fm/lean/Math/Tfqm/TraceZeroDualityAxioms.lean",
         "sha256": "43f90520dccc58e5862676036607d36a3f1a11d18c246391b21bdae1b65a92f5"
       }
     ]
@@ -140,10 +140,46 @@
       "original_paths": [
         "lean4/Tfqm/TraceZeroDualityAxioms.lean"
       ]
+    },
+    {
+      "bytes": 1136,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/TraceZeroDualityAxioms.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/TraceZeroDualityAxioms.lean\",\n    \"sha256\": \"43f90520dccc58e5862676036607d36a3f1a11d18c246391b21bdae1b65a92f5\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:TraceZeroDualityAxioms\",\n  \"symbols\": [\n    \"split_spectrum_gap_zero\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to fm/lean/Math/Tfqm/TraceZeroDualityAxioms.lean at sha256 43f90520dccc58e5862676036607d36a3f1a11d18c246391b21bdae1b65a92f5.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/TraceZeroDualityAxioms.lean\",\n      \"sha256\": \"43f90520dccc58e5862676036607d36a3f1a11d18c246391b21bdae1b65a92f5\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/TraceZeroDualityAxioms.lean",
+          "sha256": "43f90520dccc58e5862676036607d36a3f1a11d18c246391b21bdae1b65a92f5",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:TraceZeroDualityAxioms",
+        "symbols": [
+          "split_spectrum_gap_zero",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to fm/lean/Math/Tfqm/TraceZeroDualityAxioms.lean at sha256 43f90520dccc58e5862676036607d36a3f1a11d18c246391b21bdae1b65a92f5.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/TraceZeroDualityAxioms.lean",
+            "sha256": "43f90520dccc58e5862676036607d36a3f1a11d18c246391b21bdae1b65a92f5"
+          }
+        ]
+      },
+      "sha256": "b05a305c11a44a54dbe14eb5a1af52245ef998bdeeec0ae53192e01bcbffb94a"
     }
   ],
-  "current_contract": "43eba9104b83c5de91e605db523c2db52fd05ae5926f74c177f1ea779516e439",
-  "current_scoring": "dc6554a42c3ac3f826d2eaf62b8dbcf64a7e162baa0fe402be8878a650f39004",
+  "current_contract": "b05a305c11a44a54dbe14eb5a1af52245ef998bdeeec0ae53192e01bcbffb94a",
+  "current_scoring": "430885f91dbd90390ca57580f2cfd704edc71ed9b0506d5e8aa88e278d4020b1",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -300,6 +336,57 @@
       "original_paths": [
         "lean4/Tfqm/TraceZeroDualityAxioms.lean"
       ]
+    },
+    {
+      "bytes": 1170,
+      "original_paths": [
+        "fm/lean/Math/Tfqm/TraceZeroDualityAxioms.lean"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"fm/lean/Math/Tfqm/TraceZeroDualityAxioms.lean\",\n    \"sha256\": \"43f90520dccc58e5862676036607d36a3f1a11d18c246391b21bdae1b65a92f5\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 24,\n    \"size_bytes\": 980,\n    \"theorem_count\": 1,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 2\n  },\n  \"evidence\": [\n    {\n      \"path\": \"fm/lean/Math/Tfqm/TraceZeroDualityAxioms.lean\",\n      \"sha256\": \"43f90520dccc58e5862676036607d36a3f1a11d18c246391b21bdae1b65a92f5\"\n    }\n  ]\n}\n",
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "fm/lean/Math/Tfqm/TraceZeroDualityAxioms.lean",
+          "sha256": "43f90520dccc58e5862676036607d36a3f1a11d18c246391b21bdae1b65a92f5",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 24,
+          "size_bytes": 980,
+          "theorem_count": 1,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 2
+        },
+        "evidence": [
+          {
+            "path": "fm/lean/Math/Tfqm/TraceZeroDualityAxioms.lean",
+            "sha256": "43f90520dccc58e5862676036607d36a3f1a11d18c246391b21bdae1b65a92f5"
+          }
+        ]
+      },
+      "sha256": "430885f91dbd90390ca57580f2cfd704edc71ed9b0506d5e8aa88e278d4020b1"
     }
   ]
 }
