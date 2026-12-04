@@ -46,7 +46,8 @@ pub mod sparse_kitaev;
 pub mod tetron;
 
 pub use majorana_fock_algebra::{
-    first_anticommutation_failure, FockCarrier, MajoranaError, MAX_MODES,
+    first_anticommutation_failure, kitaev_ring_parity_product, FockCarrier, MajoranaError,
+    MAX_MODES, MAX_RING_SITES,
 };
 
 pub use classify::{
