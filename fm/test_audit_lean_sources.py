@@ -8,7 +8,23 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from audit_lean_sources import PACKAGE, check_lake_roots, check_mub_source_map, check_nested_sources, check_research_spine, check_review_inputs, check_source_walk, lake_builds_module, lake_sources, scoped_sources, verify_upstream
+from audit_lean_sources import (
+    PACKAGE,
+    before_quantum_placement,
+    check_lake_roots,
+    check_mub_source_map,
+    check_nested_sources,
+    check_research_spine,
+    check_review_inputs,
+    check_source_walk,
+    checkpoint_sources,
+    current_checkpoint_path,
+    lake_builds_module,
+    lake_sources,
+    module_name,
+    scoped_sources,
+    verify_upstream,
+)
 
 
 class CosmosAuditTests(unittest.TestCase):
@@ -16,6 +32,50 @@ class CosmosAuditTests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest = json.loads((PACKAGE / "flat_sources.json").read_bytes())
         cls.graph_path = PACKAGE / cls.manifest["graph"]
+
+    def test_quantum_library_preserves_the_public_gleason_module(self):
+        module = "GleasonRationalPlane"
+        former = module + ".lean"
+        relative = "sciences/physics/quantum/" + former
+        location = PACKAGE / relative
+        config = (PACKAGE / "lakefile.toml").read_bytes()
+        libraries = tomllib.loads(config.decode())["lean_lib"]
+        owners = [lib for lib in libraries if lake_builds_module(lib, module)]
+        self.assertEqual([lib["name"] for lib in owners], ["QuantumPhysics"])
+        self.assertEqual(lake_sources(PACKAGE, owners)[module], location)
+        self.assertEqual(module_name(relative), module)
+        self.assertEqual(current_checkpoint_path(former), relative)
+        binding = self.manifest["files"]["spine/sources/lean4/Tfqm/" + former]
+        self.assertEqual(hashlib.sha256(location.read_bytes()).hexdigest(), binding["flat_sha256"])
+        self.assertFalse((PACKAGE / former).exists())
+        aggregate = next(lib for lib in libraries if lib["name"] == "SpineReferences")
+        self.assertEqual(aggregate["needs"], ["SpineReferenceModules", "+GleasonRationalPlane"])
+        old = tomllib.loads(before_quantum_placement(config).decode())["lean_lib"]
+        old_spine = next(lib for lib in old if lib["name"] == "SpineReferences")
+        new_spine = next(lib for lib in libraries if lib["name"] == "SpineReferenceModules")
+        self.assertEqual(set(old_spine["roots"]), set(new_spine["roots"]) | {module})
+        with self.assertRaisesRegex(ValueError, "SpineReferences"):
+            before_quantum_placement(config.replace(
+                b'"SpineReferenceModules", "+GleasonRationalPlane"', b'"SpineReferenceModules"'
+            ))
+
+    def test_checkpoint_rejects_a_second_flat_measurement_source(self):
+        former = "GleasonRationalPlane.lean"
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp)
+            source = package / current_checkpoint_path(former)
+            source.parent.mkdir(parents=True)
+            source.write_text("theorem main : True := trivial\n")
+            (package / "lakefile.toml").write_text(
+                '[[lean_lib]]\nname = "QuantumPhysics"\nsrcDir = "sciences/physics/quantum"\n'
+                'roots = ["GleasonRationalPlane"]\n'
+            )
+            recorded = {source.relative_to(package).as_posix(): former}
+            self.assertEqual(checkpoint_sources(package, recorded), {former: source})
+            for shadow in (source.read_text(), "theorem divergent : True := trivial\n"):
+                (package / former).write_text(shadow)
+                with self.assertRaisesRegex(ValueError, "Multiple FM sources for GleasonRationalPlane"):
+                    checkpoint_sources(package, recorded)
 
     def test_root_and_checkpoint_share_the_reviewed_cayley_sources(self):
         root = PACKAGE.parents[1]

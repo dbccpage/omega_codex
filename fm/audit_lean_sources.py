@@ -27,7 +27,7 @@ def lean_source(module: str) -> str:
 
 
 CHECKPOINT_SOURCE_MOVES = {lean_source(old): lean_source(new) for old, new in CHECKPOINT_IMPORT_MOVES.items()}
-CHECKPOINT_FORWARDER_MOVES = {"ImportAliases/" + path: "Compatibility/" + path for path in CHECKPOINT_SOURCE_MOVES}
+QUANTUM_SOURCE_ROOT = "sciences/physics/quantum"
 
 
 def without_comments(source: str) -> str:
@@ -93,8 +93,8 @@ def current_checkpoint_path(recorded: str) -> str:
     relative = recorded.removeprefix(prefix)
     if relative in CHECKPOINT_SOURCE_MOVES:
         return prefix + CHECKPOINT_SOURCE_MOVES[relative]
-    if relative in CHECKPOINT_FORWARDER_MOVES:
-        return prefix + CHECKPOINT_FORWARDER_MOVES[relative]
+    if relative == "GleasonRationalPlane.lean":
+        return prefix + QUANTUM_SOURCE_ROOT + "/" + relative
     for old, new in (("math/", "Math/"), ("LegacyImports/", "U1/")):
         if relative.startswith(old):
             return prefix + new + relative.removeprefix(old)
@@ -103,7 +103,9 @@ def current_checkpoint_path(recorded: str) -> str:
 
 def module_name(file: str) -> str:
     """Lean module name relative to its registered checkpoint source root."""
-    relative = current_checkpoint_path(file).removeprefix("Math/").removeprefix("U1/")
+    relative = current_checkpoint_path(file)
+    for source_root in ("Math/", "U1/", QUANTUM_SOURCE_ROOT + "/"):
+        relative = relative.removeprefix(source_root)
     return ".".join(Path(relative).with_suffix("").parts)
 
 
@@ -544,6 +546,19 @@ def checkpoint_inputs_header(aliases: list[str], source_root: str = "Compatibili
     return header.encode()
 
 
+def before_quantum_placement(config: bytes) -> bytes:
+    """Restore the former SpineReferences block for its byte-pinned scoped build."""
+    quantum = f'name = "QuantumPhysics"\nsrcDir = "{QUANTUM_SOURCE_ROOT}"\n'.encode()
+    header = (quantum + b'roots = ["GleasonRationalPlane"]\n\n[[lean_lib]]\n'
+              b'name = "SpineReferences"\nroots = []\nneeds = ["SpineReferenceModules", "+GleasonRationalPlane"]\n'
+              b'defaultFacets = ["extraDep"]\n\n[[lean_lib]]\nname = "SpineReferenceModules"\n')
+    following = b'  "GleasonRealSphere",\n'
+    if config.count(header) != 1 or config.count(following) != 1:
+        raise ValueError("The quantum library or the SpineReferences targets differ from the recorded transfer")
+    config = config.replace(header, b'name = "SpineReferences"\n', 1)
+    return config.replace(following, b'  "GleasonRationalPlane",\n' + following, 1)
+
+
 def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
     """Bind the last successful scoped run to the project sources that it built."""
     import gzip
@@ -569,6 +584,8 @@ def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
     # Reconstruct just the source roots used by this receipt. All other Lake bytes remain bound.
     config = (package / "lakefile.toml").read_bytes()
     recorded = run["scoped_source_paths"]
+    if b'name = "QuantumPhysics"' in config and hashlib.sha256(config).hexdigest() != run["lakefile_sha256"]:
+        config = before_quantum_placement(config)
     historical_imports = []
     for old, new in CHECKPOINT_IMPORT_MOVES.items():
         forwarder = package / "Compatibility" / lean_source(old)
@@ -1038,6 +1055,23 @@ def check_nested_sources(package: Path) -> None:
         raise ValueError(f"Unexpected nested source inventory: {sorted(nested ^ registered)}")
 
 
+def checkpoint_sources(package: Path, recorded_names: dict[str, str]) -> dict[str, Path]:
+    """Resolve the flat checkpoint's names to the unique physical files Lake owns."""
+    sources = {recorded_names.get(p.name, p.name): p for p in sorted(package.glob("*.lean"))}
+    forwarders = {"ImportAliases/" + old for old in CHECKPOINT_SOURCE_MOVES}
+    libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
+    for path in lake_sources(package, libs).values():
+        path = path.resolve()
+        if path.is_relative_to(package.resolve()) and path.parent != package.resolve():
+            relative = path.relative_to(package.resolve()).as_posix()
+            if relative not in forwarders:
+                recorded_name = recorded_names.get(relative, relative)
+                if recorded_name in sources and sources[recorded_name].resolve() != path:
+                    raise ValueError(f"Multiple FM sources for {recorded_name}: {sources[recorded_name]} and {path}")
+                sources[recorded_name] = path
+    return sources
+
+
 def inspect(package: Path, transcript: Path | None = None) -> dict:
     raw_map = (package / "flat_sources.json").read_bytes()
     receipt = json.loads((package / "checkpoint_verification.json").read_bytes())
@@ -1055,15 +1089,7 @@ def inspect(package: Path, transcript: Path | None = None) -> dict:
     expected.update({name: row["flat_sha256"] for name, row in manifest["added"].items()})
     recorded_names = {current_checkpoint_path(name): name for name in expected}
     check_nested_sources(package)
-    sources = {recorded_names.get(p.name, p.name): p for p in sorted(package.glob("*.lean"))}
-    forwarders = set(CHECKPOINT_FORWARDER_MOVES.values())
-    libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
-    for path in lake_sources(package, libs).values():
-        path = path.resolve()
-        if path.is_relative_to(package.resolve()) and path.parent != package.resolve():
-            relative = path.relative_to(package.resolve()).as_posix()
-            if relative not in forwarders:
-                sources[recorded_names.get(relative, relative)] = path
+    sources = checkpoint_sources(package, recorded_names)
     modules = {module_name(file): file for file in sources}
     # The historical import graph refers to each proof by its original path.
     for old, new in CHECKPOINT_IMPORT_MOVES.items():
