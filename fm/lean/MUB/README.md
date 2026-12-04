@@ -41,4 +41,4 @@ The repository builds all twenty `MUB.*` modules here with their published names
 
 The [receipt path map](../../../dag/derivations/lean_receipt_relocations.json) resolves the paths recorded by both Diţă receipts. The [current receipt](../../../dag/derivations/integration/dita_torus_replay/DitaTorus.relocated.json) identifies the same 17 source blobs under `../Math`.
 
-The nested [`MUBN6Full`](MUBN6Full/lakefile.toml) directory is an isolated Lean `v4.34.1` Mathlib sub-package excluded from the core-only `v4.33.0` `MUB` roots and checked against its own Lake manifest by [`fm/audit_lean_sources.py`](../../audit_lean_sources.py).
+Run `cd fm/lean/MUB && lake build` for the independent Mathlib package on Lean 4.36.0. `MUBFullBridge` checks the rational wall bound and quaternion norm in [MubBridge.lean](MubBridge.lean). `MUBN6Full` imports the [complex unit norm smoke theorem](Smoke.lean). The [compact-cover certificate](v_eq_iu_compact_cover.json) is replayed by the Rust verifier. The root `lake build MUB` command continues to use its twenty core modules.

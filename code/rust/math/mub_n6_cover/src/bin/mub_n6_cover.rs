@@ -119,9 +119,9 @@ fn run() -> Result<(), Box<dyn Error>> {
             let mut eps_num: Option<i64> = None;
             let mut eps_den: Option<i64> = None;
             let mut out_path =
-                PathBuf::from("fm/lean/MUB/MUBN6Full/certs/dita_torus_global_cover.json");
+                PathBuf::from("fm/lean/MUB/dita_torus_global_cover.json");
             let mut slice_path =
-                PathBuf::from("fm/lean/MUB/MUBN6Full/certs/dita_torus_lean_slice.json");
+                PathBuf::from("fm/lean/MUB/dita_torus_lean_slice.json");
             let mut compact = false;
 
             let mut i = 2usize;
