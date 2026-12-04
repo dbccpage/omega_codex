@@ -21,6 +21,15 @@
       "reported_models": [
         "fugu-ultra-v2.0"
       ]
+    },
+    "nemotron": {
+      "provider": "integrate.api.nvidia.com",
+      "requested_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "reasoning_effort": null,
+      "mode": "chat_stream",
+      "reported_models": [
+        "nvidia/nemotron-3-ultra-550b-a55b"
+      ]
     }
   },
   "prompts": {
