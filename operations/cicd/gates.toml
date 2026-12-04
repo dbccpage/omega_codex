@@ -61,6 +61,14 @@ timeout = 1200
 why = "Build the reciprocal checkpoint and six bridge replays on the pinned package toolchain."
 
 [[gate]]
+id = "derivation_layout"
+disposition = "REQUIRED"
+run = ["python", "-B", "-m", "operations.dag.derivation_layout", "check"]
+paths = ["dag/derivations/**", "dag/derivations_layout.json", "operations/dag/derivation_layout.py"]
+timeout = 120
+why = "Check the declared derivation folder roles, naming rules, and exact tracked path inventory."
+
+[[gate]]
 id = "math_placements"
 disposition = "REQUIRED"
 run = ["python", "fm/audit_math_placements.py"]

@@ -2,7 +2,7 @@
 
 <!-- markdownlint-configure-file { "MD013": false } -->
 
-Start with the **claim ID** when you have one. The subject taxonomy connects the ID and its published wording to the DAG. The file index gives the current path and earlier names. Follow the claim’s receipt to check which source and statements it binds. [DAG subject taxonomy](../taxonomy/README.md) · [Derivation file index](../../atlas/derivation_files.html) · [Evidence relocation notes](../evidence_relocation.md)
+Start with the **claim ID** when you have one. The subject taxonomy connects the ID and its published wording to the DAG. The layout register gives the exact contents of the current tree. The evidence relocation notes and archived file index preserve earlier paths. Follow the claim’s receipt to check which source and statements it binds. [DAG subject taxonomy](../taxonomy/README.md) · [Layout convention](../derivations_layout.md) · [Archived file index](../../atlas/derivation_files.html) · [Evidence relocation notes](../evidence_relocation.md)
 
 ## Genesis
 

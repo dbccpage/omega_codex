@@ -1,0 +1,838 @@
+{
+  "version": 1,
+  "scope": "dag/derivations",
+  "legacy_revision": "f414db1a5c1cb9ba416cc8825ea5e37ebcdf0387",
+  "top_level_folders": 43,
+  "root_files": [
+    ".gitattributes",
+    "CLAIM_LEDGER.md",
+    "FILE_RECEIPTS.tsv",
+    "README.md",
+    "lean_receipt_relocations.json",
+    "qm_problem_and_proof_atlas.md"
+  ],
+  "totals": {
+    "folders": 1917,
+    "files": 11372,
+    "file_extensions": {
+      "(no extension)": 26,
+      ".bin": 2,
+      ".cnf": 1,
+      ".csv": 3,
+      ".drat": 1,
+      ".gz": 13,
+      ".html": 1,
+      ".ini": 1,
+      ".json": 4527,
+      ".jsonl": 10,
+      ".lock": 3,
+      ".log": 8,
+      ".md": 5005,
+      ".mjs": 1,
+      ".out": 18,
+      ".patch": 4,
+      ".pdf": 6,
+      ".png": 12,
+      ".py": 350,
+      ".rs": 18,
+      ".sha256": 2,
+      ".svg": 19,
+      ".tex": 2,
+      ".toml": 41,
+      ".tsv": 70,
+      ".txt": 990,
+      ".uf2": 4,
+      ".yaml": 234
+    },
+    "file_types": {
+      "config": 41,
+      "control": 13,
+      "document": 6,
+      "figure": 19,
+      "prose": 5005,
+      "receipt": 10,
+      "record": 4771,
+      "retained:(no extension)": 13,
+      "retained:.bin": 2,
+      "retained:.cnf": 1,
+      "retained:.drat": 1,
+      "retained:.gz": 13,
+      "retained:.html": 1,
+      "retained:.ini": 1,
+      "retained:.lock": 3,
+      "retained:.mjs": 1,
+      "retained:.out": 18,
+      "retained:.patch": 4,
+      "retained:.png": 12,
+      "retained:.tex": 2,
+      "retained:.uf2": 4,
+      "source": 368,
+      "table": 73,
+      "text": 990
+    },
+    "paths_sha256": "0798e4c12445da47cb0ceb22974f030df70869e6d62b2c4a3536f12f89447f51"
+  },
+  "folders": {
+    "01_pregenesis": {
+      "role": "stage",
+      "title": "Pre-Genesis and Primitive Difference",
+      "folders": 41,
+      "files": 334,
+      "file_extensions": {
+        "(no extension)": 4,
+        ".json": 126,
+        ".md": 169,
+        ".py": 24,
+        ".txt": 8,
+        ".yaml": 3
+      },
+      "file_types": {
+        "control": 2,
+        "prose": 169,
+        "record": 129,
+        "retained:(no extension)": 2,
+        "source": 24,
+        "text": 8
+      },
+      "paths_sha256": "70dcf53a3e66af18ac9f448bb82d161538fc909a55ca22d0fa107744d5925544"
+    },
+    "02_genesis": {
+      "role": "stage",
+      "title": "Genesis regime records",
+      "folders": 1,
+      "files": 120,
+      "file_extensions": {
+        ".md": 94,
+        ".txt": 13,
+        ".yaml": 13
+      },
+      "file_types": {
+        "prose": 94,
+        "record": 13,
+        "text": 13
+      },
+      "paths_sha256": "163c8a55795e4e438519c9cd389ccc04974a8165298bae54b17c76bd3beb09ad"
+    },
+    "03_finite_obstruction": {
+      "role": "stage",
+      "title": "Finite obstruction calculus",
+      "folders": 38,
+      "files": 263,
+      "file_extensions": {
+        "(no extension)": 1,
+        ".json": 91,
+        ".md": 102,
+        ".txt": 69
+      },
+      "file_types": {
+        "control": 1,
+        "prose": 102,
+        "record": 91,
+        "text": 69
+      },
+      "paths_sha256": "2d330298a7091aa4f591f83955504c30afffcc84f37f7af39ee0b922c92bcfdc"
+    },
+    "04_authorization": {
+      "role": "stage",
+      "title": "Authorization",
+      "folders": 1,
+      "files": 15,
+      "file_extensions": {
+        ".md": 15
+      },
+      "file_types": {
+        "prose": 15
+      },
+      "paths_sha256": "d983989b5704ef23ecc45102971313f75b1c54cb5c29552668456d656e4574e2"
+    },
+    "05_mssn_sn": {
+      "role": "stage",
+      "title": "S(n) and MSS-N presentations",
+      "folders": 0,
+      "files": 36,
+      "file_extensions": {
+        "(no extension)": 1,
+        ".md": 35
+      },
+      "file_types": {
+        "control": 1,
+        "prose": 35
+      },
+      "paths_sha256": "f929beff0d3f122e99d33ac4900518201803130eca5e58723f2f9ace34e208d2"
+    },
+    "06_wdp": {
+      "role": "stage",
+      "title": "Witnessed Difference Programme",
+      "folders": 109,
+      "files": 641,
+      "file_extensions": {
+        "(no extension)": 1,
+        ".json": 232,
+        ".lock": 1,
+        ".md": 315,
+        ".rs": 3,
+        ".toml": 1,
+        ".txt": 88
+      },
+      "file_types": {
+        "config": 1,
+        "control": 1,
+        "prose": 315,
+        "record": 232,
+        "retained:.lock": 1,
+        "source": 3,
+        "text": 88
+      },
+      "paths_sha256": "835ce8b9d08bd6821fe1a0f8894230983f84ff0ae036910c0942bebe564e62b0"
+    },
+    "07_l1_emergence": {
+      "role": "stage",
+      "title": "L1 emergence",
+      "folders": 0,
+      "files": 13,
+      "file_extensions": {
+        ".md": 13
+      },
+      "file_types": {
+        "prose": 13
+      },
+      "paths_sha256": "1829045ac4af4e2831dda8d5d92a672a34c5361d4634582e363a82c0732ed72c"
+    },
+    "08_finite_to_continuum": {
+      "role": "stage",
+      "title": "Finite to continuum",
+      "folders": 4,
+      "files": 65,
+      "file_extensions": {
+        ".json": 30,
+        ".jsonl": 4,
+        ".md": 29,
+        ".mjs": 1,
+        ".py": 1
+      },
+      "file_types": {
+        "prose": 29,
+        "record": 34,
+        "retained:.mjs": 1,
+        "source": 1
+      },
+      "paths_sha256": "fa0a7e47864332519c076b46b00842f43917f96ef92ea63d14472b0926d1450f"
+    },
+    "08_l1_to_l2": {
+      "role": "stage",
+      "title": "L1 to L2",
+      "folders": 4,
+      "files": 75,
+      "file_extensions": {
+        ".json": 9,
+        ".md": 57,
+        ".yaml": 9
+      },
+      "file_types": {
+        "prose": 57,
+        "record": 18
+      },
+      "paths_sha256": "9f51b185ef13de7a220b541c8581c187c741992137a672f7ef35189aab1b4a07"
+    },
+    "08_spine": {
+      "role": "stage",
+      "title": "Derivation spine",
+      "folders": 22,
+      "files": 315,
+      "file_extensions": {
+        "(no extension)": 1,
+        ".json": 159,
+        ".md": 139,
+        ".txt": 16
+      },
+      "file_types": {
+        "control": 1,
+        "prose": 139,
+        "record": 159,
+        "text": 16
+      },
+      "paths_sha256": "f373e4d3fb4d700172bd00944cb991c184ad474b99cf3e4f2260850ce22de47c"
+    },
+    "08_succession": {
+      "role": "stage",
+      "title": "Succession and clocks",
+      "folders": 12,
+      "files": 126,
+      "file_extensions": {
+        ".json": 37,
+        ".md": 39,
+        ".rs": 1,
+        ".toml": 1,
+        ".txt": 48
+      },
+      "file_types": {
+        "config": 1,
+        "prose": 39,
+        "record": 37,
+        "source": 1,
+        "text": 48
+      },
+      "paths_sha256": "70ad873a6f83aa729a86a1328b994867cf313345fc2bf967958f2b2cc40ef12f"
+    },
+    "09_finite_hilbert": {
+      "role": "stage",
+      "title": "Finite Hilbert models",
+      "folders": 2,
+      "files": 22,
+      "file_extensions": {
+        "(no extension)": 1,
+        ".md": 20,
+        ".yaml": 1
+      },
+      "file_types": {
+        "control": 1,
+        "prose": 20,
+        "record": 1
+      },
+      "paths_sha256": "2b540a713d861be8c766725105e67f693b6776b61c534278f6eefad7aeaa94a7"
+    },
+    "09_information": {
+      "role": "stage",
+      "title": "Information and computation",
+      "folders": 133,
+      "files": 1027,
+      "file_extensions": {
+        "(no extension)": 2,
+        ".bin": 2,
+        ".gz": 1,
+        ".html": 1,
+        ".json": 331,
+        ".md": 137,
+        ".pdf": 2,
+        ".png": 11,
+        ".rs": 6,
+        ".svg": 18,
+        ".tsv": 33,
+        ".txt": 483
+      },
+      "file_types": {
+        "document": 2,
+        "figure": 18,
+        "prose": 137,
+        "record": 331,
+        "retained:(no extension)": 2,
+        "retained:.bin": 2,
+        "retained:.gz": 1,
+        "retained:.html": 1,
+        "retained:.png": 11,
+        "source": 6,
+        "table": 33,
+        "text": 483
+      },
+      "paths_sha256": "fa5630052686f4a107187afcc5b7a76e318a0f2471372a3864bb9c791a1cdc36"
+    },
+    "10_finite_qm_core": {
+      "role": "stage",
+      "title": "Finite quantum mechanics core",
+      "folders": 98,
+      "files": 83,
+      "file_extensions": {
+        ".json": 47,
+        ".md": 30,
+        ".txt": 6
+      },
+      "file_types": {
+        "prose": 30,
+        "record": 47,
+        "text": 6
+      },
+      "paths_sha256": "e652e9c47feeb1c69c2611d8391d7c0c958568065e7557c612514e99e9859080"
+    },
+    "10_snf_retirement": {
+      "role": "stage",
+      "title": "Simplex normal forms retirement",
+      "folders": 8,
+      "files": 161,
+      "file_extensions": {
+        ".json": 128,
+        ".md": 24,
+        ".tsv": 8,
+        ".txt": 1
+      },
+      "file_types": {
+        "prose": 24,
+        "record": 128,
+        "table": 8,
+        "text": 1
+      },
+      "paths_sha256": "58e8b96bc3a94115145bef6cd06a8b3c71f39a22b943ba1eb0786b6a6e50b764"
+    },
+    "11_finite_qm_dynamics": {
+      "role": "stage",
+      "title": "Finite quantum dynamics",
+      "folders": 1,
+      "files": 7,
+      "file_extensions": {
+        ".md": 7
+      },
+      "file_types": {
+        "prose": 7
+      },
+      "paths_sha256": "e4d2e71e5bc27ccdaadcdd4b1b4708c301f4bd9e03c415c610d47eb0e1db358a"
+    },
+    "11_registered_modules": {
+      "role": "stage",
+      "title": "Registered formal modules",
+      "folders": 12,
+      "files": 14,
+      "file_extensions": {
+        ".json": 6,
+        ".md": 8
+      },
+      "file_types": {
+        "prose": 8,
+        "record": 6
+      },
+      "paths_sha256": "f0106b3c0d744b9f015f9def866e483d9e81e41dd716a73dd6883629a2567fbd"
+    },
+    "12_black_holes": {
+      "role": "stage",
+      "title": "Black holes",
+      "folders": 2,
+      "files": 8,
+      "file_extensions": {
+        ".json": 5,
+        ".md": 3
+      },
+      "file_types": {
+        "prose": 3,
+        "record": 5
+      },
+      "paths_sha256": "76f346352f7c4752a2fceac59a91de5636683fff0e2b63e45774257bdf7e1f95"
+    },
+    "12_reasoning": {
+      "role": "stage",
+      "title": "Reasoning",
+      "folders": 2,
+      "files": 14,
+      "file_extensions": {
+        ".json": 8,
+        ".md": 6
+      },
+      "file_types": {
+        "prose": 6,
+        "record": 8
+      },
+      "paths_sha256": "ba7d8b946488aae3263bcef765e6b40e227fbc27eb3f79f124b29d082bf07665"
+    },
+    "13_finite_qm_information": {
+      "role": "stage",
+      "title": "Finite quantum information",
+      "folders": 1,
+      "files": 7,
+      "file_extensions": {
+        ".md": 7
+      },
+      "file_types": {
+        "prose": 7
+      },
+      "paths_sha256": "3a6b48874a0fdca88a9b5849c0486c6bc848c329d9fac706bed6a1abbc63f04c"
+    },
+    "14_finite_gauge": {
+      "role": "stage",
+      "title": "Finite gauge",
+      "folders": 1,
+      "files": 2,
+      "file_extensions": {
+        ".md": 2
+      },
+      "file_types": {
+        "prose": 2
+      },
+      "paths_sha256": "0f44b4c6e717ca5b0bfc9399a4096bc7673c591d8bda38650fb0f35a4db92fb9"
+    },
+    "16_finite_qm_structure": {
+      "role": "stage",
+      "title": "Finite quantum structure",
+      "folders": 1,
+      "files": 45,
+      "file_extensions": {
+        ".md": 45
+      },
+      "file_types": {
+        "prose": 45
+      },
+      "paths_sha256": "dc3ad5f9b49d6b2d744dd2d7cfe0daabf5a5028f6bbdcd1609a1ae20b85397e6"
+    },
+    "24_dressing_field": {
+      "role": "stage",
+      "title": "Dressing fields",
+      "folders": 0,
+      "files": 2,
+      "file_extensions": {
+        ".md": 2
+      },
+      "file_types": {
+        "prose": 2
+      },
+      "paths_sha256": "208c38874c8f5435b4c47ca4f3f96a6180fcab6765933c6fd73868d9db07c066"
+    },
+    "26_fsp": {
+      "role": "stage",
+      "title": "Fermion sign on finite graphs",
+      "folders": 1,
+      "files": 44,
+      "file_extensions": {
+        "(no extension)": 1,
+        ".md": 43
+      },
+      "file_types": {
+        "control": 1,
+        "prose": 43
+      },
+      "paths_sha256": "ef1d0809879bea04fc59f156175d16688e422a3e8f8bf010afd58195ff8414b4"
+    },
+    "27_tensor_composition": {
+      "role": "stage",
+      "title": "Tensor composition",
+      "folders": 1,
+      "files": 12,
+      "file_extensions": {
+        "(no extension)": 1,
+        ".md": 11
+      },
+      "file_types": {
+        "control": 1,
+        "prose": 11
+      },
+      "paths_sha256": "ba133f7ac50c386fa91985129a0c4cf3a830486558f056ee14249d040b55f71e"
+    },
+    "28_majorana": {
+      "role": "stage",
+      "title": "Majorana models",
+      "folders": 1,
+      "files": 49,
+      "file_extensions": {
+        "(no extension)": 1,
+        ".md": 48
+      },
+      "file_types": {
+        "control": 1,
+        "prose": 48
+      },
+      "paths_sha256": "cc78d5ad84ff3686842b6b555c7b5db78fea49181c46ecde399e004a367a4315"
+    },
+    "29_computation": {
+      "role": "stage",
+      "title": "Computation",
+      "folders": 4,
+      "files": 172,
+      "file_extensions": {
+        "(no extension)": 1,
+        ".json": 35,
+        ".md": 136
+      },
+      "file_types": {
+        "control": 1,
+        "prose": 136,
+        "record": 35
+      },
+      "paths_sha256": "dd6a92400414000ca7db73287130872ed3d612ed15d46796c48a1fbff6527c73"
+    },
+    "36_foc035_observer_presheaf": {
+      "role": "stage",
+      "title": "Observer presheaf",
+      "folders": 0,
+      "files": 34,
+      "file_extensions": {
+        ".md": 34
+      },
+      "file_types": {
+        "prose": 34
+      },
+      "paths_sha256": "9e3a484fb207fef26a8a522a1f485eb427a15f8eb190fa6f98c140c4e29be7f5"
+    },
+    "architecture_review": {
+      "role": "review",
+      "title": "Architecture reviews",
+      "folders": 44,
+      "files": 70,
+      "file_extensions": {
+        ".gz": 12,
+        ".json": 51,
+        ".md": 7
+      },
+      "file_types": {
+        "prose": 7,
+        "record": 51,
+        "retained:.gz": 12
+      },
+      "paths_sha256": "2bf414af2a279d3b659bc01c8c09860793a5ee5fb1f7b48944a22f183038e107"
+    },
+    "archive_review": {
+      "role": "review",
+      "title": "Archive reviews",
+      "folders": 2,
+      "files": 11,
+      "file_extensions": {
+        ".json": 4,
+        ".md": 3,
+        ".txt": 4
+      },
+      "file_types": {
+        "prose": 3,
+        "record": 4,
+        "text": 4
+      },
+      "paths_sha256": "f08783ecf15d949e7bacb1dcf21b17226ceddc11957f393ec8bcad394e855058"
+    },
+    "cw_migration": {
+      "role": "archive",
+      "title": "Cognitive warfare migration sources",
+      "folders": 304,
+      "files": 724,
+      "file_extensions": {
+        ".json": 406,
+        ".jsonl": 3,
+        ".lock": 1,
+        ".md": 308,
+        ".pdf": 2,
+        ".txt": 4
+      },
+      "file_types": {
+        "document": 2,
+        "prose": 308,
+        "record": 409,
+        "retained:.lock": 1,
+        "text": 4
+      },
+      "paths_sha256": "4e3b0b29043472805df82d3956fb4a338712f8cb6e942ca826d8569d4b45a318"
+    },
+    "evidence": {
+      "role": "support",
+      "title": "Shared evidence",
+      "folders": 20,
+      "files": 121,
+      "file_extensions": {
+        ".json": 94,
+        ".jsonl": 1,
+        ".md": 1,
+        ".txt": 25
+      },
+      "file_types": {
+        "prose": 1,
+        "record": 95,
+        "text": 25
+      },
+      "paths_sha256": "d5b9fd679f13d0a283859006c2508ad2e8fdebf6c661c745a14f7782ce1ffbf1"
+    },
+    "independent": {
+      "role": "support",
+      "title": "Independent checks",
+      "folders": 0,
+      "files": 3,
+      "file_extensions": {
+        ".md": 3
+      },
+      "file_types": {
+        "prose": 3
+      },
+      "paths_sha256": "2cb2ac54343f9289cc589d9f31e442cbf920c5d03355d06c94ed28f60f48211d"
+    },
+    "integration": {
+      "role": "support",
+      "title": "Integration and verification",
+      "folders": 275,
+      "files": 2107,
+      "file_extensions": {
+        "(no extension)": 9,
+        ".cnf": 1,
+        ".drat": 1,
+        ".json": 1545,
+        ".lock": 1,
+        ".md": 380,
+        ".patch": 4,
+        ".png": 1,
+        ".py": 37,
+        ".rs": 7,
+        ".sha256": 1,
+        ".svg": 1,
+        ".toml": 38,
+        ".tsv": 28,
+        ".txt": 39,
+        ".uf2": 4,
+        ".yaml": 10
+      },
+      "file_types": {
+        "config": 38,
+        "control": 1,
+        "figure": 1,
+        "prose": 380,
+        "receipt": 1,
+        "record": 1555,
+        "retained:(no extension)": 8,
+        "retained:.cnf": 1,
+        "retained:.drat": 1,
+        "retained:.lock": 1,
+        "retained:.patch": 4,
+        "retained:.png": 1,
+        "retained:.uf2": 4,
+        "source": 44,
+        "table": 28,
+        "text": 39
+      },
+      "paths_sha256": "f91ac9680879ecf0ed53e7eb8ff3fb5f7f7b38740d3061240500ba2e82398239"
+    },
+    "lggr": {
+      "role": "support",
+      "title": "Local Green Global Red",
+      "folders": 19,
+      "files": 290,
+      "file_extensions": {
+        "(no extension)": 1,
+        ".csv": 2,
+        ".json": 193,
+        ".md": 36,
+        ".sha256": 1,
+        ".txt": 57
+      },
+      "file_types": {
+        "prose": 36,
+        "receipt": 1,
+        "record": 193,
+        "retained:(no extension)": 1,
+        "table": 2,
+        "text": 57
+      },
+      "paths_sha256": "6029bc7905c0ff7cd02e72e90f90db683200414cb778703cf4fe063ea916fd4e"
+    },
+    "owe_05_occurrence_license": {
+      "role": "obligation",
+      "title": "OWE-05 · Occurrence license",
+      "folders": 1,
+      "files": 14,
+      "file_extensions": {
+        ".json": 2,
+        ".md": 11,
+        ".toml": 1
+      },
+      "file_types": {
+        "config": 1,
+        "prose": 11,
+        "record": 2
+      },
+      "paths_sha256": "aa6bafbc542681d36876566cbdcc13635d0f2d52741a784edaf0b6e69012d32e"
+    },
+    "owe_10601_scalar_walk_terms": {
+      "role": "obligation",
+      "title": "OWE-10601 · Scalar walk terms",
+      "folders": 0,
+      "files": 5,
+      "file_extensions": {
+        ".md": 5
+      },
+      "file_types": {
+        "prose": 5
+      },
+      "paths_sha256": "0616b11e147bba99a2058a6d4d48d4a6d83edbbe353a66b451fdf6d602819103"
+    },
+    "owe_10702_spin_ladder_and_area": {
+      "role": "obligation",
+      "title": "OWE-10702 · Spin ladder and area",
+      "folders": 0,
+      "files": 5,
+      "file_extensions": {
+        ".md": 5
+      },
+      "file_types": {
+        "prose": 5
+      },
+      "paths_sha256": "a53230f8ee9fc674f6454deaa9ff7feaadf55c4a5f70be910630a795d05f5067"
+    },
+    "owe_10_carriers_and_completion": {
+      "role": "obligation",
+      "title": "OWE-10 · Carriers and completion",
+      "folders": 0,
+      "files": 6,
+      "file_extensions": {
+        ".md": 6
+      },
+      "file_types": {
+        "prose": 6
+      },
+      "paths_sha256": "656d1e178a1be1086430980895c287708942547938ac0f04712c3401119a3d19"
+    },
+    "owe_350_r7_presentation_paths": {
+      "role": "obligation",
+      "title": "OWE-350 · Presentation paths",
+      "folders": 0,
+      "files": 5,
+      "file_extensions": {
+        ".md": 5
+      },
+      "file_types": {
+        "prose": 5
+      },
+      "paths_sha256": "b5d0de5be996968013710c11eee0f8512efd1497965d453ecf8e1939a0ec8d9f"
+    },
+    "test_civ": {
+      "role": "support",
+      "title": "Test Civilization",
+      "folders": 2,
+      "files": 5,
+      "file_extensions": {
+        ".json": 2,
+        ".md": 3
+      },
+      "file_types": {
+        "prose": 3,
+        "record": 2
+      },
+      "paths_sha256": "e62396e96218fbbb02856bff1a75233996ea93bd9da7fc61167ca9d81992158a"
+    },
+    "tfqm": {
+      "role": "archive",
+      "title": "Pinned TFQM source graph and dossiers",
+      "folders": 706,
+      "files": 4282,
+      "file_extensions": {
+        ".csv": 1,
+        ".ini": 1,
+        ".json": 977,
+        ".jsonl": 2,
+        ".log": 8,
+        ".md": 2655,
+        ".out": 18,
+        ".pdf": 2,
+        ".py": 288,
+        ".rs": 1,
+        ".tex": 2,
+        ".txt": 129,
+        ".yaml": 198
+      },
+      "file_types": {
+        "document": 2,
+        "prose": 2655,
+        "receipt": 8,
+        "record": 1177,
+        "retained:.ini": 1,
+        "retained:.out": 18,
+        "retained:.tex": 2,
+        "source": 289,
+        "table": 1,
+        "text": 129
+      },
+      "paths_sha256": "ca75fe464c72f40544254af76905715d2a94b06ddea87067ebe724caa712a12d"
+    },
+    "witnessed_difference": {
+      "role": "support",
+      "title": "Witnessed Difference support records",
+      "folders": 1,
+      "files": 12,
+      "file_extensions": {
+        ".json": 8,
+        ".md": 4
+      },
+      "file_types": {
+        "prose": 4,
+        "record": 8
+      },
+      "paths_sha256": "9d26d5d8c640d5401b79289384b6d9fee3f7364c8e08f6120e12dd04d41a4fc2"
+    }
+  }
+}

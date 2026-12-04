@@ -14,6 +14,7 @@ if __package__ in {"", None}:
 
 from apps.codex_search.atlas.domain.rop import Err
 from apps.codex_search.atlas.infrastructure.git_adapter import SubprocessGitRepository
+from operations.dag.derivation_layout import MANIFEST, ROOT, TYPES, verify_revision
 
 ATLAS = "atlas/archive/000_genesis/"
 DERIVATION_ROOTS = (
@@ -33,10 +34,12 @@ LINKED_SOURCES = frozenset({
     "dag/derivations/README.md",
     "dag/derivations/06_wdp/tfq_0520_sn_postnikov_refusal.md",
     "dag/derivations/integration/tfqm/stage_05_records.md",
+    "dag/derivations/owe_05_occurrence_license/whole_pair.md",
+    "fm/lean/U1/PartnerWalkObservation.lean",
 })
 TEXT_SUFFIXES = {".md", ".txt", ".lean", ".py", ".rs", ".ebnf", ".sql"}
 FIELDS = ("revision", "path", "git_blob", "byte_sha256", "bytes", "lines",
-          "source_role", "native_claim_ids")
+          "source_role", "derivation_folder_role", "file_type", "native_claim_ids")
 
 
 def _value(result):
@@ -58,6 +61,8 @@ def _owners(dag: dict) -> dict[str, set[str]]:
 
 
 def _role(path: str) -> str:
+    if path.startswith("fm/lean/"):
+        return "formal_source"
     if path.startswith("education/"):
         if "/primitives/archive/" in path:
             return "teaching_archive"
@@ -71,20 +76,25 @@ def _role(path: str) -> str:
     return "derivation_evidence"
 
 
-def inventory(repository: SubprocessGitRepository, revision: str):
+def inventory(repository: SubprocessGitRepository, revision: str, repo_root: Path = ROOT):
     """Yield one row per tracked regular source with its exact Git identity."""
     commit = _value(repository.resolve_commit(revision))
     with repository.open_snapshot_blobs(commit, regular_only=True) as snapshot:
         blobs, read = _value(snapshot)
+        folders = verify_revision(repo_root, commit)["folders"] if MANIFEST in blobs else {}
         owners = _owners(json.loads(read("dag/derivation_dag.json")))
         paths = sorted(path for path in blobs if path.startswith(ROOTS) or path in LINKED_SOURCES)
         for path in paths:
-            if PurePosixPath(path).suffix.lower() not in TEXT_SUFFIXES:
+            source_path = PurePosixPath(path)
+            suffix = source_path.suffix.lower()
+            if suffix not in TEXT_SUFFIXES:
                 continue
             raw = read(path)
             source = raw.decode("utf-8-sig")
             if not source.strip():
                 continue
+            parts = source_path.parts
+            folder = folders.get(parts[2], {}) if parts[:2] == ("dag", "derivations") else {}
             yield {
                 "revision": commit,
                 "path": path,
@@ -93,6 +103,8 @@ def inventory(repository: SubprocessGitRepository, revision: str):
                 "bytes": len(raw),
                 "lines": len(source.splitlines()),
                 "source_role": _role(path),
+                "derivation_folder_role": folder.get("role", ""),
+                "file_type": TYPES[suffix],
                 "native_claim_ids": ",".join(sorted(owners.get(path, ()))),
             }
 
