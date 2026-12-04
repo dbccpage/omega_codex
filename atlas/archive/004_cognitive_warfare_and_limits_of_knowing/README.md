@@ -4,16 +4,16 @@ A desk can possess the correct answer, send a faithful report and still leave a 
 
 | Manuscript | What it establishes on its terms |
 |---|---|
-| [How much memory must survive until handoff?](memory_until_handoff.md) | Six rotating desks need one to six retained bits depending on the authorized shifts and the handoff deadline. |
-| [Locating an inconsistent assertion in a chain of translations](checking_a_chain_of_assertions.md) | Path comparisons identify a faulty desk. Locating the faulty comparison costs one responsive inspection or three scheduled ones. |
-| [Stopping before the evidence arrives](stopping_before_the_evidence_arrives.md) | In a two-step review the exact worst expected regret falls from 2 to 8/9 when the actor can privately choose a stopping time. |
-| [When can a council rule out every remedy?](when_a_council_can_rule_out_every_remedy.md) | A certificate resisting any f withdrawals needs f + 1 independent vetoes per remedy on the one-veto terms. |
-| [How many referents must two actors establish?](how_many_referents_must_be_shared.md) | The largest class of interchangeable labels determines how many anchors a receiver needs, including the exact cost of tolerating erased replies. |
-| [What a correction desk must remember after an acknowledgment is lost](what_a_correction_desk_must_remember.md) | A known retry window can reduce the exact handoff-state count even when the fixed-width storage price stays constant. |
-| [What must a correction desk transmit?](coding_for_a_writer.md) | On the six-row docket, closing a mandate halves the required width while reducing the number of cases eligible for a write. |
-| [Teaching a successor after records are lost](teaching_after_record_loss.md) | The same successor and future question cost one, two or four replies depending on available prompts and whether a reply may be lost. |
-| [Locating a stalled correction across review rounds](locating_a_stalled_correction.md) | For seven serial desks, batching changes the exact diagnosis cost from seven to four to three. Passage receipts alone cannot reveal masked faults. |
-| [Matching warrant to mandate in an institutional audit](matching_warrant_to_mandate.md) | Separate totals bound readiness. Naming the answer cases yields an exact lookup price for learning the overlap, while execution requires its own evidence. |
+| [How much memory must survive until handoff?](221_memory_until_handoff/memory_until_handoff.md) | Six rotating desks need one to six retained bits depending on the authorized shifts and the handoff deadline. |
+| [Locating an inconsistent assertion in a chain of translations](222_checking_a_chain_of_assertions/checking_a_chain_of_assertions.md) | Path comparisons identify a faulty desk. Locating the faulty comparison costs one responsive inspection or three scheduled ones. |
+| [Stopping before the evidence arrives](223_stopping_before_the_evidence_arrives/stopping_before_the_evidence_arrives.md) | In a two-step review the exact worst expected regret falls from 2 to 8/9 when the actor can privately choose a stopping time. |
+| [When can a council rule out every remedy?](224_when_a_council_can_rule_out_every_remedy/when_a_council_can_rule_out_every_remedy.md) | A certificate resisting any f withdrawals needs f + 1 independent vetoes per remedy on the one-veto terms. |
+| [How many referents must two actors establish?](225_how_many_referents_must_be_shared/how_many_referents_must_be_shared.md) | The largest class of interchangeable labels determines how many anchors a receiver needs, including the exact cost of tolerating erased replies. |
+| [What a correction desk must remember after an acknowledgment is lost](226_what_a_correction_desk_must_remember/what_a_correction_desk_must_remember.md) | A known retry window can reduce the exact handoff-state count even when the fixed-width storage price stays constant. |
+| [What must a correction desk transmit?](227_coding_for_a_writer/coding_for_a_writer.md) | On the six-row docket, closing a mandate halves the required width while reducing the number of cases eligible for a write. |
+| [Teaching a successor after records are lost](228_teaching_after_record_loss/teaching_after_record_loss.md) | The same successor and future question cost one, two or four replies depending on available prompts and whether a reply may be lost. |
+| [Locating a stalled correction across review rounds](229_locating_a_stalled_correction/locating_a_stalled_correction.md) | For seven serial desks, batching changes the exact diagnosis cost from seven to four to three. Passage receipts alone cannot reveal masked faults. |
+| [Matching warrant to mandate in an institutional audit](230_matching_warrant_to_mandate/matching_warrant_to_mandate.md) | Separate totals bound readiness. Naming the answer cases yields an exact lookup price for learning the overlap, while execution requires its own evidence. |
 
 For the constructive side of these questions,
 the [computation and information archive](../007_computation_and_information/README.md)
@@ -35,9 +35,9 @@ These four companion papers divide the November 30 reading of George Hotz and hi
 
 | Manuscript | Reading copy | Inherited result | Contribution of the combined draft |
 |---|---|---|---|
-| [What can an institutional audit establish?](synthesis/institutional_audit.md) | [PDF](synthesis/institutional_audit.pdf) | Margin bounds, grant lookups, ordered search, parity and vertex covers. | One eight-case register prices counts and identities under different starting records. A rectangle criterion distinguishes two equal-marginal custody layouts. |
-| [What must survive a handoff?](synthesis/handoff.md) | [PDF](synthesis/handoff.pdf) | Four reliable anchors and ten fixed requests for the six-word dictionary, affine recovery and pair-docket feedback. | Immediate retry costs D + f, giving six requests for that dictionary. Three dockets asking whether a file has a particular label require three binary response functions. |
-| [Stopping after an uninformative or revealing failure](synthesis/stopping_with_disclosure.md) | [PDF](synthesis/stopping_with_disclosure.pdf) | The finite-horizon baseline, its certificates and the 8/9 example. | A payoff correspondence with ski rental and the exact two-probe disclosure curve for every reward V ≥ 2. Priority remains open. |
+| [What can an institutional audit establish?](231_institutional_audit/institutional_audit.md) | [PDF](231_institutional_audit/institutional_audit.pdf) | Margin bounds, grant lookups, ordered search, parity and vertex covers. | One eight-case register prices counts and identities under different starting records. A rectangle criterion distinguishes two equal-marginal custody layouts. |
+| [What must survive a handoff?](232_handoff/handoff.md) | [PDF](232_handoff/handoff.pdf) | Four reliable anchors and ten fixed requests for the six-word dictionary, affine recovery and pair-docket feedback. | Immediate retry costs D + f, giving six requests for that dictionary. Three dockets asking whether a file has a particular label require three binary response functions. |
+| [Stopping after an uninformative or revealing failure](233_stopping_with_disclosure/stopping_with_disclosure.md) | [PDF](233_stopping_with_disclosure/stopping_with_disclosure.pdf) | The finite-horizon baseline, its certificates and the 8/9 example. | A payoff correspondence with ski rental and the exact two-probe disclosure curve for every reward V ≥ 2. Priority remains open. |
 
 The [worked-example checks](../../../code/rust/cognitive_warfare/tests/paper_synthesis.rs) and [adaptive audit checks](../../../code/rust/cognitive_warfare/tests/institutional_interfaces.rs) run with `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test paper_synthesis --test institutional_interfaces`. Each also compiles directly with `rustc --edition=2021 --test` and requires only the standard library.
 
@@ -45,7 +45,7 @@ The [worked-example checks](../../../code/rust/cognitive_warfare/tests/paper_syn
 
 Each manuscript develops a separate comparison from the earlier editions. Memory is priced in reusable bits, process attribution in trusted inspections, pursuit in regret, a council finding in authenticated returns, interpretation in named anchors, and duplicate detection in distinguishable histories. The final four studies price message width, teaching replies, diagnostic taps and case joins. Each gives a proof and a finite check with a stated comparison class. None estimates the frequency of a mechanism in a human population.
 
-The source editions came from Omega revision [a96fc45c5](https://github.com/dbccpage/omega_codex/tree/a96fc45c515d0c9fc261482d94babac8fab8420a/atlas/archive/100_cognitive_warfare). The [source index](#original-source-index) lists the original papers and releases. The [archive guide](reading_guide.md) identifies supporting material on observer limits, carrier-relative communication, suppression and repair. The [five OWE-8032 sources](../../../fm/lean/Archive/CognitiveWarfare/Lean4OwedOwe8032/) belong to the outstanding rational-arithmetic port. Their relocation records no new proof.
+The source editions came from Omega revision [a96fc45c5](https://github.com/dbccpage/omega_codex/tree/a96fc45c515d0c9fc261482d94babac8fab8420a/atlas/archive/100_cognitive_warfare). The [source index](#original-source-index) lists the original papers and releases. The [archive guide](reading_guide.md) identifies supporting material on observer limits, carrier-relative communication, suppression and repair. The [five OWE-8032 sources](../../../fm/lean/Archive/CognitiveWarfare/Lean4OwedOwe8032) belong to the outstanding rational-arithmetic port. Their relocation records no new proof.
 
 Replay the ten finite experiments with `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test actor_records --test institutional_interfaces`. Both [actor and record checks](../../../code/rust/cognitive_warfare/tests/actor_records.rs) and [institutional interface checks](../../../code/rust/cognitive_warfare/tests/institutional_interfaces.rs) use the standard library and can also run as standalone Rust test targets.
 
@@ -57,19 +57,19 @@ These thirteen manuscripts restate claims already stated in [Institutional Darke
 
 | Manuscript | What it restates on its terms |
 | --- | --- |
-| [Three cases for a deterministic recoverability drop](three_cases_for_a_recoverability_drop.md) | On $\{L,M,R\}$, intake, sort, and sealed recover 2, then 1, then 0 of two named Boolean questions. Three cases are minimal for that drop. |
-| [What one ticketed review reaches, and when its append is sound](what_one_ticketed_review_reaches.md) | The delivered-ticket grid reaches six named disposition counts. A carried tab-and-lane retry appends on $M$ at one archive read in total. |
-| [Publication counts and desk recovery on a three-cut fixture](publication_counts_on_a_three_cut_fixture.md) | Assigned publication counts 1, 2, 3 sit beside desk recovery 2, 1, 0, while keyed intake still recovers both questions. |
-| [Recorded windows for capable and erased desks](recorded_windows_for_capable_and_erased_desks.md) | Capable and erased $M$ agree before the final review. Erased $M$ and erased $R$ agree through the recorded final outcome. |
-| [Keyed intake, reader access, and a protected root](keyed_intake_and_a_protected_root.md) | A keyed cumulative intake retains both answers. Four archive faults stay separate, and a protected pin rejects a store-local replacement. |
-| [When every pair separator still leaves a banned panel split](when_a_joint_ban_leaves_every_panel_split.md) | A panel decodes the target when it separates every unresolved pair. A joint ban can leave a split after every pair has a legal singleton separator. |
-| [Path and union bills on the four-world fixture](path_and_union_bills_on_four_worlds.md) | The displayed tree has unit path cost 2. Every exact decoder on that fixture uses all three unit-cost identities. |
-| [Equal full Boolean marginals with disjoint supports](disjoint_supports_with_equal_full_marginals.md) | The supports $\{00,11\}$ and $\{01,10\}$ are disjoint, and both full coordinate marginals equal $\{0,1\}$. |
-| [When benchmark warrant transfers to an external target](when_benchmark_warrant_transfers.md) | Benchmark warrant implies external warrant exactly on pair subsumption, with a conditional list transfer and one refining step. |
-| [When does a public report diagnose correction capability?](when_a_public_report_diagnoses_capability.md) | A declared Boolean capability is diagnosable from a declared report exactly when it is constant on that report's fibres. |
-| [Prescribed self-scores against external recovery](prescribed_self_scores_and_external_recovery.md) | Three specified reports carry scores 1, 2, 3, conflicts 1, 0, 0, and external recovery 2, 1, 0. |
-| [Named-scorer decisions on two synthetic fixture families](named_scorer_counts_on_two_fixture_families.md) | On 27 single-turn fixtures the three named scorers made 21, 3, and 0 wrong decisions. On eight three-turn trajectories the counts were 5, 2, and 0. |
-| [A checked public-media protocol with no collected articles](a_checked_media_protocol_with_zero_articles.md) | The prepared protocol has cohort cap 100, at least two annotators, and zero collected articles. |
+| [Three cases for a deterministic recoverability drop](234_three_cases_for_a_recoverability_drop/three_cases_for_a_recoverability_drop.md) | On $\{L,M,R\}$, intake, sort, and sealed recover 2, then 1, then 0 of two named Boolean questions. Three cases are minimal for that drop. |
+| [What one ticketed review reaches, and when its append is sound](235_what_one_ticketed_review_reaches/what_one_ticketed_review_reaches.md) | The delivered-ticket grid reaches six named disposition counts. A carried tab-and-lane retry appends on $M$ at one archive read in total. |
+| [Publication counts and desk recovery on a three-cut fixture](236_publication_counts_on_a_three_cut_fixture/publication_counts_on_a_three_cut_fixture.md) | Assigned publication counts 1, 2, 3 sit beside desk recovery 2, 1, 0, while keyed intake still recovers both questions. |
+| [Recorded windows for capable and erased desks](237_recorded_windows_for_capable_and_erased_desks/recorded_windows_for_capable_and_erased_desks.md) | Capable and erased $M$ agree before the final review. Erased $M$ and erased $R$ agree through the recorded final outcome. |
+| [Keyed intake, reader access, and a protected root](238_keyed_intake_and_a_protected_root/keyed_intake_and_a_protected_root.md) | A keyed cumulative intake retains both answers. Four archive faults stay separate, and a protected pin rejects a store-local replacement. |
+| [When every pair separator still leaves a banned panel split](239_when_a_joint_ban_leaves_every_panel_split/when_a_joint_ban_leaves_every_panel_split.md) | A panel decodes the target when it separates every unresolved pair. A joint ban can leave a split after every pair has a legal singleton separator. |
+| [Path and union bills on the four-world fixture](240_path_and_union_bills_on_four_worlds/path_and_union_bills_on_four_worlds.md) | The displayed tree has unit path cost 2. Every exact decoder on that fixture uses all three unit-cost identities. |
+| [Equal full Boolean marginals with disjoint supports](241_disjoint_supports_with_equal_full_marginals/disjoint_supports_with_equal_full_marginals.md) | The supports $\{00,11\}$ and $\{01,10\}$ are disjoint, and both full coordinate marginals equal $\{0,1\}$. |
+| [When benchmark warrant transfers to an external target](242_when_benchmark_warrant_transfers/when_benchmark_warrant_transfers.md) | Benchmark warrant implies external warrant exactly on pair subsumption, with a conditional list transfer and one refining step. |
+| [When does a public report diagnose correction capability?](243_when_a_public_report_diagnoses_capability/when_a_public_report_diagnoses_capability.md) | A declared Boolean capability is diagnosable from a declared report exactly when it is constant on that report's fibres. |
+| [Prescribed self-scores against external recovery](244_prescribed_self_scores_and_external_recovery/prescribed_self_scores_and_external_recovery.md) | Three specified reports carry scores 1, 2, 3, conflicts 1, 0, 0, and external recovery 2, 1, 0. |
+| [Named-scorer decisions on two synthetic fixture families](245_named_scorer_counts_on_two_fixture_families/named_scorer_counts_on_two_fixture_families.md) | On 27 single-turn fixtures the three named scorers made 21, 3, and 0 wrong decisions. On eight three-turn trajectories the counts were 5, 2, and 0. |
+| [A checked public-media protocol with no collected articles](246_a_checked_media_protocol_with_zero_articles/a_checked_media_protocol_with_zero_articles.md) | The prepared protocol has cohort cap 100, at least two annotators, and zero collected articles. |
 
 <a id="original-source-index"></a>
 
@@ -100,7 +100,7 @@ The separate [Contextual Prediction review response](020_contextual_prediction_a
 
 
 - [Paper 003: Bell positive extensions and projection residuals](040_bell_positive_extensions_and_projection_residuals/README.md), version 0.13.0: constructed complete quantum Bell behaviors with unbounded contextual-fraction/negative-mass ratio, Clifford realizations, and declared continuum-shadow limits.
-- [Bell research history](160_bell_research_history/) preserves the preceding release audits.
+- [Bell research history](160_bell_research_history) preserves the preceding release audits.
 
 ## Application papers, October–November 2026
 

@@ -1,0 +1,11 @@
+# Recorded windows for capable and erased desks
+
+On the three-cut fixture, capable and erased $M$ have identical recorded public transcripts before the final review, and their final books then differ. Erased $M$ and erased $R$ agree through the recorded final outcome, including budget exhaustion, the read count, and book `[false]`. Their first-attempt notes differ, and those notes are visible only to the audit sink.
+
+The task is to separate those configurations from the recorded transcript and the recorded outcome. The comparison class is the pre-review window against the recorded final outcome. This manuscript states no cost measure.
+
+A leaked attempt-1 note, or a root or row the reader can see, breaks the applicable equality. `firstAttemptDeniedNote` on $M$ differs from the same note on $R$. Deleting the designated packet does not establish loss of that distinction while the note remains in the accessible handoff.
+
+This is a performed witness on the named window. It is not unrestricted blindness, and it is not an all-policy theorem. The assigned publication counts on the same fixture are a separate manuscript.
+
+[Institutional Darkening, §5.1 and §9](../../../../experiments/institutional_dark_age/paper.md) · [IDA-O03 and IDA-O08](../../../../experiments/institutional_dark_age/paper_claim_ledger.md) · [Institutional machine](../../../../experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean)

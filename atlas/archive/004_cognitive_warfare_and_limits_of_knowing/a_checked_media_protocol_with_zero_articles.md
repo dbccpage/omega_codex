@@ -1,7 +1,0 @@
-# A checked public-media protocol with no collected articles
-
-The prepared public-media protocol has a checked configuration, a cohort cap of 100, and a minimum of two annotators. Zero articles were collected, and no annotations were produced.
-
-Population, confounders, and historical outcome observations are not supplied. The historical causal thesis remains not established. A collection edition of the protocol is out of scope. The scheduled scorer counts and the prescribed self-score rows are separate manuscripts. They are not outcomes of this protocol.
-
-[Institutional Darkening, §10](../../../experiments/institutional_dark_age/paper.md) · [IDA-PR01 and IDA-H01](../../../experiments/institutional_dark_age/paper_claim_ledger.md) · [Protocol](../../../experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md) · [Validation record](../../../experiments/institutional_dark_age/receipts/promotion/ast07.json)
