@@ -3176,5 +3176,18 @@
   "dag/derivations/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4/lp_general_certificate.lean": "experiments/pfp/atlas/archive/non_pfp/002_l1_obstruction_framework/lean4/lp_general_certificate.lean",
   "dag/derivations/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4/lp_hodge_helmholtz.lean": "experiments/pfp/atlas/archive/non_pfp/002_l1_obstruction_framework/lean4/lp_hodge_helmholtz.lean",
   "dag/derivations/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4/lp_strict_convexity.lean": "experiments/pfp/atlas/archive/non_pfp/002_l1_obstruction_framework/lean4/lp_strict_convexity.lean",
-  "dag/derivations/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4/lp_weak_duality.lean": "experiments/pfp/atlas/archive/non_pfp/002_l1_obstruction_framework/lean4/lp_weak_duality.lean"
+  "dag/derivations/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4/lp_weak_duality.lean": "experiments/pfp/atlas/archive/non_pfp/002_l1_obstruction_framework/lean4/lp_weak_duality.lean",
+  "lean4/AuthIncompleteness.lean": "fm/lean/Authorization/AuthIncompleteness.lean",
+  "lean4/AuthIncompleteness/Core.lean": "fm/lean/Authorization/AuthIncompleteness/Core.lean",
+  "lean4/AuthIncompleteness/DirectTM.lean": "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean",
+  "lean4/AuthIncompleteness/Externality.lean": "fm/lean/Authorization/AuthIncompleteness/Externality.lean",
+  "lean4/AuthIncompleteness/GlobalLift.lean": "fm/lean/Authorization/AuthIncompleteness/GlobalLift.lean",
+  "lean4/AuthIncompleteness/MathlibBridge.lean": "fm/lean/Authorization/AuthIncompleteness/MathlibBridge.lean",
+  "lean4/AuthIncompleteness/PDBridge.lean": "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean",
+  "lean4/AuthIncompleteness/PDModels.lean": "fm/lean/Authorization/AuthIncompleteness/PDModels.lean",
+  "lean4/AuthIncompleteness/Replay.lean": "fm/lean/Authorization/AuthIncompleteness/Replay.lean",
+  "lean4/AuthIncompleteness/TapeControl.lean": "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean",
+  "lean4/AuthIncompleteness/TapeTransition.lean": "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean",
+  "lean4/AuthIncompleteness/Terminal.lean": "fm/lean/Authorization/AuthIncompleteness/Terminal.lean",
+  "lean4/AuthIncompleteness/TokenCode.lean": "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean"
 }

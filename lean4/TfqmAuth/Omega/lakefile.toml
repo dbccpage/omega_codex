@@ -14,7 +14,7 @@ roots = ["Core"]
 [[lean_lib]]
 name = "SourceAuthorization"
 needs = ["Core"]
-srcDir = "../.."
+srcDir = "../../../fm/lean/Authorization"
 roots = ["AuthIncompleteness.Core", "AuthIncompleteness.GlobalLift", "AuthIncompleteness.PDBridge"]
 
 [[lean_lib]]

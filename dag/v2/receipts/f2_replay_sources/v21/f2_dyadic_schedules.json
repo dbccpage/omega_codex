@@ -1,0 +1,181 @@
+{
+  "schema": "omega_codex.f2_dyadic_schedules_sources/1",
+  "omega_parent_commit": "6897e1c890f20d57ab2577ff92bbebae36cea1b4",
+  "lggr_i_source_revision": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "claim": "Cofinal dyadic partition schedules under explicit Archimedean R, constructive MeshFamily Q, and quantitative dyadic error bounds without Cauchy completion",
+  "hash_mode": "SHA256 of raw bytes",
+  "formal_imports": [
+    "WitnessedDifference.F2.FundamentalCalculus",
+    "WitnessedDifference.DyadicPresentation"
+  ],
+  "theorem_count": 92,
+  "inputs": [
+    {
+      "path": "atlas/archive/005_local_green_global_red_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "previous_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "previous_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/lean_mutation.rs",
+      "sha256": "ba77ec87e37b3ecc38c12198bad829a74626addb45fdc43d346cf463905b2c20",
+      "previous_path": "code/rust/checks/checks_g09/src/lean_mutation.rs",
+      "previous_sha256": "741c95f9d335315fab81f7c3fbb15bd72ef5b86c75712cbe5f6fdc28521ec13e"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/support/current_custody.rs",
+      "sha256": "98b35cf0278c85fae34e48ee615c10fa753ed4d45d9de78d308d38db3159d553"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
+      "sha256": "a0c185b8c58262245d095ab97a904fb95ad571a76b7970c364cd3c9337a76956",
+      "previous_path": "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
+      "previous_sha256": "ee03629d13448498bac99c42ad8b7f0e3f37c2bee20d306423e13ae6fdc361f1"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/textscan.rs",
+      "sha256": "4f53992bdb0bf74032cc6be89a64c0168276ce7468b39470df9ca6502dfdd367",
+      "previous_path": "code/rust/checks/checks_g09/src/textscan.rs",
+      "previous_sha256": "4f53992bdb0bf74032cc6be89a64c0168276ce7468b39470df9ca6502dfdd367"
+    },
+    {
+      "path": "code/rust/checks/common/lib.rs",
+      "sha256": "6865b85555558a21aef61200e592f6cafb69db0758107991f7451dbef266a117",
+      "previous_path": "code/rust/checks/common/src/lib.rs",
+      "previous_sha256": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550"
+    },
+    {
+      "path": "code/rust/math/directory_moves.tsv",
+      "sha256": "f30194aebc6c83c8ec10e5faa6a6e798c3132669f3a7f0308c0119e5be69b24f"
+    },
+    {
+      "path": "dag/derivation_layout.tsv",
+      "sha256": "a254bb913c6c76a92459e4409c63d7159b28ca5d7f7557a157039e95a5dd5374"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_dyadic_schedules/axioms.txt",
+      "sha256": "d42486bf014a60bb9a877621b513f93fac4c29d48ed329b91ea17896e7d37fa2",
+      "previous_path": "dag/derivations/09_information/f2_dyadic_schedules/axioms.txt",
+      "previous_sha256": "d42486bf014a60bb9a877621b513f93fac4c29d48ed329b91ea17896e7d37fa2"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_dyadic_schedules/comparison.tsv",
+      "sha256": "4278708c602decc26b7767bfb188829fad534eaa16d37b07b1a2215bb3bf196d",
+      "previous_path": "dag/derivations/09_information/f2_dyadic_schedules/comparison.tsv",
+      "previous_sha256": "4278708c602decc26b7767bfb188829fad534eaa16d37b07b1a2215bb3bf196d"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_dyadic_schedules/theorem_types.txt",
+      "sha256": "80c00791c7fc5ccd5b7bc5e03dad156be817af307f8e10e6acd72e7bb5e7b50c",
+      "previous_path": "dag/derivations/09_information/f2_dyadic_schedules/theorem_types.txt",
+      "previous_sha256": "80c00791c7fc5ccd5b7bc5e03dad156be817af307f8e10e6acd72e7bb5e7b50c"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_fundamental_calculus/sources.json",
+      "sha256": "95396a246daa79efaf0878a6dc6b0822e1b515803d605a3c2f6b0cc1c6162c7d",
+      "previous_path": "dag/derivations/09_information/f2_fundamental_calculus/sources.json",
+      "previous_sha256": "5840e4003d07dd6d4d64fcb24147d3d95bb62b3baadee84b685dfa60b8f06f9f"
+    },
+    {
+      "path": "dag/derivations/lean_receipt_relocations.json",
+      "sha256": "0584e7da91e6a235cf40bc07213bbb7736fbe4440ad3ddffe377546209080a90"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "previous_path": "lean-toolchain",
+      "previous_sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "lean4/DerivationSources/N09Information/F2DyadicSchedules/OracleSuffix.lean",
+      "sha256": "cfb4272e2a1f7988a7473982906c86464b359865043f69f8fa3c0e7d14de08e9",
+      "previous_path": "dag/derivations/09_information/f2_dyadic_schedules/OracleSuffix.lean",
+      "previous_sha256": "cfb4272e2a1f7988a7473982906c86464b359865043f69f8fa3c0e7d14de08e9"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ActivationScore.lean",
+      "sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
+      "previous_path": "lean4/WitnessedDifference/ActivationScore.lean",
+      "previous_sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09"
+    },
+    {
+      "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+      "previous_path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "previous_sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+      "previous_path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "previous_sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+      "previous_path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "previous_sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+      "previous_path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "previous_sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
+    },
+    {
+      "path": "lean4/WitnessedDifference/DyadicPresentation.lean",
+      "sha256": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55",
+      "previous_path": "lean4/WitnessedDifference/DyadicPresentation.lean",
+      "previous_sha256": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
+    },
+    {
+      "path": "lean4/WitnessedDifference/F2/DyadicSchedules.lean",
+      "sha256": "bc8d7f9e3fab34dfa9ef08f138706ec613e7b5764631a7c0dfe84e6e5aafb388",
+      "previous_path": "lean4/WitnessedDifference/F2/DyadicSchedules.lean",
+      "previous_sha256": "bc8d7f9e3fab34dfa9ef08f138706ec613e7b5764631a7c0dfe84e6e5aafb388"
+    },
+    {
+      "path": "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",
+      "sha256": "cd0fb187e21cf5b29b72288da98f64c50816ea90c51a5d506fe1c8635a6afefb",
+      "previous_path": "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",
+      "previous_sha256": "cd0fb187e21cf5b29b72288da98f64c50816ea90c51a5d506fe1c8635a6afefb"
+    },
+    {
+      "path": "lean4/WitnessedDifference/F2/IntervalDomain.lean",
+      "sha256": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16",
+      "previous_path": "lean4/WitnessedDifference/F2/IntervalDomain.lean",
+      "previous_sha256": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16"
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+      "previous_path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "previous_sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2",
+      "previous_path": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "previous_sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
+    }
+  ],
+  "cofinal_rat_schedule_constructed": true,
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false,
+  "real_host_constructed": false,
+  "completion_constructed": false,
+  "current_replay_sources": {
+    "baseline_revision": "145491a28a9240cd32fbcd090ac493ae9d6a5c3a",
+    "canonical_manifest_path": "dag/derivations/09_information/f2_dyadic_schedules/sources.json",
+    "canonical_manifest_sha256": "409fb86c6140ca3274fe33873d5f6f1414ea7986b8a943addd69cfb4222f9240",
+    "basis": "The F2 suite binds the current Lean source registry, derivation layout and receipt resolver after the FM source transfers.",
+    "execution_status": "Execution is recorded separately by the gated Rust replay receipt",
+    "parallel_math_edition": {
+      "revision": "2a21af10aa10c8e7bb68300fa1820e046a291d4c",
+      "source_manifest_path": "dag/v2/receipts/f2_replay_sources/v7/f2_dyadic_schedules.json",
+      "execution_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v11/test_f2_dyadic_schedules.json"
+    },
+    "previous_manifest_path": "dag/v2/receipts/f2_replay_sources/v19/f2_dyadic_schedules.json",
+    "previous_manifest_sha256": "1f996377b0647a235487a4ecf5190b917d8d7ff75ea2c0f020f2e9c40c6f5fff"
+  }
+}

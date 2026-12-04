@@ -201,7 +201,7 @@ pub fn receipt_path(check: &str, root: &Path) -> PathBuf {
     }
 }
 
-const CURRENT_RECEIPT_EDITION: u8 = 20;
+const CURRENT_RECEIPT_EDITION: u8 = 21;
 
 fn new_current_receipt_path(check: &str, root: &Path) -> PathBuf {
     root.join(RECEIPT_DIR).join("current").join(format!("v{CURRENT_RECEIPT_EDITION}")).join(format!("{}.json", stem(check)))
@@ -299,9 +299,9 @@ pub fn lean_import_closure_files(root: &Path, module: &str) -> Vec<String> {
 
 fn current_f2_manifest(check: &str) -> Option<String> {
     let (edition, family) = match check {
-        "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs" => (15, "f2_fundamental_calculus"),
-        "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs" => (15, "f2_dyadic_schedules"),
-        "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs" => (16, "f2_score_bounds"),
+        "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs" => (21, "f2_fundamental_calculus"),
+        "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs" => (21, "f2_dyadic_schedules"),
+        "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs" => (21, "f2_score_bounds"),
         _ => return None,
     };
     Some(format!("dag/v2/receipts/f2_replay_sources/v{edition}/{family}.json"))
@@ -1587,6 +1587,27 @@ mod tests {
         let files = bound_files(F2_CHECK, &nodes, &tmp.0).unwrap();
         assert!(files.contains(&"Owner.lean".to_string()));
         assert!(files.contains(&"owner-receipt.json".to_string()));
+    }
+
+    #[test]
+    fn current_f2_manifest_matches_each_suite() {
+        let root = codex_check_common::repo_root();
+        for check in [
+            "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+            "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
+            "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs",
+        ] {
+            let source = std::fs::read_to_string(root.join(check)).unwrap();
+            let declared = source
+                .lines()
+                .filter_map(|line| line.trim().strip_prefix("const REPLAY_MANIFEST: &str = "))
+                .collect::<Vec<_>>();
+            let expected = format!(
+                "\"{}\";",
+                current_f2_manifest(check).expect("F2 suite must have a receipt manifest")
+            );
+            assert_eq!(declared, [expected.as_str()], "{check}");
+        }
     }
 
     #[test]

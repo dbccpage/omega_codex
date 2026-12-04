@@ -13,7 +13,7 @@ srcDir = "../../fm/lean/Math/ProjectionObstruction/Factorization/ProjectionFacto
 
 [[lean_lib]]
 name = "AuthIncompleteness"
-srcDir = ".."
+srcDir = "../../fm/lean/Authorization"
 roots = ["AuthIncompleteness", "AuthIncompleteness.MathlibBridge"]
 
 [[lean_lib]]
