@@ -201,16 +201,16 @@ pub fn receipt_path(check: &str, root: &Path) -> PathBuf {
     }
 }
 
-const CURRENT_RECEIPT_EDITION: u8 = 21;
+const CURRENT_RECEIPT_EDITION: u8 = 22;
 
 fn new_current_receipt_path(check: &str, root: &Path) -> PathBuf {
     root.join(RECEIPT_DIR).join("current").join(format!("v{CURRENT_RECEIPT_EDITION}")).join(format!("{}.json", stem(check)))
 }
 
 const F2_SOURCE_EDITIONS: &[(&str, u8, &str)] = &[
-    ("code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs", 20, "f2_fundamental_calculus"),
-    ("code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs", 20, "f2_dyadic_schedules"),
-    ("code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs", 21, "f2_score_bounds"),
+    ("code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs", 22, "f2_fundamental_calculus"),
+    ("code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs", 22, "f2_dyadic_schedules"),
+    ("code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs", 22, "f2_score_bounds"),
 ];
 
 /// Receipt names use the test filename. Reserve each F2 name for its registered suite and

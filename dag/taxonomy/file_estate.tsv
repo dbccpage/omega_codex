@@ -19820,6 +19820,7 @@ dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.replay
 dag/derivations/integration/agent3_grade_one_fixtures/evidence/source_layout/OriginalRationalGates.json	derivations		no-direct-reference		
 dag/derivations/integration/agent3_grade_one_fixtures/evidence/source_layout/OriginalTopology.json	derivations		no-direct-reference		
 dag/derivations/integration/agent3_grade_one_fixtures/lakefile.toml	derivations		no-direct-reference		
+dag/derivations/integration/agent3_grade_one_fixtures/lakefile_original_hosts.toml	derivations		no-direct-reference		
 dag/derivations/integration/agent4_final_grade_one/Aliases.json	derivations		no-direct-reference		
 dag/derivations/integration/agent4_final_grade_one/Aliases.replay-2026-11-24.json	derivations		direct-reference	DER-34977,DER-34978,DER-34984,DER-34986,DER-34988,DER-36001,DER-36004,DER-36016,DER-36031,DER-36042,DER-36043,DER-36094,DER-36103,DER-36227,DER-36238,DER-36295,DER-36316,DER-36325,DER-36326,DER-36396	category-theory,chain-complexes,computability,enumeration,finite-state-behavior,formal-verification,graph-theory,group-theory,linear-algebra,logic,mechanized-proof,model-theory,order-theory,quantum-formalism,relational-structures,sets-and-relations,type-theory
 dag/derivations/integration/agent4_final_grade_one/Constructive.json	derivations		no-direct-reference		

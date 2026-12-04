@@ -1,0 +1,20 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/agent3_grade_one_original_hosts"
+
+[[lean_lib]]
+name = "GradeOneOriginalHosts"
+srcDir = "lean4"
+roots = [
+  "Reasoning.GradeOne.OriginalRationalGates",
+  "Reasoning.GradeOne.OriginalTopology",
+  "Tfqm.Imported.OperatorLifts.Lifts",
+]
+
+[[lean_lib]]
+name = "Regulate"
+srcDir = "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N018ConstraintLevelRegulationViaMultiChannelObstructionDiagnostics/Lean4"
+
+[[lean_lib]]
+name = "Topology50"
+srcDir = "fm/lean/Archive/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/Publication/AuthorReview20261023/N004/Lean4"

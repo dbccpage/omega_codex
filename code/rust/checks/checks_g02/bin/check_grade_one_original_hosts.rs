@@ -5,9 +5,9 @@ use std::collections::BTreeSet;
 use std::fs;
 
 const DIR: &str = "dag/derivations/integration/agent3_grade_one_fixtures";
-const MODULES: &[(&str, &[&str])] = &[
-    ("OriginalRationalGates", &["Tfqm.Imported.OperatorLifts.Lifts", "Regulate"]),
-    ("OriginalTopology", &["Topology50"]),
+const MODULES: &[(&str, &str, &[&str])] = &[
+    ("OriginalRationalGates", "original_rational_gates", &["Tfqm.Imported.OperatorLifts.Lifts", "Regulate"]),
+    ("OriginalTopology", "original_topology", &["Topology50"]),
 ];
 
 /// Compare the worksheet's owner-to-declaration assignment with the source
@@ -58,15 +58,15 @@ fn check_worksheet(root: &std::path::Path, config: &ModuleConfig, worksheet_rece
 
 fn run(write: bool) -> Result<(), String> {
     let root = repo_root();
-    for &(name, imports) in MODULES {
+    for &(name, receipt_name, imports) in MODULES {
         let module = format!("Reasoning.GradeOne.{name}");
         let config = ModuleConfig {
             namespace: format!("{module}."),
             module,
             allowed_axioms: BTreeSet::from(["Classical.choice".into(), "Quot.sound".into(), "propext".into()]),
             imports: imports.iter().map(|s| (*s).to_owned()).collect(),
-            receipt: format!("{DIR}/evidence/source_layout/{name}.json"),
-            scoped_lakefile: Some(format!("{DIR}/lakefile.toml")),
+            receipt: format!("{DIR}/evidence/source_layout_v2/{receipt_name}.json"),
+            scoped_lakefile: Some(format!("{DIR}/lakefile_original_hosts.toml")),
             standalone: false,
         };
         check_worksheet(&root, &config, &format!("{DIR}/{name}.json"))?;
