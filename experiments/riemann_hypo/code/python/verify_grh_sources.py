@@ -1,4 +1,4 @@
-"""Verify the borrowed RH sources; optionally rebuild the finite certificate or check MIT."""
+"""Check RH source provenance, published artifacts and the finite Schoenfeld certificate."""
 import argparse
 import hashlib
 import json
@@ -7,7 +7,7 @@ from pathlib import Path
 import shutil
 import subprocess
 import sys
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 
 LAB = Path(__file__).resolve().parents[2]
@@ -18,11 +18,14 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def verify_file(path, entry):
-    data = path.read_bytes()
+def verify_blob(data, entry, source):
     oid = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
     if (len(data), digest(data), oid) != (entry["bytes"], entry["sha256"], entry["git_blob"]):
-        raise ValueError(f"source identity mismatch: {path}")
+        raise ValueError(f"source identity mismatch: {source}")
+
+
+def verify_file(path, entry):
+    verify_blob(path.read_bytes(), entry, path)
 
 
 def verify_sources(ledger):
@@ -74,8 +77,13 @@ def verify_certificate():
     print(f"Regenerated the 139-interval certificate: SHA-256 {digest(generated)}.")
 
 
+def open_source(url):
+    request = Request(url, headers={"User-Agent": "omega-codex-grh-source-check/1.0"})
+    return urlopen(request, timeout=60)
+
+
 def download(url, limit):
-    with urlopen(url, timeout=60) as response:
+    with open_source(url) as response:
         data = response.read(limit + 1)
     if len(data) > limit:
         raise ValueError(f"response exceeds expected size: {url}")
@@ -106,6 +114,38 @@ def verify_lean_walk():
         "end SchoenfeldRH.Small",
     ])
     subprocess.run(["lean", "-s", "65536", "--stdin"], input=program.encode(), cwd=project, check=True)
+
+
+def verify_original_archive(archive):
+    """Hash the 14 original parts in order without storing or unpacking the author's archive."""
+    total = archive["parts"]
+    prefix = archive["first_part"].removesuffix("01")
+    if prefix + "01" != archive["first_part"] or prefix + f"{total:02d}" != archive["last_part"]:
+        raise ValueError("inconsistent original archive part names")
+    checksum = hashlib.sha256()
+    size = 0
+    for part in range(1, total + 1):
+        with open_source(prefix + f"{part:02d}") as response:
+            for block in iter(lambda: response.read(1024 * 1024), b""):
+                size += len(block)
+                if size > archive["joined_bytes"]:
+                    raise ValueError("original archive exceeds the published size")
+                checksum.update(block)
+    if size != archive["joined_bytes"] or checksum.hexdigest() != archive["joined_sha256"]:
+        raise ValueError("joined original archive digest mismatch")
+    print(f"Verified all {total} original archive parts, {size} bytes, SHA-256 {checksum.hexdigest()}.")
+
+
+def verify_original_release(original):
+    note = original["note"]
+    data = download(note["url"], note["bytes"])
+    if len(data) != note["bytes"] or digest(data) != note["sha256"]:
+        raise ValueError("original announcement digest mismatch")
+    repo = original["repository"].removeprefix("https://github.com/")
+    for entry in original["public_sources"]:
+        url = f"https://raw.githubusercontent.com/{repo}/{original['commit']}/{entry['source']}"
+        verify_blob(download(url, entry["bytes"]), entry, url)
+    print("Verified the original announcement and both public Lean source files.")
 
 
 def verify_published_checks(ledger):
@@ -145,7 +185,8 @@ def parse_checksums(data):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--certificate", action="store_true", help="regenerate the finite certificate")
-    parser.add_argument("--online", action="store_true", help="also compare MIT's published checksums")
+    parser.add_argument("--online", action="store_true", help="authenticate the original note, the theorem files and MIT's published checksums")
+    parser.add_argument("--original-archive", action="store_true", help="stream and hash the 239 MB original release")
     parser.add_argument("--lean-walk", action="store_true", help="kernel-check the integer walk and a missing interval")
     parser.add_argument("--export-community", metavar="NEW_DIR", type=Path, help="recreate the upstream layout")
     args = parser.parse_args()
@@ -154,7 +195,10 @@ def main():
     if args.certificate:
         verify_certificate()
     if args.online:
+        verify_original_release(ledger["original_release"])
         verify_published_checks(ledger)
+    if args.original_archive:
+        verify_original_archive(ledger["original_release"]["archive"])
     if args.lean_walk:
         verify_lean_walk()
     if args.export_community:
