@@ -123,6 +123,28 @@ class RecordTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "derivation (revision|citation)"):
                     self.trace()
 
+    def test_present_omega_document_is_compared_with_its_cited_git_edition(self):
+        pinned = "c" * 40
+        original = b"source edition"
+        href = "https://github.com/dbccpage/omega_codex/blob/" + pinned + "/" + DOC
+        class CitedDocRepo(Repo):
+            def list_tree_blobs(self, revision, paths):
+                if revision == pinned and paths == (DOC,):
+                    return Ok({DOC: ("100644", digest(original), len(original))})
+                return super().list_tree_blobs(revision, paths)
+        self.repo = CitedDocRepo(row().replace("../" + HELD, href).encode())
+        self.files[LEDGER] = row("tfqm-").replace("../" + HELD, href).encode()
+        for data, expected in ((original, "matches"), (b"new edition", "changed")):
+            with self.subTest(expected=expected):
+                self.files[DOC] = data
+                result, _ = self.trace()
+                doc = result["tfqm_record"]["derivation_document"]
+                self.assertEqual((doc["status"], doc["current_path"]), ("present", DOC))
+                self.assertEqual((doc["cited_revision"], doc["cited_git_blob"]), (pinned, digest(original)))
+                self.assertEqual(doc["cited_edition_status"], expected)
+        result, _ = run(self.tree(), selection(tfqm_record=ID))
+        self.assertEqual(result["tfqm_record"]["derivation_document"]["cited_edition_status"], "historical_blob_unavailable")
+
     def test_aliases_and_filename_matches_do_not_establish_a_derivation(self):
         good = self.files[LEDGER]
         for old, new, error in ((b"#tfqm-tfq-0324", b"#unrelated", "linked-node anchor"),

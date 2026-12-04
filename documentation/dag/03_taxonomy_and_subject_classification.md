@@ -102,6 +102,8 @@ python operations/dag/taxonomy/source_crosswalk.py --revision HEAD --summary --p
 
 At `e1cb1b12`, all 1,078 records have an integrated document. In the original ledger, 834 document citations pin a repository revision. Another 244 use historical relative targets whose paths differ from the displayed source path. Those links remain marked `unverified_relative_target`. Of 1,407 linked-node references across the records, 1,145 resolve to structured imported nodes and 262 retain their historical identifier without an imported node row.
 
+For the 128 integrated links to the pinned Omega revision `52412a99`, `cited_edition_status` compares the cited Git blob with the current document. At `e1cb1b12`, 27 documents retained the cited bytes and 101 had changed. All 128 current paths were present.
+
 | Question | Evidence to inspect |
 | --- | --- |
 | Which paper claim is registered? | `atlas_links` retains the master ledger, its own map revision, and the recorded primary, claim-specific or contextual relation. A reviewed experiment claim carries its own ledger path and ID. |

@@ -26,7 +26,7 @@ def _one(rows, label):
     return matches[0]
 
 
-def _regular_at(repo, revision, path):
+def _oid_at(repo, revision, path):
     if not repo or not repo.resolve_commit(revision).is_ok:
         return None
     entries = repo.list_tree_blobs(revision, (path,))
@@ -36,7 +36,13 @@ def _regular_at(repo, revision, path):
     if entry is None:
         return None
     if entry[0] not in ("100644", "100755"):
-        raise ValueError(f"Historical ledger is not a regular Git file: {revision}:{path}")
+        raise ValueError(f"Historical citation is not a regular Git file: {revision}:{path}")
+    return entry[1]
+
+
+def _regular_at(repo, revision, path):
+    if _oid_at(repo, revision, path) is None:
+        return None
     result = repo.read_blob(revision, path)
     if not result.is_ok:
         raise ValueError(f"Could not read {revision}:{path}")
@@ -134,15 +140,19 @@ def _original_document(href, ledger, recorded, upstream, integrated_href):
     return {"link": href, "path": path, "status": "recorded_relative_path" if path == recorded else "unverified_relative_target"}
 
 
-def _document(tree, recorded, integrated_ledger, href, upstream):
+def _document(tree, recorded, integrated_ledger, href, upstream, git_repo):
     parsed = urlsplit(href)
     if parsed.query or parsed.fragment or not recorded.startswith("dag/derivations/"):
         raise ValueError(f"Unrecognized derivation citation {href}")
     held = LANDING + recorded.removeprefix("dag/")
-    cited_revision = None
+    cited_revision = pinned_blob = None
+    local_pin = False
     if parsed.netloc or parsed.scheme:
         repo, cited_revision = _pinned_link(href, recorded, upstream)
         target = held if repo == "theory_of_finite_quantum_mechanics" else recorded
+        if repo == "omega_codex":
+            local_pin = True
+            pinned_blob = _oid_at(git_repo, cited_revision, recorded)
     else:
         if href.startswith("/") or "\\" in href:
             raise ValueError(f"Expected a relative derivation citation: {href}")
@@ -173,9 +183,14 @@ def _document(tree, recorded, integrated_ledger, href, upstream):
         raise ValueError(f"Integrated citation does not resolve to the recorded derivation: {href}")
     oid = tree.paths.get(path)
     changed = any(move["previous_git_blob"] != oid for move in moves)
-    return {"recorded_path": recorded, "integrated_link": href, "cited_revision": cited_revision,
-            "current_path": path if oid else None, "git_blob": oid, "layout": moves,
-            "status": "missing" if not oid else "changed" if changed else "relocated" if moves else "present"}
+    doc = {"recorded_path": recorded, "integrated_link": href, "cited_revision": cited_revision,
+           "current_path": path if oid else None, "git_blob": oid, "layout": moves,
+           "status": "missing" if not oid else "changed" if changed else "relocated" if moves else "present"}
+    if local_pin:
+        doc["cited_git_blob"] = pinned_blob
+        doc["cited_edition_status"] = ("historical_blob_unavailable" if pinned_blob is None else
+                                       "current_document_missing" if oid is None else "matches" if pinned_blob == oid else "changed")
+    return doc
 
 
 def _locator(tree, bindings, language, value):
@@ -224,6 +239,6 @@ def trace_record(tree, section, bindings, selector, repo=None):
             "stage": record["stage"], "ledger_status": record["ledger_status"], "summary": payload["summary"],
             "obligation": payload["obligation"], "source_ledger": original, "integrated_ledger": ledger,
             "reconstruction": {"path": IMPORTS, "source_revision": upstream}, "imported_nodes": nodes,
-            "derivation_document": _document(tree, record["file"], integrated, href, upstream),
+            "derivation_document": _document(tree, record["file"], integrated, href, upstream, repo),
             "source_locators": [_locator(tree, bindings, language, value)
                                 for language, field in (("lean", "lean4"), ("rust", "rust")) for value in payload[field]]}
