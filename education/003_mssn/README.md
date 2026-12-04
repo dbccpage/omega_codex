@@ -21,6 +21,8 @@ This folder was `education/000_eschaton/minimal_symbol_systems`.
 Previous: [002_sn](../002_sn/README.md).
 Next: [004_u1_genesis](../004_u1_genesis/README.md).
 
+MSS means Minimal Symbol System. The term was introduced here to describe the minimum number of glyphs needed to describe a system before a lift is needed. The [witness-transport review](../002_sn/docs/mirror_witnesses_20261204/README.md) records the comparison and preservation laws needed when applying that idea.
+
 MSS-N is an externally designed atlas of 101 capability specifications. It supplies
 grammars, proposed interfaces, finite examples and verification obligations for
 constructing mathematical representations. Its row number does not identify a

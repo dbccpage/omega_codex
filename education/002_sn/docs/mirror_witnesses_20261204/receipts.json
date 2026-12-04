@@ -1,0 +1,794 @@
+{
+  "source_base": "e616da03ed3e7c5ccd908768a080a4d418812818",
+  "upload": {
+    "uploaded_sha256": "9cd73b3af3129eb87d81cf2d45a993f05d3dabcede896ea97d0d5573f1388811",
+    "prompts": {
+      "1": "bef5d4191ec516d91eb5d67c010cb331902d8e7ee3af0a84b6ffa5cd1d2e61bb",
+      "2": "d1ce9b7aaed2cb1f12e6642808b9798db6651bd88d3b01473ae3d9cce96e8893",
+      "3": "61a2b4698efc043f39238dcff2884dcfce758e202f911441401f2e6fbd6ee2a5",
+      "4": "afd245cc7af3306e57cac102a72f46557097d0d1c20d8e9e1caa203df6bfbfce",
+      "5": "69cdae86e797c50029591f765f5b5fe0c37d0d0c929ba7dc514911eb76227c95",
+      "6": "be5b4fd15cd90ccf82893430c24887cfa089364cbece628ea33a0d92cd37d446"
+    }
+  },
+  "prompt_4_context": {
+    "path": "prompt_4_with_context.txt",
+    "sha256": "7c6e1ae09984e68e83a0d54b6945a24e373bc7a01f090d1172ae0467b3c5101e"
+  },
+  "runs": [
+    {
+      "run": "astra_1",
+      "receipt": {
+        "provider": "astra",
+        "requested_model": "gpt-6.2-astra",
+        "prompt_sha256": "bef5d4191ec516d91eb5d67c010cb331902d8e7ee3af0a84b6ffa5cd1d2e61bb",
+        "status": "completed",
+        "response_id": "resp_0155f9d15a64518d006b12711c6dac87d08adbd8bf3d748b67",
+        "model": "gpt-6.2-astra",
+        "usage": {
+          "input_tokens": 273,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 2644,
+          "output_tokens_details": {
+            "reasoning_tokens": 2289
+          },
+          "total_tokens": 2917
+        },
+        "answer_characters": 1156,
+        "incomplete_details": null,
+        "elapsed_seconds": 62.3
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/astra_1.md",
+          "sha256": "1f078bfb22dfcb22fcff3a638558768b3c0531625452a6feff375cc559d0cae0"
+        },
+        ".request.json": {
+          "path": "responses/astra_1.request.json",
+          "sha256": "62c30959ea3affffe0d34302ac8427de83b26e327d0339928efdec594d9e89f6"
+        },
+        ".response.json.gz": {
+          "path": "responses/astra_1.response.json.gz",
+          "sha256": "efe40df47e2d5738828553e596ca7e769d0512b7a19eddfe4cea6ee69476004b"
+        }
+      }
+    },
+    {
+      "run": "astra_2",
+      "receipt": {
+        "provider": "astra",
+        "requested_model": "gpt-6.2-astra",
+        "prompt_sha256": "d1ce9b7aaed2cb1f12e6642808b9798db6651bd88d3b01473ae3d9cce96e8893",
+        "status": "completed",
+        "response_id": "resp_021360d7622c1404006b12711c572487d29b6ed7e0905ddd50",
+        "model": "gpt-6.2-astra",
+        "usage": {
+          "input_tokens": 254,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 2356,
+          "output_tokens_details": {
+            "reasoning_tokens": 2026
+          },
+          "total_tokens": 2610
+        },
+        "answer_characters": 1251,
+        "incomplete_details": null,
+        "elapsed_seconds": 62.8
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/astra_2.md",
+          "sha256": "a7b2bfcfba855aa2b9fdf1116db6a47d2fce1538375c147abc85fa9bc225feba"
+        },
+        ".request.json": {
+          "path": "responses/astra_2.request.json",
+          "sha256": "e65e8fc7bc6b2f2493f4d585aa9a55ec03112d9406b7f441e6cd4563e78efdc8"
+        },
+        ".response.json.gz": {
+          "path": "responses/astra_2.response.json.gz",
+          "sha256": "65dfd57343b26b4af9e8b4b6fabfcd666ea93f39dd4297ea118a340ad87042c8"
+        }
+      }
+    },
+    {
+      "run": "astra_3",
+      "receipt": {
+        "provider": "astra",
+        "requested_model": "gpt-6.2-astra",
+        "prompt_sha256": "61a2b4698efc043f39238dcff2884dcfce758e202f911441401f2e6fbd6ee2a5",
+        "status": "completed",
+        "response_id": "resp_06bec9c1bd737e4b006b12711c44a887d0988d673bb051b373",
+        "model": "gpt-6.2-astra",
+        "usage": {
+          "input_tokens": 287,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 5775,
+          "output_tokens_details": {
+            "reasoning_tokens": 5284
+          },
+          "total_tokens": 6062
+        },
+        "answer_characters": 1481,
+        "incomplete_details": null,
+        "elapsed_seconds": 123.6
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/astra_3.md",
+          "sha256": "4a38445127d3ee631a9c64c241db50921588c4e0a53337b5b93a2d1e41a71aa6"
+        },
+        ".request.json": {
+          "path": "responses/astra_3.request.json",
+          "sha256": "baf8a3030ec4dbc19168e8b019ca1602736edf0b480c4e4b244b574ef272bbd4"
+        },
+        ".response.json.gz": {
+          "path": "responses/astra_3.response.json.gz",
+          "sha256": "1646dc83adad6550ddd8a5fe95e3fb216d2a5f171a05e9167eada840192e92d6"
+        }
+      }
+    },
+    {
+      "run": "astra_4",
+      "receipt": {
+        "provider": "astra",
+        "requested_model": "gpt-6.2-astra",
+        "prompt_sha256": "afd245cc7af3306e57cac102a72f46557097d0d1c20d8e9e1caa203df6bfbfce",
+        "status": "completed",
+        "response_id": "resp_0f3c4e711cf4e82e006b127159efa487d280365dd95f8a8234",
+        "model": "gpt-6.2-astra",
+        "usage": {
+          "input_tokens": 247,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 25085,
+          "output_tokens_details": {
+            "reasoning_tokens": 24278
+          },
+          "total_tokens": 25332
+        },
+        "answer_characters": 2701,
+        "incomplete_details": null,
+        "elapsed_seconds": 566.2
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/astra_4.md",
+          "sha256": "7bb2aaecad34bcc89814ccbb555351e82883ee9dfd047c8d87fc30910df387cf"
+        },
+        ".request.json": {
+          "path": "responses/astra_4.request.json",
+          "sha256": "a18363b887c684eef9830700fced52aa356feab6fc9f00e070a1025a987cb02a"
+        },
+        ".response.json.gz": {
+          "path": "responses/astra_4.response.json.gz",
+          "sha256": "952dd3c052daee14f3d557ef9545e6e667e33e80b6ce39f8784ab498cd436f69"
+        }
+      }
+    },
+    {
+      "run": "astra_5",
+      "receipt": {
+        "provider": "astra",
+        "requested_model": "gpt-6.2-astra",
+        "prompt_sha256": "69cdae86e797c50029591f765f5b5fe0c37d0d0c929ba7dc514911eb76227c95",
+        "status": "completed",
+        "response_id": "resp_098741e5d359646a006b127197481087d09a8e292f3f359615",
+        "model": "gpt-6.2-astra",
+        "usage": {
+          "input_tokens": 425,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 9057,
+          "output_tokens_details": {
+            "reasoning_tokens": 8124
+          },
+          "total_tokens": 9482
+        },
+        "answer_characters": 2563,
+        "incomplete_details": null,
+        "elapsed_seconds": 198.8
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/astra_5.md",
+          "sha256": "19a44c561088989c4f2f54eaaba3676b27e27a24fdabf320ff5fe1dad6e122e2"
+        },
+        ".request.json": {
+          "path": "responses/astra_5.request.json",
+          "sha256": "253affafa0d67850e665027a7d2f45ca4928df8f2deced6b3f177400d9d8451c"
+        },
+        ".response.json.gz": {
+          "path": "responses/astra_5.response.json.gz",
+          "sha256": "ce6491823c2c9889fa5138bc31e7c0d414a5cd78105c69a0cc72fba4ebaa1a0e"
+        }
+      }
+    },
+    {
+      "run": "astra_6",
+      "receipt": {
+        "provider": "astra",
+        "requested_model": "gpt-6.2-astra",
+        "prompt_sha256": "be5b4fd15cd90ccf82893430c24887cfa089364cbece628ea33a0d92cd37d446",
+        "status": "completed",
+        "response_id": "resp_081f04af713989c8006b1271f8411487d089e70a77bbdc637c",
+        "model": "gpt-6.2-astra",
+        "usage": {
+          "input_tokens": 289,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 21375,
+          "output_tokens_details": {
+            "reasoning_tokens": 20424
+          },
+          "total_tokens": 21664
+        },
+        "answer_characters": 2782,
+        "incomplete_details": null,
+        "elapsed_seconds": 396.6
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/astra_6.md",
+          "sha256": "b35cfabc778c779bcb27e9175ea6f25eb65c9b230768e62df97054e663dbaed3"
+        },
+        ".request.json": {
+          "path": "responses/astra_6.request.json",
+          "sha256": "f6413745372df266d4d582bea86cb9ca48c4fce141584c3d557ed618c7943703"
+        },
+        ".response.json.gz": {
+          "path": "responses/astra_6.response.json.gz",
+          "sha256": "3b9a24d9f35e0ede40229c012b01e4905f7c4a53f5fe38b24be0605d0125e311"
+        }
+      }
+    },
+    {
+      "run": "fugu_1",
+      "receipt": {
+        "provider": "fugu",
+        "requested_model": "fugu-ultra-v2.0",
+        "prompt_sha256": "bef5d4191ec516d91eb5d67c010cb331902d8e7ee3af0a84b6ffa5cd1d2e61bb",
+        "status": "completed",
+        "response_id": "resp-15e32e8e6687",
+        "model": "fugu-ultra-v2.0",
+        "usage": {
+          "input_tokens": 384,
+          "input_tokens_details": {
+            "cached_tokens": 0,
+            "orchestration_input_cached_tokens": 1136,
+            "orchestration_input_tokens": 9827
+          },
+          "output_tokens": 2980,
+          "output_tokens_details": {
+            "orchestration_output_tokens": 15352,
+            "reasoning_tokens": 2415
+          },
+          "total_tokens": 3364
+        },
+        "answer_characters": 1837,
+        "incomplete_details": null,
+        "elapsed_seconds": 220.7
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/fugu_1.md",
+          "sha256": "a06a35a44c9007dbff15d3aa652a7e82fa34f6077ddd106d8ef81aed8b59a07c"
+        },
+        ".request.json": {
+          "path": "responses/fugu_1.request.json",
+          "sha256": "7e5961f65ee79894cd2768e8d075dc3eb5a45bfe9413d51d69768349755825ba"
+        },
+        ".response.json.gz": {
+          "path": "responses/fugu_1.response.json.gz",
+          "sha256": "dacb917777b31099c0cd8ab1d9fda938038f92905a733837822c9c01c7722c98"
+        }
+      }
+    },
+    {
+      "run": "fugu_2",
+      "receipt": {
+        "provider": "fugu",
+        "requested_model": "fugu-ultra-v2.0",
+        "prompt_sha256": "d1ce9b7aaed2cb1f12e6642808b9798db6651bd88d3b01473ae3d9cce96e8893",
+        "status": "completed",
+        "response_id": "resp-ecf265853956",
+        "model": "fugu-ultra-v2.0",
+        "usage": {
+          "input_tokens": 440,
+          "input_tokens_details": {
+            "cached_tokens": 0,
+            "orchestration_input_cached_tokens": 4052,
+            "orchestration_input_tokens": 10709
+          },
+          "output_tokens": 3485,
+          "output_tokens_details": {
+            "orchestration_output_tokens": 15051,
+            "reasoning_tokens": 2588
+          },
+          "total_tokens": 3925
+        },
+        "answer_characters": 3125,
+        "incomplete_details": null,
+        "elapsed_seconds": 220.4
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/fugu_2.md",
+          "sha256": "8027da5c6c72d515e04b3ef503dbdbeab25fb50a92cf2bd5efef6bceff255109"
+        },
+        ".request.json": {
+          "path": "responses/fugu_2.request.json",
+          "sha256": "6a6ae8d3b6d36159e12fa94ac4a23a8efe8c7812d4bc36348fc39136bfb34dea"
+        },
+        ".response.json.gz": {
+          "path": "responses/fugu_2.response.json.gz",
+          "sha256": "e44244b9d228c1047b059ffda137e877052b83b5c6e4635fc7a6e288eb2cb0cc"
+        }
+      }
+    },
+    {
+      "run": "fugu_3",
+      "receipt": {
+        "provider": "fugu",
+        "requested_model": "fugu-ultra-v2.0",
+        "prompt_sha256": "61a2b4698efc043f39238dcff2884dcfce758e202f911441401f2e6fbd6ee2a5",
+        "status": "completed",
+        "response_id": "resp-415dbe3c01ea",
+        "model": "fugu-ultra-v2.0",
+        "usage": {
+          "input_tokens": 398,
+          "input_tokens_details": {
+            "cached_tokens": 0,
+            "orchestration_input_cached_tokens": 4052,
+            "orchestration_input_tokens": 11260
+          },
+          "output_tokens": 4209,
+          "output_tokens_details": {
+            "orchestration_output_tokens": 16685,
+            "reasoning_tokens": 3106
+          },
+          "total_tokens": 4607
+        },
+        "answer_characters": 3203,
+        "incomplete_details": null,
+        "elapsed_seconds": 221.2
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/fugu_3.md",
+          "sha256": "b3706f5b9a534926898ef7762754fd833a4332e238370bb0ff3adf7661f3ebae"
+        },
+        ".request.json": {
+          "path": "responses/fugu_3.request.json",
+          "sha256": "e4f2baf295ddb6eb1c29631367a1a4dab036807d7c8b488f569eb438d3332275"
+        },
+        ".response.json.gz": {
+          "path": "responses/fugu_3.response.json.gz",
+          "sha256": "26e054837cc6ea0e20725c46d62533b924b1fe41bad15782a8bd1d2fde0e1a4d"
+        }
+      }
+    },
+    {
+      "run": "fugu_4",
+      "receipt": {
+        "provider": "fugu",
+        "requested_model": "fugu-ultra-v2.0",
+        "prompt_sha256": "afd245cc7af3306e57cac102a72f46557097d0d1c20d8e9e1caa203df6bfbfce",
+        "status": "completed",
+        "response_id": "resp-a55e06fbeef4",
+        "model": "fugu-ultra-v2.0",
+        "usage": {
+          "input_tokens": 358,
+          "input_tokens_details": {
+            "cached_tokens": 0,
+            "orchestration_input_cached_tokens": 4052,
+            "orchestration_input_tokens": 11962
+          },
+          "output_tokens": 8549,
+          "output_tokens_details": {
+            "orchestration_output_tokens": 24947,
+            "reasoning_tokens": 7250
+          },
+          "total_tokens": 8907
+        },
+        "answer_characters": 4181,
+        "incomplete_details": null,
+        "elapsed_seconds": 363.6
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/fugu_4.md",
+          "sha256": "193268552564be7e02464c646fa1b6895011f37b08175d2da9f9e3c1a36add51"
+        },
+        ".request.json": {
+          "path": "responses/fugu_4.request.json",
+          "sha256": "876f3100739ec69faf0e7f4facc2e71ef9cbb9def44016f042744fb8793b4404"
+        },
+        ".response.json.gz": {
+          "path": "responses/fugu_4.response.json.gz",
+          "sha256": "77f6b6dbcf9b20e5bc851b88160fb9d3c59811228922df1390e89ba2d79dee9f"
+        }
+      }
+    },
+    {
+      "run": "fugu_5",
+      "receipt": {
+        "provider": "fugu",
+        "requested_model": "fugu-ultra-v2.0",
+        "prompt_sha256": "69cdae86e797c50029591f765f5b5fe0c37d0d0c929ba7dc514911eb76227c95",
+        "status": "completed",
+        "response_id": "resp-a3261480e599",
+        "model": "fugu-ultra-v2.0",
+        "usage": {
+          "input_tokens": 536,
+          "input_tokens_details": {
+            "cached_tokens": 0,
+            "orchestration_input_cached_tokens": 4052,
+            "orchestration_input_tokens": 12448
+          },
+          "output_tokens": 6155,
+          "output_tokens_details": {
+            "orchestration_output_tokens": 19820,
+            "reasoning_tokens": 4660
+          },
+          "total_tokens": 6691
+        },
+        "answer_characters": 4112,
+        "incomplete_details": null,
+        "elapsed_seconds": 278.9
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/fugu_5.md",
+          "sha256": "781e85e76eb2e9b5e7260ea02df66c106472fcd36c9c86a7cbb552278ecb8291"
+        },
+        ".request.json": {
+          "path": "responses/fugu_5.request.json",
+          "sha256": "5c23be27274c393654e24ae7c177402253815d6ea0fa35232cc412c12daa4a70"
+        },
+        ".response.json.gz": {
+          "path": "responses/fugu_5.response.json.gz",
+          "sha256": "448a975ce9ee7803d11e9aec84b4681c93b84da9fb9f490435d553c58ee319a9"
+        }
+      }
+    },
+    {
+      "run": "fugu_6",
+      "receipt": {
+        "provider": "fugu",
+        "requested_model": "fugu-ultra-v2.0",
+        "prompt_sha256": "be5b4fd15cd90ccf82893430c24887cfa089364cbece628ea33a0d92cd37d446",
+        "status": "completed",
+        "response_id": "resp-72e065dd869d",
+        "model": "fugu-ultra-v2.0",
+        "usage": {
+          "input_tokens": 469,
+          "input_tokens_details": {
+            "cached_tokens": 0,
+            "orchestration_input_cached_tokens": 4052,
+            "orchestration_input_tokens": 13631
+          },
+          "output_tokens": 7122,
+          "output_tokens_details": {
+            "orchestration_output_tokens": 26530,
+            "reasoning_tokens": 5515
+          },
+          "total_tokens": 7591
+        },
+        "answer_characters": 4881,
+        "incomplete_details": null,
+        "elapsed_seconds": 350.2
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/fugu_6.md",
+          "sha256": "3472e7a6d4046e9dec817cd6a48af04ca737b784e3dd69a47f1942af4ed9a03e"
+        },
+        ".request.json": {
+          "path": "responses/fugu_6.request.json",
+          "sha256": "bb42cb51b96487386778652ff62377bfa95cf0f2318ab53ff28902008d3d5b92"
+        },
+        ".response.json.gz": {
+          "path": "responses/fugu_6.response.json.gz",
+          "sha256": "6fd0a50682b16de3e67f84b8a5973c88bb5f8f04b09ae44866cd038fe50fe785"
+        }
+      }
+    },
+    {
+      "run": "astra_4_context",
+      "receipt": {
+        "provider": "astra",
+        "requested_model": "gpt-6.2-astra",
+        "prompt_sha256": "7c6e1ae09984e68e83a0d54b6945a24e373bc7a01f090d1172ae0467b3c5101e",
+        "status": "completed",
+        "response_id": "resp_08be0b100aedab10006b12733310bc87d18c765807874d7e3b",
+        "model": "gpt-6.2-astra",
+        "usage": {
+          "input_tokens": 1630,
+          "input_tokens_details": {
+            "cache_write_tokens": 1530,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 1530
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 14442,
+          "output_tokens_details": {
+            "reasoning_tokens": 13789
+          },
+          "total_tokens": 16072
+        },
+        "answer_characters": 2039,
+        "incomplete_details": null,
+        "elapsed_seconds": 337.9
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/astra_4_context.md",
+          "sha256": "b9ce266b713c8cc23fae46b2acb060266971abf5b03b9d9090df3a9772c91bcf"
+        },
+        ".request.json": {
+          "path": "responses/astra_4_context.request.json",
+          "sha256": "0e283529e34c348bfc56c6a56e0c882f28485a0b805b807b361ad5b56e75a042"
+        },
+        ".response.json.gz": {
+          "path": "responses/astra_4_context.response.json.gz",
+          "sha256": "0869aa210c681bb7a4d110a298d66f35be41ea81591b1fe9254dea7fe3076e00"
+        }
+      }
+    },
+    {
+      "run": "fugu_4_context",
+      "receipt": {
+        "provider": "fugu",
+        "requested_model": "fugu-ultra-v2.0",
+        "prompt_sha256": "7c6e1ae09984e68e83a0d54b6945a24e373bc7a01f090d1172ae0467b3c5101e",
+        "status": "completed",
+        "response_id": "resp-622ea6d48b43",
+        "model": "fugu-ultra-v2.0",
+        "usage": {
+          "input_tokens": 1813,
+          "input_tokens_details": {
+            "cached_tokens": 0,
+            "orchestration_input_cached_tokens": 4052,
+            "orchestration_input_tokens": 17302
+          },
+          "output_tokens": 7401,
+          "output_tokens_details": {
+            "orchestration_output_tokens": 22322,
+            "reasoning_tokens": 6005
+          },
+          "total_tokens": 9214
+        },
+        "answer_characters": 4898,
+        "incomplete_details": null,
+        "elapsed_seconds": 324.6
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/fugu_4_context.md",
+          "sha256": "7f83af0368cf140fc9f315fb35276d09eb92252ba2d25ed8c69921f7c663c588"
+        },
+        ".request.json": {
+          "path": "responses/fugu_4_context.request.json",
+          "sha256": "a5f2d4e23f4b9584fe90b70d9fd6250bdbe348361480f48904bb1cb605a9d3c1"
+        },
+        ".response.json.gz": {
+          "path": "responses/fugu_4_context.response.json.gz",
+          "sha256": "702862b040d3849e6a3343d545977dbc86a52dec9c5fc00c64fd46db7b622a5a"
+        }
+      }
+    },
+    {
+      "run": "astra_grh_erasure",
+      "receipt": {
+        "provider": "astra",
+        "requested_model": "gpt-6.2-astra",
+        "prompt_sha256": "d9d8b3714594563ba984dde4127a40b2d1c748a42422fa8e71f750d5d58a0b1a",
+        "status": "completed",
+        "response_id": "resp_019ad029285ad93c006b12753929e487d2b4ebf1b947644691",
+        "model": "gpt-6.2-astra",
+        "usage": {
+          "input_tokens": 7135,
+          "input_tokens_details": {
+            "cache_write_tokens": 7035,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 7035
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 23836,
+          "output_tokens_details": {
+            "reasoning_tokens": 21777
+          },
+          "total_tokens": 30971
+        },
+        "answer_characters": 7283,
+        "incomplete_details": null,
+        "elapsed_seconds": 506.8
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/astra_grh_erasure.md",
+          "sha256": "58a78f4392eb52ed8ea48c8d883fbe991730bc353aa19ba30216b42ad1cb34a0"
+        },
+        ".request.json": {
+          "path": "responses/astra_grh_erasure.request.json",
+          "sha256": "0c9cef76c3eed46045605f7eb118f7327dd926a6990a92c75fda5bc34b7c3ffc"
+        },
+        ".response.json.gz": {
+          "path": "responses/astra_grh_erasure.response.json.gz",
+          "sha256": "6ab48a32e5ddbbc37c6705cd760d6a3dbfd37d7014d5e608e1fa3ba9d83bb694"
+        }
+      }
+    },
+    {
+      "run": "fugu_grh_erasure",
+      "receipt": {
+        "provider": "fugu",
+        "requested_model": "fugu-ultra-v2.0",
+        "prompt_sha256": "d9d8b3714594563ba984dde4127a40b2d1c748a42422fa8e71f750d5d58a0b1a",
+        "status": "completed",
+        "response_id": "resp-84b34dd02849",
+        "model": "fugu-ultra-v2.0",
+        "usage": {
+          "input_tokens": 7244,
+          "input_tokens_details": {
+            "cached_tokens": 0,
+            "orchestration_input_cached_tokens": 2272,
+            "orchestration_input_tokens": 32044
+          },
+          "output_tokens": 9671,
+          "output_tokens_details": {
+            "orchestration_output_tokens": 31964,
+            "reasoning_tokens": 7628
+          },
+          "total_tokens": 16915
+        },
+        "answer_characters": 6962,
+        "incomplete_details": null,
+        "elapsed_seconds": 457.9
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/fugu_grh_erasure.md",
+          "sha256": "5f0ad7a37e789997a01bd3478cbc8bb8e0a1842ae7a5e4d1d05255fb749f6941"
+        },
+        ".request.json": {
+          "path": "responses/fugu_grh_erasure.request.json",
+          "sha256": "0e204a7bdabb0eb9f30a1fd038a5cbe9da0a7704cd9fab5e361c147f485b1de6"
+        },
+        ".response.json.gz": {
+          "path": "responses/fugu_grh_erasure.response.json.gz",
+          "sha256": "c894342d20d7b57f32443627d06b50dd4f3d50e0d1744683ab151d2a8c4c113a"
+        }
+      }
+    },
+    {
+      "run": "astra_6_context",
+      "receipt": {
+        "provider": "astra",
+        "requested_model": "gpt-6.2-astra",
+        "prompt_sha256": "aa56906e393e4437789f51dce57dd95856d18f2260025e15404d21dece422bc4",
+        "status": "completed",
+        "response_id": "resp_0255817890d76674006b127761b28c87d2b34581da65a3296a",
+        "model": "gpt-6.2-astra",
+        "usage": {
+          "input_tokens": 891,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 19686,
+          "output_tokens_details": {
+            "reasoning_tokens": 18579
+          },
+          "total_tokens": 20577
+        },
+        "answer_characters": 3512,
+        "incomplete_details": null,
+        "elapsed_seconds": 359.2
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/astra_6_context.md",
+          "sha256": "8c6fdaf2677fa33077cd81b131db4be4f8b48a5497f69920f630dc3edf421c9a"
+        },
+        ".request.json": {
+          "path": "responses/astra_6_context.request.json",
+          "sha256": "bb81cbd87ed521805289e639563ba9b34aed78e2058e2b4dac1a9082c50cf4d6"
+        },
+        ".response.json.gz": {
+          "path": "responses/astra_6_context.response.json.gz",
+          "sha256": "327cbcb64dbccba9611f155c731346b9b434d4bb4d483047fd954baab4b4c141"
+        }
+      }
+    },
+    {
+      "run": "fugu_6_context",
+      "receipt": {
+        "provider": "fugu",
+        "requested_model": "fugu-ultra-v2.0",
+        "prompt_sha256": "aa56906e393e4437789f51dce57dd95856d18f2260025e15404d21dece422bc4",
+        "status": "completed",
+        "response_id": "resp-5a574de853c8",
+        "model": "fugu-ultra-v2.0",
+        "usage": {
+          "input_tokens": 1002,
+          "input_tokens_details": {
+            "cached_tokens": 0,
+            "orchestration_input_cached_tokens": 2272,
+            "orchestration_input_tokens": 15574
+          },
+          "output_tokens": 8022,
+          "output_tokens_details": {
+            "orchestration_output_tokens": 23659,
+            "reasoning_tokens": 6140
+          },
+          "total_tokens": 9024
+        },
+        "answer_characters": 5348,
+        "incomplete_details": null,
+        "elapsed_seconds": 308.0
+      },
+      "artifacts": {
+        ".md": {
+          "path": "responses/fugu_6_context.md",
+          "sha256": "38b69af58c2f9560d4a972a45cefa5cf8883e9661d5e851ea58dc22bc8a296d8"
+        },
+        ".request.json": {
+          "path": "responses/fugu_6_context.request.json",
+          "sha256": "537ead15961961194960052a544a9bf0de031f8b9640cf6f4a8b3831ad7daa98"
+        },
+        ".response.json.gz": {
+          "path": "responses/fugu_6_context.response.json.gz",
+          "sha256": "1ba0aaff720258dda4f609391181ddc5098cd9ac3db21f64a1ffb266ff51c220"
+        }
+      }
+    }
+  ]
+}

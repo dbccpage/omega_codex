@@ -82,3 +82,7 @@ The example `(0,1,1,1,0,1,1)` chooses demands and their discharge events.
 It is not inferred from carrier size. H accumulates completed receipts while
 the ordered event history retains event multiplicity and order. A cost-two
 minimum, a two-endpoint relation and a two-entry ledger measure different data.
+
+## Six-prompt witness-transport supplement
+
+The [2026-12-04 mirror review](docs/mirror_witnesses_20261204/README.md) records six user-supplied prompts, API responses and checked finite conclusions. `MirrorWitnessTransport.lean` proves receipt transport and a mod-12 character descent criterion. Its additional laws are displayed inputs to those theorems.

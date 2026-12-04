@@ -1,0 +1,1 @@
+16 sign tables, 4 characters, implication directions, reflection and unimodular-basis checks passed.
