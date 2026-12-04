@@ -4,7 +4,7 @@
 //! - `16` statement and definition mutations across Parts 1-5 of
 //!   `lean4/Computation/SignedTensorCrossing.lean`, and
 //! - `4` statement mutations across
-//!   `experiments/computation/lean4/FromU0ToComputation/SignedTensorReframing.lean`.
+//!   `atlas/archive/007_computation_and_information/000_from_u0_to_computation/lean4/FromU0ToComputation/SignedTensorReframing.lean`.
 //!
 //! All temporary files are staged inside
 //! a unique child of OMEGA_REFRAMING_SCRATCH or the local .lake/reframing-scratch
@@ -37,7 +37,7 @@ const CROSSING_NAMESPACE: &str = "OmegaCodex.Computation.SignedTensorCrossing";
 const CROSSING_TARGET: &str = "Computation.SignedTensorCrossing";
 
 const REFRAMING_SOURCE: &str =
-    "experiments/computation/lean4/FromU0ToComputation/SignedTensorReframing.lean";
+    "atlas/archive/007_computation_and_information/000_from_u0_to_computation/lean4/FromU0ToComputation/SignedTensorReframing.lean";
 const REFRAMING_MUTANT_FILE: &str = "SignedTensorReframingMutant.lean";
 const REFRAMING_NAMESPACE: &str = "FromU0ToComputation.SignedTensorReframing";
 const REFRAMING_TARGET: &str = "FromU0ToComputation.SignedTensorReframing";
@@ -634,7 +634,7 @@ fn execute_module_session(
 fn get_or_run_verified_suite() -> &'static VerifiedSuiteOutcome {
     VERIFIED_SUITE_OUTCOME.get_or_init(|| {
         let root = repo_root();
-        let mono_ws = root.join("experiments/computation/lean4");
+        let mono_ws = root.join("atlas/archive/007_computation_and_information/000_from_u0_to_computation/lean4");
         let lean_bin = resolve_lean_bin_dir();
 
         let sha_c = sha256_file(CROSSING_SOURCE).expect("crossing sha256");

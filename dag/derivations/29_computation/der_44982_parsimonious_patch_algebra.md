@@ -67,7 +67,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** `DER-44977`, `DER-44978`, and `DER-44979` feed this derivation (upgrading `DER-44978`'s repeated-port Boolean-support realization to explicit finite-carrier strict 3-uniform linearity and exact `×1` parsimony via `ag23TenPatch` from `DER-44979`), and feeds `DER-44986`, `DER-44990`, and `DER-44991`. It motivates a bridge to `OWE-51` without settling it.
 - **Counterexamples / Excluded Scope** countermodel: Any relation failing global pole-flip symmetry (`R (!b) ≠ R b`) has no linear parsimonious realization (`arbitrary_arity_linear_parsimonious`); standard Tseitin NAE splitting fails `×1` parsimony (multiplicity 2 when both halves are already mixed), which is why the 3-clause deterministic self-dual gate `relOr3` (`detGate_iff`) is required. obstructs: Exact `×1` finite strictly linear realization characterizes expressible boundary signatures for all arities `k` without claiming minimum patch size or resolving `OWE-51`.
-- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/Computation/ParsimoniousPatchAlgebra.lean) · [Lean receipt](evidence/lean_receipts/computation_parsimonious_patch_algebra_verification.json) · [Working paper](../../../experiments/computation/papers/witnessed_difference_erasure_paper.md)
+- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/Computation/ParsimoniousPatchAlgebra.lean) · [Lean receipt](evidence/lean_receipts/computation_parsimonious_patch_algebra_verification.json) · [Working paper](../../../atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md)
 
 ## §1. Formal Content
 
@@ -81,5 +81,5 @@ Checked in `lean4/Computation/ParsimoniousPatchAlgebra.lean` (27 public theorems
 ## §2. Verification and Open Scope
 
 - **Lean 4.33.0 build:** `lake build Computation.ParsimoniousPatchAlgebra` PASS; receipt `dag/derivations/29_computation/evidence/lean_receipts/computation_parsimonious_patch_algebra_verification.json` (`43` theorems checked, `[propext, Quot.sound]`).
-- **Companion finite check:** Matches `experiments/computation/witnessed_difference_erasure/sources/review_526_witnesses/check_526.py` (all 16 ternary masks on 27 vertices, 30–34 triples, `×1` exact counts).
+- **Companion finite check:** Matches `atlas/archive/007_computation_and_information/000_from_u0_to_computation/code/check_526.py` (all 16 ternary masks on 27 vertices, 30–34 triples, `×1` exact counts).
 - **Open:** Minimality of vertex/triple count for general `k`-ary relations is not claimed; `OWE-51` stays `OPEN_PROOF_OBLIGATION`.

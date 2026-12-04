@@ -52,7 +52,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** `DER-44977` feeds this derivation via `negGadget`. It feeds `DER-44979`, `DER-44980`, and `DER-44982` (which upgrades this to strictly 3-uniform linear `×1` parsimonious realization), and motivates a bridge to `OWE-51`.
 - **Counterexamples / Excluded Scope** countermodel: Any relation breaking pole-flip symmetry (`R (!b) ≠ R b`) is excluded from `BoundaryRealized` (`boundaryRealized_poleFlip_invariant`); `twoEdgeTree` shows that even a 2-edge acyclic patch on 4 boundary ports yields non-uniform interior counts (`0`, `1`, and `2`); `BoundaryRealized` here permits repeated ports and non-unit multiplicities (strict linearity and `×1` parsimony are established separately in `DER-44982`). obstructs: Uniform constant-factor counting compression does not hold across arbitrary boundary patches, and realizing arbitrary pole-flip-invariant relations does not fix minimum patch size.
-- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/Computation/DifferencePatchAlgebra.lean) · [Lean receipt](evidence/lean_receipts/computation_difference_patch_algebra_verification.json) · [Working paper](../../../experiments/computation/papers/witnessed_difference_erasure_paper.md)
+- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/Computation/DifferencePatchAlgebra.lean) · [Lean receipt](evidence/lean_receipts/computation_difference_patch_algebra_verification.json) · [Working paper](../../../atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md)
 
 ## §1. Formal Content
 
@@ -65,5 +65,5 @@ Checked in `lean4/Computation/DifferencePatchAlgebra.lean` (15 public theorems, 
 ## §2. Verification and Open Scope
 
 - **Lean 4.33.0 build:** `lake build Computation.DifferencePatchAlgebra` PASS; receipt `dag/derivations/29_computation/evidence/lean_receipts/computation_difference_patch_algebra_verification.json` (15 theorems, `[propext, Quot.sound]`).
-- **Exact integer census:** All 16 ternary pole-flip-invariant relations verified in `experiments/computation/witnessed_difference_erasure/evidence/erasure_census.json` (`9` linear and `7` non-linear in the baseline Fano-gadget census; upgraded to all `16` strictly linear and `×1` parsimonious in `DER-44982`).
+- **Exact integer census:** All 16 ternary pole-flip-invariant relations verified in `atlas/archive/007_computation_and_information/000_from_u0_to_computation/witnessed_difference_erasure/evidence/erasure_census.json` (`9` linear and `7` non-linear in the baseline Fano-gadget census; upgraded to all `16` strictly linear and `×1` parsimonious in `DER-44982`).
 - **Open:** Minimality of patch vertex/edge counts across general arities is not claimed; `OWE-51` stays `OPEN_PROOF_OBLIGATION`.

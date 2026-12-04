@@ -3,7 +3,7 @@
 - **Target Obligation:** `OWE-4264` (`INTAKE-4264` — `AIT-G3: concrete SHA-256 replay packet with 23 unit cases and 21 rejected mutations`)
 - **Base Revision:** `88071094e379586a2707d34142caa96729ffabad`
 - **External Source Audited (Read-Only):** `C:\.ana\authorization_an_incompleteness_theory` (42 files)
-- **Audit Receipt:** [`experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_audit.json`](../../../experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_audit.json)
+- **Audit Receipt:** [`atlas/archive/007_computation_and_information/000_from_u0_to_computation/witnessed_difference_erasure/evidence/auth_incompleteness_audit.json`](../../../atlas/archive/007_computation_and_information/000_from_u0_to_computation/witnessed_difference_erasure/evidence/auth_incompleteness_audit.json)
 
 ## 1. 42-File LF-SHA-256 Reconciliation Against `29_computation`
 
@@ -29,7 +29,7 @@ Updating those four Rust paths and restoring the exact LF `lean-toolchain` resto
 - Command 2 (explicit formal Lean replay—required because `formal_replay_of_bound_original_lean_files` returns early if `elan` is absent):
   - `elan --version` -> `elan 4.1.2 (58e8d545e 2025-05-26)`
   - `code/rust/target/debug/auth_incompleteness_replay.exe --formal-replay` (uses `DEFAULT_TOOLCHAIN = "leanprover/lean4:v4.35.0"`)
-  - Result (exit `0`): `"verification_status": "verified"`, `"formal_replay": "pass"`, `"terminal": "open"`, saved with the additional run metadata `elan_version` and `formal_replay_toolchain` in [`experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json`](../../../experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json).
+  - Result (exit `0`): `"verification_status": "verified"`, `"formal_replay": "pass"`, `"terminal": "open"`, saved with the additional run metadata `elan_version` and `formal_replay_toolchain` in [`atlas/archive/007_computation_and_information/000_from_u0_to_computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json`](../../../atlas/archive/007_computation_and_information/000_from_u0_to_computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json).
 
 ## 3. Why `OWE-4264` Remains Open Under `validate_derivation_dag`
 

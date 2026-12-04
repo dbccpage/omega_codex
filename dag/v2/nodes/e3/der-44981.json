@@ -47,15 +47,15 @@
       ]
     },
     {
-      "content_sha256": "a14d20230d4fedb8f8f0583bc460b5929c5a45b61436ecda180a10165ffdcb49",
+      "content_sha256": "ae93c4c63d94c6cbfbd3e1b48db3008dfe0078f1889a309de5e707a63c6f04be",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44981_cost_model_independence.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "58efd6caa5d89c993dec9ae44bf9c83e0272e3d4046a15594df7aad6cbc25604",
+      "content_sha256": "0712df2dcb0823e4b1cdd9f8f6f7bed47f03cfc300d3afadf157f25faf70e761",
       "kind": "local_disk",
-      "path": "experiments/computation/papers/witnessed_difference_erasure_paper.md",
+      "path": "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md",
       "role": "document_reference"
     }
   ],
@@ -83,7 +83,7 @@
     "N01",
     "N21"
   ],
-  "revision": 7,
+  "revision": 8,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/CostModelIndependence.lean (core-only Lean 4.33.0, 23 public theorems, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): constructs a finite-AST adaptive bounded-query oracle algebra OProg satisfying the CostModel size law, static per-program query budget, and exact query locality (evalWithLog_size_law, queries_le_budget, evalWithLog_agree) and instantiating CostModel, PairLen, Projection, and PairTransport over tpair for every oracle O. For every O, searchLang O lies in NP (oModel O) tpair (searchLang_in_NP). Using total coding/decoding (decode_encodeOProg) and constructive pigeonhole choice (firstUnqueried_some), stage diagonalization constructs a single computable oracle diagOracle (diagOracle_eq_stage) such that no OProg decides searchLang diagOracle (no_oprog_decides_diag, searchLang_not_in_P_diag, diag_not_PEqualsNP). Paired with fnModel_PEqualsNP (DER-191), PEqualsNP is independent of the four abstract PolyTimeClasses structures (pequalsnp_independent_of_costmodel_laws). Scope: bounded-query-per-program oracle algebra, not full unbounded-loop oracle Turing machines on StandardTapeClasses; OWE-51 stays open.",
   "statement_sha256": "fe8233360c3f8b79092da73db243da5f89f339ef1692dbb5b2deb158941665d2",
