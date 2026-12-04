@@ -9081,6 +9081,15 @@ atlas/archive/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mec
 atlas/archive/006_quantum_mechanics_and_gravity/README.md	atlas-archive		no-direct-reference		
 atlas/archive/006_quantum_mechanics_and_gravity/code.zip	atlas-archive		no-direct-reference		
 atlas/archive/006_quantum_mechanics_and_gravity/lean.zip	atlas-archive		no-direct-reference		
+atlas/archive/006_quantum_mechanics_and_gravity/references/google_qm_qmc/README.md	atlas-archive		no-direct-reference		
+atlas/archive/006_quantum_mechanics_and_gravity/references/google_qm_qmc/docs/discoveries.md	atlas-archive		no-direct-reference		
+atlas/archive/006_quantum_mechanics_and_gravity/references/google_qm_qmc/docs/ising-tpu.md	atlas-archive		no-direct-reference		
+atlas/archive/006_quantum_mechanics_and_gravity/references/google_qm_qmc/docs/qsp-calibration.md	atlas-archive		no-direct-reference		
+atlas/archive/006_quantum_mechanics_and_gravity/references/google_qm_qmc/papers/lee-2021-tensor-hypercontraction.pdf	atlas-archive		no-direct-reference		
+atlas/archive/006_quantum_mechanics_and_gravity/references/google_qm_qmc/papers/piponi-2020-hamiltonian-monte-carlo-swindles.pdf	atlas-archive		no-direct-reference		
+atlas/archive/006_quantum_mechanics_and_gravity/references/google_qm_qmc/papers/shirobokov-2026-formally-verified-quantum-programs.pdf	atlas-archive		no-direct-reference		
+atlas/archive/006_quantum_mechanics_and_gravity/references/google_qm_qmc/papers/su-2021-first-quantization.pdf	atlas-archive		no-direct-reference		
+atlas/archive/006_quantum_mechanics_and_gravity/references/google_qm_qmc/sources.tsv	atlas-archive		no-direct-reference		
 atlas/archive/007_computation_and_information/000_from_u0_to_computation/.gitattributes	atlas-archive		no-direct-reference		
 atlas/archive/007_computation_and_information/000_from_u0_to_computation/COMPUTATION_EVIDENCE_INDEX.md	atlas-archive		no-direct-reference		
 atlas/archive/007_computation_and_information/000_from_u0_to_computation/COMPUTATION_REVIEW.md	atlas-archive		no-direct-reference		
