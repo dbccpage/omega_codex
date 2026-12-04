@@ -76,6 +76,7 @@ groups:
     - "code/rust/math/mub/agreement.rs"
     - "code/rust/math/mub/archive_io.rs"
     - "code/rust/math/mub/balanced_words.rs"
+    - "code/rust/math/mub/bin/ct_seed_geometry.rs"
     - "code/rust/math/mub/center_locus.rs"
     - "code/rust/math/mub/cube_fibers.rs"
     - "code/rust/math/mub/exceptional_corners.rs"

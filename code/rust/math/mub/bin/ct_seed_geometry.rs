@@ -1,0 +1,179 @@
+// SPDX-License-Identifier: Apache-2.0
+//! Replay the 16 chart-containment inequalities of CWT seed 2312 on exact rationals.
+use num_bigint::BigInt;
+use num_rational::BigRational as Q;
+use num_traits::{One, Zero};
+use serde::Deserialize;
+use serde_json::{json, Value};
+use std::io;
+use std::process::ExitCode;
+
+#[derive(Deserialize)]
+struct Chart {
+    theta0: [String; 4],
+    #[serde(rename = "Mth")]
+    frame: [String; 16],
+    r: String,
+    o: i32,
+    k: i32,
+}
+
+#[derive(Deserialize)]
+struct Leaf {
+    cell: [usize; 4],
+    bounds: [[String; 2]; 4],
+    chart: Chart,
+}
+
+#[derive(Deserialize)]
+struct Packet {
+    seed: Chart,
+    leaves: Vec<Leaf>,
+}
+
+fn hex_rational(input: &str) -> Result<Q, String> {
+    let (sign, text) = match input.strip_prefix('-') {
+        Some(text) => (-1, text),
+        None => (1, input),
+    };
+    let (mantissa, power) = text
+        .strip_prefix("0x")
+        .and_then(|s| s.split_once('p'))
+        .ok_or("invalid hex rational")?;
+    let (whole, fraction) = mantissa.split_once('.').ok_or("missing fraction")?;
+    if whole.is_empty()
+        || fraction.is_empty()
+        || mantissa.len() > 32
+        || !whole
+            .bytes()
+            .chain(fraction.bytes())
+            .all(|c| c.is_ascii_hexdigit())
+    {
+        return Err("invalid hex mantissa".into());
+    }
+    let power: i32 = power.parse().map_err(|_| "invalid exponent")?;
+    if !(-1074..=1023).contains(&power) {
+        return Err("exponent outside the deposited binary64 format".into());
+    }
+    let number = BigInt::parse_bytes(format!("{whole}{fraction}").as_bytes(), 16)
+        .ok_or("invalid hex mantissa")?
+        * sign;
+    let shift = power - 4 * fraction.len() as i32;
+    if shift >= 0 {
+        Ok(Q::from_integer(number << shift as usize))
+    } else {
+        Ok(Q::new(number, BigInt::one() << (-shift) as usize))
+    }
+}
+
+// The determinant form of Cramer's rule compares squared distances without division.
+fn determinant(rows: &[Vec<Q>]) -> Q {
+    if rows.is_empty() {
+        return Q::one();
+    }
+    let mut result = Q::zero();
+    for (j, entry) in rows[0].iter().enumerate() {
+        let minor: Vec<Vec<Q>> = rows[1..]
+            .iter()
+            .map(|row| {
+                row.iter()
+                    .enumerate()
+                    .filter(|(k, _)| *k != j)
+                    .map(|(_, value)| value.clone())
+                    .collect()
+            })
+            .collect();
+        let term = entry * determinant(&minor);
+        if j % 2 == 0 {
+            result += term;
+        } else {
+            result -= term;
+        }
+    }
+    result
+}
+
+fn refusal(reason: &str, cell: Option<[usize; 4]>) -> Value {
+    json!({"seed": 2312, "refusal": reason, "cell": cell})
+}
+
+fn replay(packet: Packet) -> Result<Value, String> {
+    if packet.leaves.len() != 16 {
+        return Ok(refusal("incomplete_split", None));
+    }
+    let seed = packet.seed;
+    let coefficients = seed
+        .frame
+        .iter()
+        .map(|x| hex_rational(x))
+        .collect::<Result<Vec<_>, _>>()?;
+    let matrix: Vec<Vec<Q>> = coefficients.chunks_exact(4).map(|r| r.to_vec()).collect();
+    let det = determinant(&matrix);
+    if det.is_zero() {
+        return Err("singular frame".into());
+    }
+    let radius = hex_rational(&seed.r)?;
+    if radius <= Q::zero() {
+        return Err("nonpositive seed radius".into());
+    }
+    for (index, leaf) in packet.leaves.into_iter().enumerate() {
+        let bits: [usize; 4] = std::array::from_fn(|axis| (index >> (3 - axis)) & 1);
+        for (axis, bit) in bits.iter().copied().enumerate() {
+            let lo = Q::from_integer((bit as i32 - 1).into());
+            let hi = Q::from_integer(bit.into());
+            let [a, b] = &leaf.bounds[axis];
+            if leaf.cell != bits
+                || a.parse::<Q>().as_ref() != Ok(&lo)
+                || b.parse::<Q>().as_ref() != Ok(&hi)
+            {
+                return Ok(refusal("incomplete_split", Some(bits)));
+            }
+        }
+        let rec = leaf.chart;
+        if rec.frame != seed.frame || rec.k != seed.k || rec.o != seed.o {
+            return Ok(refusal("chart_changed", Some(bits)));
+        }
+        let margin = hex_rational(&rec.r)? - &radius;
+        let mut shift = Vec::new();
+        for (i, row) in matrix.iter().enumerate() {
+            let mut diff = hex_rational(&seed.theta0[i])? - hex_rational(&rec.theta0[i])?;
+            for (coefficient, bit) in row.iter().zip(bits) {
+                diff += coefficient * &radius * Q::new((2 * bit as i32 - 1).into(), 2.into());
+            }
+            shift.push(diff);
+        }
+        let mut squared = Q::zero();
+        for axis in 0..4 {
+            let mut replaced = matrix.clone();
+            for (row, value) in replaced.iter_mut().zip(&shift) {
+                row[axis] = value.clone();
+            }
+            let component = determinant(&replaced);
+            squared += &component * &component;
+        }
+        if margin <= Q::zero() || (&det * margin).pow(2) <= squared {
+            return Ok(refusal("cell_not_contained", Some(bits)));
+        }
+    }
+    Ok(
+        json!({"seed":2312,"scope":"all","splits":1,"cells_contained":16,"normal_form_leaves_replayed":0}),
+    )
+}
+
+fn main() -> ExitCode {
+    let packet = serde_json::from_reader(io::stdin().lock()).map_err(|e| e.to_string());
+    match packet.and_then(replay) {
+        Ok(report) => {
+            println!("{report}");
+            if report.get("refusal").is_some() {
+                ExitCode::FAILURE
+            } else {
+                ExitCode::SUCCESS
+            }
+        }
+        Err(error) => {
+            eprintln!("{error}");
+            ExitCode::FAILURE
+        }
+    }
+}
