@@ -626,7 +626,7 @@ roots = [
 
 [[lean_lib]]
 name = "CheckpointMathInputs"
-srcDir = "ImportAliases"
+srcDir = "Compatibility"
 roots = ["WitnessedDifference.F2.DyadicSchedules"]
 needs = ["CheckpointMathSources"]
 
