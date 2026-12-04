@@ -12,6 +12,7 @@ import ct_seed_geometry as geometry
 import exceptional
 import family_bounds
 from mub_invariant_systems import CANONICAL, COLLECTION, available_homes, command
+import quaternionic_obstructions
 import reference
 
 
@@ -150,6 +151,16 @@ def main():
     compare(["openai-bridge"])
     compare(["cube-fibers"])
     compare(["quaternionic-quartet"])
+    for mode in ("fixed-pair", "regular"):
+        compare(["quaternionic-obstructions", "--mode", mode])
+        with TemporaryDirectory() as temp:
+            directory = Path(temp) / "kits"
+            directory.mkdir()
+            name = quaternionic_obstructions.ARCHIVES[mode][0]
+            damaged = bytearray((family_bounds.KITS / name).read_bytes())
+            damaged[len(damaged)//2] ^= 1
+            (directory / name).write_bytes(damaged)
+            reject(["quaternionic-obstructions", "--mode", mode, temp])
     compare(["two-circulant"])
     compare(["frame-potential"])
     for job in ("exceptional-corners", "balanced-words", "tao-cross-ratios", "product-ceilings", "quadrant", "center-locus"):

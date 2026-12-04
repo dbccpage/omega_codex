@@ -14,6 +14,7 @@ import isolated_locus
 import isolated_wall
 import family_bounds
 import product_ceilings
+import quaternionic_obstructions
 import quadrant
 import published_ratios
 
@@ -240,6 +241,8 @@ def margin(floor, radius, calibration):
 
 
 def report(arguments):
+    if arguments[:1] == ["quaternionic-obstructions"]:
+        return quaternionic_obstructions.report(arguments[1:])
     if arguments[:1] == ["isolated-wall"]:
         return isolated_wall.report(arguments[1:])
     if arguments[:1] == ["isolated-locus"]:
