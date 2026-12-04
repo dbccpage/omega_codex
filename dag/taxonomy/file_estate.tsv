@@ -30695,13 +30695,17 @@ experiments/mub_derivations/code/python/exceptional.py	experiments		no-direct-re
 experiments/mub_derivations/code/python/family_bounds.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/family_disk.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/finite_bridge.py	experiments		no-direct-reference		
+experiments/mub_derivations/code/python/isolated_locus.py	experiments		no-direct-reference		
+experiments/mub_derivations/code/python/isolated_wall.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/jaswal_a2.py	experiments		no-direct-reference		
+experiments/mub_derivations/code/python/macaulay.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/mub_invariant_systems.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/product_ceilings.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/published_ratios.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/quadrant.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/reference.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/python/sources.yaml	experiments		no-direct-reference		
+experiments/mub_derivations/code/python/tests/test_macaulay.py	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/Cargo.lock	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/Cargo.toml	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/README.md	experiments		no-direct-reference		
