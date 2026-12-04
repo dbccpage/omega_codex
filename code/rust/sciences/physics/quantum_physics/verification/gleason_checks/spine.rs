@@ -280,7 +280,13 @@ pub fn check_stage10_lean_text(lean_text: &str) -> Check<()> {
 /// The five-node synthesis: Stage 10 text checks plus TFQ-1057 section 10 and TFQ-1059 part F.
 pub fn five_node_synthesis(root: &Path) -> Check<Json> {
     let text = std::fs::read_to_string(root.join(LEAN_MODULE)).map_err(|e| CheckError(format!("cannot read {LEAN_MODULE}: {e}")))?;
-    check_stage10_lean_text(&text)?;
+    five_node_synthesis_from_source(root, &text)
+}
+
+fn five_node_synthesis_from_source(root: &Path, text: &str) -> Check<Json> {
+    check_stage10_lean_text(text)?;
+    let development_source = crate::lean_source::input_bytes(root, development::LEAN_MODULE)?;
+    crate::lean_audit::verify_imported_dependency(root, development::LEAN_MODULE, &development_source)?;
     let s10 = tfq_1057_s10::verify()?;
     let a = at(&s10, &["subsection_10a_meridian_step_bound_and_triangle_no_go"])?;
     let b = at(&s10, &["subsection_10b_sublinear_vs_inv_k_chain_drift"])?;
@@ -291,7 +297,7 @@ pub fn five_node_synthesis(root: &Path) -> Check<Json> {
     req!(*at(a, &["witness_123_min_ray_sin_sq_t15"])? == Json::from("3/28"));
     req!(*at(b, &["sublinear_drift_forces_zero_verified"])? == t);
     req!(*at(b, &["inv_k_step_error_preserves_constant_gap_verified"])? == t);
-    let f = development::part_f(root)?;
+    let f = development::part_f_from_bytes(&development_source)?;
     req!(*at(&f, &["verified"])? == t);
     req!(*at(&f, &["tfq1059_declarations_count"])? == Json::Int(36));
     for k in [
@@ -334,6 +340,7 @@ pub fn five_node_synthesis(root: &Path) -> Check<Json> {
 /// Run all stages, the bridge and the synthesis, and return the Phase 5 receipt.
 pub fn build_receipt(root: &Path) -> Check<Json> {
     let bytes = std::fs::read(root.join(LEAN_MODULE)).map_err(|e| CheckError(format!("cannot read {LEAN_MODULE}: {e}")))?;
+    let text = std::str::from_utf8(&bytes).map_err(|e| CheckError(format!("cannot read {LEAN_MODULE}: {e}")))?;
     Ok(obj![
         ("schema_version", "1.0.0"),
         ("authority_effect", "None"),
@@ -353,7 +360,7 @@ pub fn build_receipt(root: &Path) -> Check<Json> {
             ]
         ),
         ("tfq_0307_operational_noncontextuality_bridge", tfq_0307_bridge(root)?),
-        ("five_node_gleason_and_born_spine_synthesis", five_node_synthesis(root)?),
+        ("five_node_gleason_and_born_spine_synthesis", five_node_synthesis_from_source(root, text)?),
     ])
 }
 

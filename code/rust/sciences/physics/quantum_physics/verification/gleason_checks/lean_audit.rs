@@ -80,7 +80,7 @@
 //!   `lean4/` and `dag/`. The Python used the checkout its script was in, wherever it was run.
 
 use crate::json::Json;
-use crate::lean_source::{splitlines, strip_lean_comments};
+use crate::lean_source::{input_bytes, regular_bytes, splitlines, strip_lean_comments, SourceMap};
 use crate::{Check, CheckError};
 use regex::{Captures, Regex};
 use serde_json::Value;
@@ -593,22 +593,6 @@ fn build_inputs(root: &Path) -> [&'static str; 3] {
     }
 }
 
-fn regular_bytes(root: &Path, relative: &str) -> Check<Option<Vec<u8>>> {
-    let path = root.join(relative);
-    match std::fs::symlink_metadata(&path) {
-        Err(e) if e.kind() == std::io::ErrorKind::NotFound => return Ok(None),
-        Err(e) => return err(format!("cannot inspect {relative}: {e}")),
-        Ok(meta) if !meta.is_file() => return err(format!("expected a regular file: {relative}")),
-        Ok(_) => {}
-    }
-    let physical = path.canonicalize().map_err(|e| CheckError(format!("cannot resolve {relative}: {e}")))?;
-    let base = root.canonicalize().map_err(|e| CheckError(format!("cannot resolve audit root: {e}")))?;
-    if physical != base.join(relative) {
-        return err(format!("unexpected linked directory for {relative}"));
-    }
-    std::fs::read(path).map(Some).map_err(|e| CheckError(format!("cannot read {relative}: {e}")))
-}
-
 /// Omega records the imported Lakefile in both its DAG layout and its Lean receipt moves.
 fn imported_lakefile(root: &Path) -> Check<Option<&'static str>> {
     if !root.join("lakefile.toml").is_file() {
@@ -648,50 +632,31 @@ fn archived_input(root: &Path, key: &str, lakefile: &str) -> Check<Vec<u8>> {
     Ok(bytes)
 }
 
-// Deserializing named fields rejects competing entries for either original.
-#[derive(Default, serde::Deserialize)]
-struct SphereMoves {
-    #[serde(rename = "lean4/GleasonRealSphere.lean")]
-    real: Option<String>,
-    #[serde(rename = "fm/lean/GleasonRealSphere.lean")]
-    flat_real: Option<String>,
-    #[serde(rename = "lean4/GleasonComplexSphere.lean")]
-    complex: Option<String>,
-    #[serde(rename = "fm/lean/GleasonComplexSphere.lean")]
-    flat_complex: Option<String>,
-}
-
-/// Receipts keep the historical module keys even when the files move. Read the
-/// registered owner; an extant older copy must agree byte for byte.
-fn input_bytes(root: &Path, key: &str) -> Check<Vec<u8>> {
-    let name = match key {
-        "lean4/GleasonRealSphere.lean" => "GleasonRealSphere.lean",
-        "lean4/GleasonComplexSphere.lean" => "GleasonComplexSphere.lean",
-        _ => return std::fs::read(root.join(key)).map_err(|e| CheckError(format!("cannot read {key}: {e}"))),
-    };
-    let flat = format!("fm/lean/{name}");
-    let canonical = format!("fm/lean/Math/QuantumInfo/{name}");
-    let registry = "dag/derivations/lean_receipt_relocations.json";
-    let moves: SphereMoves = match regular_bytes(root, registry)? {
-        Some(bytes) => serde_json::from_slice(&bytes).map_err(|e| CheckError(format!("invalid {registry}: {e}")))?,
-        None => SphereMoves::default(),
-    };
-    let (original_owner, flat_owner) = if name == "GleasonRealSphere.lean" {
-        (moves.real, moves.flat_real)
-    } else {
-        (moves.complex, moves.flat_complex)
-    };
-    if [original_owner.as_ref(), flat_owner.as_ref()].into_iter().flatten().any(|target| target != &canonical) {
-        return err(format!("unexpected sphere relocation for {key}"));
+/// The historical Spine receipt consumes Development without carrying its hash. On Omega's
+/// replay host, verify that dependency against the TFQM producer's own audit sheet.
+pub(crate) fn verify_imported_dependency(root: &Path, key: &str, bytes: &[u8]) -> Check<()> {
+    if imported_lakefile(root)?.is_none() {
+        return Ok(());
     }
-    let owner = original_owner.as_deref().unwrap_or(key);
-    let bytes = regular_bytes(root, owner)?.ok_or_else(|| CheckError(format!("cannot read {key}: missing {owner}")))?;
-    for other in [key, flat.as_str(), canonical.as_str()] {
-        if other != owner && regular_bytes(root, other)?.is_some_and(|copy| copy != bytes) {
-            return err(format!("conflicting sphere source bytes: {owner} and {other}"));
-        }
+    const PRODUCER_AUDIT: &str = "dag/derivations/tfqm/derivations/evidence/lean_receipts/gleason_lean_audit.json";
+    #[derive(serde::Deserialize)]
+    struct ProducerSheet {
+        pins: SourceMap,
+        #[serde(flatten)]
+        metadata: serde_json::Map<String, Value>,
     }
-    Ok(bytes)
+    let raw = regular_bytes(root, PRODUCER_AUDIT)?.ok_or_else(|| CheckError(format!("missing producer audit {PRODUCER_AUDIT}")))?;
+    let sheet: ProducerSheet = serde_json::from_slice(&raw).map_err(|e| CheckError(format!("invalid {PRODUCER_AUDIT}: {e}")))?;
+    let mut errors = Vec::new();
+    check_expectation_fields(rx()?, &Value::Object(sheet.metadata), &mut errors);
+    if !errors.is_empty() || !TFQM_BUILD.iter().all(|path| sheet.pins.0.contains_key(*path)) {
+        return err(format!("invalid TFQM producer audit {PRODUCER_AUDIT}: {errors:?}"));
+    }
+    let digest = hex::encode(Sha256::digest(bytes));
+    if sheet.pins.0.get(key) != Some(&digest) {
+        return err(format!("missing or stale TFQM producer pin for {key} in {PRODUCER_AUDIT}"));
+    }
+    Ok(())
 }
 
 /// A source file as text, with universal newlines.
