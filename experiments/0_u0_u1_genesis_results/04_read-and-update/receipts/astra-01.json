@@ -1,0 +1,35 @@
+{
+  "prompt": "04_read-and-update",
+  "provider": "api.openai.com",
+  "requested_model": "gpt-6.2-astra",
+  "reasoning_effort": "max",
+  "max_output_tokens": 32768,
+  "mode": "background",
+  "prompt_sha256": "11bf4eb99155fb29f365241a829e70f25d14772a521e1e70449485ba5aa0c375",
+  "request_sha256": "77a76ed31ef6b6c8f3486cee099f0b13f250e20160539d0a5033c31d9128a498",
+  "started_utc": "2026-12-04T22:28:10.735642+00:00",
+  "state": "completed",
+  "response_id": "resp_0b688fef2e3dddd9006b133e7bcf9487d284ffbc92f7c9b635",
+  "returned_model": "gpt-6.2-astra",
+  "provider_status": "completed",
+  "usage": {
+    "input_tokens": 7733,
+    "input_tokens_details": {
+      "cache_write_tokens": 7730,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7730
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 22637,
+    "output_tokens_details": {
+      "reasoning_tokens": 20556
+    },
+    "total_tokens": 30370
+  },
+  "finished_utc": "2026-12-04T22:37:18.579383+00:00",
+  "answer_file": "astra.md",
+  "answer_sha256": "31750c7972e462fd1bce320f0ddc854dd25d09bff07b7894346b38fb21f84657",
+  "answer_bytes": 7414
+}

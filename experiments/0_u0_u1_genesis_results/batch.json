@@ -1,0 +1,36 @@
+{
+  "edition": "genesis-integration-2026-12-04",
+  "prompt_guide_revision": "5f82485f643f6ed0be130d170f2d2ecac7887490",
+  "evidence_revision": "4b4a7047869b1e378c9a4c0eeb54175c83df56a5",
+  "atlas_snapshot": "a97fc6d1c2b2a60dfb54cbfe5d4346925c2068d4",
+  "agents": {
+    "astra": {
+      "provider": "api.openai.com",
+      "requested_model": "gpt-6.2-astra",
+      "reasoning_effort": "max",
+      "mode": "background",
+      "reported_models": [
+        "gpt-6.2-astra"
+      ]
+    },
+    "fugu": {
+      "provider": "api.sakana.ai",
+      "requested_model": "fugu-ultra-v2.0",
+      "reasoning_effort": "xhigh",
+      "mode": "stream",
+      "reported_models": [
+        "fugu-ultra-v2.0"
+      ]
+    }
+  },
+  "prompts": {
+    "01_mark-and-reader": "ef28194e7059420d08fe74fcc7a707dddcb03b09aad78c9c3ffcc3e5a31b4b95",
+    "02_finite-completion": "d67415031fc4398c5c88feab33e407ae16393531f86f1ddc990a6774db084640",
+    "03_glyph-growth": "b2d0a994fccb0e763a8684f2b688dd3cfba3e0462e0c41993cb595c6b81c8cc8",
+    "04_read-and-update": "11bf4eb99155fb29f365241a829e70f25d14772a521e1e70449485ba5aa0c375",
+    "05_who-answered": "f30e61b12e20e0d49fce11888d729f97366878b24c22a9171178462d4a5620f4",
+    "06_woland-receipt": "086374555dd0a848640e7196f0afa691fa403286504559153b45e5b160c5ee3d",
+    "07_mub-leaf": "e20bad7e43ccb7849a5a15568886689c066646665766f29257f2daaa04af9e23",
+    "08_frozen-genesis": "345e1b0cc3bd4135b7e047eb5c03284942e82c06ce94c36c3e2512e90d33dd38"
+  }
+}

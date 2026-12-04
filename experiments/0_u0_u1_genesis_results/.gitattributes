@@ -1,0 +1,3 @@
+# Preserve the exact prompt, provider answer and receipt bytes.
+**/*.md -text -whitespace
+**/receipts/*.json -text
