@@ -30862,6 +30862,7 @@ experiments/mub_derivations/code/python/reference.py	experiments		no-direct-refe
 experiments/mub_derivations/code/python/sources.yaml	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/mub_invariant_systems.rs	experiments		no-direct-reference		
 experiments/mub_derivations/code/rust/sources.yaml	experiments		no-direct-reference		
+experiments/mub_derivations/docs/literature_radar_2026_12.md	experiments		no-direct-reference		
 experiments/mub_derivations/docs/source-catalog.md	experiments		no-direct-reference		
 experiments/mub_derivations/docs/verification-kits.md	experiments		no-direct-reference		
 experiments/mub_derivations/grok_research_prompt.md	experiments		no-direct-reference		
@@ -69423,11 +69424,9 @@ fm/lean/Generator.lean	lean	pascal-case	no-direct-reference
 fm/lean/GenericLevelTopology.lean	lean	pascal-case	no-direct-reference		
 fm/lean/GenesisConstruction.lean	lean	pascal-case	no-direct-reference		
 fm/lean/GleasonBornCompletion.lean	lean	pascal-case	no-direct-reference		
-fm/lean/GleasonComplexSphere.lean	lean	pascal-case	no-direct-reference		
 fm/lean/GleasonContinuumDevelopment.lean	lean	pascal-case	no-direct-reference		
 fm/lean/GleasonContinuumShadow.lean	lean	pascal-case	no-direct-reference		
 fm/lean/GleasonGaussianBridge.lean	lean	pascal-case	no-direct-reference		
-fm/lean/GleasonRealSphere.lean	lean	pascal-case	no-direct-reference		
 fm/lean/GraphGenesis.lean	lean	pascal-case	no-direct-reference		
 fm/lean/GraphTallyCohomology.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Handoffs/CosmosBeginning/CosmosBeginningChecks.lean	lean	pascal-case	no-direct-reference		
@@ -251264,6 +251263,8 @@ fm/lean/Math/QuantitativeVanDerWaerden.lean	lean	pascal-case	no-direct-reference
 fm/lean/Math/QuantumInfo/CptpCompletePositivity.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/QuantumInfo/DecoherenceFunctionalGram.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/QuantumInfo/EverettForkingTree.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/QuantumInfo/GleasonComplexSphere.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Math/QuantumInfo/GleasonRealSphere.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/QuantumInfo/InformationProductBoundary.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/QuantumInfo/Measurements/BornUniquenessIntegerSlice.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/QuantumInfo/Measurements/EffectFrameBusch.lean	lean	pascal-case	no-direct-reference		
@@ -260886,12 +260887,10 @@ lean4/GenesisCompUniv.lean	lean	pascal-case	no-direct-reference
 lean4/GenesisComputation.lean	lean	pascal-case	no-direct-reference		
 lean4/GenesisContextDecision.lean	lean	pascal-case	no-direct-reference		
 lean4/GleasonBornCompletion.lean	lean	pascal-case	no-direct-reference		
-lean4/GleasonComplexSphere.lean	lean	pascal-case	no-direct-reference		
 lean4/GleasonContinuumDevelopment.lean	lean	pascal-case	no-direct-reference		
 lean4/GleasonContinuumShadow.lean	lean	pascal-case	no-direct-reference		
 lean4/GleasonGaussianBridge.lean	lean	pascal-case	no-direct-reference		
 lean4/GleasonImport.lean	lean	pascal-case	no-direct-reference		
-lean4/GleasonRealSphere.lean	lean	pascal-case	no-direct-reference		
 lean4/GradeTwo/AgentTwo.lean	lean	pascal-case	direct-reference	DER-24295,DER-24296,DER-24297,DER-24298,DER-24299,DER-24300,DER-24301,DER-24302,DER-24303,DER-24304,DER-24358,DER-24560,DER-24561,DER-24562,DER-24563	finite-state-behavior,formal-verification,group-theory,proof-theory,relational-structures,sets-and-relations,type-theory
 lean4/GradeTwo/CallerBoundChild.lean	lean	pascal-case	direct-reference	DER-36099	finite-state-behavior,formal-verification
 lean4/GradeTwo/FiniteLedgers.lean	lean	pascal-case	direct-reference	DER-24876,DER-24877	discrete-optimization,enumeration,variational-calculus

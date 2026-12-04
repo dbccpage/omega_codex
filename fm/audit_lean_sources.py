@@ -29,6 +29,12 @@ def lean_source(module: str) -> str:
 CHECKPOINT_SOURCE_MOVES = {lean_source(old): lean_source(new) for old, new in CHECKPOINT_IMPORT_MOVES.items()}
 CHECKPOINT_FORWARDER_MOVES = {"ImportAliases/" + path: "Compatibility/" + path for path in CHECKPOINT_SOURCE_MOVES}
 QUANTUM_SOURCE_ROOT = "sciences/physics/quantum"
+SPHERE_SOURCE_ROOT = "Math/QuantumInfo"
+SPHERE_MODULES = ("GleasonComplexSphere", "GleasonRealSphere")
+CHECKPOINT_FLAT_HOMES = {
+    "GleasonRationalPlane.lean": f"{QUANTUM_SOURCE_ROOT}/GleasonRationalPlane.lean",
+    **{lean_source(name): f"{SPHERE_SOURCE_ROOT}/{lean_source(name)}" for name in SPHERE_MODULES},
+}
 
 
 def without_comments(source: str) -> str:
@@ -96,8 +102,8 @@ def current_checkpoint_path(recorded: str) -> str:
         return prefix + CHECKPOINT_SOURCE_MOVES[relative]
     if relative in CHECKPOINT_FORWARDER_MOVES:
         return prefix + CHECKPOINT_FORWARDER_MOVES[relative]
-    if relative == "GleasonRationalPlane.lean":
-        return prefix + QUANTUM_SOURCE_ROOT + "/" + relative
+    if relative in CHECKPOINT_FLAT_HOMES:
+        return prefix + CHECKPOINT_FLAT_HOMES[relative]
     for old, new in (("math/", "Math/"), ("LegacyImports/", "U1/")):
         if relative.startswith(old):
             return prefix + new + relative.removeprefix(old)
@@ -107,6 +113,8 @@ def current_checkpoint_path(recorded: str) -> str:
 def module_name(file: str) -> str:
     """Lean module name relative to its registered checkpoint source root."""
     relative = current_checkpoint_path(file)
+    if relative in CHECKPOINT_FLAT_HOMES.values():
+        return Path(relative).stem
     for source_root in ("Math/", "U1/", QUANTUM_SOURCE_ROOT + "/"):
         relative = relative.removeprefix(source_root)
     return ".".join(Path(relative).with_suffix("").parts)
@@ -552,14 +560,27 @@ def checkpoint_inputs_header(aliases: list[str], source_root: str = "Compatibili
 def before_quantum_placement(config: bytes) -> bytes:
     """Restore the former SpineReferences block for its byte-pinned scoped build."""
     quantum = f'name = "QuantumPhysics"\nsrcDir = "{QUANTUM_SOURCE_ROOT}"\n'.encode()
-    header = (quantum + b'roots = ["GleasonRationalPlane"]\n\n[[lean_lib]]\n'
-              b'name = "SpineReferences"\nroots = []\nneeds = ["SpineReferenceModules", "+GleasonRationalPlane"]\n'
-              b'defaultFacets = ["extraDep"]\n\n[[lean_lib]]\nname = "SpineReferenceModules"\n')
-    following = b'  "GleasonRealSphere",\n'
-    if config.count(header) != 1 or config.count(following) != 1:
+    header = quantum + b'roots = ["GleasonRationalPlane"]\n\n[[lean_lib]]\n'
+    needs = ["SpineReferenceModules", "+GleasonRationalPlane"]
+    restore = {"GleasonRealSphere": ["GleasonRationalPlane"]}
+    if b'name = "GleasonSpheres"' in config:
+        header += (f'name = "GleasonSpheres"\nsrcDir = "{SPHERE_SOURCE_ROOT}"\n'
+                   f'roots = {json.dumps(SPHERE_MODULES)}\n\n[[lean_lib]]\n').encode()
+        needs.append("GleasonSpheres")
+        restore = {"GleasonContinuumDevelopment": ["GleasonComplexSphere"],
+                   "GraphGenesis": ["GleasonRationalPlane", "GleasonRealSphere"]}
+    header += (f'name = "SpineReferences"\nroots = []\nneeds = {json.dumps(needs)}\n'
+               'defaultFacets = ["extraDep"]\n\n[[lean_lib]]\nname = "SpineReferenceModules"\n').encode()
+    if config.count(header) != 1:
         raise ValueError("The quantum library or the SpineReferences targets differ from the recorded transfer")
     config = config.replace(header, b'name = "SpineReferences"\n', 1)
-    return config.replace(following, b'  "GleasonRationalPlane",\n' + following, 1)
+    for following, names in restore.items():
+        anchor = f'  "{following}",\n'.encode()
+        if config.count(anchor) != 1:
+            raise ValueError(f"Missing or repeated SpineReferences root {following}")
+        prior = "".join(f'  "{name}",\n' for name in names).encode()
+        config = config.replace(anchor, prior + anchor, 1)
+    return config
 
 
 def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:

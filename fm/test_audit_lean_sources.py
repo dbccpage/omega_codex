@@ -2,6 +2,7 @@
 import csv
 import hashlib
 import json
+import re
 import tempfile
 import tomllib
 import unittest
@@ -20,10 +21,12 @@ from audit_lean_sources import (
     checkpoint_sources,
     current_checkpoint_path,
     lake_builds_module,
+    lake_glob_matches,
     lake_sources,
     module_name,
     scoped_sources,
     verify_upstream,
+    without_comments,
 )
 
 
@@ -48,16 +51,77 @@ class CosmosAuditTests(unittest.TestCase):
         binding = self.manifest["files"]["spine/sources/lean4/Tfqm/" + former]
         self.assertEqual(hashlib.sha256(location.read_bytes()).hexdigest(), binding["flat_sha256"])
         self.assertFalse((PACKAGE / former).exists())
+
+    def test_spine_aggregate_still_builds_every_recorded_root(self):
+        config = (PACKAGE / "lakefile.toml").read_bytes()
+        libraries = tomllib.loads(config.decode())["lean_lib"]
         aggregate = next(lib for lib in libraries if lib["name"] == "SpineReferences")
-        self.assertEqual(aggregate["needs"], ["SpineReferenceModules", "+GleasonRationalPlane"])
+        self.assertEqual(aggregate["defaultFacets"], ["extraDep"])
+        self.assertEqual(aggregate["needs"], ["SpineReferenceModules", "+GleasonRationalPlane", "GleasonSpheres"])
         old = tomllib.loads(before_quantum_placement(config).decode())["lean_lib"]
         old_spine = next(lib for lib in old if lib["name"] == "SpineReferences")
         new_spine = next(lib for lib in libraries if lib["name"] == "SpineReferenceModules")
-        self.assertEqual(set(old_spine["roots"]), set(new_spine["roots"]) | {module})
+        spheres = next(lib for lib in libraries if lib["name"] == "GleasonSpheres")
+        self.assertEqual(len(old_spine["roots"]), 437)
+        self.assertEqual(set(old_spine["roots"]), {*new_spine["roots"], "GleasonRationalPlane", *spheres["roots"]})
         with self.assertRaisesRegex(ValueError, "SpineReferences"):
             before_quantum_placement(config.replace(
                 b'"SpineReferenceModules", "+GleasonRationalPlane"', b'"SpineReferenceModules"'
             ))
+
+    def test_sphere_imports_resolve_to_one_original_proof_in_both_packages(self):
+        repository = PACKAGE.parents[1]
+        readout = repository / "lean4/TfqmBornReadout"
+        sphere_names = {"GleasonRealSphere", "GleasonComplexSphere"}
+        for project in (PACKAGE, readout):
+            config = tomllib.loads((project / "lakefile.toml").read_text())
+            for module in sphere_names:
+                with self.subTest(project=project, module=module):
+                    filename = module + ".lean"
+                    physical = "Math/QuantumInfo/" + filename
+                    owners = [lib for lib in config["lean_lib"] if lake_builds_module(lib, module)]
+                    self.assertEqual([lib["name"] for lib in owners], ["GleasonSpheres"])
+                    location = lake_sources(project, owners)[module].resolve()
+                    self.assertEqual(location, PACKAGE / physical)
+                    self.assertEqual(module_name(physical), module)
+                    self.assertEqual(current_checkpoint_path(filename), physical)
+                    self.assertEqual(current_checkpoint_path("fm/lean/" + filename), "fm/lean/" + physical)
+                    binding = self.manifest["files"]["spine/sources/lean4/" + filename]
+                    digest = hashlib.sha256(location.read_bytes()).hexdigest()
+                    self.assertEqual(digest, binding["original_sha256"])
+                    self.assertEqual(digest, binding["flat_sha256"])
+                    self.assertFalse((PACKAGE / filename).exists())
+                    self.assertFalse((repository / "lean4" / filename).exists())
+
+    def test_born_readout_reaches_all_reviewed_sources(self):
+        repository = PACKAGE.parents[1]
+        project = repository / "lean4/TfqmBornReadout"
+        config = tomllib.loads((project / "lakefile.toml").read_text())
+        libraries = {lib["name"]: lib for lib in config["lean_lib"]}
+        default_roots = {root for name in config["defaultTargets"] for root in libraries[name]["roots"]}
+        historical = "lean4/TfqmBornReadout/lakefile.toml#TFQMBornReadout"
+        with (PACKAGE / "SourceTaxonomy.tsv").open(encoding="utf-8", newline="") as source:
+            reviewed = {Path(row["source"]).stem for row in csv.DictReader(source, delimiter="\t")
+                        if historical in row["source_lake_targets"].split(",")}
+        self.assertLessEqual(reviewed, default_roots)
+        named_roots = set(libraries["TFQMBornReadout"]["roots"])
+        self.assertEqual(reviewed - named_roots, {"GleasonRealSphere", "GleasonComplexSphere"})
+        self.assertIn("GleasonGaussianBridge", named_roots)
+        owners = lake_sources(project, config["lean_lib"])
+        for module, dependency in (("GleasonGaussianBridge", "GleasonComplexSphere"),
+                                   ("GleasonComplexSphere", "GleasonRealSphere")):
+            self.assertIn("import " + dependency, without_comments(owners[module].read_text()).splitlines())
+
+    def test_standalone_math_keeps_its_quantum_info_module_names(self):
+        math = PACKAGE / "Math"
+        config = (math / "lakefile.lean").read_text()
+        library = config.split("lean_lib quantum_info where", 1)[1].split("lean_lib ", 1)[0]
+        globs = re.findall(r"`(QuantumInfo(?:\.(?:\w+|\+|\*))*)", library)
+        spheres = {"QuantumInfo.GleasonRealSphere", "QuantumInfo.GleasonComplexSphere"}
+        for source in (math / "QuantumInfo").rglob("*.lean"):
+            module = ".".join(source.relative_to(math).with_suffix("").parts)
+            with self.subTest(module=module):
+                self.assertEqual(any(lake_glob_matches(glob, module) for glob in globs), module not in spheres)
 
     def test_checkpoint_rejects_a_second_flat_measurement_source(self):
         former = "GleasonRationalPlane.lean"

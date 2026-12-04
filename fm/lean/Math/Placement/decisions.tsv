@@ -25,6 +25,7 @@ MainTheorem.lean	review	Analysis		theorem discrete_carleson
 MeasureTheory.lean	entry	MeasureTheory		import MeasureTheory.
 OAI.lean	entry	.		import Algebra.AffineCancellation.Main
 Operator.lean	review	QuantumInfo		namespace StabilizerCode
+ProjectionObstruction.lean	entry	ProjectionObstruction		import ProjectionObstruction.CAQD.Core
 ProjectiveLimit.lean	review	Probability		public import BrownianMotion.Auxiliary.MeasureTheory
 PvsNP.lean	review	Computability		theorem P_ne_NP
 RevFDeriv.lean	review	Analysis		namespace revFDeriv
