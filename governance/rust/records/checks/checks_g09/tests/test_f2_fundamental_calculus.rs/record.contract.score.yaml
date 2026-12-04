@@ -1,0 +1,467 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+      "sha256": "f69a8adc24aa17098612a6142a1d04db6acf9634014af361c98c7853e43e95fb"
+    },
+    "boundaries": [
+      "25 declared input paths, 70 theorem signatures, 787 table rows, 15 Lean statement variants and 20 corrupt tables. Source and fixture identities are checked against dag/v2/receipts/f2_replay_sources/v20/f2_fundamental_calculus.json.",
+      "The independently constructed comparison table contains 787 rows for 68 partitions, endpoint and signed-remainder controls, additive defects and common refinements. Its checked i128 rationals are scoped to the finite fixtures.",
+      "A missing or changed canonical oracle fails even with a historical copy present. The compiler checks distinguish a timeout or missing result from an expected rejection. Three tests use #[ignore] and require --include-ignored or equivalent explicit selection.",
+      "The source manifest binds replay inputs. The direct Cargo verification and the gated recorder’s stored execution receipts have separate editions.",
+      "The finite examples and conditional theorem receipts do not supply a real host, completion or full F2 import."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+    "evidence": [
+      {
+        "path": "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+        "sha256": "f69a8adc24aa17098612a6142a1d04db6acf9634014af361c98c7853e43e95fb"
+      },
+      {
+        "path": "dag/v2/receipts/f2_replay_sources/v20/f2_fundamental_calculus.json",
+        "sha256": "fe1f0253e3d75af9d3261daca6626ae7d557d4359f9d0e96e7786763a7f81ccc"
+      },
+      {
+        "path": "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",
+        "sha256": "cd0fb187e21cf5b29b72288da98f64c50816ea90c51a5d506fe1c8635a6afefb"
+      },
+      {
+        "path": "lean4/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean",
+        "sha256": "a950bc0e91569440d4fe07f6d798328949cd067f8a50dd2532251f54b265cb39"
+      },
+      {
+        "path": "code/rust/checks/checks_g09/tests/support/current_custody.rs",
+        "sha256": "98b35cf0278c85fae34e48ee615c10fa753ed4d45d9de78d308d38db3159d553"
+      },
+      {
+        "path": "code/rust/checks/checks_g09/lean_mutation.rs",
+        "sha256": "ba77ec87e37b3ecc38c12198bad829a74626addb45fdc43d346cf463905b2c20"
+      },
+      {
+        "path": "dag/derivations/09_information/f2_fundamental_calculus/comparison.tsv",
+        "sha256": "6cb2f9150bffe966248994610fbcdb8b68ad206da990618d856b175ed15c0a95"
+      },
+      {
+        "path": "dag/derivations/09_information/f2_fundamental_calculus/axioms.txt",
+        "sha256": "0d0331fda4221f5181147d09fe118aeeaac671fdeea0586b4d0fc99bd7cd3d8a"
+      },
+      {
+        "path": "dag/derivations/09_information/f2_fundamental_calculus/theorem_types.txt",
+        "sha256": "e48331ff8c1b40e92ecb9b32072eefa324f911c7562631342cae6ee24859c5a6"
+      },
+      {
+        "path": "code/rust/Cargo.toml",
+        "sha256": "a727e1266ba3c2cbe032b02f6c5e01a3fbb58734ee75c47a4bf52bcb8aabff50"
+      },
+      {
+        "path": "code/rust/Cargo.lock",
+        "sha256": "f5e0c487ddf5df4adfb05987266719725fb47a841cee10e0c0ab34674c6da74d"
+      },
+      {
+        "path": "code/rust/checks/checks_g09/Cargo.toml",
+        "sha256": "8645581f7f0f31cdbff3d8b7399e8c029cbce047d52fb6b08434fcfc9710a6f7"
+      },
+      {
+        "path": "experiments/pfp/SCORING.md",
+        "sha256": "ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136"
+      }
+    ],
+    "owned_invariants": [
+      "The artifact is the Rust source at the path and SHA-256 in this record.",
+      "AuthorityEffect is None. Source custody, recorded execution and an independent replay have distinct evidence."
+    ],
+    "previous_companion": {
+      "path": "governance/rust/records/src/checks/checks_g09/tests/test_f2_fundamental_calculus.rs/record.contract.score.yaml",
+      "revision": "bea9c590f5db92619871566a8fdab5bd5b2dd302",
+      "sha256": "657ac1394ccfa33bbd3c5573aa76b5e541898eac85f446796a8f5aef14adfa56"
+    },
+    "purpose": "Check the conditional F2 fundamental calculus statements, signed remainders and common refinements on finite rational partitions.",
+    "role": "test or verification harness",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_revision": "00e1b65b23a3b15f009c64a4c38b2227a2739dd8",
+    "source_sha256": "f69a8adc24aa17098612a6142a1d04db6acf9634014af361c98c7853e43e95fb",
+    "subject": "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+    "symbols": [
+      "REPLAY_MANIFEST",
+      "oracle_source",
+      "canonical_oracle_selection_has_no_historical_fallback",
+      "source_custody_and_anchors",
+      "proof_receipt",
+      "statement_mutations",
+      "table",
+      "exact_controls",
+      "executable_agreement_and_corruptions"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1544,
+      "original_paths": [
+        "code/rust/src/checks/checks_g09/tests/test_f2_fundamental_calculus.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g09/tests/test_f2_fundamental_calculus.rs\",\n    \"sha256\": \"4fd5973bd3383ab5458013e03e2ff7e4ca2bfc191c95c85379d856343a31a8d9\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/test_f2_fundamental_calculus.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Conditional FTC proofs and independent finite rational comparisons. Real Lean checks require --include-ignored; none report a skipped run as evidence.\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"read\",\n    \"receipt\",\n    \"command\",\n    \"prepare\",\n    \"compile\",\n    \"source_custody_and_anchors\",\n    \"proof_receipt\",\n    \"statement_mutations\",\n    \"new\",\n    \"add\",\n    \"neg\",\n    \"sub\",\n    \"mul\",\n    \"div\",\n    \"abs\",\n    \"cmp\",\n    \"le\",\n    \"text\",\n    \"f\",\n    \"g\",\n    \"partition\",\n    \"sum\",\n    \"mesh\",\n    \"linear\",\n    \"inc\",\n    \"rem\",\n    \"row\",\n    \"table\",\n    \"exact_controls\",\n    \"executable_agreement_and_corruptions\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+          "sha256": "4fd5973bd3383ab5458013e03e2ff7e4ca2bfc191c95c85379d856343a31a8d9"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Conditional FTC proofs and independent finite rational comparisons. Real Lean checks require --include-ignored; none report a skipped run as evidence.",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "read",
+          "receipt",
+          "command",
+          "prepare",
+          "compile",
+          "source_custody_and_anchors",
+          "proof_receipt",
+          "statement_mutations",
+          "new",
+          "add",
+          "neg",
+          "sub",
+          "mul",
+          "div",
+          "abs",
+          "cmp",
+          "le",
+          "text",
+          "f",
+          "g",
+          "partition",
+          "sum",
+          "mesh",
+          "linear",
+          "inc",
+          "rem",
+          "row",
+          "table",
+          "exact_controls",
+          "executable_agreement_and_corruptions"
+        ]
+      },
+      "sha256": "15e47185aa2e6f7ae7a7b0f0eb5f34a4982b28a1c5be0dd93d3907d03fdd1c0a"
+    },
+    {
+      "bytes": 4831,
+      "original_paths": [
+        "governance/rust/records/checks/checks_g09/tests/test_f2_fundamental_calculus.rs/record.contract.score.yaml#f2-replay-source-editions"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs\",\n    \"sha256\": \"f69a8adc24aa17098612a6142a1d04db6acf9634014af361c98c7853e43e95fb\"\n  },\n  \"boundaries\": [\n    \"25 declared input paths, 70 theorem signatures, 787 table rows, 15 Lean statement variants and 20 corrupt tables. Source and fixture identities are checked against dag/v2/receipts/f2_replay_sources/v20/f2_fundamental_calculus.json.\",\n    \"The independently constructed comparison table contains 787 rows for 68 partitions, endpoint and signed-remainder controls, additive defects and common refinements. Its checked i128 rationals are scoped to the finite fixtures.\",\n    \"A missing or changed canonical oracle fails even with a historical copy present. The compiler checks distinguish a timeout or missing result from an expected rejection. Three tests use #[ignore] and require --include-ignored or equivalent explicit selection.\",\n    \"The source manifest binds replay inputs. The direct Cargo verification and the gated recorder’s stored execution receipts have separate editions.\",\n    \"The finite examples and conditional theorem receipts do not supply a real host, completion or full F2 import.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs\",\n      \"sha256\": \"f69a8adc24aa17098612a6142a1d04db6acf9634014af361c98c7853e43e95fb\"\n    },\n    {\n      \"path\": \"dag/v2/receipts/f2_replay_sources/v20/f2_fundamental_calculus.json\",\n      \"sha256\": \"fe1f0253e3d75af9d3261daca6626ae7d557d4359f9d0e96e7786763a7f81ccc\"\n    },\n    {\n      \"path\": \"lean4/WitnessedDifference/F2/FundamentalCalculus.lean\",\n      \"sha256\": \"cd0fb187e21cf5b29b72288da98f64c50816ea90c51a5d506fe1c8635a6afefb\"\n    },\n    {\n      \"path\": \"lean4/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean\",\n      \"sha256\": \"a950bc0e91569440d4fe07f6d798328949cd067f8a50dd2532251f54b265cb39\"\n    },\n    {\n      \"path\": \"code/rust/checks/checks_g09/tests/support/current_custody.rs\",\n      \"sha256\": \"98b35cf0278c85fae34e48ee615c10fa753ed4d45d9de78d308d38db3159d553\"\n    },\n    {\n      \"path\": \"code/rust/checks/checks_g09/lean_mutation.rs\",\n      \"sha256\": \"ba77ec87e37b3ecc38c12198bad829a74626addb45fdc43d346cf463905b2c20\"\n    },\n    {\n      \"path\": \"dag/derivations/09_information/f2_fundamental_calculus/comparison.tsv\",\n      \"sha256\": \"6cb2f9150bffe966248994610fbcdb8b68ad206da990618d856b175ed15c0a95\"\n    },\n    {\n      \"path\": \"dag/derivations/09_information/f2_fundamental_calculus/axioms.txt\",\n      \"sha256\": \"0d0331fda4221f5181147d09fe118aeeaac671fdeea0586b4d0fc99bd7cd3d8a\"\n    },\n    {\n      \"path\": \"dag/derivations/09_information/f2_fundamental_calculus/theorem_types.txt\",\n      \"sha256\": \"e48331ff8c1b40e92ecb9b32072eefa324f911c7562631342cae6ee24859c5a6\"\n    },\n    {\n      \"path\": \"code/rust/Cargo.toml\",\n      \"sha256\": \"a727e1266ba3c2cbe032b02f6c5e01a3fbb58734ee75c47a4bf52bcb8aabff50\"\n    },\n    {\n      \"path\": \"code/rust/Cargo.lock\",\n      \"sha256\": \"f5e0c487ddf5df4adfb05987266719725fb47a841cee10e0c0ab34674c6da74d\"\n    },\n    {\n      \"path\": \"code/rust/checks/checks_g09/Cargo.toml\",\n      \"sha256\": \"8645581f7f0f31cdbff3d8b7399e8c029cbce047d52fb6b08434fcfc9710a6f7\"\n    },\n    {\n      \"path\": \"experiments/pfp/SCORING.md\",\n      \"sha256\": \"ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"The artifact is the Rust source at the path and SHA-256 in this record.\",\n    \"AuthorityEffect is None. Source custody, recorded execution and an independent replay have distinct evidence.\"\n  ],\n  \"previous_companion\": {\n    \"path\": \"governance/rust/records/src/checks/checks_g09/tests/test_f2_fundamental_calculus.rs/record.contract.score.yaml\",\n    \"revision\": \"bea9c590f5db92619871566a8fdab5bd5b2dd302\",\n    \"sha256\": \"657ac1394ccfa33bbd3c5573aa76b5e541898eac85f446796a8f5aef14adfa56\"\n  },\n  \"purpose\": \"Check the conditional F2 fundamental calculus statements, signed remainders and common refinements on finite rational partitions.\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_revision\": \"00e1b65b23a3b15f009c64a4c38b2227a2739dd8\",\n  \"source_sha256\": \"f69a8adc24aa17098612a6142a1d04db6acf9634014af361c98c7853e43e95fb\",\n  \"subject\": \"code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs\",\n  \"symbols\": [\n    \"REPLAY_MANIFEST\",\n    \"oracle_source\",\n    \"canonical_oracle_selection_has_no_historical_fallback\",\n    \"source_custody_and_anchors\",\n    \"proof_receipt\",\n    \"statement_mutations\",\n    \"table\",\n    \"exact_controls\",\n    \"executable_agreement_and_corruptions\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+          "sha256": "f69a8adc24aa17098612a6142a1d04db6acf9634014af361c98c7853e43e95fb"
+        },
+        "boundaries": [
+          "25 declared input paths, 70 theorem signatures, 787 table rows, 15 Lean statement variants and 20 corrupt tables. Source and fixture identities are checked against dag/v2/receipts/f2_replay_sources/v20/f2_fundamental_calculus.json.",
+          "The independently constructed comparison table contains 787 rows for 68 partitions, endpoint and signed-remainder controls, additive defects and common refinements. Its checked i128 rationals are scoped to the finite fixtures.",
+          "A missing or changed canonical oracle fails even with a historical copy present. The compiler checks distinguish a timeout or missing result from an expected rejection. Three tests use #[ignore] and require --include-ignored or equivalent explicit selection.",
+          "The source manifest binds replay inputs. The direct Cargo verification and the gated recorder’s stored execution receipts have separate editions.",
+          "The finite examples and conditional theorem receipts do not supply a real host, completion or full F2 import."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+        "evidence": [
+          {
+            "path": "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+            "sha256": "f69a8adc24aa17098612a6142a1d04db6acf9634014af361c98c7853e43e95fb"
+          },
+          {
+            "path": "dag/v2/receipts/f2_replay_sources/v20/f2_fundamental_calculus.json",
+            "sha256": "fe1f0253e3d75af9d3261daca6626ae7d557d4359f9d0e96e7786763a7f81ccc"
+          },
+          {
+            "path": "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",
+            "sha256": "cd0fb187e21cf5b29b72288da98f64c50816ea90c51a5d506fe1c8635a6afefb"
+          },
+          {
+            "path": "lean4/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean",
+            "sha256": "a950bc0e91569440d4fe07f6d798328949cd067f8a50dd2532251f54b265cb39"
+          },
+          {
+            "path": "code/rust/checks/checks_g09/tests/support/current_custody.rs",
+            "sha256": "98b35cf0278c85fae34e48ee615c10fa753ed4d45d9de78d308d38db3159d553"
+          },
+          {
+            "path": "code/rust/checks/checks_g09/lean_mutation.rs",
+            "sha256": "ba77ec87e37b3ecc38c12198bad829a74626addb45fdc43d346cf463905b2c20"
+          },
+          {
+            "path": "dag/derivations/09_information/f2_fundamental_calculus/comparison.tsv",
+            "sha256": "6cb2f9150bffe966248994610fbcdb8b68ad206da990618d856b175ed15c0a95"
+          },
+          {
+            "path": "dag/derivations/09_information/f2_fundamental_calculus/axioms.txt",
+            "sha256": "0d0331fda4221f5181147d09fe118aeeaac671fdeea0586b4d0fc99bd7cd3d8a"
+          },
+          {
+            "path": "dag/derivations/09_information/f2_fundamental_calculus/theorem_types.txt",
+            "sha256": "e48331ff8c1b40e92ecb9b32072eefa324f911c7562631342cae6ee24859c5a6"
+          },
+          {
+            "path": "code/rust/Cargo.toml",
+            "sha256": "a727e1266ba3c2cbe032b02f6c5e01a3fbb58734ee75c47a4bf52bcb8aabff50"
+          },
+          {
+            "path": "code/rust/Cargo.lock",
+            "sha256": "f5e0c487ddf5df4adfb05987266719725fb47a841cee10e0c0ab34674c6da74d"
+          },
+          {
+            "path": "code/rust/checks/checks_g09/Cargo.toml",
+            "sha256": "8645581f7f0f31cdbff3d8b7399e8c029cbce047d52fb6b08434fcfc9710a6f7"
+          },
+          {
+            "path": "experiments/pfp/SCORING.md",
+            "sha256": "ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136"
+          }
+        ],
+        "owned_invariants": [
+          "The artifact is the Rust source at the path and SHA-256 in this record.",
+          "AuthorityEffect is None. Source custody, recorded execution and an independent replay have distinct evidence."
+        ],
+        "previous_companion": {
+          "path": "governance/rust/records/src/checks/checks_g09/tests/test_f2_fundamental_calculus.rs/record.contract.score.yaml",
+          "revision": "bea9c590f5db92619871566a8fdab5bd5b2dd302",
+          "sha256": "657ac1394ccfa33bbd3c5573aa76b5e541898eac85f446796a8f5aef14adfa56"
+        },
+        "purpose": "Check the conditional F2 fundamental calculus statements, signed remainders and common refinements on finite rational partitions.",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_revision": "00e1b65b23a3b15f009c64a4c38b2227a2739dd8",
+        "source_sha256": "f69a8adc24aa17098612a6142a1d04db6acf9634014af361c98c7853e43e95fb",
+        "subject": "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+        "symbols": [
+          "REPLAY_MANIFEST",
+          "oracle_source",
+          "canonical_oracle_selection_has_no_historical_fallback",
+          "source_custody_and_anchors",
+          "proof_receipt",
+          "statement_mutations",
+          "table",
+          "exact_controls",
+          "executable_agreement_and_corruptions"
+        ]
+      },
+      "sha256": "1adc21f4d7040304743c4d2cf5733501a1779c49c223cb075e3b6de633deb0b0"
+    }
+  ],
+  "current_contract": "1adc21f4d7040304743c4d2cf5733501a1779c49c223cb075e3b6de633deb0b0",
+  "current_scoring": "4aa79d8344edf577bfc8b6144b897ad5bdee6cd692db5a58ec59c3290109ade0",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1498,
+      "original_paths": [
+        "code/rust/src/checks/checks_g09/tests/test_f2_fundamental_calculus.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g09/tests/test_f2_fundamental_calculus.rs\",\n    \"sha256\": \"4fd5973bd3383ab5458013e03e2ff7e4ca2bfc191c95c85379d856343a31a8d9\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=5, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=22, cognitive_upper_bound=56, max_nesting=4\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g09/tests/test_f2_fundamental_calculus.rs\",\n      \"sha256\": \"4fd5973bd3383ab5458013e03e2ff7e4ca2bfc191c95c85379d856343a31a8d9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 56,\n    \"file_max_ccn\": 22,\n    \"file_nloc\": 551,\n    \"max_nesting\": 4,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 5,\n    \"tests_total\": 5\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+          "sha256": "4fd5973bd3383ab5458013e03e2ff7e4ca2bfc191c95c85379d856343a31a8d9"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=5, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=22, cognitive_upper_bound=56, max_nesting=4"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+            "sha256": "4fd5973bd3383ab5458013e03e2ff7e4ca2bfc191c95c85379d856343a31a8d9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 56,
+          "file_max_ccn": 22,
+          "file_nloc": 551,
+          "max_nesting": 4,
+          "tests_attributed_external": 0,
+          "tests_own": 5,
+          "tests_total": 5
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "1fb64ef7acca2ec883e9dc5587dd57b847df8bd81b25cd72316e3e43c375376d"
+    },
+    {
+      "bytes": 6405,
+      "original_paths": [
+        "governance/rust/records/checks/checks_g09/tests/test_f2_fundamental_calculus.rs/record.contract.score.yaml#f2-replay-source-editions"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs\",\n    \"sha256\": \"f69a8adc24aa17098612a6142a1d04db6acf9634014af361c98c7853e43e95fb\"\n  },\n  \"assessment_id\": \"f2-replay-editions-ftc\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"25 declared input paths, 70 theorem signatures, 787 table rows, 15 Lean statement variants and 20 corrupt tables. Source and fixture identities are checked against dag/v2/receipts/f2_replay_sources/v20/f2_fundamental_calculus.json.\",\n    \"G2\": \"The independently constructed comparison table contains 787 rows for 68 partitions, endpoint and signed-remainder controls, additive defects and common refinements. Its checked i128 rationals are scoped to the finite fixtures.\",\n    \"G3\": \"A missing or changed canonical oracle fails even with a historical copy present. The compiler checks distinguish a timeout or missing result from an expected rejection. Three tests use #[ignore] and require --include-ignored or equivalent explicit selection.\",\n    \"G4\": \"6 direct Cargo tests passed with the Lean mutations enabled. The suite checked 70 named theorem signatures, rejected 15 Lean statement variants and 20 corrupt oracle inputs, and matched 787 comparison rows. These challenge the Lean source and the comparison data. No file-bound six-outcome mutation rate is available for this Rust harness.\",\n    \"G5\": \"In table, nested for, if, and match expressions contribute 38 cognitive-complexity points. Two ordinary else arms and the short-circuit conjunction sequence in the refinement check bring the lower bound to 41, above the Gate 5 ceiling of 40 for D in §3.5.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-12-04T06:28:17+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs\",\n      \"sha256\": \"f69a8adc24aa17098612a6142a1d04db6acf9634014af361c98c7853e43e95fb\"\n    },\n    {\n      \"path\": \"dag/v2/receipts/f2_replay_sources/v20/f2_fundamental_calculus.json\",\n      \"sha256\": \"fe1f0253e3d75af9d3261daca6626ae7d557d4359f9d0e96e7786763a7f81ccc\"\n    },\n    {\n      \"path\": \"lean4/WitnessedDifference/F2/FundamentalCalculus.lean\",\n      \"sha256\": \"cd0fb187e21cf5b29b72288da98f64c50816ea90c51a5d506fe1c8635a6afefb\"\n    },\n    {\n      \"path\": \"lean4/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean\",\n      \"sha256\": \"a950bc0e91569440d4fe07f6d798328949cd067f8a50dd2532251f54b265cb39\"\n    },\n    {\n      \"path\": \"code/rust/checks/checks_g09/tests/support/current_custody.rs\",\n      \"sha256\": \"98b35cf0278c85fae34e48ee615c10fa753ed4d45d9de78d308d38db3159d553\"\n    },\n    {\n      \"path\": \"code/rust/checks/checks_g09/lean_mutation.rs\",\n      \"sha256\": \"ba77ec87e37b3ecc38c12198bad829a74626addb45fdc43d346cf463905b2c20\"\n    },\n    {\n      \"path\": \"dag/derivations/09_information/f2_fundamental_calculus/comparison.tsv\",\n      \"sha256\": \"6cb2f9150bffe966248994610fbcdb8b68ad206da990618d856b175ed15c0a95\"\n    },\n    {\n      \"path\": \"dag/derivations/09_information/f2_fundamental_calculus/axioms.txt\",\n      \"sha256\": \"0d0331fda4221f5181147d09fe118aeeaac671fdeea0586b4d0fc99bd7cd3d8a\"\n    },\n    {\n      \"path\": \"dag/derivations/09_information/f2_fundamental_calculus/theorem_types.txt\",\n      \"sha256\": \"e48331ff8c1b40e92ecb9b32072eefa324f911c7562631342cae6ee24859c5a6\"\n    },\n    {\n      \"path\": \"code/rust/Cargo.toml\",\n      \"sha256\": \"a727e1266ba3c2cbe032b02f6c5e01a3fbb58734ee75c47a4bf52bcb8aabff50\"\n    },\n    {\n      \"path\": \"code/rust/Cargo.lock\",\n      \"sha256\": \"f5e0c487ddf5df4adfb05987266719725fb47a841cee10e0c0ab34674c6da74d\"\n    },\n    {\n      \"path\": \"code/rust/checks/checks_g09/Cargo.toml\",\n      \"sha256\": \"8645581f7f0f31cdbff3d8b7399e8c029cbce047d52fb6b08434fcfc9710a6f7\"\n    },\n    {\n      \"path\": \"experiments/pfp/SCORING.md\",\n      \"sha256\": \"ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"grade_ceiling_basis\": \"The lowest assessed gate is E.\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"This is a domain-specific test harness with fixed exact examples, a Lean statement-variant table and separately generated oracle inputs. Its assertions establish the selected cases. Fixture assembly and process control are local to the suite.\",\n  \"open_higher_grade_findings\": [\n    \"In table, nested for, if, and match expressions contribute 38 cognitive-complexity points. Two ordinary else arms and the short-circuit conjunction sequence in the refinement check bring the lower bound to 41, above the Gate 5 ceiling of 40 for D in §3.5.\",\n    \"The Rust source has no edition-bound, six-outcome mutation campaign. Lean statement variants and oracle input corruptions exercise a different subject.\"\n  ],\n  \"previous_assessment_sha256\": \"1fb64ef7acca2ec883e9dc5587dd57b847df8bd81b25cd72316e3e43c375376d\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"experiments/pfp/SCORING.md\",\n    \"sha256\": \"ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\",\n  \"source_revision\": \"00e1b65b23a3b15f009c64a4c38b2227a2739dd8\",\n  \"structure_lower_bound\": {\n    \"function\": \"table\",\n    \"nested_if_loop_match_score\": 38\n  },\n  \"verification\": {\n    \"captured_cargo_output_sha256\": \"e7854d23bd7ee70ba56299ce275b018c8d46330cfc292b079420c4296e02459f\",\n    \"command\": \"cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_fundamental_calculus -- --include-ignored --test-threads=1\",\n    \"comparison_rows_verified\": 787,\n    \"environment\": {\n      \"OMEGA_TEST_LEAN_MUTATIONS\": \"1\"\n    },\n    \"lake\": \"Lake version 5.0.0-src+d8b1897 (Lean version 4.33.0)\",\n    \"lean_axiom_set_counts\": {\n      \"none\": 5,\n      \"propext\": 16,\n      \"propext, Quot.sound\": 49\n    },\n    \"lean_signatures_checked\": 70,\n    \"lean_statement_variants_rejected\": 15,\n    \"libtest\": {\n      \"failed\": 0,\n      \"filtered_out\": 0,\n      \"ignored\": 0,\n      \"passed\": 6\n    },\n    \"oracle_input_corruptions_rejected\": 20,\n    \"rust_source_mutation_rate\": null,\n    \"rustc\": \"rustc 1.100.0 (0ef1bc386 2026-11-09)\",\n    \"source_manifest_inputs_verified\": 25,\n    \"tested_revision\": \"ce80a9fe9c0c4dad324332c41a481307d7b8da1c\"\n  }\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+          "sha256": "f69a8adc24aa17098612a6142a1d04db6acf9634014af361c98c7853e43e95fb"
+        },
+        "assessment_id": "f2-replay-editions-ftc",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "25 declared input paths, 70 theorem signatures, 787 table rows, 15 Lean statement variants and 20 corrupt tables. Source and fixture identities are checked against dag/v2/receipts/f2_replay_sources/v20/f2_fundamental_calculus.json.",
+          "G2": "The independently constructed comparison table contains 787 rows for 68 partitions, endpoint and signed-remainder controls, additive defects and common refinements. Its checked i128 rationals are scoped to the finite fixtures.",
+          "G3": "A missing or changed canonical oracle fails even with a historical copy present. The compiler checks distinguish a timeout or missing result from an expected rejection. Three tests use #[ignore] and require --include-ignored or equivalent explicit selection.",
+          "G4": "6 direct Cargo tests passed with the Lean mutations enabled. The suite checked 70 named theorem signatures, rejected 15 Lean statement variants and 20 corrupt oracle inputs, and matched 787 comparison rows. These challenge the Lean source and the comparison data. No file-bound six-outcome mutation rate is available for this Rust harness.",
+          "G5": "In table, nested for, if, and match expressions contribute 38 cognitive-complexity points. Two ordinary else arms and the short-circuit conjunction sequence in the refinement check bring the lower bound to 41, above the Gate 5 ceiling of 40 for D in §3.5."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-12-04T06:28:17+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+            "sha256": "f69a8adc24aa17098612a6142a1d04db6acf9634014af361c98c7853e43e95fb"
+          },
+          {
+            "path": "dag/v2/receipts/f2_replay_sources/v20/f2_fundamental_calculus.json",
+            "sha256": "fe1f0253e3d75af9d3261daca6626ae7d557d4359f9d0e96e7786763a7f81ccc"
+          },
+          {
+            "path": "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",
+            "sha256": "cd0fb187e21cf5b29b72288da98f64c50816ea90c51a5d506fe1c8635a6afefb"
+          },
+          {
+            "path": "lean4/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean",
+            "sha256": "a950bc0e91569440d4fe07f6d798328949cd067f8a50dd2532251f54b265cb39"
+          },
+          {
+            "path": "code/rust/checks/checks_g09/tests/support/current_custody.rs",
+            "sha256": "98b35cf0278c85fae34e48ee615c10fa753ed4d45d9de78d308d38db3159d553"
+          },
+          {
+            "path": "code/rust/checks/checks_g09/lean_mutation.rs",
+            "sha256": "ba77ec87e37b3ecc38c12198bad829a74626addb45fdc43d346cf463905b2c20"
+          },
+          {
+            "path": "dag/derivations/09_information/f2_fundamental_calculus/comparison.tsv",
+            "sha256": "6cb2f9150bffe966248994610fbcdb8b68ad206da990618d856b175ed15c0a95"
+          },
+          {
+            "path": "dag/derivations/09_information/f2_fundamental_calculus/axioms.txt",
+            "sha256": "0d0331fda4221f5181147d09fe118aeeaac671fdeea0586b4d0fc99bd7cd3d8a"
+          },
+          {
+            "path": "dag/derivations/09_information/f2_fundamental_calculus/theorem_types.txt",
+            "sha256": "e48331ff8c1b40e92ecb9b32072eefa324f911c7562631342cae6ee24859c5a6"
+          },
+          {
+            "path": "code/rust/Cargo.toml",
+            "sha256": "a727e1266ba3c2cbe032b02f6c5e01a3fbb58734ee75c47a4bf52bcb8aabff50"
+          },
+          {
+            "path": "code/rust/Cargo.lock",
+            "sha256": "f5e0c487ddf5df4adfb05987266719725fb47a841cee10e0c0ab34674c6da74d"
+          },
+          {
+            "path": "code/rust/checks/checks_g09/Cargo.toml",
+            "sha256": "8645581f7f0f31cdbff3d8b7399e8c029cbce047d52fb6b08434fcfc9710a6f7"
+          },
+          {
+            "path": "experiments/pfp/SCORING.md",
+            "sha256": "ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "D",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "grade_ceiling_basis": "The lowest assessed gate is E.",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "This is a domain-specific test harness with fixed exact examples, a Lean statement-variant table and separately generated oracle inputs. Its assertions establish the selected cases. Fixture assembly and process control are local to the suite.",
+        "open_higher_grade_findings": [
+          "In table, nested for, if, and match expressions contribute 38 cognitive-complexity points. Two ordinary else arms and the short-circuit conjunction sequence in the refinement check bring the lower bound to 41, above the Gate 5 ceiling of 40 for D in §3.5.",
+          "The Rust source has no edition-bound, six-outcome mutation campaign. Lean statement variants and oracle input corruptions exercise a different subject."
+        ],
+        "previous_assessment_sha256": "1fb64ef7acca2ec883e9dc5587dd57b847df8bd81b25cd72316e3e43c375376d",
+        "profile": "Exact",
+        "rubric": {
+          "path": "experiments/pfp/SCORING.md",
+          "sha256": "ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E",
+        "source_revision": "00e1b65b23a3b15f009c64a4c38b2227a2739dd8",
+        "structure_lower_bound": {
+          "function": "table",
+          "nested_if_loop_match_score": 38
+        },
+        "verification": {
+          "captured_cargo_output_sha256": "e7854d23bd7ee70ba56299ce275b018c8d46330cfc292b079420c4296e02459f",
+          "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_fundamental_calculus -- --include-ignored --test-threads=1",
+          "comparison_rows_verified": 787,
+          "environment": {
+            "OMEGA_TEST_LEAN_MUTATIONS": "1"
+          },
+          "lake": "Lake version 5.0.0-src+d8b1897 (Lean version 4.33.0)",
+          "lean_axiom_set_counts": {
+            "none": 5,
+            "propext": 16,
+            "propext, Quot.sound": 49
+          },
+          "lean_signatures_checked": 70,
+          "lean_statement_variants_rejected": 15,
+          "libtest": {
+            "failed": 0,
+            "filtered_out": 0,
+            "ignored": 0,
+            "passed": 6
+          },
+          "oracle_input_corruptions_rejected": 20,
+          "rust_source_mutation_rate": null,
+          "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+          "source_manifest_inputs_verified": 25,
+          "tested_revision": "ce80a9fe9c0c4dad324332c41a481307d7b8da1c"
+        }
+      },
+      "sha256": "4aa79d8344edf577bfc8b6144b897ad5bdee6cd692db5a58ec59c3290109ade0"
+    }
+  ]
+}

@@ -4,14 +4,16 @@
 //! perturbations, plus the crosswalk from historical component names to the current Rust and
 //! Lean modules. The receipt records the sha256 of `lean4/GleasonContinuumShadow.lean`.
 //!
-//! This module keeps its own `s3` (the parity of the 3-adic valuation of `||v||^2`), as the
-//! shadow receipt always has; it is not [`crate::padic::s3`].
+//! The receipt uses the signed Lean residual [`crate::padic::s3`]. The public [`s3`] and
+//! [`exotic_qi3`] functions here preserve the historical parity calculation for its callers.
 
 use crate::exact::{q, q0, q1, qabs, qi, qs, Q};
-use crate::gauss::{ray_sin_sq, GVec};
+use crate::gauss::{is_frame, ray_sin_sq, GVec};
 use crate::herm_form::{quad_ray, HermForm3};
 use crate::json::Json;
-use crate::padic::vp_rat;
+use crate::lean_source::input_bytes;
+use crate::padic::{self, vp_rat};
+use crate::rays::{witness_111, witness_neg211};
 use crate::{ensure, fail, obj, Check};
 use num_traits::{Signed, Zero};
 use sha2::{Digest, Sha256};
@@ -33,10 +35,6 @@ pub fn anchor_rays() -> [GVec; 9] {
         GVec::gv(1, 0, 0, 0, 0, 1),
         GVec::gv(0, 0, 1, 0, 0, 1),
     ]
-}
-
-fn witness_111() -> GVec {
-    GVec::gv(1, 0, 1, 0, 1, 0)
 }
 
 /// `nineRayProfile`: the values of `f` on the nine anchors.
@@ -63,7 +61,7 @@ pub fn decode_nine_ray_profile(p: &[Q]) -> Check<HermForm3> {
     })
 }
 
-/// 1 when the 3-adic valuation of `||v||^2` is odd, else 0 (and 0 at `v = 0`).
+/// Historical parity indicator: 1 when the valuation of `||v||^2` is odd, otherwise 0.
 pub fn s3(v: &GVec) -> Q {
     let n = v.norm_sq();
     if n.is_zero() {
@@ -80,9 +78,26 @@ fn vp_rat_signed(p: i64, x: &Q) -> i64 {
     vp_rat(p, &x.abs())
 }
 
-/// `1/3 + s3(v)/3`.
+/// Historical affine transform of the parity indicator.
 pub fn exotic_qi3(v: &GVec) -> Q {
     q(1, 3) + q(1, 3) * s3(v)
+}
+
+/// Lean's total `exoticQi3` is `(1 + s3 v) / 3`, including the value 1/3 at zero.
+fn signed_exotic_qi3(v: &GVec) -> Q {
+    (q1() + padic::s3(v)) / qi(3)
+}
+
+fn check_signed_witnesses(signed: fn(&GVec) -> Q, exotic: fn(&GVec) -> Q) -> Check<()> {
+    let gaussian = GVec::gv(1, 2, 1, 2, 1, 1);
+    ensure!(signed(&gaussian) == qi(-1) && exotic(&gaussian) == q0(), "signed residual on the norm-12 Gaussian witness");
+    let (u, v, w) = (witness_111(), witness_neg211(), GVec::ints(0, -1, 1));
+    ensure!(is_frame(&u, &v, &w), "signed residual witnesses must form a frame");
+    ensure!([signed(&u), signed(&v), signed(&w)] == [q1(), qi(-1), q0()], "signed frame residuals");
+    ensure!(exotic(&u) + exotic(&v) + exotic(&w) == q1(), "exotic frame probabilities must sum to one");
+    let zero = GVec::ints(0, 0, 0);
+    ensure!(signed(&zero) == q0() && exotic(&zero) == q(1, 3), "Lean totalization at the zero vector");
+    Ok(())
 }
 
 /// `rationalRayModulus(B, eps)`: `eps^2 / (8 B^2)`, or 1 when `B <= 0`.
@@ -213,6 +228,7 @@ fn sample_rho() -> HermForm3 {
 
 /// Run every Phase 3 check and return the receipt. `root` is the repository root.
 pub fn verify_all(root: &Path) -> Check<Json> {
+    let lean_sha = hex::encode(Sha256::digest(input_bytes(root, LEAN_MODULE)?));
     // 1. Exact section and restricted quadratic factorization.
     let rho = sample_rho();
     let prof = nine_ray_profile(&|v| quad_ray(&rho, v));
@@ -224,18 +240,21 @@ pub fn verify_all(root: &Path) -> Check<Json> {
     ensure!(nine_ray_profile(&|v| quad_ray(&arb_form, v)) == arb, "section property failed on arbitrary 9-ray profile");
 
     // 2. Aliasing witnesses outside the quadratic class.
+    let signed = padic::s3;
+    let exotic = signed_exotic_qi3;
+    check_signed_witnesses(signed, exotic)?;
     let mixed = HermForm3::diag(q(1, 3), q(1, 3), q(1, 3));
-    let p_exotic = nine_ray_profile(&exotic_qi3);
+    let p_exotic = nine_ray_profile(&exotic);
     let p_mixed = nine_ray_profile(&|v| quad_ray(&mixed, v));
     ensure!(
         p_exotic == p_mixed && profile_l1_dist(&p_exotic, &p_mixed) == q0(),
         "exoticQi3 must alias maximallyMixedForm3 on nineRayProfile"
     );
     let w = witness_111();
-    ensure!(exotic_qi3(&w) == q(2, 3) && quad_ray(&mixed, &w) == q(1, 3), "exoticQi3 aliasing gap on witness_111 mismatch");
-    let p_s3 = nine_ray_profile(&s3);
+    ensure!(exotic(&w) == q(2, 3) && quad_ray(&mixed, &w) == q(1, 3), "exoticQi3 aliasing gap on witness_111 mismatch");
+    let p_s3 = nine_ray_profile(&signed);
     let p_zero = vec![q0(); 9];
-    ensure!(p_s3 == p_zero && s3(&w) == q1(), "s3 aliasing witness mismatch");
+    ensure!(p_s3 == p_zero && signed(&w) == q1(), "s3 aliasing witness mismatch");
 
     // 3. Sharpness of the 27 eps coeffNorm constant.
     let eps = q(1, 100);
@@ -274,14 +293,6 @@ pub fn verify_all(root: &Path) -> Check<Json> {
         "rational_ray_modulus positivity/degenerate check failed"
     );
 
-    let lean_path = root.join(LEAN_MODULE);
-    let lean_sha = if lean_path.is_file() {
-        let bytes = std::fs::read(&lean_path).map_err(|e| crate::CheckError(format!("cannot read {LEAN_MODULE}: {e}")))?;
-        Json::from(hex::encode(Sha256::digest(&bytes)))
-    } else {
-        Json::Null
-    };
-
     Ok(obj![
         ("schema_version", "gleason_continuum_shadow_receipt.v1"),
         ("authority_effect", "None"),
@@ -302,13 +313,13 @@ pub fn verify_all(root: &Path) -> Check<Json> {
                             "exoticQi3_vs_maximallyMixed",
                             obj![
                                 ("nine_ray_l1_dist", qs(&profile_l1_dist(&p_exotic, &p_mixed))),
-                                ("exoticQi3_witness_111", qs(&exotic_qi3(&w))),
+                                ("exoticQi3_witness_111", qs(&exotic(&w))),
                                 ("maximallyMixed_witness_111", qs(&quad_ray(&mixed, &w))),
                             ]
                         ),
                         (
                             "s3_vs_zero",
-                            obj![("nine_ray_l1_dist", qs(&profile_l1_dist(&p_s3, &p_zero))), ("s3_witness_111", qs(&s3(&w)))]
+                            obj![("nine_ray_l1_dist", qs(&profile_l1_dist(&p_s3, &p_zero))), ("s3_witness_111", qs(&signed(&w)))]
                         ),
                     ]
                 ),
@@ -369,6 +380,14 @@ mod tests {
         assert_eq!(s3(&witness_111()), q1());
         assert_eq!(s3(&GVec::ints(1, 0, 0)), q0());
         assert_eq!(s3(&GVec::ints(0, 0, 0)), q0());
+    }
+
+    #[test]
+    fn signed_witnesses_reject_parity_and_the_ray_only_zero_extension() {
+        assert!(check_signed_witnesses(padic::s3, signed_exotic_qi3).is_ok());
+        assert!(check_signed_witnesses(s3, signed_exotic_qi3).is_err());
+        assert!(check_signed_witnesses(padic::s3, exotic_qi3).is_err());
+        assert!(check_signed_witnesses(padic::s3, padic::exotic_qi3).is_err());
     }
 
     #[test]

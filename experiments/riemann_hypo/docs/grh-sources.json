@@ -1,4 +1,53 @@
 {
+  "original_release": {
+    "author": "Levent Alpöge, working with Claude",
+    "date": "2026-11-20",
+    "note": {
+      "url": "https://alpo.ge/remark.pdf",
+      "bytes": 245114,
+      "sha256": "3fc97784b71ddd44ff8aa0a177e99622a1c61b13cfa843a0989ee4a7a0cfeb8d"
+    },
+    "archive": {
+      "parts": 14,
+      "first_part": "https://alpo.ge/lean.tar.gz.part01",
+      "last_part": "https://alpo.ge/lean.tar.gz.part14",
+      "joined_bytes": 239275554,
+      "joined_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+      "hash_record": "https://github.com/tamnd/riemann-lean/blob/54f24d40f22dda515b978dfacfb3164991d30317/SOURCE.md",
+      "part_checksums": "https://github.com/tamnd/riemann-lean/blob/54f24d40f22dda515b978dfacfb3164991d30317/manifests/parts.sha256"
+    },
+    "repository": "https://github.com/homeowmorphism/riemann-hypothesis-original",
+    "tag": "as-published",
+    "commit": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "git_tree": "e517b335d21898fd2506ad538a1e1775c0aaa4e4",
+    "lean": "v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "license_status": "No license declared for the original archive",
+    "license_record": "https://github.com/homeowmorphism/riemann-hypothesis-original/blob/dfb571ff830b527224f1af09b00c7cccfc3b7ab3/README.md#license",
+    "public_sources": [
+      {
+        "source": "src/Statements.lean",
+        "bytes": 783,
+        "git_blob": "1cd1bce93344065936b2b392b23306254e0785ef",
+        "sha256": "79ef7ca776e42abe1f46caee13ea09bd19f1e2d0b1620d8d5d200258f33b47bf"
+      },
+      {
+        "source": "src/Main.lean",
+        "bytes": 433,
+        "git_blob": "dbd5db70bc11b35f18fa5751216ab335321e7bfc",
+        "sha256": "017645ca448f2fd1f6fd5c4c2cb2c6e96e472725be13f6e180ca6e1574360939"
+      }
+    ],
+    "declarations": {
+      "riemannHypothesis": "RiemannHypothesis",
+      "riemannZeta_eq_zero_re": "RiemannZetaZerosOnLine",
+      "LFunction_ne_zero_of_half_lt_re": "DirichletLNonvanishingRightOfHalf",
+      "LFunction_eq_zero_re": "DirichletLZerosOnLine",
+      "LFunction_eq_zero_re_of_isPrimitive": "PrimitiveDirichletLZerosOnLine"
+    },
+    "joint_statement": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+    "original_dependency_audit": "https://arxiv.org/abs/2611.37492v1"
+  },
   "community_snapshot": {
     "manifest": "lean4/riemann-hypothesis/genesis-import.json",
     "commit": "911eecbf3d94d59345d2fbe809df5cd652c37239",
@@ -183,5 +232,18 @@
     ],
     "lean": "v4.35.0",
     "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "contest_entry": {
+    "repository": "https://github.com/user8485720/grh-golf-entry",
+    "commit": "0640434bd0fee974c3846974437c690b1906588a",
+    "git_tree": "4130b097caaa51fd427fc6da4b04c0d5772a2780",
+    "local": "lean4/grh-compact",
+    "files": 816,
+    "source_tree": "6d1a5e54c90781060c3af73ccf28e1ff3e733569",
+    "license": "Apache-2.0",
+    "judge_repository": "https://github.com/open-challenges/shortest-riemann-hypothesis-proof",
+    "judge_revision": "c656ca4f9822647a857d2c0da521c7db1cc58787",
+    "verification": "https://github.com/open-challenges/shortest-riemann-hypothesis-proof/pull/2#issuecomment-7270723260",
+    "score_100_columns": 49372
   }
 }
