@@ -141,7 +141,12 @@ lean_lib order where globs := #[`Order.+]
 lean_lib physlib where globs := #[`Physlib.+]
 lean_lib physlib_alpha where globs := #[`PhyslibAlpha.+]
 lean_lib probability where globs := #[`Probability.+]
-lean_lib quantum_info where globs := #[`QuantumInfo.+]
+-- The two Gleason sphere proofs in this directory have bare public module names
+-- and use the Mathlib edition pinned by TfqmBornReadout.
+lean_lib quantum_info where
+  globs := #[.one `QuantumInfo.CptpCompletePositivity, .one `QuantumInfo.DecoherenceFunctionalGram,
+    .one `QuantumInfo.EverettForkingTree, .one `QuantumInfo.InformationProductBoundary,
+    .one `QuantumInfo.NoSignallingCore, `QuantumInfo.Measurements.+, `QuantumInfo.QuantumErrorCorrection.+]
 lean_lib representation_theory where globs := #[`RepresentationTheory.+]
 lean_lib ring_theory where globs := #[`RingTheory.+]
 lean_lib set_theory where globs := #[`SetTheory.+]

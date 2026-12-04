@@ -20,6 +20,8 @@ python fm/audit_math_placements.py --list
 
 The first pass covers the 453 Lean sources originally at the math root, excluding `lakefile.lean`. Five comparator inputs now occupy their required paths. The other 420 comparator inputs have known destinations and remain queued. Six files are library entry points. The remaining 22 have candidate disciplines and source evidence. The nested implementation trees retain their existing module ownership. This index does not assign a mathematical classification to every nested file.
 
+The current register also includes `ProjectionObstruction.lean`, which the root Lake package uses to import the projection obstruction proofs. That brings the total to 454 files, including seven library entry points. [Entry module](../ProjectionObstruction.lean) · [Root Lake package](../../../../lakefile.toml)
+
 The ownership audit for the original `lean4` tree binds its decisions to the reviewed source digests. Its move comparison verifies the 103 relocated blobs and records which subject reviews are still open. The root Lake package builds the six active `MUB.*` modules from `fm/lean/MUB` and the `DitaTorus` library from `fm/lean/Math`. The `mub` search topic reaches the comparator challenge and the Diţă entry point. [MUB library and source map](../../MUB/README.md) · [Diţă entry point](../DitaTorus.lean) · [Native ownership checkpoint](../../../../governance/lean/math_ownership/README.md#compare-the-checkpoint-with-file-moves)
 
 ## Worked examples

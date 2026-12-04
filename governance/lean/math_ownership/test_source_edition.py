@@ -1,11 +1,12 @@
 import hashlib
+import json
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
 from source_edition import export
-from source_taxonomy import current_owner, proposed_home
+from source_taxonomy import COHORT, GLEASON_AUDIT, current_owner, proposed_home, tfqm_references
 
 
 class SourceEditionTests(unittest.TestCase):
@@ -22,6 +23,32 @@ class SourceEditionTests(unittest.TestCase):
         for source in ("lean4/A/Core.lean", "lean4/B/Core.lean"):
             owner, _ = proposed_home(source, source, "digest", {"digest": []}, review)
             self.assertEqual(owner, "fm/lean/" + source.removeprefix("lean4/"))
+
+    def test_imported_citation_requires_original_path_and_audited_source_bytes(self):
+        sphere = "lean4/GleasonRealSphere.lean"
+        gaussian = "lean4/GleasonGaussianBridge.lean"
+        uncited = "lean4/Dependency.lean"
+        other, lakefile = "lean4/Other/GleasonRealSphere.lean", "lean4/lakefile.lean"
+        exact, changed = b"theorem original : True := trivial\r\n", b"theorem original : True := trivial\n"
+        cohort = {sphere: exact, gaussian: changed, uncited: exact, other: exact, lakefile: exact}
+        digest = hashlib.sha256(exact).hexdigest()
+        audit = {"modules": ["GleasonRealSphere", "GleasonGaussianBridge"], "dependencies": ["Dependency"],
+                 "pins": {p: digest for p in (sphere, gaussian, uncited, lakefile)}}
+        stage = "FINITE_QM_CORE"
+        ledger = [{"id": claim_id, "stage": stage, "full_source_record": json.dumps({
+            "lean4": [sphere + "::Gleason.original", gaussian, other, lakefile]})}
+            for claim_id in ("TFQ-1056", "TFQ-1058", "TFQ-1059")]
+        with patch("source_taxonomy.pinned", return_value=json.dumps(audit)) as read_audit, \
+             patch("source_taxonomy.table", return_value=ledger), \
+             patch("source_taxonomy.pinned_blobs", side_effect=lambda rev, paths: [(p, cohort[p]) for p in paths]) as read_sources:
+            refs, stages = tfqm_references(cohort)
+        read_audit.assert_called_once_with(COHORT, GLEASON_AUDIT)
+        read_sources.assert_called_once_with(COHORT, {sphere, gaussian, uncited})
+        expected = {(row["id"], stage) for row in ledger}
+        self.assertEqual(refs[sphere], expected)
+        self.assertEqual(stages["TFQ-1059"], {stage})
+        self.assertFalse({gaussian, other, uncited, lakefile, "fm/lean/GleasonRealSphere.lean"} & refs.keys())
+        self.assertEqual(refs["lean4/Tfqm/GleasonGaussianBridge.lean"], expected)
 
     def test_export_verifies_the_historical_blob_before_installing(self):
         old = "lean4/Example/A.lean"

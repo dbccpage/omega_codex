@@ -35,7 +35,7 @@
     "experiments/direct-reference": 11,
     "experiments/no-direct-reference": 39764,
     "lean/direct-reference": 1178,
-    "lean/no-direct-reference": 192630,
+    "lean/no-direct-reference": 192628,
     "lean/verified-relocation": 79,
     "normal-forms/no-direct-reference": 396,
     "rust/direct-reference": 1156,
