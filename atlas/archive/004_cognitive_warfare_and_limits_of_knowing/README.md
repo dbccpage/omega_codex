@@ -15,7 +15,10 @@ A desk can possess the correct answer, send a faithful report and still leave a 
 | [Locating a stalled correction across review rounds](locating_a_stalled_correction.md) | For seven serial desks, batching changes the exact diagnosis cost from seven to four to three. Passage receipts alone cannot reveal masked faults. |
 | [Matching warrant to mandate in an institutional audit](matching_warrant_to_mandate.md) | Separate totals bound readiness. Naming the answer cases yields an exact lookup price for learning the overlap, while execution requires its own evidence. |
 
-For the constructive side of these questions, the [computation and information archive](../007_computation_and_information/README.md) connects report fibers, information loss, and the cost of carrying an answer across a handoff.
+For the constructive side of these questions,
+the [computation and information archive](../007_computation_and_information/README.md)
+connects report fibers, information loss, and the cost of carrying an answer
+across a handoff.
 
 ## Combined drafts
 

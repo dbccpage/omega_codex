@@ -25,9 +25,25 @@ In Omega Codex, a result has force only **on terms** (`Terms`): what must hold b
 1. **Information on `Terms` (Distinguishability, Fiber Preservation, Tag Completion, and Sink Bounds):**
    - Bare inscription `<>` (`3C 3E`) underdetermines carrier inhabitance (`OWE-05`), and bare single-orbit free involution `U0 = (H, swap)` (`OWE-203`, `DER-01`) carries no equivariant pole selector and no nonconstant swap-invariant unary readout.
    - Adjoining unordered two-copy configurations (`UnorderedPair H`) with decidable equality yields the 3-state `equal -> different` latch (`000_from_u0_to_computation/papers/fugu.md`); supplying a two-slot carrier and a reference end yields `Bool` (`BooleFromDifference`, `DER-183`), fixed-width injective block coding iff `N <= 2^w` (`BinaryCoding`, `DER-184`), exact integer Kraft prefix bounds (`DER-501`), and cleared-logarithm single-shot Shannon count bounds `n^n <= 2^(sum n_i l_i) * prod n_i^n_i` (`DER-502`). On `real_analysis_host_terms`, the accompanying proof in `DER-16111` gives entropy rates for finite memoryless sources and a coding theorem with weak converse for finite discrete memoryless channels. It discharges `OWE-59`.
-   - For records in `Fin n`, reports with decidable equality, and integer answers, a readout factors through the report exactly when it is constant on each report fiber. [DER-13002, `descends_iff_fibre_constant`](../../../lean4/Reasoning/ReportDescent.lean)
-   - For general types, `DER-52` gives a decoder up to the specified equivalence when report fibers refine that equivalence and a representative selector is supplied. It also gives a map on observation quotients. The unrestricted total-decoder claim fails for empty record and answer types and one possible report. Fiber constancy then holds vacuously, but that report has no possible answer. [DER-52, `decoder_iff` and `quotient_decoder_iff`](../../../lean4/WitnessedDifference/LocalCompatibility.lean)
-   - Given a finite list of allowed states and decidable equality of reports and answers, the smallest tag alphabet that recovers the answer has as many tags as the largest number of distinct answers sharing a report (zero for an empty list). For an injective dilation of `f : Fin n -> Fin m` whose first coordinate is `f`, the least sink alphabet size is `max_b |f^-1(b)|`. [Tag capacity](000_from_u0_to_computation/lean4/TaskCompletion.lean) · [Sink minimum](000_from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean)
+   - For records in `Fin n`, reports with decidable equality,
+     and integer answers, a readout factors through the report exactly when
+     it is constant on each report fiber.
+     [DER-13002, `descends_iff_fibre_constant`](../../../lean4/Reasoning/ReportDescent.lean)
+   - For general types, `DER-52` gives a decoder up to the
+     specified equivalence when report fibers refine that equivalence and
+     a representative selector is supplied. It also gives a map
+     on observation quotients. The unrestricted total-decoder claim fails
+     for empty record and answer types and one possible report.
+     Fiber constancy then holds vacuously, but that report has no possible answer.
+     [DER-52, `decoder_iff` and `quotient_decoder_iff`](../../../lean4/WitnessedDifference/LocalCompatibility.lean)
+   - Given a finite list of allowed states and
+     decidable equality of reports and answers, the smallest tag alphabet
+     that recovers the answer has as many tags as the largest number of distinct
+     answers sharing a report (zero for an empty list). For an injective dilation
+     of `f : Fin n -> Fin m` whose first coordinate is `f`,
+     the least sink alphabet size is `max_b |f^-1(b)|`.
+     [Tag capacity](000_from_u0_to_computation/lean4/TaskCompletion.lean)
+     [Sink minimum](000_from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean)
 2. **Computation on `Terms` (Priced Local Rewrites, Boundary Pushforwards, and `Receipt` Custody):**
    - Computation proceeds as finite local rewrites of witnessed distinctions under declared grammar, fresh-mark supply (`OWE-56`), and cost-model `Terms` (`DER-182`, `DER-186`, `DER-187`, `DER-191`, `DER-16233`), including compiled Kleene recursion and a fixed interpreter (`OWE-55`, `DER-16226`–`DER-16228`, the constructive counterpart of a fixed-encoding Turing interpreter).
    - Along a finite boundary readout `q`, path weights push forward functorially over a `CommAddMonoid` (`DER-44992`): `ZeroSumFree` monoids (`Bool` OR, `Nat` count) preserve nonzero support under aggregation (`000_from_u0_to_computation/docs/what_is_a_classical_computation.md`), whereas rings with additive inverses (`Int`, `Z[i]`, `Z[zeta_{2^n}]`) admit opposite-sign and cyclotomic phase cancellation prior to readout (`DER-44983`, `DER-44988`, `DER-9800`–`DER-9824`).
