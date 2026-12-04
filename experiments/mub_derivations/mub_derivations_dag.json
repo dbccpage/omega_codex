@@ -176,15 +176,15 @@
     {
       "id": "NEXT-CT-1",
       "kind": "milestone",
-      "status": "NEXT_MILESTONE",
+      "status": "PARTIAL",
       "claim_ids": ["MUB-03"],
       "upstream_refs": ["CT-class"],
-      "title": "Replay 1 of the 402 CWT subdivision trees locally in zero-float Rust + exact Python with an invalid-leaf rejection test",
+      "title": "Seed 2312 passed the upstream verifier and invalid-leaf control; independent Rust replay remains open",
       "holds_on": [
         "Exact rational/interval evaluation of split rules and leaf elimination inequalities from the defining equations",
         "Negative control mutating a valid leaf and confirming verifier refusal"
       ],
-      "evidence_paths": [],
+      "evidence_paths": ["experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json"],
       "depends_on": ["CT-01"]
     },
     {
@@ -254,7 +254,7 @@
       ],
       "evidence_paths": [
         "code/rust/math/mub_n6_cover/src/lib.rs",
-        "fm/lean/MUB/MUBN6Full/MUBN6Full.lean"
+        "fm/lean/MUB/MUBN6Full.lean"
       ],
       "depends_on": ["DAG-05"]
     },
@@ -289,7 +289,7 @@
       "kind": "main_theorem",
       "status": "TARGET",
       "claim_ids": ["MUB-01", "MUB-02", "MUB-03", "MUB-04", "MUB-16"],
-      "title": "Maximum mutually unbiased bases in complex dimension six is N(6) = 3 (and global floor E_- > 1/6)",
+      "title": "Maximum mutually unbiased bases in complex dimension six is N(6) = 3",
       "holds_on": [
         "Constructive existence N(6) >= 3 (DAG-01)",
         "Strict floor m(T) > 1/6 on T_0 (DAG-03) and continuous Szollosi family (DAG-04) bridged via DAG-02",
@@ -325,7 +325,7 @@
       "evidence_paths": [
         "code/rust/math/mub/quaternionic_obstructions/circles_compact_cover.rs",
         "fm/lean/MUB/QuaternionicObstructions.lean",
-        "fm/lean/MUBFullBridge/MUBFullBridge/Basic.lean"
+        "fm/lean/MUB/MubBridge.lean"
       ],
       "depends_on": ["H6-01"]
     },
@@ -403,9 +403,9 @@
       "kind": "compliance",
       "status": "READY_FOR_CODEX",
       "claim_ids": [],
-      "title": "Recent web literature search (Nov-Dec 2026) and JoeyT1994/NoFourMUBS license clearance",
+      "title": "Recent web literature search (Nov-Dec 2026) and retention of the NoFourMUBS MIT notice",
       "holds_on": [
-        "Explicit open-source license confirmation or clean-room regeneration of balls.tsv, seed-summary.json, and fourier-shell.json"
+        "Retain the upstream MIT copyright and permission notice with the distributed verification materials"
       ],
       "evidence_paths": [],
       "depends_on": []

@@ -6,6 +6,8 @@ The [subject crosswalk](dag_subjects.tsv) joins every canonical ID in [the deriv
 
 The Eschaton edition updates the file and folder inventories for its four archive directories. The [paper concordance](../../atlas/archive/000_genesis/docs/sources.md) identifies the historical editions used by the derivation records. The supplied-path comparison remains tied to its original Git revision.
 
+For a particular commit, the source crosswalk follows an Atlas claim through its native DAG record, derivation documents, source hashes and governance envelopes. It also supports lookup by source path and comparison with the published PostgreSQL edition. [Lean and Rust crosswalk commands](../../documentation/dag/03_taxonomy_and_subject_classification.md#6-trace-a-claim-to-its-lean-and-rust-sources)
+
 ## Classification
 
 - **Subject.** Use MSC2020 for mathematical logic, metatheory, mathematics, and mathematical computer science. Use PhilPapers for a philosophical question and APS PhySH for a physics topic. A node can have a primary subject and several secondary subjects. The [vocabulary](vocabulary.json) identifies the authority, code, and matching expression for each subject. [MSC2020](https://msc2020.org/MSC_2020.pdf) · [PhilPapers categories](https://philpapers.org/categories.pl) · [APS Physics Subject Headings](https://physh.org/about)

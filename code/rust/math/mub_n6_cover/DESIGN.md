@@ -1,7 +1,7 @@
 # Design Specification: Zero-Float Certified Cover for Complex MUB(6) (`mub_n6_cover` + `MUBN6Full`)
 
 **Branch:** `codex/mub-wave-b-zero-float-n6-cover` (base `origin/codex/mub-derivations-monograph` @ `3e315d2c061d42d55333759564ad58db2520adf6`)  
-**Scope:** Standalone zero-float 256-bit integer/rational interval engine (`code/rust/math/mub_n6_cover/`) paired with an isolated Mathlib-enabled Lean 4 smoke test (`fm/lean/MUB/MUBN6Full/`).
+**Scope:** Standalone zero-float 256-bit integer/rational interval engine (`code/rust/math/mub_n6_cover/`) paired with an isolated Mathlib-enabled Lean 4 smoke test (`fm/lean/MUB/`).
 
 ---
 
@@ -163,15 +163,15 @@ The `PartitionAndSuppliedWitnessData` receipt records an exact partition of the 
 5. **Witness format and manifest:** Every `Leaf` carries a recognized witness tag (`OverlapGap`, `HadamardOrthogonalityDefect`, `QuartetBipartiteCliqueExclusion`, `NoThirdBasis6Clique`, `KrawczykContraction`, `StrictSeedNegativeR`, `TriangleExterior`), zero empty leaf lists are accepted, and `sha256_manifest` commits deterministically to the canonical header, domain, margins, and pre-order leaf sequence.
 6. **Adversarial mutation suite:** Every certificate loader/verifier ships negative tests mutating a margin to `0`, dropping a leaf, shifting a split coordinate out of `(lo, hi)`, overflowing parent bounds, and altering a witness tag/column, asserting each mutation fails closed.
 
-### 5.2 Planned Lean 4 Reflection Kernel (`fm/lean/MUB/MUBN6Full/`)
+### 5.2 Planned Lean 4 Reflection Kernel (`fm/lean/MUB/`)
 
-`fm/lean/MUB/MUBN6Full/` is an isolated nested Lake package on `leanprover/lean4:v4.34.1` pinning **only** `mathlib4` @ `d13f23b723b8a846827a245b89c10fc7d3f11612` (`autoImplicit = false`, isolated from root `lakefile.toml`, core-only `fm/lean/MUB/*.lean` roots, and `fm/lean/Math/*`):
+`fm/lean/MUB/` is an independent Lake package for the bridge and smoke targets. It pins Lean and Mathlib v4.36.0 with `autoImplicit = false`. The root workspace registers its core MUB modules separately:
 
-At B0+B1, the package proves only `Complex.normSq (1 : ℂ) = 1` by simplification. The following modules and their theorems are planned.
+At B0+B1, the smoke module proves `Complex.normSq (1 : ℂ) = 1` by simplification. The following modules and their theorems are planned.
 
-1. **`MUBN6Full/Model.lean`:** Defines `IsMUBFamily`, `Attainable`, `MatrixMUBFamily`, establishes `attainable_iff` (matching `MUB.OpenAIBridge`), and constructs **`attainable_three : Attainable 3`** ($N(6) \ge 3$) via the tensor product of qubit and qutrit MUB triples with zero `sorryAx`.
-2. **`MUBN6Full/IntervalSoundness.lean`:** Defines `RatInterval` (`lo ≤ hi : ℚ`) and `ComplexRatBox`, establishes soundness of interval arithmetic against `ℝ` and `ℂ`, establishes certified rational Taylor polynomial enclosures for $\cos(2\pi\theta)$ and $\sin(2\pi\theta)$ with explicit rational remainder bounds, and establishes strict box-exclusion soundness ($U < 1/6 \lor 1/6 < L \implies |\langle h_j, v\rangle|^2 \neq 1/6$).
-3. **`MUBN6Full/CoverTreeSoundness.lean`:** Defines inductive `CoverTree` matching `ExactCoverTreeV1`, establishes zero-gap topological gluing (`checkTree B tree = true → ∀ x ∈ B, ... → False`), and establishes soundness of the 12-label bipartite 6-clique quartet-exclusion check (and 6-clique 3rd-basis exclusion check).
-4. **`MUBN6Full/ReflectedSlices.lean`:** Uses **pure Lean kernel reduction (`decide` — NEVER `native_decide`)** to kernel-check emitted exact rational `ExactCoverTreeV1` certificate slices from `fm/lean/MUB/MUBN6Full/certs/`, paired with a `#print axioms` census confirming dependencies strictly within `{propext, Classical.choice, Quot.sound}` (zero `sorryAx`, zero `Lean.ofReduceBool`, zero custom axioms).
+1. **`fm/lean/MUB/Model.lean`:** Defines `IsMUBFamily`, `Attainable`, `MatrixMUBFamily`, establishes `attainable_iff` (matching `MUB.OpenAIBridge`), and constructs **`attainable_three : Attainable 3`** ($N(6) \ge 3$) via the tensor product of qubit and qutrit MUB triples with zero `sorryAx`.
+2. **`fm/lean/MUB/IntervalSoundness.lean`:** Defines `RatInterval` (`lo ≤ hi : ℚ`) and `ComplexRatBox`, establishes soundness of interval arithmetic against `ℝ` and `ℂ`, establishes certified rational Taylor polynomial enclosures for $\cos(2\pi\theta)$ and $\sin(2\pi\theta)$ with explicit rational remainder bounds, and establishes strict box-exclusion soundness ($U < 1/6 \lor 1/6 < L \implies |\langle h_j, v\rangle|^2 \neq 1/6$).
+3. **`fm/lean/MUB/CoverTreeSoundness.lean`:** Defines inductive `CoverTree` matching `ExactCoverTreeV1`, establishes zero-gap topological gluing (`checkTree B tree = true → ∀ x ∈ B, ... → False`), and establishes soundness of the 12-label bipartite 6-clique quartet-exclusion check (and 6-clique 3rd-basis exclusion check).
+4. **`fm/lean/MUB/ReflectedSlices.lean`:** Uses **pure Lean kernel reduction (`decide` — NEVER `native_decide`)** to kernel-check emitted exact rational `ExactCoverTreeV1` certificate slices from `fm/lean/MUB/`, paired with a `#print axioms` census confirming dependencies strictly within `{propext, Classical.choice, Quot.sound}` (zero `sorryAx`, zero `Lean.ofReduceBool`, zero custom axioms).
 
 **Planned reflection.** Each future reflected slice needs a kernel-checked theorem linking its data to the MUB statement and a printed axiom census. Rust partition receipts and local graph results alone leave this obligation open.

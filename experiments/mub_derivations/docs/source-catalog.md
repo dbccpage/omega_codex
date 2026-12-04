@@ -700,7 +700,7 @@ Companion to the [monograph](../paper.md). Each regular file in the reviewed edi
 | Source | Contents |
 | --- | --- |
 | [.gitattributes](../.gitattributes) | Checkout rules for byte-exact source and certificate files. |
-| [ATTRIBUTION_AND_LICENSES.md](../ATTRIBUTION_AND_LICENSES.md) | Verbatim on-disk attribution, software/text license register (Apache-2.0 / CC BY 4.0; zero MIT), Rust `PolyForm-Noncommercial-1.0.0` dependency boundary, and pre-open-repository compliance checklist. |
+| [ATTRIBUTION_AND_LICENSES.md](../ATTRIBUTION_AND_LICENSES.md) | Verbatim on-disk attribution, software/text license register (Apache-2.0, CC BY 4.0 and MIT), Rust `PolyForm-Noncommercial-1.0.0` dependency boundary, and pre-open-repository compliance checklist. |
 | [MUB_DERIVATIONS_DAG.md](../MUB_DERIVATIONS_DAG.md) | Program dependency graph, certified `M1`–`M5` spine, `holds_on` terms, and critical path to establishing $N(6) = 3$ ($< 4$) and standalone dual-repo extraction. |
 | [README.md](../README.md) | Mutually unbiased bases and invariant systems. Sections include Archive provenance. |
 | [grok_research_prompt.md](../grok_research_prompt.md) | Grok research handoff · One MUB paper with attributable, reproducible results. Sections include Start here, 1. Freeze the corpus and establish credit, 2. Recover the actual Rust and DAG map, 3. Consolidate Lean under fm/lean/MUB/, 4. Write… |

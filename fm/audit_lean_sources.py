@@ -980,30 +980,30 @@ def check_nested_sources(package: Path) -> None:
                 if len(rel.parts) > 1 and rel.parts[0] != "Math":
                     registered.add(rel)
     registered.update(registered_study_sources(package))
-    isolated_sources = {}
-    for project in (Path("MUB/MUBN6Full"), Path("MUBFullBridge")):
-        isolated = package / project
-        if not isolated.exists():
-            continue
-        manifest = isolated / "lakefile.toml"
-        if not manifest.is_file():
-            raise ValueError(f"Missing isolated Lake configuration: {manifest}")
+    mub = package / "MUB"
+    manifest = mub / "lakefile.toml"
+    if manifest.is_file():
         isolated_config = tomllib.loads(manifest.read_text(encoding="utf-8"))
         libs = isolated_config["lean_lib"]
-        sources = lake_sources(isolated / isolated_config.get("srcDir", "."), libs)
+        sources = lake_sources(mub / isolated_config.get("srcDir", "."), libs)
         for lib in libs:
             for module in lib.get("roots", [lib["name"]]):
                 if not lake_builds_module(lib, module):
-                    raise ValueError(f"{project}: {lib['name']} cannot build its declared root {module}")
-        owned = set()
-        for module, source in sources.items():
-            if project == Path("MUBFullBridge") and module in mub_sources:
-                if source.resolve() != mub_sources[module].resolve():
-                    raise ValueError(f"{project} must reuse the registered source for {module}")
+                    raise ValueError(f"MUB: {lib['name']} cannot build its declared root {module}")
+        for module, path in sources.items():
+            source = path.resolve()
+            if module in mub_sources:
+                if source != mub_sources[module].resolve():
+                    raise ValueError(f"MUB must reuse the registered source for {module}")
                 continue
-            owned.add(project / source.resolve().relative_to(isolated.resolve()))
-        isolated_sources[project] = owned
-        registered.update(owned)
+            if source.parent != mub.resolve() or not source.is_file():
+                raise ValueError(f"Missing or misplaced Mathlib MUB source: {source}")
+            registered.add(source.relative_to(package.resolve()))
+            for directory, lib in core_libraries:
+                if source.is_relative_to(directory):
+                    alias = module_name(source.relative_to(directory).as_posix())
+                    if lake_builds_module(lib, alias):
+                        raise ValueError(f"Core library {lib['name']} claims isolated source {path} as {alias}")
     mapping = package / "MUB" / "source_map.tsv"
     if mapping.is_file():
         mapped, active = check_mub_source_map(package, mapping)
@@ -1027,17 +1027,6 @@ def check_nested_sources(package: Path) -> None:
                 subdirs.remove("Math")
             continue
         nested.update((path / name).relative_to(package) for name in filenames if name.endswith(".lean"))
-    for project, owned in isolated_sources.items():
-        actual = {path for path in nested if path.is_relative_to(project)}
-        if actual != owned:
-            raise ValueError(f"Unexpected nested sources in {project}: {sorted(actual ^ owned)}")
-        for path in actual:
-            source = (package / path).resolve()
-            for directory, lib in core_libraries:
-                if source.is_relative_to(directory):
-                    alias = ".".join(source.relative_to(directory).with_suffix("").parts)
-                    if lake_builds_module(lib, alias):
-                        raise ValueError(f"Core library {lib['name']} claims isolated source {path} as {alias}")
     if nested != registered:
         raise ValueError(f"Unexpected nested source inventory: {sorted(nested ^ registered)}")
 

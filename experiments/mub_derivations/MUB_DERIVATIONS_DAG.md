@@ -17,8 +17,8 @@ This document records the dependency graph of the `experiments/mub_derivations` 
    - At $T_0$, exact algebra and witness verification give $m(T_0) = (24 - \sqrt{6})/120 \approx 0.17958759 > 1/6$ (`MUB-01`, [`IsolatedWall.lean`](../../fm/lean/MUB/IsolatedWall.lean), [`isolated_wall.rs`](../../code/rust/math/mub/isolated_wall.rs)).
    - Across the entire continuous Szöllősi family (`T1-center-proof.zip` + hydrated `family-minimum.zip`), zero-float Rust and conditional Lean bridges certify $m(T) \ge E_- > \frac{6671528671451}{39062500000000} \approx 0.1707911 > \frac{1}{6}$ (`MUB-02`, `MUB-16`, [`t1_center_gram.rs`](../../code/rust/math/mub/t1_center_gram.rs), [`family_bounds.rs`](../../code/rust/math/mub/family_bounds.rs), [`CenterGramBridge.lean`](../../fm/lean/MUB/CenterGramBridge.lean)).
 4. **Why only ONE classification or moduli-cover route is needed to close $N(6) < 4$:**
-   - Because `MUB-01` + `MUB-02` + `MUB-04` + `MUB-16` already rule out a fourth unbiased ray on $T_0$ and on the entire Szöllősi family, **verifying any single complete classification or nonextension cover** of $\mathbb C^6$ triplets immediately closes both $N(6) < 4$ (hence $N(6) = 3$) and the global match-probability floor $\inf_T m(T) = E_- > 1/6$. Both external computer-assisted classifications (Cárdenes Wuttig–Tindall and Jaswal) do **not** need to be rebuilt.
-   - **Shortest next research milestone (`NEXT-CT-1`):** Replay **1 of the 402 subdivision trees** from Cárdenes Wuttig–Tindall locally in zero-float Rust and exact Python, including a negative control test that mutates and rejects an invalid leaf.
+   - Exhaustive classification into the two checked loci would carry their measured floors to every triplet. A direct exclusion of every quartet also gives $N(6)=3$ together with the constructed triple. An exact global minimum additionally requires a lower bound on every triplet and a matching attained value.
+   - The [seed 2312 replay](../product_paper_ripper/mub6_classification/1_README.md#replay-seed-2312) closed all 16 leaves and rejected an undersized leaf with the authors’ Python verifier. An independent implementation and the remaining 401 tree replays are open.
 
 ---
 
@@ -39,7 +39,7 @@ flowchart TD
 
     subgraph S2["2. Three Candidate Routes to Exhaustive Coverage (Need ANY ONE for N(6) = 3)"]
         CT_ACC["CT-01: CWT 2,775 Seed Index & 383,829-Cell Receipt Bookkeeping (MUB-03) [CERTIFIED]"]
-        NEXT_CT1["NEXT-CT-1: Replay 1 of 402 CWT Subdivision Trees + Invalid-Leaf Rejection [NEXT MILESTONE]"]
+        NEXT_CT1["NEXT-CT-1: Replay 1 of 402 CWT Subdivision Trees + Invalid-Leaf Rejection [UPSTREAM REPLAY PASSED, INDEPENDENT PORT OPEN]"]
         NEXT_CT2["NEXT-CT-2: Replay All 402 CWT Trees + 383,829 Fourier-Shell Inequalities Locally [OPEN]"]
         NEXT_CT3["NEXT-CT-3: Certify CWT 4-Phase Reconstruction, Connectedness & Seed-Ball Cover [OPEN]"]
 
@@ -52,7 +52,7 @@ flowchart TD
 
     subgraph S3["3. Target Main Theorem in C^6"]
         N_EXH["GOAL-EXH: Exhaustive Triplet Coverage / Nonextension in C^6 (MUB-03) [OPEN GATE]"]
-        N_MAIN["GOAL-N6-EQ-3: Maximum MUBs in C^6 is N(6) = 3 (and Global Floor E_- > 1/6) [TARGET]"]
+        N_MAIN["GOAL-N6-EQ-3: Maximum MUBs in C^6 is N(6) = 3 [TARGET]"]
     end
 
     subgraph S4["4. Companion Mathematical Frontiers (H^6, C^10, C^12->C^24)"]
@@ -66,7 +66,7 @@ flowchart TD
         REF_M5["REFAC-00: Unified Monograph, 25-Claim Ledger & 429-Row Disposition (M5) [COMPLETE]"]
         REF_DECOMP["REFAC-01: Decompose & Eliminate 0_, 1_, 2_ Folders into Clean mub_derivations Layout [CODEX PROMPT 1A]"]
         REF_PARITY["REFAC-02: 100% Rust <-> Python Parity + Dual Standalone Apache-2.0 Rust & Lean [CODEX PROMPT 1B]"]
-        REF_WEB["REFAC-03: Literature Radar & JoeyT1994/NoFourMUBS License Clearance [CODEX PROMPT 3]"]
+        REF_WEB["REFAC-03: Literature Radar & JoeyT1994/NoFourMUBS MIT Notice [CODEX PROMPT 3]"]
     end
 
     N_EXC --> CT_ACC
@@ -120,25 +120,25 @@ flowchart TD
 | Node ID | Route | Status | Exact Scope & Verification Target | Depends On |
 | --- | --- | --- | --- | --- |
 | `CT-01` | Route CT (Primary) | `CERTIFIED` | Audited all `2,775` seed IDs across 4 scopes (`balls.tsv`, `seed-summary.json`) and receipt totals for the `383,829`-cell Fourier shell (`fourier-shell.json`) in [`8_checks.py`](../product_paper_ripper/mub6_classification/8_checks.py). | `DAG-05` |
-| `NEXT-CT-1` | Route CT (Primary) | `NEXT_MILESTONE` | **Immediate Codex Research Step:** Fetch and replay **1 of the 402 subdivision trees** from Cárdenes Wuttig–Tindall (`JoeyT1994/NoFourMUBS`) locally in zero-float Rust + exact Python, re-evaluating every internal split and leaf inequality from the defining equations, with a negative test that mutates a leaf and verifies rejection. | `CT-01` |
+| `NEXT-CT-1` | Route CT | `PARTIAL` | The [seed 2312 replay](../product_paper_ripper/mub6_classification/1_README.md#replay-seed-2312) reproduces the upstream tree verdict and its negative control. The independent Rust implementation remains open. | `CT-01` |
 | `NEXT-CT-2` | Route CT (Primary) | `OPEN` | Scale the local zero-float tree verifier across **all 402 subdivision trees** (`2,775` seed balls) and recompute the **383,829-cell Fourier shell** inequalities directly from the analytic bounds rather than reading the summary receipt. | `NEXT-CT-1` |
 | `NEXT-CT-3` | Route CT (Primary) | `OPEN` | Mechanize or exact-certify the upstream analytic steps of Route CT (`2_dag.json` nodes `CT-reconstruction`, `CT-connected`, `CT-atlas`): 4-phase reconstruction away from $F_6$ and $S_6$, connectedness of the non-Tao Hadamard quotient, and finite seed-ball + Fourier chart coverage. | `NEXT-CT-2`, `DAG-05` |
 | `J-01` | Route J (Backup) | `CERTIFIED` | Exact set-identity, disjointness, and range verification of Jaswal's `1,565` surviving IDs across the 9 deposited assembly lists (`jaswal-assembly-lists.zip`) in [`8_checks.py`](../product_paper_ripper/mub6_classification/8_checks.py). | `DAG-06` |
 | `OPT-J-1` | Route J (Backup) | `DEFERRED` | Replay Jaswal's `8,630` seed cover records, local descent lemmas (`J-cover`), and order-3 clock characterization (`J-clock`). **Deferred** unless Route CT encounters an obstruction, because a single verified classification settles `GOAL-EXH`. | `J-01` |
-| `W-01` | Route W (Internal) | `CERTIFIED` | Standalone Apache-2.0 zero-float interval certifier [`mub_n6_cover`](../../code/rust/math/mub_n6_cover/src/lib.rs) + isolated Lean reflection package [`MUBN6Full.lean`](../../fm/lean/MUB/MUBN6Full/MUBN6Full.lean) + six-seed `DitaTorus` replay receipt (`MUB-10`, `MUB-25`). | `DAG-05` |
+| `W-01` | Route W (Internal) | `CERTIFIED` | Standalone Apache-2.0 zero-float interval certifier [`mub_n6_cover`](../../code/rust/math/mub_n6_cover/src/lib.rs) + isolated Lean reflection package [`MUBN6Full.lean`](../../fm/lean/MUB/MUBN6Full.lean) + six-seed `DitaTorus` replay receipt (`MUB-10`, `MUB-25`). | `DAG-05` |
 | `NEXT-W-1` | Route W (Internal) | `OPEN` | Close Roadmap `G1` (the coverage reduction from arbitrary complex Hadamard pairs $(H_1, H_2)$ in $\mathbb C^6$ to the parameterized Diţă / Karlsson domain plus exceptional corners) and emit a complete `CoverCertificate` checked by `MUBN6Full` in Lean. | `W-01` |
 | `GOAL-EXH` | Convergence Gate | `OPEN_GATE` | **Exhaustive Triplet / Nonextension Coverage (`MUB-03`):** Satisfied as soon as **either** `NEXT-CT-3` (Route CT), `NEXT-W-1` (Route W), **or** `OPT-J-1` (Route J) is certified on explicit in-repo receipts. | `NEXT-CT-3` *or* `NEXT-W-1` *or* `OPT-J-1` |
-| `GOAL-N6-EQ-3` | Main $\mathbb C^6$ Target | `TARGET` | **$N(6) = 3$ ($N(6) < 4$) and $\inf_T m(T) = E_- > 1/6$:** Follows immediately by modus ponens from `DAG-01` ($N(6) \ge 3$), `DAG-02` (margin bridge), `DAG-03` ($T_0$ floor), `DAG-04` (Szöllősi family floor), and `GOAL-EXH`. | `DAG-01`, `DAG-02`, `DAG-03`, `DAG-04`, `GOAL-EXH` |
+| `GOAL-N6-EQ-3` | Main complex dimension-six target | `TARGET` | The construction supplies three bases. A complete quartet exclusion supplies the upper bound. A quantitative global floor requires separate bounds and attainment. | `DAG-01`, `GOAL-EXH` |
 
 ### 3.3 Companion Frontiers (`H6-*`, `D10-*`) and Standalone Dual-Repo Track (`REFAC-*`)
 
 | Node ID | Track | Status | Summary & Remaining Work |
 | --- | --- | --- | --- |
 | `H6-01` | $\mathbb H^6$ Frontier | `CERTIFIED` | Explicit right-quaternionic quartet in $\mathbb H^6$ ($N_{\mathbb H}(6) \ge 4$) verified in [`QuaternionicMUB6.lean`](../../fm/lean/MUB/QuaternionicMUB6.lean) (`7c1206f1...`) and [`quaternionic_quartet.rs`](../../code/rust/math/mub/quaternionic_quartet.rs) (`MUB-07`). |
-| `H6-02` | $\mathbb H^6$ Frontier | `CERTIFIED` | Zero-float obstruction replay across all `384` isolated unbiased rays (`624` quadratic + `192` cubic + `192` sign-flip checks) plus `40,922`-interval full-circle `v = iu` compact cover in [`circles_compact_cover.rs`](../../code/rust/math/mub/quaternionic_obstructions/circles_compact_cover.rs) and [`MUBFullBridge`](../../fm/lean/MUBFullBridge/MUBFullBridge/Basic.lean) (`MUB-07`, `MUB-17`). |
+| `H6-02` | $\mathbb H^6$ Frontier | `CERTIFIED` | Zero-float obstruction replay across all `384` isolated unbiased rays (`624` quadratic + `192` cubic + `192` sign-flip checks) plus `40,922`-interval full-circle `v = iu` compact cover in [`circles_compact_cover.rs`](../../code/rust/math/mub/quaternionic_obstructions/circles_compact_cover.rs) and [`MUBFullBridge`](../../fm/lean/MUB/MubBridge.lean) (`MUB-07`, `MUB-17`). |
 | `H6-03` | $\mathbb H^6$ Frontier | `OPEN` | Certify remaining opposite-sign / mixed circle-pair families and classify unbiased rays in $\mathbb H^6$ outside the `384` isolated rays + `8` circles catalog to test whether $N_{\mathbb H}(6) = 4$. |
 | `D10-01` | $\mathbb C^{10}$ & Higher-$d$ | `CERTIFIED` | 460-digit critical ray stationary score `0.9775543185...`, 77 PSLQ exclusions, and 72,000-element product Clifford census (0 nontrivial unitary fixers, 1 antiunitary involution $K = \mathrm{conj} \circ U$ with $\dim_{\mathbb R}\mathrm{Fix}(K)=10$) in [`DimensionTenStabilizer.lean`](../../fm/lean/MUB/DimensionTenStabilizer.lean), plus product ceilings, $\mathbb Z_6^2$ Weyl board cap (`WeylHeisenbergD6.lean`), and $d = 12 \to 24$ Pauli code lift (`MUB-08`, `MUB-13`–`MUB-15`). |
 | `REFAC-00` | Dual-Repo Architecture | `COMPLETE` | Unified 7-part [`paper.md`](paper.md), 25-claim [`paper_claim_ledger.md`](paper_claim_ledger.md), [`ATTRIBUTION_AND_LICENSES.md`](ATTRIBUTION_AND_LICENSES.md), and 429-entry [`monograph_disposition.jsonl`](monograph_disposition.jsonl). |
 | `REFAC-01` | Dual-Repo Architecture | `READY_FOR_CODEX` | Decompose and remove `0_mub_invariant_systems` (symlink), `1_mub_omega_extension`, and `2_mub_invariant_systems_20261201`, recomposing their prose, evidence, tests, and scripts into clean topical directories under `experiments/mub_derivations/` while preserving SHA-256 provenance and Noah Erlwein / Jeremy H. Carroll authorship. |
 | `REFAC-02` | Dual-Repo Architecture | `READY_FOR_CODEX` | Implement 100% Rust ↔ Python equivalence across all verifiers in `experiments/mub_derivations/code/{rust,python}/` (`check_parity.py`), and maintain standalone pure-`Apache-2.0` Rust (`experiments/mub_derivations/code/rust/Cargo.toml`) and Lean (`experiments/mub_derivations/lean4/lakefile.toml`) mirrors in parity with `code/rust/math/mub/` and `fm/lean/MUB/`. |
-| `REFAC-03` | Literature & Licensing | `READY_FOR_CODEX` | Run a targeted Nov–Dec 2026 web/arXiv/Zenodo/GitHub scan for any newer $N(6)=3$ updates and obtain or replace the 3 un-licensed `JoeyT1994/NoFourMUBS` summary files before opening the standalone repository. |
+| `REFAC-03` | Literature and licensing | `READY_FOR_CODEX` | Review current literature and carry the verified MIT notice into any standalone distribution. |
