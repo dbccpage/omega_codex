@@ -91,7 +91,7 @@ def verification(paper, legacy_parent):
         saved: replay(folder, script, saved, env, *args) for script, saved, args in jobs
     }
     inputs.extend(folder / script for script, _, _ in jobs)
-    study = REPO / "experiments/institutional_knowledge_transfer"
+    study = ARCHIVE / "institutional_knowledge_transfer"
     subprocess.run([sys.executable, "-B", str(study / "python/encounters.py"), "--verify"],
                    env=env, stdout=subprocess.PIPE, check=True)
     encounters = study / "receipts/encounters.json"

@@ -94,7 +94,7 @@ The terms for the two proof modules and the submitted institutional interfaces a
 
 ## Manuscript and evidence crosswalk (reviewed 2026-11-26)
 
-This index covers every current paper claim family and all 57 catalogue entries, including historical findings that are not new assertions of the paper. It distinguishes a written argument, a finite theorem, a submitted repair and an open research question. [Review and integration recommendations](../../../../experiments/institutional_program_review/REVIEW.md) · [Fresh scoped verification](../../../../experiments/institutional_program_review/verification.json).
+This index covers every current paper claim family and all 57 catalogue entries, including historical findings that are not new assertions of the paper. It distinguishes a written argument, a finite theorem, a submitted repair and an open research question. [Review and integration recommendations](../institutional_program_review/REVIEW.md) · [Fresh scoped verification](../institutional_program_review/verification.json).
 
 Evidence editions:
 

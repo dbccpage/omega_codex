@@ -13,7 +13,7 @@ The historical base cited by the manuscript is `25f6b6b2db89bb77b968e6746528e0d9
 | [Paper](paper.md) | Manuscript. Interface box, observation windows, and milestone dispositions. |
 | [Claim ledger](paper_claim_ledger.md) | 57 identifiers. Each row names its declaration or its missing support. |
 | [Change log](paper_change_log.md) | Prior identifiers reconciled to the current ledger. |
-| [Program review](../../../../experiments/institutional_program_review/REVIEW.md) | 2026-11-26 review. Sections 5 and 6 record the DAG decision and the completion criteria. |
+| [Program review](../institutional_program_review/REVIEW.md) | 2026-11-26 review. Sections 5 and 6 record the DAG decision and the completion criteria. |
 | [Promotion register](docs/integration_candidates.md) | CAND-01, CAND-02, CAND-04, and CAND-05 dispositions, with the maintained commands. |
 | [Companion studies](../README.md) | Cognitive-warfare manuscripts that share vocabulary and keep their own tasks. |
 

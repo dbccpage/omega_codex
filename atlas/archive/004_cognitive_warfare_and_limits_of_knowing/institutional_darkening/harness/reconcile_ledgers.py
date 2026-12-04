@@ -15,7 +15,7 @@ from pathlib import Path
 
 IDA = Path(__file__).resolve().parents[1]
 ROOT = IDA.parents[3]
-KT = ROOT / "experiments" / "institutional_knowledge_transfer"
+KT = IDA.parent / "institutional_knowledge_transfer"
 NOTE = IDA / "receipts" / "promotion" / "maintained_differences.md"
 CHANGED = [
     IDA / "paper.md",
