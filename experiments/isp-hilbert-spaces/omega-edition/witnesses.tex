@@ -1,0 +1,69 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,microtype,xcolor}
+\usepackage[margin=0.85in]{geometry}
+\usepackage[colorlinks=true,urlcolor=blue!55!black]{hyperref}
+\hypersetup{pdftitle={Which witness survives the projection?},pdfauthor={Omega Codex}}
+\pdftrailerid{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.48em}
+\begin{document}
+{\small\textsc{Omega Codex \enspace/\enspace Editorial addendum}}\par
+{\LARGE\bfseries Which witness survives the projection?}\par
+{\large Orbit depth, eight Fourier rays, and the passage from local to global}
+
+Jeremy Carroll's $S(n)$ question asks what a report must retain to answer a given
+question. In the accompanying ISP paper the report consists of orbit coefficients.
+In Carroll's MUB note it records which rays a completing basis must meet.
+
+\textbf{In the ISP paper, every finite depth occurs.}
+Take the bounded operator $T$ of Theorem~1.1, a fixed $\xi\ne0$, and
+$W_j=\operatorname{span}\{\xi,T\xi,\ldots,T^j\xi\}$, with $W_{-1}=0$.
+Continuity makes the closure of $\bigcup_j W_j$ invariant. It contains $\xi$,
+so the theorem makes it all of $\ell^2$. Every nonzero $\zeta$ therefore has a
+first $r$ with $\langle T^r\xi,\zeta\rangle\ne0$. To prescribe $r$, take
+$\zeta=(I-P_{W_{r-1}})T^r\xi$. For $r=0$ this is $\xi$. For $r>0$ a zero
+residual would make $W_{r-1}$ a nonzero finite-dimensional invariant subspace,
+proper in $\ell^2$. The first $r$ coefficients vanish by orthogonality and the
+next equals $\|\zeta\|^2>0$. Thus no finite polynomial degree suffices for all
+targets, even with the starting vector fixed.
+\href{https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/paper.tex}{Claude (Anthropic), Theorem 1.1 and Section 5}.
+
+\textbf{At Fourier, eight rays suffice.}
+Grassl's Theorem~2 classifies the 48 common unbiased rays of the coordinate and
+Fourier bases into 16 completing bases and proves that each resulting triple
+is maximal. Carroll's two-page proof selects eight rays meeting all 16 bases.
+Eight disjoint completions give the matching lower bound. Among selected rays the
+squared overlaps may lie on either side of $1/6$. Their least distance from
+$1/6$ is $(3\sqrt3-5)/6>0$. Three explicit completions rule out requiring all
+overlaps to lie above $1/6$.
+\href{https://arxiv.org/pdf/quant-ph/0406175v2#page=6}{Grassl, Theorem 2, p.~6}.
+
+\textbf{Why the witness travels.}
+One explicit choice of $U$ is the union of open ray balls of radius $1/128$
+about the eight rays, using $\min_{|\lambda|=1}\|x-\lambda y\|$ for unit
+representatives. Moving each endpoint by less than $r$ changes the inner
+product by less than $2r$ after phase alignment, hence its squared modulus by
+less than $4r$. Here $4/128< (3\sqrt3-5)/6$. If reference pairs approaching
+Fourier had completions missing $U$, compactness of $U(6)$ would give a limiting
+completion. Its columns still miss $U$ because the complement is closed.
+Unbiasedness passes to the limit by continuity, contradicting the Fourier hitting
+property. This gives a neighborhood of reference bases whose radius is still unspecified. On four
+explicit seed regions (2312, 2343, 2206 and 1912) the fixed-box argument instead
+gives a rational lower bound $1289456281/7169347584>1/6$.
+
+\textbf{What would finish a proof by these witnesses?}
+Fix the first basis by a common unitary. Every admissible second basis is then a
+normalized complex Hadamard matrix. A global argument needs certificates covering
+this entire parameter space up to equivalence. One may allow a finite list of
+region pairs $(U_i,V_i)$ on each chart: every two completions must put a ray in
+$U_i$ and a ray in the corresponding $V_i$ for some \emph{same} $i$, with every
+cross-overlap there separated from $1/6$. This excludes the two completions.
+The four seed tests and the qualitative Fourier neighborhood supply local cases.
+Cárdenes Wuttig and Tindall present a global $N(6)=3$ proof using their own
+coverage and exclusion arguments.
+\href{https://github.com/JoeyT1994/NoFourMUBS/blob/ab10f340db18562797139a8e8cd2abc72aaf9fb4/PROOF.md}{CWT, global argument and certificate dependencies}.
+
+{\small Pages 2--3 reproduce Jeremy Carroll's forced-ray note. Pages 4--8 reproduce
+the ISP paper by Claude (Anthropic). Its Lean formalization accompanies the original article.}
+\end{document}
