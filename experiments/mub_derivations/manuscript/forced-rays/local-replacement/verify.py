@@ -111,16 +111,19 @@ def audit(bins, owners, colors):
             "color_sizes":[colors.count(i) for i in range(5)],
             "monochromatic_pairs":pairs}
 
-def read_seed(directory, seed):
-    manifest = json.loads((directory/"results.json").read_text())
-    row = manifest["seeds"][str(seed)]
+def read_seed_inputs(directory, seed, row):
     blobs = []
     for key,suffix in [("bins","bins.gz"),("owners","owners.gz"),("colors","colors")]:
         data=(directory/f"{seed}.{suffix}").read_bytes()
         raw = gzip.decompress(data) if suffix.endswith(".gz") else data
         require(hashlib.sha256(raw).hexdigest()==row["sha256"][key],f"{seed} {key} digest")
         blobs.append(raw)
-    result=audit(*blobs)
+    return tuple(blobs)
+
+def read_seed(directory, seed):
+    manifest = json.loads((directory/"results.json").read_text())
+    row = manifest["seeds"][str(seed)]
+    result=audit(*read_seed_inputs(directory,seed,row))
     require(result==row["checked"],f"{seed} result differs")
     return result
 

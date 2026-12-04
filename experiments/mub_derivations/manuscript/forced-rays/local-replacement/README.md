@@ -53,7 +53,9 @@ Use Lean 4.33.0. Only Std is required.
 python -B check_lean.py --lean lean
 ~~~
 
-[ForcedRay.lean](ForcedRay.lean) proves that six mutually orthogonal eligible rays cannot occupy five independent color classes, that a common safe hit excludes a quartet, how paired regions can supply the cross-pair, and how to use local replacements in a supplied cover. The paired-region theorem has no axiom dependencies. Lean reports propext, Classical.choice and Quot.sound for the hitting, single-region exclusion and replacement declarations. [CheckColors.lean](CheckColors.lean) is a separate executable integer audit. It reconstructs the three label covers and the monochromatic comparisons from their raw bytes. The runner also challenges it with a false coloring. The analytic enclosures, cosine inequalities and their link to complex geometry are mathematical and upstream inputs. This folder does not claim a Lean formalization of the CWT atlas.
+The runner authenticates all nine raw streams against `data/results.json` before invoking Lean. The integer audit reconstructs the three label covers and checks the monochromatic comparisons. It rejects repeated bin midpoints. The negative controls change the seed 2312 coloring and replace bin 34 with a second copy of bin 4. The old three counters stayed invariant under the latter change. [Executable audit](CheckColors.lean) · [Runner](check_lean.py)
+
+`ForcedRay.crossGapOfCliques` gives the two cross indices for candidate cliques of any size on the stated cover and gap terms. Lean reports `propext`, `Classical.choice` and `Quot.sound`. The paired-region exclusion uses no axiom dependencies. The actual ray estimates and the imported triple classification are supplied separately. [Proofs](ForcedRay.lean) · [Full-family theorem and replay](fourier-witness.md)
 
 ## Provenance
 

@@ -13,7 +13,7 @@ from pypdf import PdfWriter
 
 HERE = Path(__file__).resolve().parent
 TITLE = "Which witness survives the projection?"
-# Published source registered in ../../ATTRIBUTION_AND_LICENSES.md.
+# Published source registered in ../../attribution_and_licenses.md.
 ISP_PAPER_SHA256 = "57bb73fb883701080af9beae9872bea6fed070ccf6ca69501d5713c4f51e0b5f"
 
 
@@ -21,7 +21,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--isp-paper", type=Path,
-        default=HERE.parents[2] / "rsabreak" / "isp-hilbert-spaces" / "paper.pdf",
+        default=HERE.parents[2] / "isp-hilbert-spaces" / "paper.pdf",
         help="Anthropic ISP paper.pdf from the pinned research snapshot",
     )
     isp_paper = parser.parse_args().isp_paper

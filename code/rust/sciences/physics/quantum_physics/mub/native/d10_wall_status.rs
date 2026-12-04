@@ -84,19 +84,19 @@ fn build_corrected_claims(unitary: usize, antiunitary: usize, scanned: usize) ->
     let mut corrected_claims = Vec::new();
     if unitary + antiunitary > 0 {
         corrected_claims.push(
-            "the earlier trivial-stabilizer claim is refuted by the full Cl(2) tensor Cl(5) census"
+            "the full numerical Cl(2) tensor Cl(5) census disagrees with the earlier trivial-stabilizer report"
                 .to_string(),
         );
     }
     corrected_claims.push(format!(
-        "the d=10 maximizer has {antiunitary} antiunitary Clifford fixer(s) and {unitary} nontrivial unitary fixer(s) among {scanned} scanned elements"
+        "the numerical d=10 ray scan found {antiunitary} antiunitary match(es) and {unitary} nontrivial unitary match(es) among {scanned} elements"
     ));
     corrected_claims.push(
-        "the closed-form no-go remains evidence only; PSLQ misses do not prove nonexistence of a relation"
+        "the PSLQ results record finite-precision search outcomes"
             .to_string(),
     );
     corrected_claims.push(
-        "the wall value is a high-precision critical value/lower bound, not a certified global wall maximum"
+        "the wall score is evaluated at an approximate ray; the global maximum remains open"
             .to_string(),
     );
     corrected_claims
@@ -148,7 +148,7 @@ fn build_d10_obligations(
         z2_structure,
         &mut discharged,
         &mut missing,
-        "antiunitary fixer verified as a K^2 = I involution with no nontrivial unitary fixer"
+        "the numerical ray has one match to a K^2 = I involution and no nontrivial unitary match"
             .to_string(),
         format!(
             "Clifford census matching the Z/2 antiunitary structure (computed: {unitary} unitary, {antiunitary} antiunitary fixers, {involutions} involutions)"
@@ -175,7 +175,7 @@ fn build_d10_obligations(
         HIGH_PRECISION_REPLAY_OBLIGATION,
         "exact upper-bound certificate proving the d=10 critical value is the global wall",
         "closed-form derivation or exact elimination inside the Z/2 real fixed locus",
-        "proof that low-degree PSLQ failure implies no closed form is forbidden; PSLQ remains evidence only",
+        "rigorous relation exclusion on certified exact target enclosures",
         "complete eleven-basis MUB(10) witness or proof-carrying no-go certificate",
     ] {
         missing.push(extra.to_string());
@@ -260,14 +260,24 @@ pub fn d10_wall_status_from(validation: &D10GtfocCrossValidationReport) -> D10Wa
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize)]
+#[serde(rename_all = "SCREAMING_SNAKE_CASE")]
+pub enum D10PslqSearchStatus {
+    NotRun,
+    NoCandidateFound,
+    CandidateFound,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
 pub struct D10PslqConsolidation {
     pub targets: Vec<&'static str>,
     pub searches_per_target: usize,
     pub total_bounded_searches: usize,
     pub tolerance_exponent_offset: u32,
     pub bound_terms: Vec<D10PslqBoundTerm>,
+    pub status: D10PslqSearchStatus,
     pub live_executed: bool,
     pub candidates_found: usize,
+    pub certified_exclusions: usize,
     pub outcomes_by_status: BTreeMap<String, usize>,
     pub scope_note: &'static str,
 }
@@ -284,6 +294,7 @@ pub struct D10StabilizerConsolidation {
     pub real_fixed_locus_dimension: usize,
     pub stabilizer_status: D10StabilizerStatus,
     pub lean_companion_module: &'static str,
+    pub scope_note: &'static str,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize)]
@@ -293,12 +304,13 @@ pub struct D10ConsolidatedSummary {
     pub global_optimum_status: &'static str,
     pub holds_on_terms: Vec<&'static str>,
     pub critical_ray: D10CriticalRaySummary,
+    /// Compatibility key for the configured PSLQ searches and their results.
     pub pslq_exclusions: D10PslqConsolidation,
     pub clifford_stabilizer: D10StabilizerConsolidation,
     pub missing_obligations: Vec<String>,
 }
 
-/// Consolidate the live `dps`-digit projective Newton critical ray, explicit 77-search
+/// Consolidate the live `dps`-digit approximate projective Newton ray, explicit 77-search
 /// PSLQ degree/height bound terms (optionally executing all 77 live PSLQ searches when
 /// `run_pslq` is true), and the full 72,000-element `Cl(2) tensor Cl(5)` stabilizer census.
 pub fn consolidate_d10_summary(
@@ -354,6 +366,11 @@ pub fn consolidate_d10_summary(
     let searches_per_target = bound_terms.len();
     let targets = D10_PSLQ_TARGETS.to_vec();
     let total_bounded_searches = targets.len() * searches_per_target;
+    let status = match (live_executed, candidates_found) {
+        (false, _) => D10PslqSearchStatus::NotRun,
+        (true, 0) => D10PslqSearchStatus::NoCandidateFound,
+        (true, _) => D10PslqSearchStatus::CandidateFound,
+    };
 
     let mut missing_obligations = polished_ray_census.missing_obligations.clone();
     if dps >= 460 && critical_ray.agrees_with_archived_precision {
@@ -366,9 +383,9 @@ pub fn consolidate_d10_summary(
         global_optimum_status: "OPEN",
         holds_on_terms: vec![
             "fixed-precision BinaryPrecision projective Newton on the 30 exact product columns of build_d10_product_three_mubs()",
-            "stationarity residual < 10^(-dps) certifies a local critical ray only; global optimality over CP^9 remains OPEN",
-            "77 PSLQ relation searches exclude integer relations only within their declared degree, radical-basis, coefficient-cap, and 100000-iteration bounds",
-            "72000-element Cl(2) tensor Cl(5) scan uses f64 fixer alignment tolerance 1e-9; algebraic involution K^2 = I is proved separately in Lean MUB.DimensionTenStabilizer",
+            "stationarity residual < 10^(-dps) measures the approximate ray; exact stationarity in a named neighborhood and global optimality over CP^9 remain open",
+            "77 configured PSLQ searches use rounded targets, declared degree and radical-basis limits, coefficient caps, and a 100000-iteration limit",
+            "72000-element Cl(2) tensor Cl(5) scan uses fixer alignment tolerance 1e-9 on the approximate ray",
         ],
         critical_ray,
         pslq_exclusions: D10PslqConsolidation {
@@ -377,10 +394,12 @@ pub fn consolidate_d10_summary(
             total_bounded_searches,
             tolerance_exponent_offset: D10_PSLQ_TOLERANCE_OFFSET,
             bound_terms,
+            status,
             live_executed,
             candidates_found,
+            certified_exclusions: 0,
             outcomes_by_status,
-            scope_note: "Bounded PSLQ exclusions cover only the declared degree, radical-basis, coefficient-cap, and 100000-iteration terms; they do not prove nonexistence of an algebraic closed form.",
+            scope_note: "Candidates are checked at working precision. Certified exclusion would require exact target enclosures and a rigorous nonzero bound for every allowed coefficient vector.",
         },
         clifford_stabilizer: D10StabilizerConsolidation {
             single_qudit_clifford_elements: polished_ray_census.single_qudit_clifford_elements,
@@ -395,6 +414,7 @@ pub fn consolidate_d10_summary(
             real_fixed_locus_dimension: polished_ray_census.real_fixed_locus_dimension,
             stabilizer_status: polished_ray_census.stabilizer_status,
             lean_companion_module: "MUB.DimensionTenStabilizer",
+            scope_note: "The fixer counts describe the numerical scan. Lean proves the involution and fixed-locus dimension for the specified operator.",
         },
         missing_obligations,
     })
@@ -450,7 +470,7 @@ mod tests {
         assert!(report
             .corrected_claims
             .iter()
-            .any(|claim| claim.contains("trivial-stabilizer claim is refuted")));
+            .any(|claim| claim.contains("disagrees with the earlier trivial-stabilizer report")));
         assert!(report
             .missing_obligations
             .iter()
@@ -531,6 +551,9 @@ mod tests {
         assert_eq!(summary.pslq_exclusions.total_bounded_searches, 77);
         assert_eq!(summary.pslq_exclusions.bound_terms.len(), 11);
         assert!(!summary.pslq_exclusions.live_executed);
+        assert_eq!(summary.pslq_exclusions.status, D10PslqSearchStatus::NotRun);
+        assert_eq!(summary.pslq_exclusions.certified_exclusions, 0);
+        assert!(summary.pslq_exclusions.outcomes_by_status.is_empty());
         assert_eq!(summary.clifford_stabilizer.single_qudit_clifford_elements, 72_000);
         assert_eq!(summary.clifford_stabilizer.nontrivial_unitary_fixers, 0);
         assert_eq!(summary.clifford_stabilizer.antiunitary_fixers, 1);
@@ -561,6 +584,13 @@ mod tests {
         assert_eq!(summary.pslq_exclusions.total_bounded_searches, 77);
         let executed_total: usize = summary.pslq_exclusions.outcomes_by_status.values().sum();
         assert_eq!(executed_total, 77);
+        let expected_status = if summary.pslq_exclusions.candidates_found == 0 {
+            D10PslqSearchStatus::NoCandidateFound
+        } else {
+            D10PslqSearchStatus::CandidateFound
+        };
+        assert_eq!(summary.pslq_exclusions.status, expected_status);
+        assert_eq!(summary.pslq_exclusions.certified_exclusions, 0);
     }
 
     #[test]

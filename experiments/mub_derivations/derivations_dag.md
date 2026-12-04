@@ -1,0 +1,643 @@
+# MUB derivations
+
+This reading edition follows the [dependency record](derivations_dag.json). The statements inherit the terms and verification scope of the records below.
+
+## Quantitative Fourier witness
+
+[FOURIER-TRIPLE-CLASS](#fourier-triple-class) → [FOURIER-TRANSPORT](#fourier-transport) → [FOURIER-RAY-COVER](#fourier-ray-cover) → [FOURIER-INDEX-GAP](#fourier-index-gap) → [GOAL-FOURIER-N6](#goal-fourier-n6)
+
+The Rust replay checks the phase cover and the strict cross-overlap gap. The classification of Cárdenes Wuttig and Tindall supplies a Fourier-family transition, with the constructive lower bound giving $N(6)=3$ on those terms. The local classification and full kernel assembly remain open. [Theorem and proof](manuscript/forced-rays/local-replacement/fourier-witness.md)
+
+## Local proof route
+
+A single Fourier-family transition and the indexed cross witness suffice. A proof of that landing for quartets would remove the imported triple classification. The refined product minima measure the selection task on two fixed graphs.
+
+Checked witness inputs are [FOURIER-TRANSPORT](#fourier-transport), [FOURIER-RAY-COVER](#fourier-ray-cover), [FOURIER-INDEX-GAP](#fourier-index-gap). The open landing is [NEXT-RAY-COVER](#next-ray-cover). Together they supply the following route.
+
+[GOAL-LOCAL-FOURIER](#goal-local-fourier) → [GOAL-EXH](#goal-exh) → [GOAL-N6-EQ-3](#goal-n6-eq-3)
+
+Rebuild this edition with `python3 -B experiments/mub_derivations/inventory/render_derivations_dag.py`. Add `--check` to compare it to the JSON and check the linked source declarations.
+
+## DAG-01
+
+Constructive complex MUB triplets in dimension six (N(6) >= 3)
+
+**Status** `CERTIFIED`.
+
+**Holds On (Terms)** Standard complex inner product on C^6 · The product triple T_0 uses the identity and the orthonormalized tensor-product bases X_2 ⊗ Q_0 and Y_2 ⊗ Q_1
+
+**Paper claims** `MUB-01`, `MUB-19`, `MUB-23`.
+
+The product witness constructs three bases in the concrete complex Lean model. The core cyclotomic sources and native checks verify separate exact realizations.
+
+Lean constructs an attainable family of three actual complex orthonormal bases. `attainable_three`. [Model.lean](../../fm/lean/MUB/Model.lean)
+
+Core Lean checks the tensor overlap witness. `d6_kron_overlap_witness`. [TensorComposition.lean](../../fm/lean/MUB/TensorComposition.lean)
+
+**Evidence** [OpenAIFiniteBridge.lean](../../fm/lean/MUB/OpenAIFiniteBridge.lean) · [TensorComposition.lean](../../fm/lean/MUB/TensorComposition.lean) · [TwoCirculant.lean](../../fm/lean/MUB/TwoCirculant.lean) · [openai_bridge.rs](../../code/rust/math/mub/openai_bridge.rs) · [mub_invariant_systems.py](code/python/mub_invariant_systems.py) · [Model.lean](../../fm/lean/MUB/Model.lean) · [Model.lean](lean4/MUB/Model.lean) · [TensorComposition.lean](lean4/MUB/TensorComposition.lean)
+
+## DAG-02
+
+Agreement margin exclusion bridge (m(T) > 1/6 excludes a fourth unbiased basis)
+
+**Status** `CERTIFIED`.
+
+**Holds On (Terms)** Three orthonormal bases of C^6 · Fourth unit vector v unbiased to all 18 basis rays satisfies p_{Bj}(v) = 1/6 and C_T(v) = 1/6
+
+**Paper claims** `MUB-04`.
+
+The finite Parseval expression is 1/6 at flat readings. A supplied pure-state floor greater than 1/6 excludes a fourth ray for that fixed triple.
+
+Lean proves the conditional rational margin inequalities. `excludes_flat_readings`, `weakest_floor_margin`. [AgreementMargin.lean](../../fm/lean/MUB/AgreementMargin.lean)
+
+**Evidence** [AgreementMargin.lean](../../fm/lean/MUB/AgreementMargin.lean) · [agreement.rs](../../code/rust/math/mub/agreement.rs) · [AgreementMargin.lean](lean4/MUB/AgreementMargin.lean)
+
+## DAG-03
+
+Isolated Fourier/product triple wall m(T_0) = (24 - sqrt(6))/120, 72 attaining rays and a 177-box quadrant cover
+
+**Status** `CERTIFIED`.
+
+**Holds On (Terms)** The fixed normalized product triple T_0. In Lean, the coordinate columns have squared length 1 and the other two bases use phases doubled to give squared length 24. · The 441×441 Gram certificate, 370 exact row ratios, and the equality-locus rank and symmetry terms.
+
+**Paper claims** `MUB-01`, `MUB-08`.
+
+**Dependencies** All listed terms. [DAG-01](#dag-01)
+
+The 177-box cover concerns one fixed first-quadrant gauge cell. The global floor for this fixed triple uses the Gram argument, while the 72-ray equality count uses the separate locus computation.
+
+Lean gives the count under its completeness and symmetry inputs. `isolated_equality_count_eq_72`. [IsolatedLocus.lean](../../fm/lean/MUB/IsolatedLocus.lean)
+
+The two Rust entry points replay the listed orbit and the separately supplied modular ranks. `verify_isolated_kit_archive`, `verify_isolated_ranks_from_v13_zip`. [isolated_locus.rs](../../code/rust/math/mub/isolated_locus.rs)
+
+Lean records the scale of the displayed columns and verifies their exact Gram identities. `t0LengthSq`, `t0_within_basis_gram`, `t0_between_basis_mub`. [IsolatedWall.lean](../../fm/lean/MUB/IsolatedWall.lean)
+
+The standalone Rust replay authenticates the archived row ratios. `verify_published_ratios_from_v13_zip`. [published_ratios.rs](code/src/published_ratios.rs)
+
+**Evidence** [IsolatedWall.lean](../../fm/lean/MUB/IsolatedWall.lean) · [IsolatedLocus.lean](../../fm/lean/MUB/IsolatedLocus.lean) · [isolated_wall.rs](../../code/rust/math/mub/isolated_wall.rs) · [published_ratios.rs](../../code/rust/math/mub/published_ratios.rs) · [isolated_locus.rs](../../code/rust/math/mub/isolated_locus.rs) · [published_ratios.rs](code/src/published_ratios.rs) · [IsolatedLocus.lean](lean4/MUB/IsolatedLocus.lean) · [IsolatedWall.lean](lean4/MUB/IsolatedWall.lean)
+
+## DAG-04
+
+Szöllősi center T₁ Bareiss Gram proof and a certified family floor strictly above 1/6
+
+**Status** `CERTIFIED`.
+
+**Holds On (Terms)** Two-parameter Szollosi family on the closed fundamental sector · Hydrated T1-center-proof.zip and family-minimum.zip replayed in zero-float Rust
+
+**Paper claims** `MUB-02`, `MUB-16`.
+
+Rust checks all six Bareiss blocks and the perturbation inputs for the center. It verifies the eight stages of the separate family-floor replay from the hydrated archive.
+
+Rust checks the family minimum archive after authentication. `verify_family_minimum_archive_with_digest`. [family_bounds.rs](../../code/rust/math/mub/family_bounds.rs)
+
+Lean verifies 1/512 − 1/1000 = 61/64000 and derives strict positivity on the perturbation terms. `positivity_margin_exact`, `center_gram_bridge_positivity`. [CenterGramBridge.lean](../../fm/lean/MUB/CenterGramBridge.lean)
+
+The standalone Rust entry points check the authenticated center certificate. `verify_positive_blocks`, `certify_t1_center_gram`. [t1_center_gram.rs](code/src/t1_center_gram.rs)
+
+**Evidence** [CenterLocus.lean](../../fm/lean/MUB/CenterLocus.lean) · [CenterGramBridge.lean](../../fm/lean/MUB/CenterGramBridge.lean) · [t1_center_gram.rs](../../code/rust/math/mub/t1_center_gram.rs) · [family_bounds.rs](../../code/rust/math/mub/family_bounds.rs) · [center-integer.json](../product_paper_ripper/one_equator_three_axes/evidence/center-integer.json) · [t1_center_gram.rs](code/src/t1_center_gram.rs) · [CenterGramBridge.lean](lean4/MUB/CenterGramBridge.lean)
+
+## DAG-05
+
+800-corner invariant separation of F_6 and S_6 plus 225 cross-ratio mod-24 phase-invariant spectra
+
+**Status** `CERTIFIED`.
+
+**Holds On (Terms)** Unnormalized order-six complex Hadamard representatives over Z[zeta_6] / Z[zeta_24] · 400 unordered 3x3 corners per matrix and 225 2x2 cross-ratio quartets modulo 24 · The two-circulant cross-ratios use the fixed witnesses (1,1,i) and (1,1,-1) as the circulant first rows
+
+**Paper claims** `MUB-06`.
+
+The three finite spectra use the displayed matrices and their fixed orientation. `tao_cross_ratio_spectrum`, `two_circulant_cross_ratio_spectrum`, `f6_cross_ratio_spectrum`. [ExceptionalCorners.lean](../../fm/lean/MUB/ExceptionalCorners.lean)
+
+**Evidence** [ExceptionalCorners.lean](../../fm/lean/MUB/ExceptionalCorners.lean) · [exceptional_corners.rs](../../code/rust/math/mub/exceptional_corners.rs) · [8_checks.py](../product_paper_ripper/mub6_classification/8_checks.py)
+
+## DAG-06
+
+Universal odd-dilation two-circulant character cancellation and Jaswal Appendix A.2 Exception #3
+
+**Status** `CERTIFIED`.
+
+**Holds On (Terms)** Signed adjoint two-circulant block form with six unit-modulus phases · Odd integer dilation m (with 3 not dividing m on F^T(x,y))
+
+**Paper claims** `MUB-05`, `MUB-18`.
+
+The core rational and cyclotomic statements supply the parity and clock terms. `two_circulant_odd_dilation_cancels`, `clocked_triplet_odd_dilation_cancels`. [TwoCirculant.lean](../../fm/lean/MUB/TwoCirculant.lean)
+
+**Evidence** [TwoCirculant.lean](../../fm/lean/MUB/TwoCirculant.lean) · [SzollosiLaurentPairing.lean](../../fm/lean/Compatibility/Tfqm/SzollosiLaurentPairing.lean) · [two_circulant.rs](../../code/rust/math/mub/two_circulant.rs) · [jaswal_appendix_a2.rs](../../code/rust/math/mub/jaswal_appendix_a2.rs)
+
+## DAG-07
+
+Imported OpenAI Lean upper bound N(6) <= 5 and core-only finite bridges
+
+**Status** `IMPORTED_AND_LOCAL`.
+
+**Holds On (Terms)** Standard complex Hilbert space of dimension six · Finite algebraic bridge hypotheses in OpenAIFiniteBridge.lean
+
+**Paper claims** `MUB-11`, `MUB-12`, `MUB-19`, `MUB-20`, `MUB-21`, `MUB-22`, `MUB-23`, `MUB-24`.
+
+The imported Lean bound is five. The binary64 bound of three in Entry 266 is a separate computer-assisted result. The local finite bridges keep that upper-bound proposition as an explicit term.
+
+The imported Mathlib theorems give the bound five. `family_size_le_five`, `N6_le_five`. [Bounds.lean](../../fm/lean/Math/Analysis/MutuallyUnbiased/Results/Bounds.lean)
+
+**Evidence** [Bounds.lean](../../fm/lean/Math/Analysis/MutuallyUnbiased/Results/Bounds.lean) · [OpenAIFiniteBridge.lean](../../fm/lean/MUB/OpenAIFiniteBridge.lean) · [PrimePowerOddChar.lean](../../fm/lean/MUB/PrimePowerOddChar.lean) · [SmallDimensionMUB.lean](../../fm/lean/MUB/SmallDimensionMUB.lean) · [TaoLaurentRing.lean](../../fm/lean/MUB/TaoLaurentRing.lean) · [CombinatorialGluing.lean](../../fm/lean/MUB/CombinatorialGluing.lean)
+
+## DAG-08
+
+Quarantine of R6 (L=2 defect proxy) and R7 (coordinate sampling) as NOT_A_CERTIFICATE
+
+**Status** `ENFORCED`.
+
+**Holds On (Terms)** Explicit counterexamples showing truncated defect proxies and finite point samples cannot certify continuum nonexistence
+
+**Paper claims** `MUB-09`, `MUB-25`.
+
+R6 proxy outputs, R7 coordinate samples and withdrawn legacy cover receipts have historical custody only. The active ledger supplies their current status.
+
+**Evidence** [paper_claim_ledger.md](paper_claim_ledger.md) · [mub6_roadmap.md](mub6/research/mub6_roadmap.md) · [runtime_adapter.rs](../../code/rust/sciences/physics/quantum_physics/mub/runtime_adapter.rs)
+
+## CT-01
+
+Cardenes Wuttig-Tindall 2,775 seed-ID scope audit and 383,829-cell Fourier-shell receipt check
+
+**Status** `INDEX_REPLAYED`.
+
+**Holds On (Terms)** Retained balls.tsv, seed-summary.json, and fourier-shell.json digests at NoFourMUBS commit ab10f340db18562797139a8e8cd2abc72aaf9fb4
+
+**Paper claims** `MUB-03`.
+
+The deposited input audit checks seed IDs, scope and Fourier shell accounting. The continuous enclosure and every shell leaf inequality are separate verification tasks.
+
+**Evidence** [8_checks.py](../product_paper_ripper/mub6_classification/8_checks.py) · [balls.tsv](../product_paper_ripper/mub6_classification/evidence/balls.tsv) · [seed-summary.json](../product_paper_ripper/mub6_classification/evidence/seed-summary.json) · [fourier-shell.json](../product_paper_ripper/mub6_classification/evidence/fourier-shell.json)
+
+## NEXT-CT-1
+
+Seed 2312 has independent exact cell geometry, 32 oriented center-side roots and 16 center unitary completions enclosing 144 proposed entries. All 32 side branches continue throughout their child balls with the center orientation. All 32 match the labelled parent branches on their intersections. Whole-cell corner flatness follows on the published weighted-defect terms. The 215 independent pattern inequalities remain open.
+
+**Status** `PARTIAL`.
+
+**Holds On (Terms)** Exact rational/interval evaluation of split rules and leaf elimination inequalities from the defining equations · Negative control mutating a valid leaf and confirming verifier refusal
+
+**Paper claims** `MUB-03`.
+
+**Dependencies** All listed terms. [CT-01](#ct-01)
+
+**Evidence** [b2312-replay.json](../product_paper_ripper/mub6_classification/evidence/b2312-replay.json) · [geometry.md](../product_paper_ripper/mub6_classification/evidence/b2312/geometry.md) · [ct_seed_geometry.rs](../../code/rust/math/mub/bin/ct_seed_geometry.rs) · [ct_seed_geometry.py](code/python/ct_seed_geometry.py) · [side-bridge.json](kits/seed-2312-fixed-cap/side-bridge.json)
+
+## NEXT-CT-2
+
+Replay all 2,775 CWT seed records, including 402 subdivision trees, and all 383,829 Fourier-shell leaves
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Zero unresolved leaves across all 402 trees and all 383,829 shell cells under exact rational/interval arithmetic
+
+**Paper claims** `MUB-03`.
+
+**Dependencies** All listed terms. [NEXT-CT-1](#next-ct-1)
+
+## NEXT-CT-3
+
+Certify CWT 4-phase reconstruction, non-Tao quotient connectedness, and seed-ball + Fourier chart coverage
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Strict-corner hypotheses away from F_6 and S_6 · Interval chart handoffs covering the connected non-Tao component
+
+**Paper claims** `MUB-03`.
+
+**Dependencies** All listed terms. [NEXT-CT-2](#next-ct-2), [DAG-05](#dag-05)
+
+## J-01
+
+Jaswal 1,565 surviving ID partition across 9 deposited lists
+
+**Status** `INDEX_REPLAYED`.
+
+**Holds On (Terms)** Deposited jaswal-assembly-lists.zip under CC BY 4.0
+
+**Paper claims** `MUB-03`.
+
+The disjoint survivor ID lists establish the finite inventory. They supply neither the local cover geometry nor a proof of completeness of the survivor list.
+
+**Evidence** [8_checks.py](../product_paper_ripper/mub6_classification/8_checks.py) · [jaswal-assembly-lists.zip](../product_paper_ripper/mub6_classification/evidence/jaswal-assembly-lists.zip)
+
+## OPT-J-1
+
+Optional backup route: replay Jaswal 8,630 seed cover certificates and order-3 clock characterization
+
+**Status** `DEFERRED`.
+
+**Holds On (Terms)** Jaswal’s cover and clock criterion terms, including the pinned survivor inventory.
+
+**Paper claims** `MUB-03`.
+
+**Dependencies** All listed terms. [J-01](#j-01)
+
+## W-01
+
+Zero-float cover engine, Lean MUBN6Full soundness bridge and separate six-seed Diţă theorem
+
+**Status** `CERTIFIED`.
+
+**Holds On (Terms)** Exact rational interval arithmetic. The Fourier–Diţă engine covers a closed two-parameter domain with five dephased ray phases. · The DitaTorus six-seed replay is a separate fixed-triple perturbation theorem.
+
+**Paper claims** `MUB-10`, `MUB-25`.
+
+Lean reflects the displayed slice and assembles the theorem on supplied ray and graph terms. `slice_collar_no_four_mub_of_ray_cover`. [ReflectedSlices.lean](../../fm/lean/MUB/ReflectedSlices.lean)
+
+**Evidence** [lib.rs](../../code/rust/math/mub_n6_cover/src/lib.rs) · [MUBN6Full.lean](../../fm/lean/MUB/MUBN6Full.lean) · [ReflectedSlices.lean](../../fm/lean/MUB/ReflectedSlices.lean) · [ReflectedSlices.lean](lean4/MUB/ReflectedSlices.lean)
+
+## NEXT-W-1
+
+Mechanize Fourier–Diţă symmetry transport and the complete ray and clique witnesses
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** The Rust full-cover receipt and label gap must be connected to the concrete Mathlib matrix semantics in each active leaf.
+
+**Paper claims** `MUB-03`, `MUB-25`.
+
+**Dependencies** All listed terms. [FOURIER-INDEX-GAP](#fourier-index-gap), [FOURIER-TRANSPORT](#fourier-transport)
+
+Reflect or replace the complete ray checker and formalize the common unitary and conjugation transport. The open local landing term belongs to NEXT-RAY-COVER.
+
+**Evidence** [MUBN6Full.md](../../fm/lean/MUB/MUBN6Full.md) · [fourier-witness.md](manuscript/forced-rays/local-replacement/fourier-witness.md)
+
+## RAY-SEEDS
+
+Every completing basis hits the exact box K on the five named closed seed balls
+
+**Status** `LOCAL`.
+
+**Holds On (Terms)** Pinned CWT whole-seed enclosures and Stage C guard · Rational overlap floor above 1/6 and exact outside-graph six-clique search
+
+**Paper claims** `MUB-26`.
+
+**Evidence** [audit.json](kits/seed-2312-fixed-cap/audit.json) · [seed-1912-second-16.json](kits/seed-2312-fixed-cap/seed-1912-second-16.json) · [check_1912.py](kits/seed-2312-fixed-cap/check_1912.py) · [normal-form.json](manuscript/forced-rays/local-replacement/data/normal-form.json) · [results.json](manuscript/forced-rays/local-replacement/data/results.json) · [mub-five-seed-replay.zip](kits/five-seed-replay/mub-five-seed-replay.zip)
+
+## RAY-FOURIER
+
+Minimum eight-ray hitting set for the 16 standard Fourier completions, with local transport
+
+**Status** `LOCAL`.
+
+**Holds On (Terms)** Grassl’s Theorem 2 exhausts the 48 common rays and 16 completing bases at (I,F_6). · The task is to meet every completing basis with a subset of these rays. The cost is the number chosen, and the selected rays have an exact nonzero cross-overlap gap. · Transport to a neighborhood uses compactness of U(6).
+
+**Paper claims** `MUB-27`.
+
+Grassl’s Theorem 2 supplies exhaustiveness of the 48 eligible Fourier rays. The minimum measures hitting the 16 completing bases in that system. Compactness gives qualitative transport to neighboring reference pairs.
+
+**Evidence** [mub-forced-cap-two-page-proof.pdf](manuscript/forced-rays/mub-forced-cap-two-page-proof.pdf) · [check_fourier.py](kits/fourier-eight-rays/check_fourier.py)
+
+## RAY-TILES
+
+Two products of phase regions exclude a quartet on two Fourier–Diţă collars
+
+**Status** `LOCAL`.
+
+**Holds On (Terms)** Pinned closed parameter tiles, 3/2000 componentwise collar and either full ray cover; Fourier-centered 1/200 box uses its own five-phase replay · Two-product hitting on every deposited candidate pairing and the certified normalized gap
+
+**Paper claims** `MUB-28`.
+
+**Dependencies** All listed terms. [RAY-PROJECTION-D](#ray-projection-d)
+
+Both closed 3/2000 component collars have complete ray covers. The square-root-free label-products certify gaps greater than 1/40 and 1/64 on the reflected and near-Fourier tiles respectively.
+
+**Evidence** [box-results.json](manuscript/forced-rays/local-replacement/region-pairs/box-results.json) · [fiber-results.json](manuscript/forced-rays/local-replacement/region-pairs/fiber-results.json) · [coverage-results.json](manuscript/forced-rays/local-replacement/region-pairs/coverage-results.json) · [edge-results.json](manuscript/forced-rays/local-replacement/region-pairs/edge-results.json) · [regions.json](manuscript/forced-rays/local-replacement/region-pairs/regions.json)
+
+## NEXT-RAY-COVER
+
+Prove that every hypothetical quartet has a Fourier-family transition
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Transitions of one hypothetical complex dimension-six quartet, with common intermediate bases in transition products. · A local classification or direct landing proof supplies a Fourier-equivalent pair on the closed-domain transport terms.
+
+**Paper claims** `MUB-03`, `MUB-29`.
+
+The Route C count concerns abstract labels. Its separate complete-family theorem takes a seven-basis chart landing as a term. The four-basis transition is the obligation here.
+
+Prove a landing theorem for quartets directly. The existing Fourier-family witness supplies the exclusion once the landing is proved.
+
+The archived Route C Lean result excludes a complete seven-basis family on its supplied certified triple-landing terms. `FourierTripleLandingPremise`, `no_complete_mub6_of_fourier_triple_landing`. [RouteCFourierLandingBypass.lean](../../fm/lean/Tfqm/RouteCFourierLandingBypass.lean)
+
+**Evidence** [proof-tasks.md](manuscript/forced-rays/proof-tasks.md) · [RouteCFourierLandingBypass.lean](../../fm/lean/Tfqm/RouteCFourierLandingBypass.lean)
+
+## GOAL-EXH
+
+An end-to-end exhaustive nonextension or direct quartet-exclusion route with local coverage
+
+**Status** `OPEN_GATE`.
+
+**Holds On (Terms)** One complete local route supplies coverage and the exclusion on that covered class.
+
+**Paper claims** `MUB-03`.
+
+**Dependencies** Any one complete route. [GOAL-CT-CHAIN](#goal-ct-chain), [GOAL-J-CHAIN](#goal-j-chain), [GOAL-LOCAL-FOURIER](#goal-local-fourier)
+
+## GOAL-N6-EQ-3
+
+Derive N(6) = 3 without an imported classification or upper-bound theorem
+
+**Status** `TARGET`.
+
+**Holds On (Terms)** Constructive existence N(6) >= 3 (DAG-01) · For a classification route, combine coverage with the applicable nonextension proof in every class, including DAG-02 through DAG-04 where applicable · Exhaustive triplet coverage or direct quartet exclusion (GOAL-EXH)
+
+**Paper claims** `MUB-01`, `MUB-02`, `MUB-03`, `MUB-04`, `MUB-16`.
+
+**Dependencies** All listed terms. [DAG-01](#dag-01), [GOAL-EXH](#goal-exh)
+
+GOAL-FOURIER-N6 already gives the independent quantitative witness combined with the imported positive classification. This node tracks a locally supplied global landing or exhaustive nonextension proof.
+
+## H6-01
+
+Constructive right-quaternionic quartet in H^6 (N_H(6) >= 4)
+
+**Status** `CERTIFIED`.
+
+**Holds On (Terms)** Right quaternionic Hilbert inner product and Erlwein's explicit four bases
+
+**Paper claims** `MUB-07`.
+
+**Evidence** [QuaternionicMUB6.lean](../../fm/lean/MUB/QuaternionicMUB6.lean) · [quaternionic_quartet.rs](../../code/rust/math/mub/quaternionic_quartet.rs)
+
+## H6-02
+
+Isolated quaternionic exclusions and the 40,922-cell scalar compact cover on the four equal-sign circles
+
+**Status** `CERTIFIED`.
+
+**Holds On (Terms)** 384 certified isolated rays and equal-sign v = iu circle pair on S^1
+
+**Paper claims** `MUB-07`, `MUB-17`.
+
+**Dependencies** All listed terms. [H6-01](#h6-01)
+
+The scalar data close every equal-sign phase row. The complete kernel matrix-to-scalar verification remains in H6-MATRIX-REPLAY. Other circle pairs and unclassified rays remain outside these terms.
+
+Lean checks the reflected row total and scalar maximum. `deposited_totals`. [CompactCoverData.lean](../../fm/lean/MUB/CompactCoverData.lean)
+
+Lean covers every unit phase and derives physical exclusion from the explicit row estimates. `unit_phase_has_checked_row`, `Row.exclude_normalized_ray`. [CompactCover.lean](../../fm/lean/MUB/CompactCover.lean)
+
+**Evidence** [circles_compact_cover.rs](../../code/rust/math/mub/quaternionic_obstructions/circles_compact_cover.rs) · [QuaternionicObstructions.lean](../../fm/lean/MUB/QuaternionicObstructions.lean) · [MubBridge.lean](../../fm/lean/MUB/MubBridge.lean) · [CompactCoverData.lean](../../fm/lean/MUB/CompactCoverData.lean) · [CompactCover.lean](../../fm/lean/MUB/CompactCover.lean) · [CompactCoverData.lean](lean4/MUB/CompactCoverData.lean) · [CompactCover.lean](lean4/MUB/CompactCover.lean)
+
+## H6-03
+
+Opposite-sign / mixed circle-pair obstructions and global unbiased ray classification in H^6
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Remaining circle-pair loci and unclassified unbiased rays outside the 384+8 catalog
+
+**Paper claims** `MUB-07`, `MUB-17`.
+
+**Dependencies** All listed terms. [H6-02](#h6-02)
+
+## D10-01
+
+Dimension-ten wall search and exact involution, with separate product, Weyl and Pauli controls
+
+**Status** `SCOPED`.
+
+**Holds On (Terms)** Numerical Newton residual and PSLQ searches on rounded targets, without a certified relation exclusion · 72000 Clifford elements scanned at alignment tolerance 1e-9 · Exact Lean involution and fixed-locus identities for the specified operator
+
+**Paper claims** `MUB-08`, `MUB-13`, `MUB-14`, `MUB-15`.
+
+Exact statements concern the specified operator. The separate numerical ray search establishes the reported tolerance match. `uMat_antiunitary_involution`, `d10_real_fixed_locus_dimension_summary`. [DimensionTenStabilizer.lean](../../fm/lean/MUB/DimensionTenStabilizer.lean)
+
+The report distinguishes a skipped search, a returned candidate and completion without a candidate. `consolidate_d10_summary`. [d10_wall_status.rs](../../code/rust/sciences/physics/quantum_physics/mub/native/d10_wall_status.rs)
+
+The Weyl relations and finite rook bound concern the order-six board. `zx_eq`, `seven_rooks_defect_at_least_eleven`. [WeylHeisenbergD6.lean](../../fm/lean/MUB/WeylHeisenbergD6.lean)
+
+**Evidence** [DimensionTenStabilizer.lean](../../fm/lean/MUB/DimensionTenStabilizer.lean) · [WeylHeisenbergD6.lean](../../fm/lean/MUB/WeylHeisenbergD6.lean) · [d10_wall_status.rs](../../code/rust/sciences/physics/quantum_physics/mub/native/d10_wall_status.rs) · [lift-law-lemma-2026-06-12.json](kits/isolated-wall/evidence/lift-law-lemma-2026-06-12.json)
+
+## REFAC-00
+
+Recorded M5 source custody and its thematic monograph
+
+**Status** `COMPLETE`.
+
+**Holds On (Terms)** Original SHA-256 identities of 429 M5 entries and all 607 earlier PIN manifest rows.
+
+The live disposition index preserves all 429 M5 source identities and all 607 PIN references. The present ledger has 29 claims.
+
+**Evidence** [paper.md](paper.md) · [paper_claim_ledger.md](paper_claim_ledger.md) · [attribution_and_licenses.md](attribution_and_licenses.md) · [monograph_disposition.jsonl](docs/monograph_disposition.jsonl)
+
+## REFAC-01
+
+Topical layout and checked reconstruction of the original source editions
+
+**Status** `COMPLETE`.
+
+**Holds On (Terms)** Preserved SHA-256 provenance map and explicit Noah Erlwein (Apache-2.0 / CC BY 4.0) + Jeremy H. Carroll attribution
+
+**Dependencies** All listed terms. [REFAC-00](#refac-00)
+
+**Evidence** [check_decomposition_bijection.py](inventory/check_decomposition_bijection.py) · [monograph_disposition.jsonl](docs/monograph_disposition.jsonl) · [source_manifest.tsv](archive/source_manifest.tsv) · [jsonl_inventory.md](docs/jsonl_inventory.md)
+
+## REFAC-02
+
+Flat standalone Rust sources, Lean mirrors and verified Python replacements
+
+**Status** `PARTIAL`.
+
+**Holds On (Terms)** Zero PolyForm-Noncommercial-1.0.0 crate dependencies in standalone experiments/mub_derivations/code · Automated parity tests between standalone mub_derivations and omega_codex code/rust/math/mub + fm/lean/MUB
+
+**Dependencies** All listed terms. [REFAC-01](#refac-01), [REFAC-03](#refac-03)
+
+All 70 standalone Rust files are in code/src. The 41 canonical math sources have recorded flat copies, with layout and dependency adaptations checked. The historical signed replay kits keep their original editions.
+
+Eight active Python calculators have verified Rust replacements. Keep the operational runners and the independent Python calculations pending equivalent native replays.
+
+**Evidence** [check_dual_home_parity.py](inventory/check_dual_home_parity.py) · [lakefile.toml](lean4/lakefile.toml) · [Cargo.toml](code/Cargo.toml) · [check_parity.py](code/python/check_parity.py) · [rust-replacement-parity.json](evidence/rust-replacement-parity.json) · [README.md](lean4/reference/README.md) · [local-witness.md](code/docs/local-witness.md) · [sources.yaml](code/src/sources.yaml)
+
+## REFAC-03
+
+Recent web literature search (Nov-Dec 2026) and retention of the NoFourMUBS MIT notice
+
+**Status** `COMPLETE`.
+
+**Holds On (Terms)** Retain the upstream MIT copyright and permission notice with the distributed verification materials
+
+**Evidence** [literature_radar_2026_12.md](docs/literature_radar_2026_12.md) · [web-leads.jsonl](docs/literature/web-leads.jsonl) · [LICENSE](../product_paper_ripper/mub6_classification/evidence/b2312/LICENSE)
+
+## RAY-SEED-GAP
+
+Any two completions on the five seed balls have a cross overlap greater than 1/4
+
+**Status** `LOCAL`.
+
+**Holds On (Terms)** Dephased normalized rays in K with half-widths (15,16,29,13,11) in 1/192-turn units · One hitting ray in each of the two completing bases on the same labelled chart
+
+**Paper claims** `MUB-26`.
+
+**Dependencies** All listed terms. [RAY-SEEDS](#ray-seeds)
+
+Exact Rust checks the rational floor greater than 3 for the real part of the unnormalized overlap. Existing whole-ball witnesses supply the hit.
+
+**Evidence** [paper.tex](manuscript/forced-rays/local-replacement/paper.tex) · [local_witness.rs](code/src/local_witness.rs) · [receipt.json](code/tests/fixtures/local-witness/receipt.json)
+
+## RAY-PROJECTION-D
+
+Feasible projected rays have D > 8 on either original collar
+
+**Status** `LOCAL`.
+
+**Holds On (Terms)** Unscaled unimodular centre entries, per-component collar at most 1/200, norm of the column sum sqrt(6), abs(z)=1
+
+**Paper claims** `MUB-28`.
+
+If the discriminant enclosure is strictly negative, the arc is excluded. Otherwise a column with the lower endpoint of D below 1/4 is skipped for branch division. Unresolved cells are subdivided.
+
+**Evidence** [paper.tex](manuscript/forced-rays/local-replacement/paper.tex) · [local_witness.rs](code/src/local_witness.rs) · [fiber_coverage.cpp](manuscript/forced-rays/local-replacement/region-pairs/fiber_coverage.cpp) · [receipt.json](code/tests/fixtures/local-witness/receipt.json)
+
+## RAY-REFINED-MIN
+
+Two products are necessary and sufficient on both refined graphs with free shared-label rejection
+
+**Status** `LOCAL`.
+
+**Holds On (Terms)** Fixed refined 64-direction possible-unbiased graph for each of the two tiles. The task is to separate candidate six-cliques after free shared-label rejection. The cost is the number of safe region products. · The two-product upper bound uses all candidate pairs. The two disjoint cores force the lower bound with 97 and 213 search states.
+
+**Paper claims** `MUB-28`.
+
+The Rust replay finds zero retained edges across each displayed product on both refined masks. The raw older masks retain 4 and 12, and 19 and 10 respectively. The one-bit selector routes every candidate pair.
+
+This optimization uses the refined graphs. Geometric separation on the tiles is independent of graph minimality.
+
+Lean proves the selector given the hit terms. `oneBitProductWitness`. [TwoProducts.lean](manuscript/forced-rays/local-replacement/region-pairs/TwoProducts.lean)
+
+**Evidence** [paper.tex](manuscript/forced-rays/local-replacement/paper.tex) · [local_witness.rs](code/src/local_witness.rs) · [edge-results.json](manuscript/forced-rays/local-replacement/region-pairs/edge-results.json) · [receipt.json](code/tests/fixtures/local-witness/receipt.json) · [disjoint_products.rs](code/src/disjoint_products.rs) · [TwoProducts.lean](manuscript/forced-rays/local-replacement/region-pairs/TwoProducts.lean)
+
+## GOAL-LOCAL-FOURIER
+
+Exclude a quartet by locally supplied Fourier landing and the indexed witness
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** A Fourier-family pair of the quartet is identified before applying the witness to the other two bases. · The closed-domain transport and ray-to-label replay give a strict gap in the original column indices.
+
+**Paper claims** `MUB-03`, `MUB-29`.
+
+**Dependencies** All listed terms. [NEXT-RAY-COVER](#next-ray-cover), [FOURIER-TRANSPORT](#fourier-transport), [FOURIER-INDEX-GAP](#fourier-index-gap)
+
+Supply the Fourier landing locally. The general Lean composition theorem currently takes the landing and the reference-pair exclusion as terms.
+
+**Evidence** [fourier-witness.md](manuscript/forced-rays/local-replacement/fourier-witness.md) · [QuartetLanding.lean](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean)
+
+## GOAL-CT-CHAIN
+
+Combine covered chart reconstruction with exclusion on every chart used by the CWT route
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Checked cover union and compatible representation; entire analytic and finite exclusion chain supplied under the same chart terms
+
+**Dependencies** All listed terms. [NEXT-CT-3](#next-ct-3)
+
+Record a pointwise map from the complete cover to checked nonextension certificates, including the Fourier shell. Neither a cover alone nor a seed count closes this route.
+
+## GOAL-J-CHAIN
+
+Combine a complete Jaswal classification reduction with exclusion on every surviving class
+
+**Status** `DEFERRED`.
+
+**Holds On (Terms)** Full reconstruction terms for the upstream reduction and verified nonextension of all surviving classes
+
+**Dependencies** All listed terms. [J-01](#j-01), [OPT-J-1](#opt-j-1)
+
+Prove exhaustiveness and verify the nonextension map. List partition checks and a seed replay alone do not close this route.
+
+## H6-MATRIX-REPLAY
+
+Kernel replay of the complete equal-sign matrix corpus
+
+**Status** `PARTIAL`.
+
+**Holds On (Terms)** Pinned scalar deposit and addressed numerical matrix receipts · A kernel proof for every cell before applying the integrated physical exclusion
+
+**Dependencies** All listed terms. [H6-02](#h6-02)
+
+The pinned A3 stack verified 9 sample matrix receipts. Full assembly on that stack still requires the other 40,913 receipts.
+
+**Evidence** [paper_claim_ledger.md](paper_claim_ledger.md) · [External receipt 1](https://github.com/dbccpage/omega_codex/pull/920)
+
+## FOURIER-RAY-COVER
+
+Closed Fourier–Diţă parameter partition and continuous ray-to-label cover
+
+**Status** `CERTIFIED`.
+
+**Holds On (Terms)** Closed fundamental triangle in turns and independent 3/2000 entrywise collar in the unnormalized matrix · All feasible dephased rays lie in a label on each of 725 active tiles; 84 leaves lie outside the triangle
+
+**Paper claims** `MUB-29`.
+
+**Dependencies** All listed terms. [W-01](#w-01)
+
+A pinned full Rust replay checks 809 closed partition leaves, including the complete five-phase ray traversal on 725 active tiles. Its minimum ray/partition margin is 15/549755813888.
+
+The ray/partition margin measures the geometry checks. The cross-overlap interval bound belongs to FOURIER-INDEX-GAP.
+
+Rust checks all 809 leaves and the ray-to-label traversal on the 725 active tiles. `verify_dita_torus_global_cover`. [dita_torus_global.rs](code/src/dita_torus_global.rs)
+
+**Evidence** [fourier-witness-replay.md](manuscript/forced-rays/local-replacement/fourier-witness-replay.md) · [dita_torus_global_cover.json](lean4/MUB/dita_torus_global_cover.json) · [dita_torus_global.rs](code/src/dita_torus_global.rs)
+
+## FOURIER-INDEX-GAP
+
+A missing cross edge returns a squared-overlap discrepancy greater than 1/40000
+
+**Status** `CERTIFIED`.
+
+**Holds On (Terms)** The fixed graphs and the 1/1024-turn label grid; exact normalized overlap arithmetic on all omitted cross edges · Every physical completion is assigned in column order to an orthogonality clique
+
+**Paper claims** `MUB-29`.
+
+**Dependencies** All listed terms. [FOURIER-RAY-COVER](#fourier-ray-cover)
+
+The audit recomputes 3,007,008 unordered label pairs including diagonals. All 1,495,225 omitted edges have a lower gap of at least 68142414119905/2594073385365405696, strictly above 1/40000. All 725 cross-clique checks pass.
+
+Rust checks every omitted edge and selects indices from ordered label assignments. `verify_dita_witnesses`, `active_tile_for`, `cross_indices`. [dita_witness.rs](code/src/dita_witness.rs)
+
+Lean proves the indexed statement for any candidate clique size. `crossGapOfCliques`. [ForcedRay.lean](manuscript/forced-rays/local-replacement/ForcedRay.lean)
+
+**Evidence** [ForcedRay.lean](manuscript/forced-rays/local-replacement/ForcedRay.lean) · [dita_witness.rs](../../code/rust/math/mub_n6_cover/src/dita_witness.rs) · [fourier-witness-replay.md](manuscript/forced-rays/local-replacement/fourier-witness-replay.md) · [dita_witness.rs](code/src/dita_witness.rs)
+
+## FOURIER-TRANSPORT
+
+Nearest lattice representative transports to the closed fundamental triangle
+
+**Status** `ANALYTIC`.
+
+**Holds On (Terms)** Fourier monomial row/column actions and common conjugation; squared overlaps and completing column positions are preserved
+
+**Paper claims** `MUB-29`.
+
+**Evidence** [fourier-witness.md](manuscript/forced-rays/local-replacement/fourier-witness.md)
+
+## FOURIER-TRIPLE-CLASS
+
+Each complex dimension-six MUB triple contains a Fourier-family pair
+
+**Status** `IMPORTED`.
+
+**Holds On (Terms)** Cárdenes Wuttig–Tindall Theorem 3 and Supplementary Proposition S.7, on their stated atlas coverage terms
+
+**Paper claims** `MUB-29`.
+
+**Evidence** [fourier-witness.md](manuscript/forced-rays/local-replacement/fourier-witness.md) · [External receipt 1](https://arxiv.org/abs/2611.06917)
+
+## GOAL-FOURIER-N6
+
+N(6) = 3 on the imported Fourier-transition classification
+
+**Status** `CONDITIONAL`.
+
+**Holds On (Terms)** A Fourier-family pair from any three bases of a putative quartet · Verified uniform quantitative witness on the transported pair · Product triple attaining three
+
+**Paper claims** `MUB-29`.
+
+**Dependencies** All listed terms. [DAG-01](#dag-01), [FOURIER-INDEX-GAP](#fourier-index-gap), [FOURIER-TRANSPORT](#fourier-transport), [FOURIER-TRIPLE-CLASS](#fourier-triple-class)
+
+The logical assembly uses a certified landing and the local exclusion on its terms. `noFourOfTransitionLanding`. [QuartetLanding.lean](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean)
+
+**Evidence** [fourier-witness.md](manuscript/forced-rays/local-replacement/fourier-witness.md) · [QuartetLanding.lean](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean)

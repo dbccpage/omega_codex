@@ -15,10 +15,10 @@ class StandalonePackages(unittest.TestCase):
                          Path("Compatibility/Tfqm/SzollosiLaurentPairing.lean"))
 
     def test_all_crates_must_belong_to_the_default_test_run(self):
-        project = parity.HERE / "code/rust"
+        project = parity.CODE
         names = ["mub_math", "mub_n6_cover", "omega-comparison"]
         packages = [dict(name=name, id=name, license="Apache-2.0", source=None,
-                         manifest_path=str(project / name / "Cargo.toml")) for name in names]
+                         manifest_path=str(project / "crates" / name / "Cargo.toml")) for name in names]
         graph = dict(packages=packages, workspace_members=names, workspace_default_members=names)
         self.assertEqual(parity.check_dependencies(graph, project), 3)
         for field in ("workspace_members", "workspace_default_members"):
@@ -29,7 +29,7 @@ class StandalonePackages(unittest.TestCase):
                         parity.check_dependencies(changed, project)
 
     def test_external_path_dependency_is_refused(self):
-        project = parity.HERE / "code/rust"
+        project = parity.CODE
         foreign = dict(name="external", source=None, license="Apache-2.0",
                        manifest_path=str(parity.ROOT / "code/rust/Cargo.toml"))
         with self.assertRaisesRegex(ValueError, "invalid local dependency"):

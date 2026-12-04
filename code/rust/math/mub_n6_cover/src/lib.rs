@@ -8,6 +8,7 @@
 
 pub mod cover_tree;
 pub mod dita_torus_global;
+pub mod dita_witness;
 pub mod hadamard;
 pub mod interval;
 

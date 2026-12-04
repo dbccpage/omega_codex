@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = ["crates/mub_math", "crates/mub_n6_cover", "crates/omega-comparison"]
+
+[workspace.package]
+license = "Apache-2.0"
+
+[profile.release]
+overflow-checks = true

@@ -43,7 +43,7 @@ of the full quartet system.
 ## Coefficient replacement artifact
 
 The 36 replacement rows are in
-[`mub6_mu_factor_replacements_20261011.jsonl`](../artifacts/mub6_mu_factor_replacements_20261011.jsonl).
+[`mub6_mu_factor_replacements_20261011.jsonl`](../../docs/mub6/artifacts/mub6_mu_factor_replacements_20261011.jsonl).
 They replace only IDs `108..125` and `144..161` in the pinned
 [`bounded_quartet_coefficients_20261011.jsonl.gz`](https://github.com/dbccpage/anomalon/blob/2d03b504106356593d76f5a6bafc259019d52247/omega_engine_atlas/coda_atlas/F004_papers/010_mub6/artifacts/bounded_quartet_coefficients_20261011.jsonl.gz).
 Retain every other row, all coordinate IDs, the determinant polynomial,

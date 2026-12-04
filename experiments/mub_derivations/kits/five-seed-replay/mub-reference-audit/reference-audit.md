@@ -185,7 +185,7 @@ response status and hashes. The [database results](database-hits.csv),
 [title groups](title-index.csv),
 [attachment references](attached-references.csv),
 [survey references](survey-references.csv),
-[selected web leads](web-leads.jsonl) and
+[selected web leads](../../../docs/literature/web-leads.jsonl) and
 [BibTeX bibliography](references.bib) are reusable. The local PDF SHA-256 was
 `2937fd8fd16e4db5c9d93ad9e6889edb4a6b9dbdf3bb2a2e9f0ee7c3f4d5f69b`. Small
 deposits, unindexed proceedings, private repositories and papers posted after

@@ -46,7 +46,6 @@ groups:
     - "experiments/product_paper_ripper/mub6_classification/replay_seed_2312.py"
     - "experiments/product_paper_ripper/one_equator_three_axes/8_checks.py"
     - "fm/lean/MUB/replay_cover.py"
-    - "lean4/MUB/find_mub_sources.py"
   "Program interface and parity checks":
     - "experiments/mub_derivations/code/python/check_parity.py"
     - "experiments/mub_derivations/code/python/ct_center_sides.py"
@@ -79,6 +78,7 @@ groups:
     - "experiments/mub_derivations/inventory/check_decomposition_bijection.py"
     - "experiments/mub_derivations/inventory/check_dual_home_parity.py"
     - "experiments/mub_derivations/inventory/language_maps.py"
+    - "experiments/mub_derivations/inventory/render_derivations_dag.py"
     - "experiments/mub_derivations/inventory/test_build.py"
     - "experiments/mub_derivations/inventory/test_dual_home_parity.py"
   "Repository MUB mathematics and certificate tests":

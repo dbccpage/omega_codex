@@ -1,15 +1,15 @@
 # MUB paper claim ledger
 
 **AuthorityEffect:** None.  
-**Edition:** 4 December 2026 (28 claims, `MUB-01`–`MUB-28`)
+**Edition:** 4 December 2026 (29 claims, `MUB-01`–`MUB-29`)
 
-The claim identifiers below track every principal theorem, exact replay, countermodel, and open obligation in the [unified 7-part monograph](paper.md). **Replayed** names a performed deterministic computation. **Kernel-checked** names a Lean `v4.33.0` declaration audited via `#print axioms` / `Lean.collectAxioms`. **Supplied** identifies an input from an external proof on its stated `Terms`. **Open** identifies work remaining for this program. Scope framing across the 20 active core-only `MUB.*` Lean roots (`538` public / `625` declared / `1,950` kernel `thmInfo`) and the zero-float Rust certifiers (`omega_mub_math`): this estate provides **exact Rust verification of the matrices and bounds, together with Lean proofs of the stated algebraic and scalar implications**. Authorship and verbatim licensing are detailed in [`ATTRIBUTION_AND_LICENSES.md`](ATTRIBUTION_AND_LICENSES.md); version history lives in [`paper_change_log.md`](paper_change_log.md).
+The claim identifiers below track every principal theorem, exact replay, countermodel, and open obligation in the [unified 7-part monograph](paper.md). **Replayed** names a performed deterministic computation. **Kernel-checked** names a Lean `v4.33.0` declaration audited via `#print axioms` / `Lean.collectAxioms`. **Supplied** identifies an input from an external proof on its stated `Terms`. **Open** identifies work remaining for this program. Scope framing across the 20 active core-only `MUB.*` Lean roots (`538` public / `625` declared / `1,950` kernel `thmInfo`) and the zero-float Rust certifiers (`omega_mub_math`): this estate provides **exact Rust verification of the matrices and bounds, together with Lean proofs of the stated algebraic and scalar implications**. Authorship and verbatim licensing are detailed in [`attribution_and_licenses.md`](attribution_and_licenses.md); version history lives in [`paper_change_log.md`](paper_change_log.md).
 
 ## Contribution register
 
 | Claim | Origin of the result | Contribution of this working edition |
 | --- | --- | --- |
-| `MUB-01`, `MUB-02` | **Noah Erlwein** (Invariant Systems) supplied the June isolated $T_0$ wall, attaining witness, and December continuous-family extrema, corrected $T_1$ center certificate, and equality-ray counts (`0_`, `2_`). | Zero-float native Rust recovery (`isolated_wall.rs`, `published_ratios.rs`, `isolated_locus.rs`, `center_locus.rs`, `t1_center_gram.rs`, `family_bounds.rs`) + conditional core-only Lean bridges (`IsolatedWall`, `IsolatedLocus`, `CenterLocus`, `CenterGramBridge`). [Port provenance](code/rust/omega-comparison/PROVENANCE.md) · [December verification](../product_paper_ripper/one_equator_three_axes/1_README.md) |
+| `MUB-01`, `MUB-02` | **Noah Erlwein** (Invariant Systems) supplied the June isolated $T_0$ wall, attaining witness, and December continuous-family extrema, corrected $T_1$ center certificate, and equality-ray counts (`0_`, `2_`). | Zero-float native Rust recovery (`isolated_wall.rs`, `published_ratios.rs`, `isolated_locus.rs`, `center_locus.rs`, `t1_center_gram.rs`, `family_bounds.rs`) + conditional core-only Lean bridges (`IsolatedWall`, `IsolatedLocus`, `CenterLocus`, `CenterGramBridge`). [Port provenance](code/docs/omega-comparison-provenance.md) · [December verification](../product_paper_ripper/one_equator_three_axes/1_README.md) |
 | `MUB-03`, `MUB-06` | **Manvir Jaswal** and, independently, **Mateo Cárdenes Wuttig & Joseph Tindall** supply the complex triplet classifications; CWT supply the 800-corner `R`-invariant. | The authors’ verifier closes seed 2312 and rejects its undersized leaf. Dissections verify survivor/seed partitions (`8_checks.py`); M3/M4 add zero-float `exceptional_corners.rs` and `MUB.ExceptionalCorners` (33 public thms, including bridge $F^T(e^{i\pi/3},1)$ and §5 `OWE-4825` 225 cross-ratio $\mathbb Z/24\mathbb Z$ spectra). [Evidence](../product_paper_ripper/mub6_classification/1_README.md) |
 | `MUB-04` | **Noah Erlwein** supplies the floor $E_-$. The calibrated fourth-ray exclusion identity and exact rational threshold `8023514353/117187500000000` appear in this Omega synthesis. | Exact Rust (`agreement.rs`) and core-only Lean (`MUB.AgreementMargin`, 3 public thms) verify the conditional rational margin. |
 | `MUB-05` | **Manvir Jaswal** (pp. 58–59, Ref. 8) explicitly credits **Jeremy H. Carroll** (`eb88d089`, 18 Oct 2026) for Prop. 9.12(b) all-permutations two-circulant pairing alongside an earlier identity-permutation case. | Omega links the preserved proof to `Tfqm.SzollosiLaurentPairing` and extends it in M3 via `two_circulant.rs` (80-case symbolic + `i128` odd-dilation) and `MUB.TwoCirculant` (20 public thms, universal odd $m$ + Remark 9.13 $3 \mid m$ countermodels). [Jaswal, p. 58](https://zenodo.org/records/23991331/files/jaswal-mub6-triplets.pdf#page=58) |
@@ -33,7 +33,8 @@ The claim identifiers below track every principal theorem, exact replay, counter
 | `MUB-25` | **Jeremy H. Carroll** (M3/M4/`origin/main` cross-verified Rust engines, runtime honesty gate & `mub_n6_cover`). | `representations/mub` 10 zero-float cross-verification suites, `runtime_adapter.rs` (8 suites + strict `Visitor`), and standalone Apache-2.0 `mub_n6_cover` active-tile verifier + the MUBN6Full Mathlib target. |
 | MUB-26 | Jeremy H. Carroll's forced region on the Cárdenes Wuttig–Tindall seed enclosures. | Exact overlap floor and whole-seed outside-graph tests on 1912, 1923, 2206, 2312 and 2343. |
 | MUB-27 | Carroll's Fourier hitting set and parity obstruction, using Björck rays and Grassl's classification. | Exact overlaps, an eight-ray minimum and qualitative transport to nearby reference bases. |
-| MUB-28 | Supplied two-product note for two Fourier–Diţă tiles and its pinned label fixtures. | Four- and five-dimensional ray covers, rational product gaps, the 1/200 Fourier box, finite minimum and conditional quartet landing. |
+| MUB-28 | Supplied two-product note for two Fourier–Diţă tiles and its pinned label fixtures. | Ray covers, rational product gaps and a two-product minimum with free shared-label rejection. |
+| MUB-29 | Deposited 809-leaf Fourier–Diţă certificate and the independent witness review. | Full Fourier-family gap and indexed selector, with a classification-based complex upper bound. |
 
 This register attributes individual results and replays. Authorship of any future external publication requires explicit consent from the named contributors.
 
@@ -121,7 +122,7 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 
 ## MUB-06 · The two exceptional order-six matrices and 225 cross-ratio spectra
 
-**Statement** Over $\mathbb Z[\zeta_6]$, the Cárdenes Wuttig–Tindall corner invariant $R$ vanishes on all 400 three-row, three-column corners of $F_6$; equals $0$ on 40 corners and $243$ on 360 corners of Tao’s $S_6$; and equals $0$ on 256 corners, $27$ on 108 corners, and $243$ on 36 corners of the bridge matrix $F^T(e^{i\pi/3}, 1)$. In addition, the 225 cross-ratio $\mathbb Z/24\mathbb Z$ exponent spectra (`OWE-4825`) separate Tao (`[0,8,16] ↦ [45,93,87]`, never `12`), two-circulant (`[0,6,12,18] ↦ [30,60,75,60]`), and $F_6$ (`[0,4,8,12,16,20] ↦ [36,26,60,45,48,10]`).
+**Statement** Over $\mathbb Z[\zeta_6]$, the Cárdenes Wuttig–Tindall corner invariant $R$ vanishes on all 400 three-row, three-column corners of $F_6$; equals $0$ on 40 corners and $243$ on 360 corners of Tao’s $S_6$; and equals $0$ on 256 corners, $27$ on 108 corners, and $243$ on 36 corners of the bridge matrix $F^T(e^{i\pi/3}, 1)$. In addition, the 225 cross-ratio $\mathbb Z/24\mathbb Z$ exponent spectra (`OWE-4825`) separate Tao (`[0,8,16] ↦ [45,93,87]`, never `12`), the two-circulant witness with first rows $(1,1,i)$ and $(1,1,-1)$ (`[0,6,12,18] ↦ [30,60,75,60]`), and $F_6$ (`[0,4,8,12,16,20] ↦ [36,26,60,45,48,10]`).
 
 **Holds On (Terms)** Unnormalized order-six complex Hadamard representatives in $\mathbb Z[\zeta_6]$ / $\mathbb Z[\zeta_{24}]$; one representative per unordered 3-row and 3-column triple (400 corners per matrix); 225 distinct $2 \times 2$ cross-ratio quartets.
 
@@ -129,7 +130,8 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 
 **Counterexamples / Excluded Scope**
 - `countermodel:` Tao’s matrix $S_6$ possesses 40 zero corners alongside 360 corners with $R = 243$; perturbed and all-ones negative controls break the unnormalized Hadamard invariants.
-- `obstructs:` Identifying $F_6$ from a single vanishing corner or ruling out $S_6$ from a single positive corner; global atlas connectedness remains externally supplied by CWT.
+- `countermodel:` The two-circulant block matrix with equal top blocks $A=\operatorname{circ}(1,1,\omega)$ and bottom blocks $A^*,-A^*$ has upper-left cross-ratio $\omega^2=\zeta_{24}^{16}$. The identity $1+\omega+\bar\omega=0$ gives $AA^*=3I$, hence the full Hadamard identity.
+- `obstructs:` Extending the fixed-witness support to the class. Other corner controls obstruct identifying $F_6$ from a single vanishing corner or ruling out $S_6$ from a single positive corner; global atlas connectedness remains externally supplied by CWT.
 
 **Lean / Rust / Receipt Pointers** [`exceptional_corners.rs`](../../code/rust/math/mub/exceptional_corners.rs) · [`MUB.ExceptionalCorners`](../../fm/lean/MUB/ExceptionalCorners.lean) (33 public thms) · [Independent Python check](../product_paper_ripper/mub6_classification/8_checks.py) · [Topology review](../product_paper_ripper/mub6_classification/cardenes_wuttig_tindall/5_dissection.md)
 
@@ -142,7 +144,7 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 **Discharges / Extends** Preserves Erlwein’s v1.3 `QuaternionicMUB6.lean` byte-identically, natively replays `fixed-pair`, `regular`, `pairs`, and `circles` in zero-float Rust (`quaternionic_obstructions/`), and links Target B2 (`MUB-17`).
 
 **Counterexamples / Excluded Scope**
-- `countermodel:` (a) Repeating one quaternionic axis changes a required unnormalized cross squared norm from `96` to `192` (`repeated_axis_control`); (b) testing 24 discrete phases on a circle cannot control intervening phases (e.g., $(1 + \operatorname{Re}(u^{24}))/2$ vanishes on all 24 roots yet equals $1$ at every midpoint).
+- `countermodel:` (a) Repeating one quaternionic axis changes a required unnormalized cross squared norm from `96` to `192` (`repeated_axis_control`); (b) testing 24 discrete phases on a circle cannot control intervening phases (e.g., $(1-\operatorname{Re}(u^{24}))/2$ vanishes at each sampled 24th root of unity and equals $1$ at each intervening midpoint).
 - `obstructs:` Treating discrete phase checks as a continuum exclusion or asserting global nonexistence of a fifth $\mathbb H^6$ basis while unclassified unbiased rays and other circle-pair loci remain open.
 - *Explicit PR #848 conditional boundary:* [`QuaternionicObstructions.lean`](../../fm/lean/MUB/QuaternionicObstructions.lean) (47 public thms) proves rational closed-interval inequalities and conditional trace contradictions where `hBraToCert`, normalization, and trace/cubic inequalities are explicit inputs over rational scalar quantities checked in Rust.
 
@@ -150,15 +152,15 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 
 ## MUB-08 · Omega controls, 177-box $T_0$ cover & dimension-ten stabilizer
 
-**Statement** The fixed first-quadrant $T_0$ rational interval cover visits 177 boxes with 52 certified leaves, 37 off-torus discards, and zero unresolved leaves (`min_gap = 0.000005721009`). In dimension ten, the 460-digit critical ray reproduces stationary wall score `0.977554318518754902764547046932516478532498129172001960635014...` (projective Newton residual `1.0724e-488` live in `d10-summary` vs. `4.6721e-462` in the frozen historical receipt), 77 bounded PSLQ searches find no relation through degree 16, and the 72,000-element product Clifford census finds 0 nontrivial unitary fixers and 1 antiunitary involution fixer $K = \mathrm{conj} \circ U$ with a 10-dimensional real fixed locus in $\mathbb R^{20}$.
+**Statement** The fixed first-quadrant $T_0$ rational interval cover visits 177 boxes with 52 certified leaves, 37 off-torus discards, and zero unresolved leaves (`min_gap = 0.000005721009`). The dimension-ten numerical wall score is `0.9775543185187549…` at 460-decimal-digit working precision, with live Newton residual `1.0724e-488`. The PSLQ portfolio contains 77 configured searches. The Clifford scan counted zero nontrivial unitary matches and one antiunitary match at tolerance $10^{-9}$. The Lean fixed-locus result concerns the specified exact involution.
 
 **Holds On (Terms)** The 177-box cover holds on the fixed $T_0$ triple and first-quadrant gauge cell ($1/1024$ of the 5-torus). The $d=10$ results hold on the named $2 \times 5$ basis triple, 460-digit precision, declared PSLQ height/degree bounds, and the 72,000-element product Clifford search tolerance.
 
-**Discharges / Extends** Certifies the local $T_0$ quadrant cell (`mub_invariant_systems quadrant`), refutes the earlier trivial-stabilizer account for $d=10$ via F12 [`MUB.DimensionTenStabilizer`](../../fm/lean/MUB/DimensionTenStabilizer.lean) (83 public thms over $\mathbb Z[i, \omega_5]$ + general $2d$ rational half-dimension theorem), and keeps `global_optimum_status = "OPEN"`.
+**Discharges / Extends** Certifies the local $T_0$ quadrant cell. Lean checks $K^2=I$ and the 10-dimensional real fixed locus for the exact specified operator over $\mathbb Z[i,\omega_5]$. The finite-precision report distinguishes `NOT_RUN`, `NO_CANDIDATE_FOUND` and `CANDIDATE_FOUND`, with zero certified relation exclusions.
 
 **Counterexamples / Excluded Scope**
-- `countermodel:` The antiunitary involution $K = \mathrm{conj} \circ U$ fixes the $d=10$ critical ray with a 10D real fixed locus in $\mathbb R^{20}$, while unitary-only searches see only the identity; bounded PSLQ failure leaves higher-degree or larger-height algebraic relations possible.
-- `obstructs:` Claiming a trivial full Clifford stabilizer at $d=10$, inferring transcendence from bounded PSLQ, or promoting the stationary $d=10$ ray to a global all-state optimum (`global_optimum_status = "OPEN"`).
+- `countermodel:` At alignment tolerance $10^{-9}$ the numerical scan has one antiunitary match although the restricted unitary scan sees only the identity. A search terminated at an iteration or precision limit can miss an allowed algebraic relation.
+- `obstructs:` Inferring a complete stabilizer census from unitary-only search, exact stationarity from a small residual, or a rigorous algebraic exclusion from PSLQ termination. The all-state optimum remains `OPEN`.
 
 **Lean / Rust / Receipt Pointers** [`MUB.DimensionTenStabilizer`](../../fm/lean/MUB/DimensionTenStabilizer.lean) · [`d10_phase_a.rs`](../../code/rust/sciences/physics/quantum_physics/mub/native/d10_phase_a.rs) · [`d10_wall_status.rs`](../../code/rust/sciences/physics/quantum_physics/mub/native/d10_wall_status.rs) · [177-box exact cover](evidence/t0/mub6_quadrant_cell_vector_cover_20260728.json) · [Claim packet](kits/d10-upgrade/d10_extension/CLAIM_PACKET.md) · [Native guide](../../code/rust/sciences/physics/quantum_physics/mub/INVARIANT_SYSTEMS.md)
 
@@ -287,7 +289,7 @@ The active Rust scalar replay checks all eight closed chart partitions and the c
 
 **Counterexamples / Excluded Scope**
 - `countermodel:` (a) Forged certificates violating $2 d_T < 1/2$ or relaxing the $1/8$ physical-trace threshold allow strict `z < 2` models (`neg_control_relaxing_one_eighth_permits_strict_z_lt_2_model`, `neg_control_relaxing_two_dT_half_permits_strict_z_lt_2_model`); (b) zero-length intervals fail the positive-length predicate; (c) other circle-pair loci and unclassified quaternionic rays lie outside the four $v = iu$ components.
-- `obstructs:` Promoting the $v = iu$ cover to a global nonexistence proof for a fifth $\mathbb H^6$ basis or claiming Lean has already replayed all 40,922 compact-cover intervals (`MubBridge.lean` proves only two smoke lemmas; Lean replay of the 40,922 intervals remains open).
+- `obstructs:` Promoting the $v = iu$ cover to a global nonexistence proof for a fifth $\mathbb H^6$ basis. `CompactCoverData.deposited_totals` and `unit_phase_has_checked_row` establish scalar reflection and coverage. The physical application in `Row.exclude_normalized_ray` still takes `hz`, `hL`, `htrace`, `hquad` and `hresidual`.
 - *Explicit PR #848 conditional boundary:* [`MUB.QuaternionicObstructions`](../../fm/lean/MUB/QuaternionicObstructions.lean) (47 public thms) takes `hBraToCert`, normalization, and trace/cubic inequalities as explicit rational scalar inputs checked in Rust.
 
 On the same four components, 56 checked joins and 22 checked splits give 40,888 leaves and a largest upper of 0.12489999170553. The original record and its exact scalar replay remain available for comparison. [Eight-chart replay and seam tests](kits/extremum-audit/README.md)
@@ -345,8 +347,8 @@ On the same four components, 56 checked joins and 22 checked splits give 40,888 
 **Discharges / Extends** Migrates the small-dimension exact MUB benchmarks and Clifton–Kent obstruction into active `MUB` roots (M4 F16).
 
 **Counterexamples / Excluded Scope**
-- `countermodel:` (a) `repeated_z_basis_not_unbiased` fails $d = 2$ unbiasedness; (b) simultaneous eigenstate assignment across all 3 qubit MUBs forces Bloch radius squared $r^2 = 3 > 1$.
-- `obstructs:` Non-contextual simultaneous sharp value assignment for 3 qubit MUBs or claiming unbiasedness for repeated bases.
+- `countermodel:` `repeated_z_basis_not_unbiased` fails unbiasedness. The valuation choosing $P_{X+}$, $P_{Y+}$ and $P_{Z+}$ satisfies the context sums. Its unique trace-one Hermitian reconstruction has determinant $-1/2$, as do the reconstructions for the other seven choices.
+- `obstructs:` Realizing the deterministic valuations by a single positive-semidefinite density matrix. The repeated-basis control obstructs counting a repeated basis as unbiased.
 
 **Lean / Rust / Receipt Pointers** [`MUB.SmallDimensionMUB`](../../fm/lean/MUB/SmallDimensionMUB.lean) (41 public thms, `⊆ {propext, Quot.sound}`)
 
@@ -438,14 +440,26 @@ On the same four components, 56 checked joins and 22 checked splits give 40,888 
 
 ## MUB-28 · Two region products on two closed Fourier–Diţă tiles
 
-**Statement** For any two completing orthonormal bases unbiased to the same reference pair on either tile, a cross pair has squared overlap at distance strictly greater than 1/40 (reflected) or 1/64 (near Fourier) from 1/6. Two products suffice on each tile. The minimum is two when certificates use these label unions, the 64-direction possible-unbiased masks and every pair of candidate six-cliques including diagonals.
+**Statement** For any two completing orthonormal bases unbiased to the same reference pair on either tile, a cross pair has squared overlap at distance strictly greater than 1/40 (reflected) or 1/64 (near Fourier) from 1/6. Two products suffice on each tile. The minimum is two when certificates use these label unions, the 64-direction possible-unbiased masks and every pair of candidate six-cliques, with free shared-label rejection.
 
 **Holds On (Terms)** Use the two named closed parameter rectangles in turn coordinates; pad every real and imaginary matrix entry by 3/2000 before normalization; cover the full five-dimensional phase cube in the deposited label order. The minimum counts products L×R, allowing either orientation for two proposed bases. An unresolved edge prevents certifying a cross pair with this particular mask.
 
 **Discharges / Extends** Checks all 12 and 310 candidate bases and the full geometric coverage. Six signature cases and two independent square-root-free vertex calculations certify all 196 product instances. The independent projected covers use 817,679 and 295,330 four-dimensional terminals. The 1/200 unscaled component box at the Fourier center gives a normalized maximum-column-distance neighborhood of radius 1/500 and covers the collared square $[-1/2048,1/2048]^2$. A global result would follow from landing at least one of the six transitions of every hypothetical quartet.
 
-The projected solver has $D=4|A_cb_c|^2>8$ at every feasible ray on both original collars. For the graph task of separating all candidate pairs, the cost is the number of products and the comparison class is the respective refined 64-direction graph. Each of the two products retains zero edges on either refined graph. Both one-product refutation lists pass on those same graphs.
+The projected solver has $D=4|A_cb_c|^2>8$ at every feasible ray on both original collars. For the graph task of separating all candidate pairs, the cost is the number of products and the comparison class is the respective refined 64-direction graph. Each of the two products retains zero edges on either refined graph. The Rust audit of the disjoint pairs exhausts 97 states for nine reflected constraints and 213 states for seven near-Fourier constraints. Each basis can report one bit saying whether it hits both sides of product 1. That bit pair selects the product; the side hit records supply the ray indices.
 
-**Counterexamples / Excluded Scope** The original masks retain $(4,12)$ and $(19,10)$ edges across the displayed products. Thus the same labels cannot certify graph minimality on those masks. For each tile two candidate cliques give 36 choices of left representatives. Every choice blocks an entire right candidate from a single certified product. These are graph obstructions on the deposited labels. At $(1/2,0)$ an explicit unbiased ray misses both label unions in the fixed gauge. This obstructs extending these unchanged lists to the full parameter domain. Global landing and end-to-end Mathlib verification of the phase-difference checker remain open.
+**Counterexamples / Excluded Scope** The original masks retain $(4,12)$ and $(19,10)$ edges across the displayed products. Thus the same labels cannot certify graph minimality on those masks. For each tile two candidate cliques give 36 choices of left representatives. Every choice blocks an entire right candidate from a single certified product. These are graph obstructions on the deposited labels. At $(1/2,0)$ an explicit unbiased ray misses both label unions in the fixed gauge. This obstructs extending these unchanged lists to the full parameter domain. The full-family witness of `MUB-29` uses tile-dependent labels. End-to-end Mathlib verification of the phase-difference checker remains open.
 
 **Lean / Computational / Receipt Pointers** [Two-product note, numerical reports and commands](manuscript/forced-rays/local-replacement/region-pairs/README.md) · [Conditional four-basis theorem](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean)
+
+## MUB-29 · A returned cross entry throughout the Fourier family
+
+**Statement** For every normalized Fourier-family reference and any two completing bases, there are column indices whose squared overlap differs from $1/6$ by more than $1/40{,}000$.
+
+**Holds On (Terms)** The verified ray-to-label cover on every active tile, the exact graph witnesses, and transport by a common unitary or conjugation. Cárdenes Wuttig and Tindall's classification supplies a Fourier-family transition in a triple contained in any hypothetical quartet.
+
+**Discharges / Extends** An absent cross edge returns the two original column indices. Combined with the imported classification and the product triple this gives $N(6)=3$ on those classification terms. The number of label products per tile is at most the number of labels, which never exceeds 217 in the deposit.
+
+**Counterexamples / Excluded Scope** The boundary ray of `MUB-28` obstructs reuse of its two fixed label lists on the whole torus. Full kernel replay of the geometric witnesses and the classification are separate obligations.
+
+**Lean / Rust / Receipt Pointers** [Indexed witness theorem, symmetry proof and receipts](manuscript/forced-rays/local-replacement/fourier-witness.md)

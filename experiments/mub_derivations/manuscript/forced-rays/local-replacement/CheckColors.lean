@@ -65,16 +65,21 @@ def check (bins owners colors : ByteArray) : Except String (Nat × Nat × Nat) :
   unless bins.size > 0 && bins.size % 5 == 0 && owners.size % 2 == 0 &&
       colors.size > 0 && colors.size ≤ 65535 do throw "invalid input lengths"
   let mut labels : Array (Option Ball) := Array.replicate colors.size none
+  let mut seen : Std.HashSet Nat := Std.HashSet.emptyWithCapacity (bins.size / 5)
   let mut consumed := 0
   let mut insideCount := 0
   for i in [0:bins.size/5] do
     let mut v := #[]
+    let mut key := 0
     let mut inside := true
     for j in [0:5] do
       let k := (bins.get! (5*i+j)).toNat
       unless k < 192 && k % 2 == 1 do throw "invalid midpoint"
+      key := 192 * key + k
       v := v.push (k : Int)
       if (wrap ((k : Int)-center[j]!)).natAbs + 1 > half[j]! then inside := false
+    if seen.contains key then throw "repeated bin"
+    seen := seen.insert key
     if inside then
       insideCount := insideCount+1
     else

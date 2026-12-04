@@ -17,12 +17,15 @@ use mub_n6_cover::dita_torus_global::{
     default_eps_cert, extract_lean_slice, generate_dita_torus_global_cover,
     verify_dita_torus_global_cover, verify_dita_torus_tile_slice,
 };
+use mub_n6_cover::dita_witness::verify_dita_witnesses;
+use sha2::{Digest, Sha256};
 
 fn usage() -> ! {
     eprintln!(
         "Usage:\n  \
          mub_n6_cover dita-global [--eps-num N --eps-den D] [--out PATH] [--lean-slice-out PATH] [--compact]\n  \
-         mub_n6_cover verify-dita <PATH> [--eps-num N --eps-den D] [--slice]"
+         mub_n6_cover verify-dita <PATH> [--eps-num N --eps-den D] [--slice]\n  \
+         mub_n6_cover verify-dita-witness <PATH>"
     );
     std::process::exit(2);
 }
@@ -259,6 +262,26 @@ fn run() -> Result<(), Box<dyn Error>> {
                 summary.observed_min_margin.num,
                 summary.observed_min_margin.den,
                 summary.sha256_manifest
+            );
+        }
+        "verify-dita-witness" => {
+            if args.len() != 3 {
+                usage();
+            }
+            let raw = fs::read_to_string(&args[2])?;
+            let input_sha256 = format!("{:x}", Sha256::digest(raw.as_bytes()));
+            let cert = ExactCoverTreeV1::from_json(&raw)?;
+            let start = Instant::now();
+            let witness = verify_dita_witnesses(&cert)?;
+            println!(
+                "verify-dita-witness labels OK ({} ms): active={}, exterior={}, label_pairs={}, omitted_unbiased={}, min_gap={}/{}, input_sha256={input_sha256}",
+                start.elapsed().as_millis(),
+                witness.active_tiles(),
+                witness.exterior_tiles,
+                witness.label_pairs,
+                witness.omitted_unbiased,
+                witness.minimum_gap.num,
+                witness.minimum_gap.den,
             );
         }
         _ => usage(),

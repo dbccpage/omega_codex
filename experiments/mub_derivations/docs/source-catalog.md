@@ -13,9 +13,9 @@ Companion to the [monograph](../paper.md). Each regular file in the reviewed edi
 | Source | Contents |
 | --- | --- |
 | [.gitattributes](../archive/omega-extension.gitattributes) | Checkout rules for byte-exact source and certificate files. |
-| [.gitignore](../code/rust/omega-comparison/.gitignore) | Ignore rules for local outputs. |
-| [Cargo.toml](../code/rust/omega-comparison/Cargo.toml) | Rust package targets and dependency declarations. |
-| [PROVENANCE.md](../code/rust/omega-comparison/PROVENANCE.md) | PROVENANCE — crates/mub is a QUARANTINED Apache-derived port This crate is NOT native Omega work and carries NO Omega authority. It is a line-by-line Rust port of a third party's published artifact, kept only as a reproduction / comparison… |
+| [.gitignore](../code/crates/omega-comparison/.gitignore) | Ignore rules for local outputs. |
+| [Cargo.toml](../code/crates/omega-comparison/Cargo.toml) | Rust package targets and dependency declarations. |
+| [PROVENANCE.md](../code/docs/omega-comparison-provenance.md) | PROVENANCE — crates/mub is a QUARANTINED Apache-derived port This crate is NOT native Omega work and carries NO Omega authority. It is a line-by-line Rust port of a third party's published artifact, kept only as a reproduction / comparison… |
 
 ### evidence/t0
 
@@ -254,53 +254,53 @@ Companion to the [monograph](../paper.md). Each regular file in the reviewed edi
 | [test_mub6_round6_wall_ladders.py](../kits/isolated-wall/tests/test_mub6_round6_wall_ladders.py) | Python routines include test_round6_ladder_modules_compile, test_t1_wall_closed_form_artifact, test_d12_d24_defect_relation_artifact, test_d10_closed_form_miss_is_not_qutrit_defect_ladder. |
 | [test_mub6_round7_profile_lift_algebra.py](../kits/isolated-wall/tests/test_mub6_round7_profile_lift_algebra.py) | Python routines include test_round7_profile_lift_algebra_module_builds_receipt, test_round7_profile_lift_algebra_evidence_artifact. |
 
-### code/rust/omega-comparison/src
+### Comparison crate in `code/src`
 
 | Source | Contents |
 | --- | --- |
-| [apache_verifier.rs](../code/rust/omega-comparison/src/apache_verifier.rs) | Apache-derived verifier lane. This lane contains the Rust verifier surfaces that are derived from the Apache-2.0 MUB(6) artifact bundle. Omega-native carrier declarations live in the separate omega_mub crate (omega_mub::omega_native) and… |
-| [artifact_manifest.rs](../code/rust/omega-comparison/src/artifact_manifest.rs) | Artifact manifest and replay target gate for the MUB(6) wall verifier. |
-| [d10_extension.rs](../code/rust/omega-comparison/src/d10_extension.rs) | Shareable d=10 extension receipt for the Zenodo MUB(6) artifact line. This module does not verify a new theorem. It binds the published d=10 baseline receipt from the Invariant Systems bundle to the local extension scripts that improve the… |
-| [lib.rs](../code/rust/omega-comparison/src/lib.rs) | Exact MUB(6) projector-polytope wall verifier — the Apache reproduction lane. Upstream: Apache-2.0 / Invariant Systems (c) 2026. See public-export/ for the original bundle and PROVENANCE.md for the quarantine boundary. This crate is a… |
+| [apache_verifier.rs](../code/src/apache_verifier.rs) | Apache-derived verifier lane. This lane contains the Rust verifier surfaces that are derived from the Apache-2.0 MUB(6) artifact bundle. Omega-native carrier declarations live in the separate omega_mub crate (omega_mub::omega_native) and… |
+| [artifact_manifest.rs](../code/src/artifact_manifest.rs) | Artifact manifest and replay target gate for the MUB(6) wall verifier. |
+| [d10_extension.rs](../code/src/d10_extension.rs) | Shareable d=10 extension receipt for the Zenodo MUB(6) artifact line. This module does not verify a new theorem. It binds the published d=10 baseline receipt from the Invariant Systems bundle to the local extension scripts that improve the… |
+| [omega_comparison.rs](../code/src/omega_comparison.rs) | Exact MUB(6) projector-polytope wall verifier — the Apache reproduction lane. Upstream: Apache-2.0 / Invariant Systems (c) 2026. See public-export/ for the original bundle and PROVENANCE.md for the quarantine boundary. This crate is a… |
 
-### code/rust/omega-comparison/src/bin
-
-| Source | Contents |
-| --- | --- |
-| [mub_cover.rs](../code/rust/omega-comparison/src/bin/mub_cover.rs) | Run an exact finite-cover exclusion certificate and write it as JSON. Usage: mub_cover \[--region full\|quadrant\] \[--depth N\] \[--nodes N\] \[--out FILE\] The certificate is local and vector-level: it says no fourth mutually unbiased VECTOR exists… |
-| [verify_global_certificate.rs](../code/rust/omega-comparison/src/bin/verify_global_certificate.rs) | Independent Rust verification of the MUB(6) global-wall PSD certificate. Loads (never rebuilds) Q + the PSD witness from an evidence directory and checks \[A\] well-formedness, \[B\] the identity, and \[C\] PSD, proving max_{\|v\|=1} f(v) &lt;= W =… |
-
-### code/rust/omega-comparison/src/exact
+### Comparison entry points in `code/src`
 
 | Source | Contents |
 | --- | --- |
-| [algebraic_field.rs](../code/rust/omega-comparison/src/exact/algebraic_field.rs) | An algebraic number field K = Q(alpha) represented by a multiplication table over a rational basis, with exact element sign via isolating-interval refinement of the primitive generator. Sparse multiplication rule: basis_i * basis_j… |
-| [cyclotomic.rs](../code/rust/omega-comparison/src/exact/cyclotomic.rs) | Exact cyclotomic arithmetic for the d=6 wall attainment proof. Cyc is the cyclotomic field Q(zeta_24): elements sum_{k&lt;8} a_k zeta^k with Phi_24(x) = x^8 - x^4 + 1 (so zeta^8 = zeta^4 - 1). L1 is the degree-2 extension K = Q(zeta_24)(sqrt5)… |
-| [f4.rs](../code/rust/omega-comparison/src/exact/f4.rs) | Exact arithmetic in F4 = Q(sqrt2, sqrt3) on basis (1, sqrt2, sqrt3, sqrt6), and complex numbers over it (Cf4). Used by the global-wall certificate verifier (the upper bound max f &lt;= W). Basis product table: B\[i\]*B\[j\] = (k, m) meaning m *… |
-| [interval.rs](../code/rust/omega-comparison/src/exact/interval.rs) | Closed intervals \[lo, hi\] over exact rationals, with the standard interval-arithmetic add/sub/mul. |
-| [mod.rs](../code/rust/omega-comparison/src/exact/mod.rs) | Genuinely-new exact-arithmetic layer (no equivalent in our crates), ported from the upstream Apache-2.0 Python math/ and python/ modules. |
-| [real_algebraic_number.rs](../code/rust/omega-comparison/src/exact/real_algebraic_number.rs) | A real algebraic number as a minimal polynomial plus an isolating interval (coefficients low-degree first). refine bisects the interval. |
+| [mub_cover.rs](../code/src/mub_cover.rs) | Run an exact finite-cover exclusion certificate and write it as JSON. Usage: mub_cover \[--region full\|quadrant\] \[--depth N\] \[--nodes N\] \[--out FILE\] The certificate is local and vector-level: it says no fourth mutually unbiased VECTOR exists… |
+| [verify_global_certificate.rs](../code/src/verify_global_certificate.rs) | Independent Rust verification of the MUB(6) global-wall PSD certificate. Loads (never rebuilds) Q + the PSD witness from an evidence directory and checks \[A\] well-formedness, \[B\] the identity, and \[C\] PSD, proving max_{\|v\|=1} f(v) &lt;= W =… |
 
-### code/rust/omega-comparison/src/finite_cover
+### Comparison arithmetic in `code/src`
 
 | Source | Contents |
 | --- | --- |
-| [enclosure.rs](../code/rust/omega-comparison/src/finite_cover/enclosure.rs) | Certified rational-interval enclosures for elements of Q(zeta_24). zeta = e^{i*pi/12}, so zeta^k = cos(pi k/12) + i sin(pi k/12). Every such cosine and sine lies in the real subfield Q(sqrt2, sqrt3, sqrt6): it is q0 + q2*sqrt2 + q3*sqrt3 +… |
-| [mod.rs](../code/rust/omega-comparison/src/finite_cover/mod.rs) | Exact finite-cover exclusion certificates for a fourth mutually unbiased vector in dimension six. # What this computes Fix a mutually unbiased (MU) triple of orthonormal bases of C^6 whose first basis is the standard basis. Write the 18… |
+| [exact_algebraic_field.rs](../code/src/exact_algebraic_field.rs) | An algebraic number field K = Q(alpha) represented by a multiplication table over a rational basis, with exact element sign via isolating-interval refinement of the primitive generator. Sparse multiplication rule: basis_i * basis_j… |
+| [exact_cyclotomic.rs](../code/src/exact_cyclotomic.rs) | Exact cyclotomic arithmetic for the d=6 wall attainment proof. Cyc is the cyclotomic field Q(zeta_24): elements sum_{k&lt;8} a_k zeta^k with Phi_24(x) = x^8 - x^4 + 1 (so zeta^8 = zeta^4 - 1). L1 is the degree-2 extension K = Q(zeta_24)(sqrt5)… |
+| [exact_f4.rs](../code/src/exact_f4.rs) | Exact arithmetic in F4 = Q(sqrt2, sqrt3) on basis (1, sqrt2, sqrt3, sqrt6), and complex numbers over it (Cf4). Used by the global-wall certificate verifier (the upper bound max f &lt;= W). Basis product table: B\[i\]*B\[j\] = (k, m) meaning m *… |
+| [exact_interval.rs](../code/src/exact_interval.rs) | Closed intervals \[lo, hi\] over exact rationals, with the standard interval-arithmetic add/sub/mul. |
+| [comparison_exact.rs](../code/src/comparison_exact.rs) | Genuinely-new exact-arithmetic layer (no equivalent in our crates), ported from the upstream Apache-2.0 Python math/ and python/ modules. |
+| [exact_real_algebraic_number.rs](../code/src/exact_real_algebraic_number.rs) | A real algebraic number as a minimal polynomial plus an isolating interval (coefficients low-degree first). refine bisects the interval. |
 
-### code/rust/omega-comparison/src/wall
-
-| Source | Contents |
-| --- | --- |
-| [attainment.rs](../code/rust/omega-comparison/src/wall/attainment.rs) | EXACT attainment of the d=6 wall: f(v*) = W = (88 + 3*sqrt6)/100 is a theorem. Verifies, in exact field arithmetic over K = Q(zeta_24)(sqrt5) (degree 16), that an explicit algebraic vector v* attains feasibility W after the canonical triple… |
-| [certificate.rs](../code/rust/omega-comparison/src/wall/certificate.rs) | Independent verifier of the global-wall PSD certificate (the upper bound max_{\|v\|=1} f(v) &lt;= W = (88+3*sqrt6)/100). Q is LOADED, never rebuilt. The canonical triple is rebuilt from first principles here so the verifier shares no construction… |
-| [mod.rs](../code/rust/omega-comparison/src/wall/mod.rs) | The d=6 MUB wall calculation (the load-bearing theorem max f = W). Ported from the upstream Apache-2.0 python/ modules. attainment is the exact lower bound (f(v*) = W); certificate is the independent upper-bound verifier (max f &lt;= W) over… |
-
-### code/rust/omega-comparison/tests
+### Comparison enclosure in `code/src`
 
 | Source | Contents |
 | --- | --- |
-| [global_certificate_target.rs](../code/rust/omega-comparison/tests/global_certificate_target.rs) | Declarations include global_certificate_target_is_non_ignored_and_manifest_bound. |
+| [finite_cover_enclosure.rs](../code/src/finite_cover_enclosure.rs) | Certified rational-interval enclosures for elements of Q(zeta_24). zeta = e^{i*pi/12}, so zeta^k = cos(pi k/12) + i sin(pi k/12). Every such cosine and sine lies in the real subfield Q(sqrt2, sqrt3, sqrt6): it is q0 + q2*sqrt2 + q3*sqrt3 +… |
+| [comparison_finite_cover.rs](../code/src/comparison_finite_cover.rs) | Exact finite-cover exclusion certificates for a fourth mutually unbiased vector in dimension six. # What this computes Fix a mutually unbiased (MU) triple of orthonormal bases of C^6 whose first basis is the standard basis. Write the 18… |
+
+### Comparison agreement wall in `code/src`
+
+| Source | Contents |
+| --- | --- |
+| [wall_attainment.rs](../code/src/wall_attainment.rs) | EXACT attainment of the d=6 wall: f(v*) = W = (88 + 3*sqrt6)/100 is a theorem. Verifies, in exact field arithmetic over K = Q(zeta_24)(sqrt5) (degree 16), that an explicit algebraic vector v* attains feasibility W after the canonical triple… |
+| [wall_certificate.rs](../code/src/wall_certificate.rs) | Independent verifier of the global-wall PSD certificate (the upper bound max_{\|v\|=1} f(v) &lt;= W = (88+3*sqrt6)/100). Q is LOADED, never rebuilt. The canonical triple is rebuilt from first principles here so the verifier shares no construction… |
+| [comparison_wall.rs](../code/src/comparison_wall.rs) | The d=6 MUB wall calculation (the load-bearing theorem max f = W). Ported from the upstream Apache-2.0 python/ modules. attainment is the exact lower bound (f(v*) = W); certificate is the independent upper-bound verifier (max f &lt;= W) over… |
+
+### Comparison integration test in `code/src`
+
+| Source | Contents |
+| --- | --- |
+| [test_global_certificate_target.rs](../code/src/test_global_certificate_target.rs) | Declarations include global_certificate_target_is_non_ignored_and_manifest_bound. |
 
 ## December manuscript and verification package
 
@@ -412,7 +412,7 @@ Companion to the [monograph](../paper.md). Each regular file in the reviewed edi
 | [mub6_executive_checkpoint.md](../mub6/mub6_executive_checkpoint.md) | MUB(6) executive research checkpoint. Sections include Custody and scope, What is established in the checked formal setting, Remaining premises and frontiers, Route C, The 56-cell and cusp calculation, Moment positivity and flat extension. |
 | [mub6_global_proof_atlas.md](../mub6/mub6_global_proof_atlas.md) | MUB(6) evidence atlas AuthorityEffect: None. This index distinguishes historical records, finite computations, and unresolved mathematical obligations. It does not assert a complete global cover. Lean paths below are relative to the source… |
 | [mub6_paper_update_and_frontier_synthesis_plan.md](../mub6/mub6_paper_update_and_frontier_synthesis_plan.md) | MUB6 Option B synthesis and completion plan. Sections include Baseline and integrated changes, Frontier 1: concrete Route C landing, Frontier 2: depth-64 56-cell and cusp contractor reflection, Frontier 3: adequate operator domain and flat… |
-| [theory_of_finite_mub6.jsonl](../mub6/theory_of_finite_mub6.jsonl) | Line-delimited records in the original edition. |
+| [theory_of_finite_mub6.jsonl](mub6/theory_of_finite_mub6.jsonl) | Line-delimited records in the original edition. |
 | [theory_of_finite_mub6.md](../mub6/theory_of_finite_mub6.md) | Theory of Finite MUB(6): Complete Derivation Directed Acyclic Graph. Sections include Table of Contents & Stage Summary, &lt;a id="stage-01-pregenesis"&gt;&lt;/a&gt;Stage 01: Pre-Genesis Foundations & Primitive Difference, MUB6-DERIV-001: Inert… |
 
 ### mub6/artifacts
@@ -432,7 +432,7 @@ Companion to the [monograph](../paper.md). Each regular file in the reviewed edi
 | [mub6_entrypoints_20261011_receipt.json](../mub6/artifacts/mub6_entrypoints_20261011_receipt.json) | Recorded data. Fields include schema_version, authority_effect, result, created_at_utc, parent_commit, entrypoint_fix_merge, reviewed_head, lean_version, full_library_build. |
 | [mub6_finite_corner_20261011_receipt.json](../mub6/artifacts/mub6_finite_corner_20261011_receipt.json) | Recorded data. Fields include schema_version, authority_effect, result, created_at_utc, baseline_remote_main, parent_checkpoint_commit, branch, goal_status, canonical_replay. |
 | [mub6_mu_factor_20261011_receipt.json](../mub6/artifacts/mub6_mu_factor_20261011_receipt.json) | One new factor-cancellation proof module, the extended native exporter, and their exact local import closure. Only the new mu-factors export mode was executed in this checkpoint. |
-| [mub6_mu_factor_replacements_20261011.jsonl](../mub6/artifacts/mub6_mu_factor_replacements_20261011.jsonl) | Line-delimited records in the original edition. |
+| [mub6_mu_factor_replacements_20261011.jsonl](mub6/artifacts/mub6_mu_factor_replacements_20261011.jsonl) | Line-delimited records in the original edition. |
 | [mub6_prompt05_campaign_receipt.json](../mub6/artifacts/mub6_prompt05_campaign_receipt.json) | omega.mub6.prompt05_campaign_checks.v1. Fields include schema, authority_effect, firewall_line, balanced_table, negative_controls, jacobian_at_centre, d1_product_triple, d2_decoys, d3_gram_spectrum. |
 | [mub6_quadratic_coefficients_20261011_receipt.json](../mub6/artifacts/mub6_quadratic_coefficients_20261011_receipt.json) | Five new modules and their 37-module local import closure; two complete native exports and a checked literal table. No full aggregate build. |
 | [mub6_quadratic_compatibility_20261011_receipt.json](../mub6/artifacts/mub6_quadratic_compatibility_20261011_receipt.json) | Recorded data. Fields include schema_version, authority_effect, result, created_at_utc, baseline_remote_main, parent_checkpoint_commit, branch, goal_status, commands. |
@@ -477,7 +477,7 @@ Companion to the [monograph](../paper.md). Each regular file in the reviewed edi
 | [mub_target_g1_orbit_incompatibilities_receipt.json](../mub6/artifacts/mub_target_g1_orbit_incompatibilities_receipt.json) | omega.mub.target_g1_orbit_incompatibilities.v1. Fields include schema, authority_effect, firewall_line, discipline, target, all_vectors_verified, vectors, summary. |
 | [quadratic_lift_close_columns_box_20261011.json](../mub6/artifacts/quadratic_lift_close_columns_box_20261011.json) | mub6.quadratic_lift.box.v1. Fields include schema, input_sha256, bounds. |
 | [quadratic_lift_close_columns_exclusion_20261011.json](../mub6/artifacts/quadratic_lift_close_columns_exclusion_20261011.json) | mub6.quadratic_lift.interval_inspection.v2. Fields include schema, authority_effect, input_sha256, status, variable_count, equation_count, term_count, probe_comparisons, algorithm. |
-| [quadratic_lift_coefficients_20261011.jsonl](../mub6/artifacts/quadratic_lift_coefficients_20261011.jsonl) | Line-delimited records in the original edition. |
+| [quadratic_lift_coefficients_20261011.jsonl](mub6/artifacts/quadratic_lift_coefficients_20261011.jsonl) | Line-delimited records in the original edition. |
 | [quadratic_lift_full_box_20261011.json](../mub6/artifacts/quadratic_lift_full_box_20261011.json) | mub6.quadratic_lift.interval_inspection.v1. Fields include schema, authority_effect, input_sha256, status, variable_count, equation_count, term_count, probe_comparisons, algorithm. |
 | [quadratic_lift_full_box_compatibility_20261011.json](../mub6/artifacts/quadratic_lift_full_box_compatibility_20261011.json) | mub6.quadratic_lift.interval_inspection.v2. Fields include schema, authority_effect, input_sha256, status, variable_count, equation_count, term_count, probe_comparisons, algorithm. |
 
@@ -700,11 +700,11 @@ Companion to the [monograph](../paper.md). Each regular file in the reviewed edi
 | Source | Contents |
 | --- | --- |
 | [.gitattributes](../.gitattributes) | Checkout rules for byte-exact source and certificate files. |
-| [ATTRIBUTION_AND_LICENSES.md](../ATTRIBUTION_AND_LICENSES.md) | Verbatim on-disk attribution, software/text license register (Apache-2.0, CC BY 4.0 and MIT), Rust `PolyForm-Noncommercial-1.0.0` dependency boundary, and pre-open-repository compliance checklist. |
-| [MUB_DERIVATIONS_DAG.md](../MUB_DERIVATIONS_DAG.md) | Program dependency graph, certified `M1`–`M5` spine, `holds_on` terms, and critical path to establishing $N(6) = 3$ ($< 4$) and standalone dual-repo extraction. |
+| [attribution_and_licenses.md](../attribution_and_licenses.md) | Source attribution, declared licenses, retained notices and Rust dependency terms. |
+| [derivations_dag.md](../derivations_dag.md) | Generated reading edition of the derivation graph, including the quantitative Fourier-family witness, its imported classification terms and the local proof obligations. |
 | [README.md](../README.md) | Mutually unbiased bases and invariant systems. Sections include Archive provenance. |
 | [grok_research_prompt.md](../grok_research_prompt.md) | Grok research handoff · One MUB paper with attributable, reproducible results. Sections include Start here, 1. Freeze the corpus and establish credit, 2. Recover the actual Rust and DAG map, 3. Consolidate Lean under fm/lean/MUB/, 4. Write… |
-| [monograph_disposition.jsonl](../monograph_disposition.jsonl) | Machine-readable 429-line disposition ledger covering 100% of tracked `HEAD` entries across the four frozen research subtrees with live SHA-256 digests, symlink/LFS dual custody, contributor/license records, and exact reconciliation to 607 `PIN` rows in `archive/source_manifest.tsv`. |
+| [monograph_disposition.jsonl](monograph_disposition.jsonl) | Machine-readable 429-line disposition ledger covering 100% of tracked `HEAD` entries across the four frozen research subtrees with live SHA-256 digests, symlink/LFS dual custody, contributor/license records, and exact reconciliation to 607 `PIN` rows in `archive/source_manifest.tsv`. |
 | [mub_derivations_dag.json](../mub_derivations_dag.json) | Machine-readable JSON dependency graph (`AuthorityEffect: None`) covering `DAG-01`–`DAG-08`, Routes CT/J/W to $N(6)=3$, $\mathbb H^6$ and $d=10$ frontiers, and standalone dual-repo refactoring nodes. |
 | [paper.md](../paper.md) | Unified 7-part monograph: Mutually unbiased bases in dimension six and beyond (Parts I–VII, sequential chapters 1–14, preserved `#13-running-the-program` and `#exact-replays-added-on-3-december` anchors). |
 | [paper_change_log.md](../paper_change_log.md) | MUB paper change log, M1–M5 milestone progression, and 10/10 December job recovery status table. |

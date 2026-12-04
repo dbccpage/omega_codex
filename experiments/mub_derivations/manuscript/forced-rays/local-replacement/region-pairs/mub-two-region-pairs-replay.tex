@@ -1,0 +1,106 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,microtype,xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,urlcolor=blue!50!black]{hyperref}
+\hypersetup{pdftitle={Two products of phase regions on two Fourier--Dita tiles},pdfauthor={Jeremy H. Carroll}}
+\pdftrailerid{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Two products of phase regions\\ on two Fourier--Diţă tiles}\\[0.8em]
+{\large Jeremy H. Carroll}\\[0.2em]
+Omega Codex \quad $\cdot$ \quad Replay edition, December 2026
+\end{center}
+
+For a reference pair in either closed tile, any two completing bases have a
+cross entry whose squared overlap differs from $1/6$ by more than the gap
+in the table. Every real and imaginary entry of the unnormalized reference
+matrix can vary independently by $3/2000$ about its Fourier--Diţă value.
+
+\begin{center}
+\begin{tabular}{lcccc}
+\toprule
+Tile & $a$ in turns & $b$ in turns & Labels & Strict gap\\
+\midrule
+Reflected & $[-7/128,-5/96]$ & $[11/96,15/128]$ & 51 & $1/40$\\
+Near Fourier & $[-1/4096,0]$ & $[0,1/4096]$ & 68 & $1/64$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Ray coverage.}
+Dephase a candidate ray as $z=(1,e^{2\pi i\phi_1},\ldots,e^{2\pi i\phi_5})/\sqrt6$.
+On the closed phase cube each terminal cell is wholly inside a retained
+label or has one conjugate column sum with squared modulus strictly
+separated from 6. The near-Fourier endpoints come from the 80-bit
+dyadic cosine construction, with all entry bounds rounded outwards.
+\texttt{replay\_coverage.py} authenticates the fixtures and independently
+checks the phase-cube count and volume.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Construction & Excluded & Contained & Total depth\\
+\midrule
+Reflected, deposited rectangles & 1,559,022 & 68,240 & 46\\
+Near Fourier, 80-bit collar & 727,483 & 16,538 & 40\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Overlap.}
+For each product, enclose the five phase-difference arcs by their tangent
+triangles. The expression $6+|\sum_{j=0}^{5}v_j|^2-\sum_{j=0}^{5}|v_j|^2$
+is affine in each phasor with the others fixed. The triangle vertices
+give the extrema of this enclosure, even where a tangent vertex has norm
+greater than one. Divide by 36 to read the normalized squared overlap.
+The reflected and near products exceed the displayed gaps throughout.
+
+\newpage
+\section*{The two-product optimum}
+
+Keep the two label inventories and their refined 64-direction
+possible-unbiased graphs fixed. A product is safe if every opposite-side
+label pair is outside the graph. The task is to return a separated cross
+entry from every pair of candidate six-cliques, in either orientation.
+Count the products and give the shared-label test for free.
+
+Each basis reports one bit saying whether it hits both sides of product 1.
+Use product 1 when either bit is set and product 2 otherwise. Each basis
+hits some side of product 1. Each basis with its bit unset hits both sides
+of product 2. Separate side hit records return the two column indices.
+
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Tile & Candidate cliques & Disjoint pairs & Constraints & Search states\\
+\midrule
+Reflected & 12 & 59 & 9 & 97\\
+Near Fourier & 310 & 24,967 & 7 & 213\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For the lower bound, consider only the specified disjoint pairs. Starting
+with empty sides, take an uncovered pair of candidate cliques and add one
+label from each, with both orientations tried. Discard choices that put a
+possible-unbiased edge across the two sides. Every safe product covering
+the pair includes at least one such choice. The Rust verifier exhausts
+the surviving branches. No single product covers the list on either tile.
+Deleting any constraint makes that reduced list feasible. The two existing
+products clear the refined masks and give the matching upper bound.
+
+Both small optima are for these fixed graphs. The separate full-family
+certificate uses a closed parameter partition, corresponding ray labels
+and a uniform gap greater than $1/40{,}000$ on every omitted cross edge.
+The record links the two kinds of certificate and gives the exact commands.
+
+\medskip
+\href{https://github.com/dbccpage/omega_codex/blob/main/experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/COVERAGE.md}{Authenticated coverage constructions}
+\quad\textbullet\quad
+\href{https://github.com/dbccpage/omega_codex/blob/main/experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/README.md}{Lower-bound replay}
+\quad\textbullet\quad
+\href{https://github.com/dbccpage/omega_codex/blob/main/experiments/mub_derivations/manuscript/forced-rays/local-replacement/fourier-witness.md}{Fourier witness}
+\end{document}

@@ -52,7 +52,7 @@ def save(directory, name, contents):
 
 @lru_cache(maxsize=1)
 def disposition_paths():
-    ledger = ROOT / PROJECT / "monograph_disposition.jsonl"
+    ledger = ROOT / PROJECT / "docs/monograph_disposition.jsonl"
     return {row["path"]: row["current_path"] for row in map(json.loads, ledger.read_bytes().splitlines())}
 
 
