@@ -69,6 +69,7 @@ groups:
     - "experiments/mub_derivations/code/python/family_disk.py"
     - "experiments/mub_derivations/code/python/mub_invariant_systems.py"
     - "experiments/mub_derivations/code/python/product_ceilings.py"
+    - "experiments/mub_derivations/code/python/published_ratios.py"
     - "experiments/mub_derivations/code/python/quadrant.py"
     - "experiments/mub_derivations/code/python/reference.py"
   "Program inventories":

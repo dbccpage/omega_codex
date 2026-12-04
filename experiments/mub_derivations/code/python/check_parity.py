@@ -109,10 +109,19 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--ct-seed-geometry", action="store_true", help="run only the seed 2312 geometry controls")
     parser.add_argument("--full", action="store_true", help="also replay all three continuous-family archives")
+    parser.add_argument("--published-ratios", metavar="PATH", help="also replay the external June evidence directory or v1.3 zip")
     args = parser.parse_args()
     check_geometry()
     if args.ct_seed_geometry:
         return
+    if args.published_ratios:
+        compare(["published-ratios", args.published_ratios])
+    with TemporaryDirectory() as directory:
+        (Path(directory) / "global-wall-certificate-Q-exact.json").write_bytes(b"{}")
+        reject(["published-ratios", directory])
+        damaged = Path(directory) / "v13.zip"
+        damaged.write_bytes(b"x")
+        reject(["published-ratios", "--v13-zip", str(damaged)])
     compare(["family-archive-sample"])
     with TemporaryDirectory() as temp:
         wrong = bytearray((family_bounds.KITS / "boundary.zip").read_bytes())

@@ -33,7 +33,7 @@
     "education/direct-reference": 60,
     "education/no-direct-reference": 2596,
     "experiments/direct-reference": 11,
-    "experiments/no-direct-reference": 39886,
+    "experiments/no-direct-reference": 39887,
     "lean/direct-reference": 1178,
     "lean/no-direct-reference": 192628,
     "lean/verified-relocation": 79,
