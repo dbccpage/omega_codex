@@ -11,7 +11,9 @@ The [five-seed paper and reproducible local replacements](local-replacement/READ
 
 ## How far the witness travels
 
-Near Fourier, the strict overlap gap protects open ray balls of radius 1/128 in projective chord distance. Compactness gives an open neighborhood of **reference bases** to which the hitting property extends. Its numerical radius remains open. The four seed regions have explicit bounds on the pinned whole-seed enclosure terms. CWT give a computer-assisted proof of $N(6)=3$ using a global atlas. Carroll’s remaining task is to show which ray regions certify each piece and which of the existing local quartet tests they replace. [Fugu and Astra proof tasks](proof-tasks.md) · [CWT global proof](https://github.com/JoeyT1994/NoFourMUBS/blob/ab10f340db18562797139a8e8cd2abc72aaf9fb4/PROOF.md)
+Near Fourier, the strict overlap gap protects open ray balls of radius 1/128 in projective chord distance. Compactness gives an open neighborhood of **reference bases** to which the hitting property extends. A numerical radius for this fixed eight-ray witness remains open. The four seed regions have explicit bounds on the pinned whole-seed enclosure terms. CWT give a computer-assisted proof of $N(6)=3$ using a global atlas. Carroll’s remaining task is to show which ray regions certify each piece and which of the existing local quartet tests they replace. [Fugu and Astra proof tasks](proof-tasks.md) · [CWT global proof](https://github.com/JoeyT1994/NoFourMUBS/blob/ab10f340db18562797139a8e8cd2abc72aaf9fb4/PROOF.md)
+
+The near-Fourier tile gives an explicit neighborhood for a two-product witness, including the center at a=b=0 and the entrywise collar. The radius for forcing the original fixed set of eight Fourier-ray neighborhoods remains a separate problem. [Two-product theorem and continuous replay](local-replacement/region-pairs/README.md)
 
 ## Rebuild the eight pages
 

@@ -1,7 +1,7 @@
 # MUB paper claim ledger
 
 **AuthorityEffect:** None.  
-**Edition:** 4 December 2026 (27 claims, `MUB-01`–`MUB-27`)
+**Edition:** 4 December 2026 (28 claims, `MUB-01`–`MUB-28`)
 
 The claim identifiers below track every principal theorem, exact replay, countermodel, and open obligation in the [unified 7-part monograph](paper.md). **Replayed** names a performed deterministic computation. **Kernel-checked** names a Lean `v4.33.0` declaration audited via `#print axioms` / `Lean.collectAxioms`. **Supplied** identifies an input from an external proof on its stated `Terms`. **Open** identifies work remaining for this program. Scope framing across the 20 active core-only `MUB.*` Lean roots (`538` public / `625` declared / `1,950` kernel `thmInfo`) and the zero-float Rust certifiers (`omega_mub_math`): this estate provides **exact Rust verification of the matrices and bounds, together with Lean proofs of the stated algebraic and scalar implications**. Authorship and verbatim licensing are detailed in [`ATTRIBUTION_AND_LICENSES.md`](ATTRIBUTION_AND_LICENSES.md); version history lives in [`paper_change_log.md`](paper_change_log.md).
 
@@ -33,6 +33,7 @@ The claim identifiers below track every principal theorem, exact replay, counter
 | `MUB-25` | **Jeremy H. Carroll** (M3/M4/`origin/main` cross-verified Rust engines, runtime honesty gate & `mub_n6_cover`). | `representations/mub` 10 zero-float cross-verification suites, `runtime_adapter.rs` (8 suites + strict `Visitor`), and standalone Apache-2.0 `mub_n6_cover` active-tile verifier + the MUBN6Full Mathlib target. |
 | MUB-26 | Jeremy H. Carroll's forced region on the Cárdenes Wuttig–Tindall seed enclosures. | Exact overlap floor and whole-seed outside-graph tests on 1912, 1923, 2206, 2312 and 2343. |
 | MUB-27 | Carroll's Fourier hitting set and parity obstruction, using Björck rays and Grassl's classification. | Exact overlaps, an eight-ray minimum and qualitative transport to nearby reference bases. |
+| MUB-28 | Supplied two-product note for two Fourier–Diţă tiles and its pinned label fixtures. | Full five-dimensional replay, independent 32-direction bound, finite one-product obstruction and conditional quartet landing. |
 
 This register attributes individual results and replays. Authorship of any future external publication requires explicit consent from the named contributors.
 
@@ -426,7 +427,7 @@ On the same four components, 56 checked joins and 22 checked splits give 40,888 
 
 **Holds On (Terms)** Grassl's Theorem 2 supplies the exhaustive count of 16 completions. The checks use unit rays modulo global phase, the complex inner product and exact arithmetic in $\mathbb Q(12^{1/4},i)$.
 
-**Discharges / Extends** The gap permits open ray neighborhoods of radius $1/128$ in projective chord distance. Compactness gives a neighborhood of reference bases throughout which the hitting property persists. A numerical radius for the reference bases and global coverage by such witnesses are open.
+**Discharges / Extends** The gap permits open ray neighborhoods of radius $1/128$ in projective chord distance. Compactness gives a neighborhood of reference bases throughout which the hitting property persists. A numerical radius for the eight chosen ray neighborhoods and global coverage by that witness are open. MUB-28 gives a numerical reference neighborhood using two different products of label regions.
 
 **Counterexamples / Excluded Scope**
 
@@ -434,3 +435,15 @@ On the same four components, 56 checked joins and 22 checked splits give 40,888 
 - obstructs: No hitting set for all Fourier completions can require every squared overlap to exceed $1/6$.
 
 **Lean / Rust / Receipt Pointers** [Exact Fourier checker](kits/fourier-eight-rays/check_fourier.py) · [Grassl, Theorem 2](https://arxiv.org/pdf/quant-ph/0406175v2#page=6) · [Eight-page edition](manuscript/forced-rays/paper-with-mub.pdf)
+
+## MUB-28 · Two region products on two closed Fourier–Diţă tiles
+
+**Statement** For any two completing orthonormal bases unbiased to the same reference pair on either tile, a cross pair has squared overlap at distance strictly greater than 1/40 (reflected) or 1/64 (near Fourier) from 1/6. Two products suffice on each tile. The minimum is two when certificates use these label unions, the 64-direction possible-unbiased masks and every pair of candidate six-cliques including diagonals.
+
+**Holds On (Terms)** Use the two named closed parameter rectangles in turn coordinates; pad every real and imaginary matrix entry by 3/2000 before normalization; cover the full five-dimensional phase cube in the deposited label order. The minimum counts products L×R, allowing either orientation for two proposed bases. An unresolved edge prevents certifying a cross pair with this particular mask.
+
+**Discharges / Extends** Checks all 12 and 310 candidate bases and the full geometric coverage. The same shifted grid of 32 directions certifies both numerical gaps. The near tile gives a maximum-column-distance neighborhood of radius 3/5000 at the normalized Fourier center. A global result would follow from landing at least one of the six transitions of every hypothetical quartet.
+
+**Counterexamples / Excluded Scope** For each tile two candidate cliques give 36 choices of left representatives. Every choice blocks an entire right candidate from a single certified product. These are graph obstructions on the deposited labels. Global landing and end-to-end Mathlib verification of the phase-difference checker remain open.
+
+**Lean / Computational / Receipt Pointers** [Two-product note, numerical reports and commands](manuscript/forced-rays/local-replacement/region-pairs/README.md) · [Conditional four-basis theorem](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean)

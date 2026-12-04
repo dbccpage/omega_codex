@@ -1,12 +1,14 @@
-# One forced phase region on five six-dimensional MUB seed balls
+# Forced phase regions for six-dimensional mutually unbiased bases
 
-[Read the four-page paper](paper.pdf) · [LaTeX source](paper.tex) · [All differing edges on seed 1923](data/1923-edge-differences.tsv)
+[Read the six-page paper](paper.pdf) · [LaTeX source](paper.tex) · [All differing edges on seed 1923](data/1923-edge-differences.tsv)
 
 **Statement.** For each of Cárdenes Wuttig and Tindall’s original seed balls 1912, 1923, 2206, 2312 and 2343, every completing orthonormal basis hits the same explicit phase box in the stated chart. Any two rays in its enclosing box have squared overlap at least 25/144. Two completions therefore cannot be mutually unbiased. A five-color certificate additionally replaces the original local Stage C test on the direct input bins for 2206, 2312 and 2343.
 
 **Terms.** The continuous statements rely on CWT’s initial exhaustive ray-bin enclosure for each indicated ball, its gauge, and its rounding analysis. The total phase of a ray is irrelevant. Transport by a row monomial moves the cap and both bases together. None of these checks assumes that a completing basis exists. [CWT proof and source at ab10f340](https://github.com/JoeyT1994/NoFourMUBS/tree/ab10f340db18562797139a8e8cd2abc72aaf9fb4)
 
 **What the paper replaces.** The five-color checks use no clique enumeration, possible-unbiased graph or second-order edge tests on the three direct bin streams. The five whole-ball checks use the tighter normal-form enclosure and exhaustive exterior graphs. The two sets of bin counts are deliberately reported with their producer. Completion of the global forced-ray method, comparison against all earlier proof costs and priority of the construction are open.
+
+**Two Fourier–Diţă tiles.** Two products of label regions cover every candidate pairing on each of the reflected and near-Fourier tiles, including the closed entrywise collar of 3/2000. Their squared-overlap gaps are strictly greater than 1/40 and 1/64. The same 32 projections certify both gaps. A finite obstruction shows two products are necessary for the refined graph on each set of labels. Both full-cube traversals passed. [Two-page note, exact bounds and replay commands](region-pairs/README.md)
 
 ## Portable replay
 
@@ -23,7 +25,7 @@ The first command rechecks the raw direct bins, their exterior labels and all 1,
 
 The second command rechecks every stored adjacency row, symmetry, digest and absence of a six-clique for both edge tests at each cut. Each graph represents *possible* orthogonality. [Whole-ball graph and bin inventory](data/normal-form.json)
 
-The third command reads the pinned Fourier–Diţă tile. It enumerates all 310 six-cliques, checks all candidate pairs and exhibits three cliques for which all 216 choices of representatives contain a possibly-unbiased pair. These results concern the original saved graph. Carroll’s subsequent two-region-pair refinement uses additional geometric information. The author reports removal of 320 possible-unbiased edges on the reflected slice and 633 on the near-Fourier tile, preserving 12 and 310 candidate bases. The continuous five-dimensional coverage audit for that refinement is in progress.
+The third command reads the pinned Fourier–Diţă tile. It enumerates all 310 six-cliques, checks all candidate pairs and exhibits three cliques for which all 216 choices of representatives contain a possibly-unbiased pair. These results concern the original saved graph. The separate phase-difference replay removes 320 possible-unbiased edges on the reflected tile and 633 on the near-Fourier tile. Comparing the full lists confirms that all 12 and 310 six-cliques survive. [Continuous coverage and local exclusions](region-pairs/README.md)
 
 The last command supplies rejection tests for straddling bins, invalid ownership or coloring, duplicate midpoints, altered hashes, orthogonal rays with one color, an overlarge label, self-loops, asymmetric rows and planted cliques.
 
