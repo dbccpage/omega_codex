@@ -503,6 +503,8 @@ The receipt owed is a set of attributed takes, including repeats, misses and rev
 
 ## U0 prompt queue
 
+[Rounds 66–75 are queued for research](U0_PLAN_66_75.md). Start with Bob choosing his own carrot swatches. The plan gives ten prompts, the terms each would test, and a reading guide to the eleven finite-obstruction papers. The entries below record earlier rounds.
+
 **Rounds 61–65 are complete.** Astra 6.2 max and Fugu Ultra V2 each answered every prompt independently. The GRM replay shows what happens when two independently writable numeric inputs share one storage location. Round 62 uses the twins to ask what that error would do to authorship. In the [worked rehearsal record](participation/README.md#if-liv-withdraws-her-keep-tomorrow), Liv can retract her own dated endorsement. Tom’s last recorded words are still his. Whether either twin hears the take differently today is a question for that person. [Read the five-round review and replay receipts](U0_REVIEW_61_65.md)
 
 | Round | Research question |
