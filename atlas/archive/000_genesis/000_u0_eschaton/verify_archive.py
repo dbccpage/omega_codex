@@ -1,6 +1,7 @@
 """Verify the U0 source register and recovered ZIP members. Uses the standard library."""
 import csv
 import hashlib
+import json
 import re
 from pathlib import Path
 from zipfile import ZipFile
@@ -72,7 +73,24 @@ def verify_campaign():
     return {f"prompt_{n}.md" for n in rounds}, len(register)
 
 
+def verify_decision_memory():
+    """Check the archived study against the reviewed edition and its receipt chain."""
+    study = ROOT / "decision_memory"
+    review_bytes = (study / "reference_review.json").read_bytes()
+    check_digest(review_bytes, "45388192379b9b949ba9e8aaab12f11d434b57d04b3782ec02c4eb3263ede395",
+                 "decision-memory reference review")
+    review = json.loads(review_bytes)
+    check_digest((study / "receipt.json").read_bytes(), review["previous_receipt_sha256"],
+                 "original decision-memory receipt")
+    check_digest((study / "replay.py").read_bytes(), review["replay_source_sha256"],
+                 "reviewed decision-memory replay")
+    check_digest((study / "consultations.json").read_bytes(),
+                 "9cc286afb31d4fe8bab1050f314c1d4a541a230e77e8a3b870f986c48280dd0a",
+                 "decision-memory consultations")
+
+
 def verify():
+    verify_decision_memory()
     register = rows("source-register.tsv")
     round_paths = {f"prompt_{n}.md" for n in (*range(1, 66), "9a")}
     recorded = {row["archive_path"] for row in register}
@@ -107,4 +125,4 @@ def verify():
 if __name__ == "__main__":
     rounds, sources, members, new_rounds, runs = verify()
     print(f"Verified {rounds} historical rounds, {sources} source entries, {members} lab archive members,"
-          f" and {new_rounds} new rounds with {runs} complete provider runs.")
+          f" and {new_rounds} new rounds with {runs} complete provider runs. Verified the decision-memory replay and its three records.")

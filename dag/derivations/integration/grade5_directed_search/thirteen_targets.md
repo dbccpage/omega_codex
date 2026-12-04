@@ -1,6 +1,6 @@
 # Thirteen Grade 5 targets
 
-All thirteen targets have a checked result. The five parent DAG nodes remain `OWED / OPEN_PROOF_OBLIGATION`. The distinction that matters for the next pass is which observation, preparation or operation the parties can actually supply. The proofs below show what follows on each set of terms and which rival survives if a term drops. [Original target list](../../../../experiments/grade5_campaign/README.md#next-targets-in-priority-order) · [DAG](../../../derivation_dag.json)
+All thirteen targets have a checked result. The five parent DAG nodes remain `OWED / OPEN_PROOF_OBLIGATION`. The distinction that matters for the next pass is which observation, preparation or operation the parties can actually supply. The proofs below show what follows on each set of terms and which rival survives if a term drops. [Original target list](README.md#ranked-acceptance-tests) · [DAG](../../../derivation_dag.json)
 
 | Rank | OWE | Checked result | What it still costs |
 | ---: | --- | --- | --- |

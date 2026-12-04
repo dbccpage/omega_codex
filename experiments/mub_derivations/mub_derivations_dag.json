@@ -276,9 +276,9 @@
       "kind": "certificate",
       "status": "LOCAL",
       "claim_ids": ["MUB-26"],
-      "title": "One fixed phase box forces a quartet obstruction on four named seed regions",
+      "title": "One fixed phase box forces a quartet obstruction on five named seed regions",
       "holds_on": ["Pinned CWT whole-seed enclosures and Stage C guard", "Rational overlap floor above 1/6 and exact outside-graph six-clique search"],
-      "evidence_paths": ["experiments/mub_derivations/kits/seed-2312-fixed-cap/audit.json", "experiments/mub_derivations/kits/seed-2312-fixed-cap/seed-1912-second-16.json", "experiments/mub_derivations/kits/seed-2312-fixed-cap/check_1912.py"],
+      "evidence_paths": ["experiments/mub_derivations/kits/seed-2312-fixed-cap/audit.json", "experiments/mub_derivations/kits/seed-2312-fixed-cap/seed-1912-second-16.json", "experiments/mub_derivations/kits/seed-2312-fixed-cap/check_1912.py", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/data/normal-form.json", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/data/results.json"],
       "depends_on": []
     },
     {
@@ -292,14 +292,24 @@
       "depends_on": []
     },
     {
+      "id": "RAY-TILES",
+      "kind": "certificate",
+      "status": "LOCAL",
+      "claim_ids": ["MUB-28"],
+      "title": "Two products of phase regions exclude a quartet on two Fourier–Diţă collars",
+      "holds_on": ["Pinned closed parameter tiles, 3/2000 componentwise collar and either full ray cover; Fourier-centered 1/200 box uses its own five-phase replay", "Two-product hitting on every deposited candidate pairing and the certified normalized gap"],
+      "evidence_paths": ["experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/box-results.json", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/fiber-results.json", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/coverage-results.json", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/edge-results.json", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/regions.json"],
+      "depends_on": []
+    },
+    {
       "id": "NEXT-RAY-COVER",
       "kind": "milestone",
       "status": "OPEN",
-      "claim_ids": ["MUB-26", "MUB-27"],
-      "title": "Give explicit forced-ray certificates for all reference pairs on Carroll’s route",
-      "holds_on": ["Chart coverage up to equivalence, including seams and exceptional matrices", "Every candidate pair of completions hits a common indexed pair of regions with cross-overlap separated from 1/6"],
+      "claim_ids": ["MUB-26", "MUB-27", "MUB-28"],
+      "title": "Land at least one transition of every hypothetical quartet in a chart with a forced-ray certificate",
+      "holds_on": ["At least one transition per hypothetical quartet lands up to equivalence with consistent basis gauges", "Every candidate pair of completions hits a common indexed pair of regions with cross-overlap separated from 1/6"],
       "evidence_paths": ["experiments/mub_derivations/manuscript/forced-rays/proof-tasks.md"],
-      "depends_on": ["RAY-SEEDS", "RAY-FOURIER"]
+      "depends_on": ["RAY-SEEDS", "RAY-FOURIER", "RAY-TILES"]
     },
     {
       "id": "GOAL-EXH",
@@ -308,7 +318,7 @@
       "claim_ids": ["MUB-03"],
       "title": "Exhaustive C^6 triplet classification or direct quartet nonextension cover (satisfied by any one of NEXT-CT-3, NEXT-W-1, OPT-J-1, or NEXT-RAY-COVER)",
       "holds_on": [
-        "At least one route covers all reference pairs from the source equations. A classification route must also exclude quartets in every resulting class."
+        "At least one route covers all hypothetical quartets from the source equations. The direct route may land one transition in a certified exclusion chart. A classification route must exclude quartets in every resulting class."
       ],
       "evidence_paths": [],
       "depends_on": ["NEXT-CT-3", "NEXT-W-1", "OPT-J-1", "NEXT-RAY-COVER"],

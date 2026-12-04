@@ -5,7 +5,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[2]
 EXP = ROOT / "experiments"
-DARK = EXP / "institutional_dark_age"
+DARK = ROOT / "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening"
 IK = EXP / "institutional_knowledge_transfer"
 
 

@@ -8,12 +8,14 @@ mod ct_side_continuation;
 use num_bigint::BigInt;
 use num_rational::BigRational as Q;
 use num_traits::{One, Zero};
-use serde::Deserialize;
+use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
+use sha2::{Digest, Sha256};
 use std::io;
 use std::process::ExitCode;
 
-#[derive(Deserialize)]
+#[derive(Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
 struct Chart {
     theta0: [String; 4],
     #[serde(rename = "Mth")]
@@ -23,7 +25,8 @@ struct Chart {
     k: i32,
 }
 
-#[derive(Deserialize)]
+#[derive(Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
 struct Leaf {
     cell: [usize; 4],
     bounds: [[String; 2]; 4],
@@ -32,12 +35,25 @@ struct Leaf {
     horizontal_tangent: Vec<String>,
 }
 
-#[derive(Deserialize)]
+#[derive(Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
 struct Packet {
     seed: Chart,
     parent_phases: Vec<String>,
     parent_tangent: Vec<String>,
     leaves: Vec<Leaf>,
+}
+
+// SHA-256 of the geometry projection emitted by ct_seed_geometry.read_packet()
+// after it authenticates seed-chart.json, parent-phases.json, tree.json and leaves.tar.
+// The producer's canonical bytes are json.dumps(packet, sort_keys=True, separators=(",", ":")).
+const PACKET_SHA256: &str = "1ee9ae43af65118d05f7e51244e053008ce0c0c48bad09b055dfaae9bed79bb4";
+
+fn matches_deposit(packet: &Packet) -> Result<bool, String> {
+    let mut value = serde_json::to_value(packet).map_err(|error| error.to_string())?;
+    value.sort_all_objects();
+    let bytes = serde_json::to_vec(&value).map_err(|error| error.to_string())?;
+    Ok(format!("{:x}", Sha256::digest(bytes)) == PACKET_SHA256)
 }
 
 fn hex_rational(input: &str) -> Result<Q, String> {
@@ -119,6 +135,7 @@ fn replay(packet: Packet) -> Result<Value, String> {
     if packet.leaves.len() != 16 {
         return Ok(refusal("incomplete_split", None));
     }
+    let bound = matches_deposit(&packet)?;
     let seed = packet.seed;
     let coefficients = seed
         .frame
@@ -218,6 +235,9 @@ fn replay(packet: Packet) -> Result<Value, String> {
         {
             return Ok(refusal("parent_overlap_not_certified", Some(bits)));
         }
+    }
+    if !bound {
+        return Ok(json!({"refusal": "geometry_packet_digest"}));
     }
     Ok(
         json!({"seed":2312,"scope":"all","splits":1,"cells_contained":16,"center_side_roots":32,"center_unitary_completions":16,"whole_ball_side_branches":32,"parent_side_overlaps":32,"normal_form_leaves_replayed":0}),

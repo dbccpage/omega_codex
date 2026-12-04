@@ -94,8 +94,8 @@ def main():
         ledger=list(dr.glob("*claim_ledger.md"))+list(dr.glob("claim_ledger.json"))
         if not ledger: ledger=sorted(q for q in dr.iterdir() if q.is_file() and q.name.casefold() in ('readme.md','contextual_prediction_math_spine.json'))
         inventory.append(dict(paper=f"CW {i-1:03d}",main=path(p),sha256=digest(p),edition=next((s for s in p.read_text("utf-8-sig").splitlines()[:12] if "version" in s.lower() or "draft" in s.lower()),"see source header"),ledger=[path(f) for f in ledger],notes="Current package path. Pre-integration and source-input copies are historical. Selected communication passages have individual ledger entries."))
-    for p in sorted((ROOT/"experiments/institutional_dark_age").glob("paper*.md")):
-        inventory.append(dict(paper="Institutional Darkening",main=path(p),sha256=digest(p),edition="source edition at pinned revision",ledger=["experiments/institutional_dark_age/paper_claim_ledger.md"]))
+    for p in sorted((ARCHIVE/"institutional_darkening").glob("paper*.md")):
+        inventory.append(dict(paper="Institutional Darkening",main=path(p),sha256=digest(p),edition="source edition at pinned revision",ledger=[path(p.parent/"paper_claim_ledger.md")]))
     write(APP/"inventory.json",inventory)
     b=[]
     for num,words,what,terms,ds,deps,st,ev in [

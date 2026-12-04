@@ -47,7 +47,7 @@ The eight LGGR packages are indexed by [sources.json](audit/lggr/sources.json). 
 
 Three source-wording limits stay attached to their papers. In LGGR VII the targets 0, 1, and 4 on one observed fibre give pair separation 1 for the pair 0, 1 and fibre width 4. In LGGR VIII a negative defect uses the two passing-local premises. In LGGR I the three-class signed defect and the four-class dashboard are different equality targets. [Research report](research_report.md).
 
-The knowledge-transfer ledger cites [Darkening paper line 115](../institutional_dark_age/paper.md) for IK-CLM-0212. On this tree line 115 is the heading of section 7. The sentence "Agreement on all queries allowed in a tree gives agreement of its output." is on line 119. The formal driver, on the pre-rebase tree, exited 1 before Lean with statement drift for that pin. This publication did not re-run the driver. The lines on `a32f21cbe` still disagree with the pin. Current mode is the place that reports the stale span. No edition report was written.
+The knowledge-transfer ledger cites [Darkening paper line 115](../../atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/paper.md) for IK-CLM-0212. On this tree line 115 is the heading of section 7. The sentence "Agreement on all queries allowed in a tree gives agreement of its output." is on line 119. The formal driver, on the pre-rebase tree, exited 1 before Lean with statement drift for that pin. This publication did not re-run the driver. The lines on `a32f21cbe` still disagree with the pin. Current mode is the place that reports the stale span. No edition report was written.
 
 ## 5. Current-source audit
 

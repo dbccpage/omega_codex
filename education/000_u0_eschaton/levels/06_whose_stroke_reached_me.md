@@ -29,4 +29,4 @@ Both histories give pressure and a quiet bypass in both positions. Your partner 
 
 **Ask the person at the other grip.** “Which choice, if any, did you feel you were answering?” They can correct the question or pass. A mechanical link, a remembered intention and an answer tied to this occasion each need their own evidence.
 
-[Round 74](../../../atlas/archive/000_genesis/000_u0_eschaton/prompt_74.md) · [Check the two-source example](../../../atlas/archive/000_genesis/000_u0_eschaton/U0_ROUNDS_66_75_CHECKS.py) · [Existing U1 grip result](../../../fm/lean/U1/WORK_QUEUE.md#can-my-grip-tell-that-you-answered-this-choice-here) · [Back to U0](../README.md)
+[Round 74](../../../atlas/archive/000_genesis/000_u0_eschaton/prompt_74.md) · [Check the two-source example](../../../atlas/archive/000_genesis/000_u0_eschaton/U0_ROUNDS_66_75_CHECKS.py) · [Existing U1 grip result](../../../fm/lean/U1/WORK_QUEUE.md#can-my-grip-tell-that-you-answered-this-choice-here) · [Next lesson · Swap the names](07_swap_the_names.md)

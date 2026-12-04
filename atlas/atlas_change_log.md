@@ -14,7 +14,7 @@ Registered 13 standalone Lean 4.33.0 core modules (`CognitiveWarfare.Source.Unit
 
 ## Capability adequacy, paired source checks, and correction
 
-[DER-10605](atlas_claim_ledger.md#der-10605) registers the finite Lean criterion. [DER-10606](atlas_claim_ledger.md#der-10606) records the 27-case Rust comparison on [OWE-8040](atlas_claim_ledger.md#owe-8040). [DER-10607](atlas_claim_ledger.md#der-10607) registers the distinct-voice classifier. The Rust desk seals paid evidence in process and rechecks the supplied pin on retry. [Replay and source audit](../experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md).
+[DER-10605](atlas_claim_ledger.md#der-10605) registers the finite Lean criterion. [DER-10606](atlas_claim_ledger.md#der-10606) records the 27-case Rust comparison on [OWE-8040](atlas_claim_ledger.md#owe-8040). [DER-10607](atlas_claim_ledger.md#der-10607) registers the distinct-voice classifier. The Rust desk seals paid evidence in process and rechecks the supplied pin on retry. [Replay and source audit](archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/AST03_AST06_FOLLOWUP.md).
 
 ## LGGR Atlas Integration, Archive Consolidation, and Sub-DAG Registration (DER-16001..16038, OWE-8101..8132)
 
@@ -1101,7 +1101,7 @@ Added [corrected Rust reproduction instructions](https://github.com/dbccpage/ome
 
 ## 2026-11-15 · Genesis-Ongoing archive gate
 
-Filed the GitHub pin `H3V7N5QF@e38945d146faaa2c60dcae96cb6b6c6c5123bf38` against the historical archive. 1779 of 1897 tracked archive paths match the pin after newline normalization. The 123 pin files that differ, or that the archive does not contain, are in [Genesis pin delta](archive/040_genesis_ongoing/pins/e38945d/PIN_DELTA.md), with SHA-256 sums. The historical archive was not edited. The [archive gate](../dag/derivations/integration/h3_completion_2026-11-15/ARCHIVE_GATE.md) lists all 1902 pin files and the 25 seeds that are not yet full Omega derivations. No DAG node, claim-ledger entry, Lean file, or Rust check was added.
+Filed the GitHub pin `H3V7N5QF@e38945d146faaa2c60dcae96cb6b6c6c5123bf38` against the historical archive. 1779 of 1897 tracked archive paths match the pin after newline normalization. The 123 pin files that differ, or that the archive does not contain, are in [Genesis pin delta](archive/000_genesis/004_genesis_ongoing/pins/e38945d/PIN_DELTA.md), with SHA-256 sums. The historical archive was not edited. The [archive gate](../dag/derivations/integration/h3_completion_2026-11-15/ARCHIVE_GATE.md) lists all 1902 pin files and the 25 seeds that are not yet full Omega derivations. No DAG node, claim-ledger entry, Lean file, or Rust check was added.
 
 ## Historical LGGR Change Log (Consolidated)
 

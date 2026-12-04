@@ -1,6 +1,8 @@
-# Symmetric groups and minimal symbol systems
+# S(n) and the Minimal Symbol System
 
-Historical sources for the S(n) presentations, demand accounting, typed recovery and their counterexamples. The [Genesis monograph](../paper/paper.md#recovery) is the unified manuscript.
+Jeremy H. Carroll's S(n) is a tower of witnessed stages within MSS-N. He first asked when the available glyphs must grow. His later comparisons ask which part of a witness can be carried into a smaller report or a different representation. Read the [research account](../docs/sn_mssn_witness_tower.md) for the original counting question, its finite answers, and its uses in Dirichlet GRH and MUB(6).
+
+This package retains the historical S(n) presentations, demand accounting, typed recovery and their counterexamples. “Symmetric groups and minimal symbol systems” was the former package title. Here $n$ indexes a stage in Carroll’s construction. The [Genesis monograph](../paper/paper.md#stages) connects the packages.
 
 [Lean](lean4/) · [Finite Python checks](code/sn_mssn_checks.py) · [Grammars](code/grammar/) · [Claim ledger](../paper/paper_claim_ledger.md) · [Reproduce the edition](../docs/replay.md).
 

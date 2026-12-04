@@ -10,14 +10,14 @@ Goal of this slice: put Ongoing Genesis on the Omega Codex DAG homes so the GitH
 
 | Omega home | Genesis path | What landed |
 |---|---|---|
-| Atlas archive | `paper/`, `research/`, `prompt/`, `meta/`, and the rest of the tree already stored at `atlas/archive/040_genesis_ongoing/` | Byte custody. A claim there is archive text. |
-| Atlas pin delta | Files whose pin text differs, at `atlas/archive/040_genesis_ongoing/pins/e38945d/` | 123 files with the line endings recorded in `SHA256SUMS.txt`. |
+| Atlas archive | `paper/`, `research/`, `prompt/`, `meta/`, and the rest of the tree already stored at `atlas/archive/000_genesis/004_genesis_ongoing/` | Byte custody. A claim there is archive text. |
+| Atlas pin delta | Files whose pin text differs, at `atlas/archive/000_genesis/004_genesis_ongoing/pins/e38945d/` | 123 files with the line endings recorded in `SHA256SUMS.txt`. |
 | Lean | `lean4/`, `lean4_core/` | Live core-only reconstructions listed below. The legacy packages require Mathlib and are not Lake targets of Omega. |
 | Rust | `code/`, `tests/` | Witnessed where a DAG node names a Rust check. The legacy tree is Python and stays archive evidence. |
 
 ## Custody against the historical archive
 
-The historical snapshot in `atlas/archive/040_genesis_ongoing/` has 1897 files, excluding the nested pin delta. The original comparison accounted for line-ending differences between checkouts.
+The historical snapshot in `atlas/archive/000_genesis/004_genesis_ongoing/` has 1897 files, excluding the nested pin delta. The original comparison accounted for line-ending differences between checkouts.
 
 - 1779 paths match the pin.
 - 113 paths differ. Their pin bytes are in the pin-delta directory.

@@ -1,5 +1,7 @@
 # OWE-10702 · When can a spin ladder give a surface-area reading?
 
+[Grade 5 acceptance tests and results](grade5_targets.md)
+
 **Grade 5 · Open proof obligation · Six-month research program**
 
 [Current campaign results, counterexamples and replay commands](campaign.md)

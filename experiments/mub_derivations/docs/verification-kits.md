@@ -4,6 +4,10 @@
 
 The links open each versioned ZIP or its Git LFS entry. Names below are relative to that ZIP. Counts cover every non-directory member. The [monograph’s replay chapter](../paper.md#13-running-the-program) pairs the Python jobs with the Rust code.
 
+## Five-seed forced-cap replay
+
+The original archive records the common cap for seeds 1912, 1923, 2206, 2312 and 2343. The seed-1923 standalone receipt uses second half-width 15. The five-seed run uses 16. ZIP SHA-256 `320eb1b38e2edf0461accfb7bce13b53aa218056cfc2aec90b94abb8017fc043`. [Replay ZIP](../kits/five-seed-replay/mub-five-seed-replay.zip) · [Prior art and attribution](../kits/five-seed-replay/mub-reference-audit/reference-audit.md)
+
 ## June Q and PSD witness inputs
 
 The December self-contained reader includes the June inputs at `legacy/public-export/evidence/global-wall-certificate-Q-exact.json.gz` and `legacy/public-export/evidence/global-wall-certificate-psd-witness.json`. Their SHA-256 values are respectively `116f8e63a0c1686f9be732f10ba45317e011030a7fc27cb5a700f77ec9a16725` and `7c39bc0cecc7682c301f54f16be3339f05523ca5e24eff9af25a48525b5fdcd1`. The reader ZIP itself has SHA-256 `5633a9d19991a6e4bf3e518e349615986ecd6529ba8723a465f5e0718be3add1`. Supply both members in the evidence directory for a full PSD replay. [Reader release](https://zenodo.org/records/24805044) · [June signed manifest](../kits/isolated-wall/SHA256SUMS)

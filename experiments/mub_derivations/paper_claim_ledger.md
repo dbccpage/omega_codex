@@ -1,7 +1,7 @@
 # MUB paper claim ledger
 
 **AuthorityEffect:** None.  
-**Edition:** 4 December 2026 (27 claims, `MUB-01`–`MUB-27`)
+**Edition:** 4 December 2026 (28 claims, `MUB-01`–`MUB-28`)
 
 The claim identifiers below track every principal theorem, exact replay, countermodel, and open obligation in the [unified 7-part monograph](paper.md). **Replayed** names a performed deterministic computation. **Kernel-checked** names a Lean `v4.33.0` declaration audited via `#print axioms` / `Lean.collectAxioms`. **Supplied** identifies an input from an external proof on its stated `Terms`. **Open** identifies work remaining for this program. Scope framing across the 20 active core-only `MUB.*` Lean roots (`538` public / `625` declared / `1,950` kernel `thmInfo`) and the zero-float Rust certifiers (`omega_mub_math`): this estate provides **exact Rust verification of the matrices and bounds, together with Lean proofs of the stated algebraic and scalar implications**. Authorship and verbatim licensing are detailed in [`ATTRIBUTION_AND_LICENSES.md`](ATTRIBUTION_AND_LICENSES.md); version history lives in [`paper_change_log.md`](paper_change_log.md).
 
@@ -31,8 +31,9 @@ The claim identifiers below track every principal theorem, exact replay, counter
 | `MUB-23` | **Jeremy H. Carroll** (M4 F16 core-only tensor factorization & forced-corner reduction). | `MUB.TensorComposition` (22 public thms) + `MUB.FiniteCornerReduction` (11 public thms, $C E^T + D B^T = 0 \iff D = -C E^T B_{\mathrm{inv}}^T$). |
 | `MUB-24` | **Jeremy H. Carroll** (M4 F16 core-only polymorphic gluing & $S(n)$ carrier rigidity). | `MUB.CombinatorialGluing` (18 public thms, zero `opaque`) with `Fin 7` `G1`/`G2` independence countermodels. |
 | `MUB-25` | **Jeremy H. Carroll** (M3/M4/`origin/main` cross-verified Rust engines, runtime honesty gate & `mub_n6_cover`). | `representations/mub` 10 zero-float cross-verification suites, `runtime_adapter.rs` (8 suites + strict `Visitor`), and standalone Apache-2.0 `mub_n6_cover` active-tile verifier + the MUBN6Full Mathlib target. |
-| MUB-26 | Jeremy H. Carroll's forced region on the Cárdenes Wuttig–Tindall seed enclosures. | Exact overlap floor and whole-seed outside-graph tests on 2312, 2343, 2206 and 1912. |
+| MUB-26 | Jeremy H. Carroll's forced region on the Cárdenes Wuttig–Tindall seed enclosures. | Exact overlap floor and whole-seed outside-graph tests on 1912, 1923, 2206, 2312 and 2343. |
 | MUB-27 | Carroll's Fourier hitting set and parity obstruction, using Björck rays and Grassl's classification. | Exact overlaps, an eight-ray minimum and qualitative transport to nearby reference bases. |
+| MUB-28 | Supplied two-product note for two Fourier–Diţă tiles and its pinned label fixtures. | Four- and five-dimensional ray covers, rational product gaps, the 1/200 Fourier box, finite minimum and conditional quartet landing. |
 
 This register attributes individual results and replays. Authorship of any future external publication requires explicit consent from the named contributors.
 
@@ -45,6 +46,8 @@ This register attributes individual results and replays. Authorship of any futur
 **Holds On (Terms)** Normalize a pure state in $\mathbb C^6$, select uniformly among the three named settings of $T_0$, and measure two independent copies in that setting. Comparison class: all pure states in $\mathbb C^6$ modulo phase; cost measure: mean two-copy match probability $C_{T_0}(v)$. For the full global certificate and live modular Macaulay rank recomputation from `Q`, supply the external Zenodo v1.3 archive (`mub6-wall-artifacts-v1.3.zip`, SHA-256 `57fe9a425ce49ac5519b7f460a0dbfd533e40d50541ec15561bfc3e38d177e63`).
 
 **Discharges / Extends** Combines Noah Erlwein’s attaining pure witness over $L_1 = \mathbb Q(\zeta_{24}, \sqrt5)$ (independently checked over `L1` and `Cyc120`), the $441 \times 441$ positive-semidefinite Gram certificate with 370 exact row-ratio bounds (smallest relative margin at zero-based row 23 strictly inside `(9999985/10000000, 9999987/10000000)`), and the December 72-ray equality-locus proof.
+
+The positive-complement replay accepts the v1.5 reader archive containing the same authenticated matrix and witness. One Frobenius bound proves the complement positive definite, all 370 LDLᵀ pivot intervals are positive, and a separate computation recovers the unique minimum row 23. The original global argument also checks the kernel and the invertible basis. [Gram replay](kits/extremum-audit/gram/README.md) · [Public archive](https://zenodo.org/records/24805044)
 
 **Counterexamples / Excluded Scope**
 - `countermodel:` The rank-two mixed state $\rho = (I_2/2) \otimes ee^*$ (with $e$ in the unused qutrit basis $Q_2$, $\operatorname{Tr}(\rho)=1$, $\operatorname{Tr}(\rho^2)=1/2$) gives probability exactly $1/6$ on all 18 $T_0$ outcomes and match rate $1/6 < (24-\sqrt6)/120$.
@@ -92,7 +95,7 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 
 **Statement** If $C_T(v) \ge L$, $|q_{Bj} - p_{Bj}| \le e$ for all 18 entries, and $L > 1/6 + 6(r + e)^2$, then at least one reported entry satisfies $|q_{Bj} - 1/6| > r$. With $L = 6671528671451/39062500000000$ (lower endpoint of $E_-$), $r = 1/40$, and $e = 1/1000$, the ceiling is $64021/375000$ and the exact strict gap is $8023514353/117187500000000 > 0$.
 
-**Holds On (Terms)** The 18 ideal probabilities $p_{Bj}$ form three normalized rows for the same pure state; the additive per-entry calibration error satisfies $|q_{Bj} - p_{Bj}| \le e$ deterministically; the floor $L$ is supplied externally or via `MUB-01`–`MUB-03`.
+**Holds On (Terms)** The 18 ideal probabilities $p_{Bj}$ form three normalized rows for the same pure state; the additive per-entry calibration error satisfies $|q_{Bj} - p_{Bj}| \le e$ deterministically; the continuous-family certificate supplies the displayed $L$ on that family. The isolated triple has its own larger exact floor. Universal application of this numerical $L$ to all complex MUB triples also requires exhaustiveness of those strata up to equivalence (C7.2), or another independently verified uniform floor. The conditional implication holds for any individual triple supplied with its own floor.
 
 **Discharges / Extends** Converts any supplied agreement floor $L$ into an exact exclusion radius $r$ on a single prospective fourth unbiased ray (and hence on any fourth orthonormal basis).
 
@@ -274,18 +277,20 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 
 ## MUB-17 · Certified closed Cayley intervals & 40,922-interval full-circle cover on $v = iu$ (Target B2)
 
-**Statement** Outward-rounded zero-float exact rational certification across all four equal-sign components `(l, s)` of the quaternionic curve $v = iu$ establishes strict physical-trace exclusion (`cube_upper < 1/8`, $2 d_T < 1/2$, both closed endpoints included) on: (1) canonical `[-1/10^6, +1/10^6]` (`61.93%–71.14%` below `1/8`, `36/36` exact Rust↔Lean parity), (2) extended 5-subinterval glued cover `[-1/200000, +1/200000]` (`20` certificates, `worst_cube_upper = 14870400817276518870960101/312500000000000000000000000`, `min_strict_margin = 24192099182723481129039899/312500000000000000000000000`, `61.93%` below `1/8`), (3) conservative `[-1/50000000, +1/50000000]` (`60.84%`), and (4) the full-circle `East`/`West` `[-1, 1]` compact cover (`8` chart partitions, **40,922 contiguous subintervals**, `0` exceptional brackets, max upper `2499881252761/20000000000000`, min strict gap `118747239/20000000000000` below `1/8`).
+**Statement** Outward-rounded zero-float exact rational certification across all four equal-sign components `(l, s)` of the quaternionic curve $v = iu$ establishes strict physical-trace exclusion (`cube_upper < 1/8`, $2 d_T < 1/2$, both closed endpoints included) on: (1) canonical `[-1/10^6, +1/10^6]` (`61.93%–71.14%` below `1/8`, `36/36` exact Rust↔Lean parity), (2) extended 5-subinterval glued cover `[-1/200000, +1/200000]` (`20` certificates, `worst_cube_upper = 14870400817276518870960101/312500000000000000000000000`, `min_strict_margin = 24192099182723481129039899/312500000000000000000000000`, `61.93%` below `1/8`), (3) conservative `[-1/50000000, +1/50000000]` (`60.84%`), and (4) the full-circle `East`/`West` `[-1, 1]` compact cover (`8` chart partitions, **40,922 contiguous subintervals**, `0` exceptional brackets, max upper `6249703131903/50000000000000`, min strict gap `296868097/50000000000000` below `1/8`).
 
 **Holds On (Terms)** Right-quaternionic quartet of `MUB-07`; exact Cayley parameterization $u(t) = u_0(1 - t^2 + 2it)/(1 + t^2)$, $v(t) = iu(t)$ on the four equal-sign components `(l, s)`; outward-rounded `BigInt`/`BigRational` interval arithmetic ($S = 10^{14}$).
 
 **Discharges / Extends** Discharges Target B2 (M2b) and incorporates the full-circle compact cover (`origin/main` `9d68f8048f`), eliminating discrete-sampling gaps along all four equal-sign $v = iu$ components.
 
-The independent Python scalar replay reads the deposited interval numerators and denominators, checks all eight closed chart partitions, and evaluates the conditioning, rounding, normalization and cubic inequalities on every interval. Its smallest strict margin is 296868097/50000000000000. Rust additionally regenerates the matrix witnesses in its full-cover test. The scalar comparison runs with `python3 -B experiments/mub_derivations/code/python/check_parity.py --circle-cover`. [Python verifier](code/python/circle_cover.py)
+The active Rust scalar replay checks all eight closed chart partitions and the conditioning, rounding, normalization and cubic inequalities on every interval. Its smallest strict margin is $296868097/50000000000000$. The archived Python report matched the full Rust result before retirement. The Rust full-cover test also regenerates matrix witnesses. [Rust parity receipt](evidence/rust-replacement-parity.json)
 
 **Counterexamples / Excluded Scope**
 - `countermodel:` (a) Forged certificates violating $2 d_T < 1/2$ or relaxing the $1/8$ physical-trace threshold allow strict `z < 2` models (`neg_control_relaxing_one_eighth_permits_strict_z_lt_2_model`, `neg_control_relaxing_two_dT_half_permits_strict_z_lt_2_model`); (b) zero-length intervals fail the positive-length predicate; (c) other circle-pair loci and unclassified quaternionic rays lie outside the four $v = iu$ components.
 - `obstructs:` Promoting the $v = iu$ cover to a global nonexistence proof for a fifth $\mathbb H^6$ basis or claiming Lean has already replayed all 40,922 compact-cover intervals (`MubBridge.lean` proves only two smoke lemmas; Lean replay of the 40,922 intervals remains open).
 - *Explicit PR #848 conditional boundary:* [`MUB.QuaternionicObstructions`](../../fm/lean/MUB/QuaternionicObstructions.lean) (47 public thms) takes `hBraToCert`, normalization, and trace/cubic inequalities as explicit rational scalar inputs checked in Rust.
+
+On the same four components, 56 checked joins and 22 checked splits give 40,888 leaves and a largest upper of 0.12489999170553. The original record and its exact scalar replay remain available for comparison. [Eight-chart replay and seam tests](kits/extremum-audit/README.md)
 
 **Lean / Rust / Receipt Pointers** [`circles.rs`](../../code/rust/math/mub/quaternionic_obstructions/circles.rs) · [`circles_compact_cover.rs`](../../code/rust/math/mub/quaternionic_obstructions/circles_compact_cover.rs) · [`v_eq_iu_compact_cover.json`](../../fm/lean/MUB/v_eq_iu_compact_cover.json) · [`MUB.QuaternionicObstructions`](../../fm/lean/MUB/QuaternionicObstructions.lean) · [`MubBridge.lean`](../../fm/lean/MUB/MubBridge.lean)
 
@@ -401,17 +406,17 @@ The independent Python scalar replay reads the deposited interval numerators and
 
 **Lean / Rust / Receipt Pointers** [`representations/mub.rs`](../../code/rust/sciences/physics/quantum_physics/representations/mub.rs) · [`invariant_systems_replay.rs`](../../code/rust/sciences/physics/quantum_physics/mub/tests/invariant_systems_replay.rs) · [`runtime_adapter.rs`](../../code/rust/sciences/physics/quantum_physics/mub/runtime_adapter.rs) · [`mub_domain_ownership.rs`](../../code/rust/core/contracts/mub_domain_ownership.rs) · [`dita_torus_global.rs`](../../code/rust/math/mub_n6_cover/src/dita_torus_global.rs) · [`dita_fourier_tile.json`](../../code/rust/math/mub_n6_cover/tests/fixtures/dita_fourier_tile.json) · [`fm/lean/MUB/lakefile.toml`](../../fm/lean/MUB/lakefile.toml)
 
-## MUB-26 · One forced ray region on four CWT seeds
+## MUB-26 · One forced ray region on five CWT seeds
 
-**Statement** On each of seeds 2312, 2343, 2206 and 1912, every completing orthonormal basis hits the same closed phase box. The squared overlap of two rays there is at least $1289456281/7169347584>1/6$. Two completions each supply a ray in the box, so they cannot be mutually unbiased.
+**Statement** On each of seeds 1912, 1923, 2206, 2312 and 2343, every completing orthonormal basis hits the same closed phase box. Any two completing bases therefore supply a cross pair whose squared overlap exceeds $1/4$, more than $1/12$ above the unbiased value.
 
 **Holds On (Terms)** Use the CWT whole-seed enclosures, guarded Stage C predicates and labelled dephased coordinates in units of $1/192$ turn. The center is $(128,14,0,126,114)$ and the half-widths are $(15,16,29,13,11)$. Only bins wholly contained in the box may be discarded.
 
-**Discharges / Extends** The first three seeds inherit a hit from contained boxes. On 1912 the widened outside graph has 1,453 vertices, 120,027 edges and zero six-cliques. A basis avoiding the box would require one such clique.
+**Discharges / Extends** Both exterior graph checkers exclude six-cliques on all five whole balls. On 1923 their edge counts are 120,028 and 120,310 at second half-width 16. Separate five-color certificates use the original Stage C bin streams on 2206, 2312 and 2343. The unnormalized real overlap on the actual box is at least $1+\sum_{j=1}^5\cos(\pi h_j/48)>3$. The enlarged enclosing box gives the separate floor $25/144$. [Five-seed paper and replay](manuscript/forced-rays/local-replacement/README.md)
 
 **Counterexamples / Excluded Scope**
 
-- countermodel: With second half-width 15 the outside graph has 1,461 six-cliques, all containing vertex 1021.
+- countermodel: On seed 1912 with second half-width 15 the outside graph has 1,461 six-cliques, all containing vertex 1021.
 - obstructs: The old graph cannot certify a forced hit by absence of a six-clique. Additional reference pairs require their own coverage arguments.
 
 **Lean / Rust / Receipt Pointers** [Whole-seed rebuild and Rust graph replay](kits/seed-2312-fixed-cap/README.md) · [Widened graph receipt](kits/seed-2312-fixed-cap/seed-1912-second-16.json) · [Two-page proof](manuscript/forced-rays/mub-forced-cap-two-page-proof.pdf)
@@ -422,7 +427,7 @@ The independent Python scalar replay reads the deposited interval numerators and
 
 **Holds On (Terms)** Grassl's Theorem 2 supplies the exhaustive count of 16 completions. The checks use unit rays modulo global phase, the complex inner product and exact arithmetic in $\mathbb Q(12^{1/4},i)$.
 
-**Discharges / Extends** The gap permits open ray neighborhoods of radius $1/128$ in projective chord distance. Compactness gives a neighborhood of reference bases throughout which the hitting property persists. A numerical radius for the reference bases and global coverage by such witnesses are open.
+**Discharges / Extends** The gap permits open ray neighborhoods of radius $1/128$ in projective chord distance. Compactness gives a neighborhood of reference bases throughout which the hitting property persists. A numerical radius for the eight chosen ray neighborhoods and global coverage by that witness are open. MUB-28 gives a numerical reference neighborhood using two different products of label regions.
 
 **Counterexamples / Excluded Scope**
 
@@ -430,3 +435,17 @@ The independent Python scalar replay reads the deposited interval numerators and
 - obstructs: No hitting set for all Fourier completions can require every squared overlap to exceed $1/6$.
 
 **Lean / Rust / Receipt Pointers** [Exact Fourier checker](kits/fourier-eight-rays/check_fourier.py) · [Grassl, Theorem 2](https://arxiv.org/pdf/quant-ph/0406175v2#page=6) · [Eight-page edition](manuscript/forced-rays/paper-with-mub.pdf)
+
+## MUB-28 · Two region products on two closed Fourier–Diţă tiles
+
+**Statement** For any two completing orthonormal bases unbiased to the same reference pair on either tile, a cross pair has squared overlap at distance strictly greater than 1/40 (reflected) or 1/64 (near Fourier) from 1/6. Two products suffice on each tile. The minimum is two when certificates use these label unions, the 64-direction possible-unbiased masks and every pair of candidate six-cliques including diagonals.
+
+**Holds On (Terms)** Use the two named closed parameter rectangles in turn coordinates; pad every real and imaginary matrix entry by 3/2000 before normalization; cover the full five-dimensional phase cube in the deposited label order. The minimum counts products L×R, allowing either orientation for two proposed bases. An unresolved edge prevents certifying a cross pair with this particular mask.
+
+**Discharges / Extends** Checks all 12 and 310 candidate bases and the full geometric coverage. Six signature cases and two independent square-root-free vertex calculations certify all 196 product instances. The independent projected covers use 817,679 and 295,330 four-dimensional terminals. The 1/200 unscaled component box at the Fourier center gives a normalized maximum-column-distance neighborhood of radius 1/500 and covers the collared square $[-1/2048,1/2048]^2$. A global result would follow from landing at least one of the six transitions of every hypothetical quartet.
+
+The projected solver has $D=4|A_cb_c|^2>8$ at every feasible ray on both original collars. For the graph task of separating all candidate pairs, the cost is the number of products and the comparison class is the respective refined 64-direction graph. Each of the two products retains zero edges on either refined graph. Both one-product refutation lists pass on those same graphs.
+
+**Counterexamples / Excluded Scope** The original masks retain $(4,12)$ and $(19,10)$ edges across the displayed products. Thus the same labels cannot certify graph minimality on those masks. For each tile two candidate cliques give 36 choices of left representatives. Every choice blocks an entire right candidate from a single certified product. These are graph obstructions on the deposited labels. At $(1/2,0)$ an explicit unbiased ray misses both label unions in the fixed gauge. This obstructs extending these unchanged lists to the full parameter domain. Global landing and end-to-end Mathlib verification of the phase-difference checker remain open.
+
+**Lean / Computational / Receipt Pointers** [Two-product note, numerical reports and commands](manuscript/forced-rays/local-replacement/region-pairs/README.md) · [Conditional four-basis theorem](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean)

@@ -1910,7 +1910,7 @@ On a supplied carrier whose charts share only the root and overlap, the costs of
 
 ### Capability adequacy and paired source checks
 
-[DER-10605](atlas_claim_ledger.md#der-10605) checks whether finite observations distinguish the declared capability profiles. [DER-10606](atlas_claim_ledger.md#der-10606) records identical verdicts on the 27-case Rust fixture under the shared schedule supplied by [OWE-8040](atlas_claim_ledger.md#owe-8040). [DER-10607](atlas_claim_ledger.md#der-10607) checks the distinct-voice guard for correction. [Replay and source audit](../experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md).
+[DER-10605](atlas_claim_ledger.md#der-10605) checks whether finite observations distinguish the declared capability profiles. [DER-10606](atlas_claim_ledger.md#der-10606) records identical verdicts on the 27-case Rust fixture under the shared schedule supplied by [OWE-8040](atlas_claim_ledger.md#owe-8040). [DER-10607](atlas_claim_ledger.md#der-10607) checks the distinct-voice guard for correction. [Replay and source audit](archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/AST03_AST06_FOLLOWUP.md).
 
 ## Additional DAG references
 

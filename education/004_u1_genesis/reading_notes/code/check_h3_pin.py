@@ -81,7 +81,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, help="H3 source directory (default: the teaching mirror)")
     args = parser.parse_args()
-    root = args.root if args.root is not None else repo_root() / "atlas/archive/040_genesis_ongoing"
+    root = args.root if args.root is not None else repo_root() / "atlas/archive/000_genesis/004_genesis_ongoing"
     problems = differences(root)
     if problems:
         print(f"pin {PIN_COMMIT} failed: {len(problems)}")

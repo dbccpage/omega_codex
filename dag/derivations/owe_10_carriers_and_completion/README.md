@@ -1,5 +1,7 @@
 # OWE-10 · What generates new vertices and realizes an infinite refinement?
 
+[Grade 5 acceptance tests and results](grade5_targets.md)
+
 **Grade 5 · Open proof obligation · Six-month research program**
 
 [Current campaign results, counterexamples and replay commands](campaign.md)

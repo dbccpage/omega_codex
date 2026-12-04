@@ -3,6 +3,7 @@
 | Start here | What it contains |
 | --- | --- |
 | [Dirichlet GRH replay](docs/grh-replay.md) | The five theorem statements, local Rust kernel comparison, exact arithmetic tests, and terms for further compression. |
+| [Primitive differences, quotient height, and auxiliary primes](docs/grh-projection/) | Three studies of the compact GRH estimate, with a Lean counterexample and exact rational checks. |
 | [Compact Lean source](lean4/grh-compact/) and [comparison of editions](docs/grh-compression.md) | The accepted 49,372-point entry and a reproducible comparison with three other editions. |
 | [Laboratory status](docs/CURRENT_STATUS.md) | The laboratory's open RH claim, reviewed findings, and links to its evidence. |
 | [Reviews](docs/reviews) and [arithmetic research notes](docs/mssn_tower_arithmetic_research/README.md) | The review history and the separate exploratory notes. |
