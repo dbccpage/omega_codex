@@ -29,7 +29,7 @@ The [`dag/`](../../dag/README.md) tree co-locates the canonical v1 graph monogra
 
 Both `dag/derivation_dag.json` (v1) and `dag/v2/` (v2) coexist and must agree at every committed Git revision checked by `GitDagProjection` or `dag_v2_gate`:
 
-- **Cryptographic anchor:** [`dag/v2/manifest.json`](../../dag/v2/manifest.json) records `migrated_from_v1_sha256` (`646d5dd1eabfa49dd69dc5606f64167dfe07bfcaf57dff146fb2fc1d618c3f7d`), `snapshot_seq: 37`, and exact `counts` (`nodes: 4802`, `edges: 11231`, `terms_docs: 0`, `terms_catalog: 120`, `lean_modules: 968`, `lean_theorems: 23623`).
+- The v2 manifest records the source graph digest in `migrated_from_v1_sha256`, the edition in `snapshot_seq`, and the node, edge, term, and registered Lean inventory totals in `counts`. [Current manifest](../../dag/v2/manifest.json)
 - **Sharding spec:** Records are sharded across `256` two-hex directories using `sha256(id)[:2]` (`algorithm: "sha256_prefix"`, `prefix_hex_chars: 2`, `max_stem_chars: 80`, `colon_replacement: "__"` for Windows-safe lowercase filenames):
   - `dag/v2/nodes/<hh>/<node_slug>.json` (e.g., `dag/v2/nodes/b2/der-52.json`)
   - `dag/v2/edges/<hh>/<edge_file>.json` (e.g., `dag/v2/edges/00/edge__der-102__derives__der-704.json`)

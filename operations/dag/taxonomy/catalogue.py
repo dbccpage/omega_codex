@@ -16,6 +16,11 @@ import unicodedata
 
 
 ROOT = Path(__file__).resolve().parents[3]
+if __package__ in (None, ""):
+    sys.path.insert(0, str(ROOT))
+
+from operations.dag.taxonomy.contract_bindings import ContractBindings
+
 HERE = ROOT / "dag" / "taxonomy"
 DAG_PATH = "dag/derivation_dag.json"
 ID_PATTERN = re.compile(r"(DER|OWE|IMG|TFQ)-(\d+)")
@@ -687,6 +692,7 @@ def resolve_reference(reference: str, tracked: set[str]) -> tuple[str, str]:
 ESTATE_ROOTS = {
     "dag/derivations": "derivations",
     "code/rust": "rust",
+    "fm/lean": "lean",
     "lean4": "lean",
     "atlas/archive": "atlas-archive",
     "experiments": "experiments",
@@ -696,8 +702,9 @@ ESTATE_ROOTS = {
 
 
 def file_style(path: PurePosixPath, estate: str) -> str:
+    """Check the spelling below the estate root."""
     if estate == "lean" and path.suffix == ".lean":
-        names = (*path.parts[1:-1], path.stem)
+        names = (*path.parts[:-1], path.stem)
         return (
             "pascal-case"
             if all(re.fullmatch(r"[A-Z][A-Za-z0-9]*", name) for name in names)
@@ -742,7 +749,7 @@ def render_estate(
         else:
             registration = "no-direct-reference"
         files.append((
-            path, estate, file_style(pure, estate), registration,
+            path, estate, file_style(pure.relative_to(root), estate), registration,
             ",".join(sorted(ids, key=id_order)), subject_keys(ids),
         ))
         counts[estate, registration] += 1
@@ -777,9 +784,10 @@ def render_estate(
 
 def render_files(
     nodes: dict, tracked: set[str], relocations: dict[str, str] | None = None,
-    reviewed: dict | None = None,
+    reviewed: dict | None = None, lean_placements: dict | None = None,
 ) -> tuple[str, Counter, str, Counter, str, str]:
     relocations = relocations or {}
+    lean_placements = lean_placements or {}
     links: dict[tuple[str, str, str, str], set[str]] = defaultdict(set)
     for dag_id, node in nodes.items():
         for reference, role in references(node["artifacts"]):
@@ -788,9 +796,12 @@ def render_files(
             else:
                 path, resolution = resolve_reference(reference, tracked)
             current_path = path if resolution == "tracked" else ""
-            if resolution == "missing-from-tree" and path in relocations:
-                current_path = relocations[path]
-                resolution = "verified-relocation"
+            if resolution == "missing-from-tree":
+                if role == "lean_source":
+                    current_path, resolution = lean_placements.get((dag_id, path), ("", resolution))
+                elif path in relocations:
+                    current_path = relocations[path]
+                    resolution = "verified-relocation"
             links[path, role, resolution, current_path].add(dag_id)
     link_rows = []
     counts: Counter = Counter()
@@ -801,7 +812,7 @@ def render_files(
             path, role, resolution, current_path, len(ids), ",".join(sorted(ids, key=id_order))
         ))
         counts[resolution] += 1
-        if current_path:
+        if resolution in {"tracked", "verified-relocation"}:
             registered[current_path].update(ids)
         if resolution == "tracked":
             direct.add(path)
@@ -863,7 +874,7 @@ def render_source_ids(
                 "title_matches", "source_repository", "source_revision"), rows)
 
 
-def load_graph(revision: str | None) -> tuple[dict, dict[str, str], str]:
+def _load_graph_sources(revision: str | None) -> tuple[dict, dict[str, str], str, dict[str, str]]:
     if revision:
         dag_text = git("show", f"{revision}:{DAG_PATH}").decode("utf-8")
         records = git("ls-tree", "-r", "-z", revision)
@@ -874,6 +885,7 @@ def load_graph(revision: str | None) -> tuple[dict, dict[str, str], str]:
         hash_offset = 1
     text = dag_text.replace("\r\n", "\n")
     tracked = {}
+    regular = {}
     for record in records.decode("utf-8").split("\0"):
         if record:
             metadata, path = record.split("\t", 1)
@@ -881,7 +893,14 @@ def load_graph(revision: str | None) -> tuple[dict, dict[str, str], str]:
             if revision is None and fields[2] != "0":
                 raise ValueError(f"Resolve the unmerged index entry for {path}")
             tracked[path] = fields[hash_offset]
-    return json.loads(text), tracked, sha256(text)
+            if fields[0] in {"100644", "100755"}:
+                regular[path] = fields[hash_offset]
+    return json.loads(text), tracked, sha256(text), regular
+
+
+def load_graph(revision: str | None) -> tuple[dict, dict[str, str], str]:
+    graph, tracked, digest, _ = _load_graph_sources(revision)
+    return graph, tracked, digest
 
 
 def verified_relocations(rows: list[dict], tracked: dict[str, str]) -> dict[str, str]:
@@ -914,11 +933,30 @@ def read_git_blobs(object_ids: set[str]) -> dict[str, bytes]:
     return blobs
 
 
-def render_lean_source_bindings(
-    inventory: list[dict], nodes: dict, tracked: dict[str, str], blobs: dict[str, bytes]
-) -> tuple[str, Counter]:
+class _CatalogueSourceTree:
+    """Read regular source and receipt blobs from the selected Git index or tree."""
+
+    def __init__(self, tracked, blobs=None):
+        self.paths = tracked
+        self.blobs = {} if blobs is None else blobs
+
+    def preload(self, paths):
+        missing = {self.paths[path] for path in paths if path in self.paths} - self.blobs.keys()
+        if missing:
+            self.blobs.update(read_git_blobs(missing))
+
+    def read(self, path):
+        self.preload([path])
+        return self.blobs[self.paths[path]]
+
+    def sha256(self, path):
+        return hashlib.sha256(self.read(path)).hexdigest()
+
+
+def _lean_binding_index(inventory, nodes, tree, placements):
     rows = []
-    counts: Counter = Counter()
+    counts = Counter()
+    located = {}
     referencing_ids = defaultdict(set)
     for dag_id, node in nodes.items():
         artifacts = node["artifacts"]
@@ -927,30 +965,51 @@ def render_lean_source_bindings(
         if source and receipt:
             referencing_ids[source, receipt].add(dag_id)
 
+    tree.preload(path for entry in inventory
+                 for path in (placements.current_path(entry["source"]), entry["receipt"]))
     for entry in sorted(inventory, key=lambda row: row["module"]):
-        source = entry["source"]
-        receipt = entry["receipt"]
-        saved_path = expected = observed = ""
-        if source not in tracked or receipt not in tracked:
+        source, receipt = entry["source"], entry["receipt"]
+        current = placements.current_path(source)
+        present = current in tree.paths
+        record = json.loads(tree.read(receipt)) if receipt in tree.paths else {}
+        saved_path, expected = record.get("source", ""), record.get("source_sha256", "")
+        observed = tree.sha256(current) if present else ""
+        if not present or receipt not in tree.paths:
             status = "missing-source-or-receipt"
+        elif not isinstance(saved_path, str) or not saved_path or placements.current_path(saved_path) != current:
+            status = "source-path-mismatch"
+        elif observed != expected:
+            status = "source-digest-mismatch"
+        elif current == source == saved_path:
+            status = "source-path-and-digest-match"
+        elif placements.matches_edition(source, current) and placements.matches_edition(saved_path, current):
+            status = "relocated-source-and-digest-match"
         else:
-            record = json.loads(blobs[tracked[receipt]])
-            saved_path = record.get("source", "")
-            expected = record.get("source_sha256", "")
-            observed = hashlib.sha256(blobs[tracked[source]]).hexdigest()
-            if saved_path != source:
-                status = "source-path-mismatch"
-            elif expected != observed:
-                status = "source-digest-mismatch"
-            else:
-                status = "source-path-and-digest-match"
+            status = "source-custody-mismatch"
         counts[status] += 1
-        ids = ",".join(sorted(referencing_ids[source, receipt], key=id_order))
-        rows.append((entry["module"], source, receipt, saved_path, expected, observed, status, ids))
-    return tsv((
-        "module", "registered_source", "receipt", "source_in_receipt", "source_sha256_in_receipt",
-        "source_sha256_in_git", "source_binding", "referencing_dag_ids",
-    ), rows), counts
+        ids = sorted(referencing_ids[source, receipt], key=id_order)
+        if current != source and present:
+            # A receipt qualifies only its own source and referencing nodes. A stale
+            # edition remains findable without receiving verified relocation credit.
+            resolution = "verified-relocation" if status == "relocated-source-and-digest-match" else status
+            for dag_id in ids:
+                located[dag_id, source] = current, resolution
+        rows.append((entry["module"], source, current if present else "", receipt, saved_path,
+                     expected, observed, status, ",".join(ids)))
+    table = tsv((
+        "module", "registered_source", "current_source", "receipt", "source_in_receipt",
+        "source_sha256_in_receipt", "source_sha256_in_git", "source_binding", "referencing_dag_ids",
+    ), rows)
+    return table, counts, located
+
+
+def render_lean_source_bindings(
+    inventory: list[dict], nodes: dict, tracked: dict[str, str], blobs: dict[str, bytes]
+) -> tuple[str, Counter]:
+    """Render receipts using a supplied mapping of regular tracked files to Git blob IDs."""
+    tree = _CatalogueSourceTree(tracked, blobs)
+    table, counts, _ = _lean_binding_index(inventory, nodes, tree, ContractBindings(tree))
+    return table, counts
 
 
 CONTRACT_ROOT = "dag/derivations/10_snf_retirement/contracts_json"
@@ -1019,7 +1078,7 @@ def render_normal_form_sources(nodes: dict, tracked: dict[str, str], reviewed: d
 
 
 def catalogue_outputs(revision: str | None) -> dict[str, str]:
-    graph, tracked, digest = load_graph(revision)
+    graph, tracked, digest, regular = _load_graph_sources(revision)
     nodes = keyed(graph["nodes"], "id")
     vocabulary = keyed(json.loads((HERE / "vocabulary.json").read_text(encoding="utf-8")), "key")
     reviewed = keyed(json.loads((HERE / "reviews.json").read_text(encoding="utf-8")), "dag_id")
@@ -1035,18 +1094,12 @@ def catalogue_outputs(revision: str | None) -> dict[str, str]:
     topics, topic_counts = render_topics(nodes, vocabulary, reviewed, supplies_count, stage_topics.get("tfqm"))
     with (HERE / "atlas_relocations.tsv").open(encoding="utf-8", newline="") as stream:
         relocations = verified_relocations(list(csv.DictReader(stream, delimiter="\t")), tracked)
-    files, link_counts, estate, estate_counts, folders, all_folders = render_files(
-        nodes, set(tracked), relocations, reviewed
+    tree = _CatalogueSourceTree(regular)
+    source_bindings, binding_counts, lean_placements = _lean_binding_index(
+        graph.get("lean_inventory", []), nodes, tree, ContractBindings(tree)
     )
-    inventory = graph.get("lean_inventory", [])
-    blob_ids = {
-        tracked[path]
-        for entry in inventory
-        for path in (entry["source"], entry["receipt"])
-        if path in tracked
-    }
-    source_bindings, binding_counts = render_lean_source_bindings(
-        inventory, nodes, tracked, read_git_blobs(blob_ids)
+    files, link_counts, estate, estate_counts, folders, all_folders = render_files(
+        nodes, set(tracked), relocations, reviewed, lean_placements
     )
     summary = {
         "dag_sha256_lf": digest,

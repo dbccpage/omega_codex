@@ -6,6 +6,8 @@ import posixpath
 import re
 from urllib.parse import urlsplit
 
+from operations.dag.taxonomy.tfqm_source_homes import registered_homes
+
 
 IMPORTS = "atlas/reconstruction_tfqm.tsv"
 LAYOUT = "dag/derivation_layout.tsv"
@@ -240,5 +242,6 @@ def trace_record(tree, section, bindings, selector, repo=None):
             "obligation": payload["obligation"], "source_ledger": original, "integrated_ledger": ledger,
             "reconstruction": {"path": IMPORTS, "source_revision": upstream}, "imported_nodes": nodes,
             "derivation_document": _document(tree, record["file"], integrated, href, upstream, repo),
+            "source_homes": registered_homes(tree, bindings, selector, linked),
             "source_locators": [_locator(tree, bindings, language, value)
                                 for language, field in (("lean", "lean4"), ("rust", "rust")) for value in payload[field]]}

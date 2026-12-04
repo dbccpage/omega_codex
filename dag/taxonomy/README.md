@@ -8,6 +8,8 @@ The Eschaton edition updates the file and folder inventories for its four archiv
 
 For a particular commit, the source crosswalk follows an Atlas claim through its native DAG record, derivation documents, source hashes and governance envelopes. It also supports lookup by source path and comparison with the published PostgreSQL edition. [Lean and Rust crosswalk commands](../../documentation/dag/03_taxonomy_and_subject_classification.md#6-trace-a-claim-to-its-lean-and-rust-sources)
 
+The file inventory includes both physical Lean roots, `fm/lean/` and `lean4/`. The receipt index follows documented source relocations and compares exact Git bytes. For the 968 registered modules, 851 match at their original path and 104 match through a relocation. Select `source_binding = source-digest-mismatch` to find the 13 changed sources, their original receipts, both digests, and the affected DAG IDs. [Lean receipt index](lean_source_bindings.tsv)
+
 ## Classification
 
 - **Subject.** Use MSC2020 for mathematical logic, metatheory, mathematics, and mathematical computer science. Use PhilPapers for a philosophical question and APS PhySH for a physics topic. A node can have a primary subject and several secondary subjects. The [vocabulary](vocabulary.json) identifies the authority, code, and matching expression for each subject. [MSC2020](https://msc2020.org/MSC_2020.pdf) · [PhilPapers categories](https://philpapers.org/categories.pl) · [APS Physics Subject Headings](https://physh.org/about)
@@ -52,7 +54,9 @@ For a planned move, identify the old and new names and enumerate every consumer 
 
 ## Reproduce the tables
 
-From the repository root with Python 3.12 and Git on PATH:
+With `--revision REV`, the catalogue reads the derivation graph, tracked paths, source and receipt bytes, and source placement records from that Git revision. The vocabulary, statement reviews, inherited discharge records, source-stage topics, and Atlas relocation table come from the checked-out `dag/taxonomy/` directory. Use a checkout of the same revision for those inputs when reproducing a historical edition.
+
+Run these commands from the repository root with Python 3.12, Git, and PyYAML.
 
 ```powershell
 py -3.12 operations/dag/taxonomy/catalogue.py generate
