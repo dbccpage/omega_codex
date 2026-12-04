@@ -1,6 +1,6 @@
 # Forced rays at the six-dimensional Fourier pair
 
-Jeremy H. Carroll’s [two-page proof](mub-forced-cap-two-page-proof.pdf) gives a minimum eight-ray witness at the standard Fourier pair and one phase box that works on four Cárdenes Wuttig–Tindall seed regions. The [eight-page edition](paper-with-mub.pdf) opens with the Omega Codex editorial page, followed by Carroll’s proof and the five-page [ISP paper by Claude (Anthropic)](../../../isp-hilbert-spaces/paper.pdf).
+Jeremy H. Carroll’s [two-page proof](mub-forced-cap-two-page-proof.pdf) gives a minimum eight-ray witness at the standard Fourier pair and one phase box that works on four Cárdenes Wuttig–Tindall seed regions. The [eight-page edition](paper-with-mub.pdf) opens with the Omega Codex editorial page, followed by Carroll’s proof and the five-page [ISP paper by Claude (Anthropic)](../../../rsabreak/isp-hilbert-spaces/paper.pdf).
 
 | Reference pairs | What the witness retains | How to check it |
 | --- | --- | --- |
@@ -17,4 +17,4 @@ The near-Fourier tile gives an explicit neighborhood for a two-product witness, 
 
 ## Rebuild the eight pages
 
-Run `python build.py` from this directory with pdfLaTeX and Python with pypdf (replayed with 6.21.4). It typesets the [editorial page](witnesses.tex) and assembles the three documents. In a detached MUB checkout, pass `--isp-paper /path/to/paper.pdf` to select the [pinned Anthropic PDF](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/paper.pdf). [ISP license](../../../isp-hilbert-spaces/LICENSE) · [ISP notice](../../../isp-hilbert-spaces/NOTICE)
+Run `python build.py` from this directory with pdfLaTeX and Python with pypdf (replayed with 6.21.4). It typesets the [editorial page](witnesses.tex) and assembles the three documents. In a detached MUB checkout, pass `--isp-paper /path/to/paper.pdf` to select the [pinned Anthropic PDF](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/paper.pdf). [ISP license](../../../rsabreak/isp-hilbert-spaces/LICENSE) · [ISP notice](../../../rsabreak/isp-hilbert-spaces/NOTICE)

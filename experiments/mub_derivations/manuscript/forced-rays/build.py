@@ -21,7 +21,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--isp-paper", type=Path,
-        default=HERE.parents[2] / "isp-hilbert-spaces" / "paper.pdf",
+        default=HERE.parents[2] / "rsabreak" / "isp-hilbert-spaces" / "paper.pdf",
         help="Anthropic ISP paper.pdf from the pinned research snapshot",
     )
     isp_paper = parser.parse_args().isp_paper
