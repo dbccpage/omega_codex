@@ -174454,7 +174454,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44977_witnessed_difference_erasure.md",
-          "experiments/computation/papers/witnessed_difference_erasure_paper.md",
+          "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md",
           "education/004_u1_genesis/primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md"
         ]
       }
@@ -174511,7 +174511,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44978_difference_patch_algebra.md",
-          "experiments/computation/papers/witnessed_difference_erasure_paper.md"
+          "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md"
         ]
       }
     },
@@ -174571,7 +174571,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44979_local_replacement_obstructions.md",
-          "experiments/computation/papers/witnessed_difference_erasure_paper.md"
+          "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md"
         ]
       }
     },
@@ -174621,7 +174621,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44980_erasure_counting_and_barriers.md",
-          "experiments/computation/papers/witnessed_difference_erasure_paper.md"
+          "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md"
         ]
       }
     },
@@ -174682,7 +174682,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44981_cost_model_independence.md",
-          "experiments/computation/papers/witnessed_difference_erasure_paper.md"
+          "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md"
         ]
       }
     },
@@ -174754,7 +174754,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44982_parsimonious_patch_algebra.md",
-          "experiments/computation/papers/witnessed_difference_erasure_paper.md"
+          "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md"
         ]
       }
     },
@@ -174822,7 +174822,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44983_fano_retraction_and_matchgates.md",
-          "experiments/computation/papers/witnessed_difference_erasure_paper.md"
+          "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md"
         ]
       }
     },
@@ -174902,7 +174902,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44984_replacement_cost_and_reversal_barrier.md",
-          "experiments/computation/papers/witnessed_difference_erasure_paper.md"
+          "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md"
         ]
       }
     },
@@ -174953,7 +174953,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44985_witnessed_occurrence_cost.md",
-          "experiments/computation/papers/witnessed_difference_erasure_paper.md",
+          "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md",
           "education/004_u1_genesis/primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md"
         ]
       }
@@ -175010,7 +175010,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44986_linear_machine_compiler.md",
-          "experiments/computation/papers/witnessed_difference_erasure_paper.md"
+          "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md"
         ]
       }
     },
@@ -175132,7 +175132,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44987_oracle_tape_bgs.md",
-          "experiments/computation/papers/witnessed_difference_erasure_paper.md"
+          "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md"
         ]
       }
     },
@@ -175258,7 +175258,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44988_count_deriv_lower_bounds.md",
-          "experiments/computation/papers/witnessed_difference_erasure_paper.md"
+          "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md"
         ]
       }
     },
@@ -175376,7 +175376,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44989_explicit_expander_family.md",
-          "experiments/computation/papers/witnessed_difference_erasure_paper.md"
+          "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md"
         ]
       }
     },
@@ -175627,7 +175627,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44990_shortcuts_and_quantitative_erasure.md",
-          "experiments/computation/papers/witnessed_difference_erasure_paper.md"
+          "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md"
         ]
       }
     },
@@ -175719,7 +175719,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44991_sparse_counting_compiler.md",
-          "experiments/computation/papers/witnessed_difference_erasure_paper.md"
+          "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md"
         ]
       }
     },
@@ -175765,8 +175765,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44992_boundary_projection_bridge.md",
-          "experiments/computation/papers/witnessed_difference_erasure_paper.md",
-          "experiments/computation/papers/from_u0_to_computation_paper.md"
+          "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md",
+          "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/from_u0_to_computation_paper.md"
         ]
       }
     },
@@ -243909,9 +243909,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2096 derived results (checked by 23623 constructive Lean 4.33.0 theorems across 969 modules with 100% theorem coverage and Rust check programs), 2696 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph that records 2096 derived results, 2696 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions. The registered Lean inventory records 23661 theorem checks across 969 modules. Rust checks are recorded on their associated nodes.",
     "does_not_support": "Any claim that the 1352 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4802-node derivation DAG is explicitly typed as DERIVED (2096), OWED (2696), or IMAGINED (10), all 23623 theorems across 969 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "narrowest_defensible_claim": "The DAG types the 4802 nodes as DERIVED (2096), OWED (2696), or IMAGINED (10). The Lean inventory records 23661 theorem checks across 969 modules. Each node's statement, terms, and linked receipts determine what the evidence supports.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

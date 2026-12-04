@@ -1,7 +1,7 @@
 let meta = #{
     name: "computation-vision",
     description: "Propose a U0-to-quantum computation vision, fail early in Lean, then one adversary round",
-    when_to_use: "Draft one computation monograph and research program from experiments/computation and lean4/Computation. Read-only. Does not edit the repo. /computation-vision",
+    when_to_use: "Draft one computation monograph and research program from atlas/archive/007_computation_and_information/000_from_u0_to_computation and lean4/Computation. Read-only. Does not edit the repo. /computation-vision",
     phases: [
         #{ title: "Propose", detail: "Eight readers, up to four proposals each" },
         #{ title: "Lean", detail: "One Lean declaration source review per proposal, fail closed" },
@@ -131,7 +131,7 @@ fn allowed_path(p) {
             return false;
         }
     }
-    starts_with(path, "experiments/computation/")
+    starts_with(path, "atlas/archive/007_computation_and_information/000_from_u0_to_computation/")
         || starts_with(path, "fm/lean/Math/Computation/")
         || starts_with(path, "lean4/WitnessedDifference/")
         || starts_with(path, "lean4/Research/UnnamedStructure/")
@@ -213,49 +213,49 @@ let stations = [
     #{
         id: "u0-mark",
         title: "U0 and the first mark",
-        roots: "lean4/WitnessedDifference; lean4/Research/UnnamedStructure; experiments/computation/papers/u0_to_a_bit.md; experiments/computation/lean4/FromU0ToComputation.lean",
+        roots: "lean4/WitnessedDifference; lean4/Research/UnnamedStructure; atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/u0_to_a_bit.md; atlas/archive/007_computation_and_information/000_from_u0_to_computation/lean4/FromU0ToComputation.lean",
         ask: "Propose how a supplied U0 occurrence becomes a mark the parties can hand over. Stay inside the witnessed-difference and unnamed-structure sources.",
     },
     #{
         id: "bit-to-machine",
         title: "From a bit to a classical machine",
-        roots: "experiments/computation/papers/from_u0_to_computation_paper.md; experiments/computation/docs/what_is_a_classical_computation.md; fm/lean/Math/Computation/KleeneArithmetic.lean; fm/lean/Math/Computation/KleeneDeciders.lean; fm/lean/Math/Computation/BooleFromDifference.lean; fm/lean/Math/Computation/BinaryCoding.lean; experiments/computation/code/claims/foundation.py; experiments/computation/code/claims/kleene_interpreter.py",
+        roots: "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/from_u0_to_computation_paper.md; atlas/archive/007_computation_and_information/000_from_u0_to_computation/docs/what_is_a_classical_computation.md; fm/lean/Math/Computation/KleeneArithmetic.lean; fm/lean/Math/Computation/KleeneDeciders.lean; fm/lean/Math/Computation/BooleFromDifference.lean; fm/lean/Math/Computation/BinaryCoding.lean; atlas/archive/007_computation_and_information/000_from_u0_to_computation/code/claims/foundation.py; atlas/archive/007_computation_and_information/000_from_u0_to_computation/code/claims/kleene_interpreter.py",
         ask: "Propose the steps from a bit and a witnessed difference to a classical machine. Kleene, Boolean difference, and binary coding are the Lean anchors.",
     },
     #{
         id: "machines-cost",
         title: "Machines, rewriting, and cost",
-        roots: "fm/lean/Math/Computation/StandardTapeClasses.lean; fm/lean/Math/Computation/StackMachineSimulation.lean; fm/lean/Math/Computation/Rewriting.lean; fm/lean/Math/Computation/WordRewriting.lean; fm/lean/Math/Computation/CheckSearchCost.lean; experiments/computation/code/claims/complexity.py; experiments/computation/code/claims/reversal_costs.py",
+        roots: "fm/lean/Math/Computation/StandardTapeClasses.lean; fm/lean/Math/Computation/StackMachineSimulation.lean; fm/lean/Math/Computation/Rewriting.lean; fm/lean/Math/Computation/WordRewriting.lean; fm/lean/Math/Computation/CheckSearchCost.lean; atlas/archive/007_computation_and_information/000_from_u0_to_computation/code/claims/complexity.py; atlas/archive/007_computation_and_information/000_from_u0_to_computation/code/claims/reversal_costs.py",
         ask: "Propose how tapes, stacks, rewriting, and a named cost measure sit on the same terms. A lower bound must name its task, comparison class, and cost measure.",
     },
     #{
         id: "circuits-barriers",
         title: "Circuits, counting, and barriers",
-        roots: "fm/lean/Math/Computation/CircuitCounting.lean; fm/lean/Math/Computation/ErasureCountingAndBarriers.lean; fm/lean/Math/Computation/SortingNetworkObstructions.lean; fm/lean/Math/Computation/CountDerivLowerBounds.lean; experiments/computation/lean/ComputationReview/CircuitLengths.lean; experiments/computation/code/claims/circuit_lengths.py; experiments/computation/dag/derivations/circuit_lengths.md",
+        roots: "fm/lean/Math/Computation/CircuitCounting.lean; fm/lean/Math/Computation/ErasureCountingAndBarriers.lean; fm/lean/Math/Computation/SortingNetworkObstructions.lean; fm/lean/Math/Computation/CountDerivLowerBounds.lean; atlas/archive/007_computation_and_information/000_from_u0_to_computation/lean/ComputationReview/CircuitLengths.lean; atlas/archive/007_computation_and_information/000_from_u0_to_computation/code/claims/circuit_lengths.py; atlas/archive/007_computation_and_information/000_from_u0_to_computation/dag/derivations/circuit_lengths.md",
         ask: "Propose circuit, counting, erasure, and sorting claims that the existing Lean can carry. Record an obstruction when the sources already show one.",
     },
     #{
         id: "complexity-scope",
         title: "Complexity scope",
-        roots: "experiments/computation/papers/p_vs_np_and_eth_from_genesis.md; fm/lean/Math/Computation/PolyTimeClasses.lean; fm/lean/Math/Computation/SATGraphGadgets.lean; experiments/computation/lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean; experiments/computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean; experiments/computation/code/claims/query_and_sat.py; experiments/computation/code/claims/eth_statements.py",
+        roots: "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/p_vs_np_and_eth_from_genesis.md; fm/lean/Math/Computation/PolyTimeClasses.lean; fm/lean/Math/Computation/SATGraphGadgets.lean; atlas/archive/007_computation_and_information/000_from_u0_to_computation/lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean; atlas/archive/007_computation_and_information/000_from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean; atlas/archive/007_computation_and_information/000_from_u0_to_computation/code/claims/query_and_sat.py; atlas/archive/007_computation_and_information/000_from_u0_to_computation/code/claims/eth_statements.py",
         ask: "Propose only scoped complexity statements. P versus NP and ETH stay open unless a Lean theorem you open already settles that exact statement. Do not upgrade a prose hope into a theorem.",
     },
     #{
         id: "information-erasure",
         title: "Information and erasure",
-        roots: "fm/lean/Math/Computation/SourceCoding.lean; fm/lean/Math/Computation/WitnessedDifferenceErasure.lean; fm/lean/Math/Computation/UnaryWitnessBudget.lean; experiments/computation/papers/witnessed_difference_erasure_paper.md; experiments/computation/code/erasure_census.py",
+        roots: "fm/lean/Math/Computation/SourceCoding.lean; fm/lean/Math/Computation/WitnessedDifferenceErasure.lean; fm/lean/Math/Computation/UnaryWitnessBudget.lean; atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md; atlas/archive/007_computation_and_information/000_from_u0_to_computation/code/erasure_census.py",
         ask: "Propose how source coding, witness budget, and witnessed erasure keep a record the next step can still use.",
     },
     #{
         id: "quantum-bridge",
         title: "Quantum bridge",
-        roots: "experiments/computation/papers/from_first_mark_to_quantum_computing.md; experiments/computation/lean4/FromU0ToComputation/CyclotomicQFT.lean; experiments/computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean; experiments/computation/lean4/FromU0ToComputation/SignedTensorReframing.lean; experiments/computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean; fm/lean/Math/Computation/FanoRetractionAndMatchgates.lean; fm/lean/Math/Computation/SignedTensorCrossing.lean; experiments/computation/code/claims/quantum_package.py; experiments/computation/code/exact_qi_circuit_replay.py",
+        roots: "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/from_first_mark_to_quantum_computing.md; atlas/archive/007_computation_and_information/000_from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean; atlas/archive/007_computation_and_information/000_from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean; atlas/archive/007_computation_and_information/000_from_u0_to_computation/lean4/FromU0ToComputation/SignedTensorReframing.lean; atlas/archive/007_computation_and_information/000_from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean; fm/lean/Math/Computation/FanoRetractionAndMatchgates.lean; fm/lean/Math/Computation/SignedTensorCrossing.lean; atlas/archive/007_computation_and_information/000_from_u0_to_computation/code/claims/quantum_package.py; atlas/archive/007_computation_and_information/000_from_u0_to_computation/code/exact_qi_circuit_replay.py",
         ask: "Propose the bridge from classical computation to a finite quantum circuit, including the cyclotomic Fourier transform, reversible basis, matchgates, and signed tensors. Cite axiom lists you read. Do not call a choice-free file a physics derivation.",
     },
     #{
         id: "beyond-quantum",
         title: "Beyond the quantum bridge",
-        roots: "experiments/computation/papers/paper.md; experiments/computation/README.md; experiments/computation/papers/comp_merge_epic_plan.md; experiments/computation/COMPUTATION_EVIDENCE_INDEX.md; experiments/computation/papers/computation_proofs.md; fm/lean/Math/Computation/AuthorizationBoundary.lean; fm/lean/Math/Computation/AuthorizationMachines.lean; fm/lean/Math/Computation/FaultToleranceRecurrences.lean; fm/lean/Math/Computation/CertificateVerifier.lean; lean4/ProjectionObstruction; lean4/TfqmFiniteHilbert",
+        roots: "atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/paper.md; atlas/archive/007_computation_and_information/000_from_u0_to_computation/README.md; atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/comp_merge_epic_plan.md; atlas/archive/007_computation_and_information/000_from_u0_to_computation/COMPUTATION_EVIDENCE_INDEX.md; atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/computation_proofs.md; fm/lean/Math/Computation/AuthorizationBoundary.lean; fm/lean/Math/Computation/AuthorizationMachines.lean; fm/lean/Math/Computation/FaultToleranceRecurrences.lean; fm/lean/Math/Computation/CertificateVerifier.lean; lean4/ProjectionObstruction; lean4/TfqmFiniteHilbert",
         ask: "Propose the next obligations after the quantum bridge: authorization, certificates, fault-tolerance recurrences, projection, and program meaning. State what this program does not claim about physics.",
     },
 ];
@@ -265,7 +265,7 @@ let propose_jobs = [];
 for station in stations {
     let prompt = house_rules();
     prompt += focus_line(focus);
-    prompt += "Read experiments/computation/README.md, then the files for station ";
+    prompt += "Read atlas/archive/007_computation_and_information/000_from_u0_to_computation/README.md, then the files for station ";
     prompt += station.id;
     prompt += " (";
     prompt += station.title;
@@ -526,7 +526,7 @@ let draft_prompt = house_rules();
 draft_prompt += focus_line(focus);
 draft_prompt += "Write one monograph draft and one research program. ";
 draft_prompt += "The vision runs from primitive U0 through classical computation and quantum computation to the obligations beyond that bridge. ";
-draft_prompt += "Integrate experiments/computation, lean4/Computation, and experiments/computation/papers. Do not invent a second program. ";
+draft_prompt += "Integrate atlas/archive/007_computation_and_information/000_from_u0_to_computation, lean4/Computation, and atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers. Do not invent a second program. ";
 draft_prompt += "Every positive sentence must come from an accepted proposal. Put dropped proposals only in a rejected appendix. ";
 draft_prompt += "Separate proved, obstructed, open, and prose. Python checks stay operational. ";
 draft_prompt += "The research program is an ordered list of obligations a later harsh review can test. ";
