@@ -91,9 +91,13 @@ def replay(packet):
 
     if len(leaves) != 16:
         return refuse("incomplete_split")
+    if len(seed["Mth"]) != 16 or len(seed["theta0"]) != 4:
+        raise ValueError("expected a four-dimensional seed chart")
     frame = list(map(rational, seed["Mth"]))
     matrix = [frame[i:i+4] for i in range(0, 16, 4)]
     radius = rational(seed["r"])
+    if radius <= 0:
+        return refuse("nonpositive_seed_radius")
     for leaf, bits in zip(leaves, CELL_IDS):
         cell = list(bits)
         expected = [(b-1, b) for b in bits]
@@ -101,6 +105,8 @@ def replay(packet):
         if leaf["cell"] != cell or bounds != expected:
             return refuse("incomplete_split", cell)
         rec = leaf["chart"]
+        if len(rec["theta0"]) != 4:
+            raise ValueError("expected a four-dimensional leaf chart")
         if any(seed[k] != rec[k] for k in ("Mth", "k", "o")):
             return refuse("chart_changed", cell)
         middle = [Fraction(a+b, 2) for a, b in bounds]

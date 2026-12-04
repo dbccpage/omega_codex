@@ -1106,20 +1106,206 @@ pub(crate) fn any_six_clique(
     false
 }
 
+fn bitset_and_into(dst: &mut [u64], a: &[u64], b: &[u64]) {
+    for ((d, &x), &y) in dst.iter_mut().zip(a.iter()).zip(b.iter()) {
+        *d = x & y;
+    }
+}
+
+fn bitset_count(s: &[u64]) -> u32 {
+    s.iter().map(|w| w.count_ones()).sum()
+}
+
+fn bitset_first_set(s: &[u64], from: usize) -> Option<usize> {
+    let mut w = from >> 6;
+    if w >= s.len() {
+        return None;
+    }
+    let mut bits = s[w] & (!0u64 << (from & 63));
+    loop {
+        if bits != 0 {
+            return Some((w << 6) + (bits.trailing_zeros() as usize));
+        }
+        w += 1;
+        if w >= s.len() {
+            return None;
+        }
+        bits = s[w];
+    }
+}
+
+fn has_6_clique_in_bitset(ortho_masks: &[Vec<u64>], cand: &[u64], words: usize) -> bool {
+    if bitset_count(cand) < 6 {
+        return false;
+    }
+    let mut m1 = vec![0u64; words];
+    let mut m2 = vec![0u64; words];
+    let mut m3 = vec![0u64; words];
+    let mut m4 = vec![0u64; words];
+    let mut m5 = vec![0u64; words];
+
+    let mut v0 = 0usize;
+    while let Some(u0) = bitset_first_set(cand, v0) {
+        v0 = u0 + 1;
+        bitset_and_into(&mut m1, cand, &ortho_masks[u0]);
+        if bitset_count(&m1) < 5 {
+            continue;
+        }
+        let mut v1 = u0 + 1;
+        while let Some(u1) = bitset_first_set(&m1, v1) {
+            v1 = u1 + 1;
+            bitset_and_into(&mut m2, &m1, &ortho_masks[u1]);
+            if bitset_count(&m2) < 4 {
+                continue;
+            }
+            let mut v2 = u1 + 1;
+            while let Some(u2) = bitset_first_set(&m2, v2) {
+                v2 = u2 + 1;
+                bitset_and_into(&mut m3, &m2, &ortho_masks[u2]);
+                if bitset_count(&m3) < 3 {
+                    continue;
+                }
+                let mut v3 = u2 + 1;
+                while let Some(u3) = bitset_first_set(&m3, v3) {
+                    v3 = u3 + 1;
+                    bitset_and_into(&mut m4, &m3, &ortho_masks[u3]);
+                    if bitset_count(&m4) < 2 {
+                        continue;
+                    }
+                    let mut v4 = u3 + 1;
+                    while let Some(u4) = bitset_first_set(&m4, v4) {
+                        v4 = u4 + 1;
+                        bitset_and_into(&mut m5, &m4, &ortho_masks[u4]);
+                        if bitset_first_set(&m5, u4 + 1).is_some() {
+                            return true;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    false
+}
+
 fn has_bipartite_6_clique(m: usize, ortho_adj: &[Vec<bool>], unb_adj: &[Vec<bool>]) -> bool {
     if m < 12 {
         return false;
     }
-    let candidates: Vec<_> = (0..m).filter(|&u| {
-        ortho_adj[u].iter().filter(|&&edge| edge).count() >= 5
-            && unb_adj[u].iter().filter(|&&edge| edge).count() >= 6
-    }).collect();
-    any_six_clique(&candidates, ortho_adj, &mut Vec::new(), &mut |first| {
-        // The unbiased adjacency has no self-loops, so these neighbors are disjoint from first.
-        let partners: Vec<_> = candidates.iter().copied()
-            .filter(|&v| first.iter().all(|&u| unb_adj[u][v])).collect();
-        any_six_clique(&partners, ortho_adj, &mut Vec::new(), &mut |_| true)
-    })
+    // Filter vertices that can participate in a 6-clique with >= 6 unbiased cross-neighbors.
+    let active: Vec<bool> = (0..m)
+        .map(|u| {
+            ortho_adj[u].iter().filter(|&&e| e).count() >= 5
+                && unb_adj[u].iter().filter(|&&e| e).count() >= 6
+        })
+        .collect();
+    if active.iter().filter(|&&a| a).count() < 12 {
+        return false;
+    }
+
+    let words = m.div_ceil(64);
+    let mut ortho_masks = vec![vec![0u64; words]; m];
+    let mut unb_masks = vec![vec![0u64; words]; m];
+    let mut active_mask = vec![0u64; words];
+    for i in 0..m {
+        if !active[i] {
+            continue;
+        }
+        active_mask[i >> 6] |= 1u64 << (i & 63);
+        for j in 0..m {
+            if active[j] && i != j {
+                if ortho_adj[i][j] {
+                    ortho_masks[i][j >> 6] |= 1u64 << (j & 63);
+                }
+                if unb_adj[i][j] {
+                    unb_masks[i][j >> 6] |= 1u64 << (j & 63);
+                }
+            }
+        }
+    }
+
+    let mut m1 = vec![0u64; words];
+    let mut m2 = vec![0u64; words];
+    let mut m3 = vec![0u64; words];
+    let mut m4 = vec![0u64; words];
+    let mut m5 = vec![0u64; words];
+    let mut ub2 = vec![0u64; words];
+    let mut ub3 = vec![0u64; words];
+    let mut ub4 = vec![0u64; words];
+    let mut ub5 = vec![0u64; words];
+    let mut cand = vec![0u64; words];
+
+    let mut v0 = 0usize;
+    while let Some(u0) = bitset_first_set(&active_mask, v0) {
+        v0 = u0 + 1;
+        bitset_and_into(&mut m1, &active_mask, &ortho_masks[u0]);
+        if bitset_count(&m1) < 5 {
+            continue;
+        }
+        let ub1 = &unb_masks[u0];
+        let mut v1 = u0 + 1;
+        while let Some(u1) = bitset_first_set(&m1, v1) {
+            v1 = u1 + 1;
+            bitset_and_into(&mut m2, &m1, &ortho_masks[u1]);
+            if bitset_count(&m2) < 4 {
+                continue;
+            }
+            bitset_and_into(&mut ub2, ub1, &unb_masks[u1]);
+            if bitset_count(&ub2) < 6 {
+                continue;
+            }
+            let mut v2 = u1 + 1;
+            while let Some(u2) = bitset_first_set(&m2, v2) {
+                v2 = u2 + 1;
+                bitset_and_into(&mut m3, &m2, &ortho_masks[u2]);
+                if bitset_count(&m3) < 3 {
+                    continue;
+                }
+                bitset_and_into(&mut ub3, &ub2, &unb_masks[u2]);
+                if bitset_count(&ub3) < 6 {
+                    continue;
+                }
+                let mut v3 = u2 + 1;
+                while let Some(u3) = bitset_first_set(&m3, v3) {
+                    v3 = u3 + 1;
+                    bitset_and_into(&mut m4, &m3, &ortho_masks[u3]);
+                    if bitset_count(&m4) < 2 {
+                        continue;
+                    }
+                    bitset_and_into(&mut ub4, &ub3, &unb_masks[u3]);
+                    if bitset_count(&ub4) < 6 {
+                        continue;
+                    }
+                    let mut v4 = u3 + 1;
+                    while let Some(u4) = bitset_first_set(&m4, v4) {
+                        v4 = u4 + 1;
+                        bitset_and_into(&mut m5, &m4, &ortho_masks[u4]);
+                        bitset_and_into(&mut ub5, &ub4, &unb_masks[u4]);
+                        if bitset_count(&ub5) < 6 {
+                            continue;
+                        }
+                        let mut v5 = u4 + 1;
+                        while let Some(u5) = bitset_first_set(&m5, v5) {
+                            v5 = u5 + 1;
+                            bitset_and_into(&mut cand, &ub5, &unb_masks[u5]);
+                            for &u in &[u0, u1, u2, u3, u4, u5] {
+                                cand[u >> 6] &= !(1u64 << (u & 63));
+                            }
+                            // Clear vertices < u0 by symmetry (every bipartite 6-clique has a unique minimum vertex).
+                            let w0 = u0 >> 6;
+                            for w in cand.iter_mut().take(w0) {
+                                *w = 0;
+                            }
+                            cand[w0] &= !0u64 << (u0 & 63);
+                            if has_6_clique_in_bitset(&ortho_masks, &cand, words) {
+                                return true;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    false
 }
 
 fn box_volume(bounds: &[(BigRational, BigRational)]) -> BigRational {
@@ -1251,6 +1437,32 @@ mod tests {
         let mut json = serde_json::to_value(build_valid_2d_cover()).unwrap();
         json["tree"]["Split"]["right"]["Leaf"]["witness"]["verified_margin"] = true.into();
         assert!(ExactCoverTreeV1::from_json(&json.to_string()).is_err());
+    }
+
+    #[test]
+    fn bipartite_pair_crosses_machine_words_and_requires_all_cross_edges() {
+        let n = 132;
+        let left = [0, 61, 64, 65, 127, 129];
+        let right = [1, 2, 62, 63, 128, 131];
+        let mut ortho = vec![vec![false; n]; n];
+        let mut unbiased = vec![vec![false; n]; n];
+        for side in [left, right] {
+            for i in side {
+                for j in side {
+                    ortho[i][j] = i != j;
+                }
+            }
+        }
+        for i in left {
+            for j in right {
+                unbiased[i][j] = true;
+                unbiased[j][i] = true;
+            }
+        }
+        assert!(has_bipartite_6_clique(n, &ortho, &unbiased));
+        unbiased[129][63] = false;
+        unbiased[63][129] = false;
+        assert!(!has_bipartite_6_clique(n, &ortho, &unbiased));
     }
 
     #[test]

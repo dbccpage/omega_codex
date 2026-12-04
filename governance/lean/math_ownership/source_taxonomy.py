@@ -16,6 +16,7 @@ from tfqm_contracts import GRAPH, ROOT as CONTRACT_PATH, fixture_roles
 
 
 COHORT = "2262b47cea76e6ff04e581de621ebd308d0a301a"
+GLEASON_AUDIT = "dag/derivations/tfqm/derivations/evidence/lean_receipts/gleason_lean_audit.json"
 CATALOG_SHA256 = "96e32e9ed6eda1218945729c2d35fce904b03bc8e00f354ed44514df54da27fd"
 REGISTER = REPO / "fm/lean/SourceTaxonomy.tsv"
 COLUMNS = (
@@ -54,8 +55,16 @@ def atlas_links():
     return edition["dag_to_ledger"]
 
 
-def tfqm_references():
-    """Apply the upstream package's relative paths only inside its import in lean4/Tfqm."""
+def tfqm_references(cohort=None):
+    """Index imported ledger IDs and stages. Native DAG IDs come from its artifact index."""
+    if cohort is None:
+        cohort = lean_tree(COHORT, "lean4")
+    audit = json.loads(pinned(COHORT, GLEASON_AUDIT))
+    # The upstream audit pins its build inputs as well as its module and dependency sources.
+    declared = {f"lean4/{name.replace('.', '/')}.lean" for name in audit["modules"] + audit["dependencies"]}
+    candidates = {p for p in audit["pins"] if p in declared and p in cohort}
+    originals = {p for p, data in pinned_blobs(COHORT, candidates)
+                 if hashlib.sha256(data).hexdigest() == audit["pins"][p]}
     refs = defaultdict(set)
     stages = defaultdict(set)
     for row in table(COHORT, "atlas/reconstruction_tfqm.tsv"):
@@ -65,7 +74,10 @@ def tfqm_references():
             if isinstance(item, str):
                 path = item.split("#", 1)[0].split(":", 1)[0]
                 if path.startswith("lean4/") and path.endswith(".lean"):
-                    refs["lean4/Tfqm/" + path.removeprefix("lean4/")].add((row["id"], row["stage"]))
+                    membership = (row["id"], row["stage"])
+                    refs["lean4/Tfqm/" + path.removeprefix("lean4/")].add(membership)
+                    if path in originals:
+                        refs[path].add(membership)
     return refs, stages
 
 
@@ -136,7 +148,7 @@ def rows(checkpoint, target):
         artifacts[row["path"]].add(row["artifact_role"])
     indexed = {r["path"]: r for r in table(COHORT, "atlas/derivation_files.tsv")}
     atlas = atlas_links()
-    tfqm, source_stages = tfqm_references()
+    tfqm, source_stages = tfqm_references(initial)
     stages = json.loads(pinned(COHORT, "dag/taxonomy/source_stage_topics.json"))["tfqm"]
     topics = {s["stage"]: s["topics"] for s in stages}
     decisions = math_review_destinations(target, {p: catalog[p]["review"] for p in initial})

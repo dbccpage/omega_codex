@@ -45,4 +45,11 @@ roots = [
 
 [[lean_lib]]
 name = "MUBN6Full"
-roots = ["MUB.MUBN6Full", "MUB.Smoke"]
+roots = [
+  "MUB.MUBN6Full",
+  "MUB.Smoke",
+  "MUB.Model",
+  "MUB.IntervalSoundness",
+  "MUB.CoverTreeSoundness",
+  "MUB.ReflectedSlices",
+]

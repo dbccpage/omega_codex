@@ -118,7 +118,7 @@ fn replay(packet: Packet) -> Result<Value, String> {
     }
     let radius = hex_rational(&seed.r)?;
     if radius <= Q::zero() {
-        return Err("nonpositive seed radius".into());
+        return Ok(refusal("nonpositive_seed_radius", None));
     }
     for (index, leaf) in packet.leaves.into_iter().enumerate() {
         let bits: [usize; 4] = std::array::from_fn(|axis| (index >> (3 - axis)) & 1);

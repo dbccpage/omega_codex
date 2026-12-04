@@ -42,6 +42,26 @@ def check_geometry():
 
     check("seed-2312-geometry", packet, dict(seed=2312, scope="all", splits=1,
           cells_contained=16, center_side_roots=32, normal_form_leaves_replayed=0), 0)
+    for value in ("0x0.0p+0", "-0x1.0p-10"):
+        invalid_seed = copy.deepcopy(packet)
+        invalid_seed["seed"]["r"] = value
+        check(f"nonpositive_seed_radius_{value}", invalid_seed,
+              dict(seed=2312, refusal="nonpositive_seed_radius", cell=None), 1)
+    for label in ("seed", "leaf"):
+        invalid = copy.deepcopy(packet)
+        chart = invalid["seed"] if label == "seed" else invalid["leaves"][0]["chart"]
+        chart["theta0"].append("0x0.0p+0")
+        try:
+            geometry.replay(invalid)
+        except ValueError as error:
+            if str(error) != f"expected a four-dimensional {label} chart":
+                raise
+        else:
+            raise ValueError(f"Python accepted a five-dimensional {label} center")
+        rust = subprocess.run(command, input=json.dumps(invalid), capture_output=True, text=True)
+        if rust.returncode != 1 or rust.stdout or not rust.stderr.strip():
+            raise ValueError(f"unexpected Rust {label} shape result: {rust}")
+        print("PASS", f"invalid_{label}_dimension")
     smaller = copy.deepcopy(packet)
     smaller["leaves"][0]["chart"]["r"] = packet["seed"]["r"]
     check("invalid_leaf_rejected", smaller, dict(seed=2312, refusal="cell_not_contained", cell=origin), 1)
