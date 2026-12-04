@@ -2,7 +2,7 @@
 
 # Change log
 
-Companion to [paper.md](paper.md). Claim statuses: [paper_claim_ledger.md](paper_claim_ledger.md).
+Companion to [paper.md](../190_benchmarks_and_claims_about_intelligence/edition.md). Claim statuses: [paper_claim_ledger.md](paper_claim_ledger.md).
 
 The format is based on Keep a Changelog. Dates are the local calendar day of the edit. This folder is not a derivation-graph release.
 

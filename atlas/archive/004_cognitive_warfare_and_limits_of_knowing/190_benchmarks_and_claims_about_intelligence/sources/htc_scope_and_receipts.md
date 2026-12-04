@@ -4,9 +4,9 @@
 
 Collection SC-01–SC-06 — 30 November 2026
 
-Read under [HTC](htc_rubric.md). The [supplied ChatGPT note](htc_scope_supplied_notes.md) is preserved verbatim. Its objections are proposals to test. Where it attributes a historical view or the word “most” to Jeremy, the original exchange is not included; this collection does not turn that attribution into a settled statement of Jeremy's position.
+Read under [HTC](../../220_circulation_and_shared_warrant/sources/htc_rubric.md). The [supplied ChatGPT note](htc_scope_supplied_notes.md) is preserved verbatim. Its objections are proposals to test. Where it attributes a historical view or the word “most” to Jeremy, the original exchange is not included; this collection does not turn that attribution into a settled statement of Jeremy's position.
 
-This continues the [code-golf collection](htc_codegolf_collector.md) and the [historical singularity reading](htc_singularity_collector.md). Its purpose is to identify the next receipts, including those that would strengthen favorable interpretations.
+This continues the [code-golf collection](htc_codegolf_collector.md) and the [historical singularity reading](../../200_recursive_improvement_and_forecasts/sources/htc_singularity_collector.md). Its purpose is to identify the next receipts, including those that would strengthen favorable interpretations.
 
 ## Source register and access
 

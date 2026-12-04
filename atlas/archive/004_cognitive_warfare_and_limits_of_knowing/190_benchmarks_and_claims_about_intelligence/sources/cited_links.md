@@ -13,9 +13,9 @@ from a text rendering. These are first-level references; a linked page’s own
 bibliography is a further research layer.
 
 The provisional literary reading is
-[first_draft.md](first_draft.md).
+[first_draft.md](../../210_technological_choice_and_authority/sources/first_draft.md).
 The reading path that walks these links, then the manifesto, then the Codex ledger is
-[paper.md](../paper.md).
+[paper.md](../edition.md).
 Descriptions distinguish what was accessible from what a link can establish.
 Benchmarks were inspected as published records and methods, without an
 independent rerun.
@@ -426,10 +426,10 @@ article in full. Live sites may change after this observation.
 
 ## HTC continuation — 30 November 2026
 
-The [HTC collector](htc_singularity_collector.md) follows the Yudkowsky
+The [HTC collector](../../200_recursive_improvement_and_forecasts/sources/htc_singularity_collector.md) follows the Yudkowsky
 reference in entry 11. It preserves the supplied questions, checks the captured
 version, and distinguishes verified corrections from conditional arguments and
-open requests for evidence. The [rubric](htc_rubric.md) governs this continuation.
+open requests for evidence. The [rubric](../../220_circulation_and_shared_warrant/sources/htc_rubric.md) governs this continuation.
 
 ## Scope and receipts follow-up — 30 November 2026
 
@@ -441,7 +441,7 @@ separate research layer, not additions to Hotz's 17 body hyperlinks.
 
 ## Urban graph and survey follow-up — 30 November 2026
 
-The [Urban collector](htc_urban_collector.md) identifies the publisher's
+The [Urban collector](../../200_recursive_improvement_and_forecasts/sources/htc_urban_collector.md) identifies the publisher's
 matching graph and checks the survey manuscript and historical worm accounts.
 It distinguishes the unverified exact social post from corroborated identity,
 and the surveyed occupational target from a broader AGI definition. Its
@@ -449,7 +449,7 @@ additional sources are a research layer beyond Hotz's own link inventory.
 
 ## Circulation and Barzun follow-up — 30 November 2026
 
-The [new collector](htc_circulation_and_purpose.md) records a dated Techmeme
+The [new collector](../../220_circulation_and_shared_warrant/sources/htc_circulation_and_purpose.md) records a dated Techmeme
 item and an attributed reaction, while leaving the unidentified trend open.
 It distinguishes a 1999 Barzun interview from its first excerpt publication
 in 2019. These are additional research sources, not new body links in Hotz's

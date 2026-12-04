@@ -19,3 +19,7 @@ The same argument works independently on disjoint dockets with known grant total
 ## What would establish a correction?
 
 The source studies distinguish an accessible answer, a justified answer, a permitted write and a performed write. The extension asks exactly how much those first two reported margins tell an auditor about simultaneous warrant and permission. Even observing every intersection member cannot distinguish two runs with identical eligibility and different execution. To measure completed corrections, a case-linked transition record is an additional term. The replay enumerates grant placements and independently minimizes the lookup decision tree through six cases. Whether a particular board actually retains stable identifiers across its two ledgers remains open. [Knowledge transfer](../../../experiments/institutional_knowledge_transfer/research_report.md) · [Darkening study](../../../experiments/institutional_dark_age/paper.md) · [Finite checks](../../../code/rust/src/cognitive_warfare/tests/institutional_interfaces.rs)
+
+## Companion reading
+
+The car example gives a historical question for the formal distinction here. Having access to a technology and being able to decline its use are different entries in a decision record. [When a technical option becomes an obligation](210_technological_choice_and_authority/paper.md)
