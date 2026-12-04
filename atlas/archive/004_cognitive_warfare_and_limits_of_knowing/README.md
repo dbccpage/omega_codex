@@ -15,6 +15,11 @@ A desk can possess the correct answer, send a faithful report and still leave a 
 | [Locating a stalled correction across review rounds](locating_a_stalled_correction.md) | For seven serial desks, batching changes the exact diagnosis cost from seven to four to three. Passage receipts alone cannot reveal masked faults. |
 | [Matching warrant to mandate in an institutional audit](matching_warrant_to_mandate.md) | Separate totals bound readiness. Naming the answer cases yields an exact lookup price for learning the overlap, while execution requires its own evidence. |
 
+For the constructive side of these questions,
+the [computation and information archive](../007_computation_and_information/README.md)
+connects report fibers, information loss, and the cost of carrying an answer
+across a handoff.
+
 ## Combined drafts
 
 | Manuscript | Reading copy | Inherited result | Contribution of the combined draft |
@@ -23,15 +28,15 @@ A desk can possess the correct answer, send a faithful report and still leave a 
 | [What must survive a handoff?](synthesis/handoff.md) | [PDF](synthesis/handoff.pdf) | Four reliable anchors and ten fixed requests for the six-word dictionary, affine recovery and pair-docket feedback. | Immediate retry costs D + f, giving six requests for that dictionary. Three dockets asking whether a file has a particular label require three binary response functions. |
 | [Stopping after an uninformative or revealing failure](synthesis/stopping_with_disclosure.md) | [PDF](synthesis/stopping_with_disclosure.pdf) | The finite-horizon baseline, its certificates and the 8/9 example. | A payoff correspondence with ski rental and the exact two-probe disclosure curve for every reward V ≥ 2. Priority remains open. |
 
-The [worked-example checks](../../../code/rust/src/cognitive_warfare/tests/paper_synthesis.rs) and [adaptive audit checks](../../../code/rust/src/cognitive_warfare/tests/institutional_interfaces.rs) run with `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test paper_synthesis --test institutional_interfaces`. Each also compiles directly with `rustc --edition=2021 --test` and requires only the standard library.
+The [worked-example checks](../../../code/rust/cognitive_warfare/tests/paper_synthesis.rs) and [adaptive audit checks](../../../code/rust/cognitive_warfare/tests/institutional_interfaces.rs) run with `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test paper_synthesis --test institutional_interfaces`. Each also compiles directly with `rustc --edition=2021 --test` and requires only the standard library.
 
 ## Editions and evidence
 
 Each manuscript develops a separate comparison from the earlier editions. Memory is priced in reusable bits, process attribution in trusted inspections, pursuit in regret, a council finding in authenticated returns, interpretation in named anchors, and duplicate detection in distinguishable histories. The final four studies price message width, teaching replies, diagnostic taps and case joins. Each gives a proof and a finite check with a stated comparison class. None estimates the frequency of a mechanism in a human population.
 
-The source editions came from Omega revision [a96fc45c5](https://github.com/dbccpage/omega_codex/tree/a96fc45c515d0c9fc261482d94babac8fab8420a/atlas/archive/100_cognitive_warfare). The [source index](#original-source-index) lists the original papers and releases. The [archive guide](reading_guide.md) identifies supporting material on observer limits, carrier-relative communication, suppression and repair. The [five OWE-8032 sources](../../../dag/derivations/cw_migration/source/lean4_owed_OWE-8032) belong to the outstanding rational-arithmetic port. Their relocation records no new proof.
+The source editions came from Omega revision [a96fc45c5](https://github.com/dbccpage/omega_codex/tree/a96fc45c515d0c9fc261482d94babac8fab8420a/atlas/archive/100_cognitive_warfare). The [source index](#original-source-index) lists the original papers and releases. The [archive guide](reading_guide.md) identifies supporting material on observer limits, carrier-relative communication, suppression and repair. The [five OWE-8032 sources](../../../fm/lean/Archive/CognitiveWarfare/Lean4OwedOwe8032/) belong to the outstanding rational-arithmetic port. Their relocation records no new proof.
 
-Replay the ten finite experiments with `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test actor_records --test institutional_interfaces`. Both [actor and record checks](../../../code/rust/src/cognitive_warfare/tests/actor_records.rs) and [institutional interface checks](../../../code/rust/src/cognitive_warfare/tests/institutional_interfaces.rs) use the standard library and can also run as standalone Rust test targets.
+Replay the ten finite experiments with `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test actor_records --test institutional_interfaces`. Both [actor and record checks](../../../code/rust/cognitive_warfare/tests/actor_records.rs) and [institutional interface checks](../../../code/rust/cognitive_warfare/tests/institutional_interfaces.rs) use the standard library and can also run as standalone Rust test targets.
 
 The November 20 checks passed for all ten manuscripts. The zero-error coding, mixed-strategy, span and counting arguments draw on the cited literature. The contributions to assess for originality are the specific institutional models, their sharp comparisons and their counterexamples. The collection has not undergone independent publication review.
 
