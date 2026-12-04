@@ -2,7 +2,7 @@
 
 The [Lean source ownership guide](SourceTaxonomy.md) traces the 3,587-source `lean4/` cohort to its purpose, DAG and Atlas links, existing copies and current home.
 
-[Quantum physics](sciences/physics/quantum/README.md) is the Lean home for TFQM and Gleason work on physical measurements.
+The [sciences index](sciences/README.md) follows the Rust disciplines. [Quantum physics](sciences/physics/quantum/README.md) is the Lean home for TFQM and Gleason work on physical measurements.
 
 The [third-party licenses and attributions](licenses/README.md) identify the upstream sources used in this Lean collection.
 
