@@ -4,9 +4,86 @@
 //! AuthorityEffect: None. These are text checks on a source file; they do not run Lean and do
 //! not stand in for a kernel replay.
 
-use crate::{ensure, fail, Check};
+use crate::{ensure, fail, Check, CheckError};
 use regex::Regex;
+use serde::de::{Error as _, MapAccess, Visitor};
 use std::collections::{BTreeSet, HashMap};
+use std::fmt;
+use std::path::Path;
+
+/// A JSON string map used for source moves or digest pins. A repeated key is ambiguous.
+pub(crate) struct SourceMap(pub(crate) HashMap<String, String>);
+
+impl<'de> serde::Deserialize<'de> for SourceMap {
+    fn deserialize<D: serde::Deserializer<'de>>(deserializer: D) -> Result<Self, D::Error> {
+        struct MapVisitor;
+        impl<'de> Visitor<'de> for MapVisitor {
+            type Value = SourceMap;
+
+            fn expecting(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+                f.write_str("a string map with unique source paths")
+            }
+
+            fn visit_map<A: MapAccess<'de>>(self, mut map: A) -> Result<SourceMap, A::Error> {
+                let mut entries = HashMap::new();
+                while let Some((key, value)) = map.next_entry::<String, String>()? {
+                    if entries.contains_key(&key) {
+                        return Err(A::Error::custom(format!("duplicate field {key}")));
+                    }
+                    entries.insert(key, value);
+                }
+                Ok(SourceMap(entries))
+            }
+        }
+        deserializer.deserialize_map(MapVisitor)
+    }
+}
+
+pub(crate) fn regular_bytes(root: &Path, relative: &str) -> Check<Option<Vec<u8>>> {
+    let path = root.join(relative);
+    match std::fs::symlink_metadata(&path) {
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => return Ok(None),
+        Err(e) => return Err(CheckError(format!("cannot inspect {relative}: {e}"))),
+        Ok(meta) if !meta.is_file() => return Err(CheckError(format!("expected a regular file: {relative}"))),
+        Ok(_) => {}
+    }
+    let physical = path.canonicalize().map_err(|e| CheckError(format!("cannot resolve {relative}: {e}")))?;
+    let base = root.canonicalize().map_err(|e| CheckError(format!("cannot resolve audit root: {e}")))?;
+    if physical != base.join(relative) {
+        return Err(CheckError(format!("unexpected linked directory for {relative}")));
+    }
+    std::fs::read(path).map(Some).map_err(|e| CheckError(format!("cannot read {relative}: {e}")))
+}
+
+/// Read a receipt's historical module key from its registered owner. Any surviving copies
+/// at the old or flat FM paths must agree byte for byte.
+pub(crate) fn input_bytes(root: &Path, key: &str) -> Check<Vec<u8>> {
+    let (group, directory) = match key {
+        "lean4/GleasonRealSphere.lean" | "lean4/GleasonComplexSphere.lean" => ("sphere", "fm/lean/Math/QuantumInfo"),
+        crate::shadow::LEAN_MODULE | crate::development::LEAN_MODULE => ("continuum", "fm/lean/sciences/physics/quantum"),
+        _ => return std::fs::read(root.join(key)).map_err(|e| CheckError(format!("cannot read {key}: {e}"))),
+    };
+    let name = key.trim_start_matches("lean4/");
+    let flat = format!("fm/lean/{name}");
+    let canonical = format!("{directory}/{name}");
+    let registry = "dag/derivations/lean_receipt_relocations.json";
+    let moves = match regular_bytes(root, registry)? {
+        Some(bytes) => serde_json::from_slice::<SourceMap>(&bytes).map_err(|e| CheckError(format!("invalid {registry}: {e}")))?.0,
+        None => HashMap::new(),
+    };
+    for path in [key, flat.as_str()] {
+        ensure!(moves.get(path).is_none_or(|target| target == &canonical), "unexpected {group} relocation for {path}");
+    }
+    ensure!(moves.contains_key(key) || !moves.contains_key(&flat), "missing {group} relocation for {key}");
+    let owner = moves.get(key).map_or(key, String::as_str);
+    let bytes = regular_bytes(root, owner)?.ok_or_else(|| CheckError(format!("cannot read {key}: missing {owner}")))?;
+    for other in [key, flat.as_str(), canonical.as_str()] {
+        if other != owner && regular_bytes(root, other)?.is_some_and(|copy| copy != bytes) {
+            fail!("conflicting {group} source bytes: {owner} and {other}");
+        }
+    }
+    Ok(bytes)
+}
 
 /// Split text into lines at the same boundaries as Python's `str.splitlines`.
 pub fn splitlines(text: &str) -> Vec<&str> {

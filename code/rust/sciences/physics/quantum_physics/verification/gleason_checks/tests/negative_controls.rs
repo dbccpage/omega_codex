@@ -131,7 +131,7 @@ fn lean_hygiene_refuses_bad_sources() {
 #[test]
 fn the_committed_lean_module_passes_the_tfq_1059_text_check() {
     let root = find_repo_root(std::path::Path::new(env!("CARGO_MANIFEST_DIR"))).unwrap();
-    let text = std::fs::read_to_string(root.join(LEAN_MODULE)).unwrap();
+    let text = std::fs::read_to_string(codex_check_common::recorded_lean_path(&root, LEAN_MODULE)).unwrap();
     assert!(check_tfq1059_lean_text(&text).is_ok());
     assert!(check_tfq1059_lean_text(&text.replace("deflateIsoC", "deflateIsoX")).is_err());
 }
