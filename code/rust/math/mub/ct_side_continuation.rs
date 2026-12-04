@@ -224,3 +224,28 @@ fn signature_identity() -> bool {
         difference.len() == 48 && jac == difference
     })
 }
+
+/// At the original center, enclose the parent zero in the labelled child tube.
+pub fn shared_anchor(parent: &[Q; 36], child: &[Q; 36], tangent: &[Q; 144], w: &[Q; 4]) -> bool {
+    let difference: [Q; 36] = from_fn(|j| {
+        &child[j] - &parent[j]
+            + w.iter()
+                .zip(&tangent[4 * j..4 * j + 4])
+                .map(|(a, b)| a * b)
+                .sum::<Q>()
+    });
+    let center_radius = Q::new(1.into(), BigInt::one() << 32u32);
+    let tube = Q::new(1.into(), 64.into());
+    for i in 1..=2 {
+        for j in 3..6 {
+            for (row, col) in [(i, j), (j, i)] {
+                let delta = &difference[6 * row + col] - &difference[6 * row] - &difference[col]
+                    + &difference[0];
+                if delta.abs() + &center_radius >= tube {
+                    return false;
+                }
+            }
+        }
+    }
+    true
+}

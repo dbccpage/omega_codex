@@ -30799,6 +30799,7 @@ experiments/mub_derivations/docs/verification-kits.md	experiments		no-direct-ref
 experiments/mub_derivations/evidence/SHA256SUMS	experiments		no-direct-reference		
 experiments/mub_derivations/evidence/ct/b2312/LICENSE	experiments		no-direct-reference		
 experiments/mub_derivations/evidence/ct/b2312/leaves.tar	experiments		no-direct-reference		
+experiments/mub_derivations/evidence/ct/b2312/parent-phases.json	experiments		no-direct-reference		
 experiments/mub_derivations/evidence/ct/b2312/seed-chart.json	experiments		no-direct-reference		
 experiments/mub_derivations/evidence/ct/b2312/tree.json	experiments		no-direct-reference		
 experiments/mub_derivations/evidence/d10/d10_clifford_census_20260728.json	experiments		no-direct-reference		
@@ -67675,6 +67676,7 @@ experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json	
 experiments/product_paper_ripper/mub6_classification/evidence/b2312/LICENSE	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/b2312/leaves.tar	experiments		no-direct-reference		
+experiments/product_paper_ripper/mub6_classification/evidence/b2312/parent-phases.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/b2312/seed-chart.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/b2312/tree.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/balls.tsv	experiments		no-direct-reference		

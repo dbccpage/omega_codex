@@ -3605,7 +3605,7 @@ education/9_omega_engine_documentation/019_oeops/curriculum	education	6	0
 education/9_omega_engine_documentation/019_oeops/curriculum/concepts	education	3	0		
 education/9_omega_engine_documentation/019_oeops/curriculum/scripts	education	1	0		
 education/9_omega_engine_documentation/019_oeops/curriculum/videos	education	1	0		
-experiments	experiments	40741	11	DER-10605,DER-10606,DER-10607,DER-10608,DER-10609,DER-16570,DER-16571,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578,DER-44977,DER-44978,DER-44979,DER-44980,DER-44981,DER-44982,DER-44983,DER-44984,DER-44985,DER-44986,DER-44987,DER-44988,DER-44989,DER-44990,DER-44991,DER-44992,OWE-206,OWE-8040	algebraic-topology,automata-and-languages,codes,combinatorial-geometry,computability,computational-complexity,discrete-optimization,enumeration,epistemology,finite-state-behavior,formal-verification,general-relativity,graph-theory,group-theory,information-theory,linear-algebra,logic,mechanized-proof,numerical-analysis,order-theory,philosophy-of-mind,quantum-entanglement,quantum-gravity,relational-structures,rewriting,sets-and-relations,special-relativity,statistics,type-theory,universal-algebra
+experiments	experiments	40743	11	DER-10605,DER-10606,DER-10607,DER-10608,DER-10609,DER-16570,DER-16571,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578,DER-44977,DER-44978,DER-44979,DER-44980,DER-44981,DER-44982,DER-44983,DER-44984,DER-44985,DER-44986,DER-44987,DER-44988,DER-44989,DER-44990,DER-44991,DER-44992,OWE-206,OWE-8040	algebraic-topology,automata-and-languages,codes,combinatorial-geometry,computability,computational-complexity,discrete-optimization,enumeration,epistemology,finite-state-behavior,formal-verification,general-relativity,graph-theory,group-theory,information-theory,linear-algebra,logic,mechanized-proof,numerical-analysis,order-theory,philosophy-of-mind,quantum-entanglement,quantum-gravity,relational-structures,rewriting,sets-and-relations,special-relativity,statistics,type-theory,universal-algebra
 experiments/002_projection_obstruction	experiments	329	0		
 experiments/002_projection_obstruction/002_projection_residuals_ai_governance	experiments	77	0		
 experiments/002_projection_obstruction/002_projection_residuals_ai_governance/code	experiments	4	0		
@@ -3793,7 +3793,7 @@ experiments/isp-hilbert-spaces	experiments	28	0
 experiments/isp-hilbert-spaces/Minimal	experiments	11	0		
 experiments/isp-hilbert-spaces/scripts	experiments	1	0		
 experiments/known_unknowns_survey_2026-11-29	experiments	5	0		
-experiments/mub_derivations	experiments	609	0		
+experiments/mub_derivations	experiments	610	0		
 experiments/mub_derivations/archive	experiments	23	0		
 experiments/mub_derivations/archive/originals	experiments	20	0		
 experiments/mub_derivations/code	experiments	113	0		
@@ -3820,9 +3820,9 @@ experiments/mub_derivations/code/rust/omega-comparison/src/wall	experiments	3	0
 experiments/mub_derivations/code/rust/omega-comparison/tests	experiments	1	0		
 experiments/mub_derivations/docs	experiments	8	0		
 experiments/mub_derivations/docs/omega-extension	experiments	5	0		
-experiments/mub_derivations/evidence	experiments	7	0		
-experiments/mub_derivations/evidence/ct	experiments	4	0		
-experiments/mub_derivations/evidence/ct/b2312	experiments	4	0		
+experiments/mub_derivations/evidence	experiments	8	0		
+experiments/mub_derivations/evidence/ct	experiments	5	0		
+experiments/mub_derivations/evidence/ct/b2312	experiments	5	0		
 experiments/mub_derivations/evidence/d10	experiments	1	0		
 experiments/mub_derivations/evidence/t0	experiments	1	0		
 experiments/mub_derivations/inventory	experiments	11	0		
@@ -8813,17 +8813,17 @@ experiments/pfp/workflows/wf57_host_tested_patch_repair	experiments	4	0
 experiments/pfp/workflows/wf57_host_tested_patch_repair/examples	experiments	3	0		
 experiments/pfp/workflows/wf57_host_tested_patch_repair/examples/refused_operation	experiments	3	0		
 experiments/pfp/workflows/wf57_host_tested_patch_repair/examples/refused_operation/source	experiments	2	0		
-experiments/product_paper_ripper	experiments	343	0		
+experiments/product_paper_ripper	experiments	344	0		
 experiments/product_paper_ripper/aaronson_ambainis_proof_claim	experiments	7	0		
 experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity	experiments	283	0		
 experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/application_templates	experiments	9	0		
 experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/output	experiments	1	0		
 experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/output/pdf	experiments	1	0		
-experiments/product_paper_ripper/mub6_classification	experiments	21	0		
+experiments/product_paper_ripper/mub6_classification	experiments	22	0		
 experiments/product_paper_ripper/mub6_classification/cardenes_wuttig_tindall	experiments	5	0		
 experiments/product_paper_ripper/mub6_classification/cardenes_wuttig_tindall/figures	experiments	3	0		
-experiments/product_paper_ripper/mub6_classification/evidence	experiments	10	0		
-experiments/product_paper_ripper/mub6_classification/evidence/b2312	experiments	5	0		
+experiments/product_paper_ripper/mub6_classification/evidence	experiments	11	0		
+experiments/product_paper_ripper/mub6_classification/evidence/b2312	experiments	6	0		
 experiments/product_paper_ripper/mub6_classification/jaswal	experiments	2	0		
 experiments/product_paper_ripper/one_equator_three_axes	experiments	9	0		
 experiments/product_paper_ripper/one_equator_three_axes/evidence	experiments	4	0		

@@ -35,6 +35,8 @@ struct Leaf {
 #[derive(Deserialize)]
 struct Packet {
     seed: Chart,
+    parent_phases: Vec<String>,
+    parent_tangent: Vec<String>,
     leaves: Vec<Leaf>,
 }
 
@@ -71,6 +73,15 @@ fn hex_rational(input: &str) -> Result<Q, String> {
     } else {
         Ok(Q::new(number, BigInt::one() << (-shift) as usize))
     }
+}
+
+fn phase_array<const N: usize>(encoded: &[String]) -> Result<[Q; N], String> {
+    encoded
+        .iter()
+        .map(|x| hex_rational(x))
+        .collect::<Result<Vec<_>, _>>()?
+        .try_into()
+        .map_err(|_| format!("expected {N} phase coordinates"))
 }
 
 // The determinant form of Cramer's rule compares squared distances without division.
@@ -123,6 +134,15 @@ fn replay(packet: Packet) -> Result<Value, String> {
     if radius <= Q::zero() {
         return Ok(refusal("nonpositive_seed_radius", None));
     }
+    let seed_angles: [Q; 4] = phase_array(&seed.theta0)?;
+    let parent: [Q; 36] = phase_array(&packet.parent_phases)?;
+    let parent_tangent: [Q; 144] = phase_array(&packet.parent_tangent)?;
+    if !ct_center_sides::verify(&seed_angles, &parent, seed.o)?
+        || !ct_side_continuation::verify(&seed_angles, &matrix, &parent, &parent_tangent, &radius)?
+    {
+        return Ok(refusal("parent_side_not_certified", None));
+    }
+    let inverse_frame = ct_center_sides::inverse(matrix.clone()).ok_or("singular frame")?;
     for (index, leaf) in packet.leaves.into_iter().enumerate() {
         let bits: [usize; 4] = std::array::from_fn(|axis| (index >> (3 - axis)) & 1);
         for (axis, bit) in bits.iter().copied().enumerate() {
@@ -161,18 +181,8 @@ fn replay(packet: Packet) -> Result<Value, String> {
         if margin <= Q::zero() || (&det * margin).pow(2) <= squared {
             return Ok(refusal("cell_not_contained", Some(bits)));
         }
-        let angles = rec
-            .theta0
-            .iter()
-            .map(|v| hex_rational(v))
-            .collect::<Result<Vec<_>, _>>()?;
-        let phases: [Q; 36] = leaf
-            .horizontal_phases
-            .iter()
-            .map(|v| hex_rational(v))
-            .collect::<Result<Vec<_>, _>>()?
-            .try_into()
-            .map_err(|_| "expected 36 horizontal phases")?;
+        let angles: [Q; 4] = phase_array(&rec.theta0)?;
+        let phases: [Q; 36] = phase_array(&leaf.horizontal_phases)?;
         if !ct_center_sides::verify(&angles, &phases, rec.o)? {
             return Ok(refusal("center_side_not_certified", Some(bits)));
         }
@@ -196,9 +206,21 @@ fn replay(packet: Packet) -> Result<Value, String> {
         )? {
             return Ok(refusal("whole_ball_side_not_certified", Some(bits)));
         }
+        let anchor: [Q; 4] = std::array::from_fn(|axis| {
+            inverse_frame[axis]
+                .iter()
+                .enumerate()
+                .map(|(j, a)| a * (&seed_angles[j] - &angles[j]))
+                .sum()
+        });
+        if anchor.iter().map(|x| x * x).sum::<Q>() >= hex_rational(&rec.r)?.pow(2)
+            || !ct_side_continuation::shared_anchor(&parent, &phases, &tangent, &anchor)
+        {
+            return Ok(refusal("parent_overlap_not_certified", Some(bits)));
+        }
     }
     Ok(
-        json!({"seed":2312,"scope":"all","splits":1,"cells_contained":16,"center_side_roots":32,"center_unitary_completions":16,"whole_ball_side_branches":32,"normal_form_leaves_replayed":0}),
+        json!({"seed":2312,"scope":"all","splits":1,"cells_contained":16,"center_side_roots":32,"center_unitary_completions":16,"whole_ball_side_branches":32,"parent_side_overlaps":32,"normal_form_leaves_replayed":0}),
     )
 }
 

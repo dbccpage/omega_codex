@@ -5,7 +5,7 @@ from fractions import Fraction as Q
 from functools import lru_cache
 from itertools import permutations, product
 from math import isqrt
-from ct_center_sides import cis, EPS, inverse
+from ct_center_sides import cis, EPS, RADIUS, inverse
 
 TUBE = Q(1, 64)
 GRID = 2**40
@@ -117,3 +117,15 @@ def verify(theta, frame, phases, tangents, radius):
     return signature_identity() and len(tangents) == 144 and all(
         contracts(list(terms(theta, frame, phases, tangents, transpose)), radius)
         for transpose in (False, True))
+
+def shared_anchor(parent, child, tangents, w):
+    """Contain the original center root in the child's labelled affine tube."""
+    difference = [q-p+sum(a*b for a,b in zip(w, tangents[4*j:4*j+4]))
+                  for j,(p,q) in enumerate(zip(parent, child))]
+    for i in (1, 2):
+        for j in (3, 4, 5):
+            for row, col in ((i, j), (j, i)):
+                delta = difference[6*row+col]-difference[6*row]-difference[col]+difference[0]
+                if abs(delta)+RADIUS >= TUBE:
+                    return False
+    return True
