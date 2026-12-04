@@ -7,6 +7,7 @@ import re
 import sys
 
 import center_locus
+import classification_records
 import exceptional
 import finite_bridge
 import jaswal_a2
@@ -241,6 +242,8 @@ def margin(floor, radius, calibration):
 
 
 def report(arguments):
+    if arguments[:1] == ["classification-records"] and len(arguments) <= 2:
+        return classification_records.report(*arguments[1:])
     if arguments[:1] == ["quaternionic-obstructions"]:
         return quaternionic_obstructions.report(arguments[1:])
     if arguments[:1] == ["isolated-wall"]:

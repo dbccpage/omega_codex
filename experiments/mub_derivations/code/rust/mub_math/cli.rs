@@ -572,6 +572,11 @@ fn run_quaternionic_v_eq_iu_interval(rest: &[String]) -> Result<Value, String> {
 /// Run a mathematical verifier, returning None for a command supplied by another package.
 pub fn replay(job: &str, rest: &[String]) -> Result<Option<Value>, String> {
     let result = match (job, rest) {
+        ("classification-records", []) => {
+            let directory = default_verif_pkg_dir()?.join("../../evidence/classification");
+            crate::classification_records::replay(&directory)
+        }
+        ("classification-records", [dir]) => crate::classification_records::replay(Path::new(dir)),
         ("isolated-wall", rest) => run_isolated_wall(rest),
         ("published-ratios", rest) => run_published_ratios(rest),
         ("t1-center-gram", rest) => run_t1_center_gram(rest),
