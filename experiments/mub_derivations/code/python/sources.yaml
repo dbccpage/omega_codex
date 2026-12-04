@@ -111,6 +111,7 @@ groups:
     - "experiments/product_paper_ripper/mub6_classification/8_checks.py"
     - "experiments/product_paper_ripper/mub6_classification/replay_seed_2312.py"
     - "experiments/product_paper_ripper/one_equator_three_axes/8_checks.py"
+    - "fm/lean/MUB/replay_cover.py"
     - "lean4/MUB/find_mub_sources.py"
   "Program interface and parity checks":
     - "experiments/mub_derivations/code/python/check_parity.py"

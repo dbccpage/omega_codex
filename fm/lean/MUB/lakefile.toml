@@ -21,9 +21,27 @@ roots = [
   "MUB.QuaternionicMUB6",
 ]
 
+[[input_file]]
+name = "compactCoverJson"
+path = "v_eq_iu_compact_cover.json"
+
 [[lean_lib]]
 name = "MUBFullBridge"
-roots = ["MUB.MubBridge", "MUB.HermitianSylvester", "MUB.RankLift", "MUB.IsolatedWallGlobal"]
+needs = ["compactCoverJson"]
+roots = [
+  "MUB.MubBridge",
+  "MUB.HermitianSylvester",
+  "MUB.RankLift",
+  "MUB.IsolatedWallGlobal",
+  "MUB.RaysAndCharts",
+  "MUB.BraPerturbation",
+  "MUB.QuaternionicBridge",
+  "MUB.CompactCoverCore",
+  "MUB.CompactCoverGluing",
+  "MUB.CompactCoverLoader",
+  "MUB.CompactCoverData",
+  "MUB.CompactCover",
+]
 
 [[lean_lib]]
 name = "MUBN6Full"

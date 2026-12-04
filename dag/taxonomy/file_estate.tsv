@@ -69496,6 +69496,7 @@ fm/lean/LocatedCellPrices.lean	lean	pascal-case	no-direct-reference
 fm/lean/MUB/.gitignore	lean		no-direct-reference		
 fm/lean/MUB/AgreementMargin.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/AuditMub6Axioms.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/BraPerturbation.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/CenterGramBridge.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/CenterLocus.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/ChallengeFqTensorLuRivalExclusion.lean	lean	pascal-case	no-direct-reference		
@@ -69532,6 +69533,11 @@ fm/lean/MUB/ChallengeMub6TaoMatrixChm.lean	lean	pascal-case	no-direct-reference
 fm/lean/MUB/ChallengeMub6TransitionBalanceSyzygy.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/ChallengeMub6WordProjectorExtraction.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/CombinatorialGluing.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/CompactCover.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/CompactCoverCore.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/CompactCoverData.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/CompactCoverGluing.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/CompactCoverLoader.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/CompositionTensorMub.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/ConcreteMubFlatExtension.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/ConcreteMubMoments.lean	lean	pascal-case	no-direct-reference		
@@ -69609,10 +69615,12 @@ fm/lean/MUB/MubTomographyInversion.lean	lean	pascal-case	no-direct-reference
 fm/lean/MUB/OctahedralMubCliftonKent.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/OpenAIFiniteBridge.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/PrimePowerOddChar.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/QuaternionicBridge.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/QuaternionicMUB6.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/QuaternionicObstructions.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/README.md	lean		no-direct-reference		
 fm/lean/MUB/RankLift.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/RaysAndCharts.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/SmallDimensionMUB.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/Smoke.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/SolutionFqTensorLuRivalExclusion.lean	lean	pascal-case	no-direct-reference		
@@ -69684,6 +69692,7 @@ fm/lean/MUB/WeylHeisenbergD6.lean	lean	pascal-case	no-direct-reference
 fm/lean/MUB/lake-manifest.json	lean		no-direct-reference		
 fm/lean/MUB/lakefile.toml	lean		no-direct-reference		
 fm/lean/MUB/lean-toolchain	lean		no-direct-reference		
+fm/lean/MUB/replay_cover.py	lean		no-direct-reference		
 fm/lean/MUB/source_map.tsv	lean		no-direct-reference		
 fm/lean/MUB/v_eq_iu_compact_cover.json	lean		no-direct-reference		
 fm/lean/MarkBytePositions.lean	lean	pascal-case	no-direct-reference		
