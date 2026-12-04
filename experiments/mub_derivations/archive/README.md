@@ -11,3 +11,7 @@ python3 experiments/mub_derivations/inventory/build.py --archive-zip mub-source-
 ```
 
 The two subsequently supplied classification papers have their own [versioned reading editions, original PDF hashes, licenses and evidence index](../../product_paper_ripper/mub6_classification/1_README.md). The working synthesis and its verification source travel separately from this archive of original inputs. An omitted source discovered during subsequent research should receive a pinned path or deposited copy, a reason for omission and a reference from the change log.
+
+## Reconstruct a frozen edition from this checkout
+
+Run `python3 -B experiments/mub_derivations/inventory/check_decomposition_bijection.py` to verify the M5 dispositions and the original PIN manifest. Hydrate `kits/one-equator-three-axes/kits/family-minimum.zip` first. Add `--reconstruct NEW_DIRECTORY --edition pin` or `--edition m5` to write the chosen edition. The output directory must be new. The M5 edition includes the original relative symlinks. The PIN edition contains both copies of the original June sources with their exact line endings. The checker uses the files in this collection and works outside a Git checkout.

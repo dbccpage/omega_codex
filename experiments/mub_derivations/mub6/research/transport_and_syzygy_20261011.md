@@ -7,7 +7,7 @@ bytes at that commit; it is not a receipt for later versions of its files.
 
 Current validation is bound in the
 [continuation receipt](../artifacts/mub6_transport_semantics_20261011_receipt.json).
-The [derivation DAG](derivation_dag_20261011.json) records 25 nodes across
+The [derivation DAG](https://github.com/dbccpage/anomalon/blob/2d03b504106356593d76f5a6bafc259019d52247/omega_engine_atlas/coda_atlas/F004_papers/010_mub6/research/derivation_dag_20261011.json) records 25 nodes across
 branches A-F and six routes, distinguishing required premises from subset
 progress. Its references and acyclicity were checked; both decisive outcomes
 remain open.

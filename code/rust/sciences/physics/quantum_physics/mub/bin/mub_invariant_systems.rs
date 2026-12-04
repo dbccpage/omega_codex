@@ -19,7 +19,7 @@ use serde_json::{json, Value};
 
 const AUTHORITY_EFFECT_NONE: &str = "None";
 const VERIF_PKG_REL: &str =
-    "experiments/mub_derivations/2_mub_invariant_systems_20261201/One_equator_three_axes_verification";
+    "experiments/mub_derivations/kits/one-equator-three-axes";
 
 fn default_repo_root() -> Result<PathBuf, String> {
     if let Ok(cwd) = std::env::current_dir() {

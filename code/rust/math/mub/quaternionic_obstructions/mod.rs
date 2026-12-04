@@ -1026,7 +1026,7 @@ pub(crate) fn axrows_box24(x: &[[Box24; 4]; 6]) -> Vec<Vec<Box24>> {
 #[cfg(test)]
 pub(crate) fn verification_package_root() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-        .join("../../../../experiments/mub_derivations/2_mub_invariant_systems_20261201/One_equator_three_axes_verification")
+        .join("../../../../experiments/mub_derivations/kits/one-equator-three-axes")
 }
 
 #[cfg(test)]

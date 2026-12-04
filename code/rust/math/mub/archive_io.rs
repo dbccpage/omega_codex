@@ -1410,7 +1410,7 @@ mod tests {
             .ancestors()
             .nth(4)
             .expect("repo root")
-            .join("experiments/mub_derivations/2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/isolated-equality.zip");
+            .join("experiments/mub_derivations/kits/one-equator-three-axes/kits/isolated-equality.zip");
         assert!(detect_lfs_pointer_file(&kit).expect("stat ok").is_none());
         let file_sha = sha256_reader(File::open(&kit).unwrap()).expect("sha256_reader");
         let raw = std::fs::read(&kit).expect("read");
@@ -1635,7 +1635,7 @@ mod tests {
             .ancestors()
             .nth(4)
             .expect("repo root")
-            .join("experiments/mub_derivations/2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/isolated-equality.zip");
+            .join("experiments/mub_derivations/kits/one-equator-three-axes/kits/isolated-equality.zip");
         let raw = std::fs::read(&kit).expect("read kit bytes");
         let in_mem = ZipBytesArchive::from_bytes(&raw).expect("open bytes zip");
         let streamed = ZipFileArchive::open(&kit).expect("open file zip");

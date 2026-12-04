@@ -10,7 +10,7 @@ section 4 gives the command and result.
 ## 1. Where the problem stands
 
 Q, "no four mutually unbiased bases in C^6", is OPEN. No route in
-[the derivation DAG](derivation_dag_20261011.json) is closed. Nothing in this
+[the derivation DAG](https://github.com/dbccpage/anomalon/blob/2d03b504106356593d76f5a6bafc259019d52247/omega_engine_atlas/coda_atlas/F004_papers/010_mub6/research/derivation_dag_20261011.json) is closed. Nothing in this
 package supports N(6) = 3 or N(6) <= 3.
 
 | Route | What would close it | Status on main |

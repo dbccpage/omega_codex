@@ -2,6 +2,10 @@
 
 **AuthorityEffect:** None.
 
+## December 2026 · Reconstruction of the two source editions
+
+The topical collection preserves both signed verification kits. The edition checker reconstructs all 607 entries at `c5735d7f` and all 429 entries of the M5 collection, including original link text and the hydrated family archive. The current links lead to their new locations. Original versions of edited sources remain available by their SHA-256. [Edition checker](inventory/check_decomposition_bijection.py) · [Provenance ledger](monograph_disposition.jsonl)
+
 ## 1 December 2026 · First consolidated edition
 
 The [paper](paper.md) brings the four research programs together. The [claim ledger](paper_claim_ledger.md) ties nine results to their terms, counterexamples and evidence. The [native Rust mathematics](../../code/rust/math/mub/README.md) belongs to the existing `omega_mub` library and executable. The [MUB Lean target](../../fm/lean/MUB/README.md) brings new proofs, an existing TFQM proof and the deposited quartet into one build. All three native checks below can run locally with the repository, its pinned tools and a populated dependency cache.

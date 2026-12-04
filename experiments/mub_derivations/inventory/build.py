@@ -8,6 +8,7 @@ import json
 import re
 import subprocess
 import zipfile
+from functools import lru_cache
 from io import StringIO
 from pathlib import Path
 from urllib.parse import unquote
@@ -49,14 +50,20 @@ def save(directory, name, contents):
     (directory / name).write_bytes(contents.encode())
 
 
+@lru_cache(maxsize=1)
+def disposition_paths():
+    ledger = ROOT / PROJECT / "monograph_disposition.jsonl"
+    return {row["path"]: row["current_path"] for row in map(json.loads, ledger.read_bytes().splitlines())}
+
+
 def relocate_project_path(path):
     legacy_prefix = LEGACY_PROJECT.as_posix() + "/"
     if path.startswith(legacy_prefix):
         path = PROJECT.as_posix() + "/" + path[len(legacy_prefix):]
     original = (PROJECT / PROGRAMS[0]).as_posix() + "/"
     if path.startswith(original):
-        return (PROJECT / PROGRAMS[1]).as_posix() + "/" + path[len(original):]
-    return path
+        path = (PROJECT / PROGRAMS[1]).as_posix() + "/" + path[len(original):]
+    return disposition_paths().get(path, path)
 
 
 def git_tree(revision, *paths):
@@ -164,7 +171,12 @@ def source_register(revision, archive_zip, lfs_objects):
                      disposition, "|".join(sorted(refs[path])) or "-", "|".join(sorted(used[path])) or "-"))
     manifest = tsv(("program", "repository_path", "git_blob", "storage", "sha256", "bytes",
                     "paths_with_same_blob", "disposition", "direct_file_links_in", "input_of"), rows)
-    save(archive, "source_manifest.tsv", manifest)
+    if revision == PIN:
+        # Historical classifications and direct citations describe the original
+        # publication. Moving live callers does not revise that edition.
+        manifest = (archive / "source_manifest.tsv").read_text(encoding="utf-8")
+    else:
+        (archive / f"source_manifest_{revision}.tsv").write_text(manifest, encoding="utf-8")
     if archive_zip:
         archive_zip.parent.mkdir(parents=True, exist_ok=True)
         with zipfile.ZipFile(archive_zip, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as bundle:
