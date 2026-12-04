@@ -4,7 +4,7 @@ Research audit for Jeremy H. Carroll, 4 December 2026. The comparison target
 is the five-seed replay in the accompanying workspace. The mathematical
 question is whether one closed region of rays must meet every completing basis
 for a reference pair throughout a parameter domain, while every pair of rays
-in the region has squared overlap separated from (1/6.
+in the region has squared overlap separated from 1/6.
 
 ## Findings that affect the manuscript
 
