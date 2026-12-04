@@ -1101,7 +1101,7 @@ Added [corrected Rust reproduction instructions](https://github.com/dbccpage/ome
 
 ## 2026-11-15 · Genesis-Ongoing archive gate
 
-Filed the GitHub pin `H3V7N5QF@e38945d146faaa2c60dcae96cb6b6c6c5123bf38` against the historical archive. 1779 of 1897 tracked archive paths match the pin after newline normalization. The 123 pin files that differ, or that the archive does not contain, are in [Genesis pin delta](archive/040_genesis_ongoing/pins/e38945d/PIN_DELTA.md), with SHA-256 sums. The historical archive was not edited. The [archive gate](../dag/derivations/integration/h3_completion_2026-11-15/ARCHIVE_GATE.md) lists all 1902 pin files and the 25 seeds that are not yet full Omega derivations. No DAG node, claim-ledger entry, Lean file, or Rust check was added.
+Filed the GitHub pin `H3V7N5QF@e38945d146faaa2c60dcae96cb6b6c6c5123bf38` against the historical archive. 1779 of 1897 tracked archive paths match the pin after newline normalization. The 123 pin files that differ, or that the archive does not contain, are in [Genesis pin delta](archive/000_genesis/004_genesis_ongoing/pins/e38945d/PIN_DELTA.md), with SHA-256 sums. The historical archive was not edited. The [archive gate](../dag/derivations/integration/h3_completion_2026-11-15/ARCHIVE_GATE.md) lists all 1902 pin files and the 25 seeds that are not yet full Omega derivations. No DAG node, claim-ledger entry, Lean file, or Rust check was added.
 
 ## Historical LGGR Change Log (Consolidated)
 

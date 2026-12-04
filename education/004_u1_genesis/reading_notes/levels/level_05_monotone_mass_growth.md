@@ -26,7 +26,7 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/archive/040_genesis_ongoing).
+**Package:** [`genesis_ongoing`](../../../../atlas/archive/000_genesis/004_genesis_ongoing).
 
 ![Level 05: counted assertions do not decrease](../_images/genesis_ongoing_05_monotone_mass_growth.svg)
 
@@ -48,8 +48,8 @@ The working notes for derivations 4 and 5 examine assertion arithmetic:
 
 ## Files
 
-- [`paper/fourth/paper.md`](../../../../atlas/archive/040_genesis_ongoing/paper/fourth/paper.md)
-- [`research/fourth/reading_the_seed.md`](../../../../atlas/archive/040_genesis_ongoing/research/fourth/reading_the_seed.md)
-- [`research/fifth/reading_the_seed.md`](../../../../atlas/archive/040_genesis_ongoing/research/fifth/reading_the_seed.md)
-- [`lean4/Fourth/Contain.lean`](../../../../atlas/archive/040_genesis_ongoing/lean4/Fourth/Contain.lean)
-- [`lean4/Fourth/Axioms.lean`](../../../../atlas/archive/040_genesis_ongoing/lean4/Fourth/Axioms.lean)
+- [`paper/fourth/paper.md`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/paper/fourth/paper.md)
+- [`research/fourth/reading_the_seed.md`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/research/fourth/reading_the_seed.md)
+- [`research/fifth/reading_the_seed.md`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/research/fifth/reading_the_seed.md)
+- [`lean4/Fourth/Contain.lean`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/lean4/Fourth/Contain.lean)
+- [`lean4/Fourth/Axioms.lean`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/lean4/Fourth/Axioms.lean)
