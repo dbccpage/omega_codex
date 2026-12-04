@@ -55,7 +55,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** `DER-191` and `DER-44980` feed this derivation. It motivates a bridge to `OWE-51` without settling it.
 - **Counterexamples / Excluded Scope** countermodel: `oModel diagOracle` satisfies `CostModel`, `PairLen`, `Projection`, and `PairTransport` with `¬ PEqualsNP (oModel diagOracle) tpair`, opposing `fnModel_PEqualsNP` (`DER-191`). obstructs: Any argument using only the abstract `PolyTimeClasses` laws cannot decide `PEqualsNP`; this uses a bounded-query-per-program oracle algebra and is not a full unbounded-loop oracle Turing-machine Baker–Gill–Solovay theorem on `StandardTapeClasses`.
-- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/Computation/CostModelIndependence.lean) · [Lean receipt](evidence/lean_receipts/computation_cost_model_independence_verification.json) · [Working paper](../../../experiments/computation/papers/witnessed_difference_erasure_paper.md)
+- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/Computation/CostModelIndependence.lean) · [Lean receipt](evidence/lean_receipts/computation_cost_model_independence_verification.json) · [Working paper](../../../atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md)
 
 ## §1. Formal Content
 

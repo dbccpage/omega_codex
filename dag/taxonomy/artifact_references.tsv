@@ -1,8 +1,8 @@
 path	artifact_role	resolution	current_path	id_count	dag_ids
-fm/agda/ObserverIdentity.agda	agda_source	tracked	fm/agda/ObserverIdentity.agda	1	OWE-350
-fm/agda/ObserverIdentity.agda	document_reference	tracked	fm/agda/ObserverIdentity.agda	1	OWE-350
-fm/agda/README.md	document_reference	tracked	fm/agda/README.md	1	OWE-350
-fm/agda/XorPresentation.agda	agda_source	tracked	fm/agda/XorPresentation.agda	1	OWE-350
+agda/ObserverIdentity.agda	agda_source	missing-from-tree		1	OWE-350
+agda/ObserverIdentity.agda	document_reference	missing-from-tree		1	OWE-350
+agda/README.md	document_reference	missing-from-tree		1	OWE-350
+agda/XorPresentation.agda	agda_source	missing-from-tree		1	OWE-350
 atlas/archive/001_witnessed_difference_programme/docs/01_substantiated/guarded_schedule_topology.md	document_reference	tracked	atlas/archive/001_witnessed_difference_programme/docs/01_substantiated/guarded_schedule_topology.md	1	DER-16356
 atlas/archive/001_witnessed_difference_programme/witnessed_difference_programme.md	document_reference	tracked	atlas/archive/001_witnessed_difference_programme/witnessed_difference_programme.md	1	DER-341
 atlas/archive/001_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md	document_reference	tracked	atlas/archive/001_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md	1	DER-341
@@ -38,6 +38,8 @@ atlas/archive/005_local_green_global_red_lggr/060_lggr_vi_nonlinear_aggregation_
 atlas/archive/005_local_green_global_red_lggr/070_lggr_vii_projection_residuals_and_witness_composition/README.md	document_reference	tracked	atlas/archive/005_local_green_global_red_lggr/070_lggr_vii_projection_residuals_and_witness_composition/README.md	1	OWE-8120
 atlas/archive/005_local_green_global_red_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/README.md	document_reference	tracked	atlas/archive/005_local_green_global_red_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/README.md	1	OWE-8121
 atlas/archive/005_local_green_global_red_lggr/README.md	document_reference	tracked	atlas/archive/005_local_green_global_red_lggr/README.md	51	DER-16001,DER-16002,DER-16003,DER-16004,DER-16005,DER-16006,DER-16007,DER-16008,DER-16009,DER-16010,DER-16011,DER-16012,DER-16013,DER-16014,DER-16015,DER-16016,DER-16017,DER-16018,DER-16019,DER-16020,DER-16021,DER-16022,DER-16023,DER-16024,DER-16025,DER-16026,DER-16027,DER-16028,DER-16029,DER-16030,DER-16031,DER-16032,DER-16033,DER-16034,DER-16035,DER-16036,DER-16037,DER-16038,OWE-8101,OWE-8102,OWE-8103,OWE-8104,OWE-8105,OWE-8106,OWE-8107,OWE-8108,OWE-8109,OWE-8110,OWE-8111,OWE-8112,OWE-8113
+atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/from_u0_to_computation_paper.md	document_reference	tracked	atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/from_u0_to_computation_paper.md	1	DER-44992
+atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md	document_reference	tracked	atlas/archive/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md	16	DER-44977,DER-44978,DER-44979,DER-44980,DER-44981,DER-44982,DER-44983,DER-44984,DER-44985,DER-44986,DER-44987,DER-44988,DER-44989,DER-44990,DER-44991,DER-44992
 atlas/atlas_claim_ledger.md	document_reference	tracked	atlas/atlas_claim_ledger.md	151	DER-9134,DER-9135,DER-10500,DER-10501,DER-10502,DER-10503,DER-10504,DER-10505,DER-10506,DER-10507,DER-10508,DER-10509,DER-10510,DER-10511,DER-10512,DER-10513,DER-10514,DER-10515,DER-10516,DER-10517,DER-10518,DER-10519,DER-10520,DER-10521,DER-10522,DER-10523,DER-10524,DER-10525,DER-10526,DER-10527,DER-10528,DER-10529,DER-10530,DER-10531,DER-10532,DER-10533,DER-10534,DER-10535,DER-10536,DER-10537,DER-10538,DER-10539,DER-10540,DER-10541,DER-10542,DER-10543,DER-10544,DER-10545,DER-10546,DER-10547,DER-10548,DER-10549,DER-10550,DER-10551,DER-10552,DER-10553,DER-10554,DER-10555,DER-10556,DER-10557,DER-10558,DER-10559,DER-10560,DER-10561,DER-10562,DER-10563,DER-10564,DER-10565,DER-10566,DER-10567,DER-10568,DER-10569,DER-10570,DER-10571,DER-10572,DER-10573,DER-10574,DER-10575,DER-10576,DER-10577,DER-10578,DER-10579,DER-10580,DER-10581,DER-10582,DER-10583,DER-10584,DER-10585,DER-10586,DER-10587,DER-10588,DER-10589,DER-10590,DER-10591,DER-10592,DER-10593,DER-10594,DER-10595,DER-10596,DER-10597,DER-10598,DER-10599,DER-10600,DER-10601,DER-10602,DER-10603,OWE-8000,OWE-8001,OWE-8002,OWE-8003,OWE-8004,OWE-8005,OWE-8006,OWE-8007,OWE-8008,OWE-8009,OWE-8010,OWE-8011,OWE-8012,OWE-8013,OWE-8014,OWE-8015,OWE-8016,OWE-8017,OWE-8018,OWE-8019,OWE-8020,OWE-8021,OWE-8022,OWE-8023,OWE-8024,OWE-8025,OWE-8026,OWE-8027,OWE-8028,OWE-8029,OWE-8030,OWE-8031,OWE-8032,OWE-8033,OWE-8034,OWE-8035,OWE-9000,OWE-9010,OWE-9030,OWE-9500,OWE-9501,OWE-9502,OWE-9503,OWE-9504,OWE-10800
 code/rust/atpu/atpu_c5/tests/protocol.rs	document_reference	tracked	code/rust/atpu/atpu_c5/tests/protocol.rs	1	DER-24253
 code/rust/auth_incompleteness/replay_packet.rs	rust_source	tracked	code/rust/auth_incompleteness/replay_packet.rs	1	OWE-4264
@@ -3506,8 +3508,6 @@ education/004_u1_genesis/primitives/omega_codex_eschaton/verification/window_cap
 experiments/README.md	document_reference	tracked	experiments/README.md	1	OWE-206
 experiments/chalmers/docs/five_omega_codex_unification_paths.md	document_reference	tracked	experiments/chalmers/docs/five_omega_codex_unification_paths.md	6	DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578
 experiments/chalmers/sources/gerunds_reunion_astra/docs/tally_and_experience.md	document_reference	tracked	experiments/chalmers/sources/gerunds_reunion_astra/docs/tally_and_experience.md	2	DER-16570,DER-16571
-experiments/computation/papers/paper.md	document_reference	tracked	experiments/computation/papers/paper.md	1	DER-44992
-experiments/computation/witnessed_difference_erasure/paper.md	document_reference	tracked	experiments/computation/witnessed_difference_erasure/paper.md	16	DER-44977,DER-44978,DER-44979,DER-44980,DER-44981,DER-44982,DER-44983,DER-44984,DER-44985,DER-44986,DER-44987,DER-44988,DER-44989,DER-44990,DER-44991,DER-44992
 experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md	document_reference	tracked	experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md	4	DER-10605,DER-10606,DER-10607,OWE-8040
 experiments/institutional_dark_age/derivations/CAND-03_constrained_observer_completion_hierarchy.md	document_reference	tracked	experiments/institutional_dark_age/derivations/CAND-03_constrained_observer_completion_hierarchy.md	1	DER-10608
 experiments/institutional_dark_age/derivations/cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md	document_reference	tracked	experiments/institutional_dark_age/derivations/cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md	1	DER-10609
@@ -3539,7 +3539,7 @@ lean4/BookedPhase/ProjEquiv.lean	lean_source	tracked	lean4/BookedPhase/ProjEquiv
 lean4/BookedPhase/Round6.lean	lean_source	tracked	lean4/BookedPhase/Round6.lean	1	DER-9807
 lean4/BookedPhase/SupportAware.lean	lean_source	tracked	lean4/BookedPhase/SupportAware.lean	1	DER-9806
 lean4/BookedPhase/Unitarity.lean	lean_source	tracked	lean4/BookedPhase/Unitarity.lean	1	DER-9817
-lean4/BornObserver/DiagonalRetraction.lean	lean_source	tracked	lean4/BornObserver/DiagonalRetraction.lean	1	DER-12400
+lean4/BornObserver/DiagonalRetraction.lean	lean_source	missing-from-tree		1	DER-12400
 lean4/CheapPhases/CliffordFromBookedPhases.lean	lean_source	tracked	lean4/CheapPhases/CliffordFromBookedPhases.lean	1	DER-9820
 lean4/CheapPhases/EighthTurnBoundary.lean	lean_source	tracked	lean4/CheapPhases/EighthTurnBoundary.lean	1	DER-9823
 lean4/CheapPhases/QutritWigner.lean	lean_source	tracked	lean4/CheapPhases/QutritWigner.lean	1	DER-9824
@@ -3604,69 +3604,69 @@ lean4/CognitiveWarfare/SuppressionCorrection.lean	lean_source	tracked	lean4/Cogn
 lean4/CognitiveWarfare/SyntheticTrials.lean	lean_source	tracked	lean4/CognitiveWarfare/SyntheticTrials.lean	5	DER-10563,DER-10564,DER-10565,DER-10566,DER-10567
 lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean	lean_source	tracked	lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean	1	DER-10604
 lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean	lean_source	tracked	lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean	1	DER-10603
-lean4/Computation/AuthorizationBoundary.lean	lean_source	tracked	lean4/Computation/AuthorizationBoundary.lean	1	DER-189
-lean4/Computation/AuthorizationMachines.lean	lean_source	tracked	lean4/Computation/AuthorizationMachines.lean	1	DER-190
-lean4/Computation/BinaryCoding.lean	lean_source	tracked	lean4/Computation/BinaryCoding.lean	1	DER-184
-lean4/Computation/BinaryStackTape.lean	lean_source	tracked	lean4/Computation/BinaryStackTape.lean	1	DER-16230
-lean4/Computation/BinaryTMClock.lean	lean_source	tracked	lean4/Computation/BinaryTMClock.lean	1	DER-16212
-lean4/Computation/BooleFromDifference.lean	lean_source	tracked	lean4/Computation/BooleFromDifference.lean	1	DER-183
-lean4/Computation/BoundaryProjectionBridge.lean	lean_source	tracked	lean4/Computation/BoundaryProjectionBridge.lean	1	DER-44992
-lean4/Computation/CanonicalStartWord.lean	lean_source	tracked	lean4/Computation/CanonicalStartWord.lean	1	DER-16228
-lean4/Computation/CertificateVerifier.lean	lean_source	tracked	lean4/Computation/CertificateVerifier.lean	1	DER-12902
-lean4/Computation/CheckSearchCost.lean	lean_source	tracked	lean4/Computation/CheckSearchCost.lean	1	DER-12900
-lean4/Computation/CircuitCounting.lean	lean_source	tracked	lean4/Computation/CircuitCounting.lean	1	DER-185
-lean4/Computation/CleanProjection.lean	lean_source	tracked	lean4/Computation/CleanProjection.lean	1	DER-16229
-lean4/Computation/CostModelIndependence.lean	lean_source	tracked	lean4/Computation/CostModelIndependence.lean	1	DER-44981
-lean4/Computation/CountDerivLowerBounds.lean	lean_source	tracked	lean4/Computation/CountDerivLowerBounds.lean	1	DER-44988
-lean4/Computation/DiagonalHalting.lean	lean_source	tracked	lean4/Computation/DiagonalHalting.lean	1	DER-188
-lean4/Computation/DifferencePatchAlgebra.lean	lean_source	tracked	lean4/Computation/DifferencePatchAlgebra.lean	1	DER-44978
-lean4/Computation/ErasingReach.lean	lean_source	tracked	lean4/Computation/ErasingReach.lean	1	DER-16202
-lean4/Computation/ErasureCountingAndBarriers.lean	lean_source	tracked	lean4/Computation/ErasureCountingAndBarriers.lean	1	DER-44980
-lean4/Computation/ExplicitExpanderFamily.lean	lean_source	tracked	lean4/Computation/ExplicitExpanderFamily.lean	1	DER-44989
-lean4/Computation/FanoRetractionAndMatchgates.lean	lean_source	tracked	lean4/Computation/FanoRetractionAndMatchgates.lean	1	DER-44983
-lean4/Computation/FaultToleranceRecurrences.lean	lean_source	tracked	lean4/Computation/FaultToleranceRecurrences.lean	1	DER-194
-lean4/Computation/KleeneArithmetic.lean	lean_source	tracked	lean4/Computation/KleeneArithmetic.lean	1	DER-16227
-lean4/Computation/KleeneDeciders.lean	lean_source	tracked	lean4/Computation/KleeneDeciders.lean	1	DER-16226
-lean4/Computation/LinearMachineCompiler.lean	lean_source	tracked	lean4/Computation/LinearMachineCompiler.lean	1	DER-44986
-lean4/Computation/LocalReplacementObstructions.lean	lean_source	tracked	lean4/Computation/LocalReplacementObstructions.lean	1	DER-44979
-lean4/Computation/LocalTableau.lean	lean_source	tracked	lean4/Computation/LocalTableau.lean	1	DER-16200
-lean4/Computation/ModularDigons.lean	lean_source	tracked	lean4/Computation/ModularDigons.lean	1	DER-16208
-lean4/Computation/OracleTapeBGS.lean	lean_source	tracked	lean4/Computation/OracleTapeBGS.lean	1	DER-44987
-lean4/Computation/ParsimoniousPatchAlgebra.lean	lean_source	tracked	lean4/Computation/ParsimoniousPatchAlgebra.lean	1	DER-44982
-lean4/Computation/PeelCandidateBounds.lean	lean_source	tracked	lean4/Computation/PeelCandidateBounds.lean	1	DER-16214
-lean4/Computation/PeelOneForm.lean	lean_source	tracked	lean4/Computation/PeelOneForm.lean	1	DER-11000
-lean4/Computation/PhiOneDichotomyFixtures.lean	lean_source	tracked	lean4/Computation/PhiOneDichotomyFixtures.lean	1	DER-12910
-lean4/Computation/PolyTimeClasses.lean	lean_source	tracked	lean4/Computation/PolyTimeClasses.lean	1	DER-191
-lean4/Computation/RationalCircuitError.lean	lean_source	tracked	lean4/Computation/RationalCircuitError.lean	1	DER-16211
-lean4/Computation/ReachCertificate.lean	lean_source	tracked	lean4/Computation/ReachCertificate.lean	2	DER-702,DER-703
-lean4/Computation/ReplacementCostAndReversalBarrier.lean	lean_source	tracked	lean4/Computation/ReplacementCostAndReversalBarrier.lean	1	DER-44984
-lean4/Computation/Rewriting.lean	lean_source	tracked	lean4/Computation/Rewriting.lean	1	DER-182
-lean4/Computation/SATGraphGadgets.lean	lean_source	tracked	lean4/Computation/SATGraphGadgets.lean	1	DER-16210
-lean4/Computation/SeparatedWordsStateBound.lean	lean_source	tracked	lean4/Computation/SeparatedWordsStateBound.lean	1	DER-210
-lean4/Computation/ShortcutsAndQuantitativeErasure.lean	lean_source	tracked	lean4/Computation/ShortcutsAndQuantitativeErasure.lean	1	DER-44990
-lean4/Computation/SignCancellation.lean	lean_source	tracked	lean4/Computation/SignCancellation.lean	1	DER-12901
-lean4/Computation/SignedSumCount.lean	lean_source	tracked	lean4/Computation/SignedSumCount.lean	1	DER-193
-lean4/Computation/SortingNetworkObstructions.lean	lean_source	tracked	lean4/Computation/SortingNetworkObstructions.lean	1	DER-211
-lean4/Computation/SourceCoding.lean	lean_source	tracked	lean4/Computation/SourceCoding.lean	2	DER-501,DER-502
-lean4/Computation/SparseCountingCompiler.lean	lean_source	tracked	lean4/Computation/SparseCountingCompiler.lean	1	DER-44991
-lean4/Computation/StackCounting.lean	lean_source	tracked	lean4/Computation/StackCounting.lean	1	DER-16237
-lean4/Computation/StackMachineSimulation.lean	lean_source	tracked	lean4/Computation/StackMachineSimulation.lean	1	DER-16232
-lean4/Computation/StackRoutines.lean	lean_source	tracked	lean4/Computation/StackRoutines.lean	1	DER-16231
-lean4/Computation/StackSubroutine.lean	lean_source	tracked	lean4/Computation/StackSubroutine.lean	1	DER-16235
-lean4/Computation/StackTransfers.lean	lean_source	tracked	lean4/Computation/StackTransfers.lean	1	DER-16234
-lean4/Computation/StandardTapeClasses.lean	lean_source	tracked	lean4/Computation/StandardTapeClasses.lean	1	DER-16233
-lean4/Computation/TMClassCorrespondence.lean	lean_source	tracked	lean4/Computation/TMClassCorrespondence.lean	1	DER-16224
-lean4/Computation/TMProjection.lean	lean_source	tracked	lean4/Computation/TMProjection.lean	1	DER-16222
-lean4/Computation/TMSequencing.lean	lean_source	tracked	lean4/Computation/TMSequencing.lean	1	DER-16223
-lean4/Computation/TagColouring.lean	lean_source	tracked	lean4/Computation/TagColouring.lean	1	DER-192
-lean4/Computation/TapePairMap.lean	lean_source	tracked	lean4/Computation/TapePairMap.lean	1	DER-16236
-lean4/Computation/TapeWitnessGuard.lean	lean_source	tracked	lean4/Computation/TapeWitnessGuard.lean	1	DER-16239
-lean4/Computation/TerminalTrack.lean	lean_source	tracked	lean4/Computation/TerminalTrack.lean	1	DER-16219
-lean4/Computation/TuringRewriting.lean	lean_source	tracked	lean4/Computation/TuringRewriting.lean	1	DER-187
-lean4/Computation/UnaryWitnessBudget.lean	lean_source	tracked	lean4/Computation/UnaryWitnessBudget.lean	1	DER-16238
-lean4/Computation/WitnessedDifferenceErasure.lean	lean_source	tracked	lean4/Computation/WitnessedDifferenceErasure.lean	1	DER-44977
-lean4/Computation/WitnessedOccurrenceCost.lean	lean_source	tracked	lean4/Computation/WitnessedOccurrenceCost.lean	1	DER-44985
-lean4/Computation/WordRewriting.lean	lean_source	tracked	lean4/Computation/WordRewriting.lean	1	DER-186
+lean4/Computation/AuthorizationBoundary.lean	lean_source	missing-from-tree		1	DER-189
+lean4/Computation/AuthorizationMachines.lean	lean_source	missing-from-tree		1	DER-190
+lean4/Computation/BinaryCoding.lean	lean_source	missing-from-tree		1	DER-184
+lean4/Computation/BinaryStackTape.lean	lean_source	missing-from-tree		1	DER-16230
+lean4/Computation/BinaryTMClock.lean	lean_source	missing-from-tree		1	DER-16212
+lean4/Computation/BooleFromDifference.lean	lean_source	missing-from-tree		1	DER-183
+lean4/Computation/BoundaryProjectionBridge.lean	lean_source	missing-from-tree		1	DER-44992
+lean4/Computation/CanonicalStartWord.lean	lean_source	missing-from-tree		1	DER-16228
+lean4/Computation/CertificateVerifier.lean	lean_source	missing-from-tree		1	DER-12902
+lean4/Computation/CheckSearchCost.lean	lean_source	missing-from-tree		1	DER-12900
+lean4/Computation/CircuitCounting.lean	lean_source	missing-from-tree		1	DER-185
+lean4/Computation/CleanProjection.lean	lean_source	missing-from-tree		1	DER-16229
+lean4/Computation/CostModelIndependence.lean	lean_source	missing-from-tree		1	DER-44981
+lean4/Computation/CountDerivLowerBounds.lean	lean_source	missing-from-tree		1	DER-44988
+lean4/Computation/DiagonalHalting.lean	lean_source	missing-from-tree		1	DER-188
+lean4/Computation/DifferencePatchAlgebra.lean	lean_source	missing-from-tree		1	DER-44978
+lean4/Computation/ErasingReach.lean	lean_source	missing-from-tree		1	DER-16202
+lean4/Computation/ErasureCountingAndBarriers.lean	lean_source	missing-from-tree		1	DER-44980
+lean4/Computation/ExplicitExpanderFamily.lean	lean_source	missing-from-tree		1	DER-44989
+lean4/Computation/FanoRetractionAndMatchgates.lean	lean_source	missing-from-tree		1	DER-44983
+lean4/Computation/FaultToleranceRecurrences.lean	lean_source	missing-from-tree		1	DER-194
+lean4/Computation/KleeneArithmetic.lean	lean_source	missing-from-tree		1	DER-16227
+lean4/Computation/KleeneDeciders.lean	lean_source	missing-from-tree		1	DER-16226
+lean4/Computation/LinearMachineCompiler.lean	lean_source	missing-from-tree		1	DER-44986
+lean4/Computation/LocalReplacementObstructions.lean	lean_source	missing-from-tree		1	DER-44979
+lean4/Computation/LocalTableau.lean	lean_source	missing-from-tree		1	DER-16200
+lean4/Computation/ModularDigons.lean	lean_source	missing-from-tree		1	DER-16208
+lean4/Computation/OracleTapeBGS.lean	lean_source	missing-from-tree		1	DER-44987
+lean4/Computation/ParsimoniousPatchAlgebra.lean	lean_source	missing-from-tree		1	DER-44982
+lean4/Computation/PeelCandidateBounds.lean	lean_source	missing-from-tree		1	DER-16214
+lean4/Computation/PeelOneForm.lean	lean_source	missing-from-tree		1	DER-11000
+lean4/Computation/PhiOneDichotomyFixtures.lean	lean_source	missing-from-tree		1	DER-12910
+lean4/Computation/PolyTimeClasses.lean	lean_source	missing-from-tree		1	DER-191
+lean4/Computation/RationalCircuitError.lean	lean_source	missing-from-tree		1	DER-16211
+lean4/Computation/ReachCertificate.lean	lean_source	missing-from-tree		2	DER-702,DER-703
+lean4/Computation/ReplacementCostAndReversalBarrier.lean	lean_source	missing-from-tree		1	DER-44984
+lean4/Computation/Rewriting.lean	lean_source	missing-from-tree		1	DER-182
+lean4/Computation/SATGraphGadgets.lean	lean_source	missing-from-tree		1	DER-16210
+lean4/Computation/SeparatedWordsStateBound.lean	lean_source	missing-from-tree		1	DER-210
+lean4/Computation/ShortcutsAndQuantitativeErasure.lean	lean_source	missing-from-tree		1	DER-44990
+lean4/Computation/SignCancellation.lean	lean_source	missing-from-tree		1	DER-12901
+lean4/Computation/SignedSumCount.lean	lean_source	missing-from-tree		1	DER-193
+lean4/Computation/SortingNetworkObstructions.lean	lean_source	missing-from-tree		1	DER-211
+lean4/Computation/SourceCoding.lean	lean_source	missing-from-tree		2	DER-501,DER-502
+lean4/Computation/SparseCountingCompiler.lean	lean_source	missing-from-tree		1	DER-44991
+lean4/Computation/StackCounting.lean	lean_source	missing-from-tree		1	DER-16237
+lean4/Computation/StackMachineSimulation.lean	lean_source	missing-from-tree		1	DER-16232
+lean4/Computation/StackRoutines.lean	lean_source	missing-from-tree		1	DER-16231
+lean4/Computation/StackSubroutine.lean	lean_source	missing-from-tree		1	DER-16235
+lean4/Computation/StackTransfers.lean	lean_source	missing-from-tree		1	DER-16234
+lean4/Computation/StandardTapeClasses.lean	lean_source	missing-from-tree		1	DER-16233
+lean4/Computation/TMClassCorrespondence.lean	lean_source	missing-from-tree		1	DER-16224
+lean4/Computation/TMProjection.lean	lean_source	missing-from-tree		1	DER-16222
+lean4/Computation/TMSequencing.lean	lean_source	missing-from-tree		1	DER-16223
+lean4/Computation/TagColouring.lean	lean_source	missing-from-tree		1	DER-192
+lean4/Computation/TapePairMap.lean	lean_source	missing-from-tree		1	DER-16236
+lean4/Computation/TapeWitnessGuard.lean	lean_source	missing-from-tree		1	DER-16239
+lean4/Computation/TerminalTrack.lean	lean_source	missing-from-tree		1	DER-16219
+lean4/Computation/TuringRewriting.lean	lean_source	missing-from-tree		1	DER-187
+lean4/Computation/UnaryWitnessBudget.lean	lean_source	missing-from-tree		1	DER-16238
+lean4/Computation/WitnessedDifferenceErasure.lean	lean_source	missing-from-tree		1	DER-44977
+lean4/Computation/WitnessedOccurrenceCost.lean	lean_source	missing-from-tree		1	DER-44985
+lean4/Computation/WordRewriting.lean	lean_source	missing-from-tree		1	DER-186
 lean4/DerivationDagQMClosure.lean	document_reference	tracked	lean4/DerivationDagQMClosure.lean	42	DER-24420,DER-24424,DER-24425,DER-24426,DER-24429,DER-24430,DER-24431,DER-24432,DER-24435,DER-24436,DER-24437,DER-24438,DER-24439,DER-24440,DER-24441,DER-24442,DER-24443,DER-24444,DER-24445,DER-24446,DER-24447,DER-24448,DER-24449,DER-24452,DER-24454,DER-24456,DER-24457,DER-24458,DER-24459,DER-24460,DER-24461,DER-24462,DER-24463,DER-24464,DER-24465,DER-24466,DER-24467,DER-24468,DER-24469,DER-24470,DER-24471,DER-24473
 lean4/DerivationSources/Integration/Agent4GradeOneRemainder/AxiomComparison.lean	document_reference	tracked	lean4/DerivationSources/Integration/Agent4GradeOneRemainder/AxiomComparison.lean	1	DER-34902
 lean4/DerivationSources/Integration/Agent4SourceReadouts/Legacy/SourceChecks.lean	document_reference	tracked	lean4/DerivationSources/Integration/Agent4SourceReadouts/Legacy/SourceChecks.lean	3	DER-17107,DER-17109,DER-17110
@@ -3902,15 +3902,15 @@ lean4/DerivationSources/N09Information/LggrProposalRecovery/ProposalRecovery.lea
 lean4/DerivationSources/N09Information/LggrRationalDuality/Oracle.lean	document_reference	tracked	lean4/DerivationSources/N09Information/LggrRationalDuality/Oracle.lean	1	DER-115
 lean4/DerivationSources/N09Information/LggrRationalDuality/RationalDuality.lean	document_reference	tracked	lean4/DerivationSources/N09Information/LggrRationalDuality/RationalDuality.lean	1	DER-115
 lean4/DerivationSources/N09Information/LggrSemanticRecovery/BooleanRecovery.lean	document_reference	tracked	lean4/DerivationSources/N09Information/LggrSemanticRecovery/BooleanRecovery.lean	1	DER-162
-lean4/DitaTorus.lean	lean_source	tracked	lean4/DitaTorus.lean	1	DER-16572
-lean4/FiniteToContinuum/CharacterOrthogonality.lean	lean_source	tracked	lean4/FiniteToContinuum/CharacterOrthogonality.lean	1	DER-175
-lean4/FiniteToContinuum/CochainSymmetry.lean	lean_source	tracked	lean4/FiniteToContinuum/CochainSymmetry.lean	1	DER-178
-lean4/FiniteToContinuum/CyclotomicCharts.lean	lean_source	tracked	lean4/FiniteToContinuum/CyclotomicCharts.lean	1	DER-16220
-lean4/FiniteToContinuum/DyadicCharacterStabilization.lean	lean_source	tracked	lean4/FiniteToContinuum/DyadicCharacterStabilization.lean	1	DER-176
-lean4/FiniteToContinuum/DyadicDualThreads.lean	lean_source	tracked	lean4/FiniteToContinuum/DyadicDualThreads.lean	1	DER-177
-lean4/FiniteToContinuum/DyadicTower.lean	lean_source	tracked	lean4/FiniteToContinuum/DyadicTower.lean	1	DER-16216
-lean4/FiniteToContinuum/EnclosureAlgebra.lean	lean_source	tracked	lean4/FiniteToContinuum/EnclosureAlgebra.lean	3	DER-179,DER-180,DER-181
-lean4/FiniteToContinuum/FiniteCyclicDuality.lean	lean_source	tracked	lean4/FiniteToContinuum/FiniteCyclicDuality.lean	1	DER-174
+lean4/DitaTorus.lean	lean_source	missing-from-tree		1	DER-16572
+lean4/FiniteToContinuum/CharacterOrthogonality.lean	lean_source	missing-from-tree		1	DER-175
+lean4/FiniteToContinuum/CochainSymmetry.lean	lean_source	missing-from-tree		1	DER-178
+lean4/FiniteToContinuum/CyclotomicCharts.lean	lean_source	missing-from-tree		1	DER-16220
+lean4/FiniteToContinuum/DyadicCharacterStabilization.lean	lean_source	missing-from-tree		1	DER-176
+lean4/FiniteToContinuum/DyadicDualThreads.lean	lean_source	missing-from-tree		1	DER-177
+lean4/FiniteToContinuum/DyadicTower.lean	lean_source	missing-from-tree		1	DER-16216
+lean4/FiniteToContinuum/EnclosureAlgebra.lean	lean_source	missing-from-tree		3	DER-179,DER-180,DER-181
+lean4/FiniteToContinuum/FiniteCyclicDuality.lean	lean_source	missing-from-tree		1	DER-174
 lean4/GradeTwo/AgentTwo.lean	lean_source	tracked	lean4/GradeTwo/AgentTwo.lean	15	DER-24295,DER-24296,DER-24297,DER-24298,DER-24299,DER-24300,DER-24301,DER-24302,DER-24303,DER-24304,DER-24358,DER-24560,DER-24561,DER-24562,DER-24563
 lean4/GradeTwo/CallerBoundChild.lean	lean_source	tracked	lean4/GradeTwo/CallerBoundChild.lean	1	DER-36099
 lean4/GradeTwo/FiniteLedgers.lean	lean_source	tracked	lean4/GradeTwo/FiniteLedgers.lean	2	DER-24876,DER-24877
@@ -3932,7 +3932,7 @@ lean4/LocalGlobalObstruction.lean	lean_source	tracked	lean4/LocalGlobalObstructi
 lean4/LocalStrategyCapacity.lean	lean_source	tracked	lean4/LocalStrategyCapacity.lean	1	DER-100
 lean4/MinimalSeparation.lean	lean_source	tracked	lean4/MinimalSeparation.lean	4	DER-06,DER-07,DER-08,DER-24
 lean4/MirrorNonIdentification.lean	lean_source	tracked	lean4/MirrorNonIdentification.lean	1	DER-04
-lean4/NumberTheory/FermatPrimes.lean	lean_source	tracked	lean4/NumberTheory/FermatPrimes.lean	1	DER-9709
+lean4/NumberTheory/FermatPrimes.lean	lean_source	missing-from-tree		1	DER-9709
 lean4/ObserverReadoutCensus.lean	lean_source	tracked	lean4/ObserverReadoutCensus.lean	1	DER-366
 lean4/OccurrenceLadder.lean	lean_source	tracked	lean4/OccurrenceLadder.lean	1	DER-86
 lean4/OmegaCodex/Bridge.lean	lean_source	tracked	lean4/OmegaCodex/Bridge.lean	2	DER-85,OWE-17
@@ -3972,7 +3972,7 @@ lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean	lean_source	tracked	lean
 lean4/OmegaCodexEschaton/TransportObstruction.lean	lean_source	tracked	lean4/OmegaCodexEschaton/TransportObstruction.lean	1	DER-133
 lean4/OmegaCodexEschaton/WindowCapacity.lean	lean_source	tracked	lean4/OmegaCodexEschaton/WindowCapacity.lean	1	DER-24263
 lean4/Owe3095/IndexedIntervals.lean	lean_source	tracked	lean4/Owe3095/IndexedIntervals.lean	1	DER-16813
-lean4/PhaseKernels/CayleyStep.lean	lean_source	tracked	lean4/PhaseKernels/CayleyStep.lean	1	DER-11507
+lean4/PhaseKernels/CayleyStep.lean	lean_source	missing-from-tree		1	DER-11507
 lean4/PhaseKernels/ClassicalBranchResidual.lean	lean_source	tracked	lean4/PhaseKernels/ClassicalBranchResidual.lean	1	DER-11514
 lean4/PhaseKernels/CyclotomicQuadraticSqrt.lean	lean_source	tracked	lean4/PhaseKernels/CyclotomicQuadraticSqrt.lean	1	DER-11518
 lean4/PhaseKernels/DestinationCost.lean	lean_source	tracked	lean4/PhaseKernels/DestinationCost.lean	1	DER-11512
@@ -3983,7 +3983,7 @@ lean4/PhaseKernels/PlaceCensus.lean	lean_source	tracked	lean4/PhaseKernels/Place
 lean4/PhaseKernels/PlaceCostP5.lean	lean_source	tracked	lean4/PhaseKernels/PlaceCostP5.lean	1	DER-11505
 lean4/PhaseKernels/PlaceQuadraticCalculus.lean	lean_source	tracked	lean4/PhaseKernels/PlaceQuadraticCalculus.lean	1	DER-11511
 lean4/PhaseKernels/PrimeGaussSignLaw.lean	lean_source	tracked	lean4/PhaseKernels/PrimeGaussSignLaw.lean	1	DER-11516
-lean4/PhaseKernels/QiMatrixCayley.lean	lean_source	tracked	lean4/PhaseKernels/QiMatrixCayley.lean	1	DER-11513
+lean4/PhaseKernels/QiMatrixCayley.lean	lean_source	missing-from-tree		1	DER-11513
 lean4/PhaseKernels/QuadraticCycle.lean	lean_source	tracked	lean4/PhaseKernels/QuadraticCycle.lean	1	DER-11502
 lean4/PhaseKernels/QuadraticMassKeeping.lean	lean_source	tracked	lean4/PhaseKernels/QuadraticMassKeeping.lean	1	DER-11500
 lean4/PhaseKernels/RootOrderAllModuli.lean	lean_source	tracked	lean4/PhaseKernels/RootOrderAllModuli.lean	1	DER-11510
@@ -3994,11 +3994,11 @@ lean4/PhaseKernels/TransferSums.lean	lean_source	tracked	lean4/PhaseKernels/Tran
 lean4/PricedObservation.lean	lean_source	tracked	lean4/PricedObservation.lean	1	DER-340
 lean4/PrimitiveDifference.lean	lean_source	tracked	lean4/PrimitiveDifference.lean	1	DER-01
 lean4/ProfilePreorderAndGenerator.lean	lean_source	tracked	lean4/ProfilePreorderAndGenerator.lean	5	DER-21,DER-22,DER-23,DER-25,DER-26
-lean4/ProjectionObstruction/CAQD/Core.lean	lean_source	tracked	lean4/ProjectionObstruction/CAQD/Core.lean	1	TFQ-0606
-lean4/ProjectionObstruction/CAQD/Duhamel.lean	lean_source	tracked	lean4/ProjectionObstruction/CAQD/Duhamel.lean	1	TFQ-0610
-lean4/ProjectionObstruction/CAQD/ErrorBound.lean	lean_source	tracked	lean4/ProjectionObstruction/CAQD/ErrorBound.lean	1	TFQ-0679
-lean4/ProjectionObstruction/CAQD/LocalDecomposition.lean	lean_source	tracked	lean4/ProjectionObstruction/CAQD/LocalDecomposition.lean	1	TFQ-0680
-lean4/ProjectionObstruction/CAQD/ShortTimeRate.lean	lean_source	tracked	lean4/ProjectionObstruction/CAQD/ShortTimeRate.lean	1	TFQ-0681
+lean4/ProjectionObstruction/CAQD/Core.lean	lean_source	missing-from-tree		1	TFQ-0606
+lean4/ProjectionObstruction/CAQD/Duhamel.lean	lean_source	missing-from-tree		1	TFQ-0610
+lean4/ProjectionObstruction/CAQD/ErrorBound.lean	lean_source	missing-from-tree		1	TFQ-0679
+lean4/ProjectionObstruction/CAQD/LocalDecomposition.lean	lean_source	missing-from-tree		1	TFQ-0680
+lean4/ProjectionObstruction/CAQD/ShortTimeRate.lean	lean_source	missing-from-tree		1	TFQ-0681
 lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean	lean_source	tracked	lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean	1	DER-120
 lean4/ProjectionObstruction/Curvature/CurvedDerivation.lean	lean_source	tracked	lean4/ProjectionObstruction/Curvature/CurvedDerivation.lean	1	TFQ-0608
 lean4/ProjectionObstruction/Curvature/GroupPlaquetteHolonomy.lean	lean_source	tracked	lean4/ProjectionObstruction/Curvature/GroupPlaquetteHolonomy.lean	1	DER-197
