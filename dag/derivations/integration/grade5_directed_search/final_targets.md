@@ -8,7 +8,7 @@ All nine acceptance tests are met on the terms in the table. All five parent obl
 | --- | --- |
 | Statement | The nine targets below have a scoped proof, a decision procedure, or an explicit obstruction on the terms specified for that target. |
 | Holds on | Each numbered paragraph specifies its own carrier, operations and comparison. The parent cards list `pg_r_gap_diamond_to_root_terms` (05), `infinite_completion_terms` (10), `univalent_identity_host_terms` (350), and `S0_lean_core_host` (10601 and 10702). The five 3,000-token local packets used the offline atlas edition `598d1f45f59029ad08efb8d73cc6e4a94b034ce1`. Their open-obligation warnings and terms were checked against the DAG and owners at the review revision below. |
-| Discharges or extends | The [ranked acceptance tests](../../../../experiments/grade5_campaign/next_15_targets.md), building on [ranks 1–13](thirteen_targets.md) and the sources linked below. |
+| Discharges or extends | The [ranked acceptance tests](README.md#ranked-acceptance-tests), building on [ranks 1–13](thirteen_targets.md) and the sources linked below. |
 | Counterexamples and excluded scope | The controls under each result exhibit the missing term. None of the five parents has received a discharge. |
 | Proof and receipt pointers | The arguments below and the [exact Python replay](final_targets.py). This slice adds mathematical arguments in prose and executable controls. Earlier Lean proofs retain their own statements and dependencies. |
 

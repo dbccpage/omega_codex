@@ -20,7 +20,7 @@ class VettedTrialRegistration(unittest.TestCase):
         self.assertIs(live.begin, state.begin)
 
     def test_all_routes_require_registered_input_and_four_private_records(self):
-        root = Path(__file__).resolve().parents[2]
+        root = Path(__file__).resolve().parents[5]
         reg = (root / DEFAULT_INDEX).parent / "pilot/registration/index.json"
         sha, _, jobs = get_graph(root)
         _, artifact, receipt = next(index_entries(reg, root, "PFP-F"))

@@ -9,7 +9,7 @@ from .packet import encode
 def verified_trial_receipt(db, artifact, raw_receipt):
     from .__main__ import DEFAULT_INDEX, index_entries
 
-    root = Path(__file__).resolve().parents[2]
+    root = Path(__file__).resolve().parents[5]
     directory = (root / DEFAULT_INDEX).parent / "pilot/registration"
     index = directory / "index.json"
     job = "PFP-F"

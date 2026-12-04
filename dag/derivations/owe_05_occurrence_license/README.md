@@ -1,5 +1,7 @@
 # OWE-05 · When does receiving a mark license an occurrence?
 
+[Grade 5 acceptance tests and results](grade5_targets.md)
+
 **Grade 5 · Open proof obligation · Six-month research program**
 
 [Can either party tell whether their pair is the whole carrier?](whole_pair.md) · [Partner-orbit coverage in Cosmos Lean](partner_orbit_coverage.md) · [Who occupies the partner end?](partner_name_warrant.md) · [Tracking the person on this occasion](occasion_name_binding.md) · [Current campaign results, counterexamples and replay commands](campaign.md) · [DER-9167 · An edge without nodes](edge_without_nodes/README.md)
