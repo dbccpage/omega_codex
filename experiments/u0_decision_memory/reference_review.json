@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-04",
+  "previous_receipt_sha256": "dfdfb55f46daf90fbfc0143d09be5ee75537ae061217fdaf2c217f375bbe6b2f",
+  "omega_codex_parent": "f53677d4ae7ca59a857d3e085c8a940f270ffc90",
+  "anomalon_python_revision": "ac4370501c60a8c1dc61d41063eaecc88799a4b1",
+  "native_executable_sha256": "4fc7969a2acb934e67f97c2a09aab44d5b76aa48c091f0bf9a45394d2073627e",
+  "replay_source_sha256": "f72d1d21f8dc0dd6ba57efde9ad368fb02d9de00db43814c123915a162bd5d96",
+  "replayed_prior_histories": 15,
+  "native_rounds": 5,
+  "fixture_submissions": 35,
+  "exit_code": 0,
+  "new_histories": {
+    "wrong_reference": {
+      "repair": "PRESERVE_WITH_FRESH_BINDING",
+      "finding": "Verified",
+      "effect": "WITHHELD"
+    }
+  }
+}
