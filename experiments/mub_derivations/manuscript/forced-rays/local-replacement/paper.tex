@@ -28,8 +28,8 @@ bound on a single squared modulus certifies a strict gap throughout each
 product, $1/40$ on the reflected tile and $1/64$ near Fourier. An independent
 ray cover extends the latter to the entrywise Fourier neighborhood of
 radius $1/200$, which contains the $3/2000$ collars of all parameter pairs
-in $[-1/2048,1/2048]^2$. On five closed seed balls of \CWT, one common
-phase box meets every completion and gives squared overlap at least $25/144$.
+in $[-1/2048,1/2048]^2$. On five closed seed balls of \CWT, any two
+completing bases have a pair of rays with squared overlap greater than $1/4$.
 On three of these balls five colors suffice to verify the hitting property
 on the original atlas bins. Each conclusion specifies its reference domain.
 
@@ -57,19 +57,22 @@ input is the whole-ball enclosure and initial ray-bin cover of \CWT~\cite{cwt}.
 The finite parts of the proof are given in Sections 2 and 3.
 
 \textit{Overlap and exclusion.}
-For $x,y\in\widehat K$, four phase differences have absolute value
-at most $\pi/3$ and the fifth at most $2\pi/3$, modulo $2\pi$. Thus
+Write $h=(15,16,29,13,11)$. For $x,y\in K$ the phase differences
+have absolute value at most $\pi h_j/48$, taking representatives about the
+common center. Therefore
 \[
- 6|\langle x,y\rangle|
- \ \ge\ \Re(6\langle x,y\rangle)
- \ \ge\ 1+4\cos(\pi/3)+\cos(2\pi/3)=5/2 .
+ |\langle x,y\rangle|^2\ge
+ \frac{\left(1+\sum_{j=1}^5\cos(\pi h_j/48)\right)^2}{36}
+ =0.2748059776\ldots>\frac14 .
 \]
-Squaring yields $25/144$. Once a completing basis $B$ and a completing
-basis $D$ each meet $K\subset\widehat K$, the two hitting rays furnish
-a cross overlap above $1/6$. This argument uses the same region for
-both bases belonging to the same reference pair. A change of row
-monomial representative transports $B,D$ and the region together
-and preserves every squared overlap.
+For the strict comparison use $\pi<22/7$ and the degree-six lower
+Taylor bound for cosine at $11h_j/168$. The real-part lower bound
+is $50819336311360388/16187813296865280>3$. On the enlarged box
+$\widehat K$ the same real-part argument gives
+$(1+4\cos(\pi/3)+\cos(2\pi/3))^2/36=25/144$.
+The two hitting rays in $K$ give a cross overlap exceeding the unbiased
+value $1/6$ by more than $1/12$. A common row monomial change preserves
+their squared overlap when it transports both bases and the region together.
 
 \newpage
 \section{The exterior on five whole balls}
@@ -323,15 +326,22 @@ Fix the first four free phases. In column $c$ write the sum as
 $A_c+b_c z$, $z=x+iy$ the remaining unit phasor. Its constraint becomes
 $p_c x+q_c y=t_c$, with $p_c=2\Re(\overline A_c b_c)$,
 $q_c=-2\Im(\overline A_c b_c)$ and $t_c=6-|A_c|^2-|b_c|^2$.
-For $D=p_c^2+q_c^2>0$, the possible points are
+For both original collars put $e=\sqrt2/200$. The coefficients satisfy
+$1-e\le |b_c|\le 1+e$, and feasibility
+$|A_c+b_cz|=\sqrt6$ implies $|A_c|\ge\sqrt6-1-e$. Hence
+$D=4|A_cb_c|^2\ge4(1-e)^2(\sqrt6-1-e)^2>8$.
+The strict bound follows already from $e<1/100$ and $\sqrt6>61/25$.
+The possible points are
 \[
  (x,y)=\bigl(t_c(p_c,q_c)\ \pm\sqrt{D-t_c^2}\,(-q_c,p_c)\bigr)/D .
 \]
 A negative discriminant excludes the column. At zero the branches coincide.
 On each closed four-dimensional cell the checker takes the union of fifth-phase
 arcs from labels covering all four ranges. It bounds both branches on the
-complement, with the same $(x,y)$ constrained by all six columns. Any
-unresolved cell splits in one of the four base coordinates. Both original
+complement, with the same $(x,y)$ constrained by all six columns. If a
+column's enclosure of $D$ has lower endpoint below $1/4$, the checker skips
+that column for branch division, including when the enclosure contains
+zero. Any unresolved cell splits in one of the four base coordinates. Both original
 collars pass, with 817,679 and 295,330 terminal cells. The five-dimensional
 check of the larger $1/200$ Fourier box uses 1,560,813 terminals. Exact input
 bounds and negative controls are in the replay. Despite the lower cell counts,
@@ -343,7 +353,11 @@ $L\times R$ to handle every pair, including $(C,C)$. Each candidate $C$
 must then hit both sides. On each tile two given candidates $A,B$ supply
 36 possible choices of $x\in A\cap L$, $y\in B\cap L$. For every choice the
 certificate supplies a candidate all of whose labels have an edge to $x$ or
-$y$, so it misses $R$. The two products in Section 5 attain this lower bound.
+$y$, so it misses $R$. On the same refined 64-direction graphs, products 1
+and 2 contain respectively 0 and 0 retained edges on the reflected tile,
+and 0 and 0 near Fourier. The original deposited masks retain 4 and 12,
+and 19 and 10, respectively. Thus two products are minimal for each refined
+graph. The geometric bounds in Section 5 hold independently.
 Two different physical bases may have the same six labels. If any label is
 shared, its width below $1/8$ turn already gives $\Re\sum v_j>7/2$.
 Allowing this extra test leaves only 59 and 24,967 disjoint label-set pairs.

@@ -283,7 +283,7 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 
 **Discharges / Extends** Discharges Target B2 (M2b) and incorporates the full-circle compact cover (`origin/main` `9d68f8048f`), eliminating discrete-sampling gaps along all four equal-sign $v = iu$ components.
 
-The independent Python scalar replay reads the deposited interval numerators and denominators, checks all eight closed chart partitions, and evaluates the conditioning, rounding, normalization and cubic inequalities on every interval. Its smallest strict margin is 296868097/50000000000000. Rust additionally regenerates the matrix witnesses in its full-cover test. The scalar comparison runs with `python3 -B experiments/mub_derivations/code/python/check_parity.py --circle-cover`. [Python verifier](code/python/circle_cover.py)
+The active Rust scalar replay checks all eight closed chart partitions and the conditioning, rounding, normalization and cubic inequalities on every interval. Its smallest strict margin is $296868097/50000000000000$. The archived Python report matched the full Rust result before retirement. The Rust full-cover test also regenerates matrix witnesses. [Rust parity receipt](evidence/rust-replacement-parity.json)
 
 **Counterexamples / Excluded Scope**
 - `countermodel:` (a) Forged certificates violating $2 d_T < 1/2$ or relaxing the $1/8$ physical-trace threshold allow strict `z < 2` models (`neg_control_relaxing_one_eighth_permits_strict_z_lt_2_model`, `neg_control_relaxing_two_dT_half_permits_strict_z_lt_2_model`); (b) zero-length intervals fail the positive-length predicate; (c) other circle-pair loci and unclassified quaternionic rays lie outside the four $v = iu$ components.
@@ -408,11 +408,11 @@ On the same four components, 56 checked joins and 22 checked splits give 40,888 
 
 ## MUB-26 · One forced ray region on five CWT seeds
 
-**Statement** On each of seeds 1912, 1923, 2206, 2312 and 2343, every completing orthonormal basis hits the same closed phase box. The squared overlap of two rays there is at least $1289456281/7169347584>1/6$. Two completions each supply a ray in the box, so they cannot be mutually unbiased.
+**Statement** On each of seeds 1912, 1923, 2206, 2312 and 2343, every completing orthonormal basis hits the same closed phase box. Any two completing bases therefore supply a cross pair whose squared overlap exceeds $1/4$, more than $1/12$ above the unbiased value.
 
 **Holds On (Terms)** Use the CWT whole-seed enclosures, guarded Stage C predicates and labelled dephased coordinates in units of $1/192$ turn. The center is $(128,14,0,126,114)$ and the half-widths are $(15,16,29,13,11)$. Only bins wholly contained in the box may be discarded.
 
-**Discharges / Extends** Both exterior graph checkers exclude six-cliques on all five whole balls. On 1923 their edge counts are 120,028 and 120,310 at second half-width 16. Separate five-color certificates use the original Stage C bin streams on 2206, 2312 and 2343. The common enclosing box gives the simpler squared-overlap floor $25/144$. [Five-seed paper and replay](manuscript/forced-rays/local-replacement/README.md)
+**Discharges / Extends** Both exterior graph checkers exclude six-cliques on all five whole balls. On 1923 their edge counts are 120,028 and 120,310 at second half-width 16. Separate five-color certificates use the original Stage C bin streams on 2206, 2312 and 2343. The unnormalized real overlap on the actual box is at least $1+\sum_{j=1}^5\cos(\pi h_j/48)>3$. The enlarged enclosing box gives the separate floor $25/144$. [Five-seed paper and replay](manuscript/forced-rays/local-replacement/README.md)
 
 **Counterexamples / Excluded Scope**
 
@@ -444,6 +444,8 @@ On the same four components, 56 checked joins and 22 checked splits give 40,888 
 
 **Discharges / Extends** Checks all 12 and 310 candidate bases and the full geometric coverage. Six signature cases and two independent square-root-free vertex calculations certify all 196 product instances. The independent projected covers use 817,679 and 295,330 four-dimensional terminals. The 1/200 unscaled component box at the Fourier center gives a normalized maximum-column-distance neighborhood of radius 1/500 and covers the collared square $[-1/2048,1/2048]^2$. A global result would follow from landing at least one of the six transitions of every hypothetical quartet.
 
-**Counterexamples / Excluded Scope** For each tile two candidate cliques give 36 choices of left representatives. Every choice blocks an entire right candidate from a single certified product. These are graph obstructions on the deposited labels. At $(1/2,0)$ an explicit unbiased ray misses both label unions in the fixed gauge. This obstructs extending these unchanged lists to the full parameter domain. Global landing and end-to-end Mathlib verification of the phase-difference checker remain open.
+The projected solver has $D=4|A_cb_c|^2>8$ at every feasible ray on both original collars. For the graph task of separating all candidate pairs, the cost is the number of products and the comparison class is the respective refined 64-direction graph. Each of the two products retains zero edges on either refined graph. Both one-product refutation lists pass on those same graphs.
+
+**Counterexamples / Excluded Scope** The original masks retain $(4,12)$ and $(19,10)$ edges across the displayed products. Thus the same labels cannot certify graph minimality on those masks. For each tile two candidate cliques give 36 choices of left representatives. Every choice blocks an entire right candidate from a single certified product. These are graph obstructions on the deposited labels. At $(1/2,0)$ an explicit unbiased ray misses both label unions in the fixed gauge. This obstructs extending these unchanged lists to the full parameter domain. Global landing and end-to-end Mathlib verification of the phase-difference checker remain open.
 
 **Lean / Computational / Receipt Pointers** [Two-product note, numerical reports and commands](manuscript/forced-rays/local-replacement/region-pairs/README.md) · [Conditional four-basis theorem](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean)

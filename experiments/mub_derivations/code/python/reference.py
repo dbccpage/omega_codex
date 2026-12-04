@@ -6,18 +6,10 @@ import json
 import re
 import sys
 
-import center_locus
-import circle_cover
-import classification_records
-import exceptional
-import finite_bridge
-import jaswal_a2
 import isolated_locus
 import isolated_wall
 import family_bounds
 import product_ceilings
-import quaternionic_obstructions
-import quadrant
 import published_ratios
 
 # Coordinates in the integral basis (1, exp(i*pi/3)).
@@ -243,20 +235,10 @@ def margin(floor, radius, calibration):
 
 
 def report(arguments):
-    if arguments[:1] == ["circle-cover-bounds"] and len(arguments) == 2:
-        return circle_cover.replay(arguments[1])
-    if arguments[:1] == ["classification-records"] and len(arguments) <= 2:
-        return classification_records.report(*arguments[1:])
-    if arguments[:1] == ["quaternionic-obstructions"]:
-        return quaternionic_obstructions.report(arguments[1:])
     if arguments[:1] == ["isolated-wall"]:
         return isolated_wall.report(arguments[1:])
     if arguments[:1] == ["isolated-locus"]:
         return isolated_locus.report(arguments[1:])
-    if arguments == ["jaswal-appendix-a2"]:
-        return jaswal_a2.report()
-    if arguments == ["openai-bridge"]:
-        return finite_bridge.report()
     if arguments[:1] == ["published-ratios"]:
         return published_ratios.report(arguments[1:])
     if arguments[:1] == ["family-archive-sample"] and len(arguments) <= 2:
@@ -265,13 +247,11 @@ def report(arguments):
         modes = {"boundary": family_bounds.boundary, "maximum": family_bounds.maximum, "minimum": family_bounds.minimum}
         if arguments[2] in modes:
             return modes[arguments[2]](*arguments[3:])
-    if arguments and arguments[0] == "tao-cross-ratios" and len(arguments) in (1, 2):
-        return exceptional.cross_ratios(*arguments[1:])
     if arguments == ["balanced-words"]:
         return {name: sorted([weight if i in plus else -weight for i in range(6)]
                              for plus in combinations(range(6), 3))
                 for name, weight in (("gamma1", 1), ("gamma2", 3))}
-    jobs = {"center-locus": center_locus.report, "quadrant": quadrant.report, "product-ceilings": product_ceilings.report, "exceptional-corners": exceptional.corners, "cube-fibers": cube_fibers, "frame-potential": frame_potential,
+    jobs = {"product-ceilings": product_ceilings.report, "cube-fibers": cube_fibers, "frame-potential": frame_potential,
             "quaternionic-quartet": quartet, "two-circulant": two_circulant}
     if len(arguments) == 1 and arguments[0] in jobs:
         return jobs[arguments[0]]()
