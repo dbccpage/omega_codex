@@ -15,7 +15,7 @@ import zipfile
 
 FORMAL = Path(__file__).resolve().parents[1]
 OUTPUT = FORMAL.parents[1]
-ROOT = OUTPUT.parents[1]
+ROOT = OUTPUT.parents[3]
 SOURCE = OUTPUT / "lean4/PartialSender.lean"
 DARK = Path("experiments/institutional_dark_age")
 PROMOTION = Path("atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/receipts/promotion")

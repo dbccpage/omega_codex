@@ -1,6 +1,6 @@
 path	estate	tracked_files_below	referenced_files_below	dag_ids_linked_below	linked_reviewed_subjects
-atlas/archive	atlas-archive	9989	43	DER-341,DER-10605,DER-10606,DER-10607,DER-10608,DER-10609,DER-16001,DER-16002,DER-16003,DER-16004,DER-16005,DER-16006,DER-16007,DER-16008,DER-16009,DER-16010,DER-16011,DER-16012,DER-16013,DER-16014,DER-16015,DER-16016,DER-16017,DER-16018,DER-16019,DER-16020,DER-16021,DER-16022,DER-16023,DER-16024,DER-16025,DER-16026,DER-16027,DER-16028,DER-16029,DER-16030,DER-16031,DER-16032,DER-16033,DER-16034,DER-16035,DER-16036,DER-16037,DER-16038,DER-16309,DER-16310,DER-16328,DER-16329,DER-16330,DER-16331,DER-16332,DER-16333,DER-16334,DER-16335,DER-16336,DER-16337,DER-16338,DER-16339,DER-16340,DER-16356,DER-16358,DER-44977,DER-44978,DER-44979,DER-44980,DER-44981,DER-44982,DER-44983,DER-44984,DER-44985,DER-44986,DER-44987,DER-44988,DER-44989,DER-44990,DER-44991,DER-44992,OWE-8040,OWE-8101,OWE-8102,OWE-8103,OWE-8104,OWE-8105,OWE-8106,OWE-8107,OWE-8108,OWE-8109,OWE-8110,OWE-8111,OWE-8112,OWE-8113,OWE-8114,OWE-8115,OWE-8116,OWE-8117,OWE-8118,OWE-8119,OWE-8120,OWE-8121,OWE-8122,OWE-8123,OWE-8124,OWE-8125,OWE-8126,OWE-8127,OWE-8128,OWE-8129,OWE-8130,OWE-8131,OWE-8132,TFQ-0600,TFQ-0609,TFQ-0611	algebraic-topology,automata-and-languages,category-theory,chain-complexes,computability,computational-complexity,contextuality,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,graph-theory,group-theory,inequalities,information-theory,linear-algebra,logic,mechanized-proof,model-theory,operator-theory,optimization,order-theory,probability,proof-theory,quantum-formalism,relational-structures,rewriting,rings-and-algebras,scheduling,sets-and-relations,statistics,universal-algebra
-atlas/archive/000_genesis	atlas-archive	2536	0		
+atlas/archive	atlas-archive	10077	43	DER-341,DER-10605,DER-10606,DER-10607,DER-10608,DER-10609,DER-16001,DER-16002,DER-16003,DER-16004,DER-16005,DER-16006,DER-16007,DER-16008,DER-16009,DER-16010,DER-16011,DER-16012,DER-16013,DER-16014,DER-16015,DER-16016,DER-16017,DER-16018,DER-16019,DER-16020,DER-16021,DER-16022,DER-16023,DER-16024,DER-16025,DER-16026,DER-16027,DER-16028,DER-16029,DER-16030,DER-16031,DER-16032,DER-16033,DER-16034,DER-16035,DER-16036,DER-16037,DER-16038,DER-16309,DER-16310,DER-16328,DER-16329,DER-16330,DER-16331,DER-16332,DER-16333,DER-16334,DER-16335,DER-16336,DER-16337,DER-16338,DER-16339,DER-16340,DER-16356,DER-16358,DER-44977,DER-44978,DER-44979,DER-44980,DER-44981,DER-44982,DER-44983,DER-44984,DER-44985,DER-44986,DER-44987,DER-44988,DER-44989,DER-44990,DER-44991,DER-44992,OWE-8040,OWE-8101,OWE-8102,OWE-8103,OWE-8104,OWE-8105,OWE-8106,OWE-8107,OWE-8108,OWE-8109,OWE-8110,OWE-8111,OWE-8112,OWE-8113,OWE-8114,OWE-8115,OWE-8116,OWE-8117,OWE-8118,OWE-8119,OWE-8120,OWE-8121,OWE-8122,OWE-8123,OWE-8124,OWE-8125,OWE-8126,OWE-8127,OWE-8128,OWE-8129,OWE-8130,OWE-8131,OWE-8132,TFQ-0600,TFQ-0609,TFQ-0611	algebraic-topology,automata-and-languages,category-theory,chain-complexes,computability,computational-complexity,contextuality,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,graph-theory,group-theory,inequalities,information-theory,linear-algebra,logic,mechanized-proof,model-theory,operator-theory,optimization,order-theory,probability,proof-theory,quantum-formalism,relational-structures,rewriting,rings-and-algebras,scheduling,sets-and-relations,statistics,universal-algebra
+atlas/archive/000_genesis	atlas-archive	2537	0		
 atlas/archive/000_genesis/000_u0_eschaton	atlas-archive	156	0		
 atlas/archive/000_genesis/000_u0_eschaton/carrot	atlas-archive	24	0		
 atlas/archive/000_genesis/000_u0_eschaton/carrot/01-scene	atlas-archive	4	0		
@@ -332,7 +332,7 @@ atlas/archive/000_genesis/004_genesis_ongoing/research/twentythird	atlas-archive
 atlas/archive/000_genesis/004_genesis_ongoing/tests	atlas-archive	168	0		
 atlas/archive/000_genesis/code	atlas-archive	5	0		
 atlas/archive/000_genesis/code/tests	atlas-archive	4	0		
-atlas/archive/000_genesis/docs	atlas-archive	6	0		
+atlas/archive/000_genesis/docs	atlas-archive	7	0		
 atlas/archive/000_genesis/lean4	atlas-archive	4	0		
 atlas/archive/000_genesis/paper	atlas-archive	3	0		
 atlas/archive/001_witnessed_difference_programme	atlas-archive	2349	3	DER-341,DER-16356	algebraic-topology,formal-verification,relational-structures,scheduling
@@ -924,7 +924,7 @@ atlas/archive/003_projection_obstruction/090_zero_container_relational_spacetime
 atlas/archive/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/scripts	atlas-archive	3	0		
 atlas/archive/003_projection_obstruction/100_end_to_end_verification_suite	atlas-archive	19	0		
 atlas/archive/003_projection_obstruction/100_end_to_end_verification_suite/checks	atlas-archive	6	0		
-atlas/archive/004_cognitive_warfare_and_limits_of_knowing	atlas-archive	1386	7	DER-10605,DER-10606,DER-10607,DER-10608,DER-10609,DER-16309,DER-16310,DER-16358,OWE-8040	contextuality,discrete-optimization,finite-state-behavior,formal-verification,inequalities,information-theory,logic,operator-theory,optimization,sets-and-relations,statistics
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing	atlas-archive	1473	7	DER-10605,DER-10606,DER-10607,DER-10608,DER-10609,DER-16309,DER-16310,DER-16358,OWE-8040	contextuality,discrete-optimization,finite-state-behavior,formal-verification,inequalities,information-theory,logic,operator-theory,optimization,sets-and-relations,statistics
 atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility	atlas-archive	236	0		
 atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/build	atlas-archive	17	0		
 atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/build/lib	atlas-archive	17	0		
@@ -1117,6 +1117,23 @@ atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkenin
 atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/receipts/promotion	atlas-archive	11	0		
 atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/review_bundle	atlas-archive	9	0		
 atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/review_bundle/sources	atlas-archive	3	0		
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer	atlas-archive	82	0		
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/audit	atlas-archive	31	0		
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/audit/adversary	atlas-archive	5	0		
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/audit/adversary/js	atlas-archive	2	0		
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/audit/applications	atlas-archive	2	0		
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/audit/encounters	atlas-archive	3	0		
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/audit/formal	atlas-archive	4	0		
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/audit/formal/python	atlas-archive	2	0		
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/audit/lggr	atlas-archive	11	0		
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/audit/lggr/python	atlas-archive	2	0		
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/audit/protocol	atlas-archive	5	0		
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/lean4	atlas-archive	1	0		
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/python	atlas-archive	16	0		
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/receipts	atlas-archive	9	0		
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/rust	atlas-archive	1	0		
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/visualization	atlas-archive	11	0		
+atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_program_review	atlas-archive	5	0		
 atlas/archive/004_cognitive_warfare_and_limits_of_knowing/keyed_intake_and_a_protected_root	atlas-archive	2	0		
 atlas/archive/004_cognitive_warfare_and_limits_of_knowing/known_unknowns_survey	atlas-archive	5	0		
 atlas/archive/004_cognitive_warfare_and_limits_of_knowing/limits_of_a_verified_record	atlas-archive	1	0		
@@ -3713,7 +3730,7 @@ education/9_omega_engine_documentation/019_oeops/curriculum	education	6	0
 education/9_omega_engine_documentation/019_oeops/curriculum/concepts	education	3	0		
 education/9_omega_engine_documentation/019_oeops/curriculum/scripts	education	1	0		
 education/9_omega_engine_documentation/019_oeops/curriculum/videos	education	1	0		
-experiments	experiments	40154	3	DER-16570,DER-16571,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578,OWE-206	algebraic-topology,codes,combinatorial-geometry,epistemology,formal-verification,general-relativity,group-theory,information-theory,mechanized-proof,numerical-analysis,order-theory,philosophy-of-mind,quantum-entanglement,quantum-gravity,relational-structures,sets-and-relations,special-relativity,type-theory
+experiments	experiments	40132	3	DER-16570,DER-16571,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578,OWE-206	algebraic-topology,codes,combinatorial-geometry,epistemology,formal-verification,general-relativity,group-theory,information-theory,mechanized-proof,numerical-analysis,order-theory,philosophy-of-mind,quantum-entanglement,quantum-gravity,relational-structures,sets-and-relations,special-relativity,type-theory
 experiments/002_projection_obstruction	experiments	329	0		
 experiments/002_projection_obstruction/002_projection_residuals_ai_governance	experiments	77	0		
 experiments/002_projection_obstruction/002_projection_residuals_ai_governance/code	experiments	4	0		
@@ -3810,30 +3827,32 @@ experiments/chalmers/sources/qm_path_integral_projection/code/tests	experiments	
 experiments/chalmers/sources/qm_path_integral_projection/docs	experiments	1	0		
 experiments/chalmers/sources/qm_path_integral_projection/lean4	experiments	1	0		
 experiments/chalmers/sources/qualia_qm_gr_probe	experiments	8	0		
+experiments/external_research_review	experiments	43	0		
+experiments/external_research_review/formal_conjectures	experiments	12	0		
+experiments/external_research_review/formal_conjectures/FormalConjectures	experiments	6	0		
+experiments/external_research_review/formal_conjectures/FormalConjectures/Millennium	experiments	2	0		
+experiments/external_research_review/formal_conjectures/FormalConjectures/OpenQuantumProblems	experiments	4	0		
+experiments/external_research_review/formal_conjectures/FormalConjecturesForMathlib	experiments	1	0		
+experiments/external_research_review/formal_conjectures/FormalConjecturesForMathlib/Computability	experiments	1	0		
+experiments/external_research_review/formal_quantum_computation	experiments	11	0		
+experiments/external_research_review/formal_quantum_computation/QuantumComputation	experiments	6	0		
+experiments/external_research_review/formal_quantum_computation/QuantumComputation/Algorithms	experiments	2	0		
+experiments/external_research_review/formal_quantum_computation/QuantumComputation/Algorithms/Grover	experiments	1	0		
+experiments/external_research_review/formal_quantum_computation/QuantumComputation/Algorithms/QFT	experiments	1	0		
+experiments/external_research_review/formal_quantum_computation/QuantumComputation/Maths	experiments	1	0		
+experiments/external_research_review/formal_quantum_computation/QuantumComputation/QuantumHoareLogic	experiments	2	0		
+experiments/external_research_review/formal_quantum_computation/QuantumComputation/Registers	experiments	1	0		
+experiments/external_research_review/formal_quantum_computation/QuantumComputationSpecs	experiments	1	0		
+experiments/external_research_review/formal_quantum_computation/QuantumComputationSpecs/Algorithms	experiments	1	0		
+experiments/external_research_review/gororoba	experiments	9	0		
+experiments/external_research_review/gororoba/docs	experiments	7	0		
+experiments/external_research_review/gororoba/docs/engineering	experiments	3	0		
+experiments/external_research_review/gororoba/docs/external_sources	experiments	2	0		
+experiments/external_research_review/gororoba/docs/reports	experiments	1	0		
+experiments/external_research_review/papers	experiments	7	0		
 experiments/finite_to_continuum	experiments	11	0		
 experiments/hamilton_noether_sources	experiments	63	0		
 experiments/hamilton_noether_sources/everett	experiments	25	0		
-experiments/institutional_knowledge_transfer	experiments	78	0		
-experiments/institutional_knowledge_transfer/audit	experiments	27	0		
-experiments/institutional_knowledge_transfer/audit/adversary	experiments	4	0		
-experiments/institutional_knowledge_transfer/audit/adversary/js	experiments	2	0		
-experiments/institutional_knowledge_transfer/audit/applications	experiments	2	0		
-experiments/institutional_knowledge_transfer/audit/encounters	experiments	2	0		
-experiments/institutional_knowledge_transfer/audit/formal	experiments	4	0		
-experiments/institutional_knowledge_transfer/audit/formal/python	experiments	2	0		
-experiments/institutional_knowledge_transfer/audit/lggr	experiments	10	0		
-experiments/institutional_knowledge_transfer/audit/lggr/python	experiments	2	0		
-experiments/institutional_knowledge_transfer/audit/protocol	experiments	4	0		
-experiments/institutional_knowledge_transfer/lean4	experiments	1	0		
-experiments/institutional_knowledge_transfer/python	experiments	16	0		
-experiments/institutional_knowledge_transfer/receipts	experiments	9	0		
-experiments/institutional_knowledge_transfer/rust	experiments	1	0		
-experiments/institutional_knowledge_transfer/visualization	experiments	11	0		
-experiments/institutional_program_review	experiments	5	0		
-experiments/isp-hilbert-spaces	experiments	29	0		
-experiments/isp-hilbert-spaces/Minimal	experiments	11	0		
-experiments/isp-hilbert-spaces/omega-edition	experiments	1	0		
-experiments/isp-hilbert-spaces/scripts	experiments	1	0		
 experiments/mub_derivations	experiments	916	0		
 experiments/mub_derivations/archive	experiments	23	0		
 experiments/mub_derivations/archive/originals	experiments	20	0		
@@ -3932,6 +3951,8 @@ experiments/omega_simplex_autop/scripts	experiments	1	0
 experiments/omega_simplex_autop/tests	experiments	2	0		
 experiments/omega_simplex_cosmos	experiments	15	0		
 experiments/omega_simplex_cosmos/smplx_000_simplex_cosmos	experiments	15	0		
+experiments/openai_math_review	experiments	17	0		
+experiments/openai_math_review/papers	experiments	12	0		
 experiments/pfp	experiments	35959	0		
 experiments/pfp/.github	experiments	3	0		
 experiments/pfp/actors	experiments	1	0		
@@ -9245,10 +9266,14 @@ experiments/riemann_hypo/lean4/riemann-hypothesis/src/New/UpperBound/Size	experi
 experiments/riemann_hypo/lean4/schoenfeld-finite	experiments	9	0		
 experiments/riemann_hypo/lean4/schoenfeld-finite/SchoenfeldRH	experiments	3	0		
 experiments/riemann_hypo/lean4/schoenfeld-finite/SchoenfeldRH/Small	experiments	2	0		
-experiments/rsabreak	experiments	10	0		
-experiments/rsabreak/code	experiments	1	0		
-experiments/rsabreak/code/tests	experiments	1	0		
+experiments/rsabreak	experiments	40	0		
+experiments/rsabreak/code	experiments	2	0		
+experiments/rsabreak/code/tests	experiments	2	0		
 experiments/rsabreak/docs	experiments	6	0		
+experiments/rsabreak/isp-hilbert-spaces	experiments	29	0		
+experiments/rsabreak/isp-hilbert-spaces/Minimal	experiments	11	0		
+experiments/rsabreak/isp-hilbert-spaces/omega-edition	experiments	1	0		
+experiments/rsabreak/isp-hilbert-spaces/scripts	experiments	1	0		
 experiments/rsabreak/lean4	experiments	1	0		
 experiments/u0_decision_memory	experiments	5	0		
 fm/lean	lean	191744	246	DER-115,DER-120,DER-150,DER-174,DER-175,DER-176,DER-177,DER-178,DER-179,DER-180,DER-181,DER-182,DER-183,DER-184,DER-185,DER-187,DER-188,DER-189,DER-190,DER-191,DER-192,DER-193,DER-194,DER-197,DER-202,DER-203,DER-210,DER-211,DER-501,DER-502,DER-702,DER-703,DER-9709,DER-9719,DER-9720,DER-11000,DER-11507,DER-11513,DER-12400,DER-12900,DER-12901,DER-12902,DER-12910,DER-16200,DER-16202,DER-16210,DER-16211,DER-16212,DER-16214,DER-16216,DER-16219,DER-16220,DER-16222,DER-16223,DER-16224,DER-16226,DER-16227,DER-16228,DER-16229,DER-16230,DER-16231,DER-16232,DER-16233,DER-16234,DER-16235,DER-16236,DER-16237,DER-16238,DER-16239,DER-16520,DER-16521,DER-16522,DER-16523,DER-16524,DER-16525,DER-16526,DER-16527,DER-16528,DER-16530,DER-16531,DER-16532,DER-16533,DER-16534,DER-16535,DER-16536,DER-16537,DER-16538,DER-16539,DER-16540,DER-16541,DER-16542,DER-16543,DER-16544,DER-16545,DER-16546,DER-16547,DER-16548,DER-16549,DER-16550,DER-16551,DER-16552,DER-16553,DER-16554,DER-16555,DER-16556,DER-16557,DER-16560,DER-16561,DER-16562,DER-16569,DER-16572,DER-17105,DER-17106,DER-17119,DER-24271,DER-24272,DER-24273,DER-24274,DER-24288,DER-24289,DER-24290,DER-24291,DER-24292,DER-24293,DER-24294,DER-24295,DER-24296,DER-24297,DER-24298,DER-24299,DER-24300,DER-24301,DER-24302,DER-24303,DER-24304,DER-24355,DER-24356,DER-24358,DER-24359,DER-24360,DER-24361,DER-24362,DER-24363,DER-24364,DER-24365,DER-24366,DER-24367,DER-24379,DER-24380,DER-24381,DER-24382,DER-24385,DER-24386,DER-24387,DER-24388,DER-24389,DER-24390,DER-24391,DER-24392,DER-24393,DER-24394,DER-24395,DER-24396,DER-24397,DER-24398,DER-24399,DER-24400,DER-24401,DER-24402,DER-24420,DER-24424,DER-24425,DER-24426,DER-24427,DER-24428,DER-24429,DER-24430,DER-24431,DER-24432,DER-24433,DER-24435,DER-24436,DER-24437,DER-24438,DER-24439,DER-24440,DER-24441,DER-24442,DER-24443,DER-24444,DER-24445,DER-24446,DER-24447,DER-24448,DER-24449,DER-24452,DER-24453,DER-24454,DER-24456,DER-24457,DER-24458,DER-24459,DER-24460,DER-24461,DER-24462,DER-24463,DER-24464,DER-24465,DER-24466,DER-24467,DER-24468,DER-24469,DER-24470,DER-24471,DER-24472,DER-24473,DER-24477,DER-24478,DER-24479,DER-24480,DER-24481,DER-24482,DER-24487,DER-24488,DER-24489,DER-24490,DER-24493,DER-24494,DER-24499,DER-24500,DER-24502,DER-24503,DER-24504,DER-24505,DER-24507,DER-24508,DER-24509,DER-24510,DER-24513,DER-24514,DER-24515,DER-24516,DER-24517,DER-24518,DER-24519,DER-24520,DER-24521,DER-24522,DER-24523,DER-24524,DER-24525,DER-24526,DER-24527,DER-24528,DER-24529,DER-24530,DER-24531,DER-24532,DER-24533,DER-24534,DER-24535,DER-24536,DER-24537,DER-24538,DER-24539,DER-24540,DER-24541,DER-24542,DER-24543,DER-24544,DER-24545,DER-24549,DER-24550,DER-24560,DER-24561,DER-24562,DER-24563,DER-24571,DER-24572,DER-24573,DER-24574,DER-24575,DER-24576,DER-24577,DER-24578,DER-24579,DER-24580,DER-24581,DER-24582,DER-24583,DER-24584,DER-24585,DER-24586,DER-24587,DER-24588,DER-24589,DER-24590,DER-24595,DER-24596,DER-24597,DER-24598,DER-24599,DER-24600,DER-24601,DER-24602,DER-24608,DER-24617,DER-24618,DER-24619,DER-24620,DER-24621,DER-24622,DER-24623,DER-24624,DER-24625,DER-24626,DER-24627,DER-24628,DER-24629,DER-24630,DER-24631,DER-24632,DER-24639,DER-24640,DER-24641,DER-24642,DER-24643,DER-24644,DER-24645,DER-24646,DER-24647,DER-24648,DER-24649,DER-24650,DER-24651,DER-24652,DER-24653,DER-24654,DER-24655,DER-24656,DER-24657,DER-24658,DER-24659,DER-24660,DER-24661,DER-24662,DER-24663,DER-24664,DER-24672,DER-24673,DER-24674,DER-24675,DER-24676,DER-24677,DER-24678,DER-24679,DER-24680,DER-24681,DER-24682,DER-33002,DER-33003,DER-33004,DER-33005,DER-33006,DER-33007,DER-33008,DER-33009,DER-33010,DER-33011,DER-33012,DER-33013,DER-33014,DER-44914,DER-44915,DER-44916,DER-44917,DER-44918,DER-44919,DER-44921,DER-44922,DER-44923,DER-44925,DER-44926,DER-44927,DER-44928,DER-44970,DER-44971,DER-44972,DER-44974,DER-44975,DER-44976,DER-44977,DER-44978,DER-44979,DER-44980,DER-44981,DER-44982,DER-44983,DER-44984,DER-44985,DER-44986,DER-44987,DER-44988,DER-44989,DER-44990,DER-44991,DER-44992,OWE-3026,OWE-3042,OWE-3043,OWE-3044,OWE-3045,OWE-3046,OWE-3047,OWE-3048,OWE-3049,OWE-3050,OWE-3051,OWE-3052,OWE-3053,OWE-3054,OWE-3265,OWE-3266,OWE-3267,OWE-3268,OWE-3269,OWE-3271,OWE-3272,OWE-3273,OWE-3274,OWE-3275,OWE-3318,OWE-3319,OWE-3320,OWE-3321,OWE-3322,OWE-3323,OWE-3324,OWE-3325,OWE-3326,OWE-3327,OWE-3328,OWE-3329,OWE-3330,OWE-3336,OWE-3337,OWE-3338,OWE-3346,OWE-3347,OWE-3348,OWE-3349,OWE-3350,OWE-3351,OWE-3352,OWE-3353,OWE-3354,OWE-3355,OWE-3356,OWE-3357,OWE-3358,OWE-3359,OWE-3360,OWE-3361,OWE-3362,OWE-3363,OWE-3364,OWE-3365,OWE-3387,OWE-3388,OWE-3389,OWE-3403,OWE-3404,OWE-3422,OWE-3423,OWE-3424,OWE-3425,OWE-3426,OWE-3427,OWE-3428,OWE-3429,OWE-3430,OWE-3431,OWE-3432,OWE-3433,OWE-3434,OWE-3435,OWE-3436,OWE-3437,OWE-3438,OWE-3439,OWE-3440,OWE-3441,OWE-3442,OWE-3443,OWE-3444,OWE-3451,OWE-3452,OWE-3453,OWE-3454,OWE-3455,OWE-3456,OWE-3457,OWE-3458,OWE-3459,OWE-3460,OWE-3461,OWE-3958,OWE-3959,OWE-3960,OWE-3961,OWE-4083,OWE-4084,OWE-4097,OWE-4098,OWE-4099,OWE-4100,OWE-4101,OWE-4102,OWE-4103,OWE-4104,OWE-4105,OWE-4106,OWE-4107,OWE-4108,OWE-4109,OWE-4110,OWE-4111,OWE-4112,OWE-4113,OWE-4114,OWE-4115,OWE-4116,OWE-4117,OWE-4118,OWE-4119,OWE-4120,OWE-4121,OWE-4122,OWE-4123,OWE-4124,OWE-4125,OWE-4126,OWE-4127,OWE-4128,OWE-4129,OWE-4130,OWE-4131,OWE-4132,OWE-4133,OWE-4134,OWE-4135,OWE-4136,OWE-4137,OWE-4138,OWE-4139,OWE-4140,OWE-4141,OWE-4142,OWE-4143,OWE-4144,OWE-4145,OWE-4146,OWE-4147,OWE-4148,OWE-4149,OWE-4150,OWE-4151,OWE-4152,OWE-4153,OWE-4154,OWE-4155,OWE-4156,OWE-4157,OWE-4158,OWE-4159,OWE-4160,OWE-4161,OWE-4162,OWE-4163,OWE-4164,OWE-4165,OWE-4166,OWE-4167,OWE-4168,OWE-4169,OWE-4170,OWE-4171,OWE-4172,OWE-4173,OWE-4174,OWE-4175,OWE-4176,OWE-4177,OWE-4178,OWE-4179,OWE-4180,OWE-4181,OWE-4182,OWE-4271,OWE-4272,OWE-4273,OWE-4274,OWE-4288,OWE-4289,OWE-4290,OWE-4291,OWE-4292,OWE-4293,OWE-4294,OWE-4295,OWE-4296,OWE-4297,OWE-4298,OWE-4299,OWE-4300,OWE-4301,OWE-4302,OWE-4303,OWE-4304,OWE-4305,OWE-4306,OWE-4307,OWE-4308,OWE-4309,OWE-4310,OWE-4311,OWE-4312,OWE-4313,OWE-4314,OWE-4315,OWE-4316,OWE-4317,OWE-4318,OWE-4319,OWE-4320,OWE-4321,OWE-4322,OWE-4323,OWE-4324,OWE-4325,OWE-4326,OWE-4327,OWE-4328,OWE-4329,OWE-4330,OWE-4331,OWE-4332,OWE-4333,OWE-4334,OWE-4335,OWE-4336,OWE-4337,OWE-4338,OWE-4339,OWE-4340,OWE-4341,OWE-4342,OWE-4345,OWE-4346,OWE-4347,OWE-4354,OWE-4355,OWE-4356,OWE-4358,OWE-4359,OWE-4360,OWE-4361,OWE-4362,OWE-4363,OWE-4364,OWE-4365,OWE-4366,OWE-4367,OWE-4379,OWE-4380,OWE-4381,OWE-4382,OWE-4385,OWE-4386,OWE-4387,OWE-4388,OWE-4389,OWE-4390,OWE-4391,OWE-4392,OWE-4393,OWE-4394,OWE-4395,OWE-4396,OWE-4397,OWE-4398,OWE-4399,OWE-4400,OWE-4401,OWE-4402,OWE-4408,OWE-4409,OWE-4410,OWE-4411,OWE-4412,OWE-4413,OWE-4414,OWE-4415,OWE-4416,OWE-4417,OWE-4418,OWE-4419,OWE-4420,OWE-4421,OWE-4422,OWE-4423,OWE-4424,OWE-4425,OWE-4426,OWE-4427,OWE-4428,OWE-4429,OWE-4430,OWE-4431,OWE-4432,OWE-4433,OWE-4434,OWE-4435,OWE-4436,OWE-4437,OWE-4438,OWE-4439,OWE-4440,OWE-4441,OWE-4442,OWE-4443,OWE-4444,OWE-4445,OWE-4446,OWE-4447,OWE-4448,OWE-4449,OWE-4450,OWE-4451,OWE-4452,OWE-4453,OWE-4454,OWE-4455,OWE-4456,OWE-4457,OWE-4458,OWE-4459,OWE-4460,OWE-4461,OWE-4462,OWE-4463,OWE-4464,OWE-4465,OWE-4466,OWE-4467,OWE-4468,OWE-4469,OWE-4470,OWE-4471,OWE-4472,OWE-4473,OWE-4476,OWE-4477,OWE-4478,OWE-4479,OWE-4480,OWE-4481,OWE-4482,OWE-4487,OWE-4488,OWE-4489,OWE-4490,OWE-4493,OWE-4494,OWE-4499,OWE-4500,OWE-4502,OWE-4503,OWE-4504,OWE-4505,OWE-4507,OWE-4508,OWE-4509,OWE-4510,OWE-4513,OWE-4514,OWE-4515,OWE-4516,OWE-4517,OWE-4518,OWE-4519,OWE-4520,OWE-4521,OWE-4522,OWE-4523,OWE-4524,OWE-4525,OWE-4526,OWE-4527,OWE-4528,OWE-4529,OWE-4530,OWE-4531,OWE-4532,OWE-4533,OWE-4534,OWE-4535,OWE-4536,OWE-4537,OWE-4538,OWE-4539,OWE-4540,OWE-4541,OWE-4542,OWE-4543,OWE-4544,OWE-4545,OWE-4546,OWE-4547,OWE-4548,OWE-4549,OWE-4550,OWE-4560,OWE-4561,OWE-4562,OWE-4563,OWE-4571,OWE-4572,OWE-4573,OWE-4574,OWE-4575,OWE-4576,OWE-4577,OWE-4578,OWE-4579,OWE-4580,OWE-4581,OWE-4582,OWE-4583,OWE-4584,OWE-4585,OWE-4586,OWE-4587,OWE-4588,OWE-4589,OWE-4590,OWE-4595,OWE-4596,OWE-4597,OWE-4598,OWE-4599,OWE-4600,OWE-4601,OWE-4602,OWE-4608,OWE-4617,OWE-4618,OWE-4619,OWE-4620,OWE-4621,OWE-4622,OWE-4623,OWE-4624,OWE-4625,OWE-4626,OWE-4627,OWE-4628,OWE-4629,OWE-4630,OWE-4631,OWE-4632,OWE-4639,OWE-4640,OWE-4641,OWE-4642,OWE-4643,OWE-4644,OWE-4645,OWE-4646,OWE-4647,OWE-4648,OWE-4649,OWE-4650,OWE-4651,OWE-4652,OWE-4653,OWE-4654,OWE-4655,OWE-4656,OWE-4657,OWE-4658,OWE-4659,OWE-4660,OWE-4661,OWE-4662,OWE-4663,OWE-4664,OWE-4672,OWE-4673,OWE-4674,OWE-4675,OWE-4676,OWE-4677,OWE-4678,OWE-4679,OWE-4680,OWE-4681,OWE-4682,TFQ-0003,TFQ-0319,TFQ-0320,TFQ-0321,TFQ-0322,TFQ-0323,TFQ-0324,TFQ-0325,TFQ-0326,TFQ-0600,TFQ-0601,TFQ-0602,TFQ-0603,TFQ-0604,TFQ-0605,TFQ-0606,TFQ-0607,TFQ-0608,TFQ-0609,TFQ-0610,TFQ-0611,TFQ-0612,TFQ-0613,TFQ-0614,TFQ-0679,TFQ-0680,TFQ-0681,TFQ-0682,TFQ-0683,TFQ-0684,TFQ-0685	algebraic-topology,automata-and-languages,category-theory,causal-inference,chain-complexes,circuit-complexity,clifford-algebra,codes,compact-closed-categories,computability,computational-complexity,contextuality,databases,differential-geometry,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,functional-analysis,game-theory,gauge-field-theory,general-relativity,graph-theory,graph-trees,group-theory,harmonic-analysis,higher-categories,inequalities,information-theory,linear-algebra,logic,mechanized-proof,monoidal-categories,number-theory,numerical-analysis,operads,operator-theory,optimization,order-theory,ordered-fields,pontryagin-duality,probability,proof-theory,quantum-bases,quantum-channels,quantum-circuits,quantum-formalism,quantum-gravity,quantum-measurement,quantum-theory,real-analysis,relational-structures,rewriting,ribbon-categories,rings-and-algebras,scheduling,schrodinger-equation,sets-and-relations,statistics,topology,triangulated-categories,type-theory,universal-algebra

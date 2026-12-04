@@ -15,9 +15,11 @@ import subprocess
 import tempfile
 import zipfile
 
-ROOT = Path(__file__).resolve().parents[2]
-DARK = ROOT / "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening"
-IK = ROOT / "experiments/institutional_knowledge_transfer"
+ARCHIVE = Path(__file__).resolve().parents[1]
+ROOT = ARCHIVE.parents[2]
+LEAN_ROOTS = (ROOT / "lean4", ROOT / "fm/lean/Math")
+DARK = ARCHIVE / "institutional_darkening"
+IK = ARCHIVE / "institutional_knowledge_transfer"
 
 
 def sha(data):
@@ -38,9 +40,12 @@ def imports(data):
         match = re.match(r"^\s*(?:(?:public|meta)\s+)*import\s+(.+)", line)
         if match:
             for name in match[1].split("--")[0].split():
-                path = ROOT / "lean4" / (name.replace(".", "/") + ".lean")
-                if path.is_file():
-                    paths.append(path)
+                relative = Path(*name.split(".")).with_suffix(".lean")
+                for root in LEAN_ROOTS:
+                    path = root / relative
+                    if path.is_file():
+                        paths.append(path)
+                        break
     return paths
 
 
@@ -92,7 +97,7 @@ def main():
             dependencies = imports(data)
             for dep in dependencies:
                 build(dep)
-            short = path.relative_to(ROOT / "lean4")
+            short = next(path.relative_to(root) for root in LEAN_ROOTS if path.is_relative_to(root))
             local, obj = src / short, (lib / short).with_suffix(".olean")
             local.parent.mkdir(parents=True, exist_ok=True)
             obj.parent.mkdir(parents=True, exist_ok=True)

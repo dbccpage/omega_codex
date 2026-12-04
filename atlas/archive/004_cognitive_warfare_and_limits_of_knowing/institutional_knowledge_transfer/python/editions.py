@@ -5,7 +5,7 @@ import subprocess
 from pathlib import Path, PurePosixPath
 
 OUT = Path(__file__).resolve().parents[1]
-ROOT = OUT.parents[1]
+ROOT = OUT.parents[3]
 BASE = "245a3c538d1235f2f9640addec3c96afbcb653d3"
 NAMED = "18104e53a94f4f4bd585a6f6f81a24b3aa73230e"
 INPUTS = [
@@ -15,6 +15,8 @@ INPUTS = [
 
 ARCHIVE = PurePosixPath("atlas/archive/004_cognitive_warfare_and_limits_of_knowing")
 RECORDED_ARCHIVE = PurePosixPath("atlas/archive/100_cognitive_warfare")
+TRANSFER = ARCHIVE / "institutional_knowledge_transfer"
+RECORDED_TRANSFER = PurePosixPath("experiments/institutional_knowledge_transfer")
 DARKENING = ARCHIVE / "institutional_darkening"
 RECORDED_DARKENING = PurePosixPath("experiments/institutional_dark_age")
 FORMER_SOURCES = PurePosixPath("atlas/sources/cognitive_warfare")
@@ -26,7 +28,7 @@ OWED_SOURCES = PurePosixPath("dag/derivations/cw_migration/source/lean4_owed_OWE
 
 def edition_path(name):
     path = PurePosixPath(name)
-    for old, current in ((RECORDED_DARKENING, DARKENING), (FORMER_SOURCES, ARCHIVE), (RECORDED_ARCHIVE, ARCHIVE), (RECORDED_LGGR, LGGR_ARCHIVE)):
+    for old, current in ((RECORDED_TRANSFER, TRANSFER), (RECORDED_DARKENING, DARKENING), (FORMER_SOURCES, ARCHIVE), (RECORDED_ARCHIVE, ARCHIVE), (RECORDED_LGGR, LGGR_ARCHIVE)):
         if path.is_relative_to(old):
             path = current / path.relative_to(old)
             break
@@ -96,6 +98,8 @@ def resolve_at(rev, path, expected=None):
     current = edition_path(path).as_posix()
     if current != path:
         candidates.insert(0, current)
+    elif PurePosixPath(path).is_relative_to(TRANSFER):
+        candidates.insert(0, (RECORDED_TRANSFER / PurePosixPath(path).relative_to(TRANSFER)).as_posix())
     elif PurePosixPath(path).is_relative_to(ARCHIVE):
         candidates.insert(0, (RECORDED_ARCHIVE / PurePosixPath(path).relative_to(ARCHIVE)).as_posix())
     elif PurePosixPath(path).is_relative_to(LGGR_ARCHIVE):

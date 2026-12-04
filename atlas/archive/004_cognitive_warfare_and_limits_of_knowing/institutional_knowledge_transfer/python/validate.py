@@ -18,7 +18,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 import zlib
 from collections import Counter, defaultdict
-from editions import BASE, PUBLISHED, accepts, edition_path, git_blob, resolve_at
+from editions import BASE, PUBLISHED, RECORDED_TRANSFER, accepts, edition_path, git_blob, resolve_at
 from functools import cache
 from html.parser import HTMLParser
 from pathlib import Path, PurePosixPath
@@ -26,8 +26,8 @@ from urllib.parse import unquote, urlsplit
 
 
 OUT = Path(__file__).resolve().parents[1]
-ROOT = OUT.parents[1]
-LOCAL = OUT.relative_to(ROOT).as_posix()
+ROOT = OUT.parents[3]
+LOCAL = RECORDED_TRANSFER.as_posix()
 DERIVATIONS = {"assumes", "uses-definition", "proved-from", "specializes"}
 INCOMPLETE = {"CONJECTURE", "UNRESOLVED", "INACCESSIBLE", "REPORTED"}
 FIELDS = ("claim_id", "paper", "source_statement", "formal_statement", "existing_claim_ids",
@@ -318,7 +318,7 @@ def ledgers(g):
     enriched = {"dependency_edge_ids", "receipt_ids", "gap_ids", "counterexample_ids", "term_ids",
                 "new_graph_node_id", "audit_record"}
     audits = sorted((OUT / "audit").glob("*/claims.json")) + [OUT / "audit/protocol/theses.json"]
-    rows = keyed((dict(row, audit_record=p.relative_to(ROOT).as_posix()) for p in audits for row in read(p)),
+    rows = keyed((dict(row, audit_record=(RECORDED_TRANSFER / p.relative_to(OUT)).as_posix()) for p in audits for row in read(p)),
                  "claim_id", "original audit rows")
     same(set(csv_rows), set(rows), "all substantive audit rows have claims")
     for c in g["claims"]:
@@ -657,12 +657,13 @@ def replay_revision(document, source_revision, formal):
             "execution revision must name an available full Git commit")
     program = "lean4/PartialSender.lean" if formal else "rust/conflict_check.rs"
     runner = "audit/formal/python/replay.py" if formal else "python/check_bound.py"
-    paths = {LOCAL + "/" + p for p in (program, runner, "python/replay_receipts.py", "python/editions.py")}
+    prefix = LOCAL if git_blob(revision, LOCAL + "/" + program) is not None else OUT.relative_to(ROOT).as_posix()
+    paths = {prefix + "/" + p for p in (program, runner, "python/replay_receipts.py", "python/editions.py")}
     inputs = document["execution_inputs"]
     same(set(inputs), paths, "execution input inventory")
     for path, h in inputs.items():
         same(h, committed_digest(revision, path), path + " execution bytes")
-    same(inputs[LOCAL + "/" + program], digest(LOCAL + "/" + program), "executed experiment source")
+    same(inputs[prefix + "/" + program], digest(LOCAL + "/" + program), "executed experiment source")
 
 
 def formal_receipts(g):
@@ -1345,7 +1346,7 @@ def report():
 
 def published_bundle():
     """Check the published report and its manifest digests without reading later working-tree bytes."""
-    study = "experiments/institutional_knowledge_transfer"
+    study = RECORDED_TRANSFER.as_posix()
     report_blob = git_blob(PUBLISHED, study + "/validation_report.json")
     manifest_blob = git_blob(PUBLISHED, study + "/source_manifest.json")
     require(report_blob is not None and manifest_blob is not None, "published bundle is not in this clone")

@@ -28,13 +28,13 @@ The published validation report binds the study tools as well as the outputs and
 ```sh
 git -c core.autocrlf=false worktree add --detach ../omega-transfer-425 4562c2996d3d0ce892257a4d26b6da116e545540
 python -B ../omega-transfer-425/experiments/institutional_knowledge_transfer/python/validate.py
-python -B experiments/institutional_knowledge_transfer/audit/lggr/python/audit_sources.py --check --source-checkout ../omega-transfer-425
+python -B atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/audit/lggr/python/audit_sources.py --check --source-checkout ../omega-transfer-425
 ```
 
 From this checkout, without adding a worktree, the same tools take an explicit mode. `published` reads the bundle at `4562c2996d3d0ce892257a4d26b6da116e545540` and the working sources at `245a3c538d1235f2f9640addec3c96afbcb653d3`. Each path is resolved in the Git tree that supplied its digest. A same-byte move passes. A changed digest, a missing object, and a stale import do not. At `245a3c53` the retention receipt is `dag/derivations/integration/lean_receipts/retention_and_refusal_verification.json`, before the `evidence/` relocation. `current` audits a named revision and reports changed bytes, moved paths, stale spans, and unsupported claims. It writes no edition report. The workspace default of `validate.py` and `audit_sources.py --check` still reproduces the three failures recorded by the 2026-11-26 review.
 
 ```powershell
-$study = 'experiments/institutional_knowledge_transfer'
+$study = 'atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer'
 python -B "$study/python/validate.py" --mode published
 python -B "$study/python/validate.py" --mode current
 python -B "$study/python/test_edition_resolve.py"
@@ -48,7 +48,7 @@ The last command is the maintained formal driver on the historical inputs. It us
 For the individual checks below, run from the published worktree. Use the eight-volume command above for the inventory check. Use Python 3.10+ with Pillow for rendering, Node for the independent adversarial replay, and `rustc` for the small brute-force cross-check. Opening the HTML requires only a browser. The original working edition is `245a3c538d1235f2f9640addec3c96afbcb653d3`; the named source checkout compared here is `18104e53a94f4f4bd585a6f6f81a24b3aa73230e`. Both Git objects are required to regenerate the edition comparison.
 
 ```powershell
-$study = 'experiments/institutional_knowledge_transfer'
+$study = 'atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer'
 python -B "$study/python/encounters.py" --verify
 python -B -O "$study/python/encounters.py" --verify
 python -B "$study/python/check_bound.py"
@@ -63,7 +63,7 @@ The portable `render_map.py --check` checks the four SVG views, the interactive 
 
 To record a successful Lean or Rust replay, add `--record` to its command. The `source_revision` identifies the historical corpus. The `execution_revision` identifies the checkout that executed the replay, and `execution_inputs` binds the experiment sources and recording scripts to that commit. Use a checkout with those inputs committed and the audit revisions available. Recording refreshes the affected receipt hashes in the study manifest and runs the full study validator before accepting the new validation report. A subsequent `python -B "$study/python/validate.py"` checks the recorded bundle without writing.
 
-The [browser receipt](visualization/browser_receipt.json) records the local desktop and mobile tests. With Playwright available to Node and an installed Chromium browser, run `node experiments/institutional_knowledge_transfer/visualization/browser_check.cjs`. The [ancestry view](visualization/ancestry.svg) and [open-bridge view](visualization/bridges.svg) are also available as standalone figures.
+The [browser receipt](visualization/browser_receipt.json) records the local desktop and mobile tests. With Playwright available to Node and an installed Chromium browser, run `node atlas/archive/004_cognitive_warfare_and_limits_of_knowing/institutional_knowledge_transfer/visualization/browser_check.cjs`. The [ancestry view](visualization/ancestry.svg) and [open-bridge view](visualization/bridges.svg) are also available as standalone figures.
 
 To rebuild the human-facing ledgers and visuals after an intentional change to the underlying evidence, use the following order. The source-audit and encounter scripts provide their own explicit recording switches. Regenerating the presentation alone does not execute a mathematical proof.
 
@@ -80,4 +80,19 @@ python -B "$study/python/validate.py" --record
 
 The experiment uses local-order finite fixtures. None of the receipts is a human-subject outcome, a general intelligence score or a formal derivation of experience. All investigation files are local to this folder.
 
-The [handoff studies](../../atlas/archive/004_cognitive_warfare_and_limits_of_knowing/README.md) extend the named encounter model. [Teaching after loss](../../atlas/archive/004_cognitive_warfare_and_limits_of_knowing/teaching_after_record_loss.md) prices missing worked examples. [Establishing referents](../../atlas/archive/004_cognitive_warfare_and_limits_of_knowing/how_many_referents_must_be_shared.md) prices aligned meanings. [Coding for a writer](../../atlas/archive/004_cognitive_warfare_and_limits_of_knowing/coding_for_a_writer.md) changes the receiver’s target to an authorized disposition.
+The [handoff studies](../README.md) extend the named encounter model. [Teaching after loss](../teaching_after_record_loss.md) prices missing worked examples. [Establishing referents](../how_many_referents_must_be_shared.md) prices aligned meanings. [Coding for a writer](../coding_for_a_writer.md) changes the receiver’s target to an authorized disposition.
+
+## Papers by question
+
+- [What one message can convey](audit/protocol/paper.md)
+- [What a recipient can decide on a fixed network](audit/encounters/paper.md)
+- [What four paid examples teach after disconnection](audit/adversary/paper.md)
+- [What the eight-volume source audit establishes](audit/lggr/paper.md)
+
+## Editions and navigation
+
+The graph, evidence receipts and recorded figures identify the files as they stood when the study ran. The published edition and its tool inputs can be inspected together at the [published revision](https://github.com/dbccpage/omega_codex/tree/4562c2996d3d0ce892257a4d26b6da116e545540/experiments/institutional_knowledge_transfer).
+
+The saved HTML views preserve the source links and browser receipt of their edition. Open them in the [pre-move checkout](https://github.com/dbccpage/omega_codex/tree/2700125bced143ffa796689151bad69553e2f606/experiments/institutional_knowledge_transfer) to follow their edition-specific links. The four papers above link to the evidence at its archive paths. The source-index generator uses the archive layout when rebuilding the index.
+
+The direct JavaScript replay reports a source-digest difference for the network implementation relative to the stored receipt. Running the replay in a disposable copy reproduces its schedules, routes, teaching counts and controls. The Node version and the digest of the network source differ. The original receipt is retained for comparison.

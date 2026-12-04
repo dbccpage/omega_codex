@@ -9,7 +9,7 @@ from tempfile import TemporaryDirectory
 from replay_receipts import execution_context, record_replay
 
 OUT = Path(__file__).resolve().parents[1]
-ROOT = OUT.parents[1]
+ROOT = OUT.parents[3]
 
 def run():
     source = OUT / 'rust/conflict_check.rs'
