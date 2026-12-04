@@ -100,9 +100,14 @@ srcDir = "Math/QuantumInfo"
 roots = ["GleasonComplexSphere", "GleasonRealSphere"]
 
 [[lean_lib]]
+name = "GleasonContinuum"
+srcDir = "sciences/physics/quantum"
+roots = ["GleasonContinuumDevelopment", "GleasonContinuumShadow"]
+
+[[lean_lib]]
 name = "SpineReferences"
 roots = []
-needs = ["SpineReferenceModules", "+GleasonRationalPlane", "GleasonSpheres"]
+needs = ["SpineReferenceModules", "+GleasonRationalPlane", "GleasonSpheres", "GleasonContinuum"]
 defaultFacets = ["extraDep"]
 
 [[lean_lib]]
@@ -282,8 +287,6 @@ roots = [
   "GenericLevelTopology",
   "GenesisConstruction",
   "GleasonBornCompletion",
-  "GleasonContinuumDevelopment",
-  "GleasonContinuumShadow",
   "GleasonGaussianBridge",
   "GraphGenesis",
   "GraphTallyCohomology",

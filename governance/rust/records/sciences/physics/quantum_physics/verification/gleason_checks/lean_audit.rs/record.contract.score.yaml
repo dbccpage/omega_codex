@@ -6,23 +6,31 @@
     "artifact": {
       "language": "Rust",
       "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs",
-      "sha256": "9f9c3f62777bf797e0341652290eb7a203f780176ee8dba430ee37c75810109e"
+      "sha256": "776cb756f3f5150a80cbcde10ed7b5a1b2ed4952a3bb9902d5b7c0041e7f3104"
     },
     "authority_effect": "None",
     "boundaries": [
-      "The audit checks 19 named sources, three project files and supplied Lean output. Output replay does not run Lean or prove a theorem.",
-      "The historical TFQM project uses its three archived inputs. The imported Lakefile must agree with its DAG and Lean registrations. Any surviving project copies must match the owner, including a restored nested Lakefile. Sphere copies must likewise match their registered owner.",
-      "The nonnumeric text and raw-digest paths use no floating-point computation."
+      "The TFQM expectation names 19 Lean modules and three project inputs. The integrated host can replay the producer receipt. Its Spine check uses the imported producer sheet for the Development dependency.",
+      "Source identity uses complete file bytes and SHA-256. Names, axiom sets, and the three historical project keys are checked against the selected expectation.",
+      "A missing or conflicting source owner fails the replay. The historical Spine check rejects a missing, stale or wrong-family producer sheet. Integrated receipt updates are rejected before writing."
     ],
     "contract_id": "tfqm-gleason-checks-lean-audit-v1",
     "evidence": [
       {
         "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs",
-        "sha256": "9f9c3f62777bf797e0341652290eb7a203f780176ee8dba430ee37c75810109e"
+        "sha256": "776cb756f3f5150a80cbcde10ed7b5a1b2ed4952a3bb9902d5b7c0041e7f3104"
+      },
+      {
+        "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_source.rs",
+        "sha256": "ab392d2974b3224f0932145ef2f36dcd168b6a82f7467cc31ccda1260660256f"
       },
       {
         "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/tests/lean_audit.rs",
-        "sha256": "7c84c21ba95690ddc77864574d43ef0bb90c5983d41eb169cf81ffc577d28ac4"
+        "sha256": "987aa21ba7e4c22b00df7b39df3eff218fc97f5dcc08cb6657b66d4288e62cad"
+      },
+      {
+        "path": "dag/derivations/tfqm/derivations/evidence/lean_receipts/gleason_lean_audit.json",
+        "sha256": "00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5"
       },
       {
         "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit.json",
@@ -33,12 +41,8 @@
         "sha256": "bcdc43680b8fb22eb19dcab9faae96f76fbeee810f3126ea3f0908f0d6bfbf50"
       },
       {
-        "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/missing_report.input.txt",
-        "sha256": "8adf2151fd644901fc96150c652be4c68fd37f34b7cd505b48615da09d17c4fc"
-      },
-      {
-        "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/sorry_ax.input.txt",
-        "sha256": "732dd3c99f306f3194b6716905d769097d80dd40660afb92763f8f723c78f69a"
+        "path": "dag/derivations/lean_receipt_relocations.json",
+        "sha256": "29e45effc650bc081c513f20bf2e64f40145b8b22bff0685b79a199a5ee15c11"
       },
       {
         "path": "experiments/pfp/SCORING.md",
@@ -46,18 +50,18 @@
       }
     ],
     "operations": {
-      "scope_boundary": "Fail-closed audit of the Gleason Lean modules (FQ-GLEASON-QI3-* and FQ-BORN-QI3-*).",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
+      "scope_boundary": "Replay the TFQM compiler transcript against the recorded declarations, source digests, project inputs and axiom reports.",
+      "source_identity": "The path and SHA-256 identify the Rust source at this assessment."
     },
     "owned_invariants": [
       "The companion identifies one source path and its exact current SHA-256 digest.",
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
-    "purpose": "Fail-closed audit of the Gleason Lean modules (FQ-GLEASON-QI3-* and FQ-BORN-QI3-*).",
-    "rebind_note": "Sphere relocations preserve the original receipt keys. Omega replays the TFQM producer's three project inputs and supplied compiler output. The integrated host refuses receipt updates. Earlier assessments bind their original bytes.",
+    "purpose": "Replay the TFQM compiler transcript against the recorded declarations, source digests, project inputs and axiom reports.",
+    "rebind_note": "Continuum placement preserves the historical Lean receipt keys. Previous contract and scoring entries retain the source hashes and assessments of their own editions.",
     "role": "source module",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "9f9c3f62777bf797e0341652290eb7a203f780176ee8dba430ee37c75810109e",
+    "source_sha256": "776cb756f3f5150a80cbcde10ed7b5a1b2ed4952a3bb9902d5b7c0041e7f3104",
     "subject": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs"
   },
   "contract_history": [
@@ -324,10 +328,80 @@
         "subject": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs"
       },
       "sha256": "8c767f46d9f188f25e6163a7f548efb7082d4c45e043ac8191f39f501a121440"
+    },
+    {
+      "bytes": 3463,
+      "original_paths": [
+        "governance/rust/records/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs/record.contract.score.yaml#continuum-source-homes"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs\",\n    \"sha256\": \"776cb756f3f5150a80cbcde10ed7b5a1b2ed4952a3bb9902d5b7c0041e7f3104\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"The TFQM expectation names 19 Lean modules and three project inputs. The integrated host can replay the producer receipt. Its Spine check uses the imported producer sheet for the Development dependency.\",\n    \"Source identity uses complete file bytes and SHA-256. Names, axiom sets, and the three historical project keys are checked against the selected expectation.\",\n    \"A missing or conflicting source owner fails the replay. The historical Spine check rejects a missing, stale or wrong-family producer sheet. Integrated receipt updates are rejected before writing.\"\n  ],\n  \"contract_id\": \"tfqm-gleason-checks-lean-audit-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs\",\n      \"sha256\": \"776cb756f3f5150a80cbcde10ed7b5a1b2ed4952a3bb9902d5b7c0041e7f3104\"\n    },\n    {\n      \"path\": \"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_source.rs\",\n      \"sha256\": \"ab392d2974b3224f0932145ef2f36dcd168b6a82f7467cc31ccda1260660256f\"\n    },\n    {\n      \"path\": \"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/tests/lean_audit.rs\",\n      \"sha256\": \"987aa21ba7e4c22b00df7b39df3eff218fc97f5dcc08cb6657b66d4288e62cad\"\n    },\n    {\n      \"path\": \"dag/derivations/tfqm/derivations/evidence/lean_receipts/gleason_lean_audit.json\",\n      \"sha256\": \"00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit.json\",\n      \"sha256\": \"00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/lean_output.stdout.txt\",\n      \"sha256\": \"bcdc43680b8fb22eb19dcab9faae96f76fbeee810f3126ea3f0908f0d6bfbf50\"\n    },\n    {\n      \"path\": \"dag/derivations/lean_receipt_relocations.json\",\n      \"sha256\": \"29e45effc650bc081c513f20bf2e64f40145b8b22bff0685b79a199a5ee15c11\"\n    },\n    {\n      \"path\": \"experiments/pfp/SCORING.md\",\n      \"sha256\": \"ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Replay the TFQM compiler transcript against the recorded declarations, source digests, project inputs and axiom reports.\",\n    \"source_identity\": \"The path and SHA-256 identify the Rust source at this assessment.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Replay the TFQM compiler transcript against the recorded declarations, source digests, project inputs and axiom reports.\",\n  \"rebind_note\": \"Continuum placement preserves the historical Lean receipt keys. Previous contract and scoring entries retain the source hashes and assessments of their own editions.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"776cb756f3f5150a80cbcde10ed7b5a1b2ed4952a3bb9902d5b7c0041e7f3104\",\n  \"subject\": \"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs",
+          "sha256": "776cb756f3f5150a80cbcde10ed7b5a1b2ed4952a3bb9902d5b7c0041e7f3104"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "The TFQM expectation names 19 Lean modules and three project inputs. The integrated host can replay the producer receipt. Its Spine check uses the imported producer sheet for the Development dependency.",
+          "Source identity uses complete file bytes and SHA-256. Names, axiom sets, and the three historical project keys are checked against the selected expectation.",
+          "A missing or conflicting source owner fails the replay. The historical Spine check rejects a missing, stale or wrong-family producer sheet. Integrated receipt updates are rejected before writing."
+        ],
+        "contract_id": "tfqm-gleason-checks-lean-audit-v1",
+        "evidence": [
+          {
+            "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs",
+            "sha256": "776cb756f3f5150a80cbcde10ed7b5a1b2ed4952a3bb9902d5b7c0041e7f3104"
+          },
+          {
+            "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_source.rs",
+            "sha256": "ab392d2974b3224f0932145ef2f36dcd168b6a82f7467cc31ccda1260660256f"
+          },
+          {
+            "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/tests/lean_audit.rs",
+            "sha256": "987aa21ba7e4c22b00df7b39df3eff218fc97f5dcc08cb6657b66d4288e62cad"
+          },
+          {
+            "path": "dag/derivations/tfqm/derivations/evidence/lean_receipts/gleason_lean_audit.json",
+            "sha256": "00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit.json",
+            "sha256": "00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/lean_output.stdout.txt",
+            "sha256": "bcdc43680b8fb22eb19dcab9faae96f76fbeee810f3126ea3f0908f0d6bfbf50"
+          },
+          {
+            "path": "dag/derivations/lean_receipt_relocations.json",
+            "sha256": "29e45effc650bc081c513f20bf2e64f40145b8b22bff0685b79a199a5ee15c11"
+          },
+          {
+            "path": "experiments/pfp/SCORING.md",
+            "sha256": "ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Replay the TFQM compiler transcript against the recorded declarations, source digests, project inputs and axiom reports.",
+          "source_identity": "The path and SHA-256 identify the Rust source at this assessment."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Replay the TFQM compiler transcript against the recorded declarations, source digests, project inputs and axiom reports.",
+        "rebind_note": "Continuum placement preserves the historical Lean receipt keys. Previous contract and scoring entries retain the source hashes and assessments of their own editions.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "776cb756f3f5150a80cbcde10ed7b5a1b2ed4952a3bb9902d5b7c0041e7f3104",
+        "subject": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs"
+      },
+      "sha256": "ea49d6cc8421accfcd3127623a71579a6bc5c39430837c2e79183925fa654242"
     }
   ],
-  "current_contract": "8c767f46d9f188f25e6163a7f548efb7082d4c45e043ac8191f39f501a121440",
-  "current_scoring": "348f56d5edb4c56c98bfc7901f046bc9a884705b925a24c04872a8904f180d0e",
+  "current_contract": "ea49d6cc8421accfcd3127623a71579a6bc5c39430837c2e79183925fa654242",
+  "current_scoring": "83f1cc097a5e0434aceab8139b2ec8999b51c6ce1b7490cc60bff539b4152e5e",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -680,6 +754,91 @@
         "score_token": "L4D"
       },
       "sha256": "348f56d5edb4c56c98bfc7901f046bc9a884705b925a24c04872a8904f180d0e"
+    },
+    {
+      "bytes": 4187,
+      "original_paths": [
+        "governance/rust/records/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs/record.contract.score.yaml#continuum-source-homes"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs\",\n    \"sha256\": \"776cb756f3f5150a80cbcde10ed7b5a1b2ed4952a3bb9902d5b7c0041e7f3104\"\n  },\n  \"assessment_id\": \"gleason-continuum-lean_audit\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"The TFQM expectation names 19 Lean modules and three project inputs. The integrated host can replay the producer receipt. Its Spine check uses the imported producer sheet for the Development dependency.\",\n    \"G2\": \"Source identity uses complete file bytes and SHA-256. Names, axiom sets, and the three historical project keys are checked against the selected expectation.\",\n    \"G3\": \"A missing or conflicting source owner fails the replay. The historical Spine check rejects a missing, stale or wrong-family producer sheet. Integrated receipt updates are rejected before writing.\",\n    \"G4\": \"At ce80a9fe9c0c4dad324332c41a481307d7b8da1c, cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p tfqm_gleason_checks passed 99 tests. The separately invoked historical expectation test also passed. The operational audit replayed 1,078 declaration reports. The altered transcript fixtures failed for a missing report and an unexpected sorryAx axiom.\",\n    \"G5\": \"Inventory, compiler reports, pin selection and CLI handling are separate stages in one large source module. Providers supply compiler output as a separate input.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-12-04T06:17:50+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs\",\n      \"sha256\": \"776cb756f3f5150a80cbcde10ed7b5a1b2ed4952a3bb9902d5b7c0041e7f3104\"\n    },\n    {\n      \"path\": \"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_source.rs\",\n      \"sha256\": \"ab392d2974b3224f0932145ef2f36dcd168b6a82f7467cc31ccda1260660256f\"\n    },\n    {\n      \"path\": \"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/tests/lean_audit.rs\",\n      \"sha256\": \"987aa21ba7e4c22b00df7b39df3eff218fc97f5dcc08cb6657b66d4288e62cad\"\n    },\n    {\n      \"path\": \"dag/derivations/tfqm/derivations/evidence/lean_receipts/gleason_lean_audit.json\",\n      \"sha256\": \"00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit.json\",\n      \"sha256\": \"00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/lean_output.stdout.txt\",\n      \"sha256\": \"bcdc43680b8fb22eb19dcab9faae96f76fbeee810f3126ea3f0908f0d6bfbf50\"\n    },\n    {\n      \"path\": \"dag/derivations/lean_receipt_relocations.json\",\n      \"sha256\": \"29e45effc650bc081c513f20bf2e64f40145b8b22bff0685b79a199a5ee15c11\"\n    },\n    {\n      \"path\": \"experiments/pfp/SCORING.md\",\n      \"sha256\": \"ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"The lowest assessed gate is D.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"The audit exposes typed commands for inventory, generation and verification, binds the producer edition, and exercises failure paths on standalone and imported hosts.\",\n  \"open_higher_grade_findings\": [\n    \"The audit replays compiler output supplied by the caller. A live Lean kernel run and an updated mutation rate require separate evidence.\"\n  ],\n  \"previous_assessment_sha256\": \"348f56d5edb4c56c98bfc7901f046bc9a884705b925a24c04872a8904f180d0e\",\n  \"profile\": \"Non-Numeric\",\n  \"rebind_note\": \"Continuum placement preserves the historical Lean receipt keys. Previous contract and scoring entries retain the source hashes and assessments of their own editions.\",\n  \"rubric\": {\n    \"path\": \"experiments/pfp/SCORING.md\",\n    \"sha256\": \"ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs",
+          "sha256": "776cb756f3f5150a80cbcde10ed7b5a1b2ed4952a3bb9902d5b7c0041e7f3104"
+        },
+        "assessment_id": "gleason-continuum-lean_audit",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "The TFQM expectation names 19 Lean modules and three project inputs. The integrated host can replay the producer receipt. Its Spine check uses the imported producer sheet for the Development dependency.",
+          "G2": "Source identity uses complete file bytes and SHA-256. Names, axiom sets, and the three historical project keys are checked against the selected expectation.",
+          "G3": "A missing or conflicting source owner fails the replay. The historical Spine check rejects a missing, stale or wrong-family producer sheet. Integrated receipt updates are rejected before writing.",
+          "G4": "At ce80a9fe9c0c4dad324332c41a481307d7b8da1c, cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p tfqm_gleason_checks passed 99 tests. The separately invoked historical expectation test also passed. The operational audit replayed 1,078 declaration reports. The altered transcript fixtures failed for a missing report and an unexpected sorryAx axiom.",
+          "G5": "Inventory, compiler reports, pin selection and CLI handling are separate stages in one large source module. Providers supply compiler output as a separate input."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-12-04T06:17:50+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_audit.rs",
+            "sha256": "776cb756f3f5150a80cbcde10ed7b5a1b2ed4952a3bb9902d5b7c0041e7f3104"
+          },
+          {
+            "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lean_source.rs",
+            "sha256": "ab392d2974b3224f0932145ef2f36dcd168b6a82f7467cc31ccda1260660256f"
+          },
+          {
+            "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/tests/lean_audit.rs",
+            "sha256": "987aa21ba7e4c22b00df7b39df3eff218fc97f5dcc08cb6657b66d4288e62cad"
+          },
+          {
+            "path": "dag/derivations/tfqm/derivations/evidence/lean_receipts/gleason_lean_audit.json",
+            "sha256": "00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit.json",
+            "sha256": "00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/lean_output.stdout.txt",
+            "sha256": "bcdc43680b8fb22eb19dcab9faae96f76fbeee810f3126ea3f0908f0d6bfbf50"
+          },
+          {
+            "path": "dag/derivations/lean_receipt_relocations.json",
+            "sha256": "29e45effc650bc081c513f20bf2e64f40145b8b22bff0685b79a199a5ee15c11"
+          },
+          {
+            "path": "experiments/pfp/SCORING.md",
+            "sha256": "ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "The lowest assessed gate is D.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "The audit exposes typed commands for inventory, generation and verification, binds the producer edition, and exercises failure paths on standalone and imported hosts.",
+        "open_higher_grade_findings": [
+          "The audit replays compiler output supplied by the caller. A live Lean kernel run and an updated mutation rate require separate evidence."
+        ],
+        "previous_assessment_sha256": "348f56d5edb4c56c98bfc7901f046bc9a884705b925a24c04872a8904f180d0e",
+        "profile": "Non-Numeric",
+        "rebind_note": "Continuum placement preserves the historical Lean receipt keys. Previous contract and scoring entries retain the source hashes and assessments of their own editions.",
+        "rubric": {
+          "path": "experiments/pfp/SCORING.md",
+          "sha256": "ec588a4799262d83f2ad5ac3c232555bd252e9a5494194a3bd08d76495baa136"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "83f1cc097a5e0434aceab8139b2ec8999b51c6ce1b7490cc60bff539b4152e5e"
     }
   ]
 }

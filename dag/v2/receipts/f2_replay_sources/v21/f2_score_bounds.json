@@ -62,7 +62,7 @@
     },
     {
       "path": "dag/derivation_layout.tsv",
-      "sha256": "a254bb913c6c76a92459e4409c63d7159b28ca5d7f7557a157039e95a5dd5374"
+      "sha256": "3cbeea6775bed211045263d725d387af55d0a921b08e0e1e0432841ebfdab514"
     },
     {
       "path": "dag/derivations/09_information/f2_dyadic_schedules/sources.json",
@@ -96,7 +96,7 @@
     },
     {
       "path": "dag/derivations/lean_receipt_relocations.json",
-      "sha256": "0584e7da91e6a235cf40bc07213bbb7736fbe4440ad3ddffe377546209080a90"
+      "sha256": "29e45effc650bc081c513f20bf2e64f40145b8b22bff0685b79a199a5ee15c11"
     },
     {
       "path": "lakefile.toml",
@@ -202,7 +202,7 @@
   "real_host_constructed": false,
   "completion_constructed": false,
   "current_replay_sources": {
-    "baseline_revision": "145491a28a9240cd32fbcd090ac493ae9d6a5c3a",
+    "baseline_revision": "bea9c590f5db92619871566a8fdab5bd5b2dd302",
     "canonical_manifest_path": "dag/derivations/09_information/f2_score_bounds/sources.json",
     "canonical_manifest_sha256": "67d7ad3fa90ad3ec679bb9597a7e2199a4c4319cd72020b6b0f8decd97b526cf",
     "basis": "The F2 suite binds the current Lean source registry, derivation layout and receipt resolver after the FM source transfers. The score replay also binds the root Lake configuration for the shared math, archived recovery and MUB sources.",

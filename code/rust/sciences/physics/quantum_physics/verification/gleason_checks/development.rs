@@ -12,7 +12,7 @@
 use crate::exact::{q, q0, q1, qabs, qi, qs, Q};
 use crate::gauss::GaussRat;
 use crate::json::Json;
-use crate::lean_source::{check_declarations_and_hygiene, RequiredDecls};
+use crate::lean_source::{check_declarations_and_hygiene, input_bytes, RequiredDecls};
 use crate::{ensure, fail, obj, Check, CheckError};
 use sha2::{Digest, Sha256};
 use std::path::Path;
@@ -68,13 +68,22 @@ pub fn frob_norm_sq(b: &M) -> Q {
     qsum(b.iter().flatten().map(GaussRat::norm_sq))
 }
 
-/// `B^* v`.
+/// `B^* v`. The caller must supply a 3×3 matrix and a vector of length three.
 pub fn mul_conj_transpose_vec(b: &M, v: &[GaussRat]) -> V {
     (0..3).map(|k| gsum((0..3).map(|r| &b[r][k].conj() * &v[r]))).collect()
 }
 
-/// `B B^* / tr(B B^*)`.
+fn check_square_shape(matrix: &M, dimension: usize) -> Check<()> {
+    ensure!(
+        matrix.len() == dimension && matrix.iter().all(|row| row.len() == dimension),
+        "Expected a {dimension} by {dimension} matrix"
+    );
+    Ok(())
+}
+
+/// `B B^* / tr(B B^*)` for a nonzero 3×3 factor.
 pub fn factorized_state_matrix(b: &M) -> Check<M> {
+    check_square_shape(b, 3)?;
     let z = frob_norm_sq(b);
     if z == q0() {
         fail!("Zero matrix has zero Frobenius norm");
@@ -85,9 +94,10 @@ pub fn factorized_state_matrix(b: &M) -> Check<M> {
         .collect())
 }
 
-/// `Re <v, M v>`, refusing a nonzero imaginary residual.
+/// `Re <v, M v>` for a square matrix of the vector's dimension, refusing a nonzero imaginary residual.
 pub fn herm_quad_form(m: &M, v: &[GaussRat]) -> Check<Q> {
     let d = v.len();
+    check_square_shape(m, d)?;
     let mut total = gz();
     for i in 0..d {
         for j in 0..d {
@@ -610,6 +620,7 @@ pub fn std_quad_eigenvalue_bounds(l1: &Q, l2: &Q, l3: &Q, w: &Q, v: &R3) -> Chec
 
 /// `lam1 |p><p| + lam2 |q><q| + lam3 |r><r|` for an orthonormal frame `(p, q, r)`.
 pub fn complex_triaxial_state_matrix(p: &V, qv: &V, r: &V, l1: &Q, l2: &Q, l3: &Q) -> Check<M> {
+    ensure!([p, qv, r].iter().all(|v| v.len() == 3), "Each eigenvector must have three coordinates");
     if norm_sq(p) != q1()
         || norm_sq(qv) != q1()
         || norm_sq(r) != q1()
@@ -665,8 +676,12 @@ fn orthonormal_c(p: &V, qv: &V, r: &V) -> bool {
 
 /// Part F: TFQ-1059 extrema bounds, deflation and spectral checks, after the Lean text check.
 pub fn part_f(root: &Path) -> Check<Json> {
-    let lean_text = std::fs::read_to_string(root.join(LEAN_MODULE)).map_err(|e| CheckError(format!("cannot read {LEAN_MODULE}: {e}")))?;
-    check_tfq1059_lean_text(&lean_text)?;
+    part_f_from_bytes(&input_bytes(root, LEAN_MODULE)?)
+}
+
+pub(crate) fn part_f_from_bytes(bytes: &[u8]) -> Check<Json> {
+    let lean_text = std::str::from_utf8(bytes).map_err(|e| CheckError(format!("cannot read {LEAN_MODULE}: {e}")))?;
+    check_tfq1059_lean_text(lean_text)?;
 
     // 1. Sphere sandwich bounds.
     let (m_max, alpha, m_min) = (q(1, 2), q(1, 3), q(1, 6));
@@ -865,7 +880,7 @@ pub fn part_f(root: &Path) -> Check<Json> {
 
 /// Run parts A to F and return the Phase 4 receipt. `root` is the repository root.
 pub fn build_receipt(root: &Path) -> Check<Json> {
-    let bytes = std::fs::read(root.join(LEAN_MODULE)).map_err(|e| CheckError(format!("cannot read {LEAN_MODULE}: {e}")))?;
+    let bytes = input_bytes(root, LEAN_MODULE)?;
     let sha = hex::encode(Sha256::digest(&bytes));
     Ok(obj![
         ("schema_version", "1.0.0"),
@@ -880,7 +895,7 @@ pub fn build_receipt(root: &Path) -> Check<Json> {
                 ("part_c_continuum_automatic_regularity", part_c()?),
                 ("part_d_infinite_dimensional_and_trace_escape", part_d()?),
                 ("part_e_dim_d_subspace_lift", part_e()?),
-                ("part_f_tfq_1059_extrema_and_deflation", part_f(root)?),
+                ("part_f_tfq_1059_extrema_and_deflation", part_f_from_bytes(&bytes)?),
             ]
         ),
     ])
@@ -907,5 +922,49 @@ mod tests {
     fn zero_vectors_are_refused() {
         assert!(std_quad(&q1(), &q1(), &q1(), &ri(0, 0, 0)).is_err());
         assert!(equator_min_witness(&ri(1, 0, 0)).is_err());
+    }
+
+    #[test]
+    fn matrix_operations_reject_wrong_row_counts_and_widths() {
+        let widths: &[&[usize]] = &[&[3, 3], &[3, 3, 3, 3], &[2, 2, 2], &[4, 4, 4], &[3, 2, 3], &[3, 4, 3]];
+        let vector = vec![g(1, 0); 3];
+        for &shape in widths {
+            let matrix: M = shape.iter().map(|&width| vec![g(1, 0); width]).collect();
+            assert!(factorized_state_matrix(&matrix).is_err(), "{shape:?}");
+            assert!(herm_quad_form(&matrix, &vector).is_err(), "{shape:?}");
+            assert!(herm_rayleigh(&matrix, &vector).is_err(), "{shape:?}");
+        }
+    }
+
+    #[test]
+    fn normalized_complex_factor_and_quadratic_forms_keep_their_values() {
+        let factor = mat([[(1, 0), (0, 0), (0, 0)], [(0, 1), (0, 0), (0, 0)], [(0, 0), (0, 0), (0, 0)]]);
+        let half = GaussRat::real(q(1, 2));
+        let expected = vec![
+            vec![half.clone(), gq(q0(), q(-1, 2)), gz()],
+            vec![gq(q0(), q(1, 2)), half, gz()],
+            vec![gz(); 3],
+        ];
+        assert_eq!(factorized_state_matrix(&factor).unwrap(), expected);
+        assert_eq!(herm_quad_form(&M::new(), &[]).unwrap(), q0());
+        assert!(herm_quad_form(&vec![vec![]], &[]).is_err());
+        let vector = [gz(), gz(), gz(), g(2, 0)];
+        assert_eq!(herm_quad_form(&herm4(), &vector).unwrap(), q1());
+        assert_eq!(herm_rayleigh(&herm4(), &vector).unwrap(), q(1, 4));
+    }
+
+    #[test]
+    fn triaxial_frame_requires_three_coordinates_per_eigenvector() {
+        let [p, qv, r] = std_vecs();
+        let state = |p: &V, qv: &V, r: &V| complex_triaxial_state_matrix(p, qv, r, &q1(), &q0(), &q0());
+        let projector = mat([[(1, 0), (0, 0), (0, 0)], [(0, 0), (0, 0), (0, 0)], [(0, 0), (0, 0), (0, 0)]]);
+        assert_eq!(state(&p, &qv, &r).unwrap(), projector);
+        // The overlapping prefixes are pairwise orthogonal and each vector has unit norm.
+        let short_p = vec![g(1, 0)];
+        let short_q = vec![gz(), g(1, 0)];
+        assert!(state(&short_p, &short_q, &r).is_err());
+        let mut long_r = r.clone();
+        long_r.push(gz());
+        assert!(state(&p, &qv, &long_r).is_err());
     }
 }
