@@ -7,6 +7,7 @@ Use this directory to find the terms and credits for a particular Lean file or d
 | [OpenAI](oai/README.md) | The pinned OpenAI math package, its Apache license, and the provenance map for the flat checkpoint. |
 | [Google DeepMind](google/README.md) | The Formal Conjectures authors, their license and contributor list, and the separate AlphaProof collaboration credit. |
 | [Anthropic](anthropic/README.md) | The ThreeSumApsp notice and the pinned complexitylib dependency that names the adapted modules. |
+| [Invariant Systems](invariant-systems/README.md) | Noah Erlwein’s dimension-six rook and cyclic-line proofs adapted in the Weyl–Heisenberg module. |
 | [Local source notices](source_notices.tsv) | Provider folder, path relative to `fm/lean`, source line numbers, exact excerpts and recorded credits. Look up a file, person or project here. |
 | [Upstream license and notice texts](upstream_notices.tsv) | The upstream source, Git blob ID and local copy of each retained license, author list or notice. Identical texts share one file. |
 | [Upstream patch headers](patch_headers.tsv) | Pinned upstream files, line links, Git blob IDs and the scope of each recorded credit. |

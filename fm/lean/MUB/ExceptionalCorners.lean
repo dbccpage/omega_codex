@@ -327,7 +327,14 @@ def indexPairs : List (Nat × Nat) :=
 def crossRatioExponents24 (matrix : Nat → Nat → Nat) : List Nat :=
   indexPairs.flatMap fun (i, j) =>
     indexPairs.map fun (k, l) =>
-      (matrix i k + matrix j l + 48 - matrix i l - matrix j k) % 24
+      (matrix i k % 24 + matrix j l % 24 + (24 - matrix i l % 24) +
+        (24 - matrix j k % 24)) % 24
+
+/-- The histogram uses oriented pairs in the given row and column order.
+Changing representatives of the phase exponents preserves every entry. -/
+theorem crossRatioExponents24_mod (matrix : Nat → Nat → Nat) :
+    crossRatioExponents24 (fun i j => matrix i j % 24) = crossRatioExponents24 matrix := by
+  simp [crossRatioExponents24]
 
 /-- Histogram counts of `crossRatioExponents24 matrix` at the specified `keys`. -/
 def crossRatioBins24 (matrix : Nat → Nat → Nat) (keys : List Nat) : List Nat :=
@@ -378,4 +385,3 @@ theorem f6_ne_tao_by_cross_ratio_spectrum :
       (crossRatioExponents24 taoExp24).count 12 := by decide
 
 end MUB.ExceptionalCorners
-
