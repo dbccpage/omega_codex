@@ -4,40 +4,47 @@ import copy
 from fractions import Fraction
 import json
 import os
-from pathlib import Path
 import subprocess
-import sys
 
 import ct_seed_geometry as geometry
+import exceptional
+from mub_invariant_systems import CANONICAL, COLLECTION, available_homes, command
 import reference
-
-RUNNER = Path(__file__).with_name("mub_invariant_systems.py")
 
 
 def compare(arguments):
     expected = reference.report(arguments)
-    output = subprocess.check_output([sys.executable, str(RUNNER), *arguments])
-    actual = json.loads(output)
-    if actual != expected:
-        raise ValueError(f"{arguments}: Rust {actual!r} differs from Python {expected!r}")
-    print("PASS", *arguments)
+    for home in available_homes():
+        output = subprocess.check_output([*command(home), *arguments])
+        actual = json.loads(output)
+        if actual != expected:
+            raise ValueError(f"{arguments}: {home} Rust {actual!r} differs from Python {expected!r}")
+    print("PASS", arguments[0])
 
 
 def check_geometry():
-    binary = os.environ.get("MUB_CT_GEOMETRY_BIN")
-    command = [binary] if binary else [
-        "cargo", "run", "--quiet", "--locked", "--offline", "--manifest-path",
-        str(RUNNER.resolve().parents[4] / "code/rust/Cargo.toml"),
-        "-p", "omega_mub_math", "--bin", "ct_seed_geometry",
-    ]
+    commands = {}
+    for home in available_homes():
+        if home == "canonical":
+            manifest, variable = CANONICAL, "MUB_CT_GEOMETRY_BIN"
+        else:
+            manifest, variable = COLLECTION / "code/rust/Cargo.toml", "MUB_STANDALONE_CT_GEOMETRY_BIN"
+        binary = os.environ.get(variable)
+        commands[home] = [binary] if binary else [
+            "cargo", "run", "--quiet", "--locked", "--offline", "--manifest-path",
+            str(manifest), "-p", "omega_mub_math", "--bin", "ct_seed_geometry",
+        ]
     packet = geometry.read_packet()
     origin = [0]*4
 
     def check(label, data, expected, code):
         actual = geometry.replay(data)
-        rust = subprocess.run(command, input=json.dumps(data), capture_output=True, text=True)
-        if rust.returncode != code or actual != expected or json.loads(rust.stdout) != expected:
-            raise ValueError(f"{label}: Python {actual}, Rust {rust.returncode}: {rust.stdout} {rust.stderr}")
+        if actual != expected:
+            raise ValueError(f"{label}: Python produced {actual}")
+        for home, cmd in commands.items():
+            rust = subprocess.run(cmd, input=json.dumps(data), capture_output=True, text=True)
+            if rust.returncode != code or json.loads(rust.stdout) != expected:
+                raise ValueError(f"{label}: {home} {rust.returncode}: {rust.stdout} {rust.stderr}")
         print("PASS", label)
 
     check("seed-2312-geometry", packet, dict(seed=2312, scope="all", splits=1,
@@ -58,9 +65,10 @@ def check_geometry():
                 raise
         else:
             raise ValueError(f"Python accepted a five-dimensional {label} center")
-        rust = subprocess.run(command, input=json.dumps(invalid), capture_output=True, text=True)
-        if rust.returncode != 1 or rust.stdout or not rust.stderr.strip():
-            raise ValueError(f"unexpected Rust {label} shape result: {rust}")
+        for home, cmd in commands.items():
+            rust = subprocess.run(cmd, input=json.dumps(invalid), capture_output=True, text=True)
+            if rust.returncode != 1 or rust.stdout or not rust.stderr.strip():
+                raise ValueError(f"unexpected {home} {label} shape result: {rust}")
         print("PASS", f"invalid_{label}_dimension")
     smaller = copy.deepcopy(packet)
     smaller["leaves"][0]["chart"]["r"] = packet["seed"]["r"]
@@ -91,6 +99,25 @@ def main():
     compare(["quaternionic-quartet"])
     compare(["two-circulant"])
     compare(["frame-potential"])
+    for job in ("exceptional-corners", "balanced-words", "tao-cross-ratios", "product-ceilings", "quadrant", "center-locus"):
+        compare([job])
+    rephased = [[x + 7*r - 11*c + 24*(r*c-9) for c, x in enumerate(row)]
+                for r, row in enumerate(exceptional.TAO_CHART)]
+    compare(["tao-cross-ratios", json.dumps(rephased)])
+    rephased[3][4] += 1
+    for bad in (["tao-cross-ratios", json.dumps(rephased)], ["tao-cross-ratios", "[[]]"],
+                ["agreement-margin", "1/6", "-1", "0"], ["agreement-margin", "1/0", "0", "0"]):
+        try:
+            reference.report(bad)
+        except (ValueError, ZeroDivisionError):
+            pass
+        else:
+            raise ValueError(f"Python accepted {bad}")
+        for home in available_homes():
+            proc = subprocess.run([*command(home), *bad], capture_output=True)
+            if proc.returncode == 0:
+                raise ValueError(f"{home} accepted {bad}")
+        print("PASS rejected", bad[0])
     for inputs in (("6671528671451/39062500000000", "1/40", "1/1000"),
                    ("64021/375000", "1/40", "1/1000"), ("0", "0", "0")):
         compare(["agreement-margin", *inputs])

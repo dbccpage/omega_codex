@@ -11,7 +11,7 @@ from pathlib import Path
 
 import ct_center_sides
 
-EVIDENCE = Path(__file__).resolve().parents[3] / "product_paper_ripper/mub6_classification/evidence/b2312"
+EVIDENCE = Path(__file__).resolve().parents[2] / "evidence/ct/b2312"
 CHART_HASH = "0b257de1c462baaf92b28999bc665a279eab7acb2c54e2a65ef39b37f329d525"
 TREE_HASH = "51469cd5125493d5af8f73ff0205b4acf455ee1d1e471fdc056941a20bdcadbc"
 CELL_IDS = list(product(range(2), repeat=4))

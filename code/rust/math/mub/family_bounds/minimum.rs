@@ -1030,7 +1030,7 @@ fn marked_seeds(narrow: &LocalStationaryBox) -> Result<([[ScaleZ; 6]; 4], ScaleR
 }
 
 fn centered_caps_matrices(
-    rows: &[[Jet3; 6]; 18],
+    rows: &[[Jet3; 6]],
     w: &[ScaleZ; 6],
     energy: ScaleR,
     radius: &BigRational,

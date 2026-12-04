@@ -195,7 +195,9 @@ pub fn verify_tao_s6_cross_ratio_spectrum() -> Result<(), String> {
 
     let tao_rep = solve_tao_confluence();
     let exps = extract_cross_ratio_exponents(&tao_s6_matrix())?;
-    if exps.len() != 225
+    let portable = omega_mub_math::exceptional_corners::tao_cross_ratios(None)?;
+    if exps != portable.exponents_mod24
+        || exps.len() != 225
         || exps != tao_rep.cross_ratio_exponents_mod24
         || !tao_rep.cross_ratios_cubic
         || !tao_rep.no_cross_ratio_minus_one

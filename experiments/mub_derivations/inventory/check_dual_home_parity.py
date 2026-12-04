@@ -47,6 +47,26 @@ def lean_modules(roots):
     return found
 
 
+def standalone_math_source(source, relative):
+    """Keep verifier arithmetic and assertions identical across their dependency namespaces."""
+    data = source.read_text(encoding="utf-8")
+    namespace = "omega_mub_math::arithmetic::" if relative.parts[0] == "tests" else "crate::arithmetic::"
+    for origin in ("engine_number_theory::", "engine_combinatorics::"):
+        data = data.replace(origin, namespace)
+    if relative.as_posix() == "lib.rs":
+        data = data.replace("pub(crate) mod archive_io;", "pub mod arithmetic;\npub(crate) mod archive_io;")
+    if relative.as_posix() == "tests/interval_lean.rs":
+        data = data.replace('.nth(4)\n        .unwrap();', '.nth(3)\n        .unwrap().join("lean4");')
+    else:
+        data = re.sub(r'(env!\("CARGO_MANIFEST_DIR"\)\)\s*\.ancestors\(\)\s*\.nth\()4(\))', r'\g<1>3\2', data)
+    # Package-relative paths are three levels below the detached collection.
+    data = data.replace("../../../../experiments/mub_derivations/", "../../../")
+    data = re.sub(r'(\.join\(\s*")experiments/mub_derivations/', r'\1', data)
+    data = data.replace("../../../../fm/lean/MUB/", "../../../lean4/MUB/")
+    data = data.replace("../../../../../lean-toolchain", "../../../../lean4/lean-toolchain")
+    return data.encode("utf-8")
+
+
 def expected_files():
     standalone = HERE / "lean4"
     core = next(lib for lib in config(ROOT / "lakefile.toml")["lean_lib"] if lib["name"] == "MUB")
@@ -80,6 +100,16 @@ def expected_files():
         for source in (COVER / dirname).rglob("*"):
             if source.is_file():
                 files[cover_home / source.relative_to(COVER)] = source
+    for name in ("LICENSE", "seed-chart.json", "tree.json", "leaves.tar"):
+        files[HERE / "evidence/ct/b2312" / name] = ROOT / "experiments/product_paper_ripper/mub6_classification/evidence/b2312" / name
+    oracle = Path("MUB/Tests/CubeFibersOracle.lean")
+    files[standalone / oracle] = LEAN / oracle
+    math = ROOT / "code/rust/math/mub"
+    for source in math.rglob("*"):
+        if source.is_file() and source.suffix in (".rs", ".txt", ".tsv"):
+            relative = source.relative_to(math)
+            target = HERE / "code/rust/mub_math" / relative
+            files[target] = standalone_math_source(source, relative) if source.suffix == ".rs" else source
     return files
 
 
@@ -104,6 +134,10 @@ def check(write=False):
         for actual in (cover_home / dirname).rglob("*"):
             if actual.is_file() and actual not in files:
                 errors.append(f"extra standalone cover file: {actual.relative_to(HERE)}")
+    math_home = HERE / "code/rust/mub_math"
+    for actual in math_home.rglob("*.rs"):
+        if actual not in files and actual != math_home / "arithmetic.rs":
+            errors.append(f"unregistered standalone Rust source: {actual.relative_to(HERE)}")
     if errors:
         raise ValueError("\n".join(errors))
     return sum(p.suffix == ".lean" for p in files)
@@ -120,11 +154,11 @@ def check_dependencies(metadata, workspace):
             manifest = Path(package["manifest_path"])
             if not manifest.resolve().is_relative_to(workspace.resolve()) or package["license"] != "Apache-2.0":
                 raise ValueError(f"invalid local dependency: {package['name']}")
-    expected = {workspace.resolve() / name / "Cargo.toml" for name in ("mub_n6_cover", "omega-comparison")}
+    expected = {workspace.resolve() / name / "Cargo.toml" for name in ("mub_math", "mub_n6_cover", "omega-comparison")}
     manifests = {package["id"]: Path(package["manifest_path"]).resolve() for package in metadata["packages"]}
     for field in ("workspace_members", "workspace_default_members"):
         if {manifests[member] for member in metadata[field]} != expected:
-            raise ValueError(f"{field} must include exactly the cover and comparison crates")
+            raise ValueError(f"{field} must include exactly the registered MUB crates")
     return len(metadata["packages"])
 
 
@@ -139,4 +173,4 @@ if __name__ == "__main__":
         metadata = subprocess.check_output(["cargo", "metadata", "--offline", "--locked", "--format-version", "1"],
                                            cwd=workspace)
         print(f"{check_dependencies(json.loads(metadata), workspace)} permissively licensed Cargo packages")
-    print(f"{count} Lean modules and the Rust cover crate match the canonical packages")
+    print(f"{count} Lean modules, registered Rust verifiers and seed 2312 evidence match")
