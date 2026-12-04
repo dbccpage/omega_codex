@@ -91,6 +91,7 @@ class RecordTests(unittest.TestCase):
         self.assertEqual(record["source_ledger"]["revision"], SOURCE)
         self.assertEqual(record["reconstruction"]["source_revision"], UPSTREAM)
         self.assertEqual(record["derivation_document"]["current_path"], HELD)
+        self.assertEqual(record["source_homes"]["status"], "register_unavailable")
         self.assertEqual([(loc["status"], loc.get("role")) for loc in record["source_locators"]],
                          [("missing", "source"), ("missing", "test_source"), ("external_reference", None)])
         master, ok = run(self.tree(), selection(atlas_claim=ID))

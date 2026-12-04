@@ -71,7 +71,9 @@ flowchart TD
 
 ---
 
-## 3. Verified Live Corpus Snapshot (`HEAD` `9e370b253c45c44d32215640ce85e678d7726d35`)
+## 3. Corpus snapshot at `9e370b253c45c44d32215640ce85e678d7726d35`
+
+The table records that revision. For the present edition, the catalogue summary reports source/receipt matches and changed digests, and the v2 manifest gives the registered module and theorem-check counts. [Current catalogue summary](../../dag/taxonomy/summary.json) · [Current v2 manifest](../../dag/v2/manifest.json)
 
 | Metric | Live Value | Source of Truth |
 |---|---:|---|

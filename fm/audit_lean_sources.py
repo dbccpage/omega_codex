@@ -27,6 +27,7 @@ def lean_source(module: str) -> str:
 
 
 CHECKPOINT_SOURCE_MOVES = {lean_source(old): lean_source(new) for old, new in CHECKPOINT_IMPORT_MOVES.items()}
+CHECKPOINT_FORWARDER_MOVES = {"ImportAliases/" + path: "Compatibility/" + path for path in CHECKPOINT_SOURCE_MOVES}
 QUANTUM_SOURCE_ROOT = "sciences/physics/quantum"
 
 
@@ -93,6 +94,8 @@ def current_checkpoint_path(recorded: str) -> str:
     relative = recorded.removeprefix(prefix)
     if relative in CHECKPOINT_SOURCE_MOVES:
         return prefix + CHECKPOINT_SOURCE_MOVES[relative]
+    if relative in CHECKPOINT_FORWARDER_MOVES:
+        return prefix + CHECKPOINT_FORWARDER_MOVES[relative]
     if relative == "GleasonRationalPlane.lean":
         return prefix + QUANTUM_SOURCE_ROOT + "/" + relative
     for old, new in (("math/", "Math/"), ("LegacyImports/", "U1/")):
@@ -1058,7 +1061,7 @@ def check_nested_sources(package: Path) -> None:
 def checkpoint_sources(package: Path, recorded_names: dict[str, str]) -> dict[str, Path]:
     """Resolve the flat checkpoint's names to the unique physical files Lake owns."""
     sources = {recorded_names.get(p.name, p.name): p for p in sorted(package.glob("*.lean"))}
-    forwarders = {"ImportAliases/" + old for old in CHECKPOINT_SOURCE_MOVES}
+    forwarders = set(CHECKPOINT_FORWARDER_MOVES.values())
     libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
     for path in lake_sources(package, libs).values():
         path = path.resolve()

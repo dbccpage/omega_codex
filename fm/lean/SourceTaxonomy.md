@@ -4,6 +4,8 @@
 
 Each row identifies one of the 3,587 Lean sources that lived under `lean4/` at `2262b47cea76e6ff04e581de621ebd308d0a301a`. Search by theorem in `purpose`, by ID in the DAG and Atlas columns, or by either filename. Open `current_home` for the maintained file. `proposed_home` records the destination to test for sources still at their old paths. `home_basis` explains the decision and flags a destination occupied by different bytes.
 
+For the full current estate, filter the file inventory by `fm/lean/` or `lean4/`. The receipt index gives the registered and current source paths and compares their bytes with the receipt. [File inventory](../../dag/taxonomy/file_estate.tsv) · [Lean receipt index](../../dag/taxonomy/lean_source_bindings.tsv)
+
 | Question | Evidence in the register |
 | --- | --- |
 | What does the file do? | `purpose` and `review_evidence` give the individual Slice 2 review. `role` distinguishes mathematical implementations, applications, mixed files, test fixtures, historical sources, and Lake configuration. |
