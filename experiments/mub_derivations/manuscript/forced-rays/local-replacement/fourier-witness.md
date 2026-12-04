@@ -14,7 +14,7 @@ $$
 
 **Counterexamples / Excluded Scope** At $(1/2,0)$ an unbiased ray misses both of the original local label unions in their fixed coordinates. This obstructs using either local label list unchanged over the torus. The global argument below transports the actual bases and then uses the labels of the resulting tile. An end-to-end Lean proof still needs the full geometric certificate and the imported classification.
 
-**Lean / Rust / Receipt Pointers** [Indexed clique lemma](ForcedRay.lean) · [Rust selector and quantitative audit](../../../../../code/rust/math/mub_n6_cover/src/dita_witness.rs) · [Closed partition and computation](../../../lean4/MUB/dita_torus_global_cover.json) · [Run record](fourier-witness-replay.md) · [Cárdenes Wuttig–Tindall, Theorem 3 and Supplementary Proposition S.7](https://arxiv.org/abs/2611.06917) · [Jaming et al., Theorem 1.4](https://arxiv.org/abs/0902.0887)
+**Lean / Rust / Receipt Pointers** [Indexed clique lemma](ForcedRay.lean) · [Rust selector and quantitative audit](../../../../../code/rust/math/mub_n6_cover/src/dita_witness.rs) · [Closed partition and computation](../../../lean4/MUB/dita_torus_global_cover.json) · [Run record](fourier-witness-replay.md) · [Cárdenes Wuttig–Tindall, Theorem 3 and Supplementary Proposition S.7](https://arxiv.org/abs/2611.06917) · [Jaming et al., Theorem 1.4](https://arxiv.org/pdf/0902.0882v2#page=5)
 
 ### The index is a graph witness
 

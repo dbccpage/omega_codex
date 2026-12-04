@@ -1,4 +1,6 @@
+from hashlib import sha256
 from pathlib import Path
+import subprocess
 import unittest
 
 from . import check_dual_home_parity as parity
@@ -7,6 +9,26 @@ from . import check_dual_home_parity as parity
 class StandalonePackages(unittest.TestCase):
     def test_registered_packages_match(self):
         self.assertGreaterEqual(parity.check(), 20)
+
+    def test_crlf_checkout_preserves_replay_bytes(self):
+        paths = [
+            parity.HERE / "docs/mub6/artifacts/quadratic_lift_coefficients_20261011.jsonl",
+            parity.CODE / "src/dita_witness.rs",
+            parity.CODE / "tests/fixtures/cube_fibers_lean.tsv",
+            parity.HERE / "lean4/reference/MUB/AuditMub6Axioms.lean",
+            parity.HERE / "archive/source_manifest.tsv",
+            parity.HERE.parent / "product_paper_ripper/mub6_classification/evidence/balls.tsv",
+        ]
+        for path in paths:
+            relative = path.relative_to(parity.ROOT).as_posix()
+            with self.subTest(path=relative):
+                index_entry = f":{relative}"
+                stored = subprocess.check_output(["git", "cat-file", "blob", index_entry], cwd=parity.ROOT)
+                checkout = subprocess.check_output(
+                    ["git", "-c", "core.autocrlf=true", "cat-file", "--filters", index_entry],
+                    cwd=parity.ROOT,
+                )
+                self.assertEqual(sha256(checkout).hexdigest(), sha256(stored).hexdigest())
 
     def test_pairing_uses_the_registered_compatibility_module(self):
         modules = parity.lean_modules(["MUB.TwoCirculant"])

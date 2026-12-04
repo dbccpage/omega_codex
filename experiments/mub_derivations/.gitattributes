@@ -6,16 +6,21 @@ kits/** -text
 manuscript/** -text
 evidence/** -text
 docs/omega-extension/** -text
-code/rust/omega-comparison/** -text
+docs/**/*.jsonl -text
+docs/mub6/**/*.jsonl -whitespace
+code/docs/omega-comparison-provenance.md -text
 code/python/d10/** -text
 archive/originals/** -text -diff -whitespace
 archive/omega-extension.gitattributes -text
+archive/source_manifest.tsv -text
 kits/LICENSE-CC-BY-4.0 -whitespace
 
 # Mirrored source and fixture bytes participate in dual-home verification.
 lean4/MUB/** -text
 lean4/Tfqm/** -text
-code/rust/mub_n6_cover/** -text
-code/rust/mub_n6_cover/DESIGN.md -whitespace
-code/rust/mub_math/** -text
-code/rust/mub_math/openai_bridge.rs whitespace=-blank-at-eof
+lean4/reference/MUB/** -text
+code/src/** -text
+code/tests/fixtures/** -text
+code/crates/** -text
+code/DESIGN.md -text -whitespace
+code/src/openai_bridge.rs whitespace=-blank-at-eof
