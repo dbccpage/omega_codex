@@ -1,5 +1,7 @@
 # Inside the verification packages
 
+**AuthorityEffect:** None.
+
 The links open each versioned ZIP or its Git LFS entry. Names below are relative to that ZIP. Counts cover every non-directory member. The [monograph’s replay chapter](../paper.md#13-running-the-program) pairs the Python jobs with the Rust code.
 
 ## d10_wall_extension_for_noah_20260620.zip

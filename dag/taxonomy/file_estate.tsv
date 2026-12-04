@@ -30851,6 +30851,8 @@ experiments/mub_derivations/2_mub_invariant_systems_20261201/One_equator_three_a
 experiments/mub_derivations/2_mub_invariant_systems_20261201/One_equator_three_axes_verification/proofs/T1-center-proof.zip	experiments		no-direct-reference		
 experiments/mub_derivations/2_mub_invariant_systems_20261201/One_equator_three_axes_verification/provenance/component-checksums.json	experiments		no-direct-reference		
 experiments/mub_derivations/2_mub_invariant_systems_20261201/One_equator_three_axes_verification/verify.py	experiments		no-direct-reference		
+experiments/mub_derivations/ATTRIBUTION_AND_LICENSES.md	experiments		no-direct-reference		
+experiments/mub_derivations/MUB_DERIVATIONS_DAG.md	experiments		no-direct-reference		
 experiments/mub_derivations/README.md	experiments		no-direct-reference		
 experiments/mub_derivations/archive/README.md	experiments		no-direct-reference		
 experiments/mub_derivations/archive/source_manifest.tsv	experiments		no-direct-reference		
@@ -30872,6 +30874,7 @@ experiments/mub_derivations/inventory/lean_intake.txt	experiments		no-direct-ref
 experiments/mub_derivations/inventory/rust.tsv	experiments		no-direct-reference		
 experiments/mub_derivations/inventory/test_build.py	experiments		no-direct-reference		
 experiments/mub_derivations/lean4/sources.yaml	experiments		no-direct-reference		
+experiments/mub_derivations/monograph_disposition.jsonl	experiments		no-direct-reference		
 experiments/mub_derivations/mub6/artifacts/README.md	experiments		no-direct-reference		
 experiments/mub_derivations/mub6/artifacts/balanced_quadratic_density_20261011.json	experiments		no-direct-reference		
 experiments/mub_derivations/mub6/artifacts/manifest.json	experiments		no-direct-reference		
@@ -31092,6 +31095,7 @@ experiments/mub_derivations/mub6/tests/test_zenodo_release_archive.py	experiment
 experiments/mub_derivations/mub6/theory_of_finite_mub6.jsonl	experiments		no-direct-reference		
 experiments/mub_derivations/mub6/theory_of_finite_mub6.md	experiments		no-direct-reference		
 experiments/mub_derivations/mub6/zenodo/preprint/mub6.md	experiments		no-direct-reference		
+experiments/mub_derivations/mub_derivations_dag.json	experiments		no-direct-reference		
 experiments/mub_derivations/paper.md	experiments		no-direct-reference		
 experiments/mub_derivations/paper_change_log.md	experiments		no-direct-reference		
 experiments/mub_derivations/paper_claim_ledger.md	experiments		no-direct-reference		
@@ -67510,12 +67514,17 @@ experiments/product_paper_ripper/mub6_classification/cardenes_wuttig_tindall/5_d
 experiments/product_paper_ripper/mub6_classification/cardenes_wuttig_tindall/figures/figure-1.png	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/cardenes_wuttig_tindall/figures/figure-2.png	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/cardenes_wuttig_tindall/figures/figure-3.png	experiments		no-direct-reference		
+experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json	experiments		no-direct-reference		
+experiments/product_paper_ripper/mub6_classification/evidence/b2312/LICENSE	experiments		no-direct-reference		
+experiments/product_paper_ripper/mub6_classification/evidence/b2312/leaves.tar	experiments		no-direct-reference		
+experiments/product_paper_ripper/mub6_classification/evidence/b2312/tree.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/balls.tsv	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/fourier-shell.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/jaswal-assembly-lists.zip	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/evidence/seed-summary.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/jaswal/3_paper.md	experiments		no-direct-reference		
 experiments/product_paper_ripper/mub6_classification/jaswal/5_dissection.md	experiments		no-direct-reference		
+experiments/product_paper_ripper/mub6_classification/replay_seed_2312.py	experiments		no-direct-reference		
 experiments/product_paper_ripper/one_equator_three_axes/1_README.md	experiments		no-direct-reference		
 experiments/product_paper_ripper/one_equator_three_axes/2_dag.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/one_equator_three_axes/5_dissection.md	experiments		no-direct-reference		
@@ -69293,6 +69302,7 @@ fm/lean/CompactRegularLevelContours.lean	lean	pascal-case	no-direct-reference
 fm/lean/CompactTransverseField.lean	lean	pascal-case	no-direct-reference		
 fm/lean/CompactVectorFieldFlow.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Compatibility/Tfqm/SzollosiLaurentPairing.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Compatibility/WitnessedDifference/F2/DyadicSchedules.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Completion.lean	lean	pascal-case	no-direct-reference		
 fm/lean/ComplexCovectorWedge.lean	lean	pascal-case	no-direct-reference		
 fm/lean/ComplexDimensionAndRungSymmetry.lean	lean	pascal-case	no-direct-reference		
@@ -69438,7 +69448,6 @@ fm/lean/HitConfigurations.lean	lean	pascal-case	no-direct-reference
 fm/lean/HitNormTopology.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Horizon.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Ignition.lean	lean	pascal-case	no-direct-reference		
-fm/lean/ImportAliases/WitnessedDifference/F2/DyadicSchedules.lean	lean	pascal-case	no-direct-reference		
 fm/lean/IncidenceIdentity.lean	lean	pascal-case	no-direct-reference		
 fm/lean/IncreasingMeasureLimit.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Inertia.lean	lean	pascal-case	no-direct-reference		
@@ -69484,6 +69493,7 @@ fm/lean/LocalStrategyCapacity.lean	lean	pascal-case	no-direct-reference
 fm/lean/LocalToGlobalConfluence.lean	lean	pascal-case	no-direct-reference		
 fm/lean/LocalTomographyTensor.lean	lean	pascal-case	no-direct-reference		
 fm/lean/LocatedCellPrices.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/.gitignore	lean		no-direct-reference		
 fm/lean/MUB/AgreementMargin.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/AuditMub6Axioms.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/CenterGramBridge.lean	lean	pascal-case	no-direct-reference		
@@ -69545,12 +69555,7 @@ fm/lean/MUB/KernelReflectionKarlssonVolume.lean	lean	pascal-case	no-direct-refer
 fm/lean/MUB/KernelReflectionSzollosiDeltoid.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/KernelReflectionTaoHaagerup.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/MUB.lean	lean	pascal-case	no-direct-reference		
-fm/lean/MUB/MUBN6Full/.gitignore	lean		no-direct-reference		
-fm/lean/MUB/MUBN6Full/MUBN6Full.lean	lean	pascal-case	no-direct-reference		
-fm/lean/MUB/MUBN6Full/MUBN6Full/Smoke.lean	lean	pascal-case	no-direct-reference		
-fm/lean/MUB/MUBN6Full/lake-manifest.json	lean		no-direct-reference		
-fm/lean/MUB/MUBN6Full/lakefile.toml	lean		no-direct-reference		
-fm/lean/MUB/MUBN6Full/lean-toolchain	lean		no-direct-reference		
+fm/lean/MUB/MUBN6Full.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/Mub4GaloisFieldContextuality.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/Mub6.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/Mub6FiniteCornerReduction.lean	lean	pascal-case	no-direct-reference		
@@ -69575,6 +69580,7 @@ fm/lean/MUB/MubBoundedMUFactor.lean	lean	pascal-case	no-direct-reference
 fm/lean/MUB/MubBoundedPolynomials.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/MubBoundedQuartetEquations.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/MubBoundedTermCollection.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/MubBridge.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/MubFiniteCornerReduction.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/MubGaugeSyzygy.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/MubIndexTransport.lean	lean	pascal-case	no-direct-reference		
@@ -69605,6 +69611,7 @@ fm/lean/MUB/QuaternionicMUB6.lean	lean	pascal-case	no-direct-reference
 fm/lean/MUB/QuaternionicObstructions.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/README.md	lean		no-direct-reference		
 fm/lean/MUB/SmallDimensionMUB.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/Smoke.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/SolutionFqTensorLuRivalExclusion.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/SolutionMub6180ResidualCount.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/SolutionMub6Balanced648Quadratic.lean	lean	pascal-case	no-direct-reference		
@@ -69671,13 +69678,11 @@ fm/lean/MUB/TensorComposition.lean	lean	pascal-case	no-direct-reference
 fm/lean/MUB/Tests/CubeFibersOracle.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/TwoCirculant.lean	lean	pascal-case	no-direct-reference		
 fm/lean/MUB/WeylHeisenbergD6.lean	lean	pascal-case	no-direct-reference		
+fm/lean/MUB/lake-manifest.json	lean		no-direct-reference		
+fm/lean/MUB/lakefile.toml	lean		no-direct-reference		
+fm/lean/MUB/lean-toolchain	lean		no-direct-reference		
 fm/lean/MUB/source_map.tsv	lean		no-direct-reference		
-fm/lean/MUBFullBridge/MUBFullBridge/Basic.lean	lean	pascal-case	no-direct-reference		
-fm/lean/MUBFullBridge/certs/.gitkeep	lean		no-direct-reference		
-fm/lean/MUBFullBridge/certs/v_eq_iu_compact_cover.json	lean		no-direct-reference		
-fm/lean/MUBFullBridge/lake-manifest.json	lean		no-direct-reference		
-fm/lean/MUBFullBridge/lakefile.toml	lean		no-direct-reference		
-fm/lean/MUBFullBridge/lean-toolchain	lean		no-direct-reference		
+fm/lean/MUB/v_eq_iu_compact_cover.json	lean		no-direct-reference		
 fm/lean/MarkBytePositions.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Math/23.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Math/AffineBernstein.lean	lean	pascal-case	no-direct-reference		
