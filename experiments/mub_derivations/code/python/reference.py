@@ -10,6 +10,8 @@ import center_locus
 import exceptional
 import finite_bridge
 import jaswal_a2
+import isolated_locus
+import isolated_wall
 import family_bounds
 import product_ceilings
 import quadrant
@@ -238,6 +240,10 @@ def margin(floor, radius, calibration):
 
 
 def report(arguments):
+    if arguments[:1] == ["isolated-wall"]:
+        return isolated_wall.report(arguments[1:])
+    if arguments[:1] == ["isolated-locus"]:
+        return isolated_locus.report(arguments[1:])
     if arguments == ["jaswal-appendix-a2"]:
         return jaswal_a2.report()
     if arguments == ["openai-bridge"]:

@@ -66,6 +66,14 @@ def evidence(path, archive_mode):
         yield folder
 
 
+def load_checker():
+    script = Path(__file__).resolve().parents[2]/"kits/isolated-wall/verify_global_certificate.py"
+    spec = importlib.util.spec_from_file_location("mub_june_global", script)
+    checker = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(checker)
+    return checker
+
+
 def report(arguments):
     if not __debug__:
         raise ValueError("the June checker requires Python assertions")
@@ -77,10 +85,7 @@ def report(arguments):
     else:
         raise ValueError("expected an evidence directory or --v13-zip PATH")
 
-    script = Path(__file__).resolve().parents[2]/"kits/isolated-wall/verify_global_certificate.py"
-    spec = importlib.util.spec_from_file_location("mub_june_global", script)
-    checker = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(checker)
+    checker = load_checker()
     with evidence(path, archive_mode) as folder:
         q = checker.load_q_artifact(str(folder/Q))
         pw = checker.load_psd_witness(str(folder/PSD))

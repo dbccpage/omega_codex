@@ -110,6 +110,8 @@ def main():
     parser.add_argument("--ct-seed-geometry", action="store_true", help="run only the seed 2312 geometry controls")
     parser.add_argument("--full", action="store_true", help="also replay all three continuous-family archives")
     parser.add_argument("--published-ratios", metavar="PATH", help="also replay the external June evidence directory or v1.3 zip")
+    parser.add_argument("--isolated-ranks", metavar="Q_OR_ZIP", help="also recompute the three Macaulay rank certificates")
+    parser.add_argument("--isolated-psd", metavar="EVIDENCE_DIR", help="also replay the full June PSD certificate")
     args = parser.parse_args()
     check_geometry()
     if args.ct_seed_geometry:
@@ -131,6 +133,19 @@ def main():
     if args.full:
         for mode in ("boundary", "maximum", "minimum"):
             compare(["family-bounds", "--mode", mode])
+    kit = COLLECTION / "kits/one-equator-three-axes/kits/isolated-equality.zip"
+    compare(["isolated-wall", "--psd-dir", args.isolated_psd] if args.isolated_psd else ["isolated-wall"])
+    with TemporaryDirectory() as temp:
+        damaged = Path(temp) / "damaged.json"
+        damaged.write_bytes(b"{}")
+        reject(["isolated-locus", str(damaged)])
+        reject(["isolated-locus", str(kit), "--q-file", str(damaged)])
+        reject(["isolated-wall", "--psd-dir", temp])
+    if args.isolated_ranks:
+        flag = "--v13-zip" if args.isolated_ranks.endswith(".zip") else "--q-file"
+        compare(["isolated-locus", str(kit), flag, args.isolated_ranks])
+    else:
+        compare(["isolated-locus", str(kit)])
     compare(["jaswal-appendix-a2"])
     compare(["openai-bridge"])
     compare(["cube-fibers"])
