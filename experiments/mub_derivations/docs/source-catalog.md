@@ -1,5 +1,7 @@
 # Source concordance
 
+**AuthorityEffect:** None.
+
 Companion to the [monograph](../paper.md). Each regular file in the reviewed edition has a corresponding entry here. The 169 original/extension pairs share one row each. The links open the surviving copy. Original bytes, including line endings, are available at [revision 365a377](https://github.com/dbccpage/omega_codex/tree/365a377bea69e144fc0ebacd21646d61a21b590b/experiments/mub_derivations). The [kit concordance](verification-kits.md) continues inside the compressed deposits.
 
 
@@ -698,12 +700,16 @@ Companion to the [monograph](../paper.md). Each regular file in the reviewed edi
 | Source | Contents |
 | --- | --- |
 | [.gitattributes](../.gitattributes) | Checkout rules for byte-exact source and certificate files. |
+| [ATTRIBUTION_AND_LICENSES.md](../ATTRIBUTION_AND_LICENSES.md) | Verbatim on-disk attribution, software/text license register (Apache-2.0 / CC BY 4.0; zero MIT), Rust `PolyForm-Noncommercial-1.0.0` dependency boundary, and pre-open-repository compliance checklist. |
+| [MUB_DERIVATIONS_DAG.md](../MUB_DERIVATIONS_DAG.md) | Program dependency graph, certified `M1`–`M5` spine, `holds_on` terms, and critical path to establishing $N(6) = 3$ ($< 4$) and standalone dual-repo extraction. |
 | [README.md](../README.md) | Mutually unbiased bases and invariant systems. Sections include Archive provenance. |
 | [grok_research_prompt.md](../grok_research_prompt.md) | Grok research handoff · One MUB paper with attributable, reproducible results. Sections include Start here, 1. Freeze the corpus and establish credit, 2. Recover the actual Rust and DAG map, 3. Consolidate Lean under fm/lean/MUB/, 4. Write… |
-| [paper.md](../paper.md) | Mutually unbiased bases in dimension six and beyond. Sections include Abstract, 1. The measurements and the four research programs, 2. The match probability and its extrema, 3. From a floor to a calibrated exclusion, 4. A character identity… |
-| [paper_change_log.md](../paper_change_log.md) | MUB paper change log and implementation plan. Sections include 1 December 2026 · First consolidated edition, Sources and credit, Native verification, December job recovery plan as of 1 December, Implementation sequence, 1 December 2026 ·… |
-| [paper_claim_ledger.md](../paper_claim_ledger.md) | MUB paper claim ledger. Sections include Contribution register, MUB-01 · The isolated complex wall, MUB-02 · Family extrema and the center, MUB-03 · Exhaustiveness over all complex triples, MUB-04 · A tolerance for a prospective fourth ray… |
-| [system_inventory.md](../system_inventory.md) | Carroll’s MUB research system in Omega Codex. Sections include Where the code came from, What the system can establish, Comparing four different mathematical questions, A first collaboration. |
+| [monograph_disposition.jsonl](../monograph_disposition.jsonl) | Machine-readable 429-line disposition ledger covering 100% of tracked `HEAD` entries across the four frozen research subtrees with live SHA-256 digests, symlink/LFS dual custody, contributor/license records, and exact reconciliation to 607 `PIN` rows in `archive/source_manifest.tsv`. |
+| [mub_derivations_dag.json](../mub_derivations_dag.json) | Machine-readable JSON dependency graph (`AuthorityEffect: None`) covering `DAG-01`–`DAG-08`, Routes CT/J/W to $N(6)=3$, $\mathbb H^6$ and $d=10$ frontiers, and standalone dual-repo refactoring nodes. |
+| [paper.md](../paper.md) | Unified 7-part monograph: Mutually unbiased bases in dimension six and beyond (Parts I–VII, sequential chapters 1–14, preserved `#13-running-the-program` and `#exact-replays-added-on-3-december` anchors). |
+| [paper_change_log.md](../paper_change_log.md) | MUB paper change log, M1–M5 milestone progression, and 10/10 December job recovery status table. |
+| [paper_claim_ledger.md](../paper_claim_ledger.md) | 25-claim 5-field Terms ledger (`MUB-01`–`MUB-25`) with explicit `countermodel:`/`obstructs:` tags, PR #848 conditional boundaries, and `R6`/`R7` `NOT_A_CERTIFICATE` firewall. |
+| [system_inventory.md](../system_inventory.md) | Carroll’s MUB research system in Omega Codex (pre-import Rust/Lean baseline, F11–F17 replays, 20 active `MUB.*` roots, and licensing boundaries). |
 
 ### archive
 
