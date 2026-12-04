@@ -69675,6 +69675,11 @@ experiments/singularity_simulation_unabomber/paper.md	experiments		no-direct-ref
 experiments/singularity_simulation_unabomber/paper_change_log.md	experiments		no-direct-reference		
 experiments/singularity_simulation_unabomber/paper_claim_ledger.md	experiments		no-direct-reference		
 experiments/singularity_simulation_unabomber/simulation-bostrom.pdf	experiments		no-direct-reference		
+experiments/u0_decision_memory/README.md	experiments		no-direct-reference		
+experiments/u0_decision_memory/consultations.json	experiments		no-direct-reference		
+experiments/u0_decision_memory/receipt.json	experiments		no-direct-reference		
+experiments/u0_decision_memory/reference_review.json	experiments		no-direct-reference		
+experiments/u0_decision_memory/replay.py	experiments		no-direct-reference		
 fm/lean/.gitattributes	lean		no-direct-reference		
 fm/lean/AcceptanceLawCollision.lean	lean	pascal-case	no-direct-reference		
 fm/lean/ActivationScore.lean	lean	pascal-case	no-direct-reference		
@@ -261005,6 +261010,7 @@ fm/lean/TwoSidedCorrectionControls.lean	lean	pascal-case	no-direct-reference
 fm/lean/TwonessSupply.lean	lean	pascal-case	no-direct-reference		
 fm/lean/U0/ConcernRetake.lean	lean	pascal-case	no-direct-reference		
 fm/lean/U0/CueWindows.lean	lean	pascal-case	no-direct-reference		
+fm/lean/U0/DecisionMemory.lean	lean	pascal-case	no-direct-reference		
 fm/lean/U0/KeepEndorsement.lean	lean	pascal-case	no-direct-reference		
 fm/lean/U0/Participation.lean	lean	pascal-case	no-direct-reference		
 fm/lean/U0/README.md	lean		no-direct-reference		
