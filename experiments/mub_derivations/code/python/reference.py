@@ -8,6 +8,7 @@ import sys
 
 import center_locus
 import exceptional
+import finite_bridge
 import family_bounds
 import product_ceilings
 import quadrant
@@ -236,6 +237,8 @@ def margin(floor, radius, calibration):
 
 
 def report(arguments):
+    if arguments == ["openai-bridge"]:
+        return finite_bridge.report()
     if arguments[:1] == ["published-ratios"]:
         return published_ratios.report(arguments[1:])
     if arguments[:1] == ["family-archive-sample"] and len(arguments) <= 2:
