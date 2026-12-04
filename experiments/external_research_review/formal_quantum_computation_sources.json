@@ -1,0 +1,60 @@
+{
+  "revision": "489edc7039aa4cdded53724b39ea90e33d2c88b4",
+  "documents": [
+    {
+      "source": "https://raw.githubusercontent.com/google-deepmind/formal-quantum-computation/489edc7039aa4cdded53724b39ea90e33d2c88b4/README.md",
+      "local": "formal_quantum_computation/README.md",
+      "sha256": "ca1ae3488a004c2d140bd19783b55a7ebbbc008c77f502fdd6bb24637af3b42b"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/google-deepmind/formal-quantum-computation/489edc7039aa4cdded53724b39ea90e33d2c88b4/LICENSE",
+      "local": "formal_quantum_computation/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/google-deepmind/formal-quantum-computation/489edc7039aa4cdded53724b39ea90e33d2c88b4/lean-toolchain",
+      "local": "formal_quantum_computation/lean-toolchain",
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/google-deepmind/formal-quantum-computation/489edc7039aa4cdded53724b39ea90e33d2c88b4/lakefile.toml",
+      "local": "formal_quantum_computation/lakefile.toml",
+      "sha256": "fe27e519a4ca0d536b4ed1878196bfd9111e24d5a7793bdc112a49660e0b3771"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/google-deepmind/formal-quantum-computation/489edc7039aa4cdded53724b39ea90e33d2c88b4/QuantumComputation/Maths/PartialDensityOperator.lean",
+      "local": "formal_quantum_computation/QuantumComputation/Maths/PartialDensityOperator.lean",
+      "sha256": "4ddc37b49008c8d38581497af1ef5d80cd02ab98b03e65885ed3b8c7b7455d13"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/google-deepmind/formal-quantum-computation/489edc7039aa4cdded53724b39ea90e33d2c88b4/QuantumComputation/Registers/Measurement.lean",
+      "local": "formal_quantum_computation/QuantumComputation/Registers/Measurement.lean",
+      "sha256": "c434250b9d19c99d5488d64c2e0969cfdec327cd024e97538a776015907f0375"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/google-deepmind/formal-quantum-computation/489edc7039aa4cdded53724b39ea90e33d2c88b4/QuantumComputation/QuantumHoareLogic/Semantics.lean",
+      "local": "formal_quantum_computation/QuantumComputation/QuantumHoareLogic/Semantics.lean",
+      "sha256": "7b6172eec8901747c6ccc8409b7e7925d3023e67959664bc22ffcb0f8b2ec99e"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/google-deepmind/formal-quantum-computation/489edc7039aa4cdded53724b39ea90e33d2c88b4/QuantumComputation/QuantumHoareLogic/ResourceCounting.lean",
+      "local": "formal_quantum_computation/QuantumComputation/QuantumHoareLogic/ResourceCounting.lean",
+      "sha256": "826563863b812a21fecbb4bf111e45a8d6c309d15c2b87e0f334b323710d10a7"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/google-deepmind/formal-quantum-computation/489edc7039aa4cdded53724b39ea90e33d2c88b4/QuantumComputation/Algorithms/QFT/Verification.lean",
+      "local": "formal_quantum_computation/QuantumComputation/Algorithms/QFT/Verification.lean",
+      "sha256": "07cfdff24a52228873b38290bfa2847ed8c3c41f310b9b85b4e240d2e75ec8f9"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/google-deepmind/formal-quantum-computation/489edc7039aa4cdded53724b39ea90e33d2c88b4/QuantumComputation/Algorithms/Grover/Verification.lean",
+      "local": "formal_quantum_computation/QuantumComputation/Algorithms/Grover/Verification.lean",
+      "sha256": "f50f1b0cd50d0978a4cc538ddda5b62c3674b3ebdc263c506d9dc808148c30f4"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/google-deepmind/formal-quantum-computation/489edc7039aa4cdded53724b39ea90e33d2c88b4/QuantumComputationSpecs/Algorithms/P450GroundEnergy.lean",
+      "local": "formal_quantum_computation/QuantumComputationSpecs/Algorithms/P450GroundEnergy.lean",
+      "sha256": "9d8debbb467ad868533be671921ed37cf8e1966341997071f1d6933d57fb145d"
+    }
+  ]
+}
